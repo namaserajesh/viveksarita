@@ -36,8 +36,14 @@ class Library:
             self._in[(e['t'], e['type'])].append(e['s'])
         self.topics = sorted((n for n in self.nodes.values() if n['type'] == 'concept'), key=lambda n: n['id'])
         self.themes = {n['id']: n for n in self.nodes.values() if n['type'] == 'theme'}
+        # Verses in reading order, by file and by text, built once.
+        self.verses = sorted((n for n in self.nodes.values() if n['type'] == 'verse'), key=lambda v: (v['file'], v['line']))
+        self.by_file = collections.defaultdict(list)
+        for v in self.verses:
+            self.by_file[v['file']].append(v)
         self._load_areas()
         self._count_topics()
+        self._curate()
 
     # ------------------------------------------------------------ graph access
 
@@ -113,6 +119,21 @@ class Library:
         for topics in by_verse.values():
             for a, b in itertools.combinations(sorted(topics), 2):
                 self.topic_pairs[(a, b)] += 1
+
+    def _curate(self):
+        """Curated lines: the ones MAP.md gives as the best or a further line for a situation, and are
+        fit for guidance. `curated[verse id]` lists the situations, best first."""
+        self.curated = {}
+        for kind in ('best', 'also'):
+            for e in self.edges:
+                if e['type'] == kind and self.nodes[e['t']].get('guide_ok'):
+                    sits = self.curated.setdefault(e['t'], [])
+                    if e['s'] not in sits:
+                        sits.append(e['s'])
+
+    def guidance(self, situation_id, kind):
+        """A situation's lines of one kind ('best' or 'also') that may be shown as guidance."""
+        return [self.nodes[v] for v in self.out(situation_id, kind) if self.nodes[v].get('guide_ok')]
 
     def topic_slug(self, topic_id):
         return slug(self.nodes[topic_id]['label'])

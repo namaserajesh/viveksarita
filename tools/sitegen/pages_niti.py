@@ -1,12 +1,13 @@
-"""Niti: the section's home. Three teachers, their shelf, what each teaches most, how each was checked."""
+"""Niti: the section's home, a topic as three teachers put it, and the lines they share."""
 from html import escape as E
 
-from . import charts, texts, urls
+from . import chapters, charts, pages_text, texts, urls
 from . import components as C
 from .layout import page
 
 LINE = 'v:Vidura 5.35.49'   # the Niti line shown here until the daily rotation is built
 MIN_LINES, MIN_TEXTS = 3, 2  # a topic gets a Niti page when this many texts have this many guidance lines on it
+SAYS = {'Chanakya': 'Chanakya says', 'Vidura': 'Vidura says', 'Krishna Niti': 'Krishna says'}
 
 
 def niti_topics(lib):
@@ -15,26 +16,18 @@ def niti_topics(lib):
     return sorted(keep, key=lambda k: (-sum(counts[(k, x)] for x in texts.NITI), k))
 
 
-def first_chapter(lib, text_id):
-    first = min((v for v in lib.of_type('verse') if v['text'] == text_id), key=lambda v: (v['file'], v['line']))
-    return urls.chapter(first)
+def topic_path(lib, k):
+    return f'niti/topics/{lib.topic_slug(k)}/'
 
 
-def shelf(site, depth, text_ids):
-    """A row of covers made of type, one per text, each in its own pigment."""
+def topics_chart(site, depth):
     lib = site.lib
-    stats = texts.stats(lib)
-    books = []
-    for tid in text_ids:
-        t, s = texts.BY_ID[tid], stats[tid]
-        name = lib.nodes['t:' + tid]['label']
-        title = (f'<span class="book-sa" lang="sa">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
-        home = urls.TEXT_HOME[tid] + '/'
-        books.append(
-            f'<li class="book" data-pig="{t["pig"]}"><h3>{site.link(depth, home, title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
-            f'<p class="book-count">{s["verses"]:,} verses in {len(s["files"])} {t.get("unit", "parts")}</p>'
-            f'<p class="book-start">{site.link(depth, first_chapter(lib, tid), "Start reading")}</p></li>')
-    return f'<ul class="shelf">{"".join(books)}</ul>'
+    topics = niti_topics(lib)
+    lead = charts.leaders(lib, texts.NITI, topics)
+    says = '; '.join(f'{E(texts.BY_ID[t]["short"])} says most about {E(lib.nodes[k]["label"].lower())} ({n} lines)' for t, k, n in lead)
+    heat = charts.heatmap(site, depth, texts.NITI, [('', topics)], topic_path=lambda k: topic_path(lib, k),
+                          caption='Lines on each topic, by teacher. A deeper cell is a larger share of that teacher’s lines.')
+    return topics, f'<p class="chart-take">{says}.</p>{heat}'
 
 
 def home(site):
@@ -45,27 +38,87 @@ def home(site):
     cover = C.cover(site, depth, [(path, 'Niti')], 'Niti',
                     f'Niti is the craft of living well among other people: how to speak, whom to trust, when to act and how to lead. '
                     f'Three teachers, {total:,} verses, every one with its Sanskrit and a plain English meaning.',
-                    display='<p class="cover-sa" lang="sa" aria-hidden="true">नीति</p>')
-    books = C.band('The three teachers', shelf(site, depth, texts.NITI), ident='teachers')
-
-    v = lib.nodes[LINE]
-    line = C.band('A Niti line', f'<div class="leaves">{C.leaf(site, depth, v)}</div>', ident='line')
-
-    topics = niti_topics(lib)
-    lead = charts.leaders(lib, texts.NITI, topics)
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])} says most about {E(lib.nodes[k]["label"].lower())} ({n} lines)' for t, k, n in lead)
-    heat = charts.heatmap(site, depth, texts.NITI, [('', topics)], topic_path=lambda k: f'niti/topics/{lib.topic_slug(k)}/',
-                          caption='Lines on each topic, by teacher. A deeper cell is a larger share of that teacher’s lines.')
-    chart = C.band('What each teacher says most about', f'<p class="chart-take">{says}.</p>{heat}', ident='topics',
+                    display=f'<p class="cover-sa" lang="sa" aria-hidden="true">{texts.NITI_WORD[0]}</p>')
+    books = C.band('The three teachers', pages_text.shelf(site, depth, texts.NITI), ident='teachers')
+    line = C.band('A Niti line', f'<div class="leaves">{C.leaf(site, depth, lib.nodes[LINE])}</div>', ident='line')
+    topics, chart_body = topics_chart(site, depth)
+    chart = C.band('What each teacher says most about', chart_body, ident='topics',
                    note=f'{len(topics)} topics on which at least {MIN_TEXTS} of the three have {MIN_LINES} or more lines. Open a topic to read them side by side.')
-
     checked = C.band('How these texts were checked', charts.status_bars(site, depth, texts.NITI), ident='checked',
                      note='Every verse was compared with a second source where one exists. A line with one source, or with a reading in doubt, says so wherever it appears.')
     nxt = C.where_next(site, depth, [
-        (first_chapter(lib, 'Vidura'), 'Vidura Niti, chapter 1', 'The night the counsel begins: Mahabharata 5.33'),
+        (chapters.path(lib, chapters.files(lib, 'Vidura')[0]), 'Vidura Niti, chapter 1', 'The night the counsel begins: Mahabharata 5.33'),
         ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line'),
         ('life/leadership/', 'Leadership', 'The area of life the Niti texts speak to most')])
     return page(site, path=path, title='Niti: Chanakya, Vidura and Krishna on living among people | Wisdom Library',
                 description=f'The Niti section of the Wisdom Library: Chanakya Niti, Vidura Niti and Krishna’s counsel in the Mahabharata, {total:,} verses '
                             'with Sanskrit, plain English meanings, topics side by side and how each line was checked.',
-                body=cover + books + line + chart + checked + nxt, styles=('cover', 'verse', 'niti', 'charts'), section='niti/')
+                body=cover + books + line + chart + checked + nxt, styles=('cover', 'verse', 'shelf', 'charts'), section='niti/')
+
+
+def topics(site):
+    lib = site.lib
+    path, depth = 'niti/topics/', 2
+    found, chart_body = topics_chart(site, depth)
+    cover = C.cover(site, depth, [('niti/', 'Niti'), (path, 'Topics')], 'Niti topics',
+                    f'{len(found)} topics on which at least {MIN_TEXTS} of the three teachers have {MIN_LINES} or more lines. '
+                    'Each opens as "Chanakya says, Vidura says, Krishna says", side by side.')
+    body = C.band('Topic by teacher', chart_body, ident='topics')
+    nxt = C.where_next(site, depth, [
+        (topic_path(lib, found[0]), lib.nodes[found[0]]['label'], 'The topic the three say most about'),
+        ('topics/', 'Topics A to Z', 'Every topic, across all seven texts'),
+        ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line')])
+    return page(site, path=path, title='Niti topics: Chanakya, Vidura and Krishna side by side | Wisdom Library',
+                description=f'{len(found)} topics of practical conduct, each with what Chanakya, Vidura and Krishna say about it, in Sanskrit and plain English.',
+                body=cover + body + nxt, styles=('cover', 'charts'), section='niti/')
+
+
+def topic(site, k):
+    lib = site.lib
+    node = lib.nodes[k]
+    path, depth = topic_path(lib, k), 3
+    columns, total = [], 0
+    for tid in texts.NITI:
+        lines = [lib.nodes[v] for v in lib.into(k, 'teaches') if lib.nodes[v]['text'] == tid and lib.nodes[v].get('guide_ok')]
+        # Lines the map uses first, then the rest in reading order.
+        lines.sort(key=lambda v: (v['id'] not in lib.curated, v['file'], v['line']))
+        total += len(lines)
+        t = texts.BY_ID[tid]
+        body = ''.join(C.leaf(site, depth, v, small=True) for v in lines) or '<p class="says-none">No line on this topic.</p>'
+        columns.append(f'<section class="says" data-pig="{t["pig"]}" aria-labelledby="says-{t["pig"]}"><h2 class="says-title" id="says-{t["pig"]}">'
+                       f'<span class="pig" aria-hidden="true"></span>{SAYS[tid]} <span class="says-count">{len(lines)} lines</span></h2>{body}</section>')
+    cover = C.cover(site, depth, [('niti/', 'Niti'), ('niti/topics/', 'Topics'), (path, node['label'])], E(node['label']),
+                    f'{E(node["gloss"])}. {total} lines from the three Niti teachers, side by side.',
+                    display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
+    body = f'<div class="band surface-page"><div class="wrap thread-in"><div class="says-grid">{"".join(columns)}</div></div></div>'
+    found = niti_topics(lib)
+    after = found[(found.index(k) + 1) % len(found)]
+    nxt = C.where_next(site, depth, [
+        (topic_path(lib, after), lib.nodes[after]['label'], 'The next Niti topic'),
+        (urls.topic(lib, k), f'{node["label"]} in all seven texts', 'The same topic across the whole library'),
+        ('niti/topics/', 'All Niti topics', 'Topic by teacher, at a glance')])
+    return page(site, path=path, title=f'{node["label"]}: what Chanakya, Vidura and Krishna say | Wisdom Library',
+                description=f'{node["label"]} ({node["gloss"].lower()}) in the Niti texts: {total} lines from Chanakya, Vidura and Krishna, '
+                            'each in Sanskrit with a plain English meaning.',
+                body=cover + body + nxt, styles=('cover', 'verse', 'niti'), section='niti/')
+
+
+def shared(site):
+    lib = site.lib
+    path, depth = 'niti/shared-lines/', 2
+    pairs = [(a, b, same) for a, b, same in charts.parallels(lib) if a['text'] in texts.NITI and b['text'] in texts.NITI]
+    cross = [p for p in pairs if p[0]['text'] != p[1]['text']]
+    inside = [p for p in pairs if p[0]['text'] == p[1]['text']]
+    cover = C.cover(site, depth, [('niti/', 'Niti'), (path, 'Shared lines')], 'Shared lines',
+                    f'{len(pairs)} pairs of verses in the Niti texts give the same line: {len(cross)} between two teachers, {len(inside)} repeated inside one text. '
+                    'Found by comparing the Sanskrit letter by letter; every pair is shown.')
+    grid = C.band('Who shares with whom', charts.shared_grid(lib, texts.NITI, pairs), ident='grid')
+    between = C.band('Between two teachers', charts.pair_list(site, depth, cross), ident='between') if cross else ''
+    within = C.band('Inside one text', charts.pair_list(site, depth, inside), ident='within', cls='band-raised') if inside else ''
+    nxt = C.where_next(site, depth, [
+        ('niti/topics/', 'Niti topics', 'What each teacher says on the same subject'),
+        ('wisdom-map/', 'Wisdom Map', 'Shared lines across all seven texts'),
+        ('niti/', 'Niti', 'Back to the three teachers')])
+    return page(site, path=path, title='Shared lines in the Niti texts | Wisdom Library',
+                description=f'{len(pairs)} places where Chanakya, Vidura and Krishna’s counsel give the same line, side by side in Sanskrit and plain English.',
+                body=cover + grid + between + within + nxt, styles=('cover', 'verse', 'charts'), section='niti/')

@@ -29,6 +29,8 @@ html:not(.js) .reader-tools { display: none; }
 .rv-num { font: 600 var(--text-sm)/1.4 var(--font-ui); color: var(--s-thread); }
 .rv-num a { text-decoration: none; }
 .rv:target .rv-num a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.rv-section { margin-top: var(--space-7); padding-bottom: var(--space-3); font: 400 var(--text-xl)/1.3 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
+.rv-num { overflow-wrap: break-word; }
 .rv-speaker { margin-bottom: var(--space-1); font-size: 1.125rem; font-style: italic; color: var(--s-muted); }
 .rv .sa { margin-top: 0; font-size: clamp(1.25rem, 1.05rem + 0.7vw, 1.5rem); line-height: 1.65; }
 .rv-meaning { max-width: 36rem; font: 400 var(--text-lg)/1.6 var(--font-read); text-wrap: pretty; }
@@ -70,6 +72,8 @@ html:not(.js) .reader-tools { display: none; }
   .rv { grid-template-columns: 5.5rem minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-6); }
   .reader[data-show="sa"] .rv, .reader[data-show="en"] .rv { grid-template-columns: 5.5rem minmax(0, 40rem); }
   .reader[data-show="sa"] .rv-en { grid-column: 2; }
+  .reader-wide-num .rv { grid-template-columns: 9rem minmax(0, 1fr) minmax(0, 1fr); }
+  .reader-wide-num[data-show="sa"] .rv, .reader-wide-num[data-show="en"] .rv { grid-template-columns: 9rem minmax(0, 40rem); }
 }
 /* The chapter thread at the side: one tick per verse, longer where a verse has ties, and the place being
    read marked. For a mouse on a wide screen only; a keyboard has the verse headings and "Go to verse". */

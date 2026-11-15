@@ -23,6 +23,12 @@ def anchor(verse):
     return 'v' + slug(verse['ref'])
 
 
+def anchor_id(v):
+    """A verse's name in an address: its text and its anchor, as the connection map reads them."""
+    from urllib.parse import quote
+    return quote(v['id'][2:], safe='')
+
+
 def verse(v):
     return f'{chapter(v)}#{anchor(v)}'
 

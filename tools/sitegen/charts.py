@@ -126,3 +126,113 @@ def wheel_table(site, depth):
             '<table class="plain"><caption>Every topic, its area of life, its lines, and the three topics it shares most lines with</caption>'
             '<thead><tr><th scope="col">Topic</th><th scope="col">Area</th><th scope="col" class="num">Lines</th><th scope="col">Shares most lines with</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div></details>')
+
+
+# ------------------------------------------------------------------ more charts
+
+def strip(lib, verses, widest):
+    """A chapter in one line: its length against the longest chapter, with a tick where a verse is a
+    line people use (curated in the map). The count is written beside it by the caller."""
+    n = len(verses)
+    marks = ''.join(f'<rect x="{i}" y="0" width="1" height="10"/>' for i, v in enumerate(verses) if v['id'] in lib.curated)
+    return (f'<svg class="strip" viewBox="0 0 {widest} 10" preserveAspectRatio="none" aria-hidden="true">'
+            f'<rect class="strip-base" x="0" y="8" width="{n}" height="2"/>{marks}</svg>')
+
+
+def parallels(lib):
+    """Pairs of verses that give the same line (identical or near), each once, in the graph's order."""
+    return [(lib.nodes[e['s']], lib.nodes[e['t']], e['type'] == 'same_line') for e in lib.edges if e['type'] in ('same_line', 'near_line')]
+
+
+def shared_grid(lib, text_ids, pairs):
+    """Text by text: how many lines each pair of texts shares. The diagonal is repeats inside one text."""
+    n = collections.Counter()
+    for a, b, _ in pairs:
+        key = tuple(sorted((a['text'], b['text']), key=text_ids.index))
+        n[key] += 1
+    top = max(n.values(), default=1)
+    head = ''.join(f'<th scope="col">{texts.tag(t)}</th>' for t in text_ids)
+    rows = []
+    for i, a in enumerate(text_ids):
+        cells = []
+        for j, b in enumerate(text_ids):
+            if j < i:
+                cells.append('<td class="hm hm-none"></td>')
+                continue
+            k = n[(a, b)]
+            step = 0 if not k else min(5, 1 + int(4 * k / top))
+            cells.append(f'<td class="hm hm-{step}">{k}</td>')
+        rows.append(f'<tr><th scope="row">{texts.tag(a)}</th>{"".join(cells)}</tr>')
+    return ('<div class="chart-scroll" tabindex="0" role="region" aria-label="Lines shared between texts"><table class="heat heat-square">'
+            '<caption>Pairs of verses that give the same line. Along the diagonal: a line repeated inside one text.</caption>'
+            f'<thead><tr><th scope="col">Text</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+
+
+def pair_list(site, depth, pairs):
+    """Two verses that give the same line, side by side: the reference, the Sanskrit and our meaning of each."""
+    lib = site.lib
+    out = []
+    for a, b, same in pairs:
+        sides = ''.join(
+            f'<div class="pair-side"><p class="leaf-ref"><span class="pig" data-pig="{texts.BY_ID[v["text"]]["pig"]}" aria-hidden="true"></span>'
+            f'{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p>{C.sanskrit(v["sa"])}<p class="pair-en">{E(v["en"])}</p></div>' for v in (a, b))
+        out.append(f'<li class="pair"><p class="pair-kind">{"The same line" if same else "Nearly the same line"}</p><div class="pair-sides">{sides}</div></li>')
+    return f'<ol class="pairs">{"".join(out)}</ol>'
+
+
+def area_lines(lib):
+    """Curated guidance lines per (area, text): a line counts once in each area it answers a situation in."""
+    n = collections.Counter()
+    for vid, sits in lib.curated.items():
+        for area in {lib.theme_area[lib.nodes[s]['theme']] for s in sits}:
+            n[(area, lib.nodes[vid]['text'])] += 1
+    return n
+
+
+def area_bars(site, depth, area_ids):
+    """Where to read for each part of life: one bar per area, split by text in the library's fixed
+    order, each text in its own pigment and every count written in the row."""
+    lib = site.lib
+    n = area_lines(lib)
+    order = [t['id'] for t in texts.TEXTS]
+    top = max(sum(n[(a, t)] for t in order) for a in (x['id'] for x in lib.areas))
+    rows = []
+    for aid in area_ids:
+        area = lib.area_by_id[aid]
+        total = sum(n[(aid, t)] for t in order)
+        segs = ''.join(f'<span class="seg" data-pig="{texts.BY_ID[t]["pig"]}" style="flex-grow:{n[(aid, t)]}" title="{E(texts.BY_ID[t]["short"])}: {n[(aid, t)]}"></span>'
+                       for t in order if n[(aid, t)])
+        nums = ''.join(f'<td>{n[(aid, t)]}</td>' for t in order)
+        rows.append(f'<tr><th scope="row">{site.link(depth, urls.area(area), E(area["name"]))}</th>'
+                    f'<td class="bar-cell" aria-hidden="true"><span class="bar" style="width:{100 * total / top:.1f}%">{segs}</span></td>{nums}<td>{total}</td></tr>')
+    heads = ''.join(f'<th scope="col">{texts.tag(t)}</th>' for t in order)
+    return ('<div class="chart-scroll" tabindex="0" role="region" aria-label="Lines for each area of life, by text"><table class="bars bars-wide">'
+            '<caption>Lines the map gives for each area of life, by the text they come from</caption>'
+            f'<thead><tr><th scope="col">Area</th><th scope="col" aria-hidden="true"></th>{heads}<th scope="col">All</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>')
+
+
+def topic_homes(site, depth, topic_id):
+    """Where a topic lives: for each text that teaches it, one small column per chapter, as tall as
+    the chapter's lines on the topic. The counts are in the row and in each column's label."""
+    from . import chapters
+    lib = site.lib
+    per = collections.Counter(lib.nodes[v]['file'] for v in lib.into(topic_id, 'teaches') if lib.nodes[v].get('guide_ok'))
+    if not per:
+        return ''
+    top = max(per.values())
+    rows = []
+    for t in texts.TEXTS:
+        files = chapters.files(lib, t['id'])
+        total = sum(per[f] for f in files)
+        if not total:
+            continue
+        best = max(files, key=lambda f: (per[f], -files.index(f)))
+        cols = ''.join(f'<span class="col" style="height:{max(6, 100 * per[f] / top):.0f}%" title="{E(chapters.title(lib, f)["short"])}: {per[f]}"></span>' if per[f]
+                       else '<span class="col col-none"></span>' for f in files)
+        rows.append(f'<tr><th scope="row">{texts.tag(t["id"], E(lib.nodes["t:" + t["id"]]["label"]))}</th><td>{total}</td>'
+                    f'<td class="cols-cell" aria-hidden="true"><span class="cols" data-pig="{t["pig"]}">{cols}</span></td>'
+                    f'<td>{site.link(depth, chapters.path(lib, best), E(chapters.title(lib, best)["short"]))} ({per[best]})</td></tr>')
+    return ('<div class="chart-scroll" tabindex="0" role="region" aria-label="Where this topic lives"><table class="bars bars-homes">'
+            '<caption>Lines on this topic in each text, chapter by chapter</caption><thead><tr><th scope="col">Text</th><th scope="col">Lines</th>'
+            f'<th scope="col" aria-hidden="true">By chapter</th><th scope="col">Most in</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')

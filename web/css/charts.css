@@ -75,3 +75,29 @@
 @media (pointer: coarse) {
   .rung-ref a, .heat tbody th a, .plain th a, .chart-foot a { display: inline-flex; align-items: center; min-height: var(--target); }
 }
+
+/* A square grid (text by text): the lower half repeats the upper, so it is left empty. */
+.heat-square .hm-none { background: none; }
+.heat-square tbody th { padding-right: var(--space-4); }
+
+/* A bar split by text: each part in its text's pigment, 2px of the surface between parts. */
+.seg { min-width: 2px; background: var(--pig); }
+.bar .seg:last-child { border-radius: 0 var(--radius-control) var(--radius-control) 0; }
+.bars-wide .bar-cell { width: 34%; }
+
+/* Small columns, one per chapter. */
+.cols-cell { width: 40%; min-width: 9rem; }
+.cols { display: flex; align-items: flex-end; gap: 2px; height: 2.25rem; border-bottom: 1px solid var(--s-border-control); }
+.col { flex: 1 1 0; min-width: 2px; max-width: 1rem; background: var(--pig); border-radius: var(--radius-control) var(--radius-control) 0 0; }
+.col-none { height: 0; background: none; }
+.bars-homes td:last-child { white-space: nowrap; }
+
+/* Two verses that give the same line, side by side. */
+.pairs { display: grid; gap: var(--space-7); margin-top: var(--space-6); }
+.pair-kind { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.pair-sides { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5) var(--space-7); margin-top: var(--space-2); }
+.pair-side .sa { margin-top: var(--space-1); font-size: 1.25rem; line-height: 1.55; }
+.pair-en { max-width: 34rem; margin-top: var(--space-2); font: 400 var(--text-md)/1.55 var(--font-read); }
+@media (min-width: 56rem) {
+  .pair-sides { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

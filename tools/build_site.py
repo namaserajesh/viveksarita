@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import indexes, pages_home, pages_life, pages_map, pages_niti, pages_reader, texts  # noqa: E402
+from sitegen import chapters, indexes, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -49,14 +49,20 @@ def main():
     try:
         lib = Library(ROOT)
         texts.check(lib)
-        pages = {                                   # folder address -> builder
-            '': pages_home.build,
-            'life/mind/': lambda s: pages_life.area(s, 'mind'),
-            'life/mind/fear-and-failure/': lambda s: pages_life.theme(s, 'th:L2'),
-            'niti/': pages_niti.home,
-            'niti/vidura/33/': lambda s: pages_reader.chapter(s, 'scriptures/niti/vidura-niti/chapter-33.md'),
-            'wisdom-map/': pages_map.home,
-        }
+        pages = {'': pages_home.build}              # folder address -> builder
+        pages['life/mind/'] = lambda s: pages_life.area(s, 'mind')
+        pages['life/mind/fear-and-failure/'] = lambda s: pages_life.theme(s, 'th:L2')
+        pages['scriptures/'] = pages_text.scriptures
+        for t in texts.TEXTS:
+            pages[urls.TEXT_HOME[t['id']] + '/'] = lambda s, tid=t['id']: pages_text.home(s, tid)
+            for f in chapters.files(lib, t['id']):
+                pages[chapters.path(lib, f)] = lambda s, f=f: pages_reader.chapter(s, f)
+        pages['niti/'] = pages_niti.home
+        pages['niti/topics/'] = pages_niti.topics
+        pages['niti/shared-lines/'] = pages_niti.shared
+        for k in pages_niti.niti_topics(lib):
+            pages[pages_niti.topic_path(lib, k)] = lambda s, k=k: pages_niti.topic(s, k)
+        pages['wisdom-map/'] = pages_map.home
         site = Site(lib, pages, explicit=args.preview)
         rendered = {path: build(site) for path, build in sorted(pages.items())}
         data = {'assets/data/ask.json': indexes.ask(site)}

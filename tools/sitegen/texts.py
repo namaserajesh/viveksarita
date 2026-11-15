@@ -8,34 +8,50 @@ import collections
 import os
 
 TEXTS = [
-    {'id': 'Gita', 'pig': 'gita', 'short': 'Gita', 'sa': None, 'attested': None,
-     'blurb': 'Krishna and Arjuna on the battlefield: action, duty and a steady mind.'},
-    {'id': 'Uddhava', 'pig': 'uddhava', 'short': 'Uddhava Gita', 'sa': 'उद्धवगीता', 'attested': 'scriptures/gita/uddhava-gita/README.md',
-     'blurb': 'Krishna’s last teaching, to his friend Uddhava.'},
-    {'id': 'Ramayana', 'pig': 'ramayana', 'short': 'Ramayana', 'sa': None, 'attested': None,
-     'blurb': 'Four episodes of counsel from Valmiki’s Ramayana.'},
-    {'id': 'Vedic', 'pig': 'vedic', 'short': 'Vedic', 'sa': None, 'attested': None,
-     'blurb': 'Lines from the Vedas, the Brahmanas and the Upanishads.'},
-    {'id': 'Chanakya', 'pig': 'chanakya', 'short': 'Chanakya', 'sa': 'चाणक्यनीतिदर्पणः', 'attested': 'scriptures/niti/chanakya-niti/README.md',
+    {'numbering': 'Verse numbers follow the Gita Press, Gorakhpur count: 2.47 is chapter 2, verse 47.',
+     'id': 'Gita', 'pig': 'gita', 'short': 'Gita', 'sa': None, 'attested': None,
+     'blurb': 'Krishna and Arjuna on the battlefield: action, duty and a steady mind.', 'unit': 'chapters'},
+    {'numbering': 'Cited as the Bhagavata Purana: 11.23.42 is book 11, chapter 23, verse 42. Numbers follow the Sanskrit Wikisource chapter pages.',
+     'id': 'Uddhava', 'pig': 'uddhava', 'short': 'Uddhava Gita', 'sa': 'उद्धवगीता', 'attested': 'scriptures/gita/uddhava-gita/README.md',
+     'blurb': 'Krishna’s last teaching, to his friend Uddhava: Bhagavata Purana, book 11, chapters 6 to 29.', 'unit': 'chapters'},
+    {'numbering': 'Numbers are the vulgate’s book, canto and verse, as on Sanskrit Wikisource; the Baroda critical edition’s numbers are given beside them.',
+     'id': 'Ramayana', 'pig': 'ramayana', 'short': 'Ramayana', 'sa': None, 'attested': None,
+     'blurb': 'Episodes of counsel from Valmiki’s Ramayana.', 'unit': 'episodes'},
+    {'numbering': 'Each line is cited by its own text and its standard number.',
+     'id': 'Vedic', 'pig': 'vedic', 'short': 'Vedic', 'sa': None, 'attested': None,
+     'blurb': 'Lines from the Vedas, a Brahmana and the Upanishads.', 'unit': 'collections'},
+    {'numbering': 'Verse numbers follow the Sanskrit Wikisource page of the Chanakya Niti Darpana. Printed editions differ in their count, so quote the Sanskrit line with its number.',
+     'id': 'Chanakya', 'pig': 'chanakya', 'short': 'Chanakya', 'sa': 'चाणक्यनीतिदर्पणः', 'attested': 'scriptures/niti/chanakya-niti/README.md',
      'blurb': 'Hard-nosed maxims on conduct, learning, money and rule.', 'unit': 'chapters'},
-    {'id': 'Vidura', 'pig': 'vidura', 'short': 'Vidura', 'sa': 'विदुरनीतिः', 'attested': 'scriptures/niti/vidura-niti/README.md',
+    {'numbering': 'Cited by the Pune critical edition of the Mahabharata: 5.33.1 is book 5, chapter 33, verse 1. A number such as 5.33.15+2 is the second extra verse the vulgate text has after 5.33.15.',
+     'id': 'Vidura', 'pig': 'vidura', 'short': 'Vidura', 'sa': 'विदुरनीतिः', 'attested': 'scriptures/niti/vidura-niti/README.md',
      'blurb': 'Vidura’s night-long counsel to the blind King Dhritarashtra on the eve of the war: Mahabharata 5.33 to 5.40.',
      'unit': 'chapters'},
-    {'id': 'Krishna Niti', 'pig': 'krishna', 'short': 'Krishna', 'sa': None, 'attested': None,
+    {'numbering': 'Cited by the Pune critical edition of the Mahabharata: book, chapter and verse. The Sanskrit is the vulgate text from Sanskrit Wikisource.',
+     'id': 'Krishna Niti', 'pig': 'krishna', 'short': 'Krishna', 'sa': None, 'attested': None,
      'blurb': 'Krishna’s practical counsel outside the Gita, across five books of the Mahabharata.', 'unit': 'episodes'},
 ]
 BY_ID = {t['id']: t for t in TEXTS}
 NITI = ['Chanakya', 'Vidura', 'Krishna Niti']
+SCRIPTURES = ['Gita', 'Uddhava', 'Ramayana', 'Vedic']
+NITI_WORD = ('नीति', 'scriptures/niti/vidura-niti/README.md')   # the section's name in Devanagari, and where the repo attests it
 
 
 def check(lib):
     """Stops the build if a Devanagari title is not in the file that is said to attest it."""
     from .model import BuildError
+    word, where = NITI_WORD
+    if word not in open(os.path.join(lib.root, where), encoding='utf-8').read():
+        raise BuildError(f'texts.py: {word} is not in {where}')
     for t in TEXTS:
         if t['sa'] and t['sa'] not in open(os.path.join(lib.root, t['attested']), encoding='utf-8').read():
             raise BuildError(f"texts.py: {t['sa']} is not in {t['attested']}")
         if f"t:{t['id']}" not in lib.nodes:
             raise BuildError(f"texts.py: unknown text {t['id']}")
+
+
+def section(text_id):
+    return 'niti/' if text_id in NITI else 'scriptures/'
 
 
 def stats(lib):

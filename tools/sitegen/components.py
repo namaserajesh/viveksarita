@@ -64,7 +64,7 @@ def cover(site, depth, trail, title, lede='', *, display='', extra='', pig=''):
     is here. `display` is Sanskrit set as the cover's image; `extra` is anything else the cover holds."""
     wear = f' data-pig="{pig}"' if pig else ''
     return (f'<section class="cover surface-cover"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
-            f'<div class="cover-head">{display}<h1 class="cover-title knot">{title}</h1></div>'
+            f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1></div>'
             + (f'<p class="cover-lede">{lede}</p>' if lede else '') + f'{extra}</div></section>')
 
 
