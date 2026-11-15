@@ -1,0 +1,41 @@
+name: Report a reading
+description: A word, verse number or meaning looks wrong
+title: "[Reading]: "
+labels: ["reading"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. Every fix needs a source that shows the correct reading, so please include one.
+  - type: input
+    id: verse
+    attributes:
+      label: Verse
+      description: Text and reference, e.g. "Vidura 5.34.75" or "Gita 2.47"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What looks wrong
+      options:
+        - The Sanskrit (a word or letter)
+        - The verse number or reference
+        - Our English meaning
+        - The status word or the Check line
+        - Group-safety (a line that should be on a do-not-use list)
+    validations:
+      required: true
+  - type: textarea
+    id: stored
+    attributes:
+      label: What the library has now
+      description: Copy the line as it appears in the file
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: What your source reads, and the source
+      description: Edition or e-text, page or URL. A scan page is best. For meanings, explain from the Sanskrit.
+    validations:
+      required: true

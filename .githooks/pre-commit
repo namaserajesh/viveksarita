@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Blocks personal data from entering the repo. Scans staged text added in this commit.
+# Patterns: PAN, Aadhaar, Indian mobile, email, IFSC, long account-like digit runs.
+set -euo pipefail
+added=$(git diff --cached -U0 --no-color | grep -E '^\+' | grep -vE '^\+\+\+' || true)
+fail=0
+check() { # name, regex
+  local hits
+  hits=$(printf '%s\n' "$added" | grep -nE "$2" | grep -vE 'pii-allow' || true)
+  if [ -n "$hits" ]; then echo "pre-commit: possible $1 in staged changes:"; printf '%s\n' "$hits" | head -5; fail=1; fi
+}
+check "PAN"      '\b[A-Z]{5}[0-9]{4}[A-Z]\b'
+check "Aadhaar"  '\b[2-9][0-9]{3}[ -]?[0-9]{4}[ -]?[0-9]{4}\b'
+check "mobile"   '(\+91[ -]?|\b0?)[6-9][0-9]{9}\b'
+check "email"    '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'
+check "IFSC"     '\b[A-Z]{4}0[A-Z0-9]{6}\b'
+# Binary or scan files must never be staged, whatever .gitignore says.
+if git diff --cached --name-only | grep -iqE '\.(pdf|tiff?|jpe?g|png|webp|heic)$'; then
+  echo "pre-commit: a scan or image file is staged"; fail=1
+fi
+if [ $fail -ne 0 ]; then
+  echo "Commit blocked. Remove the data, or if a hit is a public identifier (e.g. an institution's published email address), append the marker pii-allow on that line."
+  exit 1
+fi

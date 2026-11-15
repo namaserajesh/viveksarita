@@ -1,0 +1,30 @@
+name: Add a saying
+description: Suggest a proverb, saint's line or philosopher's quote for sayings/
+title: "[Saying]: "
+labels: ["saying"]
+body:
+  - type: input
+    id: line
+    attributes:
+      label: The line
+      description: In its original language and script
+    validations:
+      required: true
+  - type: input
+    id: meaning
+    attributes:
+      label: Meaning in plain English
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where it is attested (book, edition and page, or a reliable page with a link). Misattributed quotes are welcome too, for sayings/misattributed.md.
+    validations:
+      required: true
+  - type: input
+    id: use
+    attributes:
+      label: When it helps
+      description: The situation it fits, e.g. "a quarrel over a trifle"

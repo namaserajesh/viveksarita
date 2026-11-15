@@ -1,0 +1,211 @@
+# Vedic and Upanishad lines: a selection
+
+37 lines from the Vedas (Rigveda, Atharvaveda, Yajurveda), the Aitareya Brahmana and six Upanishads,
+chosen for everyday use: unity and camps, truth, speech, greed and money, effort, giving, good ideas
+from anywhere, calm. Built 2026-11-15.
+
+**Why a selection.** Rajesh Namase, 2026-11-15: "a short selection, not the full text". Most of the Vedic
+corpus is hymn and rite for the fire ritual; the lines that speak to daily conduct are the ones worth
+keeping at hand. Each line here was chosen for a situation the
+library already maps (see `../../MAP.md`), checked against a witness, and given our own meaning.
+
+| File | What | Lines |
+|---|---|---|
+| [rigveda.md](rigveda.md) | Concord (10.191), giving (10.117), speech (10.71), good resolve (1.89), one truth (1.164.46), the gambler (10.34.13), meeting kind people on the road (5.51.15) | 12 |
+| [atharvaveda.md](atharvaveda.md) | Concord (3.30), the Earth hymn (12.1.12, 12.1.45) | 5 |
+| [yajurveda.md](yajurveda.md) | The eye of a friend (36.18) | 1 |
+| [aitareya-brahmana.md](aitareya-brahmana.md) | चरैवेति, "keep moving" (7.15) | 3 |
+| [upanishads.md](upanishads.md) | Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya | 16 |
+
+## Numbering and editions
+
+- **Rigveda:** mandala.hymn.verse, the standard numbering (Sanskrit Wikisource, GRETIL and Griffith agree).
+- **Atharvaveda:** the Shaunaka recension, book.hymn.verse in the Roth and Whitney numbering (Wikisource,
+  GRETIL, Whitney's translation and the 1879 Ajmer print agree for every verse here).
+- **Yajurveda:** the Vajasaneyi Samhita, Madhyandina recension, chapter.verse.
+- **Aitareya Brahmana:** pancika.khanda (7.15, which is 33.3 in the continuous adhyaya count); the verse
+  number counts Indra's verses within the khanda.
+- **Upanishads:** Isha by verse (Kanva wording, as on the Wikisource Isha page; the Madhyandina wording
+  is Yajurveda chapter 40); Katha as chapter.section.verse, also cited as valli.verse with the six vallis
+  counted straight through (1.1.27 = 1.27, 1.2.2 = 2.2, 1.3.14 = 3.14); Mundaka as mundaka.section.verse;
+  Taittiriya as valli.anuvaka.paragraph, where the paragraph breaks differ between editions (Wikisource
+  against GRETIL and Shankara's text), though each indexed line falls in the same paragraph in all of them;
+  Brihadaranyaka (Kanva) and Chandogya as chapter.section.paragraph.
+- **The peace chant:** "Taittiriya Upanishad 2 (peace chant)" is the invocation that opens vallis 2 and 3
+  of the Taittiriya (and the Katha), so "2" means "the invocation to valli 2". The heading stays as it is
+  because other files cite it. Prose passages are stored as excerpts, marked "(excerpt)" in the
+  heading, and the verse's Check line says what was left out.
+
+**Accent marks (svara) are removed.** Most Wikisource pages used here give an unaccented text already;
+for Yajurveda 36.18 the accented text was used and its marks taken out. Other spelling stays as on the
+source page: ँ for the nasal before a sibilant in the Yajurveda tradition (इदँ, शतँ in the Isha), ळ in the
+Rigveda (इळ). The rare Vedic sign ꣳ is written ं, since phone fonts often fail to draw it.
+
+**Always quote the Sanskrit with the reference.** Several lines are better known in a shortened or
+sandhi-free form (एकं सद्विप्रा बहुधा वदन्ति, आ नो भद्राः क्रतवो यन्तु विश्वतः); the index says so where
+it applies.
+
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). Sanskrit lines do not go to mixed-faith threads; there,
+   use the Greek, Stoic, Chinese, Thirukkural, Rahim or Kabir references in `../../sayings/`. A group that
+   shares the tradition may get an Index A line, with its English meaning in the same message.
+1. Pick it from Index A, open the file, copy the Sanskrit exactly.
+2. Quote **one line** unless the index says both lines. Give the reference and our meaning in plain
+   English, in the same message.
+3. Format: `ऋग्वेद 10.191.2: "सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम्" (come together, speak together, let your minds agree).`
+4. Hard lines apply: a line supports the point and never labels a person; nothing aimed
+   at a community; no remark on any deity. One reference per reply.
+
+## Index A: for groups (witness-checked; meanings are ours)
+
+| Situation in a thread | Ref | Line to quote | Our meaning |
+|---|---|---|---|
+| Welcoming good resolve from every quarter | Rigveda 1.89.1 | आ नो भद्राः क्रतवो यन्तु विश्वतोऽदब्धासो अपरीतास उद्भिदः । | May auspicious powers of mind (good resolve) come to us from every side, unhindered. "Noble thoughts" is the popular reading of क्रतवः, which means power of mind, resolve, will. The popular short form stops at विश्वतः, "from every side" |
+| Assume good faith before replying | Rigveda 1.89.8 | भद्रं कर्णेभिः शृणुयाम देवा भद्रं पश्येमाक्षभिर्यजत्राः । | O gods, may we hear what is good with our ears and see what is good with our eyes |
+| Different views, one aim | Rigveda 1.164.46 | एकं सद्विप्रा बहुधा | What is, is one; the wise speak of it in many ways. The popular quoted form is एकं सद्विप्रा बहुधा वदन्ति, the sandhi-resolved first part of 1.164.46c; quote that much only, since the rest of the line names Vedic gods |
+| Who is worth meeting halfway | Rigveda 5.51.15 | पुनर्ददताघ्नता जानता सं गमेमहि | May we meet again with one who gives, does no harm, and knows us (a traveler's prayer to meet kind kin on the way home) |
+| Weigh your words before posting | Rigveda 10.71.2 | सक्तुमिव तितउना पुनन्तो यत्र धीरा मनसा वाचमक्रत । | The wise shape their speech with the mind, sifting it like flour through a sieve |
+| A contribution drive | Rigveda 10.117.1 | उतो रयिः पृणतो नोप दस्यत्युतापृणन्मर्डितारं न विन्दते । | The giver's wealth does not run out; one who will not give finds no one to show him kindness. Use it to open a drive, never in reply to someone who declined |
+| Help while you can | Rigveda 10.117.5 | ओ हि वर्तन्ते रथ्येव चक्रान्यमन्यमुप तिष्ठन्त रायः । | Riches turn like the wheels of a chariot, coming now to one, now to another |
+| Calling a general body meeting | Rigveda 10.191.2 | सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् । | Come together, speak together, let your minds agree |
+| One agenda for everyone | Rigveda 10.191.3 | समानो मन्त्रः समितिः समानी समानं मनः सह चित्तमेषाम् । | Common be the counsel, common the assembly, common the mind. Quote this line only; the next is ritual |
+| Closing a meeting on a shared note | Rigveda 10.191.4 | समानी व आकूतिः समाना हृदयानि वः । समानमस्तु वो मनो यथा वः सुसहासति ॥ (both lines) | Let your intention and your hearts be one, your mind common, so that you may live well together |
+| Ending a feud | Atharvaveda 3.30.1 | सहृदयं सांमनस्यमविद्वेषं कृणोमि वः । | I make you one in heart and mind, free of hostility. Never in reply to a named person |
+| Neighbors at odds | Atharvaveda 3.30.3 | मा भ्राता भ्रातरं द्विक्षन् मा स्वसारमुत स्वसा । सम्यञ्चः सव्रता भूत्वा वाचं वदत भद्रया ॥ (both lines) | Let no brother hate a brother, no sister a sister; united, speak to one another with kindness |
+| A committee pulling in different directions | Atharvaveda 3.30.5 | अन्यो अन्यस्मै वल्गु वदन्त एत | Come speaking pleasantly to one another |
+| Trees, water, a green drive | Atharvaveda 12.1.12 | माता भूमिः पुत्रो अहं पृथिव्याः | The earth is my mother and I am her son |
+| Many languages and customs under one roof | Atharvaveda 12.1.45 | जनं बिभ्रती बहुधा विवाचसं नानाधर्माणं पृथिवी यथौकसम् । | The earth carries people of many languages and many customs, each in its own dwelling |
+| Seeing each other as friends | Yajurveda 36.18 | मित्रस्य चक्षुषा समीक्षामहे | With the eye of a friend we look on one another (popularly, "let us look") |
+| Volunteers wanted | Aitareya Brahmana 7.15, verse 3 | आस्ते भग आसीनस्योर्ध्वस्तिष्ठति तिष्ठतः । | Fortune sits while you sit and stands up when you stand |
+| Stop waiting, start | Aitareya Brahmana 7.15, verse 4 | कलिः शयानो भवति संजिहानस्तु द्वापरः । | Lying down is the worst age, stirring is the next (the verse goes on: the one who moves makes the best age). Never in reply to someone who declined to help |
+| Keep going | Aitareya Brahmana 7.15, verse 5 | चरन्वै मधु विन्दति चरन्स्वादुमुदुम्बरम् । | The one who keeps moving finds honey and the sweet fig |
+| Common funds and other people's money | Isha Upanishad 1 | तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् । | Enjoy by letting go; do not covet anyone's wealth. Never in reply to a named person |
+| Keep doing your part | Isha Upanishad 2 | कुर्वन्नेवेह कर्माणि जिजीविषेच्छतँ समाः । | Doing your work here, wish to live a hundred years |
+| No room for hatred | Isha Upanishad 6 | सर्वभूतेषु चात्मानं ततो न विजुगुप्सते । | One who sees himself in all beings shrinks from no one |
+| Money is not the point | Katha Upanishad 1.1.27 | न वित्तेन तर्पणीयो मनुष्यो | No one is satisfied by wealth |
+| The right choice over the easy one | Katha Upanishad 1.2.2 | श्रेयो हि धीरोऽभि प्रेयसो वृणीते | The wise choose the good over the pleasant |
+| Wake up and act | Katha Upanishad 1.3.14 | उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत । | Arise, awake; go to the worthy and learn |
+| Speak the truth, do what is right | Taittiriya Upanishad 1.11.1 | सत्यं वद । धर्मं चर । | Speak the truth. Do what is right |
+| Guests, and conduct worth copying | Taittiriya Upanishad 1.11.2 | अतिथिदेवो भव । यान्यनवद्यानि कर्माणि तानि सेवितव्यानि । नो इतराणि । | Treat your guest as divine. Do the deeds that are blameless, and no others |
+| How to give | Taittiriya Upanishad 1.11.3 | श्रद्धया देयम् । अश्रद्धयाऽदेयम् । | Give with faith; do not give without faith |
+| Hospitality at home | Taittiriya Upanishad 3.10.1 | न कञ्चन वसतौ प्रत्याचक्षीत । तद्व्रतम् । | Turn away no one who asks to stay: that is the vow. About one's own home; it says nothing about a building's gate rules |
+| Starting a joint task | Taittiriya Upanishad 2 (peace chant) | सह वीर्यं करवावहै । तेजस्वि नावधीतमस्तु मा विद्विषावहै । | May we work with vigor together; may our learning shine; may we never hate each other |
+| Three rules for any quarrel | Brihadaranyaka Upanishad 5.2.3 | तदेतत्त्रयं शिक्षेद्दमं दानं दयामिति | Learn these three: self-restraint, giving, compassion |
+| Read the document before acting | Chandogya Upanishad 1.1.10 | यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवतीति | Whatever one does with knowledge, faith and understanding is the more powerful |
+| Truth wins in the end | Mundaka Upanishad 3.1.6 | सत्यमेव जयते नानृतं | Truth alone wins, not falsehood. **Also fit for a mixed-faith group** as India's national motto (Rajesh Namase, 2026-11-15: the one exception to the rule that Sanskrit lines stay out of mixed-faith threads); quote सत्यमेव जयते with its English meaning |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Ref | Line | Our meaning |
+|---|---|---|---|
+| A quiet prayer before a hard day | Brihadaranyaka Upanishad 1.3.28 | असतो मा सद्गमय, तमसो मा ज्योतिर्गमय, मृत्योर्मामृतं गमयेति । | Lead me from the unreal to the real, from darkness to light, from death to the deathless |
+| Tempted by quick money | Rigveda 10.34.13 | अक्षैर्मा दीव्यः कृषिमित्कृषस्व वित्ते रमस्व बहु मन्यमानः । | Do not gamble; work your field, enjoy what you earn and count it as plenty |
+| Keeping or sharing | Rigveda 10.117.6 | केवलाघो भवति केवलादी | Whoever eats alone keeps his guilt alone |
+| Asking what is enough | Chandogya Upanishad 7.23.1 | नाल्पे सुखमस्ति भूमैव सुखं | There is no happiness in the small; the vast alone is happiness. "The vast" means the boundless whole, the opposite of piling up more things |
+
+## Do not use in groups
+
+| Lines | Why |
+|---|---|
+| Rigveda 10.117.6, 10.34.13 | Flagged in the file: one reads as a curse, the other as calling someone a gambler |
+| The second line of Rigveda 10.191.3, the deity names in 1.164.46, the opening words of Yajurveda 36.18 | Ritual or deity matter; quote only the line the index names |
+| Katha 1.2.2, last quarter | प्रेयो मन्दो ... calls the chooser of the pleasant "the fool"; quote only श्रेयो हि धीरोऽभि प्रेयसो वृणीते |
+| Taittiriya 1.11.1 beyond सत्यं वद । धर्मं चर । | The rest is the graduating student's charge: continuing the family line (progeny) and ritual duties to gods and ancestors |
+| Taittiriya 1.11.3 in full | Its opening sentence is about honoring brahmins; the stored excerpt leaves it out |
+| Not stored: Atharvaveda 3.30.2 | It gives the son obedience and the wife sweet speech: roles by gender |
+| Not stored: the rest of Rigveda 10.34 | The gambler's lament, with lines about his wife and other women |
+| Not stored: the rest of Aitareya Brahmana 7.15 to 7.18 (the Shunahshepa story) | Rohita buys a boy to be sacrificed in his place under his father's vow; human sacrifice, and a father selling his son |
+| Not stored: Rigveda 10.90.12 | The Purusha hymn's verse on the four varnas born from the body: caste |
+| Not stored: the sacrificial and sectarian hymns | Ritual detail, animal offerings, praise of one god against another |
+| वसुधैव कुटुम्बकम् | Not Vedic: it is from the Maha Upanishad (6.71, a late text) and the Hitopadesha (1.71). It sits in `../../sayings/sanskrit-one-liners.md` under the Hitopadesha; never cite it as Vedic (the Maha Upanishad reference was not re-checked here) |
+
+## Sources and rights
+
+| Part | Source | Rights and use |
+|---|---|---|
+| Base text | Sanskrit Wikisource, fetched 2026-11-15: ऋग्वेदः सूक्तं १.८९ (rev. 292662), १.१६४ (402071), ५.५१ (196869), १०.३४ (206574), १०.७१ (333626), १०.११७ (219288), १०.१९१ (208444); अथर्ववेदः/काण्डं ३/सूक्तम् ३० (226775), अथर्ववेदः/काण्डं १२/सूक्तम् ०१ (224201); शुक्लयजुर्वेदः/अध्यायः ३६ (310472); ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (400069); ईशोपनिषत् (37761); कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली (403120), द्वितीयवल्ली (403128), तृतीयवल्ली (403129); मुण्डकोपनिषद् (415828); तैत्तिरीयोपनिषदत्/शिक्षावल्ली (415078), ब्रह्मानन्दवल्ली (417713), भृगुवल्ली (404064); बृहदारण्यक उपनिषद् 1a (308886), बृहदारण्यक उपनिषद् 5p (324627); छान्दोग्योपनिषद्/अध्यायः १ (409248), अध्यायः ७ (223782) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution |
+| Wikisource witnesses | ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-०१-१० (rev. 81377), a separate transcription with its own typos; मुण्डकोपनिषद्भाष्यम् (399676, Shankara's commentary with the text); शुक्लयजुर्वेदः/अध्यायः ४० (310965, Madhyandina Isha); शाङ्खायनश्रौतसूत्रम्/अध्यायः १५ (400526, a parallel only) | CC BY-SA 4.0; compared, not stored |
+| GRETIL, license CC BY-NC-SA 4.0 | `sa_Rgveda-edAufrecht` (Aufrecht 1877, data entry van Nooten and Holland); `sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm`; `sa_kathopaniSad`; `sa_taittirIyopaniSad-zaMkarabhASya`; `sa_bRhadAraNyakopaniSadkANva-recension-comm`; `sa_chAndogyopaniSad-comm` | Read to compare readings; never stored |
+| GRETIL, header "for reference purposes only" | `avs___u.htm` (Atharvaveda Shaunaka, unaccented; Orlandi 1991 collated with Roth and Whitney 1856); `sb_14_u.htm` (Shatapatha Brahmana 14, Madhyandina) | Read to compare readings; never stored |
+| Prints (public domain) | *Atharvavedasaṃhitā*, Vaidika Yantrālaya, Ajmer, 1879, archive.org `india.history.resource.77377`, page images read for 3.30 (PDF p. 35) and 12.1 (PDF pp. 178, 180); Th. Aufrecht, *Das Aitareya Brāhmaṇa*, Bonn: Adolph Marcus, 1879, archive.org `dli.ernet.104121`, scan text pp. 197 to 198; *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, scan text | Read once each; nothing copied beyond what the base text already holds |
+| Meaning witnesses (public domain) | R. T. H. Griffith, *The Hymns of the Rigveda* (English Wikisource); W. D. Whitney, *Atharva-Veda Samhita*, 1905 (English Wikisource); R. T. H. Griffith, *The Texts of the White Yajurveda*, 2nd ed. 1927, archive.org `in.ernet.dli.2015.126078`; F. Max Müller, *The Upanishads*, SBE 1 (1879) and 15 (1884), archive.org `upanishads01ml`, `upanishads02ml` | Used to check that our meanings match; none of their wording copied |
+| English | Our own meanings, written 2026-11-15 | Ours |
+
+Not used: sacred-texts.com returned HTTP 403 to scripted requests and the block was left alone (Griffith
+and Whitney were read on English Wikisource instead). GRETIL lists the Vajasaneyi Samhita, the Mundaka and
+the Aitareya Brahmana without a file, so prints or Wikisource copies served as witnesses for those.
+
+## Verification
+
+| Status | Count |
+|---|---|
+| print-checked | 0 |
+| witness-checked | 37 |
+| single-source | 0 |
+| doubtful | 0 |
+
+Status words follow the library's closed vocabulary (Rajesh Namase, 2026-11-15). No line is print-checked
+because each print was read once.
+
+**What was checked, per text:**
+- **Rigveda (12):** each verse compared by script with GRETIL (Aufrecht) after transliteration, and with the
+  separately entered accented text inside Sayana's commentary on the same Wikisource page. All agree apart
+  from spelling and word division.
+- **Atharvaveda (5):** the Wikisource page and GRETIL share the slip in 3.30.5; GRETIL shares the slip, so it
+  counts as a copy of the same input. Every verse was read against the 1879 Ajmer print page images: all agree, and the
+  print settles the 3.30.5 slip.
+- **Yajurveda 36.18 (1):** the page carries two separately entered transcriptions (plain, and accented with
+  the Uvata and Mahidhara commentary); they agree. The 2026-11-15 review also read TITUS Vajasaneyi Samhita 36.18 (agrees; read only, never
+  stored, since TITUS says "no parts may be republished"). No GRETIL file and no print was read; the Weber 1852
+  edition is the print to read if a print check is wanted.
+- **Aitareya Brahmana (3):** read against Aufrecht's 1879 print (scan text, which garbles letters but shows the
+  words); all agree.
+- **Upanishads (16):** compared by script with GRETIL for Isha, Katha, Taittiriya, Brihadaranyaka and
+  Chandogya, and with the Wikisource 108 Upanishads page where it carries the passage; Mundaka 3.1.6 read in
+  the 1911 Basu print, set to doubtful in review, then raised back once Shankara's commentary text was found to read जयते (see the corrections log). Variants recorded in the verse files: Isha 6
+  (Madhyandina वि चिकित्सति), Mundaka 3.1.6 (जयति in the Wikisource commentary page, जयते in the base, Basu 1911 and Shankara's commentary as given on the IIT Kanpur Gita Supersite), Brihadaranyaka 5.2.3 (दाम्यत in Shankara, the Madhyandina text and the second
+  copy; the Kanva base reads दम्यत, kept).
+- **Meanings:** every meaning was read against the public-domain translation named in its Check line.
+- **Index lines:** every quoted line in Index A and Index B was checked by script to occur verbatim in the
+  verse it cites (2026-11-15). `tools/check_index.py` reads this folder too, keying each verse by its full
+  heading ("Rigveda 10.191.2").
+- **Syllable counts:** `tools/check_meter.py` flags 12 lines here (2026-11-15), none of them a typo: the prose
+  passages (Taittiriya 1.11.1, 1.11.2 and the peace chant, Brihadaranyaka 5.2.3, Chandogya 1.1.10), the
+  Aitareya lines that carry the refrain चरैवेति, Atharvaveda 12.1.12 (a three-line verse on two lines),
+  Mundaka 3.1.6 (its irregular first quarter, 10 syllables, as in every witness) and Rigveda 10.117.5 line 2
+  (20 written syllables against 22 for its meter; the contractions in रथ्येव and चक्रान्यम् probably account for the gap, and both
+  witnesses agree).
+
+**Review:** a fresh-context review on 2026-11-15 checked all 37 lines against Griffith, Whitney, Max Müller,
+Uvata and Mahidhara, GRETIL and TITUS and found no textual error. Fixes applied: the meanings of Yajurveda
+36.18 (दृते is the Caldron; समीक्षामहे "we look"), Rigveda 1.89.1 (क्रतवः as powers of mind), 5.51.15 (meet
+again), Atharvaveda 3.30.5 and 12.1.12; Mundaka 3.1.6 set to doubtful and moved out of Index A; the Index A
+quote for Rigveda 1.164.46 shortened so it carries no deity name; do-not-use rows for Katha 1.2.2,
+Taittiriya 1.11.1 and the Shunahshepa story; context for Aitareya 7.15; numbering notes for the Katha,
+the Taittiriya and the peace chant.
+
+Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there before this folder.
+
+## Corrections log
+
+- **Atharvaveda 3.30.5:** संमनसस्क्र्णोमि (Wikisource and GRETIL) corrected to संमनसस्कृणोमि, as printed in the
+  1879 Ajmer edition; the form with क्र is no Sanskrit word.
+- **Taittiriya 1.11.2:** यान्यस्माकꣳ written यान्यस्माकं (the Vedic sign ꣳ as ं).
+- **Yajurveda 36.18:** taken from the page's accented transcription with the accents removed; its sign in
+  दृᳪं᳭ह written दृंह. The plain transcription on the same page splits सम् ईक्षन्ताम्, सम् ईक्षामहे.
+- **Katha 1.3.14:** Wikisource gives उत्तिष्ठत जाग्रत and प्राप्य वरान्निबोधत on two lines; joined, words unchanged.
+- **Aitareya Brahmana 7.15:** the passage is prose on Wikisource; the verse lines are laid out here, the
+  dandas after the first half-line added, and भगश् चरैवेति (and the like) written without the space.
+- **Atharvaveda 12.1.45, meaning:** first drafted as "as if they shared one home"; Whitney renders यथौकसम्
+  "according to their homes", so the meaning now says "each in its own dwelling".
+- **Brihadaranyaka 5.2.3:** first stored with दाम्यत as a slip correction; restored to the base reading दम्यत
+  once both Kanva copies were seen to agree on it, with दाम्यत recorded as a variant.
+- **Mundaka 3.1.6, status:** witness-checked lowered to doubtful (2026-11-15 review): the commentary text on
+  Wikisource (rev. 399676) reads जयति against जयते in the base and Basu 1911; it rises once a second print with
+  the commentary (Anandashrama) is read twice independently.
+- **Mundaka 3.1.6, status raised back to witness-checked (2026-11-15):** Shankara's commentary on the IIT Kanpur Gita Supersite reads "सत्यमेव सत्यवानेव जयते जयति": the verse word जयते, glossed जयति. The Wikisource commentary page drops the quoted word, which explains its जयति. With the base and Basu 1911 that settles the variant (a witness that settles a variant raises the status, `scriptures/README.md`). Back in Index A; the mixed-group question stays Rajesh's call.
+- **Meanings revised after the 2026-11-15 review:** Yajurveda 36.18 ("Firm one" became the Caldron; "let us
+  look" became "we look"), Rigveda 1.89.1 ("good thoughts" became powers of mind, good resolve), Rigveda 5.51.15
+  ("keep company with" became "meet again with"), Atharvaveda 3.30.5 ("with elders among you, thoughtful") and
+  12.1.12 (now follows the verse's own order).

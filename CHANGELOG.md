@@ -1,0 +1,28 @@
+# Changelog
+
+All notable changes to this library. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [1.0.0] - 2026-11-15, Initial public release
+
+### Added
+- Four texts in full, verse by verse: the Bhagavad Gita (700 shlokas), the Uddhava Gita (1,040 verses),
+  Chanakya Niti (343 verses) and Vidura Niti (558 verses).
+- Three selections: Krishna Niti, Krishna's counsel in the Mahabharata (570 blocks); the Ramayana's counsel
+  passages, from the Kachchit sarga, Maricha, Vibhishana and the refuge council (323 verses); and 37 Vedic
+  and Upanishad lines.
+- 3,572 verse blocks in all, with the Sanskrit checked against independent witnesses, our own one-line
+  English meanings, situation indexes (Index A and B) and a do-not-use list for each text.
+- Status words on every verse (`print-checked`, `witness-checked`, `single-source`, `doubtful`), each with
+  a written test in `scriptures/README.md`; only the first two may be quoted in a group.
+- `MAP.md`: situations in 14 themes, each mapped to the best line across the texts plus a saying for a
+  mixed group, with group-safe rows marked; also a "How do you feel?" entry point, cause and effect chains,
+  dialogue arcs, a never-quote list and checks before posting.
+- `sayings/`: short lines sorted by tradition (Marathi saints and proverbs, Hindi and English proverbs,
+  Sanskrit one-liners, Thirukkural, Rahim and Kabir, Greek and Western, Stoic, Chinese, Buddhist, modern
+  essayists), each with its source and a verification status, plus a list of misattributed quotes.
+- `words/word-bank.md`: 28 uncommon English words with meanings and example sentences.
+- Two checkers: `tools/check_index.py` (every quoted line occurs verbatim in its source, status words,
+  index rules) and `tools/check_meter.py`, with accepted warnings recorded in `tools/known.py`.
+- Contributor files: `LICENSE` (CC BY-SA 4.0), `tools/LICENSE` (MIT), `CONTRIBUTING.md`,
+  `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1), `SECURITY.md`, issue forms, a pull request template and
+  a CI job running both checkers on every pull request.

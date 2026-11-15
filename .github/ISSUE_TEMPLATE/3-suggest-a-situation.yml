@@ -1,0 +1,17 @@
+name: Suggest a situation
+description: A life situation MAP.md should cover, or a better line for an existing one
+title: "[Map]: "
+labels: ["map"]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: Describe it in general terms, without naming real people
+    validations:
+      required: true
+  - type: textarea
+    id: lines
+    attributes:
+      label: Lines you would suggest (optional)
+      description: Verse references or sayings from the library, or from a text it could add

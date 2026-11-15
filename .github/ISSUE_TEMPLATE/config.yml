@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to contribute
+    url: https://github.com/namaserajesh/wisdom-library/blob/main/CONTRIBUTING.md
+    about: The rules every change follows, and how to run the checks

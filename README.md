@@ -1,0 +1,96 @@
+# Wisdom Library
+
+![scriptures](https://img.shields.io/badge/scriptures-Gita%20%C2%B7%20Uddhava%20%C2%B7%20Chanakya%20%C2%B7%20Vidura%20%C2%B7%20Krishna%20%C2%B7%20Ramayana%20%C2%B7%20Vedic-orange)
+![Sanskrit](https://img.shields.io/badge/Sanskrit-checked%20against%20witnesses-blue)
+![English](https://img.shields.io/badge/English-our%20own%20meanings-green)
+[![Checks](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml/badge.svg)](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
+
+Rajesh Namase's library of Indian and world wisdom for everyday use: deciding what to do,
+keeping calm in a dispute, and making a point land in a group or in public writing. Four texts are stored
+in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with three
+selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, and Vedic and Upanishad
+lines. That is 3,572 verse blocks, all in Sanskrit checked against independent witnesses, with our own
+one-line English meanings and situation indexes. Short sayings are sorted by tradition.
+
+**Start at [`MAP.md`](MAP.md):** a situation (a false friend, anger, leading a group, settling a score)
+mapped to the best lines from every text and tradition, with the ones safe for a mixed group marked.
+
+## Layout
+
+```
+MAP.md              a situation → the best lines across everything
+scriptures/         texts verse by verse (full texts and selections)
+  gita/             bhagavad-gita (700), uddhava-gita (1,040)
+  niti/             chanakya-niti (343), vidura-niti (558), krishna-niti (570, a selection)
+  ramayana/         a selection: the Kachchit sarga, Maricha, Vibhishana, the refuge council (323)
+  vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads (37)
+sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
+words/              uncommon English words
+tools/              check_index.py, check_meter.py
+```
+
+| Folder | Start here |
+|---|---|
+| Scriptures | [`scriptures/README.md`](scriptures/README.md) |
+| Sayings | [`sayings/README.md`](sayings/README.md) |
+| Words | [`words/word-bank.md`](words/word-bank.md) |
+
+## Where it is used
+
+For decisions, writing, talks and group discussions: start at the map, then open the texts and sayings it
+points to. A group that uses the library keeps its own posting rules (when to reply, what never to say)
+alongside; the library supplies the line and the reasoning.
+
+## Rules for every text
+
+- Sanskrit is copied exactly from the chapter file; quote one line with its reference and our meaning.
+- Verse numbers follow the edition named in each text's README; editions differ, so a citation carries
+  the Sanskrit line.
+- Our English meanings are our own work. Public-domain translations (Ganguli, the 1905 Khemraj print)
+  serve only as witnesses; nothing is copied from translations still in copyright. Copyrighted e-texts
+  (the BORI Mahabharata, GRETIL files marked reference-only or non-commercial) are used to check
+  readings and never stored.
+- Each README lists its sources, what was checked, every correction, and the verses never to use in a
+  group (women, caste, threats, insults to a community, devotional lines in a mixed group).
+- Every text had a fresh-context review against its witnesses before it was committed.
+- Every verse carries one status word (`print-checked`, `witness-checked`, `single-source`, `doubtful`);
+  only the first two may be quoted in a group. Definitions, the two-reads rule for scans and the counts:
+  [`scriptures/README.md`](scriptures/README.md#status-words).
+- The checkers (`tools/check_index.py`, `tools/check_meter.py`) must end at 0 problems before a commit.
+  A warning we accept goes into `tools/known.py` with its reason; it is still printed as `known:`, and an
+  entry that stops occurring is reported as stale.
+
+## Building a new text
+
+Each stage of a build is a separate job, done by a separate agent or session, and each has things it may
+never do (Rajesh Namase, 2026-11-15, adopted from the VedAnvaya write-up's "negative permissions"). The
+point is that no step can quietly bend another step's output to fit its own.
+
+| Stage | Does | May never |
+|---|---|---|
+| 1. Ingest | Copies the Sanskrit from the base source into chapter files, records the source and its rights | Write or change a meaning, an index or a status; "fix" a reading by judgment |
+| 2. Check | Compares every line with independent witnesses; logs each correction with its witness; sets the status word | Write meanings or indexes; correct a word without a witness that shows it; raise a status without evidence (two reads for a print) |
+| 3. Meanings | Writes our one-line English for each verse, checked against public-domain translations | Change the Sanskrit to suit a meaning; copy a translation still in copyright |
+| 4. Indexes and MAP | Picks lines for Index A and B, the do-not-use list and MAP rows, quoting verbatim | Edit verse files; place a line below `witness-checked` in Index A or a group-safe row |
+| 5. Review | A fresh-context reviewer re-checks text, references, meanings, statuses and group safety against witnesses | Edit any file; it reports, and a separate worker applies the fixes |
+
+Stages 1 and 2 may run as one job, since both touch only the Sanskrit and neither writes meanings (Rajesh
+Namase, 2026-11-15, for the Krishna and Ramayana builds); stages 3 to 5 stay separate. Each stage ends with
+both checkers at 0 problems. AI output at any stage is a lead until a witness shows it.
+
+## Contributing
+
+Corrections, sources and new sayings are welcome. Every change needs a source a reader can check: read
+[`CONTRIBUTING.md`](CONTRIBUTING.md), run the two checks, and open a pull request or an issue. Everyone
+follows the [Code of Conduct](CODE_OF_CONDUCT.md); report private problems as described in
+[`SECURITY.md`](SECURITY.md).
+
+## License
+
+Texts, meanings and documentation: [CC BY-SA 4.0](LICENSE). Most Sanskrit base texts come from Sanskrit
+Wikisource under the same license, and the Bhagavad Gita's from the gita/gita dataset (Unlicense);
+each text's README credits its sources and their terms. Code in `tools/`: [MIT](tools/LICENSE).
+
+Not legal, religious or medical advice.

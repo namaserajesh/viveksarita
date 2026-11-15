@@ -1,0 +1,66 @@
+# Scriptures: full texts, verse by verse
+
+Each text is stored in full or as a selection: Sanskrit checked against at least one independent witness, our own one-line
+English meaning on every verse, a Check line saying what was verified, and a README with numbering,
+sources, corrections, Index A (fit to quote in a mixed group), Index B (private counsel) and the verses
+never to use in a group.
+
+| Group | Text | Verses | Citation |
+|---|---|---|---|
+| Gita | [Bhagavad Gita](gita/bhagavad-gita/README.md) | 700 | Gita Press numbering (chapter 13 differs elsewhere) |
+| Gita | [Uddhava Gita](gita/uddhava-gita/README.md) | 1,040 | Bhagavata Purana 11.6.40 to 11.29.49 |
+| Niti | [Chanakya Niti](niti/chanakya-niti/README.md) | 343 | Wikisource Darpana numbering (editions differ) |
+| Niti | [Vidura Niti](niti/vidura-niti/README.md) | 558 | Mahabharata critical edition 5.33 to 5.40 |
+| Niti | [Krishna Niti](niti/krishna-niti/README.md) | 570 (a selection) | Krishna's counsel in the Mahabharata (Sabha, Udyoga, Karna, Stri and Shanti Parvas), critical edition |
+| Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
+| Vedic | [Vedic selection](vedic/README.md) | 37 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`) |
+
+Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
+with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
+`python3 tools/check_meter.py` (syllable counts that suggest a typo).
+
+## Status words
+
+Every verse block carries one `Status:` line from a fixed set (Rajesh Namase, 2026-11-15, adopted from
+the VedAnvaya review). The Check line beside it keeps the detail; the status stays coarse. Each word has a
+test anyone can apply:
+
+| Status | Test |
+|---|---|
+| `print-checked` | Agrees with a scanned printed edition named in the text's README, read twice independently with matching results |
+| `witness-checked` | Compared with at least one independent witness (another edition, a critical edition's main text, a second e-text, a public-domain print read once) and agrees, apart from spelling conventions, sandhi, line breaks, a slip corrected and logged, or a recorded variant of another recension with the base reading kept |
+| `single-source` | Compared with no independent witness, or only with a critical edition's apparatus (passages the critical edition leaves out of its main text) |
+| `doubtful` | An open question about the wording: a witness differs and it is not settled which side is right, our meaning carries "[reading uncertain]", the meter check flags the line and no source explains it, or the README says to check a print before quoting |
+
+Rules:
+
+- **No other word, and no "unknown".** A verse that fits no test is checked until it does.
+- **On the line, take the lower status** (lowest to highest: doubtful, single-source, witness-checked,
+  print-checked). A cautious label costs little; a generous one puts a wrong line in front of a group.
+- **Group use needs `witness-checked` or `print-checked`.** `check_index.py` refuses any Index A row, or any
+  MAP.md line marked group-safe, whose verse is lower.
+- **A status rises only with evidence:** a print read twice moves a verse to `print-checked`, and a
+  witness that settles a variant moves `doubtful` up. Log the change in the text's corrections log.
+- **Read a scan twice, independently** (Rajesh Namase, 2026-11-15, from the same review). Before a reading
+  from a scanned print changes our text or raises a status, two separate reads must agree: two agents in
+  fresh context, or one agent and Rajesh, each reading the page without seeing the other's answer. Record
+  both reads in the corrections log. A disagreement leaves the verse `doubtful`.
+- **A correction to the Sanskrit needs a Sanskrit witness** (an edition, its apparatus, a commentary or a print).
+  A translation alone can support a doubt, never a correction (applied 2026-11-15 after the Krishna Niti review).
+- **AI output is a lead, never a fact.** A model's reading, meaning or index suggestion counts only once a
+  witness shows it.
+
+Counts on 2026-11-15, after one pass over every Check line:
+
+| Text | witness-checked | single-source | doubtful | print-checked |
+|---|---|---|---|---|
+| Bhagavad Gita (701 blocks, with the unnumbered 13.0) | 686 | 5 (18.36, 18.37, 18.51 to 18.53: grouped in GRETIL, not compared one to one) | 10 (the alternate readings in its README, 18.68 first) | 0 |
+| Uddhava Gita | 1,040 | 0 | 0 | 0 |
+| Chanakya Niti | 253 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 50 (the second copy differs and the 1905 print is not yet checked, or the reading is uncertain) | 0 |
+| Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |
+| Krishna Niti (570 blocks, two builds) | 505 | 51 (blocks with a line outside the critical text) | 14 (reading uncertain, Karna 8.49.70 from the meter check, and 2.17.5 and 12.54.37 after review) | 0 |
+| Vedic selection | 37 | 0 | 0 | 0 |
+| Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
+
+The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
+The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).

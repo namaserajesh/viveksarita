@@ -1,0 +1,37 @@
+# Library checks: verses, indexes, map citations, status words and syllable counts.
+# Minutes: one job for the one toolchain (Python, no
+# packages: ubuntu-latest ships python3, so no setup-python step); positive paths; concurrency cancels
+# superseded runs. Not optimized on purpose: no matrix (one Python is enough for stdlib scripts) and no
+# schedule (the checks only change when files change). Public repos run free, but the rules still apply.
+name: Checks
+
+on:
+  push:
+    branches: [main]
+    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", ".github/workflows/checks.yml"]
+  pull_request:
+    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", ".github/workflows/checks.yml"]
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Index, map and status checks
+        run: |
+          python3 -I -B tools/check_index.py 2>&1 | tee index.log
+          grep -q '^0 problem(s)$' index.log
+      - name: Meter check
+        run: |
+          python3 -I -B tools/check_meter.py 2>&1 | tee meter.log
+          grep -q '^0 line(s) flagged$' meter.log

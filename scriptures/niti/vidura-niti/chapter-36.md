@@ -1,0 +1,750 @@
+# Vidura Niti, chapter 4 (Mahabharata 5.36): चतुर्थोऽध्यायः
+
+72 verses, 72 of them in the critical edition. Sanskrit: Sanskrit Wikisource page विदुरनीतिः (revision 37534), corrected and numbered as described in `README.md`. English: our own meanings. Ganguli's translation covers this chapter as Udyoga Parva section XXXVI. Quote the Sanskrit with the reference; give our meaning in plain English.
+
+## 5.36.1
+*विदुर उवाच*  
+अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
+आत्रेयस्य च संवादं साध्यानां चेति नः श्रुतम् ॥5.36.1॥  
+
+EN (ours): Vidura said: On this they cite an old story, the dialogue of Atreya with the Sadhyas, as we have heard it.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-1.
+
+## 5.36.2
+चरन्तं हंसरूपेण महर्षिं संशितव्रतम् ।  
+साध्या देवा महाप्राज्ञं पर्यपृच्छन्त वै पुरा ॥5.36.2॥  
+
+EN (ours): Long ago the Sadhya gods questioned the wise great sage of strict vows as he wandered in the form of a swan.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-2.
+
+## 5.36.3
+*साध्या ऊचुः*  
+साध्या देवा वयमस्मो महर्षे  
+दृष्ट्वा भवन्तं न शक्नुमोऽनुमातुम् ।  
+श्रुतेन धीरो बुद्धिमांस्त्वं मतो नः  
+काव्यां वाचं वक्तुमर्हस्युदाराम् ॥5.36.3॥  
+
+EN (ours): The Sadhyas said: We are the Sadhya gods, great sage; seeing you, we cannot make out who you are; we take you to be steady and wise through learning, so please speak to us noble, inspired words.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: 5-36-3. Corrected: वय्मस्मो → वयमस्मो (typo; the critical text confirms; the vulgate page has वयमेते).
+
+## 5.36.4
+*हंस उवाच*  
+एतत्कार्यममराः संश्रुतं मे  
+धृतिः शमः सत्यधर्मानुवृत्तिः ।  
+ग्रन्थिं विनीय हृदयस्य सर्वं  
+प्रियाप्रिये चात्मवशं नयीत ॥5.36.4॥  
+
+EN (ours): The swan said: This is the task, immortals, as I have heard it: steadiness, calm and the pursuit of truth and dharma; untying every knot of the heart, one should bring the pleasant and the unpleasant under one's own control.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-4.
+
+## 5.36.5
+आक्रुश्यमानो नाक्रोशेन्मन्युरेव तितिक्षितः ।  
+आक्रोष्टारं निर्दहति सुकृतं चास्य विन्दति ॥5.36.5॥  
+
+EN (ours): When abused, do not abuse back: anger that is borne burns up the one who abused, and the one who bore it gains his merit.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-5.
+
+## 5.36.6
+नाक्रोशी स्यान्नावमानी परस्य  
+मित्रद्रोही नोत नीचोपसेवी ।  
+न चातिमानी न च हीनवृत्तो  
+रूक्षां वाचं रुशतीं वर्जयीत ॥5.36.6॥  
+
+EN (ours): Do not revile or insult others, betray a friend or serve the base; do not be arrogant or mean in conduct; avoid harsh and hurtful speech.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-6.
+
+## 5.36.7
+मर्माण्यस्थीनि हृदयं तथासून्  
+घोरा वाचो निर्दहन्तीह पुंसाम् ।  
+तस्माद्वाचं रुशतीं रूक्षरूपां  
+धर्मारामो नित्यशो वर्जयीत ॥5.36.7॥  
+
+EN (ours): Cruel words burn a person's vitals, bones, heart and very breath here; so one who delights in dharma should always avoid harsh, hurtful speech.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-7.
+
+## 5.36.8
+अरुंतुदं परुषं रूक्षवाचं  
+वाक्कण्टकैर्वितुदन्तं मनुष्यान् ।  
+विद्यादलक्ष्मीकतमं जनानां  
+मुखे निबद्धां निरृतिं वहन्तम् ॥5.36.8॥  
+
+EN (ours): Know that the cutting, harsh, rough-tongued man who pricks people with thorns of speech is the most luckless of men, carrying ruin bound to his mouth.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: 5-36-8. Corrected: अरुं तुरं → अरुंतुदं (critical text and vulgate page agree on तुद; the vulgate page spells it अरुन्तुदं).
+
+**Do not use in groups:** private counsel only (aimed at a named person it is a personal attack).
+
+## 5.36.9
+परश्चेदेनमधिविध्येत बाणैर्  
+भृशं सुतीक्ष्णैरनलार्क दीप्तैः ।  
+विरिच्यमानोऽप्यतिरिच्यमानो  
+विद्यात्कविः सुकृतं मे दधाति ॥5.36.9॥  
+
+EN (ours): If another pierces him hard with sharp arrows burning like fire and sun, the wise man, though he seems depleted, is in fact enriched, and should know that the other is adding to his merit.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-9.
+
+## 5.36.10
+यदि सन्तं सेवते यद्यसन्तं  
+तपस्विनं यदि वा स्तेनमेव ।  
+वासो यथा रङ्ग वशं प्रयाति  
+तथा स तेषां वशमभ्युपैति ॥5.36.10॥  
+
+EN (ours): Whether one serves a good man or a bad one, an ascetic or a thief, one comes under his influence as cloth takes the color of the dye.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-10.
+
+## 5.36.11
+वादं तु यो न प्रवदेन्न वादयेद्  
+यो नाहतः प्रतिहन्यान्न घातयेत् ।  
+यो हन्तुकामस्य न पापमिच्छेत्  
+तस्मै देवाः स्पृहयन्त्यागताय ॥5.36.11॥  
+
+EN (ours): The gods long for the coming of one who does not start a quarrel or provoke one, who does not strike back or have others strike when struck, and who wishes no harm even to one who wants to kill him.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-11.
+
+## 5.36.12
+अव्याहृतं व्याहृताच्छ्रेय आहुः  
+सत्यं वदेद्व्याहृतं तद्द्वितीयम् ।  
+प्रियंवदेद्व्याहृतं तत्तृतीयं  
+धर्म्यं वदेद्व्याहृतं तच्चतुर्थम् ॥5.36.12॥  
+
+EN (ours): Silence, they say, is better than speech; speaking the truth is the second best; speaking kindly is the third; speaking what is right is the fourth.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-12.
+
+## 5.36.13
+यादृशैः संविवदते यादृशांश् चोपसेवते ।  
+यादृगिच्छेच्च भवितुं तादृग्भवति पूरुषः ॥5.36.13॥  
+
+EN (ours): A person becomes like those he argues with, like those he keeps company with, and like what he wishes to be.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-13.
+
+## 5.36.14
+यतो यतो निवर्तते ततस्ततो विमुच्यते ।  
+निवर्तनाद्धि सर्वतो न वेत्ति दुःखमण्वपि ॥5.36.14॥  
+
+EN (ours): From whatever one turns away, from that one is freed; by turning away from everything one knows not even the least sorrow.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+
+## 5.36.15
+न जीयते नोत जिगीषतेऽन्यान्  
+न वैरकृच्चाप्रतिघातकश् च ।  
+निन्दा प्रशंसासु समस्वभावो  
+न शोचते हृष्यति नैव चायम् ॥5.36.15॥  
+
+EN (ours): Such a man is not conquered and does not seek to conquer others, makes no enemies and does not strike back; he is the same in blame and praise, and neither grieves nor exults.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: no close match. Corrected: वैरक्कृच्चा → वैरकृच्चा (typo; the critical text confirms).
+
+## 5.36.16
+भावमिच्छति सर्वस्य नाभावे कुरुते मतिम् ।  
+सत्यवादी मृदुर्दान्तो यः स उत्तमपूरुषः ॥5.36.16॥  
+
+EN (ours): One who wishes everyone well and never sets his mind on anyone's ruin, who is truthful, gentle and self-controlled, is the best kind of person.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-16.
+
+## 5.36.17
+नानर्थकं सान्त्वयति प्रतिज्ञाय ददाति च ।  
+राद्धापराद्धे जानाति यः स मध्यमपूरुषः ॥5.36.17॥  
+
+EN (ours): One who does not console with empty words, gives what he has promised and knows success from failure is the middling kind of person.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-17.
+
+## 5.36.18
+दुःशासनस्तूपहन्ता न शास्ता  
+नावर्तते मन्युवशात्कृतघ्नः ।  
+न कस्य चिन्मित्रमथो दुरात्मा  
+कलाश्चैता अधमस्येह पुंसः ॥5.36.18॥  
+
+EN (ours): Hard to correct, a wrecker, no ruler of himself, unable to turn back from anger, ungrateful, no one's friend and wicked: these are the marks of the lowest man here.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+
+**Do not use in groups:** private counsel only.
+
+## 5.36.19
+न श्रद्दधाति कल्याणं परेभ्योऽप्यात्मशङ्कितः ।  
+निराकरोति मित्राणि यो वै सोऽधम पूरुषः ॥5.36.19॥  
+
+EN (ours): One who, suspicious even of himself, believes no good from others and pushes his friends away, is the lowest kind of person.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: no close match.
+
+**Do not use in groups:** private counsel only.
+
+## 5.36.20
+उत्तमानेव सेवेत प्राप्ते काले तु मध्यमान् ।  
+अधमांस्तु न सेवेत य इच्छेच्छ्रेय आत्मनः ॥5.36.20॥  
+
+EN (ours): Whoever wants his own good should keep company with the best, with the middling when the time calls for it, and never with the lowest.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-20.
+
+## 5.36.21
+प्राप्नोति वै वित्तमसद्बलेन  
+नित्योत्थानात्प्रज्ञया पौरुषेण ।  
+न त्वेव सम्यग्लभते प्रशंसां  
+न वृत्तमाप्नोति महाकुलानाम् ॥5.36.21॥  
+
+EN (ours): A man may gain wealth by force without scruple, by constant effort, wit and enterprise, but he never earns real praise or attains the conduct of great families.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-21.
+
+## 5.36.22
+*धृतराष्ट्र उवाच*  
+महाकुलानां स्पृहयन्ति देवा  
+धर्मार्थवृद्धाश्च बहुश्रुताश् च ।  
+पृच्छामि त्वां विदुर प्रश्नमेतं  
+भवन्ति वै कानि महाकुलानि ॥5.36.22॥  
+
+EN (ours): Dhritarashtra said: The gods, those grown in duty and gain, and the very learned esteem great families; I ask you this, Vidura: which families are great?
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-22.
+
+## 5.36.23
+*विदुर उवाच*  
+तपो दमो ब्रह्मवित्त्वं वितानाः  
+पुण्या विवाहाः सततान्न दानम् ।  
+येष्वेवैते सप्तगुणा भवन्ति  
+सम्यग्वृत्तास्तानि महाकुलानि ॥5.36.23॥  
+
+EN (ours): Vidura said: Austerity, self-control, knowledge of the Veda, sacrifices, pure marriages and constant gifts of food: families in which these seven qualities are found and rightly practiced are great families.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: no close match. Corrected: तमो दमो → तपो दमो (critical text and vulgate page agree).
+
+**Do not use in groups:** religion-specific.
+
+## 5.36.24
+येषां न वृत्तं व्यथते न योनिर्  
+वृत्तप्रसादेन चरन्ति धर्मम् ।  
+ये कीर्तिमिच्छन्ति कुले विशिष्टां  
+त्यक्तानृतास्तानि महाकुलानि ॥5.36.24॥  
+
+EN (ours): Families whose conduct does not falter and whose origins give no pain, who practice dharma with conduct that pleases, who seek distinguished fame for their line and have given up falsehood: those are great families.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-24.
+
+## 5.36.25
+अनिज्ययाविवाहैश्च वेदस्योत्सादनेन च ।  
+कुलान्यकुलतां यान्ति धर्मस्यातिक्रमेण च ॥5.36.25॥  
+
+EN (ours): Through neglect of sacrifice, through improper marriages, through abandoning the Veda and through transgressing dharma, families sink into no families.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: 5-36-25. Corrected: अनिज्ययाविवाहैर्श्च → अनिज्ययाविवाहैश्च (typo; the critical text confirms).
+
+**Do not use in groups:** religion-specific.
+
+## 5.36.26
+देव द्रव्यविनाशेन ब्रह्म स्वहरणेन च ।  
+कुलान्यकुलतां यान्ति ब्राह्मणातिक्रमेण च ॥5.36.26॥  
+
+EN (ours): Through destroying temple property, stealing what belongs to brahmins and offending brahmins, families sink into no families.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-26.
+
+**Do not use in groups:** caste; religion-specific.
+
+## 5.36.27
+ब्राह्मणानां परिभवात्परिवादाच्च भारत ।  
+कुलान्यकुलतां यान्ति न्यासापहरणेन च ॥5.36.27॥  
+
+EN (ours): Through insulting and slandering brahmins, Bharata, and through stealing what was left in trust, families sink into no families.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-27.
+
+**Do not use in groups:** caste.
+
+## 5.36.28
+कुलानि समुपेतानि गोभिः पुरुषतोऽश्वतः ।  
+कुलसङ्ख्यां न गच्छन्ति यानि हीनानि वृत्ततः ॥5.36.28॥  
+
+EN (ours): Families rich in cattle, men and horses do not count as families if they are lacking in conduct.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-28.
+
+## 5.36.29
+वृत्ततस्त्वविहीनानि कुलान्यल्पधनान्यपि ।  
+कुलसङ्ख्यां तु गच्छन्ति कर्षन्ति च महद्यशः ॥5.36.29॥  
+
+EN (ours): But families poor in wealth that do not lack in conduct count as families and win great fame.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: 5-36-29. Corrected: मयद्यशः → महद्यशः (critical text and vulgate page agree).
+
+## 5.36.30
+मा नः कुले वैरकृत्कश् चिदस्तु  
+राजामात्यो मा परस्वापहारी ।  
+मित्रद्रोही नैकृतिकोऽनृती वा  
+पूर्वाशी वा पितृदेवातिथिभ्यः ॥5.36.30॥  
+
+EN (ours): Let no one in our family be a maker of feuds, a royal minister who seizes others' property, a betrayer of friends, a cheat or a liar, or one who eats before ancestors, gods and guests.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-32.
+
+## 5.36.31
+यश्च नो ब्राह्मणं हन्याद्यश्च नो ब्राह्मणान्द्विषेत् ।  
+न नः स समितिं गच्छेद्यश्च नो निर्वपेत्कृषिम् ॥5.36.31॥  
+
+EN (ours): Whoever among us would kill a brahmin, or hate brahmins, or obstruct farming, let him not come to our assembly.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-33.
+
+**Do not use in groups:** caste.
+
+## 5.36.32
+तृणानि भूमिरुदकं वाक्चतुर्थी च सूनृता ।  
+सतामेतानि गेहेषु नोच्छिद्यन्ते कदा चन ॥5.36.32॥  
+
+EN (ours): A straw mat, a place to sit, water, and fourth, kind words: these are never lacking in the homes of the good.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-34.
+
+## 5.36.33
+श्रद्धया परया राजन्नुपनीतानि सत्कृतिम् ।  
+प्रवृत्तानि महाप्राज्ञ धर्मिणां पुण्यकर्मणाम् ॥5.36.33॥  
+
+EN (ours): With the greatest faith, king, these are offered as hospitality by the righteous, wise one, who do good deeds.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-35.
+
+## 5.36.34
+सूक्ष्मोऽपि भारं नृपते स्यन्दनो वै  
+शक्तो वोढुं न तथान्ये महीजाः ।  
+एवं युक्ता भारसहा भवन्ति  
+महाकुलीना न तथान्ये मनुष्याः ॥5.36.34॥  
+
+EN (ours): The slender syandana tree can bear a load, king, as other trees of the earth cannot; in the same way, people of great families bear burdens when yoked to them, as others cannot.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-36.
+
+**Do not use in groups:** caste (birth as the source of worth).
+
+## 5.36.35
+न तन्मित्रं यस्य कोपाद्बिभेति  
+यद्वा मित्रं शङ्कितेनोपचर्यम् ।  
+यस्मिन्मित्रे पितरीवाश्वसीत  
+तद्वै मित्रं सङ्गतानीतराणि ॥5.36.35॥  
+
+EN (ours): He is no friend whose anger one fears, or who must be served with caution; he in whom one can trust as in a father is a friend; the rest are mere acquaintances.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-37.
+
+## 5.36.36
+यदि चेदप्यसम्बन्धो मित्रभावेन वर्तते ।  
+स एव बन्धुस्तन्मित्रं सा गतिस्तत्परायणम् ॥5.36.36॥  
+
+EN (ours): Even someone not related, if he behaves as a friend, is a kinsman, a friend, a support and a refuge.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-38.
+
+## 5.36.37
+चलचित्तस्य वै पुंसो वृद्धाननुपसेवतः ।  
+पारिप्लवमतेर्नित्यमध्रुवो मित्र सङ्ग्रहः ॥5.36.37॥  
+
+EN (ours): The man of fickle mind who does not wait on his elders and whose judgment wavers can never hold on to friends.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-39.
+
+## 5.36.38
+चलचित्तमनात्मानमिन्द्रियाणां वशानुगम् ।  
+अर्थाः समतिवर्तन्ते हंसाः शुष्कं सरो यथा ॥5.36.38॥  
+
+EN (ours): Success passes by the man of fickle mind, without self-control, led by his senses, as swans pass by a dried-up lake.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-40.
+
+## 5.36.39
+अकस्मादेव कुप्यन्ति प्रसीदन्त्यनिमित्ततः ।  
+शीलमेतदसाधूनामभ्रं पारिप्लवं यथा ॥5.36.39॥  
+
+EN (ours): They grow angry suddenly and are pleased for no reason: that is the nature of the bad, as unsteady as a cloud.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-41.
+
+**Do not use in groups:** private counsel only.
+
+## 5.36.40
+सत्कृताश्च कृतार्थाश्च मित्राणां न भवन्ति ये ।  
+तान्मृतानपि क्रव्यादाः कृतघ्नान्नोपभुञ्जते ॥5.36.40॥  
+
+EN (ours): Those who, honored by friends and helped to their goals, do not stand by them are ingrates whom even carrion eaters will not touch when dead.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-42.
+
+**Do not use in groups:** private counsel only.
+
+## 5.36.41
+अर्थयेदेव मित्राणि सति वासति वा धने ।  
+नानर्थयन्विजानाति मित्राणां सारफल्गुताम् ॥5.36.41॥  
+
+EN (ours): Ask friends for help, whether you have wealth or not; without asking, one cannot know whether a friend is solid or hollow.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-43.
+
+## 5.36.42
+सन्तापाद्भ्रश्यते रूपं सन्तापाद्भ्रश्यते बलम् ।  
+सन्तापाद्भ्रश्यते ज्ञानं सन्तापाद्व्याधिमृच्छति ॥5.36.42॥  
+
+EN (ours): Grief ruins beauty, grief ruins strength, grief ruins understanding, and grief brings disease.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-44.
+
+## 5.36.43
+अनवाप्यं च शोकेन शरीरं चोपतप्यते ।  
+अमित्राश्च प्रहृष्यन्ति मा स्म शोके मनः कृथाः ॥5.36.43॥  
+
+EN (ours): Grief does not get you what you want; it wears down the body and delights your enemies, so do not set your mind on grief.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-45.
+
+## 5.36.44
+पुनर्नरो म्रियते जायते च  
+पुनर्नरो हीयते वर्धते पुनः ।  
+पुनर्नरो याचति याच्यते च  
+पुनर्नरः शोचति शोच्यते पुनः ॥5.36.44॥  
+
+EN (ours): Again and again a man dies and is born, again and again he declines and grows, again he asks and is asked, again he grieves and is grieved for.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-46.
+
+## 5.36.45
+सुखं च दुःखं च भवाभवौ च  
+लाभालाभौ मरणं जीवितं च ।  
+पर्यायशः सर्वमिह स्पृशन्ति  
+तस्माद्धीरो नैव हृष्येन्न शोचेत् ॥5.36.45॥  
+
+EN (ours): Happiness and sorrow, rising and falling, gain and loss, death and life touch everyone here in turn; so the steady man should neither exult nor grieve.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-47.
+
+## 5.36.46
+चलानि हीमानि षडिन्द्रियाणि  
+तेषां यद्यद्वर्तते यत्र यत्र ।  
+ततस्ततः स्रवते बुद्धिरस्य  
+छिद्रोद कुम्भादिव नित्यमम्भः ॥5.36.46॥  
+
+EN (ours): These six senses are restless; wherever any of them goes, there a man's understanding leaks away, like water forever leaking from a cracked pot.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-48.
+
+## 5.36.47
+*धृतराष्ट्र उवाच*  
+तनुरुच्छः शिखी राजा मिथ्योपचरितो मया ।  
+मन्दानां मम पुत्राणां युद्धेनान्तं करिष्यति ॥5.36.47॥  
+
+EN (ours): Dhritarashtra said: The king, a flame with a slender wick, has been treated falsely by me; he will make an end of my foolish sons in war.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-49.
+
+## 5.36.48
+नित्योद्विग्नमिदं सर्वं नित्योद्विग्नमिदं मनः ।  
+यत्तत्पदमनुद्विग्नं तन्मे वद महामते ॥5.36.48॥  
+
+EN (ours): All this is forever anxious, and this mind is forever anxious; tell me that state which is free of anxiety, wise one.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-50.
+
+## 5.36.49
+*विदुर उवाच*  
+नान्यत्र विद्या तपसोर्नान्यत्रेन्द्रिय निग्रहात् ।  
+नान्यत्र लोभसन्त्यागाच्छान्तिं पश्यामि तेऽनघ ॥5.36.49॥  
+
+EN (ours): Vidura said: I see no peace for you, sinless one, except in learning and austerity, in restraint of the senses, and in giving up greed.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: 5-36-51. Corrected: पश्याम तेऽनघ → पश्यामि तेऽनघ (critical text and vulgate page agree).
+
+## 5.36.50
+बुद्ध्या भयं प्रणुदति तपसा विन्दते महत् ।  
+गुरुशुश्रूषया ज्ञानं शान्तिं त्यागेन विन्दति ॥5.36.50॥  
+
+EN (ours): By understanding one drives off fear, by austerity one gains greatness, by serving the teacher one gains knowledge, and by letting go one finds peace.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-52.
+
+## 5.36.51
+अनाश्रिता दानपुण्यं वेद पुण्यमनाश्रिताः ।  
+रागद्वेषविनिर्मुक्ता विचरन्तीह मोक्षिणः ॥5.36.51॥  
+
+EN (ours): Seekers of liberation, relying neither on the merit of giving nor on the merit of the Veda, move through this world free of attachment and hatred.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-53.
+
+**Do not use in groups:** religion-specific.
+
+## 5.36.52
+स्वधीतस्य सुयुद्धस्य सुकृतस्य च कर्मणः ।  
+तपसश्च सुतप्तस्य तस्यान्ते सुखमेधते ॥5.36.52॥  
+
+EN (ours): For study done well, a battle fought well, a deed done well and austerity practiced well, happiness grows at the end.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-54.
+
+## 5.36.53
+स्वास्तीर्णानि शयनानि प्रपन्ना  
+न वै भिन्ना जातु निद्रां लभन्ते ।  
+न स्त्रीषु राजन्रतिमाप्नुवन्ति  
+न मागधैः स्तूयमाना न सूतैः ॥5.36.53॥  
+
+EN (ours): Those divided from their kin never find sleep even on well-made beds, king; they take no pleasure in women, nor in being praised by bards and minstrels.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-55.
+
+## 5.36.54
+न वै भिन्ना जातु चरन्ति धर्मं  
+न वै सुखं प्राप्नुवन्तीह भिन्नाः ।  
+न वै भिन्ना गौरवं मानयन्ति  
+न वै भिन्नाः प्रशमं रोचयन्ति ॥5.36.54॥  
+
+EN (ours): Those who are divided never practice dharma, never find happiness here, never honor what deserves honor, and never welcome peace.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-56.
+
+## 5.36.55
+न वै तेषां स्वदते पथ्यमुक्तं  
+योगक्षेमं कल्पते नोत तेषाम् ।  
+भिन्नानां वै मनुजेन्द्र परायणं  
+न विद्यते किं चिदन्यद्विनाशात् ॥5.36.55॥  
+
+EN (ours): Good advice does not please them, and their welfare never holds; for the divided, lord of men, no end awaits but ruin.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-57.
+
+## 5.36.56
+सम्भाव्यं गोषु सम्पन्नं सम्भाव्यं ब्राह्मणे तपः ।  
+सम्भाव्यं स्त्रीषु चापल्यं सम्भाव्यं ज्ञातितो भयम् ॥5.36.56॥  
+
+EN (ours): One can expect wealth from cows, austerity from a brahmin, fickleness from women, and danger from kinsmen.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-58.
+
+**Do not use in groups:** misogyny; caste.
+
+## 5.36.57
+तन्तवोऽप्यायता नित्यं तन्तवो बहुलाः समाः ।  
+बहून्बहुत्वादायासान्सहन्तीत्युपमा सताम् ॥5.36.57॥  
+
+EN (ours): Threads stretched out together, many and even, bear many strains because they are many: that is an image of the good.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-69.
+
+## 5.36.58
+धूमायन्ते व्यपेतानि ज्वलन्ति सहितानि च ।  
+धृतराष्ट्रोल्मुकानीव ज्ञातयो भरतर्षभ ॥5.36.58॥  
+
+EN (ours): Kinsmen are like burning brands, Dhritarashtra, best of Bharatas: apart they smoke, together they blaze.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-60.
+
+## 5.36.59
+ब्राह्मणेषु च ये शूराः स्त्रीषु ज्ञातिषु गोषु च ।  
+वृन्तादिव फलं पक्वं धृतराष्ट्र पतन्ति ते ॥5.36.59॥  
+
+EN (ours): Those who show their might against brahmins, women, kinsmen and cows fall, Dhritarashtra, like ripe fruit from the stalk.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-61.
+
+**Do not use in groups:** caste.
+
+## 5.36.60
+महानप्येकजो वृक्षो बलवान्सुप्रतिष्ठितः ।  
+प्रसह्य एव वातेन शाखा स्कन्धं विमर्दितुम् ॥5.36.60॥  
+
+EN (ours): A tree standing alone, though large, strong and well rooted, can have its branches and trunk crushed by the wind in a moment.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-62.
+
+## 5.36.61
+अथ ये सहिता वृक्षाः सङ्घशः सुप्रतिष्ठिताः ।  
+ते हि शीघ्रतमान्वातान्सहन्तेऽन्योन्यसंश्रयात् ॥5.36.61॥  
+
+EN (ours): But trees that stand together in a cluster, well rooted, withstand the fiercest winds by leaning on one another.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-63.
+
+## 5.36.62
+एवं मनुष्यमप्येकं गुणैरपि समन्वितम् ।  
+शक्यं द्विषन्तो मन्यन्ते वायुर्द्रुममिवैकजम् ॥5.36.62॥  
+
+EN (ours): So too enemies think a man who stands alone, however gifted, can be overcome, as the wind overcomes a lone tree.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: 5-36-64. Corrected: मिवौकजम् → मिवैकजम् (critical text and vulgate page agree).
+
+## 5.36.63
+अन्योन्यसमुपष्टम्भादन्योन्यापाश्रयेण च ।  
+ज्ञातयः सम्प्रवर्धन्ते सरसीवोत्पलान्युत ॥5.36.63॥  
+
+EN (ours): By supporting and relying on one another, kinsmen flourish together like lotuses in a pond.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-65.
+
+## 5.36.64
+अवध्या ब्राह्मणा गावः स्त्रियो बालाश्च ज्ञातयः ।  
+येषां चान्नानि भुञ्जीत ये च स्युः शरणागताः ॥5.36.64॥  
+
+EN (ours): Brahmins, cows, women, children and kinsmen are not to be killed, nor those whose food one has eaten, nor those who come for shelter.
+
+Status: witness-checked  
+Check: critical edition: corrected, see below; vulgate page: no close match. Corrected: गावो स्त्रियो → गावः स्त्रियो (typo; the critical text confirms; sandhi).
+
+**Do not use in groups:** caste.
+
+## 5.36.65
+न मनुष्ये गुणः कश्चिदन्यो धनवताम् अपि ।  
+अनातुरत्वाद्भद्रं ते मृतकल्पा हि रोगिणः ॥5.36.65॥  
+
+EN (ours): No quality in a person counts, even among the rich, but freedom from illness, bless you; for the sick are as good as dead.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-67.
+
+## 5.36.66
+अव्याधिजं कटुकं शीर्ष रोगं  
+पापानुबन्धं परुषं तीक्ष्णमुग्रम् ।  
+सतां पेयं यन्न पिबन्त्यसन्तो  
+मन्युं महाराज पिब प्रशाम्य ॥5.36.66॥  
+
+EN (ours): Anger is a headache that comes from no illness, bitter, bound up with wrong, harsh, sharp and fierce; the good drink it down and the bad do not; drink it down, great king, and be at peace.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-68.
+
+## 5.36.67
+रोगार्दिता न फलान्याद्रियन्ते  
+न वै लभन्ते विषयेषु तत्त्वम् ।  
+दुःखोपेता रोगिणो नित्यमेव  
+न बुध्यन्ते धनभोगान्न सौख्यम् ॥5.36.67॥  
+
+EN (ours): Those racked by illness care nothing for rewards and find no real taste in pleasures; full of pain, the sick never know the enjoyment of wealth or comfort.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-69.
+
+## 5.36.68
+पुरा ह्युक्तो नाकरोस्त्वं वचो मे  
+द्यूते जितां द्रौपदीं प्रेक्ष्य राजन् ।  
+दुर्योधनं वारयेत्यक्षवत्यां  
+कितवत्वं पण्डिता वर्जयन्ति ॥5.36.68॥  
+
+EN (ours): I told you before, king, when I saw Draupadi won at dice, "Stop Duryodhana in the dicing hall", but you did not do as I said; the wise avoid cheating.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-70.
+
+## 5.36.69
+न तद्बलं यन्मृदुना विरुध्यते  
+मिश्रो धर्मस्तरसा सेवितव्यः ।  
+प्रध्वंसिनी क्रूरसमाहिता श्रीर्  
+मृदुप्रौढा गच्छति पुत्रपौत्रान् ॥5.36.69॥  
+
+EN (ours): That is no strength which opposes gentleness; a blended course of dharma should be pursued with vigor; fortune built on cruelty is ruinous, while fortune grown through gentleness passes to sons and grandsons.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-71.
+
+## 5.36.70
+धार्तराष्ट्राः पाण्डवान्पालयन्तु  
+पाण्डोः सुतास्तव पुत्रांश्च पान्तु ।  
+एकारिमित्राः कुरवो ह्येकमन्त्रा  
+जीवन्तु राजन्सुखिनः समृद्धाः ॥5.36.70॥  
+
+EN (ours): Let Dhritarashtra's sons protect the Pandavas and let Pandu's sons protect your sons; let the Kurus, with the same friends and enemies and one counsel, live happy and prosperous, king.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-72.
+
+## 5.36.71
+मेढीभूतः कौरवाणां त्वमद्य  
+त्वय्याधीनं कुरु कुलमाजमीढ ।  
+पार्थान्बालान्वनवास प्रतप्तान्  
+गोपायस्व स्वं यशस्तात रक्षन् ॥5.36.71॥  
+
+EN (ours): You are today the central post of the Kauravas; the Kuru family depends on you, descendant of Ajamidha; protect the sons of Pritha, young and scorched by exile in the forest, and so guard your own good name, my dear.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-73.
+
+## 5.36.72
+सन्धत्स्व त्वं कौरवान्पाण्डुपुत्रैर्  
+मा तेऽन्तरं रिपवः प्रार्थयन्तु ।  
+सत्ये स्थितास्ते नरदेव सर्वे  
+दुर्योधनं स्थापय त्वं नरेन्द्र ॥5.36.72॥  
+
+EN (ours): Make peace between the Kauravas and the sons of Pandu, so that enemies cannot seek out a gap in your defenses; they all stand by truth, lord of men; restrain Duryodhana, king.
+
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-36-74.

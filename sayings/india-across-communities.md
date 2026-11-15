@@ -1,0 +1,16 @@
+# India, across communities (Thirukkural, Rahim, Kabir and others)
+
+Part of [`sayings/`](README.md): read its rules first (verified rows only, one line per reply, English meaning in the same message, audience rules for mixed groups).
+
+| Reference | Meaning | Fits | Status (source) |
+|---|---|---|---|
+| Thirukkural 423: "To discern the truth in every thing, by whomsoever spoken, is wisdom." | Judge the claim, not the speaker | A forward from a "senior" or a big name; also when the good point comes from the other side | **Verified** (Pope, Drew, Lazarus and Ellis tr., Project Madurai pm0153). The Kural belongs to no single religion |
+| Thirukkural 127: "Whatever besides you leave unguarded, guard your tongue; otherwise errors of speech and the consequent misery will ensue." | Guard your tongue | Before a sharp reply | **Verified** (same source) |
+| Thirukkural 129: "The wound which has been burnt in by fire may heal, but a wound burnt in by the tongue will never heal." | Words scar longer than injuries | Closing a heated thread | **Verified** (same source) |
+| Thirukkural 314: "The (proper) punishment to those who have done evil (to you), is to put them to shame by showing them kindness" | Answer wrong with kindness | After an abusive message, for our own conduct | **Verified** (same source; the prose gloss goes on "and to forget both the evil and the good done on both sides") |
+| Thirukkural 664: "To say (how an act is to be performed) is (indeed) easy for any one; but far difficult it is to do according to what has been said." | Easy to say, hard to do | Meeting promises (twin of बोलाचीच कढी); also fairness to the committee | **Verified** (same source) |
+| Rahim: "रहिमन धागा प्रेम का, मत तोड़ो छिटकाय। टूटे से फिर ना मिले, मिले गाँठ परि जाय॥" | The thread of love: do not snap it. Once broken it does not rejoin, and if it does, a knot remains | Closing a quarrel between neighbors. Rahim was a Mughal noble who wrote in Braj, so it lands in Hindu and Muslim threads alike | **Verified** (Kavita Kosh, रहीम दोहावली 4, no. 212; रहीम के दोहे भाग १, no. 25 has "चटकाय ... ना जुड़े, जुड़े") |
+| Rahim: "रहिमन देखि बड़ेन को, लघु न दीजिए डारि। जहाँ काम आवे सुई, कहा करे तलवारि॥" | Do not throw away the small on seeing the big: where a needle is needed, what can a sword do? | Every vote counts; a small fix over a grand plan | **Verified** (Kavita Kosh, रहीम दोहावली 4, no. 211) |
+| Rahim: "रहिमन चुप हो बैठिये, देखि दिनन के फेर। जब नीके दिन आइहैं, बनत न लगिहैं देर॥" | When the times are against you, sit quiet; when good days come, things fall into place quickly | Choosing not to reply, for Hindi and Urdu speakers | **Verified** (Kavita Kosh, रहीम के दोहे भाग १, no. 20) |
+| Kabir: "बुरा जो देखन मैं चला, बुरा न मिलिया कोय। जो मन खोजा अपना, मुझ-सा बुरा न कोय॥" | I went looking for the bad and found none; when I searched my own mind, none was worse than me | Humble opener before pointing out a fault; about ourselves only | **Verified** (Kavita Kosh, नीति के दोहे / कबीर) |
+| A doha: "ऐसी बानी बोलिए, मन का आपा खोय। औरन को शीतल करे, आपहुँ शीतल होय॥" | Speak without ego: such words cool others and cool you too | Tone reminder | **Verified, author disputed**: Kavita Kosh lists it under Kabir (दोहावली, no. 919) and under Rahim (भाग १, no. 21, "बानी ऐसी बोलिये"). Say "a doha", name no poet |

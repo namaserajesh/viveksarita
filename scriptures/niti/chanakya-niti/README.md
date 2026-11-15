@@ -1,0 +1,145 @@
+# Chanakya Niti: full text and situation index
+
+The *Chāṇakya Nīti Darpaṇa* in 17 chapters, 343 verses, one file per chapter (`chapter-01.md` to
+`chapter-17.md`), each verse with our own one-line English meaning. Built 2026-11-15 (Rajesh Namase,
+2026-11-14: "save Chankya neeti for future as well. It's very useful"), on the model of `../../gita/bhagavad-gita/`.
+
+Chanakya is a hard-nosed teacher of statecraft. Many verses are practical and wise; some are cynical,
+and a good number speak of women, caste or punishment in ways we never repeat. The index below sorts
+which is which.
+
+## Numbering: the Wikisource Darpana page
+
+Verse numbers follow our base text, the Sanskrit Wikisource page चाणक्यनीतिदर्पणः. Printed editions
+of this work do not agree on the count, so **always paste the Sanskrit line with the number**; a reader
+checking an app or another book then finds the verse even if the number differs by one.
+
+Known differences:
+
+| Where | Base page (ours) | Other witnesses |
+|---|---|---|
+| 8.12 and 8.13 | The same verse, given twice | The 1905 print and the second Wikisource copy count it once, so **our 8.14 (शान्तितुल्यं तपो नास्ति) is 8.13 there** |
+| 8.14 in the second copy | Absent | क्रोधो वैवस्वतो राजा तृष्णा वैतरणी नदी (anger is Yama, craving the river of hell): in the second copy only |
+| 13.6 and 13.7 | The same verse, given twice | Counted once elsewhere |
+| 13.19 | Repeats 7.4 (सन्तोषस्त्रिषु कर्तव्यः) | |
+| 13.4 in the second copy | Absent from chapter 13 (आयुः कर्म च वित्तं च, the five things fixed before birth) | |
+| Chapter 14 | 14.1 is पृथिव्यां त्रीणि रत्नानि | The second copy lacks it, so its chapter 14 runs one behind ours; the 1905 print agrees with ours (14.15 = 14.15) |
+| 15.18 and 15.19 | Two readings of the same verse | The 1905 print has the verse once, as 15.19 |
+
+## How to use a verse
+
+0. **Only where the audience shares the tradition** (Rajesh Namase,  2026-11-09). Chanakya
+   Niti is less devotional than the Gita, but it is still Sanskrit scripture to many readers: in a mixed-faith
+   thread, use the Greek, Stoic, Thirukkural, Rahim or Kabir references in `../../../sayings/README.md` instead.
+1. Pick it from the index below, open the chapter file, copy the Sanskrit exactly.
+2. Quote **one line** (half a verse) unless the verse is short. Give the reference and our one-line meaning
+   in plain English, in the same message.
+3. Format: `चाणक्य नीति 13.8: "यथा राजा तथा प्रजाः" (as the ruler, so the people).`
+4. Hard lines apply: a verse supports the point, never labels a person. Never aim a verse
+   about the wicked (दुर्जन) or false friends at a named person, and never use one that sets a community
+   or a gender against another (BNS ss.196, 299). One reference per reply.
+5. For a verse marked **"not checked against the 1905 print"** in its chapter file, read that page of the
+   print first (source below) if the exact wording matters.
+
+## Index A: for groups (each verse checked against the 1905 print; meanings are ours)
+
+| Situation in a thread | Verse | Line to quote | Our meaning |
+|---|---|---|---|
+| Committee and elders set the tone | **13.8** | राजानमनुवर्तन्ते यथा राजा तथा प्रजाः। | People follow their ruler: as the ruler, so the people |
+| Leaders should be gentle | **5.9** | मृदुना रक्ष्यते भूपः | A ruler is protected by gentleness |
+| Staying out of a quarrel | **3.11** | मौनेन कलहो नास्ति | Where there is silence, there is no quarrel |
+| Anger in a thread | **5.12** | नास्ति कोपसमो वह्निः | No fire burns like anger |
+| Calm over winning | **8.14** (8.13 in the print) | शान्तितुल्यं तपो नास्ति न सन्तोषात्परं सुखम्। | No discipline equals calm, no happiness exceeds contentment |
+| Say what fits the moment | **14.15** | प्रस्तावसदृशं वाक्यं ... आत्मशक्तिसमं कोपं यो जानाति स पण्डितः। | The wise speak to the occasion and keep anger within their own strength |
+| Read the document yourself | **16.20** | पुस्तकस्था तु या विद्या परहस्तगतं धनम्। | Knowledge left in a book and money in another's hands fail you when needed. The 1905 print words it पुस्तकेषु च या विद्या परहस्तेषु यद्धनम्, same meaning |
+| Small contributions add up (sinking fund, drives) | **12.22** | जलबिन्दुनिपातेन क्रमशः पूर्यते घटः। | Drop by drop the pot fills |
+| Think before acting | **4.18** | कः कालः कानि मित्राणि को देशः कौ व्ययागमौ। कश्चाहं का च मे शक्तिरिति चिन्त्यं मुहुर्मुहुः॥ (both lines) | Ask yourself again and again: what are the times, who are my friends, where am I, what do I spend and earn, who am I, and what is my strength? |
+| Let the past go, act on the present | **13.2** | गते शोको न कर्तव्यो भविष्यं नैव चिन्तयेत्। वर्तमानेन कालेन प्रवर्तन्ते विचक्षणाः॥ (both lines) | Do not grieve over what is gone or fret over what is to come; the wise act in the present |
+| Truth as the base | **5.19** | सर्वं सत्ये प्रतिष्ठितम् | Everything stands on truth |
+| Focus on what matters | **15.10** | यत्सारभूतं तदुपासनीयं हंसो यथा क्षीरमिवाम्बुमध्यात्। | Take the essence, as the swan takes milk from water |
+| Brains over bluster | **10.16** | बुद्धिर्यस्य बलं तस्य | Whoever has judgment has strength. The print's second line has a jackal where ours has a hare; quote the first line only |
+| Put yourself in the other's place | **12.14** | आत्मवत्सर्वभूतानि यः पश्यति स पण्डितः। | Whoever sees every being as himself is wise. Quote the second line only |
+
+## Index B: personal conduct (for one's own decisions; not for quoting at a person)
+
+| Situation | Verse | Line | Our meaning |
+|---|---|---|---|
+| A friend who is sweet to your face and works against you behind your back | **2.5** | वर्जयेत्तादृशं मित्रं विषकुम्भं पयोमुखम्। | Drop such a friend: a pot of poison with milk on top |
+| How far to trust | **2.6** | कदाचित्कुपितं मित्रं सर्वं गुह्यं प्रकाशयेत्। | Even a friend, once angry, may expose every secret; so do not trust even a friend too far |
+| Keep your plans to yourself | **2.7** | मनसा चिन्तितं कार्यं वाचा नैव प्रकाशयेत्। | What you plan in your mind, do not announce |
+| Do not broadcast a humiliation | **7.1** | नीचवाक्यं चापमानं मतिमान्न प्रकाशयेत्। | The wise do not make public a mean remark or an insult suffered (the first line adds: a loss of money, inner anguish, what goes on with one's wife at home) |
+| Testing a friend | **1.11** | मित्रं चापत्तिकालेषु | A friend is known in times of trouble |
+| Who counts as your own | **1.12** | राजद्वारे श्मशाने च यस्तिष्ठति स बान्धवः। | Whoever stands by you in illness, hardship, famine, danger, at court and at the cremation ground is your kin |
+| Expecting a deceiver to change | **11.6**, **10.10** | न निम्बवृक्षो मधुरत्वमेति / दुर्जनं सज्जनं कर्तुमुपायो नहि भूतले। | A neem tree does not turn sweet however much milk and ghee you pour on it; there is no way on earth to make a bad person good |
+| Keeping distance from a bad person | **7.7** | देशत्यागेन दुर्जनम् | Keep away from a cart by five cubits, a horse by ten, an elephant by a thousand, and a bad person by leaving the place |
+| Waiting for the right moment | **6.17** | देशकालबलं ज्ञात्वा सर्वकार्याणि साधयेत्। | Like the heron, keep yourself in check and act once you know the place, the time and your own strength |
+| Deceit compared | **3.4** | सर्पो दंशति काले तु दुर्जनस्तु पदे पदे। | A snake bites only now and then; a bad person bites at every step |
+| **Returning a wrong** (read with the note below) | **17.2** | कृते प्रतिकृतिं कुर्याद्धिंसने प्रतिहिंसनम्। | Answer a deed with a like deed and harm with harm; no blame falls on you for it: to the wicked, be wicked |
+
+**Note on 17.2.** This is the verse people cite for revenge, and Chanakya means it: the second half is
+plain retaliation (दुष्टे दुष्टं समाचरेत्, to the wicked, be wicked), and he does not ask anyone to turn the
+other cheek. What follows is our reading, not the verse's words:
+1. The 1905 Khemraj commentary reads the opening words as also covering kindness (उपकार करनेपर प्रत्युपकार
+   करना चाहिये, repay a favor with a favor). The verse still ends on retaliation against the wicked.
+2. The verse says nothing about proportion. 14.15 adds prudence of another kind: show no more anger than you
+   can back with your own strength.
+3. For someone acting as a leader (a committee member, say), Chanakya elsewhere says the people copy the ruler
+   (13.8) and a ruler is protected by gentleness (5.9). Weighing those against 17.2 is our judgment.
+
+Never quote 17.2 in a group: it reads as a threat.
+
+## Do not use in groups
+
+The chapter files mark every such verse with a "Do not use in groups" line and the reason. The main ones:
+
+| Verses | Why |
+|---|---|
+| 17.2 (कृते प्रतिकृतिं), 7.8 (खड्गहस्तेन दुर्जनः), 3.3 (व्यसने योजयेच्छत्रुं) | Revenge, the sword, steering an enemy into ruin: they read as threats |
+| 12.3 (शाठ्यं सदा दुर्जने ... नारीजने धूर्तता) | Advises cunning toward the wicked and deceit toward women |
+| 1.5, 4.8, 4.16, 6.11, 14.12, 16.2, 16.3 and the others flagged "misogyny" | Contempt for wives and women |
+| 2.5, 2.19, 3.4, 11.6, 10.10, 17.8 and other दुर्जन verses | Fine as private counsel; aimed at a named person they become a personal attack |
+| Verses flagged "caste" or "religion-specific" (brahmin feeding, deity praise) | Start a new fight in a mixed group |
+| 3.18 | Beating a child up to age sixteen |
+| 3.10 (त्यजेदेकं कुलस्यार्थे) | In a dispute it reads as "sacrifice that family", and its last line gives up the whole earth for oneself |
+
+## Sources and verification
+
+| Part | Source | Check |
+|---|---|---|
+| Base text | Sanskrit Wikisource, page चाणक्यनीतिदर्पणः, revision 330162, fetched 2026-11-15 (17 chapters, 343 verses) | Compared verse by verse with the second copy below; quoted verses read against the 1905 print |
+| Second copy | Sanskrit Wikisource, page चाणक्यनीतिः, revision 414528 (chapters 1 to 15 only) | A separate transcription with its own typos |
+| 1905 print | *Chāṇakyanītidarpaṇa* with Hindi verse and prose commentary, ed. Pandit Mehar Chand Sharma, Khemraj Shrikrishnadas, Shri Venkateshwar Steam Press, Bombay, 1905; public domain; archive.org item `ChanakyaNeetiDarpan1905KhemrajPublishers` (scan and OCR text) | The OCR runs words together and garbles conjuncts, so it confirms a verse by eye, never automatically |
+| English | Our own one-line meanings (written 2026-11-15) | No public-domain English translation was found; the Satya Vrat Shastri (Bharatiya Vidya Bhavan) and Diamond Pocket Books editions are in copyright, whatever archive.org's upload label says, and nothing was taken from them |
+
+Not used: GRETIL has no Chanakya Niti; sanskritdocuments.org refuses scripted requests (HTTP 403), and that
+block was left alone.
+
+**Result (2026-11-15):**
+- All 343 verses parse in sequence (1 to n in every chapter).
+- Against the second copy: 252 verses agree apart from spelling, 49 differ (a variant reading or a typo on
+  one side), and 42 have no second copy (chapters 16 and 17). Each chapter file states which, per verse.
+- 8 meanings carry "[reading uncertain]" where the Sanskrit looks corrupt (5.10, 8.7, 11.18, 12.2, 12.16,
+  12.19, 14.11, 15.19); check the 1905 print before quoting any of them.
+- 107 verses carry a "Do not use in groups" line.
+- Every verse in Index A and Index B was read against the 1905 print, and a fresh-context review on 2026-11-15
+  checked every index line against the stored verse and 25 sampled meanings against the Sanskrit. Variants found there are stated in
+  the index rows (16.20, 10.16) or corrected below.
+
+**Corrected in the base text before saving:**
+- 63 lines had lost their final virama (विश्वसेत for विश्वसेत्, विद्वान for विद्वान्); restored.
+- Spot typos, each confirmed by the second copy: 7.16 and 8.17 (ब्राह्मण), 11.6 (मधुरत्व), 12.14 (stray
+  character), 12.15 (गम्भीरता), 15.16 (प्रतिदिवस), 15.19 (कुचयोरग्रेण); 8.17 also सन्तोषी for सन्तोषो.
+- Readings where the 1905 print and the second copy agree against the base page: 1.16 (second line
+  नीचादप्युत्तमां विद्यां स्त्रीरत्नं दुष्कुलादपि; the base page had अमित्रादपि सद्वृत्तं बालादपि सुभाषितम्,
+  a line found in other collections), 3.7 (परिहर्तव्यः, shun the fool, for प्रहर्तव्यः, strike him),
+  6.17 (the heron verse बकवत्पण्डितो नरः / देशकालबलं ज्ञात्वा, which 6.15 announces; the base page had another
+  line), 7.1 (गृहिणीचरितानि च / नीचवाक्यं चापमानं), 12.14 (परद्रव्याणि लोष्ठवत् / आत्मवत्सर्वभूतानि), 13.2
+  (प्रवर्तन्ते).
+- Typos: 8.8 निर्णायकं for निर्नायकं, 9.13 इक्षुदण्दास् for इक्षुदण्डास्, 12.7 साधुना for साधुता (all three
+  confirmed by the second copy), 14.2 दुउख for दुःख.
+- 12.21 repeats 7.2 in the base page; kept, and marked in the chapter file.
+- Found by a syllable count on 2026-11-15 and confirmed against the 1905 print: 3.12 (वै सीता; ह्यति सर्वत्र
+  वर्जयेत्, "avoid excess everywhere"), 8.3 (भक्ष्यते), 12.13 (निमन्त्रणोत्सवा), 14.14 (पञ्चदशास्येभ्यो).
+
+**Variant kept as in the base page:** 7.10 reads प्रतिलोमेन दुर्जनम् (handle the wicked by opposing them); the
+1905 print reads दुर्बलम् (the weak). Do not quote 7.10 until a clean copy settles it.
