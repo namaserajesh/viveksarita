@@ -13,13 +13,13 @@ Every edge says how we know it:
 | `text` | the files' own structure | 3,572 |
 | `derived` | a fixed rule anyone can rerun | 95 |
 | `editorial` | our curated choices in MAP.md and the indexes | 895 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,345 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,169 |
 
 | Node type | Count |
 |---|---|
 | arc | 4 |
 | chain | 8 |
-| concept | 51 |
+| concept | 55 |
 | feeling | 30 |
 | saying | 147 |
 | situation | 188 |
@@ -689,7 +689,7 @@ flowchart TD
   A0 --> A1
   A2["Krishna Niti 8.49.47ab: ask before acting on a doubt"]
   A1 --> A2
-  A3["Krishna Niti 8.49.49cd+50cd: dharma is what holds people together"]
+  A3["Krishna Niti 8.49.50ab: dharma is what holds people together"]
   A2 --> A3
   A4["Krishna Niti 8.49.51: silence first"]
   A3 --> A4
@@ -732,53 +732,57 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Idea | Sanskrit | Verses |
 |---|---|---|
 | A sense of shame | ह्री | 6 |
-| Action without clinging to results | कर्म | 63 |
-| Adversity | आपद् | 15 |
-| Anger | क्रोध | 58 |
-| Assemblies | सभा | 8 |
+| Action without clinging to results | कर्म | 62 |
+| Adversity | आपद् | 14 |
+| Anger | क्रोध | 52 |
+| Assemblies | सभा | 4 |
 | Calm | शान्ति | 37 |
-| Compassion | दया | 28 |
-| Contentment | सन्तोष | 36 |
-| Counsel and secrecy | मन्त्र | 52 |
-| Delusion | मोह | 58 |
-| Desire and craving | काम | 60 |
-| Detachment | वैराग्य | 109 |
-| Devotion | भक्ति | 128 |
-| Discernment | विवेक | 71 |
-| Discipline | तपस् | 33 |
-| Discipline and punishment | दण्ड | 18 |
-| Effort | उद्यम | 50 |
-| Enemies and false friends | शत्रु | 31 |
-| Envy | मत्सर | 22 |
-| Equanimity | समत्व | 62 |
-| Faith | श्रद्धा | 34 |
-| Fate and effort | दैव | 19 |
-| Forgiveness and forbearance | क्षमा | 46 |
-| Friendship | मित्र | 46 |
-| Giving | दान | 53 |
-| Gratitude | कृतज्ञता | 13 |
-| Greed | लोभ | 37 |
-| Impermanence | अनित्य | 61 |
-| Leadership | नेतृत्व | 54 |
-| Learning | विद्या | 81 |
+| Compassion | दया | 24 |
+| Contentment | सन्तोष | 34 |
+| Counsel and secrecy | मन्त्र | 42 |
+| Delusion | मोह | 55 |
+| Desire and craving | काम | 54 |
+| Detachment | वैराग्य | 105 |
+| Devotion | भक्ति | 125 |
+| Discernment | विवेक | 66 |
+| Discipline | तपस् | 30 |
+| Discipline and punishment | दण्ड | 9 |
+| Effort | उद्यम | 46 |
+| Enemies and false friends | शत्रु | 12 |
+| Envy | मत्सर | 20 |
+| Equanimity | समत्व | 61 |
+| Faith | श्रद्धा | 33 |
+| Fate and effort | दैव | 18 |
+| Fear | भय | 7 |
+| Forgiveness and forbearance | क्षमा | 42 |
+| Friendship | मित्र | 35 |
+| Giving | दान | 49 |
+| Gratitude | कृतज्ञता | 12 |
+| Greed | लोभ | 31 |
+| Grief | शोक | 11 |
+| Impermanence | अनित्य | 58 |
+| Leadership | नेतृत्व | 44 |
+| Learning | विद्या | 78 |
 | Lifting oneself | आत्मोद्धार | 20 |
-| Making peace | सन्धि | 34 |
-| Non-harm | अहिंसा | 31 |
-| Patience and steadiness | धैर्य | 27 |
-| Pride and arrogance | मद | 51 |
-| Quarrel and division | कलह | 35 |
-| Respect for elders | वृद्ध | 55 |
-| Right conduct | धर्म | 84 |
-| Self-control | दम | 139 |
-| Silence | मौन | 15 |
-| Speech | वाक् | 80 |
-| The company one keeps | सङ्ग | 49 |
-| The fool | मूर्ख | 39 |
-| The good person | साधु | 30 |
-| The right time | काल | 27 |
-| The wicked | दुर्जन | 38 |
-| The wise person | पण्डित | 42 |
-| Trust | विश्वास | 19 |
-| Truth | सत्य | 64 |
-| Unity | ऐक्य | 36 |
-| Wealth | अर्थ | 41 |
+| Making peace | सन्धि | 32 |
+| Non-harm | अहिंसा | 28 |
+| One's own path | स्वधर्म | 8 |
+| Patience and steadiness | धैर्य | 26 |
+| Pride and arrogance | मद | 42 |
+| Quarrel and division | कलह | 32 |
+| Respect for elders | वृद्ध | 45 |
+| Right conduct | धर्म | 70 |
+| Self-control | दम | 133 |
+| Silence | मौन | 14 |
+| Speech | वाक् | 69 |
+| The company one keeps | सङ्ग | 44 |
+| The fool | मूर्ख | 28 |
+| The good person | साधु | 27 |
+| The restless mind | मनस् | 51 |
+| The right time | काल | 25 |
+| The wicked | दुर्जन | 24 |
+| The wise person | पण्डित | 38 |
+| Trust | विश्वास | 14 |
+| Truth | सत्य | 53 |
+| Unity | ऐक्य | 33 |
+| Wealth | अर्थ | 37 |

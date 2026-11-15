@@ -31,10 +31,12 @@ v:Chanakya 10.10	durjana	दुर्जनं सज्जनं कर्त�
 v:Chanakya 10.12	artha	धनहीनजीवनम्	accepted	Poverty among kin is worse than the forest.	Poverty among kin worse than the forest.
 v:Chanakya 10.14	bhakti	विष्णुभक्ताश्च	accepted	Devotees of Vishnu are one's true kin.	Kin are the devotees of Vishnu.
 v:Chanakya 10.15	anitya	प्रातर्दश दिशो यान्ति का तत्र परिदेवना	accepted	Partings are natural; do not grieve.	Birds disperse at dawn; why grieve.
+v:Chanakya 10.15	shoka	का तत्र परिदेवना	accepted	Like birds parting at dawn, separation is no cause for grief.	Partings are natural; why grieve.
 v:Chanakya 10.16	viveka	बुद्धिर्यस्य बलं तस्य	accepted	Intelligence is the real strength.	Intelligence is strength: the hare beats the lion.
 v:Chanakya 10.17	bhakti	त्वत्पादाम्बुजसेवनेन	accepted	Trusting God, spend time serving his feet.	Serving the Lord's lotus feet.
 v:Chanakya 10.2	vak	शास्त्रपूतं वदेद्वाक्यः	accepted	Speak only checked words.	Speak words checked against scripture.
 v:Chanakya 10.2	viveka	मनःपूतं समाचरेत्	accepted	Act on what the mind judges pure.	Act on what the mind judged pure.
+v:Chanakya 10.20	shoka	शोकेन रोगा वर्धन्ते	refused	Grief makes diseases grow.	LIST: grief one item in what-increases-what list.
 v:Chanakya 10.3	vidya	विद्यार्थी चेत्त्यजेत्सुखम्	accepted	Learning demands giving up comfort.	Seeker of learning gives up comfort.
 v:Chanakya 10.5	daiva	निर्धनं धनिनं विधिः	accepted	Fate reverses fortunes.	Fate raises and lowers men.
 v:Chanakya 10.6	lobha	लुब्धानां याचकः शत्रुर्	accepted	The greedy hate those who ask.	To the greedy a beggar is an enemy.
@@ -85,7 +87,9 @@ v:Chanakya 12.8	sanga	सद्यः साधुसमागमः	accepted	Me
 v:Chanakya 13.1	dharma	शुक्लेन कर्मणा	accepted	Better a moment of pure deeds than an age of wrong.	Live by pure deeds.
 v:Chanakya 13.11	matsara	परयशोऽग्निना	accepted	The envious slander those they cannot match.	Scorched by another's fame: envy.
 v:Chanakya 13.12	atmoddhara	मन एव मनुष्याणां कारणं बन्धमोक्षयोः	accepted	The mind alone binds or frees.	Mind alone causes bondage or release: self as own friend.
+v:Chanakya 13.12	manas	मन एव मनुष्याणां कारणं बन्धमोक्षयोः	accepted	The mind alone is the cause of bondage and liberation.	Mind alone causes bondage and liberation.
 v:Chanakya 13.12	vairagya	बन्धाय विषयासङ्गो	accepted	Attachment to sense objects binds.	Attachment to sense objects binds.
+v:Chanakya 13.13	manas	यत्र यत्र मनो याति	refused	Once body-pride dissolves, wherever the mind goes it finds samadhi.	judged wrong by audit-supplement-2: Teaches self-knowledge dissolving body-pride; steadying the mind is incidental.
 v:Chanakya 13.14	daiva	दैवायत्तं यतः सर्वं	accepted	Everything depends on fate.	Everything depends on fate.
 v:Chanakya 13.14	santosha	संतोषमाश्रयेत्	accepted	Take refuge in contentment.	Take refuge in contentment.
 v:Chanakya 13.17	vidya	गुरुगतां विद्यां शुश्रूषुरधिगच्छति	accepted	Learning is won by serving the teacher.	Learning gained by serving the teacher.
@@ -93,10 +97,12 @@ v:Chanakya 13.17	vriddha	शुश्रूषुरधिगच्छति	acc
 v:Chanakya 13.18	viveka	सुविचार्यैव कुर्वते	accepted	The wise act after careful thought.	Wise act after careful thought.
 v:Chanakya 13.19	santosha	सन्तोषस्त्रिषु कर्तव्यः	accepted	Where to be content and where not.	Be content with wife, food, wealth.
 v:Chanakya 13.2	kala	वर्तमानेन कालेन प्रवर्तन्ते विचक्षणाः	refused	Live in the present; do not grieve past or brood future.	Living in the present, not right timing.
+v:Chanakya 13.2	shoka	गते शोको न कर्तव्यो	accepted	Do not grieve over what is gone; live in the present.	Do not grieve over what is gone.
 v:Chanakya 13.20	kritajnata	एकाक्षरप्रदातारं	accepted	Ingratitude to a teacher is grave.	Failing to honor the teacher: ingratitude.
 v:Chanakya 13.20	vriddha	यो गुरुं नाभिवन्दते	accepted	Honor the teacher who taught even one syllable.	Failing to honor the guru condemned.
 v:Chanakya 13.21	sadhu	साधवः प्रतिपन्नार्थान्न चलन्ति कदाचन	accepted	The good never waver from commitments.	The good never waver.
 v:Chanakya 13.4	vairagya	लक्ष्मीं तृणाय मन्यन्ते	accepted	Great souls count wealth as a straw.	Great souls count wealth as straw.
+v:Chanakya 13.5	bhaya	यस्य स्नेहो भयं तस्य	refused	Whoever has attachment has fear.	OTHER-SUBJECT: attachment as root of sorrow (vairagya).
 v:Chanakya 13.5	vairagya	स्नेहमूलानि दुःखानि	accepted	Sorrows are rooted in attachment; let go.	Give up attachment, root of sorrow.
 v:Chanakya 13.6	apad	प्रत्युत्पन्नमतिस्तथा	accepted	Quick thinking when trouble comes.	Quick thinking when trouble comes.
 v:Chanakya 13.6	daiva	यद्भविष्यो विनश्यति	accepted	The fatalist perishes; foresight prospers.	Fatalist perishes: effort over fate.
@@ -199,6 +205,7 @@ v:Chanakya 2.6	vishvasa	न विश्वसेत्कुमित्रे	
 v:Chanakya 2.7	mantra	मन्त्रेण रक्षयेद्गूढं	accepted	Keep your plans secret until acting.	Guard a plan by keeping counsel.
 v:Chanakya 2.9	sadhu	साधवो न हि सर्वत्र	accepted	Good people are rare.	Good people are not everywhere.
 v:Chanakya 3.1	anitya	कस्य सौख्यं निरन्तरम्	accepted	No one's happiness lasts unbroken.	No one's happiness lasts unbroken.
+v:Chanakya 3.11	bhaya	नास्ति जागरिते भयम्	accepted	Wakefulness leaves no room for fear.	Gives a remedy: wakefulness leaves no room for fear.
 v:Chanakya 3.11	mauna	मौनेन कलहो नास्ति	accepted	Silence prevents quarrels.	Silence leaves no room for quarrels.
 v:Chanakya 3.11	udyama	उद्योगे नास्ति दारिद्र्यं	accepted	Industry defeats poverty.	Industry leaves no room for poverty.
 v:Chanakya 3.12	mada	अतिगर्वेण रावणः	accepted	Excess pride destroyed Ravana.	Ravana fell through excess pride.
@@ -235,6 +242,7 @@ v:Chanakya 4.4	anitya	यावन्मृत्युश्च दूरतः
 v:Chanakya 4.4	kala	तावदात्महितं कुर्यात्	refused	Do good while there is still time.	Act before death is mortality, not right timing.
 v:Chanakya 4.5	vidya	कामधेनुगुणा विद्या	accepted	Learning is a hidden treasure.	Learning is a wish-granting cow.
 v:Chanakya 4.7	murkha	मूर्खश्चिरायुर्जातोऽपि	accepted	A foolish son is a lifelong torment.	Better dead son than a fool.
+v:Chanakya 5.11	bhaya	भावना भयनाशिनी	accepted	Contemplation destroys fear.	Gives a remedy: contemplation destroys fear.
 v:Chanakya 5.11	dana	दारिद्र्यनाशनं दानं	accepted	Giving destroys poverty.	Giving destroys poverty.
 v:Chanakya 5.11	vidya	अज्ञाननाशिनी प्रज्ञा	accepted	Wisdom destroys ignorance.	Wisdom destroys ignorance.
 v:Chanakya 5.12	kama	नास्ति कामसमो व्याधिर्	accepted	No disease like lust.	No disease like lust.
@@ -251,6 +259,7 @@ v:Chanakya 5.20	anitya	चला लक्ष्मीश्चलाः प्�
 v:Chanakya 5.20	dharma	धर्म एको हि निश्चलः	accepted	Righteousness alone stays fixed.	Dharma alone stays fixed.
 v:Chanakya 5.22	vriddha	यस्तु विद्यां प्रयच्छति	accepted	The teacher is honored as a father.	Giver of learning counted as a father.
 v:Chanakya 5.3	apad	आगतं तु भयं वीक्ष्य प्रहर्तव्यमशङ्कया	accepted	Once danger arrives, strike without hesitation.	Strike danger once it arrives.
+v:Chanakya 5.3	bhaya	तावद्भयेषु भेतव्यं	accepted	Fear danger only until it arrives; then strike without hesitation.	How to meet fear: fear before, strike when it arrives.
 v:Chanakya 5.5	vak	स्पष्टवक्ता न वञ्चकः	accepted	A plain speaker is no deceiver.	Plain speech marked as honest; verse concerns speaking.
 v:Chanakya 5.6	matsara	मूर्खाणां पण्डिता द्वेष्या	accepted	The lesser resent the better off.	Fools hate the learned, poor the rich.
 v:Chanakya 5.7	netritva	हतं सैन्यमनायकम्	accepted	An army without a leader is lost.	Army without leader is wasted.
@@ -335,10 +344,12 @@ v:Chanakya 9.2	vak	परस्परस्य मर्माणि ये भ�
 v:Chanakya 9.9	krodha	स रुष्टः किं करिष्यति	accepted	Anger without power to punish or reward is empty.	Powerless anger achieves nothing.
 v:Chandogya Upanishad 1.1.10	shraddha	श्रद्धयोपनिषदा	accepted	Acts done with faith are more powerful.	Acting with faith is more potent.
 v:Chandogya Upanishad 1.1.10	vidya	यदेव विद्यया करोति	accepted	Acts done with knowledge are more powerful.	Acting with knowledge is more potent.
+v:Gita 1.30	manas	भ्रमतीव च मे मनः	refused	Arjuna says his mind reels and he cannot stay steady.	NARRATIVE: Arjuna describing his own reeling mind.
 v:Gita 1.38	lobha	लोभोपहतचेतसः	accepted	Greed clouds the minds of those who see no wrong.	Minds clouded by greed.
 v:Gita 1.38	mitra	मित्रद्रोहे	accepted	Betraying friends is named a sin.	Betraying friends named a sin.
 v:Gita 1.40	kalaha	कुलक्षये प्रणश्यन्ति कुलधर्माः	accepted	Destroying a family destroys its traditions and order.	Family destruction ruins traditions: groups breaking apart.
 v:Gita 1.45	lobha	राज्यसुखलोभेन	accepted	Greed for royal pleasures drives kin to kill kin.	Greed for the pleasures of a kingdom.
+v:Gita 1.47	shoka	शोकसंविग्नमानसः	refused	Arjuna sits down, his mind overwhelmed with grief.	NARRATIVE: Arjuna overwhelmed by grief.
 v:Gita 10.10	bhakti	भजतां प्रीतिपूर्वकम्	accepted	To those who worship with love, understanding is granted.	Worship with love.
 v:Gita 10.11	vidya	ज्ञानदीपेन भास्वता	accepted	The lamp of knowledge destroys the darkness of ignorance.	Lamp of knowledge destroys ignorance.
 v:Gita 10.38	danda	दण्डो दमयतामस्मि	accepted	Among restrainers, the Lord is the rod of punishment.	Rod of punishment of those who restrain.
@@ -351,6 +362,9 @@ v:Gita 11.33	daiva	निमित्तमात्रं भव सव्य�
 v:Gita 11.42	kshama	तत्क्षामये त्वामहमप्रमेयम्	accepted	Arjuna asks forgiveness for past disrespect.	Asks forgiveness for disrespect.
 v:Gita 11.44	kshama	प्रियायार्हसि देव सोढुम्	accepted	Bear with me as a father bears with a son.	Asks the Lord to bear with him: forbearance.
 v:Gita 11.44	mitra	सखेव सख्युः	refused	As a friend bears with a friend.	Friend simile is an aside; verse asks forgiveness.
+v:Gita 11.45	bhaya	भयेन च प्रव्यथितं मनो मे	refused	Arjuna's mind trembles with fear at the cosmic form.	NARRATIVE: Arjuna describing his own fear.
+v:Gita 11.49	bhaya	व्यपेतभीः	refused	Krishna tells Arjuna not to be afraid.	NARRATIVE: Krishna calming Arjuna about the cosmic form.
+v:Gita 11.50	bhaya	आश्वासयामास च भीतमेनं	refused	Krishna comforts the frightened Arjuna.	judged wrong by audit-supplement: Narrative: Sanjaya describes Krishna comforting frightened Arjuna.
 v:Gita 11.54	bhakti	भक्त्या त्वनन्यया	accepted	By undivided devotion alone is the Lord known.	Undivided devotion.
 v:Gita 11.55	bhakti	मद्भक्तः सङ्गवर्जितः	accepted	The devotee who works for the Lord reaches him.	My devotee free of attachment.
 v:Gita 11.55	vairagya	सङ्गवर्जितः	accepted	Free of attachment and of enmity to any being.	Free of attachment.
@@ -366,9 +380,11 @@ v:Gita 12.14	bhakti	मद्भक्तः स मे प्रियः	accep
 v:Gita 12.14	dama	यतात्मा दृढनिश्चयः	accepted	Self-restrained and resolute.	Self-restrained and resolute.
 v:Gita 12.14	santosha	सन्तुष्टः सततं योगी	accepted	Ever content.	The ever-content yogi.
 v:Gita 12.15	ahimsa	यस्मान्नोद्विजते लोको	accepted	One who causes the world no distress.	Causes the world no distress: non-harm.
+v:Gita 12.15	bhaya	हर्षामर्षभयोद्वेगैर्मुक्तो	refused	The devotee is released from fear and agitation.	LIST: fear one item of devotee's qualities.
 v:Gita 12.15	samatva	हर्षामर्षभयोद्वेगैर्मुक्तो	accepted	Free of elation, impatience, fear and agitation.	Free of elation, impatience, fear.
 v:Gita 12.16	vairagya	अनपेक्षः	accepted	Wanting nothing, giving up self-seeking ventures.	Wants nothing: unclinging.
 v:Gita 12.17	samatva	यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति	accepted	Neither rejoicing, hating, grieving nor craving.	Neither rejoices nor hates.
+v:Gita 12.17	shoka	न शोचति	refused	The dear devotee neither grieves nor craves.	LIST: devotee's qualities; grief one of many.
 v:Gita 12.18	samatva	समः शत्रौ च मित्रे च	accepted	The same toward foe and friend, honor and dishonor.	Same toward foe and friend.
 v:Gita 12.19	mauna	तुल्यनिन्दास्तुतिर्मौनी	accepted	Sparing of speech.	Sparing of speech (mauni).
 v:Gita 12.19	samatva	तुल्यनिन्दास्तुतिर्मौनी	accepted	Unmoved by blame or praise.	Unmoved by blame or praise.
@@ -382,6 +398,7 @@ v:Gita 12.4	daya	सर्वभूतहिते रताः	accepted	Devoted
 v:Gita 12.4	samatva	सर्वत्र समबुद्धयः	accepted	Even-minded everywhere.	Even-minded everywhere states equanimity.
 v:Gita 12.6	bhakti	अनन्येनैव योगेन	accepted	Surrendering actions, meditating on the Lord single-mindedly.	Single-minded worship.
 v:Gita 12.8	bhakti	मय्येव मन आधत्स्व	accepted	Fix your mind on the Lord alone.	Fix your mind on me alone.
+v:Gita 12.9	manas	चित्तं समाधातुं	accepted	If the mind won't hold steady, use the yoga of practice.	If mind will not hold steady, use practice.
 v:Gita 12.9	udyama	अभ्यासयोगेन	accepted	If the mind will not stay, persist through practice.	Yoga of practice: persistent effort.
 v:Gita 13.10	bhakti	भक्तिरव्यभिचारिणी	accepted	Unwavering devotion is knowledge.	Unwavering devotion stated.
 v:Gita 13.11	vidya	अध्यात्मज्ञाननित्यत्वं	accepted	Constancy in self-knowledge; the rest is ignorance.	Constancy in knowledge of the Self.
@@ -413,6 +430,7 @@ v:Gita 15.3	vairagya	मसङ्गशस्त्रेण दृढेन छ
 v:Gita 15.5	kama	विनिवृत्तकामाः	accepted	With desires turned away.	Desires turned away.
 v:Gita 15.5	mada	निर्मानमोहा	accepted	Free from pride, the wise reach the imperishable.	Free from pride.
 v:Gita 15.5	moha	गच्छन्त्यमूढाः	accepted	The undeluded reach the goal.	The undeluded, free of delusion.
+v:Gita 16.1	bhaya	अभयं	refused	Fearlessness heads the list of divine qualities.	LIST: fearlessness one of divine qualities.
 v:Gita 16.1	dama	दमश्च	accepted	Self-control is a divine quality.	Self-control listed as virtue.
 v:Gita 16.1	dana	दानं	accepted	Giving is a divine quality.	Giving listed among divine virtues.
 v:Gita 16.1	tapas	स्वाध्यायस्तप	accepted	Study and austerity are divine qualities.	Austerity listed among virtues.
@@ -427,6 +445,7 @@ v:Gita 16.14	mada	ईश्वरोऽहमहं भोगी सिद्ध
 v:Gita 16.15	mada	कोऽन्योऽस्ति सदृशो मया	accepted	Proud of wealth and birth: who can compare with me?	Boastful "who can compare with me": conceit.
 v:Gita 16.15	moha	इत्यज्ञानविमोहिताः	accepted	So speak those deluded by ignorance.	Deluded by ignorance.
 v:Gita 16.16	kama	प्रसक्ताः कामभोगेषु	accepted	Addicted to gratifying desires, they fall.	Addicted to gratification of desires.
+v:Gita 16.16	manas	अनेकचित्तविभ्रान्ता	refused	Minds bewildered by many thoughts fall into delusion.	OTHER-SUBJECT: demonic nature and delusion (moha).
 v:Gita 16.16	moha	मोहजालसमावृताः	accepted	Caught in the net of delusion.	Net of delusion.
 v:Gita 16.17	mada	धनमानमदान्विताः	accepted	Drunk with wealth and pride, they worship for show.	Drunk with wealth and pride.
 v:Gita 16.18	krodha	कामं क्रोधं च संश्रिताः	accepted	Given to desire and anger.	Demonic people given over to anger.
@@ -448,6 +467,7 @@ v:Gita 16.3	mada	नातिमानिता	accepted	Freedom from excessive 
 v:Gita 16.4	durjana	सम्पदमासुरीम्	accepted	These are the marks of the demonic nature.	Demonic endowment described.
 v:Gita 16.4	krodha	क्रोधः पारुष्यमेव च	accepted	Anger and harshness mark the demonic.	Anger and harshness are demonic.
 v:Gita 16.4	mada	दम्भो दर्पोऽभिमानश्च	accepted	Hypocrisy, arrogance and conceit mark the demonic.	Hypocrisy, arrogance, conceit.
+v:Gita 16.5	shoka	मा शुचः	refused	Krishna tells Arjuna not to grieve; he has the divine endowment.	judged wrong by audit-supplement: Ma shucah is reassurance about endowments; grief only an aside.
 v:Gita 16.7	durjana	जना न विदुरासुराः	accepted	The demonic lack purity, good conduct and truth.	Demonic people lack purity and truth.
 v:Gita 16.9	durjana	क्षयाय जगतोऽहिताः	accepted	The wicked rise as enemies of the world.	Cruel enemies of the world.
 v:Gita 17.1	shraddha	श्रद्धयाऽन्विताः	accepted	Arjuna asks about those who worship with faith outside the rules.	Sacrifice with faith but without rules.
@@ -460,6 +480,7 @@ v:Gita 17.14	vriddha	देवद्विजगुरुप्राज्ञ�
 v:Gita 17.15	satya	सत्यं प्रियहितं च यत्	accepted	Speech that is truthful, pleasant and beneficial.	Truthful, pleasant and beneficial speech.
 v:Gita 17.15	tapas	वाङ्मयं तप उच्यते	accepted	This is the austerity of speech.	Austerity of speech defined.
 v:Gita 17.15	vak	अनुद्वेगकरं वाक्यं	accepted	Speech that causes no distress.	Speech that causes no distress.
+v:Gita 17.16	manas	मनःप्रसादः	refused	Serenity of mind is the austerity of the mind.	LIST: austerity of mind; serenity one item (tapas).
 v:Gita 17.16	mauna	मौनमात्मविनिग्रहः	accepted	Silence is mental austerity.	Silence named as austerity of mind.
 v:Gita 17.16	shanti	मनःप्रसादः	accepted	Serenity of mind is mental austerity.	Serenity of mind.
 v:Gita 17.16	tapas	तपो मानसमुच्यते	accepted	The austerity of the mind.	Defines austerity of the mind.
@@ -494,12 +515,16 @@ v:Gita 18.26	samatva	सिद्ध्यसिद्ध्योर्नि�
 v:Gita 18.27	lobha	कर्मफलप्रेप्सुर्लुब्धो	accepted	The greedy doer eager for fruits is of passion.	The greedy doer is of passion.
 v:Gita 18.28	durjana	शठो नैष्कृतिकोऽलसः	accepted	Deceitful and malicious doers are of darkness.	Deceitful, malicious doer.
 v:Gita 18.28	udyama	दीर्घसूत्री	accepted	The lazy procrastinator is a doer of darkness.	Procrastinating and lazy: lack of effort.
+v:Gita 18.30	bhaya	भयाभये	refused	Clear understanding knows what to fear and what is safe.	LIST: sattvic understanding (viveka); fear one pair.
 v:Gita 18.30	viveka	कार्याकार्ये भयाभये	accepted	Good understanding knows what to do and what to avoid.	Knowing what should and should not be done.
 v:Gita 18.31	viveka	धर्ममधर्मं च कार्यं चाकार्यमेव च	accepted	Passionate understanding misjudges right and wrong.	Wrongly knowing right and wrong.
 v:Gita 18.32	viveka	अधर्मं धर्ममिति या मन्यते	accepted	Dark understanding takes wrong for right.	Taking wrong for right.
 v:Gita 18.33	dama	मनःप्राणेन्द्रियक्रियाः	accepted	Holding mind, breath and senses in check.	Holding in check mind, breath, senses.
 v:Gita 18.33	dhairya	धृत्या यया धारयते	accepted	Unwavering steadiness is of goodness.	Steadiness holding mind in check.
+v:Gita 18.33	manas	मनःप्राणेन्द्रियक्रियाः	refused	Sattvic steadiness holds the workings of the mind in check.	OTHER-SUBJECT: sattvic steadiness (dhairya).
+v:Gita 18.35	bhaya	भयं	refused	Dull steadiness clings to fear instead of letting go.	LIST: fear one item of tamasic steadiness.
 v:Gita 18.35	murkha	न विमुञ्चति दुर्मेधा	accepted	The dull-witted cling to sleep, fear, grief and arrogance.	The dull-witted cling to sleep and fear.
+v:Gita 18.35	shoka	शोकं	refused	Dull steadiness refuses to let go of grief.	LIST: grief one item of tamasic steadiness.
 v:Gita 18.36	udyama	अभ्यासाद्रमते	accepted	True happiness is reached through practice.	Happiness reached through practice.
 v:Gita 18.37	tapas	यत्तदग्रे विषमिव परिणामेऽमृतोपमम्	refused	Discipline is poison at first and nectar in the end.	Hard-then-sweet happiness; austerity not named.
 v:Gita 18.38	kama	विषयेन्द्रियसंयोगाद्	accepted	Sense pleasure is nectar at first, poison at the end.	Sense pleasure sweet then poison warns against craving.
@@ -508,12 +533,15 @@ v:Gita 18.42	dama	दमस्तपः	accepted	Self-control is the brahmin's d
 v:Gita 18.42	kshama	क्षान्तिरार्जवमेव	accepted	Patience is the brahmin's duty.	Patience as brahmin duty.
 v:Gita 18.42	shanti	शमो	accepted	Calm is the brahmin's duty.	Calm (shama) as a duty.
 v:Gita 18.43	dana	दानमीश्वरभावश्च	accepted	Generosity is the kshatriya's duty.	Generosity as kshatriya duty.
-v:Gita 18.43	dhairya	धृतिर्दाक्ष्यं	accepted	Steadiness and not fleeing battle.	Steadiness among kshatriya duties.
+v:Gita 18.43	dhairya	धृतिर्दाक्ष्यं	refused	Steadiness and not fleeing battle.	judged wrong by audit: Steadiness one item in kshatriya nature list; aside
 v:Gita 18.43	netritva	दानमीश्वरभावश्च	accepted	Leadership is the kshatriya's duty.	Leadership as kshatriya duty.
 v:Gita 18.45	dharma	स्वे स्वे कर्मण्यभिरतः	accepted	Devotion to one's own work brings perfection.	Devoted to his own work.
+v:Gita 18.45	svadharma	स्वकर्मनिरतः	accepted	Devotion to one's own work brings perfection.	Perfection through devotion to one's own work.
 v:Gita 18.46	bhakti	तमभ्यर्च्य	accepted	Work itself becomes worship.	Worship of the Lord through one's work.
 v:Gita 18.46	karma	स्वकर्मणा तमभ्यर्च्य	accepted	Worship God through one's own work.	Worship through one's own work.
+v:Gita 18.46	svadharma	स्वकर्मणा	accepted	Worshiping through one's own work leads to perfection.	Worship through one's own work brings perfection.
 v:Gita 18.47	dharma	श्रेयान्स्वधर्मो विगुणः	accepted	Better one's own duty imperfectly than another's well.	One's own duty is better.
+v:Gita 18.47	svadharma	श्रेयान्स्वधर्मो	accepted	One's own path, though imperfect, beats another's.	Better one's own duty imperfectly than another's.
 v:Gita 18.48	dharma	सहजं कर्म कौन्तेय सदोषमपि न त्यजेत्	accepted	Do not abandon your natural duty though it has faults.	Do not give up one's natural work.
 v:Gita 18.49	dama	जितात्मा	accepted	Self-mastered.	Self-mastered one reaches perfection.
 v:Gita 18.49	vairagya	असक्तबुद्धिः सर्वत्र	accepted	Unattached everywhere, one reaches perfection.	Understanding unattached everywhere.
@@ -530,6 +558,7 @@ v:Gita 18.53	shanti	निर्ममः शान्तो	accepted	Free of po
 v:Gita 18.54	bhakti	मद्भक्तिं लभते पराम्	accepted	He gains supreme devotion.	Gains supreme devotion.
 v:Gita 18.54	samatva	समः सर्वेषु भूतेषु	accepted	Alike toward all beings.	Alike toward all beings.
 v:Gita 18.54	shanti	प्रसन्नात्मा न शोचति न काङ्क्षति	accepted	Serene, neither grieving nor craving.	Serene, neither grieves nor craves.
+v:Gita 18.54	shoka	न शोचति	refused	The serene one neither grieves nor craves.	LIST: attribute of one become Brahman.
 v:Gita 18.55	bhakti	भक्त्या मामभिजानाति	accepted	Through devotion one truly knows the Lord.	Through devotion he knows me.
 v:Gita 18.56	bhakti	मद्व्यपाश्रयः	accepted	Taking refuge in the Lord while acting.	Taking refuge in the Lord is devotion.
 v:Gita 18.57	bhakti	मच्चित्तः सततं भव	accepted	Keep your mind always on the Lord.	Keep the mind always on me.
@@ -539,12 +568,14 @@ v:Gita 18.58	mada	अथ चेत्त्वमहङ्कारान्न 
 v:Gita 18.59	mada	यदहङ्कारमाश्रित्य	accepted	A resolve built on ego is futile.	Relying on egotism.
 v:Gita 18.6	karma	सङ्गं त्यक्त्वा फलानि च	accepted	Do even these acts without attachment or fruit.	Acts done giving up attachment and fruits.
 v:Gita 18.60	moha	यन्मोहात्	accepted	Out of delusion you refuse what nature will compel.	Out of delusion he refuses duty.
+v:Gita 18.60	svadharma	स्वभावजेन	accepted	Bound by work born of your own nature, you will act.	Bound by work springing from one's own nature.
 v:Gita 18.61	daiva	भ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया	accepted	The Lord turns all beings as if on a machine.	Beings turned as on a machine: destiny.
 v:Gita 18.62	bhakti	तमेव शरणं गच्छ सर्वभावेन	accepted	Take refuge in him with your whole being.	Take refuge in him.
 v:Gita 18.62	shanti	परां शान्तिं	accepted	By his grace you gain supreme peace.	Supreme peace.
 v:Gita 18.63	viveka	विमृश्यैतदशेषेण यथेच्छसि तथा कुरु	accepted	Reflect fully, then choose for yourself.	Reflect fully, then choose.
 v:Gita 18.65	bhakti	मन्मना भव मद्भक्तो	accepted	Be devoted, worship and bow down.	Be my devotee.
 v:Gita 18.66	bhakti	मामेकं शरणं व्रज	accepted	Take refuge in the Lord alone.	Take refuge in me alone.
+v:Gita 18.66	shoka	मा शुचः	refused	Take refuge in me; do not grieve.	REASSURANCE: do not grieve closes surrender teaching.
 v:Gita 18.67	vidya	न चाशुश्रूषवे वाच्यं	accepted	Do not teach the unwilling or the scornful.	Whom not to teach: the unwilling listener.
 v:Gita 18.68	bhakti	भक्तिं मयि परां कृत्वा	accepted	Teaching devotees with supreme devotion.	Supreme devotion to me.
 v:Gita 18.7	karma	नियतस्य तु संन्यासः कर्मणो नोपपद्यते	accepted	Abandoning one's prescribed duty is improper.	Renouncing prescribed duty is improper.
@@ -553,26 +584,40 @@ v:Gita 18.70	vidya	अध्येष्यते च य इमं	accepted	Stu
 v:Gita 18.71	shraddha	श्रद्धावाननसूयश्च	accepted	Listening with faith and without fault-finding frees one.	Listening with faith.
 v:Gita 18.72	moha	कच्चिदज्ञानसंमोहः	accepted	Krishna asks whether the delusion is gone.	Delusion born of ignorance dispelled.
 v:Gita 18.73	moha	नष्टो मोहः स्मृतिर्लब्धा	accepted	Delusion gone, Arjuna stands firm.	My delusion is gone.
+v:Gita 18.8	bhaya	कायक्लेशभयात्त्यजेत्	refused	Giving up duty from fear of hardship gains nothing.	OTHER-SUBJECT: rajasic relinquishment (karma).
 v:Gita 18.8	udyama	कायक्लेशभयात्त्यजेत्	accepted	Quitting work for fear of hardship gains nothing.	Quitting action from fear of hardship: no perseverance.
 v:Gita 18.9	karma	कार्यमित्येव यत्कर्म नियतं	accepted	Doing duty because it ought to be done, without attachment.	Duty done without attachment to fruit.
+v:Gita 2.1	shoka	विषीदन्तमिदं	refused	Arjuna in tears, sinking in despair.	NARRATIVE: Sanjaya describing Arjuna's despair.
 v:Gita 2.11	pandita	नानुशोचन्ति पण्डिताः	accepted	The wise do not grieve for the living or the dead.	The learned grieve for no one.
+v:Gita 2.11	shoka	अशोच्यानन्वशोचस्त्वं	accepted	The wise grieve neither for the dead nor the living.	The wise grieve for neither living nor dead.
 v:Gita 2.13	anitya	कौमारं यौवनं जरा	accepted	The body passes through childhood, youth and old age.	Boyhood, youth, old age: the body passes.
 v:Gita 2.14	anitya	आगमापायिनोऽनित्यास्तांस्तितिक्षस्व	accepted	Pleasure and pain come and go; they do not last.	Contacts come and go, never last.
 v:Gita 2.14	dhairya	आगमापायिनोऽनित्यास्तांस्तितिक्षस्व	accepted	Counsel to endure passing heat, cold, pleasure and pain.	Endure passing pain and pleasure.
 v:Gita 2.15	samatva	समदुःखसुखं धीरं	accepted	The steady person is the same in pain and pleasure.	Same in pain and pleasure.
 v:Gita 2.18	anitya	अन्तवन्त इमे देहा	accepted	These bodies come to an end.	These bodies come to an end.
 v:Gita 2.22	anitya	वासांसि जीर्णानि	accepted	Bodies are cast off like worn-out clothes.	Worn-out bodies discarded: death and passing.
+v:Gita 2.25	shoka	नानुशोचितुमर्हसि	accepted	Knowing the self unchanging, you should not grieve.	Self is unchanging, so grief over death is unwarranted.
+v:Gita 2.26	shoka	शोचितुमर्हसि	accepted	Even if the self dies repeatedly, do not grieve.	Even if born and dying repeatedly, no cause to grieve.
 v:Gita 2.27	anitya	जातस्य हि ध्रुवो मृत्युर्ध्रुवं	accepted	Death is certain for whatever is born.	Whatever is born is sure to die.
+v:Gita 2.27	shoka	शोचितुमर्हसि	accepted	Death is certain for the born; do not grieve the unavoidable.	Death is certain for the born; do not grieve the unavoidable.
 v:Gita 2.28	anitya	अव्यक्तनिधनान्येव	accepted	Beings are manifest only in the middle; why lament.	Beings unmanifest at their end.
+v:Gita 2.28	shoka	परिदेवना	accepted	Beings come from and return to the unmanifest; why lament.	Beings come and go; why lament.
 v:Gita 2.3	dhairya	हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ	accepted	Cast off faintness of heart and stand up.	Cast off weakness of heart.
+v:Gita 2.30	shoka	शोचितुमर्हसि	accepted	The self cannot be slain, so grieve for no being.	Self is eternal; grieve for no being.
 v:Gita 2.31	dharma	स्वधर्ममपि चावेक्ष्य	accepted	Look to your own duty and do not waver.	Look to your own duty.
+v:Gita 2.31	svadharma	स्वधर्ममपि	accepted	Looking to your own duty, you should not waver.	Look to your own duty and do not waver.
 v:Gita 2.33	dharma	स्वधर्मं कीर्तिं च हित्वा	accepted	Abandoning one's duty brings sin and disgrace.	Refusing duty brings sin.
+v:Gita 2.33	svadharma	स्वधर्मं	accepted	Refusing to fight means abandoning one's own duty.	Abandoning one's own duty brings sin.
+v:Gita 2.35	bhaya	भयाद्रणादुपरतं	refused	Others will think he fled battle out of fear.	judged wrong by audit-supplement: Fear is an imputed motive about reputation; no teaching.
 v:Gita 2.38	samatva	सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ	accepted	Treat pleasure, pain, gain, loss, victory, defeat alike.	Treat gain and loss alike.
 v:Gita 2.39	karma	कर्मबन्धं प्रहास्यसि	accepted	Right understanding frees one from the bondage of action.	Freedom from bondage of action through yoga.
+v:Gita 2.40	bhaya	महतो भयात्	refused	Even a little of this practice saves from great fear.	ASIDE: promised protection from practice (karma).
 v:Gita 2.40	udyama	नेहाभिक्रमनाशोऽस्ति	accepted	No effort on this path is ever wasted.	No effort on this path is wasted.
+v:Gita 2.41	manas	बहुशाखा	accepted	Resolute mind is single; irresolute thoughts branch endlessly.	Irresolute thoughts branch endlessly versus single resolve.
 v:Gita 2.42	murkha	प्रवदन्त्यविपश्चितः	accepted	The unwise speak flowery words and see nothing beyond.	The unwise speak flowery words.
 v:Gita 2.43	kama	कामात्मानः स्वर्गपरा	accepted	Those full of desire chase heaven, pleasure and power.	Full of desire, intent on heaven.
 v:Gita 2.44	kama	भोगैश्वर्यप्रसक्तानां	accepted	Attachment to pleasure and power robs the mind of resolve.	Attached to pleasure and power.
+v:Gita 2.44	manas	तयापहृतचेतसाम्	refused	Minds carried off by pleasure cannot reach steady samadhi.	ASIDE: subject is attachment to pleasure and flowery speech.
 v:Gita 2.45	samatva	निर्द्वन्द्वो	accepted	Rise above the pairs of opposites.	Free of the pairs of opposites.
 v:Gita 2.47	karma	कर्मण्येवाधिकारस्ते मा फलेषु कदाचन	accepted	Your right is to the action alone, never its fruits.	Right to action, never to fruits.
 v:Gita 2.48	karma	सङ्गं त्यक्त्वा	accepted	Do your work giving up attachment.	Do work giving up attachment.
@@ -582,16 +627,21 @@ v:Gita 2.5	vriddha	गुरूनहत्वा हि महानुभा�
 v:Gita 2.50	karma	योगः कर्मसु कौशलम्	accepted	Yoga is skill in action.	Yoga is skill in action.
 v:Gita 2.51	karma	फलं त्यक्त्वा	accepted	The wise give up the fruit born of action.	Giving up the fruit of action.
 v:Gita 2.52	moha	मोहकलिलं	accepted	Understanding must cross the thicket of delusion.	Crossing the thicket of delusion.
+v:Gita 2.54	manas	स्थितधीः	refused	Asks what marks the person of steady mind.	QUESTION: Arjuna asking marks of steady wisdom.
 v:Gita 2.54	pandita	स्थितप्रज्ञस्य का भाषा	accepted	Arjuna asks for the marks of the steadily wise.	Asks the marks of the steady-wise.
 v:Gita 2.55	kama	प्रजहाति यदा कामान्	accepted	The steadily wise give up every desire of the mind.	Gives up every desire.
+v:Gita 2.55	manas	मनोगतान्	refused	Steady wisdom comes when desires entering the mind are dropped.	OTHER-SUBJECT: giving up desires (kama).
 v:Gita 2.55	santosha	आत्मन्येवात्मना तुष्टः	accepted	He is content in the self by the self.	Content in the self.
+v:Gita 2.56	bhaya	वीतरागभयक्रोधः	refused	The steady sage is free of fear.	LIST: fear one attribute of the steady sage.
 v:Gita 2.56	krodha	वीतरागभयक्रोधः	accepted	The steady sage is free of passion, fear and anger.	Anger gone from the steady sage.
+v:Gita 2.56	manas	दुःखेष्वनुद्विग्नमनाः	refused	The sage's mind stays untroubled in sorrow.	LIST: attribute of the steady sage.
 v:Gita 2.56	samatva	दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः	accepted	Untroubled in sorrow, without craving in pleasure.	Untroubled in sorrow, no craving in pleasure.
 v:Gita 2.57	samatva	नाभिनन्दति न द्वेष्टि	accepted	Neither rejoicing in good nor resenting bad.	Neither rejoices nor resents.
 v:Gita 2.57	vairagya	सर्वत्रानभिस्नेहस्तत्तत्प्राप्य	accepted	Unattached everywhere, wisdom stays firm.	Unattached everywhere.
 v:Gita 2.58	dama	कूर्मोऽङ्गानीव	accepted	Withdrawing the senses like a tortoise its limbs.	Senses withdrawn like a tortoise.
 v:Gita 2.59	dama	विषया विनिवर्तन्ते निराहारस्य	accepted	Abstaining from sense objects; relish fades on seeing the Supreme.	Abstaining from sense objects; relish leaves.
 v:Gita 2.60	dama	इन्द्रियाणि प्रमाथीनि	accepted	Unruly senses carry off even a striving wise mind.	Unruly senses sweep away the mind.
+v:Gita 2.60	manas	हरन्ति प्रसभं मनः	accepted	Unruly senses violently sweep away even a wise mind.	Senses sweep away the striving mind.
 v:Gita 2.61	dama	वशे हि यस्येन्द्रियाणि	accepted	One whose senses are controlled has firm wisdom.	Senses under control.
 v:Gita 2.62	kama	सङ्गात् संजायते कामः	accepted	Dwelling on objects breeds attachment, then desire.	From attachment comes desire.
 v:Gita 2.62	krodha	कामात्क्रोधोऽभिजायते	accepted	From frustrated desire anger is born.	Anger born from desire.
@@ -599,9 +649,11 @@ v:Gita 2.63	krodha	क्रोधाद्भवति संमोहः	accep
 v:Gita 2.63	moha	संमोहात्स्मृतिविभ्रमः	accepted	Delusion causes loss of memory and of reason.	Delusion leads to wandering memory.
 v:Gita 2.64	dama	आत्मवश्यैर्विधेयात्मा	accepted	Moving among objects with controlled senses.	Senses under control.
 v:Gita 2.64	shanti	प्रसादमधिगच्छति	accepted	The self-governed person attains serenity.	Attains serenity.
+v:Gita 2.65	manas	प्रसन्नचेतसो	accepted	A serene mind soon gives steady understanding.	Serene mind makes understanding steady.
 v:Gita 2.65	shanti	प्रसन्नचेतसो	accepted	In serenity sorrows end and understanding steadies.	Serene mind ends sorrow.
 v:Gita 2.66	shanti	शान्तिरशान्तस्य कुतः सुखम्	accepted	Without peace, where is happiness?	Without peace, where is happiness?
 v:Gita 2.67	dama	इन्द्रियाणां हि चरतां	accepted	A mind following the senses loses its wisdom.	Roaming senses carry off wisdom.
+v:Gita 2.67	manas	यन्मनोऽनुविधीयते	accepted	A mind following roaming senses loses wisdom like a windblown boat.	Mind following senses carries off wisdom.
 v:Gita 2.68	dama	निगृहीतानि सर्वशः	accepted	Senses held back from objects make wisdom firm.	Senses held back from objects.
 v:Gita 2.69	dama	संयमी	accepted	The self-controlled is awake where others sleep.	Characterizes the self-controlled sage.
 v:Gita 2.7	moha	धर्मसंमूढचेताः	accepted	Arjuna confesses his mind is confused about duty.	Mind confused about what is right.
@@ -611,6 +663,7 @@ v:Gita 2.70	shanti	स शान्तिमाप्नोति न काम�
 v:Gita 2.71	kama	विहाय कामान्यः सर्वान्	accepted	Giving up all desires leads to peace.	Giving up all desires brings peace.
 v:Gita 2.71	shanti	शांतिमधिगच्छति	accepted	Such a person attains peace.	Attains peace.
 v:Gita 2.71	vairagya	निर्ममो निरहंकारः	accepted	Free of "mine" and ego.	Without "mine" and ego: letting go of clinging.
+v:Gita 2.8	shoka	द्यच्छोकमुच्छोषणमिन्द्रियाणाम्	refused	Nothing can drive away the grief parching his senses.	NARRATIVE: Arjuna describing his own grief.
 v:Gita 3.12	kritajnata	तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः	accepted	Enjoying gifts without giving back makes one a thief.	Enjoying gifts without return is theft: ingratitude.
 v:Gita 3.13	dana	ये पचन्त्यात्मकारणात्	accepted	Those who cook only for themselves eat sin.	Cooking only for oneself condemned: sharing.
 v:Gita 3.17	santosha	स्यादात्मतृप्तश्च	accepted	One satisfied and content in the self.	Satisfied and content in the self.
@@ -628,8 +681,10 @@ v:Gita 3.30	karma	मयि सर्वाणि कर्माणि	accepted
 v:Gita 3.30	vairagya	निराशीर्निर्ममो	accepted	Free of hope and of "mine," fight without fever.	Free of hope and "mine".
 v:Gita 3.31	shraddha	श्रद्धावन्तोऽनसूयन्तो	accepted	Following the teaching with faith brings freedom.	Follow the teaching with faith.
 v:Gita 3.32	murkha	सर्वज्ञानविमूढांस्तान्	accepted	Fault-finders who ignore the teaching are deluded and lost.	Fault-finders are confused and mindless.
+v:Gita 3.33	svadharma	स्वस्याः	accepted	Everyone, even the wise, acts according to their own nature.	Beings act by their own nature.
 v:Gita 3.34	dama	तयोर्न वशमागच्छेत्	accepted	Do not fall under the sway of attraction and aversion.	Not falling under attraction and aversion.
 v:Gita 3.35	dharma	श्रेयान्स्वधर्मो विगुणः	accepted	Better one's own duty imperfectly than another's well.	One's own duty is better.
+v:Gita 3.35	svadharma	श्रेयान्स्वधर्मो	accepted	One's own duty, imperfect, beats another's done well.	Better one's own duty, even death in it.
 v:Gita 3.37	kama	काम एष	accepted	Desire is the enemy that drives sin.	Desire named the enemy.
 v:Gita 3.37	krodha	क्रोध एष	accepted	Anger, born of passion, is the enemy.	Anger named the enemy.
 v:Gita 3.39	kama	कामरूपेण	accepted	Desire, an insatiable fire, clouds knowledge.	Desire, a fire never satisfied.
@@ -640,10 +695,13 @@ v:Gita 3.43	atmoddhara	संस्तभ्यात्मानमात्म
 v:Gita 3.43	kama	कामरूपं दुरासदम्	accepted	Slay the enemy in the form of desire.	Enemy in the form of desire.
 v:Gita 3.5	karma	तिष्ठत्यकर्मकृत्	accepted	No one can remain a moment without acting.	No one can remain without acting.
 v:Gita 3.6	dama	मिथ्याचारः	accepted	Curbing the body while brooding on objects is hypocrisy.	Outer restraint with inner brooding is hypocrisy.
+v:Gita 3.6	manas	मनसा स्मरन्	refused	Restraining the body while the mind broods on objects is hypocrisy.	OTHER-SUBJECT: hypocrisy and self-control (dama).
 v:Gita 3.7	dama	यस्त्विन्द्रियाणि मनसा	accepted	Reining in the senses with the mind excels.	Reins in the senses with the mind.
 v:Gita 3.7	karma	कर्मयोगमसक्तः	accepted	Acting through the yoga of action, unattached.	Unattached yoga of action.
+v:Gita 3.7	manas	मनसा नियम्यारभतेऽर्जुन	refused	Reining in the senses with the mind is praised.	OTHER-SUBJECT: karma yoga; mind as instrument.
 v:Gita 3.8	karma	नियतं कुरु कर्म त्वं	accepted	Do your prescribed work; action beats inaction.	Do your prescribed work.
 v:Gita 3.9	karma	मुक्तसंगः समाचर	accepted	Work as sacrifice, free of attachment.	Work free of attachment.
+v:Gita 4.10	bhaya	वीतरागभयक्रोधा	refused	Those free of fear and anger reach the divine state.	LIST: fear one of three removed faults.
 v:Gita 4.10	krodha	वीतरागभयक्रोधा	accepted	Free of passion, fear and anger, many reached the Lord.	Free of anger.
 v:Gita 4.11	bhakti	ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्	accepted	As people approach God, so God receives them.	The Lord receives devotees as they approach.
 v:Gita 4.14	karma	न मे कर्मफले स्पृहा	accepted	No longing for the fruit, so action does not bind.	No longing for fruit of action.
@@ -666,9 +724,9 @@ v:Gita 4.23	karma	यज्ञायाचरतः कर्म	accepted	Action
 v:Gita 4.23	vairagya	गतसङ्गस्य	accepted	For the unattached, action melts away.	The unattached one.
 v:Gita 4.26	dama	संयमाग्निषु	accepted	Offering the senses into the fire of restraint.	Fire of self-restraint.
 v:Gita 4.27	dama	आत्मसंयमयोगाग्नौ	accepted	Offering sense activity into the fire of self-restraint.	Fire of the yoga of self-restraint.
-v:Gita 4.28	tapas	द्रव्ययज्ञास्तपोयज्ञा	accepted	Sacrifice of austerity by those of strict vows.	Sacrifice of austerity.
-v:Gita 4.28	vidya	स्वाध्यायज्ञानयज्ञाश्च	accepted	Sacrifice of study and knowledge.	Sacrifice of scriptural study and knowledge.
-v:Gita 4.30	tapas	नियताहाराः	accepted	Restricting food as a discipline.	Restricting food as discipline.
+v:Gita 4.28	tapas	द्रव्ययज्ञास्तपोयज्ञा	refused	Sacrifice of austerity by those of strict vows.	judged wrong by audit: Tapoyajna only named in a list of sacrifice types
+v:Gita 4.28	vidya	स्वाध्यायज्ञानयज्ञाश्च	refused	Sacrifice of study and knowledge.	judged wrong by audit: Svadhyaya only named in a list of sacrifice types
+v:Gita 4.30	tapas	नियताहाराः	refused	Restricting food as a discipline.	judged wrong by audit: Passing mention of food restriction in a list of sacrifices
 v:Gita 4.33	vidya	ज्ञानयज्ञः	accepted	The sacrifice of knowledge excels material sacrifice.	Sacrifice of knowledge is superior.
 v:Gita 4.34	vidya	उपदेक्ष्यन्ति ते ज्ञानं	accepted	The wise who see truth will teach you.	Learn from wise teachers by service and questions.
 v:Gita 4.34	vriddha	प्रणिपातेन परिप्रश्नेन सेवया	accepted	Learn by bowing, questioning and serving the teacher.	Bowing to and serving teachers.
@@ -696,6 +754,7 @@ v:Gita 5.15	moha	तेन मुह्यन्ति जन्तवः	accept
 v:Gita 5.16	vidya	ज्ञानेन तु तदज्ञानं	accepted	Knowledge destroys ignorance and lights the Supreme.	Ignorance destroyed by knowledge.
 v:Gita 5.18	pandita	पण्डिताः समदर्शिनः	accepted	Equal vision is the mark of the wise.	The wise see the same in all.
 v:Gita 5.18	samatva	समदर्शिनः	accepted	The wise see all beings equally.	Sees the same in all.
+v:Gita 5.19	manas	साम्ये स्थितं मनः	refused	Those whose minds rest in equality conquer birth.	OTHER-SUBJECT: equality of mind (samatva).
 v:Gita 5.19	samatva	साम्ये स्थितं मनः	accepted	A mind set in equality conquers birth.	Mind resting in equality.
 v:Gita 5.2	karma	कर्मयोगो विशिष्यते	accepted	The yoga of action excels renouncing action.	Yoga of action is better.
 v:Gita 5.20	samatva	न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम्	accepted	Neither elated by the pleasant nor shaken by the unpleasant.	Neither rejoices nor shrinks.
@@ -710,6 +769,7 @@ v:Gita 5.25	dama	यतात्मानः	accepted	They are self-controlled.	
 v:Gita 5.25	daya	सर्वभूतहिते रताः	accepted	Seers delight in the welfare of all beings.	Delight in the welfare of all beings.
 v:Gita 5.26	kama	कामक्रोधवियुक्तानां	accepted	Freedom from desire brings peace close.	Freedom from desire brings peace.
 v:Gita 5.26	krodha	कामक्रोधवियुक्तानां	accepted	Freedom from anger brings peace close.	Freed from anger.
+v:Gita 5.28	bhaya	विगतेच्छाभयक्रोधो	refused	The sage free of desire, fear and anger is free.	LIST: fear one attribute of the free sage.
 v:Gita 5.28	dama	यतेन्द्रियमनोबुद्धिर्	accepted	Senses, mind and understanding controlled.	Controlled senses, mind and understanding.
 v:Gita 5.28	krodha	विगतेच्छाभयक्रोधो	accepted	Free of desire, fear and anger, the sage is free.	Free of anger.
 v:Gita 5.29	shanti	शान्तिमृच्छति	accepted	Knowing the Lord as friend of all brings peace.	Reaches peace by knowing the Lord.
@@ -721,34 +781,49 @@ v:Gita 6.1	karma	अनाश्रितः कर्मफलं कार्�
 v:Gita 6.10	dama	यतचित्तात्मा	accepted	The yogi controls mind and body.	Mind and body controlled.
 v:Gita 6.10	vairagya	निराशीरपरिग्रहः	accepted	Free of expectation and possessions.	Free of expectation and possessions.
 v:Gita 6.12	dama	यतचित्तेन्द्रियक्रियः	accepted	Controlling thought and senses in meditation.	Controlling thought and senses.
+v:Gita 6.12	manas	तत्रैकाग्रं मनः कृत्वा	accepted	Making the mind one-pointed in meditation.	Making the mind one-pointed in meditation.
+v:Gita 6.14	bhaya	विगतभीर्ब्रह्मचारिव्रते	refused	The meditator should sit calm and fearless.	LIST: fearless one attribute of meditation posture.
 v:Gita 6.14	dama	मनः संयम्य	accepted	Controlling the mind, he sits intent.	Controlling the mind in meditation.
+v:Gita 6.14	manas	मनः संयम्य	accepted	Sit controlling the mind, intent on the divine.	Controlling the mind while sitting in meditation.
 v:Gita 6.14	tapas	ब्रह्मचारिव्रते	accepted	Firm in the vow of celibacy.	Vow of celibacy as sustained discipline.
+v:Gita 6.15	manas	नियतमानसः	accepted	The yogi with controlled mind reaches peace.	Controlled mind leads to peace.
 v:Gita 6.15	shanti	शान्तिं निर्वाणपरमां	accepted	Steady discipline brings supreme peace.	Peace culminating in nirvana.
 v:Gita 6.16	dama	नात्यश्नतस्तु	accepted	Yoga fails for one who eats or sleeps too much or too little.	Moderation in eating and sleep.
 v:Gita 6.17	dama	युक्ताहारविहारस्य	accepted	Moderation in food, rest, work and sleep.	Moderation in eating and recreation.
 v:Gita 6.18	dama	विनियतं	accepted	The controlled mind rests in the self.	Controlled mind free of longing.
 v:Gita 6.18	kama	निःस्पृहः सर्वकामेभ्यो	accepted	Free of longing for all objects of desire.	Free of longing for desires.
+v:Gita 6.18	manas	विनियतं	accepted	The controlled mind resting in the self marks discipline.	Controlled mind resting in the self.
 v:Gita 6.19	dama	यतचित्तस्य	accepted	A controlled mind is like a lamp in still air.	Controlled mind like a sheltered lamp.
+v:Gita 6.19	manas	यतचित्तस्य	accepted	The controlled mind is like a lamp that does not flicker.	Lamp in windless place: the controlled mind.
 v:Gita 6.2	vairagya	ह्यसंन्यस्तसङ्कल्पो	accepted	No one is a yogi without renouncing self-will.	Renouncing self-willed intent.
+v:Gita 6.20	manas	यत्रोपरमते चित्तं	accepted	The mind held by yoga practice comes to rest.	Mind held by yoga comes to rest.
 v:Gita 6.20	santosha	पश्यन्नात्मनि तुष्यति	accepted	Seeing the self by the self, one is content.	Content in the self.
 v:Gita 6.22	dhairya	न दुःखेन गुरुणापि विचाल्यते	accepted	Even great sorrow does not shake one.	Even great sorrow does not shake one.
 v:Gita 6.23	dhairya	योगोऽनिर्विण्णचेतसा	accepted	Practice with a mind that does not lose heart.	Practice with a mind that does not lose heart.
 v:Gita 6.23	udyama	निश्चयेन योक्तव्यो	accepted	Practice yoga resolutely.	Practice resolutely.
 v:Gita 6.24	dama	विनियम्य	accepted	Restrain the senses on every side.	Restraining the senses.
 v:Gita 6.24	kama	सङ्कल्पप्रभवान्कामांस्त्यक्त्वा	accepted	Give up all desires born of self-will.	Giving up desires born of intent.
+v:Gita 6.24	manas	मनसैवेन्द्रियग्रामं	refused	Restrain all the senses with the mind.	OTHER-SUBJECT: giving up desires; mind as tool (kama).
 v:Gita 6.25	dhairya	धृतिगृहीतया	accepted	Come to rest gradually, held by steadiness.	Understanding held firm by steadiness.
+v:Gita 6.25	manas	आत्मसंस्थं मनः कृत्वा	accepted	Settle the mind in the self, little by little.	Settling the mind in the self, little by little.
 v:Gita 6.26	dama	नियम्यैतदात्मन्येव वशं नयेत्	accepted	Rein in the wandering mind and bring it back.	Rein in the wandering mind.
+v:Gita 6.26	manas	मनश्चञ्चलमस्थिरम्	accepted	Wherever the restless mind wanders, bring it back.	Rein in the wandering mind.
+v:Gita 6.27	manas	प्रशान्तमनसं	accepted	Supreme happiness comes to the yogi with a peaceful mind.	The peaceful mind of the yogi.
 v:Gita 6.27	shanti	प्रशान्तमनसं	accepted	Supreme joy comes to the peaceful mind.	Mind at peace.
 v:Gita 6.29	samatva	सर्वत्र समदर्शनः	accepted	Seeing the same everywhere.	Sees the same everywhere.
 v:Gita 6.3	karma	कर्म कारणमुच्यते	accepted	Action is the means for one climbing to yoga.	Action is the means to climb.
 v:Gita 6.3	shanti	शमः कारणमुच्यते	accepted	Calm is the means once yoga is reached.	Calm is the means.
 v:Gita 6.31	bhakti	भजत्येकत्वमास्थितः	accepted	Worshipping the Lord dwelling in all beings.	Worships me in all beings.
 v:Gita 6.32	daya	आत्मौपम्येन सर्वत्र	accepted	Feel others' joy and pain as one's own.	Seeing others' pain as one's own: compassion.
+v:Gita 6.33	manas	चञ्चलत्वात्	refused	Arjuna doubts evenness can last since the mind is restless.	QUESTION: Arjuna's doubt about the yoga of evenness.
 v:Gita 6.34	dama	तस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम्	accepted	Controlling the restless mind is as hard as the wind.	Mind as hard to hold as wind.
+v:Gita 6.34	manas	चञ्चलं हि मनः	accepted	The mind is restless and as hard to hold as wind.	Classic statement of the mind's restlessness.
+v:Gita 6.35	manas	मनो दुर्निग्रहं चलम्	accepted	The restless mind is controlled by practice and dispassion.	Restless mind controlled by practice and dispassion.
 v:Gita 6.35	udyama	अभ्यासेन	accepted	The mind is controlled by practice.	Mind controlled by practice.
 v:Gita 6.35	vairagya	वैराग्येण च गृह्यते	accepted	And by dispassion.	Mind controlled by dispassion.
 v:Gita 6.36	dama	असंयतात्मना योगो दुष्प्राप	accepted	Yoga is hard without self-control.	Yoga hard without self-control.
 v:Gita 6.36	udyama	वश्यात्मना तु यतता	accepted	The self-mastered who strives attains it.	One who strives can attain.
+v:Gita 6.37	manas	योगाच्चलितमानसः	refused	Asks the fate of one whose mind strays from yoga.	judged wrong by audit-supplement: Question about failed yogi's fate; straying mind incidental.
 v:Gita 6.4	vairagya	न कर्मस्वनुषज्जते	accepted	Clinging neither to objects nor actions.	Clinging neither to objects nor actions.
 v:Gita 6.40	sadhu	नहि कल्याणकृत्कश्चिद्दुर्गतिं	accepted	No one who does good comes to a bad end.	The doer of good never comes to bad end.
 v:Gita 6.43	udyama	यतते च ततो भूयः	accepted	He strives again for perfection.	He strives again for perfection.
@@ -778,13 +853,16 @@ v:Gita 7.27	moha	द्वन्द्वमोहेन	accepted	Desire and ave
 v:Gita 7.28	bhakti	भजन्ते मां दृढव्रताः	accepted	Freed from delusion, the virtuous worship firmly.	Worship me firm in vows.
 v:Gita 7.3	udyama	कश्चिद्यतति सिद्धये	accepted	Among thousands, hardly one strives for perfection.	Hardly one strives for perfection.
 v:Gita 8.10	bhakti	भक्त्या युक्तो	accepted	At death, with devotion and steady mind, one reaches the Supreme.	Endowed with devotion at death.
+v:Gita 8.10	manas	मनसाऽचलेन	refused	At death, with an unmoving mind, one reaches the Supreme.	LIST: unmoving mind one element of dying practice.
 v:Gita 8.11	tapas	ब्रह्मचर्यं चरन्ति	accepted	Seekers live in celibacy to reach the Imperishable.	Living in celibacy as discipline.
 v:Gita 8.12	dama	सर्वद्वाराणि संयम्य	accepted	Closing all the gates of the senses.	Closing all the body's gates.
+v:Gita 8.12	manas	मनो हृदि निरुध्य	refused	Hold the mind in the heart in yogic concentration.	LIST: mind one step in a yogic procedure.
 v:Gita 8.14	bhakti	अनन्यचेताः सततं यो मां स्मरति	accepted	The Lord is easily reached by constant remembrance.	Constantly remembers me.
 v:Gita 8.15	anitya	दुःखालयमशाश्वतम्	accepted	This world is a transient home of sorrow.	Transient home of sorrow.
 v:Gita 8.19	anitya	भूत्वा भूत्वा प्रलीयते	accepted	Beings arise and dissolve again and again.	Beings dissolve again and again.
 v:Gita 8.22	bhakti	भक्त्या लभ्यस्त्वनन्यया	accepted	The Supreme is reached by single-minded devotion.	Reached by single-minded devotion.
 v:Gita 8.7	bhakti	मामनुस्मर युध्य च	accepted	Remember the Lord at all times while doing your duty.	Remember me always: devotion.
+v:Gita 8.8	manas	चेतसा नान्यगामिना	accepted	A mind disciplined by practice and not wandering reaches the Supreme.	Practice-disciplined mind that wanders nowhere else is the counsel.
 v:Gita 8.8	udyama	अभ्यासयोगयुक्तेन	accepted	A mind disciplined by practice reaches the Supreme.	Mind disciplined by practice.
 v:Gita 9.11	moha	अवजानन्ति मां मूढा	accepted	The deluded disregard the Lord in human form.	The deluded disregard me.
 v:Gita 9.12	durjana	राक्षसीमासुरीं चैव प्रकृतिं	accepted	Vain hopes and deeds of those with demonic nature.	Demonic and fiendish nature.
@@ -819,10 +897,12 @@ v:Katha Upanishad 1.3.14	udyama	उत्तिष्ठत जाग्रत	a
 v:Katha Upanishad 1.3.14	vidya	प्राप्य वरान्निबोधत	accepted	Learn from the worthy.	Go to the worthy and learn.
 v:Krishna Niti 11.25.44cd	daiva	दैवादेव	accepted	The Vrishnis will perish by fate.	Verse plainly concerns fate and effort; evidence carries it.
 v:Krishna Niti 11.26.1	atmoddhara	ह्यपराधेन	refused	The ruin came through her own fault.	Blaming Gandhari's fault; not lifting oneself.
+v:Krishna Niti 11.26.1	shoka	मा च शोके मनः कृथाः	refused	Krishna tells Gandhari not to give her mind to grief.	NARRATIVE: Krishna rebuking Gandhari in a scene.
 v:Krishna Niti 11.26.2	durjana	दुरात्मानमीर्षुमत्यन्तमानिनम्	accepted	Backing a wicked, jealous, arrogant son.	Verse plainly concerns the wicked; evidence carries it.
 v:Krishna Niti 11.26.2	viveka	दुष्कृतं	accepted	Took misdeeds for good.	Verse plainly concerns discernment; evidence carries it.
 v:Krishna Niti 11.26.3	vriddha	शासनातिगम्	accepted	He overrode his elders' commands.	Verse plainly concerns respect for elders; evidence carries it.
 v:Krishna Niti 11.26.4	shanti	दुःखेन	refused	Brooding brings sorrow upon sorrow.	Grief over the past fits detachment; 'sorrow' does not carry calm.
+v:Krishna Niti 11.26.4	shoka	योऽतीतमनुशोचति	accepted	Grieving over the dead or lost adds sorrow to sorrow.	Grieving over the past doubles sorrow.
 v:Krishna Niti 11.26.4	vairagya	योऽतीतमनुशोचति	accepted	Grieving over the past doubles sorrow.	Verse plainly concerns detachment; evidence carries it.
 v:Krishna Niti 12.223.10	matsara	परानर्थैस्तस्मात्सर्वत्र	accepted	Takes no pleasure in others' misfortunes.	Verse plainly concerns envy; evidence carries it.
 v:Krishna Niti 12.223.10	sadhu	कल्याणं	accepted	Does much good, no evil in him.	Verse plainly concerns the good person; evidence carries it.
@@ -844,6 +924,7 @@ v:Krishna Niti 12.223.20	tapas	नित्ययुक्तोऽप्रम�
 v:Krishna Niti 12.223.20	udyama	कृतश्रमः	accepted	He has worked hard.	Verse plainly concerns effort; evidence carries it.
 v:Krishna Niti 12.223.21	mantra	परगुह्यानां	accepted	Never betrays others' secrets.	Verse plainly concerns counsel and secrecy; evidence carries it.
 v:Krishna Niti 12.223.22	samatva	हृष्यत्यर्थलाभेषु	accepted	Neither exults at gain nor grieves at loss.	Verse plainly concerns equanimity; evidence carries it.
+v:Krishna Niti 12.223.22	shoka	नालाभे तु व्यथत्यपि	refused	Narada neither exults at gain nor grieves at loss.	LIST: Narada's virtues.
 v:Krishna Niti 12.223.22	vairagya	स्थिरबुद्धिरसक्तात्मा	accepted	Steady mind, unattached self.	Verse plainly concerns detachment; evidence carries it.
 v:Krishna Niti 12.223.23	kala	कालज्ञं	accepted	Knows the right time.	Verse plainly concerns the right time; evidence carries it.
 v:Krishna Niti 12.223.5	mada	चारित्रनिमित्तोऽस्याहंकारो	accepted	Good conduct breeds no ego that brings one down.	Verse plainly concerns pride and arrogance; evidence carries it.
@@ -968,6 +1049,7 @@ v:Krishna Niti 5.29.14cdef	tapas	ब्रह्मचर्यं	accepted	Sage
 v:Krishna Niti 5.29.17	ahimsa	मवगच्छेयुरवधेनैव	accepted	A way with no killing would be meritorious.	Verse plainly concerns non-harm; evidence carries it.
 v:Krishna Niti 5.29.17	dharma	धर्मत्राणं	accepted	Such a way protects dharma.	Verse plainly concerns right conduct; evidence carries it.
 v:Krishna Niti 5.29.18	dharma	स्वकर्म	accepted	Death while doing one's own duty is praiseworthy.	Verse plainly concerns right conduct; evidence carries it.
+v:Krishna Niti 5.29.18	svadharma	यथाशक्त्यापूरयन्तः स्वकर्म	accepted	Even death while doing one's own duty is praiseworthy.	Doing one's own duty as able, even unto death.
 v:Krishna Niti 5.29.2	sandhi	शाम्यतेति	accepted	His constant wish is to say only "make peace".	Verse plainly concerns making peace; evidence carries it.
 v:Krishna Niti 5.29.21	dharma	अधीयीत	accepted	The prescribed duties of a Brahmin.	Verse plainly concerns right conduct; evidence carries it.
 v:Krishna Niti 5.29.22	dharma	धर्मेणाप्रमत्तोऽथ	accepted	Protecting by dharma without slackness.	Verse plainly concerns right conduct; evidence carries it.
@@ -998,7 +1080,7 @@ v:Krishna Niti 5.29.49	aikya	महाद्रुममनाश्रिता
 v:Krishna Niti 5.29.51	sandhi	शमे	accepted	The Pandavas are set on peace yet able to fight.	Verse plainly concerns making peace; evidence carries it.
 v:Krishna Niti 5.29.5cdef	karma	कर्मणाऽऽहुः	accepted	Some say success comes through action.	Verse plainly concerns action without clinging to results; evidence carries it.
 v:Krishna Niti 5.29.5cdef	vidya	विद्यया	accepted	Others say through knowledge.	Verse plainly concerns learning; evidence carries it.
-v:Krishna Niti 5.29.6	karma	दृष्टफलं	accepted	The fruit of action is plain to see.	Verse plainly concerns action without clinging to results; evidence carries it.
+v:Krishna Niti 5.29.6	karma	दृष्टफलं	refused	The fruit of action is plain to see.	judged wrong by audit: Stresses visible fruit of action, not letting go of fruits
 v:Krishna Niti 5.29.6	vidya	विद्याः	accepted	Only knowledge that completes action bears fruit.	Verse plainly concerns learning; evidence carries it.
 v:Krishna Niti 5.29.7	karma	कर्मणैव	accepted	The rule works through action alone.	Verse plainly concerns action without clinging to results; evidence carries it.
 v:Krishna Niti 5.29.8	karma	कर्मणाऽमी	accepted	Gods, wind and sun all work through action.	Verse plainly concerns action without clinging to results; evidence carries it.
@@ -1091,6 +1173,7 @@ v:Krishna Niti 8.49.31	pandita	कृतप्रज्ञः	accepted	A man of 
 v:Krishna Niti 8.49.32	murkha	पुनर्मूढो	accepted	A fool lacking learning earns sin despite good intent.	Verse plainly concerns the fool; evidence carries it.
 v:Krishna Niti 8.49.35	dana	संविभज्यानसूयकः	accepted	He shared what he had, without malice.	Verse plainly concerns giving; evidence carries it.
 v:Krishna Niti 8.49.35	dharma	स्वधर्मनिरतो	accepted	Always devoted to his own duty.	Verse plainly concerns right conduct; evidence carries it.
+v:Krishna Niti 8.49.35	svadharma	स्वधर्मनिरतो	refused	The hunter was always devoted to his own duty.	LIST: narrated virtues of a person.
 v:Krishna Niti 8.49.35	vriddha	मातापितरौ	accepted	He supported his aged parents.	Verse plainly concerns respect for elders; evidence carries it.
 v:Krishna Niti 8.49.40	dharma	सुदुर्विदः	accepted	So hard is dharma to know.	Verse plainly concerns right conduct; evidence carries it.
 v:Krishna Niti 8.49.42	satya	सत्यवादीति	accepted	Kaushika's vow to always speak the truth.	Verse plainly concerns truth; evidence carries it.
@@ -1125,6 +1208,7 @@ v:Krishna Niti 8.49.71	krodha	कोपं	accepted	The wise brother will never 
 v:Krishna Niti Not in the critical edition (after 12.223.17; vulgate 12.237.19)	mada	नाहंकारे	accepted	Seeks nothing through pride.	Verse plainly concerns pride and arrogance; evidence carries it.
 v:Krishna Niti Not in the critical edition (after 12.223.17; vulgate 12.237.21)	matsara	परानर्थैस्तस्मात्सर्वत्र	accepted	Takes no pleasure in others' misfortunes.	Verse plainly concerns envy; evidence carries it.
 v:Krishna Niti Not in the critical edition (after 12.223.17; vulgate 12.237.21)	sadhu	कल्याणं	accepted	Does much good, no evil in him.	Verse plainly concerns the good person; evidence carries it.
+v:Krishna Niti Not in the critical edition (after 12.223.5; vulgate 12.237.6)	bhaya	भयं	refused	Narada is honored because fear is not found in him.	LIST: fear one of Narada's absent faults.
 v:Krishna Niti Not in the critical edition (after 12.223.5; vulgate 12.237.6)	krodha	क्रोधचापल्ये	accepted	Free of anger and fickleness.	Verse plainly concerns anger; evidence carries it.
 v:Krishna Niti Not in the critical edition (after 12.223.5; vulgate 12.237.6)	udyama	अदीर्घसूत्रः	accepted	He does not procrastinate.	Verse plainly concerns effort; evidence carries it.
 v:Krishna Niti Not in the critical edition (after 2.20.11; vulgate 2.22.13)	karma	तत्फलं	refused	One reaps the fruit of each act in the same state.	Law of reaping fruits, not letting go of fruits.
@@ -1233,7 +1317,7 @@ v:Ramayana 6.10.13	kala	देशकालार्थसंवादि	accepte
 v:Ramayana 6.10.13	vak	सान्त्वेनोपस्थितक्रमः	accepted	Speak first with gentle, courteous words.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.10.25	mantra	सम्प्रधार्य यथान्यायं	accepted	Weigh advice as is right, then act.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.10.25	sabha	अवश्यं च मया वाच्यं	accepted	Speak up in council when others hold back.	Verse plainly concerns this idea and the evidence carries it.
-v:Ramayana 6.10.27	vak	हितं महार्थं मृदु हेतुसंहितं	accepted	Marks of good counsel: beneficial, gentle, reasoned.	Verse plainly concerns this idea and the evidence carries it.
+v:Ramayana 6.10.27	vak	हितं महार्थं मृदु हेतुसंहितं	refused	Marks of good counsel: beneficial, gentle, reasoned.	judged wrong by audit: Narrative frame verse; speech qualities only describe Vibhishana's words
 v:Ramayana 6.14.17	shatru	मित्रैरमित्रप्रतिमैर्भवद्भिः	accepted	Friends who act like enemies ruin a king.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.14.17	viveka	ह्यसमीक्षकारी	refused	Acting without thought.	Narrative insult of Ravana; verse's point is false friends.
 v:Ramayana 6.14.19	mitra	सुहृद्भिः	accepted	True friends restrain and protect a king going astray.	Verse plainly concerns this idea and the evidence carries it.
@@ -1272,7 +1356,9 @@ v:Ramayana 6.16.3	matsara	ज्ञातीनां ज्ञातयः	refu
 v:Ramayana 6.16.3	shatru	हृष्यन्ति व्यसनेष्वेते	accepted	Kinsmen rejoice in the misfortunes of kin.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.16.4	matsara	ज्ञातयोऽप्यवमन्यन्ते	accepted	Kinsmen despise the able and the brave.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.16.5	shatru	प्रच्छन्नहृदया घोरा ज्ञातयस्तु भयावहाः	accepted	Kinsmen with hidden hearts are to be feared.	Verse plainly concerns this idea and the evidence carries it.
+v:Ramayana 6.16.7	bhaya	ज्ञातयो नो भयावहाः	refused	Not weapons but self-seeking kinsmen are what we fear.	NARRATIVE: Ravana on fearing kinsmen.
 v:Ramayana 6.16.7	shatru	स्वार्थप्रयुक्तास्तु ज्ञातयो नो भयावहाः	accepted	Self-seeking kinsmen are more dangerous than weapons.	Verse plainly concerns this idea and the evidence carries it.
+v:Ramayana 6.16.8	bhaya	कृत्स्नाद् भयाज्ज्ञातिभयं	refused	Of all fears, the fear of kinsmen is the worst.	NARRATIVE: Ravana speaking of fear of kinsmen.
 v:Ramayana 6.16.8	shatru	भयाज्ज्ञातिभयं	accepted	Fear of kinsmen is the worst hardship.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.16.9	shatru	ज्ञातितो भयम्	accepted	In kinsmen there is danger.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.17.15	mantra	उच्यमानं हितं वाक्यं	accepted	A doomed man refuses good counsel like medicine.	Verse plainly concerns this idea and the evidence carries it.
@@ -1321,11 +1407,13 @@ v:Ramayana 6.18.25	kshama	भार्याहर्तारमागतम्
 v:Ramayana 6.18.27	ahimsa	न हन्यादानृशंस्यार्थमपि शत्रुं	accepted	Do not kill one who seeks refuge.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.18.27	daya	हन्यादानृशंस्यार्थमपि	accepted	Compassion forbids killing a pleading enemy.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.18.28	dharma	रक्षितव्यः कृतात्मना	accepted	A noble man must protect even an enemy seeking refuge.	Verse plainly concerns this idea and the evidence carries it.
+v:Ramayana 6.18.29	bhaya	भयाद्	refused	Failing to protect a refugee out of fear is a sin.	OTHER-SUBJECT: duty to protect a refugee.
 v:Ramayana 6.18.29	dharma	पापं लोकगर्हितम्	accepted	Failing to protect a refugee is a condemned sin.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.18.29	moha	मोहाद्	refused	Delusion, fear or desire lead to abandoning duty.	Delusion only listed as a cause; verse is about protecting refugees.
 v:Ramayana 6.18.3	mitra	मित्रभावेन सम्प्राप्तं न त्यजेयं	accepted	Never turn away one who comes in friendship.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.18.30	dharma	आदाय सुकृतं तस्य	accepted	An unprotected refugee takes away the protector's merit.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.18.31	dharma	प्रपन्नानामरक्षणे	accepted	Failing to protect refugees is a great fault.	Verse plainly concerns this idea and the evidence carries it.
+v:Ramayana 6.18.33	bhaya	अभयं सर्वभूतेभ्यो	refused	Rama vows to grant safety from all beings to whoever seeks refuge.	NARRATIVE: Rama's vow of protection.
 v:Ramayana 6.18.33	daya	अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम	accepted	Vow to grant safety to anyone who seeks refuge.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.18.37	vishvasa	सर्वतः सुपरीक्षितः	accepted	Trust given after testing in every way.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 6.18.5	vishvasa	भ्रातरं यः परित्यजेत्	accepted	One who abandons his brother in disaster is untrustworthy.	Verse plainly concerns this idea and the evidence carries it.
@@ -1377,6 +1465,7 @@ v:Uddhava 11.10.27	lobha	लुब्धः	accepted	The greedy and lustful fall
 v:Uddhava 11.10.27	sanga	सङ्गादसतां	accepted	Bad company leads him to delight in wrongdoing.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.10.28	ahimsa	पशूनविधिनालभ्य	accepted	Killing animals against the rules leads to the hells.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.10.29	anitya	किं सुखं मर्त्यधर्मिणः	accepted	No happiness for one bound to repeated death.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.10.33	bhaya	तावदीश्वरतो भयम्	refused	As long as one is dependent, fear remains.	ASIDE: limits of ritual reward; fear in passing.
 v:Uddhava 11.10.4	karma	निवृत्तं कर्म सेवेत	accepted	Take up inward-turning action and drop outward-turning action.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.10.5	dama	यमानभीक्ष्णं सेवेत	accepted	Keep the restraints always.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.10.5	vriddha	गुरुं शान्तमुपासीत	accepted	Serve a calm teacher who knows the Lord.	Verse teaches this idea; evidence carries it.
@@ -1397,9 +1486,11 @@ v:Uddhava 11.11.17	mauna	न कुर्यान्न वदेत्कि�
 v:Uddhava 11.11.18	vidya	शब्दब्रह्मणि निष्णातो	accepted	Scriptural expertise without realization is wasted toil.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.11.19	dana	वित्तं त्वतीर्थीकृतमङ्ग	accepted	Wealth never given to the deserving brings misery.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.11.19	vak	वाचं हीनां मया	accepted	Speech empty of the Lord brings misery.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.11.2	shoka	शोकमोहौ	refused	Grief and delusion arise through maya, not reality.	LIST: grief one item; subject is maya and unreal samsara.
 v:Uddhava 11.11.20	vak	वन्ध्यां गिरं	accepted	The wise do not hold on to barren speech.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.11.21	shanti	उपारमेत	accepted	Having removed delusion, the mind comes to rest.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.11.22	karma	मयि सर्वाणि कर्माणि निरपेक्षः समाचर	accepted	Do all actions for the Lord without expecting results.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.11.22	manas	धारयितुं मनो ब्रह्मणि निश्चलम्	accepted	If the mind cannot be held steady, act for the Lord.	What to do when the mind will not hold steady.
 v:Uddhava 11.11.23	bhakti	श्रद्धालुर्मत्कथाः शृण्वन्	accepted	Hear, sing and remember the Lord's stories with faith.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.11.24	bhakti	निश्चलां भक्तिं	accepted	Acting for the Lord's sake brings unwavering devotion.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.11.25	bhakti	भक्त्या मयि मां स उपासिता	accepted	Worship with devotion reaches the Lord's abode.	Verse teaches this idea; evidence carries it.
@@ -1440,6 +1531,8 @@ v:Uddhava 11.12.10	bhakti	मय्यनुरक्तचित्ताः	ac
 v:Uddhava 11.12.12	bhakti	मय्यनुषङ्गबद्ध	accepted	Minds bound to the Lord, they forgot themselves.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.12.13	bhakti	मत्कामा	accepted	Wanting the Lord, they reached the supreme by closeness.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.12.15	bhakti	मामेकमेव शरणमात्मानं	accepted	Take refuge in the Lord alone with your whole being.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.12.15	bhaya	ह्यकुतोभयः	refused	Taking refuge brings freedom from all fear.	OTHER-SUBJECT: refuge in Krishna (bhakti); fearlessness is reward.
+v:Uddhava 11.12.16	manas	भ्राम्यति मे मनः	refused	Lingering doubt keeps Uddhava's mind spinning.	NARRATIVE: Uddhava describing his own spinning mind.
 v:Uddhava 11.12.2	sanga	सत्सङ्गः सर्वसङ्गापहो	accepted	The company of the good removes every attachment.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.12.24	vidya	विद्याकुठारेण शितेन	accepted	Cut down the subtle body with the axe of knowledge.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.12.24	vriddha	गुरूपासनयैकभक्त्या	accepted	Serve the teacher with single-minded devotion.	Verse teaches this idea; evidence carries it.
@@ -1447,13 +1540,19 @@ v:Uddhava 11.12.3	sanga	सत्सङ्गेन हि	accepted	Through good
 v:Uddhava 11.12.7	sanga	मत्सङ्गान्मामुपागताः	accepted	Without study or austerity, closeness brought them to the Lord.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.12.8	bhakti	केवलेन हि भावेन	accepted	By love alone the simple reached the Lord.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.13.10	kama	ततः कामो गुणध्यानाद्दुःसहः	accepted	Dwelling on attractions makes desire unbearable.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.13.10	manas	रजोयुक्तस्य मनसः	refused	A mind seized by rajas churns with plans and doubts.	OTHER-SUBJECT: how desire arises (kama).
 v:Uddhava 11.13.11	dama	कर्माण्यविजितेन्द्रियः	accepted	His senses unconquered, he acts against his own good.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.13.11	kama	कामवशगः	accepted	Ruled by desire he does deeds that end in misery.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.13.12	manas	विद्वान्विक्षिप्तधीः	accepted	When the mind scatters, the wise tirelessly bring it back.	Bringing the scattered mind back tirelessly.
 v:Uddhava 11.13.12	udyama	अतंद्रितो मनो युञ्जन्	accepted	Tirelessly he brings the mind back.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.13.12	vairagya	दोषदृष्टिर्न सज्जते	accepted	Seeing the faults, the wise person does not get attached.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.13.13	dhairya	अनिर्विण्णो	accepted	Never discouraged, keep training the mind.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.13.13	manas	अप्रमत्तोऽनुयुञ्जीत मनो	accepted	Keep training the mind slowly, alert and never discouraged.	Training the mind slowly and alertly.
 v:Uddhava 11.13.14	dama	सर्वतो मन आकृष्य	accepted	Withdraw the mind from everything.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.13.14	manas	सर्वतो मन आकृष्य	accepted	Yoga is withdrawing the mind from everything and fixing it.	Withdrawing the mind from everything is the yoga.
+v:Uddhava 11.13.17	manas	गुणेष्वाविशते चेतो	refused	Asks how to free a mind entangled with sense objects.	QUESTION: sages asking how to separate mind and objects.
 v:Uddhava 11.13.2	dharma	सत्त्वाद्धर्मो	accepted	Dharma follows from cultivating sattva.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.13.26	manas	गुणेषु चाविशच्चित्तमभीक्ष्णं	accepted	The mind sinks into objects by indulgence; give up both.	Mind and objects entwine; give up both.
 v:Uddhava 11.13.26	vairagya	उभयं त्यजेत्	accepted	Give up both mind's grip on objects and objects in mind.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.13.29	vairagya	निर्विद्य संसारचिन्तां	accepted	Weary of bondage, give up brooding over worldly life.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.13.3	dharma	धर्मो रजस्तमो हन्यात्	accepted	Dharma destroys rajas and tamas, and wrongdoing perishes.	Verse teaches this idea; evidence carries it.
@@ -1491,24 +1590,34 @@ v:Uddhava 11.14.25	bhakti	मद्भक्तियोगेन	accepted	Devot
 v:Uddhava 11.14.26	bhakti	मत्पुण्यगाथा	accepted	Hearing the Lord's holy stories cleanses the self.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.14.27	bhakti	मामनुस्मरतश्चित्तं	accepted	Remembering the Lord, the mind dissolves in him.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.14.27	kama	विषयान्ध्यायतश्चित्तं	accepted	Dwelling on sense objects, the mind gets stuck in them.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.14.27	manas	विषयान्ध्यायतश्चित्तं	accepted	A mind dwelling on objects gets stuck in them.	The mind sticks to what it dwells on.
 v:Uddhava 11.14.28	bhakti	मयि समाधत्स्व मनो	accepted	Give up dwelling on the unreal; fix the mind on the Lord.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.14.28	manas	समाधत्स्व मनो	accepted	Drop daydreams of the unreal and fix the mind.	Give up daydreams; fix the mind on me.
 v:Uddhava 11.14.29	sanga	स्त्रीणां स्त्रीसङ्गिनां सङ्गं त्यक्त्वा	accepted	Keep far from company that drags one into lust.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.14.30	sanga	तत्सङ्गिसङ्गतः	accepted	No bondage like the company of those attached to women.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.14.42	dama	इन्द्रियाणीन्द्रियार्थेभ्यो मनसाऽऽकृष्य	accepted	Draw the senses back from their objects.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.14.42	manas	मनसाऽऽकृष्य तन्मनः	accepted	Draw senses back with the mind and lead the mind inward.	Leading the mind with intellect as charioteer.
+v:Uddhava 11.14.43	manas	चित्तमाकृष्यैकत्र धारयेत्	accepted	Draw in the spread mind and fix it on one point.	Fix the drawn-in mind on one point.
+v:Uddhava 11.14.44	manas	लब्धपदं चित्तमाकृष्य	accepted	Once settled, draw the mind in further and think of nothing.	Fixing and drawing in the mind in meditation.
+v:Uddhava 11.14.46	manas	युञ्जतो योगिनो मनः	accepted	Intense meditation disciplining the mind ends delusion.	Disciplining the mind by intense meditation.
 v:Uddhava 11.14.9	moha	मन्मायामोहितधियः	accepted	Minds bewildered by maya describe the good variously.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.15.33	vairagya	अन्तरायान्वदन्त्येता	refused	Yogic powers are obstacles that waste the seeker's time.	Powers as obstacles; evidence does not carry detachment.
+v:Uddhava 11.16.11	manas	दुर्जयानामहं मनः	refused	Among things hard to conquer, the mind is foremost.	LIST: divine manifestations; mind one item.
 v:Uddhava 11.16.23	ahimsa	व्रतानामविहिंसनम्	accepted	Among vows, non-violence is the Lord himself.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.16.24	mantra	मन्त्रोऽस्मि विजिगीषताम्	accepted	Sound counsel is the best of means for those seeking victory.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.16.26	mauna	सुनृतं मौनं	accepted	Kind speech and silence are the best of secrets.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.16.31	kshama	तितिक्षास्मि तितिक्षूणां	accepted	Forbearance is named among the Lord's glories.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.16.42	dama	आत्मानमात्मना यच्छ	accepted	Rein in mind, breath, senses and self by the self.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.16.42	manas	मनो यच्छ	refused	Rein in speech, mind, breath and senses.	OTHER-SUBJECT: reining in speech, mind, breath, senses (dama).
 v:Uddhava 11.16.42	vak	वाचं यच्छ	accepted	Rein in your speech.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.16.43	dama	सम्यगसंयच्छन्धिया	accepted	Unrestrained mind makes austerity leak like an unbaked pot.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.16.43	manas	वाङ्मनसी सम्यगसंयच्छन्धिया	accepted	Without restraining the mind, vows and austerity leak away.	Unrestrained mind makes vows leak away.
 v:Uddhava 11.16.43	vak	वाङ्मनसी	accepted	Without restraining speech, vows and charity leak away.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.16.44	dama	नियच्छेन्मत्परायणः	accepted	Restrain speech, mind and breath.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.16.44	manas	वचो मनः प्राणान्नियच्छेन्मत्परायणः	refused	The devotee should restrain speech, mind and breath.	OTHER-SUBJECT: restraint of speech, mind, breath (dama).
 v:Uddhava 11.17.16	dama	शमो दमस्तपः	accepted	Calm and self-control mark the brahmin.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.17.16	kshama	क्षांतिरार्जवम्	accepted	Patience and straightforwardness mark the brahmin.	Verse teaches this idea; evidence carries it.
-v:Uddhava 11.17.16	satya	सत्यं	accepted	Truth is part of the brahmin's nature.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.17.16	satya	सत्यं	refused	Truth is part of the brahmin's nature.	judged wrong by audit: Truth one of ten items describing brahmin nature; aside
 v:Uddhava 11.17.17	dhairya	धृतिः शौर्यं	accepted	Resolve and courage mark the kshatriya.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.17.17	udyama	तितिक्षौदार्यमुद्यमः	accepted	Effort is part of the kshatriya's nature.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.17.18	artha	अतुष्टिरर्थोपचयैर्	accepted	The vaishya keeps building up wealth.	Verse teaches this idea; evidence carries it.
@@ -1516,7 +1625,7 @@ v:Uddhava 11.17.18	dana	दाननिष्ठा	accepted	Devotion to giving 
 v:Uddhava 11.17.18	shraddha	आस्तिक्यं	accepted	Faith marks the vaishya.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.17.19	santosha	तत्र लब्धेन संतोषः	accepted	Being content with what one's service brings.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.17.20	kalaha	शुष्कविग्रहः	accepted	Pointless quarreling marks the lowest nature.	Verse teaches this idea; evidence carries it.
-v:Uddhava 11.17.20	krodha	कामः क्रोधश्च	accepted	Lust and anger mark the lowest nature.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.17.20	krodha	कामः क्रोधश्च	refused	Lust and anger mark the lowest nature.	judged wrong by audit: Anger one item describing a class's nature; aside
 v:Uddhava 11.17.20	satya	अशौचमनृतं	accepted	Untruth marks the lowest nature.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.17.21	ahimsa	अहिंसा	accepted	Non-violence is dharma common to all.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.17.21	daya	भूतप्रियहितेहा	accepted	Working for the welfare of all beings.	Verse teaches this idea; evidence carries it.
@@ -1597,8 +1706,10 @@ v:Uddhava 11.18.43	santosha	संतोषो	accepted	Contentment is a duty fo
 v:Uddhava 11.18.43	tapas	तपः	accepted	Austerity is a duty for all.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.18.44	bhakti	मद्भक्तिं	accepted	Worship through one's duty yields firm devotion.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.18.44	dharma	स्वधर्मेण	accepted	Worship by doing one's own duty.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.18.44	svadharma	स्वधर्मेण	accepted	Worshiping through one's own duty brings firm devotion.	Worship through one's own duty.
 v:Uddhava 11.18.45	bhakti	भक्त्योद्धवानपायिन्या	accepted	Unfailing devotion brings one to God.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.18.46	dharma	स्वधर्मनिर्णिक्तसत्त्वो	accepted	One's own duty purifies the being.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.18.46	svadharma	स्वधर्मनिर्णिक्तसत्त्वो	accepted	One's being is purified by following one's own duty.	Purification through one's own duty.
 v:Uddhava 11.18.47	bhakti	मद्भक्तियुतो	accepted	Duty joined to devotion brings the highest good.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.18.47	dharma	धर्म एष आचार लक्षणः	accepted	Dharma of the stages is defined by conduct.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.18.48	dharma	स्वधर्मसंयुक्तो	accepted	A devotee keeping his own duty reaches God.	Verse teaches or plainly concerns this idea via the evidence
@@ -1619,10 +1730,12 @@ v:Uddhava 11.19.22	kama	सर्वकामविवर्जनम्	accepte
 v:Uddhava 11.19.23	bhakti	मदर्थं यद्व्रतं तपः	accepted	Doing every act and giving up pleasure for God's sake.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.24	bhakti	मयि सञ्जायते भक्तिः	accepted	Through such practices devotion to God arises.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.26	dama	इन्द्रियैः परिधावति	accepted	A mind running after the senses is the wrong state.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.19.26	manas	परिधावति	accepted	A mind running after the world through the senses is rajasic.	Mind running after the world through senses.
 v:Uddhava 11.19.27	dharma	धर्मो मद्भक्तिकृत्प्रोक्तो	accepted	Defines dharma as what produces devotion.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.27	vairagya	गुणेष्वसङ्गो	accepted	Defines detachment as non-attachment to the gunas.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.3	vidya	ज्ञानी प्रियतमोऽतो मे	accepted	The man of knowledge is dearest to God.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.33	ahimsa	अहिंसा	accepted	Non-violence heads the list of restraints.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.19.33	bhaya	क्षमाभयम्	refused	Fearlessness is listed among the restraints.	LIST: fearlessness one of many virtues.
 v:Uddhava 11.19.33	kshama	क्षमाभयम्	accepted	Forgiveness listed among the core restraints.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.33	satya	सत्यमस्तेयम	accepted	Truth listed among the core restraints.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.34	santosha	तुष्टि	accepted	Contentment listed among the observances.	Verse teaches or plainly concerns this idea via the evidence
@@ -1645,6 +1758,7 @@ v:Uddhava 11.19.40	vidya	विद्यात्मनि भिदाबाध
 v:Uddhava 11.19.41	kama	दुःखं कामसुखापेक्षा	accepted	Sorrow is craving for sensual pleasure.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.41	pandita	पण्डितो बन्धमोक्षवित्	accepted	The wise man knows bondage and freedom.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.41	samatva	सुखं दुःखसुखात्ययः	accepted	Happiness is going beyond pleasure and pain.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.19.42	manas	उत्पथश्चित्तविक्षेपः	refused	The wrong path is a scattered mind.	LIST: definitions; scattered mind is one gloss among many.
 v:Uddhava 11.19.42	murkha	मूर्खो देहाद्यहंबुद्धिः	accepted	The fool takes the body for the self.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.43	artha	गुणाढ्यो ह्याढ्य उच्यते	accepted	The rich man is one rich in virtues.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.19.43	vriddha	बन्धुर्गुरुरहं	accepted	The true relative is the teacher.	Verse teaches or plainly concerns this idea via the evidence
@@ -1657,24 +1771,35 @@ v:Uddhava 11.19.5	vidya	ज्ञानेन सहितं	accepted	Know your
 v:Uddhava 11.19.9	bhakti	तवाङ्घ्रिद्वन्द्वातपत्रादमृताभिवर्षात्	accepted	No refuge but the Lord's feet.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.10	dharma	स्वधर्मस्थो	accepted	Being firm in one's own duty.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.10	karma	यज्ञैरनाशीःकाम	accepted	Worship by duty without desiring rewards.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.10	svadharma	स्वधर्मस्थो	accepted	Firm in one's own duty without desire, one escapes heaven and hell.	Firm in one's own duty without desire for reward.
 v:Uddhava 11.20.11	dharma	स्वधर्मस्थोऽनघः	accepted	Firm in duty, one gains knowledge or devotion.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.11	svadharma	स्वधर्मस्थोऽनघः	accepted	Living firm in one's own duty brings pure knowledge.	Firm in one's own duty gains knowledge.
 v:Uddhava 11.20.13	vairagya	न नरः स्वर्गतिं काङ्क्षेन्	accepted	The discerning should not crave heaven or this world.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.14	anitya	पुरा मृत्यो	accepted	Act before death comes; the body is mortal.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.14	udyama	घटेत	accepted	Strive for liberation without delay.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.15	vairagya	ह्यलम्पटः	accepted	Like a bird leaving its felled tree, unattached.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.16	anitya	अहोरात्रैश्छिद्यमानं	accepted	Life is cut away by days and nights.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.16	bhaya	बुद्ध्वाऽऽयुर्भयवेपथुः	refused	Fear at life slipping away moves one to detachment.	OTHER-SUBJECT: detachment born of seeing life pass (vairagya).
 v:Uddhava 11.20.16	shanti	उपशाम्यति	accepted	Wanting nothing more, one comes to peace.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.16	vairagya	मुक्तसङ्गः	accepted	Seeing life ebb, one drops attachment.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.17	atmoddhara	पुमान्भवाब्धिं न तरेत्स आत्महा	accepted	Not using the human birth to cross over is self-destruction.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.17	vriddha	गुरुकर्णधारम्	accepted	The teacher is the helmsman of the boat.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.18	dama	संयतेन्द्रियः	accepted	With senses controlled, hold the mind steady by practice.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.18	manas	धारयेदचलं मनः	accepted	The yogi should hold the mind steady by practice.	Hold the mind steady by practice.
 v:Uddhava 11.20.18	vairagya	विरक्तः	accepted	Detachment precedes steadying the mind.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.19	dama	मार्गेणात्मवशं नयेत्	accepted	Bring the wandering mind under control.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.19	dhairya	अतन्द्रितोऽनुरोधेन	accepted	Tirelessly and gently coax the mind back.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.19	manas	भ्राम्यदाश्वनवस्थितम्	accepted	When the mind wanders, coax it back under control.	Coax the wandering mind back gently.
 v:Uddhava 11.20.20	dama	जितेन्द्रियः	accepted	Master breath and senses to control the mind.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.20	manas	मनोगतिं न विसृजेज्जितप्राणो	accepted	Do not let the mind wander unchecked; bring it under control.	Do not let the mind wander; bring it under control.
 v:Uddhava 11.20.21	dama	मनसः सङ्ग्रहः	accepted	Gathering in the mind is the highest yoga.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.21	manas	मनसः सङ्ग्रहः	accepted	Gathering in the mind is the highest yoga, like taming a horse.	Gathering in the mind like taming a horse.
+v:Uddhava 11.20.22	manas	मनो यावत्प्रसीदति	accepted	Reflect until the mind grows clear.	Reflection until the mind grows clear.
+v:Uddhava 11.20.23	manas	मनस्त्यजति दौरात्म्यं	accepted	By repeated reflection the mind gives up its waywardness.	Mind gives up waywardness through reflection.
 v:Uddhava 11.20.23	vairagya	विरक्तस्य	accepted	The detached mind gives up its waywardness.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.24	manas	नान्यैर्योग्यं स्मरेन्मनः	accepted	Yoga, reasoning or worship should guide where the mind dwells.	Where the mind should dwell in meditation.
 v:Uddhava 11.20.26	dharma	स्वे स्वेऽधिकारे या निष्ठा	accepted	Steadfastness in one's own role is merit.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.20.26	svadharma	स्वे स्वेऽधिकारे या निष्ठा	accepted	Steadfastness in one's own role is called merit.	Steadfastness in one's own role is merit.
 v:Uddhava 11.20.26	vairagya	सङ्गानां त्याजनेच्छया	accepted	Rules aim at making people give up attachments.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.27	kama	दुःखात्मकान्कामान्	accepted	Knowing desires bring pain yet unable to drop them.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.28	bhakti	भजेत मां प्रीतः	accepted	Such a person should worship God with love.	Verse teaches or plainly concerns this idea via the evidence
@@ -1692,10 +1817,13 @@ v:Uddhava 11.20.8	bhakti	भक्तियोगोऽस्य सिद्ध
 v:Uddhava 11.20.8	shraddha	जातश्रद्धस्तु	accepted	Faith in God's stories marks the devotional path.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.20.9	karma	तावत्कर्माणि कुर्वीत	accepted	Keep doing one's actions until weariness or faith arises.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.1	kama	क्षुद्रान्कामांश्चलैः	accepted	Chasing petty desires keeps one in rebirth.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.21.18	bhaya	शोकमोहभयापहः	refused	This dharma removes fear.	ASIDE: dharma's reward removes fear.
+v:Uddhava 11.21.18	shoka	शोकमोहभयापहः	refused	Turning away from things removes grief.	ASIDE: dharma's reward removes grief.
 v:Uddhava 11.21.18	vairagya	यतो यतो निवर्तेत विमुच्येत ततस्ततः	accepted	Whatever one turns away from, one is freed from.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.19	kalaha	कामादेव कलिर्नृणाम्	accepted	Desire is the root of people's quarrels.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.19	kama	सङ्गात्तत्र भवेत्कामः	accepted	Attachment to objects breeds desire.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.2	dharma	स्वे स्वेऽधिकारे या निष्ठा	accepted	Steadiness in one's own role is merit.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.21.2	svadharma	स्वे स्वेऽधिकारे या निष्ठा	accepted	Steadiness in one's own role is merit; the opposite is fault.	Steadiness in one's own role is merit.
 v:Uddhava 11.21.20	krodha	कलेर्दुर्विषहः क्रोधस्	accepted	Quarrel gives rise to unbearable anger.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.20	moha	तमसा ग्रस्यते	accepted	Anger brings darkness that swallows understanding.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.22	kama	विषयाभिनिवेशेन	accepted	Absorption in sense objects wastes a life.	Verse teaches or plainly concerns this idea via the evidence
@@ -1708,6 +1836,7 @@ v:Uddhava 11.21.30	ahimsa	हिंसाविहारा	accepted	Condemns ki
 v:Uddhava 11.21.30	durjana	खलाः	accepted	Those who delight in violence are called scoundrels.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.34	lobha	चातिलुब्धानां	accepted	The very greedy are distracted by flowery talk.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.34	mada	मानिनां	accepted	The proud find no taste for talk of God.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.21.34	manas	व्याक्षिप्तमनसां	refused	Minds distracted by flowery talk lose taste for the divine.	ASIDE: flowery talk and greed; distraction in passing.
 v:Uddhava 11.21.4	dharma	धर्ममुद्वहतां	accepted	Conduct code for those carrying dharma's yoke.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.21.9	kala	कर्मण्यो गुणवान्कालो	accepted	A time is fit or unfit for action.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.22.10	vidya	तत्त्वज्ञो ज्ञानदो भवेत्	accepted	Self-knowledge must come from a knowing teacher.	Verse teaches or plainly concerns this idea via the evidence
@@ -1724,17 +1853,20 @@ v:Uddhava 11.22.59	atmoddhara	आत्मनात्मानमुद्ध�
 v:Uddhava 11.22.6	dama	प्राप्ते शमदमेऽप्येति	accepted	Calm and self-control end the urge to argue.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.22.6	kalaha	वादस्तमनु शाम्यति	accepted	Debate dies down when calm is reached.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.22.61	kshama	सुदुःसहमिमं मन्य आत्मन्यसदतिक्रमम्	accepted	Bearing offenses from the wicked is very hard, even for the wise.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.13	shoka	बाष्पकण्ठस्य	refused	Brooding over lost fortune, choked with tears, he turns away.	NARRATIVE: brahmin grieving his lost fortune.
 v:Uddhava 11.23.13	vairagya	निर्वेदः सुमहानभूत्	accepted	Loss of wealth awakens deep disillusion.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.14	artha	यस्यार्थायास ईदृशः	accepted	Toiling for wealth that served neither duty nor pleasure.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.15	artha	प्रायेणार्थाः कदर्याणां न सुखाय	accepted	A miser's wealth never brings happiness.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.15	lobha	कदर्याणां	accepted	Misers suffer here and hereafter.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.16	lobha	लोभः स्वल्पोऽपि	accepted	Even a little greed destroys fame and virtue.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.17	artha	अर्थस्य साधने सिद्धे उत्कर्षे रक्षणे व्यये	accepted	Every stage of handling wealth brings toil and fear.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.17	bhaya	आयासस्त्रासश्चिन्ता	refused	Earning and guarding wealth brings toil, fear and worry.	judged wrong by audit-supplement: Verse concerns miseries of wealth; fear one item in passing.
 v:Uddhava 11.23.18	kalaha	भेदो वैरमविश्वासः	accepted	Discord, enmity and distrust listed among wealth's evils.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.18	krodha	क्रोधः	accepted	Anger listed among the evils wealth breeds.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.18	mada	स्मयो मदः	accepted	Arrogance and pride listed among wealth's evils.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.19	artha	तस्मादनर्थमर्थाख्यं	accepted	Fifteen evils root in wealth; keep it at a distance.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.2	durjana	दुर्जनेरितैः	refused	Harsh words come from the wicked.	Teaching is about harsh words; wicked are incidental, vak fits
+v:Uddhava 11.23.2	manas	समाधातुमीश्वरः	accepted	Few can steady a mind pierced by harsh words.	Steadying a mind pierced by harsh words.
 v:Uddhava 11.23.2	vak	दुरुक्तैर्भिन्नमात्मानं	accepted	Harsh words pierce the mind so even the good falter.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.20	artha	काकिणिना	accepted	A single coin turns loved ones into enemies.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.20	kalaha	सर्वेऽरयः कृताः	accepted	Families and friends split apart over money.	Verse teaches or plainly concerns this idea via the evidence
@@ -1759,11 +1891,17 @@ v:Uddhava 11.23.32	vairagya	ग्रामानसङ्गो	accepted	Wander
 v:Uddhava 11.23.40	daiva	भोक्तव्यमात्मनो दिष्टं	accepted	Took all suffering as his destined lot.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.41	dhairya	धृतिमास्थाय सात्त्विकीम्	accepted	Held firm with sattvic fortitude under insult.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.41	kshama	परिभूत	accepted	Bore insults from vile men without retaliating.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.41	svadharma	स्वधर्मस्थो	refused	Insulted, the mendicant stood firm in his own duty.	NARRATIVE: scene-setting for the sage's song.
 v:Uddhava 11.23.42	atmoddhara	मनः परं कारणमामनन्ति	accepted	Not others but one's own mind causes joy and sorrow.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.42	manas	मनः परं कारणमामनन्ति	accepted	The mind, not others, is the cause of joy and sorrow.	Mind is the ultimate cause turning worldly life.
+v:Uddhava 11.23.43	manas	मनो गुणान्वै सृजते बलीयस्	refused	The powerful mind gives rise to the gunas and actions.	judged wrong by audit-supplement-2: Metaphysics of mind generating gunas and actions; no restlessness or steadying.
 v:Uddhava 11.23.45	dama	मनोनिग्रहलक्षणान्ताः	accepted	All practices end in mastering the mind.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.45	manas	परो हि योगो मनसः समाधिः	accepted	All disciplines end in mastering the mind.	All practices end in mastering the mind.
 v:Uddhava 11.23.46	dama	असंयतं यस्य मनो	accepted	Without a controlled mind, charity achieves nothing.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.46	manas	असंयतं यस्य मनो	accepted	For an unruly mind, charity and rites achieve nothing.	Collected versus unruly mind is the subject.
 v:Uddhava 11.23.46	shanti	प्रशान्तं	accepted	A calm, collected mind needs nothing more.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.47	dama	युञ्ज्याद्वशे तं स हि देवदेवः	accepted	Whoever controls the mind is god of gods.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.47	manas	मनश्च नान्यस्य वशं समेति	accepted	The mind obeys no one; whoever masters it is a god of gods.	The mind as unconquerable god to be mastered.
 v:Uddhava 11.23.48	atmoddhara	तं दुर्जयं शत्रुमसह्यवेगमरुन्तुदं	accepted	The unconquered mind is the real enemy.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.48	kalaha	कुर्वन्त्यसद्विग्रहमत्र	accepted	The deluded pick pointless fights with others.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.49	moha	ममाहमित्यन्धधियो	accepted	Blind "I and mine" delusion keeps people in darkness.	Verse teaches or plainly concerns this idea via the evidence
@@ -1776,17 +1914,21 @@ v:Uddhava 11.23.53	krodha	क्रुध्येत कस्मै	accepted	B
 v:Uddhava 11.23.54	krodha	क्रुध्येत कस्मै	accepted	Blaming karma gives no ground for anger.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.55	krodha	क्रुध्येत कस्मै	accepted	Blaming time gives no ground for anger.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.55	samatva	न परस्य द्वन्द्वम्	refused	The supreme self is beyond the pairs of opposites.	Verse counsels against anger; evidence describes the supreme self
+v:Uddhava 11.23.56	bhaya	बिभेति	accepted	The awakened one fears no beings.	Teaches fearlessness through knowing the self beyond opposites.
 v:Uddhava 11.23.56	samatva	द्वन्द्वोपरागः	accepted	Untouched by opposites, the awakened fear no one.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.57	bhakti	मुकुन्दाङ्घ्रिनिषेवयैव	accepted	Crossing darkness simply by serving God's feet.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.58	dhairya	स्वधर्मादकम्पितो	accepted	Rejected by the wicked, he stayed unshaken.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.58	svadharma	स्वधर्मादकम्पितो	refused	Though rejected by the wicked, he did not waver from his own duty.	judged wrong by audit-supplement: Narrative scene-setting before the sage's song.
 v:Uddhava 11.23.58	vairagya	निर्विद्य	accepted	Disillusioned by loss, he renounced the world.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.59	atmoddhara	सुखदुःखप्रदो नान्यः	accepted	No one else gives us happiness or sorrow.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.23.6	lobha	लुब्धो	refused	Portrait of the rich but greedy miser.	Pure narrative description of a character
 v:Uddhava 11.23.60	dama	निगृहाण मनो धिया	accepted	Restrain the mind with the intellect.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.23.60	manas	निगृहाण मनो धिया	accepted	Restrain the mind by the intellect; that is all of yoga.	Restrain the mind by the intellect.
 v:Uddhava 11.23.61	samatva	द्वन्द्वैर्नैवाभिभूयते	accepted	Holding this song, one is not overcome by opposites.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.25.10	bhakti	भजति मां भक्त्या	accepted	Worship through devotion marks sattvic nature.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.25.10	karma	निरपेक्षः स्वकर्मभिः	accepted	Doing one's work expecting nothing is sattvic.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.25.11	karma	आशिष आशास्य	accepted	Work done hoping for rewards is rajasic.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.25.17	manas	मनो भ्रान्तं	refused	A mind that never stops and is confused marks rajas.	LIST: signs of rajas; mind items among others.
 v:Uddhava 11.25.2	dama	दमस्	accepted	Self-control listed among the sattvic virtues.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.25.2	daya	दया	accepted	Compassion listed among the sattvic virtues.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.25.2	santosha	तुष्टिस्	accepted	Contentment listed among the sattvic virtues.	Verse teaches or plainly concerns this idea via the evidence
@@ -1809,8 +1951,10 @@ v:Uddhava 11.26.17	atmoddhara	किमेतया नोऽपकृतं	acc
 v:Uddhava 11.26.17	dama	यदजितेन्द्रियः	accepted	His uncontrolled senses are to blame.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.20	kama	विषज्जते	accepted	A man clings to an impure body through desire.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.22	dama	विषयेन्द्रियसंयोगान्मनः क्षुभ्यति	accepted	Contact of senses with objects stirs the mind.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.26.22	manas	मनः क्षुभ्यति	refused	The mind is stirred by contact of senses with objects.	OTHER-SUBJECT: avoiding company (sanga).
 v:Uddhava 11.26.22	sanga	नोपसज्जेत स्त्रीषु स्त्रैणेषु	accepted	Avoid close company with sensualists.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.23	dama	असम्प्रयुञ्जतः प्राणान्	accepted	Keeping the senses disengaged.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.26.23	manas	शाम्यति स्तिमितं मनः	accepted	Keeping senses disengaged lets the mind grow calm and still.	Withholding senses calms the mind.
 v:Uddhava 11.26.23	shanti	शाम्यति स्तिमितं मनः	accepted	Then the mind grows calm and still.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.24	dama	विदुषां चाप्यविस्रब्धः षड्वर्गः	accepted	Even the wise cannot trust their senses.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.24	sanga	सङ्गो न कर्तव्यः	accepted	Do not let the senses keep sensual company.	Verse teaches or plainly concerns this idea via the evidence
@@ -1825,8 +1969,10 @@ v:Uddhava 11.26.29	shraddha	श्रद्दधानाश्च	accepted	Don
 v:Uddhava 11.26.3	durjana	शिश्नोदरतृपां	accepted	The wicked live for sex and belly.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.3	sanga	सङ्गं न कुर्यादसतां	accepted	Never keep company with the wicked.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.30	bhakti	भक्तिं लब्धवतः	accepted	Nothing remains for one who has gained devotion.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.26.31	bhaya	शीतं भयं तमोऽप्येति	refused	Fear leaves one who serves the good, like cold near fire.	OTHER-SUBJECT: serving the good (sanga).
 v:Uddhava 11.26.31	sanga	साधून्संसेवतस्तथा	accepted	Serving the good dispels fear as fire dispels cold.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.32	sadhu	सन्तो ब्रह्मविदः शान्ता	accepted	Calm saints are a sturdy boat for the drowning.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.26.33	bhaya	सन्तोऽर्वाग्बिभ्यतोऽरणम्	refused	The good are the shelter of the fearful.	OTHER-SUBJECT: the good as shelter (sanga).
 v:Uddhava 11.26.33	dharma	धर्मो वित्तं नृणां प्रेत्य	accepted	Dharma is the wealth that goes with one after death.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.33	sadhu	सन्तोऽर्वाग्बिभ्यतोऽरणम्	accepted	The good shelter those who fear a fall.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.26.34	sadhu	सन्तो दिशन्ति चक्षूंषि	accepted	The good give inner sight; they are our kin.	Verse teaches or plainly concerns this idea via the evidence
@@ -1845,6 +1991,8 @@ v:Uddhava 11.27.53	bhakti	नैरपेक्ष्येण भक्ति�
 v:Uddhava 11.28.1	samatva	विश्वमेकात्मकं पश्यन्	accepted	See the whole world as one.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.1	vak	न प्रशंसेन्न गर्हयेत्	accepted	Neither praise nor criticize others' nature and conduct.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.12	viveka	ऽप्यविवेकिनः	accepted	Worldly life bears fruit only for the undiscerning.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.28.15	bhaya	शोकहर्षभयक्रोध	refused	Fear belongs to the ego, not the self.	LIST: fear one item; subject is ego versus self.
+v:Uddhava 11.28.15	shoka	शोकहर्षभयक्रोध	refused	Grief belongs to the ego, not the self.	LIST: grief one item; subject is ego versus self.
 v:Uddhava 11.28.17	vairagya	विचरत्यतृष्णः	accepted	Cutting illusion with knowledge, the sage wanders free of craving.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.18	viveka	ज्ञानं विवेको	accepted	Knowledge is defined as discernment.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.2	vak	प्रशंसति निन्दति	accepted	Praising or condemning others makes one fall from one's good.	Verse teaches or plainly concerns this idea via the evidence
@@ -1858,6 +2006,7 @@ v:Uddhava 11.28.36	moha	एतावानात्मसम्मोहो	acce
 v:Uddhava 11.28.37	mada	पण्डितमानिनाम्	accepted	Empty argument of those who think themselves learned.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.42	anitya	अन्तवत्त्वाच्छरीरस्य	accepted	The body perishes, so perfecting it is pointless.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.44	vairagya	निःस्पृहः	accepted	The yogi wanting nothing is not stopped by obstacles.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.28.5	bhaya	यच्छन्त्यामृत्युतो भयम्	accepted	The body and things cause fear until death, though unreal.	Explains fear as effect of identifying with the unreal.
 v:Uddhava 11.28.8	samatva	न निन्दति न च स्तौति	accepted	The knower neither blames nor praises, like the sun.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.9	anitya	आद्यन्तवदसज्ज्ञात्वा	accepted	Whatever begins and ends is unreal.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.28.9	vairagya	निःसङ्गो विचरेदिह	accepted	Live here unattached.	Verse teaches or plainly concerns this idea via the evidence
@@ -1868,6 +2017,7 @@ v:Uddhava 11.29.15	mada	साहङ्कारा	accepted	Ego too disappears.
 v:Uddhava 11.29.15	matsara	स्पर्धासूयातिरस्काराः	accepted	Seeing God in all ends rivalry, envy and contempt.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.16	mada	प्रणमेद्दण्डवद्भूमावाश्वचाण्डालगोखरम्	accepted	Bow before all beings, setting pride aside.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.2	dama	मनोनिग्रहकर्शिताः	accepted	Yogis lose heart in the struggle to control the mind.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.29.2	manas	मनोनिग्रहकर्शिताः	accepted	Yogis lose heart, worn out by the struggle to control the mind.	Struggle of controlling the mind is the subject.
 v:Uddhava 11.29.21	karma	निष्फलाय	accepted	Effort offered without seeking fruit becomes meaningful.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.22	pandita	बुद्धिर्मनीषा च मनीषिणाम्	accepted	The wisdom of the wise: gain the eternal through the mortal.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.26	vidya	सम्प्रदद्यात्सुपुष्कलम्	accepted	Teaching this knowledge to devotees is richly rewarded.	Verse teaches or plainly concerns this idea via the evidence
@@ -1875,11 +2025,13 @@ v:Uddhava 11.29.27	vidya	समधीयीत	accepted	Studying this teaching p
 v:Uddhava 11.29.28	bhakti	मयि भक्तिं परां	accepted	Supreme devotion frees one from action's bondage.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.28	shraddha	च्छ्रद्धया नित्यमव्यग्रः	accepted	Listening daily with faith.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.29	moha	विगतो मोहः	accepted	Asks whether Uddhava's delusion is gone.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.29.29	shoka	शोकश्चासौ मनोभवः	refused	Krishna asks whether Uddhava's mind-born grief has gone.	QUESTION: Krishna asking Uddhava if grief is gone.
 v:Uddhava 11.29.3	bhakti	हंसाः श्रयेरन्	accepted	The discerning take refuge at the Lord's feet.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.3	mada	न मानिनः	accepted	Those proud of their yoga are defeated.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.30	vidya	नैतत्त्वया दाम्भिकाय	accepted	Do not teach the hypocrite, the deceitful or the arrogant.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.31	vidya	साधवे शुचये ब्रूयाद्	accepted	Teach the good, pure and devoted.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.34	bhakti	निवेदितात्मा	accepted	One who gives himself to God attains immortality.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.29.37	bhaya	शीतं तमो भीः	refused	Fear cannot remain near the Lord, as cold cannot near fire.	judged wrong by audit-supplement: Devotional praise metaphor; fear mentioned in passing.
 v:Uddhava 11.29.37	moha	मोहमहान्धकारो	accepted	The darkness of delusion fled in God's presence.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.38	kritajnata	कृतज्ञस्तव	accepted	What grateful person would leave such a refuge?	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.39	vairagya	वृक्णश्च मे सुदृढः स्नेहपाशो	accepted	Cut the strong rope of attachment to kin.	Verse teaches or plainly concerns this idea via the evidence
@@ -1890,6 +2042,7 @@ v:Uddhava 11.29.43	dama	संयतेन्द्रियः	accepted	Senses 
 v:Uddhava 11.29.43	samatva	तितिक्षुर्द्वन्द्वमात्राणां	accepted	Bear the pairs of opposites evenly.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.43	shanti	शान्तः	accepted	Calm, with a concentrated mind.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.48	shraddha	सच्छ्रद्धयाऽऽसेव्य	accepted	Partaking of this teaching with true faith frees one.	Verse teaches or plainly concerns this idea via the evidence
+v:Uddhava 11.29.49	bhaya	भवभयमपहन्तुं	refused	Krishna drew out the teaching to destroy the fear of worldly life.	ASIDE: closing benediction to Krishna.
 v:Uddhava 11.29.5	bhakti	पादरजोजुषां	accepted	Nothing is out of reach for those serving God's feet.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.6	kritajnata	नैवोपयन्त्यपचितिं कवयस्तवेश	accepted	The wise can never repay their debt to the Lord.	Verse teaches or plainly concerns this idea via the evidence
 v:Uddhava 11.29.8	shraddha	याञ्छ्रद्धयाऽऽचरन्मर्त्यो	accepted	Practiced with faith, these duties conquer death.	Verse teaches or plainly concerns this idea via the evidence
@@ -1940,6 +2093,7 @@ v:Uddhava 11.7.6	vairagya	परित्यज्य स्नेहं	accepte
 v:Uddhava 11.7.61	moha	विमोहितौ दीनधियौ	accepted	Bound by love, the pair were bewildered by maya.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.7.66	moha	दीनचित्ताजमायया	accepted	Deluded by maya, she forgot herself and was caught.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.7.7	anitya	नश्वरं	accepted	All that the senses grasp is perishable.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.7.70	shoka	दुःखजीवितः	refused	The bereaved pigeon laments living on in grief.	NARRATIVE: pigeon lamenting its own loss.
 v:Uddhava 11.7.73	vairagya	सानुबन्धोऽवसीदति	accepted	The family man with all his ties comes to grief.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.7.74	vairagya	गृहेषु खगवत्सक्त	accepted	Clinging to home wastes the human chance of freedom.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.7.8	moha	भ्रमः	accepted	Seeing many things is a delusion of the undisciplined.	Verse teaches this idea; evidence carries it.
@@ -1974,7 +2128,7 @@ v:Uddhava 11.8.38	apad	क्लेशा निर्वेदहेतवः	a
 v:Uddhava 11.8.38	vairagya	येनानुबन्धं निर्हृत्य	accepted	Cutting off ties, a person reaches peace.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.8.39	bhakti	शरणं व्रजामि	accepted	She takes refuge in the Lord.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.8.39	vairagya	त्यक्त्वा दुराशाः	accepted	Giving up false hopes tied to worldly pleasures.	Verse teaches this idea; evidence carries it.
-v:Uddhava 11.8.4	vairagya	नेहेतेन्द्रियवानपि	accepted	Make no effort for objects though the senses are strong.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.8.4	vairagya	नेहेतेन्द्रियवानपि	refused	Make no effort for objects though the senses are strong.	judged wrong by audit: Python-like inactivity, not striving; not letting go of clinging
 v:Uddhava 11.8.40	santosha	सन्तुष्टा	accepted	Content, living on whatever comes.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.8.40	shraddha	श्रद्दधत्येतद्	accepted	Trusting in this, she finds joy in the self.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.8.42	anitya	ग्रस्तं कालाहिना जगत्	accepted	See the whole world seized by the serpent of time.	Verse teaches this idea; evidence carries it.
@@ -1993,8 +2147,11 @@ v:Uddhava 11.9.1	vairagya	परिग्रहो हि दुःखाय	acc
 v:Uddhava 11.9.10	kalaha	वासे बहूनां कलहो	accepted	Where many live together there are quarrels.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.9.10	sanga	एक एव चरेत्तस्मात्	accepted	So go about alone, like the single bangle.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.9.11	dama	जितश्वासो जितासनः	accepted	Master breath and posture and fix the mind.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.9.11	manas	मन एकत्र संयुञ्ज्याज्जितश्वासो	accepted	Fix the mind on one point through detachment and practice.	Fixing the mind on one point by practice.
 v:Uddhava 11.9.11	vairagya	वैराग्याभ्यासयोगेन	accepted	Hold the mind steady through detachment and practice.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.9.12	manas	यस्मिन्मनो लब्धपदं	accepted	The mind gaining a footing slowly sheds past deeds.	Settled mind lets go and reaches stillness.
 v:Uddhava 11.9.12	shanti	निर्वाणमुपैत्यनिन्धनम्	accepted	The mind reaches stillness like a fire without fuel.	Verse teaches this idea; evidence carries it.
+v:Uddhava 11.9.13	manas	तदैवमात्मन्यवरुद्धचित्तो	accepted	A mind held in the self is absorbed like the arrow-maker.	Mind held in the self, absorbed like arrow-maker.
 v:Uddhava 11.9.14	mauna	मुनिरेकोऽल्पभाषणः	accepted	The sage should be sparing of speech.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.9.14	sanga	एकचार्यनिकेतः	refused	The sage goes about alone, without a fixed home.	Solitary ascetic lifestyle; not about company shaping a person.
 v:Uddhava 11.9.15	anitya	विफलश्चाध्रुवात्मनः	accepted	Building a house is pointless for one whose body does not last.	Verse teaches this idea; evidence carries it.
@@ -2017,6 +2174,7 @@ v:Vidura 5.33.101	ahimsa	सर्वभूतप्रशमे	accepted	Devote
 v:Vidura 5.33.101	satya	सत्यो मृदुर्दानकृच्छुद्ध	accepted	Truthful and gentle earns esteem.	Truthful listed among praised qualities.
 v:Vidura 5.33.102	hri	आत्मनापत्रपते	accepted	Shame before oneself makes one the world's teacher.	Shame before oneself exalts.
 v:Vidura 5.33.104	sandhi	प्रदायैषामुचितं तात राज्यं	accepted	Give the rightful share and live in peace.	Give rightful share to reconcile.
+v:Vidura 5.33.12	manas	मनसः प्रशान्तिः	refused	The king's mind has no peace; his senses are unsettled.	NARRATIVE: Dhritarashtra on his own unrest.
 v:Vidura 5.33.14	lobha	परवित्तेषु गृध्यन्	accepted	Warns against tormenting oneself with greed for others' wealth.	Greed for others' wealth.
 v:Vidura 5.33.15+4	netritva	एतेष्वैश्वर्यमाधाय	accepted	A ruler who hands power to bad men cannot prosper.	Power given to the wicked dooms a ruler.
 v:Vidura 5.33.15+6	pandita	पण्डित उच्यते	accepted	Lists marks of the wise person.	Defines the wise person.
@@ -2027,6 +2185,7 @@ v:Vidura 5.33.17	mada	दर्पश्च	accepted	Pride and conceit must not 
 v:Vidura 5.33.17	pandita	पण्डित उच्यते	accepted	Defines the wise person.	Defines the wise person.
 v:Vidura 5.33.18	mantra	मन्त्रं वा मन्त्रितं परे	accepted	Keeping plans and counsel secret until done.	Plans and counsels kept secret.
 v:Vidura 5.33.18	pandita	पण्डित उच्यते	accepted	Defines the wise person by secrecy of plans.	Defines the wise person.
+v:Vidura 5.33.19	bhaya	भयं रतिः	refused	The wise are not held up by fear or passion.	LIST: fear one of many hindrances; subject is the wise person.
 v:Vidura 5.33.19	dhairya	शीतमुष्णं	accepted	Work continues undisturbed through heat, cold, fear, want.	Work unhindered by heat, cold or fear.
 v:Vidura 5.33.19	pandita	पण्डित उच्यते	accepted	Defines the wise person.	Defines the wise person.
 v:Vidura 5.33.20	artha	कामादर्थं वृणीते	accepted	Chooses gain over pleasure.	Choosing gain over pleasure.
@@ -2037,6 +2196,7 @@ v:Vidura 5.33.22	pandita	पण्डितस्य	accepted	States the first m
 v:Vidura 5.33.23	apad	आपत्सु च न मुह्यन्ति	accepted	Do not lose one's head in misfortune.	Not losing one's head in misfortune.
 v:Vidura 5.33.23	pandita	पण्डित बुद्धयः	accepted	Describes people of wise understanding.	Marks of the wise.
 v:Vidura 5.33.23	santosha	नाप्राप्यमभिवाञ्छन्ति	accepted	Not craving the unattainable or grieving losses.	Not craving the unattainable.
+v:Vidura 5.33.23	shoka	नष्टं नेच्छन्ति शोचितुम्	refused	The wise refuse to grieve over what is lost.	LIST: traits of the wise person (pandita).
 v:Vidura 5.33.24	dama	वश्यात्मा	accepted	Being master of oneself marks the wise.	Master of himself.
 v:Vidura 5.33.24	pandita	पण्डित उच्यते	accepted	Defines the wise person.	Defines the wise person.
 v:Vidura 5.33.25	pandita	पण्डिता	accepted	Describes the conduct of the wise.	Marks of the wise.
@@ -2106,9 +2266,11 @@ v:Vidura 5.33.57+3	daya	शत्रोश्च मोक्षणं कृच
 v:Vidura 5.33.57+4	daya	शरणं प्राप्तान्विषमेऽपि न सन्त्यजेत्	accepted	Never abandon those who seek shelter.	Do not abandon those seeking shelter.
 v:Vidura 5.33.58	mantra	अल्पप्रज्ञैः सह मन्त्रं न कुर्यान्	accepted	Do not take counsel with fools, idlers, flatterers.	Do not take counsel with fools.
 v:Vidura 5.33.59	dharma	गृहस्थ धर्मे	accepted	Householder's duty to shelter needy kin and friends.	Householder's duty to shelter dependents.
+v:Vidura 5.33.61+1	bhaya	भयं प्रयच्छन्त्ययथाकृतानि	refused	Rites meant to remove fear bring fear when done in pride.	OTHER-SUBJECT: rites done from pride (mada).
 v:Vidura 5.33.61+1	mada	मानेनाधीतमुत मानयज्ञः	accepted	Rites done out of pride bring fear.	Rites done out of pride.
 v:Vidura 5.33.62	vriddha	पिता माताग्निरात्मा च गुरुश्च	accepted	Honor father, mother and teacher like sacred fires.	Tend father, mother and teacher.
 v:Vidura 5.33.65	dama	छिद्रं चेदेकमिन्द्रियम्	accepted	One unguarded sense drains away understanding.	A leaking sense drains understanding.
+v:Vidura 5.33.66	bhaya	निद्रा तन्द्री भयं क्रोध	refused	One seeking prosperity should give up fear.	LIST: fear one of six faults.
 v:Vidura 5.33.66	krodha	भयं क्रोध	accepted	Anger is a fault to give up.	Anger among faults to give up.
 v:Vidura 5.33.66	udyama	आलस्यं दीर्घसूत्रता	accepted	Laziness and procrastination must be given up.	Give up laziness and procrastination.
 v:Vidura 5.33.68	netritva	अरक्षितारं राजानं	accepted	Abandon a king who does not protect.	A king who does not protect is useless.
@@ -2118,6 +2280,7 @@ v:Vidura 5.33.69	satya	सत्यं	accepted	Truth is a virtue never to give 
 v:Vidura 5.33.70	dama	विजितेन्द्रियः	accepted	Mastering the senses keeps sin away.	Conquered senses are the point.
 v:Vidura 5.33.72+2	kritajnata	ह्यवमन्यन्ते नित्यं पूर्वोपकारिणम्	accepted	People slight a past benefactor; ingratitude.	Slighting past benefactors.
 v:Vidura 5.33.72+3	kritajnata	कृतार्थाश्च प्रयोजकम्	accepted	Once served, people forget their helper.	Helper discarded once purpose served.
+v:Vidura 5.33.72+4	bhaya	स्वप्रत्यया वृत्तिरभीतवासः	refused	A life without fear is one of the six joys.	judged wrong by audit-supplement: Fearless living one of six joys; no teaching on fear.
 v:Vidura 5.33.72+4	sanga	सद्भिर्मनुष्यैः सह संप्रयोगः	accepted	Company of good people is a joy of life.	Company of good people a joy.
 v:Vidura 5.33.72+5	krodha	क्रोधनो	accepted	The angry are always unhappy.	The angry are always unhappy.
 v:Vidura 5.33.72+5	matsara	ईर्षुर्घृणी	accepted	The envious are always unhappy.	The envious are always unhappy.
@@ -2180,6 +2343,7 @@ v:Vidura 5.34.20	viveka	अनारभ्या भवन्त्यर्थ�
 v:Vidura 5.34.21	viveka	लघु मूलान्महाफलान्	accepted	The wise choose tasks of small cost, great fruit.	Wise choose tasks of small cost, great fruit.
 v:Vidura 5.34.22	netritva	तूष्णीकमनुरज्यन्ति तं प्रजाः	accepted	An honest-eyed ruler is loved by the people.	Honest-eyed ruler is loved.
 v:Vidura 5.34.23	netritva	प्रसादयति लोकं	refused	One who pleases people is pleased by them.	General pleasing of people, not leadership duty.
+v:Vidura 5.34.24	bhaya	यस्मात्त्रस्यन्ति भूतानि	refused	A ruler whom beings fear loses even what he has won.	OTHER-SUBJECT: a feared ruler loses (leadership).
 v:Vidura 5.34.24	netritva	यस्मात्त्रस्यन्ति भूतानि	accepted	A ruler feared like a hunter loses his realm.	A ruler feared by beings loses all.
 v:Vidura 5.34.25	netritva	भ्रंशयत्यनये स्थितः	accepted	Bad policy destroys even an inherited kingdom.	Bad policy brings a kingdom down.
 v:Vidura 5.34.26	dharma	धर्ममाचरतो राज्ञः	accepted	A king practicing dharma makes the land prosper.	King practicing dharma prospers.
@@ -2201,6 +2365,7 @@ v:Vidura 5.34.43	durjana	असन्तोऽभ्यर्थिताः स
 v:Vidura 5.34.44	sadhu	सन्त एव सतां गतिः	accepted	The good are refuge for all.	The good as refuge; marks of the good.
 v:Vidura 5.34.45	sadhu	सर्वं शीलवता जितम्	accepted	Good character wins everything.	Good character wins everything.
 v:Vidura 5.34.46	sadhu	शीलं प्रधानं पुरुषे	accepted	Character comes first in a person.	Character comes first.
+v:Vidura 5.34.50	bhaya	मर्त्यानामवमानात्परं भयम्	accepted	The lowly fear poverty, the middling death, the noble dishonor.	Teaches what each kind of person fears.
 v:Vidura 5.34.51	mada	ऐश्वर्यमदमत्तो	accepted	Intoxication of power is the worst.	Intoxication of power is worst.
 v:Vidura 5.34.52	dama	इन्द्रियैरिन्द्रियार्थेषु वर्तमानैरनिग्रहैः	accepted	Unchecked senses torment the world.	Unchecked senses torment the world.
 v:Vidura 5.34.53	dama	यो जितः पञ्चवर्गेण	accepted	One beaten by his senses sees troubles grow.	Beaten by the senses, troubles grow.
@@ -2219,6 +2384,7 @@ v:Vidura 5.34.60	dama	स्यादिन्द्रियवशानुग�
 v:Vidura 5.34.61	dama	स्यादिन्द्रियाणामनीश्वरः	accepted	Not mastering the senses loses wealth.	Master of wealth but not senses falls.
 v:Vidura 5.34.62	atmoddhara	आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः	accepted	The self is its own friend and enemy.	Self is its own friend and enemy.
 v:Vidura 5.34.62	dama	मनो बुद्धीन्द्रियैर्यतैः	accepted	Seek the self with mind and senses restrained.	Mind and senses restrained.
+v:Vidura 5.34.62	manas	मनो बुद्धीन्द्रियैर्यतैः	refused	Seek the self with mind and senses restrained.	OTHER-SUBJECT: self as friend or enemy (atmoddhara).
 v:Vidura 5.34.63	kama	कामश्च	accepted	Desire tears through wisdom.	Desire tears through wisdom.
 v:Vidura 5.34.63	krodha	क्रोधश्च	accepted	Anger tears through wisdom.	Anger tears through wisdom.
 v:Vidura 5.34.64	artha	सम्भारान्योऽधिगच्छति	accepted	Gather resources after weighing duty and gain.	Gathering resources while weighing gain.
@@ -2267,10 +2433,12 @@ v:Vidura 5.35.34	dharma	कल्याणे कुरुते मनः	accep
 v:Vidura 5.35.35	satya	मायाविनं मायया वर्तमानम्	accepted	Scripture cannot save one who lives by deceit.	Deceit condemned; Vedas do not save deceiver.
 v:Vidura 5.35.36	kalaha	कलहं पूगवैरं	accepted	Avoid quarrels, feuds and splitting kin.	Quarrels and splitting kin to be avoided.
 v:Vidura 5.35.37	vishvasa	नैतान्साक्ष्येष्वधिकुर्वीत	accepted	Seven kinds of people not to trust as witnesses.	Whom not to trust as witnesses.
+v:Vidura 5.35.38	bhaya	भयं प्रयच्छन्त्ययथा	refused	Four rites that remove fear bring fear when done in pride.	OTHER-SUBJECT: rites done from pride (mada).
 v:Vidura 5.35.38	mada	मानेनाधीतमुत मानयज्ञः	accepted	Rites done out of pride bring fear.	Rites done out of pride bring fear.
 v:Vidura 5.35.39	durjana	मित्र ध्रुक्पारदारिकः	accepted	Lists grave wrongdoers such as betrayers of friends.	List of the wicked.
 v:Vidura 5.35.40	durjana	अतितीक्ष्णश्च	accepted	Lists grave wrongdoers.	Very harsh man among the wicked.
 v:Vidura 5.35.41	durjana	सर्वे ब्रह्महणैः समाः	accepted	These wrongdoers equal killers of brahmins.	Grave sinners equal to brahmin killers.
+v:Vidura 5.35.42	bhaya	शूरो भयेष्वर्थकृच्छ्रेषु	refused	The brave are known in times of danger.	LIST: tests of character; bravery one item.
 v:Vidura 5.35.42	mitra	सुहृदश्चारयश्	accepted	Friends and foes are known in calamity.	Friends known in hardship.
 v:Vidura 5.35.42	sadhu	व्यवहारेण साधुः	accepted	An honest man is known by his dealings.	Honest man known by his dealings.
 v:Vidura 5.35.43	krodha	क्रोधः श्रियं	accepted	Anger takes away fortune.	Anger takes fortune.
@@ -2313,6 +2481,7 @@ v:Vidura 5.36.13	sanga	यादृशांश् चोपसेवते	acce
 v:Vidura 5.36.14	vairagya	निवर्तनाद्धि सर्वतो	accepted	Turning away from everything frees one from sorrow.	Turning away frees from sorrow.
 v:Vidura 5.36.15	kshama	न वैरकृच्चाप्रतिघातकश्	accepted	Makes no enemies and does not strike back.	Does not strike back.
 v:Vidura 5.36.15	samatva	निन्दा प्रशंसासु समस्वभावो	accepted	The same in blame and praise.	Same in blame and praise.
+v:Vidura 5.36.15	shoka	न शोचते	refused	The steady man neither grieves nor exults.	LIST: attributes of the steady man.
 v:Vidura 5.36.16	sadhu	स उत्तमपूरुषः	accepted	Marks of the best kind of person.	Marks of the best person.
 v:Vidura 5.36.16	satya	सत्यवादी मृदुर्दान्तो	accepted	Truthfulness marks the best person.	Truthful marks the best person.
 v:Vidura 5.36.17	satya	प्रतिज्ञाय ददाति च	accepted	Keeping promises; no empty consolation.	Gives what he promised.
@@ -2340,9 +2509,11 @@ v:Vidura 5.36.33	shraddha	श्रद्धया परया	refused	Hospital
 v:Vidura 5.36.35	mitra	तद्वै मित्रं	accepted	Defines a true friend.	Defines the true friend.
 v:Vidura 5.36.35	vishvasa	पितरीवाश्वसीत	accepted	A friend is one trusted like a father.	Trusting a friend as a father.
 v:Vidura 5.36.36	mitra	मित्रभावेन वर्तते	accepted	Whoever acts as a friend is kin.	One who acts as friend is kin.
+v:Vidura 5.36.37	manas	चलचित्तस्य	refused	A fickle-minded man can never hold on to friends.	OTHER-SUBJECT: keeping friends (mitra).
 v:Vidura 5.36.37	mitra	नित्यमध्रुवो मित्र सङ्ग्रहः	accepted	The fickle cannot keep friends.	Fickle man cannot keep friends.
 v:Vidura 5.36.37	vriddha	वृद्धाननुपसेवतः	accepted	Not attending elders makes one fickle.	Not waiting on elders.
 v:Vidura 5.36.38	dama	चलचित्तमनात्मानमिन्द्रियाणां वशानुगम्	accepted	Success passes by one led by his senses.	Success passes the uncontrolled man.
+v:Vidura 5.36.38	manas	चलचित्तमनात्मानमिन्द्रियाणां	accepted	Success passes by the fickle-minded, led by his senses.	Fickle mind loses success.
 v:Vidura 5.36.39	durjana	शीलमेतदसाधूनामभ्रं	accepted	Erratic moods are the nature of the bad.	Nature of the bad described.
 v:Vidura 5.36.39	krodha	अकस्मादेव कुप्यन्ति	accepted	Sudden anger without cause.	Sudden anger as mark of the bad.
 v:Vidura 5.36.4	dama	प्रियाप्रिये चात्मवशं नयीत	accepted	Bring pleasant and unpleasant under self-control.	Bring pleasant and unpleasant under control.
@@ -2350,16 +2521,23 @@ v:Vidura 5.36.4	dhairya	धृतिः	accepted	Steadiness is the task taught.	
 v:Vidura 5.36.4	shanti	शमः	accepted	Calm is the task taught.	Calm named as the task to pursue.
 v:Vidura 5.36.40	kritajnata	कृतघ्नान्	accepted	Ingrates who desert helpful friends.	Ingrates who desert friends.
 v:Vidura 5.36.41	mitra	मित्राणां सारफल्गुताम्	accepted	Test friends by asking for help.	Testing friends by asking.
+v:Vidura 5.36.42	shoka	सन्तापाद्भ्रश्यते रूपं	accepted	Grief ruins beauty, strength and understanding.	Teaches grief's harm to beauty, strength, understanding.
 v:Vidura 5.36.43	dhairya	मा स्म शोके मनः कृथाः	accepted	Do not give your mind to grief.	Do not give in to grief.
+v:Vidura 5.36.43	shoka	मा स्म शोके मनः कृथाः	accepted	Grief gains nothing and delights enemies; do not dwell in it.	Grief gains nothing and harms; do not dwell on it.
 v:Vidura 5.36.44	anitya	पुनर्नरो म्रियते जायते च	accepted	Birth, death, rise and fall come again and again.	Again and again one dies and is born.
+v:Vidura 5.36.44	shoka	पुनर्नरः शोचति शोच्यते पुनः	refused	Grieving and being grieved for come round again and again.	ASIDE: cycle of worldly life; grief in passing.
 v:Vidura 5.36.45	anitya	पर्यायशः सर्वमिह स्पृशन्ति	accepted	Joy, sorrow, gain, loss come to all in turn.	Everything comes and goes in turn.
 v:Vidura 5.36.45	samatva	नैव हृष्येन्न शोचेत्	accepted	Neither exult nor grieve.	Neither exult nor grieve in change.
+v:Vidura 5.36.45	shoka	नैव हृष्येन्न शोचेत्	refused	All things come in turn, so the steady should not grieve.	OTHER-SUBJECT: equanimity in turns of fortune (samatva).
 v:Vidura 5.36.46	dama	चलानि हीमानि षडिन्द्रियाणि	accepted	Restless senses leak away understanding.	Restless senses drain understanding.
+v:Vidura 5.36.46	manas	चलानि हीमानि षडिन्द्रियाणि	accepted	The six restless senses let understanding leak away.	Restless senses make understanding leak away.
+v:Vidura 5.36.48	manas	नित्योद्विग्नमिदं मनः	refused	The mind is forever anxious; asks for the state free of it.	QUESTION: Dhritarashtra asks for the state free of anxiety.
 v:Vidura 5.36.49	dama	नान्यत्रेन्द्रिय निग्रहात्	accepted	Restraint of the senses brings peace.	Peace through restraint of senses.
 v:Vidura 5.36.49	lobha	लोभसन्त्यागाच्छान्तिं	accepted	Giving up greed brings peace.	Peace only by giving up greed.
 v:Vidura 5.36.49	shanti	लोभसन्त्यागाच्छान्तिं पश्यामि	accepted	Peace comes only through restraint and giving up greed.	Peace through giving up greed.
 v:Vidura 5.36.5	krodha	मन्युरेव तितिक्षितः	accepted	Anger borne patiently burns the abuser.	Anger that is borne burns the abuser.
 v:Vidura 5.36.5	kshama	आक्रुश्यमानो नाक्रोशेन्	accepted	When abused, do not abuse back.	Do not abuse back when abused.
+v:Vidura 5.36.50	bhaya	बुद्ध्या भयं प्रणुदति	accepted	By understanding one drives off fear.	Understanding drives off fear.
 v:Vidura 5.36.50	vairagya	शान्तिं त्यागेन विन्दति	accepted	Letting go brings peace.	Letting go brings peace.
 v:Vidura 5.36.50	vriddha	गुरुशुश्रूषया ज्ञानं	accepted	Serving the teacher brings knowledge.	Serving the teacher gains knowledge.
 v:Vidura 5.36.51	vairagya	रागद्वेषविनिर्मुक्ता	accepted	Free of attachment and hatred.	Free of attachment and hatred.
@@ -2410,6 +2588,7 @@ v:Vidura 5.37.31	sanga	एतान्गृहे न प्रतिवास�
 v:Vidura 5.37.33	sanga	एतान्न सेवेत नराधमान्षट्	accepted	Do not serve or associate with base men.	Whom not to serve or keep company with.
 v:Vidura 5.37.35	vairagya	अरण्यसंस्थो मुनिवद्बुभूषेत्	accepted	After duties are done, withdraw like a sage.	Retire to the forest like a sage after duties.
 v:Vidura 5.37.36	netritva	तत्कुर्यादीश्वरो	accepted	One in charge should do what benefits all beings.	One in charge does good for all.
+v:Vidura 5.37.37	bhaya	तस्यावृत्ति भयं कुतः	refused	One with judgment, energy and resolve need not fear for livelihood.	ASIDE: qualities for success; fear for livelihood in passing.
 v:Vidura 5.37.37	udyama	सत्त्वमुत्थानमेव च	accepted	Enterprise and resolve secure one's livelihood.	Enterprise and resolve secure livelihood.
 v:Vidura 5.37.38	sandhi	पाण्डवैर्विग्रहे	accepted	See the evils of war; avoid it.	Evils of war with the Pandavas.
 v:Vidura 5.37.41	aikya	मा वनं छिन्धि स व्याघ्रं	accepted	Do not sever the interdependent pair.	Mutual dependence of forest and tigers urges unity.
@@ -2478,6 +2657,7 @@ v:Vidura 5.38.43	netritva	आहितं भारतैश्वर्यं �
 v:Vidura 5.38.44	mada	ऐश्वर्यमदसंमूढं	accepted	Intoxication of power leads to a fall.	Power-intoxicated man will fall.
 v:Vidura 5.38.6	krodha	अरोषणो	accepted	Free of anger.	Free of anger.
 v:Vidura 5.38.6	samatva	समलोष्ट काञ्चनः	accepted	Sees a clod and gold alike.	Clod and gold alike.
+v:Vidura 5.38.6	shoka	प्रहीण शोको	refused	The true mendicant is past grief.	LIST: traits of the true mendicant.
 v:Vidura 5.38.6	vairagya	चरन्नुदासीनवदेष	accepted	Moves among things as if indifferent.	Moves among things as if indifferent.
 v:Vidura 5.38.7	dama	सुसंयतात्माग्निकार्येष्वचोद्यः	accepted	The ascetic is self-restrained.	Self-restrained ascetic praised.
 v:Vidura 5.38.7	tapas	पुण्यकृदेष तापसः	accepted	Marks of the true ascetic.	The foremost ascetic described.
@@ -2527,6 +2707,7 @@ v:Vidura 5.39.51	artha	दत्तभुक्त फलं धनम्	accept
 v:Vidura 5.39.51	vidya	शीलवृत्तफलं श्रुतम्	accepted	Learning bears fruit in character.	Learning bears fruit in conduct.
 v:Vidura 5.39.52	artha	अधर्मोपार्जितैरर्थैर्	accepted	Ill-gotten wealth yields no merit.	Ill-gotten wealth bears no fruit.
 v:Vidura 5.39.53	apad	कृच्छ्रास्वापत्सु	accepted	Those with reserves fear no calamity.	Reserves for hard times.
+v:Vidura 5.39.53	bhaya	नास्ति शेषवतां भयम्	accepted	Those who keep something in reserve feel no fear in danger.	Keeping reserves removes fear in danger.
 v:Vidura 5.39.54	dama	संयमो	accepted	Restraint is a root of prosperity.	Restraint as root of prosperity.
 v:Vidura 5.39.54	udyama	उत्थानं	accepted	Effort is a root of prosperity.	Effort as root of prosperity.
 v:Vidura 5.39.54	viveka	समीक्ष्य च समारम्भो	accepted	Start only after careful thought.	Begin only after careful thought.
@@ -2554,6 +2735,7 @@ v:Vidura 5.39.8	ahimsa	सुसूक्ष्ममपि भूताना�
 v:Vidura 5.39.9	kalaha	परस्परविरोधे च यतन्ते	accepted	Those who set people against each other.	Setting people against each other.
 v:Vidura 5.39.9	vak	परापवाद निरताः	accepted	Those devoted to slandering others.	Slandering others.
 v:Vidura 5.40.1	udyama	शक्तिमहापयित्वा	accepted	Do a task readily and to the full of one's strength.	Working to the full of one's strength.
+v:Vidura 5.40.11	bhaya	भयान्न	refused	Never give up dharma out of fear, even to save your life.	LIST: subject is never abandoning dharma.
 v:Vidura 5.40.11	dharma	धर्मं त्यजेज्जीवितस्यापि हेतोः	accepted	Never give up dharma, even to save your life.	Never abandon dharma.
 v:Vidura 5.40.11	kama	न जातु कामान्न	accepted	Never abandon dharma out of desire.	Never abandon dharma from desire.
 v:Vidura 5.40.11	lobha	भयान्न लोभाद्	accepted	Never abandon dharma out of greed.	Never give up dharma out of greed.
@@ -2562,9 +2744,11 @@ v:Vidura 5.40.12	dharma	नित्यो धर्मः	accepted	Dharma is et
 v:Vidura 5.40.12	santosha	सन्तुष्य त्वं तोष परो हि लाभः	accepted	Contentment is the highest gain.	Contentment the highest gain.
 v:Vidura 5.40.13	anitya	गतान्नरेन्द्रान्वशमन्तकस्य	accepted	Mighty kings all passed into death's power.	Mighty kings pass into death.
 v:Vidura 5.40.14	anitya	चितामध्ये काष्ठमिव क्षिपन्ति	accepted	The dearest son is cast on the pyre.	Death: the son thrown on the pyre.
+v:Vidura 5.40.14	shoka	करुणं रुदन्तश्	refused	Mourners weep for the dead son, then cast him on the pyre.	NARRATIVE: funeral scene; subject is impermanence.
 v:Vidura 5.40.15	anitya	अन्यो धनं प्रेतगतस्य भुङ्क्ते	accepted	Wealth stays behind; only merit and sin go along.	Wealth and body left behind at death.
 v:Vidura 5.40.16	anitya	उत्सृज्य विनिवर्तन्ते	accepted	Kin turn back at death; only deeds follow.	All leave a man at death.
 v:Vidura 5.40.17	moha	महामोहनमिन्द्रियाणां	accepted	Do not let the great bewilderment seize you.	Great bewildering of the senses.
+v:Vidura 5.40.18	bhaya	भयं न चामुत्र न चेह तेऽस्ति	refused	Acting on this counsel leaves no fear here or hereafter.	judged wrong by audit-supplement: Closing promise of reward; fear only an aside.
 v:Vidura 5.40.19	dama	दमोर्मिः	accepted	Restraint is its waves.	Restraint as waves of the inner river.
 v:Vidura 5.40.19	dhairya	धृतिकूला	accepted	Steadiness is its banks.	Steadiness as banks of the inner river.
 v:Vidura 5.40.19	satya	सत्योदका	accepted	Truth is the water of the self's river.	Truth as water of the inner river.
@@ -2574,10 +2758,12 @@ v:Vidura 5.40.20	kama	कामक्रोधग्राहवतीं	accept
 v:Vidura 5.40.21	mantra	यः सम्पृच्छेन्न स मुह्येत्	accepted	Consulting elders keeps one from confusion.	Consult elders on what to do.
 v:Vidura 5.40.21	vriddha	विद्या वृद्धं वयसा चापि वृद्धम्	accepted	Honor elders in wisdom, learning and years.	Honor and consult elders.
 v:Vidura 5.40.22	dama	धृत्या शिश्नोदरं रक्षेत्	accepted	Guard the senses with steadiness and mind.	Guard the senses with steadiness.
+v:Vidura 5.40.22	manas	मनो वाचं च कर्मणा	refused	Guard the senses with the mind, and the mind with action.	OTHER-SUBJECT: guarding organs (dama).
 v:Vidura 5.40.23	satya	ऋतं ब्रुवन्	accepted	Speaking truth keeps one from falling.	Speaking truth among duties.
 v:Vidura 5.40.23	vriddha	गुरवे कर्म कुर्वन्	accepted	Serving the teacher.	Serving the teacher.
 v:Vidura 5.40.25	dana	धनैः काले संविभज्याश्रितांश्	accepted	Sharing wealth with dependents in due time.	Shared wealth with dependents.
 v:Vidura 5.40.27	dharma	चातुर्वर्ण्यस्यैष धर्मस्तवोक्तो	accepted	Sets out duty by station; urges duty of kings.	Dharma of the varnas and king's duty.
+v:Vidura 5.40.29	manas	पुनर्विपरिवर्तते	refused	The king's resolve turns around again whenever he meets Duryodhana.	NARRATIVE: Dhritarashtra describing his own wavering mind.
 v:Vidura 5.40.3	satya	अनृतं च समुत्कर्षे	accepted	Lying to get ahead is a grave sin.	Lying to get ahead is grave sin.
 v:Vidura 5.40.3	vak	राजगामि च पैशुनम्	accepted	Slander reaching the king is a grave sin.	Slander reaching the king.
 v:Vidura 5.40.30	daiva	दिष्टमेव कृतं मन्ये पौरुषं तु निरर्थकम्	accepted	Holds fate does everything, effort is futile.	Fate versus effort plainly the subject.

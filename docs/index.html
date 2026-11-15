@@ -211,7 +211,7 @@ const BASIS = { text: 'structure', derived: 'computed', editorial: 'curated', re
 const STATUS = { 'print-checked': 'Checked against a printed edition', 'witness-checked': 'Checked against a second source',
   'single-source': 'One source only', doubtful: 'Reading in doubt' };
 const MAX_NEIGHBORS = 40;
-let G = null, current = null, showAll = false, firstRender = true, lastQuery = '';
+let G = null, current = null, showAll = false, lastSearch = null, lastNav = null;
 const $ = (id) => document.getElementById(id);
 
 function el(tag, attrs = {}, ...kids) {
@@ -236,6 +236,7 @@ $('theme').addEventListener('change', () => { applyTheme($('theme').value); try 
 /* ---------- loading ---------- */
 async function load() {
   const st = $('status');
+  const retried = st.classList.contains('error'); // read before the reset below; the Try again button is about to go
   st.hidden = false; st.className = 'status-msg'; st.textContent = 'Loading the library…';
   try {
     const r = await fetch('graph.json');
@@ -250,7 +251,6 @@ async function load() {
     kids.push(retry); st.replaceChildren(...kids); retry.focus();
     return;
   }
-  const retried = st.classList.contains('error');
   st.hidden = true; $('app').hidden = false;
   renderStarts(); renderLegend();
   const m = G.meta;
@@ -339,18 +339,23 @@ function fromHash() {
   const p = params();
   $('safeonly').checked = p.safe === '1';
   const q = p.q || '';
-  if (q !== lastQuery) { $('q').value = q; runSearch(q); }
+  // Re-run the search when the query or the filter changed (Back and Forward included); the box keeps
+  // whatever the reader typed unless the query itself changed.
+  if (!lastSearch || q !== lastSearch.q) $('q').value = q;
+  if (!lastSearch || q !== lastSearch.q || safeOnly() !== lastSearch.safe) runSearch(q);
   const notice = $('notice');
   notice.hidden = true;
-  if (p.bad || (p.id && !G.nodes.has(p.id))) {
-    notice.hidden = false;
-    notice.textContent = 'That link points to an entry that is not in this version of the library. Pick what you are facing, or search.';
-  }
-  show(p.id && G.nodes.has(p.id) ? p.id : null, p.via && G.nodes.has(p.via) ? p.via : null);
+  if (p.bad) { notice.hidden = false; notice.textContent = 'That link is damaged and could not be read. Pick what you are facing, or search.'; }
+  else if (p.id && !G.nodes.has(p.id)) { notice.hidden = false; notice.textContent = 'That link points to an entry that is not in this version of the library. Pick what you are facing, or search.'; }
+  const id = p.id && G.nodes.has(p.id) ? p.id : null, via = p.via && G.nodes.has(p.via) ? p.via : null;
+  const nav = `${id}|${via}`;
+  const moved = lastNav !== null && nav !== lastNav; // focus follows navigation only, never a filter or a search
+  lastNav = nav;
+  show(id, via, moved);
 }
 
 /* ---------- views ---------- */
-function neighbors(id) {
+function neighbors(id, withHidden) {
   const seen = new Set();
   const n0 = G.nodes.get(id);
   return (G.adj.get(id) || []).filter((x) => {
@@ -358,27 +363,27 @@ function neighbors(id) {
     if (!n || seen.has(x.id + x.label)) return false;
     if (n0 && n0.steps && x.e.type === 'step') return false; // the ordered steps already list them
     seen.add(x.id + x.label);
-    return !hidden(n);
+    return withHidden || !hidden(n);
   }).sort((a, b) => { const r = (x) => { const i = ORDER.indexOf(x.e.type); return (i < 0 ? 99 : i) * 1000 + (x.e.order || 0); }; return r(a) - r(b); });
 }
 const visibleNeighbors = (id) => (showAll ? neighbors(id) : neighbors(id).slice(0, MAX_NEIGHBORS));
 
-function show(id, via) {
+function show(id, via, moveFocus) {
   current = id;
   for (const b of document.querySelectorAll('.chip')) { if (b.dataset.id === id) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }
-  if (!id) { document.title = 'Wisdom Library'; drawGraph(null, []); renderHome(); finish(); return; }
+  if (!id) { document.title = 'Wisdom Library'; drawGraph(null, []); renderHome(); finish(moveFocus); return; }
   const n = G.nodes.get(id);
   document.title = `${n.label} · Wisdom Library`;
   const all = neighbors(id);
   const shown = showAll ? all : all.slice(0, MAX_NEIGHBORS);
   $('view').hidden = shown.length === 0;
   drawGraph(n, shown);
-  renderDetail(n, shown, all.length, via);
-  finish();
+  const gone = safeOnly() ? neighbors(id, true).length - all.length : 0;
+  renderDetail(n, shown, all.length, via, gone);
+  finish(moveFocus);
 }
-function finish() {
-  if (!firstRender) { const h = $('detail').querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus(); } }
-  firstRender = false;
+function finish(moveFocus) {
+  if (moveFocus) { const h = $('detail').querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus(); } }
 }
 
 function renderHome() {
@@ -416,20 +421,28 @@ function sourceLink(n) {
   return null;
 }
 
-function renderDetail(n, shown, total, via) {
+function renderDetail(n, shown, total, via, gone) {
   const kids = [];
   if (via && n.type === 'verse') {
     const arc = G.nodes.get(via);
-    const k = (arc.steps || []).findIndex((s) => s.v === n.id);
-    if (k >= 0) {
-      const nav = el('nav', { class: 'stepnav', 'aria-label': 'Steps in ' + arc.label },
-        el('span', { text: `Step ${k + 1} of ${arc.steps.length} in` }), el('button', { type: 'button', class: 'listbtn', onclick: () => go(arc.id), text: arc.label }));
-      if (k > 0) nav.append(el('button', { type: 'button', class: 'listbtn', onclick: () => go(arc.steps[k - 1].v, arc.id), text: 'Previous step' }));
-      if (k < arc.steps.length - 1) nav.append(el('button', { type: 'button', class: 'listbtn', onclick: () => go(arc.steps[k + 1].v, arc.id), text: 'Next step' }));
+    const steps = arc.steps || [];
+    const at = steps.findIndex((s) => s.v === n.id);
+    if (at >= 0) {
+      // Previous and Next skip steps the filter hides, and the count is of the steps shown.
+      const vis = steps.map((s, i) => [s, i]).filter(([s]) => !hidden(G.nodes.get(s.v)));
+      const k = vis.findIndex(([, i]) => i === at);
+      const prev = vis.filter(([, i]) => i < at).pop(), next = vis.find(([, i]) => i > at);
+      const name = arc.label.replace(/\s*\(.*\)\s*$/, ''); // the arc's name without its source note
+      const count = k >= 0 ? `Step ${k + 1} of ${vis.length}${vis.length < steps.length ? ' shown' : ''} in` : 'A private step in';
+      const nav = el('nav', { class: 'stepnav', 'aria-label': 'Steps in ' + name },
+        el('span', { text: count }), el('button', { type: 'button', class: 'listbtn', onclick: () => go(arc.id), text: name }));
+      if (prev) nav.append(el('button', { type: 'button', class: 'listbtn', onclick: () => go(prev[0].v, arc.id), text: 'Previous step' }));
+      if (next) nav.append(el('button', { type: 'button', class: 'listbtn', onclick: () => go(next[0].v, arc.id), text: 'Next step' }));
       kids.push(nav);
     }
   }
   kids.push(kindLabel(n.type), el('h2', { text: n.label }), badges(n));
+  if (hidden(n)) kids.push(el('p', { class: 'note', text: 'You opened a private line. "Quoting in a group?" keeps it out of lists and search, but shows it when you open it directly.' }));
   if (n.flag && n.why) kids.push(el('p', { class: 'note', text: 'Why not for a group: ' + n.why }));
   if (n.sa) kids.push(el('p', { class: 'sa', lang: 'sa', text: n.sa }));
   if (n.en) kids.push(el('p', { class: 'en', text: 'Our meaning: ' + n.en }));
@@ -439,14 +452,14 @@ function renderDetail(n, shown, total, via) {
   if (n.note) kids.push(el('p', { class: 'note', text: `${n.idx === 'A' ? 'Group index' : 'Private counsel index'}: ${n.note}` }));
   if (n.tradition) kids.push(el('p', { class: 'note', text: n.tradition }));
   if (n.steps) {
-    const steps = n.steps.map((s, i) => [s, i]).filter(([s]) => !hidden(G.nodes.get(s.v)));
-    const gone = n.steps.length - steps.length;
-    kids.push(el('h3', { text: 'Steps' }), el('ol', { class: 'steps' }, ...steps.map(([s, i]) => {
+    const steps = n.steps.filter((s) => !hidden(G.nodes.get(s.v)));
+    const cut = n.steps.length - steps.length;
+    kids.push(el('h3', { text: 'Steps' }), el('ol', { class: 'steps' }, ...steps.map((s) => {
       const v = G.nodes.get(s.v);
-      return el('li', { value: String(i + 1) }, el('button', { type: 'button', class: 'listbtn', onclick: () => go(s.v, n.id) },
+      return el('li', {}, el('button', { type: 'button', class: 'listbtn', onclick: () => go(s.v, n.id) },
         `${v.label}${s.gloss ? ': ' + s.gloss : ''}`, privacyBadge(v)));
     })));
-    if (gone) kids.push(el('p', { class: 'note', text: `${gone} private step${gone > 1 ? 's' : ''} hidden while "Quoting in a group?" is on.` }));
+    if (cut) kids.push(el('p', { class: 'note', text: `${cut} private step${cut > 1 ? 's' : ''} hidden while "Quoting in a group?" is on.` }));
   }
   const src = sourceLink(n);
   if (src) kids.push(el('p', {}, el('a', { class: 'srclink', href: src[0], rel: 'noopener', text: src[1] })));
@@ -470,7 +483,8 @@ function renderDetail(n, shown, total, via) {
         const via2 = x.e.type === 'step' && n.type === 'verse' ? m.id : '';
         return el('li', {}, listButton(Object.assign({}, x, { via: via2 }), m)); })));
   }
-  if (total > shown.length) kids.push(el('p', {}, el('button', { type: 'button', class: 'listbtn', onclick: () => { showAll = true; show(current, params().via); }, text: `Show all ${total} links (showing ${shown.length})` })));
+  if (gone && shown.length) kids.push(el('p', { class: 'note', text: `${gone} link${gone > 1 ? 's' : ''} to private lines hidden while "Quoting in a group?" is on.` }));
+  if (total > shown.length) kids.push(el('p', {}, el('button', { type: 'button', class: 'listbtn', onclick: () => { showAll = true; show(current, params().via, true); }, text: `Show all ${total} links (showing ${shown.length})` })));
   $('detail').replaceChildren(...kids.filter(Boolean));
 }
 
@@ -524,7 +538,7 @@ function drawGraph(center, shown) {
     g.setAttribute('class', 'node');
     const title = document.createElementNS(NS, 'title'); title.textContent = n.label;
     const hit = document.createElementNS(NS, 'circle');
-    hit.setAttribute('cx', x); hit.setAttribute('cy', y); hit.setAttribute('r', Math.max(22, 22 / sc)); hit.setAttribute('fill', 'transparent');
+    hit.setAttribute('cx', x); hit.setAttribute('cy', y); hit.setAttribute('r', 22); hit.setAttribute('fill', 'transparent'); // a 44px tap area; the map is drawn at 1:1
     const c = document.createElementNS(NS, 'circle');
     c.setAttribute('class', 'mark'); c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', level === 0 ? 15 : level === 1 ? 9 : 6);
     if (isPrivate(n)) { c.setAttribute('fill', 'var(--color-surface)'); c.setAttribute('stroke', `var(--color-type-${n.type})`); c.setAttribute('stroke-width', '2.5'); }
@@ -549,7 +563,14 @@ function drawGraph(center, shown) {
 // Labels are laid out on rings; when two still collide, the less important one (outer ring first) moves
 // down a line, up to three times, and is dropped if it still collides. Its dot and tooltip stay.
 function declutter(svg) {
+  const W = svg.viewBox.baseVal.width;
   const texts = [...svg.querySelectorAll('.node text')];
+  for (const t of texts) { // first pull every label inside the frame (large text sizes), shortening one wider than it
+    let bb = t.getBBox();
+    while (bb.width > W - 8 && t.textContent.length > 4) { t.textContent = t.textContent.slice(0, -2).replace(/…?$/, '…'); bb = t.getBBox(); }
+    const dx = bb.x < 4 ? 4 - bb.x : bb.x + bb.width > W - 4 ? W - 4 - bb.x - bb.width : 0;
+    if (dx) t.setAttribute('x', parseFloat(t.getAttribute('x')) + dx);
+  }
   const rank = (t) => (t.closest('.node').querySelector('.mark').getAttribute('r') | 0);
   texts.sort((a, b) => rank(b) - rank(a)); // center first, then first ring, then outer ring
   const kept = [];
@@ -569,28 +590,31 @@ function normalize(s) {
   return s.toLowerCase().replace(/bhagavad\s*gita|bhagavadgita|\bbg\b/g, 'gita').replace(/[,;:()"'’]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 function runSearch(raw) {
-  lastQuery = raw || '';
+  lastSearch = { q: raw || '', safe: safeOnly() };
   const out = $('results'), st = $('search-status');
   const q = normalize(raw || '');
   if (!q) { out.replaceChildren(); st.textContent = raw === null ? 'Type a word, a Sanskrit term or a reference.' : ''; return; }
-  const all = G.hay.filter(([n, h]) => n.type !== 'text' && h.includes(q) && !hidden(n)).map(([n]) => n);
+  const match = G.hay.filter(([n, h]) => n.type !== 'text' && h.includes(q)).map(([n]) => n);
+  const all = match.filter((n) => !hidden(n));
+  const cut = match.length - all.length;
+  const hid = cut ? ` ${cut} private line${cut > 1 ? 's' : ''} hidden while "Quoting in a group?" is on.` : '';
   const rank = (n) => { const l = normalize(n.label); return (l === q ? 0 : l.startsWith(q) ? 1 : 2) * 10 + (n.group_ok || n.verified || n.type === 'situation' || n.type === 'concept' ? 0 : 1); };
   all.sort((a, b) => rank(a) - rank(b));
   const hits = all.slice(0, 30);
   const said = raw.trim();
-  if (!hits.length) { out.replaceChildren(); st.textContent = `Nothing matches "${said}". Try an English word, a Devanagari word, an idea such as karma, or a reference such as Gita 2.47.`; return; }
-  st.textContent = all.length > hits.length ? `Showing ${hits.length} of ${all.length} results for "${said}". Add a word to narrow it.` : `${hits.length} result${hits.length > 1 ? 's' : ''} for "${said}".`;
+  if (!hits.length) { out.replaceChildren(); st.textContent = cut ? `Every match for "${said}" is private.${hid}` : `Nothing matches "${said}". Try an English word, a Devanagari word, an idea such as karma, or a reference such as Gita 2.47.`; return; }
+  st.textContent = (all.length > hits.length ? `Showing ${hits.length} of ${all.length} results for "${said}". Add a word to narrow it.` : `${hits.length} result${hits.length > 1 ? 's' : ''} for "${said}".`) + hid;
   out.replaceChildren(...hits.map((n) => el('li', {}, listButton(null, n))));
 }
 $('search').addEventListener('submit', (ev) => {
   ev.preventDefault();
   const raw = $('q').value;
-  if (!raw.trim()) { runSearch(null); return; }
-  const p = params(); setHash({ id: p.id, via: p.via, safe: p.safe, q: raw.trim() });
+  const p = params();
+  if (!raw.trim()) { runSearch(null); if (p.q) setHash({ id: p.id, via: p.via, safe: p.safe }); return; }
+  setHash({ id: p.id, via: p.via, safe: p.safe, q: raw.trim() });
 });
 $('safeonly').addEventListener('change', () => {
   const p = params();
-  lastQuery = null; // re-run the search under the new filter
   setHash({ id: p.id, via: p.via, safe: safeOnly() ? '1' : '', q: p.q });
   $('announce').textContent = safeOnly() ? 'Showing only lines safe to quote in a group.' : 'Showing all lines, private ones included.';
 });

@@ -16,7 +16,7 @@ docs/concepts/tags.tsv rows whose verdict is "accepted".
 Usage: python3 tools/build_graph.py           write docs/graph.json and docs/README.md
        python3 tools/build_graph.py --check   exit 1 if either file is out of date
 """
-import difflib, glob, json, os, random, re, sys, importlib.util
+import difflib, glob, hashlib, json, os, random, re, sys, importlib.util
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _spec = importlib.util.spec_from_file_location('check_index', os.path.join(ROOT, 'tools', 'check_index.py'))
@@ -37,9 +37,12 @@ NEAR = 0.6           # 4-gram Jaccard threshold: every pair at 0.6 or above was 
                      # 2026-11-15, and no random pair reached 0.5
 CONTROL_PAIRS = 200000
 ERRORS = []
-# Verses flagged for these reasons get no concept edge (Rajesh Namase, 2026-11-15: life guidance is the main
-# aim; such lines must never be offered as guidance under an idea). Devotional flags are not excluded.
-NO_TAGS = re.compile(r'caste|varna|class duties|by class|misogyn|women|sexual|demonic|insult to a group|belittled', re.I)
+# A flagged verse gets idea edges only when its whole flag is one of these reasons, which concern who may
+# hear the line (a mixed group, a named person), not what it says (Rajesh Namase, 2026-11-15: life guidance is the main aim).
+# Every other flag (caste, gender, birth, threats, insults, accusations, and Check lines barring Index A)
+# keeps the verse out of the ideas, so such lines are never offered as guidance.
+KEEP_TAGS = re.compile(r'religion-specific\.|devotional[^;]*|private counsel only(?:\.|: aimed at [^;]*'
+                       r'|\s*\((?:aimed at|in a dispute)[^;)]*\)\.?)', re.I)
 
 
 def rel(p):
@@ -151,7 +154,16 @@ def resolve_key(by_text, nodes, group, key, quote=None, where=''):
     if not cands:
         fail(f'{where}: {key} has no verse block'); return []
     if quote is None:
-        return cands[:1] if key in table else cands
+        if key in table or len(cands) == 1:
+            return cands[:1]
+        head, verse = key.rsplit('.', 1)
+        def first_half(k):  # does block k hold the verse's opening half? ('8.49.50ab', '5.93.47cd+48ab')
+            return k.startswith(head + '.') and any(re.fullmatch(re.escape(verse) + r'(?:a[a-z]*)?', part)
+                                                    for part in k[len(head) + 1:].split('+'))
+        starts = [v for k, v in sorted(table.items()) if k != key and CI.covers(k, key) and first_half(k)]
+        if len(starts) == 1:
+            return starts  # the block holding the verse's first half: 8.49.50ab, not 8.49.49cd+50cd
+        fail(f'{where}: {key} is split across blocks {[nodes[v]["label"] for v in cands]}; cite the block (e.g. {key}ab)'); return []
     score = {v: holds(nodes, v, quote) for v in cands}
     best = max(score.values())
     if best == 0:
@@ -249,8 +261,8 @@ def saying_ids(cell, sayings, where):
         hit = [sid for line, sid in sayings.get(f, []) if m.group(1) in line]
         if hit and hit[0] not in out:
             out.append(hit[0])
-        elif not hit and not out and not after:
-            fail(f'{where}: saying not found in {f}: {m.group(1)[:50]}')
+    if not out and CI.QUOTE.search(cell):
+        fail(f'{where}: no quoted saying in this cell occurs in its linked file')
     return out
 
 
@@ -337,7 +349,7 @@ def build_map(nodes, edges, by_text, sayings):
             if not text or len(found) != len(re.findall(r'\(\d', row[1])):
                 fail(f'MAP.md:{n}: arc has a step reference the builder cannot read (expected "(k.s.v)" or "(k.s.v, private)")')
             for gloss, ref in found:
-                for vid in resolve(by_text, nodes, text, ref, None, f'MAP.md:{n}')[:1]:
+                for vid in resolve(by_text, nodes, text, ref, None, f'MAP.md:{n}'):
                     steps.append({'v': vid, 'gloss': gloss.strip(' ,')})
             if aid in nodes:
                 fail(f'MAP.md:{n}: two entries share the id {aid}')
@@ -464,7 +476,9 @@ def build_concepts(nodes, edges, by_text):
                              'src': f'docs/concepts/vocabulary.tsv:{n}'}
     accepted = skipped = 0
     review = os.path.join(ROOT, 'docs', 'concepts', 'review.json')
-    audited = os.path.exists(review) and json.load(open(review, encoding='utf-8')).get('audit', {}).get('passed') is True
+    audit = json.load(open(review, encoding='utf-8')).get('audit', {}) if os.path.exists(review) else {}
+    sha = hashlib.sha256(open(tags, 'rb').read()).hexdigest() if os.path.exists(tags) else ''
+    audited = audit.get('passed') is True and audit.get('tags_sha256') == sha  # an edit after the audit closes the gate
     if os.path.exists(tags) and audited:  # no tag ships until an independent audit has passed
         for n, line in enumerate(open(tags, encoding='utf-8'), 1):
             if n == 1 or not line.strip():
@@ -475,12 +489,13 @@ def build_concepts(nodes, edges, by_text):
             vid, cid = f[0], f'k:{f[1]}'
             if vid not in nodes or cid not in nodes:
                 fail(f'docs/concepts/tags.tsv:{n}: unknown verse or concept: {f[0]} {f[1]}'); continue
-            if NO_TAGS.search(nodes[vid].get('why', '')):
-                skipped += 1; continue  # never surface caste, gender or group-insult lines under a life idea
+            v = nodes[vid]
+            if v['flag'] and not KEEP_TAGS.fullmatch(v.get('why', '').strip()):
+                skipped += 1; continue  # never offer a line flagged for caste, gender, threats or insult as guidance
             edges.append({'s': vid, 't': cid, 'type': 'teaches', 'basis': 'reviewed', 'src': f'docs/concepts/tags.tsv:{n}'})
             accepted += 1
     return {'concepts': sum(1 for v in nodes.values() if v['type'] == 'concept'), 'accepted_tags': accepted,
-            'skipped_flagged': skipped, 'skip_rule': NO_TAGS.pattern}
+            'skipped_flagged': skipped, 'keep_flag_rule': KEEP_TAGS.pattern}
 
 
 # ---------------------------------------------------------------- output
@@ -503,7 +518,7 @@ def build():
     seen_e, uniq = set(), []
     for e in edges:
         k = (e['s'], e['t'], e['type'], e.get('src', ''), e.get('order', 0))
-        if e and k not in seen_e:
+        if k not in seen_e:
             seen_e.add(k); uniq.append(e)
     edges = uniq
     edges.sort(key=lambda e: (e['type'], e['s'], e['t'], e.get('src', ''), e.get('order', 0)))

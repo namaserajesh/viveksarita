@@ -11,9 +11,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   mistakes, success), built from the texts' Index A and B lines; the group themes follow.
 
 ### Added
-- Ideas: 51 Sanskrit ideas (`docs/concepts/vocabulary.tsv`) tagged on verses by a propose, attack and
-  adjudicate review (`tools/concept_review.py`, `docs/concepts/README.md`), with planted decoys and an
-  independent audit of a random sample; only accepted tags reach the graph.
+- Ideas: 55 Sanskrit ideas (`docs/concepts/vocabulary.tsv`), including fear, grief, the restless mind and
+  one's own path, tagged on verses by a propose, attack and adjudicate review (`tools/concept_review.py`,
+  `docs/concepts/README.md`), with planted decoys and an independent audit per pass; 2,169 tags reach the
+  graph. Lines flagged for caste, gender, birth, threats or insults never get an idea.
 - A graph of the library: `tools/build_graph.py` reads MAP.md, the verse files, the indexes and the
   sayings and writes `docs/graph.json` (every edge labeled text, derived, editorial or reviewed) and
   `docs/README.md` (Mermaid diagrams of feelings, chains, arcs and repeated lines). Repeated Sanskrit

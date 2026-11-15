@@ -11,9 +11,15 @@ Rajesh Namase, 2026-11-15: "Phase 1 + Phase 2"):
                them, and writes one file per chunk for a separate attacker agent, which never sees
                which rows are decoys. The key stays outside the repo.
 4. adjudicate  applies a fixed rule. A tag is accepted only if the attacker accepted it, its
-               evidence word occurs in the verse, the idea is in the vocabulary, and the chunk's
-               attacker accepted no more than DECOY_LIMIT of the decoys (otherwise every tag in
-               the chunk is withheld). Writes docs/concepts/tags.tsv and docs/concepts/review.json.
+               evidence word (3 or more letters) occurs in the verse, the idea is in the vocabulary,
+               and the chunk's attacker gave a verdict on every row and accepted no more than
+               DECOY_LIMIT of the decoys (a chunk with no decoys, missing verdicts or a higher rate is
+               withheld). A stricter recheck round (verdicts/<chunk>.recheck.tsv) must pass the same
+               control, and a tag then needs both rounds' accept. A sampled tag any audit judged wrong is
+               refused. Writes docs/concepts/tags.tsv and docs/concepts/review.json.
+5. audit       scores an independent auditor's judgments of a random sample (with hard decoys) and
+               records the result, with the SHA-256 of tags.tsv, in review.json; build_graph.py ships
+               tags only while that audit passed and the file is unchanged.
 
 No step lets a model write a tag straight into the graph; build_graph.py reads only accepted rows.
 
@@ -22,7 +28,7 @@ Usage: concept_review.py prepare <workdir>
        concept_review.py adjudicate <workdir>
        concept_review.py audit <workdir>       score the independent audit and record it
 """
-import csv, json, os, re, sys
+import csv, glob, hashlib, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOCAB = os.path.join(ROOT, 'docs', 'concepts', 'vocabulary.tsv')
@@ -34,7 +40,11 @@ CHUNKS = [  # (name, text, first ref, last ref) by file order; None means the wh
     ('gita', 'Gita', None, None), ('uddhava-1', 'Uddhava', None, '11.17'), ('uddhava-2', 'Uddhava', '11.18', None),
     ('chanakya-vedic', 'Chanakya', None, None), ('vidura', 'Vidura', None, None),
     ('krishna', 'Krishna Niti', None, None), ('ramayana', 'Ramayana', None, None),
+    ('supplement', None, None, None),  # cross-text pass for ideas added later; its verses are listed in in/supplement.tsv
 ]
+HARD_DECOYS = ('supplement',)  # chunks whose decoys reuse a proposer's real evidence word (the 2026-11-15 main run used a random word)
+SUPPLEMENT_IDEAS = ('bhaya', 'shoka', 'manas', 'svadharma')  # added 2026-11-15 for life guidance
+SUPPLEMENT_HINT = re.compile(r'fear|afraid|dread|terr|grie|sorrow|mourn|lament|weep|tears|mind|thought|restless|own duty|own path|own nature|one.s own', re.I)
 
 
 def norm(s):
@@ -60,7 +70,7 @@ def chunk_of(v):
     for name, text, lo, hi in CHUNKS:
         if name == 'chanakya-vedic' and v['text'] == 'Vedic':
             return name
-        if v['text'] != text:
+        if text is None or v['text'] != text:
             continue
         c = chapter_of(v['ref'])
         if lo and (not c or c < chapter_of(lo)):
@@ -98,6 +108,14 @@ def prepare(work):
             for v in vs:
                 f.write(f"{v['id']}\t{v['sa'].replace(chr(10), ' / ')}\t{v['en']}\n")
         print(f'{name}: {len(vs)} verses')
+    V = vocab()
+    sup = [v for v in sorted(verses(), key=lambda v: (v['file'], v['line']))
+           if SUPPLEMENT_HINT.search(v['en']) or any(s in norm(v['sa']) for c in SUPPLEMENT_IDEAS for s in V[c]['stems'])]
+    with open(os.path.join(work, 'in', 'supplement.tsv'), 'w', encoding='utf-8') as f:
+        f.write('verse_id\tsanskrit\tour_meaning\n')
+        for v in sup:
+            f.write(f"{v['id']}\t{v['sa'].replace(chr(10), ' / ')}\t{v['en']}\n")
+    print(f'supplement: {len(sup)} candidate verses for {", ".join(SUPPLEMENT_IDEAS)}')
 
 
 def attack(work, only=()):
@@ -113,18 +131,21 @@ def attack(work, only=()):
         rows = [('p', r[0], r[1], r[2]) for r in props]
         proposed = {(r[0], r[1]) for r in props}
         ids = sorted({r[0] for r in props if r[0] in text})
-        ids_all = sorted(v['id'] for v in text.values() if chunk_of(v) == name)
+        ids_all = sorted(r[0] for r in read_tsv(os.path.join(work, 'in', f'{name}.tsv'))[1:])
         want = max(5, round(len(props) * DECOY_SHARE))
         tries = 0
         while sum(1 for r in rows if r[0] == 'd') < want and tries < want * 50:
             tries += 1
             vid = ids_all[next(R) % len(ids_all)]
-            cid = sorted(V)[next(R) % len(V)]
+            pool = sorted(SUPPLEMENT_IDEAS) if name == 'supplement' else sorted(V)  # decoys use the same ideas as the real rows
+            cid = pool[next(R) % len(pool)]
             body = norm(text[vid]['sa'])
             # a decoy is an idea nobody proposed for the verse whose keywords are absent from it
             if (vid, cid) in proposed or any(s in body for s in V[cid]['stems']):
                 continue
             words = [w for w in re.split(r'[\s/।॥]+', text[vid]['sa']) if len(norm(w)) >= 3]
+            if name in HARD_DECOYS:  # a real carrying word from a proposal on this verse, paired with the wrong idea
+                words = [r[2] for r in props if r[0] == vid] or []
             if not words:
                 continue
             rows.append(('d', vid, cid, words[next(R) % len(words)]))
@@ -139,33 +160,62 @@ def attack(work, only=()):
         print(f'{name}: {len(props)} proposals, {sum(1 for r in rows if r[0] == "d")} decoys')
 
 
+def audit_refusals(work):
+    """Sampled tags an independent audit judged wrong: (verse, idea) -> reason. A known error is refused
+    even though the audit that found it is then no longer an estimate for the remaining tags."""
+    out = {}
+    for k in sorted(glob.glob(os.path.join(work, 'key', 'audit*-key.tsv'))):
+        name = os.path.basename(k)[:-len('-key.tsv')]
+        rows = {r[0]: (r[1], r[2]) for r in read_tsv(os.path.join(work, name, 'audit.tsv'))[1:]}
+        jud = {r[0]: r for r in read_tsv(os.path.join(work, name, 'judgments.tsv'))[1:]}
+        for r in read_tsv(k)[1:]:
+            if r[1] == 's' and r[0] in jud and jud[r[0]][1] == 'wrong':
+                out[rows[r[0]]] = f'judged wrong by {name}: ' + (jud[r[0]][2] if len(jud[r[0]]) > 2 else '')
+    return out
+
+
 def adjudicate(work):
     V = vocab(); text = {v['id']: v for v in verses()}
     out, report = [], {'decoy_limit': DECOY_LIMIT, 'chunks': {}}
+    refuse = audit_refusals(work)
     for name, *_ in CHUNKS:
         props = [r for r in read_tsv(os.path.join(work, 'proposed', f'{name}.tsv'))[1:] if len(r) >= 3]
         att = read_tsv(os.path.join(work, 'attack', f'{name}.tsv'))[1:]
         key = dict((r[0], r[1]) for r in read_tsv(os.path.join(work, 'key', f'{name}.tsv'))[1:])
-        verdict = {r[0]: (r[1].strip().lower(), r[2] if len(r) > 2 else '') for r in read_tsv(os.path.join(work, 'verdicts', f'{name}.tsv'))[1:] if len(r) >= 2}
         if not props:
             continue
         decoys = [r[0] for r in att if key.get(r[0]) == 'd']
-        missing = [r[0] for r in att if r[0] not in verdict]
-        fooled = sum(1 for d in decoys if verdict.get(d, ('',))[0] == 'accept')
-        rate = fooled / len(decoys) if decoys else 1.0
-        passed = not missing and rate <= DECOY_LIMIT
+        # Every attack round on the chunk (the first, then any stricter recheck) must pass its own decoy
+        # control, and a tag ships only if every round accepted it.
+        rounds = {}
+        for rname in ('', '.recheck'):
+            path = os.path.join(work, 'verdicts', f'{name}{rname}.tsv')
+            if rname and not os.path.exists(path):
+                continue
+            verdict = {r[0]: (r[1].strip().lower(), r[2] if len(r) > 2 else '') for r in read_tsv(path)[1:] if len(r) >= 2}
+            missing = [r[0] for r in att if r[0] not in verdict]
+            fooled = sum(1 for d in decoys if verdict.get(d, ('',))[0] == 'accept')
+            rate = fooled / len(decoys) if decoys else 1.0
+            rounds[rname or 'first'] = (verdict, missing, fooled, rate, not missing and rate <= DECOY_LIMIT)
+        passed = all(r[4] for r in rounds.values())
+        missing = [m for r in rounds.values() for m in r[1]]
+        fooled = max(r[2] for r in rounds.values()); rate = max(r[3] for r in rounds.values())
         by_pair = {(r[1], r[2]): r[0] for r in att if key.get(r[0]) == 'p'}
         counts = {'accepted': 0, 'refused': 0, 'withheld': 0}
         for r in props:
             vid, cid, ev, why = r[0], r[1], r[2], (r[3] if len(r) > 3 else '')
             row = by_pair.get((vid, cid))
-            v_ok, v_why = verdict.get(row, ('', 'no verdict'))
+            seen = [r[0].get(row, ('', 'no verdict')) for r in rounds.values()]
+            v_ok = 'accept' if all(v[0] == 'accept' for v in seen) else 'reject'
+            v_why = next((v[1] for v in reversed(seen) if v[0] != 'accept'), seen[-1][1])
             if vid not in text or cid not in V:
                 res, reason = 'refused', 'unknown verse or idea'
-            elif not norm(ev) or norm(ev) not in norm(text[vid]['sa']):
+            elif len(norm(ev)) < 3 or norm(ev) not in norm(text[vid]['sa']):
                 res, reason = 'refused', 'evidence word not in the verse'
             elif not passed:
                 res, reason = 'withheld', f'attacker failed the decoy control ({fooled}/{len(decoys)})' if not missing else 'attacker left rows without a verdict'
+            elif (vid, cid) in refuse:
+                res, reason = 'refused', refuse[(vid, cid)]
             elif v_ok == 'accept':
                 res, reason = 'accepted', v_why
             else:
@@ -173,7 +223,9 @@ def adjudicate(work):
             counts[res] += 1
             out.append((vid, cid, ev, res, why, reason))
         report['chunks'][name] = {'proposals': len(props), 'decoys': len(decoys), 'decoys_accepted': fooled,
-                                  'decoy_rate': round(rate, 3), 'passed': passed, 'missing_verdicts': len(missing), **counts}
+                                  'decoy_rate': round(rate, 3), 'passed': passed, 'missing_verdicts': len(missing),
+                                  'rounds': {k: {'decoys_accepted': r[2], 'missing_verdicts': len(r[1]), 'passed': r[4]} for k, r in rounds.items()},
+                                  **counts}
     # Keyword baseline (VedAnvaya's "dumb baseline"): ideas whose stems occur in the verse.
     base = {(vid, cid) for vid, v in text.items() for cid, c in V.items() if any(s in norm(v['sa']) for s in c['stems'])}
     acc = {(r[0], r[1]) for r in out if r[3] == 'accepted'}
@@ -189,25 +241,47 @@ def adjudicate(work):
     print(json.dumps(report, ensure_ascii=False, indent=1))
 
 
+AUDITS = ('audit', 'audit-supplement-2')  # one sample per tagging pass; every one must pass
+SUPERSEDED = {  # failed audits stay on record in review.json, with what was done about them
+    'audit-supplement': 'below the threshold (fear tags were often an aside); the supplement was re-attacked under a '
+                        'stricter brief, the rows judged wrong were refused, and a fresh sample was audited',
+}
+
+
 def audit(work):
-    """Score an independent audit (audit/judgments.tsv against audit/key.tsv: s = a sampled accepted tag,
-    d = a hard decoy keeping a real word of the verse with a far idea) and record it in review.json."""
-    key = dict((r[0], r[1]) for r in read_tsv(os.path.join(work, 'audit', 'key.tsv'))[1:])
-    jud = dict((r[0], r[1]) for r in read_tsv(os.path.join(work, 'audit', 'judgments.tsv'))[1:])
-    s = [k for k, v in key.items() if v == 's']; d = [k for k, v in key.items() if v == 'd']
-    ok = sum(jud.get(k) == 'correct' for k in s); caught = sum(jud.get(k) == 'wrong' for k in d)
-    p = ok / len(s); se = (p * (1 - p) / len(s)) ** 0.5
+    """Score each independent audit: <work>/<name>/audit.tsv holds the rows shown to the auditor,
+    <name>/judgments.tsv its verdicts, and key/<name>-key.tsv (kept out of the auditor's folder) marks
+    each row s = a sampled accepted tag or d = a hard decoy (a real word of the verse with a far idea).
+    Records every result and the SHA-256 of tags.tsv in review.json; passes only if each sample reaches
+    AUDIT_MIN, catches every decoy, and every sampled tag is still accepted in tags.tsv."""
+    tags_path = os.path.join(ROOT, 'docs', 'concepts', 'tags.tsv')
+    live = {(r[0], r[1]) for r in read_tsv(tags_path)[1:] if len(r) > 3 and r[3] == 'accepted'}
+    samples = {}
+    for name in AUDITS + tuple(SUPERSEDED):
+        rows = {r[0]: (r[1], r[2]) for r in read_tsv(os.path.join(work, name, 'audit.tsv'))[1:]}
+        key = dict((r[0], r[1]) for r in read_tsv(os.path.join(work, 'key', f'{name}-key.tsv'))[1:])
+        jud = dict((r[0], r[1]) for r in read_tsv(os.path.join(work, name, 'judgments.tsv'))[1:])
+        s = [k for k, v in key.items() if v == 's']; d = [k for k, v in key.items() if v == 'd']
+        stale = [k for k in s if jud.get(k) == 'correct' and rows[k] not in live]  # wrong ones are refused on purpose
+        ok = sum(jud.get(k) == 'correct' for k in s); caught = sum(jud.get(k) == 'wrong' for k in d)
+        p = ok / len(s); se = (p * (1 - p) / len(s)) ** 0.5
+        samples[name] = {'sample_size': len(s), 'sample_correct': ok, 'precision': round(p, 3),
+                         'ci95': [round(p - 1.96 * se, 3), round(p + 1.96 * se, 3)], 'hard_decoys': len(d),
+                         'hard_decoys_caught': caught, 'unjudged': sum(k not in jud for k in key), 'stale': len(stale),
+                         'passed': p >= AUDIT_MIN and caught == len(d) and not stale and all(k in jud for k in key)}
     path = os.path.join(ROOT, 'docs', 'concepts', 'review.json')
     report = json.load(open(path, encoding='utf-8'))
-    report['audit'] = {'sample_size': len(s), 'sample_correct': ok, 'precision': round(p, 3),
-                       'ci95': [round(p - 1.96 * se, 3), round(p + 1.96 * se, 3)], 'hard_decoys': len(d),
-                       'hard_decoys_caught': caught, 'threshold': AUDIT_MIN, 'passed': p >= AUDIT_MIN and caught == len(d)}
+    report['audit'] = {'tags_sha256': hashlib.sha256(open(tags_path, 'rb').read()).hexdigest(), 'threshold': AUDIT_MIN,
+                       'samples': {k: v for k, v in samples.items() if k in AUDITS},
+                       'superseded': {k: dict(samples[k], action=SUPERSEDED[k]) for k in SUPERSEDED},
+                       'passed': all(samples[k]['passed'] for k in AUDITS)}
     json.dump(report, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
-    print(json.dumps(report['audit']))
-
+    print(json.dumps(report['audit'], indent=1))
 
 if __name__ == '__main__':
-    cmd, work = sys.argv[1], os.path.abspath(sys.argv[2])
+    cmd, work = sys.argv[1], os.path.realpath(sys.argv[2])
+    if work == ROOT or work.startswith(ROOT + os.sep):
+        sys.exit('the work directory holds the decoy key: keep it outside the repository')
     if cmd == 'attack':
         attack(work, tuple(sys.argv[3:]))
     else:
