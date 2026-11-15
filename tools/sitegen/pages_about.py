@@ -1,0 +1,162 @@
+"""About the guide, how lines are checked, sources, privacy; the search page; the missing page."""
+from html import escape as E
+
+from . import chapters, charts, texts, urls
+from . import components as C
+from .layout import page
+
+REPO = 'https://github.com/namaserajesh/wisdom-library'
+# What each status means, in the words of scriptures/README.md, shortened.
+MEANS = [
+    ('print-checked', 'Agrees with a scanned printed edition, read twice independently with matching results.'),
+    ('witness-checked', 'Compared with at least one independent witness (another edition, a critical edition’s main text, a second e-text) and agrees, '
+                        'apart from spelling conventions, sandhi, line breaks, a slip corrected and logged, or a recorded variant.'),
+    ('single-source', 'Compared with no independent witness, or only with a critical edition’s apparatus (passages a critical edition leaves out of its main text).'),
+    ('doubtful', 'An open question about the wording: a witness differs and it is not settled which side is right, or the meter flags the line and no source explains it.'),
+]
+
+
+def prose(*paragraphs):
+    return ''.join(f'<p class="prose">{p}</p>' for p in paragraphs)
+
+
+def about(site):
+    lib = site.lib
+    path, depth = 'about/', 1
+    n = lib.meta['nodes']
+    cover = C.cover(site, depth, [(path, 'About')], 'About',
+                    f'Wisdom Library is a life guide built from {n["verse"]:,} verses in {n["text"]} Sanskrit texts. '
+                    'You say what weighs on you; it brings back lines that have answered that for a very long time.')
+    what = C.band('What it is', prose(
+        f'Every verse here is given in Sanskrit as its source has it, with one plain English sentence of our own. {n["situation"]} situations people '
+        f'actually face are mapped to the lines that answer them, and {n["concept"]} topics tie the texts to each other.',
+        f'There are three ways in. {site.link(depth, "", "Ask")} in your own words. Browse by {site.link(depth, "life/", "area of life")}, '
+        f'by {site.link(depth, "scriptures/", "text")} or by {site.link(depth, "topics/", "topic")}. Or {site.link(depth, "search/", "search")} for a word or a verse number.'),
+        ident='what')
+    limits = C.band('What it is not', prose(
+        'It is not a religious authority and it does not tell you what to believe. The texts are old and speak in the voice of their age; '
+        f'verses that rank people by birth, speak of women as property or threaten harm are kept in their chapters, {site.link(depth, "life/quoting-a-line/", "marked")}, '
+        'and never offered as an answer.',
+        'It is not a counselor or a doctor. If you are in crisis, call <a href="tel:14416">Tele-MANAS 14416</a> (free, 24 hours, India) or '
+        '<a href="tel:112">112</a> in an emergency.',
+        'No AI writes the answers. A question is matched in your browser to lines chosen and checked by hand.'),
+        ident='limits', cls='band-raised')
+    made = C.band('How it is made', prose(
+        f'The texts, the meanings, the map of situations and the code that builds this site are open: <a href="{REPO}">{REPO.split("//")[1]}</a>. '
+        'Texts, meanings and documentation are under CC BY-SA 4.0; the code is under the MIT license. Most Sanskrit base texts come from Sanskrit Wikisource '
+        f'under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
+        f'Version {E(lib.meta["library_version"])}.'), ident='made')
+    nxt = C.where_next(site, depth, [
+        ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means, with the counts'),
+        ('about/sources/', 'Sources', 'The editions behind each text'),
+        ('about/privacy/', 'Privacy', 'What this site keeps, and where')])
+    return page(site, path=path, title='About the Wisdom Library | Wisdom Library',
+                description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in seven Sanskrit texts, how it is made, and what it is not.',
+                body=cover + what + limits + made + nxt, styles=('cover', 'shelf'))
+
+
+def checked(site):
+    lib = site.lib
+    path, depth = 'about/how-lines-are-checked/', 2
+    used = {v['status'] for v in lib.verses}
+    items = ''.join(f'<div><dt>{E(C.STATUS[key])}</dt><dd>{E(text)}</dd></div>' for key, text in MEANS if key in used)
+    cover = C.cover(site, depth, [('about/', 'About'), (path, 'How lines are checked')], 'How lines are checked',
+                    'Every verse carries one status that says how far its Sanskrit was checked. It is shown wherever the verse appears.')
+    what = C.band('What each status means', f'<dl class="marks">{items}</dl>' + prose(
+        'Where two statuses could apply, a verse takes the lower one. A line marked good to share must be checked against a second source.'), ident='means')
+    bars = C.band('The count, text by text', charts.status_bars(site, depth, [t['id'] for t in texts.TEXTS]), ident='count', cls='band-raised')
+    rest = C.band('The rest of the record', prose(
+        'The English meanings are our own, one plain sentence per verse, written from the Sanskrit and read against public-domain translations.',
+        'A topic is attached to a verse only after a review in which one pass proposes it, a second argues against it and a third decides. Only accepted tags appear.',
+        'Two verses are shown as the same line when their Sanskrit matches letter group by letter group above a fixed threshold; a control run on shuffled pairs found none at that level.',
+        f'Each verse’s own check note is in its chapter, under the status. The editions are listed under {site.link(depth, "about/sources/", "Sources")}.'), ident='rest')
+    nxt = C.where_next(site, depth, [
+        ('about/sources/', 'Sources', 'The editions behind each text'),
+        ('life/quoting-a-line/', 'Quoting a line to others', 'How lines are marked for sharing'),
+        ('scriptures/', 'Scriptures', 'The seven texts')])
+    return page(site, path=path, title='How lines are checked | Wisdom Library',
+                description='What each check status in the Wisdom Library means, how many verses of each text carry it, and how meanings, topics and shared lines are established.',
+                body=cover + what + bars + rest + nxt, styles=('cover', 'life', 'shelf', 'charts'))
+
+
+def sources(site):
+    lib = site.lib
+    path, depth = 'about/sources/', 2
+    cover = C.cover(site, depth, [('about/', 'About'), (path, 'Sources')], 'Sources',
+                    'Where each text’s Sanskrit comes from, what it was compared with, and how its verses are numbered. '
+                    'These are the notes each text’s first file carries; every chapter has its own.')
+    bands = []
+    for i, t in enumerate(texts.TEXTS):
+        first = chapters.files(lib, t['id'])[0]
+        notes = [p for p in chapters.data(lib)[first]['intro'] if not p.startswith('**Context.**')]
+        name = lib.nodes['t:' + t['id']]['label']
+        body = prose(E(t['numbering']), *[C.inline(p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
+        bands.append(C.band(E(name), body, ident=f'src-{t["pig"]}', cls='band-raised' if i % 2 else ''))
+    licence = C.band('License', prose(
+        f'Texts, meanings and documentation: CC BY-SA 4.0. Code: MIT. The full credits and terms for each source are in the repository: '
+        f'<a href="{REPO}">{REPO.split("//")[1]}</a>.'), ident='license')
+    nxt = C.where_next(site, depth, [
+        ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
+        ('scriptures/', 'Scriptures', 'The seven texts'),
+        ('about/', 'About', 'What this guide is')])
+    return page(site, path=path, title='Sources and editions | Wisdom Library',
+                description='The editions behind each text of the Wisdom Library: where the Sanskrit comes from, what it was checked against, and how verses are numbered.',
+                body=cover + ''.join(bands) + licence + nxt, styles=('cover', 'shelf', 'charts'))
+
+
+def privacy(site):
+    path, depth = 'about/privacy/', 2
+    cover = C.cover(site, depth, [('about/', 'About'), (path, 'Privacy')], 'Privacy',
+                    'What you type here stays in your browser. This page lists everything the site keeps, and where.')
+    body = C.band('What the site keeps', (
+        '<dl class="marks">'
+        '<div><dt>Your question</dt><dd>It is matched to verses inside your browser. It is kept in the part of the address after the # sign, '
+        'which browsers do not send to any server, so a page with an answer can be bookmarked. Only the last question is kept.</dd></div>'
+        '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
+        '<div><dt>Theme and reading choices</dt><dd>Light or dark, and whether the reader shows Sanskrit, English or both, are remembered on this device only.</dd></div>'
+        '<div><dt>Accounts, cookies, analytics</dt><dd>None. There is nothing to sign in to, no cookie is set and no visit is counted.</dd></div>'
+        '<div><dt>Fonts</dt><dd>The two typefaces are loaded from Google Fonts for now, so Google’s server sees a request for the font files. '
+        'They will be served from this site instead.</dd></div></dl>'), ident='keeps')
+    nxt = C.where_next(site, depth, [
+        ('about/', 'About', 'What this guide is'),
+        ('', 'Ask', 'Say what weighs on you in your own words'),
+        ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
+    return page(site, path=path, title='Privacy | Wisdom Library',
+                description='What the Wisdom Library keeps: your question and search stay in your browser, there are no accounts, cookies or analytics.',
+                body=cover + body + nxt, styles=('cover', 'life'))
+
+
+def search(site):
+    path, depth = 'search/', 1
+    cover = C.cover(site, depth, [(path, 'Search')], 'Search',
+                    extra='<form class="search-form" id="search" role="search" novalidate><label for="search-q">A word, a Sanskrit word, a topic, or a reference such as Gita 2.47</label>'
+                          '<div class="search-line"><input id="search-q" type="search" autocomplete="off" enterkeyhint="search" spellcheck="false">'
+                          '<button class="btn" type="submit">Search</button></div></form>'
+                          '<p class="search-status" id="search-status" role="status">Results appear as you type. Nothing you type leaves this page.</p>')
+    body = ('<section class="band surface-page" aria-labelledby="results-title"><div class="wrap thread-in"><h2 class="vh" id="results-title">Results</h2>'
+            '<div class="search-filters" id="search-filters" hidden><p><label for="search-text">Text</label> <select id="search-text"><option value="">All texts</option>'
+            + ''.join(f'<option value="{E(t["id"])}">{E(site.lib.nodes["t:" + t["id"]]["label"])}</option>' for t in texts.TEXTS) + '</select></p></div>'
+            '<div id="search-results"><p class="prose">Try <a href="#q=anger">anger</a>, <a href="#q=क्रोध">क्रोध</a>, '
+            '<a href="#q=Gita%202.47">Gita 2.47</a> or <a href="#q=Vidura%205.33.16">Vidura 5.33.16</a>.</p></div>'
+            '<noscript><p class="prose">Search needs JavaScript. Without it, find a line through Topics A to Z or a text’s chapters.</p></noscript>'
+            '</div></section>')
+    nxt = C.where_next(site, depth, [
+        ('topics/', 'Topics A to Z', 'Browse every topic'),
+        ('scriptures/', 'Scriptures', 'Browse the seven texts'),
+        ('', 'Ask', 'Say what weighs on you in your own words')])
+    return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
+                description='Search 3,572 verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
+                body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',))
+
+
+def missing(site):
+    """The page a host serves for an address that does not exist. Written at the top level; its links
+    are relative to the top, which is right for a miss at the top level and is revisited with the host."""
+    body = C.cover(site, 0, [('404', 'Not found')], 'This leaf is missing',
+                   'There is no page at this address. It may have moved, or the link may be mistyped.')
+    nxt = C.where_next(site, 0, [
+        ('', 'Ask', 'Say what weighs on you in your own words'),
+        ('search/', 'Search', 'Find a word or a verse number'),
+        ('topics/', 'Topics A to Z', 'Browse every topic')])
+    return page(site, path='', title='Page not found | Wisdom Library', description='There is no page at this address.',
+                body=body + nxt, styles=('cover',))

@@ -61,10 +61,23 @@ document.addEventListener('click', (e) => {
   note('That page is not built yet. It arrives in the next step.');
 });
 
-// The header search carries no name and no action, so nothing typed is ever sent to a server.
-document.querySelector('.site-search')?.addEventListener('submit', (e) => {
+// The header search carries no name and no action, so nothing typed is ever sent to a server. It opens
+// the search page with the words after the # sign; a verse reference goes straight to the verse from there.
+const main = document.getElementById('main');
+const searchForm = document.querySelector('.site-search');
+searchForm?.addEventListener('submit', (e) => {
   e.preventDefault();
-  note('Search is not built yet. It arrives in the next step.');
+  const q = document.getElementById('site-q').value.trim();
+  const page = (main?.dataset.root || '') + 'search/' + (main?.hasAttribute('data-explicit') ? 'index.html' : '');
+  location.href = page + (q ? '#q=' + encodeURIComponent(q) + '&go=1' : '');
+});
+// "/" puts the cursor in the search box, from anywhere outside a text field.
+document.addEventListener('keydown', (e) => {
+  if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
+  const box = document.getElementById('search-q') || document.getElementById('site-q');
+  if (!box || box.offsetParent === null) return;
+  e.preventDefault();
+  box.focus();
 });
 
 // Theme: System follows the device; Light and Dark are remembered on this device only.

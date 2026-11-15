@@ -8,6 +8,7 @@ body {
   color: var(--color-text);
   font: 400 var(--text-md)/1.5 var(--font-ui);
   font-variant-numeric: tabular-nums;
+  overflow-wrap: break-word;   /* a long word or address breaks instead of pushing the page sideways */
   overflow-x: clip;
 }
 h1, h2, h3, p, ul, ol, figure { margin: 0; }

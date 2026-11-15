@@ -43,6 +43,11 @@ class Site:
         return f'<a{" class=" + chr(34) + cls + chr(34) if cls else ""}{self.attrs(depth, path)}{extra}>{label}</a>'
 
 
+def pages_topics_letters(lib):
+    from . import pages_topics   # here, not at the top: that module imports this one
+    return pages_topics.letters(lib)
+
+
 def bars(lib):
     """The second row of navigation: each header section's own pages."""
     return {
@@ -51,6 +56,7 @@ def bars(lib):
                         ('scriptures/ramayana/', 'Ramayana'), ('scriptures/vedic/', 'Vedic')],
         'niti/': [('niti/', 'Overview'), ('niti/chanakya/', 'Chanakya'), ('niti/vidura/', 'Vidura'), ('niti/krishna/', 'Krishna'),
                   ('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
+        'topics/': [('topics/#popular', 'Popular')] + [(f'topics/#{L.lower()}', L) for L in pages_topics_letters(lib)],
         'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/connections/', 'Connection map'),
                         ('wisdom-map/cause-and-effect/', 'Cause and effect'), ('wisdom-map/dialogues/', 'Dialogues')],
     }

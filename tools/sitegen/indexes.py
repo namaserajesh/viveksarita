@@ -38,3 +38,27 @@ def ask(site):
     data = {'lex': lib.meta['ask_lexicon'], 's': situations, 'k': topics, 'th': themes, 'v': verses, 'none': ref(NO_MATCH),
             'built': sorted(site.paths), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+
+
+def search(site):
+    """`search.json`: every verse, situation, topic, theme and verified saying, for the search page.
+    A hard verse is included, since finding is not guidance, and is marked so the result can say so."""
+    from . import pages_life
+    from .pages_reader import hard
+    lib = site.lib
+    verses = [{'r': C.reference(lib, v), 'n': v['ref'], 'x': v['text'], 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'c': int(hard(v))}
+              for v in lib.verses]
+    situations = [{'l': s['label'], 'u': urls.situation(lib, s), 'a': lib.area_by_id[lib.theme_area[s['theme']]]['name']}
+                  for s in lib.of_type('situation')]
+    topics = [{'l': t['label'], 'sa': t['sa'], 'g': t['gloss'], 'u': urls.topic(lib, t['id']), 'n': lib.topic_lines[t['id']]} for t in lib.topics]
+    themes = [{'l': lib.theme_name[t], 'u': urls.theme(lib, t), 'a': lib.area_by_id[lib.theme_area[t]]['name']} for t in sorted(lib.themes)]
+    sayings = [{'l': y['label'], 'm': y['meaning'], 't': y['tradition'], 'u': f'life/sayings/{slug}/'}
+               for slug, group in sorted(pages_life.traditions(lib).items()) for y in group]
+    # Names a reader may type before a verse number, longest first so "bhagavad gita" wins over "gita".
+    names = {'Gita': ['bhagavad gita', 'bhagavadgita', 'gita', 'bg'], 'Uddhava': ['uddhava gita', 'uddhava', 'bhagavatam', 'bhagavata', 'ug'],
+             'Ramayana': ['ramayana', 'ram'], 'Chanakya': ['chanakya niti', 'chanakya', 'cn'], 'Vidura': ['vidura niti', 'vidura', 'vn'],
+             'Krishna Niti': ['krishna niti', 'krishna', 'kn']}
+    alias = sorted(((name, text) for text, group in names.items() for name in group), key=lambda x: (-len(x[0]), x[0]))
+    data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
+            'pig': {t['id']: t['pig'] for t in texts.TEXTS}}
+    return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)

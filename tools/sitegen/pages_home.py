@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 from . import components as C
-from . import urls, wheel
+from . import pages_text, texts, urls, wheel
 from .layout import page
 
 # The starting points shown on the home page, from the "What are you facing?" list in MAP.md.
@@ -68,6 +68,7 @@ def verse_feature(site, v):
 
 def build(site):
     lib = site.lib
+    counts = lib.meta['nodes']
     starts = ''.join(f'<li><button class="start" type="button" data-ask="I am {E(lib.nodes[f]["label"][0].lower() + lib.nodes[f]["label"][1:])}">'
                      f'{E(lib.nodes[f]["label"])}</button></li>' for f in STARTS)
     feelings = len(lib.of_type('feeling'))
@@ -101,8 +102,11 @@ def build(site):
         '<section class="today surface-page" aria-labelledby="today-title"><div class="wrap today-in">'
         '<h2 id="today-title" tabindex="-1">Today’s verse</h2>'
         f'{verse_feature(site, lib.nodes[TODAY])}</div></section>'
-        f'<script type="application/json" id="wheel-data">{data}</script>')
+        + C.band('The texts', pages_text.shelf(site, 0, [t['id'] for t in texts.TEXTS]), ident='texts',
+                 note=f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} situations people bring to them, '
+                      f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
+        + f'<script type="application/json" id="wheel-data">{data}</script>')
     return page(site, path='', title='Wisdom Library: a life guide from the Gita, the Niti texts and the Upanishads',
                 description='Ask what weighs on you and get up to three verses from the Bhagavad Gita, Vidura, Chanakya, Krishna, '
                             'the Ramayana and the Upanishads, each with its Sanskrit, a plain English meaning and how it was checked.',
-                body=body, styles=('wheel', 'home', 'verse', 'answer'), scripts=('home',), body_class='home', ask=False)
+                body=body, styles=('wheel', 'home', 'verse', 'answer', 'cover', 'shelf'), scripts=('home',), body_class='home', ask=False)

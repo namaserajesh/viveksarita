@@ -92,19 +92,26 @@ def status_bars(site, depth, text_ids):
             f'<p class="chart-foot">{site.link(depth, "about/how-lines-are-checked/", "What each check means")}</p>')
 
 
-def ladder(site, depth, chain_id, *, heading='h3'):
-    """A cause-and-effect chain as steps on the thread, top to bottom: the words of the line, what they
-    say, and where they are from."""
+def ladder(site, depth, chain_id, *, heading='h3', link=False, guidance=False):
+    """A cause-and-effect chain, or a dialogue, as steps on the thread, top to bottom: the words of the
+    line, what they say, and where they are from. `guidance` is set where the ladder stands among
+    answers (an area page): there a hard verse is refused. Elsewhere it is shown under its label."""
+    from . import caution
+    from .pages_reader import hard, step_path
     lib = site.lib
     chain = lib.nodes[chain_id]
     name, _, span = chain['label'].partition(' (')
     steps = []
     for st in chain['steps']:
         v = lib.nodes[st['v']]
-        steps.append(f'<li class="rung"><p class="rung-sa" lang="sa">{C.sanskrit_inline(st.get("quote") or v["sa"])}</p>'
-                     f'<p class="rung-en">{E(st["gloss"][0].upper() + st["gloss"][1:])}.</p>'
+        if guidance and not v['guide_ok']:
+            raise ValueError(f'{chain_id}: {v["id"]} is not fit for guidance and cannot stand on a guidance page')
+        care = f'<p class="rung-care">Read with care: {E("; ".join(caution.labels(v["why"])).lower())}.</p>' if hard(v) else ''
+        steps.append(f'<li class="rung{" rung-hard" if hard(v) else ""}"><p class="rung-sa" lang="sa">{C.sanskrit_inline(st.get("quote") or v["sa"])}</p>'
+                     f'<p class="rung-en">{E(st["gloss"][0].upper() + st["gloss"][1:])}.</p>{care}'
                      f'<p class="rung-ref">{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p></li>')
-    return (f'<div class="ladder-box"><{heading} class="ladder-name">{E(name)}</{heading}>'
+    title = site.link(depth, step_path(lib, chain_id), E(name)) if link and (chain['type'] == 'arc' or len(chain['steps']) > 1) else E(name)
+    return (f'<div class="ladder-box" id="{E(chain_id[2:])}"><{heading} class="ladder-name">{title}</{heading}>'
             + (f'<p class="ladder-span">{E(span.rstrip(")"))}</p>' if span else '') + f'<ol class="ladder">{"".join(steps)}</ol></div>')
 
 
@@ -170,12 +177,16 @@ def shared_grid(lib, text_ids, pairs):
 
 def pair_list(site, depth, pairs):
     """Two verses that give the same line, side by side: the reference, the Sanskrit and our meaning of each."""
+    from . import caution
+    from .pages_reader import hard
     lib = site.lib
     out = []
     for a, b, same in pairs:
-        sides = ''.join(
-            f'<div class="pair-side"><p class="leaf-ref"><span class="pig" data-pig="{texts.BY_ID[v["text"]]["pig"]}" aria-hidden="true"></span>'
-            f'{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p>{C.sanskrit(v["sa"])}<p class="pair-en">{E(v["en"])}</p></div>' for v in (a, b))
+        sides = ''
+        for v in (a, b):
+            care = f'<p class="pair-care">Read with care: {E("; ".join(caution.labels(v["why"])).lower())}.</p>' if hard(v) else ''
+            sides += (f'<div class="pair-side{" pair-hard" if hard(v) else ""}"><p class="pair-ref"><span class="pig" data-pig="{texts.BY_ID[v["text"]]["pig"]}" aria-hidden="true"></span>'
+                      f'{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p>{C.sanskrit(v["sa"])}<p class="pair-en">{E(v["en"])}</p>{care}</div>')
         out.append(f'<li class="pair"><p class="pair-kind">{"The same line" if same else "Nearly the same line"}</p><div class="pair-sides">{sides}</div></li>')
     return f'<ol class="pairs">{"".join(out)}</ol>'
 

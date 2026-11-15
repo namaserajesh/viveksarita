@@ -1,0 +1,95 @@
+"""Topics A to Z: one index of every topic in everyday words, and a page for each."""
+import collections
+from html import escape as E
+
+from . import charts, pages_niti, texts, urls
+from . import components as C
+from .layout import page
+
+POPULAR = 12
+
+
+def entries(lib):
+    """Everything the index lists: the topics, and the themes and areas of Life under their own names."""
+    out = [(t['label'], urls.topic(lib, t['id']), f'<span lang="sa">{E(t["sa"])}</span> {E(t["gloss"])}', lib.topic_lines[t['id']]) for t in lib.topics]
+    for tid in lib.themes:
+        area = lib.area_by_id[lib.theme_area[tid]]
+        out.append((lib.theme_name[tid], urls.theme(lib, tid), f'A theme in {E(area["name"])}', None))
+    for a in lib.areas:
+        out.append((a['name'], urls.area(a), f'An area of life: {E(a["blurb"].lower())}', None))
+    return sorted(out, key=lambda e: (e[0].lower().removeprefix('the ').removeprefix('a '), e[1]))
+
+
+def letter(label):
+    return label.lower().removeprefix('the ').removeprefix('a ')[0].upper()
+
+
+def letters(lib):
+    return sorted({letter(e[0]) for e in entries(lib)})
+
+
+def index(site):
+    lib = site.lib
+    path, depth = 'topics/', 1
+    cover = C.cover(site, depth, [(path, 'Topics A to Z')], 'Topics A to Z',
+                    f'{len(lib.topics)} topics in everyday words, each with its Sanskrit term and every line that teaches it. '
+                    f'The {len(lib.themes)} themes and seven areas of Life are listed under their own names too.')
+    top = sorted(lib.topics, key=lambda t: (-lib.topic_lines[t['id']], t['id']))[:POPULAR]
+    words = ''.join('<li>' + site.link(depth, urls.topic(lib, t['id']), f'<span class="word-sa" lang="sa">{E(t["sa"])}</span>'
+                                                                         f'<span class="word-en">{E(t["label"])} <span class="word-count">{lib.topic_lines[t["id"]]}</span></span>') + '</li>' for t in top)
+    popular = (f'<section class="band surface-cover" id="popular" aria-labelledby="popular-title"><div class="wrap thread-in">'
+               f'<h2 class="band-title knot" id="popular-title">Popular</h2><p class="band-note">The {POPULAR} topics with the most lines.</p>'
+               f'<nav class="cover-words" aria-label="Popular topics"><ul>{words}</ul></nav></div></section>')
+    groups = collections.defaultdict(list)
+    for label, where, what, n in entries(lib):
+        count = f' <span class="az-count">{n} lines</span>' if n is not None else ''
+        groups[letter(label)].append(f'<li>{site.link(depth, where, E(label), cls="az-name")}{count}<p class="az-what">{what}</p></li>')
+    body = ''.join(f'<section class="az-group" id="{L.lower()}" aria-labelledby="az-{L.lower()}"><h3 class="az-letter" id="az-{L.lower()}">{L}</h3><ul>{"".join(items)}</ul></section>'
+                   for L, items in sorted(groups.items()))
+    az = C.band('A to Z', f'<div class="az">{body}</div>', ident='az')
+    nxt = C.where_next(site, depth, [
+        ('wisdom-map/', 'Wisdom Map', 'The same topics on one wheel, with the threads between them'),
+        ('niti/topics/', 'Niti topics', 'What Chanakya, Vidura and Krishna each say'),
+        ('', 'Ask', 'Say what weighs on you in your own words')])
+    return page(site, path=path, title='Topics A to Z: find a verse by what it is about | Wisdom Library',
+                description=f'{len(lib.topics)} topics from anger to wealth, each in everyday words with its Sanskrit term and the verses that teach it, '
+                            'plus the themes and areas of the life guide.',
+                body=cover + popular + az + nxt, styles=('cover', 'topics'), section='topics/')
+
+
+def topic(site, k):
+    lib = site.lib
+    node = lib.nodes[k]
+    area = lib.area_by_id[lib.topic_area[k]]
+    path, depth = urls.topic(lib, k), 2
+    lines = [lib.nodes[v] for v in lib.into(k, 'teaches') if lib.nodes[v].get('guide_ok')]
+    total = len(lines)
+    cover = C.cover(site, depth, [('topics/', 'Topics A to Z'), (path, node['label'])], E(node['label']),
+                    f'{E(node["gloss"])}. {total} lines teach it. It belongs to {site.link(depth, urls.area(area), E(area["name"]))}.',
+                    display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
+    homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
+                   note='Which texts teach this topic, and in which chapters.')
+    sections = []
+    for t in texts.TEXTS:
+        mine = sorted((v for v in lines if v['text'] == t['id']), key=lambda v: (v['id'] not in lib.curated, v['file'], v['line']))
+        if not mine:
+            continue
+        name = lib.nodes['t:' + t['id']]['label']
+        sections.append(f'<section class="band surface-page topic-text" data-pig="{t["pig"]}" aria-labelledby="in-{t["pig"]}"><div class="wrap thread-in">'
+                        f'<h2 class="band-title knot" id="in-{t["pig"]}">{E(name)} <span class="says-count">{len(mine)} {"line" if len(mine) == 1 else "lines"}</span></h2>'
+                        f'<div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in mine)}</div></div></section>')
+    ties = sorted(((n, b if a == k else a) for (a, b), n in lib.topic_pairs.items() if k in (a, b)), key=lambda x: (-x[0], x[1]))[:6]
+    near = ''.join(f'<li>{site.link(depth, urls.topic(lib, b), E(lib.nodes[b]["label"]), cls="az-name")} <span class="az-count">{n} shared lines</span></li>' for n, b in ties)
+    goes = C.band('Goes with', f'<ul class="near">{near}</ul>', ident='near', cls='band-raised', note='Topics that share the most lines with this one.') if near else ''
+    order = sorted(lib.topics, key=lambda t: t['label'].lower())
+    after = order[(next(i for i, t in enumerate(order) if t['id'] == k) + 1) % len(order)]
+    links = [(urls.topic(lib, after['id']), after['label'], 'The next topic, A to Z')]
+    if k in pages_niti.niti_topics(lib):
+        links.append((pages_niti.topic_path(lib, k), f'{node["label"]} in the Niti texts', 'Chanakya, Vidura and Krishna side by side'))
+    else:
+        links.append((urls.area(area), area['name'], 'The area of life this topic belongs to'))
+    links.append(('wisdom-map/', 'Wisdom Map', 'See what this topic is tied to'))
+    return page(site, path=path, title=f'{node["label"]}: {total} verses on {node["gloss"][0].lower() + node["gloss"][1:]} | Wisdom Library',
+                description=f'{node["label"]} ({node["gloss"][0].lower() + node["gloss"][1:]}): {total} verses from the Gita, the Niti texts and more, '
+                            'each in Sanskrit with a plain English meaning, grouped by text.',
+                body=cover + homes + ''.join(sections) + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')

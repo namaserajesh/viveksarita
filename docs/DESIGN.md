@@ -35,6 +35,13 @@ library's graph is threads between verses. Every rule below follows from that.
 | The reader (a chapter) | Read | Number, Sanskrit and meaning side by side on wide screens, stacked on phones. Each verse is a small knot on the thread and carries its speaker, its ties and its check note. A hard verse steps back and wears a caution label with its reason; a verse kept only for the record says so |
 | The shelf (texts as covers) | Scan | One cover per text, made of type, on the pigment's deep tone |
 | Charts | Compare | Each chart is its own table: the numbers are in the cells and color only repeats them |
+| A text's home | Scan | Its chapters as rows, each with a strip that shows its length and the verses the map uses; how its verses are numbered; the lines people lean on; how it was checked |
+| A Niti topic | Compare | What Chanakya, Vidura and Krishna each say, in three columns that stack on a phone |
+| Topics A to Z | Scan, find | The most-used topics as large Sanskrit words, then every topic, theme and area under its letter |
+| Lines to live by | Scan, filter | Every line the map uses as an answer; filters for area, topic, text and "good to share" narrow the wall and say how many are left |
+| Search | Operate | One box for words, Sanskrit, topics and references; a reference is offered first and the header box goes straight to it. Nothing typed is sent anywhere |
+| Connection map | Explore | One line at the center, its ties in four tidy columns (topics, answers, the same line elsewhere, the ladder it is a step of). The list beside it is the same data and is what a keyboard uses |
+| Shared lines, ladders, dialogues | Read | Record surfaces, like the reader: a hard verse may appear, stepped back and labeled, and is never styled as an answer |
 
 ## Tokens
 

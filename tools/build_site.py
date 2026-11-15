@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import chapters, indexes, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, texts, urls  # noqa: E402
+from sitegen import chapters, indexes, pages_about, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -50,8 +50,24 @@ def main():
         lib = Library(ROOT)
         texts.check(lib)
         pages = {'': pages_home.build}              # folder address -> builder
-        pages['life/mind/'] = lambda s: pages_life.area(s, 'mind')
-        pages['life/mind/fear-and-failure/'] = lambda s: pages_life.theme(s, 'th:L2')
+        pages['life/'] = pages_life.hub
+        for a in lib.areas:
+            pages[urls.area(a)] = lambda s, aid=a['id']: pages_life.area(s, aid)
+            for tid in a['themes']:
+                pages[urls.theme(lib, tid)] = lambda s, tid=tid: pages_life.theme(s, tid)
+        pages['life/lines/'] = pages_life.lines
+        pages['life/sayings/'] = pages_life.sayings
+        for slug in pages_life.traditions(lib):
+            pages[f'life/sayings/{slug}/'] = lambda s, slug=slug: pages_life.tradition(s, slug)
+        pages['life/quoting-a-line/'] = pages_life.quoting
+        pages['topics/'] = pages_topics.index
+        for t in lib.topics:
+            pages[urls.topic(lib, t['id'])] = lambda s, k=t['id']: pages_topics.topic(s, k)
+        pages['search/'] = pages_about.search
+        pages['about/'] = pages_about.about
+        pages['about/how-lines-are-checked/'] = pages_about.checked
+        pages['about/sources/'] = pages_about.sources
+        pages['about/privacy/'] = pages_about.privacy
         pages['scriptures/'] = pages_text.scriptures
         for t in texts.TEXTS:
             pages[urls.TEXT_HOME[t['id']] + '/'] = lambda s, tid=t['id']: pages_text.home(s, tid)
@@ -63,9 +79,16 @@ def main():
         for k in pages_niti.niti_topics(lib):
             pages[pages_niti.topic_path(lib, k)] = lambda s, k=k: pages_niti.topic(s, k)
         pages['wisdom-map/'] = pages_map.home
+        pages['wisdom-map/connections/'] = pages_map.connections
+        pages['wisdom-map/cause-and-effect/'] = pages_map.cause_and_effect
+        pages['wisdom-map/dialogues/'] = pages_map.dialogues
+        for node in pages_map.chains(lib) + pages_map.arcs(lib):
+            if pages_map.own_page(node):
+                pages[f'wisdom-map/{node["id"][2:]}/'] = lambda s, n=node['id']: pages_map.passage(s, n)
         site = Site(lib, pages, explicit=args.preview)
         rendered = {path: build(site) for path, build in sorted(pages.items())}
-        data = {'assets/data/ask.json': indexes.ask(site)}
+        data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/search.json': indexes.search(site),
+                'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(site)}
     except (BuildError, ValueError) as e:
         sys.exit(f'build_site: {e}')
     if os.path.isdir(args.out):

@@ -48,8 +48,8 @@
 /* ---------------------------------------------------------------- a verse on a leaf (guidance surfaces) */
 .leaves { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-8); margin-top: var(--space-6); }
 .leaf { max-width: 46rem; }
-.leaf-ref { display: flex; align-items: center; gap: var(--space-2); font: 600 var(--text-md)/1.3 var(--font-ui); color: var(--s-thread); }
-.leaf-ref a { text-decoration: none; }
+.leaf-ref, .pair-ref { display: flex; align-items: center; gap: var(--space-2); font: 600 var(--text-md)/1.3 var(--font-ui); color: var(--s-thread); }
+.leaf-ref a, .pair-ref a { text-decoration: none; }
 .leaf .sa { margin-top: var(--space-2); font-size: clamp(1.375rem, 1rem + 1.5vw, 2.125rem); }
 .leaf-en { max-width: 36rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
 .leaf-why, .leaf-record { max-width: 36rem; margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
@@ -63,7 +63,7 @@
 .leaves-small { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-6) var(--space-7); margin-top: var(--space-4); }
 
 @media (hover: hover) {
-  .leaf-ref a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+  .leaf-ref a:hover, .pair-ref a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 }
 @media (pointer: coarse) {
   .leaf-ref a, .leaf-why a, .leaf-record a { display: inline-flex; align-items: center; min-height: var(--target); }
