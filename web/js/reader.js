@@ -1,0 +1,45 @@
+// The reader: what to show (Sanskrit, English or both), jumping to a verse, and the chapter thread
+// at the side, which marks where you are and jumps where you click.
+
+const reader = document.querySelector('.reader');
+
+// What to show is remembered on this device only.
+const radios = [...reader.querySelectorAll('input[name="show"]')];
+let saved = 'both';
+try { saved = localStorage.getItem('reader-show') || 'both'; } catch (e) { /* storage is off: both are shown */ }
+if (!['both', 'sa', 'en'].includes(saved)) saved = 'both';
+const setShow = (v) => { reader.dataset.show = v; radios.forEach((r) => { r.checked = r.value === v; }); };
+setShow(saved);
+radios.forEach((r) => r.addEventListener('change', () => {
+  // Keep the reader's place: the verse at the top of the screen stays there when the columns change.
+  const top = [...reader.querySelectorAll('.rv')].find((v) => v.getBoundingClientRect().bottom > 80);
+  const before = top ? top.getBoundingClientRect().top : 0;
+  setShow(r.value);
+  if (top) scrollBy(0, top.getBoundingClientRect().top - before);
+  try { localStorage.setItem('reader-show', r.value); } catch (e) { /* not remembered */ }
+}));
+
+// Go to verse: the address changes, so the place can be shared, and focus lands on the verse's number.
+// Choosing in the list changes nothing by itself (arrow keys step through it); Go, or Enter in the list, jumps.
+const jump = document.getElementById('jump');
+function go() {
+  location.hash = jump.value;
+  document.getElementById(jump.value)?.querySelector('.rv-num a').focus({ preventScroll: true });
+}
+document.getElementById('jump-go').addEventListener('click', go);
+jump.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+
+// The chapter thread: one tick per verse; the tick for the verse being read is marked.
+const ticks = new Map([...reader.querySelectorAll('.tick')].map((t) => [t.getAttribute('href').slice(1), t]));
+let here = null;
+const seen = new Set();
+const watch = new IntersectionObserver((entries) => {
+  for (const e of entries) { if (e.isIntersecting) seen.add(e.target.id); else seen.delete(e.target.id); }
+  const first = [...reader.querySelectorAll('.rv')].find((v) => seen.has(v.id));
+  if (!first || first.id === here) return;
+  jump.value = first.id;   // the list follows the reader, so Go starts from here
+  ticks.get(here)?.classList.remove('is-here');
+  here = first.id;
+  ticks.get(here)?.classList.add('is-here');
+}, { rootMargin: '-20% 0px -60% 0px' });
+reader.querySelectorAll('.rv').forEach((v) => watch.observe(v));

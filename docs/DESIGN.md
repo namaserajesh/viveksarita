@@ -13,7 +13,7 @@ library's graph is threads between verses. Every rule below follows from that.
 | Element | Rule | Reason |
 |---|---|---|
 | The mark | One node on a thread | The string hole of a manuscript leaf, and a node on a graph edge |
-| Red (vermilion) | Marks the thread and the rubrics only: the line under the question, the line that ties the question to a verse, the threads of the wheel, verse references, dandas, and the underline of a link under the pointer (a link is a thread to another page). Never a button, never an error, never a focus ring | Scribes set structure in red (rubrication); a color that means one thing can be trusted |
+| Red (vermilion) | Marks the thread and the rubrics only: the line under the question, the line that ties the question to a verse, the threads of the wheel, verse references, dandas, the underline of a link under the pointer (a link is a thread to another page), and the underline of the current section in the header and the section bar (where you are on the thread). Never a button, never an error, never a focus ring | Scribes set structure in red (rubrication); a color that means one thing can be trusted |
 | Covers and pages | A cover is ink in both themes: the header, the footer, the opening band of a hub. A page is paper in light mode and dark in dark mode. Dark mode changes pages only | A book's binding does not change with the reading light |
 | Sanskrit | The verse is the image: set large, as stored, with its dandas in red. On a cover it is orpiment yellow; on paper it is ink | No stock art and no drawn ornament; the material is the text and the real data |
 | Buttons | Solid ink on paper, paper on ink. One primary action per page; the home page is the question, so its header drops the Ask button | The primary action must not compete with the red thread |
@@ -27,6 +27,14 @@ library's graph is threads between verses. Every rule below follows from that.
 | Home cover (question, topics wheel, seven areas) | Operate | The question is the page's headline and the label of its box. The wheel shows all 55 topics by area of life; typing lights the topics the words touch and names them under the question |
 | Today's verse, and every verse | Read | The Sanskrit, our meaning, and beside them the apparatus: topic, what the line answers, how it was checked |
 | Header, menu of life areas, footer | Operate | The same on every page. The menu is one component: a panel under the header on wide screens, a full screen sheet on narrow ones |
+| The answer (home, after a question) | Read | The thread is drawn down from the question and ties to up to three verses, each with why it fits. Focus moves to the answer's heading. A crisis phrase gets the helplines and no verse; no match gets one line on asking |
+| Section bar and breadcrumbs | Operate | The bar under the header lists a section's own pages; breadcrumbs sit at the top of each cover |
+| Cover of a hub (area, theme, Niti, chapter, Wisdom Map) | Scan | Where you are, the title in very large type, one or two lines of what is here. A text's chapter wears its pigment along the top edge and shows its own Sanskrit name as the image |
+| Bands | Scan, then read | The parts of a page on paper, each tied to the thread by a knot at its heading. Every page ends with "Where next" |
+| A leaf (a verse on a guidance surface) | Read | Reference in red with the text's pigment beside it, the Sanskrit, our meaning, why it is here, the record, and copy as a quote. The builder refuses to put a line unfit for guidance on a leaf |
+| The reader (a chapter) | Read | Number, Sanskrit and meaning side by side on wide screens, stacked on phones. Each verse is a small knot on the thread and carries its speaker, its ties and its check note. A hard verse steps back and wears a caution label with its reason; a verse kept only for the record says so |
+| The shelf (texts as covers) | Scan | One cover per text, made of type, on the pigment's deep tone |
+| Charts | Compare | Each chart is its own table: the numbers are in the cells and color only repeats them |
 
 ## Tokens
 
@@ -36,12 +44,15 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 
 | Group | Rule |
 |---|---|
-| Palette | From manuscript materials: lampblack ink, paper, vermilion, orpiment yellow. Every text pair is 4.5:1 or more and every line or control border 3:1 or more, in both themes; text that steps back uses `--s-faint`, which still passes, never opacity |
+| Palette | From manuscript materials: lampblack ink, paper, vermilion, orpiment yellow. Every text pair is 4.5:1 or more and every control border and every line that carries meaning (the thread, a chart mark) 3:1 or more, in both themes; hairline dividers between rows are decoration and are lighter; text that steps back uses `--s-faint`, which still passes, never opacity |
 | Red, twice | `--s-thread` is red as text (4.5:1); `--s-thread-line` is red as a line (3:1), so the thread keeps one bright shade across cover and page |
 | Type | `--font-read` (Tiro Devanagari Sanskrit: its Devanagari and its own Latin) for everything read; `--font-ui` (Anek Latin) for controls. Sizes are a fixed scale in rem |
 | Thread geometry | `--thread-pad` is the room content gives up for the thread, `--thread-off` how far left of the content it runs. On phones the thread runs inside the page's own side gutter, so content keeps its width |
 | Targets | 44px on touch screens; pointer-only rows may be 36px |
-| Motion | 150ms state changes only; none under reduced motion |
+| Motion | 150ms state changes, and one drawn moment: the thread coming down to an answer (700ms), which says "this came from your question". None under reduced motion |
+| Pigments | One per text, in the library's fixed order (`--pig-*`, with a deep tone for a cover). Checked as a set with the dataviz palette validator on paper and on ink: color-blind separation of neighbors 10.6 or more, 3:1 against both surfaces. The red family is left out, since red is the thread |
+| Magnitude | `--seq-1` to `--seq-5`: one hue, pale to deep, with its own steps in dark mode. Cell text stays in the text color and passes 4.5:1 on every step |
+| Order | `--ord-1` to `--ord-3`: one ink in three steps, for how a line was checked |
 
 ## Rules
 
@@ -63,4 +74,4 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 |---|---|
 | Off-white paper background | From the manuscript-paper system, with ink and red rubrics; chosen for that, and never pure white |
 | A red line down the left of the page | It is the thread tying the question to the verse below, present at every width; it is on no card |
-| Seven text colors (planned) | Wayfinding, like line colors on a transit map: covers, small tags and charts only |
+| Seven text colors | Wayfinding, like line colors on a transit map: covers, small tags and charts only, and always beside the text's written name. Pages stay ink and red |

@@ -40,6 +40,8 @@ def wheel_data(lib):
 
 def verse_feature(site, v):
     lib = site.lib
+    if not v.get('guide_ok'):
+        raise ValueError(f'{v["id"]} is not fit for guidance and cannot be today\'s verse')
     topics = ''.join(
         '<li>' + site.link(0, urls.topic(lib, k), f'{E(lib.nodes[k]["label"])} <span lang="sa">{E(lib.nodes[k]["sa"])}</span>') + '</li>'
         for k in lib.verse_topics(v['id']))
@@ -61,8 +63,7 @@ def verse_feature(site, v):
             f'<div class="verse-links"><h3>Record</h3><p class="verse-record">'
             f'{site.link(0, "about/how-lines-are-checked/", E(C.STATUS[v["status"]]))}</p></div>'
             f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter", cls="btn btn-quiet")}'
-            f'<button class="btn btn-quiet copy-quote" type="button" data-quote="{E(C.quote_text(lib, v))}">Copy as a quote</button>'
-            f'<span class="copy-status" role="status"></span></div></div></article>')
+            f'{C.copy_button(lib, v)}</div></div></article>')
 
 
 def build(site):
@@ -73,8 +74,6 @@ def build(site):
     doors = ''.join('<li>' + site.link(0, urls.area(a), f'<span class="door-name">{E(a["name"])}</span>'
                                                          f'<span class="door-blurb">{E(a["blurb"])}</span>') + '</li>' for a in lib.areas)
     data = json.dumps(wheel_data(lib), ensure_ascii=False, separators=(',', ':'), sort_keys=True).replace('</', '<\\/')
-    counts = lib.meta['nodes']
-    drawing = wheel.svg(lib, lambda k: site.attrs(0, urls.topic(lib, k)), lambda a: site.attrs(0, urls.area(a)))
     body = (
         '<section class="cover surface-cover home-cover"><div class="wrap home-cover-in"><div class="home-left">'
         '<form class="ask" id="ask" novalidate>'
@@ -91,12 +90,14 @@ def build(site):
         f'<div class="starts"><h2 id="starts-title">Or start from where you are</h2><ul aria-labelledby="starts-title">{starts}'
         f'<li>{site.link(0, "life/", f"All {feelings} starting points", cls="start-all")}</li></ul></div>'
         f'<nav class="doors" id="doors" aria-labelledby="doors-title"><h2 id="doors-title">Or open an area of life</h2><ul>{doors}</ul></nav></div>'
-        f'<div class="home-wheel"><a class="skip-inline" href="#today-title">Skip the topic wheel</a><div class="wheel-box">{drawing}'
-        f'<p class="wheel-readout" aria-hidden="true"><span class="wheel-readout-sa" lang="sa"></span>'
-        f'<span class="wheel-readout-name">{counts["concept"]} topics</span>'
-        f'<span class="wheel-readout-count">{counts["verse"]:,} verses</span></p></div>'
+        f'<div class="home-wheel"><a class="skip-inline" href="#today-title">Skip the topic wheel</a>{wheel.box(site, 0)}'
         '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up.</p></div>'
         '</div></section>'
+        # The answer is written here by the Ask script. Empty and hidden until a question is asked.
+        '<section class="answer surface-page" id="answer" aria-labelledby="answer-title" hidden><div class="wrap answer-in">'
+        '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></div></section>'
+        '<noscript><p class="noscript surface-page">Asking a question needs JavaScript. Everything else on this site reads without it: '
+        'open an area of life above, or today’s verse below.</p></noscript>'
         '<section class="today surface-page" aria-labelledby="today-title"><div class="wrap today-in">'
         '<h2 id="today-title" tabindex="-1">Today’s verse</h2>'
         f'{verse_feature(site, lib.nodes[TODAY])}</div></section>'
@@ -104,4 +105,4 @@ def build(site):
     return page(site, path='', title='Wisdom Library: a life guide from the Gita, the Niti texts and the Upanishads',
                 description='Ask what weighs on you and get up to three verses from the Bhagavad Gita, Vidura, Chanakya, Krishna, '
                             'the Ramayana and the Upanishads, each with its Sanskrit, a plain English meaning and how it was checked.',
-                body=body, styles=('home', 'verse'), scripts=('home',), body_class='home', ask=False)
+                body=body, styles=('wheel', 'home', 'verse', 'answer'), scripts=('home',), body_class='home', ask=False)

@@ -25,9 +25,14 @@ def sanskrit(text, cls='sa'):
     red, as a scribe rubricates them; no character is added, dropped or changed."""
     lines = []
     for line in text.split('\n'):
-        marked = re.sub(r'(॥|।)', r'<span class="danda">\1</span>', E(line))
+        marked = re.sub(r'( ?(?:॥|।))', r'<span class="danda">\1</span>', E(line))   # the space before a danda goes with it, so it never starts a line
         lines.append(f'<span class="sa-line">{marked}</span>')
     return f'<p class="{cls}" lang="sa">{"".join(lines)}</p>'
+
+
+def sanskrit_inline(text):
+    """Sanskrit inside a line of its own: the stored words with the dandas rubricated."""
+    return re.sub(r'( ?(?:॥|।))', r'<span class="danda">\1</span>', E(' '.join(text.split('\n'))))
 
 
 def reference(lib, verse):
@@ -41,3 +46,80 @@ def quote_text(lib, verse):
     """The library's citing format: the reference, the Sanskrit as given, our meaning in brackets."""
     sa = ' '.join(verse['sa'].split('\n'))
     return f'{reference(lib, verse)}: "{sa}" ({verse["en"]})'
+
+
+# ------------------------------------------------------------------ page furniture
+
+def crumbs(site, depth, trail):
+    """Where this page sits. `trail` is (path, label) pairs from the section down; the page itself is last."""
+    items = ['<li>' + site.link(depth, '', 'Home') + '</li>']
+    for path, label in trail[:-1]:
+        items.append('<li>' + site.link(depth, path, E(label)) + '</li>')
+    items.append(f'<li aria-current="page">{E(trail[-1][1])}</li>')
+    return f'<nav class="crumbs" aria-label="You are here"><ol>{"".join(items)}</ol></nav>'
+
+
+def cover(site, depth, trail, title, lede='', *, display='', extra='', pig=''):
+    """The band a hub opens on: where you are, the title in very large type, one or two lines of what
+    is here. `display` is Sanskrit set as the cover's image; `extra` is anything else the cover holds."""
+    wear = f' data-pig="{pig}"' if pig else ''
+    return (f'<section class="cover surface-cover"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
+            f'<div class="cover-head">{display}<h1 class="cover-title knot">{title}</h1></div>'
+            + (f'<p class="cover-lede">{lede}</p>' if lede else '') + f'{extra}</div></section>')
+
+
+def band(title, body, *, ident, cls='', note=''):
+    """One section of a page on paper, tied to the thread by a knot at its heading."""
+    return (f'<section class="band surface-page {cls}" aria-labelledby="{ident}"><div class="wrap thread-in">'
+            f'<h2 class="band-title knot" id="{ident}">{title}</h2>' + (f'<p class="band-note">{note}</p>' if note else '')
+            + f'{body}</div></section>')
+
+
+def where_next(site, depth, links):
+    """Three ways on from this page, so no page is a dead end. `links` is (path, label, what it is)."""
+    items = ''.join('<li>' + site.link(depth, p, f'<span class="next-name">{E(label)}</span><span class="next-what">{E(what)}</span>') + '</li>'
+                    for p, label, what in links)
+    return band('Where next', f'<ul class="next">{items}</ul>', ident='where-next', cls='band-next')
+
+
+# ------------------------------------------------------------------ a verse on a leaf
+
+def record(site, depth, v):
+    """How the line was checked, in words, linked to the page that explains each status."""
+    out = site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]))
+    if v.get('group_ok'):
+        out += ' <span class="sep" aria-hidden="true">·</span> ' + site.link(depth, 'life/quoting-a-line/', 'Good to share')
+    return out
+
+
+def copy_button(lib, v, cls='btn btn-quiet'):
+    return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}">Copy as a quote</button>'
+            '<span class="copy-status" role="status"></span>')
+
+
+def leaf(site, depth, v, *, why='', small=False):
+    """A verse as a guidance surface shows it: reference, Sanskrit, our meaning, why it is here, the
+    record, and the two things to do with it. Never called for a line unfit for guidance."""
+    from . import texts, urls
+    lib = site.lib
+    if not v.get('guide_ok'):
+        raise ValueError(f'{v["id"]} is not fit for guidance and cannot be shown on a leaf')
+    t = texts.BY_ID[v['text']]
+    return (f'<article class="leaf{" leaf-small" if small else ""}">'
+            f'<p class="leaf-ref"><span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
+            f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
+            f'{sanskrit(v["sa"])}<p class="leaf-en">{E(v["en"])}</p>'
+            + (f'<p class="leaf-why">{why}</p>' if why else '') +
+            f'<p class="leaf-record">{record(site, depth, v)}</p>'
+            f'<div class="leaf-actions">'
+            + ('' if small else site.link(depth, urls.verse(v), 'Read it in its chapter', cls='btn btn-quiet'))   # the reference is already that link
+            + f'{copy_button(lib, v, "btn btn-text" if small else "btn btn-quiet")}</div></article>')
+
+
+def inline(text):
+    """A source paragraph for the page: escaped, with the files' own `code` and **bold** marks turned
+    into plain emphasis. Nothing else in the text is touched."""
+    s = E(text)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
+    s = re.sub(r'(?<!\*)\*([^*]+)\*(?!\*)', r'<i>\1</i>', s)
+    return re.sub(r'`([^`]+)`', r'\1', s)

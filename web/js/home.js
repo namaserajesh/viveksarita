@@ -1,26 +1,27 @@
-// The home page: the question box, the topics wheel that answers to it, and copying a verse.
+// The home page: the question box, the topics wheel that answers to it, and the answer itself.
 
 import { cleanText, stem, stems } from './ask-core.js';
-import { note } from './site.js';
+import { answerFor, loadAsk } from './ask.js';
+import { writeAnswer } from './answer.js';
+import { initWheel } from './wheel.js';
 
 const form = document.getElementById('ask');
 const box = document.getElementById('ask-q');
+const button = form.querySelector('button[type="submit"]');
 const error = document.getElementById('ask-error');
 const touches = document.getElementById('ask-touches');
+const answer = document.getElementById('answer');
+const answerTitle = document.getElementById('answer-title');
+const answerBody = document.getElementById('answer-body');
+const main = document.getElementById('main');
+const root = main.dataset.root || '';
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 // ------------------------------------------------------------------ the wheel
-const wheel = document.querySelector('.wheel');
 const data = JSON.parse(document.getElementById('wheel-data').textContent);
-const links = [...wheel.querySelectorAll('.wheel-topic')];           // clockwise, as drawn
-const topics = new Map(links.map((a) => [a.dataset.topic, a]));
-const threads = [...wheel.querySelectorAll('.wheel-threads path')];
-const areas = [...wheel.querySelectorAll('.wheel-area')];
-const readout = {
-  sa: document.querySelector('.wheel-readout-sa'),
-  name: document.querySelector('.wheel-readout-name'),
-  count: document.querySelector('.wheel-readout-count'),
-};
-const resting = { name: readout.name.textContent, count: readout.count.textContent, touches: touches.textContent };
+const wheel = initWheel(document.querySelector('.wheel'));
+const links = wheel.links;
+const resting = { touches: touches.textContent };
 
 // The same matching the Ask engine uses: a phrase cue is found in the whole sentence, a word cue by its stem.
 const rows = data.rows.map((r) => ({
@@ -41,77 +42,6 @@ function touched(question) {
 }
 
 let lit = new Set();      // topics the typed question touches
-let pointed = null;       // the topic under the pointer or holding focus
-
-function paint() {
-  const near = new Set();
-  for (const p of threads) {
-    const a = p.dataset.a, b = p.dataset.b;
-    const on = pointed ? (a === pointed || b === pointed) : (lit.has(a) && lit.has(b));
-    p.classList.toggle('is-on', on);
-    if (on && pointed) { near.add(a); near.add(b); }
-  }
-  const litAreas = new Set();
-  for (const [id, a] of topics) {
-    a.classList.toggle('is-lit', lit.has(id));
-    a.classList.toggle('is-pointed', id === pointed);
-    a.classList.toggle('is-near', near.has(id) && id !== pointed);
-    if (lit.has(id)) litAreas.add(a.dataset.area);
-  }
-  if (pointed) litAreas.add(topics.get(pointed).dataset.area);
-  areas.forEach((t) => t.classList.toggle('is-lit', litAreas.has(t.dataset.area)));
-  wheel.classList.toggle('is-picking', Boolean(pointed) || lit.size > 0);
-
-  if (pointed) {
-    const a = topics.get(pointed);
-    readout.sa.textContent = a.dataset.sa;
-    readout.name.textContent = a.dataset.name;
-    readout.count.textContent = a.dataset.lines + ' lines';
-  } else if (lit.size) {
-    readout.sa.textContent = '';
-    readout.name.textContent = lit.size === 1 ? topics.get([...lit][0]).dataset.name : lit.size + ' topics';
-    readout.count.textContent = 'touch your question';
-  } else {
-    readout.sa.textContent = '';
-    readout.name.textContent = resting.name;
-    readout.count.textContent = resting.count;
-  }
-}
-
-for (const a of links) {
-  const id = a.dataset.topic;
-  const on = () => { pointed = id; paint(); };
-  const off = () => { if (pointed === id) { pointed = null; paint(); } };
-  a.addEventListener('pointerenter', on);
-  a.addEventListener('pointerleave', off);
-  a.addEventListener('focus', on);
-  a.addEventListener('blur', off);
-}
-
-// The wheel is one stop in the tab order; the arrow keys move around the ring from there.
-let current = 0;
-const setCurrent = (i) => { current = (i + links.length) % links.length; links.forEach((a, n) => { a.tabIndex = n === current ? 0 : -1; }); };
-setCurrent(0);
-links.forEach((a, i) => a.addEventListener('focus', () => setCurrent(i)));
-wheel.addEventListener('keydown', (e) => {
-  const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
-  let next = null;
-  if (step) next = current + step;
-  else if (e.key === 'Home') next = 0;
-  else if (e.key === 'End') next = links.length - 1;
-  if (next === null || !e.target.closest('.wheel-topic')) return;
-  e.preventDefault();
-  setCurrent(next);
-  links[current].focus();
-});
-
-// On a phone the wheel is shown without names and its dots are too small to tap, so there it is a
-// picture only: out of the tab order and silent to a screen reader. The topics a question touches are
-// named, as links, under the question at every width.
-const compact = matchMedia('(max-width: 43.99rem)');
-const setCompact = () => { wheel.inert = compact.matches; wheel.setAttribute('aria-hidden', String(compact.matches)); };
-setCompact();
-compact.addEventListener('change', setCompact);
 
 function sayTouches(question) {
   touches.textContent = '';
@@ -138,7 +68,7 @@ function grow() {
   box.style.height = box.scrollHeight + 'px';
 }
 let typing = 0;
-function read() { lit = touched(box.value); paint(); sayTouches(box.value); }
+function read() { lit = touched(box.value); wheel.setLit(lit); sayTouches(box.value); }
 box.addEventListener('input', () => {
   grow();
   error.textContent = '';
@@ -153,41 +83,76 @@ box.addEventListener('keydown', (e) => {
   form.requestSubmit();
 });
 
+// Asking: the data is fetched on the first question, the engine runs here in the browser, and the
+// answer is written under the question with the thread drawn down to it. Focus moves to the answer's
+// heading, which a screen reader then reads.
+let asked = 0;
+async function ask(question, moveFocus = true) {
+  const mine = ++asked;
+  button.setAttribute('aria-busy', 'true');
+  let A;
+  try {
+    A = await loadAsk(root);
+  } catch (err) {
+    console.error('Wisdom Library: the Ask data did not load', err);
+    if (mine === asked) { button.removeAttribute('aria-busy'); error.textContent = 'The library did not load. Check your connection, then ask again.'; }
+    return;
+  }
+  if (mine !== asked) return;   // a newer question was asked while this one waited
+  button.removeAttribute('aria-busy');
+  const ctx = { d: A.d, root, explicit: main.hasAttribute('data-explicit') };
+  const result = answerFor(A, question);
+  answerTitle.textContent = writeAnswer(ctx, answerBody, question, result);
+  // In a crisis the page shows the helplines and steps everything else back: no verse under them, no prompt to type more.
+  main.classList.toggle('in-crisis', Boolean(result.crisis));
+  if (result.crisis) touches.textContent = '';
+  answer.hidden = false;
+  answer.classList.remove('is-drawn');
+  void answer.offsetWidth;            // restart the thread's drawing for a new answer
+  answer.classList.add('is-drawn');
+  if (moveFocus) {
+    answer.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
+    answerTitle.focus({ preventScroll: true });
+  }
+}
+
 form.addEventListener('submit', (e) => {
   e.preventDefault();
-  if (!box.value.trim()) {
+  const question = box.value.trim();
+  if (!question) {
     error.textContent = 'Write a few words first, or choose a starting point below.';
     box.focus();
     return;
   }
+  error.textContent = '';
   clearTimeout(typing);
   read();
-  // The answer itself is the next build step; until then the topics show where the question leads.
-  note('Answers are not built yet. The topics named under your question show where it would lead.');
+  // The question is kept in the # part of the address, which a browser never sends to a server. It replaces
+  // the last one instead of adding a history entry, so the browser keeps one question, not a trail of them.
+  history.replaceState(null, '', '#q=' + encodeURIComponent(question));
+  ask(question);
 });
 
-// A starting point fills the question and reads it at once, the same path typed words take.
+// A starting point fills the question and asks it at once, the same path typed words take.
 for (const b of document.querySelectorAll('.start')) {
   b.addEventListener('click', () => {
     box.value = b.dataset.ask;
     grow();
-    error.textContent = '';
-    clearTimeout(typing);
-    read();
-    box.focus();
-    box.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    form.requestSubmit();
   });
 }
 
-// ------------------------------------------------------------------ copy a verse as a quote
-for (const b of document.querySelectorAll('.copy-quote')) {
-  const status = b.parentElement.querySelector('.copy-status');
-  b.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(b.dataset.quote);
-      status.textContent = 'Copied: the Sanskrit, the reference and the meaning.';
-    } catch (err) {
-      status.textContent = 'Copying is blocked in this browser. Select the verse and copy it by hand.';
-    }
-  });
+// A question carried in the address (from a starting point on another page, or a saved link) is asked on arrival.
+function fromAddress() {
+  const m = /^#q=(.*)$/.exec(location.hash);
+  if (!m) return;
+  let question = '';
+  try { question = decodeURIComponent(m[1]).slice(0, 500).trim(); } catch (err) { return; }
+  if (!question || question === box.value.trim() && !answer.hidden) return;
+  box.value = question;
+  grow();
+  read();
+  ask(question);
 }
+addEventListener('hashchange', fromAddress);
+fromAddress();

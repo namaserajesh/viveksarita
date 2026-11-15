@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build the Wisdom Library graph (docs/graph.json) and its diagrams page (docs/README.md).
+"""Build the Wisdom Library graph (docs/graph.json), its diagrams page (docs/README.md) and the
+chapter data the site's reader uses (docs/chapters.json).
 
 Every node and edge is read from our own Markdown files; nothing is guessed. Each edge
 carries a basis, after the VedAnvaya write-up's epistemic layers (2026-11-15; Rajesh
@@ -13,8 +14,8 @@ Namase, 2026-11-15: "Phase 1 + Phase 2"):
 No language model writes an edge here. Concept tags reach the graph only from
 docs/concepts/tags.tsv rows whose verdict is "accepted".
 
-Usage: python3 tools/build_graph.py           write docs/graph.json and docs/README.md
-       python3 tools/build_graph.py --check   exit 1 if either file is out of date
+Usage: python3 tools/build_graph.py           write the three files
+       python3 tools/build_graph.py --check   exit 1 if any of them is out of date
 """
 import difflib, glob, hashlib, json, os, random, re, sys, importlib.util
 
@@ -106,6 +107,55 @@ def verse_blocks():
                     cur['sa'].append(line.strip())
             if cur:
                 yield cur
+
+
+# ---------------------------------------------------------------- chapters (for the site's reader)
+
+def chapter_files():
+    folders = {}
+    for name, folder in CI.TEXTS.items():
+        folders.setdefault(folder, group_of(name))
+    for folder, group in sorted(folders.items()):
+        for p in sorted(glob.glob(os.path.join(ROOT, folder, '*.md'))):
+            if not p.endswith('README.md'):
+                yield p, group
+
+
+def build_chapters():
+    """What a chapter page needs beyond its verses, which `verse_blocks()` leaves out on purpose: the
+    file's title, the paragraphs before the first verse, section headings, and per verse the speaker
+    line, the check note and any note on quoting part of it. Keyed by file, then by the line number of
+    the verse heading (the same `line` a verse node carries). Text is copied as written."""
+    out = {}
+    for p, group in chapter_files():
+        ch = {'text': group, 'title': '', 'intro': [], 'sections': [], 'verses': {}}
+        cur, para = None, []
+        for n, raw in enumerate(open(p, encoding='utf-8'), 1):
+            line = raw.rstrip()
+            if line.startswith('## '):
+                if para:
+                    ch['intro'].append(' '.join(para)); para = []
+                cur = ch['verses'].setdefault(str(n), {})
+            elif line.startswith('### '):
+                ch['sections'].append({'line': n, 'title': line[4:].strip()})
+            elif line.startswith('# '):
+                ch['title'] = line[2:].strip()
+            elif cur is None:
+                if line.strip():
+                    para.append(line.strip())
+                elif para:
+                    ch['intro'].append(' '.join(para)); para = []
+            elif line.startswith('Check:'):
+                cur['check'] = line[len('Check:'):].strip()
+            elif line.startswith('**Groups:'):
+                cur['part'] = line.replace('**', '').strip()
+            elif line.startswith('*') and not line.startswith('**'):
+                cur['speaker'] = line.strip().strip('*').strip()
+        if para:
+            ch['intro'].append(' '.join(para))
+        ch['verses'] = {k: v for k, v in ch['verses'].items() if v}
+        out[rel(p)] = ch
+    return json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + '\n'
 
 
 def verse_id(group, key):
@@ -648,7 +698,8 @@ def main():
     if ERRORS:
         print('\n'.join(ERRORS)); print(f'{len(ERRORS)} problem(s)', file=sys.stderr); sys.exit(1)
     outputs = {os.path.join(ROOT, 'docs', 'graph.json'): dump_json(meta, nodes, edges),
-               os.path.join(ROOT, 'docs', 'README.md'): diagrams(meta, nodes, edges)}
+               os.path.join(ROOT, 'docs', 'README.md'): diagrams(meta, nodes, edges),
+               os.path.join(ROOT, 'docs', 'chapters.json'): build_chapters()}
     if '--check' in sys.argv:
         stale = [rel(p) for p, s in outputs.items() if not os.path.exists(p) or open(p, encoding='utf-8').read() != s]
         if stale:

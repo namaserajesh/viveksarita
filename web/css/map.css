@@ -1,0 +1,3 @@
+/* Wisdom Map. */
+.map-wheel-box { max-width: 46rem; margin: var(--space-6) auto 0; }
+.map-wheel .chart-take { color: var(--s-text); }

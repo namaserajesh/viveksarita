@@ -2,8 +2,7 @@
 
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
-    python3 -I -B tools/build_site.py --single FILE   write the home page as one file with its styles and
-                                                      scripts inside, for a private preview; _site/ is untouched
+    python3 -I -B tools/build_site.py --preview       the same site for a private preview host (see --help)
 
 Standard library only. The same inputs always give the same bytes: nothing here reads the clock, and
 every list is sorted before it is written.
@@ -18,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import pages_home  # noqa: E402
+from sitegen import indexes, pages_home, pages_life, pages_map, pages_niti, pages_reader, texts  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -33,47 +32,42 @@ def write(out, path, text):
         f.write(text)
 
 
-def single_file(html, styles, scripts, note):
-    """One page as a fragment that carries its own styles and scripts: a title, the font link, a style
-    block, the body and one module script. Module imports and exports are dropped, since the scripts
-    share one scope here; `scripts` must list a module after the ones it imports from."""
-    read = lambda *parts: open(os.path.join(ROOT, 'web', *parts), encoding='utf-8').read()
-    title = re.search(r'<title>.*?</title>', html, re.S).group(0)
-    fonts = ''.join(re.findall(r'<link rel="(?:preconnect|stylesheet)" href="https://fonts[^>]*>', html))
-    boot = re.search(r'<script>document\.documentElement.*?</script>', html, re.S).group(0)
-    body = re.search(r'<body[^>]*>(.*)</body>', html, re.S).group(1)
-    body = re.sub(r'<script type="module"[^>]*></script>', '', body).replace('href="./"', 'href="#main"')
-    css = '\n'.join(read('css', f'{name}.css') for name in styles)
-    js = '\n'.join(re.sub(r'^import .*$', '', read('js', f'{name}.js'), flags=re.M).replace('\nexport ', '\n') for name in scripts)
-    bar = ('<p class="preview-bar surface-cover">' + note + '</p>'
-           '<style>.preview-bar{margin:0;padding:.5rem var(--gutter);font-size:var(--text-xs);text-align:center;'
-           'color:var(--s-muted);border-bottom:1px solid var(--s-border)}</style>') if note else ''
-    return f'{title}{fonts}<style>{css}</style>{boot}{bar}{body}<script type="module">{js}</script>'
+def fragment(html):
+    """A page without its document wrapper, for a host that supplies its own: the title, the font
+    and style links, the theme script and the body's contents."""
+    head = re.search(r'<head>(.*)</head>', html, re.S).group(1)
+    keep = ''.join(re.findall(r'<title>.*?</title>|<link rel="(?:preconnect|stylesheet)"[^>]*>|<script>.*?</script>', head, re.S))
+    return keep + re.search(r'<body[^>]*>(.*)</body>', html, re.S).group(1)
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
-    ap.add_argument('--single', metavar='FILE')
-    ap.add_argument('--note', default='', help='a line shown above a --single preview')
+    ap.add_argument('--preview', action='store_true',
+                    help='for a private preview host: folder links name index.html, and the home page is written without its document wrapper')
     args = ap.parse_args()
     try:
         lib = Library(ROOT)
-        pages = {'': pages_home.build}          # folder address -> builder
-        site = Site(lib, pages)
+        texts.check(lib)
+        pages = {                                   # folder address -> builder
+            '': pages_home.build,
+            'life/mind/': lambda s: pages_life.area(s, 'mind'),
+            'life/mind/fear-and-failure/': lambda s: pages_life.theme(s, 'th:L2'),
+            'niti/': pages_niti.home,
+            'niti/vidura/33/': lambda s: pages_reader.chapter(s, 'scriptures/niti/vidura-niti/chapter-33.md'),
+            'wisdom-map/': pages_map.home,
+        }
+        site = Site(lib, pages, explicit=args.preview)
         rendered = {path: build(site) for path, build in sorted(pages.items())}
+        data = {'assets/data/ask.json': indexes.ask(site)}
     except (BuildError, ValueError) as e:
         sys.exit(f'build_site: {e}')
-    if args.single:
-        text = single_file(rendered[''], ('tokens', 'base', 'chrome', 'home', 'verse'), ('ask-core', 'site', 'home'), args.note)
-        with open(args.single, 'w', encoding='utf-8', newline='\n') as f:
-            f.write(text)
-        print(f'one-file preview written: {len(text):,} characters')
-        return
     if os.path.isdir(args.out):
         shutil.rmtree(args.out)
     for path, text in rendered.items():
-        write(args.out, os.path.join(path, 'index.html'), text)
+        write(args.out, os.path.join(path, 'index.html'), fragment(text) if args.preview and not path else text)
+    for path, text in data.items():
+        write(args.out, path, text)
     for folder in ('css', 'js'):
         shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
     write(args.out, 'assets/mark.svg', MARK_FILE)

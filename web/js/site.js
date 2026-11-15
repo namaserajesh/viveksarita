@@ -1,5 +1,5 @@
-// Site chrome: the menu of life areas, the notice, the theme choice, the header search, and links to
-// pages a partial build has not written yet.
+// Site chrome: the menu of life areas, the notice, the theme choice, the header search, copying a
+// verse, and links to pages a partial build has not written yet.
 
 const menu = document.getElementById('site-menu');
 const toggles = [...document.querySelectorAll('.menu-toggle, .menu-open')];
@@ -79,3 +79,16 @@ if (theme) {
     try { if (v === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', v); } catch (e) { /* not remembered */ }
   });
 }
+
+// Copy a verse in the library's citing format: the reference, the Sanskrit as given, our meaning.
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('.copy-quote');
+  if (!b) return;
+  const status = b.parentElement.querySelector('.copy-status');
+  try {
+    await navigator.clipboard.writeText(b.dataset.quote);
+    status.textContent = 'Copied: the Sanskrit, the reference and the meaning.';
+  } catch (err) {
+    status.textContent = 'Copying is blocked in this browser. Select the verse and copy it by hand.';
+  }
+});

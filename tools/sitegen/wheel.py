@@ -128,3 +128,14 @@ def svg(lib, topic_attrs, area_attrs):
                 f'{E(short(node["label"]))}</text></a>')
     out.append('</g></svg>')
     return ''.join(out)
+
+
+def box(site, depth):
+    """The wheel with its hub readout, ready to place on a page."""
+    from . import urls
+    lib = site.lib
+    counts = lib.meta['nodes']
+    drawing = svg(lib, lambda k: site.attrs(depth, urls.topic(lib, k)), lambda a: site.attrs(depth, urls.area(a)))
+    return (f'<div class="wheel-box">{drawing}<p class="wheel-readout" aria-hidden="true"><span class="wheel-readout-sa" lang="sa"></span>'
+            f'<span class="wheel-readout-name">{counts["concept"]} topics</span>'
+            f'<span class="wheel-readout-count">{counts["verse"]:,} verses</span></p></div>')

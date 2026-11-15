@@ -59,7 +59,37 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 
 /* Sanskrit, wherever it appears. Dandas are rubricated, as a scribe sets them. */
 [lang="sa"] { font-family: var(--font-read); }
-.danda { color: var(--s-thread); }
+.danda { color: var(--s-thread); white-space: nowrap; }
+
+/* A starting point: a plain underlined line of text that asks its question. */
+.start, .start-all {
+  display: inline-flex; align-items: center; min-height: var(--target); padding: 0; text-align: left;
+  font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); background: none; border: 0; cursor: pointer;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; text-decoration-color: var(--s-border-control);
+}
+.start-all { color: var(--s-muted); }
+
+/* The thread: one red line down the left of a page, and a knot where each part begins. */
+.thread-in { position: relative; padding-left: calc(var(--gutter) + var(--thread-pad)); }
+.thread-in::before {
+  content: ""; position: absolute; left: calc(var(--gutter) + var(--thread-pad) - var(--thread-off) + 5px); top: 0; bottom: 0; width: 2px;
+  background: var(--s-thread-line);
+}
+.knot { position: relative; }
+.knot::before {
+  content: ""; position: absolute; left: calc(-1 * var(--thread-off)); top: 0.42em; top: calc(0.5lh - 6px); width: 12px; height: 12px;
+  border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
+}
+
+/* A text's pigment beside its name. The name is always written; the color only repeats it. */
+.pig { display: inline-block; flex: none; width: 0.625rem; height: 0.625rem; border-radius: 1px; background: var(--pig); }
+.text-tag { display: inline-flex; align-items: center; gap: 0.45em; white-space: nowrap; }
+.sep { color: var(--s-muted); }
+/* A button that reads as a line of text, for an action repeated many times on a page. */
+.btn-text {
+  min-height: 2rem; padding: 0; font-weight: 500; font-size: inherit; color: var(--s-text); background: none; border: 0;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; text-decoration-color: var(--s-border-control);
+}
 
 /* Pointer-only looks. Guarded, so a tap on a touch screen never leaves a control looking hovered. */
 @media (hover: hover) {
@@ -67,6 +97,14 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   .btn:hover { background: var(--s-action-hover); border-color: var(--s-action-hover); }
   .btn-quiet:hover { background: transparent; border-color: var(--s-text); }
   .icon-btn:hover { color: var(--s-muted); }
+  .start:hover, .start-all:hover, .btn-text:hover { text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; background: none; }
+}
+/* A mouse does not need a 44px row; touch screens keep it. */
+@media (pointer: fine) {
+  .start, .start-all { min-height: 2.25rem; }
+}
+@media (pointer: coarse) {
+  .btn-text { min-height: var(--target); }
 }
 @media (prefers-reduced-motion: reduce) {
   .btn:active { transform: none; }

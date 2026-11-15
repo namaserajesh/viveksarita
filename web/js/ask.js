@@ -1,0 +1,78 @@
+// The Ask engine: routes a question to curated lines. No AI and no server: the library's data is
+// fetched once, on the first question, and everything is worked out in the browser.
+// The scoring is moved unchanged from the explorer page (docs/index.html); only the shape of the data differs.
+
+import { cleanText, stem, stems } from './ask-core.js';
+
+// The data as the engine reads it: lexicon rows with stemmed cues, situation word sets, topics by id.
+export function indexAsk(d) {
+  return {
+    d,
+    rows: d.lex.map((r) => ({ target: r.target, phrases: r.cues.filter((c) => c.includes(' ')).map((c) => ' ' + cleanText(c).trim() + ' '),
+      words: new Set(r.cues.filter((c) => !c.includes(' ')).map(stem)) })),
+    sits: d.s.map((n) => ({ n, words: stems(n.l), life: Boolean(n.life) })),
+    topics: new Map(d.k.map((k) => [k.i, k])),
+    en: new Map(),    // verse index -> the stems of its English meaning, worked out when first needed
+  };
+}
+
+// Fetches and indexes the data once. A failed fetch is forgotten, so asking again tries again.
+let loading = null;
+export function loadAsk(root) {
+  if (!loading) {
+    loading = fetch(root + 'assets/data/ask.json')
+      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(indexAsk)
+      .catch((err) => { loading = null; throw err; });
+  }
+  return loading;
+}
+
+// Returns { crisis } or { lines: [{ v, from, kind }], themes, ideas, situations }, ranked by how well
+// the curated material matches the question. Only lines fit for guidance are in the data at all.
+export function answerFor(A, question) {
+  const text = cleanText(question), q = stems(question);
+  const lex = new Map();
+  for (const r of A.rows) {
+    let sc = r.phrases.filter((ph) => text.includes(ph)).length * 2;
+    for (const w of r.words) if (q.has(w)) sc += 1;
+    if (sc) lex.set(r.target, sc);
+  }
+  if (lex.has('crisis')) return { crisis: true };
+  const score = new Map(), why = new Map();
+  const add = (vi, sc, reason) => {
+    const v = A.d.v[vi];
+    if (!v || sc <= 0) return;
+    const checked = v.c ? 1.1 : 1;
+    if (!A.en.has(vi)) A.en.set(vi, v.e ? [...stems(v.e)] : []);
+    const en = A.en.get(vi).filter((w) => q.has(w)).length * 0.25;
+    const total = sc * checked + en;
+    score.set(vi, (score.get(vi) || 0) + total);
+    if (!why.has(vi) || why.get(vi).sc < total) why.set(vi, { sc: total, ...reason });
+  };
+  const sitScores = [];
+  for (const s of A.sits) {
+    const hit = [...s.words].filter((w) => q.has(w)).length;
+    const sc = (hit ? (hit * 1.5) / Math.sqrt(s.words.size) : 0) + (lex.get(s.n.th) || 0) * 0.6 + (lex.get(s.n.i) || 0) * 1.5;
+    if (sc > 0) sitScores.push([s, sc * (s.life ? 1.15 : 1)]);
+  }
+  sitScores.sort((a, b) => b[1] - a[1]);
+  for (const [s, sc] of sitScores.slice(0, 8)) {
+    for (const vi of s.n.b) add(vi, sc, { from: s.n, kind: 'best' });
+    for (const vi of s.n.o) add(vi, sc * 0.5, { from: s.n, kind: 'also' });
+  }
+  const ideas = [...lex].filter(([t]) => t.startsWith('k:')).sort((a, b) => b[1] - a[1]);
+  for (const [cid, sc] of ideas.slice(0, 3)) {
+    const topic = A.topics.get(cid);
+    for (const vi of topic.v) add(vi, sc * 0.35, { from: topic, kind: 'idea' });
+  }
+  const sorted = [...score].sort((a, b) => b[1] - a[1]);
+  const floor = sorted.length ? sorted[0][1] * 0.4 : 0; // a narrow match shows fewer lines, never padding
+  const ranked = sorted.filter(([, sc]) => sc >= floor).map(([vi]) => ({ v: A.d.v[vi], ...why.get(vi) }));
+  // Variety first: the top three come from different situations or ideas where the material allows.
+  const lines = [], used = new Set();
+  for (const r of ranked) { if (lines.length < 3 && !used.has(r.from.i)) { lines.push(r); used.add(r.from.i); } }
+  for (const r of ranked) { if (lines.length >= 9) break; if (!lines.includes(r)) lines.push(r); }
+  const themes = [...lex].filter(([t]) => t.startsWith('th:')).sort((a, b) => b[1] - a[1]).map(([t]) => ({ i: t, ...A.d.th[t] }));
+  return { lines, themes, ideas: ideas.map(([t]) => A.topics.get(t)), situations: sitScores.slice(0, 3).map(([s]) => s.n) };
+}

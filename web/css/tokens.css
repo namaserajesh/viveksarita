@@ -26,6 +26,29 @@
   --orpiment-400: hsl(42 80% 61%);
   --orpiment-700: hsl(38 82% 30%);
 
+  /* A pigment per text, in the library's fixed order. Checked as a set (color-blind separation,
+     contrast against paper and ink) with the dataviz validator; the pair of values is the mark color
+     and a deep tone for a cover. Used on covers, tags and charts only. */
+  --pig-gita: #3f63c9;      --pig-gita-deep: #24356f;
+  --pig-uddhava: #a85a32;   --pig-uddhava-deep: #62301a;
+  --pig-ramayana: #0b96ab;  --pig-ramayana-deep: #06505c;
+  --pig-vedic: #b47f14;     --pig-vedic-deep: #65470a;
+  --pig-chanakya: #8a66dd;  --pig-chanakya-deep: #46318a;
+  --pig-vidura: #3d9a5a;    --pig-vidura-deep: #1e4f2f;
+  --pig-krishna: #b0559a;   --pig-krishna-deep: #672c59;
+
+  /* Magnitude on a chart: one hue, five steps, pale to deep. Dark mode has its own steps. */
+  --seq-0: transparent;
+  --seq-1: hsl(42 60% 91%);
+  --seq-2: hsl(42 72% 82%);
+  --seq-3: hsl(41 80% 71%);
+  --seq-4: hsl(39 84% 60%);
+  --seq-5: hsl(36 88% 48%);
+  /* An ordered scale (how a line was checked): one ink, three steps. */
+  --ord-1: var(--ink-950);
+  --ord-2: var(--ink-600);
+  --ord-3: var(--stone-500);
+
   /* 2. Semantic roles: pages (paper in light mode). */
   --color-bg: var(--paper-50);
   --color-raised: hsl(45 34% 98.5%);
@@ -98,7 +121,7 @@
 
 /* On a phone the thread runs inside the page's own side gutter, so the content keeps its full width. */
 @media (max-width: 43.99rem) {
-  :root { --thread-pad: 0rem; --thread-off: 0.875rem; }
+  :root { --thread-pad: 0rem; --thread-off: 1rem; }
 }
 
 /* Dark mode changes the pages only. Base and raised tiers; the raised one is lighter, because lighter is closer. */
@@ -118,6 +141,14 @@
     --color-action-hover: hsl(45 40% 99%);
     --color-focus: var(--orpiment-300);
     --color-selection: hsl(9 70% 34%);
+    --seq-1: hsl(40 18% 14%);
+    --seq-2: hsl(40 32% 18%);
+    --seq-3: hsl(40 46% 22%);
+    --seq-4: hsl(40 58% 26.5%);
+    --seq-5: hsl(40 70% 31%);
+    --ord-1: var(--paper-100);
+    --ord-2: var(--stone-400);
+    --ord-3: var(--ink-500);
   }
 }
 :root[data-theme="dark"] {
@@ -135,6 +166,14 @@
   --color-action-hover: hsl(45 40% 99%);
   --color-focus: var(--orpiment-300);
   --color-selection: hsl(9 70% 34%);
+  --seq-1: hsl(40 18% 14%);
+  --seq-2: hsl(40 32% 18%);
+  --seq-3: hsl(40 46% 22%);
+  --seq-4: hsl(40 58% 26.5%);
+  --seq-5: hsl(40 70% 31%);
+  --ord-1: var(--paper-100);
+  --ord-2: var(--stone-400);
+  --ord-3: var(--ink-500);
 }
 :root[data-theme="light"] { color-scheme: light; }
 
@@ -177,3 +216,12 @@
   background: var(--s-bg);
   color: var(--s-text);
 }
+
+/* Which pigment an element wears. */
+[data-pig="gita"] { --pig: var(--pig-gita); --pig-deep: var(--pig-gita-deep); }
+[data-pig="uddhava"] { --pig: var(--pig-uddhava); --pig-deep: var(--pig-uddhava-deep); }
+[data-pig="ramayana"] { --pig: var(--pig-ramayana); --pig-deep: var(--pig-ramayana-deep); }
+[data-pig="vedic"] { --pig: var(--pig-vedic); --pig-deep: var(--pig-vedic-deep); }
+[data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); }
+[data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); }
+[data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); }

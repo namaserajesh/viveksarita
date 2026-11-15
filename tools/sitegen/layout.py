@@ -18,18 +18,53 @@ THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=lo
 class Site:
     """What the build knows while it writes pages: the library, and which addresses exist yet."""
 
-    def __init__(self, lib, paths):
+    def __init__(self, lib, paths, explicit=False):
         self.lib = lib
         self.paths = set(paths)
+        self.explicit = explicit   # write folder links as folder/index.html, for hosts that do not serve an index
+
+    def href(self, depth, path):
+        """A relative address from a page `depth` folders down to `path` (a folder, with an optional #anchor)."""
+        folder, _, frag = path.partition('#')
+        if self.explicit:
+            folder += 'index.html'
+        full = '../' * depth + folder + ('#' + frag if frag else '')
+        return full or './'
+
+    def built(self, path):
+        return path.split('#')[0] in self.paths
 
     def attrs(self, depth, path):
         """The href of an internal link, as an attribute string. A link to a page this build does not
         write yet is marked, so the browser can say so instead of landing on a missing page."""
-        href = '../' * depth + path if path else ('../' * depth or './')
-        return f' href="{E(href)}"' + ('' if path.split('#')[0] in self.paths else ' data-soon')
+        return f' href="{E(self.href(depth, path))}"' + ('' if self.built(path) else ' data-soon')
 
     def link(self, depth, path, label, cls='', extra=''):
         return f'<a{" class=" + chr(34) + cls + chr(34) if cls else ""}{self.attrs(depth, path)}{extra}>{label}</a>'
+
+
+def bars(lib):
+    """The second row of navigation: each header section's own pages."""
+    return {
+        'life/': [(f'life/{a["slug"]}/', a['name']) for a in lib.areas] + MORE[:2],
+        'scriptures/': [('scriptures/', 'The shelf'), ('scriptures/gita/', 'Bhagavad Gita'), ('scriptures/uddhava-gita/', 'Uddhava Gita'),
+                        ('scriptures/ramayana/', 'Ramayana'), ('scriptures/vedic/', 'Vedic')],
+        'niti/': [('niti/', 'Overview'), ('niti/chanakya/', 'Chanakya'), ('niti/vidura/', 'Vidura'), ('niti/krishna/', 'Krishna'),
+                  ('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
+        'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/connections/', 'Connection map'),
+                        ('wisdom-map/cause-and-effect/', 'Cause and effect'), ('wisdom-map/dialogues/', 'Dialogues')],
+    }
+
+
+def _bar(site, depth, section, path):
+    items = bars(site.lib).get(section)
+    if not items:
+        return ''
+    # The item for this page is the longest one its address starts with; a section's own first page matches only itself.
+    here = max((p for p, _ in items if path == p or (p != section and path.startswith(p))), key=len, default=None)
+    links = ''.join('<li>' + site.link(depth, p, E(t), extra=' aria-current="page"' if p == here else '') + '</li>' for p, t in items)
+    label = dict(SECTIONS)[section]
+    return f'<nav class="section-bar surface-cover" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
 
 
 def _menu(site, depth):
@@ -57,14 +92,14 @@ def _header(site, depth, section, ask):
                        f'aria-label="Show the areas of life">{C.CHEVRON}</button></li>')
         else:
             nav.append('<li>' + site.link(depth, path, E(label), extra=current) + '</li>')
-    home = '../' * depth or './'
+    home = E(site.href(depth, ''))
     return (f'<header class="site-header surface-cover"><div class="wrap site-header-in">'
             f'<a class="brand" href="{home}">{C.MARK}<span>Wisdom Library</span></a>'
             f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav>'
             f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
             f'<span class="site-search-icon">{C.SEARCH}</span>'
             f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false"></form>'
-            + (f'<a class="btn btn-ask" href="{home}#ask">Ask</a>' if ask else '')
+            + (f'<a class="btn btn-ask" href="{E(site.href(depth, "#ask"))}">Ask</a>' if ask else '')
             + site.link(depth, 'search/', C.SEARCH, cls='icon-btn only-narrow', extra=' aria-label="Search"') +
             f'<button class="icon-btn only-narrow menu-open" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">{C.MENU}</button>'
             f'</div></header>{_menu(site, depth)}')
@@ -102,4 +137,5 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
             f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask)}'
-            f'<main id="main">{body}</main>{_footer(site, depth)}{js}</body></html>')
+            f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{body}</main>'
+            f'{_footer(site, depth)}{js}</body></html>')

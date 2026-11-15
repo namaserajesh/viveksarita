@@ -52,51 +52,11 @@
 .starts { margin-top: var(--space-4); }
 .starts h2, .doors h2 { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .starts ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); margin-top: var(--space-1); }
-.start, .start-all {
-  display: inline-flex; align-items: center; min-height: var(--target); padding: 0; text-align: left;
-  font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); background: none; border: 0; cursor: pointer;
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; text-decoration-color: var(--s-border-control);
-}
-.start-all { color: var(--s-muted); }
 
-/* ---------------------------------------------------------------- the topics wheel */
+/* ---------------------------------------------------------------- where the wheel sits */
 .home-wheel { position: relative; width: 100%; max-width: 38rem; margin: var(--space-6) auto 0; }
 .skip-inline { position: absolute; left: 0; top: 0; z-index: 2; padding: var(--space-2) var(--space-3); background: var(--s-action-bg); color: var(--s-action-text); }
 .skip-inline:not(:focus) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
-.wheel-box { position: relative; aspect-ratio: 1; }
-.wheel { display: block; width: 100%; height: auto; overflow: visible; }
-.wheel-threads path { fill: none; stroke: var(--s-thread-line); opacity: 0.5; transition: opacity var(--duration-fast) var(--ease-out); }
-.wheel-arc { fill: none; stroke: var(--s-border-control); stroke-width: 1; }
-.wheel-area { text-decoration: none; }
-.wheel-area text { font: italic 400 15px var(--font-read); fill: var(--s-text); transition: fill var(--duration-fast) var(--ease-out); }
-.wheel-area-compact { display: none; }
-.wheel-hub { fill: var(--s-bg); stroke: var(--s-border); stroke-width: 1; }
-.wheel-topic { cursor: pointer; text-decoration: none; outline: none; }
-.wheel-topic circle { fill: var(--s-sanskrit); stroke: var(--s-bg); stroke-width: 1.5; transition: opacity var(--duration-fast) var(--ease-out); }
-.wheel-topic text { font: 500 12.5px var(--font-ui); letter-spacing: 0.01em; fill: var(--s-muted); transition: fill var(--duration-fast) var(--ease-out); }
-/* Lit: the typed question touches this topic. Near: it shares lines with the topic being pointed at. */
-.wheel-topic.is-lit text, .wheel-topic.is-near text { fill: var(--s-text); }
-.wheel-topic.is-lit text { font-weight: 700; }
-.wheel-topic.is-lit circle { fill: var(--s-text); stroke: var(--s-thread-line); stroke-width: 2.5; }
-/* Pointed at, or holding keyboard focus: the one topic in the display Sanskrit's yellow, underlined. */
-.wheel-topic.is-pointed text, .wheel-topic:focus-visible text { fill: var(--s-sanskrit); font-weight: 700; text-decoration: underline; }
-.wheel-topic.is-pointed circle, .wheel-topic:focus-visible circle { stroke: var(--s-focus); stroke-width: 2.5; }
-/* When something is picked out, the rest steps back: names to a fainter color that still passes contrast,
-   dots and threads (not text) by opacity. */
-.wheel.is-picking .wheel-threads path { opacity: 0.1; }
-.wheel.is-picking .wheel-threads path.is-on { opacity: 1; }
-.wheel.is-picking .wheel-topic:not(.is-lit):not(.is-near):not(.is-pointed):not(:focus-visible) text,
-.wheel.is-picking .wheel-area:not(.is-lit) text { fill: var(--s-faint); }
-.wheel.is-picking .wheel-topic:not(.is-lit):not(.is-near):not(.is-pointed):not(:focus-visible) circle { opacity: 0.45; }
-
-.wheel-readout {
-  position: absolute; left: 50%; top: 50%; width: 17%; transform: translate(-50%, -50%);
-  display: grid; justify-items: center; gap: 2px; text-align: center; pointer-events: none;
-}
-.wheel-readout-sa { font-size: 1.5rem; line-height: 1.25; color: var(--s-sanskrit); white-space: nowrap; }
-.wheel-readout-sa:empty { display: none; }
-.wheel-readout-name { font: 600 var(--text-xs)/1.2 var(--font-ui); color: var(--s-text); text-wrap: balance; }
-.wheel-readout-count { font: 400 0.75rem/1.2 var(--font-ui); color: var(--s-muted); }
 .wheel-note { max-width: 24rem; margin: var(--space-2) auto 0; font-size: var(--text-xs); line-height: 1.45; text-align: center; color: var(--s-muted); }
 
 /* ---------------------------------------------------------------- the seven areas */
@@ -107,15 +67,9 @@
 .door-blurb { display: block; max-width: 10.5rem; margin-top: var(--space-1); font-size: var(--text-xs); line-height: 1.4; color: var(--s-muted); }
 
 @media (hover: hover) {
-  .start:hover, .start-all:hover { text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; }
   .doors a:hover .door-name {
     text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em;
   }
-  .wheel-area:hover text { text-decoration: underline; }
-}
-/* A mouse does not need a 44px row; touch screens keep it. */
-@media (pointer: fine) {
-  .start, .start-all { min-height: 2.25rem; }
 }
 @media (pointer: coarse) {
   .crisis a, .ask-touches a { display: inline-flex; align-items: center; min-height: var(--target); }
@@ -132,13 +86,6 @@
   .doors { order: 5; }
   .askline textarea { font-size: 1.25rem; }
   .skip-inline { display: none; }
-  /* No room for 55 names: they go, and the ring grows into their space. The lit topics are named under the question. */
-  .wheel-topic text, .wheel-area-full { display: none; }
-  .wheel-area-compact { display: inline; }
-  .wheel-area text { font-size: 27px; }
-  .wheel-threads, .wheel-topics, .wheel-hub { transform: scale(1.5); }
-  .wheel-topics, .wheel-areas { pointer-events: none; }
-  .wheel-readout { width: 27%; }
 }
 @media (max-width: 22rem) {
   .doors ul { grid-template-columns: minmax(0, 1fr); }
@@ -156,8 +103,4 @@
   .doors a { padding: var(--space-1) 0; }
   .door-name { font-size: 1.625rem; line-height: 1.3; }
   .door-blurb { display: none; }   /* the one-line descriptions are in the Life menu */
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .wheel-threads path, .wheel-topic text, .wheel-topic circle, .wheel-area text { transition: none; }
 }
