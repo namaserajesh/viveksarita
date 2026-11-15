@@ -22,10 +22,11 @@
   --color-type-saying: #2f6f34; --color-type-chain: #b42318; --color-type-arc: #7a6200; --color-type-concept: #0f766e; --color-type-text: #444444;
   --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem; --space-5: 1.5rem; --space-6: 2.5rem;
   --radius-control: 8px; --radius-card: 10px; --radius-pill: 1.25rem; --radius-badge: 6px;
-  --text-xs: .75rem; --text-sm: .875rem; --text-md: 1rem; --text-lg: 1.125rem; --text-xl: 1.25rem; --text-2xl: 1.625rem;
+  --text-xs: .75rem; --text-sm: .875rem; --text-md: 1rem; --text-lg: 1.125rem; --text-xl: 1.25rem; --text-2xl: 1.625rem; --text-3xl: 2.25rem;
   --duration-fast: 150ms; --target: 2.75rem;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-deva: "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", system-ui, sans-serif;
+  --font-reading: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
 }
 :root[data-theme="dark"] { color-scheme: dark; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
@@ -56,11 +57,6 @@ code { overflow-wrap: anywhere; }
 .skip { position: absolute; left: var(--space-4); top: -5rem; min-height: var(--target); display: inline-flex; align-items: center; background: var(--color-surface); padding: var(--space-2) var(--space-3); border-radius: var(--radius-control); z-index: 10; }
 .skip:focus { top: var(--space-2); }
 .wrap { max-width: 72rem; margin: 0 auto; padding: var(--space-5) var(--space-4) var(--space-6); }
-header { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); align-items: start; justify-content: space-between; }
-header .intro { flex: 1 1 32rem; min-width: 0; }
-h1 { font-size: var(--text-2xl); line-height: 1.2; margin: 0 0 var(--space-2); }
-header p { margin: 0 0 var(--space-2); color: var(--color-text-muted); max-width: 46rem; }
-header p.lead { color: var(--color-text); font-size: var(--text-lg); }
 .theme-pick { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
 select { font: inherit; color: var(--color-text); background: var(--color-surface); border: 1px solid var(--color-border-control); border-radius: var(--radius-control); min-height: var(--target); padding: 0 var(--space-2); }
 h2 { font-size: var(--text-xl); line-height: 1.3; margin: var(--space-5) 0 var(--space-3); }
@@ -129,30 +125,110 @@ ol.steps { padding-left: 1.5rem; margin: var(--space-2) 0; display: grid; gap: v
 .status-msg { margin-top: var(--space-5); padding: var(--space-4); border-radius: var(--radius-card); border: 1px solid var(--color-border); background: var(--color-surface); }
 .status-msg p { margin: 0 0 var(--space-3); }
 .status-msg.error { border-color: var(--color-warn); background: var(--color-warn-soft); }
-.crisis { font-size: var(--text-sm); }
+/* ---------- masthead and the first screen (Ask, Guidance) ---------- */
+.masthead { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; justify-content: space-between; padding-block: var(--space-2) var(--space-3); border-bottom: 1px solid var(--color-border); }
+.masthead .wordmark { font-family: var(--font-reading); font-size: var(--text-xl); font-weight: 600; line-height: 1.2; margin: 0; letter-spacing: -.01em; color: var(--color-text); }
+.hero { max-width: 44rem; padding-block: var(--space-6) var(--space-4); }
+.hero .lead { font-family: var(--font-reading); font-size: var(--text-lg); line-height: 1.5; color: var(--color-text-muted); margin: 0 0 var(--space-5); text-wrap: pretty; }
+.tablist { display: flex; gap: var(--space-5); border-bottom: 1px solid var(--color-border); margin: 0 0 var(--space-5); overflow-x: auto; }
+[role="tab"] { position: relative; flex: none; font: inherit; font-weight: 600; background: none; border: 0; padding: var(--space-2) 0; min-height: var(--target); color: var(--color-text-muted); cursor: pointer; }
+[role="tab"]:hover { color: var(--color-text); }
+[role="tab"][aria-selected="true"] { color: var(--color-text); }
+[role="tab"][aria-selected="true"]::after { content: ""; position: absolute; inset: auto 0 -1px; border-block-end: 3px solid var(--color-accent); }
+[role="tab"]:focus-visible { outline-offset: -3px; }
+.ask-label { display: block; font-family: var(--font-reading); font-size: var(--text-3xl); line-height: 1.15; letter-spacing: -.02em; font-weight: 600; margin: 0 0 var(--space-4); text-wrap: balance; }
+.askbox { border: 1px solid var(--color-border-control); border-radius: var(--radius-card); background: var(--color-surface); outline: 3px solid transparent; outline-offset: 2px; }
+.askbox:focus-within { outline-color: var(--color-focus); }
+.askbox textarea { display: block; width: 100%; border: 0; background: transparent; resize: none; color: var(--color-text);
+  font: var(--text-lg)/1.5 var(--font-reading); padding: var(--space-4) var(--space-4) var(--space-2); field-sizing: content; min-block-size: 3lh; max-block-size: 10lh; }
+.askbox textarea:focus { outline: none; }
+.askbox textarea::placeholder { color: var(--color-placeholder); }
+.askbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-3); padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4); }
+.askbar .hint { font-size: var(--text-sm); color: var(--color-text-muted); }
+.askbar button { margin-left: auto; }
+@media (pointer: coarse) { .askbar .hint { display: none; } } /* touch keyboards have no Shift and Enter habit */
+.examples { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+.examples .try { font-size: var(--text-sm); color: var(--color-text-muted); margin-right: var(--space-1); }
+.privacy { font-size: var(--text-sm); color: var(--color-text-muted); margin: var(--space-3) 0 0; }
+.guide-h { font-size: var(--text-lg); margin: 0 0 var(--space-3); }
+.panel-inner > h3 { font-size: var(--text-md); margin: var(--space-5) 0 var(--space-2); }
+.crisis { font-size: var(--text-sm); color: var(--color-text-muted); margin: var(--space-4) 0 0; max-width: 44rem; }
+.explore { border-top: 1px solid var(--color-border); margin-top: var(--space-6); padding-top: var(--space-2); }
+.explore > h2 { font-family: var(--font-reading); font-size: var(--text-2xl); letter-spacing: -.01em; }
+.explore > .lead { color: var(--color-text-muted); margin: 0; max-width: 46rem; }
 footer { margin-top: var(--space-6); color: var(--color-text-muted); font-size: var(--text-sm); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { button.primary:active { transform: none; } }
 </style>
 </head>
 <body>
-<a class="skip" href="#q">Skip to search</a>
+<a class="skip" href="#ask-q">Skip to the question</a>
 <div class="wrap">
-  <header>
-    <div class="intro">
-      <h1>Wisdom Library</h1>
-      <p class="lead">Life guidance from the Bhagavad Gita, Vidura, Chanakya, Krishna's counsel, the Ramayana and the Upanishads: Sanskrit checked verse by verse, with plain English meanings.</p>
-      <p class="crisis">If you are in crisis or thinking of harming yourself, please call Tele-MANAS on 14416 (free, 24 hours, India), or your local emergency number.</p>
-    </div>
+  <header class="masthead">
+    <p class="wordmark">Wisdom Library</p>
     <label class="theme-pick">Theme
       <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
     </label>
   </header>
 
-  <noscript><p class="status-msg">This explorer needs JavaScript. The same material is readable without it in <a href="https://github.com/namaserajesh/wisdom-library/blob/main/MAP.md">MAP.md</a> and the <a href="https://github.com/namaserajesh/wisdom-library/blob/main/docs/README.md">diagrams page</a>.</p></noscript>
+  <main>
+  <section class="hero" aria-labelledby="h-hero">
+    <h1 class="visually-hidden" id="h-hero">Wisdom Library: life guidance from the texts</h1>
+    <p class="lead">Life guidance from the Bhagavad Gita, Vidura, Chanakya, Krishna's counsel, the Ramayana and the Upanishads, with the Sanskrit checked verse by verse and a plain English meaning for every line.</p>
+
+    <div class="tablist" role="tablist" aria-label="How to begin">
+      <button type="button" role="tab" id="tab-ask" aria-selected="true">Ask a question</button>
+      <button type="button" role="tab" id="tab-guide" aria-selected="false" tabindex="-1">Guidance</button>
+    </div>
+
+    <div role="tabpanel" id="panel-ask" aria-labelledby="tab-ask">
+      <form id="askform" class="panel-inner">
+        <label class="ask-label" for="ask-q">What is on your mind?</label>
+        <div class="askbox">
+          <textarea id="ask-q" name="ask" rows="3" maxlength="500" autocomplete="off" aria-describedby="ask-hint ask-privacy"
+            placeholder="Write it the way you would say it to a friend: I am afraid I will fail my exams."></textarea>
+          <div class="askbar">
+            <span class="hint" id="ask-hint">Enter to ask. Shift and Enter for a new line.</span>
+            <button class="primary" type="submit">Ask</button>
+          </div>
+        </div>
+        <ul class="examples" aria-label="Example questions">
+          <li class="try" aria-hidden="true">Try</li>
+          <li><button class="chip" type="button" data-ask="I am afraid I will fail my exams">Afraid of failing exams</button></li>
+          <li><button class="chip" type="button" data-ask="My father passed away and the grief will not lift">Grieving a parent</button></li>
+          <li><button class="chip" type="button" data-ask="I keep losing my temper with my family">Losing my temper</button></li>
+          <li><button class="chip" type="button" data-ask="Should I leave my job? I cannot decide">Can't decide about my job</button></li>
+          <li><button class="chip" type="button" data-ask="My mind will not settle and I cannot sleep">A mind that won't settle</button></li>
+        </ul>
+        <p class="privacy" id="ask-privacy">Answered from the library inside your browser. Your question is not sent anywhere.</p>
+      </form>
+    </div>
+
+    <div role="tabpanel" id="panel-guide" aria-labelledby="tab-guide" hidden>
+      <div class="panel-inner">
+        <h2 class="guide-h">What are you facing?</h2>
+        <ul class="chips" id="facing"></ul>
+        <h3>Or open a theme</h3>
+        <ul class="chips" id="lifethemes"></ul>
+        <details class="group">
+          <summary>Replying in a group: how do you feel?</summary>
+          <ul class="chips" id="feelings"></ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="answer" class="answer" aria-label="Answer" hidden></section>
+
+  <p class="crisis">In crisis or thinking of harming yourself? Please call Tele-MANAS on 14416 (free, 24 hours, India), or 112 for an emergency.</p>
+
+  <noscript><p class="status-msg">This page needs JavaScript. The same material is readable without it in <a href="https://github.com/namaserajesh/wisdom-library/blob/main/MAP.md">MAP.md</a> and the <a href="https://github.com/namaserajesh/wisdom-library/blob/main/docs/README.md">diagrams page</a>.</p></noscript>
   <div id="status" class="status-msg" role="status">Loading the library…</div>
 
   <div id="app" hidden>
+  <section class="explore" aria-labelledby="h-explore">
+    <h2 id="h-explore">Explore the library</h2>
+    <p class="lead">Search every verse, follow chains of cause and effect and dialogue arcs, and see how lines connect.</p>
     <form class="search" id="search" role="search">
       <label for="q">Search verses, sayings, situations and ideas</label>
       <input id="q" name="q" type="search" autocomplete="off" placeholder="fear, क्रोध, Gita 2.47, karma">
@@ -161,15 +237,6 @@ footer { margin-top: var(--space-6); color: var(--color-text-muted); font-size: 
     <label class="opt"><input type="checkbox" id="safeonly"> Quoting in a group? Show only lines safe to quote in a group that shares the tradition</label>
     <p class="status-line" id="search-status" role="status"></p>
     <ul class="list" id="results" aria-label="Search results"></ul>
-
-    <section aria-labelledby="h-face">
-      <h2 id="h-face">What are you facing?</h2>
-      <ul class="chips" id="facing"></ul>
-      <details class="group">
-        <summary>Replying in a group: how do you feel?</summary>
-        <ul class="chips" id="feelings"></ul>
-      </details>
-    </section>
 
     <div id="notice" class="notice" role="alert" hidden></div>
 
@@ -186,13 +253,15 @@ footer { margin-top: var(--space-6); color: var(--color-text-muted); font-size: 
       <h2 id="h-more">Browse</h2>
       <div id="starts"></div>
     </section>
+  </section>
+  </div>
+  </main>
 
-    <p id="announce" class="visually-hidden" role="status"></p>
+  <p id="announce" class="visually-hidden" role="status"></p>
     <footer>
       <p id="version"></p>
       <p>Built from the repository by <code>tools/build_graph.py</code>. Data: <a href="graph.json">graph.json</a>; diagrams: <a href="https://github.com/namaserajesh/wisdom-library/blob/main/docs/README.md">docs/README.md</a>. Texts CC BY-SA 4.0. Not legal, religious, medical or financial advice.</p>
     </footer>
-  </div>
 </div>
 
 <script>
@@ -232,6 +301,26 @@ function applyTheme(v) { if (v === 'system') document.documentElement.removeAttr
   $('theme').value = v; applyTheme(v); })();
 $('theme').addEventListener('change', () => { applyTheme($('theme').value); try { localStorage.setItem('theme', $('theme').value); } catch (e) { /* storage off */ }
   if (G && current) drawGraph(G.nodes.get(current), visibleNeighbors(current)); });
+
+/* ---------- tabs: Ask a question, Guidance (WAI-ARIA tabs, selection follows focus) ---------- */
+const TABS = [...document.querySelectorAll('[role="tab"]')];
+function selectTab(tab, focus) {
+  for (const t of TABS) {
+    const on = t === tab;
+    t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.id.replace('tab-', 'panel-')).hidden = !on;
+  }
+  if (focus) tab.focus();
+}
+for (const t of TABS) {
+  t.addEventListener('click', () => selectTab(t, false));
+  t.addEventListener('keydown', (ev) => {
+    const i = TABS.indexOf(t);
+    const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: TABS.length - 1 }[ev.key];
+    if (to === undefined) return;
+    ev.preventDefault(); selectTab(TABS[(to + TABS.length) % TABS.length], true);
+  });
+}
 
 /* ---------- loading ---------- */
 async function load() {
@@ -298,7 +387,8 @@ function renderStarts() {
   const feel = all.filter((n) => n.type === 'feeling').sort((a, b) => a.order - b.order);
   $('facing').replaceChildren(...feel.filter((n) => n.part === 'life').map((n) => el('li', {}, chip(n))));
   $('feelings').replaceChildren(...feel.filter((n) => n.part !== 'life').map((n) => el('li', {}, chip(n))));
-  const groups = [['Life themes', (n) => n.type === 'theme' && n.part === 'life'], ['Group themes', (n) => n.type === 'theme' && n.part !== 'life'],
+  $('lifethemes').replaceChildren(...all.filter((n) => n.type === 'theme' && n.part === 'life').sort((a, b) => a.order - b.order).map((n) => el('li', {}, chip(n))));
+  const groups = [['Group themes', (n) => n.type === 'theme' && n.part !== 'life'],
     ['Cause and effect chains', (n) => n.type === 'chain'], ['Dialogue arcs', (n) => n.type === 'arc'], ['Ideas', (n) => n.type === 'concept']];
   const box = $('starts'); box.replaceChildren();
   for (const [title, test] of groups) {
@@ -333,7 +423,7 @@ function setHash(p) {
   if (s === location.hash.replace(/^#/, '')) { fromHash(); return; }
   location.hash = s;
 }
-function go(id, via) { showAll = false; const p = params(); setHash({ id, via: via || '', safe: p.safe, q: p.q }); }
+function go(id, via) { showAll = false; const p = params(); setHash({ ask: p.ask, id, via: via || '', safe: p.safe, q: p.q }); }
 
 function fromHash() {
   const p = params();
@@ -343,6 +433,7 @@ function fromHash() {
   // whatever the reader typed unless the query itself changed.
   if (!lastSearch || q !== lastSearch.q) $('q').value = q;
   if (!lastSearch || q !== lastSearch.q || safeOnly() !== lastSearch.safe) runSearch(q);
+  if ((p.ask || '') !== lastAsk) { $('ask-q').value = p.ask || ''; renderAnswer(p.ask || ''); }
   const notice = $('notice');
   notice.hidden = true;
   if (p.bad) { notice.hidden = false; notice.textContent = 'That link is damaged and could not be read. Pick what you are facing, or search.'; }
@@ -585,6 +676,104 @@ function declutter(svg) {
   }
 }
 
+/* ---------- ask: route a question to curated lines (no AI; runs in the browser) ---------- */
+// Words that carry no topic. "should" and "not" stay out of single-word matching but still count inside
+// phrase cues such as "should i" and "do not want to live", which are matched on the whole sentence.
+const STOP = new Set(('i im ive me my mine myself we our us you your he him his she her it its they them their a an the and or but if so of to in on at for with ' +
+  'about from by as is am are was were be been being have has had do does did not no nor very really just can cant could would should will wont shall may might must ' +
+  'this that these those there here what which who whom how why when where all any some more most such than too also only own same into over under again then once ' +
+  'up out off get got feel feels feeling felt keep keeps know like make going go want much many even still ever every something anything nothing everything one way').split(' '));
+function stem(w) {
+  w = w.replace(/'s$/, '').replace(/'/g, '');
+  if (w.length > 4 && /ies$|ied$/.test(w)) return w.slice(0, -3) + 'y';
+  if (w.length > 5 && w.endsWith('ing')) w = w.slice(0, -3);
+  else if (w.length > 4 && w.endsWith('ed')) w = w.slice(0, -2);
+  else if (w.length > 3 && w.endsWith('s') && !w.endsWith('ss')) w = w.slice(0, -1);
+  return w.length > 3 ? w.replace(/e$/, '') : w;
+}
+const cleanText = (t) => ' ' + t.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' -]+/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+const stems = (t) => new Set(cleanText(t).split(' ').filter((w) => w && !STOP.has(w.replace(/'/g, ''))).map(stem));
+let ASK = null; // built once from the graph: lexicon rows with stemmed cues, situation word sets
+function askIndex() {
+  if (ASK) return ASK;
+  const rows = (G.meta.ask_lexicon || []).map((r) => ({ target: r.target, phrases: r.cues.filter((c) => c.includes(' ')).map((c) => ' ' + cleanText(c).trim() + ' '),
+    words: new Set(r.cues.filter((c) => !c.includes(' ')).map(stem)) }));
+  const sits = [...G.nodes.values()].filter((n) => n.type === 'situation').map((n) => ({ n, words: stems(n.label), life: (G.nodes.get(n.theme) || {}).part === 'life' }));
+  const out = (id, type) => (G.adj.get(id) || []).filter((x) => x.e.s === id && x.e.type === type).map((x) => x.id);
+  ASK = { rows, sits, out };
+  return ASK;
+}
+// Returns { crisis } or { lines: [{ v, why, from }], themes, ideas } ranked by how well the curated
+// material matches the question. Lines flagged for what they say (guide_ok false) are never offered.
+function answerFor(question) {
+  const A = askIndex(), text = cleanText(question), q = stems(question);
+  const lex = new Map();
+  for (const r of A.rows) {
+    let sc = r.phrases.filter((ph) => text.includes(ph)).length * 2;
+    for (const w of r.words) if (q.has(w)) sc += 1;
+    if (sc) lex.set(r.target, sc);
+  }
+  if (lex.has('crisis')) return { crisis: true };
+  const score = new Map(), why = new Map();
+  const add = (vid, sc, reason) => {
+    const v = G.nodes.get(vid);
+    if (!v || v.type !== 'verse' || !v.guide_ok || sc <= 0) return;
+    const checked = v.status === 'print-checked' || v.status === 'witness-checked' ? 1.1 : 1;
+    const en = v.en ? [...stems(v.en)].filter((w) => q.has(w)).length * 0.25 : 0;
+    const total = sc * checked + en;
+    score.set(vid, (score.get(vid) || 0) + total);
+    if (!why.has(vid) || why.get(vid).sc < total) why.set(vid, { sc: total, ...reason });
+  };
+  const sitScores = [];
+  for (const s of A.sits) {
+    const hit = [...s.words].filter((w) => q.has(w)).length;
+    const sc = (hit ? (hit * 1.5) / Math.sqrt(s.words.size) : 0) + (lex.get(s.n.theme) || 0) * 0.6 + (lex.get(s.n.id) || 0) * 1.5;
+    if (sc > 0) sitScores.push([s, sc * (s.life ? 1.15 : 1)]);
+  }
+  sitScores.sort((a, b) => b[1] - a[1]);
+  for (const [s, sc] of sitScores.slice(0, 8)) {
+    for (const vid of A.out(s.n.id, 'best')) add(vid, sc, { from: s.n, kind: 'best' });
+    for (const vid of A.out(s.n.id, 'also')) add(vid, sc * 0.5, { from: s.n, kind: 'also' });
+  }
+  const ideas = [...lex].filter(([t]) => t.startsWith('k:')).sort((a, b) => b[1] - a[1]);
+  for (const [cid, sc] of ideas.slice(0, 3)) {
+    for (const x of G.adj.get(cid) || []) if (x.e.type === 'teaches') add(x.id, sc * 0.35, { from: G.nodes.get(cid), kind: 'idea' });
+  }
+  const sorted = [...score].sort((a, b) => b[1] - a[1]);
+  const floor = sorted.length ? sorted[0][1] * 0.4 : 0; // a narrow match shows fewer lines, never padding
+  const ranked = sorted.filter(([, sc]) => sc >= floor).map(([vid]) => ({ v: G.nodes.get(vid), ...why.get(vid) }));
+  // Variety first: the top three come from different situations or ideas where the material allows.
+  const lines = [], used = new Set();
+  for (const r of ranked) { if (lines.length < 3 && !used.has(r.from.id)) { lines.push(r); used.add(r.from.id); } }
+  for (const r of ranked) { if (lines.length >= 9) break; if (!lines.includes(r)) lines.push(r); }
+  const themes = [...lex].filter(([t]) => t.startsWith('th:')).sort((a, b) => b[1] - a[1]).map(([t]) => G.nodes.get(t));
+  return { lines, themes, ideas: ideas.map(([t]) => G.nodes.get(t)), situations: sitScores.slice(0, 3).map(([s]) => s.n) };
+}
+let lastAsk = ''; // the question the answer area shows; typing before the library loads is never wiped
+function renderAnswer(question) {
+  lastAsk = question || '';
+  const box = $('answer');
+  if (!question) { box.hidden = true; box.replaceChildren(); return; }
+  const r = answerFor(question);
+  box.hidden = false;
+  // Interim rendering; the designed answer cards replace this after the first-screen review.
+  box.replaceChildren(el('h2', { text: 'Lines for your question' }),
+    el('ul', { class: 'list' }, ...(r.lines || []).slice(0, 3).map((x) => el('li', {}, listButton(null, x.v)))));
+}
+$('askform').addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  const text = $('ask-q').value.trim();
+  if (!text) return;
+  const p = params(); setHash({ ask: text, id: p.id, via: p.via, safe: p.safe, q: p.q });
+});
+$('ask-q').addEventListener('keydown', (ev) => {
+  if (ev.key !== 'Enter' || ev.shiftKey) return;
+  ev.preventDefault();
+  if (ev.isComposing || ev.keyCode === 229) return; // an input method is still composing (Safari reports 229)
+  $('askform').requestSubmit();
+});
+for (const b of document.querySelectorAll('[data-ask]')) b.addEventListener('click', () => { $('ask-q').value = b.dataset.ask; $('askform').requestSubmit(); });
+
 /* ---------- search ---------- */
 function normalize(s) {
   return s.toLowerCase().replace(/bhagavad\s*gita|bhagavadgita|\bbg\b/g, 'gita').replace(/[,;:()"'’]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -610,12 +799,12 @@ $('search').addEventListener('submit', (ev) => {
   ev.preventDefault();
   const raw = $('q').value;
   const p = params();
-  if (!raw.trim()) { runSearch(null); if (p.q) setHash({ id: p.id, via: p.via, safe: p.safe }); return; }
-  setHash({ id: p.id, via: p.via, safe: p.safe, q: raw.trim() });
+  if (!raw.trim()) { runSearch(null); if (p.q) setHash({ ask: p.ask, id: p.id, via: p.via, safe: p.safe }); return; }
+  setHash({ ask: p.ask, id: p.id, via: p.via, safe: p.safe, q: raw.trim() });
 });
 $('safeonly').addEventListener('change', () => {
   const p = params();
-  setHash({ id: p.id, via: p.via, safe: safeOnly() ? '1' : '', q: p.q });
+  setHash({ ask: p.ask, id: p.id, via: p.via, safe: safeOnly() ? '1' : '', q: p.q });
   $('announce').textContent = safeOnly() ? 'Showing only lines safe to quote in a group.' : 'Showing all lines, private ones included.';
 });
 window.addEventListener('hashchange', () => { if (G) fromHash(); });

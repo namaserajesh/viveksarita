@@ -463,6 +463,25 @@ def build_parallels(nodes, edges):
 
 # ---------------------------------------------------------------- concepts (Phase 2)
 
+def build_lexicon(nodes):
+    """docs/ask/lexicon.tsv: everyday words that route a question to a theme or an idea. Not an edge;
+    every target must exist, so a renamed theme or idea fails the build instead of going quiet."""
+    path = os.path.join(ROOT, 'docs', 'ask', 'lexicon.tsv')
+    out = []
+    for n, line in enumerate(open(path, encoding='utf-8'), 1):
+        if line.startswith('#') or not line.strip() or line.startswith('target\t'):
+            continue
+        target, _, cues = line.rstrip('\n').partition('\t')
+        cues = [c.strip().lower() for c in cues.split(',') if c.strip()]
+        if target != 'crisis' and target not in nodes:
+            fail(f'docs/ask/lexicon.tsv:{n}: unknown target {target}')
+        elif not cues:
+            fail(f'docs/ask/lexicon.tsv:{n}: no cues')
+        else:
+            out.append({'target': target, 'cues': cues})
+    return out
+
+
 def build_concepts(nodes, edges, by_text):
     vocab = os.path.join(ROOT, 'docs', 'concepts', 'vocabulary.tsv')
     tags = os.path.join(ROOT, 'docs', 'concepts', 'tags.tsv')
@@ -489,8 +508,7 @@ def build_concepts(nodes, edges, by_text):
             vid, cid = f[0], f'k:{f[1]}'
             if vid not in nodes or cid not in nodes:
                 fail(f'docs/concepts/tags.tsv:{n}: unknown verse or concept: {f[0]} {f[1]}'); continue
-            v = nodes[vid]
-            if v['flag'] and not KEEP_TAGS.fullmatch(v.get('why', '').strip()):
+            if not nodes[vid]['guide_ok']:
                 skipped += 1; continue  # never offer a line flagged for caste, gender, threats or insult as guidance
             edges.append({'s': vid, 't': cid, 'type': 'teaches', 'basis': 'reviewed', 'src': f'docs/concepts/tags.tsv:{n}'})
             accepted += 1
@@ -511,10 +529,14 @@ def build():
     for v in list(nodes.values()):
         if v['type'] == 'verse':
             edges.append({'s': v['id'], 't': f"t:{v['text']}", 'type': 'in_text', 'basis': 'text'})
+    for v in nodes.values():  # may this line be offered as guidance? (the same rule gates idea tags)
+        if v['type'] == 'verse':
+            v['guide_ok'] = not v['flag'] or bool(KEEP_TAGS.fullmatch(v.get('why', '').strip()))
     sayings = build_sayings(nodes)
     build_map(nodes, edges, by_text, sayings)
     parallels = build_parallels(nodes, edges)
     concepts = build_concepts(nodes, edges, by_text)
+    lexicon = build_lexicon(nodes)
     seen_e, uniq = set(), []
     for e in edges:
         k = (e['s'], e['t'], e['type'], e.get('src', ''), e.get('order', 0))
@@ -531,7 +553,7 @@ def build():
     ver = next((m.group(1) for m in re.finditer(r'^## \[(\d+\.\d+\.\d+)\]', open(os.path.join(ROOT, 'CHANGELOG.md'), encoding='utf-8').read(), re.M)), '')
     meta = {'built_by': 'tools/build_graph.py', 'schema': 1, 'library_version': ver,
             'nodes': dict(sorted(counts.items())), 'edges': len(edges), 'edges_by_basis': dict(sorted(by_basis.items())),
-            'parallels': parallels, 'concepts': concepts,
+            'parallels': parallels, 'concepts': concepts, 'ask_lexicon': lexicon,
             'basis': {'text': 'the files\' own structure', 'derived': 'a fixed rule anyone can rerun',
                       'editorial': 'our curated choices in MAP.md and the indexes',
                       'reviewed': 'concept tags accepted after propose, attack and adjudicate review'}}

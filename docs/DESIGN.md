@@ -3,11 +3,17 @@
 **Source of truth:** the `:root` token block at the top of `docs/index.html`. This file holds the rules and
 the reasons; when the two disagree, the code wins and this file is corrected.
 
-## The surface
+## The surfaces
 
-One page, visitor mode **Operate**: a reader arrives with what they are facing (a decision, fear, grief, a
-restless mind) and leaves with a line that helps, knowing whether it is safe to quote to others. Life
-guidance comes first (Rajesh Namase, 2026-11-15); replying in a group is a feature behind a disclosure.
+One page, three surfaces. Life guidance comes first (Rajesh Namase, 2026-11-15); replying in a group is a
+feature behind a disclosure. The page opens on Ask and Guidance (Rajesh Namase, 2026-11-15: "New explorer
+home").
+
+| Surface | Visitor mode | What it does differently |
+|---|---|---|
+| Ask and Guidance (first screen) | Operate | Two tabs. Ask: one question box whose label is the page's headline, set in the reading face; example questions; a privacy line that states exactly where the question goes. Guidance: the life feelings and themes as chips |
+| Answer | Read | A calm reading column (about 40rem): the question restated, then up to three lines, each with its Sanskrit, our meaning and why it was chosen. Fewer lines when the match is narrow; never padding |
+| Explore the library | Operate | Search, the group filter, the connection map, the detail card and Browse, as before |
 
 ## Tokens (names follow `--{category}-{item}-{variant}`)
 
@@ -19,16 +25,26 @@ guidance comes first (Rajesh Namase, 2026-11-15); replying in a group is a featu
 | Node types | `--color-type-<type>` | Distinct hues for verse, situation, feeling, theme, saying, chain, arc, idea, text; used only as a small dot or a map mark, with the type written beside it |
 | Space | `--space-1` to `--space-6` (0.25 to 2.5rem) | |
 | Radius | `--radius-control` 8px, `-card` 10px, `-pill` 1.25rem, `-badge` 6px | Pills use 1.25rem so a wrapped label never runs into a curve |
-| Type | `--text-xs` 12px, `-sm` 14px, `-md` 16px, `-lg` 18px, `-xl` 20px, `-2xl` 26px | Six steps only |
+| Type | `--text-xs` 12px, `-sm` 14px, `-md` 16px, `-lg` 18px, `-xl` 20px, `-2xl` 26px, `-3xl` 36px | Seven steps; `-3xl` is only the question headline |
+| Faces | `--font-sans` (UI), `--font-reading` (answers, the headline, the wordmark), `--font-deva` (Sanskrit) | The reading face is a system serif stack (Iowan Old Style, Palatino, Georgia): no download, and a book's voice for counsel |
 | Motion | `--duration-fast` 150ms | Only a 1px press on the primary button, off under reduced motion |
 | Target | `--target` 2.75rem | Every control is at least 44px tall |
 
 Dark mode overrides the color roles only: under `prefers-color-scheme: dark`, and again under
 `:root[data-theme="dark"]` so the Theme picker (System, Light, Dark; stored in `localStorage`) wins either way.
-Fonts: the system UI face; Noto Sans Devanagari then the system Devanagari faces for Sanskrit (`lang="sa"`).
-No web fonts, shadows, gradients, glows, emoji or icon bullets.
+Fonts: the system UI face, a system serif for reading, and Noto Sans Devanagari then the system
+Devanagari faces for Sanskrit (`lang="sa"`). No web fonts, shadows, gradients, glows, emoji or icon bullets.
 
 ## Rules
+
+- Ask routes a question to curated material only: everyday words in `docs/ask/lexicon.tsv` point at
+  themes, situations and ideas, and the lines offered are those situations' best lines and reviewed idea
+  tags. A line flagged for what it says (`guide_ok` false) is never offered. A crisis phrase shows the
+  helpline and nothing else. No model writes an answer until an AI service is approved and wired; the
+  privacy line changes with it.
+- The tabs follow the WAI-ARIA pattern (roving tabindex, arrow keys, Home and End); the selected tab is an
+  underline drawn with a border, so forced-colors mode keeps it.
+- Enter asks and Shift and Enter adds a line, with the input-method guard (`isComposing`, `keyCode` 229).
 
 - The map is decoration (`aria-hidden`); the list of buttons in the detail card holds the same first-step
   links and is the accessible path. Every map mark has a `<title>` and a tap area of at least 44px.
