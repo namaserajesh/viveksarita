@@ -54,7 +54,7 @@ def home(site, text_id):
             + (f' <span class="chapter-sa" lang="sa">{E(ti["sa"])}</span>' if ti['sa'] else '')
             + (f'<p class="chapter-place">{E(ti["place"][0].upper() + ti["place"][1:])}</p>' if ti['place'] else '') + '</div>'
             f'<div class="chapter-strip">{charts.strip(lib, verses, widest)}'
-            f'<p class="chapter-count">{len(verses)} verses' + (f', {marked} in the map' if marked else '') + '</p></div>'
+            f'<p class="chapter-count">{C.count(len(verses), "verse")}' + (f', {marked} in the map' if marked else '') + '</p></div>'
             + (f'<p class="chapter-context">{C.inline(context.replace("**Context.**", "").strip())}</p>' if context else '') + '</li>')
     unit = t['unit'][0].upper() + t['unit'][1:]
     parts = C.band(unit, f'<ol class="chapters">{"".join(rows)}</ol>', ident='chapters',
@@ -86,7 +86,7 @@ def scriptures(site):
                    note='The four here, and the three Niti texts, which also have a section of their own.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
     lead = charts.leaders(lib, order, [t['id'] for t in lib.topics])
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])}: {E(lib.nodes[k]["label"].lower())} ({n})' for t, k, n in lead)
+    says = '; '.join(f'{E(texts.BY_ID[t]["short"])}: {E(charts.leader_names(lib, tied))} ({n}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
     heat = charts.heatmap(site, depth, order, groups, topic_path=lambda k: urls.topic(lib, k),
                           caption='Lines on each topic, by text. A deeper cell is a larger share of that text’s lines.')
     by_text = C.band('Which text teaches what', f'<p class="chart-take">The topic each text says most about. {says}.</p>{heat}', ident='by-text',

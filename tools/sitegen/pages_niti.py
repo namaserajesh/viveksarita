@@ -24,7 +24,7 @@ def topics_chart(site, depth):
     lib = site.lib
     topics = niti_topics(lib)
     lead = charts.leaders(lib, texts.NITI, topics)
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])} says most about {E(lib.nodes[k]["label"].lower())} ({n} lines)' for t, k, n in lead)
+    says = '; '.join(f'{E(texts.BY_ID[t]["short"])} says most about {E(charts.leader_names(lib, tied))} ({C.count(n, "line")}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
     heat = charts.heatmap(site, depth, texts.NITI, [('', topics)], topic_path=lambda k: topic_path(lib, k),
                           caption='Lines on each topic, by teacher. A deeper cell is a larger share of that teacher’s lines.')
     return topics, f'<p class="chart-take">{says}.</p>{heat}'
@@ -86,9 +86,9 @@ def topic(site, k):
         t = texts.BY_ID[tid]
         body = ''.join(C.leaf(site, depth, v, small=True) for v in lines) or '<p class="says-none">No line on this topic.</p>'
         columns.append(f'<section class="says" data-pig="{t["pig"]}" aria-labelledby="says-{t["pig"]}"><h2 class="says-title" id="says-{t["pig"]}">'
-                       f'<span class="pig" aria-hidden="true"></span>{SAYS[tid]} <span class="says-count">{len(lines)} lines</span></h2>{body}</section>')
+                       f'<span class="pig" aria-hidden="true"></span>{SAYS[tid]} <span class="says-count">{C.count(len(lines), "line")}</span></h2>{body}</section>')
     cover = C.cover(site, depth, [('niti/', 'Niti'), ('niti/topics/', 'Topics'), (path, node['label'])], E(node['label']),
-                    f'{E(node["gloss"])}. {total} lines from the three Niti teachers, side by side.',
+                    f'{E(node["gloss"])}. {C.count(total, "line")} from the three Niti teachers, side by side.',
                     display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
     body = f'<div class="band surface-page"><div class="wrap thread-in"><div class="says-grid">{"".join(columns)}</div></div></div>'
     found = niti_topics(lib)
@@ -111,7 +111,7 @@ def shared(site):
     inside = [p for p in pairs if p[0]['text'] == p[1]['text']]
     cover = C.cover(site, depth, [('niti/', 'Niti'), (path, 'Shared lines')], 'Shared lines',
                     f'{len(pairs)} pairs of verses in the Niti texts give the same line: {len(cross)} between two teachers, {len(inside)} repeated inside one text. '
-                    'Found by comparing the Sanskrit letter by letter; every pair is shown.')
+                    f'Found by comparing the Sanskrit of every verse with every other: {sum(1 for p in pairs if p[2])} are the same line and {sum(1 for p in pairs if not p[2])} nearly the same. Every pair is shown.')
     grid = C.band('Who shares with whom', charts.shared_grid(lib, texts.NITI, pairs), ident='grid')
     between = C.band('Between two teachers', charts.pair_list(site, depth, cross), ident='between') if cross else ''
     within = C.band('Inside one text', charts.pair_list(site, depth, inside), ident='within', cls='band-raised') if inside else ''

@@ -285,7 +285,7 @@ def quoting(site):
                     'and how this guide marks the lines that should stay with you.')
     five = C.band('Five checks before you post', f'<ol class="checks">{items}</ol>', ident='checks',
                   note='Whether to post at all is a separate judgment. These help decide whether a quoted line will help or hurt.')
-    stats, hard, mine = texts.stats(lib), *caution.census(lib)
+    hard, _ = caution.census(lib)
     share = sum(1 for v in lib.verses if v.get('group_ok'))
     rows = []
     for t in texts.TEXTS:
@@ -297,7 +297,8 @@ def quoting(site):
              '<caption>How the verses of each text are marked</caption><thead><tr><th scope="col">Text</th><th scope="col">Verses</th>'
              '<th scope="col">Good to share</th><th scope="col">For your own reading</th><th scope="col">Never offered as guidance</th></tr></thead>'
              f'<tbody>{"".join(rows)}</tbody></table></div>')
-    labels = ''.join(f'<li>{E(label)} <span class="label-count">{hard[label]} verses</span></li>' for label, _ in caution.LABELS if hard[label])
+    known = [label for label, _ in caution.LABELS] + [caution.FALLBACK]
+    labels = ''.join(f'<li>{E(label)} <span class="label-count">{C.count(hard[label], "verse")}</span></li>' for label in known if hard[label])
     marks = C.band('How the guide marks a line', (
         f'<dl class="marks"><div><dt>Good to share</dt><dd>{share} lines chosen as safe in a mixed group: checked against a second source, '
         'naming no faith, caste, gender or person. Everything else is for your own reading.</dd></div>'

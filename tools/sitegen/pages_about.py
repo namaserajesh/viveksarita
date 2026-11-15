@@ -145,7 +145,7 @@ def search(site):
         ('scriptures/', 'Scriptures', 'Browse the seven texts'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
-                description='Search 3,572 verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
+                description=f'Search {site.lib.meta["nodes"]["verse"]:,} verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',))
 
 
@@ -158,5 +158,5 @@ def missing(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('search/', 'Search', 'Find a word or a verse number'),
         ('topics/', 'Topics A to Z', 'Browse every topic')])
-    return page(site, path='', title='Page not found | Wisdom Library', description='There is no page at this address.',
+    return page(site, path='', title='Page not found | Wisdom Library', description='There is no page at this address. Ask a question, search, or browse the topics.',
                 body=body + nxt, styles=('cover',))

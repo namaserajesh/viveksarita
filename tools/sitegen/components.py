@@ -20,6 +20,11 @@ MENU = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path
 CLOSE = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m4 4 12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
 
 
+def count(n, word):
+    """'1 line', '26 lines', '1,040 verses'."""
+    return f'{n:,} {word}' + ('' if n == 1 else 's')
+
+
 def sanskrit(text, cls='sa'):
     """A verse as stored, one line per stored line. The dandas are wrapped so they can be set in
     red, as a scribe rubricates them; no character is added, dropped or changed."""

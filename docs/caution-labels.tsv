@@ -1,0 +1,263 @@
+# Each stored reason on a verse that is not offered as guidance, and the label or labels the reader shows for it.
+# Edit the first column by hand; labels are separated by "; " and must come from the list in tools/sitegen/caution.py.
+# "(for your own reading)" means no caution label: the verse gets the quieter "for your own reading" line.
+labels	reason
+Violence or a threat	"Destroying the wicked" reads as a threat (README, "Do not use in groups").
+Ranks people by caste or birth	"I created the four varnas" is quoted to defend caste (README, "Do not use in groups").
+Violence or a threat	"If you will not listen, you will perish": a threat, like 4.40 (README, "Do not use in groups").
+Violence or a threat	"They are already slain by me; be only the instrument" reads as a threat (README, "Do not use in groups").
+Violence or a threat	"burned up by their own deeds" through two named fighters; a threat.
+(for your own reading)	"firm in devotion" is devotional; keep it for a group that shares the tradition.
+An insult or an accusation	"friendship with the ignoble", said to insult a brother.
+An insult or an accusation	"friendship with the ignoble", said to insult a brother; aimed at anyone it calls him ignoble (private counsel, Index B).
+Violence or a threat	"in the power of Time" (doomed); aimed at a person it reads as a curse.
+Violence or a threat	"it will be his death" turns the line into a curse once it points at anyone; keep it as private counsel on sharing.
+Violence or a threat	"kill my husband's killer": a call for revenge killing.
+Violence or a threat	"know me as your enemy"; a challenge before a fight.
+Violence or a threat	"men whose life has run out"; aimed at a person it reads as a curse (private counsel, Index B).
+Violence or a threat	"release them or go to Yama's abode"; a threat of death.
+Violence or a threat	"we have come here to kill you"; a threat to kill.
+Violence or a threat; An insult or an accusation	"you deserve death"; a threat and an insult.
+Violence or a threat	'killing without killing'; reads as a threat.
+Violence or a threat	'noose of death' language.
+Violence or a threat	'seizing by the hair' is a figure for persistence; out of context it reads as violence, so quote 5.91.16 instead.
+Violence or a threat	'the members themselves are struck down' can read as a curse on a committee; use only as the Index B note says.
+An insult or an accusation	A gendered insult in modern ears (README, "Do not use in groups").
+Ranks people by caste or birth; Speaks of women in the terms of its age	A pair: women, vaishyas and shudras "born of sinful wombs" set against "holy brahmins". Reads as caste and gender ranking (README, "Do not use in groups").
+Violence or a threat	A warrior's duty to fight and heaven for the slain; out of its battlefield setting it reads as a call to violence (README, "Do not use in groups").
+Violence or a threat	About destruction; reads as menace (README, "Do not use in groups").
+Sets people against each other	Contested reading (giving up every dharma, read as conversion); it starts a new fight (README, "Do not use in groups").
+Sets people against each other; Belittles another faith or way of worship	Dismisses followers of Vedic ritual as unwise; needlessly divisive in a mixed or ritual-minded group (README, "Do not use in groups").
+An insult or an accusation	Label people who reject the teaching as deluded, the lowest of men or demonic; pointed at a dissenter, a personal attack (README, "Do not use in groups").
+An insult or an accusation	Labels people as demonic. Pointing them at anyone is a personal attack (README, "Do not use in groups").
+Sets people against each other	Means one's own *duty*, but is widely misread as "one's own religion vs another's". In a mixed group it reads as communal (BNS s.196) (README, "Do not use in groups").
+An insult or an accusation	Tells a doubter he is doomed; insulting in a debate (README, "Do not use in groups").
+Ranks people by caste or birth	The duties of the four varnas, assigned by birth-nature; read as defending caste (README, "Do not use in groups").
+Ranks people by caste or birth; Speaks of women in the terms of its age	The family's women called corrupt, the mixing of classes (varna-sankara) and hell for those who ruin families: misogynist and casteist in modern ears (README, "Do not use in groups").
+Belittles another faith or way of worship	Worshipers of other gods belittled (lesser rewards, worship "without the right method", spirits and ghosts); sectarian in a mixed group (README, "Do not use in groups").
+Belittles another faith or way of worship	a boast of crushing the gods; a remark on deities.
+Violence or a threat	a boast of force; reads as a threat.
+Belittles another faith or way of worship	a boast of humbling Indra and the gods; a remark on deities.
+Permits deceit	a covert entry into an enemy's house; reads as advice to deceive or trespass.
+Violence or a threat	a curse (death of kin, a shameful end); never quote at anyone.
+Violence or a threat	a dare to fight; in a group it reads as a challenge.
+Violence or a threat	a death threat.
+Violence or a threat	a named fighter "will remind" a named man, mace in hand; a threat.
+Permits deceit	a permission to lie; in a group it invites the charge of dishonesty; private counsel only.
+Permits deceit	a permission to lie; private counsel only.
+Violence or a threat	a plan to finish an enemy by striking his weak points; killing (the last line may go to private counsel only).
+Describes a suicide	a suicide (drowning); never quote.
+Violence or a threat; An insult or an accusation	a threat ("he would not live another moment") and an insult ("disgrace of the family").
+Violence or a threat	a threat of death or ruin; in a group it reads as a threat.
+Violence or a threat	a threat of death or ruin; reads as intimidation.
+Violence or a threat	a threat to rid the worlds of a whole people.
+Violence or a threat	a veiled threat ("we can withstand you").
+Speaks of women in the terms of its age	a woman handed over with jewels and garments; women counted among goods.
+Speaks of women in the terms of its age	a woman pictured as a serpent.
+Speaks of women in the terms of its age	a woman's arrival blamed for ill omens.
+Violence or a threat	about killing a brother.
+Violence or a threat	about killing.
+Violence or a threat	about men who could not be killed by weapons; killing.
+An insult or an accusation	accusation against named persons.
+An insult or an accusation	accusation; private counsel only.
+An insult or an accusation	accuses a named person of trickery; private counsel only.
+An insult or an accusation	accuses a newcomer of being a plant and calls for his seizure.
+An insult or an accusation	accuses a newcomer of being a spy sent to sow division.
+An insult or an accusation	accuses a newcomer of coming with crooked intent to strike.
+(for your own reading)	advice on deceiving wrongdoers; private counsel only.
+An insult or an accusation	advises a deliberate insult.
+Violence or a threat; An insult or an accusation	advises a deliberate insult; 'as good as killed'.
+A hard verse	advises an improper act.
+An insult or an accusation	an accusation against named persons; aimed at a member it becomes a personal attack.
+Violence or a threat; An insult or an accusation	an accusation that newcomers are coming to kill us.
+Violence or a threat; An insult or an accusation	an insult and a curse to hell spoken to named persons; never quote.
+An insult or an accusation	an insult in council; aimed at a member it is a personal attack.
+An insult or an accusation	an insult in council; aimed at a member it is a personal attack. It also calls him a coward.
+Speaks of women in the terms of its age; An insult or an accusation	an insult to a woman ("choose another husband"); never quote.
+Violence or a threat	announces the time for a named man's death; killing.
+An insult or an accusation	blames a grieving mother for the deaths of her sons; aimed at a person it is cruel.
+Violence or a threat	boast of force.
+Ranks people by caste or birth; Sets people against each other	brahmins honored first, as in 2.100.62; it starts a new fight in a mixed group.
+An insult or an accusation	brands a member a traitor ("serves the enemy").
+An insult or an accusation	brands a person as one who abandons his brother.
+An insult or an accusation	brands a person as one who abandons his brother; continues 6.18.5.
+An insult or an accusation	calls a person a fool.
+An insult or an accusation	calls a person a fool; private counsel only.
+An insult or an accusation	calls a person childish and foolish; private counsel only.
+An insult or an accusation	calls a person's allies ill-bred and foolish; personal attack.
+An insult or an accusation	calls one side creepers that cannot stand alone; labels a party.
+An insult or an accusation	calls the council "friends who are like enemies"; a personal attack.
+An insult or an accusation	calls the listener ruled by desire, ill-behaved and of evil counsel; aimed at a leader it is a personal attack (private counsel, Index B).
+An insult or an accusation	calls the other side a fool.
+An insult or an accusation	calls the other side childish and leaves him to fate; aimed at a group member it is a jibe.
+Speaks of women in the terms of its age	carrying off a man's wife.
+Speaks of women in the terms of its age; Violence or a threat	carrying off a woman by force.
+Speaks of women in the terms of its age	carrying off a woman.
+Ranks people by caste or birth	caste (a rule for brahmins).
+Ranks people by caste or birth	caste (birth as the source of worth).
+Ranks people by caste or birth	caste (marriage by rank).
+Ranks people by caste or birth	caste (the varnas listed).
+Ranks people by caste or birth; Speaks of women in the terms of its age	caste, misogyny.
+Ranks people by caste or birth	caste, religion-specific.
+Ranks people by caste or birth	caste.
+Ranks people by caste or birth; An insult or an accusation	caste; insult to a group (ranks manual labor lowest).
+Ranks people by caste or birth; An insult or an accusation	caste; insult to a group.
+Ranks people by caste or birth	caste; private counsel only.
+Ranks people by caste or birth	caste; religion-specific.
+Ranks people by caste or birth; Violence or a threat	caste; violence or threat.
+An insult or an accusation	casts named persons as a tree of anger; an accusation.
+Violence or a threat	coercion: 'bind Duryodhana'.
+Violence or a threat	coercion: 'bind them and hand them over'.
+Violence or a threat	compares a fighter to Death destroying the world; violence.
+An insult or an accusation	compares a named man to a thief; an accusation (the first three lines may go to private counsel).
+Speaks of women in the terms of its age; An insult or an accusation	contempt for women (do not trust them or tell them secrets).
+Violence or a threat	continues the blood-drinking image (an elephant killing rivals); violence.
+Violence or a threat	corporal punishment.
+Ranks people by caste or birth	counts high birth among a person's merits; reads as a caste or class rank.
+Ranks people by caste or birth; Sets people against each other	devotion and brahmin precedence; starts a new fight in a mixed group.
+(for your own reading)	devotional (Bhishma takes refuge in Krishna); keep out of a mixed group.
+(for your own reading)	devotional (Krishna as the one his devotee meditates on); keep out of a mixed group.
+Violence or a threat	devotional (Krishna as the one his devotee meditates on); keep out of a mixed group. It also tells of three maidens carried off.
+(for your own reading)	devotional (Krishna as the root of all that is); keep out of a mixed group.
+(for your own reading)	devotional (Krishna called the blessed younger brother of Indra, after his meditation); keep out of a mixed group.
+(for your own reading)	devotional (Krishna full of fame like the moon of cool rays); keep out of a mixed group.
+(for your own reading)	devotional (Krishna grants a divine understanding); keep out of a mixed group.
+(for your own reading)	devotional (Rama as duty in bodily form); same-faith groups only.
+(for your own reading)	devotional (Rama as the refuge of all the world); same-faith groups only.
+(for your own reading)	devotional (widely read as the vow of refuge); same-faith groups only. 6.18.3 makes the same point without that reading.
+(for your own reading)	devotional and Vedic (sacrifice, yoga, devotion); keep out of a mixed group.
+(for your own reading)	devotional and philosophical (the three qualities, the five sacrifices); keep out of a mixed group.
+Sets people against each other	divide and rule; in a group it reads as a plan to split the other side.
+Violence or a threat	drinking an enemy's blood; violence.
+Ranks people by caste or birth	duties or roles by class (varna); reads as a caste rule.
+Speaks of women in the terms of its age	forcing a woman; death by arrows.
+Violence or a threat	foretells the ruin of one's own clan by its own hands; reads as a curse.
+(for your own reading)	hands a fault back to a grieving mother; private counsel only.
+Sets people against each other	in a dispute it reads as 'sacrifice that person', and its last line gives up the whole earth for oneself (the same verse is flagged in Chanakya Niti 3.10).
+Violence or a threat; An insult or an accusation	insult and threat; also not in the critical edition.
+An insult or an accusation	insult to a group (childless couples).
+An insult or an accusation	insult to a group (trades named as unfit witnesses).
+Ranks people by caste or birth; An insult or an accusation	insult to a group (trades named as unworthy guests); caste.
+An insult or an accusation	insult to a group.
+An insult or an accusation	insult to a group: brands whole regions impure.
+Ranks people by caste or birth; An insult or an accusation	insults people of 'low family'; reads as a caste or class insult.
+Ranks people by caste or birth	judges a person by birth ("a rakshasa by nature").
+An insult or an accusation	judges a whole people deceitful and never to be trusted.
+Violence or a threat	killing.
+Violence or a threat	killing. It also casts a newcomer as an enemy within.
+Violence or a threat	killing; reads as violence out of context.
+Violence or a threat	kings who perished for scorning their betters, said as a warning to a rival; a threat.
+Sets people against each other	kinsmen and neighbors as enemies.
+Sets people against each other	kinsmen as enemies; in a group it sets families against one another.
+An insult or an accusation	labels a named party as cruel and greedy; aimed at group members it is a personal attack.
+An insult or an accusation	labels a person (Kansa) a fool; aimed at a member it becomes a personal attack.
+An insult or an accusation	labels a person (Kansa) wicked; aimed at a member it becomes a personal attack.
+An insult or an accusation	labels a person as wicked, foolish or deluded; aimed at a member it becomes a personal attack.
+An insult or an accusation	labels a person's conduct as that of the bad; aimed at a group member it is a personal attack.
+An insult or an accusation	labels a son wicked and blames his mother; personal attack.
+Ranks people by caste or birth	mentions brahmins as witnesses; harmless, but caste words start fights in a mixed group.
+Violence or a threat; An insult or an accusation	merit by killing robbers, and an accusation against the Kurus; killing.
+Violence or a threat	military boast.
+Speaks of women in the terms of its age; Slavery or servitude	misogyny (and slavery).
+Speaks of women in the terms of its age	misogyny (the list includes the wife).
+Speaks of women in the terms of its age	misogyny (the wife who holds her husband as her god); religion-specific (heaven).
+Speaks of women in the terms of its age	misogyny (women counted among goods).
+Speaks of women in the terms of its age	misogyny (women listed as a vice).
+Speaks of women in the terms of its age; Sexual content	misogyny, sexual content.
+Speaks of women in the terms of its age	misogyny.
+Ranks people by caste or birth; Speaks of women in the terms of its age	misogyny; caste.
+Speaks of women in the terms of its age; An insult or an accusation	misogyny; insult to a group.
+Speaks of women in the terms of its age; Cynical about money or people	misogyny; money-worship or cynicism.
+Speaks of women in the terms of its age; Sexual content	misogyny; sexual content.
+Speaks of women in the terms of its age; Violence or a threat	misogyny; violence or threat.
+Violence or a threat; An insult or an accusation	mockery ("that is why you boast") with a threat of arrows.
+Cynical about money or people	money-worship or cynicism.
+Cynical about money or people	money-worship or cynicism; private counsel only.
+Sets people against each other	named peoples of the south marching before a king; reads as ranking communities.
+An insult or an accusation	names allies as unworthy; personal attack.
+Ranks people by caste or birth	names the laws of the classes (Brahmins, warriors, Vaishyas); reads as a caste rule.
+Speaks of women in the terms of its age	offers a woman (Draupadi) as part of a kingdom; never quote.
+Violence or a threat	out of context 'pull out their tongues' reads as violence; quote 12.82.21 or 12.82.22 instead.
+Violence or a threat	praises death in battle as the road to heaven; religion-specific and reads as a call to violence.
+Violence or a threat	praises death in the fight; reads as a call to violence.
+Violence or a threat	praises death met in the course of duty; reads as a call to die for a cause.
+An insult or an accusation	private counsel only (animal labels for people).
+An insult or an accusation	private counsel only (names the villains of the story; aimed at people it becomes a personal attack).
+Violence or a threat	private counsel only (reads as a threat).
+(for your own reading)	private counsel only: an ascetic's rule that casts householders' hard-earned wealth as the renunciant's to eat first.
+An insult or an accusation	private counsel only: compares people to animals.
+(for your own reading)	private counsel only: disgust at the body.
+An insult or an accusation	private counsel only: labels a person a fraud.
+An insult or an accusation	private counsel only: labels people as wicked.
+An insult or an accusation	private counsel only: mocks opponents as self-styled scholars.
+An insult or an accusation	private counsel only: reads as contempt for family life if aimed at anyone.
+An insult or an accusation	public denunciation of a named person; aimed at a group member it is a personal attack.
+An insult or an accusation	ranks servants as best, middling and lowest; in a group it reads as contempt for staff (private counsel, Index B).
+Sets people against each other	read as "sacrifice that family" in a dispute, and the verse ends by giving up the whole earth for oneself.
+Speaks of women in the terms of its age; Sexual content	read literally it sounds sexual (gambling, women, a thief); traditionally an allusion to the Mahabharata, Ramayana and Krishna, which a group will not read.
+(for your own reading)	religion-specific (Atharvaveda).
+(for your own reading)	religion-specific (Krishna as teacher of all beings).
+Violence or a threat	religion-specific (Shankara, human sacrifice).
+(for your own reading)	religion-specific (Shiva), and its first line is not in the critical edition.
+(for your own reading)	religion-specific (Shiva, Pashupati) and kings readied like sacrificial beasts.
+(for your own reading)	religion-specific (gods and demons).
+An insult or an accusation	religion-specific (hell), and calls a person a fool.
+An insult or an accusation	religion-specific (kings to be offered to Rudra) and an accusation.
+Violence or a threat	religion-specific (worship of Mahadeva) and a human sacrifice.
+Ranks people by caste or birth	religion-specific and by class (the root is Krishna, the Veda and the Brahmins).
+Violence or a threat	religion-specific and violent.
+(for your own reading)	religion-specific, and the reading is uncertain.
+(for your own reading)	religion-specific; binding.
+Ranks people by caste or birth	religion-specific; caste.
+(for your own reading)	religion-specific; private counsel only.
+Violence or a threat	religion-specific; threat of punishment.
+An insult or an accusation	remarks on the failings of named kinsmen; aimed at a group member it becomes a personal jibe.
+Ranks people by caste or birth; Sets people against each other	ritual spending and brahmin precedence; starts a new fight in a mixed group.
+An insult or an accusation	said to a gambler about his ruined home; aimed at a named person it reads as calling him a gambler or a spendthrift.
+Violence or a threat	same reason as 12.82.19.
+Violence or a threat	same reason as 5.93.48 and 49.
+An insult or an accusation	same reason as 5.93.9.
+Ranks people by caste or birth; An insult or an accusation; Belittles another faith or way of worship	sectarian: contempt for brahmins of the materialist (Lokayata) school.
+An insult or an accusation; Belittles another faith or way of worship	sectarian: contempt for those who study logic; continues 2.100.39.
+Belittles another faith or way of worship	sectarian: disbelief (नास्तिक्य) heads the list of faults, so in a mixed group it reads as an attack on non-believers. The four faults on counsel (2.100.67) carry no such reading.
+Violence or a threat	seizing the leader by the hair; violence.
+Ranks people by caste or birth; Sexual content	sexual content and a caste-specific clause; not in the critical edition.
+Speaks of women in the terms of its age; Sexual content	sexual content, misogyny.
+Sexual content; Cynical about money or people	sexual content, money-worship or cynicism.
+Sexual content	sexual content.
+Speaks of women in the terms of its age	slaughter and wives seized.
+Violence or a threat	speaks of a man as good as dead; reads as a threat.
+Violence or a threat	speaks of a person as dead while alive; reads as a threat.
+Permits deceit	spies set on officers; in a group it reads as spying on members.
+An insult or an accusation	suspicion that a newcomer will strike once trusted.
+Violence or a threat	teachers and kin pierced with arrows; killing.
+Violence or a threat	tells elders to restrain a person by force; aimed at a committee it reads as incitement.
+Violence or a threat	the destroyer of a whole people.
+Violence or a threat	the destruction of one's own clan; killing.
+Violence or a threat	the dragging of Draupadi into the hall; never quote.
+Ranks people by caste or birth	the first half only (नियोजयन्सर्ववर्णान्स्वधर्मे): sets each class (varna) to its own duty; the second half, from अकामात्मा, is fit for a group and is in Index A.
+An insult or an accusation	the last quarter (प्रेयो मन्दो ..., "the fool") labels a person once it is aimed at anyone; quote only श्रेयो हि धीरोऽभि प्रेयसो वृणीते.
+An insult or an accusation	the seizing of Draupadi and an accusation against named persons; never quote.
+Violence or a threat	the slaughter of the world laid on one man; killing and guilt.
+Speaks of women in the terms of its age	the status of a child born to an unmarried woman; touches a woman's honor.
+Violence or a threat	the tears destroy sons and cattle; aimed at anyone it reads as a curse (private counsel, Index B).
+Violence or a threat	threat of death in battle.
+Violence or a threat	threat of violence.
+Violence or a threat	threat; also not in the critical edition.
+An insult or an accusation	treats men of one's own class as beasts and calls a man deluded; class and insult.
+Violence or a threat	urges working for a named man's death; killing.
+Violence or a threat; Permits deceit	violence or threat (reads as "deceit for deceit"); private counsel only.
+Violence or a threat	violence or threat.
+Violence or a threat	violence.
+Violence or a threat	violence: ritual death by fire; never cite.
+Violence or a threat	violent hyperbole.
+Violence or a threat	war preparation.
+Violence or a threat	war talk.
+Speaks of women in the terms of its age	what women of each class bear sons for; women and class.
+Speaks of women in the terms of its age	wives counted as fruitful or not.
+Speaks of women in the terms of its age; Violence or a threat	women (a lustful man who takes them by force) and priests despising a fallen man.
+Ranks people by caste or birth; Speaks of women in the terms of its age	women as fickle; kinsmen as a danger; brahmins.
+Speaks of women in the terms of its age	women as possessions ("thousands of women in your household").
+Speaks of women in the terms of its age	women counted among possessions to enjoy.
+Speaks of women in the terms of its age	women: "keep to your own wives".
+Ranks people by caste or birth	सङ्कर is widely read as caste mixing (README, "Do not use in groups").

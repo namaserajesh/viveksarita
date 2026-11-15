@@ -27,21 +27,19 @@ def ties(lib):
 
 def hard(v):
     """Flagged for what it says (caste, misogyny, threats and the like): shown under a caution label."""
-    return not v['guide_ok'] and bool(v.get('why')) and bool(caution.labels(v['why']))
+    mark = caution.mark(v)
+    return bool(mark) and mark[0] == 'hard'
 
 
 def caution_note(v, extra):
-    """Hard verses stay in the text and are never offered as guidance. A verse kept out of guidance
-    for a reason of the record (its check note says which), or because it speaks to one audience,
-    gets a quiet line instead."""
-    if hard(v):
-        return (f'<p class="rv-caution"><span class="sign" aria-hidden="true">!</span><span><b>Read with care.</b> '
-                f'{E("; ".join(caution.labels(v["why"])))}. Kept as the text has it; never offered as guidance.</span></p>')
-    if v.get('why') and (v['flag'] or not v['guide_ok']):
-        tail = '' if v['guide_ok'] else ' Not offered as guidance.'
-        return f'<p class="rv-own">For your own reading: {E("; ".join(caution.own(v["why"])).lower())}.{tail}</p>'
-    if not v['guide_ok']:
-        return '<p class="rv-own">Kept for the record and not offered as guidance: see the check note below.</p>'
+    """Hard verses stay in the text and are never offered as guidance, under a label that says why.
+    A verse kept back for a reason of the record, or because it speaks to one audience, gets a quiet line."""
+    mark = caution.mark(v)
+    if mark and mark[0] == 'hard':
+        head, _, rest = mark[1].partition('. ')
+        return f'<p class="rv-caution"><span class="sign" aria-hidden="true">!</span><span><b>{E(head)}.</b> {E(rest)}</span></p>'
+    if mark:
+        return f'<p class="rv-own">{E(mark[1])}</p>'
     if extra.get('part'):
         return f'<p class="rv-own">{E(extra["part"])}</p>'
     return ''
@@ -107,7 +105,7 @@ def chapter(site, file):
     sources = ''.join(f'<p>{C.inline(p)}</p>' for p in ch['intro'])
     extra = (f'<details class="cover-sources"><summary>Sources and numbering of this chapter</summary>{sources}</details>' if sources else '')
     lede = f'{E(ti["place"][0].upper() + ti["place"][1:])}. ' if ti['place'] else ''
-    lede += f'{len(verses)} verses.'
+    lede += f'{C.count(len(verses), "verse")}.'
     if care:
         lede += f' {care} {"is a hard verse" if care == 1 else "are hard verses"}, shown as the text has {"it" if care == 1 else "them"} under a caution label.'
     if record:
@@ -154,6 +152,6 @@ def chapter(site, file):
     where = f' ({ti["place"]})' if ti['place'] else ''
     title = ti['name'] if ti['name'].startswith(text_name.replace(' selection', '')) else f'{ti["name"]}, {text_name}'
     return page(site, path=path, title=f'{title}: Sanskrit and plain English | Wisdom Library',
-                description=f'{ti["name"]}{where}: {len(verses)} verses in Sanskrit with a plain English meaning, '
+                description=f'{ti["name"]}{where}: {C.count(len(verses), "verse")} in Sanskrit with a plain English meaning, '
                             'the topics each teaches and how each line was checked.',
                 body=cover + reader + nxt, styles=('cover', 'verse', 'reader'), scripts=('reader',), section=section)

@@ -58,13 +58,17 @@ def heatmap(site, depth, text_ids, groups, *, caption, topic_path):
 
 
 def leaders(lib, text_ids, topics):
-    """For the sentence above a heatmap: each text's strongest topic, by count."""
+    """For the sentence above a heatmap: each text's strongest topic by count, and any topic tied with it."""
     counts = topic_counts(lib)
     out = []
     for t in text_ids:
-        k = max(topics, key=lambda k: (counts[(k, t)], k))
-        out.append((t, k, counts[(k, t)]))
+        top = max(counts[(k, t)] for k in topics)
+        out.append((t, sorted((k for k in topics if counts[(k, t)] == top), key=lambda k: lib.nodes[k]['label']), top))
     return out
+
+
+def leader_names(lib, tied):
+    return ' and '.join(lib.nodes[k]['label'].lower() for k in tied)
 
 
 ORDER = [('witness-checked', 'Checked against a second source'), ('single-source', 'One source only'), ('doubtful', 'Reading in doubt')]
@@ -106,7 +110,8 @@ def ladder(site, depth, chain_id, *, heading='h3', link=False, guidance=False):
         v = lib.nodes[st['v']]
         if guidance and not v['guide_ok']:
             raise ValueError(f'{chain_id}: {v["id"]} is not fit for guidance and cannot stand on a guidance page')
-        care = f'<p class="rung-care">Read with care: {E("; ".join(caution.labels(v["why"])).lower())}.</p>' if hard(v) else ''
+        mark = caution.mark(v)
+        care = f'<p class="rung-care">{E(mark[1])}</p>' if mark else ''
         steps.append(f'<li class="rung{" rung-hard" if hard(v) else ""}"><p class="rung-sa" lang="sa">{C.sanskrit_inline(st.get("quote") or v["sa"])}</p>'
                      f'<p class="rung-en">{E(st["gloss"][0].upper() + st["gloss"][1:])}.</p>{care}'
                      f'<p class="rung-ref">{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p></li>')
@@ -184,7 +189,8 @@ def pair_list(site, depth, pairs):
     for a, b, same in pairs:
         sides = ''
         for v in (a, b):
-            care = f'<p class="pair-care">Read with care: {E("; ".join(caution.labels(v["why"])).lower())}.</p>' if hard(v) else ''
+            mark = caution.mark(v)
+            care = f'<p class="pair-care">{E(mark[1])}</p>' if mark else ''
             sides += (f'<div class="pair-side{" pair-hard" if hard(v) else ""}"><p class="pair-ref"><span class="pig" data-pig="{texts.BY_ID[v["text"]]["pig"]}" aria-hidden="true"></span>'
                       f'{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p>{C.sanskrit(v["sa"])}<p class="pair-en">{E(v["en"])}</p>{care}</div>')
         out.append(f'<li class="pair"><p class="pair-kind">{"The same line" if same else "Nearly the same line"}</p><div class="pair-sides">{sides}</div></li>')

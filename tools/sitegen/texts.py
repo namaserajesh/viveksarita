@@ -37,12 +37,16 @@ SCRIPTURES = ['Gita', 'Uddhava', 'Ramayana', 'Vedic']
 NITI_WORD = ('नीति', 'scriptures/niti/vidura-niti/README.md')   # the section's name in Devanagari, and where the repo attests it
 
 
+# Devanagari written in the builder's own source, and a file of the repo that attests each word.
+ATTESTED = [('इति', 'scriptures/niti/krishna-niti/karna-8-49-truth-and-falsehood.md'), ('क्रोध', 'docs/concepts/vocabulary.tsv'), NITI_WORD]
+
+
 def check(lib):
     """Stops the build if a Devanagari title is not in the file that is said to attest it."""
     from .model import BuildError
-    word, where = NITI_WORD
-    if word not in open(os.path.join(lib.root, where), encoding='utf-8').read():
-        raise BuildError(f'texts.py: {word} is not in {where}')
+    for word, where in ATTESTED:
+        if word not in open(os.path.join(lib.root, where), encoding='utf-8').read():
+            raise BuildError(f'texts.py: {word} is not in {where}')
     for t in TEXTS:
         if t['sa'] and t['sa'] not in open(os.path.join(lib.root, t['attested']), encoding='utf-8').read():
             raise BuildError(f"texts.py: {t['sa']} is not in {t['attested']}")

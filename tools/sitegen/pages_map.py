@@ -56,7 +56,7 @@ def home(site):
     order = [t['id'] for t in texts.TEXTS]
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
     lead = charts.leaders(lib, order, [t['id'] for t in lib.topics])
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])}: {E(lib.nodes[k]["label"].lower())} ({n})' for t, k, n in lead)
+    says = '; '.join(f'{E(texts.BY_ID[t]["short"])}: {E(charts.leader_names(lib, tied))} ({n}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
     heat = charts.heatmap(site, depth, order, groups, topic_path=lambda k: urls.topic(lib, k),
                           caption='Lines on each topic, by text. A deeper cell is a larger share of that text’s lines.')
     by_text = C.band('Which text teaches what', f'<p class="chart-take">The topic each text says most about. {says}.</p>{heat}', ident='by-text',
@@ -71,7 +71,7 @@ def home(site):
         f'<p class="chart-take">{len(pairs)} pairs of verses give the same line: {len(cross)} cross from one text to another, '
         f'{len(pairs) - len(cross)} repeat inside one text.</p>{charts.shared_grid(lib, order, pairs)}'
         f'<h3 class="sit-sub">The {len(cross)} that cross between texts</h3>{charts.pair_list(site, depth, cross)}'), ident='same',
-        note='Found by comparing the Sanskrit of every verse with every other, letter group by letter group.')
+        note='Found by comparing the Sanskrit of every verse with every other. A pair is either the same line or nearly the same; each says which.')
     nxt = C.where_next(site, depth, [
         ('topics/', 'Topics A to Z', 'Every topic in everyday words, with its lines'),
         ('niti/', 'Niti', 'Topic by teacher for the three Niti texts'),

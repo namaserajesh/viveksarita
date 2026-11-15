@@ -11,6 +11,7 @@ const results = document.getElementById('search-results');
 const filters = document.getElementById('search-filters');
 const textFilter = document.getElementById('search-text');
 const LIMIT = 30;
+const resting = [...results.childNodes].map((n) => n.cloneNode(true));   // the examples shown before any search
 
 const el = (tag, attrs = {}, ...kids) => {
   const node = document.createElement(tag);
@@ -81,7 +82,12 @@ let asked = 0;
 async function run(q, go) {
   const mine = ++asked;
   const words = norm(q).split(' ').filter(Boolean);
-  if (!words.length) { status.textContent = 'Results appear as you type. Nothing you type leaves this page.'; return; }
+  if (!words.length) {
+    status.textContent = 'Results appear as you type. Nothing you type leaves this page.';
+    results.replaceChildren(...resting.map((n) => n.cloneNode(true)));
+    filters.hidden = true;
+    return;
+  }
   status.textContent = 'Searching…';
   let d;
   try { d = await load(); } catch (err) {

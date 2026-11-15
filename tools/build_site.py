@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import chapters, indexes, pages_about, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import caution, chapters, indexes, pages_about, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -45,10 +45,19 @@ def main():
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
                     help='for a private preview host: folder links name index.html, and the home page is written without its document wrapper')
+    ap.add_argument('--propose-labels', action='store_true',
+                    help='add a drafted row to docs/caution-labels.tsv for each stored reason that has none, then stop; review the new rows by hand')
     args = ap.parse_args()
     try:
         lib = Library(ROOT)
         texts.check(lib)
+        if args.propose_labels:
+            path = os.path.join(ROOT, caution.FILE)
+            with open(path, 'w', encoding='utf-8', newline='\n') as f:
+                f.write(caution.table_text(lib, caution.read(ROOT)))
+            print(f'{os.path.relpath(path, ROOT)} written: review any new rows')
+            return
+        caution.load(lib)
         pages = {'': pages_home.build}              # folder address -> builder
         pages['life/'] = pages_life.hub
         for a in lib.areas:

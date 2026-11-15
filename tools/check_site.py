@@ -4,9 +4,11 @@
     python3 -I -B tools/check_site.py --strict   also fail on links to pages not built yet
 
 Every internal link and anchor resolves; every verse has exactly one anchor; each page has one h1, a
-title of its own and a description; no line unfit for guidance is on a guidance surface; nothing a
-reader types can be sent anywhere (no named text field, no form action); no garbled text; and two
-builds give the same bytes. Standard library only.
+title of its own and a description; no line unfit for guidance is on a leaf, in the Ask data, at the
+center of a connection map or on a ladder among answers; the addresses in the data files resolve;
+nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text;
+two builds give the same bytes; and the preview build's links resolve. It reads the built files and
+does not run the scripts. Standard library only.
 """
 import collections
 import filecmp
@@ -20,6 +22,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
 from sitegen import urls  # noqa: E402
 from sitegen.model import Library  # noqa: E402
@@ -36,6 +39,7 @@ def bad(msg):
 def main():
     strict = '--strict' in sys.argv
     lib = Library(ROOT)
+    caution.load(lib)
     pages = {}
     for folder, _, files in os.walk(SITE):
         if 'index.html' in files:
@@ -99,10 +103,45 @@ def main():
                 bad(f'{path}: a leaf cites an unknown verse: {ref}')
             elif not v['guide_ok']:
                 bad(f'{path}: a line unfit for guidance is shown as guidance: {ref}')
-    ask = json.load(open(os.path.join(SITE, 'assets', 'data', 'ask.json'), encoding='utf-8'))
-    for v in ask['v']:
+    # A ladder standing on an area page is among answers: its steps must be fit for guidance too.
+    for path, html in pages.items():
+        if re.fullmatch(r'life/[^/]+/', path):
+            for ref in re.findall(r'<p class="rung-ref"><a[^>]*>([^<]+)</a>', html):
+                if not by_ref[ref]['guide_ok']:
+                    bad(f'{path}: a ladder step unfit for guidance stands among answers: {ref}')
+    data = {name: json.load(open(os.path.join(SITE, 'assets', 'data', name + '.json'), encoding='utf-8')) for name in ('ask', 'search', 'conn')}
+    for v in data['ask']['v']:
         if not by_ref[v['r']]['guide_ok']:
             bad(f'ask.json holds a line unfit for guidance: {v["r"]}')
+    for v in data['conn']['v'].values():
+        if not by_ref[v['r']]['guide_ok']:
+            bad(f'conn.json has a line unfit for guidance at its center: {v["r"]}')
+
+    # Addresses the scripts build from the data files resolve like any other link.
+    def data_path(where, target):
+        folder, _, frag = target.partition('#')
+        if folder not in pages:
+            bad(f'{where}: address of a missing page: {target}')
+        elif frag and frag not in ids[folder]:
+            bad(f'{where}: address of a missing anchor: {target}')
+    for v in data['ask']['v']:
+        data_path('ask.json', v['u'])
+    for group in ('s', 'k'):
+        for x in data['ask'][group]:
+            data_path('ask.json', x['u'])
+    for x in data['ask']['th'].values():
+        data_path('ask.json', x['u'])
+    for group in ('v', 's', 'k', 'th', 'y'):
+        for x in data['search'][group]:
+            data_path('search.json', x['u'])
+    for v in data['conn']['v'].values():
+        data_path('conn.json', v['u'])
+        for group in ('k', 'a', 'o', 'c'):
+            for _, target in v[group]:
+                data_path('conn.json', target)
+    missing = os.path.join(SITE, '404.html')
+    if not os.path.exists(missing) or not re.search(r'<meta name="description" content="[^"]{40,}"', open(missing, encoding='utf-8').read()):
+        bad('404.html is missing, or its description is very short')
 
     # The same inputs give the same bytes.
     with tempfile.TemporaryDirectory() as tmp:
@@ -118,6 +157,17 @@ def main():
         fresh = differ(filecmp.dircmp(os.path.join(tmp, 'a'), SITE))
         if fresh:
             bad(f'_site is not a fresh build (run tools/build_site.py): {fresh[:5]}')
+        # The preview build names index.html in every folder link: each must be a file that exists.
+        preview = os.path.join(tmp, 'p')
+        subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--preview', '--out', preview],
+                       check=True, stdout=subprocess.DEVNULL)
+        for folder, _, files in os.walk(preview):
+            if 'index.html' not in files:
+                continue
+            html = open(os.path.join(folder, 'index.html'), encoding='utf-8').read()
+            for href in re.findall(r'<a\b[^>]*?\shref="([^"#]+)', html):
+                if not re.match(r'[a-z][a-z0-9+.-]*:', href) and not os.path.isfile(os.path.normpath(os.path.join(folder, href))):
+                    bad(f'preview build, {os.path.relpath(folder, preview)}: link to a missing file: {href}')
 
     for size, path in sorted(sizes, reverse=True)[:3]:
         if size > MAX_PAGE:

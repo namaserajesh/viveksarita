@@ -65,7 +65,7 @@ def topic(site, k):
     lines = [lib.nodes[v] for v in lib.into(k, 'teaches') if lib.nodes[v].get('guide_ok')]
     total = len(lines)
     cover = C.cover(site, depth, [('topics/', 'Topics A to Z'), (path, node['label'])], E(node['label']),
-                    f'{E(node["gloss"])}. {total} lines teach it. It belongs to {site.link(depth, urls.area(area), E(area["name"]))}.',
+                    f'{E(node["gloss"])}. {C.count(total, "line")} {"teaches" if total == 1 else "teach"} it. It belongs to {site.link(depth, urls.area(area), E(area["name"]))}.',
                     display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
@@ -79,7 +79,7 @@ def topic(site, k):
                         f'<h2 class="band-title knot" id="in-{t["pig"]}">{E(name)} <span class="says-count">{len(mine)} {"line" if len(mine) == 1 else "lines"}</span></h2>'
                         f'<div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in mine)}</div></div></section>')
     ties = sorted(((n, b if a == k else a) for (a, b), n in lib.topic_pairs.items() if k in (a, b)), key=lambda x: (-x[0], x[1]))[:6]
-    near = ''.join(f'<li>{site.link(depth, urls.topic(lib, b), E(lib.nodes[b]["label"]), cls="az-name")} <span class="az-count">{n} shared lines</span></li>' for n, b in ties)
+    near = ''.join(f'<li>{site.link(depth, urls.topic(lib, b), E(lib.nodes[b]["label"]), cls="az-name")} <span class="az-count">{C.count(n, "shared line")}</span></li>' for n, b in ties)
     goes = C.band('Goes with', f'<ul class="near">{near}</ul>', ident='near', cls='band-raised', note='Topics that share the most lines with this one.') if near else ''
     order = sorted(lib.topics, key=lambda t: t['label'].lower())
     after = order[(next(i for i, t in enumerate(order) if t['id'] == k) + 1) % len(order)]

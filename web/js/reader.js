@@ -23,8 +23,11 @@ radios.forEach((r) => r.addEventListener('change', () => {
 // Choosing in the list changes nothing by itself (arrow keys step through it); Go, or Enter in the list, jumps.
 const jump = document.getElementById('jump');
 function go() {
-  location.hash = jump.value;
-  document.getElementById(jump.value)?.querySelector('.rv-num a').focus({ preventScroll: true });
+  const verse = document.getElementById(jump.value);
+  if (!verse) return;
+  // Setting an address that is already there does not scroll, so the verse is brought into view by hand.
+  if (location.hash === '#' + jump.value) verse.scrollIntoView(); else location.hash = jump.value;
+  verse.querySelector('.rv-num a').focus({ preventScroll: true });
 }
 document.getElementById('jump-go').addEventListener('click', go);
 jump.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
