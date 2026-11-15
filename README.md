@@ -28,7 +28,8 @@ scriptures/         texts verse by verse (full texts and selections)
   vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads (37)
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
-tools/              check_index.py, check_meter.py
+docs/               the graph: graph.json, diagrams (README.md) and the explorer (index.html)
+tools/              check_index.py, check_meter.py, build_graph.py
 ```
 
 | Folder | Start here |
@@ -36,6 +37,7 @@ tools/              check_index.py, check_meter.py
 | Scriptures | [`scriptures/README.md`](scriptures/README.md) |
 | Sayings | [`sayings/README.md`](sayings/README.md) |
 | Words | [`words/word-bank.md`](words/word-bank.md) |
+| Graph | [`docs/README.md`](docs/README.md) (diagrams) and the [explorer](https://namaserajesh.github.io/wisdom-library/) |
 
 ## Where it is used
 

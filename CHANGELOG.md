@@ -2,6 +2,16 @@
 
 All notable changes to this library. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+- A graph of the library: `tools/build_graph.py` reads MAP.md, the verse files, the indexes and the
+  sayings and writes `docs/graph.json` (every edge labeled text, derived, editorial or reviewed) and
+  `docs/README.md` (Mermaid diagrams of feelings, chains, arcs and repeated lines). Repeated Sanskrit
+  lines are found by a fixed 4-gram rule with two negative controls. CI fails when the graph is stale.
+- `docs/index.html`: an explorer served by GitHub Pages. Start from a feeling, a theme, a chain or a
+  search, and follow each link with its basis, status and group-safe mark.
+
 ## [1.0.0] - 2026-11-15, Initial public release
 
 ### Added

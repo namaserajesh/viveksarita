@@ -44,7 +44,9 @@ python3 tools/check_index.py
 python3 tools/check_meter.py
 ```
 
-Both must end at `0 problem(s)` and `0 line(s) flagged`. Lines starting with `known:` are accepted
+Both must end at `0 problem(s)` and `0 line(s) flagged`. If you changed MAP.md, a verse file, an index
+or a sayings file, also run `python3 tools/build_graph.py` and commit the regenerated `docs/graph.json`
+and `docs/README.md`; CI checks that they are current. Lines starting with `known:` are accepted
 warnings, each listed with its reason in `tools/known.py`. The same checks run on every pull request.
 
 ## Writing style
