@@ -1,0 +1,105 @@
+"""The page shell: head, header, the site menu and the footer. Every page goes through `page()`."""
+from html import escape as E
+
+from . import components as C
+
+FONTS = ('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700'
+         '&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap')
+SECTIONS = [('life/', 'Life'), ('scriptures/', 'Scriptures'), ('niti/', 'Niti'), ('topics/', 'Topics A to Z'),
+            ('wisdom-map/', 'Wisdom Map')]
+MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others')]
+ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
+         ('about/privacy/', 'Privacy')]
+# Sets the theme before the first paint, so a saved choice never flashes the other palette.
+THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');"
+              "if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>")
+
+
+class Site:
+    """What the build knows while it writes pages: the library, and which addresses exist yet."""
+
+    def __init__(self, lib, paths):
+        self.lib = lib
+        self.paths = set(paths)
+
+    def attrs(self, depth, path):
+        """The href of an internal link, as an attribute string. A link to a page this build does not
+        write yet is marked, so the browser can say so instead of landing on a missing page."""
+        href = '../' * depth + path if path else ('../' * depth or './')
+        return f' href="{E(href)}"' + ('' if path.split('#')[0] in self.paths else ' data-soon')
+
+    def link(self, depth, path, label, cls='', extra=''):
+        return f'<a{" class=" + chr(34) + cls + chr(34) if cls else ""}{self.attrs(depth, path)}{extra}>{label}</a>'
+
+
+def _menu(site, depth):
+    lib = site.lib
+    areas = ''.join(
+        '<li>' + site.link(depth, f'life/{a["slug"]}/',
+                           f'<span class="menu-area-name">{E(a["name"])}</span><span class="menu-area-blurb">{E(a["blurb"])}</span>') + '</li>'
+        for a in lib.areas)
+    more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE)
+    sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])
+    return (f'<dialog class="site-menu surface-cover" id="site-menu" aria-labelledby="site-menu-title">'
+            f'<div class="wrap site-menu-in"><div class="site-menu-top"><h2 id="site-menu-title">Areas of life</h2>'
+            f'<button class="icon-btn menu-close" type="button" aria-label="Close the menu">{C.CLOSE}</button></div>'
+            f'<ul class="menu-areas">{areas}</ul><ul class="menu-more">{more}</ul>'
+            f'<ul class="menu-sections">{sections}</ul></div></dialog>')
+
+
+def _header(site, depth, section, ask):
+    nav = []
+    for path, label in SECTIONS:
+        current = ' aria-current="true"' if section == path else ''
+        if path == 'life/':
+            nav.append('<li class="has-menu">' + site.link(depth, path, E(label), extra=current) +
+                       f'<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" '
+                       f'aria-label="Show the areas of life">{C.CHEVRON}</button></li>')
+        else:
+            nav.append('<li>' + site.link(depth, path, E(label), extra=current) + '</li>')
+    home = '../' * depth or './'
+    return (f'<header class="site-header surface-cover"><div class="wrap site-header-in">'
+            f'<a class="brand" href="{home}">{C.MARK}<span>Wisdom Library</span></a>'
+            f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav>'
+            f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
+            f'<span class="site-search-icon">{C.SEARCH}</span>'
+            f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false"></form>'
+            + (f'<a class="btn btn-ask" href="{home}#ask">Ask</a>' if ask else '')
+            + site.link(depth, 'search/', C.SEARCH, cls='icon-btn only-narrow', extra=' aria-label="Search"') +
+            f'<button class="icon-btn only-narrow menu-open" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">{C.MENU}</button>'
+            f'</div></header>{_menu(site, depth)}')
+
+
+def _footer(site, depth):
+    lib = site.lib
+    col = lambda title, items: (f'<div class="foot-col"><h2>{E(title)}</h2><ul>'
+                                + ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in items) + '</ul></div>')
+    life = [(f'life/{a["slug"]}/', a['name']) for a in lib.areas]
+    counts = lib.meta['nodes']
+    return (f'<footer class="site-footer surface-cover" id="site-map"><div class="wrap">'
+            f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
+            f'<nav class="foot-cols" aria-label="Site map">{col("Life", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
+            f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts, '
+            f'each line checked and each meaning our own.</p>'
+            f'<p class="foot-theme"><label for="theme">Theme</label> <select id="theme"><option value="system">System</option>'
+            f'<option value="light">Light</option><option value="dark">Dark</option></select></p></div>'
+            f'</div><div class="notice" hidden><p id="notice-text" role="status"></p>'
+            f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
+
+
+def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True):
+    """A whole document. `path` is the folder address ('' for the home page). The home page is the
+    question itself, so it drops the header's Ask button: one primary action per page."""
+    depth = path.count('/')
+    up = '../' * depth
+    css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css">' for name in ('tokens', 'base', 'chrome', *styles))
+    js = ''.join(f'<script type="module" src="{up}assets/js/{name}.js"></script>' for name in ('site', *scripts))
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(title)}</title>'
+            f'<meta name="description" content="{E(description)}"><meta name="color-scheme" content="light dark">'
+            f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml">'
+            f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+            f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}</head>'
+            f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
+            f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask)}'
+            f'<main id="main">{body}</main>{_footer(site, depth)}{js}</body></html>')

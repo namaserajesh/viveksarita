@@ -1,0 +1,46 @@
+/* A verse: the Sanskrit as the image, our meaning, and the apparatus beside it (topics, what it
+   answers, how it was checked), the way a critical edition keeps its notes in the margin. */
+
+.today { position: relative; padding-block: var(--space-9); }
+.today-in { position: relative; padding-left: calc(var(--gutter) + var(--thread-pad)); }
+/* The thread from the question arrives here and is tied off at today's verse. */
+.today-in::before {
+  content: ""; position: absolute; left: calc(var(--gutter) + var(--thread-pad) - var(--thread-off) + 5px); top: calc(-1 * var(--space-9)); width: 2px;
+  height: calc(var(--space-9) + 0.5rem); background: var(--s-thread-line);
+}
+.today-in::after {
+  content: ""; position: absolute; left: calc(var(--gutter) + var(--thread-pad) - var(--thread-off)); top: 0.3rem; width: 12px; height: 12px;
+  border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
+}
+.today h2 { font: 500 var(--text-md)/1.3 var(--font-ui); color: var(--s-muted); }
+
+.verse-feature { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); margin-top: var(--space-5); }
+.verse-ref { font: 600 var(--text-md)/1.3 var(--font-ui); color: var(--s-thread); }
+.verse-ref a { text-decoration: none; }
+.sa { margin-top: var(--space-3); font-size: clamp(1.5rem, 0.9rem + 2.6vw, 3rem); line-height: 1.5; color: var(--s-sanskrit); overflow-wrap: anywhere; }
+.sa-line { display: block; padding-left: 1em; text-indent: -1em; }   /* a long line turns over with a hanging indent */
+.verse-en { max-width: 34rem; margin-top: var(--space-5); font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
+
+.verse-side { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--space-5); font-size: var(--text-sm); }
+.verse-links h3 { margin-bottom: var(--space-1); font: 500 var(--text-xs)/1.3 var(--font-ui); color: var(--s-muted); }
+.verse-links li + li { margin-top: var(--space-2); }
+.verse-links [lang="sa"] { font-size: 1.05em; color: var(--s-muted); }
+.verse-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.verse-actions .btn { max-width: 100%; padding-block: var(--space-2); white-space: normal; text-align: center; line-height: 1.25; }
+.copy-status { flex-basis: 100%; min-height: 1.4em; color: var(--s-muted); }
+
+@media (hover: hover) {
+  .verse-ref a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+}
+@media (pointer: coarse) {
+  .verse-links a, .verse-record a, .verse-ref a { display: inline-flex; align-items: center; min-height: var(--target); }
+  .verse-links li + li { margin-top: 0; }
+}
+@media (min-width: 62rem) {
+  .verse-feature { grid-template-columns: minmax(0, 46rem) minmax(13rem, 17rem); column-gap: var(--space-8); justify-content: start; }
+  .verse-side { padding-top: 2.6rem; }
+}
+@media (max-width: 43.99rem) {
+  .today { padding-block: var(--space-8); }
+  .today-in::before { top: calc(-1 * var(--space-8)); height: calc(var(--space-8) + 0.5rem); }
+}

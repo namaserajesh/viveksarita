@@ -1,0 +1,127 @@
+"""Loads docs/graph.json and docs/areas.tsv into the shapes the pages use.
+
+The graph is the only source of verse text: nothing here retypes or edits a line. Every list is sorted,
+so two builds of the same inputs give the same bytes.
+"""
+import collections
+import itertools
+import json
+import os
+import re
+
+
+class BuildError(Exception):
+    """A problem in the inputs that must stop the build."""
+
+
+def slug(text):
+    """A URL segment from a label. Never shortened: two long labels must not collide."""
+    s = re.sub(r'[^a-z0-9]+', '-', text.lower().replace("'", '')).strip('-')
+    if not s:
+        raise BuildError(f'empty slug for {text!r}')
+    return s
+
+
+class Library:
+    def __init__(self, root):
+        self.root = root
+        graph = json.load(open(os.path.join(root, 'docs', 'graph.json'), encoding='utf-8'))
+        self.meta = graph['meta']
+        self.nodes = {n['id']: n for n in graph['nodes']}
+        self.edges = graph['edges']
+        self._out = collections.defaultdict(list)
+        self._in = collections.defaultdict(list)
+        for e in self.edges:
+            self._out[(e['s'], e['type'])].append(e['t'])
+            self._in[(e['t'], e['type'])].append(e['s'])
+        self.topics = sorted((n for n in self.nodes.values() if n['type'] == 'concept'), key=lambda n: n['id'])
+        self.themes = {n['id']: n for n in self.nodes.values() if n['type'] == 'theme'}
+        self._load_areas()
+        self._count_topics()
+
+    # ------------------------------------------------------------ graph access
+
+    def out(self, node_id, edge_type):
+        return self._out.get((node_id, edge_type), [])
+
+    def into(self, node_id, edge_type):
+        return self._in.get((node_id, edge_type), [])
+
+    def of_type(self, node_type):
+        return sorted((n for n in self.nodes.values() if n['type'] == node_type), key=lambda n: n['id'])
+
+    # ------------------------------------------------------------ areas
+
+    def _load_areas(self):
+        path = os.path.join(self.root, 'docs', 'areas.tsv')
+        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8')
+                if line.strip() and not line.startswith('#')]
+        header, rows = rows[0], rows[1:]
+        if header != ['kind', 'id', 'area', 'name', 'blurb', 'topics']:
+            raise BuildError(f'areas.tsv: unexpected header {header}')
+        self.areas, self.theme_area, self.topic_area, self.theme_name = [], {}, {}, {}
+        by_id = {}
+        for n, cells in enumerate(rows, 1):
+            cells += [''] * (6 - len(cells))
+            kind, rid, area, name, blurb, topics = (c.strip() for c in cells[:6])
+            if kind == 'area':
+                if rid in by_id:
+                    raise BuildError(f'areas.tsv: area {rid} listed twice')
+                a = {'id': rid, 'name': name, 'blurb': blurb, 'slug': slug(name), 'themes': [], 'topics': []}
+                for t in filter(None, (x.strip() for x in topics.split(','))):
+                    kid = f'k:{t}'
+                    if kid not in self.nodes:
+                        raise BuildError(f'areas.tsv: unknown topic {t} under {rid}')
+                    if kid in self.topic_area:
+                        raise BuildError(f'areas.tsv: topic {t} is under two areas')
+                    self.topic_area[kid] = rid
+                    a['topics'].append(kid)
+                by_id[rid] = a
+                self.areas.append(a)
+            elif kind == 'theme':
+                tid = f'th:{rid}'
+                if tid not in self.themes:
+                    raise BuildError(f'areas.tsv: unknown theme {rid}')
+                if tid in self.theme_area:
+                    raise BuildError(f'areas.tsv: theme {rid} is under two areas')
+                if area not in by_id:
+                    raise BuildError(f'areas.tsv: theme {rid} names area {area!r} before it is defined')
+                self.theme_area[tid] = area
+                self.theme_name[tid] = name or self.themes[tid]['label']
+                by_id[area]['themes'].append(tid)
+            else:
+                raise BuildError(f'areas.tsv row {n}: unknown kind {kind!r}')
+        missing = sorted(set(self.themes) - set(self.theme_area))
+        if missing:
+            raise BuildError(f'areas.tsv: themes under no area: {missing}')
+        missing = sorted({t['id'] for t in self.topics} - set(self.topic_area))
+        if missing:
+            raise BuildError(f'areas.tsv: topics under no area: {missing}')
+        self.area_by_id = by_id
+
+    # ------------------------------------------------------------ topics
+
+    def _count_topics(self):
+        """Lines per topic and pairs of topics that share a line. Only lines fit for guidance count."""
+        self.topic_lines = collections.Counter()
+        by_verse = collections.defaultdict(set)
+        for e in self.edges:
+            if e['type'] == 'teaches' and self.nodes[e['s']].get('guide_ok'):
+                self.topic_lines[e['t']] += 1
+                by_verse[e['s']].add(e['t'])
+        self.topic_pairs = collections.Counter()
+        for topics in by_verse.values():
+            for a, b in itertools.combinations(sorted(topics), 2):
+                self.topic_pairs[(a, b)] += 1
+
+    def topic_slug(self, topic_id):
+        return slug(self.nodes[topic_id]['label'])
+
+    def verse_topics(self, verse_id):
+        return sorted(self.out(verse_id, 'teaches'), key=lambda k: (-self.topic_lines[k], k))
+
+    def verse_situations(self, verse_id):
+        """Situations this line answers: as the best line first, then as a further line."""
+        best = sorted(self.into(verse_id, 'best'))
+        also = sorted(s for s in self.into(verse_id, 'also') if s not in best)
+        return best + also

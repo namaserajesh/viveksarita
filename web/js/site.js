@@ -1,0 +1,81 @@
+// Site chrome: the menu of life areas, the notice, the theme choice, the header search, and links to
+// pages a partial build has not written yet.
+
+const menu = document.getElementById('site-menu');
+const toggles = [...document.querySelectorAll('.menu-toggle, .menu-open')];
+// Below this width the menu is a full screen sheet (modal); above it, a panel under the header.
+const wide = matchMedia('(min-width: 56.0625rem)');
+let opener = null;
+
+const setExpanded = (on) => toggles.forEach((b) => b.setAttribute('aria-expanded', String(on)));
+
+function openMenu(from) {
+  if (menu.open) return;
+  opener = from;
+  if (wide.matches) menu.show(); else menu.showModal();
+  setExpanded(true);
+  if (wide.matches) menu.querySelector('a').focus();
+}
+const closeMenu = () => { if (menu.open) menu.close(); };
+
+if (menu) {
+  toggles.forEach((b) => b.addEventListener('click', () => (menu.open ? closeMenu() : openMenu(b))));
+  menu.querySelector('.menu-close').addEventListener('click', closeMenu);
+  menu.addEventListener('close', () => { setExpanded(false); if (opener) opener.focus(); opener = null; });
+  menu.addEventListener('click', (e) => { if (e.target === menu) closeMenu(); });   // a tap on the backdrop
+  document.addEventListener('pointerdown', (e) => {
+    if (menu.open && wide.matches && !menu.contains(e.target) && !toggles.some((b) => b.contains(e.target))) closeMenu();
+  });
+  menu.addEventListener('focusout', (e) => {
+    if (menu.open && wide.matches && e.relatedTarget && !menu.contains(e.relatedTarget) && !toggles.includes(e.relatedTarget)) {
+      opener = null;   // focus has moved on by itself; do not pull it back
+      closeMenu();
+    }
+  });
+  wide.addEventListener('change', closeMenu);
+}
+
+// One notice at a time. It stays until it is dismissed (its button, or Escape) or replaced: nothing
+// on this site disappears on a timer.
+const notice = document.querySelector('.notice');
+const noticeText = document.getElementById('notice-text');
+export function note(text) {
+  if (!notice) return;
+  notice.hidden = false;
+  noticeText.textContent = text;
+}
+const dismiss = () => { if (notice && !notice.hidden) { noticeText.textContent = ''; notice.hidden = true; return true; } return false; };
+notice?.querySelector('.notice-close').addEventListener('click', dismiss);
+
+// Escape closes the menu if it is open, otherwise the notice.
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  if (menu && menu.open) { e.preventDefault(); closeMenu(); } else dismiss();
+});
+
+// A link to a page this build does not include yet says so, instead of opening a missing page.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-soon]');
+  if (!a) return;
+  e.preventDefault();
+  note('That page is not built yet. It arrives in the next step.');
+});
+
+// The header search carries no name and no action, so nothing typed is ever sent to a server.
+document.querySelector('.site-search')?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  note('Search is not built yet. It arrives in the next step.');
+});
+
+// Theme: System follows the device; Light and Dark are remembered on this device only.
+const theme = document.getElementById('theme');
+if (theme) {
+  let saved = 'system';
+  try { saved = localStorage.getItem('theme') || 'system'; } catch (e) { /* storage is off: the device setting applies */ }
+  theme.value = ['light', 'dark'].includes(saved) ? saved : 'system';
+  theme.addEventListener('change', () => {
+    const v = theme.value;
+    if (v === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = v;
+    try { if (v === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', v); } catch (e) { /* not remembered */ }
+  });
+}
