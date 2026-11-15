@@ -3,131 +3,194 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wisdom Library explorer</title>
-<meta name="description" content="Find a line for the moment: feelings and situations mapped to checked Sanskrit verses and sayings, with every link showing how we know it.">
+<title>Wisdom Library</title>
+<meta name="description" content="Life guidance from the Bhagavad Gita, Vidura, Chanakya, Krishna's counsel, the Ramayana and the Upanishads: Sanskrit checked verse by verse, with plain English meanings.">
+<meta property="og:title" content="Wisdom Library">
+<meta property="og:description" content="Start from what you are facing and find checked Sanskrit lines, with plain English meanings and a note on which are safe to quote in a group.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238a4b12'/%3E%3Cpath d='M9 9h14M9 15h14M9 21h9' stroke='%23fffefb' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
+/* Tokens: this :root block is the source of truth (docs/DESIGN.md holds the rules and reasons). */
 :root {
-  color-scheme: light dark;
-  --bg: #fbfaf7; --surface: #ffffff; --ink: #1f1d1a; --muted: #5e5a53; --line: #e3dfd7;
-  --accent: #8a4b12; --accent-soft: #f6ebdf; --safe: #2f6f34; --safe-soft: #e3f1e2;
-  --private: #6b6b6b; --private-soft: #eeeeec; --warn: #8a5a00; --warn-soft: #fbf0d9; --focus: #1a5fb4;
-  --t-verse: #8a4b12; --t-situation: #1a5fb4; --t-feeling: #a3337a; --t-theme: #5b4bb2;
-  --t-saying: #2f6f34; --t-chain: #9a3412; --t-arc: #9a3412; --t-text: #444; --t-concept: #0f766e;
-  --radius: 10px; --gap: 1rem;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --deva: "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", system-ui, sans-serif;
+  color-scheme: light;
+  --color-bg: #fbfaf7; --color-surface: #fffefb; --color-text: #1f1d1a; --color-text-muted: #5e5a53;
+  --color-border: #e3dfd7; --color-border-control: #8a857b; --color-placeholder: #6b675f; --color-edge: #8a857b;
+  --color-accent: #8a4b12; --color-accent-strong: #6f3c0e; --color-on-accent: #fffefb; --color-accent-soft: #f6ebdf;
+  --color-safe: #2f6f34; --color-safe-soft: #e3f1e2; --color-private: #5c5c5c; --color-private-soft: #eeeeec;
+  --color-warn: #8a5a00; --color-warn-soft: #fbf0d9; --color-focus: #1a5fb4; --color-selection: #f6ebdf;
+  --color-type-verse: #6d3fb5; --color-type-situation: #1a5fb4; --color-type-feeling: #b0306a; --color-type-theme: #4a4a4a;
+  --color-type-saying: #2f6f34; --color-type-chain: #b42318; --color-type-arc: #7a6200; --color-type-concept: #0f766e; --color-type-text: #444444;
+  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem; --space-5: 1.5rem; --space-6: 2.5rem;
+  --radius-control: 8px; --radius-card: 10px; --radius-pill: 1.25rem; --radius-badge: 6px;
+  --text-xs: .75rem; --text-sm: .875rem; --text-md: 1rem; --text-lg: 1.125rem; --text-xl: 1.25rem; --text-2xl: 1.625rem;
+  --duration-fast: 150ms; --target: 2.75rem;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-deva: "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", system-ui, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #161513; --surface: #1f1e1b; --ink: #ecebe7; --muted: #b0aca4; --line: #37352f;
-    --accent: #f0a868; --accent-soft: #3a2a1c; --safe: #8fd19a; --safe-soft: #1f3322;
-    --private: #b5b5b5; --private-soft: #2c2c2a; --warn: #f2c66b; --warn-soft: #3a2f16; --focus: #8ab4f8;
-    --t-verse: #f0a868; --t-situation: #8ab4f8; --t-feeling: #f28fcf; --t-theme: #b8aefc;
-    --t-saying: #8fd19a; --t-chain: #fb9a6b; --t-arc: #fb9a6b; --t-text: #cfcfcf; --t-concept: #5eead4;
-  }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  color-scheme: dark;
+  --color-bg: #161513; --color-surface: #1f1e1b; --color-text: #ecebe7; --color-text-muted: #b0aca4;
+  --color-border: #37352f; --color-border-control: #7d796f; --color-placeholder: #a19d94; --color-edge: #7d796f;
+  --color-accent: #f0a868; --color-accent-strong: #f6c08e; --color-on-accent: #161513; --color-accent-soft: #2e2318;
+  --color-safe: #8fd19a; --color-safe-soft: #1f3322; --color-private: #c2c2c2; --color-private-soft: #2c2c2a;
+  --color-warn: #f2c66b; --color-warn-soft: #3a2f16; --color-focus: #8ab4f8; --color-selection: #3a2a1c;
+  --color-type-verse: #b9a0f5; --color-type-situation: #8ab4f8; --color-type-feeling: #f28fb8; --color-type-theme: #c8c8c8;
+  --color-type-saying: #8fd19a; --color-type-chain: #ff8a80; --color-type-arc: #e0c45c; --color-type-concept: #5eead4; --color-type-text: #cfcfcf;
+} }
+:root[data-theme="dark"] {
+  --color-bg: #161513; --color-surface: #1f1e1b; --color-text: #ecebe7; --color-text-muted: #b0aca4;
+  --color-border: #37352f; --color-border-control: #7d796f; --color-placeholder: #a19d94; --color-edge: #7d796f;
+  --color-accent: #f0a868; --color-accent-strong: #f6c08e; --color-on-accent: #161513; --color-accent-soft: #2e2318;
+  --color-safe: #8fd19a; --color-safe-soft: #1f3322; --color-private: #c2c2c2; --color-private-soft: #2c2c2a;
+  --color-warn: #f2c66b; --color-warn-soft: #3a2f16; --color-focus: #8ab4f8; --color-selection: #3a2a1c;
+  --color-type-verse: #b9a0f5; --color-type-situation: #8ab4f8; --color-type-feeling: #f28fb8; --color-type-theme: #c8c8c8;
+  --color-type-saying: #8fd19a; --color-type-chain: #ff8a80; --color-type-arc: #e0c45c; --color-type-concept: #5eead4; --color-type-text: #cfcfcf;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 var(--sans); }
-a { color: var(--accent); }
-:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.wrap { max-width: 72rem; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
-header h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .35rem; }
-header p { margin: 0; color: var(--muted); max-width: 46rem; }
-h2 { font-size: 1.05rem; margin: 1.5rem 0 .6rem; }
-.chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; list-style: none; }
-.chip { font: inherit; font-size: .92rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
-  border-radius: 999px; padding: .45rem .85rem; min-height: 2.5rem; cursor: pointer; text-align: left; }
-.chip:hover { border-color: var(--accent); }
-.chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
-form.search { display: flex; flex-wrap: wrap; gap: .5rem; align-items: end; margin-top: 1.25rem; }
-form.search label { flex: 1 1 100%; font-weight: 600; font-size: .95rem; }
-form.search input { flex: 1 1 14rem; min-width: 0; font: inherit; padding: .55rem .7rem; border: 1px solid var(--line);
-  border-radius: 8px; background: var(--surface); color: var(--ink); min-height: 2.75rem; }
-button.primary { font: inherit; border: 0; border-radius: 8px; padding: .55rem 1rem; min-height: 2.75rem;
-  background: var(--accent); color: var(--bg); cursor: pointer; font-weight: 600; }
-.opt { display: flex; align-items: center; gap: .45rem; margin-top: .6rem; color: var(--muted); font-size: .92rem; }
-.opt input { width: 1.1rem; height: 1.1rem; }
-#results { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .4rem; }
-#results button, .nbrs button { font: inherit; width: 100%; text-align: left; background: var(--surface); color: var(--ink);
-  border: 1px solid var(--line); border-radius: 8px; padding: .5rem .7rem; cursor: pointer; min-height: 2.75rem; }
-#results button:hover, .nbrs button:hover { border-color: var(--accent); }
-.kind { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; margin-right: .4rem; }
-.main { display: grid; gap: var(--gap); margin-top: 1.5rem; }
-@media (min-width: 60rem) { .main { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; min-width: 0; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--text-md)/1.55 var(--font-sans); accent-color: var(--color-accent); }
+::selection { background: var(--color-selection); color: var(--color-text); }
+a { color: var(--color-accent); text-underline-offset: .15em; }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+code { overflow-wrap: anywhere; }
+.skip { position: absolute; left: var(--space-4); top: -5rem; min-height: var(--target); display: inline-flex; align-items: center; background: var(--color-surface); padding: var(--space-2) var(--space-3); border-radius: var(--radius-control); z-index: 10; }
+.skip:focus { top: var(--space-2); }
+.wrap { max-width: 72rem; margin: 0 auto; padding: var(--space-5) var(--space-4) var(--space-6); }
+header { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); align-items: start; justify-content: space-between; }
+header .intro { flex: 1 1 32rem; min-width: 0; }
+h1 { font-size: var(--text-2xl); line-height: 1.2; margin: 0 0 var(--space-2); }
+header p { margin: 0 0 var(--space-2); color: var(--color-text-muted); max-width: 46rem; }
+header p.lead { color: var(--color-text); font-size: var(--text-lg); }
+.theme-pick { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+select { font: inherit; color: var(--color-text); background: var(--color-surface); border: 1px solid var(--color-border-control); border-radius: var(--radius-control); min-height: var(--target); padding: 0 var(--space-2); }
+h2 { font-size: var(--text-xl); line-height: 1.3; margin: var(--space-5) 0 var(--space-3); }
+h3 { font-size: var(--text-lg); margin: var(--space-4) 0 var(--space-2); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; margin: 0; list-style: none; }
+.chip { font: inherit; font-size: var(--text-sm); border: 1px solid var(--color-border-control); background: var(--color-surface); color: var(--color-text);
+  border-radius: var(--radius-pill); padding: var(--space-2) var(--space-4); min-height: var(--target); cursor: pointer; text-align: left; }
+.chip:hover, .listbtn:hover { background: var(--color-accent-soft); }
+.chip:active, .listbtn:active { background: var(--color-selection); }
+.chip[aria-current="true"] { background: var(--color-accent-soft); border-color: var(--color-accent); box-shadow: inset 0 0 0 1px var(--color-accent); }
+details.group { margin-top: var(--space-5); border-top: 1px solid var(--color-border); padding-top: var(--space-3); }
+details.group summary { cursor: pointer; font-weight: 600; min-height: var(--target); display: flex; align-items: center; }
+form.search { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: end; margin-top: var(--space-5); }
+form.search label { flex: 1 1 100%; font-weight: 600; }
+form.search input { flex: 1 1 14rem; min-width: 0; font: inherit; padding: var(--space-2) var(--space-3); border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-control); background: var(--color-surface); color: var(--color-text); min-height: var(--target); }
+form.search input::placeholder { color: var(--color-placeholder); }
+button.primary { font: inherit; border: 0; border-radius: var(--radius-control); padding: var(--space-2) var(--space-4); min-height: var(--target);
+  background: var(--color-accent); color: var(--color-on-accent); cursor: pointer; font-weight: 600; }
+button.primary:hover { background: var(--color-accent-strong); }
+button.primary:active { transform: translateY(1px); }
+.opt { display: flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3); color: var(--color-text-muted); font-size: var(--text-sm); min-height: var(--target); }
+.opt input { flex: none; width: 1.25rem; height: 1.25rem; }
+.status-line { margin: var(--space-3) 0 0; color: var(--color-text-muted); font-size: var(--text-sm); min-height: 1.4em; }
+ul.list { list-style: none; padding: 0; margin: var(--space-2) 0 0; display: grid; gap: var(--space-2); }
+ul.list > li, ol.steps > li { min-width: 0; }
+.listbtn { font: inherit; width: 100%; text-align: left; background: var(--color-surface); color: var(--color-text);
+  border: 1px solid var(--color-border-control); border-radius: var(--radius-control); padding: var(--space-2) var(--space-3); cursor: pointer; min-height: var(--target); overflow-wrap: anywhere; }
+.kind { display: inline-flex; align-items: center; gap: .35em; font-size: var(--text-xs); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--color-text-muted); margin-right: var(--space-2); }
+.dot { width: .6rem; height: .6rem; border-radius: 50%; display: inline-block; flex: none; }
+.main { display: grid; gap: var(--space-4); margin-top: var(--space-5); }
+.main #detail { order: -1; }
+.main:has(#view[hidden]) { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 60rem) { .main { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; } .main #detail { order: 0; } }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: var(--space-4); min-width: 0; }
+.card h2:first-child, .card .kind + h2 { margin-top: 0; }
 #view svg { width: 100%; height: auto; display: block; }
-#view .hint { color: var(--muted); font-size: .9rem; margin: .5rem 0 0; }
-svg .edge { stroke: var(--line); stroke-width: 1.5; }
-svg .edge.derived { stroke-dasharray: 5 4; }
+.legend { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin: var(--space-3) 0 0; padding: 0; list-style: none; font-size: var(--text-sm); color: var(--color-text-muted); }
+.legend li { display: inline-flex; align-items: center; gap: var(--space-2); }
+svg .edge { stroke: var(--color-edge); stroke-width: 1.75; }
+svg .edge.derived { stroke-dasharray: 6 4; }
 svg .edge.reviewed { stroke-dasharray: 2 3; }
 svg .node { cursor: pointer; }
-svg .node text { font: 600 15px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; }
-svg .node.center text { font-size: 17px; }
-svg .node text.far { font-weight: 500; font-size: 13px; fill: var(--muted); }
-svg .node:hover circle, svg .node:focus circle { stroke: var(--focus); stroke-width: 3; }
+svg .node text { font-weight: 600; fill: var(--color-text); paint-order: stroke; stroke: var(--color-surface); stroke-width: 4px; }
+svg .node text.far { font-weight: 500; fill: var(--color-text-muted); }
+svg .node:hover .mark { stroke: var(--color-focus); stroke-width: 3; }
+#detail h2 { overflow-wrap: anywhere; }
 #detail h2:focus { outline: none; }
-#detail h2:focus-visible { outline: 3px solid var(--focus); }
-#detail h2 { margin-top: 0; font-size: 1.25rem; overflow-wrap: anywhere; }
-.sa { font-family: var(--deva); font-size: 1.15rem; line-height: 1.8; white-space: pre-line; margin: .5rem 0; }
-.en { margin: .5rem 0; }
-.badges { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; padding: 0; list-style: none; }
-.badge { font-size: .8rem; font-weight: 600; border-radius: 6px; padding: .15rem .5rem; }
-.badge.safe { background: var(--safe-soft); color: var(--safe); }
-.badge.private { background: var(--private-soft); color: var(--private); }
-.badge.warn { background: var(--warn-soft); color: var(--warn); }
-.badge.plain { background: var(--accent-soft); color: var(--accent); }
-.note { color: var(--muted); font-size: .92rem; }
-.nbrs { margin-top: 1rem; }
-.nbrs h3 { font-size: .95rem; margin: 1rem 0 .4rem; }
-.nbrs ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
-.basis { font-size: .75rem; color: var(--muted); margin-left: .35rem; }
-.more { color: var(--muted); font-size: .9rem; margin: .4rem 0 0; }
-.status-msg { padding: 1rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
-.status-msg.error { border-color: var(--warn); background: var(--warn-soft); }
-footer { margin-top: 2.5rem; color: var(--muted); font-size: .88rem; }
+#detail h2:focus-visible { outline: 3px solid var(--color-focus); }
+.sa { font-family: var(--font-deva); font-size: var(--text-lg); line-height: 1.8; white-space: pre-line; margin: var(--space-2) 0; }
+.en { margin: var(--space-2) 0; }
+.badges { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0; padding: 0; list-style: none; }
+.badge { font-size: var(--text-xs); font-weight: 600; border-radius: var(--radius-badge); padding: .15rem .5rem; }
+.badge.safe { background: var(--color-safe-soft); color: var(--color-safe); }
+.badge.private { background: var(--color-private-soft); color: var(--color-private); }
+.badge.warn { background: var(--color-warn-soft); color: var(--color-warn); }
+.badge.plain { background: var(--color-private-soft); color: var(--color-text); }
+.listbtn .badge { margin-left: var(--space-2); }
+.note { color: var(--color-text-muted); font-size: var(--text-sm); }
+.srclink { display: inline-flex; align-items: center; min-height: var(--target); padding: 0 var(--space-3); border: 1px solid var(--color-border-control); border-radius: var(--radius-control); text-decoration: none; margin: var(--space-2) 0; }
+.srclink:hover { background: var(--color-accent-soft); }
+.stepnav { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin: 0 0 var(--space-3); padding: var(--space-2) var(--space-3); background: var(--color-accent-soft); border-radius: var(--radius-control); }
+.stepnav .listbtn { width: auto; }
+ol.steps { padding-left: 1.5rem; margin: var(--space-2) 0; display: grid; gap: var(--space-2); }
+.notice { padding: var(--space-3) var(--space-4); border-radius: var(--radius-control); background: var(--color-warn-soft); color: var(--color-text); margin: var(--space-4) 0 0; }
+.status-msg { margin-top: var(--space-5); padding: var(--space-4); border-radius: var(--radius-card); border: 1px solid var(--color-border); background: var(--color-surface); }
+.status-msg p { margin: 0 0 var(--space-3); }
+.status-msg.error { border-color: var(--color-warn); background: var(--color-warn-soft); }
+.crisis { font-size: var(--text-sm); }
+footer { margin-top: var(--space-6); color: var(--color-text-muted); font-size: var(--text-sm); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-@media (prefers-reduced-motion: no-preference) { svg .node { transition: opacity .2s; } }
+@media (prefers-reduced-motion: reduce) { button.primary:active { transform: none; } }
 </style>
 </head>
 <body>
+<a class="skip" href="#q">Skip to search</a>
 <div class="wrap">
   <header>
-    <h1>Wisdom Library explorer</h1>
-    <p>Start from how you feel or what you are facing. Each link shows how we know it: the files' own structure, a rule anyone can rerun, our curated map, or a reviewed tag. Open the verse file before quoting.</p>
+    <div class="intro">
+      <h1>Wisdom Library</h1>
+      <p class="lead">Life guidance from the Bhagavad Gita, Vidura, Chanakya, Krishna's counsel, the Ramayana and the Upanishads: Sanskrit checked verse by verse, with plain English meanings.</p>
+      <p class="crisis">If you are in crisis or thinking of harming yourself, please call Tele-MANAS on 14416 (free, 24 hours, India), or your local emergency number.</p>
+    </div>
+    <label class="theme-pick">Theme
+      <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+    </label>
   </header>
 
-  <div id="status" class="status-msg" role="status" aria-live="polite">Loading the graph…</div>
+  <noscript><p class="status-msg">This explorer needs JavaScript. The same material is readable without it in <a href="https://github.com/namaserajesh/wisdom-library/blob/main/MAP.md">MAP.md</a> and the <a href="https://github.com/namaserajesh/wisdom-library/blob/main/docs/README.md">diagrams page</a>.</p></noscript>
+  <div id="status" class="status-msg" role="status">Loading the library…</div>
 
   <div id="app" hidden>
-    <section aria-labelledby="h-feel">
-      <h2 id="h-feel">How do you feel?</h2>
-      <ul class="chips" id="feelings"></ul>
-    </section>
-
     <form class="search" id="search" role="search">
       <label for="q">Search verses, sayings, situations and ideas</label>
-      <input id="q" name="q" type="search" autocomplete="off" placeholder="anger, क्रोध, Vidura 5.36.5, patience">
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="fear, क्रोध, Gita 2.47, karma">
       <button class="primary" type="submit">Search</button>
     </form>
-    <label class="opt"><input type="checkbox" id="safeonly"> Only lines fit for a group that shares the tradition</label>
-    <ul id="results" aria-label="Search results"></ul>
+    <label class="opt"><input type="checkbox" id="safeonly"> Quoting in a group? Show only lines safe to quote in a group that shares the tradition</label>
+    <p class="status-line" id="search-status" role="status"></p>
+    <ul class="list" id="results" aria-label="Search results"></ul>
+
+    <section aria-labelledby="h-face">
+      <h2 id="h-face">What are you facing?</h2>
+      <ul class="chips" id="facing"></ul>
+      <details class="group">
+        <summary>Replying in a group: how do you feel?</summary>
+        <ul class="chips" id="feelings"></ul>
+      </details>
+    </section>
+
+    <div id="notice" class="notice" role="alert" hidden></div>
 
     <div class="main">
       <section class="card" id="view" aria-labelledby="h-view">
         <h2 id="h-view">Connections</h2>
         <div id="svgbox" aria-hidden="true"></div>
-        <p class="hint">Solid lines are curated, dashed lines are computed repeats of a line, dotted lines are reviewed idea tags. Faded dots are private lines. The outer ring shows the next step; the list beside this map holds the first-step links.</p>
+        <ul class="legend" id="legend" aria-label="How to read the map"></ul>
       </section>
-      <section class="card" id="detail" aria-live="polite"></section>
+      <section class="card" id="detail" aria-label="Selected entry"></section>
     </div>
 
     <section aria-labelledby="h-more">
-      <h2 id="h-more">Themes, chains and dialogue arcs</h2>
-      <ul class="chips" id="starts"></ul>
+      <h2 id="h-more">Browse</h2>
+      <div id="starts"></div>
     </section>
 
+    <p id="announce" class="visually-hidden" role="status"></p>
     <footer>
-      <p>Built from the repository by <code>tools/build_graph.py</code>; the data is <a href="graph.json">graph.json</a> and the diagrams are in <a href="https://github.com/namaserajesh/wisdom-library/blob/main/docs/README.md">docs/README.md</a>. Texts CC BY-SA 4.0. Not legal, religious or medical advice.</p>
+      <p id="version"></p>
+      <p>Built from the repository by <code>tools/build_graph.py</code>. Data: <a href="graph.json">graph.json</a>; diagrams: <a href="https://github.com/namaserajesh/wisdom-library/blob/main/docs/README.md">docs/README.md</a>. Texts CC BY-SA 4.0. Not legal, religious, medical or financial advice.</p>
     </footer>
   </div>
 </div>
@@ -137,16 +200,18 @@ footer { margin-top: 2.5rem; color: var(--muted); font-size: .88rem; }
 const REPO = 'https://github.com/namaserajesh/wisdom-library/blob/main/';
 const KIND = { verse: 'Verse', situation: 'Situation', feeling: 'Feeling', theme: 'Theme', saying: 'Saying',
   chain: 'Chain', arc: 'Dialogue arc', text: 'Text', concept: 'Idea' };
-// [label from the source node, label from the target node]
-const REL = {
-  has: ['situation', 'in theme'], opens: ['opens', 'opened by feeling'], best: ['best line', 'best line for'],
+const REL = { // [label from the source node, label from the target node]
+  has: ['situation', 'in theme'], opens: ['opens', 'opened by'], best: ['best line', 'best line for'],
   also: ['also', 'also cited for'], mixed: ['for a mixed group', 'mixed-group saying for'],
   step: ['step', 'step in'], leads_to: ['leads to', 'comes from'], same_line: ['same line in', 'same line in'],
   near_line: ['near-identical line in', 'near-identical line in'], teaches: ['teaches', 'taught in'], in_text: ['in', 'contains'],
 };
-const BASIS = { text: 'structure', derived: 'computed', editorial: 'curated', reviewed: 'reviewed' };
+const ORDER = ['step', 'leads_to', 'best', 'also', 'mixed', 'opens', 'has', 'teaches', 'same_line', 'near_line'];
+const BASIS = { text: 'structure', derived: 'computed', editorial: 'curated', reviewed: 'reviewed tag' };
+const STATUS = { 'print-checked': 'Checked against a printed edition', 'witness-checked': 'Checked against a second source',
+  'single-source': 'One source only', doubtful: 'Reading in doubt' };
 const MAX_NEIGHBORS = 40;
-let G = null, current = null;
+let G = null, current = null, showAll = false, firstRender = true, lastQuery = '';
 const $ = (id) => document.getElementById(id);
 
 function el(tag, attrs = {}, ...kids) {
@@ -158,24 +223,40 @@ function el(tag, attrs = {}, ...kids) {
   for (const k of kids) if (k != null) e.append(k);
   return e;
 }
+const dot = (type) => el('span', { class: 'dot', style: `background:var(--color-type-${type})`, 'aria-hidden': 'true' });
+const kindLabel = (type) => el('span', { class: 'kind' }, dot(type), KIND[type] || type);
 
+/* ---------- theme ---------- */
+function applyTheme(v) { if (v === 'system') document.documentElement.removeAttribute('data-theme'); else document.documentElement.dataset.theme = v; }
+(() => { let v = 'system'; try { v = localStorage.getItem('theme') || 'system'; } catch (e) { /* storage off */ }
+  $('theme').value = v; applyTheme(v); })();
+$('theme').addEventListener('change', () => { applyTheme($('theme').value); try { localStorage.setItem('theme', $('theme').value); } catch (e) { /* storage off */ }
+  if (G && current) drawGraph(G.nodes.get(current), visibleNeighbors(current)); });
+
+/* ---------- loading ---------- */
 async function load() {
-  $('status').hidden = false; $('status').className = 'status-msg'; $('status').textContent = 'Loading the graph…';
+  const st = $('status');
+  st.hidden = false; st.className = 'status-msg'; st.textContent = 'Loading the library…';
   try {
     const r = await fetch('graph.json');
-    if (!r.ok) throw new Error(`the server answered ${r.status}`);
-    const data = await r.json();
-    G = index(data);
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    G = index(await r.json());
   } catch (err) {
-    $('status').className = 'status-msg error';
-    $('status').replaceChildren(
-      el('p', { text: `The graph could not be loaded (${err.message}). If you opened this file from disk, serve the docs folder instead, for example with "python3 -m http.server" inside docs/.` }),
-      el('button', { class: 'primary', type: 'button', text: 'Try again', onclick: load }));
+    console.error('Wisdom Library: graph.json failed to load', err);
+    st.className = 'status-msg error';
+    const kids = [el('p', { text: 'The library data did not load. Check your connection and try again.' })];
+    if (location.protocol === 'file:') kids.push(el('p', { class: 'note', text: 'Opened from disk: serve the docs folder instead, for example with "python3 -m http.server" inside docs/.' }));
+    const retry = el('button', { class: 'primary', type: 'button', text: 'Try again', onclick: () => { retry.setAttribute('aria-busy', 'true'); retry.textContent = 'Loading…'; load(); } });
+    kids.push(retry); st.replaceChildren(...kids); retry.focus();
     return;
   }
-  $('status').hidden = true; $('app').hidden = false;
-  renderStarts();
+  const retried = st.classList.contains('error');
+  st.hidden = true; $('app').hidden = false;
+  renderStarts(); renderLegend();
+  const m = G.meta;
+  $('version').textContent = `Library version ${m.library_version || 'unreleased'}: ${(m.nodes.verse || 0).toLocaleString('en-US')} verses, ${(m.nodes.situation || 0).toLocaleString('en-US')} situations, ${(m.nodes.saying || 0).toLocaleString('en-US')} sayings.`;
   fromHash();
+  if (retried) $('q').focus();
 }
 
 function index(data) {
@@ -188,126 +269,243 @@ function index(data) {
       adj.get(a).push({ id: b, e, label: REL[e.type] ? REL[e.type][dir] : e.type });
     }
   }
-  const text = (n) => [n.label, n.en, n.note, n.meaning, n.fits, n.sa, n.ref, n.gloss].filter(Boolean).join(' ').toLowerCase();
-  const hay = data.nodes.map((n) => [n, text(n)]);
-  return { meta: data.meta, nodes, adj, hay };
+  const verses = data.nodes.filter((n) => n.type === 'verse').sort((a, b) => (a.file < b.file ? -1 : a.file > b.file ? 1 : a.line - b.line));
+  const pos = new Map(verses.map((v, i) => [v.id, i]));
+  const hay = data.nodes.map((n) => [n, normalize([n.label, n.en, n.note, n.meaning, n.fits, n.sa, n.ref, n.gloss,
+    n.type === 'concept' ? n.id.slice(2) : ''].filter(Boolean).join(' '))]);
+  return { meta: data.meta, nodes, adj, verses, pos, hay };
 }
 
+/* ---------- filters ---------- */
+const safeOnly = () => $('safeonly').checked;
+const isPrivate = (n) => (n.type === 'verse' && !n.group_ok) || (n.type === 'saying' && !n.verified);
+const hidden = (n) => safeOnly() && isPrivate(n);
+function privacyBadge(n) {
+  if (n.type === 'verse') {
+    if (n.flag) return el('span', { class: 'badge warn', text: 'Do not quote in a group' });
+    if (!n.group_ok) return el('span', { class: 'badge private', text: 'Private' });
+  }
+  if (n.type === 'saying' && !n.verified) return el('span', { class: 'badge warn', text: 'Not verified' });
+  return null;
+}
+
+/* ---------- start lists ---------- */
+function chip(n) {
+  return el('button', { class: 'chip', type: 'button', 'data-id': n.id, onclick: () => go(n.id) }, n.label);
+}
 function renderStarts() {
-  const feel = [...G.nodes.values()].filter((n) => n.type === 'feeling').sort((a, b) => a.order - b.order);
-  $('feelings').replaceChildren(...feel.map((n) => el('li', {}, chip(n))));
-  const more = [...G.nodes.values()].filter((n) => ['theme', 'chain', 'arc', 'concept'].includes(n.type))
-    .sort((a, b) => (a.type > b.type ? 1 : a.type < b.type ? -1 : (a.order || 0) - (b.order || 0) || a.label.localeCompare(b.label)));
-  $('starts').replaceChildren(...more.map((n) => el('li', {}, chip(n, true))));
+  const all = [...G.nodes.values()];
+  const feel = all.filter((n) => n.type === 'feeling').sort((a, b) => a.order - b.order);
+  $('facing').replaceChildren(...feel.filter((n) => n.part === 'life').map((n) => el('li', {}, chip(n))));
+  $('feelings').replaceChildren(...feel.filter((n) => n.part !== 'life').map((n) => el('li', {}, chip(n))));
+  const groups = [['Life themes', (n) => n.type === 'theme' && n.part === 'life'], ['Group themes', (n) => n.type === 'theme' && n.part !== 'life'],
+    ['Cause and effect chains', (n) => n.type === 'chain'], ['Dialogue arcs', (n) => n.type === 'arc'], ['Ideas', (n) => n.type === 'concept']];
+  const box = $('starts'); box.replaceChildren();
+  for (const [title, test] of groups) {
+    const items = all.filter(test).sort((a, b) => (a.order || 0) - (b.order || 0) || a.label.localeCompare(b.label));
+    if (items.length) box.append(el('h3', { text: title }), el('ul', { class: 'chips' }, ...items.map((n) => el('li', {}, chip(n)))));
+  }
+}
+function renderLegend() {
+  const NS = 'http://www.w3.org/2000/svg';
+  const sample = (cls) => { const s = document.createElementNS(NS, 'svg'); s.setAttribute('width', '28'); s.setAttribute('height', '10'); s.setAttribute('aria-hidden', 'true');
+    const l = document.createElementNS(NS, 'line'); l.setAttribute('x1', '1'); l.setAttribute('y1', '5'); l.setAttribute('x2', '27'); l.setAttribute('y2', '5'); l.setAttribute('class', 'edge ' + cls); s.append(l); return s; };
+  const ring = () => { const s = document.createElementNS(NS, 'svg'); s.setAttribute('width', '14'); s.setAttribute('height', '14'); s.setAttribute('aria-hidden', 'true');
+    const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', '7'); c.setAttribute('cy', '7'); c.setAttribute('r', '5'); c.setAttribute('fill', 'var(--color-surface)'); c.setAttribute('stroke', 'var(--color-type-verse)'); c.setAttribute('stroke-width', '2'); s.append(c); return s; };
+  const items = [[sample('editorial'), 'Curated'], [sample('derived'), 'Repeated line']];
+  if ((G.meta.edges_by_basis || {}).reviewed) items.push([sample('reviewed'), 'Reviewed idea tag']);
+  items.push([ring(), 'Private line']);
+  $('legend').replaceChildren(...items.map(([s, t]) => el('li', {}, s, t)), el('li', { text: 'The list with this map holds the same links.' }));
 }
 
-function chip(n, withKind) {
-  return el('button', { class: 'chip', type: 'button', 'data-id': n.id, 'aria-pressed': 'false', onclick: () => go(n.id) },
-    withKind ? el('span', { class: 'kind', style: `color:var(--t-${n.type})`, text: KIND[n.type] }) : null, n.label);
+/* ---------- routing ---------- */
+function params() {
+  const out = {};
+  for (const part of location.hash.replace(/^#/, '').split('&')) {
+    const i = part.indexOf('=');
+    if (i < 1) continue;
+    try { out[part.slice(0, i)] = decodeURIComponent(part.slice(i + 1)); } catch (e) { out.bad = true; }
+  }
+  return out;
 }
-
-let userNav = false;
-function go(id) { userNav = true; location.hash = 'id=' + encodeURIComponent(id); }
+function setHash(p) {
+  const s = Object.entries(p).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+  if (s === location.hash.replace(/^#/, '')) { fromHash(); return; }
+  location.hash = s;
+}
+function go(id, via) { showAll = false; const p = params(); setHash({ id, via: via || '', safe: p.safe, q: p.q }); }
 
 function fromHash() {
-  const m = location.hash.match(/id=([^&]+)/);
-  const id = m ? decodeURIComponent(m[1]) : 'f:1';
-  show(G.nodes.has(id) ? id : 'f:1');
+  const p = params();
+  $('safeonly').checked = p.safe === '1';
+  const q = p.q || '';
+  if (q !== lastQuery) { $('q').value = q; runSearch(q); }
+  const notice = $('notice');
+  notice.hidden = true;
+  if (p.bad || (p.id && !G.nodes.has(p.id))) {
+    notice.hidden = false;
+    notice.textContent = 'That link points to an entry that is not in this version of the library. Pick what you are facing, or search.';
+  }
+  show(p.id && G.nodes.has(p.id) ? p.id : null, p.via && G.nodes.has(p.via) ? p.via : null);
 }
 
+/* ---------- views ---------- */
 function neighbors(id) {
-  const safeOnly = $('safeonly').checked;
   const seen = new Set();
-  const list = (G.adj.get(id) || []).filter((x) => {
+  const n0 = G.nodes.get(id);
+  return (G.adj.get(id) || []).filter((x) => {
     const n = G.nodes.get(x.id);
     if (!n || seen.has(x.id + x.label)) return false;
+    if (n0 && n0.steps && x.e.type === 'step') return false; // the ordered steps already list them
     seen.add(x.id + x.label);
-    return !(safeOnly && n.type === 'verse' && !n.group_ok) && !(safeOnly && n.type === 'saying' && !n.verified);
-  });
-  const ORDER = ['step', 'leads_to', 'best', 'also', 'mixed', 'opens', 'has', 'teaches', 'same_line', 'near_line'];
-  const rank = (x) => { const i = ORDER.indexOf(x.e.type); return (i < 0 ? 99 : i) * 1000 + (x.e.order || 0); };
-  return list.sort((a, b) => rank(a) - rank(b));
+    return !hidden(n);
+  }).sort((a, b) => { const r = (x) => { const i = ORDER.indexOf(x.e.type); return (i < 0 ? 99 : i) * 1000 + (x.e.order || 0); }; return r(a) - r(b); });
+}
+const visibleNeighbors = (id) => (showAll ? neighbors(id) : neighbors(id).slice(0, MAX_NEIGHBORS));
+
+function show(id, via) {
+  current = id;
+  for (const b of document.querySelectorAll('.chip')) { if (b.dataset.id === id) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }
+  if (!id) { document.title = 'Wisdom Library'; drawGraph(null, []); renderHome(); finish(); return; }
+  const n = G.nodes.get(id);
+  document.title = `${n.label} · Wisdom Library`;
+  const all = neighbors(id);
+  const shown = showAll ? all : all.slice(0, MAX_NEIGHBORS);
+  $('view').hidden = shown.length === 0;
+  drawGraph(n, shown);
+  renderDetail(n, shown, all.length, via);
+  finish();
+}
+function finish() {
+  if (!firstRender) { const h = $('detail').querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus(); } }
+  firstRender = false;
 }
 
-function show(id) {
-  current = id;
-  const n = G.nodes.get(id);
-  for (const b of document.querySelectorAll('.chip')) b.setAttribute('aria-pressed', String(b.dataset.id === id));
-  const all = neighbors(id);
-  const shown = all.slice(0, MAX_NEIGHBORS);
-  drawGraph(n, shown);
-  renderDetail(n, shown, all.length);
-  if (userNav) { userNav = false; const h = $('detail').querySelector('h2'); h.setAttribute('tabindex', '-1'); h.focus(); }
+function renderHome() {
+  $('view').hidden = true;
+  $('detail').replaceChildren(el('h2', { text: 'Start with what you are facing' }),
+    el('p', { text: 'Pick a line above that matches where you are, or search for a word, a Sanskrit term or a reference such as Gita 2.47. Each entry shows the Sanskrit, our plain English meaning, how carefully it was checked, and whether it is safe to quote in a group.' }),
+    el('p', { class: 'note', text: 'Lines marked Private are counsel for your own life. They are not for quoting at other people.' }));
 }
 
 function badges(n) {
   const out = [];
   if (n.type === 'verse') {
-    out.push(n.group_ok ? ['safe', 'Fit for a group that shares the tradition'] : ['private', n.idx === 'B' ? 'Private counsel (Index B)' : n.flag ? 'Do not use in groups' : 'Private (in no group index)']);
-    out.push([n.status === 'witness-checked' || n.status === 'print-checked' ? 'plain' : 'warn', n.status]);
+    if (n.flag) out.push(['warn', 'Do not quote in a group']);
+    else if (n.group_ok) out.push(['safe', 'Safe to quote in a group that shares the tradition']);
+    else out.push(['private', n.idx === 'B' ? 'Private counsel' : 'For your own reflection']);
+    out.push([n.status === 'witness-checked' || n.status === 'print-checked' ? 'plain' : 'warn', STATUS[n.status] || n.status]);
     if (n.refrain) out.push(['plain', 'Recurring line']);
   }
-  if (n.type === 'saying') out.push(n.verified ? ['safe', 'Verified'] : ['warn', 'Not verified']);
-  if (n.type === 'situation') out.push([n.safe.startsWith('Yes') ? 'safe' : 'private', 'Group-safe? ' + n.safe]);
+  if (n.type === 'saying') out.push(n.verified ? ['safe', 'Verified source'] : ['warn', 'Not verified']);
+  if (n.type === 'situation') { const ok = String(n.safe).startsWith('Yes'); out.push([ok ? 'safe' : 'private', ok ? 'Best line is safe to quote in a group' : 'Best line is private counsel']); }
   return out.length ? el('ul', { class: 'badges' }, ...out.map(([c, t]) => el('li', { class: 'badge ' + c, text: t }))) : null;
 }
+function listButton(x, n) {
+  return el('button', { type: 'button', class: 'listbtn', onclick: () => go(n.id, x && x.via) },
+    kindLabel(n.type), n.label,
+    n.type === 'verse' && n.en ? el('span', { class: 'note', text: ' · ' + n.en.slice(0, 90) + (n.en.length > 90 ? '…' : '') }) : null,
+    privacyBadge(n),
+    x && x.e ? el('span', { class: 'note', text: ` (${BASIS[x.e.basis]}${x.e.score && x.e.score < 1 ? ', ' + x.e.score : ''})` }) : null);
+}
+function sourceLink(n) {
+  if (n.file) return [REPO + n.file + (n.line ? '#L' + n.line : ''), n.type === 'verse' ? 'Open the verse in its file' : 'Open the source'];
+  if (n.readme) return [REPO + n.readme, 'Open this text\'s README'];
+  if (n.type === 'theme') return [REPO + 'MAP.md' + n.anchor, 'Open this theme in MAP.md'];
+  if (n.src) return [REPO + n.src.replace(/:(\d+)$/, '#L$1'), 'Open the source'];
+  return null;
+}
 
-function renderDetail(n, shown, total) {
-  const d = $('detail');
-  const kids = [el('span', { class: 'kind', style: `color:var(--t-${n.type})`, text: KIND[n.type] || n.type }),
-    el('h2', { text: n.label }), badges(n)];
+function renderDetail(n, shown, total, via) {
+  const kids = [];
+  if (via && n.type === 'verse') {
+    const arc = G.nodes.get(via);
+    const k = (arc.steps || []).findIndex((s) => s.v === n.id);
+    if (k >= 0) {
+      const nav = el('nav', { class: 'stepnav', 'aria-label': 'Steps in ' + arc.label },
+        el('span', { text: `Step ${k + 1} of ${arc.steps.length} in` }), el('button', { type: 'button', class: 'listbtn', onclick: () => go(arc.id), text: arc.label }));
+      if (k > 0) nav.append(el('button', { type: 'button', class: 'listbtn', onclick: () => go(arc.steps[k - 1].v, arc.id), text: 'Previous step' }));
+      if (k < arc.steps.length - 1) nav.append(el('button', { type: 'button', class: 'listbtn', onclick: () => go(arc.steps[k + 1].v, arc.id), text: 'Next step' }));
+      kids.push(nav);
+    }
+  }
+  kids.push(kindLabel(n.type), el('h2', { text: n.label }), badges(n));
+  if (n.flag && n.why) kids.push(el('p', { class: 'note', text: 'Why not for a group: ' + n.why }));
   if (n.sa) kids.push(el('p', { class: 'sa', lang: 'sa', text: n.sa }));
   if (n.en) kids.push(el('p', { class: 'en', text: 'Our meaning: ' + n.en }));
   if (n.meaning) kids.push(el('p', { class: 'en', text: 'Meaning: ' + n.meaning }));
-  if (n.gloss && n.type === 'concept') kids.push(el('p', { class: 'en', text: n.gloss }));
+  if (n.type === 'concept' && n.gloss) kids.push(el('p', { class: 'en', text: (n.sa ? n.sa + ': ' : '') + n.gloss }));
   if (n.fits) kids.push(el('p', { class: 'note', text: 'Fits: ' + n.fits }));
-  if (n.note) kids.push(el('p', { class: 'note', text: `Index ${n.idx}: ${n.note}` }));
+  if (n.note) kids.push(el('p', { class: 'note', text: `${n.idx === 'A' ? 'Group index' : 'Private counsel index'}: ${n.note}` }));
   if (n.tradition) kids.push(el('p', { class: 'note', text: n.tradition }));
   if (n.steps) {
-    kids.push(el('ol', {}, ...n.steps.map((s) => el('li', {}, el('button', { type: 'button', class: 'chip', onclick: () => go(s.v) },
-      `${G.nodes.get(s.v).label}${s.gloss ? ': ' + s.gloss : ''}`)))));
+    const steps = n.steps.map((s, i) => [s, i]).filter(([s]) => !hidden(G.nodes.get(s.v)));
+    const gone = n.steps.length - steps.length;
+    kids.push(el('h3', { text: 'Steps' }), el('ol', { class: 'steps' }, ...steps.map(([s, i]) => {
+      const v = G.nodes.get(s.v);
+      return el('li', { value: String(i + 1) }, el('button', { type: 'button', class: 'listbtn', onclick: () => go(s.v, n.id) },
+        `${v.label}${s.gloss ? ': ' + s.gloss : ''}`, privacyBadge(v)));
+    })));
+    if (gone) kids.push(el('p', { class: 'note', text: `${gone} private step${gone > 1 ? 's' : ''} hidden while "Quoting in a group?" is on.` }));
   }
-  const file = n.file ? REPO + n.file + (n.line ? '#L' + n.line : '') : n.readme ? REPO + n.readme : n.src ? REPO + n.src.replace(/:(\d+)$/, '#L$1') : null;
-  if (file) kids.push(el('p', {}, el('a', { href: file, rel: 'noopener', text: n.type === 'verse' ? 'Open the verse in its file (full block, Check line, flags)' : 'Open the source on GitHub' })));
-  if (n.type === 'text') kids.push(el('p', { class: 'note', text: 'A text links to every verse in it; search for a verse or start from a feeling to see its connections.' }));
+  const src = sourceLink(n);
+  if (src) kids.push(el('p', {}, el('a', { class: 'srclink', href: src[0], rel: 'noopener', text: src[1] })));
+  if (!shown.length && !n.steps) {
+    if (safeOnly() && (G.adj.get(n.id) || []).length) kids.push(el('p', { class: 'note', text: 'Every link from here leads to a private line. Untick "Quoting in a group?" to see them.' }));
+    else if (n.type === 'text') kids.push(el('p', { class: 'note', text: 'A text links to every verse in it. Search for a verse, or start from what you are facing.' }));
+    else kids.push(el('p', { class: 'note', text: 'No curated links from here yet.' }));
+    if (n.type === 'verse') {
+      const i = G.pos.get(n.id), near = [];
+      for (const j of [i - 1, i + 1]) { const v = G.verses[j]; if (v && v.file === n.file && !hidden(v)) near.push(v); }
+      if (near.length) kids.push(el('h3', { text: 'Nearby in the same passage' }), el('ul', { class: 'list' }, ...near.map((v) => el('li', {}, listButton(null, v)))));
+      const t = G.nodes.get('t:' + n.text);
+      if (t) kids.push(el('p', {}, el('a', { class: 'srclink', href: REPO + t.readme, rel: 'noopener', text: `All of the ${t.label}` })));
+    }
+  }
   const groups = new Map();
   for (const x of shown) { if (!groups.has(x.label)) groups.set(x.label, []); groups.get(x.label).push(x); }
-  const nb = el('div', { class: 'nbrs' }, el('h2', { class: 'visually-hidden', text: 'Links' }));
-  if (!shown.length) nb.append(el('p', { class: 'note', text: $('safeonly').checked ? 'No links left with "Only lines fit for a group" on. Clear it to see private lines.' : 'No links from here yet.' }));
   for (const [label, xs] of groups) {
-    nb.append(el('h3', { text: label[0].toUpperCase() + label.slice(1) }),
-      el('ul', {}, ...xs.map((x) => { const m = G.nodes.get(x.id); return el('li', {}, el('button', { type: 'button', onclick: () => go(x.id) },
-        el('span', { class: 'kind', style: `color:var(--t-${m.type})`, text: KIND[m.type] }), m.label,
-        m.type === 'verse' && m.en ? el('span', { class: 'note', text: ' · ' + m.en.slice(0, 90) + (m.en.length > 90 ? '…' : '') }) : null,
-        el('span', { class: 'basis', text: '(' + BASIS[x.e.basis] + (x.e.score && x.e.score < 1 ? ', ' + x.e.score : '') + ')' }))); })));
+    kids.push(el('h3', { text: label[0].toUpperCase() + label.slice(1) }),
+      el('ul', { class: 'list' }, ...xs.map((x) => { const m = G.nodes.get(x.id);
+        const via2 = x.e.type === 'step' && n.type === 'verse' ? m.id : '';
+        return el('li', {}, listButton(Object.assign({}, x, { via: via2 }), m)); })));
   }
-  if (total > shown.length) nb.append(el('p', { class: 'more', text: `Showing ${shown.length} of ${total} links.` }));
-  kids.push(nb);
-  d.replaceChildren(...kids.filter(Boolean));
+  if (total > shown.length) kids.push(el('p', {}, el('button', { type: 'button', class: 'listbtn', onclick: () => { showAll = true; show(current, params().via); }, text: `Show all ${total} links (showing ${shown.length})` })));
+  $('detail').replaceChildren(...kids.filter(Boolean));
 }
 
-function short(s, k = 26) { return s.length > k ? s.slice(0, k - 1) + '…' : s; }
+function short(s, k) {
+  if (s.length <= k) return s;
+  const m = s.match(/^((?:[A-Z][a-z]+ )+)?(\d[\d.a-z+]*)/); // keep a whole reference such as "Vidura 5.39.58"
+  if (m && m[0].length <= k + 6) return m[0];
+  const cut = s.slice(0, k - 1); const sp = cut.lastIndexOf(' ');
+  return (sp > k / 2 ? cut.slice(0, sp) : cut) + '…';
+}
 
 function drawGraph(center, shown) {
+  const box = $('svgbox');
+  if (!center || !shown.length) { box.replaceChildren(); return; }
   const NS = 'http://www.w3.org/2000/svg';
-  const W = Math.max(340, Math.min(720, $('svgbox').clientWidth || 720)), sc = W / 720, H = Math.round(540 * Math.max(sc, 0.75)), cx = W / 2, cy = H / 2;
+  const W = Math.max(340, Math.min(720, box.clientWidth || 720)), sc = W / 720, H = Math.round(540 * Math.max(sc, 0.8)), cx = W / 2, cy = H / 2;
   const narrow = W < 520;
+  const root = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  const fs = Math.max(12, 15 * root / 16), fsFar = Math.max(12, 13 * root / 16);
   const svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   const k = shown.length;
-  // First ring: the links. When it is small, a second ring shows each neighbor's own curated links.
-  const r1 = (k > 14 ? 175 : 130) * Math.max(sc, 0.62), r2 = 225 * Math.max(sc, 0.7), xr = narrow ? 1 : 1.3;
+  const r1 = Math.max(narrow ? 118 : 0, (k > 14 ? 175 : 130) * Math.max(sc, 0.62)), r2 = Math.max(r1 + 60, 225 * Math.max(sc, 0.7)), xr = narrow ? 1 : 1.3;
   const placed = new Map([[center.id, [cx, cy]]]);
   const lines = [], dots = [];
   shown.forEach((x, i) => {
-    const a = -Math.PI / 2 + (2 * Math.PI * i) / Math.max(k, 1);
+    // With an even count, turn the ring half a step so no link sits level with the center label.
+    const a = -Math.PI / 2 + (2 * Math.PI * (i + (k % 2 === 0 ? 0.5 : 0))) / Math.max(k, 1);
     const p = [Math.min(W - 60, Math.max(60, cx + r1 * xr * Math.cos(a))), cy + r1 * Math.sin(a)];
     placed.set(x.id, p); lines.push([[cx, cy], p, x.e.basis]); dots.push([G.nodes.get(x.id), p, 1, a]);
   });
-  if (k && k <= (narrow ? 5 : 8)) {
+  if (k <= (narrow ? 5 : 8) && root <= 20) {
     const per = Math.max(1, Math.floor((narrow ? 8 : 16) / k));
     dots.slice().forEach(([n, p, , a]) => {
-      const kids = neighbors(n.id).filter((y) => !placed.has(y.id) && ['best', 'mixed', 'step', 'leads_to', 'same_line', 'near_line', 'teaches'].includes(y.e.type)).slice(0, per);
+      const kids = neighbors(n.id).filter((y) => !placed.has(y.id) && ['best', 'mixed', 'step', 'leads_to', 'same_line', 'near_line'].includes(y.e.type)).slice(0, per);
       kids.forEach((y, j) => {
         const spread = Math.min(0.9, (2 * Math.PI) / k / 1.6);
         const b = a + (kids.length > 1 ? -spread / 2 + (spread * j) / (kids.length - 1) : 0);
@@ -321,44 +519,84 @@ function drawGraph(center, shown) {
     l.setAttribute('x1', p[0]); l.setAttribute('y1', p[1]); l.setAttribute('x2', q[0]); l.setAttribute('y2', q[1]);
     l.setAttribute('class', 'edge ' + basis); svg.append(l);
   }
-  const node = (n, x, y, level) => {
+  const node = (n, x, y, level, ang) => {
     const g = document.createElementNS(NS, 'g');
-    g.setAttribute('class', 'node' + (level === 0 ? ' center' : ''));
+    g.setAttribute('class', 'node');
+    const title = document.createElementNS(NS, 'title'); title.textContent = n.label;
+    const hit = document.createElementNS(NS, 'circle');
+    hit.setAttribute('cx', x); hit.setAttribute('cy', y); hit.setAttribute('r', Math.max(22, 22 / sc)); hit.setAttribute('fill', 'transparent');
     const c = document.createElementNS(NS, 'circle');
-    c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', level === 0 ? 15 : level === 1 ? 9 : 6);
-    c.setAttribute('fill', `var(--t-${n.type})`);
-    if ((n.type === 'verse' && !n.group_ok) || (n.type === 'saying' && !n.verified)) c.setAttribute('fill-opacity', '.45');
+    c.setAttribute('class', 'mark'); c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', level === 0 ? 15 : level === 1 ? 9 : 6);
+    if (isPrivate(n)) { c.setAttribute('fill', 'var(--color-surface)'); c.setAttribute('stroke', `var(--color-type-${n.type})`); c.setAttribute('stroke-width', '2.5'); }
+    else c.setAttribute('fill', `var(--color-type-${n.type})`);
     const t = document.createElementNS(NS, 'text');
-    t.setAttribute('x', x); t.setAttribute('y', y + (level === 0 ? 34 : 24)); t.setAttribute('text-anchor', 'middle');
+    // Near an edge a label grows inward, so a long label is never clipped by the frame.
+    const anchor = level === 0 ? 'middle' : x < W * 0.22 ? 'start' : x > W * 0.78 ? 'end' : 'middle';
+    t.setAttribute('x', anchor === 'start' ? x - 10 : anchor === 'end' ? x + 10 : x); t.setAttribute('y', y + (level === 0 ? -24 : 24)); t.setAttribute('text-anchor', anchor);
+    t.setAttribute('font-size', level === 2 ? fsFar : level === 0 ? fs * 1.12 : fs);
     if (level === 2) t.setAttribute('class', 'far');
-    t.textContent = short(n.label, narrow ? (level === 0 ? 28 : level === 1 ? 16 : 13) : (level === 0 ? 40 : level === 1 ? 26 : 20));
-    g.append(c, t);
+    t.textContent = short(n.label, narrow ? (level === 0 ? 28 : 18) : (level === 0 ? 40 : 26));
+    g.append(title, hit, c, t);
     if (level) g.addEventListener('click', () => go(n.id));
     return g;
   };
-  dots.slice().sort((a, b) => b[2] - a[2]).forEach(([n, p, level]) => svg.append(node(n, p[0], p[1], level)));
+  dots.slice().sort((a, b) => b[2] - a[2]).forEach(([n, p, level, ang]) => svg.append(node(n, p[0], p[1], level, ang)));
   svg.append(node(center, cx, cy, 0));
-  $('svgbox').replaceChildren(svg);
+  box.replaceChildren(svg);
+  declutter(svg);
 }
 
+// Labels are laid out on rings; when two still collide, the less important one (outer ring first) moves
+// down a line, up to three times, and is dropped if it still collides. Its dot and tooltip stay.
+function declutter(svg) {
+  const texts = [...svg.querySelectorAll('.node text')];
+  const rank = (t) => (t.closest('.node').querySelector('.mark').getAttribute('r') | 0);
+  texts.sort((a, b) => rank(b) - rank(a)); // center first, then first ring, then outer ring
+  const kept = [];
+  const hit = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+  for (const t of texts) {
+    let tries = 0, bb = t.getBBox();
+    while (kept.some((k) => hit(bb, k)) && tries < 3) {
+      t.setAttribute('y', parseFloat(t.getAttribute('y')) + bb.height); bb = t.getBBox(); tries++;
+    }
+    if (kept.some((k) => hit(bb, k))) { t.remove(); continue; }
+    kept.push(bb);
+  }
+}
+
+/* ---------- search ---------- */
+function normalize(s) {
+  return s.toLowerCase().replace(/bhagavad\s*gita|bhagavadgita|\bbg\b/g, 'gita').replace(/[,;:()"'’]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function runSearch(raw) {
+  lastQuery = raw || '';
+  const out = $('results'), st = $('search-status');
+  const q = normalize(raw || '');
+  if (!q) { out.replaceChildren(); st.textContent = raw === null ? 'Type a word, a Sanskrit term or a reference.' : ''; return; }
+  const all = G.hay.filter(([n, h]) => n.type !== 'text' && h.includes(q) && !hidden(n)).map(([n]) => n);
+  const rank = (n) => { const l = normalize(n.label); return (l === q ? 0 : l.startsWith(q) ? 1 : 2) * 10 + (n.group_ok || n.verified || n.type === 'situation' || n.type === 'concept' ? 0 : 1); };
+  all.sort((a, b) => rank(a) - rank(b));
+  const hits = all.slice(0, 30);
+  const said = raw.trim();
+  if (!hits.length) { out.replaceChildren(); st.textContent = `Nothing matches "${said}". Try an English word, a Devanagari word, an idea such as karma, or a reference such as Gita 2.47.`; return; }
+  st.textContent = all.length > hits.length ? `Showing ${hits.length} of ${all.length} results for "${said}". Add a word to narrow it.` : `${hits.length} result${hits.length > 1 ? 's' : ''} for "${said}".`;
+  out.replaceChildren(...hits.map((n) => el('li', {}, listButton(null, n))));
+}
 $('search').addEventListener('submit', (ev) => {
   ev.preventDefault();
-  const q = $('q').value.trim().toLowerCase();
-  const out = $('results');
-  if (!q) { out.replaceChildren(); return; }
-  const safeOnly = $('safeonly').checked;
-  const hits = G.hay.filter(([n, h]) => n.type !== 'text' && h.includes(q) && !(safeOnly && n.type === 'verse' && !n.group_ok))
-    .map(([n]) => n).sort((a, b) => (b.group_ok ? 1 : 0) - (a.group_ok ? 1 : 0)).slice(0, 30);
-  if (!hits.length) { out.replaceChildren(el('li', { class: 'note', role: 'status', text: `Nothing matches "${$('q').value.trim()}". Try an English word, a Sanskrit word or a reference such as Gita 2.47.` })); return; }
-  out.replaceChildren(el('li', { class: 'visually-hidden', role: 'status', text: `${hits.length} results` }),
-    ...hits.map((n) => el('li', {}, el('button', { type: 'button', onclick: () => go(n.id) },
-      el('span', { class: 'kind', style: `color:var(--t-${n.type})`, text: KIND[n.type] }), n.label,
-      n.en ? el('span', { class: 'note', text: ' · ' + n.en.slice(0, 100) + (n.en.length > 100 ? '…' : '') }) : null))));
+  const raw = $('q').value;
+  if (!raw.trim()) { runSearch(null); return; }
+  const p = params(); setHash({ id: p.id, via: p.via, safe: p.safe, q: raw.trim() });
+});
+$('safeonly').addEventListener('change', () => {
+  const p = params();
+  lastQuery = null; // re-run the search under the new filter
+  setHash({ id: p.id, via: p.via, safe: safeOnly() ? '1' : '', q: p.q });
+  $('announce').textContent = safeOnly() ? 'Showing only lines safe to quote in a group.' : 'Showing all lines, private ones included.';
 });
 window.addEventListener('hashchange', () => { if (G) fromHash(); });
-$('safeonly').addEventListener('change', () => { if (current) show(current); });
 let resizeTimer = 0;
-window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (current) drawGraph(G.nodes.get(current), neighbors(current).slice(0, MAX_NEIGHBORS)); }, 150); });
+window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (G && current) drawGraph(G.nodes.get(current), visibleNeighbors(current)); }, 150); });
 load();
 </script>
 </body>

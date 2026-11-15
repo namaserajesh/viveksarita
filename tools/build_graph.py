@@ -16,7 +16,7 @@ docs/concepts/tags.tsv rows whose verdict is "accepted".
 Usage: python3 tools/build_graph.py           write docs/graph.json and docs/README.md
        python3 tools/build_graph.py --check   exit 1 if either file is out of date
 """
-import glob, json, os, re, sys, importlib.util
+import difflib, glob, json, os, random, re, sys, importlib.util
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _spec = importlib.util.spec_from_file_location('check_index', os.path.join(ROOT, 'tools', 'check_index.py'))
@@ -37,6 +37,9 @@ NEAR = 0.6           # 4-gram Jaccard threshold: every pair at 0.6 or above was 
                      # 2026-11-15, and no random pair reached 0.5
 CONTROL_PAIRS = 200000
 ERRORS = []
+# Verses flagged for these reasons get no concept edge (Rajesh Namase, 2026-11-15: life guidance is the main
+# aim; such lines must never be offered as guidance under an idea). Devotional flags are not excluded.
+NO_TAGS = re.compile(r'caste|varna|class duties|by class|misogyn|women|sexual|demonic|insult to a group|belittled', re.I)
 
 
 def rel(p):
@@ -82,7 +85,7 @@ def verse_blocks():
                         yield cur
                     head = line[3:].strip()
                     cur = {'group': group, 'key': CI.key(head), 'head': head, 'file': rel(p), 'line': n,
-                           'sa': [], 'en': '', 'status': None, 'flag': False}
+                           'sa': [], 'en': '', 'status': None, 'flag': False, 'why': ''}
                 elif cur is None or line.startswith('#'):
                     continue
                 elif line.startswith('EN'):
@@ -92,6 +95,8 @@ def verse_blocks():
                 elif line.startswith('**Do not use in groups') or (
                         line.startswith('Check:') and re.search(r'never (use )?(for|in) Index A', line)):
                     cur['flag'] = True
+                    if line.startswith('**Do not use in groups'):
+                        cur['why'] = re.sub(r'^\*\*Do not use in groups:?\*\*:?\s*', '', line).strip()
                 elif line.startswith(('Check:', '*', '**')) or not line.strip():
                     continue
                 elif re.search(r'[ऀ-ॿ]', line) and not re.search(r'[A-Za-z]{3,}', re.sub(r'॥[^॥]*॥', '', line)):
@@ -114,22 +119,44 @@ def build_verses(nodes):
         label = b['key'] if b['group'] == 'Vedic' else f"{b['group']} {b['key']}"
         nodes[vid] = {'id': vid, 'type': 'verse', 'label': label, 'text': b['group'], 'ref': b['key'],
                       'file': b['file'], 'line': b['line'], 'sa': '\n'.join(re.sub(r'\s*॥[^॥]*॥\s*$', '॥', s) for s in b['sa']),
-                      'en': b['en'], 'status': b['status'], 'flag': b['flag']}
+                      'en': b['en'], 'status': b['status'], 'flag': b['flag'], **({'why': b['why']} if b['why'] else {})}
         by_text.setdefault(b['group'], {})[b['key']] = vid
     return by_text
 
 
-def resolve(by_text, text, ref):
-    """Verse id for a citation (text name as in check_index, reference as cited)."""
-    group = group_of(text)
-    key = CI.lookup_ref(text, ref)
+def holds(nodes, vid, quote):
+    """How well a verse block holds a quote: 2 = a fragment occurs exactly, 1 = only as a sandhi or
+    spelling form (similarity 0.85 or more, check_index's rule), 0 = not at all."""
+    body = CI.norm(nodes[vid]['sa'])
+    frags = [f for f in (CI.norm(x) for x in re.split(r'\.\.\.|…|/|।|॥', quote)) if len(f) >= 4]
+    if any(f in body for f in frags):
+        return 2
+    for f in frags:
+        if max((difflib.SequenceMatcher(None, f, body[i:i + len(f)]).ratio() for i in range(max(1, len(body) - len(f) + 1))), default=0) >= 0.85:
+            return 1
+    return 0
+
+
+def resolve(by_text, nodes, text, ref, quote=None, where=''):
+    """Verse ids for a citation. Candidates are the block headed by the reference and every block whose
+    heading covers it (5.93.47cd+48ab covers 5.93.48). With a quote, only the candidates that hold it are
+    returned, all of them when the quote spans two blocks; none holding it is an error. Without a quote,
+    the exact block, else every covering block."""
+    return resolve_key(by_text, nodes, group_of(text), CI.lookup_ref(text, ref), quote, where or f'{text} {ref}')
+
+
+def resolve_key(by_text, nodes, group, key, quote=None, where=''):
     table = by_text.get(group, {})
-    if key in table:
-        return table[key]
-    for k, vid in table.items():
-        if CI.covers(k, key):
-            return vid
-    return None
+    cands = ([table[key]] if key in table else []) + [v for k, v in sorted(table.items()) if k != key and CI.covers(k, key)]
+    if not cands:
+        fail(f'{where}: {key} has no verse block'); return []
+    if quote is None:
+        return cands[:1] if key in table else cands
+    score = {v: holds(nodes, v, quote) for v in cands}
+    best = max(score.values())
+    if best == 0:
+        fail(f'{where}: {key}: no block holds the quoted line'); return []
+    return [v for v in cands if score[v] == best]
 
 
 def apply_indexes(nodes, by_text):
@@ -146,16 +173,25 @@ def apply_indexes(nodes, by_text):
                 continue
             row = cells(line)
             refs = re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', line) or [c for c in row if c in by_text.get(name, {}) and not c[:1].isdigit()]
-            for ref in refs[:1]:
-                vid = by_text.get(name, {}).get(ref) or next((v for k, v in by_text.get(name, {}).items() if CI.covers(k, ref)), None)
-                if not vid:
-                    fail(f'{rel(readme)}:{n}: index reference {ref} has no verse block'); continue
+            quote = next((c for c in row if re.search(r'[ऀ-ॿ]{4,}', c)), None)
+            if not refs:
+                if quote:
+                    fail(f'{rel(readme)}:{n}: index row quotes Sanskrit but names no reference')
+                continue
+            where = f'{rel(readme)}:{n}'
+            # The first reference must hold the quoted line; in Index B, the row's other bold references
+            # (a range of verses on the same counsel) are marked private counsel too.
+            vids = resolve_key(by_text, nodes, name, refs[0], quote, where)
+            if section == 'B':
+                for r in refs[1:]:
+                    vids += resolve_key(by_text, nodes, name, r, None, where)
+            for vid in vids:
                 v = nodes[vid]
                 if v.get('idx') == 'A' and section == 'B':
                     continue  # a verse in both indexes keeps A
                 v['idx'] = section
                 v['note'] = re.sub(r'\*\*', '', row[0])
-                v['idx_src'] = f'{rel(readme)}:{n}'
+                v['idx_src'] = where
     for v in nodes.values():
         if v['type'] == 'verse':
             v['group_ok'] = v.get('idx') == 'A' and not v['flag'] and v['status'] in CI.GROUP_OK
@@ -199,14 +235,22 @@ def build_sayings(nodes):
 
 
 def saying_ids(cell, sayings, where):
+    """Each quoted saying belongs to the sayings file linked after it (else the last link before it).
+    A quote not on a row of that file is a title inside the reference and is skipped when another quote
+    in the same reference matched."""
     out = []
-    files = re.findall(r'\]\((sayings/[^)#]+)\)', cell)
-    for q in CI.QUOTE.findall(cell):
-        hit = [sid for f in files for line, sid in sayings.get(f, []) if q in line]
-        if hit:
+    links = [(m.start(), m.group(1)) for m in re.finditer(r'\]\((sayings/[^)#]+)\)', cell)]
+    if not links:
+        return out
+    for m in CI.QUOTE.finditer(cell):
+        after = [f for pos, f in links if pos > m.end()]
+        before = [f for pos, f in links if pos < m.start()]
+        f = after[0] if after else before[-1]
+        hit = [sid for line, sid in sayings.get(f, []) if m.group(1) in line]
+        if hit and hit[0] not in out:
             out.append(hit[0])
-        elif files:
-            fail(f'{where}: saying not found in {files}: {q[:50]}')
+        elif not hit and not out and not after:
+            fail(f'{where}: saying not found in {f}: {m.group(1)[:50]}')
     return out
 
 
@@ -224,22 +268,21 @@ def build_map(nodes, edges, by_text, sayings):
     def cite_ids(cell, n):
         out = []
         for text, ref, tag, quote in CI.CITE.findall(cell):
-            vid = resolve(by_text, text, ref)
-            if not vid:
-                fail(f'MAP.md:{n}: {text} {ref} has no verse block'); continue
-            out.append((vid, tag, quote))
-        return out
+            out.append([(vid, tag, quote) for vid in resolve(by_text, nodes, text, ref, quote, f'MAP.md:{n}')])
+        return [c for c in out if c]
 
     for n, line in enumerate(lines, 1):
         if line.startswith('## '):
             title = line[3:].strip()
-            m = re.match(r'(\d+)\. (.+)', title)
+            m = re.match(r'(L?)(\d+)\. (.+)', title)
             section = 'theme' if m else slug(title)
             header = None
             if m:
                 anchor = '#' + slug(title)
-                theme = f'th:{m.group(1)}'
-                nodes[theme] = {'id': theme, 'type': 'theme', 'label': m.group(2), 'anchor': anchor, 'order': int(m.group(1))}
+                life = m.group(1) == 'L'
+                theme = f'th:{m.group(1)}{m.group(2)}'
+                nodes[theme] = {'id': theme, 'type': 'theme', 'label': m.group(3), 'anchor': anchor,
+                                'part': 'life' if life else 'group', 'order': int(m.group(2)) + (0 if life else 100)}
             continue
         if not line.startswith('|'):
             header = None; continue
@@ -251,20 +294,24 @@ def build_map(nodes, edges, by_text, sayings):
         if section == 'theme' and 'Group-safe?' in header:
             label = re.sub(r'\*\*', '', row[0])
             sid = f's:{theme[3:]}:{slug(label)}'
+            if sid in nodes:
+                fail(f'MAP.md:{n}: two entries share the id {sid}')
             nodes[sid] = {'id': sid, 'type': 'situation', 'label': label, 'theme': theme, 'safe': row[-1], 'src': f'MAP.md:{n}'}
             situations[(nodes[theme]['anchor'], label)] = sid
             add_edge(theme, sid, 'has', 'editorial', n)
             best_cell, also_cell, mixed_cell = row[1], row[2], row[3]
-            for i, (vid, tag, quote) in enumerate(cite_ids(best_cell, n)):
-                add_edge(sid, vid, 'best' if i == 0 else 'also', 'editorial', n, tag=tag, quote=quote)
-            for vid, tag, quote in cite_ids(also_cell, n):
-                add_edge(sid, vid, 'also', 'editorial', n, tag=tag, quote=quote)
+            for i, cite in enumerate(cite_ids(best_cell, n)):
+                for vid, tag, quote in cite:
+                    add_edge(sid, vid, 'best' if i == 0 else 'also', 'editorial', n, tag=tag, quote=quote)
+            for cite in cite_ids(also_cell, n):
+                for vid, tag, quote in cite:
+                    add_edge(sid, vid, 'also', 'editorial', n, tag=tag, quote=quote)
             for c in (best_cell, also_cell, mixed_cell):
                 if 'sayings/' in c:
                     for y in saying_ids(c, sayings, f'MAP.md:{n}'):
                         add_edge(sid, y, 'mixed' if c is mixed_cell else 'also', 'editorial', n)
-        elif section == 'how-do-you-feel':
-            feelings.append((n, row))
+        elif section in ('how-do-you-feel', 'what-are-you-facing'):
+            feelings.append((n, row, 'life' if section == 'what-are-you-facing' else 'group'))
         elif section == 'cause-and-effect-chains':
             label = re.sub(r'\*\*', '', row[0])
             cid = f'c:{slug(label.split(" (")[0])}'
@@ -272,8 +319,10 @@ def build_map(nodes, edges, by_text, sayings):
             for part in row[1].split(' → '):
                 found = cite_ids(part, n)
                 gloss = re.findall(r'"[^"]+" \(([^)]+)\)', part)
-                for vid, tag, quote in found[:1]:
+                for vid, tag, quote in (found[0][:1] if found else []):
                     steps.append({'v': vid, 'tag': tag, 'quote': quote, 'gloss': gloss[0] if gloss else ''})
+            if cid in nodes:
+                fail(f'MAP.md:{n}: two entries share the id {cid}')
             nodes[cid] = {'id': cid, 'type': 'chain', 'label': label, 'steps': steps, 'src': f'MAP.md:{n}'}
             for i, st in enumerate(steps):
                 add_edge(cid, st['v'], 'step', 'editorial', n, order=i + 1)
@@ -284,18 +333,21 @@ def build_map(nodes, edges, by_text, sayings):
             text = next((t for t in sorted(CI.TEXTS, key=len, reverse=True) if f'({t}' in label), None)
             aid = f'a:{slug(label.split(" (")[0])}'
             steps = []
-            for gloss, ref in re.findall(r'([^()→;]+?)\s*\((\d+\.\d+\.\d+)(?:, private)?\)', row[1]):
-                vid = resolve(by_text, text, ref) if text else None
-                if not vid:
-                    fail(f'MAP.md:{n}: arc step {text} {ref} has no verse block'); continue
-                steps.append({'v': vid, 'gloss': gloss.strip(' ,')})
+            found = re.findall(r'([^()→;]+?)\s*\((\d+\.\d+\.\d+)(?:, private)?\)', row[1])
+            if not text or len(found) != len(re.findall(r'\(\d', row[1])):
+                fail(f'MAP.md:{n}: arc has a step reference the builder cannot read (expected "(k.s.v)" or "(k.s.v, private)")')
+            for gloss, ref in found:
+                for vid in resolve(by_text, nodes, text, ref, None, f'MAP.md:{n}')[:1]:
+                    steps.append({'v': vid, 'gloss': gloss.strip(' ,')})
+            if aid in nodes:
+                fail(f'MAP.md:{n}: two entries share the id {aid}')
             nodes[aid] = {'id': aid, 'type': 'arc', 'label': label, 'steps': steps, 'src': f'MAP.md:{n}'}
             for i, st in enumerate(steps):
                 add_edge(aid, st['v'], 'step', 'editorial', n, order=i + 1)
 
-    for i, (n, row) in enumerate(feelings, 1):
+    for i, (n, row, part) in enumerate(feelings, 1):
         fid = f'f:{i}'
-        nodes[fid] = {'id': fid, 'type': 'feeling', 'label': row[0], 'order': i, 'src': f'MAP.md:{n}'}
+        nodes[fid] = {'id': fid, 'type': 'feeling', 'label': row[0], 'order': i, 'part': part, 'src': f'MAP.md:{n}'}
         for seg in re.split(r'; (?=\[)', row[1]):
             m = re.match(r'\[[^\]]+\]\((#[^)]+)\)', seg)
             if not m:
@@ -338,10 +390,12 @@ def build_parallels(nodes, edges):
     refrains = {u for u, vs in holders.items() if len(vs) > REFRAIN}
     pairs = {}  # (a, b) -> [best score, lines matched]
 
-    def note(a, b, score):
-        key = (a, b) if a < b else (b, a)
-        cur = pairs.setdefault(key, [0.0, 0])
-        cur[0] = max(cur[0], score); cur[1] += 1
+    def note(a, b, score, ua, ub, same):
+        key, lines = ((a, b), (ua, ub)) if a < b else ((b, a), (ub, ua))
+        cur = pairs.setdefault(key, [0.0, 0, False, lines])
+        if score > cur[0]:
+            cur[0], cur[3] = score, lines
+        cur[1] += 1; cur[2] = cur[2] or same
 
     G = [(vid, u, grams(u)) for vid, u in units if u not in refrains]
     index = {}
@@ -360,13 +414,13 @@ def build_parallels(nodes, edges):
                 continue
             score = 1.0 if ua == ub else c / len(ga | gb)
             if score >= NEAR:
-                note(va, vb, round(score, 3))
+                note(va, vb, round(score, 3), ua, ub, ua == ub)
     lines_of = {}
     for vid, u in units:
         lines_of.setdefault(vid, []).append(grams(u))
     exact = near = ctrl_n = ctrl_pass = 0
-    for (a, b), (score, k) in sorted(pairs.items()):
-        typ = 'same_line' if score == 1.0 else 'near_line'
+    for (a, b), (score, k, same, (la, lb)) in sorted(pairs.items()):
+        typ = 'same_line' if same else 'near_line'  # identical text only; a 1.0 overlap of differing text is near
         edges.append({'s': a, 't': b, 'type': typ, 'basis': 'derived', 'score': score, 'lines': k})
         if typ == 'same_line':
             exact += 1; continue
@@ -374,17 +428,23 @@ def build_parallels(nodes, edges):
         ctrl = nxt.get(b)
         if ctrl and ctrl != a:
             ctrl_n += 1
-            ga = lines_of[a][0]
+            ga = grams(la)  # the line that matched, re-scored against the verse after its partner
             ctrl_pass += max((len(ga & g) / len(ga | g) for g in lines_of.get(ctrl, [])), default=0) >= NEAR
-    rand_pass, n = 0, len(G)
-    for i in range(CONTROL_PAIRS):
-        a, b = G[(i * 7919) % n], G[(i * 104729 + 1299709) % n]
-        if a[0] != b[0] and len(a[2] & b[2]) / len(a[2] | b[2]) >= NEAR:
+    # Random control: CONTROL_PAIRS distinct line pairs from different verses, drawn with a fixed seed
+    # (random.Random's integer seeding and randrange give the same sequence on every Python 3).
+    rand_pass, n, R, drawn = 0, len(G), random.Random(0), set()
+    while len(drawn) < min(CONTROL_PAIRS, n * (n - 1) // 4):
+        i, j = R.randrange(n), R.randrange(n)
+        if G[i][0] == G[j][0] or (min(i, j), max(i, j)) in drawn:
+            continue
+        drawn.add((min(i, j), max(i, j)))
+        a, b = G[i], G[j]
+        if len(a[2] & b[2]) / len(a[2] | b[2]) >= NEAR:
             rand_pass += 1
     for vid in sorted({v for u in refrains for v in holders[u]}):
         nodes[vid]['refrain'] = True
     return {'same_line_pairs': exact, 'near_line_pairs': near, 'refrain_lines': len(refrains),
-            'control': {'random_line_pairs': CONTROL_PAIRS, 'random_passed': rand_pass,
+            'control': {'random_line_pairs': len(drawn), 'random_passed': rand_pass,
                         'neighbor_pairs': ctrl_n, 'neighbor_passed': ctrl_pass},
             'thresholds': {'min_line_chars': MIN_LINE, 'near_jaccard_4gram': NEAR, 'refrain_over_verses': REFRAIN}}
 
@@ -402,8 +462,10 @@ def build_concepts(nodes, edges, by_text):
         cid, sa, en, gloss = (line.rstrip('\n').split('\t') + ['', '', ''])[:4]
         nodes[f'k:{cid}'] = {'id': f'k:{cid}', 'type': 'concept', 'label': en, 'sa': sa, 'gloss': gloss,
                              'src': f'docs/concepts/vocabulary.tsv:{n}'}
-    accepted = 0
-    if os.path.exists(tags):
+    accepted = skipped = 0
+    review = os.path.join(ROOT, 'docs', 'concepts', 'review.json')
+    audited = os.path.exists(review) and json.load(open(review, encoding='utf-8')).get('audit', {}).get('passed') is True
+    if os.path.exists(tags) and audited:  # no tag ships until an independent audit has passed
         for n, line in enumerate(open(tags, encoding='utf-8'), 1):
             if n == 1 or not line.strip():
                 continue
@@ -413,9 +475,12 @@ def build_concepts(nodes, edges, by_text):
             vid, cid = f[0], f'k:{f[1]}'
             if vid not in nodes or cid not in nodes:
                 fail(f'docs/concepts/tags.tsv:{n}: unknown verse or concept: {f[0]} {f[1]}'); continue
+            if NO_TAGS.search(nodes[vid].get('why', '')):
+                skipped += 1; continue  # never surface caste, gender or group-insult lines under a life idea
             edges.append({'s': vid, 't': cid, 'type': 'teaches', 'basis': 'reviewed', 'src': f'docs/concepts/tags.tsv:{n}'})
             accepted += 1
-    return {'concepts': sum(1 for v in nodes.values() if v['type'] == 'concept'), 'accepted_tags': accepted}
+    return {'concepts': sum(1 for v in nodes.values() if v['type'] == 'concept'), 'accepted_tags': accepted,
+            'skipped_flagged': skipped, 'skip_rule': NO_TAGS.pattern}
 
 
 # ---------------------------------------------------------------- output
@@ -435,7 +500,12 @@ def build():
     build_map(nodes, edges, by_text, sayings)
     parallels = build_parallels(nodes, edges)
     concepts = build_concepts(nodes, edges, by_text)
-    edges = [e for e in edges if e]
+    seen_e, uniq = set(), []
+    for e in edges:
+        k = (e['s'], e['t'], e['type'], e.get('src', ''), e.get('order', 0))
+        if e and k not in seen_e:
+            seen_e.add(k); uniq.append(e)
+    edges = uniq
     edges.sort(key=lambda e: (e['type'], e['s'], e['t'], e.get('src', ''), e.get('order', 0)))
     counts = {}
     for v in nodes.values():
@@ -443,7 +513,8 @@ def build():
     by_basis = {}
     for e in edges:
         by_basis[e['basis']] = by_basis.get(e['basis'], 0) + 1
-    meta = {'built_by': 'tools/build_graph.py', 'schema': 1,
+    ver = next((m.group(1) for m in re.finditer(r'^## \[(\d+\.\d+\.\d+)\]', open(os.path.join(ROOT, 'CHANGELOG.md'), encoding='utf-8').read(), re.M)), '')
+    meta = {'built_by': 'tools/build_graph.py', 'schema': 1, 'library_version': ver,
             'nodes': dict(sorted(counts.items())), 'edges': len(edges), 'edges_by_basis': dict(sorted(by_basis.items())),
             'parallels': parallels, 'concepts': concepts,
             'basis': {'text': 'the files\' own structure', 'derived': 'a fixed rule anyone can rerun',
@@ -466,7 +537,7 @@ def mm(s, limit=60):
 
 def diagrams(meta, nodes, edges):
     N = {n['id']: n for n in nodes}
-    out = ['# Wisdom Library graph', '',
+    out = ['# Wisdom Library graph', '', f"Counts for library version {meta['library_version']}." if meta['library_version'] else '', '',
            'Generated by `tools/build_graph.py` from MAP.md, the verse files, the indexes and the sayings; do not edit',
            'by hand. The full graph is [`graph.json`](graph.json); the interactive explorer is [`index.html`](index.html)',
            '(served by GitHub Pages).', '',
@@ -483,14 +554,17 @@ def diagrams(meta, nodes, edges):
             f"{c['random_line_pairs']:,} fixed pseudo-random line pairs and {c['neighbor_passed']} of {c['neighbor_pairs']} near pairs re-scored against the",
             "next verse reached the threshold.",
             '', 'Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);',
-            'grey nodes are private counsel. Each verse label carries our meaning; open the verse file before quoting.', '']
+            'gray nodes are private counsel. Each verse label carries our meaning; open the verse file before quoting.', '']
 
     def vlabel(vid, gloss=''):
         v = N[vid]
         return mm(f"{v['label']}: {gloss or v['en']}", 70)
 
-    out += ['## Feelings', '', 'Start from a feeling; each opens the MAP.md situations named there.', '']
-    for f in sorted((n for n in nodes if n['type'] == 'feeling'), key=lambda n: n['order']):
+    feel = sorted((n for n in nodes if n['type'] == 'feeling'), key=lambda n: n['order'])
+    for part, title, intro in (('life', 'What are you facing?', 'Life guidance: start from what you face; each opens the MAP.md situations named there.'),
+                               ('group', 'Replying in a group: how do you feel?', 'For a reply in a group thread; each opens the MAP.md situations named there.')):
+      out += [f'## {title}', '', intro, '']
+      for f in (x for x in feel if x.get('part') == part):
         targets = [e['t'] for e in edges if e['s'] == f['id'] and e['type'] == 'opens']
         out += [f"### {f['label']}", '', '```mermaid', 'flowchart LR', f'  F["{mm(f["label"])}"]']
         for i, t in enumerate(targets):
@@ -499,7 +573,7 @@ def diagrams(meta, nodes, edges):
             if best:
                 out.append(f'  S{i} --> V{i}["{vlabel(best)}"]')
                 out.append(f"  class V{i} {'safe' if N[best].get('group_ok') else 'private'}")
-        out += ['  classDef safe fill:#e3f4e1,stroke:#2f7d32', '  classDef private fill:#eeeeee,stroke:#777777', '```', '']
+        out += ['  classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a', '  classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a', '```', '']
     out += ['## Cause and effect chains', '']
     for c in (n for n in nodes if n['type'] == 'chain'):
         out += [f"### {c['label']}", '', '```mermaid', 'flowchart TD']

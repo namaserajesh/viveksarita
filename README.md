@@ -7,15 +7,19 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
 
-Rajesh Namase's library of Indian and world wisdom for everyday use: deciding what to do,
-keeping calm in a dispute, and making a point land in a group or in public writing. Four texts are stored
+Life guidance from the Bhagavad Gita, the Niti texts, the Ramayana and the Upanishads, checked verse by
+verse: what the texts say when you cannot decide, are afraid of failing, have lost someone, cannot settle
+your mind, or are unsure of your path. Finding a line to quote in a group or in public writing is one
+feature among several (Rajesh Namase, 2026-11-15: life guidance is the main aim). It is Rajesh Namase's
+library of Indian and world wisdom. Four texts are stored
 in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with three
 selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, and Vedic and Upanishad
 lines. That is 3,572 verse blocks, all in Sanskrit checked against independent witnesses, with our own
 one-line English meanings and situation indexes. Short sayings are sorted by tradition.
 
-**Start at [`MAP.md`](MAP.md):** a situation (a false friend, anger, leading a group, settling a score)
-mapped to the best lines from every text and tradition, with the ones safe for a mixed group marked.
+**Start at [`MAP.md`](MAP.md):** begin with what you are facing (a hard decision, fear, grief, a restless
+mind, work, money, family, age) and find the best lines from every text and tradition. Its second part
+covers replying in a group, with the lines safe for a mixed group marked.
 
 ## Layout
 

@@ -1,13 +1,217 @@
-# Wisdom Map: a situation, the best lines
+# Wisdom Map: what you face, the lines that help
 
-The one place to start (Rajesh Namase, 2026-11-15). Find the situation, then take the line that fits the audience.
+The one place to start (Rajesh Namase, 2026-11-15). The map is first a guide for your own life: a decision you cannot make, fear of failing, grief, a mind that will not settle, work, purpose, family and friends, money, aging and death, a mistake to own. It is second a way to find a line to quote in a group (Rajesh Namase, 2026-11-15: life guidance is the library's main aim; replying in groups is one feature).
 
-1. **Pick the situation** from the themes below, or start from [how you feel](#how-do-you-feel). Each row gives the best scripture line, one or two more from other texts, and a saying for a mixed group.
-2. **In a mixed-faith group**, use a row marked **Yes** only where the audience shares the tradition; otherwise use the **For a mixed group** saying (Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir, an English, Hindi or Marathi proverb). **Private** lines (Index B, or verse files outside any index) are for your own decisions, never for quoting at a person.
+1. **For your own life**, start from [what you are facing](#what-are-you-facing) or a life theme (L1 to L14). Each row gives the best line, one or two more from other texts, and a saying from another tradition. Lines marked **Private** (Index B, or verse files outside any index) are counsel for your own decisions, which is exactly what a reader wants here; the group rules below do not apply to them until you quote them to someone else.
+2. **To quote in a group**, start from [how you feel](#how-do-you-feel) or a group theme (1 to 14) under [Replying in a group](#replying-in-a-group). In a mixed-faith group, use a row marked **Yes** only where the audience shares the tradition; otherwise use the **For a mixed group** saying (Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir, an English, Hindi or Marathi proverb). **Private** lines are never for quoting at a person.
 3. **Quote one line**: the Sanskrit as given, its reference, and our meaning in plain English in the same message. Editions number differently, so the Sanskrit travels with the number.
-4. **Before quoting**, open the text's README for the full verse, its Check line and its do-not-use list, and the [checklist](#checklists-before-posting) at the end.
+4. **Before relying on a line**, open the text's README for the full verse, its Check line and its do-not-use list; before posting, also read the [checklist](#checklists-before-posting) at the end.
+
+The life rows are counsel from old texts, and they replace no doctor, lawyer or financial adviser. In grief, illness or money trouble, lean on the people around you first; never press a grief line on someone newly bereaved.
 
 **How to read a citation.** `Gita 2.63 (A): "..."` means Bhagavad Gita 2.63, from that text's Index A (fit for a group that shares the tradition); `(B)` is its Index B (private counsel); `(file)` is a line taken from the verse file that no index lists (private). The Gita README's Index A is its debate index. Texts: [Gita](scriptures/gita/bhagavad-gita/README.md) (Gita Press numbering), [Uddhava](scriptures/gita/uddhava-gita/README.md) (Bhagavata 11.x.y), [Chanakya](scriptures/niti/chanakya-niti/README.md) (Wikisource Darpana numbering), [Vidura](scriptures/niti/vidura-niti/README.md) (critical edition 5.33 to 5.40), [Krishna Niti](scriptures/niti/krishna-niti/README.md) (critical edition), the [Ramayana selection](scriptures/ramayana/README.md) (vulgate kanda.sarga.verse, as `Ramayana 3.37.2`), and the [Vedic selection](scriptures/vedic/README.md), cited by the text's full name (`Rigveda 10.191.2`, `Isha Upanishad 1`, `Aitareya Brahmana 7.15, verse 5`). Every scripture line here is checked by `python3 tools/check_index.py` against the stored verse, and every saying against its file.
+
+## What are you facing?
+
+Start from what you face, then open the rows named. The idea of starting from what a reader faces came from the GitaViśva site (2026-11-15); the wording here is ours.
+
+| I am... | Open |
+|---|---|
+| Unable to decide | [Decisions and doubt](#l1-decisions-and-doubt): "Torn between two choices", "So confused I cannot see what is right", "Hearing everyone, then deciding for myself" |
+| Afraid of failing | [Fear and failure](#l2-fear-and-failure): "Afraid to start in case I fail", "Failed despite trying my best", "Losing heart after setbacks" |
+| Grieving someone | [Grief and loss](#l3-grief-and-loss): "Grieving someone I lost", "Grief that will not lift", "Everything passes" |
+| Unable to settle my mind | [A restless mind](#l4-a-restless-mind): "My mind will not settle", "Thoughts keep wandering off", "Brooding" |
+| Burnt out | [Work and effort](#l5-work-and-effort): "Burnt out"; [Discipline and habits](#l12-discipline-and-habits): "Too much or too little" |
+| Doubting myself | [Purpose and finding your path](#l6-purpose-and-finding-your-path): "Doubting myself"; [Fear and failure](#l2-fear-and-failure): "Afraid of what people will say" |
+| Envious, or comparing my life with others | [Pride, envy and comparison](#l8-pride-envy-and-comparison): "Envious of someone's success", "Comparing my life with others" |
+| Unsure of my purpose | [Purpose and finding your path](#l6-purpose-and-finding-your-path): "Unsure what my life is for", "Holding to my values", "Choosing the lasting over the easy" |
+| Tempted | [Desire, greed and contentment](#l7-desire-greed-and-contentment): "Tempted by something I know is bad for me", "Always wanting more" |
+| Guilty about a mistake | [Mistakes and starting again](#l13-mistakes-and-starting-again): "Guilty about a mistake", "Too late to change?", "A trouble of my own making" |
+| Facing illness, age or death | [Aging, illness and death](#l11-aging-illness-and-death): "Growing old", "Facing illness", "Afraid of death" |
+| Worried about money | [Money](#l10-money): "Worried about money", "Spending more than I earn", "Fortune up and down" |
+| Lonely, or let down by family | [Family and friends](#l9-family-and-friends): "Lonely", "Let down by family", "A rift with a brother or sister" |
+| Proud after a success | [Success and humility](#l14-success-and-humility): "Proud after a success", "Success going to my head" |
+| Putting things off | [Discipline and habits](#l12-discipline-and-habits): "Putting things off", "Lying low"; [Work and effort](#l5-work-and-effort): "Wishing instead of working" |
+
+## Themes
+
+**Life guidance**
+
+- L1. [Decisions and doubt](#l1-decisions-and-doubt)
+- L2. [Fear and failure](#l2-fear-and-failure)
+- L3. [Grief and loss](#l3-grief-and-loss)
+- L4. [A restless mind](#l4-a-restless-mind)
+- L5. [Work and effort](#l5-work-and-effort)
+- L6. [Purpose and finding your path](#l6-purpose-and-finding-your-path)
+- L7. [Desire, greed and contentment](#l7-desire-greed-and-contentment)
+- L8. [Pride, envy and comparison](#l8-pride-envy-and-comparison)
+- L9. [Family and friends](#l9-family-and-friends)
+- L10. [Money](#l10-money)
+- L11. [Aging, illness and death](#l11-aging-illness-and-death)
+- L12. [Discipline and habits](#l12-discipline-and-habits)
+- L13. [Mistakes and starting again](#l13-mistakes-and-starting-again)
+- L14. [Success and humility](#l14-success-and-humility)
+
+**[Replying in a group](#replying-in-a-group)** (start from [how you feel](#how-do-you-feel))
+
+1. [Anger and calm](#1-anger-and-calm)
+2. [Speech, silence and timing](#2-speech-silence-and-timing)
+3. [False friends, deceit and trust](#3-false-friends-deceit-and-trust)
+4. [Leading a group and the committee](#4-leading-a-group-and-the-committee)
+5. [One community: unity and camps](#5-one-community-unity-and-camps)
+6. [Rules over wishes, fairness, one rule for all](#6-rules-over-wishes-fairness-one-rule-for-all)
+7. [Disputes and debate](#7-disputes-and-debate)
+8. [Settling a score, revenge and forgiveness](#8-settling-a-score-revenge-and-forgiveness)
+9. [Making peace and helping in trouble](#9-making-peace-and-helping-in-trouble)
+10. [Patience and the right moment](#10-patience-and-the-right-moment)
+11. [Letting go of the past](#11-letting-go-of-the-past)
+12. [Money, contributions and greed](#12-money-contributions-and-greed)
+13. [Learning, judgment and wisdom](#13-learning-judgment-and-wisdom)
+14. [Self-control and character](#14-self-control-and-character)
+15. [Cause and effect chains](#cause-and-effect-chains) and [dialogue arcs](#dialogue-arcs)
+16. [Never quote in a group](#never-quote-in-a-group)
+
+## L1. Decisions and doubt
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Torn between two choices | Ramayana 3.37.23 (A): "दोषाणां च गुणानां च सम्प्रधार्य बलाबलम्" (weigh the strength and weakness of the faults and the merits) | Vidura 5.34.19 (A): "किं नु मे स्यादिदं कृत्वा किं नु मे स्यादकुर्वतः" (what will come of it if I do this, and what if I do not?); Vidura 5.34.9 (file): "अनुबन्धं च सम्प्रेक्ष्य विपाकांश्चैव कर्मणाम् / उत्थानमात्मनश्चैव धीरः कुर्वीत वा न वा" (weighing the consequences of a deed and his own capacity for effort, the steady person acts or holds back) | "ऐकावे जनाचे, करावे मनाचे" (listen to people, act on your own judgment) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Yes |
+| So confused I cannot see what is right | Gita 2.7 (file): "पृच्छामि त्वां धर्मसंमूढचेताः। यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे" (my mind confused about what is right, I ask you: tell me for certain what is best; Arjuna's question, where the Gita's teaching begins) | Krishna Niti 8.49.47 (B): "वृद्धानपृच्छन्सन्देहानन्धः श्वभ्रमिवर्च्छति।" (not asking his elders about his doubts, a man falls like a blind man into a pit); Vidura 5.40.21 (file): "कार्याकार्ये पूजयित्वा प्रसाद्य / यः सम्पृच्छेन्न स मुह्येत्कदा चित्" (one who honors an elder grown old in wisdom and asks what should and should not be done is never confused) | Confucius, *Analects* 2.17: "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it; this is knowledge." ([Chinese](sayings/chinese.md)) | Private |
+| Hearing everyone, then deciding for myself | Gita 18.63 (A): "विमृश्यैतदशेषेण यथेच्छसि तथा कुरु॥" (reflect on all of it, then do as you think fit) | Krishna Niti 2.13.68 (A): "एवं गते ममाचक्ष्व स्वयं निश्चित्य हेतुभिः।" (in this situation, decide for yourself by reasoning) | John Stuart Mill, *On Liberty*: "He who knows only his own side of the case, knows little of that." ([modern essayists](sayings/modern-essayists.md)) | Yes |
+| Before a big step | Ramayana 3.37.24 (A): "आत्मनश्च बलं ज्ञात्वा ... हितं हि तव निश्चित्य क्षमं त्वं कर्तुमर्हसि" (learn your own strength, settle what is good for you, and then do what is fitting) | Ramayana 6.17.41 (A): "अर्थानर्थौ विनिश्चित्य व्यवसायं भजेत ह" (settle what is gain and what is loss before acting) | "उतावळा नवरा गुडघ्याला बाशिंग" (the impatient groom ties the wedding crown to his knee) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Yes |
+| Holding on to a plan that looks sound but is not | Krishna Niti 5.141.44 (A): "अनयो नयसङ्काशो हृदयान्नापसर्पति।" (bad policy that looks like good policy will not leave the heart) | Gita 18.38 (file): "परिणामे विषमिव तत्सुखं राजसं स्मृतम्॥" (a pleasure that turns to poison in the end is called the passionate kind) | "दुरून डोंगर साजरे" (mountains look lovely from far away) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Yes |
+
+## L2. Fear and failure
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Afraid to start in case I fail | Gita 2.40 (file): "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते। स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्॥" (on this path no effort is wasted and no harm comes from falling short; even a little of it protects from great fear) | Krishna Niti 5.70.88 (A): "न जातु गमनं पार्थ भवेत्तत्र निरर्थकम्।" (the effort is never wasted); Katha Upanishad 1.3.14 (A): "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।" (arise, awake; go to the worthy and learn) | Epictetus, *Enchiridion* 5: "Men are disturbed not by things, but by the views which they take of things." ([stoics](sayings/stoics.md)) | Private |
+| Failed despite trying my best | Krishna Niti 5.91.6 (A): "धर्मकार्यं यतञ्शक्त्या नो चेत्प्राप्नोति मानवः। प्राप्तो भवति तत्पुण्यमत्र मे नास्ति संशयः।" (a person who strives with all his strength at a right act gains its merit even if he does not achieve it; of this I have no doubt) | Gita 2.48 (file): "सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥" (staying even in success and failure: this evenness is called yoga) | n/a | Yes |
+| Afraid of what people will say | Gita 12.15 (A): "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः।" (one who disturbs no one and whom no one can disturb) | Gita 12.19 (A): "तुल्यनिन्दास्तुतिर्मौनी सन्तुष्टो येनकेनचित्।" (equal in blame and praise, sparing with words, content) | Dhammapada 227: "They blame him who sits silent, they blame him who speaks much, they also blame him who says little; there is no one on earth who is not blamed." ([Buddhist](sayings/buddhist.md)) | Yes |
+| Losing heart after setbacks | Vidura 5.39.44 (A): "अनिर्वेदः श्रियो मूलं दुःखनाशे सुखस्य च" (not losing heart is the root of fortune, of happiness and of the end of sorrow) | Aitareya Brahmana 7.15, verse 5 (A): "चरन्वै मधु विन्दति चरन्स्वादुमुदुम्बरम् ।" (the one who keeps moving finds honey and the sweet fig) | Rahim: "रहिमन चुप हो बैठिये, देखि दिनन के फेर। जब नीके दिन आइहैं, बनत न लगिहैं देर॥" (when the times are against you, sit quiet; when good days come, things fall into place quickly) ([across communities](sayings/india-across-communities.md)) | Yes |
+| Fear that comes from clinging | Chanakya 13.5 (file): "यस्य स्नेहो भयं तस्य स्नेहो दुःखस्य भाजनम्" (whoever has attachment has fear; attachment is the vessel of sorrow) | Vidura 5.36.50 (file): "बुद्ध्या भयं प्रणुदति" (by understanding one drives off fear); Chanakya 5.11 (file): "भावना भयनाशिनी" (contemplation destroys fear) | n/a | Private |
+
+## L3. Grief and loss
+
+For your own grief, in your own time. Never press these lines on someone newly bereaved; sit with them instead.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Grieving someone I lost | Vidura 5.36.45 (file): "सुखं च दुःखं च भवाभवौ च / लाभालाभौ मरणं जीवितं च / पर्यायशः सर्वमिह स्पृशन्ति" (happiness and sorrow, rising and falling, gain and loss, death and life touch everyone here in turn) | Gita 2.27 (file): "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च।" (whatever is born is sure to die, and whatever dies is sure to be born); Chanakya 1.12 (B): "राजद्वारे श्मशाने च यस्तिष्ठति स बान्धवः।" (whoever stands by you at court and at the cremation ground is your kin) | "ज्याचे जळते त्यालाच कळते" (only the one who gets burnt knows) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Private |
+| Grief that will not lift | Vidura 5.36.43 (file): "अनवाप्यं च शोकेन शरीरं चोपतप्यते ... मा स्म शोके मनः कृथाः" (grief does not get you what you want, and it wears down the body; do not set your mind on grief) | Krishna Niti 11.26.4 (A): "योऽतीतमनुशोचति। दुःखेन लभते दुःखं द्वावनर्थौ प्रपद्यते।" (whoever keeps grieving over what is past gets sorrow on top of sorrow and suffers two misfortunes) | Rahim: "रहिमन चुप हो बैठिये, देखि दिनन के फेर। जब नीके दिन आइहैं, बनत न लगिहैं देर॥" (when the times are against you, sit quiet; when good days come, things fall into place quickly) ([across communities](sayings/india-across-communities.md)) | Private |
+| Everything passes | Gita 2.14 (A): "आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥" (these things come and go; bear them) | Chanakya 3.1 (file): "कस्य सौख्यं निरन्तरम्" (whose happiness lasts without a break?) | Heraclitus: "you cannot go into the same water twice" ([Greek and Western](sayings/greek-and-western.md)) | Yes |
+| Lost money, a job or a home | Vidura 5.33.23 (file): "नाप्राप्यमभिवाञ्छन्ति नष्टं नेच्छन्ति शोचितुम् / आपत्सु च न मुह्यन्ति नराः पण्डित बुद्धयः" (the wise do not crave what cannot be had, refuse to grieve over what is lost, and do not lose their heads in misfortune) | Krishna Niti 12.223.22 (A): "न हृष्यत्यर्थलाभेषु नालाभे तु व्यथत्यपि।" (he does not exult at gains or grieve at a loss) | Ramdas, Manache Shlok 11: "जनीं सर्वसूखी असा कोण आहे। विचारें मना तुंचि शोधुनि पाहे॥" (who among people is entirely happy? Mind, search and see for yourself; Marathi threads) ([Marathi saints](sayings/marathi-saints.md)) | Private |
+
+## L4. A restless mind
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| My mind will not settle | Gita 6.35 (file): "असंशयं महाबाहो मनो दुर्निग्रहं चलम्। अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते॥" (the mind is no doubt restless and hard to hold, yet it is brought under control by practice and dispassion) | Gita 6.34 (file): "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्दृढम्।" (Krishna, the mind is restless, turbulent, strong and stubborn; Arjuna's complaint, which 6.35 answers) | Epictetus, *Enchiridion* 5: "Men are disturbed not by things, but by the views which they take of things." ([stoics](sayings/stoics.md)) | Private |
+| Thoughts keep wandering off | Gita 6.26 (file): "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्। ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्॥" (wherever the restless, unsteady mind wanders off, rein it in from there and bring it back under control) | Uddhava 11.20.19 (B): "अतन्द्रितोऽनुरोधेन मार्गेणात्मवशं नयेत्" (without tiring, bring it under control by gentle coaxing); Uddhava 11.20.21 (B): "हृदयज्ञत्वमन्विच्छन्दम्यस्येवार्वतो मुहुः" (like taming a wild horse while trying again and again to read what it wants) | n/a | Private |
+| No peace inside | Gita 2.66 (file): "न चाभावयतः शान्तिरशान्तस्य कुतः सुखम्॥" (one who does not reflect has no peace, and without peace, where is happiness?) | Gita 2.65 (file): "प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते॥" (for one whose mind is calm, judgment soon becomes steady); Chanakya 8.14 (A): "शान्तितुल्यं तपो नास्ति न सन्तोषात्परं सुखम्।" (no discipline equals calm, no happiness exceeds contentment) | n/a | Private |
+| Brooding: the mind keeps going back to it | Gita 2.62 (file): "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।" (when a person dwells on objects, attachment to them arises) | Uddhava 11.21.18 (B): "यतो यतो निवर्तेत विमुच्येत ततस्ततः" (from whatever one turns away, from that one is set free); Uddhava 11.26.23 (B): "अदृष्टादश्रुताद्भावान्न भाव उपजायते" (no feeling arises from what is neither seen nor heard) | "तुका म्हणे उगी राहावे, जे जे होईल ते ते पाहावे" (says Tuka: stay quiet and watch whatever happens; Marathi threads) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Private |
+
+## L5. Work and effort
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Burnt out | Gita 6.17 (file): "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु। युक्तस्वप्नावबोधस्य योगो भवति दुःखहा॥" (for one who is moderate in eating and recreation, measured in effort at work and moderate in sleep and waking, yoga destroys sorrow) | Gita 6.16 (file): "न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन॥" (nor for one who sleeps too much or stays awake too long) | "अति तेथे माती" (where there is excess, there is dust) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Private |
+| Working without fretting over results | Gita 2.47 (A): "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।" (your right is to the work, never to its rewards) | Gita 3.19 (file): "तस्मादसक्तः सततं कार्यं कर्म समाचर।" (so always do the work you have to do, without attachment) | Thirukkural 664: "To say (how an act is to be performed) is (indeed) easy for any one; but far difficult it is to do according to what has been said." ([across communities](sayings/india-across-communities.md)) | Yes |
+| Doing the job well | Gita 2.50 (file): "तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥" (so take up yoga, for yoga is skill in action) | Chanakya 6.16 (file): "प्रभूतं कार्यमल्पं वा यन्नरः कर्तुमिच्छति / सर्वारम्भेण तत्कार्यं" (whatever task a person wishes to do, great or small, do it with all your effort) | n/a | Private |
+| Steady work, day after day | Krishna Niti 5.29.8 (A): "अतन्द्रितो नित्यमुदेति सूर्यः।" (the sun, never weary, rises every day) | Gita 3.8 (file): "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।" (do the work that is your duty, for action is better than inaction) | n/a | Yes |
+| Wishing instead of working | Aitareya Brahmana 7.15, verse 3 (A): "आस्ते भग आसीनस्योर्ध्वस्तिष्ठति तिष्ठतः ।" (fortune sits while you sit and stands up when you stand) | Chanakya 3.11 (A): "उद्योगे नास्ति दारिद्र्यं" (industry leaves no room for poverty) | "बोलाचीच कढी, बोलाचाच भात" (a curry of words, rice of words) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Yes |
+
+## L6. Purpose and finding your path
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Unsure what my life is for | Chanakya 4.18 (A): "कश्चाहं का च मे शक्तिरिति चिन्त्यं मुहुर्मुहुः॥" (ask yourself again and again: who am I, and what is my strength?) | Uddhava 11.7.20 (A): "आत्मनो गुरुरात्मैव पुरुषस्य विशेषतः" (a person's own self is his teacher, a human being's above all) | Socrates: "the unexamined life is not worth living" ([Greek and Western](sayings/greek-and-western.md)) | Yes |
+| Doubting myself | Gita 6.5 (file): "उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥" (lift yourself up by your own self and do not let yourself sink; the self alone is the self's friend, and the self alone its enemy) | Uddhava 11.22.59 (B): "श्रेयस्कामः कृच्छ्रगत आत्मनात्मानमुद्धरेत्" (one who seeks his own good, though in distress, should lift himself up by himself); Uddhava 11.8.42 (B): "आत्मैव ह्यात्मनो गोप्ता" (the self alone is the self's protector) | Confucius, *Analects* 15.20: "What the superior man seeks, is in himself. What the mean man seeks, is in others." ([Chinese](sayings/chinese.md)) | Private |
+| Holding to my values when others do not | Taittiriya Upanishad 1.11.1 (A): "सत्यं वद । धर्मं चर ।" (speak the truth; do what is right) | Vidura 5.40.11 (A): "न जातु कामान्न भयान्न लोभाद् / धर्मं त्यजेज्जीवितस्यापि हेतोः" (never give up what is right out of desire, fear or greed, not even to save your life) | Marcus Aurelius, *Meditations* 12.17: "If it be not fitting, do it not. If it be not true, speak it not." ([stoics](sayings/stoics.md)) | Yes |
+| Choosing the lasting over the easy | Chandogya Upanishad 7.23.1 (B): "नाल्पे सुखमस्ति भूमैव सुखं" (there is no happiness in the small; the vast alone is happiness) | Vidura 5.40.12 (file): "त्यक्त्वानित्यं प्रतितिष्ठस्व नित्ये" (leave what passes and stand firm in what lasts); Uddhava 11.9.29 (file): "तूर्णं यतेत न पतेदनुमृत्यु यावन्" (strive at once, before death overtakes you) | n/a | Private |
+| Living for others too | Uddhava 11.7.38 (file): "शश्वत्परार्थसर्वेहः परार्थैकान्तसम्भवः" (like the mountain, spend all your effort for others and exist for others) | Gita 3.25 (A): "कुर्याद्विद्वांस्तथासक्तश्चिकीर्षुर्लोकसंग्रहम्॥" (the wise act without self-interest, for the welfare of all) | n/a | Private |
+
+## L7. Desire, greed and contentment
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Tempted by something I know is bad for me | Gita 18.38 (file): "विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्। परिणामे विषमिव तत्सुखं राजसं स्मृतम्॥" (the pleasure of the senses meeting their objects is nectar at first and poison in the end) | Vidura 5.39.27 (file): "येन खट्वां समारूढः परितप्येत कर्मणा / आदावेव न तत्कुर्यादध्रुवे जीविते सति" (do not do at the start the deed you would regret on your deathbed, for life is uncertain) | Marcus Aurelius, *Meditations* 12.17: "If it be not fitting, do it not. If it be not true, speak it not." ([stoics](sayings/stoics.md)) | Private |
+| Always wanting more | Katha Upanishad 1.1.27 (A): "न वित्तेन तर्पणीयो मनुष्यो" (no one is satisfied by wealth) | Chanakya 7.3 (file): "सन्तोषामृततृप्तानां यत्सुखं शान्तिरेव च / न च तद्धनलुब्धानामितश्चेतश्च धावताम्" (the happiness and calm of those satisfied with contentment never come to those greedy for wealth who keep running here and there) | "A bird in the hand is worth two in the bush" ([English proverbs](sayings/english-proverbs.md)) | Yes |
+| Finding contentment | Vidura 5.40.12 (file): "सन्तुष्य त्वं तोष परो हि लाभः" (be content, for contentment is the highest gain) | Gita 4.22 (file): "यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः।" (content with what comes unasked, beyond the pairs of opposites, free of envy) | "अंथरूण पाहून पाय पसरावे" (stretch your legs only as far as the bedsheet) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Private |
+| Peace from wanting less | Gita 2.71 (file): "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः। निर्ममो निरहंकारः स शांतिमधिगच्छति॥" (whoever gives up all desires and lives free of longing, without "mine" and without ego, attains peace) | Gita 2.70 (file): "स शान्तिमाप्नोति न कामकामी॥" (that person attains peace; the one who chases desires does not) | n/a | Private |
+
+## L8. Pride, envy and comparison
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Envious of someone's success | Vidura 5.34.40 (B): "य ईर्ष्युः परवित्तेषु रूपे वीर्ये कुलान्वये / सुखे सौभाग्यसत्कारे तस्य व्याधिरनन्तकः" (one who envies others' wealth, beauty, valor, lineage, happiness, good fortune and honor has a disease without end) | Vidura 5.40.4 (file): "असूयैक पदं मृत्युरतिवादः श्रियो वधः" (envy is death in a single step, and excessive talk is the killing of fortune) | "दुरून डोंगर साजरे" (mountains look lovely from far away) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Private |
+| Comparing my life with others | Chanakya 3.1 (file): "कस्य दोषः कुले नास्ति व्याधिना को न पीडितः / व्यसनं केन न प्राप्तं कस्य सौख्यं निरन्तरम्" (in whose family is there no fault? who is never ill? who has met no misfortune? whose happiness lasts without a break?) | Gita 4.22 (file): "यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः।" (content with what comes unasked, free of envy) | Ramdas, Manache Shlok 11: "जनीं सर्वसूखी असा कोण आहे। विचारें मना तुंचि शोधुनि पाहे॥" (who among people is entirely happy? Mind, search and see for yourself; Marathi threads) ([Marathi saints](sayings/marathi-saints.md)) | Private |
+| Pride in learning, money or family | Vidura 5.34.42 (file): "विद्यामदो धनमदस्तृतीयोऽभिजनो मदः / एते मदावलिप्तानामेत एव सतां दमाः" (pride of learning, of wealth and of family intoxicate the vain, and the same three restrain the good) | Vidura 5.35.43 (file): "ह्रियं कामः सर्वमेवाभिमानः" (lust takes away shame, and pride takes away everything) | Kabir: "बुरा जो देखन मैं चला, बुरा न मिलिया कोय। जो मन खोजा अपना, मुझ-सा बुरा न कोय॥" (I went looking for the bad and found none; when I searched my own mind, none was worse than me) ([across communities](sayings/india-across-communities.md)) | Private |
+| Looking down on others | Krishna Niti 2.20.19 (A): "माऽवमंस्थाः परान्राजन्।" (do not despise others) | Krishna Niti 12.223.11 (A): "तितिक्षुरनवज्ञश्च।" (he is forbearing and looks down on no one); Ramayana 6.9.12 (A): "परेषां सहसावज्ञा न कर्तव्या कथंचन" (never treat others with rash contempt) | Rahim: "रहिमन देखि बड़ेन को, लघु न दीजिए डारि। जहाँ काम आवे सुई, कहा करे तलवारि॥" (do not throw away the small on seeing the big: where a needle is needed, what can a sword do?) ([across communities](sayings/india-across-communities.md)) | Yes |
+| Quick to see others' faults | Uddhava 11.28.1 (A): "परस्वभावकर्माणि न प्रशंसेन्न गर्हयेत्" (do not praise or criticize the nature and conduct of others) | Vidura 5.33.36 (B): "परं क्षिपति दोषेण वर्तमानः स्वयं तथा" (he blames another for a fault he commits himself) | Dhammapada 252: "The fault of others is easily perceived, but that of oneself is difficult to perceive" ([Buddhist](sayings/buddhist.md)) | Yes |
+
+## L9. Family and friends
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Lonely | Vidura 5.36.36 (file): "यदि चेदप्यसम्बन्धो मित्रभावेन वर्तते / स एव बन्धुस्तन्मित्रं सा गतिस्तत्परायणम्" (even someone not related, if he behaves as a friend, is a kinsman, a friend, a support and a refuge) | Vidura 5.39.34 (file): "समेति प्रज्ञया प्रज्ञा तयोर्मैत्री न जीर्यते" (when two people's understanding meets, their friendship does not wear out) | n/a | Private |
+| Let down by family | Uddhava 11.23.42 (A): "नायं जनो मे सुखदुःखहेतुर्न देवतात्मा ग्रहकर्मकालाः" (these people are not the cause of my happiness and sorrow, nor are the gods, my body, the planets, karma or time) | Uddhava 11.8.44 (A): "आशा हि परमं दुःखं नैराश्यं परमं सुखम्" (expectation is the greatest misery, and freedom from expectation the greatest happiness) | Rahim: "रहिमन धागा प्रेम का, मत तोड़ो छिटकाय। टूटे से फिर ना मिले, मिले गाँठ परि जाय॥" (the thread of love: do not snap it; once broken it does not rejoin, and if it does, a knot remains) ([across communities](sayings/india-across-communities.md)) | Yes |
+| A rift with a brother or sister | Krishna Niti 5.138.28 (A): "सौभ्रात्रं चैव तेऽद्यास्तु भ्रातृभिः सह पाण्डवैः।" (may there be brotherly love today between you and your brothers) | Atharvaveda 3.30.3 (A): "मा भ्राता भ्रातरं द्विक्षन् मा स्वसारमुत स्वसा ।" (let no brother hate a brother, no sister a sister); Vidura 5.39.22 (file): "सम्भोजनं सङ्कथनं सम्प्रीतिश् च परस्परम्" (eating together, talking together and mutual affection) | Dhammapada 5: "hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule." ([Buddhist](sayings/buddhist.md)) | Yes |
+| Who is a true friend | Vidura 5.39.37 (file): "कृतज्ञं धार्मिकं सत्यमक्षुद्रं दृढभक्तिकम् / जितेन्द्रियं स्थितं स्थित्यां मित्रमत्यागि चेष्यते" (a friend to be sought is grateful, righteous, truthful, not petty, firm in loyalty, self-controlled, steady within bounds, and never abandons you) | Vidura 5.36.35 (B): "यस्मिन्मित्रे पितरीवाश्वसीत / तद्वै मित्रं सङ्गतानीतराणि" (he in whom one can trust as in a father is a friend; the rest are mere acquaintances) | n/a | Private |
+| Caring for aging parents | Taittiriya Upanishad 1.11.2 (A): "मातृदेवो भव । पितृदेवो भव ।" (treat your mother as divine, your father as divine) | Vidura 5.40.21 (file): "प्रज्ञा वृद्धं धर्मवृद्धं स्वबन्धुं / विद्या वृद्धं वयसा चापि वृद्धम्" (one's own kin grown old in wisdom, in dharma, in learning and in years; the verse goes on: honor them and ask their counsel) | n/a | Yes |
+
+## L10. Money
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Worried about money | Vidura 5.37.37 (file): "बुद्धिः प्रभावस्तेजश्च सत्त्वमुत्थानमेव च / व्यवसायश्च यस्य स्यात्तस्यावृत्ति भयं कुतः" (one who has judgment, influence, energy, courage, enterprise and resolve: why should he fear for his livelihood?) | Chanakya 3.11 (A): "उद्योगे नास्ति दारिद्र्यं" (industry leaves no room for poverty) | "जितनी चादर हो उतने ही पाँव फैलाने चाहिए" (stretch your legs only as far as the sheet) ([Hindi proverbs](sayings/hindi-proverbs.md)) | Private |
+| Spending more than I earn | Ramayana 2.100.55 (A): "आयस्ते विपुलः कच्चित् कच्चिदल्पतरो व्ययः" (is your income large and your spending smaller?) | Vidura 5.37.22 (A): "आयव्ययावनुरूपां च वृत्तिम्" (the income and expenses, and the way of living that fits) | "आमदनी अठन्नी, खर्चा रुपैया" (earn half a rupee, spend a rupee) ([Hindi proverbs](sayings/hindi-proverbs.md)) | Yes |
+| Fortune up and down | Rigveda 10.117.5 (A): "ओ हि वर्तन्ते रथ्येव चक्रान्यमन्यमुप तिष्ठन्त रायः ।" (riches turn like the wheels of a chariot, coming now to one, now to another) | Krishna Niti 12.223.22 (A): "न हृष्यत्यर्थलाभेषु नालाभे तु व्यथत्यपि।" (he does not exult at gains or grieve at a loss) | Heraclitus: "you cannot go into the same water twice" ([Greek and Western](sayings/greek-and-western.md)) | Yes |
+| Wealth brings its own worries | Uddhava 11.23.17 (file): "अर्थस्य साधने सिद्धे उत्कर्षे रक्षणे व्यये / नाशोपभोग आयासस्त्रासश्चिन्ता भ्रमो नृणाम्" (in earning wealth, having it, increasing, guarding and spending it, losing and enjoying it, people meet toil, fear, worry and confusion) | Isha Upanishad 1 (A): "तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ।" (enjoy by letting go; do not covet anyone's wealth) | n/a | Private |
+| Tempted by easy or crooked money | Vidura 5.35.60 (file): "धनेनाधर्मलब्धेन यच्छिद्रमपिधीयते / असंवृतं तद्भवति ततोऽन्यदवदीर्यते" (the hole plugged with wealth wrongly gained stays open, and another opens elsewhere) | Vidura 5.40.2 (B): "महान्तमप्यर्थमधर्मयुक्तं / यः सन्त्यजत्यनुपाक्रुष्ट एव" (one who gives up even a great gain tainted by wrong, before anyone reproaches him) | n/a | Private |
+| Giving when money is tight | Rigveda 10.117.1 (A): "उतो रयिः पृणतो नोप दस्यत्युतापृणन्मर्डितारं न विन्दते ।" (the giver's wealth does not run out; one who will not give finds no one to show him kindness) | Chanakya 5.11 (file): "दारिद्र्यनाशनं दानं" (giving destroys poverty) | n/a | Yes |
+
+## L11. Aging, illness and death
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Growing old | Gita 2.13 (file): "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा।" (as the one who dwells in this body passes through boyhood, youth and old age; the next line, on passing to another body, is a belief in rebirth) | Uddhava 11.22.47 (file): "बाल्यकौमारयौवनम् / वयोमध्यं जरा मृत्युरित्यवस्थास्तनोर्नव" (childhood, boyhood, youth, middle age, old age and death: among the nine stages of the body) | Heraclitus: "you cannot go into the same water twice" ([Greek and Western](sayings/greek-and-western.md)) | Private |
+| Preparing in youth for old age | Vidura 5.35.58 (file): "पूर्वे वयसि तत्कुर्याद्येन वृद्धसुखं वसेत्" (do in youth what lets you live happily when old) | Chanakya 4.4 (file): "यावत्स्वस्थो ह्ययं देहो यावन्मृत्युश्च दूरतः / तावदात्महितं कुर्यात्" (while this body is healthy and death is far off, do what is good for your own self) | "A stitch in time saves nine" ([English proverbs](sayings/english-proverbs.md)) | Private |
+| Facing illness | Gita 14.24 (file): "समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः।" (alike in pain and pleasure, at rest in himself, seeing a clod, a stone and gold as the same) | Gita 2.14 (A): "आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥" (these things come and go; bear them); Chanakya 1.12 (B): "आतुरे व्यसने प्राप्ते" (in illness and misfortune: the verse names who stands by you then as your true kin) | "तुका म्हणे उगी राहावे, जे जे होईल ते ते पाहावे" (says Tuka: stay quiet and watch whatever happens; Marathi threads) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Private |
+| Afraid of death | Gita 2.27 (file): "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च। तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि॥" (whatever is born is sure to die, and whatever dies is sure to be born; so do not grieve over what cannot be avoided) | Brihadaranyaka Upanishad 1.3.28 (B): "असतो मा सद्गमय, तमसो मा ज्योतिर्गमय, मृत्योर्मामृतं गमयेति ।" (lead me from the unreal to the real, from darkness to light, from death to the deathless; a prayer) | n/a | Private |
+| Living fully while there is time | Isha Upanishad 2 (A): "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतँ समाः ।" (doing your work here, wish to live a hundred years) | Vidura 5.40.16 (file): "अग्नौ प्रास्तं तु पुरुषं कर्मान्वेति स्वयं कृतम्" (when a person is given to the fire, only the deeds he himself did go with him) | n/a | Yes |
+
+## L12. Discipline and habits
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Putting things off | Ramayana 2.100.20 (A): "कच्चिदर्थं विनिश्चित्य लघुमूलं महोदयम् / क्षिप्रमारभसे कर्त्तुं न दीर्घयसि राघव" (once you have settled on work that costs little and yields much, do you start it quickly and avoid delay?) | Vidura 5.33.66 (B): "निद्रा तन्द्री भयं क्रोध आलस्यं दीर्घसूत्रता" (sleep, drowsiness, fear, anger, laziness and procrastination: six faults to give up) | "A stitch in time saves nine" ([English proverbs](sayings/english-proverbs.md)); "अब पछताए होत क्या, जब चिड़िया चुग गई खेत" (why regret now, when the birds have eaten the field?) ([Hindi proverbs](sayings/hindi-proverbs.md)) | Yes |
+| Lying low, waiting to feel ready | Aitareya Brahmana 7.15, verse 4 (A): "कलिः शयानो भवति संजिहानस्तु द्वापरः ।" (lying down is the worst age, stirring is the next) | Aitareya Brahmana 7.15, verse 5 (A): "चरन्वै मधु विन्दति चरन्स्वादुमुदुम्बरम् ।" (the one who keeps moving finds honey and the sweet fig) | n/a | Yes |
+| Building a habit | Vidura 5.39.54 (file): "उत्थानं संयमो दाक्ष्यमप्रमादो धृतिः स्मृतिः / समीक्ष्य च समारम्भो विद्धि मूलं भवस्य तत्" (effort, restraint, skill, vigilance, steadiness, memory and starting only after careful thought: these are the root of prosperity) | Gita 6.35 (file): "अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते॥" (it is brought under control by practice and dispassion) | Thirukkural 664: "To say (how an act is to be performed) is (indeed) easy for any one; but far difficult it is to do according to what has been said." ([across communities](sayings/india-across-communities.md)) | Private |
+| The senses running the show | Gita 2.58 (file): "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः। इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता॥" (when one draws the senses back from their objects as a tortoise draws in its limbs, his wisdom is firmly set) | Vidura 5.34.61 (file): "अर्थानामीश्वरो यः स्यादिन्द्रियाणामनीश्वरः" (one who is master of wealth but not of his senses; the verse goes on: he falls from his mastery) | n/a | Private |
+| Too much or too little | Vidura 5.39.38 (file): "इन्द्रियाणामनुत्सर्गो मृत्युना न विशिष्यते / अत्यर्थं पुनरुत्सर्गः सादयेद्दैवतान्यपि" (total denial of the senses is no different from death, while excessive indulgence would ruin even the gods) | Gita 6.16 (file): "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः।" (yoga is not for one who eats too much, nor for one who does not eat at all) | "अति तेथे माती" (where there is excess, there is dust) ([Marathi proverbs](sayings/marathi-proverbs.md)) | Private |
+
+## L13. Mistakes and starting again
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Guilty about a mistake | Gita 4.36 (file): "अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः। सर्वं ज्ञानप्लवेनैव वृजिनं सन्तरिष्यसि॥" (even if you were the worst wrongdoer of all, you would cross over all wrongdoing on the raft of knowledge) | Vidura 5.33.102 (file): "य आत्मनापत्रपते भृशं नरः / स सर्वलोकस्य गुरुर्भवत्युत" (one who feels deep shame before himself becomes the teacher of all the world) | Confucius, *Analects* 1.8: "When you have faults, do not fear to abandon them." ([Chinese](sayings/chinese.md)) | Private |
+| Too late to change? | Gita 6.40 (file): "नहि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति॥" (no one who does good ever comes to a bad end) | Uddhava 11.23.30 (B): "मुहूर्तेन ब्रह्मलोकं खट्वाङ्गः समसाधयत्" (Khatvanga reached the world of Brahma in a single moment; it is never too late to change) | "Better late than never" ([English proverbs](sayings/english-proverbs.md)) | Private |
+| A trouble of my own making | Uddhava 11.23.59 (B): "सुखदुःखप्रदो नान्यः पुरुषस्यात्मविभ्रमः" (no one else gives a person happiness or sorrow; it is the self's own confusion) | Krishna Niti 12.82.14 (B): "सेयमाभ्यन्तरा तुभ्यमापत्कृच्छ्रा स्वकर्मजा।" (this trouble of yours is internal, hard, and born of your own acts) | Dhammapada 50: "Not the perversities of others, not their sins of commission or omission, but his own misdeeds and negligences should a sage take notice of." ([Buddhist](sayings/buddhist.md)) | Private |
+| Regret: if only I had known then | Chanakya 14.7 (file): "उत्पन्नपश्चात्तापस्य बुद्धिर्भवति यादृशी / तादृशी यदि पूर्वं स्यात्कस्य न स्यान्महोदयः" (if the understanding that comes after regret came beforehand, who would not prosper?) | Vidura 5.38.21 (file): "तेषामेवाननुष्ठानं पश्चात्तापकरं महत्" (failing to do praiseworthy deeds brings great regret later) | "अब पछताए होत क्या, जब चिड़िया चुग गई खेत" (why regret now, when the birds have eaten the field?) ([Hindi proverbs](sayings/hindi-proverbs.md)) | Private |
+
+## L14. Success and humility
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Proud after a success | Uddhava 11.11.40 (A): "अमानित्वमदम्भित्वं कृतस्यापरिकीर्तनम्" (freedom from pride and from show, and not proclaiming what one has done) | Vidura 5.33.39 (file): "अर्थं महान्तमासाद्य विद्यामैश्वर्यमेव वा" (one who gains great wealth, learning or power; the verse goes on: and still goes about without arrogance is called wise) | Rahim: "रहिमन देखि बड़ेन को, लघु न दीजिए डारि। जहाँ काम आवे सुई, कहा करे तलवारि॥" (do not throw away the small on seeing the big: where a needle is needed, what can a sword do?) ([across communities](sayings/india-across-communities.md)) | Yes |
+| Steady through a win or a loss | Krishna Niti 12.223.22 (A): "न हृष्यत्यर्थलाभेषु नालाभे तु व्यथत्यपि।" (he does not exult at gains or grieve at a loss) | Gita 2.48 (file): "सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥" (staying even in success and failure: this evenness is called yoga) | n/a | Yes |
+| Sharing the credit and the gains | Ramayana 2.100.76 (A): "कच्चित् स्वादु कृतं भोज्यमेको नाश्नासि राघव / कच्चिदाशंसमानेभ्यो मित्रेभ्यः सम्प्रयच्छसि" (I hope you do not eat tasty food alone? Do you share it with friends who hope for it?) | Vidura 5.33.40 (file): "एकः सम्पन्नमश्नाति वस्ते वासश्च शोभनम् / योऽसंविभज्य भृत्येभ्यः को नृशंसतरस्ततः" (who is crueler than the one who alone eats rich food and wears fine clothes without sharing with those who depend on him?) | n/a | Yes |
+| Success going to my head | Vidura 5.34.12 (file): "न राज्यं प्राप्तमित्येव वर्तितव्यमसाम्प्रतम् / श्रियं ह्यविनयो हन्ति जरा रूपमिवोत्तमम्" (do not behave badly just because you have gained a kingdom; misconduct kills good fortune as old age kills beauty) | Gita 16.3 (file): "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।" (vigor, forgiveness, fortitude, purity, freedom from malice and from excessive pride) | n/a | Private |
+
+## Replying in a group
+
+The rest of the map is for a reply in a group thread: a residents' group, a committee, a family chat. Start from how you feel, then take the line that fits the audience; the never-quote list and the checklists at the end apply to every line you post.
 
 ## How do you feel?
 
@@ -30,25 +234,6 @@ In a hurry, or on a phone? Start from the feeling, then open the rows named (ide
 | Stuck on an old grievance | [Letting go of the past](#11-letting-go-of-the-past): "Let the past go, act on the present", "Moving on from a grievance" |
 | Worried about money or the fund | [Money](#12-money-contributions-and-greed): "Money disputes split neighbors", "Budget before spending", "Handling common money" |
 | Unsure of the facts or the law | [Learning, judgment and wisdom](#13-learning-judgment-and-wisdom): "Read the document yourself", "Admit what you do not know" |
-
-## Themes
-
-1. [Anger and calm](#1-anger-and-calm)
-2. [Speech, silence and timing](#2-speech-silence-and-timing)
-3. [False friends, deceit and trust](#3-false-friends-deceit-and-trust)
-4. [Leading a group and the committee](#4-leading-a-group-and-the-committee)
-5. [One community: unity and camps](#5-one-community-unity-and-camps)
-6. [Rules over wishes, fairness, one rule for all](#6-rules-over-wishes-fairness-one-rule-for-all)
-7. [Disputes and debate](#7-disputes-and-debate)
-8. [Settling a score, revenge and forgiveness](#8-settling-a-score-revenge-and-forgiveness)
-9. [Making peace and helping in trouble](#9-making-peace-and-helping-in-trouble)
-10. [Patience and the right moment](#10-patience-and-the-right-moment)
-11. [Letting go of the past](#11-letting-go-of-the-past)
-12. [Money, contributions and greed](#12-money-contributions-and-greed)
-13. [Learning, judgment and wisdom](#13-learning-judgment-and-wisdom)
-14. [Self-control and character](#14-self-control-and-character)
-15. [Cause and effect chains](#cause-and-effect-chains) and [dialogue arcs](#dialogue-arcs)
-16. [Never quote in a group](#never-quote-in-a-group)
 
 ## 1. Anger and calm
 

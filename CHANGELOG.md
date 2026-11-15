@@ -2,9 +2,18 @@
 
 All notable changes to this library. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.1.0] - 2026-11-15
+
+### Changed
+- Life guidance is now the library's main aim (Rajesh Namase, 2026-11-15); replying in a group is one
+  feature. `MAP.md` opens with "What are you facing?" and 14 life themes (decisions, fear, grief, a
+  restless mind, work, purpose, desire, pride and envy, family, money, aging and death, discipline,
+  mistakes, success), built from the texts' Index A and B lines; the group themes follow.
 
 ### Added
+- Ideas: 51 Sanskrit ideas (`docs/concepts/vocabulary.tsv`) tagged on verses by a propose, attack and
+  adjudicate review (`tools/concept_review.py`, `docs/concepts/README.md`), with planted decoys and an
+  independent audit of a random sample; only accepted tags reach the graph.
 - A graph of the library: `tools/build_graph.py` reads MAP.md, the verse files, the indexes and the
   sayings and writes `docs/graph.json` (every edge labeled text, derived, editorial or reviewed) and
   `docs/README.md` (Mermaid diagrams of feelings, chains, arcs and repeated lines). Repeated Sanskrit

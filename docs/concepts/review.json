@@ -1,0 +1,101 @@
+{
+ "audit": {
+  "ci95": [
+   0.926,
+   0.984
+  ],
+  "hard_decoys": 25,
+  "hard_decoys_caught": 25,
+  "passed": true,
+  "precision": 0.955,
+  "sample_correct": 191,
+  "sample_size": 200,
+  "threshold": 0.9
+ },
+ "baseline": {
+  "accepted_also_in_baseline": 1202,
+  "accepted_not_in_baseline": 1351,
+  "accepted_tags": 2553,
+  "baseline_tags": 5194
+ },
+ "chunks": {
+  "chanakya-vedic": {
+   "accepted": 367,
+   "decoy_rate": 0.0,
+   "decoys": 45,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 371,
+   "refused": 4,
+   "withheld": 0
+  },
+  "gita": {
+   "accepted": 471,
+   "decoy_rate": 0.0,
+   "decoys": 57,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 473,
+   "refused": 2,
+   "withheld": 0
+  },
+  "krishna": {
+   "accepted": 313,
+   "decoy_rate": 0.0,
+   "decoys": 39,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 323,
+   "refused": 10,
+   "withheld": 0
+  },
+  "ramayana": {
+   "accepted": 194,
+   "decoy_rate": 0.0,
+   "decoys": 24,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 199,
+   "refused": 5,
+   "withheld": 0
+  },
+  "uddhava-1": {
+   "accepted": 306,
+   "decoy_rate": 0.0,
+   "decoys": 37,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 310,
+   "refused": 4,
+   "withheld": 0
+  },
+  "uddhava-2": {
+   "accepted": 335,
+   "decoy_rate": 0.0,
+   "decoys": 41,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 338,
+   "refused": 3,
+   "withheld": 0
+  },
+  "vidura": {
+   "accepted": 567,
+   "decoy_rate": 0.0,
+   "decoys": 69,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 576,
+   "refused": 9,
+   "withheld": 0
+  }
+ },
+ "decoy_limit": 0.1
+}
