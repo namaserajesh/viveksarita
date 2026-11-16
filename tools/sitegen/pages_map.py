@@ -29,7 +29,7 @@ def home(site):
     counts = lib.meta['nodes']
     busiest = max(lib.topics, key=lambda t: lib.topic_lines[t['id']])
     (a, b), shared = max(lib.topic_pairs.items(), key=lambda kv: (kv[1], kv[0]))
-    cover = C.cover(site, depth, [(path, 'Wisdom Map')], 'Wisdom Map',
+    cover = C.cover(site, depth, [(path, 'How ideas connect')], 'How ideas connect',
                     f'{counts["concept"]} topics, {counts["verse"]:,} verses and the threads between them. Every picture here is drawn '
                     'from the library’s own data and has the same facts beside it as a table.')
     take = (f'{E(busiest["label"])} has the most lines ({lib.topic_lines[busiest["id"]]}). The strongest tie is between '
@@ -79,10 +79,10 @@ def home(site):
         ('topics/', 'Topics A to Z', 'Every topic in everyday words, with its lines'),
         ('niti/', 'Niti', 'Topic by teacher for the three Niti texts'),
         ('', 'Ask', 'Type a question and watch the topics it touches light up')])
-    return page(site, path=path, title='Wisdom Map: how the topics and texts connect | Wisdom Library',
+    return page(site, path=path, title='How ideas connect: the topics and texts on one map | Wisdom Library',
                 description=f'{counts["concept"]} topics on one wheel with the threads between them, cause-and-effect ladders, '
                             'which text teaches what, and the lines two texts share.',
-                body=cover + topics + one + ladders + by_text + areas + same + nxt,
+                body=cover + ladders + one + topics + by_text + areas + same + nxt,
                 styles=('cover', 'verse', 'wheel', 'shelf', 'life', 'charts', 'map'), scripts=('map',), section='wisdom-map/')
 
 
@@ -90,13 +90,13 @@ def cause_and_effect(site):
     lib = site.lib
     path, depth = 'wisdom-map/cause-and-effect/', 2
     found = chains(lib)
-    cover = C.cover(site, depth, [('wisdom-map/', 'Wisdom Map'), (path, 'Cause and effect')], 'Cause and effect',
+    cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (path, 'Cause and effect')], 'Cause and effect',
                     f'{len(found)} passages in which the texts say how one thing leads to the next, read one step at a time on the thread.')
     body = C.band('The passages', f'<div class="ladders">{"".join(charts.ladder(site, depth, c["id"], link=True) for c in found)}</div>', ident='passages')
     nxt = C.where_next(site, depth, [
         ('wisdom-map/dialogues/', 'Dialogues', 'Four conversations, step by step'),
         ('life/mind/', 'Mind', 'Where the anger ladder belongs'),
-        ('wisdom-map/', 'Wisdom Map', 'All graphs')])
+        ('wisdom-map/', 'How ideas connect', 'All graphs')])
     return page(site, path=path, title='Cause and effect: how one thing leads to the next | Wisdom Library',
                 description=f'{len(found)} cause-and-effect passages from the Gita, the Uddhava Gita and Vidura, including the anger ladder, read one step at a time.',
                 body=cover + body + nxt, styles=('cover', 'charts'), section='wisdom-map/')
@@ -109,13 +109,13 @@ def dialogues(site):
     rows = ''.join(f'<li>{site.link(depth, step_path(lib, a["id"]), E(a["label"].partition(" (")[0]), cls="theme-name")}'
                    f'<p class="theme-sits">{E(a["label"].partition(" (")[2].rstrip(")"))}. {len(a["steps"])} steps, from “{E(a["steps"][0]["gloss"])}” '
                    f'to “{E(a["steps"][-1]["gloss"])}”.</p></li>' for a in found)
-    cover = C.cover(site, depth, [('wisdom-map/', 'Wisdom Map'), (path, 'Dialogues')], 'Dialogues',
+    cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (path, 'Dialogues')], 'Dialogues',
                     f'{len(found)} conversations from the texts, each followed step by step: who is troubled, what is said, where it ends.')
     body = C.band('The dialogues', f'<ol class="themes">{rows}</ol>', ident='dialogues')
     nxt = C.where_next(site, depth, [
         ('wisdom-map/cause-and-effect/', 'Cause and effect', 'How one thing leads to the next'),
         ('life/leadership/', 'Leadership', 'The area most of these speak to'),
-        ('wisdom-map/', 'Wisdom Map', 'All graphs')])
+        ('wisdom-map/', 'How ideas connect', 'All graphs')])
     return page(site, path=path, title='Dialogues, step by step | Wisdom Library',
                 description=f'{len(found)} dialogues from the Mahabharata and the Uddhava Gita, each followed step by step in Sanskrit and plain English.',
                 body=cover + body + nxt, styles=('cover', 'life'), section='wisdom-map/')
@@ -129,7 +129,7 @@ def passage(site, node_id):
     kind_name = 'Dialogues' if node['type'] == 'arc' else 'Cause and effect'
     name, _, span = node['label'].partition(' (')
     path, depth = f'wisdom-map/{node_id[2:]}/', 2
-    cover = C.cover(site, depth, [('wisdom-map/', 'Wisdom Map'), (f'wisdom-map/{kind}/', kind_name), (path, name)], E(name),
+    cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (f'wisdom-map/{kind}/', kind_name), (path, name)], E(name),
                     f'{E(span.rstrip(")"))}. {len(node["steps"])} steps.')
     body = (f'<section class="band surface-page" aria-labelledby="steps-title"><div class="wrap thread-in"><h2 class="vh" id="steps-title">The steps</h2>'
             f'<div class="ladders ladders-one">{charts.ladder(site, depth, node_id, heading="h3")}</div></div></section>')
@@ -148,7 +148,7 @@ def connections(site):
     lib = site.lib
     path, depth = 'wisdom-map/connections/', 2
     v = lib.nodes[FEATURED]
-    cover = C.cover(site, depth, [('wisdom-map/', 'Wisdom Map'), (path, 'Connection map')], 'Connection map',
+    cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (path, 'Connection map')], 'Connection map',
                     'One line at the center, and everything it is tied to: its topics, the situations it answers, the same line elsewhere, '
                     'the ladder it is a step of. Every point is a link.')
     body = ('<section class="band surface-page" aria-labelledby="conn-title"><div class="wrap thread-in">'
@@ -162,7 +162,7 @@ def connections(site):
             f'<p class="chart-foot">Open another line from any verse in the reader, or {site.link(depth, "search/", "search for one")}.</p>'
             '</div></section>')
     nxt = C.where_next(site, depth, [
-        ('wisdom-map/', 'Wisdom Map', 'All graphs'),
+        ('wisdom-map/', 'How ideas connect', 'All graphs'),
         ('life/lines/', 'Lines to live by', 'The lines the map uses as answers'),
         ('topics/', 'Topics A to Z', 'Every topic, with its lines')])
     return page(site, path=path, title='Connection map: what one line is tied to | Wisdom Library',

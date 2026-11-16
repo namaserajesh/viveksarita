@@ -19,7 +19,11 @@ function openMenu(from) {
 const closeMenu = () => { if (menu.open) menu.close(); };
 
 if (menu) {
-  toggles.forEach((b) => b.addEventListener('click', () => (menu.open ? closeMenu() : openMenu(b))));
+  toggles.forEach((b) => b.addEventListener('click', () => {
+    // A panel the pointer opened stays open when its button is pressed: the press says "I want this", and focus goes into it.
+    if (menu.open && 'hover' in menu.dataset) { delete menu.dataset.hover; opener = b; menu.querySelector('a').focus(); return; }
+    if (menu.open) closeMenu(); else openMenu(b);
+  }));
   menu.querySelector('.menu-close').addEventListener('click', closeMenu);
   menu.addEventListener('close', () => { setExpanded(false); if (opener) opener.focus(); opener = null; });
   menu.addEventListener('click', (e) => { if (e.target === menu) closeMenu(); });   // a tap on the backdrop
@@ -33,6 +37,36 @@ if (menu) {
     }
   });
   wide.addEventListener('change', closeMenu);
+
+  // With a mouse on a wide screen the panel also opens when the pointer rests on "Life", and closes a moment
+  // after the pointer has left both the name and the panel. A short wait each way keeps a pointer that is only
+  // passing through from opening it, and lets the pointer travel from the name down to the panel. Opened this
+  // way the panel does not take focus: nothing was pressed. Click, keyboard and touch work as before.
+  const hover = matchMedia('(hover: hover) and (pointer: fine)');
+  const life = document.querySelector('.site-nav .menu-toggle')?.closest('li') ?? null;
+  let waitOpen = 0, waitClose = 0;
+  const hoverOpen = () => {
+    clearTimeout(waitClose);
+    if (menu.open || !wide.matches || !hover.matches) return;
+    waitOpen = setTimeout(() => {
+      if (menu.open) return;
+      const was = document.activeElement;
+      menu.show();   // a dialog puts focus on its first link when it opens; a pointer resting on a word did not ask for that
+      if (was && was !== document.body) was.focus({ preventScroll: true }); else document.activeElement?.blur();
+      setExpanded(true);
+      menu.dataset.hover = '';
+    }, 120);
+  };
+  const hoverClose = () => {
+    clearTimeout(waitOpen);
+    if (!menu.open || !('hover' in menu.dataset)) return;
+    waitClose = setTimeout(() => { if (!menu.contains(document.activeElement)) closeMenu(); }, 250);
+  };
+  for (const el of [life, menu]) {
+    el?.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') (el === menu ? clearTimeout(waitClose) : hoverOpen()); });
+    el?.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hoverClose(); });
+  }
+  menu.addEventListener('close', () => { delete menu.dataset.hover; });
 }
 
 // One notice at a time. It stays until it is dismissed (its button, or Escape) or replaced: nothing
@@ -168,7 +202,7 @@ function markKept() {
   for (const b of document.querySelectorAll('.keep-line')) {
     const on = mine.has(b.dataset.u);
     b.setAttribute('aria-pressed', String(on));
-    b.textContent = on ? 'Kept' : 'Keep';
+    b.textContent = on ? 'Saved' : 'Save';
   }
 }
 markKept();
@@ -179,7 +213,7 @@ document.addEventListener('click', (e) => {
   const list = kept(), at = list.indexOf(b.dataset.u), adding = at < 0;
   if (adding) list.push(b.dataset.u); else list.splice(at, 1);
   const ok = setKept(list);
-  const said = ok ? (adding ? 'Kept on this device.' : 'No longer kept.')
+  const said = ok ? (adding ? 'Saved on this device.' : 'No longer saved.')
     : adding ? 'This browser has storage switched off, so the line cannot be kept. Copy it instead.'
       : 'This browser has storage switched off, so the change could not be saved.';
   for (const s of document.querySelectorAll('.copy-status')) s.textContent = '';
@@ -190,7 +224,7 @@ document.addEventListener('click', (e) => {
   // The first time ever, a notice says where kept lines are listed. It is itself announced, so the short line is not said twice.
   let told = true;
   try { told = Boolean(localStorage.getItem('kept-told')); if (!told) localStorage.setItem('kept-told', '1'); } catch (err) { /* storage went away: say nothing more */ }
-  if (adding && !told) note('Your first kept line. Kept lines stay on this device and are listed on their own page.', page('life/kept/'), 'See kept lines');
+  if (adding && !told) note('Your first saved line. Saved lines stay on this device and are listed on their own page.', page('life/kept/'), 'See saved lines');
   else announce(said);
   document.dispatchEvent(new Event('kept'));
 });

@@ -7,10 +7,10 @@ from . import icons
 
 FONTS = ('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700'
          '&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap')
-SECTIONS = [('life/', 'Life'), ('scriptures/', 'Scriptures'), ('niti/', 'Niti'), ('topics/', 'Topics A to Z'),
-            ('wisdom-map/', 'Wisdom Map')]
+SECTIONS = [('life/', 'Life areas'), ('scriptures/', 'Scriptures'), ('niti/', 'Practical wisdom (Niti)'), ('topics/', 'Topics A to Z'),
+            ('wisdom-map/', 'How ideas connect')]
 MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
-        ('life/kept/', 'Kept lines')]
+        ('life/kept/', 'Saved lines')]
 ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
          ('about/privacy/', 'Privacy')]
 # Sets the theme before the first paint, so a saved choice never flashes the other palette.
@@ -65,7 +65,7 @@ def bars(lib):
     """The second row of navigation: each header section's own pages."""
     return {
         'life/': [(f'life/{a["slug"]}/', a['name']) for a in lib.areas] + MORE[:2],
-        'scriptures/': [('scriptures/', 'The shelf'), ('scriptures/gita/', 'Bhagavad Gita'), ('scriptures/uddhava-gita/', 'Uddhava Gita'),
+        'scriptures/': [('scriptures/', 'All books'), ('scriptures/gita/', 'Bhagavad Gita'), ('scriptures/uddhava-gita/', 'Uddhava Gita'),
                         ('scriptures/ramayana/', 'Ramayana'), ('scriptures/vedic/', 'Vedic')],
         'niti/': [('niti/', 'Overview'), ('niti/chanakya/', 'Chanakya'), ('niti/vidura/', 'Vidura'), ('niti/krishna/', 'Krishna'),
                   ('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
@@ -139,9 +139,9 @@ def _footer(site, depth):
     counts = lib.meta['nodes']
     return (f'<footer class="site-footer surface-cover" id="site-map"><div class="wrap">'
             f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
-            f'<nav class="foot-cols" aria-label="Site map">{col("Life", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
+            f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
             f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
-            f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line shows its check.</p>'
+            f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
             f'<p class="foot-theme"><label for="theme">Theme</label> <select id="theme"><option value="system">System</option>'
             f'<option value="light">Light</option><option value="dark">Dark</option></select></p></div>'
             f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'

@@ -66,6 +66,18 @@ if (document.readyState === 'complete') arrive(); else addEventListener('load', 
 addEventListener('hashchange', land);
 jump.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
 
+// On a phone the tools are not held at the top (they would take too much of the screen), so once they have
+// scrolled away a small link at the foot of the screen brings them back, with the verse list in focus.
+const toTools = reader.querySelector('.to-tools'), tools = document.getElementById('reader-tools');
+if (toTools && tools) {
+  new IntersectionObserver(([e]) => { toTools.hidden = e.isIntersecting || e.boundingClientRect.top > 0; }).observe(tools);
+  toTools.addEventListener('click', (e) => {
+    e.preventDefault();
+    tools.scrollIntoView();
+    jump.focus({ preventScroll: true });
+  });
+}
+
 // The chapter thread: one tick per verse; the tick for the verse being read is marked.
 const ticks = new Map([...reader.querySelectorAll('.tick')].map((t) => [t.getAttribute('href').slice(1), t]));
 let here = null;

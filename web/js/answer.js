@@ -18,20 +18,28 @@ function sanskrit(text) {
   return p;
 }
 
+// The names and Sanskrit words a meaning keeps (Partha, dharma), in a few plain words under it.
+function gloss(d, v) {
+  if (!v.n) return null;
+  const p = el('p', { class: 'gloss' });
+  v.n.forEach((i, k) => p.append(k ? '; ' : '', el('b', { text: d.gl[i][0] }), ': ' + d.gl[i][1]));
+  return p;
+}
+
 function leaf(ctx, x) {
   const v = x.v, d = ctx.d;
   let why = null;
   if (x.from && x.kind === 'idea') why = el('p', { class: 'leaf-why' }, 'It is about ', link(ctx.d, x.from.u, x.from.l.toLowerCase()), '.');
   else if (x.from) why = el('p', { class: 'leaf-why' }, 'It answers “' + x.from.d + '” in ', link(ctx.d, d.th[x.from.th].u, d.th[x.from.th].l), '.');
   const record = el('p', { class: 'leaf-record' }, link(ctx.d, d.about.checked, d.status[v.t]));
-  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(ctx.d, d.about.share, 'Good to share'));
+  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(ctx.d, d.about.share, 'Fine to forward'));
   const quote = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
   return el('article', { class: 'leaf' },
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(ctx.d, v.u, v.r)),
-    sanskrit(v.s), el('p', { class: 'leaf-en', text: v.e }), why, record,
+    sanskrit(v.s), el('p', { class: 'leaf-en', text: v.e }), gloss(d, v), why, record,
     el('div', { class: 'leaf-actions' }, link(ctx.d, v.u, 'Read it in its chapter', 'btn btn-quiet'),
       el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
-      el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
+      el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
 
@@ -40,29 +48,74 @@ function leaf(ctx, x) {
 function source(ctx, x, first) {
   const v = x.v, d = ctx.d;
   const record = el('p', { class: 'leaf-record' }, link(d, d.about.checked, d.status[v.t]));
-  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(d, d.about.share, 'Good to share'));
+  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(d, d.about.share, 'Fine to forward'));
   const quote = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
   return el('div', { class: 'advice-source' },
     el('p', { class: 'advice-from' }, first ? 'This comes from ' : 'And from ', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), ':'),
-    el('p', { class: 'advice-en', text: '“' + v.e + '”' }),
+    el('p', { class: 'advice-en', text: '“' + v.e + '”' }), gloss(d, v),
     sanskrit(v.s), record,
     el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
-      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
+      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
-// `xs` are the lines the engine chose from one situation or topic: the counsel is said once (`c` is its
-// two parts: the reading of the situation, then the step to take), and each
-// line is a source for it. The first part of an answer is the answer: its verses stand open under it.
+// A line quoted inside the answer: who says it, its meaning in plain words, the Sanskrit under it in a
+// quieter size, and what can be done with it. The reference is the link to its chapter.
+const SAYS = [' puts it this way:', ' adds:', ':'];
+function quote(ctx, v, i) {
+  const d = ctx.d;
+  const copy = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
+  return el('figure', { class: 'quote' },
+    el('figcaption', { class: 'quote-by' }, i > 1 ? 'And ' : '', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), SAYS[Math.min(i, 2)]),
+    el('blockquote', { class: 'quote-en', text: '“' + v.e + '”' }), gloss(d, v), sanskrit(v.s),
+    el('div', { class: 'leaf-actions' },
+      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
+      link(d, d.about.checked, d.status[v.t], 'quote-record'), el('span', { class: 'copy-status' })));
+}
+
+// A saying from another tradition (a proverb, a Stoic, a saint), quoted beside the lines.
+function saying(d, y) {
+  const words = el('blockquote', { class: y.g ? 'quote-en quote-own' : 'quote-en', text: '“' + y.q + '”' });
+  if (y.g) words.lang = y.g;
+  return el('figure', { class: 'quote quote-saying' },
+    el('figcaption', { class: 'quote-by' }, link(d, y.u, y.w), y.s ? ', from another tradition:' : ':'),
+    words, el('p', { class: 'quote-means', text: y.m + '.' }));
+}
+
+// Up to three lines for the answer to quote: the ones the engine chose, then the situation's other lines,
+// a different text first, so the answer hears more than one voice.
+function quotesFor(d, xs) {
+  const s = xs[0].from, picked = xs.map((x) => x.v), texts = new Set(picked.map((v) => v.p));
+  const pool = [...(s.b || []), ...(s.o || [])].map((i) => d.v[i]).filter((v) => !picked.includes(v));
+  for (const v of pool) if (picked.length < 3 && !texts.has(v.p)) { picked.push(v); texts.add(v.p); }
+  for (const v of pool) if (picked.length < 3 && !picked.includes(v)) picked.push(v);
+  return picked;
+}
+
+// `xs` are the lines the engine chose from one situation or topic. The first part of an answer is the
+// answer, and it reads as one piece: the advice, the first line quoted, the longer explanation where one
+// is written, the other lines, a saying from another tradition, and the step to take as its close.
 // A further part is a second reading of the question, set smaller, with its verses folded away.
 function advice(ctx, xs, first) {
   const d = ctx.d, s = xs[0].from, name = s.d || s.l;
-  const sources = xs.map((x, i) => source(ctx, x, i === 0));
-  return el('article', { class: first ? 'advice' : 'advice advice-also' },
-    el('h3', { class: 'advice-about' }, first ? 'This reads as: ' : 'It may also be: ', link(d, s.u, name)),
-    el('div', { class: 'counsel' }, el('p', { class: 'counsel-lead', text: s.c[0] }),
-      el('p', { class: 'counsel-step' }, el('span', { class: 'counsel-step-label', text: 'A step to take' }), ' ', s.c[1])),
-    ...(first ? sources : [el('details', { class: 'advice-fold' }, el('summary', { text: xs.length > 1 ? 'The verses this comes from' : 'The verse this comes from' }), ...sources)]));
+  const step = (cls) => el('div', { class: cls }, el('p', { class: 'counsel-step' }, el('span', { class: 'counsel-step-label', text: 'A step to take' }), ' ', s.c[1]));
+  if (!first) {
+    const sources = xs.map((x, i) => source(ctx, x, i === 0));
+    return el('article', { class: 'advice advice-also' },
+      el('h3', { class: 'advice-about' }, 'It may also be: ', link(d, s.u, name)),
+      el('div', { class: 'counsel' }, el('p', { class: 'counsel-lead', text: s.c[0] }), step('counsel-close').firstChild),
+      el('details', { class: 'advice-fold' }, el('summary', { text: xs.length > 1 ? 'The verses this comes from' : 'The verse this comes from' }), ...sources));
+  }
+  const quotes = quotesFor(d, xs).map((v, i) => quote(ctx, v, i));
+  return el('article', { class: 'advice' }, ...[
+    el('h3', { class: 'advice-about' }, 'It sounds like: ', link(d, s.u, name)),
+    el('p', { class: 'answer-lead', text: s.c[0] }),
+    quotes[0],
+    ...(s.x || []).map((p) => el('p', { class: 'answer-explain', text: p })),
+    ...quotes.slice(1),
+    s.y === undefined ? null : saying(d, d.y[s.y]),
+    step('answer-step')].filter(Boolean));
 }
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
@@ -101,7 +154,7 @@ export function writeAnswer(ctx, body, question, result) {
   if (lead > 0) parts.unshift(...parts.splice(lead, 1));
   const list = el('ol', { class: 'answer-lines' }, ...parts.map((p, i) => el('li', {}, p.advised ? advice(ctx, p.xs, i === 0) : leaf(ctx, p.xs[0]))));
   const more = [];
-  const seen = new Set();
+  const seen = new Set(parts.filter((p) => p.advised).map((p) => p.xs[0].from.u));   // what the answer already reads the question as is not offered again
   const push = (path, text) => { if (!seen.has(path)) { seen.add(path); more.push(el('li', {}, link(ctx.d, path, text))); } };
   for (const s of result.situations) push(s.u, s.d);
   for (const t of result.themes.slice(0, 2)) push(t.u, t.l);

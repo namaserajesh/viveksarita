@@ -20,7 +20,6 @@
 .advice-about { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .advice-about a { color: var(--s-text); }
 .advice .counsel { margin-top: var(--space-3); }
-.advice .counsel p { font-size: var(--text-2xl); line-height: 1.4; }
 /* A second reading of the question: the same shape, a size down, its verses folded under one line. */
 .advice-also .counsel p { font-size: var(--text-lg); line-height: 1.55; }
 .advice-fold { max-width: 40rem; margin-top: var(--space-3); }
@@ -55,6 +54,5 @@
   .answer h2 { font-size: var(--text-2xl); }
   .answer:has(.advice) h2 { font-size: var(--text-lg); }
   .answer-in { padding-block: var(--space-7); }
-  .advice .counsel p { font-size: var(--text-xl); line-height: 1.45; }
   .advice-also .counsel p { font-size: var(--text-lg); }
 }

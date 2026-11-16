@@ -71,7 +71,7 @@ def leader_names(lib, tied):
     return ' and '.join(lib.nodes[k]['label'].lower() for k in tied)
 
 
-ORDER = [('witness-checked', 'Checked against a second source'), ('single-source', 'One source only'), ('doubtful', 'Reading in doubt')]
+ORDER = [('witness-checked', 'Text checked'), ('single-source', 'One source only'), ('doubtful', 'Reading in doubt')]
 
 
 def status_bars(site, depth, text_ids):

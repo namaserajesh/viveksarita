@@ -10,10 +10,11 @@ CC_BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
 # What each status means, in the words of scriptures/README.md, shortened.
 MEANS = [
     ('print-checked', 'Agrees with a scanned printed edition, read twice independently with matching results.'),
-    ('witness-checked', 'Compared with at least one independent witness (another edition, a critical edition’s main text, a second e-text) and agrees, '
-                        'apart from spelling conventions, sandhi, line breaks, a slip corrected and logged, or a recorded variant.'),
-    ('single-source', 'Compared with no independent witness, or only with a critical edition’s apparatus (passages a critical edition leaves out of its main text).'),
-    ('doubtful', 'An open question about the wording: a witness differs and it is not settled which side is right, or the meter flags the line and no source explains it.'),
+    ('witness-checked', 'Compared with at least one other independent copy of the text (scholars call such a copy a witness): another edition, the main text of a '
+                        'critical edition, or a second electronic text. The two agree, apart from small things: spelling habits, the way Sanskrit joins words '
+                        'together (sandhi), line breaks, a slip we corrected and logged, or a known variant reading.'),
+    ('single-source', 'Not compared with any independent copy, or compared only with the notes of a critical edition (for passages that edition leaves out of its main text).'),
+    ('doubtful', 'An open question about the wording: another copy differs and it is not settled which is right, or the rhythm of the verse (its meter) flags the line and no source explains it.'),
 ]
 
 
@@ -34,7 +35,8 @@ def about(site):
         'An answer opens with a few sentences of advice and one step to take. That advice is our own short reading of the verses shown under it, '
         'said to you in plain words. It names no one, because the verse it comes from stands right below with its reference; where the two seem to differ, trust the verse.',
         f'There are three ways in. {site.link(depth, "", "Ask")} in your own words. Browse by {site.link(depth, "life/", "area of life")}, '
-        f'by {site.link(depth, "scriptures/", "text")} or by {site.link(depth, "topics/", "topic")}. Or {site.link(depth, "search/", "search")} for a word or a verse number.'),
+        f'by {site.link(depth, "scriptures/", "text")} or by {site.link(depth, "topics/", "topic")}. Or {site.link(depth, "search/", "search")} for a word or a verse number.',
+        'It is free to read. There is no account and no sign-up, and nothing to install.'),
         ident='what')
     limits = C.band('What it is not', prose(
         'It is not a religious authority and it does not tell you what to believe. The texts are old and speak in the voice of their age; '
@@ -48,6 +50,8 @@ def about(site):
         f'The Sanskrit texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource '
         f'under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.',
+        'This site names no author. Like the Vedas, which tradition holds to have none, it is the work of thousands of years: of Krishna, Chanakya, '
+        'Vidura and the other voices in these texts, and of the many people who remembered the lines, copied them and kept the record. We have only arranged it.',
         f'Version {E(lib.meta["library_version"])}.'), ident='made')
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means, with the counts'),
@@ -66,7 +70,7 @@ def checked(site):
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'How lines are checked')], 'How lines are checked',
                     'Every verse carries one status that says how far its Sanskrit was checked. It is shown wherever the verse appears.')
     what = C.band('What each status means', f'<dl class="marks">{items}</dl>' + prose(
-        'Where two statuses could apply, a verse takes the lower one. A line marked good to share must be checked against a second source.'), ident='means')
+        'Where two statuses could apply, a verse takes the lower one. A line marked fine to forward must be checked against a second source.'), ident='means')
     bars = C.band('The count, text by text', charts.status_bars(site, depth, [t['id'] for t in texts.TEXTS]), ident='count', cls='band-raised')
     # How each connection on the site is known, with the count of each kind: the graph labels every edge with its basis.
     basis = collections.Counter(e['basis'] for e in lib.edges)
@@ -103,7 +107,7 @@ def sources(site):
         first = chapters.files(lib, t['id'])[0]
         notes = [p for p in chapters.data(lib)[first]['intro'] if not p.startswith('**Context.**')]
         name = lib.nodes['t:' + t['id']]['label']
-        body = prose(E(t['numbering']), *[C.inline(p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
+        body = prose(E(t['numbering']), *[C.source_note(site, depth, p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
         bands.append(C.band(E(name), body, ident=f'src-{t["pig"]}', cls='band-raised' if i % 2 else ''))
     licence = C.band('License', prose(
         f'The Sanskrit texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s editions are listed above. Most Sanskrit base texts '
@@ -128,7 +132,7 @@ def privacy(site):
         'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
         '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, and whether it shows Sanskrit, English or both, are remembered on this device only.</dd></div>'
-        '<div><dt>Kept lines</dt><dd>When you press Keep under a verse, its address is stored in this browser so the Kept lines page can list it. '
+        '<div><dt>Saved lines</dt><dd>When you press Save under a verse, its address is stored in this browser so the Saved lines page can list it. '
         'It stays on this device; remove one line or all of them on that page.</dd></div>'
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
         '“Continue reading”. Only the last place is kept.</dd></div>'

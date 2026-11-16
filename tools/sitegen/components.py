@@ -4,8 +4,8 @@ import re
 from html import escape as E
 
 STATUS = {
-    'print-checked': 'Checked against a printed edition',
-    'witness-checked': 'Checked against a second source',
+    'print-checked': 'Text checked in print',
+    'witness-checked': 'Text checked',
     'single-source': 'One source only',
     'doubtful': 'Reading in doubt',
 }
@@ -72,12 +72,13 @@ def crumbs(site, depth, trail):
     return f'<nav class="crumbs" aria-label="You are here"><ol>{"".join(items)}</ol></nav>{data}'
 
 
-def cover(site, depth, trail, title, lede='', *, display='', extra='', pig=''):
+def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig=''):
     """The band a hub opens on: where you are, the title in very large type, one or two lines of what
-    is here. `display` is Sanskrit set as the cover's image; `extra` is anything else the cover holds."""
+    is here. `display` is Sanskrit set as the cover's image (a text's own name); `term` is a Sanskrit word set
+    under an English title as its second line (a topic); `extra` is anything else the cover holds."""
     wear = f' data-pig="{pig}"' if pig else ''
     return (f'<section class="cover surface-cover" id="top"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
-            f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1></div>'
+            f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1>{term}</div>'
             + (f'<p class="cover-lede">{lede}</p>' if lede else '') + f'{extra}</div></section>')
 
 
@@ -101,16 +102,25 @@ def record(site, depth, v):
     """How the line was checked, in words, linked to the page that explains each status."""
     out = site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]))
     if v.get('group_ok'):
-        out += ' <span class="sep" aria-hidden="true">·</span> ' + site.link(depth, 'life/quoting-a-line/', 'Good to share')
+        out += ' <span class="sep" aria-hidden="true">·</span> ' + site.link(depth, 'life/quoting-a-line/', 'Fine to forward')
     return out
 
 
 def copy_button(lib, v, cls='btn btn-quiet'):
     from . import urls
-    # "Keep" lists the line on the reader's own device (the Kept lines page); the site script fills in its state.
+    # "Save" lists the line on the reader's own device (the Saved lines page); the site script fills in its state.
     return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}">Copy as a quote</button>'
-            f'<button class="{cls} keep-line" type="button" data-u="{E(urls.verse(v))}" aria-pressed="false">Keep</button>'
+            f'<button class="{cls} keep-line" type="button" data-u="{E(urls.verse(v))}" aria-pressed="false">Save</button>'
             '<span class="copy-status"></span>')
+
+
+def gloss(lib, v, limit=3):
+    """A quiet line under a meaning for the names and Sanskrit words it keeps: a reader new to the texts
+    cannot know that Partha is Arjuna. A card shows a few; the reader lists a chapter's in one place."""
+    items = [lib.glossary[i] for i in v['gloss'][:limit]]
+    if not items:
+        return ''
+    return '<p class="gloss">' + '; '.join(f'<b>{E(g["word"])}</b>: {E(g["gloss"])}' for g in items) + '</p>'
 
 
 STEP = 'A step to take'
@@ -124,6 +134,33 @@ def counsel(node, cls=''):
             f'<p class="counsel-step"><span class="counsel-step-label">{STEP}</span> {E(step)}</p></div>')
 
 
+SAYS = (' puts it this way:', ' adds:', ':')
+
+
+def quote(site, depth, v, i=0):
+    """A line quoted inside an answer, the same shape the Ask answer builds in the browser: who says it,
+    its meaning in plain words, the Sanskrit beside it, and what can be done with it. `i` is its place
+    among the quotes, which sets the words that lead it in. Never called for a line unfit for guidance."""
+    from . import texts, urls
+    lib = site.lib
+    if not v.get('guide_ok'):
+        raise ValueError(f'{v["id"]} is not fit for guidance and cannot be quoted in an answer')
+    t = texts.BY_ID[v['text']]
+    return (f'<figure class="quote"><figcaption class="quote-by">{"And " if i > 1 else ""}<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
+            f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}</figcaption>'
+            f'<blockquote class="quote-en">“{E(v["en"])}”</blockquote>{gloss(lib, v)}{sanskrit(v["sa"])}'
+            # the record sits in the row of actions, ahead of the place where "Copied" is announced
+            + '<div class="leaf-actions">' + copy_button(lib, v, 'btn btn-text').replace(
+                '<span class="copy-status">', site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record') + '<span class="copy-status">')
+            + '</div></figure>')
+
+
+def step(node):
+    """The one thing to do, set apart as the close of an answer."""
+    return (f'<div class="answer-step"><p class="counsel-step"><span class="counsel-step-label">{STEP}</span> '
+            f'{E(node["counsel_parts"][1])}</p></div>')
+
+
 def source(site, depth, v, first=True):
     """A verse as the source of the advice above it: where it is from, our meaning, then the Sanskrit in a
     quieter size, the record, and what can be done with it. Never called for a line unfit for guidance."""
@@ -134,7 +171,7 @@ def source(site, depth, v, first=True):
     t = texts.BY_ID[v['text']]
     return (f'<div class="advice-source"><p class="advice-from">{"This comes from" if first else "And from"} '
             f'<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>{site.link(depth, urls.verse(v), E(reference(lib, v)))}:</p>'
-            f'<p class="advice-en">“{E(v["en"])}”</p>{sanskrit(v["sa"])}'
+            f'<p class="advice-en">“{E(v["en"])}”</p>{gloss(lib, v)}{sanskrit(v["sa"])}'
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">{copy_button(lib, v, "btn btn-text")}</div></div>')
 
@@ -150,12 +187,25 @@ def leaf(site, depth, v, *, why='', small=False):
     return (f'<article class="leaf{" leaf-small" if small else ""}">'
             f'<p class="leaf-ref"><span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
-            f'{sanskrit(v["sa"])}<p class="leaf-en">{E(v["en"])}</p>'
+            f'{sanskrit(v["sa"])}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}'
             + (f'<p class="leaf-why">{why}</p>' if why else '') +
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">'
             + ('' if small else site.link(depth, urls.verse(v), 'Read it in its chapter', cls='btn btn-quiet'))   # the reference is already that link
             + f'{copy_button(lib, v, "btn btn-text" if small else "btn btn-quiet")}</div></article>')
+
+
+def source_note(site, depth, text):
+    """A source paragraph from a text's own file, for a reader who has never seen the repository: its
+    pointers to README.md become a link to the page that explains the checking, and the archive known
+    only by its initials is named once."""
+    how = site.link(depth, 'about/how-lines-are-checked/', 'How lines are checked')
+    s = inline(text)
+    s = re.sub(r'revisions?(?: listed)? in README\.md', 'revision numbers kept in the library’s records', s)
+    s = s.replace('as described in README.md', f'as described under {how}').replace('(see README.md)', f'(see {how})').replace(' named in README.md', '')
+    if 'README' in s:
+        raise ValueError(f'a source note points at README.md in a form the site does not know how to say: {text!r}')
+    return s.replace('GRETIL', 'GRETIL (the Göttingen archive of Sanskrit e-texts)', 1)
 
 
 def inline(text):

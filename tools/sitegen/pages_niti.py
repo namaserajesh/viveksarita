@@ -118,7 +118,7 @@ def shared(site):
     within = C.band('Inside one text', charts.pair_list(site, depth, inside), ident='within', cls='band-raised') if inside else ''
     nxt = C.where_next(site, depth, [
         ('niti/topics/', 'Niti topics', 'What each teacher says on the same subject'),
-        ('wisdom-map/', 'Wisdom Map', f'Shared lines across all {texts.count_word()} texts'),
+        ('wisdom-map/', 'How ideas connect', f'Shared lines across all {texts.count_word()} texts'),
         ('niti/', 'Niti', 'Back to the three teachers')])
     return page(site, path=path, title='Shared lines in the Niti texts | Wisdom Library',
                 description=f'{len(pairs)} pairs of Niti verses that give the same line, side by side in Sanskrit and plain English: {len(cross)} between two teachers, the rest inside one text.',

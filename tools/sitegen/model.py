@@ -44,6 +44,8 @@ class Library:
         self._load_areas()
         self._name_situations()
         self._load_counsel()
+        self._load_explain()
+        self._load_glossary()
         self._count_topics()
         self._curate()
 
@@ -133,6 +135,41 @@ class Library:
             seen.add(sid)
             node['label'], node['note'] = name, note
 
+    def _load_glossary(self):
+        """docs/glossary.tsv: the names and Sanskrit words the English meanings keep (Partha, dharma), each
+        with a few plain words. `gloss(v)` gives the ones a verse's meaning uses, names first, in file order."""
+        path = os.path.join(self.root, 'docs', 'glossary.tsv')
+        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+        if rows[0] != ['kind', 'words', 'texts', 'gloss']:
+            raise BuildError(f'glossary.tsv: unexpected header {rows[0]}')
+        text_ids = {v['text'] for v in self.verses}
+        self.glossary, seen = [], set()
+        for n, cells in enumerate(rows[1:], 2):
+            kind, words, scope, gloss = (c.strip() for c in (cells + [''] * 4)[:4])
+            words = [w for w in words.split('|') if w]
+            scope = frozenset(t for t in scope.split('|') if t)
+            if kind not in ('name', 'word') or not words or not gloss:
+                raise BuildError(f'glossary.tsv row {n}: needs a kind (name or word), a word and a gloss')
+            if scope - text_ids:
+                raise BuildError(f'glossary.tsv row {n}: unknown text {sorted(scope - text_ids)}')
+            if len(gloss) > 90 or gloss.endswith('.'):
+                raise BuildError(f'glossary.tsv row {n}: a gloss is a few words (90 characters at most) with no full stop')
+            if (words[0], scope) in seen:
+                raise BuildError(f'glossary.tsv row {n}: {words[0]} listed twice for the same texts')
+            seen.add((words[0], scope))
+            self.glossary.append({'kind': kind, 'word': words[0], 'texts': scope, 'gloss': gloss,
+                                  're': re.compile(r'\b(?:' + '|'.join(re.escape(w) for w in words) + r')s?\b')})
+        used = set()
+        for v in self.verses:
+            hits = [i for i, g in enumerate(self.glossary)
+                    if (not g['texts'] or v['text'] in g['texts']) and g['re'].search(v['en'])]
+            scoped = {self.glossary[i]['word'] for i in hits if self.glossary[i]['texts']}   # a scoped row beats the general one
+            v['gloss'] = [i for i in hits if self.glossary[i]['texts'] or self.glossary[i]['word'] not in scoped]
+            used.update(v['gloss'])
+        idle = [g['word'] for i, g in enumerate(self.glossary) if i not in used]
+        if idle:
+            raise BuildError(f'glossary.tsv: no meaning uses {idle}; remove the row or fix its spelling')
+
     def _load_counsel(self):
         """docs/counsel.tsv: what the lines of a situation or a topic advise, in plain words. One that has
         a row opens with it wherever it answers someone; one without a row shows its lines as before."""
@@ -170,6 +207,36 @@ class Library:
                 raise BuildError(f'counsel.tsv: {sid}: counsel needs the situation, a way to see it, and a last sentence that is the step to take')
             node['counsel'] = text
             node['counsel_parts'] = (' '.join(sentences[:-1]), sentences[-1])
+
+    def _load_explain(self):
+        """docs/explain.tsv: the longer answer to what a person in this situation is asking (how does this
+        work, why is it so), in a paragraph or two. An answer sets it between the first line quoted and the
+        rest. It keeps the advice's rules: it speaks to the reader and names no text and no speaker."""
+        path = os.path.join(self.root, 'docs', 'explain.tsv')
+        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+        if rows[0] != ['id', 'explain']:
+            raise BuildError(f'explain.tsv: unexpected header {rows[0]}')
+        for n in self.nodes.values():
+            if n['type'] in ('situation', 'concept'):
+                n['explain'] = []
+        for cells in rows[1:]:
+            sid, text = (c.strip() for c in (cells + [''] * 2)[:2])
+            node = self.nodes.get(sid)
+            if node is None or node['type'] not in ('situation', 'concept'):
+                raise BuildError(f'explain.tsv: unknown situation or topic {sid}')
+            if node['explain']:
+                raise BuildError(f'explain.tsv: {sid} listed twice')
+            if not node['counsel']:
+                raise BuildError(f'explain.tsv: {sid} has an explanation and no advice in counsel.tsv to open the answer')
+            paras = [p.strip() for p in text.split(' ¶ ')]
+            if not 300 <= len(text) <= 1100 or len(paras) > 3 or not all(p.endswith(('.', '?')) for p in paras):
+                raise BuildError(f'explain.tsv: {sid}: an explanation is one to three paragraphs of full sentences (300 to 1,100 characters)')
+            if any(mark in text for mark in ('—', '–', '―', '--', '!')):
+                raise BuildError(f'explain.tsv: {sid}: an explanation is plain speech, with no dash and no exclamation mark')
+            named = re.search(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)', text)
+            if named:
+                raise BuildError(f'explain.tsv: {sid}: names {named.group(0)}; the lines quoted beside it carry the names')
+            node['explain'] = paras
 
     # ------------------------------------------------------------ topics
 

@@ -11,17 +11,29 @@ def shelf(site, depth, text_ids):
     the site script fills with the chapter and verse this reader last read, if there is one."""
     lib = site.lib
     stats = texts.stats(lib)
-    books = []
+    books, slim = [], []
+    # Two or more short selections stand together in one place, each a slim cover half as tall: nine texts
+    # then fill two rows of four, and a selection of a few verses does not claim the room of the Gita.
+    short = [tid for tid in text_ids if tid in texts.SHORT]
+    stack = short if len(short) > 1 else []
     for tid in text_ids:
         t, s = texts.BY_ID[tid], stats[tid]
         name = lib.nodes['t:' + tid]['label']
+        count = f'{s["verses"]:,} verses in {texts.parts(tid, len(s["files"]))}'
+        if tid in stack:
+            slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">{icons.text(tid)}'
+                        f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
+                        f'<p class="book-count">{count}</p></div>')
+            continue
         long = ' book-sa-long' if len(t['sa'] or '') > 12 else ''   # a long name is set smaller, never broken inside a word
         title = (f'<span class="book-sa{long}" lang="sa">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
         first = chapters.files(lib, tid)[0]
         books.append(
             f'<li class="book" data-pig="{t["pig"]}">{icons.text(tid)}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
-            f'<p class="book-count">{s["verses"]:,} verses in {texts.parts(tid, len(s["files"]))}</p>'
+            f'<p class="book-count">{count}</p>'
             f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></li>')
+    if slim:
+        books.append(f'<li class="book-stack">{"".join(slim)}</li>')
     return f'<p class="continue" data-continue hidden></p><ul class="shelf">{"".join(books)}</ul>'
 
 
@@ -84,7 +96,7 @@ def scriptures(site):
     cover = C.cover(site, depth, [(path, 'Scriptures')], 'Scriptures',
                     f'{texts.count_word().capitalize()} texts, {total:,} verses. Every verse is given in Sanskrit with our own plain English meaning, '
                     'and says how it was checked.')
-    books = C.band('The shelf', shelf(site, depth, order), ident='shelf',
+    books = C.band('All books', shelf(site, depth, order), ident='shelf',
                    note=f'The {texts.word(len(texts.SCRIPTURES))} here, the {texts.word(len(texts.NITI))} Niti texts, which also have a section of their own, '
                         f'and {texts.word(len(texts.SHORT))} short selections.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
@@ -100,7 +112,7 @@ def scriptures(site):
     nxt = C.where_next(site, depth, [
         (urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here'),
         ('niti/', 'Niti', 'Chanakya, Vidura and Krishna on living among people'),
-        ('wisdom-map/', 'Wisdom Map', 'How the texts and topics connect')])
+        ('wisdom-map/', 'How ideas connect', 'How the texts and topics connect')])
     return page(site, path=path, title=f'Scriptures: {texts.count_word()} texts in Sanskrit and plain English | Wisdom Library',
                 description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas, three Niti texts and more: {total:,} verses, '
                             'each in Sanskrit with a plain English meaning.',

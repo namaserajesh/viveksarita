@@ -68,9 +68,20 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 **One grid.** Content sits on twelve columns with one gutter, `--grid-gap` (2rem), measured from the text's left
 edge (after the room the thread takes) to the page's right edge. Every row of columns starts on those lines:
 two columns are six and six, three are four each, four are three each; the reader is one, five and six;
-today's verse is seven, one empty, four; the home cover is five and seven. A new layout takes its column gap
+today's verse is seven and five (the verse, then the advice card); the home cover is five and seven, and the
+wheel ends on the page's right edge. A new layout takes its column gap
 from `--grid-gap` and its widths from spans of the twelve, never from a width of its own. The header and the
 footer sit on the page's outer edge.
+
+**An answer is one piece** (Rajesh Namase, 2026-11-17): the advice, the first line quoted by name, the longer
+explanation where one is written (`docs/explain.tsv`), the other lines, one saying from another tradition, and the
+step to take as the close. The Ask answer and a situation's section on a theme page share the shape and its
+styles. Running text keeps a reading measure; on a wide screen a quote sets its Sanskrit beside its meaning.
+
+**The everyday word leads.** A topic is titled in English with its Sanskrit term as the second line. Only a text
+or a chapter, whose own name is Sanskrit, opens on Sanskrit set large.
+
+**A shelf fills its rows.** Short selections (a few verses each) stand together as slim covers in one place.
 
 **The question box** has its own border on all four sides. The thread does not touch it: a knot stands beside
 it, as beside every heading (Rajesh Namase, 2026-11-17: the line was mixing with the box).
@@ -125,7 +136,7 @@ it, as beside every heading (Rajesh Namase, 2026-11-17: the line was mixing with
 |---|---|
 | Off-white paper background | From the manuscript-paper system, with ink and red rubrics; chosen for that, and never pure white |
 | A red line down the left of the page | It is the thread tying the question to the verse below, present at every width; it is on no card |
-| Reader tools scroll away on a phone | Sticky tools would take a fifth of a phone's screen from the verse. The chapter thread, the header search ("Gita 2.47") and the next-chapter link at the end stay in reach. My choice (2026-11-16), for Rajesh to confirm |
+| Reader tools scroll away on a phone | Sticky tools would take a fifth of a phone's screen from the verse. Once they have scrolled away, a small link at the foot of the screen ("Verse list and text size") brings them back in one tap (Rajesh Namase, 2026-11-17: fix it) |
 | A check line is plain on one verse and opens on another | A line opens only where there is a note to read; the triangle says which. A plain line with a triangle would promise a note that is not there |
 | A drawn mark on each box (17 in all) | Rajesh Namase, 2026-11-17: the boxes needed icons. The rule against drawn ornament stays for pages; a box that opens an area of life or a text carries one mark, drawn in `tools/sitegen/icons.py` on a 48 grid in the thread's own line weight, never filled. An area's mark holds the site's sign, a ring on a thread, at the point the area is about; a text's mark is one object from its own story (the chariot wheel, the bow, the lamp). A mark sits beside the written name, is hidden from a screen reader, and is used only on the shelf covers, the Life menu, the home doors and an area's cover. No icon library and no emoji |
 | Seven text colors, and one slate for short selections | Wayfinding, like line colors on a transit map: covers, small tags and charts only, and always beside the text's written name. Pages stay ink and red |

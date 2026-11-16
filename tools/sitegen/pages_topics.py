@@ -54,7 +54,7 @@ def index(site):
                    for L, items in sorted(groups.items()))
     az = C.band('A to Z', f'<div class="az">{body}</div>', ident='az')
     nxt = C.where_next(site, depth, [
-        ('wisdom-map/', 'Wisdom Map', 'The same topics on one wheel, with the threads between them'),
+        ('wisdom-map/', 'How ideas connect', 'The same topics on one wheel, with the threads between them'),
         ('niti/topics/', 'Niti topics', 'What Chanakya, Vidura and Krishna each say'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title='Topics A to Z: find a verse by what it is about | Wisdom Library',
@@ -72,7 +72,7 @@ def topic(site, k):
     total = len(lines)
     cover = C.cover(site, depth, [('topics/', 'Topics A to Z'), (path, node['label'])], E(node['label']),
                     f'{E(node["gloss"])}. {C.count(total, "line")} {"teaches" if total == 1 else "teach"} it. It belongs to {site.link(depth, urls.area(area), E(area["name"]))}.',
-                    display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
+                    term=f'<p class="cover-term" lang="sa">{E(node["sa"])}</p>')
     plain = C.band('In plain words', C.counsel(node, 'topic-counsel'), ident='plain') if node['counsel'] else ''
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
@@ -95,7 +95,7 @@ def topic(site, k):
         links.append((pages_niti.topic_path(lib, k), f'{node["label"]} in the Niti texts', 'Chanakya, Vidura and Krishna side by side'))
     else:
         links.append((urls.area(area), area['name'], 'The area of life this topic belongs to'))
-    links.append(('wisdom-map/', 'Wisdom Map', 'See what this topic is tied to'))
+    links.append(('wisdom-map/', 'How ideas connect', 'See what this topic is tied to'))
     gloss = node['gloss'][0].lower() + node['gloss'][1:]
     titles = [f'{node["label"]}: {total} verses in plain English', f'{node["label"]}: {total} verses']
     if not gloss.startswith('marks of'):   # "The fool: 28 verses on marks of the fool" says the name twice
