@@ -19,10 +19,12 @@ Check: Nirnaya Sagar print, Part I (archive.org `TheYogaVasisthaOfValmikiINirnay
 देवलोकादिहागत्य लोकद्वयहितं भवेत् ।  
 प्राक्तनं पौरुषं तद्वै दैवशब्देन कथ्यते ॥ २.६.३५ ॥  
 
-EN (ours): Coming here from the world of the gods, it brings good in both worlds. That past human effort is what the word "destiny" names.
+EN (ours): The past human effort that does good in both worlds, come back here from the world of the gods: that is what the word "destiny" names.
 
 Status: witness-checked  
-Check: Nirnaya Sagar print, Part I (scan text): agrees, same number, apart from garbled letters (तद्धे for तद्वै); its commentary on 35 explains देवलोकादिहागत्य. Recorded variant of the other recension: the Moksopaya has no line matching the first half; the second half is the first half of Moksopaya 2.6.32, worded with तच्चेत् for तद्वै, and the words लोकद्वयहितं भवेत् close Moksopaya 2.6.33, in a line the vulgate print gives as its 2.6.37. The vulgate reading is kept. The vulgate 2.6.36 (तद्युक्तमेतदेतस्मिन्नास्ति नापवदामहे ...) completes the thought; not stored. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 6, verse 35, who takes the first half as past deeds returning from the world of the gods; the Sanskrit does not name the subject of that half.
+Check: Nirnaya Sagar print, Part I (scan text): agrees, same number, apart from garbled letters (तद्धे for तद्वै); the page image (printed p. 86, archive.org leaf n105, read once on 2026-11-16) agrees letter for letter, with तद्वै. Its commentary on 35, on the same page, names the subject of the first half: यल्लोकद्वयहितं पौरुषं भवेत्तदेव देवलोकभुक्तशिष्टं देवलोकादिहागत्य स्थितस्य दैवशब्देन कथ्यत इत्यर्थः (the effort that does good in both worlds, what is left of it after it is enjoyed in the world of the gods, come here: that is called destiny); our meaning follows it. Recorded variant of the other recension: the Moksopaya has no line matching the first half; the second half is the first half of Moksopaya 2.6.32, worded with तच्चेत् for तद्वै, and the words लोकद्वयहितं भवेत् close Moksopaya 2.6.33, in a line the vulgate print gives as its 2.6.37. The vulgate reading is kept. The vulgate 2.6.36 (तद्युक्तमेतदेतस्मिन्नास्ति नापवदामहे ...) completes the thought; not stored. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 6, verse 35, who also takes the first half as past deeds returning from the world of the gods.
+
+**Do not use in groups:** the first line only (देवलोकादिहागत्य लोकद्वयहितं भवेत्): its subject, past human effort, is in the second line, and quoted alone it sounds like fortune sent down from the world of the gods, the reverse of the passage's point. The second line, from प्राक्तनं पौरुषं, is private counsel (Index B).
 
 ### Sarga 2.8
 
@@ -34,6 +36,8 @@ EN (ours): If a man whom the astrologers have pronounced very long-lived goes on
 
 Status: witness-checked  
 Check: Nirnaya Sagar print, Part I (scan text): agrees, same number, apart from garbled letters. Recorded variant of the other recension: Moksopaya 2.8.17 reads यस्यास्ति चिरजीविता for यस्यातिचिरजीविता; the vulgate reading is kept. Numbering: the base page numbers two verses ५ (verses 5 and 6); from verse 7 on its numbers match the print. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 8, verse 18.
+
+**Do not use in groups:** a beheading as the test of a prediction; out of context Vasistha's sarcasm reads as a violent image, and it is no ruling on astrology: turned on someone's horoscope or astrologer, it attacks that person's faith.
 
 ## 2.8.19
 कालविद्भिर्विनिर्णीतं पाण्डित्यं यस्य राघव ।  

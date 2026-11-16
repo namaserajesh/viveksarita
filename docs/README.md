@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 3,587 |
 | `derived` | a fixed rule anyone can rerun | 95 |
 | `editorial` | our curated choices in MAP.md and the indexes | 900 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,186 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,181 |
 
 | Node type | Count |
 |---|---|
@@ -64,7 +64,7 @@ flowchart LR
   F["Leaving a decision to the stars"]
   F --> S0["Tempted to decide by horoscope or auspicious times"]
   S0 --> V0["Arthashastra 9.4.26: Wealth slips past the childish man who keeps…"]
-  class V0 safe
+  class V0 private
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
 ```
@@ -748,13 +748,13 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Adversity | आपद् | 14 |
 | Anger | क्रोध | 52 |
 | Assemblies | सभा | 4 |
-| Astrology and prediction | ज्योतिष | 5 |
+| Astrology and prediction | ज्योतिष | 4 |
 | Calm | शान्ति | 37 |
 | Compassion | दया | 24 |
 | Contentment | सन्तोष | 34 |
 | Counsel and secrecy | मन्त्र | 42 |
 | Delusion | मोह | 55 |
-| Desire and craving | काम | 55 |
+| Desire and craving | काम | 54 |
 | Detachment | वैराग्य | 105 |
 | Devotion | भक्ति | 125 |
 | Discernment | विवेक | 66 |
@@ -765,7 +765,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Envy | मत्सर | 20 |
 | Equanimity | समत्व | 61 |
 | Faith | श्रद्धा | 33 |
-| Fate and effort | दैव | 23 |
+| Fate and effort | दैव | 21 |
 | Fear | भय | 7 |
 | Forgiveness and forbearance | क्षमा | 42 |
 | Friendship | मित्र | 35 |
@@ -798,4 +798,4 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Trust | विश्वास | 14 |
 | Truth | सत्य | 53 |
 | Unity | ऐक्य | 33 |
-| Wealth | अर्थ | 39 |
+| Wealth | अर्थ | 38 |

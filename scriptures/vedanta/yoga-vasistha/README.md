@@ -13,7 +13,7 @@ sets of keys would collide. `vedanta/` is a new group.
 **Build status.** Stages 1 to 3 are done: the Sanskrit, its status words and our meanings (checked against Vihari Lala
 Mitra's English of 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`). Stage 4 is done (2026-11-16): Index A
 and B, the do-not-use list and a MAP row ("Tempted to decide by horoscope or auspicious times", under Decisions and
-doubt). The fresh-context review (stage 5) is not done yet.
+doubt). The fresh-context review (stage 5) was done on 2026-11-16 and its fixes applied.
 
 ## Numbering: the vulgate, with Moksopaya cross-references
 
@@ -61,7 +61,7 @@ The *Moksopaya* is the older Kashmiri recension of the same work, edited critica
 | Verses | Why |
 |---|---|
 | 2.8.18 | A beheading as the test of a prediction: Vasistha's sarcasm reads as a violent image out of context. For the same point, use 2.8.19 (privately) |
-| 2.6.35, first line | The Sanskrit does not name its subject; quoted alone it sounds like fortune sent down from the world of the gods, the reverse of the passage's point |
+| 2.6.35, first line | Its subject, past human effort (पौरुषं), is in the second line, as the Nirnaya Sagar commentary explains (printed p. 86); quoted alone, the first line sounds like fortune sent down from the world of the gods, the reverse of the passage's point |
 | 2.8.18, 2.8.19 as a ruling on astrology | Vasistha argues that effort outweighs destiny; turned on someone's horoscope or astrologer, the lines become an attack on that person's faith |
 | Any of the five said to someone grieving, ill or ruined | "Destiny is one's own past deeds" read at a person in trouble blames them for it |
 
@@ -70,8 +70,9 @@ The *Moksopaya* is the older Kashmiri recension of the same work, edited critica
 | Part | Source | Rights and use |
 |---|---|---|
 | Base text | Sanskrit Wikisource, fetched 2026-11-16: योगवासिष्ठः/प्रकरणम् २ (मुमुक्षुव्यवहारप्रकरणम्)/सर्गः ०६ (rev. 108349), सर्गः ०८ (rev. 108351), सर्गः ०९ (rev. 114402) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution. The Wikisource index page says books 1 to 5 came from unproofread scan text, so every stored word was compared with the print |
-| Vulgate print | *The Yoga-Vasistha of Valmiki*, Part I, Nirnaya Sagar Press, Bombay, ed. W. L. S. Pansikar, archive.org `TheYogaVasisthaOfValmikiINirnayaSagarPress`, scan text | Read once to compare; nothing copied beyond what the base already holds |
+| Vulgate print | *The Yoga-Vasistha of Valmiki*, Part I, Nirnaya Sagar Press, Bombay, ed. W. L. S. Pansikar, archive.org `TheYogaVasisthaOfValmikiINirnayaSagarPress`, scan text; page image of printed p. 86 (leaf n105) read for 2.6.35 and its commentary | Read once to compare; nothing copied beyond what the base already holds |
 | Moksopaya critical edition | GRETIL `sa_mokSopAya` (Slaje, Krause-Stinner and others, *Anonymus Casmiriensis: Mokṣopāya*, Historisch-kritische Gesamtausgabe 1, Wiesbaden 2011, for book 2) | CC BY-NC-SA 4.0; read to compare and for its numbers, never stored |
+| Meaning witnesses (public domain) | Vihari Lala Mitra, *The Yoga-Vasishtha Maharamayana of Valmiki*, vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha` (chapters and verses follow the vulgate numbers) | Used to check that our meanings match; none of its wording copied |
 
 ## Verification
 
@@ -96,4 +97,4 @@ None: every stored word is as on the base pages.
 
 ## Not yet done
 
-- A fresh-context review (stage 5).
+Nothing for these five passages.

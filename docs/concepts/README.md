@@ -59,6 +59,13 @@ confirms by SHA-256 against the file the 2026-11-15 audits passed.
 | Hard decoys planted / accepted by the attacker | 5 / 0 |
 | Tags accepted | 17 (1 refused: jyotisha on Mundaka 1.1.5, one item in a list of sciences) |
 | Audit | every accepted tag judged, 17 of 17 correct; hard decoys caught 6 of 6 |
+| Tags in the graph | 12 (5 sit on verses flagged for what they say after the review: Arthashastra 9.4.25, Yoga Vasistha 2.6.35 and 2.8.18, Brihadaranyaka 4.4.5) |
+
+`review.json` gives this audit a 95% interval of [1.0, 1.0] because every accepted tag was judged and none was
+sampled, so the interval formula collapses to a point. The figure is a full count of one auditor's judgments; it
+claims no certainty. The attacker's recorded reason on Vedanga Jyotisha 36 calls the verse's sense of the idea
+"auspicious-time"; "ritual calendar" is more exact, since the verse is about fixing the times of rites. The reason
+is left as recorded because `tags.tsv` is locked by the audit's SHA-256.
 
 Every row of `tags.tsv` keeps its verdict and the reason given, refused ones included. To challenge a tag,
 open a "Report a reading" issue with the verse and the reason.

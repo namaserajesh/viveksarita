@@ -12,6 +12,8 @@ INDEX = {
                             'वह्निर्नास्ति (sandhi). Kept so the line reads as people know it.',
     'Vidura 5.33.17 ambiguous': 'Its second line recurs in 5.33.15+6, a passage outside the critical '
                                 'text (single-source); cite 5.33.17.',
+    'Brihadaranyaka Upanishad 4.4.5 flagged': 'its flag covers the part from पापकारी पापो भवति on; Index A quotes '
+                                              'only the first two sentences, to साधुर्भवति.',
     'Katha Upanishad 1.2.2 flagged': 'its flag covers only the last quarter (मन्दः, "the fool"); Index A quotes '
                                      'only the first half, श्रेयो हि धीरोऽभि प्रेयसो वृणीते.',
     'Krishna Niti 5.29.25 flagged': 'its flag covers only the first half (नियोजयन्सर्ववर्णान्स्वधर्मे, class duties); '
