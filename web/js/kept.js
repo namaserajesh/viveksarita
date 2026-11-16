@@ -10,27 +10,43 @@ const clear = document.getElementById('kept-clear');
 const ask = document.getElementById('kept-clear-ask');
 const sure = document.getElementById('kept-clear-sure');
 
-function empty() {
+function empty(text) {
   list.replaceChildren();
   clear.hidden = true;
-  status.textContent = 'Nothing kept yet. Press Keep under any verse and it is listed here, on this device only.';
+  status.textContent = text || 'Nothing kept yet. Press Keep under any verse and it is listed here, on this device only.';
 }
 
+// Kept lines need the browser's own storage. Where it is switched off, the page says so instead of promising a list.
+let storage = true;
+try { localStorage.setItem('kept-probe', '1'); localStorage.removeItem('kept-probe'); } catch (err) { storage = false; }
+
+// The library is fetched once. Each drawing takes a number, so an older one can never land on top of a newer one.
+let library = null, drawn = 0;
+const load = () => {
+  if (!library) {
+    library = fetch(root + 'assets/data/search.json')
+      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .catch((err) => { library = null; throw err; });
+  }
+  return library;
+};
+
 async function show() {
-  const mine = kept();
-  if (!mine.length) { empty(); return; }
+  const mine = ++drawn;
+  if (!storage) { empty('Kept lines need this browser’s storage, which is switched off here. Copy a line as a quote instead.'); return; }
+  if (!kept().length) { empty(); return; }
   let d;
-  try {
-    const r = await fetch(root + 'assets/data/search.json');
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    d = await r.json();
-  } catch (err) {
+  try { d = await load(); } catch (err) {
     console.error('Wisdom Library: the library did not load', err);
-    status.textContent = 'The library did not load, so your kept lines cannot be shown. They are still kept. Check your connection, then reload.';
+    if (mine === drawn) status.textContent = 'The library did not load, so your kept lines cannot be shown. They are still kept. Check your connection, then reload.';
     return;
   }
+  if (mine !== drawn) return;
   const by = new Map(d.v.map((v) => [v.u, v]));
-  const found = mine.map((u) => by.get(u)).filter(Boolean).reverse();
+  // An address the library no longer has (a verse renumbered since it was kept) is dropped from the list for good.
+  const all = kept(), live = all.filter((u) => by.has(u));
+  if (live.length !== all.length) setKept(live);
+  const found = live.map((u) => by.get(u)).reverse();
   if (!found.length) { empty(); return; }
   list.replaceChildren(...found.map((v) => el('li', {}, el('article', { class: 'leaf leaf-small' },
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.x], 'aria-hidden': 'true' }), link(d, v.u, v.r)),
@@ -44,36 +60,40 @@ async function show() {
   clear.hidden = false;
 }
 
-// Removing one line: it goes at once and can be put back with Undo, so nothing is lost to a slip.
+// Removing one line: it goes at once and can be put back with Undo, so nothing is lost to a slip. Undo
+// is offered for the last removal only, and puts back exactly what that removal took.
 let undo = null;
+const offerUndo = (text) => {
+  status.textContent = text + ' ';
+  status.append(el('button', { class: 'btn btn-text', type: 'button', id: 'kept-undo', text: 'Undo' }));
+  document.getElementById('kept-undo').focus();
+};
 list.addEventListener('click', (e) => {
   const b = e.target.closest('.kept-remove');
   if (!b) return;
-  const before = kept();
+  const before = kept(), at = before.indexOf(b.dataset.u);
+  if (at < 0) return;
   setKept(before.filter((u) => u !== b.dataset.u));
-  undo = before;
-  show().then(() => {
-    status.textContent = 'Removed. ';
-    status.append(el('button', { class: 'btn btn-text', type: 'button', id: 'kept-undo', text: 'Undo' }));
-    document.getElementById('kept-undo').focus();
-  });
+  undo = [[at, b.dataset.u]];
+  show().then(() => offerUndo('Removed.'));
 });
 status.addEventListener('click', (e) => {
   if (!e.target.closest('#kept-undo') || !undo) return;
-  setKept(undo);
+  const now = kept(), back = undo;
   undo = null;
-  show().then(() => list.querySelector('a')?.focus());
+  for (const [at, u] of back) if (!now.includes(u)) now.splice(Math.min(at, now.length), 0, u);   // lines kept since, here or in another tab, stay
+  setKept(now);
+  show().then(() => (list.querySelector(`[data-u="${CSS.escape(back[0][1])}"]`)?.closest('article').querySelector('a') || list.querySelector('a'))?.focus());
 });
 // Removing everything asks once, on the page itself.
 ask.addEventListener('click', () => { sure.hidden = false; ask.hidden = true; document.getElementById('kept-clear-no').focus(); });
 document.getElementById('kept-clear-no').addEventListener('click', () => { sure.hidden = true; ask.hidden = false; ask.focus(); });
 document.getElementById('kept-clear-yes').addEventListener('click', () => {
-  undo = kept();
+  undo = kept().map((u, i) => [i, u]);
   setKept([]);
+  drawn++;   // a drawing still on its way is dropped
   sure.hidden = true; ask.hidden = false;
   empty();
-  status.textContent = 'All removed. ';
-  status.append(el('button', { class: 'btn btn-text', type: 'button', id: 'kept-undo', text: 'Undo' }));
-  document.getElementById('kept-undo').focus();
+  offerUndo('All removed.');
 });
 show();

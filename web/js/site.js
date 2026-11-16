@@ -141,7 +141,10 @@ for (const box of document.querySelectorAll('.chart-scroll')) {
 // On a phone the section bar is one sliding row: bring the current page's item into view.
 const current = document.querySelector('.section-bar [aria-current]');
 const strip = current?.closest('ul');
-if (strip && strip.scrollWidth > strip.clientWidth) strip.scrollLeft = Math.max(0, current.offsetLeft - strip.clientWidth / 2 + current.offsetWidth / 2);
+if (strip && strip.scrollWidth > strip.clientWidth) {
+  const at = current.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;   // measured from the row itself, whatever it is positioned in
+  strip.scrollLeft = Math.max(0, at - strip.clientWidth / 2 + current.offsetWidth / 2);
+}
 
 // ------------------------------------------------------------------ kept lines and the reading place
 // Both live on this device only, in the browser's own storage; nothing is sent anywhere. With storage
@@ -153,6 +156,10 @@ export function kept() {
 }
 export function setKept(list) {
   try { localStorage.setItem('kept', JSON.stringify(list.slice(-300))); return true; } catch (e) { return false; }
+}
+function announce(text) {
+  const live = document.getElementById('copy-live');
+  if (live) { live.textContent = ''; live.textContent = text; }
 }
 function markKept() {
   const mine = new Set(kept());
@@ -170,15 +177,19 @@ document.addEventListener('click', (e) => {
   const list = kept(), at = list.indexOf(b.dataset.u), adding = at < 0;
   if (adding) list.push(b.dataset.u); else list.splice(at, 1);
   const ok = setKept(list);
-  const said = !ok ? 'This browser has storage switched off, so the line cannot be kept. Copy it instead.'
-    : adding ? 'Kept on this device.' : 'No longer kept.';
+  const said = ok ? (adding ? 'Kept on this device.' : 'No longer kept.')
+    : adding ? 'This browser has storage switched off, so the line cannot be kept. Copy it instead.'
+      : 'This browser has storage switched off, so the change could not be saved.';
   for (const s of document.querySelectorAll('.copy-status')) s.textContent = '';
   const status = b.parentElement.querySelector('.copy-status');
   if (status) status.textContent = said;
-  const live = document.getElementById('copy-live');
-  if (live) { live.textContent = ''; live.textContent = said; }
-  if (ok) markKept();
-  if (ok && adding && list.length === 1) note('Your first kept line. Kept lines stay on this device and are listed on their own page.', page('life/kept/'), 'See kept lines');
+  if (!ok) { announce(said); return; }
+  markKept();
+  // The first time ever, a notice says where kept lines are listed. It is itself announced, so the short line is not said twice.
+  let told = true;
+  try { told = Boolean(localStorage.getItem('kept-told')); if (!told) localStorage.setItem('kept-told', '1'); } catch (err) { /* storage went away: say nothing more */ }
+  if (adding && !told) note('Your first kept line. Kept lines stay on this device and are listed on their own page.', page('life/kept/'), 'See kept lines');
+  else announce(said);
   document.dispatchEvent(new Event('kept'));
 });
 
@@ -186,7 +197,8 @@ document.addEventListener('click', (e) => {
 for (const slot of document.querySelectorAll('[data-continue]')) {
   let place = null;
   try { place = JSON.parse(localStorage.getItem('reader-place') || 'null'); } catch (e) { /* storage is off */ }
-  if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^[a-z0-9/-]+\/$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) continue;
+  // The stored address must be folders of this site and nothing else: no empty segment, so it can never name another host.
+  if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^(?:[a-z0-9-]+\/)+$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) continue;
   const a = document.createElement('a');
   a.href = page(place.u + (place.a ? '#' + place.a : ''));
   a.textContent = place.name + (place.ref ? ', from verse ' + place.ref : '');

@@ -77,4 +77,29 @@
 .verse-use { max-width: 40rem; margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
 .verse-use h3 { font: 500 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
 .verse-use h3 a { color: var(--s-text); }
-.verse-use p { margin-top: var(--space-2); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
+.verse-use .counsel { margin-top: var(--space-2); }
+.verse-use .counsel p { font-size: var(--text-lg); line-height: 1.55; }
+
+/* ---------------------------------------------------------------- advice, wherever it appears
+   Two parts: the reading of the situation, then the one step to take under its own label, marked with
+   the same ring that ties a verse to the thread. The verse follows as the source: where it is from, our
+   meaning, the Sanskrit in a quieter size, the record. */
+.counsel { max-width: 40rem; }
+.counsel p { font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
+.counsel-step { margin-top: var(--space-4); }
+.counsel-step-label { display: flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-1); font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.counsel-step-label::before { content: ""; flex: none; width: 10px; height: 10px; border: 2px solid var(--s-text); border-radius: 50%; }
+.advice-source { max-width: 40rem; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
+.advice-from { font-size: var(--text-sm); color: var(--s-muted); }
+.advice-from .pig { margin-right: var(--space-1); }
+.advice-en { margin-top: var(--space-2); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
+.advice-source .sa { margin-top: var(--space-3); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem); line-height: 1.6; color: var(--s-muted); }
+.advice-source .leaf-record { margin-top: var(--space-3); font-size: var(--text-sm); }
+.advice-source .leaf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-5); margin-top: var(--space-1); font-size: var(--text-sm); }
+@media (pointer: coarse) { .advice-from a { display: inline-flex; align-items: center; min-height: var(--target); } }
+
+/* A fold that opens on request shows that it does: a mark that turns when it is open. */
+.advice-fold summary::before, .map-pairs summary::before { content: "▸"; content: "▸" / ""; margin-right: var(--space-2); }
+.advice-fold[open] > summary::before, .map-pairs[open] > summary::before { content: "▾"; content: "▾" / ""; }
+.advice-fold summary, .map-pairs summary { list-style: none; }
+.advice-fold summary::-webkit-details-marker, .map-pairs summary::-webkit-details-marker { display: none; }

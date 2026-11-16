@@ -61,7 +61,7 @@ def verse_feature(site, v):
         s = lib.nodes[sid]
         if s['counsel'] and v['id'] in lib.out(sid, 'best'):
             use = (f'<div class="verse-use"><h3>A line for: {site.link(0, urls.situation(lib, s), E(s["label"]))}</h3>'
-                   f'<p>{E(s["counsel"])}</p></div>')
+                   f'{C.counsel(s)}</div>')
             break
     links = ''
     if topics:

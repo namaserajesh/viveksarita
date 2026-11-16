@@ -58,7 +58,7 @@ function draw(d, v) {
 }
 
 function show(d, id) {
-  const v = d.v[id];
+  const v = Object.hasOwn(d.v, id) ? d.v[id] : null;   // never an inherited name such as "constructor"
   note.classList.remove('is-error');
   if (!v) {
     title.textContent = 'No connections found';
@@ -103,16 +103,22 @@ document.getElementById('conn-pick').addEventListener('submit', async (e) => {
   const box = document.getElementById('conn-ref');
   const typed = box.value.toLowerCase().replace(/[^\p{L}\p{N}.:+ ]+/gu, ' ').replace(/\s+/g, ' ').trim();
   const m = /^(\D+?)\s+(\d[\d.: ]*[a-z+\d]*)$/.exec(typed);
+  const say = (text) => { note.classList.add('is-error'); note.textContent = ''; note.textContent = text; box.focus(); };   // cleared first, so the same words are announced again
   let d;
-  try { d = await load(); } catch (err) { return; }
+  try { d = await load(); } catch (err) { say('The library did not load. Check your connection, then try again.'); return; }
   let id = null;
   if (m) {
-    const n = m[2].trim().replace(/\s*[: ]\s*/g, '.');
     const words = m[1].split(' ').map((w) => SHORT[w] || w);
-    id = Object.keys(d.v).find((k) => { const r = d.v[k].r.toLowerCase(); return (r.endsWith(' ' + n) || r.startsWith(n, r.lastIndexOf(' ') + 1) && /^[a-z+]/.test(r.slice(r.lastIndexOf(' ') + 1 + n.length))) && words.every((w) => r.includes(w)); });
+    const find = (n) => Object.keys(d.v).find((k) => { const r = d.v[k].r.toLowerCase(); return (r.endsWith(' ' + n) || r.startsWith(n, r.lastIndexOf(' ') + 1) && /^[a-z+]/.test(r.slice(r.lastIndexOf(' ') + 1 + n.length))) && words.every((w) => r.includes(w)); });
+    const n = m[2].trim().replace(/\s*[: ]\s*/g, '.').replace(/\.+$/, '');
+    id = find(n);
+    // Vidura's counsel is chapters 33 to 40 of the Mahabharata's fifth book; "Vidura 1.16" means its first chapter, verse 16.
+    const own = !id && words.includes('vidura') && /^([1-8])\.(\d+)$/.exec(n);
+    if (own) id = find(`5.${32 + Number(own[1])}.${own[2]}`);
   }
   if (!id) {
     note.classList.add('is-error');
+    note.textContent = '';
     note.textContent = m ? 'No line with that reference has ties in the map. Check the number, or try Gita 2.47.' : 'Type a text and a verse number, such as Gita 2.47 or Vidura 5.33.16.';
     box.focus();
     return;

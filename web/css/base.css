@@ -124,7 +124,9 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 }
 
 /* Keep: a line the reader has kept says so, in words and with a mark, never by color alone. */
-.keep-line[aria-pressed="true"]::before { content: "✓ "; }
+.keep-line[aria-pressed="true"]::before { content: "✓ "; content: "✓ " / ""; }   /* the mark is for the eye; the pressed state is what is read out */
+/* A quiet button with a sentence on it may take two lines on a very narrow screen; it never runs off it. */
+.btn-quiet { max-width: 100%; white-space: normal; padding-block: var(--space-2); line-height: 1.3; text-align: center; }
 /* Continue reading, above a shelf of texts. */
 .continue { margin-bottom: var(--space-5); font-size: var(--text-md); }
 .continue a { font-weight: 500; }

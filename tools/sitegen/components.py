@@ -113,6 +113,32 @@ def copy_button(lib, v, cls='btn btn-quiet'):
             '<span class="copy-status"></span>')
 
 
+STEP = 'A step to take'
+
+
+def counsel(node, cls=''):
+    """Advice in its two parts, the same wherever it appears: the reading of the situation, then the one
+    step to take, set apart under its own label."""
+    lead, step = node['counsel_parts']
+    return (f'<div class="counsel{" " + cls if cls else ""}"><p class="counsel-lead">{E(lead)}</p>'
+            f'<p class="counsel-step"><span class="counsel-step-label">{STEP}</span> {E(step)}</p></div>')
+
+
+def source(site, depth, v, first=True):
+    """A verse as the source of the advice above it: where it is from, our meaning, then the Sanskrit in a
+    quieter size, the record, and what can be done with it. Never called for a line unfit for guidance."""
+    from . import texts, urls
+    lib = site.lib
+    if not v.get('guide_ok'):
+        raise ValueError(f'{v["id"]} is not fit for guidance and cannot stand behind advice')
+    t = texts.BY_ID[v['text']]
+    return (f'<div class="advice-source"><p class="advice-from">{"This comes from" if first else "And from"} '
+            f'<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>{site.link(depth, urls.verse(v), E(reference(lib, v)))}:</p>'
+            f'<p class="advice-en">“{E(v["en"])}”</p>{sanskrit(v["sa"])}'
+            f'<p class="leaf-record">{record(site, depth, v)}</p>'
+            f'<div class="leaf-actions">{copy_button(lib, v, "btn btn-text")}</div></div>')
+
+
 def leaf(site, depth, v, *, why='', small=False):
     """A verse as a guidance surface shows it: reference, Sanskrit, our meaning, why it is here, the
     record, and the two things to do with it. Never called for a line unfit for guidance."""

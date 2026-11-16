@@ -5,9 +5,9 @@
 .chart-cap { max-width: 46rem; margin-top: var(--space-5); font-size: var(--text-sm); color: var(--s-muted); }
 .chart-scroll { max-width: 100%; margin-top: var(--space-3); overflow-x: auto; }
 /* A table wider than its box: the edge it continues past fades out, and a line says so (set by the site script). */
-.chart-scroll.can-right { mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent); }
-.chart-scroll.can-left { mask-image: linear-gradient(to left, #000 calc(100% - 3rem), transparent); }
-.chart-scroll.can-left.can-right { mask-image: linear-gradient(to right, transparent, #000 3rem, #000 calc(100% - 3rem), transparent); }
+.chart-scroll.can-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent); }
+.chart-scroll.can-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 3rem), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 3rem), transparent); }
+.chart-scroll.can-left.can-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 3rem, #000 calc(100% - 3rem), transparent); mask-image: linear-gradient(to right, transparent, #000 3rem, #000 calc(100% - 3rem), transparent); }
 .chart-hint { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
 .chart-scroll table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .chart-scroll caption { caption-side: top; padding-bottom: var(--space-3); font-size: var(--text-sm); text-align: left; color: var(--s-muted); }

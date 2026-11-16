@@ -143,9 +143,10 @@ def _footer(site, depth):
 
 def _captions(body):
     """A wide table scrolls sideways inside its own box. Its caption is lifted out and shown above the box,
-    so it wraps to the screen and is never cut mid-sentence; the table keeps it, unseen, for a screen reader."""
+    so it wraps to the screen and is never cut mid-sentence; the table keeps it, unseen, for a screen reader,
+    which is why the copy above the box is hidden from one (it would hear the caption twice)."""
     return re.sub(r'(<div class="chart-scroll"[^>]*>)(<table[^>]*>)<caption>(.*?)</caption>',
-                  r'<p class="chart-cap">\3</p>\1\2<caption class="vh">\3</caption>', body, flags=re.S)
+                  r'<p class="chart-cap" aria-hidden="true">\3</p>\1\2<caption class="vh">\3</caption>', body, flags=re.S)
 
 
 SUFFIX = ' | Wisdom Library'
@@ -163,10 +164,12 @@ def _fit_title(candidates):
     """A title keeps the site's name at its end while that fits; a long one drops the name before any of its own words."""
     candidates = [candidates] if isinstance(candidates, str) else list(candidates)
     bare = [c[:-len(SUFFIX)] if c.endswith(SUFFIX) else c for c in candidates]
-    for c in bare:
+    for c in bare:   # fullest wording first: with the site's name if that fits, without it before any shorter wording is tried
         if len(c + SUFFIX) <= TITLE_MAX:
             return c + SUFFIX
-    return _fit(bare, TITLE_MAX)
+        if len(c) <= TITLE_MAX:
+            return c
+    return bare[-1]
 
 
 def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True, search=True):

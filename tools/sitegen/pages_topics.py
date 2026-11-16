@@ -67,8 +67,7 @@ def topic(site, k):
     cover = C.cover(site, depth, [('topics/', 'Topics A to Z'), (path, node['label'])], E(node['label']),
                     f'{E(node["gloss"])}. {C.count(total, "line")} {"teaches" if total == 1 else "teach"} it. It belongs to {site.link(depth, urls.area(area), E(area["name"]))}.',
                     display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
-    plain = (C.band('In plain words', f'<p class="topic-counsel">{E(node["counsel"])}</p>', ident='plain',
-                    note='What the lines on this topic advise, said to you. The lines themselves follow.') if node['counsel'] else '')
+    plain = C.band('In plain words', C.counsel(node, 'topic-counsel'), ident='plain') if node['counsel'] else ''
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
     sections = []

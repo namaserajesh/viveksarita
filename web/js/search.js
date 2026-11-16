@@ -38,7 +38,8 @@ function load() {
 // The number may be typed with dots, colons or spaces ("2.47", "2:47", "2 47"). Returns the verses to
 // offer, and `miss` when the words were a reference to a text we hold but no verse has that number.
 const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti' };
-const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.');
+const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.').replace(/\.+$/, '');
+const NUMBER = /^\d+(\.\d+)*[a-z+\d]*$/;   // what a verse number looks like once typed forms are folded
 function jumps(d, q) {
   const exact = d.v.filter((v) => v.ref === q);
   if (exact.length) return { hits: exact };
@@ -55,11 +56,13 @@ function jumps(d, q) {
     // Vidura's counsel is chapters 33 to 40 of the Mahabharata's fifth book; "Vidura 1.5" means its first chapter, verse 5.
     const own = text === 'Vidura' && /^([1-8])\.(\d+)$/.exec(n);
     if (!hits.length && own) hits = find(`5.${32 + Number(own[1])}.${own[2]}`);
-    return hits.length ? { hits } : { hits: [], miss: `There is no verse ${n} in ${LABEL[text] || text}. Check the number, or open the text and pick the chapter.` };
+    if (hits.length) return { hits };
+    return NUMBER.test(n) ? { hits: [], miss: `There is no verse ${n} in ${LABEL[text] || text}. Check the number, or open the text and pick the chapter.` } : { hits: [] };
   }
   // A name we keep no short form for ("katha 1.3.14" for Katha Upanishad 1.3.14): the words before the number must all be in the reference.
+  // Only a number with a dot counts here, and every word must be a real word, so "verse 3" or "a 1.1" stay ordinary searches.
   const m = /^([^\d]+?)\s+(\d[\d.:\s]*)$/.exec(q);
-  if (m) {
+  if (m && number(m[2]).includes('.') && m[1].split(' ').every((w) => w.length >= 3)) {
     const n = number(m[2]), words = m[1].split(' ');
     const hits = d.v.filter((v) => v.ref.endsWith(' ' + n) && words.every((w) => v.ref.includes(w))).slice(0, 5);
     if (hits.length) return { hits };

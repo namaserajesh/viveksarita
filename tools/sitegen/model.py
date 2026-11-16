@@ -160,7 +160,12 @@ class Library:
                 backed = any(self.nodes[v].get('guide_ok') for v in self.into(sid, 'teaches'))
             if not backed:
                 raise BuildError(f'counsel.tsv: {sid} has no line fit for guidance to stand behind its counsel')
+            # The last sentence is the one thing to do; the site sets it apart as "A step to take".
+            sentences = re.split(r'(?<=[.?])\s+', text)
+            if len(sentences) < 3:
+                raise BuildError(f'counsel.tsv: {sid}: counsel needs the situation, a way to see it, and a last sentence that is the step to take')
             node['counsel'] = text
+            node['counsel_parts'] = (' '.join(sentences[:-1]), sentences[-1])
 
     # ------------------------------------------------------------ topics
 

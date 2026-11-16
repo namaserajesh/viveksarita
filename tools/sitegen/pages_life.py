@@ -113,12 +113,14 @@ def theme(site, theme_id):
     for s in sits:
         ident = urls.situation(lib, s).split('#')[1]
         best, also = lib.guidance(s['id'], 'best'), lib.guidance(s['id'], 'also')
-        body = ''.join(C.leaf(site, depth, v) for v in best)
+        # With advice written, the verse stands behind it as the source; without, the verse is shown whole as before.
+        show = (lambda vs: ''.join(C.source(site, depth, v, i == 0) for i, v in enumerate(vs))) if s['counsel'] else (lambda vs: ''.join(C.leaf(site, depth, v) for v in vs))
+        body = show(best)
         if not best and not also:
             body = ('<p class="sit-none">The lines the map keeps for this situation are hard verses. They can be read in their chapters, '
                     'under a caution label, and are not offered here as guidance.</p>')
         elif not best:
-            body, also = ''.join(C.leaf(site, depth, v) for v in also[:1]), also[1:]
+            body, also = show(also[:1]), also[1:]
         if also:
             body += f'<h3 class="sit-sub">More lines</h3><div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in also)}</div>'
         said = [y for y in lib.out(s['id'], 'mixed') if lib.nodes[y].get('verified')]
@@ -126,7 +128,7 @@ def theme(site, theme_id):
             body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
         sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
                         f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>'
-                        + (f'<p class="sit-counsel">{E(s["counsel"])}</p>' if s['counsel'] else '')
+                        + (C.counsel(s, 'sit-counsel') if s['counsel'] else '')
                         + (f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] else '')
                         + f'{body}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]

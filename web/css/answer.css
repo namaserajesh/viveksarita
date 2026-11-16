@@ -13,24 +13,20 @@
   content: ""; position: absolute; left: calc(-1 * var(--thread-off)); top: 0.3rem; width: 12px; height: 12px;
   border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
 }
-/* Plain advice first. The situation the question reads as is a small label; the counsel is the thing to
-   read; the verse it comes from follows, quieter, with its meaning ahead of its Sanskrit. */
+/* Plain advice first: the advice is the headline of an answer. The question it answers is echoed above
+   it in a quiet line; the verse follows as the source (the shared shapes are in verse.css). */
+.answer:has(.advice) h2 { font: 400 var(--text-xl)/1.35 var(--font-read); letter-spacing: 0; color: var(--s-muted); }
+.answer:has(.advice) .answer-lines { margin-top: var(--space-6); }
 .advice-about { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .advice-about a { color: var(--s-text); }
+.advice .counsel { margin-top: var(--space-3); }
+.advice .counsel p { font-size: var(--text-2xl); line-height: 1.4; }
 /* A second reading of the question: the same shape, a size down, its verses folded under one line. */
-.advice-also .advice-counsel { font-size: var(--text-lg); line-height: 1.55; }
+.advice-also .counsel p { font-size: var(--text-lg); line-height: 1.55; }
 .advice-fold { max-width: 40rem; margin-top: var(--space-3); }
 .advice-fold summary { display: inline-flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); cursor: pointer; text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: 0.2em; }
 .advice-fold .advice-source:first-of-type { margin-top: var(--space-2); }
 .answer-again { margin-top: var(--space-6); }
-.advice-counsel { max-width: 40rem; margin-top: var(--space-2); font: 400 var(--text-2xl)/1.4 var(--font-read); text-wrap: pretty; }
-.advice-source { max-width: 40rem; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
-.advice-from { font-size: var(--text-sm); color: var(--s-muted); }
-.advice-from .pig { margin-right: var(--space-1); }
-.advice-en { margin-top: var(--space-2); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
-.answer .advice .sa { margin-top: var(--space-3); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem); line-height: 1.6; color: var(--s-muted); }
-.advice .leaf-record { margin-top: var(--space-3); font-size: var(--text-sm); }
-.advice .leaf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-5); margin-top: var(--space-1); font-size: var(--text-sm); }
 .answer .leaf .sa { font-size: clamp(1.5rem, 0.95rem + 2.2vw, 2.625rem); }
 .answer .leaf-en { font-size: var(--text-xl); }
 .answer-more { margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--s-border); }
@@ -56,6 +52,8 @@
 }
 @media (max-width: 43.99rem) {
   .answer h2 { font-size: var(--text-2xl); }
+  .answer:has(.advice) h2 { font-size: var(--text-lg); }
   .answer-in { padding-block: var(--space-7); }
-  .advice-counsel { font-size: var(--text-xl); line-height: 1.45; }
+  .advice .counsel p { font-size: var(--text-xl); line-height: 1.45; }
+  .advice-also .counsel p { font-size: var(--text-lg); }
 }

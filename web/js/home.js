@@ -4,6 +4,7 @@ import { cleanText, stem, stems } from './ask-core.js';
 import { answerFor, loadAsk } from './ask.js';
 import { writeAnswer } from './answer.js';
 import { initWheel } from './wheel.js';
+import { note } from './site.js';
 
 const form = document.getElementById('ask');
 const box = document.getElementById('ask-q');
@@ -78,10 +79,13 @@ box.addEventListener('input', () => {
   grow();
   error.replaceChildren();
   clearTimeout(typing);
-  // Near the limit the line under the box counts down, so the box never just stops taking letters.
-  const left = ROOM - box.value.length;
-  if (left <= 50) { touches.textContent = left > 0 ? `${left} characters left of ${ROOM}.` : `That is the full ${ROOM} characters. Ask it as it is, or shorten it.`; return; }
-  typing = setTimeout(read, 250);   // after a pause in typing, so a screen reader hears one line, not one per key
+  // After a pause in typing, so a screen reader hears one line, not one per key. Near the limit that line
+  // counts down, so the box never just stops taking letters; the wheel keeps following the words.
+  typing = setTimeout(() => {
+    read();
+    const left = ROOM - box.value.length;
+    if (left <= 50) touches.textContent = left > 0 ? `${left} characters left of ${ROOM}.` : `That is the full ${ROOM} characters. Ask it as it is, or shorten it.`;
+  }, 250);
 });
 
 // Enter asks; Shift and Enter adds a line. While an input method is composing, Enter belongs to it.
@@ -95,11 +99,13 @@ box.addEventListener('keydown', (e) => {
 // answer is written under the question with the thread drawn down to it. Focus moves to the answer's
 // heading, which a screen reader then reads.
 let asked = 0;
+let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 async function ask(question, moveFocus = true) {
   const mine = ++asked;
   button.setAttribute('aria-busy', 'true');
   // On a slow connection the first question waits for the library: after a moment the button and the line say so.
-  const slow = setTimeout(() => { button.textContent = 'Asking…'; touches.textContent = 'Finding lines for your question.'; }, 300);
+  clearTimeout(slow);
+  slow = setTimeout(() => { button.textContent = 'Asking…'; touches.textContent = 'Finding lines for your question.'; }, 300);
   const rest = () => { clearTimeout(slow); button.removeAttribute('aria-busy'); button.textContent = 'Ask'; };
   let A;
   try {
@@ -167,7 +173,10 @@ for (const b of document.querySelectorAll('.start')) {
 // "Ask another question" under an answer: the page goes back to the empty question.
 answer.addEventListener('click', (e) => {
   if (!e.target.closest('.ask-again')) return;
-  asked++;
+  asked++;   // an answer still on its way is dropped, and the button goes back to rest
+  clearTimeout(slow);
+  button.removeAttribute('aria-busy');
+  button.textContent = 'Ask';
   answer.hidden = true;
   main.classList.remove('in-crisis');
   box.value = '';
@@ -190,10 +199,11 @@ if (round) {
   const title = document.getElementById('today-title');
   const date = document.getElementById('today-date');
   const next = document.getElementById('today-next');
-  let turn = 0;
-  const show = (n, moveFocus) => fetch(`${root}assets/data/today/${(day + n) % round}.html`)
+  let turn = 0, shown = 0;
+  const show = (n, moveFocus, mine = ++shown) => fetch(`${root}assets/data/today/${(day + n) % round}.html`)
     .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
     .then((html) => {
+      if (mine !== shown) return;   // a later press has already asked for another line
       const leaf = document.createElement('template');
       leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in line
       today.querySelector('.verse-feature').replaceWith(leaf.content);
@@ -204,7 +214,10 @@ if (round) {
       next.hidden = false;
       if (moveFocus) title.focus();   // the heading is read out, and the new verse follows it
     })
-    .catch((err) => console.error('Wisdom Library: the verse for today did not load', err));
+    .catch((err) => {
+      console.error('Wisdom Library: the verse for today did not load', err);
+      if (moveFocus && mine === shown) { turn = (turn + round - 1) % round; note('The next verse did not load. Check your connection, then try again.'); }   // only when the reader asked for it
+    });
   show(0, false);
   next.addEventListener('click', () => { turn = (turn + 1) % round; show(turn, true); });
 }

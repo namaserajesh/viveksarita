@@ -175,5 +175,7 @@ html:not(.js) .foot-theme { display: none; }
 @media (pointer: coarse) {
   .section-bar-az ul { gap: 0; }
   .section-bar-az a { min-width: 2.25rem; justify-content: center; }
-  .foot-col a, .crisis a { min-width: var(--target); }
+  .foot-col a { min-width: var(--target); }
+  /* A short number inside a sentence ("112"): the room to tap grows sideways without opening a gap in the line. */
+  .crisis a { padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); }
 }

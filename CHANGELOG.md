@@ -23,8 +23,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Answers open with advice in plain words (Rajesh Namase, 2026-11-16): `docs/counsel.tsv` holds what the
   lines of a situation or topic advise, addressed to the reader: the situation understood, one way to see
   it from the lines, one thing to do today. 239 texts cover 184 situations and all 55 topics; each was
-  checked against its own lines by a second reader. The first part of an answer is the answer, and
-  further readings follow a size down. The same text heads each situation on its theme page, each topic
+  checked against its own lines by a second reader. The advice is the headline of an answer, set as the
+  reading and then "A step to take"; further readings follow a size down. Theme pages use the same shape,
+  with the verse as the source. The same text heads each situation on its theme page, each topic
   page, and today's verse.
 - Keep: a verse can be kept on the reader's own device and read back on the Kept lines page. Continue
   reading: the shelf of texts offers the chapter and verse last read. "Another verse" under today's verse.

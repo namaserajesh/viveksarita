@@ -22,7 +22,7 @@ function apply() {
   const match = rows.filter((r) => pass(r, f));
   rows.forEach((r) => { r.li.hidden = true; });
   match.slice(0, open).forEach((r) => { r.li.hidden = false; });
-  // A choice that would leave no line is greyed out, so the wall cannot be filtered down to nothing by accident.
+  // A choice that would leave no line is grayed out, so the wall cannot be filtered down to nothing by accident.
   for (const [select, key] of [[area, 'area'], [topic, 'topic'], [text, 'text']]) {
     for (const o of select.options) o.disabled = Boolean(o.value) && o.value !== select.value && !rows.some((r) => pass(r, { ...f, [key]: o.value }));
   }

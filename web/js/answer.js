@@ -51,7 +51,8 @@ function source(ctx, x, first) {
       el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
       el('span', { class: 'copy-status' })));
 }
-// `xs` are the lines the engine chose from one situation or topic: the counsel is said once, and each
+// `xs` are the lines the engine chose from one situation or topic: the counsel is said once (`c` is its
+// two parts: the reading of the situation, then the step to take), and each
 // line is a source for it. The first part of an answer is the answer: its verses stand open under it.
 // A further part is a second reading of the question, set smaller, with its verses folded away.
 function advice(ctx, xs, first) {
@@ -59,7 +60,8 @@ function advice(ctx, xs, first) {
   const sources = xs.map((x, i) => source(ctx, x, i === 0));
   return el('article', { class: first ? 'advice' : 'advice advice-also' },
     el('h3', { class: 'advice-about' }, first ? 'This reads as: ' : 'It may also be: ', link(d, s.u, name)),
-    el('p', { class: 'advice-counsel', text: s.c }),
+    el('div', { class: 'counsel' }, el('p', { class: 'counsel-lead', text: s.c[0] }),
+      el('p', { class: 'counsel-step' }, el('span', { class: 'counsel-step-label', text: 'A step to take' }), ' ', s.c[1])),
     ...(first ? sources : [el('details', { class: 'advice-fold' }, el('summary', { text: xs.length > 1 ? 'The verses this comes from' : 'The verse this comes from' }), ...sources)]));
 }
 
