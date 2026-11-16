@@ -1,7 +1,7 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
 from html import escape as E
 
-from . import chapters, charts, texts, urls
+from . import chapters, charts, icons, texts, urls
 from . import components as C
 from .layout import page
 
@@ -19,7 +19,7 @@ def shelf(site, depth, text_ids):
         title = (f'<span class="book-sa{long}" lang="sa">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
         first = chapters.files(lib, tid)[0]
         books.append(
-            f'<li class="book" data-pig="{t["pig"]}"><h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
+            f'<li class="book" data-pig="{t["pig"]}">{icons.text(tid)}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
             f'<p class="book-count">{s["verses"]:,} verses in {texts.parts(tid, len(s["files"]))}</p>'
             f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></li>')
     return f'<p class="continue" data-continue hidden></p><ul class="shelf">{"".join(books)}</ul>'

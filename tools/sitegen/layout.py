@@ -3,6 +3,7 @@ import re
 from html import escape as E
 
 from . import components as C
+from . import icons
 
 FONTS = ('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700'
          '&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap')
@@ -95,7 +96,8 @@ def _menu(site, depth):
     lib = site.lib
     areas = ''.join(
         '<li>' + site.link(depth, f'life/{a["slug"]}/',
-                           f'<span class="menu-area-name">{E(a["name"])}</span><span class="menu-area-blurb">{E(a["blurb"])}</span>') + '</li>'
+                           icons.area(a['id']) + f'<span class="menu-area-words"><span class="menu-area-name">{E(a["name"])}</span>'
+                           f'<span class="menu-area-blurb">{E(a["blurb"])}</span></span>') + '</li>'
         for a in lib.areas)
     more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE)
     sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in [('#ask', 'Ask a question')] + SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])

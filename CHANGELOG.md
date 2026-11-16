@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- A drawn mark on each box (Rajesh Namase, 2026-11-17): eight for the areas of life and nine for the texts,
+  17 in all, drawn in `tools/sitegen/icons.py` in one line weight. They sit on the shelf covers, in the Life
+  menu, on the home page's area links and on each area's cover, always beside the written name and hidden
+  from a screen reader. A new area or text without a mark wears the site's own sign until one is drawn.
+  `docs/DESIGN.md` records this as an exception to "no drawn ornament".
 - Moksha, the eighth area of life (Rajesh Namase, 2026-11-16: the ultimate goal of life was missing). `MAP.md`
   gains theme L15, "Moksha: freedom, the final aim", with six situations a person brings (what life is
   finally for, free while still living, what keeps me bound, seeking it without leaving work and home, which

@@ -4,9 +4,12 @@
 .book {
   /* A book is a small cover: paper-colored type on the pigment's deep tone, in both themes. */
   --s-text: var(--paper-100); --s-muted: var(--paper-200); --s-focus: var(--orpiment-300); --s-thread-line: var(--paper-100);
-  position: relative; display: flex; flex-direction: column; min-height: 23rem; padding: var(--space-6) var(--space-5) var(--space-5);
+  position: relative; display: flex; flex-direction: column; min-height: 23rem; padding: var(--space-5) var(--space-5) var(--space-5);
   color: var(--s-text); background: var(--pig-deep); border-radius: var(--radius-control);
 }
+/* The text's mark opens its cover, above the name. */
+.book .ic { width: 3.25rem; height: 3.25rem; margin-bottom: var(--space-4); color: var(--s-muted); }
+.book .ic-node { stroke: currentColor; fill: var(--pig-deep); }
 .book h3 { font: inherit; }
 .book h3 a { display: block; text-decoration: none; }
 .book h3 a::after { content: ""; position: absolute; inset: 0; }   /* the whole cover opens the text */

@@ -53,6 +53,8 @@ html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
 .site-menu h2 { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .menu-areas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2) var(--space-6); }
 .menu-areas a { display: block; padding: var(--space-3) 0; text-decoration: none; }
+.menu-areas .ic { display: block; margin-bottom: var(--space-2); color: var(--s-muted); }
+.menu-area-words { display: block; min-width: 0; }
 .menu-area-name { display: block; font: 400 var(--text-3xl)/1.15 var(--font-read); letter-spacing: -0.01em; }
 .menu-area-blurb { display: block; margin-top: var(--space-1); font-size: var(--text-sm); color: var(--s-muted); }
 .menu-more, .menu-sections {
@@ -131,7 +133,8 @@ html:not(.js) .foot-theme { display: none; }
   /* The same menu, as a full screen sheet. */
   .site-menu { position: fixed; inset: 0; height: 100dvh; overflow-y: auto; border: 0; padding-bottom: var(--space-8); background: var(--s-bg); }
   .menu-areas { grid-template-columns: 1fr; gap: 0; }
-  .menu-areas a { padding: var(--space-3) 0; }
+  .menu-areas a { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-4); align-items: start; padding: var(--space-3) 0; }
+  .menu-areas .ic { margin: 0.1rem 0 0; }
   .menu-area-name { font-size: var(--text-2xl); }
   .menu-more, .menu-sections { display: flex; flex-direction: column; gap: 0; }
   .foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }

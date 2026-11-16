@@ -134,3 +134,12 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .continue { margin-bottom: var(--space-5); font-size: var(--text-md); }
 .continue a { font-weight: 500; }
 @media (pointer: coarse) { .continue a { display: inline-flex; align-items: center; min-height: var(--target); } }
+
+/* Marks: one drawn sign for each area of life and each text (tools/sitegen/icons.py). One line weight at
+   every size, no fill. The ring on an area's mark is the thread's red; everything else wears the text color.
+   A mark never stands alone: the name is written beside it, and a screen reader is not told of it. */
+.ic { flex: none; width: 2.5rem; height: 2.5rem; fill: none; stroke: currentColor; stroke-width: 1.5px; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.ic * { vector-effect: non-scaling-stroke; }
+.ic-dot { fill: currentColor; stroke: none; }
+.ic-node { stroke: var(--s-thread); stroke-width: 2px; fill: var(--s-bg); }
+@media (forced-colors: active) { .ic-node { stroke: currentColor; fill: Canvas; } }

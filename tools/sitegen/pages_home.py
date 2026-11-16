@@ -5,7 +5,7 @@ import json
 from html import escape as E
 
 from . import components as C
-from . import pages_text, texts, urls, wheel
+from . import icons, pages_text, texts, urls, wheel
 from .layout import page
 from .model import BuildError
 
@@ -108,7 +108,7 @@ def build(site):
     starts = ''.join(f'<li><button class="start" type="button" data-ask="I am {E(f["map_label"][0].lower() + f["map_label"][1:])}">'
                      f'{E(f["label"])}</button></li>' for f in (by_label[s] for s in STARTS))
     feelings = len(lib.of_type('feeling'))
-    doors = ''.join('<li>' + site.link(0, urls.area(a), f'<span class="door-name">{E(a["name"])}</span>'
+    doors = ''.join('<li>' + site.link(0, urls.area(a), icons.area(a['id']) + f'<span class="door-name">{E(a["name"])}</span>'
                                                          f'<span class="door-blurb">{E(a["blurb"])}</span>') + '</li>' for a in lib.areas)
     data = json.dumps(wheel_data(lib), ensure_ascii=False, separators=(',', ':'), sort_keys=True).replace('</', '<\\/')
     body = (

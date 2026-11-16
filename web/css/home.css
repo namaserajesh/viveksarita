@@ -62,7 +62,9 @@
 /* ---------------------------------------------------------------- the areas of life */
 .doors { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
 .doors ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2) var(--space-5); margin-top: var(--space-2); }
-.doors a { display: block; padding: var(--space-2) 0; text-decoration: none; }
+.doors a { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-3); align-items: center; padding: var(--space-2) 0; text-decoration: none; }
+.doors .ic { grid-row: span 2; align-self: start; width: 2rem; height: 2rem; color: var(--s-muted); }
+.door-blurb { grid-column: 2; }
 .door-name { display: block; font: 400 clamp(1.5rem, 0.6rem + 1.45vw, 1.875rem)/1.15 var(--font-read); letter-spacing: -0.005em; overflow-wrap: break-word; }
 .door-blurb { display: block; max-width: 10.5rem; margin-top: var(--space-1); font-size: var(--text-xs); line-height: 1.4; color: var(--s-muted); }
 
@@ -102,7 +104,8 @@
   .home-left { display: block; }
   .home-wheel { margin: 0; }
   .doors ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
-  .doors a { padding: var(--space-1) 0; }
+  .doors a { padding: var(--space-1) 0; column-gap: var(--space-2); }
+  .doors .ic { grid-row: auto; align-self: center; width: 1.5rem; height: 1.5rem; }
   .door-name { font-size: 1.625rem; line-height: 1.3; }
   .door-blurb { display: none; }   /* the one-line descriptions are in the Life menu */
 }
