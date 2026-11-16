@@ -12,17 +12,17 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 3,587 |
 | `derived` | a fixed rule anyone can rerun | 95 |
-| `editorial` | our curated choices in MAP.md and the indexes | 895 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,169 |
+| `editorial` | our curated choices in MAP.md and the indexes | 900 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,186 |
 
 | Node type | Count |
 |---|---|
 | arc | 4 |
 | chain | 8 |
-| concept | 55 |
-| feeling | 30 |
+| concept | 56 |
+| feeling | 31 |
 | saying | 147 |
-| situation | 188 |
+| situation | 189 |
 | text | 9 |
 | theme | 28 |
 | verse | 3,587 |
@@ -53,6 +53,18 @@ flowchart LR
   F --> S2["Torn between two choices"]
   S2 --> V2["Ramayana 3.37.23: Consult all your righteous ministers, with…"]
   class V2 safe
+  classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
+  classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
+```
+
+### Leaving a decision to the stars
+
+```mermaid
+flowchart LR
+  F["Leaving a decision to the stars"]
+  F --> S0["Tempted to decide by horoscope or auspicious times"]
+  S0 --> V0["Arthashastra 9.4.26: Wealth slips past the childish man who keeps…"]
+  class V0 safe
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
 ```
@@ -736,12 +748,13 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Adversity | आपद् | 14 |
 | Anger | क्रोध | 52 |
 | Assemblies | सभा | 4 |
+| Astrology and prediction | ज्योतिष | 5 |
 | Calm | शान्ति | 37 |
 | Compassion | दया | 24 |
 | Contentment | सन्तोष | 34 |
 | Counsel and secrecy | मन्त्र | 42 |
 | Delusion | मोह | 55 |
-| Desire and craving | काम | 54 |
+| Desire and craving | काम | 55 |
 | Detachment | वैराग्य | 105 |
 | Devotion | भक्ति | 125 |
 | Discernment | विवेक | 66 |
@@ -752,17 +765,17 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Envy | मत्सर | 20 |
 | Equanimity | समत्व | 61 |
 | Faith | श्रद्धा | 33 |
-| Fate and effort | दैव | 18 |
+| Fate and effort | दैव | 23 |
 | Fear | भय | 7 |
 | Forgiveness and forbearance | क्षमा | 42 |
 | Friendship | मित्र | 35 |
 | Giving | दान | 49 |
 | Gratitude | कृतज्ञता | 12 |
 | Greed | लोभ | 31 |
-| Grief | शोक | 11 |
+| Grief | शोक | 12 |
 | Impermanence | अनित्य | 58 |
 | Leadership | नेतृत्व | 44 |
-| Learning | विद्या | 78 |
+| Learning | विद्या | 81 |
 | Lifting oneself | आत्मोद्धार | 20 |
 | Making peace | सन्धि | 32 |
 | Non-harm | अहिंसा | 28 |
@@ -785,4 +798,4 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Trust | विश्वास | 14 |
 | Truth | सत्य | 53 |
 | Unity | ऐक्य | 33 |
-| Wealth | अर्थ | 37 |
+| Wealth | अर्थ | 39 |

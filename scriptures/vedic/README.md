@@ -4,7 +4,8 @@
 Vedanga Jyotisha, chosen for everyday use: unity and camps, truth, speech, greed and money, effort, giving, good
 ideas from anywhere, calm. Built 2026-11-15. Eight more were added on 2026-11-16 for the astrology and prediction
 passages (Mundaka 1.1.4 and 1.1.5, Brihadaranyaka 4.4.5, Chandogya 7.1.2 to 7.1.4, Vedanga Jyotisha 35 and 36);
-they have passed ingest, check and meanings, and their index rows and review come in later stages.
+they have passed ingest, check, meanings and indexes (stage 4: Index A and B, the do-not-use list and a MAP row, done
+2026-11-16), and their fresh-context review (stage 5) comes next.
 
 **Why a selection.** Rajesh Namase, 2026-11-15: "a short selection, not the full text". Most of the Vedic
 corpus is hymn and rite for the fire ritual; the lines that speak to daily conduct are the ones worth
@@ -97,6 +98,7 @@ it applies.
 | How to give | Taittiriya Upanishad 1.11.3 | श्रद्धया देयम् । अश्रद्धयाऽदेयम् । | Give with faith; do not give without faith |
 | Hospitality at home | Taittiriya Upanishad 3.10.1 | न कञ्चन वसतौ प्रत्याचक्षीत । तद्व्रतम् । | Turn away no one who asks to stay: that is the vow. About one's own home; it says nothing about a building's gate rules |
 | Starting a joint task | Taittiriya Upanishad 2 (peace chant) | सह वीर्यं करवावहै । तेजस्वि नावधीतमस्तु मा विद्विषावहै । | May we work with vigor together; may our learning shine; may we never hate each other |
+| What a person becomes is shaped by what they do | Brihadaranyaka Upanishad 4.4.5 | यथाकारी यथाचारी तथा भवति । साधुकारी साधुर्भवति । | As one acts and as one behaves, so one becomes. One who does good becomes good. Stop there: the next sentence, on the one who does evil, labels a person. Never to someone ill, bereaved or ruined |
 | Three rules for any quarrel | Brihadaranyaka Upanishad 5.2.3 | तदेतत्त्रयं शिक्षेद्दमं दानं दयामिति | Learn these three: self-restraint, giving, compassion |
 | Read the document before acting | Chandogya Upanishad 1.1.10 | यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवतीति | Whatever one does with knowledge, faith and understanding is the more powerful |
 | Truth wins in the end | Mundaka Upanishad 3.1.6 | सत्यमेव जयते नानृतं | Truth alone wins, not falsehood. **Also fit for a mixed-faith group** as India's national motto (Rajesh Namase, 2026-11-15: the one exception to the rule that Sanskrit lines stay out of mixed-faith threads); quote सत्यमेव जयते with its English meaning |
@@ -108,6 +110,10 @@ it applies.
 | A quiet prayer before a hard day | Brihadaranyaka Upanishad 1.3.28 | असतो मा सद्गमय, तमसो मा ज्योतिर्गमय, मृत्योर्मामृतं गमयेति । | Lead me from the unreal to the real, from darkness to light, from death to the deathless |
 | Tempted by quick money | Rigveda 10.34.13 | अक्षैर्मा दीव्यः कृषिमित्कृषस्व वित्ते रमस्व बहु मन्यमानः । | Do not gamble; work your field, enjoy what you earn and count it as plenty |
 | Keeping or sharing | Rigveda 10.117.6 | केवलाघो भवति केवलादी | Whoever eats alone keeps his guilt alone |
+| Changing what I become | Brihadaranyaka Upanishad 4.4.5 | स यथाकामो भवति तत्क्रतुर्भवति । यत्क्रतुर्भवति तत्कर्म कुरुते । यत्कर्म कुरुते तदभिसंपद्यते | As his desire is, so is his resolve; as his resolve is, so is the deed he does; and whatever deed he does, that is what he comes to |
+| Weighing astrology, or any learning, against self-knowledge | Mundaka Upanishad 1.1.4 | द्वे विद्ये वेदितव्ये इति ह स्म यद्ब्रह्मविदो वदन्ति परा चैवापरा च | Two kinds of knowledge are to be known, as those who know Brahman say: the higher and the lower. (Angiras answering Shaunaka) |
+| The same, the two kinds named | Mundaka Upanishad 1.1.5 | तत्रापरा ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषमिति । अथ परा यया तदक्षरमधिगम्यते | Of these, the lower is the Rigveda, the Yajurveda, the Samaveda and the Atharvaveda, with phonetics, ritual, grammar, etymology, meter and jyotisha (reckoning time by the sky). The higher is that by which the imperishable is reached. It ranks jyotisha with the four Vedas themselves as the lower knowledge and rejects none of them |
+| Learned and skilled, and still unhappy | Chandogya Upanishad 7.1.3 | मन्त्रविदेवास्मि नात्मविच्छ्रुतँ ह्येव मे भगवद्दृशेभ्यस्तरति शोकमात्मविदिति | I know only the sacred texts; I do not know the self. I have heard from people like you that one who knows the self crosses over sorrow. Narada says it after listing every science he knows, the science of the stars among them (7.1.2) |
 | Asking what is enough | Chandogya Upanishad 7.23.1 | नाल्पे सुखमस्ति भूमैव सुखं | There is no happiness in the small; the vast alone is happiness. "The vast" means the boundless whole, the opposite of piling up more things |
 
 ## Do not use in groups
@@ -124,6 +130,9 @@ it applies.
 | Not stored: the rest of Aitareya Brahmana 7.15 to 7.18 (the Shunahshepa story) | Rohita buys a boy to be sacrificed in his place under his father's vow; human sacrifice, and a father selling his son |
 | Not stored: Rigveda 10.90.12 | The Purusha hymn's verse on the four varnas born from the body: caste |
 | Not stored: the sacrificial and sectarian hymns | Ritual detail, animal offerings, praise of one god against another |
+| Vedanga Jyotisha 35 and 36 as backing for horoscopes or fortune-telling | They praise jyotisha as the reckoning of time that fixes the dates of Vedic rites. The text is a calendar manual: it casts no horoscopes and predicts nothing about people. "At the head of the limbs of the Veda" (35) is a rank among the six auxiliary sciences, and both verses are ritual matter besides |
+| Mundaka 1.1.5 and Chandogya 7.1.2 to 7.1.4 as proof that astrology, or the Vedas, are worthless | Both rank all learning, the four Vedas included, below knowledge of the self; Chandogya calls it all "only name" and in the same breath says "revere name" (7.1.4), then leads on step by step. Quoted to sneer at someone's astrology, or as "the Vedas are lower knowledge" in a group, they mislead and start a fight. Index B only |
+| Brihadaranyaka 4.4.5 beyond साधुर्भवति, and any of it said to someone suffering | पापकारी पापो भवति aimed at anyone calls them evil; "as one acts, so one becomes" said to someone ill, bereaved or ruined blames them for it |
 | वसुधैव कुटुम्बकम् | Not Vedic: it is from the Maha Upanishad (6.71, a late text) and the Hitopadesha (1.71). It sits in `../../sayings/sanskrit-one-liners.md` under the Hitopadesha; never cite it as Vedic (the Maha Upanishad reference was not re-checked here) |
 
 ## Sources and rights
@@ -179,7 +188,8 @@ because each print was read once.
   Shankara's commentary and two prints (one slip corrected, see the log); Vedanga Jyotisha 35 and 36 against GRETIL
   (35 only), a second Wikisource transcription and Sastry and Sarma 1985, with the Yajus readings recorded as
   variants of the other recension. The base Brihadaranyaka page and the GRETIL Kanva file share their layout and
-  a slip, so they count as one input, not two. Their meanings were written on 2026-11-16.
+  a slip, so they count as one input, not two. Their meanings were written on 2026-11-16, and their index rows
+  (Index A, Index B, the do-not-use list) the same day.
 - **Meanings:** every meaning was read against the public-domain translation named in its Check line.
 - **Index lines:** every quoted line in Index A and Index B was checked by script to occur verbatim in the
   verse it cites (2026-11-15). `tools/check_index.py` reads this folder too, keying each verse by its full

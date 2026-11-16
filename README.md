@@ -16,7 +16,7 @@ in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and 
 selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, Vedic and Upanishad
 lines, and short passages from the Arthashastra and the Yoga Vasistha. That is 3,587 verse blocks, all in
 Sanskrit checked against independent witnesses, with our own one-line English meanings and situation indexes
-(the 15 blocks added on 2026-11-16 await their indexes, and Arthashastra 9.4.25 its meaning). Short sayings are sorted by tradition.
+(the 15 blocks added on 2026-11-16 have their indexes and await their fresh-context review). Short sayings are sorted by tradition.
 
 **Start at [`MAP.md`](MAP.md):** begin with what you are facing (a hard decision, fear, grief, a restless
 mind, work, money, family, age) and find the best lines from every text and tradition. Its second part

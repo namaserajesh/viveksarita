@@ -11,8 +11,9 @@ and its verses are cited by bare numbers (2.6.4) just as the Ramayana's are (2.1
 sets of keys would collide. `vedanta/` is a new group.
 
 **Build status.** Stages 1 to 3 are done: the Sanskrit, its status words and our meanings (checked against Vihari Lala
-Mitra's English of 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`). Indexes, the do-not-use list and MAP rows (stage 4) and the
-fresh-context review (stage 5) are not done yet, so nothing here is ready to quote in a group.
+Mitra's English of 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`). Stage 4 is done (2026-11-16): Index A
+and B, the do-not-use list and a MAP row ("Tempted to decide by horoscope or auspicious times", under Decisions and
+doubt). The fresh-context review (stage 5) is not done yet.
 
 ## Numbering: the vulgate, with Moksopaya cross-references
 
@@ -31,6 +32,38 @@ The *Moksopaya* is the older Kashmiri recension of the same work, edited critica
 | 2.8.18 | 2.8.17 | यस्यास्ति for यस्याति |
 | 2.8.19 | 2.8.18 | None |
 | 2.9.16 | 2.9.16 | इह for दृढं, हि for इह |
+
+## How to use a line
+
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). In a mixed-faith thread, use the
+   references in `../../../sayings/` instead.
+1. Pick it from Index A, open [`mumukshu-2-6-9.md`](mumukshu-2-6-9.md), copy the Sanskrit exactly, and give the
+   vulgate number and our meaning in the same message.
+2. Hard lines apply: a line supports the point and never labels a person. "Destiny is one's own past deeds" said to
+   someone grieving, ill or ruined blames them for it, so never in reply to misfortune. One reference per reply.
+
+## Index A: for groups (witness-checked; meanings are ours)
+
+| Situation in a thread | Verse | Line to quote | Our meaning |
+|---|---|---|---|
+| "It is all fate": the case for effort (say it of effort; never to someone grieving, ill or hit by misfortune) | **2.6.4** | प्राक्स्वकर्मेतराकारं दैवं नाम न विद्यते । बालः प्रबलपुंसेव तज्जेतुमिह शक्यते ॥ (both lines) | There is no such thing as destiny apart from one's own past deeds. Here it can be overcome, as a strong man overcomes a boy |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Verse | Line | Our meaning |
+|---|---|---|---|
+| Blaming fate for where I am | **2.9.16** | यदेव तीव्रसंवेगाद्दृढं कर्म कृतं पुरा । तदेव दैवशब्देन पर्यायेणेह कथ्यते ॥ (both lines) | Whatever deed was done firmly in the past, with intense drive, that alone is what is called here by another word, destiny |
+| What the word "destiny" names | **2.6.35** | प्राक्तनं पौरुषं तद्वै दैवशब्देन कथ्यते | That past human effort is what the word "destiny" names. Quote the second line only (see the do-not-use list) |
+| A prediction promised success: do I still need to work? | **2.8.19** | कालविद्भिर्विनिर्णीतं पाण्डित्यं यस्य राघव । अनध्यापित एवासौ तज्ज्ञश्चेद्दैवमुत्तमम् ॥ (both lines) | If a man whom the astrologers have pronounced learned, Raghava, knows the subject without ever being taught, then destiny is supreme. Vasistha is arguing that destiny does nothing by itself, as with 2.8.18 |
+
+## Do not use in groups
+
+| Verses | Why |
+|---|---|
+| 2.8.18 | A beheading as the test of a prediction: Vasistha's sarcasm reads as a violent image out of context. For the same point, use 2.8.19 (privately) |
+| 2.6.35, first line | The Sanskrit does not name its subject; quoted alone it sounds like fortune sent down from the world of the gods, the reverse of the passage's point |
+| 2.8.18, 2.8.19 as a ruling on astrology | Vasistha argues that effort outweighs destiny; turned on someone's horoscope or astrologer, the lines become an attack on that person's faith |
+| Any of the five said to someone grieving, ill or ruined | "Destiny is one's own past deeds" read at a person in trouble blames them for it |
 
 ## Sources and rights
 
@@ -63,5 +96,4 @@ None: every stored word is as on the base pages.
 
 ## Not yet done
 
-- Index A and B, the do-not-use list and MAP rows (stage 4).
 - A fresh-context review (stage 5).
