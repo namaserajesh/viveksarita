@@ -1,6 +1,6 @@
 # Upanishads: a selection
 
-16 passages from six Upanishads (Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya). Sanskrit: Sanskrit Wikisource pages (revisions in `README.md`). Prose passages are stored as excerpts, marked so in the heading; the Check line says what was left out. English: our own meanings. Quote the Sanskrit with the reference; give our meaning in plain English.
+22 passages from six Upanishads (Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya). Sanskrit: Sanskrit Wikisource pages (revisions in `README.md`). Long prose passages are stored as excerpts, marked so in the heading; the Check line says what was left out. English: our own meanings. The six passages added on 2026-11-16 (Mundaka 1.1.4 and 1.1.5, Brihadaranyaka 4.4.5, Chandogya 7.1.2 to 7.1.4) have passed ingest and check only; their meanings come in a later stage. Quote the Sanskrit with the reference; give our meaning in plain English.
 
 Numbering: Isha by verse; Katha as chapter.section.verse, also cited as valli.verse with the six vallis counted straight through (1.1.27 = 1.27, 1.2.2 = 2.2, 1.3.14 = 3.14); Mundaka as mundaka.section.verse; Taittiriya as valli.anuvaka.paragraph, where the paragraph breaks differ between editions (Wikisource against GRETIL and Shankara's text), though each stored line falls in the same paragraph in all of them; Brihadaranyaka (Kanva) and Chandogya as chapter.section.paragraph. The peace chant stored as "Taittiriya Upanishad 2 (peace chant)" is the invocation that opens vallis 2 and 3 (and the Katha), so "2" means "the invocation to valli 2".
 
@@ -65,6 +65,18 @@ EN (ours): Arise, awake; go to the worthy and learn from them. Sharp as a razor'
 Status: witness-checked  
 Check: GRETIL Katha: agrees apart from spelling and word division; Wikisource second copy: agrees apart from its typo यथस् for पथस्. Meaning compared with Max Müller, SBE 15, Katha 3.14. Wikisource splits the first line in two; joined here, words unchanged.
 
+## Mundaka Upanishad 1.1.4
+तस्मै स होवाच । द्वे विद्ये वेदितव्ये इति ह स्म यद्ब्रह्मविदो वदन्ति परा चैवापरा च ॥ १.१.४ ॥  
+
+Status: witness-checked  
+Check: Wikisource commentary page (मुण्डकोपनिषद्भाष्यम्, rev. 399676), which carries the text with Shankara's commentary: agrees; the 1911 Panini Office edition, Allahabad (ed. B. D. Basu), read in its scan text: agrees apart from the scan text's garbled letters (द्रे विये, यद्रह्यविदो). The Wikisource 108 Upanishads page skips this paragraph (it runs from 1.1.3 straight into the second half of 1.1.5). No Mundaka on GRETIL. The base page sets the paragraph on three lines; joined here, words unchanged.
+
+## Mundaka Upanishad 1.1.5
+तत्रापरा ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषमिति । अथ परा यया तदक्षरमधिगम्यते ॥ १.१.५ ॥  
+
+Status: witness-checked  
+Check: Wikisource commentary page (rev. 399676): agrees apart from its typos (सामवेदोथर्ववेद for सामवेदोऽथर्ववेदः); the 1911 Basu edition, scan text: agrees apart from garbled letters (सृग्वेदो, शिता, ञ्योतिवमिति); Wikisource 108 Upanishads page: carries only the part from कल्पो on, which agrees. The base page sets the paragraph on three lines; joined here, words unchanged.
+
 ## Mundaka Upanishad 3.1.6
 सत्यमेव जयते नानृतं  
 सत्येन पन्था विततो देवयानः ।  
@@ -127,6 +139,12 @@ EN (ours): Lead me from the unreal to the real, from darkness to light, from dea
 Status: witness-checked  
 Check: GRETIL Brihadaranyaka (Kanva, with Shankara's commentary): agrees apart from word division; Wikisource second copy: agrees apart from spelling (मृत्योर्माऽमृतं); Shatapatha Brahmana 14 (Madhyandina) on GRETIL: same words. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 1.3.28. Excerpt: the paragraph frames these as three formulas a priest mutters during a chant, then explains each; only the formulas are kept.
 
+## Brihadaranyaka Upanishad 4.4.5 (excerpt)
+यथाकारी यथाचारी तथा भवति । साधुकारी साधुर्भवति । पापकारी पापो भवति । पुण्यः पुण्येन कर्मणा भवति पापः पापेन । अथो खल्वाहुः । काममय एवायं पुरुष इति । स यथाकामो भवति तत्क्रतुर्भवति । यत्क्रतुर्भवति तत्कर्म कुरुते । यत्कर्म कुरुते तदभिसंपद्यते ॥  
+
+Status: witness-checked  
+Check: base Wikisource बृहदारण्यक उपनिषद् 4p (rev. 324841, Kanva). Slip corrected: the base and GRETIL Brihadaranyaka (Kanva, with Shankara's commentary) read पुण्यः पुण्येन कर्मणा पापः पापेन, without भवति; they share the same layout and the slip मनोमयो प्राणमयः in the paragraph's opening sentence, so they count as one input. भवति restored from Shankara's commentary, which quotes the sentence as पुण्यः पुण्येन कर्मणा भवति पापः पापेनेति (GRETIL and Wikisource बृहदारण्यकोपनिषद्भाष्यम्, rev. 119169), and the two prints read once in scan text: *Works of Sri Sankaracharya* vol. 9, Vani Vilas Press, Srirangam, 1910 (archive.org `wg1064`), and *The Brihadaranyaka Upanishad*, 1916 (archive.org `in.ernet.dli.2015.284174`); every other word agrees with all of them. Recorded variants of the other recension: Shatapatha Brahmana 14.7.2.6 to 7 (Madhyandina, Wikisource rev. 82092) reads पापः पापेनेति and तथाक्रतुर्भवति यथाक्रतुर्भवति; the Kanva reading is kept. Excerpt: the paragraph opens with the list of what the self is made of (स वा अयमात्मा ब्रह्म विज्ञानमयो ... सर्वमयः) and the sentence तद्यदेतदिदंमयोऽदोमय इति; left out here. The base sets each sentence on its own line; joined here, words unchanged.
+
 ## Brihadaranyaka Upanishad 5.2.3 (excerpt)
 तदेतदेवैषा दैवी वागनुवदति स्तनयित्नुर्द द द इति । दम्यत दत्त दयध्वमिति । तदेतत्त्रयं शिक्षेद्दमं दानं दयामिति ॥  
 
@@ -142,6 +160,24 @@ EN (ours): Knowing and not knowing are different things: whatever one does with 
 
 Status: witness-checked  
 Check: GRETIL Chandogya (with Shankara's commentary): agrees apart from spelling and word division. Meaning compared with Max Müller, SBE 1, Chandogya 1.1.10, which reads it of a rite performed with knowledge; the words themselves are general. Excerpt: the paragraph opens with "both perform it, the one who knows this and the one who does not" and ends by calling this the explanation of the syllable Om; left out here.
+
+## Chandogya Upanishad 7.1.2
+ऋग्वेदं भगवोऽध्येमि यजुर्वेदँ सामवेदमाथर्वणं चतुर्थमितिहासपुराणं पञ्चमं वेदानां वेदं पित्र्यँ राशिं दैवं निधिं वाकोवाक्यमेकायनं देवविद्यां ब्रह्मविद्यां भूतविद्यां क्षत्रविद्यां नक्षत्रविद्याँ सर्पदेवजनविद्यामेतद्भगवोऽध्येमि ॥ २ ॥  
+
+Status: witness-checked  
+Check: whole paragraph. GRETIL Chandogya (with Shankara's commentary): agrees apart from spelling (ं for ँ); Wikisource 108 Upanishads page: agrees apart from spelling (यजुर्वेद्ँ, पित्र्य्ँ). Shankara's commentary (GRETIL) glosses नक्षत्रविद्यां as ज्यौतिषम्.
+
+## Chandogya Upanishad 7.1.3
+सोऽहं भगवो मन्त्रविदेवास्मि नात्मविच्छ्रुतँ ह्येव मे भगवद्दृशेभ्यस्तरति शोकमात्मविदिति सोऽहं भगवः शोचामि तं मा भगवाञ्छोकस्य पारं तारयत्विति तँ होवाच यद्वै किञ्चैतदध्यगीष्ठा नामैवैतत् ॥ ३ ॥  
+
+Status: witness-checked  
+Check: whole paragraph. GRETIL Chandogya: agrees apart from spelling (ं for ँ, किंचैतद्) and its dandas between sentences; Wikisource 108 Upanishads page: agrees apart from spelling and its typo शोचामिठ.
+
+## Chandogya Upanishad 7.1.4
+नाम वा ऋग्वेदो यजुर्वेदः सामवेद आथर्वणश्चतुर्थ इतिहासपुराणः पञ्चमो वेदानां वेदः पित्र्यो राशिर्दैवो निधिर्वाकोवाक्यमेकायनं देवविद्या ब्रह्मविद्या भूतविद्या क्षत्रविद्या नक्षत्रविद्या सर्पदेवजनविद्या नामैवैतन्नामोपास्स्वेति ॥ ४ ॥  
+
+Status: witness-checked  
+Check: whole paragraph. GRETIL Chandogya: agrees apart from sandhi and dandas (नामैवैतत् । नामोपास्स्वेति); Wikisource 108 Upanishads page: agrees.
 
 ## Chandogya Upanishad 7.23.1
 यो वै भूमा तत्सुखं नाल्पे सुखमस्ति भूमैव सुखं भूमा त्वेव विजिज्ञासितव्य इति भूमानं भगवो विजिज्ञास इति ॥ १ ॥  

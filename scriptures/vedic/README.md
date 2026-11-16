@@ -1,8 +1,10 @@
 # Vedic and Upanishad lines: a selection
 
-37 lines from the Vedas (Rigveda, Atharvaveda, Yajurveda), the Aitareya Brahmana and six Upanishads,
-chosen for everyday use: unity and camps, truth, speech, greed and money, effort, giving, good ideas
-from anywhere, calm. Built 2026-11-15.
+45 lines from the Vedas (Rigveda, Atharvaveda, Yajurveda), the Aitareya Brahmana, six Upanishads and the
+Vedanga Jyotisha, chosen for everyday use: unity and camps, truth, speech, greed and money, effort, giving, good
+ideas from anywhere, calm. Built 2026-11-15. Eight more were added on 2026-11-16 for the astrology and prediction
+passages (Mundaka 1.1.4 and 1.1.5, Brihadaranyaka 4.4.5, Chandogya 7.1.2 to 7.1.4, Vedanga Jyotisha 35 and 36);
+they have passed ingest and check, and their meanings, index rows and review come in later stages.
 
 **Why a selection.** Rajesh Namase, 2026-11-15: "a short selection, not the full text". Most of the Vedic
 corpus is hymn and rite for the fire ritual; the lines that speak to daily conduct are the ones worth
@@ -15,7 +17,8 @@ library already maps (see `../../MAP.md`), checked against a witness, and given 
 | [atharvaveda.md](atharvaveda.md) | Concord (3.30), the Earth hymn (12.1.12, 12.1.45) | 5 |
 | [yajurveda.md](yajurveda.md) | The eye of a friend (36.18) | 1 |
 | [aitareya-brahmana.md](aitareya-brahmana.md) | चरैवेति, "keep moving" (7.15) | 3 |
-| [upanishads.md](upanishads.md) | Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya | 16 |
+| [upanishads.md](upanishads.md) | Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya | 22 |
+| [vedanga-jyotisha.md](vedanga-jyotisha.md) | Jyotisha at the head of the Vedangas (35), why the Vedas need it (36) | 2 |
 
 ## Numbering and editions
 
@@ -31,6 +34,9 @@ library already maps (see `../../MAP.md`), checked against a witness, and given 
   Taittiriya as valli.anuvaka.paragraph, where the paragraph breaks differ between editions (Wikisource
   against GRETIL and Shankara's text), though each indexed line falls in the same paragraph in all of them;
   Brihadaranyaka (Kanva) and Chandogya as chapter.section.paragraph.
+- **Vedanga Jyotisha:** the Rk recension (Archa Jyotisha), verses 1 to 36, as in Sudhakara Dvivedi's edition and
+  in Sastry and Sarma 1985; the Yajus recension numbers separately (Rk 35 = Yajus 4, Rk 36 = Yajus 3). Sudhakara's
+  edition writes ज्यौतिष in the Rk verses where the other witnesses write ज्योतिष; the base form is kept.
 - **The peace chant:** "Taittiriya Upanishad 2 (peace chant)" is the invocation that opens vallis 2 and 3
   of the Taittiriya (and the Katha), so "2" means "the invocation to valli 2". The heading stays as it is
   because other files cite it. Prose passages are stored as excerpts, marked "(excerpt)" in the
@@ -124,11 +130,13 @@ it applies.
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | Sanskrit Wikisource, fetched 2026-11-15: ऋग्वेदः सूक्तं १.८९ (rev. 292662), १.१६४ (402071), ५.५१ (196869), १०.३४ (206574), १०.७१ (333626), १०.११७ (219288), १०.१९१ (208444); अथर्ववेदः/काण्डं ३/सूक्तम् ३० (226775), अथर्ववेदः/काण्डं १२/सूक्तम् ०१ (224201); शुक्लयजुर्वेदः/अध्यायः ३६ (310472); ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (400069); ईशोपनिषत् (37761); कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली (403120), द्वितीयवल्ली (403128), तृतीयवल्ली (403129); मुण्डकोपनिषद् (415828); तैत्तिरीयोपनिषदत्/शिक्षावल्ली (415078), ब्रह्मानन्दवल्ली (417713), भृगुवल्ली (404064); बृहदारण्यक उपनिषद् 1a (308886), बृहदारण्यक उपनिषद् 5p (324627); छान्दोग्योपनिषद्/अध्यायः १ (409248), अध्यायः ७ (223782) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution |
-| Wikisource witnesses | ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-०१-१० (rev. 81377), a separate transcription with its own typos; मुण्डकोपनिषद्भाष्यम् (399676, Shankara's commentary with the text); शुक्लयजुर्वेदः/अध्यायः ४० (310965, Madhyandina Isha); शाङ्खायनश्रौतसूत्रम्/अध्यायः १५ (400526, a parallel only) | CC BY-SA 4.0; compared, not stored |
+| Base text | Sanskrit Wikisource, fetched 2026-11-15: ऋग्वेदः सूक्तं १.८९ (rev. 292662), १.१६४ (402071), ५.५१ (196869), १०.३४ (206574), १०.७१ (333626), १०.११७ (219288), १०.१९१ (208444); अथर्ववेदः/काण्डं ३/सूक्तम् ३० (226775), अथर्ववेदः/काण्डं १२/सूक्तम् ०१ (224201); शुक्लयजुर्वेदः/अध्यायः ३६ (310472); ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (400069); ईशोपनिषत् (37761); कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली (403120), द्वितीयवल्ली (403128), तृतीयवल्ली (403129); मुण्डकोपनिषद् (415828); तैत्तिरीयोपनिषदत्/शिक्षावल्ली (415078), ब्रह्मानन्दवल्ली (417713), भृगुवल्ली (404064); बृहदारण्यक उपनिषद् 1a (308886), बृहदारण्यक उपनिषद् 5p (324627); छान्दोग्योपनिषद्/अध्यायः १ (409248), अध्यायः ७ (223782). Fetched 2026-11-16: बृहदारण्यक उपनिषद् 4p (324841); Jyautisha Vedangam/आर्चज्यौतिषम् (203727), transcluding the validated page पृष्ठम्:Jyautisha Vedangam.pdf/57 (204701), Sudhakara Dvivedi's edition of the Vedanga Jyotisha with his commentary (Prabhakari Granthalaya, Varanasi; the Wikisource index gives the year 1963, which matches the Vikrama year in the commentary's closing verse, about 1906 CE, so the printing date is unclear) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution |
+| Wikisource witnesses | ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-०१-१० (rev. 81377), a separate transcription with its own typos; मुण्डकोपनिषद्भाष्यम् (399676, Shankara's commentary with the text); शुक्लयजुर्वेदः/अध्यायः ४० (310965, Madhyandina Isha); शाङ्खायनश्रौतसूत्रम्/अध्यायः १५ (400526, a parallel only). Added 2026-11-16: ऋग्वेदाङ्गज्योतिषं सुधाकरभाष्यसहितम् (402505, a second transcription of Sudhakara's edition); वेदाङ्गज्योतिषम् (402506, an unspaced transcription of both recensions from ankaloka.in); याजुषज्योतिषम् (400233); पृष्ठम्:Jyautisha Vedangam.pdf/17 and /18 (204409, 204412, Sudhakara's Yajus text); बृहदारण्यकोपनिषद्भाष्यम् (119169); छान्दोग्योपनिषद्भाष्यम् (334093); शतपथब्राह्मणम्/काण्डम् १४/अध्यायः ७/ब्राह्मणम् २ (82092, Madhyandina parallel) | CC BY-SA 4.0; compared, not stored |
 | GRETIL, license CC BY-NC-SA 4.0 | `sa_Rgveda-edAufrecht` (Aufrecht 1877, data entry van Nooten and Holland); `sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm`; `sa_kathopaniSad`; `sa_taittirIyopaniSad-zaMkarabhASya`; `sa_bRhadAraNyakopaniSadkANva-recension-comm`; `sa_chAndogyopaniSad-comm` | Read to compare readings; never stored |
+| GRETIL, header "for reference purposes only" | `lagrvvju` (Vedanga Jyotisha, Rk recension, after K. V. Sarma's edition; input by Oliver Hellwig, 2001 to 2002; verses 1 to 35 only) | Read to compare readings; never stored |
 | GRETIL, header "for reference purposes only" | `avs___u.htm` (Atharvaveda Shaunaka, unaccented; Orlandi 1991 collated with Roth and Whitney 1856); `sb_14_u.htm` (Shatapatha Brahmana 14, Madhyandina) | Read to compare readings; never stored |
-| Prints (public domain) | *Atharvavedasaṃhitā*, Vaidika Yantrālaya, Ajmer, 1879, archive.org `india.history.resource.77377`, page images read for 3.30 (PDF p. 35) and 12.1 (PDF pp. 178, 180); Th. Aufrecht, *Das Aitareya Brāhmaṇa*, Bonn: Adolph Marcus, 1879, archive.org `dli.ernet.104121`, scan text pp. 197 to 198; *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, scan text | Read once each; nothing copied beyond what the base text already holds |
+| Prints (public domain) | *Atharvavedasaṃhitā*, Vaidika Yantrālaya, Ajmer, 1879, archive.org `india.history.resource.77377`, page images read for 3.30 (PDF p. 35) and 12.1 (PDF pp. 178, 180); Th. Aufrecht, *Das Aitareya Brāhmaṇa*, Bonn: Adolph Marcus, 1879, archive.org `dli.ernet.104121`, scan text pp. 197 to 198; *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, scan text; *Works of Sri Sankaracharya* vol. 9 (Brihadaranyaka 3 to 4 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1064`, scan text; *The Brihadaranyaka Upanishad*, 1916, archive.org `in.ernet.dli.2015.284174`, scan text | Read once each; nothing copied beyond what the base text already holds |
+| Print in copyright | T. S. Kuppanna Sastry and K. V. Sarma, *Vedāṅga Jyotiṣa of Lagadha in its Ṛk and Yajus Recensions*, Indian National Science Academy, New Delhi, 1985, archive.org `VedangaJyotisa`, scan text | Read once to compare readings and its apparatus; never stored |
 | Meaning witnesses (public domain) | R. T. H. Griffith, *The Hymns of the Rigveda* (English Wikisource); W. D. Whitney, *Atharva-Veda Samhita*, 1905 (English Wikisource); R. T. H. Griffith, *The Texts of the White Yajurveda*, 2nd ed. 1927, archive.org `in.ernet.dli.2015.126078`; F. Max Müller, *The Upanishads*, SBE 1 (1879) and 15 (1884), archive.org `upanishads01ml`, `upanishads02ml` | Used to check that our meanings match; none of their wording copied |
 | English | Our own meanings, written 2026-11-15 | Ours |
 
@@ -141,7 +149,7 @@ the Aitareya Brahmana without a file, so prints or Wikisource copies served as w
 | Status | Count |
 |---|---|
 | print-checked | 0 |
-| witness-checked | 37 |
+| witness-checked | 45 |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -166,12 +174,19 @@ because each print was read once.
   the 1911 Basu print, set to doubtful in review, then raised back once Shankara's commentary text was found to read जयते (see the corrections log). Variants recorded in the verse files: Isha 6
   (Madhyandina वि चिकित्सति), Mundaka 3.1.6 (जयति in the Wikisource commentary page, जयते in the base, Basu 1911 and Shankara's commentary as given on the IIT Kanpur Gita Supersite), Brihadaranyaka 5.2.3 (दाम्यत in Shankara, the Madhyandina text and the second
   copy; the Kanva base reads दम्यत, kept).
+- **Added 2026-11-16 (8):** Mundaka 1.1.4 and 1.1.5 against the Wikisource commentary page and the 1911 Basu
+  print; Chandogya 7.1.2 to 7.1.4 against GRETIL and the 108 Upanishads page; Brihadaranyaka 4.4.5 against
+  Shankara's commentary and two prints (one slip corrected, see the log); Vedanga Jyotisha 35 and 36 against GRETIL
+  (35 only), a second Wikisource transcription and Sastry and Sarma 1985, with the Yajus readings recorded as
+  variants of the other recension. The base Brihadaranyaka page and the GRETIL Kanva file share their layout and
+  a slip, so they count as one input, not two. No meanings yet for these eight.
 - **Meanings:** every meaning was read against the public-domain translation named in its Check line.
 - **Index lines:** every quoted line in Index A and Index B was checked by script to occur verbatim in the
   verse it cites (2026-11-15). `tools/check_index.py` reads this folder too, keying each verse by its full
   heading ("Rigveda 10.191.2").
-- **Syllable counts:** `tools/check_meter.py` flags 12 lines here (2026-11-15), none of them a typo: the prose
-  passages (Taittiriya 1.11.1, 1.11.2 and the peace chant, Brihadaranyaka 5.2.3, Chandogya 1.1.10), the
+- **Syllable counts:** `tools/check_meter.py` flags 18 lines here (12 on 2026-11-15, 6 more on 2026-11-16), none
+  of them a typo: the prose passages (Taittiriya 1.11.1, 1.11.2 and the peace chant, Brihadaranyaka 4.4.5 and
+  5.2.3, Chandogya 1.1.10 and 7.1.2 to 7.1.4, Mundaka 1.1.4 and 1.1.5), the
   Aitareya lines that carry the refrain चरैवेति, Atharvaveda 12.1.12 (a three-line verse on two lines),
   Mundaka 3.1.6 (its irregular first quarter, 10 syllables, as in every witness) and Rigveda 10.117.5 line 2
   (20 written syllables against 22 for its meter; the contractions in रथ्येव and चक्रान्यम् probably account for the gap, and both
@@ -209,3 +224,8 @@ Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there bef
   look" became "we look"), Rigveda 1.89.1 ("good thoughts" became powers of mind, good resolve), Rigveda 5.51.15
   ("keep company with" became "meet again with"), Atharvaveda 3.30.5 ("with elders among you, thoughtful") and
   12.1.12 (now follows the verse's own order).
+- **Brihadaranyaka 4.4.5 (2026-11-16):** पुण्यः पुण्येन कर्मणा पापः पापेन (base page and GRETIL, one input) corrected to
+  पुण्यः पुण्येन कर्मणा भवति पापः पापेन, as Shankara's commentary quotes it (GRETIL and Wikisource rev. 119169) and as the
+  1910 Vani Vilas and 1916 prints read; the Madhyandina parallel (Shatapatha Brahmana 14.7.2.6) also has भवति.
+- **Mundaka 1.1.4 and 1.1.5, Brihadaranyaka 4.4.5 (2026-11-16):** the base pages set these paragraphs on several lines;
+  joined into one line each, words unchanged.

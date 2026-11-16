@@ -39,4 +39,11 @@ METER = {
     ('Taittiriya Upanishad 2 (peace chant)', 36): _PROSE,
     ('Brihadaranyaka Upanishad 5.2.3 (excerpt)', 48): _PROSE,
     ('Chandogya Upanishad 1.1.10 (excerpt)', 37): _PROSE,
+    ('Mundaka Upanishad 1.1.4', 32): _PROSE,
+    ('Mundaka Upanishad 1.1.5', 52): _PROSE,
+    ('Brihadaranyaka Upanishad 4.4.5 (excerpt)', 103): _PROSE,
+    ('Chandogya Upanishad 7.1.2', 90): _PROSE,
+    ('Chandogya Upanishad 7.1.3', 75): _PROSE,
+    ('Chandogya Upanishad 7.1.4', 90): _PROSE,
+    ('9.4.25', 88): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
 }
