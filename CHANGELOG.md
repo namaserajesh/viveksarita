@@ -29,6 +29,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
 
 ### Changed
+- Ask answers a question about being beaten or abused at home ("my husband beats me", "abusive husband",
+  "domestic violence") with the helplines alone, as it does for self-harm: a verse on restraint is the wrong
+  first answer to someone in danger. Before, such a question was answered from a line about quarrels.
 - Arthashastra 9.4.25 and 9.4.26 rest on R. Shama Sastri's public-domain 1919 print, and Brihadaranyaka
   4.4.5 on the 1916 Panini Office print (read twice, now `print-checked`); their first bases were copies
   of non-commercial e-texts, which CONTRIBUTING rule 4 keeps out. Arthashastra 9.4.25 is `doubtful`: one
@@ -44,11 +47,6 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
   to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
-
-### Changed
-- Ask answers a question about being beaten or abused at home ("my husband beats me", "abusive husband",
-  "domestic violence") with the helplines alone, as it does for self-harm: a verse on restraint is the wrong
-  first answer to someone in danger. Before, such a question was answered from a line about quarrels.
 
 ### Fixed
 - The 30 review findings still open after the merge were checked one by one against the code (113 in all: 82

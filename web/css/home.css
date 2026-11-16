@@ -1,4 +1,4 @@
-/* The home page cover: the question, the topics wheel, the seven areas.
+/* The home page cover: the question, the topics wheel, the areas of life.
    One column on phones and tablets; from 75rem the wheel stands beside the question and the areas. */
 
 .home-cover { overflow: clip; padding-bottom: var(--space-6); }
@@ -59,7 +59,7 @@
 .skip-inline:not(:focus) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
 .wheel-note { max-width: 24rem; margin: var(--space-2) auto 0; font-size: var(--text-xs); line-height: 1.45; text-align: center; color: var(--s-muted); }
 
-/* ---------------------------------------------------------------- the seven areas */
+/* ---------------------------------------------------------------- the areas of life */
 .doors { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
 .doors ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2) var(--space-5); margin-top: var(--space-2); }
 .doors a { display: block; padding: var(--space-2) 0; text-decoration: none; }

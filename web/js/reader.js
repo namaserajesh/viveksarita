@@ -53,7 +53,9 @@ function land() {
   const verse = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
   if (verse?.classList.contains('rv')) verse.querySelector('.rv-num a')?.focus({ preventScroll: true });
 }
-if (document.readyState === 'complete') land(); else addEventListener('load', land, { once: true });
+// On arrival only when nothing else has focus: a reader already in the tools keeps their place.
+const arrive = () => { if (!document.activeElement || document.activeElement === document.body) land(); };
+if (document.readyState === 'complete') arrive(); else addEventListener('load', arrive, { once: true });
 addEventListener('hashchange', land);
 jump.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
 

@@ -52,10 +52,16 @@ def layout(lib):
     topic id, and threads as (a, b, shared lines)."""
     # An area gets one slot per topic, and at least as many as its own name needs on the phone, where the
     # name is set largest: a long name on an area with few topics would otherwise run into its neighbor.
-    first = 360 / (len(lib.topics) + len(lib.areas))
-    name_slots = lambda a: math.ceil(math.degrees((len(a['name']) * COMPACT_LETTER + 12) / (ARC + 30)) * 1.05 / first)
-    units = {a['id']: max(len(a['topics']), name_slots(a)) for a in lib.areas}
-    slot = 360 / (sum(units.values()) + len(lib.areas))
+    # The name is measured on the smaller of the two circles it may be set on, and against the slot the
+    # padded wheel really has: padding one area shrinks every slot, so the sizing repeats until it settles.
+    need = {a['id']: math.degrees((len(a['name']) * COMPACT_LETTER + 12) / (ARC + 10)) * 1.05 for a in lib.areas}
+    slot = 360 / (len(lib.topics) + len(lib.areas))
+    for _ in range(8):
+        units = {a['id']: max(len(a['topics']), math.ceil(need[a['id']] / slot)) for a in lib.areas}
+        settled = 360 / (sum(units.values()) + len(lib.areas))
+        if settled == slot:
+            break
+        slot = settled
     angle = slot / 2
     places, arcs = {}, []
     for area in lib.areas:

@@ -73,7 +73,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .start, .start-all {
   display: inline-flex; align-items: center; min-height: var(--target); padding: 0; text-align: left;
   font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); background: none; border: 0; cursor: pointer;
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset); text-decoration-color: var(--s-border-control);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset-btn); text-decoration-color: var(--s-border-control);
 }
 .start-all { color: var(--s-muted); }
 
@@ -96,7 +96,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 /* A button that reads as a line of text, for an action repeated many times on a page. */
 .btn-text {
   min-height: 2rem; padding: 0; font-weight: 500; font-size: inherit; color: var(--s-text); background: none; border: 0;
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset); text-decoration-color: var(--s-border-control);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset-btn); text-decoration-color: var(--s-border-control);
 }
 
 /* Pointer-only looks. Guarded, so a tap on a touch screen never leaves a control looking hovered. */
@@ -118,6 +118,9 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   /* A link made 44px tall is a box, and a box does not break across lines the way plain text does:
      it may be as wide as its line and no wider, and a long word inside it breaks instead of being cut. */
   main a, .site-footer a { max-width: 100%; overflow-wrap: anywhere; }
+  /* Inside a table that slides sideways a word keeps whole: the table may be wider than the screen, and
+     "anywhere" would let a narrow column cut a name in two. */
+  .chart-scroll a { overflow-wrap: normal; }
 }
 @media (prefers-reduced-motion: reduce) {
   .btn:active { transform: none; }

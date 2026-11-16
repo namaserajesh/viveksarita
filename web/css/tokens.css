@@ -144,6 +144,7 @@
   --z-notice: 40;
   --z-skip: 50;
   --underline-offset: 0.2em;
+  --underline-offset-btn: 0.3em;  /* a text button, a starting point, the verse reached: the line sits lower */
   --underline-offset-nav: 0.5em;  /* the current-page line under a navigation word */
 }
 

@@ -148,16 +148,18 @@ form.addEventListener('submit', async (e) => {
   if (jump && jump.length) results.querySelector('.search-jump')?.click();
 });
 
-function fromAddress() {
+function fromAddress(arrived) {
   const m = /^#q=([^&]*)(&go=1)?$/.exec(location.hash);
   if (!m) return;
   let q = '';
   try { q = decodeURIComponent(m[1]).slice(0, 200).trim(); } catch (err) { return; }
   box.value = q;
-  textFilter.value = '';   // a question that arrives by its address is asked of every text, not of the one chosen for the last
+  // A question that arrives from the header search or a changed address is asked of every text. On a plain
+  // load the browser may have put back the reader's own choice (Back from a result): that is left alone.
+  if (m[2] || arrived) textFilter.value = '';
   if (m[2]) setHash(q);
   run(q, Boolean(m[2]));
 }
-addEventListener('hashchange', fromAddress);
-fromAddress();
+addEventListener('hashchange', () => fromAddress(true));
+fromAddress(false);
 if (!location.hash) box.focus();

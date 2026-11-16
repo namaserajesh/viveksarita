@@ -169,7 +169,7 @@ def hub(site):
         ('life/lines/', 'Lines to live by', 'Every line the map uses, filtered by area, topic and text'),
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('topics/', 'Topics A to Z', 'Find a line by what it is about')])
-    return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from the mind to moksha | Wisdom Library',
+    return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from {lib.areas[0]["name"]} to {lib.areas[-1]["name"]} | Wisdom Library',
                 description=f'{len(feelings)} starting points and {len(lib.themes)} themes across {texts.word(len(lib.areas))} areas of life, '
                             'each answered in plain words, then with the verse behind the advice.',
                 body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
