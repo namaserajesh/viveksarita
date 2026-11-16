@@ -73,8 +73,10 @@ export function writeAnswer(ctx, body, question, result) {
   if (result.crisis) {
     body.replaceChildren(el('div', { class: 'answer-crisis' },
       el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
-      el('p', {}, el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours across India. In an emergency call ',
-        el('a', { href: 'tel:112', text: '112' }), '. Outside India, call your local emergency number.')));
+      el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
+        el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
+      el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
+        el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
     return 'Please talk to someone now';
   }
   const lines = result.lines.slice(0, 3);

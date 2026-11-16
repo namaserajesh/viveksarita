@@ -1,12 +1,14 @@
 /* Life: an area of life and a theme inside it. */
 
 /* The themes of an area, set like a table of contents: the theme, then what people bring to it. */
-.themes { max-width: 60rem; margin-top: var(--space-6); border-top: 1px solid var(--s-border-control); }
+.themes { margin-top: var(--space-6); border-top: 1px solid var(--s-border-control); }
 .themes li { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); padding-block: var(--space-4); border-bottom: 1px solid var(--s-border); }
 .theme-name { font: 400 var(--text-2xl)/1.2 var(--font-read); text-decoration: none; }
 .theme-sits { color: var(--s-muted); line-height: 1.5; }
 @media (min-width: 56rem) {
-  .themes li { grid-template-columns: 22rem minmax(0, 1fr); column-gap: var(--space-6); align-items: baseline; }
+  .themes li { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); align-items: baseline; }
+  .themes li > :first-child { grid-column: span 4; }
+  .themes li > :last-child { grid-column: span 8; max-width: 44rem; }
 }
 
 /* A situation on a theme page. */
@@ -25,7 +27,7 @@
 }
 
 /* The Life hub: every starting point, grouped by area. */
-.hub-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: var(--space-6) var(--space-7); margin-top: var(--space-6); }
+.hub-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: var(--space-6) var(--grid-gap); margin-top: var(--space-6); }
 .hub-group h3 { padding-bottom: var(--space-2); font: 400 var(--text-2xl)/1.2 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
 .hub-group h3 a { text-decoration: none; }
 .hub-group ul { margin-top: var(--space-2); }
@@ -46,7 +48,7 @@ html:not(.js) .wall-tools { display: none; }
 .wall-share label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target); color: var(--s-text); cursor: pointer; }
 .wall-share input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--s-text); }
 .wall-count { margin-left: auto; font-weight: 600; }
-.wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: var(--space-7); margin-top: var(--space-6); }
+.wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: var(--space-7) var(--grid-gap); margin-top: var(--space-6); }
 .wall-none { max-width: 38rem; margin-top: var(--space-6); font: 400 var(--text-lg)/1.5 var(--font-read); }
 
 /* Sayings on their own pages, and the checks before posting. */
@@ -62,7 +64,7 @@ html:not(.js) .wall-tools { display: none; }
 .marks { display: grid; gap: var(--space-4); max-width: 46rem; margin: var(--space-5) 0 0; }
 .marks dt { font: 600 var(--text-md)/1.3 var(--font-ui); }
 .marks dd { margin: var(--space-1) 0 0; color: var(--s-muted); line-height: 1.55; }
-.labels { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 0 var(--space-7); max-width: 60rem; margin-top: var(--space-2); }
+.labels { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 0 var(--grid-gap); margin-top: var(--space-2); }
 .labels li { padding-block: var(--space-2); border-bottom: 1px solid var(--s-border); }
 .label-count { margin-left: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); white-space: nowrap; }
 @media (hover: hover) {

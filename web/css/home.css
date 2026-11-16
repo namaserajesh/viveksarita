@@ -8,27 +8,30 @@
 
 /* ---------------------------------------------------------------- the question */
 .ask h1 {
-  max-width: 11em; margin-bottom: var(--space-4);
+  max-width: 11em; margin-bottom: var(--space-3);
   font: 400 var(--text-display)/1.04 var(--font-read); letter-spacing: -0.015em; text-wrap: balance;
 }
 .ask h1 label { cursor: text; }
-/* The line under the question is the start of the red thread: a node, then the thread running on. */
+/* What the site is, in one sentence, for a visitor who has never seen it. */
+.ask-lede { max-width: 33rem; margin-bottom: var(--space-5); font: 400 var(--text-lg)/1.5 var(--font-read); text-wrap: pretty; }
+/* The question box: a field a newcomer knows as a place to type, with its own border on all four sides.
+   The red thread does not touch it: a knot stands beside the box, as one stands beside every heading
+   further down, and the thread runs on from the knot. */
 .askline {
-  position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-2) var(--space-4);
-  padding-bottom: var(--space-3); border-bottom: 2px solid var(--s-thread-line);
+  position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-2) var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4); cursor: text;
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
 }
+.askline:focus-within { border-color: var(--s-muted); }
 .thread-node {
-  position: absolute; left: calc(-1 * var(--thread-off)); bottom: -7px; z-index: 1; width: 12px; height: 12px;
+  position: absolute; left: calc(-1 * var(--thread-off) - 1px); top: 50%; z-index: 1; width: 12px; height: 12px; margin-top: -6px;
   border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
 }
-.askline::after {   /* from the node to the start of the line */
-  content: ""; position: absolute; left: calc(-1 * var(--thread-off) + 6px); right: 100%; bottom: -2px; height: 2px; background: var(--s-thread-line);
-}
-.askline::before {  /* and down the page, to whatever the question is tied to */
-  content: ""; position: absolute; left: calc(-1 * var(--thread-off) + 5px); top: calc(100% + 2px); width: 2px; height: 300vh; background: var(--s-thread-line);
+.askline::before {  /* from the knot down the page, to whatever the question is tied to */
+  content: ""; position: absolute; left: calc(-1 * var(--thread-off) + 4px); top: calc(50% + 6px); width: 2px; height: 300vh; background: var(--s-thread-line);
 }
 .askline textarea {
-  flex: 1 1 12em; min-width: 0; max-height: 9.5rem; padding: var(--space-2) 0; resize: none; overflow-y: auto;
+  flex: 1 1 12em; min-width: 0; max-height: 9.5rem; padding: var(--space-1) 0; resize: none; overflow-y: auto;
   font: 400 var(--text-input)/1.4 var(--font-read); color: var(--s-text); background: transparent; border: 0; outline: 0;
   field-sizing: content;
 }
@@ -46,7 +49,7 @@
 /* What the typed question touches, as it is typed. The line keeps its height, so nothing below moves. */
 .ask-touches { max-width: 36rem; min-height: 1.6rem; margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.6rem; color: var(--s-muted); }
 .ask-touches a { color: var(--s-text); }
-.crisis { max-width: calc(36rem + var(--thread-pad)); margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted); }
+.crisis { max-width: calc(36rem + var(--thread-pad)); margin-top: var(--space-4); font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted); }
 .crisis a { color: var(--s-text); white-space: nowrap; }
 
 .starts { margin-top: var(--space-4); }
@@ -60,7 +63,8 @@
 .wheel-note { max-width: 24rem; margin: var(--space-2) auto 0; font-size: var(--text-xs); line-height: 1.45; text-align: center; color: var(--s-muted); }
 
 /* ---------------------------------------------------------------- the areas of life */
-.doors { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
+.doors { margin-top: var(--space-5); }
+.doors::before { content: ""; display: block; margin-bottom: var(--space-4); border-top: 1px solid var(--s-border); }   /* the rule starts at the text and does not cross the thread */
 .doors ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2) var(--space-5); margin-top: var(--space-2); }
 .doors a { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-3); align-items: center; padding: var(--space-2) 0; text-decoration: none; }
 .doors .ic { grid-row: span 2; align-self: start; width: 2rem; height: 2rem; color: var(--s-muted); }
@@ -84,11 +88,12 @@
      cover. It is a picture here (55 dots are too small to tap) and takes no focus, so the order on
      screen can differ from the order in the page. */
   .ask { order: 1; }
-  .crisis { order: 2; }
-  .starts { order: 3; }
+  .starts { order: 2; }
+  .crisis { order: 3; }
   .doors { order: 4; }
   .home-wheel { order: 5; margin-top: var(--space-6); }
   .askline textarea { font-size: var(--text-input-sm); }
+  .doors ul { grid-template-columns: minmax(0, 1fr); }   /* one area to a row: its mark, its name, what it covers */
   .skip-inline { display: none; }
 }
 @media (max-width: 22rem) {
@@ -100,12 +105,17 @@
 
 /* ---------------------------------------------------------------- wide: the wheel beside the question */
 @media (min-width: 75rem) {
-  .home-cover-in { grid-template-columns: minmax(0, 1fr) minmax(0, 37.5rem); column-gap: var(--space-7); align-items: center; }
+  /* Five of the page's twelve columns for the question, seven for the wheel. The left block also holds the
+     room the thread takes, which the twelve columns do not count. */
+  .home-cover-in {
+    grid-template-columns: calc(var(--thread-pad) + (100% - var(--thread-pad) - 11 * var(--grid-gap)) / 12 * 5 + 4 * var(--grid-gap)) minmax(0, 1fr);
+    column-gap: var(--grid-gap); align-items: center;
+  }
   .home-left { display: block; }
   .home-wheel { margin: 0; }
   .doors ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
   .doors a { padding: var(--space-1) 0; column-gap: var(--space-2); }
   .doors .ic { grid-row: auto; align-self: center; width: 1.5rem; height: 1.5rem; }
-  .door-name { font-size: 1.625rem; line-height: 1.3; }
+  .door-name { font-size: var(--text-xl); line-height: 1.3; }
   .door-blurb { display: none; }   /* the one-line descriptions are in the Life menu */
 }

@@ -15,8 +15,12 @@ from .model import BuildError
 STARTS = ['Afraid of failing', 'Grieving someone', 'Unable to decide', 'Unable to settle my mind', 'Burnt out', 'Worried about money']
 TODAY = 'v:Gita 2.47'   # the line the page is built with; the home script puts the day's own line in its place
 DAYS = 366              # at most one line for each day of a year before the round starts again
-CRISIS = ('In crisis, or thinking of harming yourself? Call <a href="tel:14416">Tele-MANAS 14416</a> '
-          '(free, 24 hours, India) or <a href="tel:112">112</a> in an emergency.')
+# The site is read anywhere, so the line names what works anywhere first: the local emergency number and a
+# directory of free helplines by country. The Indian numbers follow.
+HELPLINES = 'https://findahelpline.com/'
+CRISIS = ('In crisis, or thinking of harming yourself? Call your local emergency number, or find a free helpline in your '
+          f'country at <a href="{HELPLINES}" rel="noopener">findahelpline.com</a>. In India: '
+          '<a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.')
 
 
 def wheel_data(lib):
@@ -70,11 +74,11 @@ def verse_feature(site, v):
     if topics:
         links += f'<div class="verse-links"><h3>Topic</h3><ul>{topics}</ul></div>'
     if answers:
-        links += f'<div class="verse-links"><h3>Answers</h3><ul>{"".join(answers)}</ul></div>'
+        links += f'<div class="verse-links"><h3>Helps with</h3><ul>{"".join(answers)}</ul></div>'
     return (f'<article class="verse verse-feature"><div class="verse-main">'
             f'<p class="verse-ref">{site.link(0, urls.verse(v), E(C.reference(lib, v)))}</p>'
-            f'{C.sanskrit(v["sa"])}<p class="verse-en">{E(v["en"])}</p>{use}</div><div class="verse-side">{links}'
-            f'<div class="verse-links"><h3>Record</h3><p class="verse-record">'
+            f'<p class="verse-en">{E(v["en"])}</p>{C.sanskrit(v["sa"])}{use}</div><div class="verse-side">{links}'
+            f'<div class="verse-links"><h3>Text check</h3><p class="verse-record">'
             f'{site.link(0, "about/how-lines-are-checked/", E(C.STATUS[v["status"]]))}</p></div>'
             f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter", cls="btn btn-quiet")}'
             f'{C.copy_button(lib, v)}</div></div></article>')
@@ -88,7 +92,8 @@ def daily(lib):
     for s in lib.of_type('situation'):
         for vid in lib.out(s['id'], 'best'):
             v = lib.nodes[vid]
-            if v.get('guide_ok') and v['status'] in ('print-checked', 'witness-checked'):
+            # A meaning that stops on a comma is half a sentence, finished by the next verse: it cannot stand alone here.
+            if v.get('guide_ok') and v['status'] in ('print-checked', 'witness-checked') and v['en'].rstrip()[-1:] in '.?!"”’\'':
                 pool.add(vid)
     return sorted(pool, key=lambda vid: hashlib.sha256(vid.encode('utf-8')).hexdigest())[:DAYS]
 
@@ -115,18 +120,20 @@ def build(site):
         '<section class="cover surface-cover home-cover" id="top"><div class="wrap home-cover-in"><div class="home-left">'
         '<form class="ask" id="ask" novalidate>'
         '<h1><label for="ask-q">What weighs on you today?</label></h1>'
+        # What the site is, for someone who has never seen it: said once, in plain words, before the box.
+        f'<p class="ask-lede" id="ask-lede">Plain advice for your situation, from the Bhagavad Gita, Chanakya, Vidura '
+        f'and {texts.word(len(texts.TEXTS) - 3)} more Sanskrit texts.</p>'
         '<div class="askline"><span class="thread-node" aria-hidden="true"></span>'
         '<textarea id="ask-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
         'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" '   # a writing-helper extension would send the words to its own servers: it is asked to stay out
-        'placeholder="Tell it as you would to a friend" aria-describedby="ask-touches ask-error"></textarea>'
+        'placeholder="Say it in your own words" aria-describedby="ask-lede ask-touches ask-error"></textarea>'
         '<button class="btn" type="submit">Ask</button></div>'
         '<p class="ask-error" id="ask-error" role="alert"></p>'
-        # One line under the box. At rest it says what comes back; while a question is typed it names what the words are about.
-        '<p class="ask-touches" id="ask-touches" role="status">You get advice in plain words, then the verses it comes from. '
-        'Your question never leaves this page.</p></form>'
-        f'<p class="crisis">{CRISIS}</p>'
-        f'<div class="starts"><h2 id="starts-title">Or start from where you are</h2><ul aria-labelledby="starts-title">{starts}'
+        # One line under the box. At rest it says the question is private; while a question is typed it names what the words are about.
+        '<p class="ask-touches" id="ask-touches" role="status">Private: your question stays on this device.</p></form>'
+        f'<div class="starts"><h2 id="starts-title">Not sure how to put it? Start from one of these</h2><ul aria-labelledby="starts-title">{starts}'
         f'<li>{site.link(0, "life/", f"All {feelings} starting points", cls="start-all")}</li></ul></div>'
+        f'<p class="crisis">{CRISIS}</p>'
         f'<nav class="doors" id="doors" aria-labelledby="doors-title"><h2 id="doors-title">Or open an area of life</h2><ul>{doors}</ul></nav></div>'
         f'<div class="home-wheel"><a class="skip-inline" href="#today-title">Skip the topic wheel</a>{wheel.box(site, 0)}'
         '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up.</p></div>'

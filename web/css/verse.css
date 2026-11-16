@@ -21,6 +21,10 @@
 .sa { margin-top: var(--space-3); font-size: clamp(1.5rem, 0.9rem + 2.6vw, 3rem); line-height: 1.5; color: var(--s-sanskrit); overflow-wrap: anywhere; }
 .sa-line { display: block; padding-left: 1em; text-indent: -1em; }   /* a long line turns over with a hanging indent */
 .verse-en { max-width: 34rem; margin-top: var(--space-5); font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
+/* Today's verse leads with the meaning, which every reader can read; the Sanskrit follows at a size where
+   each half of the verse keeps to one line. */
+.verse-feature .verse-en { max-width: none; margin-top: var(--space-2); font-size: var(--text-2xl); line-height: 1.35; }
+.verse-feature .sa { margin-top: var(--space-4); font-size: clamp(1.25rem, 1rem + 0.9vw, 1.75rem); line-height: 1.6; }
 
 .verse-side { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--space-5); font-size: var(--text-sm); }
 .verse-links h3 { margin-bottom: var(--space-1); font: 500 var(--text-xs)/1.3 var(--font-ui); color: var(--s-muted); }
@@ -38,8 +42,11 @@
   .verse-links li + li { margin-top: 0; }
 }
 @media (min-width: 62rem) {
-  .verse-feature { grid-template-columns: minmax(0, 46rem) minmax(13rem, 17rem); column-gap: var(--space-8); justify-content: start; }
-  .verse-side { padding-top: 2.6rem; }
+  /* Seven columns for the verse, one left empty, four for what goes with it; "Another verse" stands over those four. */
+  .verse-feature { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .verse-main { grid-column: 1 / span 7; }
+  .verse-side { grid-column: 9 / span 4; }
+  .verse-side { padding-top: 0.35rem; }
 }
 @media (max-width: 43.99rem) {
   .today { padding-block: var(--space-8); }
@@ -61,7 +68,7 @@
 .leaf-small .sa { font-size: 1.25rem; line-height: 1.55; }
 .leaf-small .leaf-en { margin-top: var(--space-3); font-size: var(--text-md); }
 .leaf-small .leaf-actions { margin-top: var(--space-2); }
-.leaves-small { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-6) var(--space-7); margin-top: var(--space-4); }
+.leaves-small { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-6) var(--grid-gap); margin-top: var(--space-4); }
 
 @media (hover: hover) {
   .leaf-ref a:hover, .pair-ref a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
@@ -103,3 +110,8 @@
 .advice-fold[open] > summary::before, .map-pairs[open] > summary::before { content: "▾"; content: "▾" / ""; }
 .advice-fold summary, .map-pairs summary { list-style: none; }
 .advice-fold summary::-webkit-details-marker, .map-pairs summary::-webkit-details-marker { display: none; }
+@media (min-width: 62rem) {
+  .today-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .today-head > div { grid-column: 1 / span 7; }
+  .today-head > .btn { grid-column: 9 / span 4; justify-self: start; align-self: end; }
+}

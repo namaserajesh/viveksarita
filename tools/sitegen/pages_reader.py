@@ -63,7 +63,7 @@ def verse_block(site, depth, v, extra):
         rows.append(('Topic', ', '.join(site.link(depth, urls.topic(lib, k), E(lib.nodes[k]['label'])) for k in topics)))
     answers = [lib.nodes[s] for s in lib.verse_situations(v['id'])] if v['guide_ok'] else []
     if answers:
-        rows.append(('Answers', '; '.join(site.link(depth, urls.situation(lib, s), E(s['label'])) for s in answers)))
+        rows.append(('Helps with', '; '.join(site.link(depth, urls.situation(lib, s), E(s['label'])) for s in answers)))
     if same[v['id']]:
         rows.append(('Also in', ', '.join(site.link(depth, urls.verse(lib.nodes[o]), E(C.reference(lib, lib.nodes[o]))) for o in sorted(same[v['id']]))))
     if steps[v['id']]:

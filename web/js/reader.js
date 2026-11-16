@@ -54,7 +54,14 @@ function land() {
   if (verse?.classList.contains('rv')) verse.querySelector('.rv-num a')?.focus({ preventScroll: true });
 }
 // On arrival only when nothing else has focus: a reader already in the tools keeps their place.
-const arrive = () => { if (!document.activeElement || document.activeElement === document.body) land(); };
+// The verse is also brought to the top again: the Sanskrit face loads after the browser's own move, and the
+// lines above grow as it does, which leaves the tail of the verse before on screen.
+const arrive = () => {
+  if (document.activeElement && document.activeElement !== document.body) return;
+  const verse = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
+  if (verse?.classList.contains('rv') && scrollY > 0) verse.scrollIntoView();
+  land();
+};
 if (document.readyState === 'complete') arrive(); else addEventListener('load', arrive, { once: true });
 addEventListener('hashchange', land);
 jump.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });

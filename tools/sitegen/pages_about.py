@@ -40,8 +40,8 @@ def about(site):
         'It is not a religious authority and it does not tell you what to believe. The texts are old and speak in the voice of their age; '
         f'verses that rank people by birth, speak of women as property or threaten harm are kept in their chapters, {site.link(depth, "life/quoting-a-line/", "marked")}, '
         'and never offered as an answer.',
-        'It is not a counselor or a doctor. If you are in crisis, call <a href="tel:14416">Tele-MANAS 14416</a> (free, 24 hours, India) or '
-        '<a href="tel:112">112</a> in an emergency.',
+        'It is not a counselor or a doctor. If you are in crisis, call your local emergency number, or find a free helpline in your country at '
+        '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>. In India: <a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.',
         'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
         ident='limits', cls='band-raised')
     made = C.band('How it is made', prose(
@@ -125,7 +125,7 @@ def privacy(site):
     body = C.band('What the site keeps', (
         '<dl class="marks">'
         '<div><dt>Your question</dt><dd>It is matched to verses inside your browser. It is kept in the part of the address after the # sign, '
-        'which browsers do not send to any server, so a page with an answer can be bookmarked. Only the last question is kept.</dd></div>'
+        'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
         '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, and whether it shows Sanskrit, English or both, are remembered on this device only.</dd></div>'
         '<div><dt>Kept lines</dt><dd>When you press Keep under a verse, its address is stored in this browser so the Kept lines page can list it. '

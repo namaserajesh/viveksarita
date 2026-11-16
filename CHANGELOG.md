@@ -4,6 +4,24 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- The home page for a first-time visitor (Rajesh Namase, 2026-11-17). Under the headline one sentence says
+  what the site is; the question is typed into a bordered box with the Ask button inside it, and the red
+  thread no longer runs along the box; one line under it says the question stays on this device; the
+  starting points are introduced as "Not sure how to put it? Start from one of these".
+- The crisis line is written for readers anywhere (Rajesh Namase, 2026-11-17: the audience is global): the
+  local emergency number and findahelpline.com, a directory of free helplines by country, come first; the
+  Indian numbers follow. The same on the answer's crisis panel and the About page.
+- Today's verse leads with the meaning, then the Sanskrit at a size where each half keeps to one line;
+  "Another verse" stands over the side column; "Record" reads "Text check" and "Answers" reads "Helps with"
+  (in the reader too); a verse whose meaning stops on a comma no longer takes a day.
+- One grid: every row of columns sits on the same twelve columns with one gutter (`--grid-gap`). Before, three
+  different gaps were in use and rows on different pages did not line up. `docs/DESIGN.md` has the rule.
+- From a first-time visitor's walk of the site: the Privacy page says a copied answer link carries the
+  question; the line under the box returns to rest after an answer instead of naming topics that could
+  disagree with it; the theme "Money" inside the area Money is shown as "Your own money"; a verse reached by
+  its address is brought back to the top once the Sanskrit face has loaded.
+
 ### Added
 - A drawn mark on each box (Rajesh Namase, 2026-11-17): eight for the areas of life and nine for the texts,
   17 in all, drawn in `tools/sitegen/icons.py` in one line weight. They sit on the shelf covers, in the Life

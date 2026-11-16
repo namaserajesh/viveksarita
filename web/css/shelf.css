@@ -1,6 +1,6 @@
 /* The shelf: each text as a cover made of type, on its own pigment's deep tone. Then a text's chapters. */
 
-.shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--space-5); margin-top: var(--space-6); }
+.shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--grid-gap); margin-top: var(--space-6); }
 .book {
   /* A book is a small cover: paper-colored type on the pigment's deep tone, in both themes. */
   --s-text: var(--paper-100); --s-muted: var(--paper-200); --s-focus: var(--orpiment-300); --s-thread-line: var(--paper-100);
@@ -29,8 +29,8 @@
 
 /* A text's chapters, one row each: the name, its place, and a strip showing its length and the
    verses the map uses. Episodes add the paragraph of context their file carries. */
-.chapters { max-width: 64rem; margin-top: var(--space-6); border-top: 1px solid var(--s-border-control); }
-.chapter { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2) var(--space-6); padding-block: var(--space-4); border-bottom: 1px solid var(--s-border); }
+.chapters { margin-top: var(--space-6); border-top: 1px solid var(--s-border-control); }
+.chapter { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2) var(--grid-gap); padding-block: var(--space-4); border-bottom: 1px solid var(--s-border); }
 .chapter-name { font: 400 var(--text-2xl)/1.2 var(--font-read); text-decoration: none; }
 .chapter-sa { margin-left: var(--space-2); font-size: var(--text-sa-sm); color: var(--s-muted); }
 .chapter-place { margin-top: var(--space-1); color: var(--s-muted); }
@@ -42,7 +42,7 @@
 .prose { max-width: 42rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.6 var(--font-read); text-wrap: pretty; }
 .prose + .prose { margin-top: var(--space-3); }
 @media (min-width: 56rem) {
-  .chapter { grid-template-columns: minmax(0, 5fr) minmax(0, 4fr); align-items: start; }
+  .chapter { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
   .chapter-strip { padding-top: 0.6rem; }
 }
 @media (hover: hover) {
