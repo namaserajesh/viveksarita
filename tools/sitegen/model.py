@@ -116,14 +116,14 @@ class Library:
         if rows[0] != ['id', 'map_label', 'name', 'note']:
             raise BuildError(f'situation-names.tsv: unexpected header {rows[0]}')
         for n in self.nodes.values():
-            if n['type'] == 'situation':
+            if n['type'] in ('situation', 'feeling'):
                 n['map_label'], n['note'] = n['label'], ''
         seen = set()
         for cells in rows[1:]:
             sid, map_label, name, note = (c.strip() for c in (cells + [''] * 4)[:4])
             node = self.nodes.get(sid)
-            if node is None or node['type'] != 'situation':
-                raise BuildError(f'situation-names.tsv: unknown situation {sid}')
+            if node is None or node['type'] not in ('situation', 'feeling'):
+                raise BuildError(f'situation-names.tsv: unknown situation or starting point {sid}')
             if sid in seen:
                 raise BuildError(f'situation-names.tsv: {sid} listed twice')
             if node['map_label'] != map_label:

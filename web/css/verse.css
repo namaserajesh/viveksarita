@@ -67,6 +67,6 @@
   .leaf-ref a:hover, .pair-ref a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 }
 @media (pointer: coarse) {
-  .leaf-ref a, .leaf-why a, .leaf-record a { display: inline-flex; align-items: center; min-height: var(--target); }
+  .leaf-ref a, .pair-ref a, .leaf-why a, .leaf-record a { display: inline-flex; align-items: center; min-height: var(--target); }
   .leaf-actions .btn-quiet { min-height: var(--target); }
 }

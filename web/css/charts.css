@@ -2,7 +2,13 @@
    nothing here is read by color alone. Text always wears the text tokens. */
 
 .chart-take { max-width: 46rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.5 var(--font-read); text-wrap: pretty; }
-.chart-scroll { max-width: 100%; margin-top: var(--space-5); overflow-x: auto; }
+.chart-cap { max-width: 46rem; margin-top: var(--space-5); font-size: var(--text-sm); color: var(--s-muted); }
+.chart-scroll { max-width: 100%; margin-top: var(--space-3); overflow-x: auto; }
+/* A table wider than its box: the edge it continues past fades out, and a line says so (set by the site script). */
+.chart-scroll.can-right { mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent); }
+.chart-scroll.can-left { mask-image: linear-gradient(to left, #000 calc(100% - 3rem), transparent); }
+.chart-scroll.can-left.can-right { mask-image: linear-gradient(to right, transparent, #000 3rem, #000 calc(100% - 3rem), transparent); }
+.chart-hint { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
 .chart-scroll table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .chart-scroll caption { caption-side: top; padding-bottom: var(--space-3); font-size: var(--text-sm); text-align: left; color: var(--s-muted); }
 .chart-foot { margin-top: var(--space-4); font-size: var(--text-sm); }
@@ -73,7 +79,7 @@
   .rung-ref a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 }
 @media (pointer: coarse) {
-  .rung-ref a, .heat tbody th a, .plain th a, .chart-foot a { display: inline-flex; align-items: center; min-height: var(--target); }
+  .rung-ref a, .heat tbody th a, .plain th a, .chart-foot a, .bars th a, .bars td a { display: inline-flex; align-items: center; min-height: var(--target); }
 }
 
 /* A square grid (text by text): the lower half repeats the upper, so it is left empty. */

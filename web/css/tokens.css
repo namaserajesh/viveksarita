@@ -22,7 +22,9 @@
   --vermilion-400: hsl(10 88% 62%);
   --vermilion-500: hsl(9 84% 54%);
   --vermilion-700: hsl(7 80% 38%);
+  --vermilion-300: hsl(10 90% 72%);   /* red as small text on the dark page: 7:1 */
   --orpiment-300: hsl(43 86% 70%);
+  --orpiment-900: hsl(42 55% 20%);    /* a selection behind light text: never the thread's red */
   --orpiment-400: hsl(42 80% 61%);
   --orpiment-700: hsl(38 82% 30%);
 
@@ -80,7 +82,9 @@
   --color-cover-action-text: var(--ink-950);
   --color-cover-action-hover: hsl(45 40% 99%);
   --color-cover-focus: var(--orpiment-300);
-  --color-cover-selection: hsl(9 70% 34%);
+  --color-cover-selection: var(--orpiment-900);
+  --color-cover-foot: transparent;      /* the line under a cover: only the dark page needs it */
+  --color-scrim: hsl(28 14% 4% / 0.6);  /* behind the menu sheet */
 
   /* Type. One family for everything that is read (Devanagari and its own Latin), one for controls. */
   --font-read: "Tiro Devanagari Sanskrit", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -134,13 +138,15 @@
     --color-text-muted: var(--stone-400);
     --color-border: var(--ink-750);
     --color-border-control: var(--ink-500);
-    --color-thread: var(--vermilion-400);
+    --color-thread: var(--vermilion-300);
+    --color-cover-foot: var(--ink-500);
+    --pig-gita: #5b7fe0;   /* the one pigment under 3:1 on the dark raised band is lifted here */
     --color-sanskrit: var(--orpiment-300);
     --color-action-bg: var(--paper-100);
     --color-action-text: var(--ink-950);
     --color-action-hover: hsl(45 40% 99%);
     --color-focus: var(--orpiment-300);
-    --color-selection: hsl(9 70% 34%);
+    --color-selection: var(--orpiment-900);
     --seq-1: hsl(40 18% 14%);
     --seq-2: hsl(40 32% 18%);
     --seq-3: hsl(40 46% 22%);
@@ -159,13 +165,15 @@
   --color-text-muted: var(--stone-400);
   --color-border: var(--ink-750);
   --color-border-control: var(--ink-500);
-  --color-thread: var(--vermilion-400);
+  --color-thread: var(--vermilion-300);
+  --color-cover-foot: var(--ink-500);
+  --pig-gita: #5b7fe0;
   --color-sanskrit: var(--orpiment-300);
   --color-action-bg: var(--paper-100);
   --color-action-text: var(--ink-950);
   --color-action-hover: hsl(45 40% 99%);
   --color-focus: var(--orpiment-300);
-  --color-selection: hsl(9 70% 34%);
+  --color-selection: var(--orpiment-900);
   --seq-1: hsl(40 18% 14%);
   --seq-2: hsl(40 32% 18%);
   --seq-3: hsl(40 46% 22%);

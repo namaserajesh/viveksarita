@@ -89,7 +89,7 @@ def days(site):
 def build(site):
     lib = site.lib
     counts = lib.meta['nodes']
-    starts = ''.join(f'<li><button class="start" type="button" data-ask="I am {E(lib.nodes[f]["label"][0].lower() + lib.nodes[f]["label"][1:])}">'
+    starts = ''.join(f'<li><button class="start" type="button" data-ask="I am {E(lib.nodes[f]["map_label"][0].lower() + lib.nodes[f]["map_label"][1:])}">'
                      f'{E(lib.nodes[f]["label"])}</button></li>' for f in STARTS)
     feelings = len(lib.of_type('feeling'))
     doors = ''.join('<li>' + site.link(0, urls.area(a), f'<span class="door-name">{E(a["name"])}</span>'

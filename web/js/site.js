@@ -105,3 +105,27 @@ document.addEventListener('click', async (e) => {
     status.textContent = 'Copying is blocked in this browser. Select the verse and copy it by hand.';
   }
 });
+
+// A table wider than its box scrolls sideways inside it. The box says so: the edge it runs past fades,
+// and one line under it tells a first-time reader to slide it.
+for (const box of document.querySelectorAll('.chart-scroll')) {
+  const hint = document.createElement('p');
+  hint.className = 'chart-hint';
+  hint.textContent = 'Slide the table sideways to see the rest.';
+  hint.hidden = true;
+  box.after(hint);
+  const mark = () => {
+    const wide = box.scrollWidth > box.clientWidth + 1;
+    box.classList.toggle('can-right', wide && box.scrollLeft + box.clientWidth < box.scrollWidth - 1);
+    box.classList.toggle('can-left', wide && box.scrollLeft > 1);
+    hint.hidden = !wide;
+  };
+  box.addEventListener('scroll', mark, { passive: true });
+  addEventListener('resize', mark);
+  mark();
+}
+
+// On a phone the section bar is one sliding row: bring the current page's item into view.
+const current = document.querySelector('.section-bar [aria-current]');
+const strip = current?.closest('ul');
+if (strip && strip.scrollWidth > strip.clientWidth) strip.scrollLeft = Math.max(0, current.offsetLeft - strip.clientWidth / 2 + current.offsetWidth / 2);

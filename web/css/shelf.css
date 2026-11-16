@@ -10,7 +10,9 @@
 .book h3 { font: inherit; }
 .book h3 a { display: block; text-decoration: none; }
 .book h3 a::after { content: ""; position: absolute; inset: 0; }   /* the whole cover opens the text */
-.book-sa { display: block; font-size: clamp(1.75rem, 1.3rem + 1.2vw, 2.375rem); line-height: 1.3; color: var(--orpiment-300); overflow-wrap: anywhere; }
+/* A Sanskrit name is never broken inside a word: a long one is set smaller (the builder marks it). */
+.book-sa { display: block; font-size: clamp(1.75rem, 1.3rem + 1.2vw, 2.375rem); line-height: 1.3; color: var(--orpiment-300); overflow-wrap: normal; }
+.book-sa-long { font-size: clamp(1.375rem, 1rem + 0.9vw, 1.75rem); }
 .book-name { display: block; min-width: 0; margin-top: var(--space-1); font: 400 var(--text-2xl)/1.2 var(--font-read); overflow-wrap: break-word; }
 .book-name:first-child { margin-top: 0; font-size: clamp(1.75rem, 1.3rem + 1.2vw, 2.375rem); line-height: 1.3; }
 .book-blurb { margin-top: var(--space-4); font: 400 var(--text-md)/1.55 var(--font-read); text-wrap: pretty; }
@@ -46,3 +48,7 @@
 @media (pointer: coarse) {
   .chapter-name { display: inline-flex; align-items: center; min-height: var(--target); }
 }
+
+/* A book cover is a dark surface standing on the page: selected text keeps the cover's own highlight. */
+.book ::selection { background: var(--color-cover-selection); color: var(--color-cover-text); }
+@media (pointer: coarse) { .book h3 a { min-height: var(--target); } }

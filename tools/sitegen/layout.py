@@ -1,4 +1,5 @@
 """The page shell: head, header, the site menu and the footer. Every page goes through `page()`."""
+import re
 from html import escape as E
 
 from . import components as C
@@ -80,7 +81,8 @@ def _bar(site, depth, section, path):
     here = max((p for p, _ in items if path == p or (p != section and path.startswith(p))), key=len, default=None)
     links = ''.join('<li>' + site.link(depth, p, E(t), extra=' aria-current="page"' if p == here else '') + '</li>' for p, t in items)
     label = dict(SECTIONS)[section]
-    return f'<nav class="section-bar surface-cover" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
+    az = ' section-bar-az' if section == 'topics/' else ''
+    return f'<nav class="section-bar surface-cover{az}" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
 
 
 def _menu(site, depth):
@@ -90,7 +92,7 @@ def _menu(site, depth):
                            f'<span class="menu-area-name">{E(a["name"])}</span><span class="menu-area-blurb">{E(a["blurb"])}</span>') + '</li>'
         for a in lib.areas)
     more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE)
-    sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])
+    sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in [('#ask', 'Ask a question')] + SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])
     return (f'<dialog class="site-menu surface-cover" id="site-menu" aria-labelledby="site-menu-title">'
             f'<div class="wrap site-menu-in"><div class="site-menu-top"><h2 id="site-menu-title">Areas of life</h2>'
             f'<button class="icon-btn menu-close" type="button" aria-label="Close the menu">{C.CLOSE}</button></div>'
@@ -130,12 +132,19 @@ def _footer(site, depth):
     return (f'<footer class="site-footer surface-cover" id="site-map"><div class="wrap">'
             f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
             f'<nav class="foot-cols" aria-label="Site map">{col("Life", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
-            f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts, '
-            f'each line checked and each meaning our own.</p>'
+            f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
+            f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line shows its check.</p>'
             f'<p class="foot-theme"><label for="theme">Theme</label> <select id="theme"><option value="system">System</option>'
             f'<option value="light">Light</option><option value="dark">Dark</option></select></p></div>'
             f'</div><div class="notice" hidden><p id="notice-text" role="status"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
+
+
+def _captions(body):
+    """A wide table scrolls sideways inside its own box. Its caption is lifted out and shown above the box,
+    so it wraps to the screen and is never cut mid-sentence; the table keeps it, unseen, for a screen reader."""
+    return re.sub(r'(<div class="chart-scroll"[^>]*>)(<table[^>]*>)<caption>(.*?)</caption>',
+                  r'<p class="chart-cap">\3</p>\1\2<caption class="vh">\3</caption>', body, flags=re.S)
 
 
 def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True):
@@ -163,5 +172,5 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
             f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask)}'
-            f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{body}</main>'
+            f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'
             f'{_footer(site, depth)}{js}</body></html>')

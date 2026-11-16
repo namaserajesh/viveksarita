@@ -16,7 +16,7 @@ AREA_LADDERS = {'mind': ['c:the-anger-ladder', 'c:the-way-back-down'], 'money': 
 def ask_path(feeling):
     """A starting point is a link to the home page with the question in the # part, which never leaves
     the browser; the home page asks it at once, the same way typed words are asked."""
-    label = feeling['label']
+    label = feeling['map_label']   # the question keeps MAP.md's words, which the Ask engine was tuned on
     return '#q=' + quote('I am ' + label[0].lower() + label[1:], safe='')
 
 

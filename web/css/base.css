@@ -33,6 +33,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   background: var(--color-cover-action-bg); color: var(--color-cover-action-text); border-radius: var(--radius-control);
 }
 .skip:focus { top: var(--space-3); }
+.skip { --s-focus: var(--color-cover-focus); }   /* it stands over the ink header, so its ring is the cover's */
 
 /* A link is a thread to another page: its underline turns red under the pointer. */
 a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em;
@@ -104,6 +105,8 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   .btn:hover { background: var(--s-action-hover); border-color: var(--s-action-hover); }
   .btn-quiet:hover { background: transparent; border-color: var(--s-text); }
   .icon-btn:hover { color: var(--s-muted); }
+  select:hover { border-color: var(--s-muted); }
+  .surface-cover .btn:hover { box-shadow: 0 0 0 2px var(--s-bg), 0 0 0 3px var(--s-action-hover); }   /* the fill barely changes on ink, so a ring says it */
   .start:hover, .start-all:hover, .btn-text:hover { text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; background: none; }
 }
 /* A mouse does not need a 44px row; touch screens keep it. */
@@ -112,6 +115,9 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 }
 @media (pointer: coarse) {
   .btn-text { min-height: var(--target); }
+  /* A link made 44px tall is a box, and a box does not break across lines the way plain text does:
+     it may be as wide as its line and no wider, and a long word inside it breaks instead of being cut. */
+  main a, .site-footer a { max-width: 100%; overflow-wrap: break-word; }
 }
 @media (prefers-reduced-motion: reduce) {
   .btn:active { transform: none; }

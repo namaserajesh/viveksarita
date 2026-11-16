@@ -62,3 +62,6 @@
   .cover-head { margin-top: var(--space-6); }
   .band > .thread-in { padding-block: var(--space-7); }
 }
+
+/* In dark mode a cover and the page under it are nearly the same ink, so the cover ends on a line. */
+.cover { border-bottom: 1px solid var(--color-cover-foot); }

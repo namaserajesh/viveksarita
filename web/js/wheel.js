@@ -82,7 +82,8 @@ export function initWheel(wheel) {
   // picture only: out of the tab order and silent to a screen reader. Each page gives the same facts
   // another way (the topics named under the question; the table under the map).
   const compact = matchMedia('(max-width: 43.99rem)');
-  const setCompact = () => { wheel.inert = compact.matches; wheel.setAttribute('aria-hidden', String(compact.matches)); };
+  // `inert` exists on HTML elements only, so it goes on the box around the drawing; on the svg itself it does nothing.
+  const setCompact = () => { box.inert = compact.matches; box.setAttribute('aria-hidden', String(compact.matches)); };
   setCompact();
   compact.addEventListener('change', setCompact);
 

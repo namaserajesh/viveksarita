@@ -14,7 +14,8 @@ def shelf(site, depth, text_ids):
     for tid in text_ids:
         t, s = texts.BY_ID[tid], stats[tid]
         name = lib.nodes['t:' + tid]['label']
-        title = (f'<span class="book-sa" lang="sa">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
+        long = ' book-sa-long' if len(t['sa'] or '') > 12 else ''   # a long name is set smaller, never broken inside a word
+        title = (f'<span class="book-sa{long}" lang="sa">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
         first = chapters.files(lib, tid)[0]
         books.append(
             f'<li class="book" data-pig="{t["pig"]}"><h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'

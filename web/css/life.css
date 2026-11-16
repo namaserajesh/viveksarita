@@ -68,3 +68,5 @@ html:not(.js) .wall-tools { display: none; }
 @media (hover: hover) {
   .hub-group h3 a:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 }
+
+@media (pointer: coarse) { .saying-used a { display: inline-flex; align-items: center; min-height: var(--target); margin-right: var(--space-2); } }
