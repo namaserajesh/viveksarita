@@ -2,12 +2,18 @@
 // fetched once, on the first question, and everything is worked out in the browser.
 // The scoring is moved unchanged from the explorer page (docs/index.html); only the shape of the data differs.
 
-import { cleanText, stem, stems } from './ask-core.js';
+import { STOP, cleanText, oneSlip, stem, stems } from './ask-core.js';
 
 // The data as the engine reads it: lexicon rows with stemmed cues, situation word sets, topics by id.
 export function indexAsk(d) {
+  // Every word the engine can match, by its stem, with the word as written: a misspelled word is read as
+  // the one known word a single slip away.
+  const vocab = new Map();
+  const know = (w) => { const s = stem(w); if (s.length > 3 && !vocab.has(s)) vocab.set(s, w); };
+  for (const r of d.lex) for (const cue of r.cues) for (const w of cleanText(cue).split(' ')) if (w && !STOP.has(w)) know(w);
+  for (const n of d.s) for (const w of cleanText(n.l).split(' ')) if (w && !STOP.has(w)) know(w);
   return {
-    d,
+    d, vocab,
     rows: d.lex.map((r) => ({ target: r.target, phrases: r.cues.filter((c) => c.includes(' ')).map((c) => ' ' + cleanText(c).trim() + ' '),
       words: new Set(r.cues.filter((c) => !c.includes(' ')).map(stem)) })),
     sits: d.s.map((n) => ({ n, words: stems(n.l), life: Boolean(n.life) })),
@@ -31,7 +37,31 @@ export function loadAsk(root) {
 // Returns { crisis } or { lines: [{ v, from, kind }], themes, ideas, situations }, ranked by how well
 // the curated material matches the question. Only lines fit for guidance are in the data at all.
 export function answerFor(A, question) {
-  const text = cleanText(question), q = stems(question);
+  const text = cleanText(question);
+  const plain = route(A, text);
+  // A word of five letters or more that nothing knows is read as the one known word a single slip away
+  // (same first letter). A crisis phrasing is checked on that reading too. Otherwise the reading is used
+  // only when the question as typed found nothing, so a wrong guess can never replace a good answer; it
+  // is returned, so the answer can say how the question was read.
+  const read = [];
+  let fixed = text;
+  for (const w of text.split(' ')) {
+    const s = stem(w);
+    if (w.length < 5 || s.length < 5 || STOP.has(w) || A.vocab.has(s)) continue;
+    const near = [...A.vocab.keys()].filter((k) => k[0] === s[0] && oneSlip(k, s));
+    if (near.length !== 1) continue;
+    read.push([w, A.vocab.get(near[0])]);
+    fixed = fixed.replace(' ' + w + ' ', ' ' + A.vocab.get(near[0]) + ' ');
+  }
+  if (!read.length || plain.crisis) return plain;
+  const again = route(A, fixed);
+  if (again.crisis) return again;
+  return plain.lines.length ? plain : { ...again, read };
+}
+
+// Routes cleaned text: { crisis } or { lines: [{ v, from, kind }], themes, ideas, situations }.
+function route(A, text) {
+  const q = stems(text);
   const lex = new Map();
   for (const r of A.rows) {
     let sc = r.phrases.filter((ph) => text.includes(ph)).length * 2;

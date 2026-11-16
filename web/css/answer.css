@@ -27,6 +27,7 @@
 .advice-fold summary { display: inline-flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); cursor: pointer; text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: 0.2em; }
 .advice-fold .advice-source:first-of-type { margin-top: var(--space-2); }
 .answer-again { margin-top: var(--space-6); }
+.answer-read { margin-top: var(--space-4); font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
 .answer .leaf .sa { font-size: clamp(1.5rem, 0.95rem + 2.2vw, 2.625rem); }
 .answer .leaf-en { font-size: var(--text-xl); }
 .answer-more { margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--s-border); }
