@@ -36,13 +36,15 @@ if (menu) {
 }
 
 // One notice at a time. It stays until it is dismissed (its button, or Escape) or replaced: nothing
-// on this site disappears on a timer.
+// on this site disappears on a timer. Its box is hidden until it is needed, and a status inside a hidden
+// box is not reliably read out the first time, so the words are said through the page's standing status line.
 const notice = document.querySelector('.notice');
 const noticeText = document.getElementById('notice-text');
 export function note(text, href, label) {
   if (!notice) return;
   notice.hidden = false;
   noticeText.textContent = text;
+  announce(text);
   if (href) {
     const a = document.createElement('a');
     a.href = href;

@@ -62,7 +62,10 @@ function sayTouches(question) {
     link.href = a.getAttribute('href');
     if (a.hasAttribute('data-soon')) link.setAttribute('data-soon', '');
     link.textContent = a.dataset.name;
-    touches.append(link, i < hits.length - 1 ? ', ' : '.');
+    const sep = document.createElement('span');
+    sep.className = 'sep';
+    sep.textContent = i < hits.length - 1 ? ', ' : '.';
+    touches.append(link, sep);
   });
 }
 

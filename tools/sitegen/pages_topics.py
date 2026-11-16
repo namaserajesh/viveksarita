@@ -24,6 +24,12 @@ def letter(label):
     return label.lower().removeprefix('the ').removeprefix('a ')[0].upper()
 
 
+def letter_item(lib, path):
+    """The A to Z bar's item for the letter a topic's page is listed under, or None for any other page."""
+    label = next((t['label'] for t in lib.topics if urls.topic(lib, t['id']) == path), None)
+    return f'topics/#{letter(label).lower()}' if label else None
+
+
 def letters(lib):
     return sorted({letter(e[0]) for e in entries(lib)})
 
@@ -91,7 +97,10 @@ def topic(site, k):
         links.append((urls.area(area), area['name'], 'The area of life this topic belongs to'))
     links.append(('wisdom-map/', 'Wisdom Map', 'See what this topic is tied to'))
     gloss = node['gloss'][0].lower() + node['gloss'][1:]
-    return page(site, path=path, title=[f'{node["label"]}: {total} verses on {gloss}', f'{node["label"]}: {total} verses in plain English', f'{node["label"]}: {total} verses'],
+    titles = [f'{node["label"]}: {total} verses in plain English', f'{node["label"]}: {total} verses']
+    if not gloss.startswith('marks of'):   # "The fool: 28 verses on marks of the fool" says the name twice
+        titles.insert(0, f'{node["label"]}: {total} verses on {gloss}')
+    return page(site, path=path, title=titles,
                 description=[f'{node["label"]} ({gloss}): {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning, grouped by text.',
                              f'{node["label"]} ({gloss}): {total} verses, each in Sanskrit with a plain English meaning.',
                              f'{node["label"]}: {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning.'],

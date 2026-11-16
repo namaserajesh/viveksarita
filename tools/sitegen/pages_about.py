@@ -54,7 +54,7 @@ def about(site):
         ('about/sources/', 'Sources', 'The editions behind each text'),
         ('about/privacy/', 'Privacy', 'What this site keeps, and where')])
     return page(site, path=path, title='About the Wisdom Library | Wisdom Library',
-                description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in seven Sanskrit texts, how it is made, and what it is not.',
+                description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} Sanskrit texts, how it is made, and what it is not.',
                 body=cover + what + limits + made + nxt, styles=('cover', 'shelf'))
 
 

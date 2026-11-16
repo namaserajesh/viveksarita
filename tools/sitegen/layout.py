@@ -80,7 +80,12 @@ def _bar(site, depth, section, path):
         return ''
     # The item for this page is the longest one its address starts with; a section's own first page matches only itself.
     here = max((p for p, _ in items if path == p or (p != section and path.startswith(p))), key=len, default=None)
-    links = ''.join('<li>' + site.link(depth, p, E(t), extra=' aria-current="page"' if p == here else '') + '</li>' for p, t in items)
+    mark = ' aria-current="page"'
+    if section == 'topics/' and here is None:
+        # A topic's page sits under its letter: that letter is marked as where the reader is, though it is not this page.
+        from . import pages_topics   # here, not at the top: that module imports this one
+        here, mark = pages_topics.letter_item(site.lib, path), ' aria-current="true"'
+    links = ''.join('<li>' + site.link(depth, p, E(t), extra=mark if p == here else '') + '</li>' for p, t in items)
     label = dict(SECTIONS)[section]
     az = ' section-bar-az' if section == 'topics/' else ''
     return f'<nav class="section-bar surface-cover{az}" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
@@ -137,7 +142,7 @@ def _footer(site, depth):
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line shows its check.</p>'
             f'<p class="foot-theme"><label for="theme">Theme</label> <select id="theme"><option value="system">System</option>'
             f'<option value="light">Light</option><option value="dark">Dark</option></select></p></div>'
-            f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text" role="status"></p>'
+            f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 
 

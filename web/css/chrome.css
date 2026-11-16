@@ -17,7 +17,7 @@
 }
 .site-nav a[aria-current] {
   color: var(--s-text);
-  text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.5em;
+  text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset-nav);
 }
 .site-nav .has-menu a { padding-right: var(--space-1); }
 .menu-toggle {
@@ -86,7 +86,7 @@ html:not(.js) .foot-theme { display: none; }
 
 /* ---------------------------------------------------------------- the notice: stays until it is dismissed */
 .notice {
-  position: fixed; left: 50%; bottom: var(--space-5); z-index: 40; display: flex; align-items: center; gap: var(--space-2);
+  position: fixed; left: 50%; bottom: var(--space-5); z-index: var(--z-notice); display: flex; align-items: center; gap: var(--space-2);
   width: max-content; max-width: calc(100vw - 2rem); transform: translateX(-50%);
   padding: var(--space-1) var(--space-1) var(--space-1) var(--space-5); font-size: var(--text-sm); border-radius: var(--radius-control);
   background: var(--color-cover-action-bg); color: var(--color-cover-action-text);
@@ -98,12 +98,12 @@ html:not(.js) .foot-theme { display: none; }
   .brand:hover .mark-node { stroke: var(--s-thread-line); }
   .site-nav a:hover {
     color: var(--s-text);
-    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.5em;
+    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset-nav);
   }
   .menu-toggle:hover { color: var(--s-text); }
   .site-search input:hover { border-color: var(--s-muted); }
   .menu-areas a:hover .menu-area-name {
-    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em;
+    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset);
   }
   .menu-more a:hover, .menu-sections a:hover, .foot-col a:hover {
     text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px;
@@ -151,7 +151,7 @@ html:not(.js) .foot-theme { display: none; }
 }
 .section-bar a[aria-current] {
   color: var(--s-text);
-  text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.55em;
+  text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset-nav);
 }
 @media (hover: hover) {
   .section-bar a:hover { color: var(--s-text); }
@@ -162,7 +162,7 @@ html:not(.js) .foot-theme { display: none; }
 
 /* On a phone the section bar is one row that slides sideways (three wrapped rows pushed the page's
    title a third of the way down the screen). The fade at the right edge says there is more. The A to Z
-   bar keeps wrapping: its letters are a grid to tap, each at least 36px wide on a touch screen. */
+   bar keeps wrapping: its letters are a grid to tap, each at least 44px wide on a touch screen. */
 @media (max-width: 43.99rem) {
   .section-bar:not(.section-bar-az) .wrap { position: relative; }
   .section-bar:not(.section-bar-az) ul { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: var(--space-8); }
@@ -174,7 +174,8 @@ html:not(.js) .foot-theme { display: none; }
 }
 @media (pointer: coarse) {
   .section-bar-az ul { gap: 0; }
-  .section-bar-az a { min-width: 2.25rem; justify-content: center; }
+  .section-bar-az a { min-width: var(--target); justify-content: center; }
+  .site-search input { height: var(--target); }   /* a tablet held sideways shows the header search */
   .foot-col a { min-width: var(--target); }
   /* A short number inside a sentence ("112"): the room to tap grows sideways without opening a gap in the line. */
   .crisis a { padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); }

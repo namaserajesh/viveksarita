@@ -115,4 +115,6 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 |---|---|
 | Off-white paper background | From the manuscript-paper system, with ink and red rubrics; chosen for that, and never pure white |
 | A red line down the left of the page | It is the thread tying the question to the verse below, present at every width; it is on no card |
+| Reader tools scroll away on a phone | Sticky tools would take a fifth of a phone's screen from the verse. The chapter thread, the header search ("Gita 2.47") and the next-chapter link at the end stay in reach. My choice (2026-11-16), for Rajesh to confirm |
+| A check line is plain on one verse and opens on another | A line opens only where there is a note to read; the triangle says which. A plain line with a triangle would promise a note that is not there |
 | Seven text colors, and one slate for short selections | Wayfinding, like line colors on a transit map: covers, small tags and charts only, and always beside the text's written name. Pages stay ink and red |

@@ -31,7 +31,7 @@
   position: absolute; left: 50%; top: 50%; width: 17%; transform: translate(-50%, -50%);
   display: grid; justify-items: center; gap: 2px; text-align: center; pointer-events: none;
 }
-.wheel-readout-sa { font-size: 1.5rem; line-height: 1.25; color: var(--s-sanskrit); white-space: nowrap; }
+.wheel-readout-sa { font-size: var(--text-sa-md); line-height: 1.25; color: var(--s-sanskrit); white-space: nowrap; }
 .wheel-readout-sa:empty { display: none; }
 .wheel-readout-name { font: 600 var(--text-xs)/1.2 var(--font-ui); color: var(--s-text); text-wrap: balance; }
 .wheel-readout-count { font: 400 0.75rem/1.2 var(--font-ui); color: var(--s-muted); }

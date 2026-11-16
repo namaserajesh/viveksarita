@@ -45,6 +45,18 @@ function go() {
   verse.querySelector('.rv-num a').focus({ preventScroll: true });
 }
 document.getElementById('jump-go').addEventListener('click', go);
+// Arriving at a verse by its address (a jump from the search box, a "read in context" link): focus lands on
+// its number too, so Tab carries on from the verse and not from the top of the page.
+// The browser finishes its own move to the address when the page has loaded, and drops focus as it does, so
+// the verse is focused after that, and again when the address changes on the same page.
+function land() {
+  const verse = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
+  if (verse?.classList.contains('rv')) verse.querySelector('.rv-num a')?.focus({ preventScroll: true });
+}
+// On arrival only when nothing else has focus: a reader already in the tools keeps their place.
+const arrive = () => { if (!document.activeElement || document.activeElement === document.body) land(); };
+if (document.readyState === 'complete') arrive(); else addEventListener('load', arrive, { once: true });
+addEventListener('hashchange', land);
 jump.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
 
 // The chapter thread: one tick per verse; the tick for the verse being read is marked.
