@@ -131,6 +131,7 @@
   --target: 2.75rem;              /* every control is at least 44px tall */
   --wrap: 77rem;
   --gutter: clamp(1.25rem, 3.4vw, 2.75rem);
+  --grid-gap: 2rem;               /* the one gutter between columns: every row of columns sits on the same 12 lines */
   --thread-pad: 2rem;             /* room the content gives up on its left for the red thread */
   --thread-off: 2rem;             /* how far left of the content the thread runs */
   --duration-fast: 150ms;

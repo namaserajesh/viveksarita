@@ -78,11 +78,16 @@ html:not(.js) .reader-tools { display: none; }
   .rv-check summary { min-height: var(--target); display: flex; align-items: center; }
 }
 @media (min-width: 62rem) {
-  .rv { grid-template-columns: 5.5rem minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-6); }
-  .reader[data-show="sa"] .rv, .reader[data-show="en"] .rv { grid-template-columns: 5.5rem minmax(0, 40rem); }
-  .reader[data-show="sa"] .rv-en { grid-column: 2; }
-  .reader-wide-num .rv { grid-template-columns: 9rem minmax(0, 1fr) minmax(0, 1fr); }
-  .reader-wide-num[data-show="sa"] .rv, .reader-wide-num[data-show="en"] .rv { grid-template-columns: 9rem minmax(0, 40rem); }
+  /* Twelve columns, like every page: the number takes one, the Sanskrit five, the meaning six. */
+  .rv { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .rv-num { grid-column: 1 / span 1; }
+  .rv-sa { grid-column: 2 / span 5; }
+  .rv-en { grid-column: 7 / span 6; }
+  .reader[data-show="sa"] .rv-sa, .reader[data-show="sa"] .rv-en, .reader[data-show="en"] .rv-en { grid-column: 2 / span 7; }
+  .reader-wide-num .rv-num { grid-column: 1 / span 2; }
+  .reader-wide-num .rv-sa { grid-column: 3 / span 5; }
+  .reader-wide-num .rv-en { grid-column: 8 / span 5; }
+  .reader-wide-num[data-show="sa"] .rv-sa, .reader-wide-num[data-show="sa"] .rv-en, .reader-wide-num[data-show="en"] .rv-en { grid-column: 3 / span 7; }
 }
 /* The chapter thread at the side: one tick per verse, longer where a verse has ties, and the place being
    read marked. For a mouse on a wide screen only; a keyboard has the verse headings and "Go to verse". */

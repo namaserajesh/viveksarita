@@ -70,6 +70,8 @@ function sayTouches(question) {
 }
 
 // ------------------------------------------------------------------ the question
+// The whole box is the field: a click on its edge or beside the button puts the cursor in the question.
+box.closest('.askline').addEventListener('click', (e) => { if (e.target === e.currentTarget) box.focus(); });
 function grow() {
   if (CSS.supports('field-sizing', 'content')) return;   // the browser sizes the box itself
   box.style.height = 'auto';
@@ -127,7 +129,7 @@ async function ask(question, moveFocus = true) {
   document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script marks the ones already kept
   // In a crisis the page shows the helplines and steps everything else back: no verse under them, no prompt to type more.
   main.classList.toggle('in-crisis', Boolean(result.crisis));
-  if (result.crisis) touches.textContent = '';
+  touches.textContent = result.crisis ? '' : resting.touches;
   answer.hidden = false;
   answer.classList.remove('is-drawn');
   void answer.offsetWidth;            // restart the thread's drawing for a new answer

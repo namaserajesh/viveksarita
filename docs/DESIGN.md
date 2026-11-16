@@ -65,6 +65,16 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 
 ## Rules
 
+**One grid.** Content sits on twelve columns with one gutter, `--grid-gap` (2rem), measured from the text's left
+edge (after the room the thread takes) to the page's right edge. Every row of columns starts on those lines:
+two columns are six and six, three are four each, four are three each; the reader is one, five and six;
+today's verse is seven, one empty, four; the home cover is five and seven. A new layout takes its column gap
+from `--grid-gap` and its widths from spans of the twelve, never from a width of its own. The header and the
+footer sit on the page's outer edge.
+
+**The question box** has its own border on all four sides. The thread does not touch it: a knot stands beside
+it, as beside every heading (Rajesh Namase, 2026-11-17: the line was mixing with the box).
+
 - The wheel is drawn at build time (`tools/sitegen/wheel.py`) from the same data as the topic pages, so it
   never moves in the browser. It is one stop in the tab order; arrow keys move around the ring. On phones
   it is a picture without names (55 dots are too small to tap). Under the question there is one quiet line:
