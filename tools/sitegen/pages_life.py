@@ -4,7 +4,7 @@ import re
 from html import escape as E
 from urllib.parse import quote
 
-from . import charts, texts, urls
+from . import charts, icons, texts, urls
 from . import components as C
 from .layout import page
 
@@ -39,7 +39,7 @@ def area(site, area_id):
              f'<nav class="cover-starts" aria-labelledby="starts-title"><h2 id="starts-title">Start from where you are</h2><ul>{starts}</ul></nav>')
     cover = C.cover(site, depth, [('life/', 'Life'), (path, a['name'])], E(a['name']),
                     f'{E(a["blurb"])}. {C.count(len(a["themes"]), "theme")}, {C.count(situations, "situation")} and {C.count(len(topics), "topic")}, each answered from the texts.',
-                    extra=extra)
+                    extra=extra, display=icons.area(a['id'], 'ic-area ic-cover'))
 
     rows = []
     for t in a['themes']:

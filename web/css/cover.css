@@ -8,6 +8,7 @@
 .crumbs a { display: inline-flex; align-items: center; min-height: 2rem; color: var(--s-muted); text-decoration: none; }
 .crumbs [aria-current] { display: inline-flex; align-items: center; min-height: 2rem; color: var(--s-text); }
 .cover-head { margin-top: var(--space-7); }
+.cover-head .ic-cover { display: block; width: 4rem; height: 4rem; margin-bottom: var(--space-4); color: var(--s-muted); }
 .cover-title {
   font: 400 clamp(3rem, 1.4rem + 6vw, 6.25rem)/1 var(--font-read); letter-spacing: -0.02em; text-wrap: balance; overflow-wrap: break-word;
 }
