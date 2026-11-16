@@ -22,8 +22,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - With `--site-url`, the build adds canonical links, breadcrumb data, `sitemap.xml` and `robots.txt`.
 - Answers open with advice in plain words (Rajesh Namase, 2026-11-16): `docs/counsel.tsv` holds what the
   lines of a situation or topic advise, addressed to the reader: the situation understood, one way to see
-  it from the lines, one thing to do today. 239 texts cover 184 situations and all 55 topics; each was
-  checked against its own lines by a second reader. The advice is the headline of an answer, set as the
+  it from the lines, one thing to do today. It talks to the person and names no text or speaker; the
+  verse under it carries the reference, and the build refuses a text that names one. 238 texts cover 184
+  situations and 54 of the 55 topics (Devotion has none: its lines are worship, and advice there would
+  tell a reader what to believe); each was checked against its own lines by a second reader, twice. The advice is the headline of an answer, set as the
   reading and then "A step to take"; further readings follow a size down. Theme pages use the same shape,
   with the verse as the source. The same text heads each situation on its theme page, each topic
   page, and today's verse.

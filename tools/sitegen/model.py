@@ -154,6 +154,10 @@ class Library:
                 raise BuildError(f'counsel.tsv: {sid}: counsel is two to four full sentences (100 to 450 characters)')
             if any(mark in text for mark in ('—', '–', '―', '--', '!')):
                 raise BuildError(f'counsel.tsv: {sid}: counsel is plain speech, with no dash and no exclamation mark')
+            # The advice speaks to the reader in the site's own voice; the verse under it carries the name.
+            named = re.search(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)', text)
+            if named:
+                raise BuildError(f'counsel.tsv: {sid}: counsel names {named.group(0)}; it names no text and no speaker')
             if node['type'] == 'situation':
                 backed = self.guidance(sid, 'best') or self.guidance(sid, 'also')
             else:

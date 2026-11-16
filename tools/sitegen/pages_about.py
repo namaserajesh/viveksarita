@@ -31,6 +31,8 @@ def about(site):
     what = C.band('What it is', prose(
         f'Every verse here is given in Sanskrit as its source has it, with one plain English sentence of our own. {n["situation"]} situations people '
         f'actually face are mapped to the lines that answer them, and {n["concept"]} topics tie the texts to each other.',
+        'An answer opens with a few sentences of advice and one step to take. That advice is our own short reading of the verses shown under it, '
+        'said to you in plain words. It names no one, because the verse it comes from stands right below with its reference; where the two seem to differ, trust the verse.',
         f'There are three ways in. {site.link(depth, "", "Ask")} in your own words. Browse by {site.link(depth, "life/", "area of life")}, '
         f'by {site.link(depth, "scriptures/", "text")} or by {site.link(depth, "topics/", "topic")}. Or {site.link(depth, "search/", "search")} for a word or a verse number.'),
         ident='what')
