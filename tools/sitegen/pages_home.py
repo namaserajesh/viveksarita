@@ -1,4 +1,4 @@
-"""The home page: the question, the topics wheel, the seven areas, today's verse."""
+"""The home page: the question, the topics wheel, the areas of life, today's verse."""
 import collections
 import hashlib
 import json

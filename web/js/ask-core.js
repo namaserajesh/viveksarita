@@ -9,7 +9,7 @@ export const STOP = new Set(('i im ive me my mine myself we our us you your he h
   'up out off get got feel feels feeling felt keep keeps know like make going go want much many even still ever every something anything nothing everything one way ' +
   // Verbs and fillers of a "how to" question. They say nothing about its subject, and matched on their own they
   // pulled answers from situations that merely share the word ("deal with my wife", "dealing falsely").
-  'deal dealing dealt handle handling raise raised raising better become becoming became improve improving need needs thing things person good').split(' '));
+  'deal dealing dealt handle handling raise raised raising better become becoming became improve improving need needs thing things person good reach reaching reached').split(' '));
 
 export function stem(w) {
   w = w.replace(/'s$/, '').replace(/'/g, '');

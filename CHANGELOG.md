@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Moksha, the eighth area of life (Rajesh Namase, 2026-11-16: the ultimate goal of life was missing). `MAP.md`
+  gains theme L15, "Moksha: freedom, the final aim", with six situations a person brings (what life is
+  finally for, free while still living, what keeps me bound, seeking it without leaving work and home, which
+  path suits me, the wish for it fades), each with lines from the Gita, the Uddhava Gita and Chanakya Niti
+  already in the library, and a starting point, "Asking what life is finally for". On the site it is the
+  last area, with Devotion, Faith and Detachment moved to it from Life and death; each situation has an
+  advice text, read by a second reader, whose corrections are applied (they also replaced the advice for the
+  horoscope situation). Ask has routes and eight everyday questions for it. Not yet done: an idea `moksha`
+  of its own, which needs the tagging passes of `tools/concept_review.py`.
 - Astrology and prediction: 15 passages on what the scriptures say about the stars, auspicious times and
   foretelling. The Vedanga Jyotisha's praise of jyotisha as the reckoning of time for the rites (35, 36);
   the Mundaka and Chandogya Upanishads ranking it with all learning below self-knowledge (Mundaka 1.1.4,
@@ -36,6 +45,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- The wheel cut off an area's name when the area had few topics; each area now gets at least the arc its
+  name needs. An area with one theme no longer breaks its own page and its theme's page ("1 theme").
 - Ask found nothing for "how to be successful in carrer" (Rajesh Namase, 2026-11-16). Three causes, fixed
   as a class: a misspelled word is now read as the one known word a single slip away, when the question
   as typed finds nothing (and always when the reading is a crisis phrasing), and the answer says how it

@@ -1,7 +1,7 @@
-# The seven areas of life: how the site groups the 28 themes of MAP.md and the 55 topics of
-# docs/concepts/vocabulary.tsv (Rajesh Namase, 2026-11-15: a life guide, organized by areas of life).
+# The areas of life (eight since 2026-11-16, when Moksha was added): how the site groups the themes of MAP.md and the topics of
+# docs/concepts/vocabulary.tsv (Rajesh Namase, 2026-11-15: a life guide, organized by areas of life; Rajesh Namase, 2026-11-16: the ultimate goal of life, moksha, was missing).
 # Two kinds of row. An "area" row names an area, gives its one-line description and lists its topics
-# (concept ids, comma separated). A "theme" row puts one MAP.md theme (L1 to L14 for the life part, 1 to 14
+# (concept ids, comma separated). A "theme" row puts one MAP.md theme (L1 to L15 for the life part, 1 to 14
 # for the group part) under an area; its "name" column is an optional plainer display name, and an empty
 # cell keeps the MAP.md label. Every theme and every topic must appear exactly once (the builder stops otherwise).
 # The area order here is the order on the site. The topic mapping and the display names are a draft until
@@ -39,6 +39,8 @@ theme	7	leadership
 area	karma		Karma	Action, results, finding your path	karma,daiva,dharma,svadharma,atmoddhara,satya,jyotisha
 theme	L6	karma			
 theme	L13	karma			
-area	life-and-death		Life and death	Grief, aging, illness, death	anitya,shoka,vairagya,shraddha,bhakti,apad
+area	life-and-death		Life and death	Grief, aging, illness, death	anitya,shoka,apad
 theme	L3	life-and-death			
 theme	L11	life-and-death			
+area	moksha		Moksha	Freedom, the final aim	vairagya,bhakti,shraddha
+theme	L15	moksha	Freedom, the final aim	

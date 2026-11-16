@@ -12,7 +12,7 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 3,587 |
 | `derived` | a fixed rule anyone can rerun | 95 |
-| `editorial` | our curated choices in MAP.md and the indexes | 900 |
+| `editorial` | our curated choices in MAP.md and the indexes | 923 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,179 |
 
 | Node type | Count |
@@ -20,11 +20,11 @@ Every edge says how we know it:
 | arc | 4 |
 | chain | 8 |
 | concept | 56 |
-| feeling | 31 |
+| feeling | 32 |
 | saying | 147 |
-| situation | 189 |
+| situation | 195 |
 | text | 9 |
-| theme | 28 |
+| theme | 29 |
 | verse | 3,587 |
 
 **Repeated lines (derived):** 72 verse pairs share an identical half-line and 23 share a
@@ -284,6 +284,24 @@ flowchart LR
   F --> S1["Success going to my head"]
   S1 --> V1["Vidura 5.34.12: One should not behave improperly just because one…"]
   class V1 private
+  classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
+  classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
+```
+
+### Asking what life is finally for
+
+```mermaid
+flowchart LR
+  F["Asking what life is finally for"]
+  F --> S0["Free while still living"]
+  S0 --> V0["Gita 5.19: Those whose minds rest in equality have conquered birth…"]
+  class V0 private
+  F --> S1["What is life finally for?"]
+  S1 --> V1["Gita 16.22: A person freed from these three doors of darkness, son…"]
+  class V1 private
+  F --> S2["What keeps me bound"]
+  S2 --> V2["Chanakya 13.12: Attachment to sense objects leads to bondage and a…"]
+  class V2 private
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
 ```

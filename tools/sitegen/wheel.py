@@ -16,6 +16,7 @@ HUB = 62          # radius of the hub disc that holds the readout
 BOX = 318         # half the viewBox: room for the names and the area labels
 MIN_SHARED = 3    # two topics get a thread when they share at least this many lines
 LONGEST = 19      # characters of a topic name that fit between the ring and the area arc
+COMPACT_LETTER = 13   # width of one letter of an area's name on the phone, in the drawing's units
 
 # Shorter names for the ring only, where a long name would run into the area arc. The full name stays
 # in the link's label, the hub readout and the topic page.
@@ -49,15 +50,23 @@ def _f(x):
 def layout(lib):
     """Place each topic. Returns (arcs, places, threads): each area with its arc, places keyed by
     topic id, and threads as (a, b, shared lines)."""
-    slot = 360 / (len(lib.topics) + len(lib.areas))
+    # An area gets one slot per topic, and at least as many as its own name needs on the phone, where the
+    # name is set largest: a long name on an area with few topics would otherwise run into its neighbor.
+    first = 360 / (len(lib.topics) + len(lib.areas))
+    name_slots = lambda a: math.ceil(math.degrees((len(a['name']) * COMPACT_LETTER + 12) / (ARC + 30)) * 1.05 / first)
+    units = {a['id']: max(len(a['topics']), name_slots(a)) for a in lib.areas}
+    slot = 360 / (sum(units.values()) + len(lib.areas))
     angle = slot / 2
     places, arcs = {}, []
     for area in lib.areas:
         topics = sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))
         start = angle
+        spare = slot * (units[area['id']] - len(topics)) / 2   # the topics sit in the middle of a padded arc
+        angle += spare
         for k in topics:
             places[k] = {'angle': angle + slot / 2, 'area': area['id'], 'lines': lib.topic_lines[k]}
             angle += slot
+        angle += spare
         arcs.append({'area': area, 'from': start + slot * 0.12, 'to': angle - slot * 0.12})
         angle += slot
     threads = {pair: n for pair, n in lib.topic_pairs.items() if n >= MIN_SHARED}
@@ -104,9 +113,13 @@ def svg(lib, topic_attrs, area_attrs):
         name = E(arc['area']['name'])
         out.append(f'<path class="wheel-arc" d="{_arc_path(ARC, arc["from"], arc["to"], False)}"/>')
         # The baseline sits outside the arc; on the lower half the letters stand toward the hub, so it sits further out.
-        for kind, upright, flipped in (('full', 8, 19), ('compact', 10, 30)):
-            out.append(f'<path id="wheel-{kind}-{i}" d="{_arc_path(ARC + (flipped if flip else upright), arc["from"], arc["to"], flip)}" fill="none"/>')
-        # Not a tab stop: the same seven areas are listed as links right under the question.
+        # A name longer than its own arc (a long name on an area with few topics) would be cut off, so the
+        # baseline reaches as far past the arc's ends as the name needs, centered on the arc.
+        for kind, upright, flipped, letter in (('full', 8, 19, 9.5), ('compact', 10, 30, COMPACT_LETTER)):
+            radius = ARC + (flipped if flip else upright)
+            half = max((arc['to'] - arc['from']) / 2, math.degrees((len(arc['area']['name']) * letter + 12) / 2 / radius))
+            out.append(f'<path id="wheel-{kind}-{i}" d="{_arc_path(radius, mid - half, mid + half, flip)}" fill="none"/>')
+        # Not a tab stop: the same areas are listed as links right under the question.
         out.append(f'<a class="wheel-area" data-area="{arc["area"]["id"]}"{area_attrs(arc["area"])} tabindex="-1" aria-label="{name}">'
                    f'<text class="wheel-area-full" aria-hidden="true"><textPath href="#wheel-full-{i}" startOffset="50%" text-anchor="middle">{name}</textPath></text>'
                    f'<text class="wheel-area-compact" aria-hidden="true"><textPath href="#wheel-compact-{i}" startOffset="50%" text-anchor="middle">{name}</textPath></text></a>')

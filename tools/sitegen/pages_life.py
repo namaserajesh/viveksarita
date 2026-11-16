@@ -38,7 +38,7 @@ def area(site, area_id):
     extra = (f'<nav class="cover-words" aria-labelledby="words-title"><h2 id="words-title">The topics of this area</h2><ul>{words}</ul></nav>'
              f'<nav class="cover-starts" aria-labelledby="starts-title"><h2 id="starts-title">Start from where you are</h2><ul>{starts}</ul></nav>')
     cover = C.cover(site, depth, [('life/', 'Life'), (path, a['name'])], E(a['name']),
-                    f'{E(a["blurb"])}. {len(a["themes"])} themes, {situations} situations and {len(topics)} topics, each answered from the texts.',
+                    f'{E(a["blurb"])}. {C.count(len(a["themes"]), "theme")}, {C.count(situations, "situation")} and {C.count(len(topics), "topic")}, each answered from the texts.',
                     extra=extra)
 
     rows = []
@@ -72,11 +72,11 @@ def area(site, area_id):
                    note='The lines the map gives for this area, by the text they come from.')
 
     nxt = C.where_next(site, depth, [
-        (urls.theme(lib, a['themes'][1]), lib.theme_name[a['themes'][1]], 'A theme in this area, situation by situation'),
+        (urls.theme(lib, a['themes'][-1]), lib.theme_name[a['themes'][-1]], 'A theme in this area, situation by situation'),   # an area may hold a single theme
         ('wisdom-map/', 'Wisdom Map', 'See how the topics of this area tie to the rest'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title=[f'{a["name"]}: {a["blurb"].lower()}', f'{a["name"]}: themes, topics and lines to live by'],
-                description=f'{a["name"]}: {a["blurb"].lower()}. {len(a["themes"])} themes and {situations} situations, '
+                description=f'{a["name"]}: {a["blurb"].lower()}. {C.count(len(a["themes"]), "theme")} and {C.count(situations, "situation")}, '
                             'each answered in plain words, then with the verse behind it.',
                 body=cover + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
@@ -133,7 +133,9 @@ def theme(site, theme_id):
                         + f'{body}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]
     nxt = C.where_next(site, depth, [
-        (urls.theme(lib, others[0]), lib.theme_name[others[0]], f'The next theme in {a["name"]}'),
+        # An area with a single theme has no next theme: its place is taken by the way back to all the areas.
+        (urls.theme(lib, others[0]), lib.theme_name[others[0]], f'The next theme in {a["name"]}') if others
+        else ('life/', 'Life', 'The other areas of life'),
         (urls.area(a), a['name'], 'All themes, topics and starting points of this area'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
     some = lambda n: ', '.join(x['label'][0].lower() + x['label'][1:] for x in sits[:n])
@@ -145,12 +147,12 @@ def theme(site, theme_id):
 
 
 def hub(site):
-    """Life: every starting point by area, the seven areas, and where each area's lines come from."""
+    """Life: every starting point by area, the areas of life, and where each area's lines come from."""
     lib = site.lib
     path, depth = 'life/', 1
     feelings = lib.of_type('feeling')
     cover = C.cover(site, depth, [(path, 'Life')], 'Life',
-                    f'Seven areas of life, {len(lib.themes)} themes and {lib.meta["nodes"]["situation"]} situations people bring to them, '
+                    f'{texts.word(len(lib.areas)).capitalize()} areas of life, {len(lib.themes)} themes and {lib.meta["nodes"]["situation"]} situations people bring to them, '
                     'each answered with a verse. Start from how you feel, or open an area.')
     groups = []
     for a in lib.areas:
@@ -160,15 +162,15 @@ def hub(site):
                     note=f'{len(feelings)} starting points. Each one asks its question on the home page and brings back up to three verses.')
     rows = ''.join(f'<li>{site.link(depth, urls.area(a), E(a["name"]), cls="theme-name")}'
                    f'<p class="theme-sits">{E("; ".join(lib.theme_name[t] for t in a["themes"]))}.</p></li>' for a in lib.areas)
-    areas = C.band('The seven areas', f'<ol class="themes">{rows}</ol>', ident='areas', note='Each area gathers its themes, its topics and its lines.')
+    areas = C.band(f'The {texts.word(len(lib.areas))} areas', f'<ol class="themes">{rows}</ol>', ident='areas', note='Each area gathers its themes, its topics and its lines.')
     where = C.band('Where each area’s lines come from', charts.area_bars(site, depth, [a['id'] for a in lib.areas]), ident='where', cls='band-raised',
                    note='A line counts once in each area where it answers a situation.')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'Every line the map uses, filtered by area, topic and text'),
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('topics/', 'Topics A to Z', 'Find a line by what it is about')])
-    return page(site, path=path, title='Life: seven areas, from the mind to life and death | Wisdom Library',
-                description=f'{len(feelings)} starting points and {len(lib.themes)} themes across seven areas of life, '
+    return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from the mind to moksha | Wisdom Library',
+                description=f'{len(feelings)} starting points and {len(lib.themes)} themes across {texts.word(len(lib.areas))} areas of life, '
                             'each answered in plain words, then with the verse behind the advice.',
                 body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
 
@@ -274,7 +276,7 @@ def sayings(site):
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'The verses the map uses as answers'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
-        ('life/', 'Life', 'The seven areas and every starting point')])
+        ('life/', 'Life', f'The {texts.word(len(lib.areas))} areas and every starting point')])
     return page(site, path=path, title='Sayings: proverbs and philosophers’ lines by tradition | Wisdom Library',
                 description=f'{total} verified sayings from {len(groups)} traditions, from Marathi and Hindi proverbs to the Stoics, each with its meaning and the situation it fits.',
                 body=cover + body + nxt, styles=('cover', 'life'), section='life/')
