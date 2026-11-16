@@ -32,8 +32,8 @@ def area(site, area_id):
     path, depth = urls.area(a), 2
     situations = sum(len(lib.out(t, 'has')) for t in a['themes'])
     topics = sorted(a['topics'], key=lambda k: (-lib.topic_lines[k], k))
-    words = ''.join('<li>' + site.link(depth, urls.topic(lib, k), f'<span class="word-sa" lang="sa">{E(lib.nodes[k]["sa"])}</span>'
-                                                                   f'<span class="word-en">{E(lib.nodes[k]["label"])}</span>') + '</li>' for k in topics)
+    words = ''.join('<li>' + site.link(depth, urls.topic(lib, k), f'<span class="word-en">{E(lib.nodes[k]["label"])}</span>'
+                                                                   f'<span class="word-sa" lang="sa">{E(lib.nodes[k]["sa"])}</span>') + '</li>' for k in topics)
     starts = ''.join('<li>' + site.link(depth, ask_path(f), E(f['label']), cls='start') + '</li>' for f in area_feelings(lib, a))
     extra = (f'<nav class="cover-words" aria-labelledby="words-title"><h2 id="words-title">The topics of this area</h2><ul>{words}</ul></nav>'
              f'<nav class="cover-starts" aria-labelledby="starts-title"><h2 id="starts-title">Start from where you are</h2><ul>{starts}</ul></nav>')
@@ -110,6 +110,16 @@ def saying_for_answer(lib, sid):
     return out
 
 
+def saying_quote(site, depth, sid):
+    """A saying quoted inside an answer, as the Ask answer shows it."""
+    y = saying_for_answer(site.lib, sid)
+    lang = f' lang="{y["g"]}"' if y.get('g') else ''
+    return (f'<figure class="quote quote-saying"><figcaption class="quote-by">{site.link(depth, y["u"], E(y["w"]))}'
+            f'{" says the same in fewer words:" if y.get("g") else ", from another tradition:"}</figcaption>'
+            f'<blockquote class="quote-en{" quote-own" if y.get("g") else ""}"{lang}>“{C.inline(y["q"])}”</blockquote>'
+            f'<p class="quote-means">{C.inline(y["m"])}.</p></figure>')
+
+
 def saying(lib, sid, fits=False):
     """A saying from another tradition: its words, where they are from, what they mean."""
     y = lib.nodes[sid]
@@ -138,24 +148,27 @@ def theme(site, theme_id):
     for s in sits:
         ident = urls.situation(lib, s).split('#')[1]
         best, also = lib.guidance(s['id'], 'best'), lib.guidance(s['id'], 'also')
-        # With advice written, the verse stands behind it as the source; without, the verse is shown whole as before.
-        show = (lambda vs: ''.join(C.source(site, depth, v, i == 0) for i, v in enumerate(vs))) if s['counsel'] else (lambda vs: ''.join(C.leaf(site, depth, v) for v in vs))
-        body = show(best)
-        if not best and not also:
+        said = [y for y in lib.out(s['id'], 'mixed') if lib.nodes[y].get('verified')]
+        lines = best + also
+        note = f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] else ''
+        if not lines:
             body = ('<p class="sit-none">The lines the map keeps for this situation are hard verses. They can be read in their chapters, '
                     'under a caution label, and are not offered here as guidance.</p>')
-        elif not best:
-            body, also = show(also[:1]), also[1:]
-        if also:
-            body += f'<h3 class="sit-sub">More lines</h3><div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in also)}</div>'
-        said = [y for y in lib.out(s['id'], 'mixed') if lib.nodes[y].get('verified')]
-        if said:
-            body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
+        elif s['counsel']:
+            # The same shape an answer has: the advice, the first line quoted, the longer explanation, the
+            # other lines, a saying from another tradition, and the step to take as the close.
+            quotes = [C.quote(site, depth, v, i) for i, v in enumerate(lines)]
+            body = (f'<div class="advice"><p class="answer-lead">{E(s["counsel_parts"][0])}</p>{quotes[0]}'
+                    + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in s['explain']) + ''.join(quotes[1:])
+                    + ''.join(saying_quote(site, depth, y) for y in said) + C.step(s) + '</div>')
+        else:   # no advice written yet: the lines stand whole
+            body = ''.join(C.leaf(site, depth, v) for v in lines[:1])
+            if lines[1:]:
+                body += f'<h3 class="sit-sub">More lines</h3><div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in lines[1:])}</div>'
+            if said:
+                body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
         sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
-                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>'
-                        + (C.counsel(s, 'sit-counsel') if s['counsel'] else '')
-                        + (f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] else '')
-                        + f'{body}</div></section>')
+                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{body}{note}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]
     nxt = C.where_next(site, depth, [
         # An area with a single theme has no next theme: its place is taken by the way back to all the areas.

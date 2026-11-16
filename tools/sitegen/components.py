@@ -72,12 +72,13 @@ def crumbs(site, depth, trail):
     return f'<nav class="crumbs" aria-label="You are here"><ol>{"".join(items)}</ol></nav>{data}'
 
 
-def cover(site, depth, trail, title, lede='', *, display='', extra='', pig=''):
+def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig=''):
     """The band a hub opens on: where you are, the title in very large type, one or two lines of what
-    is here. `display` is Sanskrit set as the cover's image; `extra` is anything else the cover holds."""
+    is here. `display` is Sanskrit set as the cover's image (a text's own name); `term` is a Sanskrit word set
+    under an English title as its second line (a topic); `extra` is anything else the cover holds."""
     wear = f' data-pig="{pig}"' if pig else ''
     return (f'<section class="cover surface-cover" id="top"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
-            f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1></div>'
+            f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1>{term}</div>'
             + (f'<p class="cover-lede">{lede}</p>' if lede else '') + f'{extra}</div></section>')
 
 
@@ -131,6 +132,33 @@ def counsel(node, cls=''):
     lead, step = node['counsel_parts']
     return (f'<div class="counsel{" " + cls if cls else ""}"><p class="counsel-lead">{E(lead)}</p>'
             f'<p class="counsel-step"><span class="counsel-step-label">{STEP}</span> {E(step)}</p></div>')
+
+
+SAYS = (' puts it this way:', ' adds:', ':')
+
+
+def quote(site, depth, v, i=0):
+    """A line quoted inside an answer, the same shape the Ask answer builds in the browser: who says it,
+    its meaning in plain words, the Sanskrit beside it, and what can be done with it. `i` is its place
+    among the quotes, which sets the words that lead it in. Never called for a line unfit for guidance."""
+    from . import texts, urls
+    lib = site.lib
+    if not v.get('guide_ok'):
+        raise ValueError(f'{v["id"]} is not fit for guidance and cannot be quoted in an answer')
+    t = texts.BY_ID[v['text']]
+    return (f'<figure class="quote"><figcaption class="quote-by">{"And " if i > 1 else ""}<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
+            f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}</figcaption>'
+            f'<blockquote class="quote-en">“{E(v["en"])}”</blockquote>{gloss(lib, v)}{sanskrit(v["sa"])}'
+            # the record sits in the row of actions, ahead of the place where "Copied" is announced
+            + '<div class="leaf-actions">' + copy_button(lib, v, 'btn btn-text').replace(
+                '<span class="copy-status">', site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record') + '<span class="copy-status">')
+            + '</div></figure>')
+
+
+def step(node):
+    """The one thing to do, set apart as the close of an answer."""
+    return (f'<div class="answer-step"><p class="counsel-step"><span class="counsel-step-label">{STEP}</span> '
+            f'{E(node["counsel_parts"][1])}</p></div>')
 
 
 def source(site, depth, v, first=True):

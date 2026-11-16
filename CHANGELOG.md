@@ -13,6 +13,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   take as the close. The quotes come from the situation's own lines, a different text first.
   "This reads as" is now "It sounds like"; what the answer already reads the question as is no longer offered
   again under "Not quite it?".
+- Design pass across the site (Rajesh Namase, 2026-11-17: "we are at 75-80%, make it better"). The shelf fills
+  its rows: two short selections stand together as slim covers in one place, so nine texts make two rows of
+  four, and "Arthashastra" is no longer broken inside the word. A topic's page and each area's list of topics
+  lead with the everyday word and set the Sanskrit term under it (before, the Sanskrit was the large line). A
+  situation's section on a theme page has the answer's shape: advice, lines quoted by name, a saying from
+  another tradition, the step. On a wide screen a quote sets its Sanskrit beside its meaning.
 - Today's verse, second pass (Rajesh Namase, 2026-11-17): the verse and its buttons on seven columns, the
   advice as a card on five, topic and text check as a two-row list under the verse (after the advice on a
   phone).

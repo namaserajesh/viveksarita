@@ -130,3 +130,39 @@
   .today-head > div { grid-column: 1 / span 7; }
   .today-head > .btn { grid-column: 8 / span 5; justify-self: end; align-self: end; }
 }
+
+/* ---------------------------------------------------------------- an answer, wherever it is read
+   One piece: the advice, the lines themselves quoted inside it, the longer explanation, a saying from
+   another tradition, and the step to take as its close. The Ask answer and a situation's section on a
+   theme page share these shapes. Running text keeps to a reading measure; a quote sets its Sanskrit
+   beside its meaning where the screen has room. */
+.answer-lead, .answer-explain, .answer-step { max-width: 42rem; }
+.answer-lead { margin-top: var(--space-3); font: 400 var(--text-2xl)/1.4 var(--font-read); text-wrap: pretty; }
+.answer-explain { margin-top: var(--space-6); font: 400 var(--text-lg)/1.65 var(--font-read); text-wrap: pretty; }
+.answer-explain + .answer-explain { margin-top: var(--space-4); }
+.quote { margin: var(--space-6) 0 0; padding-left: var(--space-5); border-left: 2px solid var(--s-border-control); }
+.quote-by { font: 500 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
+.quote-by a { color: var(--s-text); }
+.quote-by .pig { margin-right: var(--space-1); }
+.quote-en { max-width: 40rem; margin: var(--space-2) 0 0; font: 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
+.quote-own { font-size: var(--text-2xl); line-height: 1.5; color: var(--s-sanskrit); }
+.quote-means { margin-top: var(--space-1); font: 400 var(--text-lg)/1.5 var(--font-read); }
+.quote .sa { margin-top: var(--space-3); font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.25rem); line-height: 1.6; color: var(--s-muted); }
+.quote .leaf-actions { gap: 0 var(--space-5); margin-top: var(--space-1); font-size: var(--text-sm); }
+.quote-record { color: var(--s-muted); }
+.answer-step { margin-top: var(--space-7); padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-control); }
+.answer-step .counsel-step { margin-top: 0; font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
+.sit .advice { margin-top: var(--space-4); }
+.sit .answer-lead { margin-top: 0; }
+@media (pointer: coarse) { .quote-by a, .quote-record { display: inline-flex; align-items: center; min-height: var(--target); } }
+@media (max-width: 43.99rem) {
+  .answer-lead { font-size: var(--text-xl); line-height: 1.45; }
+  .quote { padding-left: var(--space-4); }
+  .quote-en { font-size: var(--text-lg); }
+}
+@media (min-width: 62rem) {
+  /* The meaning on the reading measure, the Sanskrit in the room beside it. */
+  .quote:not(.quote-saying) { display: grid; grid-template-columns: minmax(0, calc(42rem - var(--space-5) - 2px)) minmax(0, 1fr); column-gap: var(--grid-gap); align-items: start; }
+  .quote:not(.quote-saying) > * { grid-column: 1; }
+  .quote:not(.quote-saying) > .sa { grid-column: 2; grid-row: 1 / span 4; margin-top: var(--space-5); color: var(--s-sanskrit); }
+}

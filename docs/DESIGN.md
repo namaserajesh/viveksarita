@@ -68,9 +68,20 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 **One grid.** Content sits on twelve columns with one gutter, `--grid-gap` (2rem), measured from the text's left
 edge (after the room the thread takes) to the page's right edge. Every row of columns starts on those lines:
 two columns are six and six, three are four each, four are three each; the reader is one, five and six;
-today's verse is seven, one empty, four; the home cover is five and seven. A new layout takes its column gap
+today's verse is seven and five (the verse, then the advice card); the home cover is five and seven, and the
+wheel ends on the page's right edge. A new layout takes its column gap
 from `--grid-gap` and its widths from spans of the twelve, never from a width of its own. The header and the
 footer sit on the page's outer edge.
+
+**An answer is one piece** (Rajesh Namase, 2026-11-17): the advice, the first line quoted by name, the longer
+explanation where one is written (`docs/explain.tsv`), the other lines, one saying from another tradition, and the
+step to take as the close. The Ask answer and a situation's section on a theme page share the shape and its
+styles. Running text keeps a reading measure; on a wide screen a quote sets its Sanskrit beside its meaning.
+
+**The everyday word leads.** A topic is titled in English with its Sanskrit term as the second line. Only a text
+or a chapter, whose own name is Sanskrit, opens on Sanskrit set large.
+
+**A shelf fills its rows.** Short selections (a few verses each) stand together as slim covers in one place.
 
 **The question box** has its own border on all four sides. The thread does not touch it: a knot stands beside
 it, as beside every heading (Rajesh Namase, 2026-11-17: the line was mixing with the box).
