@@ -106,6 +106,8 @@ def main():
         for node in pages_map.chains(lib) + pages_map.arcs(lib):
             if pages_map.own_page(node):
                 pages[f'wisdom-map/{node["id"][2:]}/'] = lambda s, n=node['id']: pages_map.passage(s, n)
+        if args.preview:
+            pages_home.DAYS = 14   # the preview host takes a limited number of files: two weeks of daily lines is enough to try the page
         site = Site(lib, pages, explicit=args.preview, base=base)
         rendered = {path: build(site) for path, build in sorted(pages.items())}
         # A miss can be at any depth, so the not-found page names every address from the top of the site.

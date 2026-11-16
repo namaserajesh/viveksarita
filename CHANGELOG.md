@@ -34,7 +34,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Design review of 2026-11-16 (20 checks, five read-only auditors), fixed: the Ask button stays in the
   phone header; the wheel leaves the tab order on phones; touch targets, long words at 200% text and
   wide tables on phones; a calmer dark mode; search takes more reference forms; Lines to live by opens
-  thirty at a time and cannot be filtered to nothing; titles and descriptions fit a search result.
+  thirty at a time and cannot be filtered to nothing; titles and descriptions fit a search result; the
+  page no longer moves when the web fonts arrive (stand-in faces with the web fonts' own measure); chart
+  marks survive forced colors.
 
 ### Changed
 - The Ask engine moved from the explorer into `web/js/ask.js` with its scoring unchanged; the crisis cues

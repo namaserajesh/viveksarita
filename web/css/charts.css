@@ -110,3 +110,15 @@
 .pair-hard .sa, .rung-hard .rung-sa { color: var(--s-muted); }
 .pair-care, .rung-care { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
 .ladder-name a { text-decoration-color: var(--s-border-control); }
+
+/* Forced colors (a high-contrast mode chosen on the device) strips backgrounds, which would erase a
+   chart's marks. The marks keep their fill: a text's pigment is readable on black and on white, and the
+   three steps of "how it was checked" become the mode's own text color at three strengths. The numbers
+   beside every mark carry the same facts either way. */
+@media (forced-colors: active) {
+  .seg, .col, .pig { forced-color-adjust: none; }
+  .ord, .ord-key { forced-color-adjust: none; background: CanvasText; }
+  .ord-2 { opacity: 0.6; }
+  .ord-3 { opacity: 0.3; }
+  .col-none { background: none; }
+}

@@ -76,6 +76,13 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
   verse): the reading of the situation, then "A step to take" marked with the thread's ring, then the
   verse as the source, with our meaning ahead of a quieter Sanskrit. The verse is the image on covers, in
   the reader and as today's verse; where a person came for guidance, the guidance is.
+- The page does not move when the web fonts arrive. Until they do, text is set in a font on the device,
+  given the web font's own measure by a stand-in face in `web/css/tokens.css` (width, rise and fall,
+  measured in Chrome on 2026-11-16 for Iowan Old Style, Georgia, Noto Serif, Kohinoor Devanagari, Noto Sans
+  Devanagari and Roboto). With the font files held back 1.2 seconds, the shift on a topic page fell from
+  0.36 to under 0.001. Windows fonts (Segoe UI, Nirmala UI) are not measured yet.
+- In forced colors (a high-contrast mode chosen on the device) chart marks and pigment squares keep their
+  fill, and the numbers beside them carry the same facts.
 - Selected text is never the thread's red: it takes a dark yellow ground on ink and on a book cover.
 - A wide table scrolls inside its own box. Its caption stands above the box and wraps; the box fades at
   the edge it runs past and a line under it says to slide it.

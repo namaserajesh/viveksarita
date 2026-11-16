@@ -4,6 +4,18 @@
    2. Semantic roles: what a color or size is for. Dark mode overrides this layer only.
    3. Surface tokens (--s-*): what a component reads. A surface class points them at semantic roles. */
 
+/* Stand-in faces. Until the two web fonts arrive, text is set in a font already on the device. Each
+   stand-in is that local font given the web font's own measure (its width, and how far it rises and
+   falls), so lines break in the same places and keep the same height, and the page does not move when
+   the web font takes over. Measured in Chrome on 2026-11-16: the width of running text and the font's
+   box at 100px, the web font against each local font. A device without the local font skips the face. */
+@font-face { font-family: "Tiro stand-in 1"; src: local("Iowan Old Style"); size-adjust: 98.8%; ascent-override: 76.9%; descent-override: 24.3%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in 2"; src: local("Georgia"); size-adjust: 100.27%; ascent-override: 75.8%; descent-override: 23.9%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in 3"; src: local("Noto Serif"); size-adjust: 93%; ascent-override: 81.7%; descent-override: 25.8%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in deva 1"; src: local("Kohinoor Devanagari"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF, U+200C-200D, U+25CC; size-adjust: 98.63%; ascent-override: 77.1%; descent-override: 24.3%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in deva 2"; src: local("Noto Sans Devanagari"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF, U+200C-200D, U+25CC; size-adjust: 101.1%; ascent-override: 75.2%; descent-override: 23.7%; line-gap-override: 0%; }
+@font-face { font-family: "Anek stand-in"; src: local("Roboto"); size-adjust: 92.28%; ascent-override: 97.5%; descent-override: 21.7%; line-gap-override: 0%; }
+
 :root {
   /* 1. Primitives. The palette comes from manuscript materials: lampblack ink, paper, vermilion for
      rubrics, orpiment yellow for display Sanskrit. */
@@ -87,8 +99,8 @@
   --color-scrim: hsl(28 14% 4% / 0.6);  /* behind the menu sheet */
 
   /* Type. One family for everything that is read (Devanagari and its own Latin), one for controls. */
-  --font-read: "Tiro Devanagari Sanskrit", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-ui: "Anek Latin", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-read: "Tiro Devanagari Sanskrit", "Tiro stand-in 1", "Tiro stand-in 2", "Tiro stand-in 3", "Tiro stand-in deva 1", "Tiro stand-in deva 2", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-ui: "Anek Latin", "Anek stand-in", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --text-xs: 0.8125rem;
   --text-sm: 0.9063rem;
   --text-md: 1rem;
