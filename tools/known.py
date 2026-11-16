@@ -45,5 +45,5 @@ METER = {
     ('Chandogya Upanishad 7.1.2', 90): _PROSE,
     ('Chandogya Upanishad 7.1.3', 75): _PROSE,
     ('Chandogya Upanishad 7.1.4', 90): _PROSE,
-    ('9.4.25', 88): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
+    ('9.4.25', 90): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
 }

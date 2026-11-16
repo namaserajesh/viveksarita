@@ -62,7 +62,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |
 | Krishna Niti (570 blocks, two builds) | 505 | 51 (blocks with a line outside the critical text) | 14 (reading uncertain, Karna 8.49.70 from the meter check, and 2.17.5 and 12.54.37 after review) | 0 |
 | Vedic selection | 45 | 0 | 0 | 0 |
-| Arthashastra selection | 2 | 0 | 0 | 0 |
+| Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
 
