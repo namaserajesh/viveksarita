@@ -10,9 +10,9 @@ and prediction passages, alongside the Vedanga Jyotisha (`../../vedic/vedanga-jy
 and its verses are cited by bare numbers (2.6.4) just as the Ramayana's are (2.100.4); in `../../ramayana/` the two
 sets of keys would collide. `vedanta/` is a new group.
 
-**Build status.** Stages 1 and 2 (ingest and check) are done: the Sanskrit and its status words. Meanings (stage 3),
-indexes, the do-not-use list and MAP rows (stage 4) and the fresh-context review (stage 5) are not done yet, so nothing
-here is ready to quote in a group.
+**Build status.** Stages 1 to 3 are done: the Sanskrit, its status words and our meanings (checked against Vihari Lala
+Mitra's English of 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`). Indexes, the do-not-use list and MAP rows (stage 4) and the
+fresh-context review (stage 5) are not done yet, so nothing here is ready to quote in a group.
 
 ## Numbering: the vulgate, with Moksopaya cross-references
 
@@ -63,7 +63,5 @@ None: every stored word is as on the base pages.
 
 ## Not yet done
 
-- Meanings (stage 3), checked against a public-domain translation (Vihari-Lala Mitra, *The Yoga-Vasishtha Maharamayana
-  of Valmiki*, 1891 to 1899).
 - Index A and B, the do-not-use list and MAP rows (stage 4).
 - A fresh-context review (stage 5).

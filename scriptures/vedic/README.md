@@ -4,7 +4,7 @@
 Vedanga Jyotisha, chosen for everyday use: unity and camps, truth, speech, greed and money, effort, giving, good
 ideas from anywhere, calm. Built 2026-11-15. Eight more were added on 2026-11-16 for the astrology and prediction
 passages (Mundaka 1.1.4 and 1.1.5, Brihadaranyaka 4.4.5, Chandogya 7.1.2 to 7.1.4, Vedanga Jyotisha 35 and 36);
-they have passed ingest and check, and their meanings, index rows and review come in later stages.
+they have passed ingest, check and meanings, and their index rows and review come in later stages.
 
 **Why a selection.** Rajesh Namase, 2026-11-15: "a short selection, not the full text". Most of the Vedic
 corpus is hymn and rite for the fire ritual; the lines that speak to daily conduct are the ones worth
@@ -179,7 +179,7 @@ because each print was read once.
   Shankara's commentary and two prints (one slip corrected, see the log); Vedanga Jyotisha 35 and 36 against GRETIL
   (35 only), a second Wikisource transcription and Sastry and Sarma 1985, with the Yajus readings recorded as
   variants of the other recension. The base Brihadaranyaka page and the GRETIL Kanva file share their layout and
-  a slip, so they count as one input, not two. No meanings yet for these eight.
+  a slip, so they count as one input, not two. Their meanings were written on 2026-11-16.
 - **Meanings:** every meaning was read against the public-domain translation named in its Check line.
 - **Index lines:** every quoted line in Index A and Index B was checked by script to occur verbatim in the
   verse it cites (2026-11-15). `tools/check_index.py` reads this folder too, keying each verse by its full

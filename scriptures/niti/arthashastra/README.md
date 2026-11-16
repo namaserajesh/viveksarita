@@ -5,8 +5,9 @@ chapter 4, in one file, [`book-9-chapter-4.md`](book-9-chapter-4.md): 9.4.25 (pr
 the chapter on losses, expenses and gains. Added 2026-11-16 for the astrology and prediction passages, alongside the
 Vedanga Jyotisha (`../../vedic/vedanga-jyotisha.md`) and the Yoga Vasistha (`../../vedanta/yoga-vasistha/`).
 
-**Build status.** Stages 1 and 2 (ingest and check) are done: the Sanskrit and its status words. Meanings (stage 3),
-indexes, the do-not-use list and MAP rows (stage 4) and the fresh-context review (stage 5) are not done yet, so nothing
+**Build status.** Stages 1 and 2 (ingest and check) are done: the Sanskrit and its status words. The meaning (stage 3) is
+written for 9.4.26 (checked against R. Shamasastry's English of 1915); 9.4.25's waits until its Sanskrit is re-based.
+Indexes, the do-not-use list and MAP rows (stage 4) and the fresh-context review (stage 5) are not done yet, so nothing
 here is ready to quote in a group.
 
 ## Numbering: Kangle
@@ -62,6 +63,6 @@ Kangle's critical text is kept.
 
 ## Not yet done
 
-- Meanings (stage 3), checked against a public-domain translation (R. Shamasastry's English, 1915).
+- The meaning of 9.4.25 (stage 3), once its Sanskrit is re-based, checked against R. Shamasastry's English, 1915.
 - Index A and B, the do-not-use list and MAP rows (stage 4).
 - A fresh-context review (stage 5).
