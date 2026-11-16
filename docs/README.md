@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 3,587 |
 | `derived` | a fixed rule anyone can rerun | 95 |
 | `editorial` | our curated choices in MAP.md and the indexes | 900 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,181 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,179 |
 
 | Node type | Count |
 |---|---|
@@ -748,7 +748,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Adversity | आपद् | 14 |
 | Anger | क्रोध | 52 |
 | Assemblies | सभा | 4 |
-| Astrology and prediction | ज्योतिष | 4 |
+| Astrology and prediction | ज्योतिष | 3 |
 | Calm | शान्ति | 37 |
 | Compassion | दया | 24 |
 | Contentment | सन्तोष | 34 |
@@ -798,4 +798,4 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Trust | विश्वास | 14 |
 | Truth | सत्य | 53 |
 | Unity | ऐक्य | 33 |
-| Wealth | अर्थ | 38 |
+| Wealth | अर्थ | 37 |

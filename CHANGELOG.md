@@ -16,7 +16,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - A 56th idea, `jyotisha` (Astrology and prediction), and `concept_review.py` append passes, which tag new
   verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
   forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
-  decoys; 12 reach the graph.
+  decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
 
 ### Changed
 - Arthashastra 9.4.25 and 9.4.26 rest on R. Shama Sastri's public-domain 1919 print, and Brihadaranyaka

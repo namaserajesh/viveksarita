@@ -139,7 +139,7 @@ it applies.
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | Sanskrit Wikisource, fetched 2026-11-15: ऋग्वेदः सूक्तं १.८९ (rev. 292662), १.१६४ (402071), ५.५१ (196869), १०.३४ (206574), १०.७१ (333626), १०.११७ (219288), १०.१९१ (208444); अथर्ववेदः/काण्डं ३/सूक्तम् ३० (226775), अथर्ववेदः/काण्डं १२/सूक्तम् ०१ (224201); शुक्लयजुर्वेदः/अध्यायः ३६ (310472); ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (400069); ईशोपनिषत् (37761); कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली (403120), द्वितीयवल्ली (403128), तृतीयवल्ली (403129); मुण्डकोपनिषद् (415828); तैत्तिरीयोपनिषदत्/शिक्षावल्ली (415078), ब्रह्मानन्दवल्ली (417713), भृगुवल्ली (404064); बृहदारण्यक उपनिषद् 1a (308886), बृहदारण्यक उपनिषद् 5p (324627); छान्दोग्योपनिषद्/अध्यायः १ (409248), अध्यायः ७ (223782). Fetched 2026-11-16: Jyautisha Vedangam/आर्चज्यौतिषम् (203727), transcluding the validated page पृष्ठम्:Jyautisha Vedangam.pdf/57 (204701), Sudhakara Dvivedi's edition of the Vedanga Jyotisha with his commentary (Prabhakari Granthalaya, Varanasi; the Wikisource index gives the year 1963, which matches the Vikrama year in the commentary's closing verse, about 1906 CE, so the printing date is unclear) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution |
+| Base text | Sanskrit Wikisource, fetched 2026-11-15: ऋग्वेदः सूक्तं १.८९ (rev. 292662), १.१६४ (402071), ५.५१ (196869), १०.३४ (206574), १०.७१ (333626), १०.११७ (219288), १०.१९१ (208444); अथर्ववेदः/काण्डं ३/सूक्तम् ३० (226775), अथर्ववेदः/काण्डं १२/सूक्तम् ०१ (224201); शुक्लयजुर्वेदः/अध्यायः ३६ (310472); ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (400069); ईशोपनिषत् (37761); कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली (403120), द्वितीयवल्ली (403128), तृतीयवल्ली (403129); मुण्डकोपनिषद् (415828); तैत्तिरीयोपनिषदत्/शिक्षावल्ली (415078), ब्रह्मानन्दवल्ली (417713), भृगुवल्ली (404064); बृहदारण्यक उपनिषद् 1a (308886), बृहदारण्यक उपनिषद् 5p (324627) (both copies of GRETIL's Kanva e-text, CC BY-NC-SA; see Not yet done); छान्दोग्योपनिषद्/अध्यायः १ (409248), अध्यायः ७ (223782). Fetched 2026-11-16: Jyautisha Vedangam/आर्चज्यौतिषम् (203727), transcluding the validated page पृष्ठम्:Jyautisha Vedangam.pdf/57 (204701), Sudhakara Dvivedi's edition of the Vedanga Jyotisha with his commentary (Prabhakari Granthalaya, Varanasi; the Wikisource index gives the year 1963, which matches the Vikrama year in the commentary's closing verse, about 1906 CE, so the printing date is unclear) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution |
 | Wikisource witnesses | ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-०१-१० (rev. 81377), a separate transcription with its own typos; मुण्डकोपनिषद्भाष्यम् (399676, Shankara's commentary with the text); शुक्लयजुर्वेदः/अध्यायः ४० (310965, Madhyandina Isha); शाङ्खायनश्रौतसूत्रम्/अध्यायः १५ (400526, a parallel only). Added 2026-11-16: ऋग्वेदाङ्गज्योतिषं सुधाकरभाष्यसहितम् (402505, a second transcription of Sudhakara's edition); वेदाङ्गज्योतिषम् (402506, an unspaced transcription of both recensions from ankaloka.in); याजुषज्योतिषम् (400233); पृष्ठम्:Jyautisha Vedangam.pdf/17 and /18 (204409, 204412, Sudhakara's Yajus text); बृहदारण्यकोपनिषद्भाष्यम् (119169); छान्दोग्योपनिषद्भाष्यम् (334093); शतपथब्राह्मणम्/काण्डम् १४/अध्यायः ७/ब्राह्मणम् २ (82092, Madhyandina parallel) | CC BY-SA 4.0; compared, not stored |
 | GRETIL, license CC BY-NC-SA 4.0 | `sa_Rgveda-edAufrecht` (Aufrecht 1877, data entry van Nooten and Holland); `sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm`; `sa_kathopaniSad`; `sa_taittirIyopaniSad-zaMkarabhASya`; `sa_bRhadAraNyakopaniSadkANva-recension-comm`; `sa_chAndogyopaniSad-comm` | Read to compare readings; never stored |
 | GRETIL, header "for reference purposes only" | `lagrvvju` (Vedanga Jyotisha, Rk recension, after K. V. Sarma's edition; input by Oliver Hellwig, 2001 to 2002; verses 1 to 35 only) | Read to compare readings; never stored |
@@ -242,7 +242,19 @@ Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there bef
 - **Brihadaranyaka 4.4.5, re-base (2026-11-16):** the fresh-context review found the base page बृहदारण्यक उपनिषद् 4p
   (rev. 324841) to be a copy of GRETIL's Kanva e-text (CC BY-NC-SA 4.0), which CONTRIBUTING rule 4 keeps out. The
   passage now rests on the 1916 Panini Office print, p. 533, read from the page image by two readers in fresh
-  context whose transcriptions match letter for letter; the 1910 Vani Vilas print, p. 611, agrees word for word.
+  context. Reader A and reader B each transcribed यथाकारी ... तदभिसंपद्यते ॥ ५ ॥ with भवति before पापः, पापेन
+  without इति followed by ॥, and अभिसंपद्यते with an anusvara; their transcriptions match letter for letter, and
+  both noted the print's missing avagraha in धर्ममयोधर्ममयः, outside the excerpt. Both also read the 1910 Vani
+  Vilas print, p. 611: it agrees word for word and sets । after पापेन.
   The words are unchanged; the dandas the GRETIL layout put after each sentence are dropped, as the prints set
   none until the danda after पापेन (written । as in the 1910 print; the 1916 print sets ॥). Status raised to `print-checked`. Brihadaranyaka 1.3.28 and 5.2.3 rest on the same kind of
-  base and are listed for the same re-base.
+  base; see Not yet done.
+
+## Not yet done
+
+- **Brihadaranyaka 1.3.28 and 5.2.3:** re-base on the 1916 print, as 4.4.5 was; their base pages are copies of
+  GRETIL's Kanva e-text (CC BY-NC-SA), which CONTRIBUTING rule 4 keeps out, and count as one witness with it.
+  5.2.3 should then read दाम्यत, the reading of every independent source (the 1916 print, the 108 Upanishads page,
+  Shankara's gloss, and 5.2.1's own दाम्यतेति). Its audited idea tag cites दम्यत as evidence, so the tag needs a
+  repair pass in `tools/concept_review.py` first; changing `tags.tsv` by hand would void the audit that every
+  shipped tag rests on.
