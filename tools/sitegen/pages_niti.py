@@ -121,5 +121,5 @@ def shared(site):
         ('wisdom-map/', 'Wisdom Map', f'Shared lines across all {texts.count_word()} texts'),
         ('niti/', 'Niti', 'Back to the three teachers')])
     return page(site, path=path, title='Shared lines in the Niti texts | Wisdom Library',
-                description=f'{len(pairs)} places where Chanakya, Vidura and Krishna’s counsel give the same line, side by side in Sanskrit and plain English.',
+                description=f'{len(pairs)} pairs of Niti verses that give the same line, side by side in Sanskrit and plain English: {len(cross)} between two teachers, the rest inside one text.',
                 body=cover + grid + between + within + nxt, styles=('cover', 'verse', 'charts'), section='niti/')

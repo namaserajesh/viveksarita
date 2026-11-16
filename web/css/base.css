@@ -5,7 +5,7 @@
    pages as it always has), and only for a reader who has not asked for less motion. */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
-  ::view-transition-group(root) { animation-duration: 0.16s; }
+  ::view-transition-group(root) { animation-duration: var(--duration-fast); }
 }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; }
 body {
@@ -29,14 +29,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
   clip-path: inset(50%); white-space: nowrap; border: 0;
 }
 .skip {
-  position: absolute; left: var(--gutter); top: -4rem; z-index: 50; padding: var(--space-3) var(--space-4);
+  position: absolute; left: var(--gutter); top: -4rem; z-index: var(--z-skip); padding: var(--space-3) var(--space-4);
   background: var(--color-cover-action-bg); color: var(--color-cover-action-text); border-radius: var(--radius-control);
 }
 .skip:focus { top: var(--space-3); }
 .skip { --s-focus: var(--color-cover-focus); }   /* it stands over the ink header, so its ring is the cover's */
 
 /* A link is a thread to another page: its underline turns red under the pointer. */
-a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em;
+a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset);
   text-decoration-color: var(--s-muted, currentColor); }
 :focus-visible { outline: 2px solid var(--s-focus, var(--color-focus)); outline-offset: 3px; border-radius: var(--radius-control); }
 ::selection { background: var(--s-selection, var(--color-selection)); color: inherit; }
@@ -73,7 +73,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .start, .start-all {
   display: inline-flex; align-items: center; min-height: var(--target); padding: 0; text-align: left;
   font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); background: none; border: 0; cursor: pointer;
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; text-decoration-color: var(--s-border-control);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset); text-decoration-color: var(--s-border-control);
 }
 .start-all { color: var(--s-muted); }
 
@@ -96,7 +96,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 /* A button that reads as a line of text, for an action repeated many times on a page. */
 .btn-text {
   min-height: 2rem; padding: 0; font-weight: 500; font-size: inherit; color: var(--s-text); background: none; border: 0;
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; text-decoration-color: var(--s-border-control);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset); text-decoration-color: var(--s-border-control);
 }
 
 /* Pointer-only looks. Guarded, so a tap on a touch screen never leaves a control looking hovered. */
@@ -117,7 +117,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   .btn-text { min-height: var(--target); }
   /* A link made 44px tall is a box, and a box does not break across lines the way plain text does:
      it may be as wide as its line and no wider, and a long word inside it breaks instead of being cut. */
-  main a, .site-footer a { max-width: 100%; overflow-wrap: break-word; }
+  main a, .site-footer a { max-width: 100%; overflow-wrap: anywhere; }
 }
 @media (prefers-reduced-motion: reduce) {
   .btn:active { transform: none; }

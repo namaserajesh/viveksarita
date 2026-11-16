@@ -169,7 +169,8 @@ def chapter(site, file):
         (urls.TEXT_HOME[text_id] + '/', text_name, f'All its {t.get("unit", "parts")}, and how to read its numbering'),
         (section, section_name, 'The other texts on this shelf'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    where = f' ({ti["place"]})' if ti['place'] else ''
+    # A place that carries brackets of its own follows a comma: brackets inside brackets read badly.
+    where = '' if not ti['place'] else f', {ti["place"]}' if '(' in ti['place'] else f' ({ti["place"]})'
     title = ti['name'] if ti['name'].startswith(text_name.replace(' selection', '')) else f'{ti["name"]}, {text_name}'
     told = f'{C.count(len(verses), "verse")} in Sanskrit with a plain English meaning'
     return page(site, path=path, title=[f'{title}: Sanskrit and plain English', title, ti['name'], f'{ti["short"]}, {text_name}'],

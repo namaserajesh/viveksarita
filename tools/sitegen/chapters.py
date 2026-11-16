@@ -47,7 +47,7 @@ def title(lib, file):
         head = full
     name, _, inner = head.partition(' (')
     if inner:
-        place = inner.rstrip(')') + ('. ' + place if place else '')
+        place = inner.rstrip(')') + (', ' + place if place else '')
     text_name = lib.nodes['t:' + ch['text']]['label'].replace(' selection', '')
     short = name[len(text_name) + 2:] if name.startswith(text_name + ', ') else name
     return {'name': name.strip(), 'short': short[0].upper() + short[1:], 'place': place, 'sa': sa}

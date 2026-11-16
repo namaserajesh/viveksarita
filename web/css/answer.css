@@ -24,7 +24,7 @@
 /* A second reading of the question: the same shape, a size down, its verses folded under one line. */
 .advice-also .counsel p { font-size: var(--text-lg); line-height: 1.55; }
 .advice-fold { max-width: 40rem; margin-top: var(--space-3); }
-.advice-fold summary { display: inline-flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); cursor: pointer; text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: 0.2em; }
+.advice-fold summary { display: inline-flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); cursor: pointer; text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: var(--underline-offset); }
 .advice-fold .advice-source:first-of-type { margin-top: var(--space-2); }
 .answer-again { margin-top: var(--space-6); }
 .answer-read { margin-top: var(--space-4); font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
@@ -42,10 +42,10 @@
 
 /* The thread is drawn, then each verse is tied on in turn. The drawing says "this came from your question". */
 .answer.is-drawn .answer-in::before { animation: thread-draw var(--duration-thread) var(--ease-out) both; }
-.answer.is-drawn .answer-lines > li { animation: tie-on 220ms var(--ease-out) both; }
-.answer.is-drawn .answer-lines > li:nth-child(1) { animation-delay: 120ms; }
-.answer.is-drawn .answer-lines > li:nth-child(2) { animation-delay: 200ms; }
-.answer.is-drawn .answer-lines > li:nth-child(3) { animation-delay: 280ms; }
+.answer.is-drawn .answer-lines > li { animation: tie-on var(--duration-tie) var(--ease-out) both; }
+.answer.is-drawn .answer-lines > li:nth-child(1) { animation-delay: calc(var(--delay-step) * 1.5); }
+.answer.is-drawn .answer-lines > li:nth-child(2) { animation-delay: calc(var(--delay-step) * 2.5); }
+.answer.is-drawn .answer-lines > li:nth-child(3) { animation-delay: calc(var(--delay-step) * 3.5); }
 @keyframes thread-draw { from { transform: scaleY(0); } }
 @keyframes tie-on { from { opacity: 0; transform: translateY(0.5rem); } }
 @media (prefers-reduced-motion: reduce) {

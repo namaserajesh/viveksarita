@@ -18,7 +18,7 @@
 .saying figcaption { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 
 @media (hover: hover) {
-  .theme-name:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+  .theme-name:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
 }
 @media (pointer: coarse) {
   .theme-name { display: inline-flex; align-items: center; min-height: var(--target); }
@@ -66,7 +66,7 @@ html:not(.js) .wall-tools { display: none; }
 .labels li { padding-block: var(--space-2); border-bottom: 1px solid var(--s-border); }
 .label-count { margin-left: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); white-space: nowrap; }
 @media (hover: hover) {
-  .hub-group h3 a:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+  .hub-group h3 a:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
 }
 
 @media (pointer: coarse) { .saying-used a { display: inline-flex; align-items: center; min-height: var(--target); margin-right: var(--space-2); } }

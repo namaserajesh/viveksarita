@@ -29,7 +29,7 @@
 }
 .askline textarea {
   flex: 1 1 12em; min-width: 0; max-height: 9.5rem; padding: var(--space-2) 0; resize: none; overflow-y: auto;
-  font: 400 1.5rem/1.4 var(--font-read); color: var(--s-text); background: transparent; border: 0; outline: 0;
+  font: 400 var(--text-input)/1.4 var(--font-read); color: var(--s-text); background: transparent; border: 0; outline: 0;
   field-sizing: content;
 }
 .askline .btn { margin-left: auto; }
@@ -68,11 +68,12 @@
 
 @media (hover: hover) {
   .doors a:hover .door-name {
-    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em;
+    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset);
   }
 }
 @media (pointer: coarse) {
   .crisis a, .ask-touches a { display: inline-flex; align-items: center; min-height: var(--target); }
+  .ask-touches .sep { margin-inline-end: var(--space-3); }   /* room between one topic to tap and the next */
 }
 
 /* ---------------------------------------------------------------- phones: the wheel as a picture */
@@ -85,7 +86,7 @@
   .starts { order: 3; }
   .doors { order: 4; }
   .home-wheel { order: 5; margin-top: var(--space-6); }
-  .askline textarea { font-size: 1.25rem; }
+  .askline textarea { font-size: var(--text-input-sm); }
   .skip-inline { display: none; }
 }
 @media (max-width: 22rem) {

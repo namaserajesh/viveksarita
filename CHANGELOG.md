@@ -51,6 +51,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   first answer to someone in danger. Before, such a question was answered from a line about quarrels.
 
 ### Fixed
+- The 30 review findings still open after the merge were checked one by one against the code (113 in all: 82
+  already fixed). Fixed now: a long word inside a link no longer runs off a narrow touch screen; A to Z
+  letters are 44px wide; the red of small text in the dark reaches 7:1 on a raised band too; a wide bar table
+  keeps its row names in view while it slides; a verse reached by its address (a search jump, a "read in
+  context" link) takes focus; a notice is read out through the page's standing status line; the search box
+  draws its own clear mark and a question arriving by address is asked of every text; a topic's page marks its
+  letter in the A to Z bar; the header search is 44px tall on a touch screen; the "About:" topics have room
+  between them. Copy: the Shared lines description says how many pairs are between two teachers; three topic
+  titles no longer say the name twice; "sayings from the Stoics"; "Atharvaveda (Shaunaka, a selection)"; one
+  more situation has a plain name. Layers, timings, underline offsets and four font sizes are tokens.
+  Still open, recorded in `docs/DESIGN.md` or waiting for a decision: a share image and `favicon.ico` (the
+  repository ignores image files), the Wisdom Map as a hub of teasers, "Where next" as one strong step, the
+  one-row chart on area pages, space kept for the day's verse, dark-mode overrides of primitive tokens.
 - The wheel cut off an area's name when the area had few topics; each area now gets at least the arc its
   name needs. An area with one theme no longer breaks its own page and its theme's page ("1 theme").
 - Ask found nothing for "how to be successful in carrer" (Rajesh Namase, 2026-11-16). Three causes, fixed

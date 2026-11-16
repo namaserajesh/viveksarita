@@ -154,6 +154,7 @@ function fromAddress() {
   let q = '';
   try { q = decodeURIComponent(m[1]).slice(0, 200).trim(); } catch (err) { return; }
   box.value = q;
+  textFilter.value = '';   // a question that arrives by its address is asked of every text, not of the one chosen for the last
   if (m[2]) setHash(q);
   run(q, Boolean(m[2]));
 }

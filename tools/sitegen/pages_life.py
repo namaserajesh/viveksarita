@@ -252,6 +252,10 @@ def tradition_slug(y):
     return y['file'].rsplit('/', 1)[-1][:-3]
 
 
+# "7 sayings from Stoics" reads wrongly: these traditions take an article or a small letter after "from".
+FROM = {'Buddhist canon': 'the Buddhist canon', 'Stoics': 'the Stoics', 'Marathi saints': 'the Marathi saints', 'Modern essayists': 'modern essayists'}
+
+
 def traditions(lib):
     """Sayings that are verified, grouped by tradition in file order. Unverified ones are never shown."""
     groups = {}
@@ -303,7 +307,7 @@ def tradition(site, slug):
         ('life/sayings/', 'All sayings', 'Every tradition'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one')])
     return page(site, path=path, title=[f'{plain}: sayings with their meaning', f'{plain}: sayings', plain],
-                description=f'{len(group)} sayings from {plain}, each with its meaning and the situation it fits.',
+                description=f'{len(group)} sayings from {FROM.get(plain, plain)}, each with its meaning and the situation it fits.',
                 body=cover + body + nxt, styles=('cover', 'life'), section='life/')
 
 

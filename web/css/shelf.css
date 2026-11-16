@@ -21,7 +21,7 @@
 .book-start a { display: inline-flex; align-items: center; min-height: var(--target); }
 
 @media (hover: hover) {
-  .book h3 a:hover .book-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+  .book h3 a:hover .book-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
 }
 
 /* A text's chapters, one row each: the name, its place, and a strip showing its length and the
@@ -29,7 +29,7 @@
 .chapters { max-width: 64rem; margin-top: var(--space-6); border-top: 1px solid var(--s-border-control); }
 .chapter { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2) var(--space-6); padding-block: var(--space-4); border-bottom: 1px solid var(--s-border); }
 .chapter-name { font: 400 var(--text-2xl)/1.2 var(--font-read); text-decoration: none; }
-.chapter-sa { margin-left: var(--space-2); font-size: 1.25rem; color: var(--s-muted); }
+.chapter-sa { margin-left: var(--space-2); font-size: var(--text-sa-sm); color: var(--s-muted); }
 .chapter-place { margin-top: var(--space-1); color: var(--s-muted); }
 .chapter-count { margin-top: var(--space-1); font-size: var(--text-sm); color: var(--s-muted); }
 .chapter-context { grid-column: 1 / -1; max-width: 46rem; font: 400 var(--text-md)/1.6 var(--font-read); text-wrap: pretty; }
@@ -43,7 +43,7 @@
   .chapter-strip { padding-top: 0.6rem; }
 }
 @media (hover: hover) {
-  .chapter-name:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+  .chapter-name:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
 }
 @media (pointer: coarse) {
   .chapter-name { display: inline-flex; align-items: center; min-height: var(--target); }

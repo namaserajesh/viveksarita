@@ -51,7 +51,7 @@
 @media (hover: hover) {
   .crumbs a:hover { color: var(--s-text); text-decoration: underline; }
   .cover-words a:hover .word-en { color: var(--s-text); text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; }
-  .next a:hover .next-name { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+  .next a:hover .next-name { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
 }
 @media (pointer: coarse) {
   .crumbs a, .crumbs [aria-current] { min-height: var(--target); }
