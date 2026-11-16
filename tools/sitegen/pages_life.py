@@ -117,7 +117,9 @@ def theme(site, theme_id):
         if said:
             body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
         sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
-                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{body}</div></section>')
+                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>'
+                        + (f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] else '')
+                        + f'{body}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]
     nxt = C.where_next(site, depth, [
         (urls.theme(lib, others[0]), lib.theme_name[others[0]], f'The next theme in {a["name"]}'),
@@ -267,7 +269,7 @@ def tradition(site, slug):
 def checks(lib):
     """The five checks before posting, read from MAP.md so the page never drifts from the map."""
     text = open(os.path.join(lib.root, 'MAP.md'), encoding='utf-8').read()
-    part = text.split('## Checklists before posting', 1)[1]
+    part = text.split('## Checklists before posting', 1)[1].split('\n## ', 1)[0]   # this section only, up to the next heading
     found = re.findall(r'^\d+\.\s+\*\*(.+?):?\*\*:?\s*(.+)$', part, re.M)
     if len(found) < 3:
         from .model import BuildError

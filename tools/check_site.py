@@ -140,8 +140,31 @@ def main():
             for _, target in v[group]:
                 data_path('conn.json', target)
     missing = os.path.join(SITE, '404.html')
-    if not os.path.exists(missing) or not re.search(r'<meta name="description" content="[^"]{40,}"', open(missing, encoding='utf-8').read()):
+    lost = open(missing, encoding='utf-8').read() if os.path.exists(missing) else ''
+    if not re.search(r'<meta name="description" content="[^"]{40,}"', lost):
         bad('404.html is missing, or its description is very short')
+    # A miss can be at any depth, so every address on the not-found page starts at the top of the site.
+    for href in re.findall(r'(?:href|src)="([^"]*)"', lost):
+        if re.match(r'[a-z][a-z0-9+.-]*:', href) or href.startswith('#'):
+            continue
+        if not href.startswith('/'):
+            bad(f'404.html: an address that depends on where the miss happened: {href}')
+        elif not os.path.exists(os.path.join(SITE, href.lstrip('/').partition('#')[0])):
+            bad(f'404.html: address of a missing file: {href}')
+
+    # Today's verse: one file per line of the round, each fit for guidance, each link good from the home page.
+    days = os.path.join(SITE, 'assets', 'data', 'today')
+    round_ = int(re.search(r'data-days="(\d+)"', pages['']).group(1))
+    if sorted(os.listdir(days), key=lambda f: int(f.partition('.')[0])) != [f'{i}.html' for i in range(round_)] or round_ < 28:
+        bad(f'today: the home page promises {round_} lines and the files do not match, or the round is under four weeks')
+    for name in os.listdir(days):
+        html = open(os.path.join(days, name), encoding='utf-8').read()
+        ref = re.search(r'<p class="verse-ref"><a[^>]*>([^<]+)</a>', html)
+        v = by_ref.get(ref.group(1).replace('&#x27;', "'").replace('&amp;', '&')) if ref else None
+        if v is None or not v['guide_ok']:
+            bad(f'today/{name}: no verse, or a line unfit for guidance')
+        for href in re.findall(r'<a\b[^>]*?\shref="([^"]*)"', html):
+            data_path(f'today/{name}', href)
 
     # The same inputs give the same bytes.
     with tempfile.TemporaryDirectory() as tmp:
@@ -157,6 +180,19 @@ def main():
         fresh = differ(filecmp.dircmp(os.path.join(tmp, 'a'), SITE))
         if fresh:
             bad(f'_site is not a fresh build (run tools/build_site.py): {fresh[:5]}')
+        # With the public address given: a canonical link and breadcrumb data on the pages, a sitemap of
+        # every page but the search page, and a not-found page whose addresses start at the site's own folder.
+        named = os.path.join(tmp, 'n')
+        subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--site-url', 'https://example.org/library',
+                        '--out', named], check=True, stdout=subprocess.DEVNULL)
+        locs = re.findall(r'<loc>([^<]+)</loc>', open(os.path.join(named, 'sitemap.xml'), encoding='utf-8').read())
+        if sorted(locs) != sorted('https://example.org/library/' + p for p in pages if p != 'search/'):
+            bad('sitemap.xml does not list every page but the search page, once each')
+        sample = open(os.path.join(named, 'life', 'mind', 'index.html'), encoding='utf-8').read()
+        if '<link rel="canonical" href="https://example.org/library/life/mind/">' not in sample or '"@type":"BreadcrumbList"' not in sample:
+            bad('with --site-url, a page has no canonical link or no breadcrumb data')
+        if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
+            bad('with --site-url, the not-found page does not start its addresses at the site folder')
         # The preview build names index.html in every folder link: each must be a file that exists.
         preview = os.path.join(tmp, 'p')
         subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--preview', '--out', preview],

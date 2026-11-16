@@ -18,17 +18,27 @@ THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=lo
 class Site:
     """What the build knows while it writes pages: the library, and which addresses exist yet."""
 
-    def __init__(self, lib, paths, explicit=False):
+    def __init__(self, lib, paths, explicit=False, base=''):
         self.lib = lib
         self.paths = set(paths)
         self.explicit = explicit   # write folder links as folder/index.html, for hosts that do not serve an index
+        self.base = base           # the site's public address with a closing slash, or '' while it has none
+        self.absolute = ''         # set for the not-found page only: every address starts here instead of being relative
+
+    def url(self, path):
+        """The public address of a page, for the canonical link, the breadcrumb data and the sitemap."""
+        return self.base + path
+
+    def up(self, depth):
+        """The way from a page `depth` folders down to the top of the site."""
+        return self.absolute or '../' * depth
 
     def href(self, depth, path):
         """A relative address from a page `depth` folders down to `path` (a folder, with an optional #anchor)."""
         folder, _, frag = path.partition('#')
         if self.explicit:
             folder += 'index.html'
-        full = '../' * depth + folder + ('#' + frag if frag else '')
+        full = self.up(depth) + folder + ('#' + frag if frag else '')
         return full or './'
 
     def built(self, path):
@@ -128,16 +138,26 @@ def _footer(site, depth):
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 
 
-def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True):
+def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True):
     """A whole document. `path` is the folder address ('' for the home page). The home page is the
-    question itself, so it drops the header's Ask button: one primary action per page."""
+    question itself, so it drops the header's Ask button: one primary action per page. A page that is
+    not `listed` (the not-found page) gets no canonical address and asks search engines to leave it out."""
     depth = path.count('/')
-    up = '../' * depth
+    up = site.up(depth)
+    meta = f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:type" content="website">'
+    if not listed:
+        meta += '<meta name="robots" content="noindex">'
+    elif site.base:
+        meta += f'<link rel="canonical" href="{E(site.url(path))}"><meta property="og:url" content="{E(site.url(path))}">'
+    # Where a page opens on a cover, a browser that fades between pages waits for the cover before it paints,
+    # so the fade never lands on a half-drawn page. Other browsers ignore the line.
+    if 'id="top"' in body:
+        meta += '<link rel="expect" href="#top" blocking="render">'
     css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css">' for name in ('tokens', 'base', 'chrome', *styles))
     js = ''.join(f'<script type="module" src="{up}assets/js/{name}.js"></script>' for name in ('site', *scripts))
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(title)}</title>'
-            f'<meta name="description" content="{E(description)}"><meta name="color-scheme" content="light dark">'
+            f'<meta name="description" content="{E(description)}">{meta}<meta name="color-scheme" content="light dark">'
             f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml">'
             f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}</head>'

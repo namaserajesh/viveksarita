@@ -29,6 +29,7 @@
 .hub-group h3 { padding-bottom: var(--space-2); font: 400 var(--text-2xl)/1.2 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
 .hub-group h3 a { text-decoration: none; }
 .hub-group ul { margin-top: var(--space-2); }
+.sit-note { max-width: 38rem; margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
 .sit-none { max-width: 38rem; margin-top: var(--space-4); color: var(--s-muted); }
 
 /* Lines to live by: the wall of lines and its filters. */

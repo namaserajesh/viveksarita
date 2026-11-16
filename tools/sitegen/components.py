@@ -1,4 +1,5 @@
 """Small pieces every page shares: the mark, a verse, the check record."""
+import json
 import re
 from html import escape as E
 
@@ -61,14 +62,21 @@ def crumbs(site, depth, trail):
     for path, label in trail[:-1]:
         items.append('<li>' + site.link(depth, path, E(label)) + '</li>')
     items.append(f'<li aria-current="page">{E(trail[-1][1])}</li>')
-    return f'<nav class="crumbs" aria-label="You are here"><ol>{"".join(items)}</ol></nav>'
+    data = ''
+    if site.base and site.built(trail[-1][0]):
+        # The same trail as data, for a search engine to show in place of the bare address.
+        steps = [('', 'Home')] + [(p, label) for p, label in trail]
+        ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': i, 'name': label, 'item': site.url(p)} for i, (p, label) in enumerate(steps, 1)]}
+        data = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
+    return f'<nav class="crumbs" aria-label="You are here"><ol>{"".join(items)}</ol></nav>{data}'
 
 
 def cover(site, depth, trail, title, lede='', *, display='', extra='', pig=''):
     """The band a hub opens on: where you are, the title in very large type, one or two lines of what
     is here. `display` is Sanskrit set as the cover's image; `extra` is anything else the cover holds."""
     wear = f' data-pig="{pig}"' if pig else ''
-    return (f'<section class="cover surface-cover"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
+    return (f'<section class="cover surface-cover" id="top"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
             f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1></div>'
             + (f'<p class="cover-lede">{lede}</p>' if lede else '') + f'{extra}</div></section>')
 

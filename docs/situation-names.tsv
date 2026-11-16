@@ -1,0 +1,42 @@
+# Plain names for situations whose MAP.md label carries housing-society wording or a posting note in brackets.
+# MAP.md is not changed: it stays the working map for replies in a group. The site shows `name` in place of the
+# label, and `note` (the caution the label carried in brackets) under the heading as a note on quoting the line.
+# The Ask engine still matches on the MAP.md label, so answers do not change. A row whose id is not in the graph,
+# or whose `map_label` no longer matches MAP.md, stops the build, so a renamed situation is looked at again.
+# A draft until Rajesh Namase confirms the wording.
+id	map_label	name	note
+s:12:collecting-dues-or-penalties-without-hurting-members	Collecting dues or penalties without hurting members	Collecting dues or penalties without hurting people	
+s:12:donation-drives-festival-collections	Donation drives, festival collections	Raising money for a shared cause	
+s:12:money-disputes-split-neighbors	Money disputes split neighbors	Money disputes that split people	
+s:12:small-contributions-add-up-a-reserve-fund-donation-drives	Small contributions add up (a reserve fund, donation drives)	Small contributions add up	
+s:12:budget-before-spending-the-annual-plan	Budget before spending (the annual plan)	Budget before spending	
+s:1:before-posting-in-anger-say-it-of-yourself	Before posting in anger (say it of yourself)	Before replying in anger	say it of yourself
+s:1:anger-at-the-wrong-target-guards-housekeeping-staff	Anger at the wrong target (guards, housekeeping staff)	Anger at the wrong target	
+s:1:told-that-someone-speaks-ill-of-you-say-it-of-yourself	Told that someone speaks ill of you (say it of yourself)	Told that someone speaks ill of you	say it of yourself
+s:2:before-forwarding-a-claim	Before forwarding a claim	Before passing on a claim	
+s:2:whether-to-post-at-all	Whether to post at all	Whether to speak at all	
+s:3:why-we-share-full-documents-not-extracts-say-it-of-our-own-a	Why we share full documents, not extracts (say it of our own approach)	Share the whole document, not an extract	say it of your own approach
+s:4:committee-and-elders-set-the-tone	Committee and elders set the tone	Leaders and elders set the tone	
+s:4:elders-and-committee-members-silent-in-a-meeting-a-standard-	Elders and committee members silent in a meeting (a standard, never at named members)	Elders and leaders who stay silent	a standard, never aimed at named people
+s:4:the-committee-s-duty-to-members-in-distress-an-analogy-never	The committee's duty to members in distress (an analogy, never a claim of authority)	A leader's duty to people in distress	an analogy, never a claim of authority
+s:4:what-actually-disarms-angry-members	What actually disarms angry members	What actually disarms angry people	
+s:5:building-against-building-us-against-them	Building against building, us against them	One side against another, us against them	
+s:5:calling-a-general-meeting-after-a-split	Calling a general meeting after a split	Calling everyone together after a split	
+s:5:many-neighbors-many-quarrels-a-light-touch-never-aimed	Many neighbors, many quarrels (a light touch, never aimed)	Many people, many quarrels	a light touch, never aimed at anyone
+s:6:let-the-rule-book-decide-the-registered-rules-a-court-order-	Let the rule book decide (the registered rules, a court order, a meeting's decision)	Let the rule book decide	
+s:6:sticking-to-what-the-meeting-agreed	Sticking to what the meeting agreed	Sticking to what was agreed	
+s:6:preaching-without-practice-about-conduct-in-general-never-a-	Preaching without practice (about conduct in general, never a person)	Preaching without practice	about conduct in general, never a person
+s:7:closing-a-thread-facts-given-members-decide	Closing a thread: facts given, members decide	Ending an argument: the facts are given, people decide	
+s:7:correcting-a-false-forward-fast	Correcting a false forward fast	Correcting a false claim fast	
+s:7:loud-claims-little-substance-about-the-argument-never-the-pe	Loud claims, little substance (about the argument, never the person)	Loud claims, little substance	about the argument, never the person
+s:7:when-a-lie-is-allowed-and-when-it-is-not-read-the-krishna-ni	When a lie is allowed and when it is not (read the Krishna Niti note on 8.49 first)	When a lie is allowed and when it is not	read the Krishna Niti note on 8.49 first
+s:7:why-every-thread-goes-in-circles-best-with-self-irony	Why every thread goes in circles (best with self-irony)	Why every argument goes in circles	best with self-irony
+s:8:standing-up-to-an-unjust-majority-private-resolve-in-a-group	Standing up to an unjust majority (private resolve; in a group say it in your own words: silence in the face of a wrong is a share in it)	Standing up to an unjust majority	private resolve; to others, say it in your own words: silence in the face of a wrong is a share in it
+s:8:tempted-to-return-a-wrong-the-revenge-verse-read-the-chanaky	Tempted to return a wrong (the revenge verse; read the Chanakya note on 17.2)	Tempted to return a wrong	the revenge verse; read the Chanakya note on 17.2
+s:8:the-other-side-of-the-scale-answer-wrong-with-goodness-say-i	The other side of the scale: answer wrong with goodness (say it of your own approach)	Answer wrong with goodness	say it of your own approach
+s:9:after-the-dispute-a-festival-or-a-common-meal	After the dispute: a festival or a common meal	After the dispute: a shared meal or a celebration	
+s:9:inviting-neutral-members-to-mediate-an-invitation-to-all-nev	Inviting neutral members to mediate (an invitation to all, never aimed at named members)	Inviting neutral people to mediate	an invitation to all, never aimed at named people
+s:10:patience-under-harassment-say-it-of-yourself	Patience under harassment (say it of yourself)	Patience under harassment	say it of yourself
+s:13:admit-what-you-do-not-know-law-questions-let-the-lawyer-answ	Admit what you do not know (law questions: let the lawyer answer)	Admit what you do not know	on a question of law, let the lawyer answer
+s:13:marks-of-the-fool-a-self-check-never-at-a-person	Marks of the fool (a self-check; never at a person)	Marks of the fool	a self-check, never said of a person
+s:13:marks-of-the-wise-a-self-check	Marks of the wise (a self-check)	Marks of the wise	a self-check

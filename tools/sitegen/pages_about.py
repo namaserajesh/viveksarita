@@ -1,4 +1,5 @@
 """About the guide, how lines are checked, sources, privacy; the search page; the missing page."""
+import collections
 from html import escape as E
 
 from . import chapters, charts, texts, urls
@@ -65,6 +66,16 @@ def checked(site):
     what = C.band('What each status means', f'<dl class="marks">{items}</dl>' + prose(
         'Where two statuses could apply, a verse takes the lower one. A line marked good to share must be checked against a second source.'), ident='means')
     bars = C.band('The count, text by text', charts.status_bars(site, depth, [t['id'] for t in texts.TEXTS]), ident='count', cls='band-raised')
+    # How each connection on the site is known, with the count of each kind: the graph labels every edge with its basis.
+    basis = collections.Counter(e['basis'] for e in lib.edges)
+    KNOWN = [('text', 'From the texts themselves', 'Which text and chapter a verse stands in.'),
+             ('derived', 'By a fixed rule', 'The same line, or nearly the same, found in two places. Anyone can run the rule again and get the same pairs.'),
+             ('editorial', 'By our own choice', 'Which line answers which situation, the saying set beside it, and the steps of a ladder or a dialogue.'),
+             ('reviewed', 'After a review', 'The topics a verse teaches.')]
+    if set(basis) != {k for k, _, _ in KNOWN}:
+        raise ValueError(f'the graph has a kind of connection this page does not explain: {sorted(basis)}')
+    known = C.band('How a connection is known', '<dl class="marks">' + ''.join(
+        f'<div><dt>{E(name)}</dt><dd>{E(what)} {C.count(basis[key], "connection")}.</dd></div>' for key, name, what in KNOWN) + '</dl>', ident='known')
     rest = C.band('The rest of the record', prose(
         'The English meanings are our own, one plain sentence per verse, written from the Sanskrit and read against public-domain translations.',
         'A topic is attached to a verse only after a review in which one pass proposes it, a second argues against it and a third decides. Only accepted tags appear.',
@@ -76,7 +87,7 @@ def checked(site):
         ('scriptures/', 'Scriptures', 'The seven texts')])
     return page(site, path=path, title='How lines are checked | Wisdom Library',
                 description='What each check status in the Wisdom Library means, how many verses of each text carry it, and how meanings, topics and shared lines are established.',
-                body=cover + what + bars + rest + nxt, styles=('cover', 'life', 'shelf', 'charts'))
+                body=cover + what + bars + known + rest + nxt, styles=('cover', 'life', 'shelf', 'charts'))
 
 
 def sources(site):
@@ -150,8 +161,8 @@ def search(site):
 
 
 def missing(site):
-    """The page a host serves for an address that does not exist. Written at the top level; its links
-    are relative to the top, which is right for a miss at the top level and is revisited with the host."""
+    """The page a host serves for an address that does not exist. The miss can be at any depth, so the
+    build gives this page a site whose addresses all start at the top (`Site.absolute`)."""
     body = C.cover(site, 0, [('404', 'Not found')], 'This leaf is missing',
                    'There is no page at this address. It may have moved, or the link may be mistyped.')
     nxt = C.where_next(site, 0, [
@@ -159,4 +170,4 @@ def missing(site):
         ('search/', 'Search', 'Find a word or a verse number'),
         ('topics/', 'Topics A to Z', 'Browse every topic')])
     return page(site, path='', title='Page not found | Wisdom Library', description='There is no page at this address. Ask a question, search, or browse the topics.',
-                body=body + nxt, styles=('cover',))
+                body=body + nxt, styles=('cover',), listed=False)

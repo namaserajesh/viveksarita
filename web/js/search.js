@@ -1,9 +1,8 @@
 // Search: words, Sanskrit, topics and verse references, all worked out in the browser. The data is
 // fetched on the first search. A reference such as "Gita 2.47" is offered first, under "Jump to".
 
-const main = document.getElementById('main');
-const root = main.dataset.root || '';
-const explicit = main.hasAttribute('data-explicit');
+import { address, el, link, root } from './dom.js';
+
 const form = document.getElementById('search');
 const box = document.getElementById('search-q');
 const status = document.getElementById('search-status');
@@ -13,14 +12,6 @@ const textFilter = document.getElementById('search-text');
 const LIMIT = 30;
 const resting = [...results.childNodes].map((n) => n.cloneNode(true));   // the examples shown before any search
 
-const el = (tag, attrs = {}, ...kids) => {
-  const node = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) {
-    if (k === 'text') node.textContent = v; else if (v !== false && v != null) node.setAttribute(k, v === true ? '' : v);
-  }
-  node.append(...kids.filter((k) => k != null));
-  return node;
-};
 const norm = (t) => t.toLowerCase().normalize('NFC').replace(/[’‘]/g, "'").replace(/[^\p{L}\p{M}\p{N}.+' ]+/gu, ' ').replace(/\s+/g, ' ').trim();
 
 let loading = null;
@@ -41,11 +32,6 @@ function load() {
   return loading;
 }
 
-function href(d, path) {
-  const [folder, frag] = path.split('#');
-  return { href: root + folder + (explicit ? 'index.html' : '') + (frag ? '#' + frag : ''), soon: !d.built.includes(folder) };
-}
-const link = (d, path, text, cls) => { const h = href(d, path); return el('a', { href: h.href, class: cls, 'data-soon': h.soon, text }); };
 
 // A typed reference: a text's name or short name, then a verse number. A verse stored in two halves
 // (12.82.30 as "abcd" and "ef") is found by its number and opens at its first half.
@@ -98,7 +84,7 @@ async function run(q, go) {
   if (mine !== asked) return;
   const jump = jumps(d, norm(q));
   // Arriving from the header with a reference: go straight to the verse, and leave no stop on the way back.
-  if (go && jump.length) { location.replace(href(d, jump[0].u).href); return; }
+  if (go && jump.length) { location.replace(address(d, jump[0].u).href); return; }
   const has = (x) => words.every((w) => x.hay.includes(w));
   const only = textFilter.value;
   const verses = d.v.filter((v) => (!only || v.x === only) && has(v));

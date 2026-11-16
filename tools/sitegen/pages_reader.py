@@ -80,7 +80,9 @@ def verse_block(site, depth, v, extra):
     speaker = f'<p class="rv-speaker" lang="sa">{E(extra["speaker"])}</p>' if extra.get('speaker') else ''
     actions = (f'<div class="rv-actions">{C.copy_button(lib, v, "btn btn-text")}</div>') if v['guide_ok'] else ''
     cls = 'rv' + (' rv-care' if hard(v) else '')
-    return (f'<article class="{cls}" id="{E(anchor)}"><h3 class="rv-num"><a href="#{E(anchor)}">{E(v["ref"])}</a></h3>'
+    # The number is a permanent link for a pointer and the landing place of "Go to verse". It is not a tab
+    # stop: in a chapter of 130 verses that is 130 fewer stops between a keyboard reader and the next action.
+    return (f'<article class="{cls}" id="{E(anchor)}"><h3 class="rv-num"><a href="#{E(anchor)}" tabindex="-1">{E(v["ref"])}</a></h3>'
             f'<div class="rv-sa">{speaker}{C.sanskrit(v["sa"])}</div>'
             f'<div class="rv-en"><p class="rv-meaning">{E(v["en"])}</p>{caution_note(v, extra)}{links}{check}{actions}</div></article>')
 
@@ -128,8 +130,21 @@ def chapter(site, file):
              '<label><input type="radio" name="show" value="both" checked> Both</label>'
              '<label><input type="radio" name="show" value="sa"> Sanskrit</label>'
              '<label><input type="radio" name="show" value="en"> English</label></fieldset>'
+             '<fieldset class="show size"><legend>Text size</legend>'
+             '<label><input type="radio" name="size" value="1" checked> Regular</label>'
+             '<label><input type="radio" name="size" value="2"> Large</label>'
+             '<label><input type="radio" name="size" value="3"> Largest</label></fieldset>'
              f'<p class="jump"><label for="jump">Go to verse</label> <select id="jump">{options}</select>'
              '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p></div>')
+    # A number with a plus sign needs a word where it is met, not only on the Sources page.
+    extra_ref = next((v['ref'] for v in verses if '+' in v['ref']), None)
+    plus = ''
+    if extra_ref:
+        if text_id not in ('Vidura', 'Krishna Niti'):
+            raise BuildError(f'{file}: a verse number with a plus sign in a text whose numbering note does not explain it')
+        after, _, nth = extra_ref.partition('+')
+        plus = (f'<p class="reader-note">A number such as {E(extra_ref)} marks an extra verse: number {E(nth)} of the verses the vulgate text has '
+                f'after {E(after)}, which the Pune critical edition leaves out of its count.</p>')
     # A file may be divided by its own section headings (the Ramayana episodes are): each goes before its first verse.
     sections = sorted(ch['sections'], key=lambda s: s['line'])
     blocks = []
@@ -141,9 +156,9 @@ def chapter(site, file):
     rail = ''.join(f'<a tabindex="-1" href="#{E(a)}" class="tick{" is-tied" if tied(v) else ""}" data-ref="{E(v["ref"])}"></a>'
                    for a, v in zip(anchors, verses))
     wide = ' reader-wide-num' if max(len(v['ref']) for v in verses) > 12 else ''
-    reader = (f'<section class="reader surface-page{wide}" data-show="both" data-pig="{t["pig"]}" aria-labelledby="text-title">'
+    reader = (f'<section class="reader surface-page{wide}" data-show="both" data-size="1" data-pig="{t["pig"]}" aria-labelledby="text-title">'
               f'<div class="rail" aria-hidden="true">{rail}</div><div class="wrap thread-in">'
-              f'<h2 class="vh" id="text-title">The text</h2>{tools}<div class="rvs">{"".join(blocks)}</div>'
+              f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}<div class="rvs">{"".join(blocks)}</div>'
               f'<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div></section>')
     nxt = C.where_next(site, depth, [
         (urls.TEXT_HOME[text_id] + '/', text_name, f'All its {t.get("unit", "parts")}, and how to read its numbering'),

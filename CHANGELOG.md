@@ -2,6 +2,36 @@
 
 All notable changes to this library. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.0] - 2026-11-16
+
+### Added
+- The site: `tools/build_site.py` writes a life-guide website of 262 static pages into `_site/` from
+  `docs/graph.json`, with no packages (Rajesh Namase, 2026-11-15: a life guide, organized by seven areas
+  of life). Home is a question box that answers with up to three verses; then Life (7 areas, 28 themes,
+  Lines to live by, Sayings, Quoting a line to others), Scriptures and Niti (7 texts, 89 chapters in a
+  reader with Sanskrit and English side by side), Topics A to Z, the Wisdom Map (connection map, ladders,
+  dialogues, charts), search with verse jump, and About pages.
+- `docs/areas.tsv` (themes and topics under the seven areas), `docs/caution-labels.tsv` (the label shown
+  for each stored reason a verse is kept out of guidance), `docs/situation-names.tsv` (plain names for
+  situations whose map label carries group wording) and `docs/chapters.json` (chapter titles, context,
+  speakers and check notes, written by `tools/build_graph.py`).
+- `tools/check_site.py` (links, anchors, one heading and one title per page, no line unfit for guidance on
+  a guidance surface, nothing typed can be submitted, identical bytes on two builds), `tools/check_ask.mjs`
+  (31 crisis and ordinary phrasings through the real Ask engine) and `tools/serve.py` (the site on this
+  computer, with the not-found page a host would serve). All three checks run in the one CI job.
+- With `--site-url`, the build adds canonical links, breadcrumb data, `sitemap.xml` and `robots.txt`.
+
+### Changed
+- The Ask engine moved from the explorer into `web/js/ask.js` with its scoring unchanged; the crisis cues
+  in `docs/ask/lexicon.tsv` were widened after a review found common phrasings it missed.
+- Today's verse on the home page is one of 168 best lines, a different one each day.
+
+### Removed
+- `docs/index.html`, the single-page explorer. The site covers what it did: starting points, themes,
+  ladders and dialogues, search, a verse's connections, and how each connection is known (now on the
+  "How lines are checked" page). Its "safe only" search filter is now the "Good to share" switch on
+  Lines to live by.
+
 ## [1.1.0] - 2026-11-15
 
 ### Changed

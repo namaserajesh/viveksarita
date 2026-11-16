@@ -32,8 +32,10 @@ scriptures/         texts verse by verse (full texts and selections)
   vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads (37)
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
-docs/               the graph: graph.json, diagrams (README.md) and the explorer (index.html)
-tools/              check_index.py, check_meter.py, build_graph.py
+docs/               the graph (graph.json, diagrams in README.md), chapter data, and the site's tables:
+                    areas.tsv, caution-labels.tsv, situation-names.tsv, the Ask lexicon, DESIGN.md
+web/                the site's styles and scripts
+tools/              check_index.py, check_meter.py, build_graph.py; build_site.py, check_site.py, serve.py
 ```
 
 | Folder | Start here |
@@ -41,7 +43,26 @@ tools/              check_index.py, check_meter.py, build_graph.py
 | Scriptures | [`scriptures/README.md`](scriptures/README.md) |
 | Sayings | [`sayings/README.md`](sayings/README.md) |
 | Words | [`words/word-bank.md`](words/word-bank.md) |
-| Graph | [`docs/README.md`](docs/README.md) (diagrams) and the [explorer](https://namaserajesh.github.io/wisdom-library/) |
+| Graph | [`docs/README.md`](docs/README.md) (diagrams) |
+| Site | [The site](#the-site): build it and open it on your own computer |
+
+## The site
+
+The library is also a life-guide website of 262 pages, written by `tools/build_site.py` from the graph: a
+question box that answers with up to three verses, seven areas of life (Mind, Relationships, Career, Money,
+Leadership, Karma, Life and death), a reader for every chapter, a Niti section, Topics A to Z, search with
+verse jump, and the Wisdom Map of graphs. It needs only Python 3 and no packages.
+
+```
+python3 -I -B tools/serve.py          # builds _site/ and serves it at http://127.0.0.1:8770/
+python3 -I -B tools/build_site.py     # builds _site/ only
+python3 -I -B tools/check_site.py --strict && node tools/check_ask.mjs
+```
+
+Everything a visitor types (a question, a search) is worked out in the browser and sent nowhere. Verses
+flagged for what they say (caste, misogyny, threats and the like) appear in the reader under a caution
+label and are never offered as guidance; the labels are in `docs/caution-labels.tsv`. Design rules and
+the reasons behind them: [`docs/DESIGN.md`](docs/DESIGN.md).
 
 ## Where it is used
 

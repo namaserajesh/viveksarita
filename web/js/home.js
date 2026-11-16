@@ -100,7 +100,7 @@ async function ask(question, moveFocus = true) {
   }
   if (mine !== asked) return;   // a newer question was asked while this one waited
   button.removeAttribute('aria-busy');
-  const ctx = { d: A.d, root, explicit: main.hasAttribute('data-explicit') };
+  const ctx = { d: A.d };
   const result = answerFor(A, question);
   answerTitle.textContent = writeAnswer(ctx, answerBody, question, result);
   // In a crisis the page shows the helplines and steps everything else back: no verse under them, no prompt to type more.
@@ -140,6 +140,27 @@ for (const b of document.querySelectorAll('.start')) {
     grow();
     form.requestSubmit();
   });
+}
+
+// Today's verse: the library's best lines take turns, one for each date on the reader's own calendar.
+// The page is built with one of them; the day's line is fetched and put in its place. If that fails,
+// the built-in line stays, which is still a good line.
+const today = document.querySelector('.today');
+const round = Number(today.dataset.days);
+if (round) {
+  const now = new Date();
+  const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+  const date = document.getElementById('today-date');
+  date.textContent = now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
+  date.hidden = false;
+  fetch(`${root}assets/data/today/${day % round}.html`)
+    .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+    .then((html) => {
+      const leaf = document.createElement('template');
+      leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in line
+      today.querySelector('.verse-feature').replaceWith(leaf.content);
+    })
+    .catch((err) => console.error('Wisdom Library: the verse for today did not load', err));
 }
 
 // A question carried in the address (from a starting point on another page, or a saved link) is asked on arrival.

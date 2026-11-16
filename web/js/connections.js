@@ -1,9 +1,8 @@
 // The connection map: one line at the center and everything it is tied to. The picture and the list
 // beside it are drawn from the same data; the list is what a keyboard and a screen reader use.
 
-const main = document.getElementById('main');
-const root = main.dataset.root || '';
-const explicit = main.hasAttribute('data-explicit');
+import { address, el, root } from './dom.js';
+
 const title = document.getElementById('conn-title');
 const note = document.getElementById('conn-note');
 const picture = document.getElementById('conn-picture');
@@ -13,14 +12,6 @@ const SVG = 'http://www.w3.org/2000/svg';
 const KINDS = [['k', 'Topics', 1, -1], ['a', 'Answers', 1, 1], ['o', 'The same line in', -1, 1], ['c', 'A step in', -1, -1]];
 const AT = 150, STEP = 27, FIRST = 30;   // how far out a tie sits, the gap between ties, and the first one's distance from the middle line
 
-const el = (tag, attrs = {}, ...kids) => {
-  const node = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) {
-    if (k === 'text') node.textContent = v; else if (v !== false && v != null) node.setAttribute(k, v === true ? '' : v);
-  }
-  node.append(...kids.filter((k) => k != null));
-  return node;
-};
 const svg = (tag, attrs = {}, text) => {
   const node = document.createElementNS(SVG, tag);
   for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
@@ -37,10 +28,6 @@ const load = () => {
   }
   return loading;
 };
-function address(d, path) {
-  const [folder, frag] = path.split('#');
-  return { href: root + folder + (explicit ? 'index.html' : '') + (frag ? '#' + frag : ''), soon: !d.built.includes(folder) };
-}
 const short = (t) => (t.length > 28 ? t.slice(0, 26).trimEnd() + '…' : t);
 
 // Each kind is a column of ties on its own side and half, so no two labels ever share a line.

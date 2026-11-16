@@ -1,6 +1,12 @@
 /* Base: the document, type defaults, links, focus, buttons. Everything reads surface tokens (--s-*). */
 
 *, *::before, *::after { box-sizing: border-box; }
+/* Going from page to page is a short fade where the browser can do it (not yet in Firefox, which changes
+   pages as it always has), and only for a reader who has not asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(root) { animation-duration: 0.16s; }
+}
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; }
 body {
   margin: 0;

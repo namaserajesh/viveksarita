@@ -2,8 +2,8 @@
 
 **Source of truth for values:** `web/css/tokens.css`. This file holds the rules and the reasons; when the
 two disagree, the code wins and this file is corrected. It covers the site built by `tools/build_site.py`.
-The earlier single-page explorer (`docs/index.html`) is being replaced by the site; its notes are in this
-file's git history.
+The earlier single-page explorer (`docs/index.html`) was removed in 1.2.0 once the site covered it; its
+notes are in this file's git history.
 
 ## The idea: sutra, the thread
 
@@ -25,14 +25,14 @@ library's graph is threads between verses. Every rule below follows from that.
 | Surface | Mode | What it does |
 |---|---|---|
 | Home cover (question, topics wheel, seven areas) | Operate | The question is the page's headline and the label of its box. The wheel shows all 55 topics by area of life; typing lights the topics the words touch and names them under the question |
-| Today's verse, and every verse | Read | The Sanskrit, our meaning, and beside them the apparatus: topic, what the line answers, how it was checked |
+| Today's verse, and every verse | Read | The Sanskrit, our meaning, and beside them the apparatus: topic, what the line answers, how it was checked Today’s verse is one of the best lines of the map (fit for guidance, checked against a second source), a different one for each date on the reader’s own calendar; the page is built with one line and the day’s line replaces it |
 | Header, menu of life areas, footer | Operate | The same on every page. The menu is one component: a panel under the header on wide screens, a full screen sheet on narrow ones |
 | The answer (home, after a question) | Read | The thread is drawn down from the question and ties to up to three verses, each with why it fits. Focus moves to the answer's heading. A crisis phrase gets the helplines and no verse; no match gets one line on asking |
 | Section bar and breadcrumbs | Operate | The bar under the header lists a section's own pages; breadcrumbs sit at the top of each cover |
 | Cover of a hub (area, theme, Niti, chapter, Wisdom Map) | Scan | Where you are, the title in very large type, one or two lines of what is here. A text's chapter wears its pigment along the top edge and shows its own Sanskrit name as the image |
 | Bands | Scan, then read | The parts of a page on paper, each tied to the thread by a knot at its heading. Every page ends with "Where next" |
 | A leaf (a verse on a guidance surface) | Read | Reference in red with the text's pigment beside it, the Sanskrit, our meaning, why it is here, the record, and copy as a quote. The builder refuses to put a line unfit for guidance on a leaf |
-| The reader (a chapter) | Read | Number, Sanskrit and meaning side by side on wide screens, stacked on phones. Each verse is a small knot on the thread and carries its speaker, its ties and its check note. A hard verse steps back and wears a caution label with its reason; a verse kept only for the record says so |
+| The reader (a chapter) | Read | Number, Sanskrit and meaning side by side on wide screens, stacked on phones. Each verse is a small knot on the thread and carries its speaker, its ties and its check note. A hard verse steps back and wears a caution label with its reason; a verse kept only for the record says so The tools above the text choose what is shown (Sanskrit, English or both) and one of three text sizes for the verse and its meaning; both are remembered on the device. The verse number is a link and the landing place of "Go to verse", but not a tab stop |
 | The shelf (texts as covers) | Scan | One cover per text, made of type, on the pigment's deep tone |
 | Charts | Compare | Each chart is its own table: the numbers are in the cells and color only repeats them |
 | A text's home | Scan | Its chapters as rows, each with a strip that shows its length and the verses the map uses; how its verses are numbered; the lines people lean on; how it was checked |
@@ -72,6 +72,15 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 - Nothing disappears on a timer; a notice stays until it is dismissed.
 - A link to a page a partial build has not written carries `data-soon` and says so instead of opening a
   missing page.
+- Going from page to page is a short fade where the browser supports it, and only when the reader has not
+  asked for less motion. Firefox has no page-to-page fade yet and changes pages as it always has. Pages
+  that open on a cover wait for the cover before the fade, so it never lands on a half-drawn page.
+- The question box asks writing-helper extensions to stay out (they would send the words to their own
+  servers); the question itself never leaves the browser.
+- Situations whose map label carries group wording or a posting note in brackets get a plain name on the
+  site, from `docs/situation-names.tsv`; the note is shown under the heading as a note on quoting the line.
+  The Ask engine still matches on the map's own label.
+- The not-found page names every address from the top of the site, because a miss can be at any depth.
 - The crisis line (Tele-MANAS 14416, from the Ministry of Health's own posts, checked 2026-11-15) sits
   directly under the question, because the page invites questions about grief, fear and death.
 

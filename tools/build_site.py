@@ -3,15 +3,20 @@
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
     python3 -I -B tools/build_site.py --preview       the same site for a private preview host (see --help)
+    python3 -I -B tools/build_site.py --site-url https://example.org/   with the public address: canonical links,
+                                                      breadcrumb data, sitemap.xml and robots.txt
 
 Standard library only. The same inputs always give the same bytes: nothing here reads the clock, and
 every list is sorted before it is written.
 """
 import argparse
+import copy
 import os
 import re
 import shutil
 import sys
+from urllib.parse import urlsplit
+from xml.sax.saxutils import escape as X
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
@@ -45,9 +50,15 @@ def main():
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
                     help='for a private preview host: folder links name index.html, and the home page is written without its document wrapper')
+    ap.add_argument('--site-url', default='',
+                    help='the public address of the site, such as https://example.org/ or https://example.org/library/; '
+                         'adds canonical links, breadcrumb data, sitemap.xml and robots.txt, and tells the not-found page where the top is')
     ap.add_argument('--propose-labels', action='store_true',
                     help='add a drafted row to docs/caution-labels.tsv for each stored reason that has none, then stop; review the new rows by hand')
     args = ap.parse_args()
+    base = args.site_url.rstrip('/') + '/' if args.site_url else ''
+    if base and not (urlsplit(base).scheme in ('http', 'https') and urlsplit(base).netloc):
+        sys.exit('build_site: --site-url must be a full address, such as https://example.org/')
     try:
         lib = Library(ROOT)
         texts.check(lib)
@@ -94,10 +105,21 @@ def main():
         for node in pages_map.chains(lib) + pages_map.arcs(lib):
             if pages_map.own_page(node):
                 pages[f'wisdom-map/{node["id"][2:]}/'] = lambda s, n=node['id']: pages_map.passage(s, n)
-        site = Site(lib, pages, explicit=args.preview)
+        site = Site(lib, pages, explicit=args.preview, base=base)
         rendered = {path: build(site) for path, build in sorted(pages.items())}
+        # A miss can be at any depth, so the not-found page names every address from the top of the site.
+        # The preview host has one level only, and there the page keeps relative addresses.
+        lost = copy.copy(site)
+        if not args.preview:
+            lost.absolute = urlsplit(base).path if base else '/'
         data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/search.json': indexes.search(site),
-                'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(site)}
+                'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(lost)}
+        data.update(pages_home.days(site))
+        if base:
+            listed = [p for p in sorted(pages) if p != 'search/']   # the search page has nothing to index until a word is typed
+            data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                   + ''.join(f'<url><loc>{X(site.url(p))}</loc></url>\n' for p in listed) + '</urlset>\n')
+            data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'
     except (BuildError, ValueError) as e:
         sys.exit(f'build_site: {e}')
     if os.path.isdir(args.out):

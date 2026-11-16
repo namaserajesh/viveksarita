@@ -1,4 +1,4 @@
-// The reader: what to show (Sanskrit, English or both), jumping to a verse, and the chapter thread
+// The reader: what to show (Sanskrit, English or both), the text size, jumping to a verse, and the chapter thread
 // at the side, which marks where you are and jumps where you click.
 
 const reader = document.querySelector('.reader');
@@ -10,13 +10,28 @@ try { saved = localStorage.getItem('reader-show') || 'both'; } catch (e) { /* st
 if (!['both', 'sa', 'en'].includes(saved)) saved = 'both';
 const setShow = (v) => { reader.dataset.show = v; radios.forEach((r) => { r.checked = r.value === v; }); };
 setShow(saved);
-radios.forEach((r) => r.addEventListener('change', () => {
-  // Keep the reader's place: the verse at the top of the screen stays there when the columns change.
+// Keep the reader's place: the verse at the top of the screen stays there when the layout changes.
+function keepPlace(change) {
   const top = [...reader.querySelectorAll('.rv')].find((v) => v.getBoundingClientRect().bottom > 80);
   const before = top ? top.getBoundingClientRect().top : 0;
-  setShow(r.value);
+  change();
   if (top) scrollBy(0, top.getBoundingClientRect().top - before);
+}
+radios.forEach((r) => r.addEventListener('change', () => {
+  keepPlace(() => setShow(r.value));
   try { localStorage.setItem('reader-show', r.value); } catch (e) { /* not remembered */ }
+}));
+
+// Text size, for the Sanskrit and the meaning; the notes under a verse keep their size. Remembered the same way.
+const sizes = [...reader.querySelectorAll('input[name="size"]')];
+let size = '1';
+try { size = localStorage.getItem('reader-size') || '1'; } catch (e) { /* storage is off: the regular size */ }
+if (!['1', '2', '3'].includes(size)) size = '1';
+const setSize = (v) => { reader.dataset.size = v; sizes.forEach((r) => { r.checked = r.value === v; }); };
+setSize(size);
+sizes.forEach((r) => r.addEventListener('change', () => {
+  keepPlace(() => setSize(r.value));
+  try { localStorage.setItem('reader-size', r.value); } catch (e) { /* not remembered */ }
 }));
 
 // Go to verse: the address changes, so the place can be shared, and focus lands on the verse's number.

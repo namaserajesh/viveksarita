@@ -1,5 +1,6 @@
 """The home page: the question, the topics wheel, the seven areas, today's verse."""
 import collections
+import hashlib
 import json
 from html import escape as E
 
@@ -9,7 +10,8 @@ from .layout import page
 
 # The starting points shown on the home page, from the "What are you facing?" list in MAP.md.
 STARTS = ['f:2', 'f:3', 'f:1', 'f:4', 'f:5', 'f:12']
-TODAY = 'v:Gita 2.47'   # one fixed line until the daily rotation is built
+TODAY = 'v:Gita 2.47'   # the line the page is built with; the home script puts the day's own line in its place
+DAYS = 366              # at most one line for each day of a year before the round starts again
 CRISIS = ('In crisis, or thinking of harming yourself? Call <a href="tel:14416">Tele-MANAS 14416</a> '
           '(free, 24 hours, India) or <a href="tel:112">112</a> in an emergency.')
 
@@ -66,6 +68,24 @@ def verse_feature(site, v):
             f'{C.copy_button(lib, v)}</div></div></article>')
 
 
+def daily(lib):
+    """The lines that take turns as today's verse: the best line of every situation in MAP.md, fit for
+    guidance and checked against a second source or a print. The order is fixed by a hash of each
+    verse's id, so the texts are mixed and every build gives the same round."""
+    pool = set()
+    for s in lib.of_type('situation'):
+        for vid in lib.out(s['id'], 'best'):
+            v = lib.nodes[vid]
+            if v.get('guide_ok') and v['status'] in ('print-checked', 'witness-checked'):
+                pool.add(vid)
+    return sorted(pool, key=lambda vid: hashlib.sha256(vid.encode('utf-8')).hexdigest())[:DAYS]
+
+
+def days(site):
+    """One small file per line of the round. The home script fetches the one for the reader's own date."""
+    return {f'assets/data/today/{i}.html': verse_feature(site, site.lib.nodes[vid]) for i, vid in enumerate(daily(site.lib))}
+
+
 def build(site):
     lib = site.lib
     counts = lib.meta['nodes']
@@ -76,11 +96,12 @@ def build(site):
                                                          f'<span class="door-blurb">{E(a["blurb"])}</span>') + '</li>' for a in lib.areas)
     data = json.dumps(wheel_data(lib), ensure_ascii=False, separators=(',', ':'), sort_keys=True).replace('</', '<\\/')
     body = (
-        '<section class="cover surface-cover home-cover"><div class="wrap home-cover-in"><div class="home-left">'
+        '<section class="cover surface-cover home-cover" id="top"><div class="wrap home-cover-in"><div class="home-left">'
         '<form class="ask" id="ask" novalidate>'
         '<h1><label for="ask-q">What weighs on you today?</label></h1>'
         '<div class="askline"><span class="thread-node" aria-hidden="true"></span>'
         '<textarea id="ask-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
+        'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" '   # a writing-helper extension would send the words to its own servers: it is asked to stay out
         'placeholder="Tell it as you would to a friend" aria-describedby="ask-returns ask-error"></textarea>'
         '<button class="btn" type="submit">Ask</button></div>'
         '<p class="ask-error" id="ask-error" role="alert"></p>'
@@ -99,8 +120,8 @@ def build(site):
         '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></div></section>'
         '<noscript><p class="noscript surface-page">Asking a question needs JavaScript. Everything else on this site reads without it: '
         'open an area of life above, or today’s verse below.</p></noscript>'
-        '<section class="today surface-page" aria-labelledby="today-title"><div class="wrap today-in">'
-        '<h2 id="today-title" tabindex="-1">Today’s verse</h2>'
+        f'<section class="today surface-page" aria-labelledby="today-title" data-days="{len(daily(lib))}"><div class="wrap today-in">'
+        '<h2 id="today-title" tabindex="-1">Today’s verse</h2><p class="today-date" id="today-date" hidden></p>'
         f'{verse_feature(site, lib.nodes[TODAY])}</div></section>'
         + C.band('The texts', pages_text.shelf(site, 0, [t['id'] for t in texts.TEXTS]), ident='texts',
                  note=f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} situations people bring to them, '

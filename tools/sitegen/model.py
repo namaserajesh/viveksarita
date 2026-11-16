@@ -42,6 +42,7 @@ class Library:
         for v in self.verses:
             self.by_file[v['file']].append(v)
         self._load_areas()
+        self._name_situations()
         self._count_topics()
         self._curate()
 
@@ -104,6 +105,32 @@ class Library:
         if missing:
             raise BuildError(f'areas.tsv: topics under no area: {missing}')
         self.area_by_id = by_id
+
+    def _name_situations(self):
+        """docs/situation-names.tsv gives some situations a plainer name for the site. The node's `label`
+        becomes that name; `map_label` keeps MAP.md's own words, which the Ask engine still matches on,
+        and `note` is the caution the label carried in brackets."""
+        path = os.path.join(self.root, 'docs', 'situation-names.tsv')
+        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+        if rows[0] != ['id', 'map_label', 'name', 'note']:
+            raise BuildError(f'situation-names.tsv: unexpected header {rows[0]}')
+        for n in self.nodes.values():
+            if n['type'] == 'situation':
+                n['map_label'], n['note'] = n['label'], ''
+        seen = set()
+        for cells in rows[1:]:
+            sid, map_label, name, note = (c.strip() for c in (cells + [''] * 4)[:4])
+            node = self.nodes.get(sid)
+            if node is None or node['type'] != 'situation':
+                raise BuildError(f'situation-names.tsv: unknown situation {sid}')
+            if sid in seen:
+                raise BuildError(f'situation-names.tsv: {sid} listed twice')
+            if node['map_label'] != map_label:
+                raise BuildError(f'situation-names.tsv: {sid} is now {node["map_label"]!r} in MAP.md; look at its row again')
+            if not name:
+                raise BuildError(f'situation-names.tsv: {sid} has no name')
+            seen.add(sid)
+            node['label'], node['note'] = name, note
 
     # ------------------------------------------------------------ topics
 

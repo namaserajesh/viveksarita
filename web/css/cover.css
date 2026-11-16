@@ -4,7 +4,7 @@
 .cover[data-pig] { border-top: 8px solid var(--pig); }   /* a text wears its pigment along the top edge */
 .cover-in { padding-block: var(--space-5) var(--space-8); }
 .crumbs ol { display: flex; flex-wrap: wrap; gap: 0 var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
-.crumbs li + li::before { content: "/"; margin-right: var(--space-2); color: var(--s-faint); }
+.crumbs li + li::before { content: "/"; content: "/" / ""; margin-right: var(--space-2); color: var(--s-faint); }   /* the empty alternative text keeps the slash out of a screen reader */
 .crumbs a { display: inline-flex; align-items: center; min-height: 2rem; color: var(--s-muted); text-decoration: none; }
 .crumbs [aria-current] { display: inline-flex; align-items: center; min-height: 2rem; color: var(--s-text); }
 .cover-head { margin-top: var(--space-7); }
