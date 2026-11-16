@@ -97,13 +97,20 @@ if (theme) {
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('.copy-quote');
   if (!b) return;
+  // One line on the page says what happened, beside the button that was pressed; an earlier one is cleared.
+  // A screen reader hears it from the page's single status region, not from one region per verse.
   const status = b.parentElement.querySelector('.copy-status');
+  const live = document.getElementById('copy-live');
+  let said;
   try {
     await navigator.clipboard.writeText(b.dataset.quote);
-    status.textContent = 'Copied: the Sanskrit, the reference and the meaning.';
+    said = 'Copied: the Sanskrit, the reference and the meaning.';
   } catch (err) {
-    status.textContent = 'Copying is blocked in this browser. Select the verse and copy it by hand.';
+    said = 'Copying is blocked in this browser. Select the verse and copy it by hand.';
   }
+  for (const s of document.querySelectorAll('.copy-status')) s.textContent = '';
+  if (status) status.textContent = said;
+  if (live) { live.textContent = ''; live.textContent = said; }
 });
 
 // A table wider than its box scrolls sideways inside it. The box says so: the edge it runs past fades,

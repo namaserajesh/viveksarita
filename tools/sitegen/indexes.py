@@ -35,7 +35,8 @@ def ask(site):
                            'u': urls.situation(lib, s), 'a': area['name'], 'b': refs(lib.out(s['id'], 'best')), 'o': refs(lib.out(s['id'], 'also'))})
         if s['counsel']:
             situations[-1]['c'] = s['counsel']   # what its lines advise, in plain words: an answer opens with it
-    topics = [{'i': t['id'], 'l': t['label'], 'sa': t['sa'], 'u': urls.topic(lib, t['id']), 'v': refs(lib.into(t['id'], 'teaches'))}
+    topics = [{'i': t['id'], 'l': t['label'], 'sa': t['sa'], 'u': urls.topic(lib, t['id']), 'v': refs(lib.into(t['id'], 'teaches')),
+               **({'c': t['counsel']} if t['counsel'] else {})}
               for t in (n for n in lib.nodes.values() if n['type'] == 'concept')]
     themes = {t: {'l': lib.theme_name[t], 'u': urls.theme(lib, t)} for t in sorted(lib.themes)}
     data = {'lex': lib.meta['ask_lexicon'], 's': situations, 'k': topics, 'th': themes, 'v': verses, 'none': ref(NO_MATCH),

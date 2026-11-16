@@ -69,7 +69,7 @@ def home(site, text_id):
         (chapters.path(lib, files[0]), chapters.title(lib, files[0])['name'], 'Start at the beginning'),
         (urls.TEXT_HOME[others[0]] + '/', lib.nodes['t:' + others[0]]['label'], 'The next text on this shelf'),
         ('topics/', 'Topics A to Z', 'Find lines by what they are about')])
-    return page(site, path=path, title=f'{name}: every verse in Sanskrit and plain English | Wisdom Library',
+    return page(site, path=path, title=[f'{name}: every verse in Sanskrit and plain English', f'{name}: Sanskrit and plain English'],
                 description=f'{name} in the Wisdom Library: {s["verses"]:,} verses in {len(files)} {t["unit"]}, each in Sanskrit with a plain English meaning, '
                             'its topics and how it was checked.',
                 body=cover + parts + numbering + used_band + checked + nxt, styles=('cover', 'verse', 'shelf', 'charts'), section=section)
@@ -98,6 +98,6 @@ def scriptures(site):
         ('niti/', 'Niti', 'Chanakya, Vidura and Krishna on living among people'),
         ('wisdom-map/', 'Wisdom Map', 'How the texts and topics connect')])
     return page(site, path=path, title='Scriptures: seven texts in Sanskrit and plain English | Wisdom Library',
-                description=f'The texts of the Wisdom Library: the Bhagavad Gita, the Uddhava Gita, selections from the Ramayana and the Vedas, and three Niti '
-                            f'texts. {total:,} verses, each in Sanskrit with a plain English meaning.',
+                description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas and three Niti texts: {total:,} verses, '
+                            'each in Sanskrit with a plain English meaning.',
                 body=cover + books + by_text + checked + nxt, styles=('cover', 'shelf', 'charts'), section='scriptures/')

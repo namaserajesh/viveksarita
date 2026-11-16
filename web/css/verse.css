@@ -70,3 +70,11 @@
   .leaf-ref a, .pair-ref a, .leaf-why a, .leaf-record a { display: inline-flex; align-items: center; min-height: var(--target); }
   .leaf-actions .btn-quiet { min-height: var(--target); }
 }
+
+/* Today's verse: the heading and "Another verse" share a row; under the meaning, who the line is for and what it advises. */
+.today-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--space-3) var(--space-5); }
+.today h2:focus { outline: none; }   /* focus is sent here by the script so the new verse is read from its heading */
+.verse-use { max-width: 40rem; margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
+.verse-use h3 { font: 500 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
+.verse-use h3 a { color: var(--s-text); }
+.verse-use p { margin-top: var(--space-2); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }

@@ -51,8 +51,8 @@ def home(site):
         ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line'),
         ('life/leadership/', 'Leadership', 'The area of life the Niti texts speak to most')])
     return page(site, path=path, title='Niti: Chanakya, Vidura and Krishna on living among people | Wisdom Library',
-                description=f'The Niti section of the Wisdom Library: Chanakya Niti, Vidura Niti and Krishna’s counsel in the Mahabharata, {total:,} verses '
-                            'with Sanskrit, plain English meanings, topics side by side and how each line was checked.',
+                description=f'Chanakya Niti, Vidura Niti and Krishna’s counsel in the Mahabharata: {total:,} verses in Sanskrit and plain English, '
+                            'with topics side by side.',
                 body=cover + books + line + chart + checked + nxt, styles=('cover', 'verse', 'shelf', 'charts'), section='niti/')
 
 
@@ -97,9 +97,10 @@ def topic(site, k):
         (topic_path(lib, after), lib.nodes[after]['label'], 'The next Niti topic'),
         (urls.topic(lib, k), f'{node["label"]} in all seven texts', 'The same topic across the whole library'),
         ('niti/topics/', 'All Niti topics', 'Topic by teacher, at a glance')])
-    return page(site, path=path, title=f'{node["label"]}: what Chanakya, Vidura and Krishna say | Wisdom Library',
-                description=f'{node["label"]} ({node["gloss"].lower()}) in the Niti texts: {total} lines from Chanakya, Vidura and Krishna, '
-                            'each in Sanskrit with a plain English meaning.',
+    return page(site, path=path, title=[f'{node["label"]}: what Chanakya, Vidura and Krishna say', f'{node["label"]} in the Niti texts'],
+                description=[f'{node["label"]} ({node["gloss"].lower()}) in the Niti texts: {total} lines from Chanakya, Vidura and Krishna, '
+                             'each in Sanskrit with a plain English meaning.',
+                             f'{node["label"]} in the Niti texts: {total} lines from Chanakya, Vidura and Krishna, each in Sanskrit with a plain English meaning.'],
                 body=cover + body + nxt, styles=('cover', 'verse', 'niti'), section='niti/')
 
 

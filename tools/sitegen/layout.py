@@ -100,7 +100,7 @@ def _menu(site, depth):
             f'<ul class="menu-sections">{sections}</ul></div></dialog>')
 
 
-def _header(site, depth, section, ask):
+def _header(site, depth, section, ask, search=True):
     nav = []
     for path, label in SECTIONS:
         current = ' aria-current="true"' if section == path else ''
@@ -114,11 +114,11 @@ def _header(site, depth, section, ask):
     return (f'<header class="site-header surface-cover"><div class="wrap site-header-in">'
             f'<a class="brand" href="{home}">{C.MARK}<span>Wisdom Library</span></a>'
             f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav>'
-            f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
-            f'<span class="site-search-icon">{C.SEARCH}</span>'
-            f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false"></form>'
+            + (f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
+               f'<span class="site-search-icon">{C.SEARCH}</span>'
+               f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false"></form>' if search else '')
             + (f'<a class="btn btn-ask" href="{E(site.href(depth, "#ask"))}">Ask</a>' if ask else '')
-            + site.link(depth, 'search/', C.SEARCH, cls='icon-btn only-narrow', extra=' aria-label="Search"') +
+            + (site.link(depth, 'search/', C.SEARCH, cls='icon-btn only-narrow', extra=' aria-label="Search"') if search else '') +
             f'<button class="icon-btn only-narrow menu-open" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">{C.MENU}</button>'
             f'</div></header>{_menu(site, depth)}')
 
@@ -136,7 +136,7 @@ def _footer(site, depth):
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line shows its check.</p>'
             f'<p class="foot-theme"><label for="theme">Theme</label> <select id="theme"><option value="system">System</option>'
             f'<option value="light">Light</option><option value="dark">Dark</option></select></p></div>'
-            f'</div><div class="notice" hidden><p id="notice-text" role="status"></p>'
+            f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text" role="status"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 
 
@@ -147,13 +147,40 @@ def _captions(body):
                   r'<p class="chart-cap">\3</p>\1\2<caption class="vh">\3</caption>', body, flags=re.S)
 
 
-def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True):
+SUFFIX = ' | Wisdom Library'
+TITLE_MAX = 60   # a search result cuts a longer title
+DESC_MAX = 158   # and a longer description
+
+
+def _fit(candidates, limit):
+    """The first wording that fits; a page may give several, fullest first. The last is used if none fits."""
+    candidates = [candidates] if isinstance(candidates, str) else list(candidates)
+    return next((c for c in candidates if len(c) <= limit), candidates[-1])
+
+
+def _fit_title(candidates):
+    """A title keeps the site's name at its end while that fits; a long one drops the name before any of its own words."""
+    candidates = [candidates] if isinstance(candidates, str) else list(candidates)
+    bare = [c[:-len(SUFFIX)] if c.endswith(SUFFIX) else c for c in candidates]
+    for c in bare:
+        if len(c + SUFFIX) <= TITLE_MAX:
+            return c + SUFFIX
+    return _fit(bare, TITLE_MAX)
+
+
+def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True, search=True):
     """A whole document. `path` is the folder address ('' for the home page). The home page is the
-    question itself, so it drops the header's Ask button: one primary action per page. A page that is
-    not `listed` (the not-found page) gets no canonical address and asks search engines to leave it out."""
+    question itself, so it drops the header's Ask button: one primary action per page; the search page
+    drops the header's search box for the same reason. A page that is not `listed` (the not-found page)
+    gets no canonical address and asks search engines to leave it out. A title too long for a search
+    result loses the site's name from its end before it loses any of its own words."""
     depth = path.count('/')
     up = site.up(depth)
-    meta = f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:type" content="website">'
+    title, description = _fit_title(title), _fit(description, DESC_MAX)
+    meta = (f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:type" content="website">'
+            '<meta property="og:site_name" content="Wisdom Library"><meta name="twitter:card" content="summary">'
+            # the browser's own bars take the header's ink, in both themes
+            '<meta name="theme-color" content="#14110f">')
     if not listed:
         meta += '<meta name="robots" content="noindex">'
     elif site.base:
@@ -171,6 +198,6 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
-            f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask)}'
+            f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search)}'
             f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'
             f'{_footer(site, depth)}{js}</body></html>')

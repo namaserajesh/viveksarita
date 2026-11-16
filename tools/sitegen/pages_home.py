@@ -54,6 +54,15 @@ def verse_feature(site, v):
             continue
         a = lib.area_by_id[lib.theme_area[s['theme']]]
         answers.append('<li>' + site.link(0, urls.situation(lib, s), E(s['label'])) + ', in ' + site.link(0, urls.area(a), E(a['name'])) + '</li>')
+    # The situation this line is the best answer to, with what its lines advise: a verse alone asks the
+    # reader to work out what to do with it, and most will not.
+    use = ''
+    for sid in lib.verse_situations(v['id']):
+        s = lib.nodes[sid]
+        if s['counsel'] and v['id'] in lib.out(sid, 'best'):
+            use = (f'<div class="verse-use"><h3>A line for: {site.link(0, urls.situation(lib, s), E(s["label"]))}</h3>'
+                   f'<p>{E(s["counsel"])}</p></div>')
+            break
     links = ''
     if topics:
         links += f'<div class="verse-links"><h3>Topic</h3><ul>{topics}</ul></div>'
@@ -61,7 +70,7 @@ def verse_feature(site, v):
         links += f'<div class="verse-links"><h3>Answers</h3><ul>{"".join(answers)}</ul></div>'
     return (f'<article class="verse verse-feature"><div class="verse-main">'
             f'<p class="verse-ref">{site.link(0, urls.verse(v), E(C.reference(lib, v)))}</p>'
-            f'{C.sanskrit(v["sa"])}<p class="verse-en">{E(v["en"])}</p></div><div class="verse-side">{links}'
+            f'{C.sanskrit(v["sa"])}<p class="verse-en">{E(v["en"])}</p>{use}</div><div class="verse-side">{links}'
             f'<div class="verse-links"><h3>Record</h3><p class="verse-record">'
             f'{site.link(0, "about/how-lines-are-checked/", E(C.STATUS[v["status"]]))}</p></div>'
             f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter", cls="btn btn-quiet")}'
@@ -121,13 +130,14 @@ def build(site):
         '<noscript><p class="noscript surface-page">Asking a question needs JavaScript. Everything else on this site reads without it: '
         'open an area of life above, or today’s verse below.</p></noscript>'
         f'<section class="today surface-page" aria-labelledby="today-title" data-days="{len(daily(lib))}"><div class="wrap today-in">'
-        '<h2 id="today-title" tabindex="-1">Today’s verse</h2><p class="today-date" id="today-date" hidden></p>'
+        '<div class="today-head"><div><h2 id="today-title" tabindex="-1">A verse to begin with</h2><p class="today-date" id="today-date" hidden></p></div>'
+        '<button class="btn btn-quiet" id="today-next" type="button" hidden>Another verse</button></div>'
         f'{verse_feature(site, lib.nodes[TODAY])}</div></section>'
         + C.band('The texts', pages_text.shelf(site, 0, [t['id'] for t in texts.TEXTS]), ident='texts',
                  note=f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} situations people bring to them, '
                       f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
         + f'<script type="application/json" id="wheel-data">{data}</script>')
-    return page(site, path='', title='Wisdom Library: a life guide from the Gita, the Niti texts and the Upanishads',
-                description='Ask what weighs on you and get up to three verses from the Bhagavad Gita, Vidura, Chanakya, Krishna, '
-                            'the Ramayana and the Upanishads, each with its Sanskrit, a plain English meaning and how it was checked.',
+    return page(site, path='', title='Wisdom Library: a life guide from the Gita and Niti texts',
+                description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
+                            'Vidura, Chanakya, the Ramayana and the Upanishads.',
                 body=body, styles=('wheel', 'home', 'verse', 'answer', 'cover', 'shelf'), scripts=('home',), body_class='home', ask=False)

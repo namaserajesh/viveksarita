@@ -134,25 +134,31 @@ class Library:
             node['label'], node['note'] = name, note
 
     def _load_counsel(self):
-        """docs/counsel.tsv: what a situation's lines advise, in plain words. A situation that has a row
-        opens with it wherever it answers someone; one without a row shows its lines as before."""
+        """docs/counsel.tsv: what the lines of a situation or a topic advise, in plain words. One that has
+        a row opens with it wherever it answers someone; one without a row shows its lines as before."""
         path = os.path.join(self.root, 'docs', 'counsel.tsv')
         rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
         if rows[0] != ['id', 'counsel']:
             raise BuildError(f'counsel.tsv: unexpected header {rows[0]}')
         for n in self.nodes.values():
-            if n['type'] == 'situation':
+            if n['type'] in ('situation', 'concept'):
                 n['counsel'] = ''
         for cells in rows[1:]:
             sid, text = (c.strip() for c in (cells + [''] * 2)[:2])
             node = self.nodes.get(sid)
-            if node is None or node['type'] != 'situation':
-                raise BuildError(f'counsel.tsv: unknown situation {sid}')
+            if node is None or node['type'] not in ('situation', 'concept'):
+                raise BuildError(f'counsel.tsv: unknown situation or topic {sid}')
             if node['counsel']:
                 raise BuildError(f'counsel.tsv: {sid} listed twice')
             if not 100 <= len(text) <= 450 or not text.endswith(('.', '?')):
-                raise BuildError(f'counsel.tsv: {sid}: counsel is two or three full sentences (100 to 450 characters)')
-            if not self.guidance(sid, 'best') and not self.guidance(sid, 'also'):
+                raise BuildError(f'counsel.tsv: {sid}: counsel is two to four full sentences (100 to 450 characters)')
+            if any(mark in text for mark in ('—', '–', '―', '--', '!')):
+                raise BuildError(f'counsel.tsv: {sid}: counsel is plain speech, with no dash and no exclamation mark')
+            if node['type'] == 'situation':
+                backed = self.guidance(sid, 'best') or self.guidance(sid, 'also')
+            else:
+                backed = any(self.nodes[v].get('guide_ok') for v in self.into(sid, 'teaches'))
+            if not backed:
                 raise BuildError(f'counsel.tsv: {sid} has no line fit for guidance to stand behind its counsel')
             node['counsel'] = text
 

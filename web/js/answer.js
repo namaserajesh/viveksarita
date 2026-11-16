@@ -21,7 +21,7 @@ function sanskrit(text) {
 function leaf(ctx, x) {
   const v = x.v, d = ctx.d;
   let why = null;
-  if (x.from && x.kind === 'idea') why = el('p', { class: 'leaf-why' }, 'It teaches ', link(ctx.d, x.from.u, x.from.l.toLowerCase()), '.');
+  if (x.from && x.kind === 'idea') why = el('p', { class: 'leaf-why' }, 'It is about ', link(ctx.d, x.from.u, x.from.l.toLowerCase()), '.');
   else if (x.from) why = el('p', { class: 'leaf-why' }, 'It answers “' + x.from.d + '” in ', link(ctx.d, d.th[x.from.th].u, d.th[x.from.th].l), '.');
   const record = el('p', { class: 'leaf-record' }, link(ctx.d, d.about.checked, d.status[v.t]));
   if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(ctx.d, d.about.share, 'Good to share'));
@@ -31,7 +31,7 @@ function leaf(ctx, x) {
     sanskrit(v.s), el('p', { class: 'leaf-en', text: v.e }), why, record,
     el('div', { class: 'leaf-actions' }, link(ctx.d, v.u, 'Read it in its chapter', 'btn btn-quiet'),
       el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
-      el('span', { class: 'copy-status', role: 'status' })));
+      el('span', { class: 'copy-status' })));
 }
 
 // Plain advice first: which situation this reads as, what its lines advise, then the line itself as the
@@ -47,15 +47,18 @@ function source(ctx, x, first) {
     sanskrit(v.s), record,
     el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
-      el('span', { class: 'copy-status', role: 'status' })));
+      el('span', { class: 'copy-status' })));
 }
-// `xs` are the lines the engine chose from one situation: the counsel is said once, and each line is a source for it.
-function advice(ctx, xs) {
-  const d = ctx.d, s = xs[0].from;
-  return el('article', { class: 'advice' },
-    el('h3', { class: 'advice-about' }, link(d, s.u, s.d)),
+// `xs` are the lines the engine chose from one situation or topic: the counsel is said once, and each
+// line is a source for it. The first part of an answer is the answer: its verses stand open under it.
+// A further part is a second reading of the question, set smaller, with its verses folded away.
+function advice(ctx, xs, first) {
+  const d = ctx.d, s = xs[0].from, name = s.d || s.l;
+  const sources = xs.map((x, i) => source(ctx, x, i === 0));
+  return el('article', { class: first ? 'advice' : 'advice advice-also' },
+    el('h3', { class: 'advice-about' }, first ? 'This reads as: ' : 'It may also be: ', link(d, s.u, name)),
     el('p', { class: 'advice-counsel', text: s.c }),
-    ...xs.map((x, i) => source(ctx, x, i === 0)));
+    ...(first ? sources : [el('details', { class: 'advice-fold' }, el('summary', { text: xs.length > 1 ? 'The verses this comes from' : 'The verse this comes from' }), ...sources)]));
 }
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
@@ -74,23 +77,28 @@ export function writeAnswer(ctx, body, question, result) {
   if (!lines.length) {
     body.replaceChildren(
       el('p', { class: 'answer-none', text: 'Try saying it another way, name the feeling, or choose a starting point or an area of life above. The Gita’s own advice on finding an answer is to keep asking:' }),
-      el('ol', { class: 'answer-lines' }, el('li', {}, leaf(ctx, { v: ctx.d.v[ctx.d.none] }))));
+      el('ol', { class: 'answer-lines' }, el('li', {}, leaf(ctx, { v: ctx.d.v[ctx.d.none] }))),
+      el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' })));
     return 'Nothing in the library matches those words yet';
   }
-  const advised = (x) => x.from && x.kind !== 'idea' && x.from.c;
-  // Lines from one situation that has counsel are gathered under it, in the engine's order.
+  const advised = (x) => x.from && x.from.c;
+  // Lines from one situation or topic that has counsel are gathered under it, in the engine's order.
   const parts = [];
   for (const x of lines) {
     const mine = advised(x) && parts.find((p) => p.advised && p.xs[0].from.i === x.from.i);
     if (mine) mine.xs.push(x); else parts.push({ advised: Boolean(advised(x)), xs: [x] });
   }
-  const list = el('ol', { class: 'answer-lines' }, ...parts.map((p) => el('li', {}, p.advised ? advice(ctx, p.xs) : leaf(ctx, p.xs[0]))));
+  const lead = parts.findIndex((p) => p.advised);   // the first part with counsel is the answer; plain verses never lead when counsel exists
+  if (lead > 0) parts.unshift(...parts.splice(lead, 1));
+  const list = el('ol', { class: 'answer-lines' }, ...parts.map((p, i) => el('li', {}, p.advised ? advice(ctx, p.xs, i === 0) : leaf(ctx, p.xs[0]))));
   const more = [];
   const seen = new Set();
   const push = (path, text) => { if (!seen.has(path)) { seen.add(path); more.push(el('li', {}, link(ctx.d, path, text))); } };
   for (const s of result.situations) push(s.u, s.d);
   for (const t of result.themes.slice(0, 2)) push(t.u, t.l);
   for (const k of result.ideas.slice(0, 3)) push(k.u, k.l);
-  body.replaceChildren(list, more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null);
+  body.replaceChildren(list,
+    more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null,
+    el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' })));
   return lines.some(advised) ? 'For “' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
 }

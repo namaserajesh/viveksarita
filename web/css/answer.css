@@ -16,7 +16,13 @@
 /* Plain advice first. The situation the question reads as is a small label; the counsel is the thing to
    read; the verse it comes from follows, quieter, with its meaning ahead of its Sanskrit. */
 .advice-about { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
-.advice-about a { color: inherit; }
+.advice-about a { color: var(--s-text); }
+/* A second reading of the question: the same shape, a size down, its verses folded under one line. */
+.advice-also .advice-counsel { font-size: var(--text-lg); line-height: 1.55; }
+.advice-fold { max-width: 40rem; margin-top: var(--space-3); }
+.advice-fold summary { display: inline-flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); cursor: pointer; text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: 0.2em; }
+.advice-fold .advice-source:first-of-type { margin-top: var(--space-2); }
+.answer-again { margin-top: var(--space-6); }
 .advice-counsel { max-width: 40rem; margin-top: var(--space-2); font: 400 var(--text-2xl)/1.4 var(--font-read); text-wrap: pretty; }
 .advice-source { max-width: 40rem; margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
 .advice-from { font-size: var(--text-sm); color: var(--s-muted); }
@@ -49,6 +55,7 @@
   .answer.is-drawn .answer-in::before, .answer.is-drawn .answer-lines > li { animation: none; }
 }
 @media (max-width: 43.99rem) {
+  .answer h2 { font-size: var(--text-2xl); }
   .answer-in { padding-block: var(--space-7); }
   .advice-counsel { font-size: var(--text-xl); line-height: 1.45; }
 }

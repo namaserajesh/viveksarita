@@ -107,7 +107,7 @@ def record(site, depth, v):
 
 def copy_button(lib, v, cls='btn btn-quiet'):
     return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}">Copy as a quote</button>'
-            '<span class="copy-status" role="status"></span>')
+            '<span class="copy-status"></span>')
 
 
 def leaf(site, depth, v, *, why='', small=False):

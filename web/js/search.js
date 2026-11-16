@@ -35,19 +35,36 @@ function load() {
 
 // A typed reference: a text's name or short name, then a verse number. A verse stored in two halves
 // (12.82.30 as "abcd" and "ef") is found by its number and opens at its first half.
+// The number may be typed with dots, colons or spaces ("2.47", "2:47", "2 47"). Returns the verses to
+// offer, and `miss` when the words were a reference to a text we hold but no verse has that number.
+const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti' };
+const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.');
 function jumps(d, q) {
   const exact = d.v.filter((v) => v.ref === q);
-  if (exact.length) return exact;
+  if (exact.length) return { hits: exact };
   for (const [name, text] of d.alias) {
     if (!q.startsWith(name + ' ')) continue;
-    const n = q.slice(name.length + 1).replace(/\s+/g, '');
-    if (!/^\d/.test(n)) return [];
+    const n = number(q.slice(name.length + 1));
+    if (!/^\d/.test(n)) return { hits: [] };
     const mine = d.v.filter((v) => v.x === text);
-    const hit = mine.filter((v) => v.n === n);
-    if (hit.length) return hit;
-    return mine.filter((v) => v.n.startsWith(n) && /^[a-z+]/.test(v.n.slice(n.length))).slice(0, 5);
+    const find = (num) => {
+      const hit = mine.filter((v) => v.n === num);
+      return hit.length ? hit : mine.filter((v) => v.n.startsWith(num) && /^[a-z+]/.test(v.n.slice(num.length))).slice(0, 5);
+    };
+    let hits = find(n);
+    // Vidura's counsel is chapters 33 to 40 of the Mahabharata's fifth book; "Vidura 1.5" means its first chapter, verse 5.
+    const own = text === 'Vidura' && /^([1-8])\.(\d+)$/.exec(n);
+    if (!hits.length && own) hits = find(`5.${32 + Number(own[1])}.${own[2]}`);
+    return hits.length ? { hits } : { hits: [], miss: `There is no verse ${n} in ${LABEL[text] || text}. Check the number, or open the text and pick the chapter.` };
   }
-  return [];
+  // A name we keep no short form for ("katha 1.3.14" for Katha Upanishad 1.3.14): the words before the number must all be in the reference.
+  const m = /^([^\d]+?)\s+(\d[\d.:\s]*)$/.exec(q);
+  if (m) {
+    const n = number(m[2]), words = m[1].split(' ');
+    const hits = d.v.filter((v) => v.ref.endsWith(' ' + n) && words.every((w) => v.ref.includes(w))).slice(0, 5);
+    if (hits.length) return { hits };
+  }
+  return { hits: [] };
 }
 
 function group(title, items, total) {
@@ -69,20 +86,27 @@ async function run(q, go) {
   const mine = ++asked;
   const words = norm(q).split(' ').filter(Boolean);
   if (!words.length) {
+    status.classList.remove('is-error');
     status.textContent = 'Results appear as you type. Nothing you type leaves this page.';
     results.replaceChildren(...resting.map((n) => n.cloneNode(true)));
     filters.hidden = true;
     return;
   }
+  status.classList.remove('is-error');
   status.textContent = 'Searching…';
   let d;
   try { d = await load(); } catch (err) {
     console.error('Wisdom Library: the search data did not load', err);
-    if (mine === asked) status.textContent = 'The library did not load. Check your connection, then search again.';
+    if (mine === asked) {
+      status.classList.add('is-error');
+      status.textContent = 'The library did not load. Check your connection, then search again.';
+      results.replaceChildren();
+      filters.hidden = true;
+    }
     return;
   }
   if (mine !== asked) return;
-  const jump = jumps(d, norm(q));
+  const found = jumps(d, norm(q)), jump = found.hits;
   // Arriving from the header with a reference: go straight to the verse, and leave no stop on the way back.
   if (go && jump.length) { location.replace(address(d, jump[0].u).href); return; }
   const has = (x) => words.every((w) => x.hay.includes(w));
@@ -99,8 +123,8 @@ async function run(q, go) {
     group('Verses', verses.slice(0, LIMIT).map((v) => verseItem(d, v)), verses.length),
     group('Sayings', sayings.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ` ${x.m}. ${x.t}` }))), sayings.length),
   ].filter(Boolean));
-  if (!total) results.replaceChildren(el('p', { class: 'prose', text: 'Nothing matches those words. Try fewer words, another spelling, or a topic from Topics A to Z.' }));
-  status.textContent = total ? `${total.toLocaleString('en-US')} results for “${q}”.` : `No results for “${q}”.`;
+  if (!total) results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Nothing matches those words in that text. Set Text back to All texts, or try fewer words.' : 'Nothing matches those words. Try fewer words, another spelling, or a topic from Topics A to Z.') }));
+  status.textContent = total ? `${total.toLocaleString('en-US')} ${total === 1 ? 'result' : 'results'} for “${q}”.` : `No results for “${q}”.`;
   return jump;
 }
 

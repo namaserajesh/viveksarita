@@ -75,9 +75,9 @@ def area(site, area_id):
         (urls.theme(lib, a['themes'][1]), lib.theme_name[a['themes'][1]], 'A theme in this area, situation by situation'),
         ('wisdom-map/', 'Wisdom Map', 'See how the topics of this area tie to the rest'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title=f'{a["name"]}: {a["blurb"].lower()} | Wisdom Library',
-                description=f'{a["name"]} in the Wisdom Library: {a["blurb"].lower()}. {len(a["themes"])} themes and {situations} situations, '
-                            'each answered with a verse, its Sanskrit and a plain English meaning.',
+    return page(site, path=path, title=[f'{a["name"]}: {a["blurb"].lower()}', f'{a["name"]}: themes, topics and lines to live by'],
+                description=f'{a["name"]}: {a["blurb"].lower()}. {len(a["themes"])} themes and {situations} situations, '
+                            'each answered in plain words, then with the verse behind it.',
                 body=cover + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
@@ -126,9 +126,11 @@ def theme(site, theme_id):
         (urls.theme(lib, others[0]), lib.theme_name[others[0]], f'The next theme in {a["name"]}'),
         (urls.area(a), a['name'], 'All themes, topics and starting points of this area'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title=f'{name}: verses for {len(sits)} situations | Wisdom Library',
-                description=f'{name}: {", ".join(x["label"][0].lower() + x["label"][1:] for x in sits[:3])} and more, each answered with a verse from the Gita, '
-                            'the Niti texts or the Upanishads, with its Sanskrit and a plain English meaning.',
+    some = lambda n: ', '.join(x['label'][0].lower() + x['label'][1:] for x in sits[:n])
+    tail = 'each answered in plain words, then with the verse behind the advice.'
+    return page(site, path=path, title=[f'{name}: advice and verses for {len(sits)} situations', f'{name}: {len(sits)} situations', name],
+                description=[f'{name}: {some(3)} and more, {tail}', f'{name}: {some(2)} and more, {tail}',
+                             f'{name}: {some(1)} and more, {tail}', f'{name}: {len(sits)} situations, {tail}'],
                 body=cover + ''.join(sections) + nxt, styles=('cover', 'verse', 'life'), section='life/')
 
 
@@ -156,8 +158,8 @@ def hub(site):
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('topics/', 'Topics A to Z', 'Find a line by what it is about')])
     return page(site, path=path, title='Life: seven areas, from the mind to life and death | Wisdom Library',
-                description=f'The life guide of the Wisdom Library: {len(feelings)} starting points and {len(lib.themes)} themes across mind, relationships, '
-                            'career, money, leadership, karma, and life and death, each answered with a verse.',
+                description=f'{len(feelings)} starting points and {len(lib.themes)} themes across seven areas of life, '
+                            'each answered in plain words, then with the verse behind the advice.',
                 body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
 
 
@@ -190,21 +192,23 @@ def lines(site):
              '<p><label for="wall-text">Text</label> <select id="wall-text"><option value="">All texts</option>'
              + ''.join(opt(t['pig'], lib.nodes['t:' + t['id']]['label']) for t in used_texts) + '</select></p>'
              '<p class="wall-share"><label><input type="checkbox" id="wall-share"> Good to share in a group</label></p>'
-             f'<p class="wall-count" id="wall-count" role="status">{len(ids)} lines</p></div>')
+             f'<p class="wall-count" id="wall-count" role="status">All {len(ids)} lines</p></div>')
     shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
     cover = C.cover(site, depth, [('life/', 'Life'), (path, 'Lines to live by')], 'Lines to live by',
                     f'The {len(ids)} lines the map gives as answers, from all seven texts. {shareable} are marked good to share in a group; '
                     'the rest are for your own reading.')
     wall = (f'<section class="band surface-page" aria-labelledby="wall-title"><div class="wrap thread-in"><h2 class="vh" id="wall-title">The lines</h2>'
             f'{tools}<ol class="wall" id="wall">{"".join(items)}</ol>'
-            '<p class="wall-none" id="wall-none" hidden>No line matches all of those. Loosen one of the filters.</p></div></section>')
+            '<p class="wall-more"><button class="btn btn-quiet" id="wall-more" type="button" hidden>Show more lines</button></p>'
+            '<p class="wall-none" id="wall-none" hidden>No line matches all of those choices. '
+            '<button class="btn btn-quiet" id="wall-reset" type="button">Show all lines</button></p></div></section>')
     nxt = C.where_next(site, depth, [
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title='Lines to live by: the verses the guide leans on | Wisdom Library',
-                description=f'{len(ids)} verses from the Gita, the Niti texts, the Ramayana and the Upanishads that answer real situations, '
-                            'filtered by area of life, topic and text, each with its Sanskrit and a plain English meaning.',
+                description=f'{len(ids)} verses that answer real situations, from the Gita, the Niti texts, the Ramayana and the Upanishads, '
+                            'with Sanskrit and plain English.',
                 body=cover + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
 
 
@@ -262,7 +266,7 @@ def tradition(site, slug):
         (f'life/sayings/{after}/', re.sub(r'\s*\(.*$', '', traditions(lib)[after][0]['tradition']), 'The next tradition'),
         ('life/sayings/', 'All sayings', 'Every tradition'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one')])
-    return page(site, path=path, title=f'{plain}: sayings with their meaning | Wisdom Library',
+    return page(site, path=path, title=[f'{plain}: sayings with their meaning', f'{plain}: sayings', plain],
                 description=f'{len(group)} sayings from {plain}, each with its meaning and the situation it fits.',
                 body=cover + body + nxt, styles=('cover', 'life'), section='life/')
 
@@ -313,6 +317,6 @@ def quoting(site):
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('life/sayings/', 'Sayings', 'Lines from other traditions, for a mixed audience')])
     return page(site, path=path, title='Quoting a line to others: five checks first | Wisdom Library',
-                description='Five checks before you quote a verse to someone else, and how the Wisdom Library marks lines that are good to share, '
+                description='Five checks before you quote a verse to someone else, and how lines are marked: good to share, '
                             'for your own reading, or never offered as guidance.',
                 body=cover + five + marks + nxt, styles=('cover', 'life', 'charts'), section='life/')

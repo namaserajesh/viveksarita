@@ -38,6 +38,7 @@
 /* An error is said in words and marked with a sign, never in the thread's red. */
 .ask-error { margin-top: var(--space-3); font-weight: 600; }
 .ask-error:empty { display: none; }
+.ask-error a { color: inherit; }
 .ask-error::before {
   content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
   font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
@@ -76,13 +77,14 @@
 
 /* ---------------------------------------------------------------- phones: the wheel as a picture */
 @media (max-width: 43.99rem) {
-  /* Under the question comes the wheel, then the lists. It is a picture here (55 dots are too small to
-     tap), so the order on screen can differ from the order in the page without moving keyboard focus. */
+  /* Under the question come the things to tap: the starting points, then the areas. The wheel closes the
+     cover. It is a picture here (55 dots are too small to tap) and takes no focus, so the order on
+     screen can differ from the order in the page. */
   .ask { order: 1; }
   .crisis { order: 2; }
-  .home-wheel { order: 3; margin-top: var(--space-5); }
-  .starts { order: 4; }
-  .doors { order: 5; }
+  .starts { order: 3; }
+  .doors { order: 4; }
+  .home-wheel { order: 5; margin-top: var(--space-6); }
   .askline textarea { font-size: 1.25rem; }
   .skip-inline { display: none; }
 }

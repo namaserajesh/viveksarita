@@ -70,3 +70,6 @@ html:not(.js) .wall-tools { display: none; }
 }
 
 @media (pointer: coarse) { .saying-used a { display: inline-flex; align-items: center; min-height: var(--target); margin-right: var(--space-2); } }
+
+.wall-more { margin-top: var(--space-6); }
+.wall-none .btn { margin-left: var(--space-3); }

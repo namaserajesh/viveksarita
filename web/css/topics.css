@@ -17,3 +17,7 @@
 @media (pointer: coarse) {
   .az-name { display: inline-flex; align-items: center; min-height: var(--target); }
 }
+
+/* What the topic's lines advise, said to the reader, ahead of the lines themselves. */
+.topic-counsel { max-width: 40rem; margin-top: var(--space-4); font: 400 var(--text-2xl)/1.4 var(--font-read); text-wrap: pretty; }
+@media (max-width: 43.99rem) { .topic-counsel { font-size: var(--text-xl); line-height: 1.45; } }

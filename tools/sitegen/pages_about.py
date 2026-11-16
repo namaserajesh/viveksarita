@@ -145,10 +145,11 @@ def search(site):
                           '<button class="btn" type="submit">Search</button></div></form>'
                           '<p class="search-status" id="search-status" role="status">Results appear as you type. Nothing you type leaves this page.</p>')
     body = ('<section class="band surface-page" aria-labelledby="results-title"><div class="wrap thread-in"><h2 class="vh" id="results-title">Results</h2>'
-            '<div class="search-filters" id="search-filters" hidden><p><label for="search-text">Text</label> <select id="search-text"><option value="">All texts</option>'
+            '<div class="search-filters" id="search-filters" hidden><p><label for="search-text">Text (narrows the verses only)</label> <select id="search-text"><option value="">All texts</option>'
             + ''.join(f'<option value="{E(t["id"])}">{E(site.lib.nodes["t:" + t["id"]]["label"])}</option>' for t in texts.TEXTS) + '</select></p></div>'
             '<div id="search-results"><p class="prose">Try <a href="#q=anger">anger</a>, <a href="#q=क्रोध">क्रोध</a>, '
-            '<a href="#q=Gita%202.47">Gita 2.47</a> or <a href="#q=Vidura%205.33.16">Vidura 5.33.16</a>.</p></div>'
+            '<a href="#q=Gita%202.47">Gita 2.47</a> or <a href="#q=Vidura%205.33.16">Vidura 5.33.16</a>. '
+            'A reference may be typed as Gita 2.47, gita 2:47 or bg 2 47.</p></div>'
             '<noscript><p class="prose">Search needs JavaScript. Without it, find a line through Topics A to Z or a text’s chapters.</p></noscript>'
             '</div></section>')
     nxt = C.where_next(site, depth, [
@@ -157,7 +158,7 @@ def search(site):
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
                 description=f'Search {site.lib.meta["nodes"]["verse"]:,} verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
-                body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',))
+                body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False)
 
 
 def missing(site):

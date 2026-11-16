@@ -73,10 +73,14 @@ function grow() {
 }
 let typing = 0;
 function read() { lit = touched(box.value); wheel.setLit(new Set(lit.keys())); sayTouches(box.value); }
+const ROOM = Number(box.maxLength) || 500;
 box.addEventListener('input', () => {
   grow();
-  error.textContent = '';
+  error.replaceChildren();
   clearTimeout(typing);
+  // Near the limit the line under the box counts down, so the box never just stops taking letters.
+  const left = ROOM - box.value.length;
+  if (left <= 50) { touches.textContent = left > 0 ? `${left} characters left of ${ROOM}.` : `That is the full ${ROOM} characters. Ask it as it is, or shorten it.`; return; }
   typing = setTimeout(read, 250);   // after a pause in typing, so a screen reader hears one line, not one per key
 });
 
@@ -94,16 +98,20 @@ let asked = 0;
 async function ask(question, moveFocus = true) {
   const mine = ++asked;
   button.setAttribute('aria-busy', 'true');
+  // On a slow connection the first question waits for the library: after a moment the button and the line say so.
+  const slow = setTimeout(() => { button.textContent = 'Asking…'; touches.textContent = 'Finding lines for your question.'; }, 300);
+  const rest = () => { clearTimeout(slow); button.removeAttribute('aria-busy'); button.textContent = 'Ask'; };
   let A;
   try {
     A = await loadAsk(root);
   } catch (err) {
     console.error('Wisdom Library: the Ask data did not load', err);
-    if (mine === asked) { button.removeAttribute('aria-busy'); error.textContent = 'The library did not load. Check your connection, then ask again.'; }
+    if (mine === asked) { rest(); read(); error.textContent = 'The library did not load. Check your connection, then ask again.'; }
     return;
   }
   if (mine !== asked) return;   // a newer question was asked while this one waited
-  button.removeAttribute('aria-busy');
+  rest();
+  read();
   const ctx = { d: A.d };
   const result = answerFor(A, question);
   answerTitle.textContent = writeAnswer(ctx, answerBody, question, result);
@@ -128,7 +136,16 @@ form.addEventListener('submit', (e) => {
     box.focus();
     return;
   }
-  error.textContent = '';
+  error.replaceChildren();
+  // Ask matches English words. A question in another script gets a straight answer about that, and a way on.
+  if (!/[a-z]/i.test(question) && /\p{L}/u.test(question)) {
+    const find = document.createElement('a');
+    find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
+    find.textContent = 'search for these words';
+    error.append('Ask reads English for now. Write it in English, or ', find, ' (search reads Sanskrit).');
+    box.focus();
+    return;
+  }
   clearTimeout(typing);
   read();
   // The question is kept in the # part of the address, which a browser never sends to a server. It replaces
@@ -146,25 +163,48 @@ for (const b of document.querySelectorAll('.start')) {
   });
 }
 
+// "Ask another question" under an answer: the page goes back to the empty question.
+answer.addEventListener('click', (e) => {
+  if (!e.target.closest('.ask-again')) return;
+  asked++;
+  answer.hidden = true;
+  main.classList.remove('in-crisis');
+  box.value = '';
+  grow();
+  read();
+  history.replaceState(null, '', location.pathname);
+  form.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
+  box.focus({ preventScroll: true });
+});
+
 // Today's verse: the library's best lines take turns, one for each date on the reader's own calendar.
 // The page is built with one of them; the day's line is fetched and put in its place. If that fails,
 // the built-in line stays, which is still a good line.
+// The heading says "Today's verse" only once the day's own line is on the page. "Another verse" turns to the next line of the round.
 const today = document.querySelector('.today');
 const round = Number(today.dataset.days);
 if (round) {
   const now = new Date();
   const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+  const title = document.getElementById('today-title');
   const date = document.getElementById('today-date');
-  date.textContent = now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
-  date.hidden = false;
-  fetch(`${root}assets/data/today/${day % round}.html`)
+  const next = document.getElementById('today-next');
+  let turn = 0;
+  const show = (n, moveFocus) => fetch(`${root}assets/data/today/${(day + n) % round}.html`)
     .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
     .then((html) => {
       const leaf = document.createElement('template');
       leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in line
       today.querySelector('.verse-feature').replaceWith(leaf.content);
+      title.textContent = n ? 'Another verse' : 'Today’s verse';
+      date.textContent = now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
+      date.hidden = Boolean(n);
+      next.hidden = false;
+      if (moveFocus) title.focus();   // the heading is read out, and the new verse follows it
     })
     .catch((err) => console.error('Wisdom Library: the verse for today did not load', err));
+  show(0, false);
+  next.addEventListener('click', () => { turn = (turn + 1) % round; show(turn, true); });
 }
 
 // A question carried in the address (from a starting point on another page, or a saved link) is asked on arrival.

@@ -67,6 +67,8 @@ def topic(site, k):
     cover = C.cover(site, depth, [('topics/', 'Topics A to Z'), (path, node['label'])], E(node['label']),
                     f'{E(node["gloss"])}. {C.count(total, "line")} {"teaches" if total == 1 else "teach"} it. It belongs to {site.link(depth, urls.area(area), E(area["name"]))}.',
                     display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
+    plain = (C.band('In plain words', f'<p class="topic-counsel">{E(node["counsel"])}</p>', ident='plain',
+                    note='What the lines on this topic advise, said to you. The lines themselves follow.') if node['counsel'] else '')
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
     sections = []
@@ -89,7 +91,9 @@ def topic(site, k):
     else:
         links.append((urls.area(area), area['name'], 'The area of life this topic belongs to'))
     links.append(('wisdom-map/', 'Wisdom Map', 'See what this topic is tied to'))
-    return page(site, path=path, title=f'{node["label"]}: {total} verses on {node["gloss"][0].lower() + node["gloss"][1:]} | Wisdom Library',
-                description=f'{node["label"]} ({node["gloss"][0].lower() + node["gloss"][1:]}): {total} verses from the Gita, the Niti texts and more, '
-                            'each in Sanskrit with a plain English meaning, grouped by text.',
-                body=cover + homes + ''.join(sections) + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')
+    gloss = node['gloss'][0].lower() + node['gloss'][1:]
+    return page(site, path=path, title=[f'{node["label"]}: {total} verses on {gloss}', f'{node["label"]}: {total} verses in plain English', f'{node["label"]}: {total} verses'],
+                description=[f'{node["label"]} ({gloss}): {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning, grouped by text.',
+                             f'{node["label"]} ({gloss}): {total} verses, each in Sanskrit with a plain English meaning.',
+                             f'{node["label"]}: {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning.'],
+                body=cover + plain + ''.join(sections) + homes + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')
