@@ -73,8 +73,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - "The dishonest seem to prosper" (theme L8), for questions such as how karma works and why the corrupt look
   happy: Chanakya 15.6, Vidura 5.34.66 and 5.35.51, Gita 18.38, with advice and an explanation.
 - `docs/explain.tsv`: the longer answer to what a person in a situation is asking (how it works, why it is
-  so), one to three paragraphs under the advice's rules. Written for one situation so far; the build checks
-  each row.
+  so), one to three paragraphs under the advice's rules. Written for four situations so far (the karma question, money worry, a
+  restless mind, grief), each corrected by a second reader against the situation's own lines; the build
+  checks each row.
 - `docs/glossary.tsv`: the names and Sanskrit words the meanings keep (Partha, Madhusudana, dharma, gunas), each
   with a few plain words. A chapter lists its own in a fold above the first verse, and a verse on a card or
   in an answer carries up to three under its meaning. The build refuses a row no meaning uses.
