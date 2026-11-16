@@ -1,6 +1,6 @@
 # Ideas: how verses get their idea tags
 
-The graph links verses to 55 Sanskrit ideas (`vocabulary.tsv`: anger, forgiveness, greed, right conduct,
+The graph links verses to 56 Sanskrit ideas (`vocabulary.tsv`: anger, forgiveness, greed, right conduct,
 self-control, the right time, detachment and so on). The vocabulary is curated by hand and can be edited
 like any other file. The tags come from a review modeled on the VedAnvaya write-up's propose, attack and
 adjudicate courtroom (Rajesh Namase, 2026-11-15), run with `tools/concept_review.py`:
@@ -42,6 +42,30 @@ of real tags. The audits with hard decoys are the real test of judgment, and the
 them. Most main-audit errors were virtues named inside lists (sacrifice types, caste natures). Keyword
 overlap: 1,254 accepted tags also match a simple Sanskrit keyword baseline and 1,375 do not (the baseline
 is a comparison, not a test).
+
+## The 2026-11-16 append pass: astrology and prediction
+
+Fifteen verses added for the astrology and prediction passages (Vedanga Jyotisha, Mundaka, Chandogya and
+Brihadaranyaka Upanishads, Arthashastra, Yoga Vasistha) were tagged in an append pass, with a 56th idea,
+`jyotisha` (Astrology and prediction), added to the vocabulary (Rajesh Namase, 2026-11-16: tag new
+verses in the same pull request). `concept_review.py adjudicate --append astrology` judged only the new
+verses with the same rule and left the 2,776 existing rows of `tags.tsv` unchanged, which the audit
+confirms by SHA-256 against the file the 2026-11-15 audits passed.
+
+| Measure | Result |
+|---|---|
+| Verses read | 15 (two left untagged: list-only passages) |
+| Tags proposed | 18 |
+| Hard decoys planted / accepted by the attacker | 5 / 0 |
+| Tags accepted | 17 (1 refused: jyotisha on Mundaka 1.1.5, one item in a list of sciences) |
+| Audit | every accepted tag judged, 17 of 17 correct; hard decoys caught 6 of 6 |
+| Tags in the graph | 10; the other 7 sit on verses flagged for what they say after the review and stay out (Arthashastra 9.4.25 and 9.4.26, Yoga Vasistha 2.6.35 and 2.8.18, Brihadaranyaka 4.4.5) |
+
+`review.json` gives this audit a 95% interval of [1.0, 1.0] because every accepted tag was judged and none was
+sampled, so the interval formula collapses to a point. The figure is a full count of one auditor's judgments; it
+claims no certainty. The attacker's recorded reason on Vedanga Jyotisha 36 calls the verse's sense of the idea
+"auspicious-time"; "ritual calendar" is more exact, since the verse is about fixing the times of rites. The reason
+is left as recorded because `tags.tsv` is locked by the audit's SHA-256.
 
 Every row of `tags.tsv` keeps its verdict and the reason given, refused ones included. To challenge a tag,
 open a "Report a reading" issue with the verse and the reason.

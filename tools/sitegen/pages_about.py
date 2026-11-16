@@ -86,7 +86,7 @@ def checked(site):
     nxt = C.where_next(site, depth, [
         ('about/sources/', 'Sources', 'The editions behind each text'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'How lines are marked for sharing'),
-        ('scriptures/', 'Scriptures', 'The seven texts')])
+        ('scriptures/', 'Scriptures', f'The {texts.count_word()} texts')])
     return page(site, path=path, title='How lines are checked | Wisdom Library',
                 description='What each check status in the Wisdom Library means, how many verses of each text carry it, and how meanings, topics and shared lines are established.',
                 body=cover + what + bars + known + rest + nxt, styles=('cover', 'life', 'shelf', 'charts'))
@@ -111,7 +111,7 @@ def sources(site):
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.'), ident='license')
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
-        ('scriptures/', 'Scriptures', 'The seven texts'),
+        ('scriptures/', 'Scriptures', f'The {texts.count_word()} texts'),
         ('about/', 'About', 'What this guide is')])
     return page(site, path=path, title='Sources and editions | Wisdom Library',
                 description='The editions behind each text of the Wisdom Library: where the Sanskrit comes from, what it was checked against, and how verses are numbered.',
@@ -161,7 +161,7 @@ def search(site):
             '</div></section>')
     nxt = C.where_next(site, depth, [
         ('topics/', 'Topics A to Z', 'Browse every topic'),
-        ('scriptures/', 'Scriptures', 'Browse the seven texts'),
+        ('scriptures/', 'Scriptures', f'Browse the {texts.count_word()} texts'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
                 description=f'Search {site.lib.meta["nodes"]["verse"]:,} verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',

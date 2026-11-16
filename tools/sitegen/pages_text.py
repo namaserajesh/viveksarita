@@ -20,7 +20,7 @@ def shelf(site, depth, text_ids):
         first = chapters.files(lib, tid)[0]
         books.append(
             f'<li class="book" data-pig="{t["pig"]}"><h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
-            f'<p class="book-count">{s["verses"]:,} verses in {len(s["files"])} {t["unit"]}</p>'
+            f'<p class="book-count">{s["verses"]:,} verses in {texts.parts(tid, len(s["files"]))}</p>'
             f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></li>')
     return f'<p class="continue" data-continue hidden></p><ul class="shelf">{"".join(books)}</ul>'
 
@@ -42,7 +42,7 @@ def home(site, text_id):
     files = chapters.files(lib, text_id)
     used = sum(1 for v in lib.verses if v['text'] == text_id and v['id'] in lib.curated)
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
-                    f'{E(t["blurb"])} {s["verses"]:,} verses in {len(files)} {t["unit"]}, each with its Sanskrit and a plain English meaning.',
+                    f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its Sanskrit and a plain English meaning.',
                     display=f'<p class="cover-sa" lang="sa">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'])
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []
@@ -71,7 +71,7 @@ def home(site, text_id):
         (urls.TEXT_HOME[others[0]] + '/', lib.nodes['t:' + others[0]]['label'], 'The next text on this shelf'),
         ('topics/', 'Topics A to Z', 'Find lines by what they are about')])
     return page(site, path=path, title=[f'{name}: every verse in Sanskrit and plain English', f'{name}: Sanskrit and plain English'],
-                description=f'{name} in the Wisdom Library: {s["verses"]:,} verses in {len(files)} {t["unit"]}, each in Sanskrit with a plain English meaning, '
+                description=f'{name} in the Wisdom Library: {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each in Sanskrit with a plain English meaning, '
                             'its topics and how it was checked.',
                 body=cover + parts + numbering + used_band + checked + nxt, styles=('cover', 'verse', 'shelf', 'charts'), section=section)
 
@@ -82,23 +82,26 @@ def scriptures(site):
     order = [t['id'] for t in texts.TEXTS]
     total = lib.meta['nodes']['verse']
     cover = C.cover(site, depth, [(path, 'Scriptures')], 'Scriptures',
-                    f'Seven texts, {total:,} verses. Every verse is given in Sanskrit with our own plain English meaning, '
+                    f'{texts.count_word().capitalize()} texts, {total:,} verses. Every verse is given in Sanskrit with our own plain English meaning, '
                     'and says how it was checked.')
     books = C.band('The shelf', shelf(site, depth, order), ident='shelf',
-                   note='The four here, and the three Niti texts, which also have a section of their own.')
+                   note=f'The {texts.word(len(texts.SCRIPTURES))} here, the {texts.word(len(texts.NITI))} Niti texts, which also have a section of their own, '
+                        f'and {texts.word(len(texts.SHORT))} short selections.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
-    lead = charts.leaders(lib, order, [t['id'] for t in lib.topics])
+    big = texts.compared()
+    lead = charts.leaders(lib, big, [t['id'] for t in lib.topics])
     says = '; '.join(f'{E(texts.BY_ID[t]["short"])}: {E(charts.leader_names(lib, tied))} ({n}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
-    heat = charts.heatmap(site, depth, order, groups, topic_path=lambda k: urls.topic(lib, k),
+    heat = charts.heatmap(site, depth, big, groups, topic_path=lambda k: urls.topic(lib, k),
                           caption='Lines on each topic, by text. A deeper cell is a larger share of that text’s lines.')
     by_text = C.band('Which text teaches what', f'<p class="chart-take">The topic each text says most about. {says}.</p>{heat}', ident='by-text',
-                     note='Only lines fit for guidance are counted. Shading compares within a text, so a short text is not always pale.')
+                     note='Only lines fit for guidance are counted. Shading compares within a text, so a short text is not always pale. '
+                          'The short selections are left out: a few passages are too few to compare.')
     checked = C.band('How the texts were checked', charts.status_bars(site, depth, order), ident='checked', cls='band-raised')
     nxt = C.where_next(site, depth, [
-        (urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known of the seven'),
+        (urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here'),
         ('niti/', 'Niti', 'Chanakya, Vidura and Krishna on living among people'),
         ('wisdom-map/', 'Wisdom Map', 'How the texts and topics connect')])
-    return page(site, path=path, title='Scriptures: seven texts in Sanskrit and plain English | Wisdom Library',
-                description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas and three Niti texts: {total:,} verses, '
+    return page(site, path=path, title=f'Scriptures: {texts.count_word()} texts in Sanskrit and plain English | Wisdom Library',
+                description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas, three Niti texts and more: {total:,} verses, '
                             'each in Sanskrit with a plain English meaning.',
                 body=cover + books + by_text + checked + nxt, styles=('cover', 'shelf', 'charts'), section='scriptures/')

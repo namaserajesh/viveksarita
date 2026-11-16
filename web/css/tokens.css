@@ -50,6 +50,7 @@
   --pig-chanakya: #8a66dd;  --pig-chanakya-deep: #46318a;
   --pig-vidura: #3d9a5a;    --pig-vidura-deep: #1e4f2f;
   --pig-krishna: #b0559a;   --pig-krishna-deep: #672c59;
+  --pig-slate: #6f7b8a;     --pig-slate-deep: #3c444e;   /* short selections share this one */
 
   /* Magnitude on a chart: one hue, five steps, pale to deep. Dark mode has its own steps. */
   --seq-0: transparent;
@@ -245,3 +246,4 @@
 [data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); }
 [data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); }
 [data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); }
+[data-pig="arthashastra"], [data-pig="vasistha"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); }

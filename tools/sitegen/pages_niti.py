@@ -66,7 +66,7 @@ def topics(site):
     body = C.band('Topic by teacher', chart_body, ident='topics')
     nxt = C.where_next(site, depth, [
         (topic_path(lib, found[0]), lib.nodes[found[0]]['label'], 'The topic the three say most about'),
-        ('topics/', 'Topics A to Z', 'Every topic, across all seven texts'),
+        ('topics/', 'Topics A to Z', f'Every topic, across all {texts.count_word()} texts'),
         ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line')])
     return page(site, path=path, title='Niti topics: Chanakya, Vidura and Krishna side by side | Wisdom Library',
                 description=f'{len(found)} topics of practical conduct, each with what Chanakya, Vidura and Krishna say about it, in Sanskrit and plain English.',
@@ -95,7 +95,7 @@ def topic(site, k):
     after = found[(found.index(k) + 1) % len(found)]
     nxt = C.where_next(site, depth, [
         (topic_path(lib, after), lib.nodes[after]['label'], 'The next Niti topic'),
-        (urls.topic(lib, k), f'{node["label"]} in all seven texts', 'The same topic across the whole library'),
+        (urls.topic(lib, k), f'{node["label"]} in all {texts.count_word()} texts', 'The same topic across the whole library'),
         ('niti/topics/', 'All Niti topics', 'Topic by teacher, at a glance')])
     return page(site, path=path, title=[f'{node["label"]}: what Chanakya, Vidura and Krishna say', f'{node["label"]} in the Niti texts'],
                 description=[f'{node["label"]} ({node["gloss"].lower()}) in the Niti texts: {total} lines from Chanakya, Vidura and Krishna, '
@@ -118,7 +118,7 @@ def shared(site):
     within = C.band('Inside one text', charts.pair_list(site, depth, inside), ident='within', cls='band-raised') if inside else ''
     nxt = C.where_next(site, depth, [
         ('niti/topics/', 'Niti topics', 'What each teacher says on the same subject'),
-        ('wisdom-map/', 'Wisdom Map', 'Shared lines across all seven texts'),
+        ('wisdom-map/', 'Wisdom Map', f'Shared lines across all {texts.count_word()} texts'),
         ('niti/', 'Niti', 'Back to the three teachers')])
     return page(site, path=path, title='Shared lines in the Niti texts | Wisdom Library',
                 description=f'{len(pairs)} places where Chanakya, Vidura and Krishna’s counsel give the same line, side by side in Sanskrit and plain English.',

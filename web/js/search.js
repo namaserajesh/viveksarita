@@ -37,7 +37,7 @@ function load() {
 // (12.82.30 as "abcd" and "ef") is found by its number and opens at its first half.
 // The number may be typed with dots, colons or spaces ("2.47", "2:47", "2 47"). Returns the verses to
 // offer, and `miss` when the words were a reference to a text we hold but no verse has that number.
-const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti' };
+const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti', Arthashastra: 'the Arthashastra selection', 'Yoga Vasistha': 'the Yoga Vasistha selection' };
 const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.').replace(/\.+$/, '');
 const NUMBER = /^\d+(\.\d+)*[a-z+\d]*$/;   // what a verse number looks like once typed forms are folded
 function jumps(d, q) {

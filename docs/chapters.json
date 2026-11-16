@@ -3826,6 +3826,23 @@
    }
   }
  },
+ "scriptures/niti/arthashastra/book-9-chapter-4.md": {
+  "intro": [
+   "**Context.** Book 9 of the Kautiliya Arthashastra (अभियास्यत्कर्म) is about the king preparing to march. Its fourth chapter (क्षयव्ययलाभविपरिमर्शः) weighs losses, expenses and gains, and closes with a prose list of the obstacles to gain and two verses; the first two of those close passages are stored here.",
+   "2 passages: Kangle 9.4.25 (prose) and 9.4.26 (verse). Base: R. Shama Sastri's public-domain print, 1919 edition, printed p. 351, read from the page image (see `README.md`). Witnesses: Shama Sastri's 1909 print (same type setting) and Kangle's critical edition, whose readings are recorded as variants only. Ingest and check done 2026-11-16; 9.4.25 re-based the same day. English: our own meaning on both passages; 9.4.25's marks the corrupt word \"[reading uncertain]\". Quote the Sanskrit with the reference."
+  ],
+  "sections": [],
+  "text": "Arthashastra",
+  "title": "Arthashastra 9.4: losses, expenses and gains (a selection)",
+  "verses": {
+   "17": {
+    "check": "Shama Sastri 1909 (leaf n373, printed p. 349), page image: agrees, with वाल for बाल, the व-for-ब spelling of both Mysore prints, corrected here. Shama Sastri 1919 (printed p. 351), page image: agrees apart from मात for मति, वाल for बाल, and अर्थोतिवर्तते without the avagraha. Kangle's critical edition, Part 1 (PDF p. 246, printed p. 225), page image read once: agrees, written नक्षत्रमति पृच्छन्तं as two words. Meaning compared with R. Shamasastry's English, *Kautilya's Arthasastra*, 1915, p. 379 (archive.org `dli.ernet.237269`). The verse closes the list of obstacles to gain in 9.4.25, whose last item is relying on auspicious days and stars."
+   },
+   "7": {
+    "check": "Shama Sastri 1919 (printed p. 351; PDF p. 377 of the Commons scan कौटिलीयम् अर्थशास्त्रम्.pdf) and 1909 (archive.org `kautaliyaarthasastravisnuguptashamasastrir.universityofmysore371909`, leaf n373, printed p. 349), page images read twice independently: agree on every letter but one conjunct. Reader 1 read भयमन्नितिकार°, reader 2 left the conjunct open, leaning to त्र (भयमत्रितिकार°); a third read at 4x enlargement, made knowing the first two, reads न्न (two न lobes, no diagonal foot as in नक्षत्रे on the same line). Kept as न्न; doubtful because the word is not a Sanskrit word in either reading, and the meaning must lean on an emendation. The 1909 print agrees letter for letter except अनार्यभावो. The 1919 print notes variants in its footnotes: अत्यागित्व° for अत्याहितत्वं, and a reading ending °मविश्वासो; its last footnote quotes Kamandaka's Nitisara on the same list. Recorded variants of Kangle's critical edition, Part 1 (archive.org `kangle1960`, PDF p. 245, printed p. 224, page image): लाभविघ्नाः, अत्यागित्वं, दौरात्म्यम् for °दारात्मिकम् (an emendation his apparatus ties to a commentary), अविश्वासो, भयमप्रतीकारः, मङ्गल°. Both prints set a dash after लाभविघ्नः; not stored. Meaning compared with R. Shamasastry's English, *Kautilya's Arthasastra*, 1915, p. 378 (archive.org `dli.ernet.237269`). His list follows a text with अविश्वासो and a word for fear and neglect where the print is corrupt; we follow Kangle there. He renders अत्याहितत्वं as \"deception\"; ours takes अत्याहित in its dictionary sense of a rash deed, so \"recklessness\" (Kangle's अत्यागित्वं would mean not giving). For °इष्टित्वम् he has \"faith in\"; ours has \"seeking\", the sense of इष्."
+   }
+  }
+ },
  "scriptures/niti/chanakya-niti/chapter-01.md": {
   "intro": [
    "17 verses. Sanskrit: Wikisource Darpana page, corrected and checked as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
@@ -9780,6 +9797,45 @@
    }
   }
  },
+ "scriptures/vedanta/yoga-vasistha/mumukshu-2-6-9.md": {
+  "intro": [
+   "**Context.** Book 2 of the Yoga Vasistha (मुमुक्षुव्यवहारप्रकरणम्) has Vasistha teaching Rama in sargas 4 to 9 that human effort (पौरुष) outweighs destiny (दैव). Five verses from sargas 6, 8 and 9 are stored here.",
+   "5 verses, vulgate numbering (book.sarga.verse). Base: Sanskrit Wikisource pages योगवासिष्ठः/प्रकरणम् २ (मुमुक्षुव्यवहारप्रकरणम्)/सर्गः ०६, ०८ and ०९ (revisions in `README.md`). Witnesses: the Nirnaya Sagar print of the vulgate (ed. Pansikar) and the Moksopaya critical edition (the older Kashmiri recension; its numbers are on each Check line). Ingest, check and meanings done 2026-11-16. English: our own meanings. Quote the Sanskrit with the reference; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 7,
+    "title": "Sarga 2.6"
+   },
+   {
+    "line": 29,
+    "title": "Sarga 2.8"
+   },
+   {
+    "line": 51,
+    "title": "Sarga 2.9"
+   }
+  ],
+  "text": "Yoga Vasistha",
+  "title": "Yoga Vasistha 2.6 to 2.9: effort and destiny (a selection)",
+  "verses": {
+   "18": {
+    "check": "Nirnaya Sagar print, Part I (scan text): agrees, same number, apart from garbled letters (तद्धे for तद्वै); the page image (printed p. 86, archive.org leaf n105, read once on 2026-11-16) agrees letter for letter, with तद्वै. Its commentary on 35, on the same page, names the subject of the first half: यल्लोकद्वयहितं पौरुषं भवेत्तदेव देवलोकभुक्तशिष्टं देवलोकादिहागत्य स्थितस्य दैवशब्देन कथ्यत इत्यर्थः (the effort that does good in both worlds, what is left of it after it is enjoyed in the world of the gods, come here: that is called destiny); our meaning follows it. Recorded variant of the other recension: the Moksopaya has no line matching the first half; the second half is the first half of Moksopaya 2.6.32, worded with तच्चेत् for तद्वै, and the words लोकद्वयहितं भवेत् close Moksopaya 2.6.33, in a line the vulgate print gives as its 2.6.37. The vulgate reading is kept. The vulgate 2.6.36 (तद्युक्तमेतदेतस्मिन्नास्ति नापवदामहे ...) completes the thought; not stored. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 6, verse 35, who also takes the first half as past deeds returning from the world of the gods."
+   },
+   "31": {
+    "check": "Nirnaya Sagar print, Part I (scan text): agrees, same number, apart from garbled letters. Recorded variant of the other recension: Moksopaya 2.8.17 reads यस्यास्ति चिरजीविता for यस्यातिचिरजीविता; the vulgate reading is kept. Numbering: the base page numbers two verses ५ (verses 5 and 6); from verse 7 on its numbers match the print. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 8, verse 18."
+   },
+   "42": {
+    "check": "Nirnaya Sagar print, Part I (scan text): agrees, same number, apart from garbled letters. Moksopaya 2.8.18: same words. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 8, verse 19."
+   },
+   "53": {
+    "check": "Nirnaya Sagar print, Part I (scan text): agrees, same number, apart from garbled letters. Recorded variant of the other recension: Moksopaya 2.9.16 reads इह कर्म for दृढं कर्म and पर्यायेण हि for पर्यायेणेह; the vulgate reading is kept. Meaning compared with Vihari Lala Mitra, 1891, Book 2, chapter 9, verse 16."
+   },
+   "9": {
+    "check": "Nirnaya Sagar print, Part I (archive.org `TheYogaVasisthaOfValmikiINirnayaSagarPress`, scan text): agrees, same number, apart from letters garbled in the scan text. Moksopaya 2.6.4 (GRETIL, critical edition): same words, same number. Meaning compared with Vihari Lala Mitra, *The Yoga-Vasishtha Maharamayana of Valmiki*, vol. 1, 1891 (archive.org `rbanms.1602.yogavasishthamah0000viha`), Book 2, chapter 6, verse 4; his chapters and verses follow the vulgate numbers."
+   }
+  }
+ },
  "scriptures/vedic/aitareya-brahmana.md": {
   "intro": [
    "3 verses from 7.15 (33.3 in the continuous count), the story of Rohita: each year Indra, in human form, meets him in the forest and urges him to keep wandering, and every verse ends with the refrain चरैवेति, \"so keep moving\". Sanskrit: Sanskrit Wikisource page ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (revision in `README.md`), where the passage runs as prose; the verse lines are laid out here, the words unchanged. English: our own meanings. The verse number counts Indra's verses within 7.15.",
@@ -9874,33 +9930,51 @@
  },
  "scriptures/vedic/upanishads.md": {
   "intro": [
-   "16 passages from six Upanishads (Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya). Sanskrit: Sanskrit Wikisource pages (revisions in `README.md`). Prose passages are stored as excerpts, marked so in the heading; the Check line says what was left out. English: our own meanings. Quote the Sanskrit with the reference; give our meaning in plain English.",
+   "22 passages from six Upanishads (Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya). Sanskrit: Sanskrit Wikisource pages (revisions in `README.md`), except Brihadaranyaka 4.4.5, from the 1916 Panini Office print. Long prose passages are stored as excerpts, marked so in the heading; the Check line says what was left out. English: our own meanings. The six passages added on 2026-11-16 (Mundaka 1.1.4 and 1.1.5, Brihadaranyaka 4.4.5, Chandogya 7.1.2 to 7.1.4) have passed all five stages, the fresh-context review included (2026-11-16). Quote the Sanskrit with the reference; give our meaning in plain English.",
    "Numbering: Isha by verse; Katha as chapter.section.verse, also cited as valli.verse with the six vallis counted straight through (1.1.27 = 1.27, 1.2.2 = 2.2, 1.3.14 = 3.14); Mundaka as mundaka.section.verse; Taittiriya as valli.anuvaka.paragraph, where the paragraph breaks differ between editions (Wikisource against GRETIL and Shankara's text), though each stored line falls in the same paragraph in all of them; Brihadaranyaka (Kanva) and Chandogya as chapter.section.paragraph. The peace chant stored as \"Taittiriya Upanishad 2 (peace chant)\" is the invocation that opens vallis 2 and 3 (and the Katha), so \"2\" means \"the invocation to valli 2\"."
   ],
   "sections": [],
   "text": "Vedic",
   "title": "Upanishads: a selection",
   "verses": {
-   "106": {
-    "check": "GRETIL Taittiriya: agrees apart from its slip तदव्रतम् for तद्व्रतम्; Wikisource second copy: agrees apart from spelling (कंचन) and its typo तह्रठतम्. Meaning compared with Max Müller, SBE 15, Taittiriya 3.10.1 (\"Let him never turn away a stranger from his house\"). Excerpt: the paragraph goes on to say one should therefore gather plenty of food, and how food given returns; left out here."
+   "105": {
+    "check": "GRETIL Taittiriya: agrees apart from spelling and word division; Wikisource second copy: agrees apart from its typos (अथिति, यन्य, स्वयो). Meaning compared with Max Müller, SBE 15, Taittiriya 1.11.2."
    },
    "114": {
-    "check": "GRETIL Taittiriya: agrees apart from spelling; Wikisource second copy: agrees (it gives the chant several times, once with the typo विर्यं). Meaning compared with Max Müller, SBE 15, where it closes the Katha Upanishad (6.19). The heading's \"2\" means the invocation to valli 2: this chant opens vallis 2 and 3 of the Taittiriya, and the Katha Upanishad as well; it is the teacher and the student praying together. The heading text stays as it is because other files cite it."
+    "check": "GRETIL Taittiriya: agrees; Wikisource second copy: agrees apart from its typos. Meaning compared with Max Müller, SBE 15, Taittiriya 1.11.3. Excerpt: the paragraph opens with a sentence on seating learned brahmins with honor and closes with a sentence on what to do in doubt; both are left out here."
    },
    "122": {
-    "check": "GRETIL Brihadaranyaka (Kanva, with Shankara's commentary): agrees apart from word division; Wikisource second copy: agrees apart from spelling (मृत्योर्माऽमृतं); Shatapatha Brahmana 14 (Madhyandina) on GRETIL: same words. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 1.3.28. Excerpt: the paragraph frames these as three formulas a priest mutters during a chant, then explains each; only the formulas are kept."
+    "check": "GRETIL Taittiriya: agrees apart from its slip तदव्रतम् for तद्व्रतम्; Wikisource second copy: agrees apart from spelling (कंचन) and its typo तह्रठतम्. Meaning compared with Max Müller, SBE 15, Taittiriya 3.10.1 (\"Let him never turn away a stranger from his house\"). Excerpt: the paragraph goes on to say one should therefore gather plenty of food, and how food given returns; left out here."
    },
    "130": {
-    "check": "GRETIL Brihadaranyaka (Kanva): agrees apart from word division; recorded variant: Shankara's commentary on GRETIL, the Wikisource second copy and Shatapatha Brahmana 14.8.2.4 (Madhyandina) read दाम्यत, the regular form, which this passage itself uses in 5.2.1 (दाम्यतेति); the Kanva reading दम्यत of both base copies is kept, and the meaning is the same. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 5.2. Excerpt: 5.2.1 to 5.2.3 tell how Prajapati gave the one syllable \"da\" to gods, humans and demons; only the closing lines are kept."
+    "check": "GRETIL Taittiriya: agrees apart from spelling; Wikisource second copy: agrees (it gives the chant several times, once with the typo विर्यं). Meaning compared with Max Müller, SBE 15, where it closes the Katha Upanishad (6.19). The heading's \"2\" means the invocation to valli 2: this chant opens vallis 2 and 3 of the Taittiriya, and the Katha Upanishad as well; it is the teacher and the student praying together. The heading text stays as it is because other files cite it."
    },
    "138": {
-    "check": "GRETIL Chandogya (with Shankara's commentary): agrees apart from spelling and word division. Meaning compared with Max Müller, SBE 1, Chandogya 1.1.10, which reads it of a rite performed with knowledge; the words themselves are general. Excerpt: the paragraph opens with \"both perform it, the one who knows this and the one who does not\" and ends by calling this the explanation of the syllable Om; left out here."
+    "check": "GRETIL Brihadaranyaka (Kanva, with Shankara's commentary): agrees apart from word division; Wikisource second copy: agrees apart from spelling (मृत्योर्माऽमृतं); Shatapatha Brahmana 14 (Madhyandina) on GRETIL: same words. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 1.3.28. Excerpt: the paragraph frames these as three formulas a priest mutters during a chant, then explains each; only the formulas are kept."
    },
    "146": {
-    "check": "GRETIL Chandogya: agrees apart from word division; Wikisource second copy: agrees. Meaning compared with Max Müller, SBE 1, Chandogya 7.23.1 (\"The Infinite is bliss. There is no bliss in anything finite\"). \"The vast\" (भूमा) means the boundless, the whole; read as \"more possessions\" the line is misused."
+    "check": "base *The Brihadaranyaka Upanishad*, Panini Office, Allahabad, 1916 (archive.org `in.ernet.dli.2015.284174`), printed p. 533 (leaf n162), page image read twice independently on 2026-11-16 with matching results, letter for letter; the paragraph's opening sentence is on p. 532. Second print: *Works of Sri Sankaracharya* vol. 9, Vani Vilas Press, Srirangam, 1910 (archive.org `wg1064`), printed p. 611, page image read by the same two readers: agrees word for word; after पापेन it sets a single danda, written here, where the 1916 print sets a double one (the library's tools read a double danda as the end of a verse). Both prints read कर्मणा भवति पापः; Shankara's commentary also quotes the sentence with भवति. The earlier base, Wikisource बृहदारण्यक उपनिषद् 4p (rev. 324841), and GRETIL's Kanva text are one input (a copy of the GRETIL e-text, which drops भवति) and are no longer used. Recorded variants of the other recension: Shatapatha Brahmana 14.7.2.6 to 7 (Madhyandina, Wikisource rev. 82092) reads पापः पापेनेति and तथाक्रतुर्भवति यथाक्रतुर्भवति; the Kanva reading is kept. Excerpt: the paragraph opens with the list of what the self is made of (स वा अयमात्मा ब्रह्म विज्ञानमयो मनोमयः ... सर्वमयः) and the sentence तद्यदेतदिदंमयोऽदोमय इति; left out here. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 4.4.5."
+   },
+   "156": {
+    "check": "GRETIL Brihadaranyaka (Kanva): agrees apart from word division; recorded variant: Shankara's commentary on GRETIL, the Wikisource second copy and Shatapatha Brahmana 14.8.2.4 (Madhyandina) read दाम्यत, the regular form, which this passage itself uses in 5.2.1 (दाम्यतेति); the Kanva reading दम्यत of both base copies is kept, and the meaning is the same. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 5.2. Excerpt: 5.2.1 to 5.2.3 tell how Prajapati gave the one syllable \"da\" to gods, humans and demons; only the closing lines are kept."
    },
    "16": {
     "check": "GRETIL Isha (Kanva): agrees apart from spelling; Wikisource second copy: agrees apart from spelling; Yajurveda 40.2 (Madhyandina): same words. Meaning compared with Max Müller, SBE 1, Isha 2."
+   },
+   "164": {
+    "check": "GRETIL Chandogya (with Shankara's commentary): agrees apart from spelling and word division. Meaning compared with Max Müller, SBE 1, Chandogya 1.1.10, which reads it of a rite performed with knowledge; the words themselves are general. Excerpt: the paragraph opens with \"both perform it, the one who knows this and the one who does not\" and ends by calling this the explanation of the syllable Om; left out here."
+   },
+   "172": {
+    "check": "whole paragraph. GRETIL Chandogya (with Shankara's commentary): agrees apart from spelling (ं for ँ); Wikisource 108 Upanishads page: agrees apart from spelling (यजुर्वेद्ँ, पित्र्य्ँ). Shankara's commentary (GRETIL) glosses नक्षत्रविद्यां as ज्यौतिषम्. Meaning compared with Max Müller, SBE 1, Chandogya 7.1.2. The sciences are named as Shankara explains them (Wikisource छान्दोग्योपनिषद्भाष्यम्); he and Müller differ at निधि (Shankara: निधिशास्त्र, the lore of treasures; Müller: \"the science of time\")."
+   },
+   "180": {
+    "check": "whole paragraph. GRETIL Chandogya: agrees apart from spelling (ं for ँ, किंचैतद्) and its dandas between sentences; Wikisource 108 Upanishads page: agrees apart from spelling and its typo शोचामिठ. Meaning compared with Max Müller, SBE 1, Chandogya 7.1.3. \"Only name\" is the first rung of a ladder: Sanatkumara next tells Narada to revere name (7.1.4), then leads him step by step to what is greater than name (7.2 on); the sciences are not called worthless."
+   },
+   "188": {
+    "check": "whole paragraph. GRETIL Chandogya: agrees apart from sandhi and dandas (नामैवैतत् । नामोपास्स्वेति); Wikisource 108 Upanishads page: agrees. Meaning compared with Max Müller, SBE 1, Chandogya 7.1.4. उपास्स्व means \"revere\" or \"meditate on\"; 7.1.5 goes on to the one who reveres name as Brahman."
+   },
+   "196": {
+    "check": "GRETIL Chandogya: agrees apart from word division; Wikisource second copy: agrees. Meaning compared with Max Müller, SBE 1, Chandogya 7.23.1 (\"The Infinite is bliss. There is no bliss in anything finite\"). \"The vast\" (भूमा) means the boundless, the whole; read as \"more possessions\" the line is misused."
    },
    "25": {
     "check": "GRETIL Isha (Kanva): agrees apart from spelling; Wikisource second copy: agrees apart from its own typos (सर्वानि, एबानु); recorded variant: Yajurveda 40.6 (Madhyandina) ends ततो न वि चिकित्सति (\"has no more doubt\"), a different recension; the Kanva reading is kept. Meaning compared with Max Müller, SBE 1, Isha 6."
@@ -9915,19 +9989,36 @@
     "check": "GRETIL Katha: agrees apart from spelling and word division; Wikisource second copy: agrees apart from its typo यथस् for पथस्. Meaning compared with Max Müller, SBE 15, Katha 3.14. Wikisource splits the first line in two; joined here, words unchanged."
    },
    "68": {
-    "check": "base reading जयते, settled 2026-11-15. Witnesses: the 1911 Panini Office edition, Allahabad (ed. B. D. Basu, Sanskrit with English), read in its scan text: जयते; Shankara's commentary on the IIT Kanpur Gita Supersite (Comm:MNU 3 1 6 scsc) quotes the word and glosses it, \"सत्यमेव सत्यवानेव जयते जयति\", so his text read जयते and जयति is his gloss (he does the same with \"अक्रमन्ति आक्रमन्ते\"); Gambhirananda's translation of that commentary (Advaita Ashrama) reads jayate and notes \"another reading is jayati\". Variant: the Wikisource commentary page (मुण्डकोपनिषद्भाष्यम्, rev. 399676) reads जयति in the verse and \"सत्यवानेव जयति\" in the commentary, the quoted word dropped before its gloss, the likely source of that reading. No Mundaka on GRETIL, and the Wikisource 108 Upanishads page does not carry it. Meaning compared with Max Müller, SBE 15, Mundaka 3.1.6."
+    "check": "Wikisource commentary page (मुण्डकोपनिषद्भाष्यम्, rev. 399676), which carries the text with Shankara's commentary: agrees; the 1911 Panini Office edition, Allahabad (ed. B. D. Basu), read in its scan text: agrees apart from the scan text's garbled letters (द्रे विये, यद्रह्यविदो). The Wikisource 108 Upanishads page skips this paragraph (it runs from 1.1.3 straight into the second half of 1.1.5). No Mundaka on GRETIL. The base page sets the paragraph on three lines; joined here, words unchanged. Meaning compared with Max Müller, SBE 15, Mundaka 1.1.4."
    },
    "7": {
     "check": "GRETIL Isha (Kanva, with Shankara's commentary): agrees apart from spelling and word division; Wikisource second copy (108 Upanishads page): agrees apart from spelling; Yajurveda 40.1 (Madhyandina) on Wikisource: same words. Meaning compared with Max Müller, SBE 1, Isha 1."
    },
-   "79": {
+   "76": {
+    "check": "Wikisource commentary page (rev. 399676): agrees apart from its typos (सामवेदोथर्ववेद for सामवेदोऽथर्ववेदः); the 1911 Basu edition, scan text: agrees apart from garbled letters (सृग्वेदो, शिता, ञ्योतिवमिति); Wikisource 108 Upanishads page: carries only the part from कल्पो on, which agrees. The base page sets the paragraph on three lines; joined here, words unchanged. Meaning compared with Max Müller, SBE 15, Mundaka 1.1.5. The verse ranks the four Vedas and all six limbs, jyotisha among them, as the lower knowledge; it does not reject them."
+   },
+   "84": {
+    "check": "base reading जयते, settled 2026-11-15. Witnesses: the 1911 Panini Office edition, Allahabad (ed. B. D. Basu, Sanskrit with English), read in its scan text: जयते; Shankara's commentary on the IIT Kanpur Gita Supersite (Comm:MNU 3 1 6 scsc) quotes the word and glosses it, \"सत्यमेव सत्यवानेव जयते जयति\", so his text read जयते and जयति is his gloss (he does the same with \"अक्रमन्ति आक्रमन्ते\"); Gambhirananda's translation of that commentary (Advaita Ashrama) reads jayate and notes \"another reading is jayati\". Variant: the Wikisource commentary page (मुण्डकोपनिषद्भाष्यम्, rev. 399676) reads जयति in the verse and \"सत्यवानेव जयति\" in the commentary, the quoted word dropped before its gloss, the likely source of that reading. No Mundaka on GRETIL, and the Wikisource 108 Upanishads page does not carry it. Meaning compared with Max Müller, SBE 15, Mundaka 3.1.6."
+   },
+   "95": {
     "check": "GRETIL Taittiriya (with Shankara's commentary): agrees apart from spelling and word division; Wikisource second copy: agrees. Meaning compared with Max Müller, SBE 15, Taittiriya 1.11.1."
+   }
+  }
+ },
+ "scriptures/vedic/vedanga-jyotisha.md": {
+  "intro": [
+   "2 verses from the Vedanga Jyotisha of Lagadha, the Vedic manual for reckoning the time of rites, on the place of jyotisha among the six limbs of the Veda. Sanskrit: Sanskrit Wikisource (revisions in `README.md`). Ingest, check and meanings done 2026-11-16. English: our own meanings. Quote the Sanskrit with the reference; give our meaning in plain English.",
+   "Numbering: the Rk recension (Archa Jyotisha), verses 1 to 36, as in Sudhakara Dvivedi's edition and in Sastry and Sarma 1985 (verse 36 is missing from the GRETIL file, which stops at 35). The Yajus recension (Yajusha Jyotisha) numbers its verses separately: Rk 35 is Yajus 4, and Rk 36 is Yajus 3. \"Vedanga Jyotisha 36\" always means the Rk count."
+  ],
+  "sections": [],
+  "text": "Vedic",
+  "title": "Vedanga Jyotisha: a selection",
+  "verses": {
+   "16": {
+    "check": "base as for 35, validated page पृष्ठम्:Jyautisha Vedangam.pdf/57 (rev. 204701); Wikisource rev. 402505 (second transcription of the same edition): agrees. Independent witnesses: Wikisource वेदाङ्गज्योतिषम् (rev. 402506) and Sastry and Sarma 1985 (scan text): agree apart from spelling (ज्योतिषं for ज्यौतिषं); both repeat the last quarter, यो ज्योतिषं वेद स वेद यज्ञान्, to mark the end of the text (the Wikisource page adds इति); the repeat is left out here, as in the base. GRETIL has no verse 36. Recorded variant of the other recension, Yajus 3: Sastry and Sarma 1985 read कालानुपूर्व्या for कालानुपूर्वा and यज्ञम् for यज्ञान्, and their apparatus gives manuscripts reading पूर्वा and यज्ञान्; Wikisource याजुषज्योतिषम् (rev. 400233) reads कालानुपूर्व्या with यज्ञान् (and the slip वेद हि); the Yajus section of Wikisource वेदाङ्गज्योतिषम् reads कालानुपूर्ण्या (garbled) with यज्ञम्; Sudhakara prints Yajus 3 with the same words as his Rk 36, spelling ज्योतिषं (validated page 18, rev. 204412). The Rk reading is kept. Meaning written from the Sanskrit alone, for the reason given under verse 35."
    },
-   "89": {
-    "check": "GRETIL Taittiriya: agrees apart from spelling and word division; Wikisource second copy: agrees apart from its typos (अथिति, यन्य, स्वयो). Meaning compared with Max Müller, SBE 15, Taittiriya 1.11.2."
-   },
-   "98": {
-    "check": "GRETIL Taittiriya: agrees; Wikisource second copy: agrees apart from its typos. Meaning compared with Max Müller, SBE 15, Taittiriya 1.11.3. Excerpt: the paragraph opens with a sentence on seating learned brahmins with honor and closes with a sentence on what to do in doubt; both are left out here."
+   "7": {
+    "check": "base Sudhakara Dvivedi's edition with his commentary (Prabhakari Granthalaya, Varanasi; see `README.md` for its date), validated page पृष्ठम्:Jyautisha Vedangam.pdf/57 (rev. 204701). Wikisource ऋग्वेदाङ्गज्योतिषं सुधाकरभाष्यसहितम् (rev. 402505, a second transcription of the same edition): agrees. Independent witnesses: Wikisource वेदाङ्गज्योतिषम् (rev. 402506, a separate unspaced transcription) and Sastry and Sarma 1985 (archive.org `VedangaJyotisa`, scan text). GRETIL `lagrvvju` (input by Oliver Hellwig after K. V. Sarma's edition, the edition of Sastry and Sarma 1985) is a copy of that same edition, so it and Sastry and Sarma count as one witness. All of them agree apart from spelling: they read ज्योतिषं for ज्यौतिषं, two forms of the name of the discipline; Sudhakara's Rk text and his commentary on it write ज्यौतिष, and the base form is kept. Recorded variant of the other recension: Yajus 4 reads गणितं for ज्यौतिषं (Sudhakara's Yajus text, validated page 18 rev. 204412; Wikisource याजुषज्योतिषम् rev. 400233; Sastry and Sarma 1985); Sudhakara's commentary on Rk 35 notes the difference. Meaning written from the Sanskrit alone: no public-domain English translation of these verses was found (G. Thibaut, \"Contributions to the explanation of the Jyotisha-Vedanga\", *Journal of the Asiatic Society of Bengal* 46.1, 1877, archive.org `dli.calcutta.00039`, reprints them as Yajus 3 and 4 but leaves them untranslated)."
    }
   }
  },

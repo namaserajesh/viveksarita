@@ -30,10 +30,41 @@ TEXTS = [
     {'numbering': 'Cited by the Pune critical edition of the Mahabharata: book, chapter and verse. The Sanskrit is the vulgate text from Sanskrit Wikisource.',
      'id': 'Krishna Niti', 'pig': 'krishna', 'short': 'Krishna', 'sa': None, 'attested': None,
      'blurb': 'Krishna’s practical counsel outside the Gita, across five books of the Mahabharata.', 'unit': 'episodes'},
+    {'numbering': 'Cited by R. P. Kangle’s critical edition as book, chapter and paragraph: 9.4.25 is book 9, chapter 4, paragraph 25.',
+     'id': 'Arthashastra', 'pig': 'arthashastra', 'short': 'Arthashastra', 'sa': None, 'attested': None,
+     'blurb': 'Kautilya’s treatise on statecraft: a short selection.', 'unit': 'passages'},
+    {'numbering': 'Cited by the vulgate text as book, sarga and verse: 2.8.18 is book 2, sarga 8, verse 18.',
+     'id': 'Yoga Vasistha', 'pig': 'vasistha', 'short': 'Yoga Vasistha', 'sa': None, 'attested': None,
+     'blurb': 'Vasistha’s teaching to Rama on effort and destiny: a short selection.', 'unit': 'passages'},
 ]
 BY_ID = {t['id']: t for t in TEXTS}
 NITI = ['Chanakya', 'Vidura', 'Krishna Niti']
 SCRIPTURES = ['Gita', 'Uddhava', 'Ramayana', 'Vedic']
+# Short selections: a few passages each. They sit on the shelf after the others and share one quiet
+# pigment (slate) until one grows into a text of its own.
+SHORT = ['Arthashastra', 'Yoga Vasistha']
+_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
+
+
+def word(n):
+    """A small count in words, as the site's copy writes it."""
+    return _WORDS[n] if n < len(_WORDS) else str(n)
+
+
+def parts(text_id, n):
+    """'18 chapters', '1 passage': a count of a text's parts in its own unit."""
+    unit = BY_ID[text_id]['unit']
+    return f'{n:,} {unit[:-1] if n == 1 else unit}'
+
+
+def compared():
+    """The texts large enough to compare in a chart of shares: every text but the short selections."""
+    return [t['id'] for t in TEXTS if t['id'] not in SHORT]
+
+
+def count_word():
+    """How many texts the library holds, in words."""
+    return word(len(TEXTS))
 NITI_WORD = ('नीति', 'scriptures/niti/vidura-niti/README.md')   # the section's name in Devanagari, and where the repo attests it
 
 
@@ -47,6 +78,8 @@ def check(lib):
     for word, where in ATTESTED:
         if word not in open(os.path.join(lib.root, where), encoding='utf-8').read():
             raise BuildError(f'texts.py: {word} is not in {where}')
+    if sorted(SCRIPTURES + NITI + SHORT) != sorted(BY_ID):
+        raise BuildError('texts.py: every text belongs to exactly one of SCRIPTURES, NITI and SHORT')
     for t in TEXTS:
         if t['sa'] and t['sa'] not in open(os.path.join(lib.root, t['attested']), encoding='utf-8').read():
             raise BuildError(f"texts.py: {t['sa']} is not in {t['attested']}")

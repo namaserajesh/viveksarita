@@ -8,6 +8,7 @@ from .model import BuildError, slug
 TEXT_HOME = {
     'Gita': 'scriptures/gita', 'Uddhava': 'scriptures/uddhava-gita', 'Ramayana': 'scriptures/ramayana',
     'Vedic': 'scriptures/vedic', 'Chanakya': 'niti/chanakya', 'Vidura': 'niti/vidura', 'Krishna Niti': 'niti/krishna',
+    'Arthashastra': 'scriptures/arthashastra', 'Yoga Vasistha': 'scriptures/yoga-vasistha',
 }
 
 

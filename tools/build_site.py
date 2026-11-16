@@ -64,8 +64,9 @@ def main():
         texts.check(lib)
         if args.propose_labels:
             path = os.path.join(ROOT, caution.FILE)
+            table = caution.table_text(lib, caution.read(ROOT))   # read before the file is opened for writing: reviewed rows must survive
             with open(path, 'w', encoding='utf-8', newline='\n') as f:
-                f.write(caution.table_text(lib, caution.read(ROOT)))
+                f.write(table)
             print(f'{os.path.relpath(path, ROOT)} written: review any new rows')
             return
         caution.load(lib)

@@ -205,7 +205,7 @@ def lines(site):
              f'<p class="wall-count" id="wall-count" role="status">All {len(ids)} lines</p></div>')
     shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
     cover = C.cover(site, depth, [('life/', 'Life'), (path, 'Lines to live by')], 'Lines to live by',
-                    f'The {len(ids)} lines the map gives as answers, from all seven texts. {shareable} are marked good to share in a group; '
+                    f'The {len(ids)} lines the map gives as answers, from across the library. {shareable} are marked good to share in a group; '
                     'the rest are for your own reading.')
     wall = (f'<section class="band surface-page" aria-labelledby="wall-title"><div class="wrap thread-in"><h2 class="vh" id="wall-title">The lines</h2>'
             f'{tools}<ol class="wall" id="wall">{"".join(items)}</ol>'

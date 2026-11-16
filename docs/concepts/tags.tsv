@@ -2,6 +2,9 @@ verse_id	concept	evidence	verdict	proposer_reason	adjudication
 v:Aitareya Brahmana 7.15, verse 3	udyama	चरैवेति	accepted	Fortune follows the one who keeps moving.	Keep moving: charaiveti.
 v:Aitareya Brahmana 7.15, verse 4	udyama	चरैवेति	accepted	Rise and keep moving to reach the best.	Keep moving: charaiveti.
 v:Aitareya Brahmana 7.15, verse 5	udyama	यो न तन्द्रयते	accepted	The tireless mover finds sweetness.	Keep moving like the untiring sun.
+v:Arthashastra 9.4.25	artha	लाभविघ्नः	accepted	The whole verse is a catalog of the obstacles that keep a person from gain, so it directly serves someone asking what stands between them and earning wealth.	The verse lists obstacles to gain (labha), guidance on what blocks earning and keeping wealth.
+v:Arthashastra 9.4.26	artha	अर्थो	accepted	It teaches that wealth slips past the star-gazer and that wealth itself is the lucky star for wealth, a lesson on how wealth is actually won.	The verse says wealth (artha) is its own lucky star and comes to the one who pursues it, not the star-gazer.
+v:Arthashastra 9.4.26	jyotisha	नक्षत्रमतिपृच्छन्तं	accepted	The verse mocks the man who keeps consulting the stars and asks what the stars can do, a direct judgment on relying on astrology.	The verse directly mocks asking the stars (nakshatra, taraka) for success, the core of relying on astrology.
 v:Atharvaveda 3.30.1	aikya	सहृदयं सांमनस्यमविद्वेषं	accepted	One heart, one mind, no hostility.	One heart, one mind, free of hostility.
 v:Atharvaveda 3.30.3	aikya	सम्यञ्चः सव्रता भूत्वा	accepted	Be united and of one purpose.	United and of one purpose.
 v:Atharvaveda 3.30.3	kalaha	मा भ्राता भ्रातरं द्विक्षन्	accepted	Let no sibling hate another.	Let no brother hate brother: against feuds.
@@ -9,6 +12,7 @@ v:Atharvaveda 3.30.3	vak	वाचं वदत भद्रया	accepted	Spea
 v:Atharvaveda 3.30.5	aikya	मा वि यौष्ट	accepted	Do not split apart; pull one load.	Do not split apart.
 v:Atharvaveda 3.30.5	vak	वल्गु वदन्त	accepted	Speak pleasantly to one another.	Speak pleasantly to one another.
 v:Atharvaveda 3.30.5	vriddha	ज्यायस्वन्तश्चित्तिनो	accepted	Keep elders among you.	Keep elders among you, do not split.
+v:Brihadaranyaka Upanishad 4.4.5	kama	काममय	accepted	It teaches that a person is made of desire, and that desire sets the resolve, the resolve the deed, and the deed what one becomes, so it shows how wanting shapes a life.	The verse says a person is made of desire and desire drives resolve and deed; kamamaya carries the idea.
 v:Brihadaranyaka Upanishad 5.2.3	dama	दम्यत	accepted	Restrain yourselves.	Damyata: restrain yourselves.
 v:Brihadaranyaka Upanishad 5.2.3	dana	दत्त	accepted	Give.	Datta: give.
 v:Brihadaranyaka Upanishad 5.2.3	daya	दयध्वमिति	accepted	Be compassionate.	Be compassionate: dayadhvam.
@@ -344,6 +348,8 @@ v:Chanakya 9.2	vak	परस्परस्य मर्माणि ये भ�
 v:Chanakya 9.9	krodha	स रुष्टः किं करिष्यति	accepted	Anger without power to punish or reward is empty.	Powerless anger achieves nothing.
 v:Chandogya Upanishad 1.1.10	shraddha	श्रद्धयोपनिषदा	accepted	Acts done with faith are more powerful.	Acting with faith is more potent.
 v:Chandogya Upanishad 1.1.10	vidya	यदेव विद्यया करोति	accepted	Acts done with knowledge are more powerful.	Acting with knowledge is more potent.
+v:Chandogya Upanishad 7.1.3	shoka	शोचामि	accepted	The verse is about crossing over sorrow: one who knows the self crosses grief, and Narada asks to be taken to the far shore of sorrow.	Narada says he is in sorrow and asks to be taken across it; shoka and shochami carry grief as the verse's subject.
+v:Chandogya Upanishad 7.1.3	vidya	मन्त्रविदेवास्मि	accepted	Narada confesses that knowing the sacred texts without knowing the self leaves him in sorrow, and is told all his study is only name, a lesson on the limits of book learning.	The verse contrasts knowing the texts (mantravid) with knowing the self, a central point about the limits of learning.
 v:Gita 1.30	manas	भ्रमतीव च मे मनः	refused	Arjuna says his mind reels and he cannot stay steady.	NARRATIVE: Arjuna describing his own reeling mind.
 v:Gita 1.38	lobha	लोभोपहतचेतसः	accepted	Greed clouds the minds of those who see no wrong.	Minds clouded by greed.
 v:Gita 1.38	mitra	मित्रद्रोहे	accepted	Betraying friends is named a sin.	Betraying friends named a sin.
@@ -1224,6 +1230,9 @@ v:Krishna Niti Not in the critical edition (after 8.49.69; vulgate 8.72.86)	vak	
 v:Krishna Niti Not in the critical edition (after 8.49.69; vulgate 8.72.86)	vriddha	यद्गुरुस्त्वमिति	accepted	Calling an elder 'you' is killing without killing.	Verse plainly concerns respect for elders; evidence carries it.
 v:Krishna Niti Not in the critical edition (before 8.49.50ab; vulgate 8.72.58)	ahimsa	यत्स्यादहिंसासंयुक्तं	accepted	Whatever is joined with non-violence is dharma.	Verse plainly concerns non-harm; evidence carries it.
 v:Krishna Niti Not in the critical edition (before 8.49.50ab; vulgate 8.72.58)	dharma	धर्मप्रवचनं	accepted	Dharma teaching exists to turn people from violence.	Verse plainly concerns right conduct; evidence carries it.
+v:Mundaka Upanishad 1.1.4	vidya	विद्ये	accepted	The verse states its thesis that there are two kinds of knowledge to be known, the higher and the lower, a teaching about knowledge itself.	The verse states that two kinds of knowledge (dve vidye) are to be known, squarely about learning.
+v:Mundaka Upanishad 1.1.5	jyotisha	ज्योतिषमिति	refused	It explicitly ranks jyotisha among the lower knowledge beneath the knowledge of the imperishable, which tells a reader how this tradition placed astrology.	Jyotisha is one item in a list of the six limbs of the lower knowledge, not the verse's subject.
+v:Mundaka Upanishad 1.1.5	vidya	तत्रापरा	accepted	It divides all learning into the lower (the Vedas and their auxiliary sciences) and the higher by which the imperishable is reached, ranking kinds of knowledge.	The verse defines lower knowledge by its contents and higher knowledge by its aim; tatrapara carries apara vidya.
 v:Mundaka Upanishad 3.1.6	satya	सत्यमेव जयते नानृतं	accepted	Truth alone wins.	Truth alone wins.
 v:Ramayana 2.100.10	vriddha	पूज्यते	accepted	The family preceptor should be honored duly.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 2.100.14	vriddha	वृद्धांश्च	accepted	Honoring elders, teachers and ancestors.	Verse plainly concerns this idea and the evidence carries it.
@@ -2169,6 +2178,8 @@ v:Uddhava 11.9.31	vidya	न ह्येकस्माद्गुरोर्�
 v:Uddhava 11.9.33	samatva	समचित्तो	accepted	Yadu became even-minded.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.9.33	vairagya	सर्वसङ्गविनिर्मुक्तः	accepted	Yadu became free of all attachment.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.9.4	shanti	चिन्तया मुक्तौ	accepted	The child and the one beyond gunas are free of worry.	Verse teaches this idea; evidence carries it.
+v:Vedanga Jyotisha 35	jyotisha	ज्यौतिषं	accepted	It ranks jyotisha at the head of the Vedic auxiliary sciences, a direct statement about the standing of the discipline.	The verse is wholly about the standing of jyotisha among the Vedic sciences.
+v:Vedanga Jyotisha 36	jyotisha	ज्यौतिषं	accepted	It explains that jyotisha is the science that fixes the times for the sacrifices, so whoever knows it knows the sacrifices, a statement of the discipline's purpose.	The verse calls jyotisha the science that fixes the times of sacrifice, the auspicious-time sense of the idea.
 v:Vidura 5.33.100	mantra	मन्त्रे गुप्ते	accepted	Counsel kept secret ensures success.	Secret counsel ensures success.
 v:Vidura 5.33.101	ahimsa	सर्वभूतप्रशमे	accepted	Devoted to the peace of all beings.	Devotion to the peace of all beings.
 v:Vidura 5.33.101	satya	सत्यो मृदुर्दानकृच्छुद्ध	accepted	Truthful and gentle earns esteem.	Truthful listed among praised qualities.
@@ -2775,3 +2786,10 @@ v:Vidura 5.40.6	kama	न पुंसां वामलोचना	accepted	De
 v:Vidura 5.40.7	dana	यशः कदर्यता	accepted	Stinginess kills fame.	Stinginess kills fame.
 v:Vidura 5.40.7	krodha	क्रोधः श्रियं हन्ति	accepted	Anger kills fortune.	Anger kills fortune.
 v:Yajurveda 36.18	mitra	मित्रस्य चक्षुषा समीक्षामहे	accepted	Look on all beings with a friend's eye.	Look on all with the eye of a friend.
+v:Yoga Vasistha 2.6.35	daiva	दैवशब्देन	accepted	It defines what the word destiny names as nothing but past human effort, reframing fate in terms of effort.	The verse says the word daiva names past human effort, directly weighing destiny against effort.
+v:Yoga Vasistha 2.6.4	daiva	दैवं	accepted	It denies any destiny apart from one's own past deeds and says it can be overcome here, the core of the destiny versus effort question.	The verse defines daiva as one's own past deeds and says effort can overcome it.
+v:Yoga Vasistha 2.8.18	daiva	दैवमुत्तमम्	accepted	A reductio arguing destiny is not supreme on its own, since no prophesied long life survives a severed head.	The verse argues by reductio that destiny alone does nothing, weighing daiva against effort.
+v:Yoga Vasistha 2.8.18	jyotisha	कालविद्भिर्विनिर्णीता	accepted	The argument turns on the pronouncement of astrologers (knowers of time) and shows their forecast does nothing by itself, a verdict on relying on prediction.	The astrologers' prediction of long life is shown to fail, a direct point about relying on foretelling.
+v:Yoga Vasistha 2.8.19	daiva	दैवमुत्तमम्	accepted	It argues destiny is not supreme because a person foretold to be learned still has to be taught.	The verse argues destiny does not confer learning without teaching, weighing daiva against effort.
+v:Yoga Vasistha 2.8.19	jyotisha	कालविद्भिर्विनिर्णीतं	accepted	It tests the astrologers' forecast of learning and shows the foretelling does not fulfill itself without effort, a judgment on relying on prediction.	The kalavid's forecast of learning is shown to be useless without study, a direct point about relying on foretelling.
+v:Yoga Vasistha 2.9.16	daiva	दैवशब्देन	accepted	It says destiny is only another word for a firm deed done in the past, a direct statement on what fate really is.	The verse identifies daiva with past deeds done with intense drive, the fate-versus-effort theme.

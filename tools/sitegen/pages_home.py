@@ -7,9 +7,12 @@ from html import escape as E
 from . import components as C
 from . import pages_text, texts, urls, wheel
 from .layout import page
+from .model import BuildError
 
 # The starting points shown on the home page, from the "What are you facing?" list in MAP.md.
-STARTS = ['f:2', 'f:3', 'f:1', 'f:4', 'f:5', 'f:12']
+# The starting points shown on the home page, by their MAP.md label (a feeling's id is its place in the
+# map's list, which moves when a row is added).
+STARTS = ['Afraid of failing', 'Grieving someone', 'Unable to decide', 'Unable to settle my mind', 'Burnt out', 'Worried about money']
 TODAY = 'v:Gita 2.47'   # the line the page is built with; the home script puts the day's own line in its place
 DAYS = 366              # at most one line for each day of a year before the round starts again
 CRISIS = ('In crisis, or thinking of harming yourself? Call <a href="tel:14416">Tele-MANAS 14416</a> '
@@ -98,8 +101,12 @@ def days(site):
 def build(site):
     lib = site.lib
     counts = lib.meta['nodes']
-    starts = ''.join(f'<li><button class="start" type="button" data-ask="I am {E(lib.nodes[f]["map_label"][0].lower() + lib.nodes[f]["map_label"][1:])}">'
-                     f'{E(lib.nodes[f]["label"])}</button></li>' for f in STARTS)
+    by_label = {f['map_label']: f for f in lib.of_type('feeling')}
+    missing = [s for s in STARTS if s not in by_label]
+    if missing:
+        raise BuildError(f'pages_home.py: MAP.md has no starting point named {missing}')
+    starts = ''.join(f'<li><button class="start" type="button" data-ask="I am {E(f["map_label"][0].lower() + f["map_label"][1:])}">'
+                     f'{E(f["label"])}</button></li>' for f in (by_label[s] for s in STARTS))
     feelings = len(lib.of_type('feeling'))
     doors = ''.join('<li>' + site.link(0, urls.area(a), f'<span class="door-name">{E(a["name"])}</span>'
                                                          f'<span class="door-blurb">{E(a["blurb"])}</span>') + '</li>' for a in lib.areas)

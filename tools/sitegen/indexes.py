@@ -31,8 +31,11 @@ def ask(site):
     for s in (n for n in lib.nodes.values() if n['type'] == 'situation'):   # the graph's order
         area = lib.area_by_id[lib.theme_area[s['theme']]]
         # `l` is MAP.md's label, which the engine matches a question against; `d` is the name the site shows.
+        best, also = refs(lib.out(s['id'], 'best')), refs(lib.out(s['id'], 'also'))
+        if not best and also:   # the map's best line is not fit for guidance: its first fit line answers in its place, at full weight
+            best, also = also[:1], also[1:]
         situations.append({'i': s['id'], 'l': s['map_label'], 'd': s['label'], 'th': s['theme'], 'life': int(lib.themes[s['theme']]['part'] == 'life'),
-                           'u': urls.situation(lib, s), 'a': area['name'], 'b': refs(lib.out(s['id'], 'best')), 'o': refs(lib.out(s['id'], 'also'))})
+                           'u': urls.situation(lib, s), 'a': area['name'], 'b': best, 'o': also})
         if s['counsel']:
             situations[-1]['c'] = list(s['counsel_parts'])   # what its lines advise, then the step to take: an answer opens with it
     topics = [{'i': t['id'], 'l': t['label'], 'sa': t['sa'], 'u': urls.topic(lib, t['id']), 'v': refs(lib.into(t['id'], 'teaches')),
@@ -61,7 +64,8 @@ def search(site):
     # Names a reader may type before a verse number, longest first so "bhagavad gita" wins over "gita".
     names = {'Gita': ['bhagavad gita', 'bhagavadgita', 'gita', 'bg'], 'Uddhava': ['uddhava gita', 'uddhava', 'bhagavatam', 'bhagavata', 'ug'],
              'Ramayana': ['ramayana', 'ram'], 'Chanakya': ['chanakya niti', 'chanakya', 'cn'], 'Vidura': ['vidura niti', 'vidura', 'vn'],
-             'Krishna Niti': ['krishna niti', 'krishna', 'kn']}
+             'Krishna Niti': ['krishna niti', 'krishna', 'kn'], 'Arthashastra': ['arthashastra', 'kautilya'],
+             'Yoga Vasistha': ['yoga vasistha', 'yogavasistha', 'vasistha', 'yv']}
     alias = sorted(((name, text) for text, group in names.items() for name in group), key=lambda x: (-len(x[0]), x[0]))
     data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
             'pig': {t['id']: t['pig'] for t in texts.TEXTS}}
