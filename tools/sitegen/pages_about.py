@@ -6,7 +6,7 @@ from . import chapters, charts, texts, urls
 from . import components as C
 from .layout import page
 
-REPO = 'https://github.com/namaserajesh/wisdom-library'
+CC_BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
 # What each status means, in the words of scriptures/README.md, shortened.
 MEANS = [
     ('print-checked', 'Agrees with a scanned printed edition, read twice independently with matching results.'),
@@ -45,9 +45,9 @@ def about(site):
         'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
         ident='limits', cls='band-raised')
     made = C.band('How it is made', prose(
-        f'The texts, the meanings, the map of situations and the code that builds this site are open: <a href="{REPO}">{REPO.split("//")[1]}</a>. '
-        'Texts, meanings and documentation are under CC BY-SA 4.0; the code is under the MIT license. Most Sanskrit base texts come from Sanskrit Wikisource '
+        f'The Sanskrit texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource '
         f'under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
+        'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.',
         f'Version {E(lib.meta["library_version"])}.'), ident='made')
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means, with the counts'),
@@ -106,8 +106,9 @@ def sources(site):
         body = prose(E(t['numbering']), *[C.inline(p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
         bands.append(C.band(E(name), body, ident=f'src-{t["pig"]}', cls='band-raised' if i % 2 else ''))
     licence = C.band('License', prose(
-        f'Texts, meanings and documentation: CC BY-SA 4.0. Code: MIT. The full credits and terms for each source are in the repository: '
-        f'<a href="{REPO}">{REPO.split("//")[1]}</a>.'), ident='license')
+        f'The Sanskrit texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s editions are listed above. Most Sanskrit base texts '
+        'come from Sanskrit Wikisource under the same license, and the Bhagavad Gita’s from the gita/gita dataset (Unlicense).',
+        'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.'), ident='license')
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('scriptures/', 'Scriptures', 'The seven texts'),

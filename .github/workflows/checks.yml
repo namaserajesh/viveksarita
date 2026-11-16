@@ -5,7 +5,8 @@
 # Node script uses the Node the runner ships, so it stays a step here and not a second job. Positive
 # paths; concurrency cancels superseded runs. Not optimized on purpose: no matrix (one Python is
 # enough for stdlib scripts), no schedule (the checks only change when files change), and no browser
-# run (the site check reads the built files). Public repos run free, but the rules still apply.
+# run (the site check reads the built files). The repo is private since 2026-11-16, so each run costs
+# one minute of the account's 2,000 a month.
 name: Checks
 
 on:

@@ -2,6 +2,14 @@
 
 All notable changes to this library. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+- The repository is private (Rajesh Namase, 2026-11-16). The About and Sources pages no longer link to
+  it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
+  to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
+  records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
+
 ## [1.2.0] - 2026-11-16
 
 ### Added

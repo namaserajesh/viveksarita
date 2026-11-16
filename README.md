@@ -5,7 +5,6 @@
 ![English](https://img.shields.io/badge/English-our%20own%20meanings-green)
 [![Checks](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml/badge.svg)](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
-[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
 
 Life guidance from the Bhagavad Gita, the Niti texts, the Ramayana and the Upanishads, checked verse by
 verse: what the texts say when you cannot decide, are afraid of failing, have lost someone, cannot settle
@@ -110,15 +109,22 @@ both checkers at 0 problems. AI output at any stage is a lead until a witness sh
 
 ## Contributing
 
-Corrections, sources and new sayings are welcome. Every change needs a source a reader can check: read
-[`CONTRIBUTING.md`](CONTRIBUTING.md), run the two checks, and open a pull request or an issue. Everyone
-follows the [Code of Conduct](CODE_OF_CONDUCT.md); report private problems as described in
-[`SECURITY.md`](SECURITY.md).
+The repository is private since 2026-11-16 (Rajesh Namase, 2026-11-16), so pull requests and issues from
+outside are closed. Every change still needs a source a reader can check and both checks at 0 problems:
+[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method.
 
 ## License
 
-Texts, meanings and documentation: [CC BY-SA 4.0](LICENSE). Most Sanskrit base texts come from Sanskrit
-Wikisource under the same license, and the Bhagavad Gita's from the gita/gita dataset (Unlicense);
-each text's README credits its sources and their terms. Code in `tools/`: [MIT](tools/LICENSE).
+The Sanskrit texts and our English meanings: [CC BY-SA 4.0](LICENSE). Most Sanskrit base texts come from
+Sanskrit Wikisource under the same license, and the Bhagavad Gita's from the gita/gita dataset (Unlicense);
+each text's README credits its sources and their terms. Pages of the site that show a verse and its
+meaning stay under CC BY-SA 4.0.
+
+Version 1.0.0 was published on 2026-11-15 with its texts, meanings and documentation under CC BY-SA 4.0
+and its two checkers in `tools/` under [MIT](tools/LICENSE). Those terms stay for anyone who has that
+version. Work added since then is not licensed to others, all rights reserved: the site (`web/`,
+`tools/build_site.py`, `tools/sitegen/`), the graph and its builder, the Ask lexicon, the advice in
+`docs/counsel.tsv`, the area and name tables, and the design (Rajesh Namase, 2026-11-16: the repository
+goes private to keep what makes the site its own).
 
 Not legal, religious or medical advice.
