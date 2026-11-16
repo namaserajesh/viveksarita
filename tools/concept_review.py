@@ -298,22 +298,30 @@ def adjudicate(work, append=None):
         report = json.load(open(REVIEW, encoding='utf-8'))
         rec = report.setdefault('append', {}).get(append, {})
         base_sha = _sha(base_text)
+        ids = _pass_ids(work, append)
         if rec and rec.get('base_tags_sha256') != base_sha:
             sys.exit('the rows this pass appends to changed since its first run; refusing to append')
         prior = rec.get('prior_audit') or report.get('audit', {})
-        if not rec and prior.get('tags_sha256') != base_sha:
-            sys.exit('tags.tsv is not the file the last audit passed; append only onto an audited file')
+        if not rec:
+            tagged = sorted(ids & {l.split('\t', 1)[0] for l in open(TAGS, encoding='utf-8').readlines()[1:]})
+            if tagged:
+                sys.exit(f'append passes take new verses only; already tagged: {", ".join(tagged[:5])}')
+            if prior.get('passed') is not True or prior.get('tags_sha256') != base_sha:
+                sys.exit('tags.tsv is not a file whose last audit passed; append only onto an audited file')
         judged = _judge(work, append, V, text, refuse)
         if judged is None:
             sys.exit(f'{append}: no proposals yet')
         rows, entry = judged
+        stray = sorted({r[0] for r in rows} - ids)  # written rows outside the pass would be read as base later
+        if stray:
+            sys.exit(f'proposals name verses outside in/{append}.tsv; fix proposed/{append}.tsv: {", ".join(stray[:5])}')
         clash = {(r[0], r[1]) for r in rows} & {tuple(l.split('\t', 2)[:2]) for l in base_lines}
         if clash:
             sys.exit(f'{len(clash)} new rows repeat an existing (verse, idea) pair: {sorted(clash)[:3]}')
         new_lines = ['\t'.join(clean(x) for x in r) + '\n' for r in rows]
         merged = sorted(base_lines + new_lines, key=lambda l: tuple(l.split('\t', 2)[:2]))
         open(TAGS, 'w', encoding='utf-8').write(HEADER + ''.join(merged))
-        report['chunks'][append] = entry
+        report.setdefault('chunks', {})[append] = entry
         report['append'][append] = {'base_tags_sha256': base_sha, 'base_rows': len(base_lines),
                                     'new_rows': len(new_lines), 'prior_audit': prior}
         acc = {tuple(l.split('\t', 4)[:2]) for l in merged if l.split('\t', 4)[3] == 'accepted'}
@@ -384,9 +392,17 @@ def audit(work, append=None):
         checks = {'prior_audit_passed': prior.get('passed') is True,
                   'appended_to_audited_file': prior.get('tags_sha256') == rec['base_tags_sha256'],
                   'existing_rows_unchanged': _sha(base_text) == rec['base_tags_sha256']}
+        superseded = dict(prior.get('superseded', {}))
+        for k, v in report.get('audit', {}).get('superseded', {}).items():  # failed append audits recorded earlier
+            superseded.setdefault(k, v)
+        last = report.get('audit', {}).get('samples', {}).get(name)
+        if last and last.get('passed') is False:  # a failed run of this pass stays on record, as audit-supplement did
+            n = sum(1 for k in superseded if k.startswith(f'{name}-failed')) + 1
+            superseded[f'{name}-failed-{n}'] = dict(last, action='failed append audit; rows judged wrong were refused '
+                                                                  'and the pass re-adjudicated before this run')
         report['audit'] = {'tags_sha256': _sha(open(TAGS, 'rb').read()), 'threshold': AUDIT_MIN,
                            'samples': dict(prior.get('samples', {}), **{name: new}),
-                           'superseded': prior.get('superseded', {}),
+                           'superseded': superseded,
                            'carried_forward': sorted(prior.get('samples', {})), 'append_checks': checks,
                            'passed': all(checks.values()) and new['passed']}
     else:
@@ -404,7 +420,9 @@ if __name__ == '__main__':
     if work == ROOT or work.startswith(ROOT + os.sep):
         sys.exit('the work directory holds the decoy key: keep it outside the repository')
     rest = sys.argv[3:]
-    append = rest[rest.index('--append') + 1] if '--append' in rest else None
+    if '--append' in rest and rest.index('--append') + 1 >= len(rest):
+        sys.exit('--append needs a pass name')
+    append = rest[rest.index('--append') + 1] if '--append' in rest else None  # one append pass at a time
     if cmd == 'attack':
         attack(work, tuple(rest))
     elif cmd == 'prepare-pass':
