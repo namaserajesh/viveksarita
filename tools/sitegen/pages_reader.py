@@ -104,7 +104,7 @@ def chapter(site, file):
     section_name = 'Niti' if section == 'niti/' else 'Scriptures'
     care = sum(hard(v) for v in verses)
     record = sum(not v['guide_ok'] for v in verses) - care
-    sources = ''.join(f'<p>{C.inline(p)}</p>' for p in ch['intro'])
+    sources = ''.join(f'<p>{C.source_note(site, depth, p)}</p>' for p in ch['intro'])
     extra = (f'<details class="cover-sources"><summary>Sources and numbering of this chapter</summary>{sources}</details>' if sources else '')
     lede = f'{E(ti["place"][0].upper() + ti["place"][1:])}. ' if ti['place'] else ''
     lede += f'{C.count(len(verses), "verse")}.'
@@ -125,7 +125,7 @@ def chapter(site, file):
             pager.append(site.link(depth, chapters.path(lib, order[i]), f'<span class="pager-word">{word}</span><span class="pager-name">{E(other)}</span>',
                                    cls=f'pager-{word.lower()}'))
     options = ''.join(f'<option value="{E(a)}">{E(v["ref"])}</option>' for a, v in zip(anchors, verses))
-    tools = ('<div class="reader-tools">'
+    tools = ('<div class="reader-tools" id="reader-tools">'
              '<fieldset class="show"><legend>Show</legend>'
              '<label><input type="radio" name="show" value="both" checked> Both</label>'
              '<label><input type="radio" name="show" value="sa"> Sanskrit</label>'
@@ -148,6 +148,15 @@ def chapter(site, file):
         after, _, nth = extra_ref.partition('+')
         plus = (f'<p class="reader-note">A number such as {E(extra_ref)} marks an extra verse: number {E(nth)} of the verses the vulgate text has '
                 f'after {E(after)}, which the Pune critical edition leaves out of its count.</p>')
+    # The names and Sanskrit words this chapter's meanings keep, in one fold above the first verse.
+    used = sorted({i for v in verses for i in v['gloss']})
+    kinds = {lib.glossary[i]['kind'] for i in used}
+    words = ''
+    if used:
+        what = 'Names and Sanskrit words' if len(kinds) == 2 else 'Names' if kinds == {'name'} else 'Sanskrit words'
+        words = (f'<details class="glossary"><summary>{what} in this chapter</summary><dl>'
+                 + ''.join(f'<div><dt>{E(lib.glossary[i]["word"])}</dt><dd>{E(lib.glossary[i]["gloss"])}</dd></div>' for i in used)
+                 + '</dl></details>')
     # A file may be divided by its own section headings (the Ramayana episodes are): each goes before its first verse.
     sections = sorted(ch['sections'], key=lambda s: s['line'])
     blocks = []
@@ -162,9 +171,11 @@ def chapter(site, file):
     place = ti['name'] if ti['name'].startswith(text_name.replace(' selection', '')) else f'{text_name}: {ti["short"]}'
     reader = (f'<section class="reader surface-page{wide}" data-show="both" data-size="1" data-pig="{t["pig"]}" '
               f'data-path="{E(path)}" data-name="{E(place)}" aria-labelledby="text-title">'
-              f'<div class="rail" aria-hidden="true">{rail}</div><div class="wrap thread-in">'
-              f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}<div class="rvs">{"".join(blocks)}</div>'
-              f'<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div></section>')
+              f'<div class="rail" aria-hidden="true"><span class="rail-label">Verses</span>{rail}</div><div class="wrap thread-in">'
+              f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}{words}<div class="rvs">{"".join(blocks)}</div>'
+              f'<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div>'
+              # On a phone the tools scroll away with the top of the chapter; this brings them back in one tap.
+              '<a class="to-tools" href="#reader-tools" hidden>Verse list and text size</a></section>')
     nxt = C.where_next(site, depth, [
         (urls.TEXT_HOME[text_id] + '/', text_name, f'All its {t.get("unit", "parts")}, and how to read its numbering'),
         (section, section_name, 'The other texts on this shelf'),

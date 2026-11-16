@@ -84,11 +84,36 @@ def area(site, area_id):
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}
 
 
+A_SAYING = {'marathi-proverbs.md': 'A Marathi proverb', 'hindi-proverbs.md': 'A Hindi proverb', 'english-proverbs.md': 'An English proverb',
+            'sanskrit-one-liners.md': 'A Sanskrit saying'}
+
+
+def saying_parts(y):
+    """A saying's source and its words, split from a label such as `Dhammapada 50: "..."`; a proverb has
+    no source of its own and takes its tradition's name."""
+    m = re.fullmatch(r'(.+?): ["“](.+)["”]', y['label'], re.S)
+    return (m.group(1), m.group(2)) if m else (y['tradition'].partition(' (')[0], y['label'])
+
+
+def saying_for_answer(lib, sid):
+    """A saying as an answer quotes it: who says it, the words, the meaning, the page of its tradition, and
+    the language of the words where they are wholly in Devanagari."""
+    y = lib.nodes[sid]
+    source, words = saying_parts(y)
+    file = y['file'].rsplit('/', 1)[-1]
+    sourced = bool(re.fullmatch(r'(.+?): ["“](.+)["”]', y['label'], re.S))
+    out = {'w': source if sourced else A_SAYING.get(file, 'From ' + source), 'q': words.strip(), 'm': y['meaning'].rstrip('.'),
+           'u': f'life/sayings/{tradition_slug(y)}/'}
+    lang = SAYING_LANG.get(file)
+    if lang and not re.search(r'[A-Za-z]', words):
+        out['g'] = lang
+    return out
+
+
 def saying(lib, sid, fits=False):
     """A saying from another tradition: its words, where they are from, what they mean."""
     y = lib.nodes[sid]
-    m = re.fullmatch(r'(.+?): ["“](.+)["”]', y['label'], re.S)
-    source, words = (m.group(1), m.group(2)) if m else (y['tradition'].partition(' (')[0], y['label'])
+    source, words = saying_parts(y)
     more = f' <span class="saying-fits">Fits: {E(y["fits"][0].lower() + y["fits"][1:])}.</span>' if fits and y.get('fits') else ''
     # Where the file fixes the language of the Devanagari words, they are marked, so a screen reader reads them in it.
     lang = SAYING_LANG.get(y['file'].rsplit('/', 1)[-1])

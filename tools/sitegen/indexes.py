@@ -16,6 +16,10 @@ def ask(site):
     lib = site.lib
     verses, index = [], {}
 
+    from . import pages_life
+    says, said = [], {}   # sayings an answer may quote, and each one's place in the list sent
+    gl = {}   # glossary rows in use, by row, to their place in the list sent
+
     def ref(vid):
         v = lib.nodes[vid]
         if not v.get('guide_ok'):
@@ -24,6 +28,8 @@ def ask(site):
             index[vid] = len(verses)
             verses.append({'r': C.reference(lib, v), 's': v['sa'], 'e': v['en'], 'c': int(v['status'] in ('print-checked', 'witness-checked')),
                            't': v['status'], 'g': int(bool(v.get('group_ok'))), 'u': urls.verse(v), 'p': v['text']})
+            if v['gloss']:   # the names and Sanskrit words its meaning keeps, as places in `gl`
+                verses[-1]['n'] = [gl.setdefault(i, len(gl)) for i in v['gloss'][:3]]
         return index[vid]
 
     refs = lambda ids: [i for i in map(ref, ids) if i is not None]
@@ -38,11 +44,24 @@ def ask(site):
                            'u': urls.situation(lib, s), 'a': area['name'], 'b': best, 'o': also})
         if s['counsel']:
             situations[-1]['c'] = list(s['counsel_parts'])   # what its lines advise, then the step to take: an answer opens with it
+            if s['explain']:
+                situations[-1]['x'] = s['explain']           # the longer answer to what is being asked, set between the lines quoted
+            # one verified saying from another tradition, quoted in the answer beside the lines
+            for y in lib.out(s['id'], 'mixed'):
+                if lib.nodes[y].get('verified'):
+                    if y not in said:
+                        said[y] = len(says)
+                        says.append(pages_life.saying_for_answer(lib, y))
+                    situations[-1]['y'] = said[y]
+                    break
     topics = [{'i': t['id'], 'l': t['label'], 'sa': t['sa'], 'u': urls.topic(lib, t['id']), 'v': refs(lib.into(t['id'], 'teaches')),
-               **({'c': list(t['counsel_parts'])} if t['counsel'] else {})}
+               **({'c': list(t['counsel_parts'])} if t['counsel'] else {}), **({'x': t['explain']} if t['counsel'] and t['explain'] else {})}
               for t in (n for n in lib.nodes.values() if n['type'] == 'concept')]
     themes = {t: {'l': lib.theme_name[t], 'u': urls.theme(lib, t)} for t in sorted(lib.themes)}
-    data = {'lex': lib.meta['ask_lexicon'], 's': situations, 'k': topics, 'th': themes, 'v': verses, 'none': ref(NO_MATCH),
+    none = ref(NO_MATCH)
+    data = {'lex': lib.meta['ask_lexicon'], 's': situations, 'k': topics, 'th': themes, 'v': verses, 'none': none,
+            'y': says,
+            'gl': [[lib.glossary[i]['word'], lib.glossary[i]['gloss']] for i in sorted(gl, key=gl.get)],
             'built': sorted(site.paths), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 

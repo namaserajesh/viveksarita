@@ -1,0 +1,47 @@
+# Names and Sanskrit words that the English meanings keep, each with a few plain words for a reader new to the texts.
+# words: spellings joined by | (the first is shown; a plural s is matched too). texts: text ids joined by |, or empty for every text.
+# A row scoped to a text beats an unscoped row for the same word. The build refuses a row that no meaning uses.
+kind	words	texts	gloss
+name	Partha	Gita	Arjuna, son of Pritha (Kunti)
+name	Partha		a son of Pritha (Kunti): Arjuna or one of his brothers
+name	Pandava		a son of Pandu: Arjuna or one of his four brothers
+name	Dhananjaya		Arjuna, "winner of wealth"
+name	Gudakesha		Arjuna
+name	Phalguna		Arjuna
+name	Savyasachin		Arjuna, who draws the bow with either hand
+name	Bharata	Gita|Krishna Niti|Vidura	descendant of King Bharata: a way of addressing a prince of the Kuru line
+name	Ajatashatru		Yudhishthira, "he whose enemy is not born"
+name	Keshava		a name of Krishna
+name	Madhusudana		a name of Krishna, "slayer of Madhu"
+name	Govinda		a name of Krishna
+name	Janardana		a name of Krishna, who is Vishnu
+name	Hrishikesha		a name of Krishna, "lord of the senses"
+name	Achyuta		a name of Krishna, "the unfallen"
+name	Madhava		a name of Krishna
+name	Varshneya		Krishna, of the Vrishni clan
+name	Vasudeva		Krishna, son of Vasudeva
+name	Dasharha	Krishna Niti	Krishna, of the Dasharha clan
+name	Hari		a name of Vishnu, and of Krishna
+name	Raghava		Rama, descendant of Raghu
+name	Kakutstha	Ramayana	Rama, descendant of Kakutstha
+name	Maithili		Sita, princess of Mithila
+name	Vaidehi		Sita, princess of Videha
+word	dharma|Dharma		right conduct and duty; what holds a life and a people together
+word	yoga|Yoga		a discipline that steadies the mind; also a path of practice
+word	yogi|yogin		one who practices yoga
+word	Brahman		the one reality behind all things (not the god Brahma, and not a brahmin)
+word	gunas|guna		the three strands of nature: sattva (clarity), rajas (drive) and tamas (dullness)
+word	sattva		clarity and goodness, one of the three strands of nature
+word	rajas		drive and restlessness, one of the three strands of nature
+word	tamas		dullness and inertia, one of the three strands of nature
+word	maya		the power by which the passing world appears; illusion
+word	karma		action, and the results it carries forward
+word	Sankhya		the path of knowledge, which tells the self apart from nature
+word	nirvana		the stilling of craving; freedom
+word	Om		the sacred syllable
+word	mantra		a sacred verse or formula that is recited
+word	Vedas|Veda		the oldest sacred texts of India
+word	brahmin|Brahmin		a member of the class of priests and teachers
+word	kshatriya		a member of the class of rulers and warriors
+word	vaishya		a member of the class of farmers and traders
+word	shudra		a member of the class of laborers and servants

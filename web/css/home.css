@@ -37,7 +37,8 @@
 }
 .askline .btn { margin-left: auto; }
 .askline textarea::placeholder { color: var(--s-muted); opacity: 1; }
-.askline:has(textarea:focus-visible) { outline: 2px solid var(--s-focus); outline-offset: 3px; }
+/* One ring, never two: with the keyboard in the box, the box's own border is drawn in the focus color. */
+.askline:has(textarea:focus-visible) { border-color: var(--s-focus); box-shadow: 0 0 0 1px var(--s-focus); }
 /* An error is said in words and marked with a sign, never in the thread's red. */
 .ask-error { margin-top: var(--space-3); font-weight: 600; }
 .ask-error:empty { display: none; }
@@ -82,16 +83,16 @@
   .ask-touches .sep { margin-inline-end: var(--space-3); }   /* room between one topic to tap and the next */
 }
 
-/* ---------------------------------------------------------------- phones: the wheel as a picture */
+/* ---------------------------------------------------------------- phones: the question, then what to tap */
 @media (max-width: 43.99rem) {
-  /* Under the question come the things to tap: the starting points, then the areas. The wheel closes the
-     cover. It is a picture here (55 dots are too small to tap) and takes no focus, so the order on
-     screen can differ from the order in the page. */
+  /* Under the question come the things to tap: the starting points, then the areas. The wheel is left out:
+     on a phone its dots are too small to tap or read, and to a first-time visitor it is a picture of
+     nothing they asked for. It stays on the Wisdom Map. */
   .ask { order: 1; }
   .starts { order: 2; }
   .crisis { order: 3; }
   .doors { order: 4; }
-  .home-wheel { order: 5; margin-top: var(--space-6); }
+  .home-wheel { display: none; }
   .askline textarea { font-size: var(--text-input-sm); }
   .doors ul { grid-template-columns: minmax(0, 1fr); }   /* one area to a row: its mark, its name, what it covers */
   .skip-inline { display: none; }
@@ -112,7 +113,9 @@
     column-gap: var(--grid-gap); align-items: center;
   }
   .home-left { display: block; }
-  .home-wheel { margin: 0; }
+  /* The wheel fills its seven columns and ends on the page's right edge, under the search box; it never
+     grows taller than the screen. */
+  .home-wheel { width: min(100%, 48rem, 84vh); max-width: none; margin: 0 0 0 auto; }
   .doors ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
   .doors a { padding: var(--space-1) 0; column-gap: var(--space-2); }
   .doors .ic { grid-row: auto; align-self: center; width: 1.5rem; height: 1.5rem; }

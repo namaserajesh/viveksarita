@@ -113,6 +113,15 @@ def copy_button(lib, v, cls='btn btn-quiet'):
             '<span class="copy-status"></span>')
 
 
+def gloss(lib, v, limit=3):
+    """A quiet line under a meaning for the names and Sanskrit words it keeps: a reader new to the texts
+    cannot know that Partha is Arjuna. A card shows a few; the reader lists a chapter's in one place."""
+    items = [lib.glossary[i] for i in v['gloss'][:limit]]
+    if not items:
+        return ''
+    return '<p class="gloss">' + '; '.join(f'<b>{E(g["word"])}</b>: {E(g["gloss"])}' for g in items) + '</p>'
+
+
 STEP = 'A step to take'
 
 
@@ -134,7 +143,7 @@ def source(site, depth, v, first=True):
     t = texts.BY_ID[v['text']]
     return (f'<div class="advice-source"><p class="advice-from">{"This comes from" if first else "And from"} '
             f'<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>{site.link(depth, urls.verse(v), E(reference(lib, v)))}:</p>'
-            f'<p class="advice-en">“{E(v["en"])}”</p>{sanskrit(v["sa"])}'
+            f'<p class="advice-en">“{E(v["en"])}”</p>{gloss(lib, v)}{sanskrit(v["sa"])}'
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">{copy_button(lib, v, "btn btn-text")}</div></div>')
 
@@ -150,12 +159,25 @@ def leaf(site, depth, v, *, why='', small=False):
     return (f'<article class="leaf{" leaf-small" if small else ""}">'
             f'<p class="leaf-ref"><span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
-            f'{sanskrit(v["sa"])}<p class="leaf-en">{E(v["en"])}</p>'
+            f'{sanskrit(v["sa"])}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}'
             + (f'<p class="leaf-why">{why}</p>' if why else '') +
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">'
             + ('' if small else site.link(depth, urls.verse(v), 'Read it in its chapter', cls='btn btn-quiet'))   # the reference is already that link
             + f'{copy_button(lib, v, "btn btn-text" if small else "btn btn-quiet")}</div></article>')
+
+
+def source_note(site, depth, text):
+    """A source paragraph from a text's own file, for a reader who has never seen the repository: its
+    pointers to README.md become a link to the page that explains the checking, and the archive known
+    only by its initials is named once."""
+    how = site.link(depth, 'about/how-lines-are-checked/', 'How lines are checked')
+    s = inline(text)
+    s = re.sub(r'revisions?(?: listed)? in README\.md', 'revision numbers kept in the library’s records', s)
+    s = s.replace('as described in README.md', f'as described under {how}').replace('(see README.md)', f'(see {how})').replace(' named in README.md', '')
+    if 'README' in s:
+        raise ValueError(f'a source note points at README.md in a form the site does not know how to say: {text!r}')
+    return s.replace('GRETIL', 'GRETIL (the Göttingen archive of Sanskrit e-texts)', 1)
 
 
 def inline(text):

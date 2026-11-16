@@ -5,6 +5,29 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- An answer reads as one piece and quotes its sources inside it (Rajesh Namase, 2026-11-17: the reader should
+  be satisfied after reading the answer, with no robotic feeling, and the answer itself should quote from the
+  library's different collections; it should be descriptive and satisfy the intent). In order: the advice,
+  the first line quoted with its name ("Chanakya Niti 15.6 puts it this way"), the longer explanation where
+  one is written, up to two more lines from other texts, one saying from another tradition, and the step to
+  take as the close. The quotes come from the situation's own lines, a different text first.
+  "This reads as" is now "It sounds like"; what the answer already reads the question as is no longer offered
+  again under "Not quite it?".
+- Today's verse, second pass (Rajesh Namase, 2026-11-17): the verse and its buttons on seven columns, the
+  advice as a card on five, topic and text check as a two-row list under the verse (after the advice on a
+  phone).
+- The home wheel fills its seven columns and ends on the page's right edge (Rajesh Namase, 2026-11-17); it is
+  left off a phone, where its dots were too small to read or tap.
+- The question box shows one ring when the keyboard is in it, by coloring its own border (Rajesh Namase,
+  2026-11-17: a border plus an outline read as a double border).
+- The Life menu also opens when a mouse rests on it (Rajesh Namase, 2026-11-17); a click pins it, and the
+  keyboard and touch behavior is unchanged.
+- "Giving when money is tight" is now "Giving when you have little", with cues of its own (donate, charity,
+  generous), so a question about lost money is no longer offered advice on giving.
+- Search lists a verse whose meaning says the word ahead of one that only carries it inside a longer word.
+- The Wisdom Map opens with "How one thing leads to the next"; the wheel of topics follows.
+- A chapter's source note no longer points at `README.md`: it links to How lines are checked, and names the
+  archive behind the initials GRETIL once.
 - The home page for a first-time visitor (Rajesh Namase, 2026-11-17). Under the headline one sentence says
   what the site is; the question is typed into a bordered box with the Ask button inside it, and the red
   thread no longer runs along the box; one line under it says the question stays on this device; the
@@ -21,8 +44,37 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   question; the line under the box returns to rest after an answer instead of naming topics that could
   disagree with it; the theme "Money" inside the area Money is shown as "Your own money"; a verse reached by
   its address is brought back to the top once the Sanskrit face has loaded.
+- Ask answers a question about being beaten or abused at home ("my husband beats me", "abusive husband",
+  "domestic violence") with the helplines alone, as it does for self-harm: a verse on restraint is the wrong
+  first answer to someone in danger. Before, such a question was answered from a line about quarrels.
+- Arthashastra 9.4.25 and 9.4.26 rest on R. Shama Sastri's public-domain 1919 print, and Brihadaranyaka
+  4.4.5 on the 1916 Panini Office print (read twice, now `print-checked`); their first bases were copies
+  of non-commercial e-texts, which CONTRIBUTING rule 4 keeps out. Arthashastra 9.4.25 is `doubtful`: one
+  word of the print is Sanskrit in neither reading.
+- The site takes in the astrology and prediction passages (269 pages): the Arthashastra and Yoga Vasistha
+  selections sit on the Scriptures shelf as short selections that share one slate pigment; the idea
+  `jyotisha` joins the Karma area; the new situation has everyday words in the Ask lexicon, one advice
+  text and three everyday questions in the Ask check. A new text or idea needs a row in
+  `tools/sitegen/texts.py` and `tools/sitegen/urls.py`, or in `docs/areas.tsv`; the build says which.
+- Ask: when the map's best line for a situation is not fit for guidance, its first fit line answers at
+  full weight (six situations), so the situation leads the answer it was matched for.
+- The repository is private (Rajesh Namase, 2026-11-16). The About and Sources pages no longer link to
+  it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
+  to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
+  records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Added
+- "The dishonest seem to prosper" (theme L8), for questions such as how karma works and why the corrupt look
+  happy: Chanakya 15.6, Vidura 5.34.66 and 5.35.51, Gita 18.38, with advice and an explanation.
+- `docs/explain.tsv`: the longer answer to what a person in a situation is asking (how it works, why it is
+  so), one to three paragraphs under the advice's rules. Written for one situation so far; the build checks
+  each row.
+- `docs/glossary.tsv`: the names and Sanskrit words the meanings keep (Partha, Madhusudana, dharma, gunas), each
+  with a few plain words. A chapter lists its own in a fold above the first verse, and a verse on a card or
+  in an answer carries up to three under its meaning. The build refuses a row no meaning uses.
+- In a chapter on a phone, a small link at the foot of the screen brings back the verse list and text size
+  once they have scrolled away; the tick strip at the side of a wide screen is labeled "Verses".
+- About says the site is free to read, with no account and no sign-up.
 - A drawn mark on each box (Rajesh Namase, 2026-11-17): eight for the areas of life and nine for the texts,
   17 in all, drawn in `tools/sitegen/icons.py` in one line weight. They sit on the shelf covers, in the Life
   menu, on the home page's area links and on each area's cover, always beside the written name and hidden
@@ -50,26 +102,6 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
   forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
-
-### Changed
-- Ask answers a question about being beaten or abused at home ("my husband beats me", "abusive husband",
-  "domestic violence") with the helplines alone, as it does for self-harm: a verse on restraint is the wrong
-  first answer to someone in danger. Before, such a question was answered from a line about quarrels.
-- Arthashastra 9.4.25 and 9.4.26 rest on R. Shama Sastri's public-domain 1919 print, and Brihadaranyaka
-  4.4.5 on the 1916 Panini Office print (read twice, now `print-checked`); their first bases were copies
-  of non-commercial e-texts, which CONTRIBUTING rule 4 keeps out. Arthashastra 9.4.25 is `doubtful`: one
-  word of the print is Sanskrit in neither reading.
-- The site takes in the astrology and prediction passages (269 pages): the Arthashastra and Yoga Vasistha
-  selections sit on the Scriptures shelf as short selections that share one slate pigment; the idea
-  `jyotisha` joins the Karma area; the new situation has everyday words in the Ask lexicon, one advice
-  text and three everyday questions in the Ask check. A new text or idea needs a row in
-  `tools/sitegen/texts.py` and `tools/sitegen/urls.py`, or in `docs/areas.tsv`; the build says which.
-- Ask: when the map's best line for a situation is not fit for guidance, its first fit line answers at
-  full weight (six situations), so the situation leads the answer it was matched for.
-- The repository is private (Rajesh Namase, 2026-11-16). The About and Sources pages no longer link to
-  it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
-  to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
-  records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
 - The 30 review findings still open after the merge were checked one by one against the code (113 in all: 82

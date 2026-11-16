@@ -42,11 +42,12 @@
   .verse-links li + li { margin-top: 0; }
 }
 @media (min-width: 62rem) {
-  /* Seven columns for the verse, one left empty, four for what goes with it; "Another verse" stands over those four. */
-  .verse-feature { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); }
-  .verse-main { grid-column: 1 / span 7; }
-  .verse-side { grid-column: 9 / span 4; }
-  .verse-side { padding-top: 0.35rem; }
+  /* Seven columns for the verse, five for the advice card beside it; "Another verse" stands over the card.
+     Topic and text check sit under the verse here, and after the advice on a phone (source order). */
+  .verse-feature { grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto 1fr; column-gap: var(--grid-gap); }
+  .verse-feature .verse-more { align-self: start; }
+  .verse-main, .verse-feature .verse-more { grid-column: 1 / span 7; }
+  .verse-side { grid-column: 8 / span 5; grid-row: 1 / span 2; align-self: start; padding-top: 0; }
 }
 @media (max-width: 43.99rem) {
   .today { padding-block: var(--space-8); }
@@ -62,6 +63,9 @@
 .leaf-en { max-width: 36rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
 .leaf-why, .leaf-record { max-width: 36rem; margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .leaf-why { margin-top: var(--space-3); color: var(--s-text); }
+/* Who a name is and what a kept Sanskrit word means, under the meaning that uses it. */
+.gloss { max-width: 36rem; margin-top: var(--space-2); font: var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); }
+.gloss b { font-weight: 600; color: var(--s-text); }
 .leaf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin-top: var(--space-4); }
 .leaf-actions .btn-quiet { min-height: 2.5rem; padding: 0 var(--space-4); font-size: var(--text-sm); }
 .leaf-actions .btn-text { font-size: var(--text-sm); }
@@ -82,6 +86,17 @@
 .today-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--space-3) var(--space-5); }
 .today h2:focus { outline: none; }   /* focus is sent here by the script so the new verse is read from its heading */
 .verse-use { max-width: 40rem; margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
+/* Today's verse: the advice is a card beside the verse; the buttons sit under the verse; topic and text check
+   close the left side in a quiet row. */
+.verse-feature .verse-use { max-width: none; margin-top: 0; padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-control); }
+.verse-feature .verse-actions { margin-top: var(--space-5); }
+.verse-more { display: grid; gap: var(--space-1); margin: 0; padding-top: var(--space-4); border-top: 1px solid var(--s-border); font-size: var(--text-sm); line-height: 1.5; }
+.verse-more div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: var(--space-3); align-items: baseline; }
+.verse-more dt { color: var(--s-muted); }
+.verse-more dd { margin: 0; }
+.verse-more [lang="sa"] { font-size: 1.05em; color: var(--s-muted); }
+.verse-more .sep { margin-inline: var(--space-1); color: var(--s-muted); }
+@media (pointer: coarse) { .verse-more a { display: inline-flex; align-items: center; min-height: var(--target); } }
 .verse-use h3 { font: 500 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
 .verse-use h3 a { color: var(--s-text); }
 .verse-use .counsel { margin-top: var(--space-2); }
@@ -113,5 +128,5 @@
 @media (min-width: 62rem) {
   .today-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); }
   .today-head > div { grid-column: 1 / span 7; }
-  .today-head > .btn { grid-column: 9 / span 4; justify-self: start; align-self: end; }
+  .today-head > .btn { grid-column: 8 / span 5; justify-self: end; align-self: end; }
 }

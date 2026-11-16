@@ -20,7 +20,7 @@ function load() {
     loading = fetch(root + 'assets/data/search.json')
       .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then((d) => {
-        d.v.forEach((v) => { v.hay = norm(v.r + ' ' + v.e + ' ' + v.s); v.ref = norm(v.r); });
+        d.v.forEach((v) => { v.hay = norm(v.r + ' ' + v.e + ' ' + v.s); v.ref = norm(v.r); v.en = norm(v.e); });
         d.s.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
         d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + x.g); });
         d.th.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
@@ -114,7 +114,12 @@ async function run(q, go) {
   if (go && jump.length) { location.replace(address(d, jump[0].u).href); return; }
   const has = (x) => words.every((w) => x.hay.includes(w));
   const only = textFilter.value;
-  const verses = d.v.filter((v) => (!only || v.x === only) && has(v));
+  // Book order would put a verse that only carries the word inside a longer word, or in its reference,
+  // ahead of the ones that say it: a meaning with every word whole comes first, then a meaning with the
+  // word inside another, then the rest. The sort is stable, so each group stays in reading order.
+  const whole = words.map((w) => new RegExp('(?:^|[^\\p{L}\\p{N}])' + w.replace(/[.+]/g, '\\$&') + '(?:$|[^\\p{L}\\p{N}])', 'u'));
+  const rank = (v) => (whole.every((r) => r.test(v.en)) ? 0 : words.every((w) => v.en.includes(w)) ? 1 : 2);
+  const verses = d.v.filter((v) => (!only || v.x === only) && has(v)).map((v) => [rank(v), v]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
   const sits = d.s.filter(has), topics = d.k.filter(has), themes = d.th.filter(has), sayings = d.y.filter(has);
   const total = jump.length + verses.length + sits.length + topics.length + themes.length + sayings.length;
   filters.hidden = false;

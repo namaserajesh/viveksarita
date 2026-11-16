@@ -82,7 +82,7 @@ def home(site):
     return page(site, path=path, title='Wisdom Map: how the topics and texts connect | Wisdom Library',
                 description=f'{counts["concept"]} topics on one wheel with the threads between them, cause-and-effect ladders, '
                             'which text teaches what, and the lines two texts share.',
-                body=cover + topics + one + ladders + by_text + areas + same + nxt,
+                body=cover + ladders + one + topics + by_text + areas + same + nxt,
                 styles=('cover', 'verse', 'wheel', 'shelf', 'life', 'charts', 'map'), scripts=('map',), section='wisdom-map/')
 
 

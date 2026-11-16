@@ -34,7 +34,8 @@ def about(site):
         'An answer opens with a few sentences of advice and one step to take. That advice is our own short reading of the verses shown under it, '
         'said to you in plain words. It names no one, because the verse it comes from stands right below with its reference; where the two seem to differ, trust the verse.',
         f'There are three ways in. {site.link(depth, "", "Ask")} in your own words. Browse by {site.link(depth, "life/", "area of life")}, '
-        f'by {site.link(depth, "scriptures/", "text")} or by {site.link(depth, "topics/", "topic")}. Or {site.link(depth, "search/", "search")} for a word or a verse number.'),
+        f'by {site.link(depth, "scriptures/", "text")} or by {site.link(depth, "topics/", "topic")}. Or {site.link(depth, "search/", "search")} for a word or a verse number.',
+        'It is free to read. There is no account and no sign-up, and nothing to install.'),
         ident='what')
     limits = C.band('What it is not', prose(
         'It is not a religious authority and it does not tell you what to believe. The texts are old and speak in the voice of their age; '
@@ -103,7 +104,7 @@ def sources(site):
         first = chapters.files(lib, t['id'])[0]
         notes = [p for p in chapters.data(lib)[first]['intro'] if not p.startswith('**Context.**')]
         name = lib.nodes['t:' + t['id']]['label']
-        body = prose(E(t['numbering']), *[C.inline(p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
+        body = prose(E(t['numbering']), *[C.source_note(site, depth, p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
         bands.append(C.band(E(name), body, ident=f'src-{t["pig"]}', cls='band-raised' if i % 2 else ''))
     licence = C.band('License', prose(
         f'The Sanskrit texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s editions are listed above. Most Sanskrit base texts '

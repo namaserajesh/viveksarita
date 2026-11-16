@@ -12,7 +12,7 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 3,587 |
 | `derived` | a fixed rule anyone can rerun | 95 |
-| `editorial` | our curated choices in MAP.md and the indexes | 923 |
+| `editorial` | our curated choices in MAP.md and the indexes | 929 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,179 |
 
 | Node type | Count |
@@ -22,7 +22,7 @@ Every edge says how we know it:
 | concept | 56 |
 | feeling | 32 |
 | saying | 147 |
-| situation | 195 |
+| situation | 196 |
 | text | 9 |
 | theme | 29 |
 | verse | 3,587 |

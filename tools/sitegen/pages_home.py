@@ -51,8 +51,8 @@ def verse_feature(site, v):
     lib = site.lib
     if not v.get('guide_ok'):
         raise ValueError(f'{v["id"]} is not fit for guidance and cannot be today\'s verse')
-    topics = ''.join(
-        '<li>' + site.link(0, urls.topic(lib, k), f'{E(lib.nodes[k]["label"])} <span lang="sa">{E(lib.nodes[k]["sa"])}</span>') + '</li>'
+    topics = ' <span class="sep" aria-hidden="true">·</span> '.join(
+        site.link(0, urls.topic(lib, k), f'{E(lib.nodes[k]["label"])} <span lang="sa">{E(lib.nodes[k]["sa"])}</span>')
         for k in lib.verse_topics(v['id']))
     answers = []
     for sid in lib.verse_situations(v['id']):
@@ -70,18 +70,20 @@ def verse_feature(site, v):
             use = (f'<div class="verse-use"><h3>A line for: {site.link(0, urls.situation(lib, s), E(s["label"]))}</h3>'
                    f'{C.counsel(s)}</div>')
             break
-    links = ''
-    if topics:
-        links += f'<div class="verse-links"><h3>Topic</h3><ul>{topics}</ul></div>'
-    if answers:
-        links += f'<div class="verse-links"><h3>Helps with</h3><ul>{"".join(answers)}</ul></div>'
+    # Left: the verse and what can be done with it. Right: what to do about it in one's own life, set as a
+    # card, so the verse and its use sit side by side. The topics and the text check close the left side in
+    # one quiet line each: they are for the reader who wants to go further, not the first thing to read.
+    rows = ([('Topics' if ' · ' in topics or 'class="sep"' in topics else 'Topic', topics)] if topics else []) + [
+        ('Text check', site.link(0, 'about/how-lines-are-checked/', E(C.STATUS[v['status']])))]
+    more = ''.join(f'<div><dt>{k}</dt><dd>{val}</dd></div>' for k, val in rows)
+    side = use or (f'<div class="verse-links"><h3>Helps with</h3><ul>{"".join(answers)}</ul></div>' if answers else '')
     return (f'<article class="verse verse-feature"><div class="verse-main">'
             f'<p class="verse-ref">{site.link(0, urls.verse(v), E(C.reference(lib, v)))}</p>'
-            f'<p class="verse-en">{E(v["en"])}</p>{C.sanskrit(v["sa"])}{use}</div><div class="verse-side">{links}'
-            f'<div class="verse-links"><h3>Text check</h3><p class="verse-record">'
-            f'{site.link(0, "about/how-lines-are-checked/", E(C.STATUS[v["status"]]))}</p></div>'
+            f'<p class="verse-en">{E(v["en"])}</p>{C.gloss(lib, v)}{C.sanskrit(v["sa"])}'
             f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter", cls="btn btn-quiet")}'
-            f'{C.copy_button(lib, v)}</div></div></article>')
+            f'{C.copy_button(lib, v)}</div>'
+            f'</div><div class="verse-side">{side}</div>'
+            f'<dl class="verse-more">{more}</dl></article>')
 
 
 def daily(lib):
