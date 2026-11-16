@@ -43,9 +43,8 @@
   font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
 }
 /* What the typed question touches, as it is typed. The line keeps its height, so nothing below moves. */
-.ask-touches { min-height: 1.6rem; margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.6rem; color: var(--s-text); }
-.ask-touches a { font-weight: 600; color: var(--s-text); }
-.ask-returns { max-width: 36rem; margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted); }
+.ask-touches { max-width: 36rem; min-height: 1.6rem; margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.6rem; color: var(--s-muted); }
+.ask-touches a { color: var(--s-text); }
 .crisis { max-width: calc(36rem + var(--thread-pad)); margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted); }
 .crisis a { color: var(--s-text); white-space: nowrap; }
 

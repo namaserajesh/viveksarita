@@ -27,7 +27,7 @@ library's graph is threads between verses. Every rule below follows from that.
 | Home cover (question, topics wheel, seven areas) | Operate | The question is the page's headline and the label of its box. The wheel shows all 55 topics by area of life; typing lights the topics the words touch and names them under the question |
 | Today's verse, and every verse | Read | The Sanskrit, our meaning, and beside them the apparatus: topic, what the line answers, how it was checked Today’s verse is one of the best lines of the map (fit for guidance, checked against a second source), a different one for each date on the reader’s own calendar; the page is built with one line and the day’s line replaces it |
 | Header, menu of life areas, footer | Operate | The same on every page. The menu is one component: a panel under the header on wide screens, a full screen sheet on narrow ones |
-| The answer (home, after a question) | Read | The thread is drawn down from the question and ties to up to three verses, each with why it fits. Focus moves to the answer's heading. A crisis phrase gets the helplines and no verse; no match gets one line on asking |
+| The answer (home, after a question) | Read | Plain advice first (Rajesh Namase, 2026-11-16: a person who asks wants an answer about their own situation, not a verse to interpret). The thread is drawn down from the question and ties to up to three parts. Each part names the situation it reads the question as, gives what that situation's lines advise in two or three plain sentences (`docs/counsel.tsv`), and then shows the verse it comes from as the source: reference, our meaning, the Sanskrit in a quieter size, the record. A situation with no written counsel yet shows its verse as before, with why it fits. Focus moves to the answer's heading. A crisis phrase gets the helplines and no verse; no match gets one line on asking |
 | Section bar and breadcrumbs | Operate | The bar under the header lists a section's own pages; breadcrumbs sit at the top of each cover |
 | Cover of a hub (area, theme, Niti, chapter, Wisdom Map) | Scan | Where you are, the title in very large type, one or two lines of what is here. A text's chapter wears its pigment along the top edge and shows its own Sanskrit name as the image |
 | Bands | Scan, then read | The parts of a page on paper, each tied to the thread by a knot at its heading. Every page ends with "Where next" |
@@ -65,8 +65,9 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 
 - The wheel is drawn at build time (`tools/sitegen/wheel.py`) from the same data as the topic pages, so it
   never moves in the browser. It is one stop in the tab order; arrow keys move around the ring. On phones
-  it is a picture without names (55 dots are too small to tap), and the topics a question touches are
-  named as links under the question, at every width.
+  it is a picture without names (55 dots are too small to tap). Under the question there is one quiet line:
+  at rest it says what comes back; while a question is typed it names the three topics the words point at
+  most, as links, at every width. The wheel lights every topic touched.
 - Nothing typed is sent anywhere: inputs carry no `name` and forms no `action`.
 - Hover looks sit inside `@media (hover: hover)`, so a tap never leaves a control looking hovered.
 - Nothing disappears on a timer; a notice stays until it is dismissed.

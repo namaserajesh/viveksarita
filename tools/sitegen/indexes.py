@@ -33,6 +33,8 @@ def ask(site):
         # `l` is MAP.md's label, which the engine matches a question against; `d` is the name the site shows.
         situations.append({'i': s['id'], 'l': s['map_label'], 'd': s['label'], 'th': s['theme'], 'life': int(lib.themes[s['theme']]['part'] == 'life'),
                            'u': urls.situation(lib, s), 'a': area['name'], 'b': refs(lib.out(s['id'], 'best')), 'o': refs(lib.out(s['id'], 'also'))})
+        if s['counsel']:
+            situations[-1]['c'] = s['counsel']   # what its lines advise, in plain words: an answer opens with it
     topics = [{'i': t['id'], 'l': t['label'], 'sa': t['sa'], 'u': urls.topic(lib, t['id']), 'v': refs(lib.into(t['id'], 'teaches'))}
               for t in (n for n in lib.nodes.values() if n['type'] == 'concept')]
     themes = {t: {'l': lib.theme_name[t], 'u': urls.theme(lib, t)} for t in sorted(lib.themes)}

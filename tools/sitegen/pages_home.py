@@ -102,12 +102,12 @@ def build(site):
         '<div class="askline"><span class="thread-node" aria-hidden="true"></span>'
         '<textarea id="ask-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
         'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" '   # a writing-helper extension would send the words to its own servers: it is asked to stay out
-        'placeholder="Tell it as you would to a friend" aria-describedby="ask-returns ask-error"></textarea>'
+        'placeholder="Tell it as you would to a friend" aria-describedby="ask-touches ask-error"></textarea>'
         '<button class="btn" type="submit">Ask</button></div>'
         '<p class="ask-error" id="ask-error" role="alert"></p>'
-        '<p class="ask-touches" id="ask-touches" role="status">As you type, the topics your words touch are named here.</p>'
-        '<p class="ask-returns" id="ask-returns">Up to three verses come back from the Gita, the Niti texts, the Ramayana and the Upanishads, '
-        'each with its Sanskrit, a plain English meaning and why it fits. Your question stays on this page.</p></form>'
+        # One line under the box. At rest it says what comes back; while a question is typed it names what the words are about.
+        '<p class="ask-touches" id="ask-touches" role="status">You get advice in plain words, then the verses it comes from. '
+        'Your question never leaves this page.</p></form>'
         f'<p class="crisis">{CRISIS}</p>'
         f'<div class="starts"><h2 id="starts-title">Or start from where you are</h2><ul aria-labelledby="starts-title">{starts}'
         f'<li>{site.link(0, "life/", f"All {feelings} starting points", cls="start-all")}</li></ul></div>'

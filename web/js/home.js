@@ -31,27 +31,31 @@ const rows = data.rows.map((r) => ({
 }));
 const ownWords = Object.entries(data.words).map(([id, text]) => [id, [...stems(text)]]);
 
+// Topic id -> how strongly the typed words point at it (a phrase counts double, the topic's own name most).
 function touched(question) {
-  const text = cleanText(question), q = stems(question), lit = new Set();
+  const text = cleanText(question), q = stems(question), lit = new Map();
   if (!q.size) return lit;
+  const add = (t, n) => lit.set(t, (lit.get(t) || 0) + n);
   for (const r of rows) {
-    if (r.phrases.some((p) => text.includes(p)) || r.words.some((w) => q.has(w))) r.topics.forEach((t) => lit.add(t));
+    const n = r.phrases.filter((p) => text.includes(p)).length * 2 + r.words.filter((w) => q.has(w)).length;
+    if (n) r.topics.forEach((t) => add(t, n));
   }
-  for (const [id, words] of ownWords) if (words.some((w) => q.has(w))) lit.add(id);
+  for (const [id, words] of ownWords) if (words.some((w) => q.has(w))) add(id, 3);
   return lit;
 }
 
-let lit = new Set();      // topics the typed question touches
+let lit = new Map();      // topics the typed question touches, with their strength
+const SHOWN = 3;          // the wheel lights every topic touched; the line under the box names the strongest few
 
 function sayTouches(question) {
   touches.textContent = '';
   if (!lit.size) {
-    touches.textContent = stems(question).size ? 'No topic matches those words yet. Add a few more, or choose a starting point.' : resting.touches;
+    touches.textContent = stems(question).size ? 'Nothing matches those words yet. Add a few more, or pick a starting point.' : resting.touches;
     return;
   }
-  // In ring order, so the list reads the same way the wheel is drawn.
-  const hits = links.filter((a) => lit.has(a.dataset.topic));
-  touches.append('Touches: ');
+  const hits = links.filter((a) => lit.has(a.dataset.topic))
+    .sort((a, b) => lit.get(b.dataset.topic) - lit.get(a.dataset.topic)).slice(0, SHOWN);
+  touches.append('About: ');
   hits.forEach((a, i) => {
     const link = document.createElement('a');
     link.href = a.getAttribute('href');
@@ -68,7 +72,7 @@ function grow() {
   box.style.height = box.scrollHeight + 'px';
 }
 let typing = 0;
-function read() { lit = touched(box.value); wheel.setLit(lit); sayTouches(box.value); }
+function read() { lit = touched(box.value); wheel.setLit(new Set(lit.keys())); sayTouches(box.value); }
 box.addEventListener('input', () => {
   grow();
   error.textContent = '';

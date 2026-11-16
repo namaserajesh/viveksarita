@@ -1,5 +1,7 @@
-// Writes an answer onto the home page: up to three verses tied to the question by the thread, each
-// with why it fits; or the crisis lines; or what to do when nothing matches.
+// Writes an answer onto the home page. A person who asks wants an answer about their own situation, so
+// each part opens with what the lines advise in plain words, and the verse it comes from follows as the
+// source. Where a situation has no written counsel yet, the verse stands alone with why it fits. A crisis
+// phrase gets the helplines; no match gets a way to ask again.
 
 import { el, link } from './dom.js';
 
@@ -32,6 +34,30 @@ function leaf(ctx, x) {
       el('span', { class: 'copy-status', role: 'status' })));
 }
 
+// Plain advice first: which situation this reads as, what its lines advise, then the line itself as the
+// source, with its meaning ahead of its Sanskrit.
+function source(ctx, x, first) {
+  const v = x.v, d = ctx.d;
+  const record = el('p', { class: 'leaf-record' }, link(d, d.about.checked, d.status[v.t]));
+  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(d, d.about.share, 'Good to share'));
+  const quote = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
+  return el('div', { class: 'advice-source' },
+    el('p', { class: 'advice-from' }, first ? 'This comes from ' : 'And from ', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), ':'),
+    el('p', { class: 'advice-en', text: '“' + v.e + '”' }),
+    sanskrit(v.s), record,
+    el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
+      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
+      el('span', { class: 'copy-status', role: 'status' })));
+}
+// `xs` are the lines the engine chose from one situation: the counsel is said once, and each line is a source for it.
+function advice(ctx, xs) {
+  const d = ctx.d, s = xs[0].from;
+  return el('article', { class: 'advice' },
+    el('h3', { class: 'advice-about' }, link(d, s.u, s.d)),
+    el('p', { class: 'advice-counsel', text: s.c }),
+    ...xs.map((x, i) => source(ctx, x, i === 0)));
+}
+
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
 // `ctx` is { d }, the Ask data; `result` is what the engine returned. Returns the heading's text.
@@ -51,13 +77,20 @@ export function writeAnswer(ctx, body, question, result) {
       el('ol', { class: 'answer-lines' }, el('li', {}, leaf(ctx, { v: ctx.d.v[ctx.d.none] }))));
     return 'Nothing in the library matches those words yet';
   }
-  const list = el('ol', { class: 'answer-lines' }, ...lines.map((x) => el('li', {}, leaf(ctx, x))));
+  const advised = (x) => x.from && x.kind !== 'idea' && x.from.c;
+  // Lines from one situation that has counsel are gathered under it, in the engine's order.
+  const parts = [];
+  for (const x of lines) {
+    const mine = advised(x) && parts.find((p) => p.advised && p.xs[0].from.i === x.from.i);
+    if (mine) mine.xs.push(x); else parts.push({ advised: Boolean(advised(x)), xs: [x] });
+  }
+  const list = el('ol', { class: 'answer-lines' }, ...parts.map((p) => el('li', {}, p.advised ? advice(ctx, p.xs) : leaf(ctx, p.xs[0]))));
   const more = [];
   const seen = new Set();
   const push = (path, text) => { if (!seen.has(path)) { seen.add(path); more.push(el('li', {}, link(ctx.d, path, text))); } };
   for (const s of result.situations) push(s.u, s.d);
   for (const t of result.themes.slice(0, 2)) push(t.u, t.l);
   for (const k of result.ideas.slice(0, 3)) push(k.u, k.l);
-  body.replaceChildren(list, more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Read further' }), el('ul', {}, ...more)) : null);
-  return COUNT[lines.length] + ' for “' + said + '”';
+  body.replaceChildren(list, more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null);
+  return lines.some(advised) ? 'For “' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
 }

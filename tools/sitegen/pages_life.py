@@ -118,6 +118,7 @@ def theme(site, theme_id):
             body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
         sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
                         f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>'
+                        + (f'<p class="sit-counsel">{E(s["counsel"])}</p>' if s['counsel'] else '')
                         + (f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] else '')
                         + f'{body}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]

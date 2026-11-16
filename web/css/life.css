@@ -29,6 +29,8 @@
 .hub-group h3 { padding-bottom: var(--space-2); font: 400 var(--text-2xl)/1.2 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
 .hub-group h3 a { text-decoration: none; }
 .hub-group ul { margin-top: var(--space-2); }
+/* What the lines advise, in plain words, before the lines themselves. */
+.sit-counsel { max-width: 38rem; margin-top: var(--space-4); font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
 .sit-note { max-width: 38rem; margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
 .sit-none { max-width: 38rem; margin-top: var(--space-4); color: var(--s-muted); }
 

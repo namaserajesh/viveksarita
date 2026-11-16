@@ -20,6 +20,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (31 crisis and ordinary phrasings through the real Ask engine) and `tools/serve.py` (the site on this
   computer, with the not-found page a host would serve). All three checks run in the one CI job.
 - With `--site-url`, the build adds canonical links, breadcrumb data, `sitemap.xml` and `robots.txt`.
+- Answers open with advice in plain words (Rajesh Namase, 2026-11-16): `docs/counsel.tsv` holds what a
+  situation's lines advise, two or three sentences addressed to the reader; the verse follows as the
+  source. A first batch covers 44 life situations; the same text heads each of them on its theme page.
 
 ### Changed
 - The Ask engine moved from the explorer into `web/js/ask.js` with its scoring unchanged; the crisis cues
