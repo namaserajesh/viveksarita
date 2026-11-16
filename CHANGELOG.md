@@ -2,6 +2,28 @@
 
 All notable changes to this library. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+- Astrology and prediction: 15 passages on what the scriptures say about the stars, auspicious times and
+  foretelling. The Vedanga Jyotisha's praise of jyotisha as the reckoning of time for the rites (35, 36);
+  the Mundaka and Chandogya Upanishads ranking it with all learning below self-knowledge (Mundaka 1.1.4,
+  1.1.5; Chandogya 7.1.2 to 7.1.4); Brihadaranyaka 4.4.5, "as one acts, so one becomes"; two new
+  selections, the Arthashastra (9.4.25, 9.4.26: the man who keeps asking the stars) and the Yoga Vasistha
+  (2.6.4, 2.6.35, 2.8.18, 2.8.19, 2.9.16: destiny as past effort). Each passes all five stages, with
+  Index A and B rows, do-not-use entries and a MAP row, "Tempted to decide by horoscope or auspicious
+  times" (Private).
+- A 56th idea, `jyotisha` (Astrology and prediction), and `concept_review.py` append passes, which tag new
+  verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
+  forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
+  decoys; 12 reach the graph.
+
+### Changed
+- Arthashastra 9.4.25 and 9.4.26 rest on R. Shama Sastri's public-domain 1919 print, and Brihadaranyaka
+  4.4.5 on the 1916 Panini Office print (read twice, now `print-checked`); their first bases were copies
+  of non-commercial e-texts, which CONTRIBUTING rule 4 keeps out. Arthashastra 9.4.25 is `doubtful`: one
+  word of the print is Sanskrit in neither reading.
+
 ## [1.1.0] - 2026-11-15
 
 ### Changed

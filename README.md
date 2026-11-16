@@ -1,6 +1,6 @@
 # Wisdom Library
 
-![scriptures](https://img.shields.io/badge/scriptures-Gita%20%C2%B7%20Uddhava%20%C2%B7%20Chanakya%20%C2%B7%20Vidura%20%C2%B7%20Krishna%20%C2%B7%20Ramayana%20%C2%B7%20Vedic-orange)
+![scriptures](https://img.shields.io/badge/scriptures-Gita%20%C2%B7%20Uddhava%20%C2%B7%20Chanakya%20%C2%B7%20Vidura%20%C2%B7%20Krishna%20%C2%B7%20Ramayana%20%C2%B7%20Vedic%20%C2%B7%20Arthashastra%20%C2%B7%20Yoga%20Vasistha-orange)
 ![Sanskrit](https://img.shields.io/badge/Sanskrit-checked%20against%20witnesses-blue)
 ![English](https://img.shields.io/badge/English-our%20own%20meanings-green)
 [![Checks](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml/badge.svg)](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml)
