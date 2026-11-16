@@ -79,7 +79,7 @@ function saying(d, y) {
   const words = el('blockquote', { class: y.g ? 'quote-en quote-own' : 'quote-en', text: '“' + y.q + '”' });
   if (y.g) words.lang = y.g;
   return el('figure', { class: 'quote quote-saying' },
-    el('figcaption', { class: 'quote-by' }, link(d, y.u, y.w), y.g ? ' says the same in fewer words:' : ', from another tradition:'),
+    el('figcaption', { class: 'quote-by' }, link(d, y.u, y.w), y.s ? ', from another tradition:' : ':'),
     words, el('p', { class: 'quote-means', text: y.m + '.' }));
 }
 

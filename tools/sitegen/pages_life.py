@@ -104,6 +104,8 @@ def saying_for_answer(lib, sid):
     sourced = bool(re.fullmatch(r'(.+?): ["“](.+)["”]', y['label'], re.S))
     out = {'w': source if sourced else A_SAYING.get(file, 'From ' + source), 'q': words.strip(), 'm': y['meaning'].rstrip('.'),
            'u': f'life/sayings/{tradition_slug(y)}/'}
+    if sourced:
+        out['s'] = 1   # it names its own source (a book, a person), so "from another tradition" follows the name
     lang = SAYING_LANG.get(file)
     if lang and not re.search(r'[A-Za-z]', words):
         out['g'] = lang
@@ -115,7 +117,7 @@ def saying_quote(site, depth, sid):
     y = saying_for_answer(site.lib, sid)
     lang = f' lang="{y["g"]}"' if y.get('g') else ''
     return (f'<figure class="quote quote-saying"><figcaption class="quote-by">{site.link(depth, y["u"], E(y["w"]))}'
-            f'{" says the same in fewer words:" if y.get("g") else ", from another tradition:"}</figcaption>'
+            f'{", from another tradition:" if y.get("s") else ":"}</figcaption>'
             f'<blockquote class="quote-en{" quote-own" if y.get("g") else ""}"{lang}>“{C.inline(y["q"])}”</blockquote>'
             f'<p class="quote-means">{C.inline(y["m"])}.</p></figure>')
 
