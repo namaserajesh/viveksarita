@@ -12,8 +12,10 @@ never to use in a group.
 | Niti | [Chanakya Niti](niti/chanakya-niti/README.md) | 343 | Wikisource Darpana numbering (editions differ) |
 | Niti | [Vidura Niti](niti/vidura-niti/README.md) | 558 | Mahabharata critical edition 5.33 to 5.40 |
 | Niti | [Krishna Niti](niti/krishna-niti/README.md) | 570 (a selection) | Krishna's counsel in the Mahabharata (Sabha, Udyoga, Karna, Stri and Shanti Parvas), critical edition |
+| Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
-| Vedic | [Vedic selection](vedic/README.md) | 37 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`) |
+| Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
+| Vedic | [Vedic selection](vedic/README.md) | 45 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -50,7 +52,7 @@ Rules:
 - **AI output is a lead, never a fact.** A model's reading, meaning or index suggestion counts only once a
   witness shows it.
 
-Counts on 2026-11-15, after one pass over every Check line:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -59,7 +61,9 @@ Counts on 2026-11-15, after one pass over every Check line:
 | Chanakya Niti | 253 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 50 (the second copy differs and the 1905 print is not yet checked, or the reading is uncertain) | 0 |
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |
 | Krishna Niti (570 blocks, two builds) | 505 | 51 (blocks with a line outside the critical text) | 14 (reading uncertain, Karna 8.49.70 from the meter check, and 2.17.5 and 12.54.37 after review) | 0 |
-| Vedic selection | 37 | 0 | 0 | 0 |
+| Vedic selection | 44 | 0 | 0 | 1 (Brihadaranyaka 4.4.5, its 1916 print read twice) |
+| Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
+| Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.

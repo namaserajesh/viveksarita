@@ -1,0 +1,312 @@
+{
+ "append": {
+  "astrology": {
+   "base_rows": 2776,
+   "base_tags_sha256": "b46774b44247046aa0b8100fa51dac6c7f387efc6f61d33d41eda2a0547775e7",
+   "new_rows": 18,
+   "prior_audit": {
+    "passed": true,
+    "samples": {
+     "audit": {
+      "ci95": [
+       0.926,
+       0.984
+      ],
+      "hard_decoys": 25,
+      "hard_decoys_caught": 25,
+      "passed": true,
+      "precision": 0.955,
+      "sample_correct": 191,
+      "sample_size": 200,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-supplement-2": {
+      "ci95": [
+       0.882,
+       1.018
+      ],
+      "hard_decoys": 8,
+      "hard_decoys_caught": 8,
+      "passed": true,
+      "precision": 0.95,
+      "sample_correct": 38,
+      "sample_size": 40,
+      "stale": 0,
+      "unjudged": 0
+     }
+    },
+    "superseded": {
+     "audit-supplement": {
+      "action": "below the threshold (fear tags were often an aside); the supplement was re-attacked under a stricter brief, the rows judged wrong were refused, and a fresh sample was audited",
+      "ci95": [
+       0.818,
+       0.957
+      ],
+      "hard_decoys": 10,
+      "hard_decoys_caught": 10,
+      "passed": false,
+      "precision": 0.887,
+      "sample_correct": 71,
+      "sample_size": 80,
+      "stale": 24,
+      "unjudged": 0
+     }
+    },
+    "tags_sha256": "b46774b44247046aa0b8100fa51dac6c7f387efc6f61d33d41eda2a0547775e7",
+    "threshold": 0.9
+   }
+  }
+ },
+ "audit": {
+  "append_checks": {
+   "appended_to_audited_file": true,
+   "existing_rows_unchanged": true,
+   "prior_audit_passed": true
+  },
+  "carried_forward": [
+   "audit",
+   "audit-supplement-2"
+  ],
+  "passed": true,
+  "samples": {
+   "audit": {
+    "ci95": [
+     0.926,
+     0.984
+    ],
+    "hard_decoys": 25,
+    "hard_decoys_caught": 25,
+    "passed": true,
+    "precision": 0.955,
+    "sample_correct": 191,
+    "sample_size": 200,
+    "stale": 0,
+    "unjudged": 0
+   },
+   "audit-astrology": {
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "hard_decoys": 6,
+    "hard_decoys_caught": 6,
+    "passed": true,
+    "precision": 1.0,
+    "sample_correct": 17,
+    "sample_size": 17,
+    "stale": 0,
+    "unjudged": 0
+   },
+   "audit-supplement-2": {
+    "ci95": [
+     0.882,
+     1.018
+    ],
+    "hard_decoys": 8,
+    "hard_decoys_caught": 8,
+    "passed": true,
+    "precision": 0.95,
+    "sample_correct": 38,
+    "sample_size": 40,
+    "stale": 0,
+    "unjudged": 0
+   }
+  },
+  "superseded": {
+   "audit-supplement": {
+    "action": "below the threshold (fear tags were often an aside); the supplement was re-attacked under a stricter brief, the rows judged wrong were refused, and a fresh sample was audited",
+    "ci95": [
+     0.818,
+     0.957
+    ],
+    "hard_decoys": 10,
+    "hard_decoys_caught": 10,
+    "passed": false,
+    "precision": 0.887,
+    "sample_correct": 71,
+    "sample_size": 80,
+    "stale": 24,
+    "unjudged": 0
+   }
+  },
+  "tags_sha256": "6117b1177c81b4cdf07be22dcb94bdbffa6242b01a84ea6d7dbb83164d75e86d",
+  "threshold": 0.9
+ },
+ "baseline": {
+  "accepted_also_in_baseline": 1263,
+  "accepted_not_in_baseline": 1383,
+  "accepted_tags": 2646,
+  "baseline_tags": 5692
+ },
+ "chunks": {
+  "astrology": {
+   "accepted": 17,
+   "decoy_rate": 0.0,
+   "decoys": 5,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 18,
+   "refused": 1,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "chanakya-vedic": {
+   "accepted": 367,
+   "decoy_rate": 0.0,
+   "decoys": 45,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 371,
+   "refused": 4,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "gita": {
+   "accepted": 467,
+   "decoy_rate": 0.0,
+   "decoys": 57,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 473,
+   "refused": 6,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "krishna": {
+   "accepted": 312,
+   "decoy_rate": 0.0,
+   "decoys": 39,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 323,
+   "refused": 11,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "ramayana": {
+   "accepted": 193,
+   "decoy_rate": 0.0,
+   "decoys": 24,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 199,
+   "refused": 6,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "supplement": {
+   "accepted": 85,
+   "decoy_rate": 0.0,
+   "decoys": 22,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 186,
+   "refused": 101,
+   "rounds": {
+    ".recheck": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    },
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "uddhava-1": {
+   "accepted": 303,
+   "decoy_rate": 0.0,
+   "decoys": 37,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 310,
+   "refused": 7,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "uddhava-2": {
+   "accepted": 335,
+   "decoy_rate": 0.0,
+   "decoys": 41,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 338,
+   "refused": 3,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "vidura": {
+   "accepted": 567,
+   "decoy_rate": 0.0,
+   "decoys": 69,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 576,
+   "refused": 9,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  }
+ },
+ "decoy_limit": 0.1
+}

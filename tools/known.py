@@ -12,6 +12,8 @@ INDEX = {
                             'वह्निर्नास्ति (sandhi). Kept so the line reads as people know it.',
     'Vidura 5.33.17 ambiguous': 'Its second line recurs in 5.33.15+6, a passage outside the critical '
                                 'text (single-source); cite 5.33.17.',
+    'Brihadaranyaka Upanishad 4.4.5 flagged': 'its flag covers the part from पापकारी पापो भवति on; Index A quotes '
+                                              'only the first two sentences, to साधुर्भवति.',
     'Katha Upanishad 1.2.2 flagged': 'its flag covers only the last quarter (मन्दः, "the fool"); Index A quotes '
                                      'only the first half, श्रेयो हि धीरोऽभि प्रेयसो वृणीते.',
     'Krishna Niti 5.29.25 flagged': 'its flag covers only the first half (नियोजयन्सर्ववर्णान्स्वधर्मे, class duties); '
@@ -39,4 +41,11 @@ METER = {
     ('Taittiriya Upanishad 2 (peace chant)', 36): _PROSE,
     ('Brihadaranyaka Upanishad 5.2.3 (excerpt)', 48): _PROSE,
     ('Chandogya Upanishad 1.1.10 (excerpt)', 37): _PROSE,
+    ('Mundaka Upanishad 1.1.4', 32): _PROSE,
+    ('Mundaka Upanishad 1.1.5', 52): _PROSE,
+    ('Brihadaranyaka Upanishad 4.4.5 (excerpt)', 103): _PROSE,
+    ('Chandogya Upanishad 7.1.2', 90): _PROSE,
+    ('Chandogya Upanishad 7.1.3', 75): _PROSE,
+    ('Chandogya Upanishad 7.1.4', 90): _PROSE,
+    ('9.4.25', 90): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
 }

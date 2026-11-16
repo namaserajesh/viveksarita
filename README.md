@@ -1,21 +1,26 @@
 # Wisdom Library
 
-![scriptures](https://img.shields.io/badge/scriptures-Gita%20%C2%B7%20Uddhava%20%C2%B7%20Chanakya%20%C2%B7%20Vidura%20%C2%B7%20Krishna%20%C2%B7%20Ramayana%20%C2%B7%20Vedic-orange)
+![scriptures](https://img.shields.io/badge/scriptures-Gita%20%C2%B7%20Uddhava%20%C2%B7%20Chanakya%20%C2%B7%20Vidura%20%C2%B7%20Krishna%20%C2%B7%20Ramayana%20%C2%B7%20Vedic%20%C2%B7%20Arthashastra%20%C2%B7%20Yoga%20Vasistha-orange)
 ![Sanskrit](https://img.shields.io/badge/Sanskrit-checked%20against%20witnesses-blue)
 ![English](https://img.shields.io/badge/English-our%20own%20meanings-green)
 [![Checks](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml/badge.svg)](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
 
-Rajesh Namase's library of Indian and world wisdom for everyday use: deciding what to do,
-keeping calm in a dispute, and making a point land in a group or in public writing. Four texts are stored
-in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with three
-selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, and Vedic and Upanishad
-lines. That is 3,572 verse blocks, all in Sanskrit checked against independent witnesses, with our own
-one-line English meanings and situation indexes. Short sayings are sorted by tradition.
+Life guidance from the Bhagavad Gita, the Niti texts, the Ramayana and the Upanishads, checked verse by
+verse: what the texts say when you cannot decide, are afraid of failing, have lost someone, cannot settle
+your mind, or are unsure of your path. Finding a line to quote in a group or in public writing is one
+feature among several (Rajesh Namase, 2026-11-15: life guidance is the main aim). It is Rajesh Namase's
+library of Indian and world wisdom. Four texts are stored
+in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with five
+selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, Vedic and Upanishad
+lines, and short passages from the Arthashastra and the Yoga Vasistha. That is 3,587 verse blocks, all in
+Sanskrit checked against independent witnesses, with our own one-line English meanings and situation indexes
+(the 15 blocks added on 2026-11-16 included). Short sayings are sorted by tradition.
 
-**Start at [`MAP.md`](MAP.md):** a situation (a false friend, anger, leading a group, settling a score)
-mapped to the best lines from every text and tradition, with the ones safe for a mixed group marked.
+**Start at [`MAP.md`](MAP.md):** begin with what you are facing (a hard decision, fear, grief, a restless
+mind, work, money, family, age) and find the best lines from every text and tradition. Its second part
+covers replying in a group, with the lines safe for a mixed group marked.
 
 ## Layout
 
@@ -23,12 +28,14 @@ mapped to the best lines from every text and tradition, with the ones safe for a
 MAP.md              a situation → the best lines across everything
 scriptures/         texts verse by verse (full texts and selections)
   gita/             bhagavad-gita (700), uddhava-gita (1,040)
-  niti/             chanakya-niti (343), vidura-niti (558), krishna-niti (570, a selection)
+  niti/             chanakya-niti (343), vidura-niti (558), krishna-niti (570, a selection), arthashastra (2, a selection)
   ramayana/         a selection: the Kachchit sarga, Maricha, Vibhishana, the refuge council (323)
-  vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads (37)
+  vedanta/          yoga-vasistha (5, a selection)
+  vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads, Vedanga Jyotisha (45)
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
-tools/              check_index.py, check_meter.py
+docs/               the graph: graph.json, diagrams (README.md) and the explorer (index.html)
+tools/              check_index.py, check_meter.py, build_graph.py
 ```
 
 | Folder | Start here |
@@ -36,6 +43,7 @@ tools/              check_index.py, check_meter.py
 | Scriptures | [`scriptures/README.md`](scriptures/README.md) |
 | Sayings | [`sayings/README.md`](sayings/README.md) |
 | Words | [`words/word-bank.md`](words/word-bank.md) |
+| Graph | [`docs/README.md`](docs/README.md) (diagrams) and the [explorer](https://namaserajesh.github.io/wisdom-library/) |
 
 ## Where it is used
 

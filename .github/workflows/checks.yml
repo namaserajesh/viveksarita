@@ -1,4 +1,5 @@
-# Library checks: verses, indexes, map citations, status words and syllable counts.
+# Library checks: verses, indexes, map citations, status words, syllable counts, and that the graph
+# (docs/graph.json, docs/README.md) was rebuilt after any source change.
 # Minutes: one job for the one toolchain (Python, no
 # packages: ubuntu-latest ships python3, so no setup-python step); positive paths; concurrency cancels
 # superseded runs. Not optimized on purpose: no matrix (one Python is enough for stdlib scripts) and no
@@ -8,9 +9,9 @@ name: Checks
 on:
   push:
     branches: [main]
-    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", ".github/workflows/checks.yml"]
+    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", "docs/**", ".github/workflows/checks.yml"]
   pull_request:
-    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", ".github/workflows/checks.yml"]
+    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", "docs/**", ".github/workflows/checks.yml"]
 
 concurrency:
   group: checks-${{ github.ref }}
@@ -35,3 +36,5 @@ jobs:
         run: |
           python3 -I -B tools/check_meter.py 2>&1 | tee meter.log
           grep -q '^0 line(s) flagged$' meter.log
+      - name: Graph is up to date
+        run: python3 -I -B tools/build_graph.py --check

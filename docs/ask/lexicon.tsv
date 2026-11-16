@@ -1,0 +1,60 @@
+# Everyday words a reader might use, mapped to the library's themes and ideas, for "Ask a question".
+# One row per target: the target id (a theme th:, a situation s:, an idea k:, or "crisis"), a tab, then cues separated
+# by commas. A cue may be a phrase. Matching ignores case and simple endings (fail, failed, failing).
+# This file only routes a question to curated material; it never adds an edge to the graph. Every
+# target must exist (tools/build_graph.py fails otherwise). "crisis" cues show the helpline first and
+# nothing else.
+target	cues
+crisis	suicide, suicidal, kill myself, killing myself, end my life, ending my life, take my life, want to die, wish i were dead, wish i was dead, better off dead, no reason to live, not want to live, don't want to live, do not want to live, self harm, self-harm, hurt myself, harm myself, cut myself
+th:L1	decide, decision, choose, choice, confused, confusion, dilemma, torn, unsure what to do, which way, should i, crossroads, doubt
+th:L2	afraid, scared, fear, frightened, anxious, anxiety, nervous, worried, panic, fail, failure, exam, exams, interview, rejected, rejection, what people say, what will people think, setback, lose heart
+th:L3	grief, grieve, grieving, mourn, mourning, loss, lost, died, death of, passed away, miss him, miss her, funeral, widow, bereaved
+th:L4	restless, mind, overthinking, overthink, thoughts, brooding, cannot focus, can't focus, distracted, peace, calm down, sleep, insomnia, racing thoughts, stress, stressed
+th:L5	work, job, career, office, boss, burnout, burnt out, burned out, exhausted, tired, effort, results, business, workload
+th:L6	purpose, meaning, path, direction, calling, lost in life, who am i, what is my life for, values, self doubt, self-doubt, doubting myself, confidence, worthless
+th:L7	desire, want more, greed, contentment, content, craving, tempted, temptation, addiction, never enough, satisfied
+th:L8	envy, envious, jealous, jealousy, compare, comparing, comparison, pride, proud, ego, arrogant, others' faults, judging others
+th:L9	family, brother, sister, sibling, parents, mother, father, son, daughter, relatives, friend, friends, friendship, lonely, loneliness, alone, betrayed, let down
+th:L10	money, debt, loan, loans, salary, savings, finances, financial, broke, poor, spending, expenses, rich, wealth, earn
+th:L11	death, dying, old age, aging, ageing, growing old, illness, ill, sick, disease, cancer, diagnosis, hospital, mortality
+th:L12	habit, habits, discipline, procrastinate, procrastination, putting off, lazy, laziness, motivation, routine, senses, self-control
+th:L13	mistake, mistakes, guilt, guilty, regret, regrets, ashamed, shame, wrong, apologise, apologize, start again, start over, second chance, too late
+th:L14	success, succeeded, won, winning, achievement, praise, fame, credit, famous, promoted, promotion
+th:1	angry, anger, rage, furious, temper, irritated, annoyed, lose my temper, losing my temper, lost my temper, shout, shouting, yell, insulted, abused, mad at
+th:2	speak, speech, words, silence, silent, talk, argue, criticism, criticise, criticize, gossip
+th:3	cheated, cheat, deceived, deceit, lied to, liar, trust, betrayal, betray, false friend, backstab
+th:7	argument, dispute, debate, fight, fighting, quarrel, conflict
+th:8	revenge, avenge, forgive, forgiveness, grudge, hurt me, wronged, get back at
+th:9	help someone, peace between, reconcile, make up, mediate
+th:10	patience, patient, wait, waiting, right time, timing, hurry, rushed, impatient
+th:11	past, let go, letting go, move on, moving on, can't forget, cannot forget, memories, ex
+th:13	learn, learning, study, studies, studying, student, knowledge, wisdom, teacher, judgment
+k:krodha	angry, anger, rage, temper, furious, losing my temper, lost my temper
+k:kshama	forgive, forgiveness, tolerate, bear it
+k:bhaya	afraid, scared, fear, frightened, anxious
+k:shoka	grief, grieving, sorrow, sad, sadness, mourning, depressed, heartbroken
+k:manas	mind, thoughts, overthinking, restless, focus
+k:svadharma	path, purpose, calling, my duty, own way
+k:samatva	ups and downs, balance, stable, equanimity
+k:santosha	contentment, content, satisfied, enough
+k:dhairya	patience, steady, persevere, keep going, give up
+k:udyama	effort, work hard, lazy
+k:karma	results, outcome, outcomes, reward, expectation, expectations
+k:anitya	nothing lasts, impermanence
+k:mitra	friend, friends, friendship
+k:matsara	envy, envious, jealous
+k:mada	pride, arrogant, ego
+k:lobha	greed, greedy
+k:kama	desire, craving, lust, tempted
+k:daiva	fate, luck, destiny
+k:vak	speech, words, harsh words
+k:sanga	company, bad company, influence
+k:apad	crisis, hard times, trouble, adversity, struggle, struggling
+k:atmoddhara	self-help, lift myself, help myself
+k:shanti	peace, calm, inner peace
+s:L10:worried-about-money	debt, debts, loan, loans, emi, bills, broke, can't pay, cannot pay, money worries, financial stress
+s:L3:grieving-someone-i-lost	passed away, died, death of, funeral, lost my father, lost my mother, lost my husband, lost my wife, lost my son, lost my daughter, lost a friend
+s:L11:afraid-of-death	scared of dying, afraid of dying, fear of death, afraid to die, scared to die
+s:L14:proud-after-a-success	promoted, promotion, award, topped, got selected, cleared
+s:L9:lonely	lonely, loneliness, alone, no friends, new city, isolated
+s:L1:torn-between-two-choices	two options, two choices, either, or should i
