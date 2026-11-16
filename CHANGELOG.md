@@ -5,7 +5,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [1.2.0] - 2026-11-16
 
 ### Added
-- The site: `tools/build_site.py` writes a life-guide website of 262 static pages into `_site/` from
+- The site: `tools/build_site.py` writes a life-guide website of 263 static pages into `_site/` from
   `docs/graph.json`, with no packages (Rajesh Namase, 2026-11-15: a life guide, organized by seven areas
   of life). Home is a question box that answers with up to three verses; then Life (7 areas, 28 themes,
   Lines to live by, Sayings, Quoting a line to others), Scriptures and Niti (7 texts, 89 chapters in a
@@ -20,9 +20,20 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (31 crisis and ordinary phrasings through the real Ask engine) and `tools/serve.py` (the site on this
   computer, with the not-found page a host would serve). All three checks run in the one CI job.
 - With `--site-url`, the build adds canonical links, breadcrumb data, `sitemap.xml` and `robots.txt`.
-- Answers open with advice in plain words (Rajesh Namase, 2026-11-16): `docs/counsel.tsv` holds what a
-  situation's lines advise, two or three sentences addressed to the reader; the verse follows as the
-  source. A first batch covers 44 life situations; the same text heads each of them on its theme page.
+- Answers open with advice in plain words (Rajesh Namase, 2026-11-16): `docs/counsel.tsv` holds what the
+  lines of a situation or topic advise, addressed to the reader: the situation understood, one way to see
+  it from the lines, one thing to do today. 239 texts cover 184 situations and all 55 topics; each was
+  checked against its own lines by a second reader. The first part of an answer is the answer, and
+  further readings follow a size down. The same text heads each situation on its theme page, each topic
+  page, and today's verse.
+- Keep: a verse can be kept on the reader's own device and read back on the Kept lines page. Continue
+  reading: the shelf of texts offers the chapter and verse last read. "Another verse" under today's verse.
+- `docs/ask/everyday-questions.tsv`: everyday questions with the situation that must lead each answer,
+  checked by `tools/check_ask.mjs` against the built site.
+- Design review of 2026-11-16 (20 checks, five read-only auditors), fixed: the Ask button stays in the
+  phone header; the wheel leaves the tab order on phones; touch targets, long words at 200% text and
+  wide tables on phones; a calmer dark mode; search takes more reference forms; Lines to live by opens
+  thirty at a time and cannot be filtered to nothing; titles and descriptions fit a search result.
 
 ### Changed
 - The Ask engine moved from the explorer into `web/js/ask.js` with its scoring unchanged; the crisis cues

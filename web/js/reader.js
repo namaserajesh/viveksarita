@@ -59,5 +59,9 @@ const watch = new IntersectionObserver((entries) => {
   ticks.get(here)?.classList.remove('is-here');
   here = first.id;
   ticks.get(here)?.classList.add('is-here');
+  // The place is noted on this device, so the shelf of texts can offer "Continue reading" next time.
+  try {
+    localStorage.setItem('reader-place', JSON.stringify({ u: reader.dataset.path, a: here, name: reader.dataset.name, ref: ticks.get(here)?.dataset.ref || '' }));
+  } catch (e) { /* storage is off: nothing is noted */ }
 }, { rootMargin: '-20% 0px -60% 0px' });
 reader.querySelectorAll('.rv').forEach((v) => watch.observe(v));

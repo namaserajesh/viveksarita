@@ -70,7 +70,8 @@ def home(site):
     same = C.band('The same line in two places', (
         f'<p class="chart-take">{len(pairs)} pairs of verses give the same line: {len(cross)} cross from one text to another, '
         f'{len(pairs) - len(cross)} repeat inside one text.</p>{charts.shared_grid(lib, order, pairs)}'
-        f'<h3 class="sit-sub">The {len(cross)} that cross between texts</h3>{charts.pair_list(site, depth, cross)}'), ident='same',
+        # The pairs themselves are a long list on a page of pictures: they open on request.
+        f'<details class="map-pairs"><summary>Read the {len(cross)} pairs that cross between texts</summary>{charts.pair_list(site, depth, cross)}</details>'), ident='same',
         note='Found by comparing the Sanskrit of every verse with every other. A pair is either the same line or nearly the same; each says which.')
     nxt = C.where_next(site, depth, [
         ('topics/', 'Topics A to Z', 'Every topic in everyday words, with its lines'),
@@ -150,7 +151,10 @@ def connections(site):
                     'the ladder it is a step of. Every point is a link.')
     body = ('<section class="band surface-page" aria-labelledby="conn-title"><div class="wrap thread-in">'
             f'<h2 class="band-title knot" id="conn-title" tabindex="-1">{E(C.reference(lib, v))}</h2>'
-            '<p class="band-note" id="conn-note">Loading this line’s connections.</p>'
+            '<p class="band-note" id="conn-note" role="status">Loading this line’s connections.</p>'
+            '<form class="conn-pick" id="conn-pick" novalidate><label for="conn-ref">Show another line</label>'
+            '<span class="conn-pick-line"><input id="conn-ref" type="text" autocomplete="off" spellcheck="false" placeholder="Gita 2.47" enterkeyhint="go">'
+            '<button class="btn btn-quiet" type="submit">Show</button></span></form>'
             '<div class="conn"><div class="conn-picture" id="conn-picture" aria-hidden="true"></div><div class="conn-list" id="conn-list"></div></div>'
             f'<noscript><p class="prose">The connection map needs JavaScript. The same ties are listed under each verse in its chapter.</p></noscript>'
             f'<p class="chart-foot">Open another line from any verse in the reader, or {site.link(depth, "search/", "search for one")}.</p>'

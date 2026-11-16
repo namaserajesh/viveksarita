@@ -24,10 +24,10 @@ library's graph is threads between verses. Every rule below follows from that.
 
 | Surface | Mode | What it does |
 |---|---|---|
-| Home cover (question, topics wheel, seven areas) | Operate | The question is the page's headline and the label of its box. The wheel shows all 55 topics by area of life; typing lights the topics the words touch and names them under the question |
-| Today's verse, and every verse | Read | The Sanskrit, our meaning, and beside them the apparatus: topic, what the line answers, how it was checked Today’s verse is one of the best lines of the map (fit for guidance, checked against a second source), a different one for each date on the reader’s own calendar; the page is built with one line and the day’s line replaces it |
+| Home cover (question, topics wheel, seven areas) | Operate | The question is the page's headline and the label of its box. The wheel shows all 55 topics by area of life; typing lights the topics the words touch and names them under the question. On phones the starting points and the areas come before the wheel, which is a picture there. The header keeps the Ask button at every width (the home page and the search page are the two that drop it: each is its own one action) |
+| Today's verse, and every verse | Read | The Sanskrit, our meaning, and beside them the apparatus: topic, what the line answers, how it was checked. Today’s verse is one of the best lines of the map (fit for guidance, checked against a second source), a different one for each date on the reader’s own calendar; the page is built with one line under the heading "A verse to begin with", and the heading says "Today’s verse" only once the day’s line has replaced it. Under the meaning it names the situation the line is the best answer to and gives that situation’s advice. "Another verse" turns to the next line of the round and moves focus to the heading. Every verse fit for guidance has two actions: Copy as a quote, and Keep |
 | Header, menu of life areas, footer | Operate | The same on every page. The menu is one component: a panel under the header on wide screens, a full screen sheet on narrow ones |
-| The answer (home, after a question) | Read | Plain advice first (Rajesh Namase, 2026-11-16: a person who asks wants an answer about their own situation, not a verse to interpret). The thread is drawn down from the question and ties to up to three parts. Each part names the situation it reads the question as, gives what that situation's lines advise in two or three plain sentences (`docs/counsel.tsv`), and then shows the verse it comes from as the source: reference, our meaning, the Sanskrit in a quieter size, the record. A situation with no written counsel yet shows its verse as before, with why it fits. Focus moves to the answer's heading. A crisis phrase gets the helplines and no verse; no match gets one line on asking |
+| The answer (home, after a question) | Read | Plain advice first (Rajesh Namase, 2026-11-16: a person who asks wants an answer about their own situation, not a verse to interpret). The thread is drawn down from the question and ties to up to three parts. The first part is the answer: "This reads as" the situation or topic, then what its lines advise (`docs/counsel.tsv`: the situation understood, one way to see it, one thing to do today, 35 to 65 words), then the verse it comes from as the source: reference, our meaning, the Sanskrit in a quieter size, the record. A further part ("It may also be") is the same a size down, with its verses folded under one line, so the page reads as one answer and two alternatives, never three answers. A situation with no written advice shows its verse as before and never leads when another part has advice. "Ask another question" returns to the empty box. Focus moves to the answer's heading. A crisis phrase gets the helplines and no verse; no match gets one line on asking; a question in another script is told that Ask reads English and offered the search |
 | Section bar and breadcrumbs | Operate | The bar under the header lists a section's own pages; breadcrumbs sit at the top of each cover |
 | Cover of a hub (area, theme, Niti, chapter, Wisdom Map) | Scan | Where you are, the title in very large type, one or two lines of what is here. A text's chapter wears its pigment along the top edge and shows its own Sanskrit name as the image |
 | Bands | Scan, then read | The parts of a page on paper, each tied to the thread by a knot at its heading. Every page ends with "Where next" |
@@ -38,9 +38,11 @@ library's graph is threads between verses. Every rule below follows from that.
 | A text's home | Scan | Its chapters as rows, each with a strip that shows its length and the verses the map uses; how its verses are numbered; the lines people lean on; how it was checked |
 | A Niti topic | Compare | What Chanakya, Vidura and Krishna each say, in three columns that stack on a phone |
 | Topics A to Z | Scan, find | The most-used topics as large Sanskrit words, then every topic, theme and area under its letter |
-| Lines to live by | Scan, filter | Every line the map uses as an answer; filters for area, topic, text and "good to share" narrow the wall and say how many are left |
-| Search | Operate | One box for words, Sanskrit, topics and references; a reference is offered first and the header box goes straight to it. Nothing typed is sent anywhere |
-| Connection map | Explore | One line at the center, its ties in four tidy columns (topics, answers, the same line elsewhere, the ladder it is a step of). The list beside it is the same data and is what a keyboard uses |
+| Lines to live by | Scan, filter | Every line the map uses as an answer, thirty at a time; filters for area, topic, text and "good to share" narrow the wall and say how many match. A choice that would leave no line is greyed out; the empty state has "Show all lines" |
+| Kept lines | Read | The verses a reader pressed Keep on, newest first, read from the browser’s own storage and shown whole. Remove has Undo; Remove all asks once, on the page. The page is the same for everyone, so search engines are asked to leave it out |
+| Continue reading | Operate | The reader notes the last chapter and verse on the device; the line above a shelf of texts offers the way back |
+| Search | Operate | One box for words, Sanskrit, topics and references; a reference is offered first and the header box goes straight to it. A number may be typed with dots, colons or spaces; Vidura may be cited by its own chapter number; a number no verse has gets a sentence saying so. Nothing typed is sent anywhere |
+| Connection map | Explore | One line at the center, its ties in four tidy columns (topics, answers, the same line elsewhere, the ladder it is a step of). The list beside it is the same data and is what a keyboard uses. Another line is picked by typing its reference |
 | Shared lines, ladders, dialogues | Read | Record surfaces, like the reader: a hard verse may appear, stepped back and labeled, and is never styled as an answer |
 
 ## Tokens
@@ -56,7 +58,7 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 | Type | `--font-read` (Tiro Devanagari Sanskrit: its Devanagari and its own Latin) for everything read; `--font-ui` (Anek Latin) for controls. Sizes are a fixed scale in rem |
 | Thread geometry | `--thread-pad` is the room content gives up for the thread, `--thread-off` how far left of the content it runs. On phones the thread runs inside the page's own side gutter, so content keeps its width |
 | Targets | 44px on touch screens; pointer-only rows may be 36px |
-| Motion | 150ms state changes, and one drawn moment: the thread coming down to an answer (700ms), which says "this came from your question". None under reduced motion |
+| Motion | 150ms state changes, and one drawn moment: the thread coming down to an answer (700ms), which says "this came from your question"; the parts tie on inside that moment (220ms each, the last settling at 500ms). None under reduced motion |
 | Pigments | One per text, in the library's fixed order (`--pig-*`, with a deep tone for a cover). Checked as a set with the dataviz palette validator on paper and on ink: color-blind separation of neighbors 10.6 or more, 3:1 against both surfaces. The red family is left out, since red is the thread |
 | Magnitude | `--seq-1` to `--seq-5`: one hue, pale to deep, with its own steps in dark mode. Cell text stays in the text color and passes 4.5:1 on every step |
 | Order | `--ord-1` to `--ord-3`: one ink in three steps, for how a line was checked |
@@ -67,7 +69,18 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
   never moves in the browser. It is one stop in the tab order; arrow keys move around the ring. On phones
   it is a picture without names (55 dots are too small to tap). Under the question there is one quiet line:
   at rest it says what comes back; while a question is typed it names the three topics the words point at
-  most, as links, at every width. The wheel lights every topic touched.
+  most, as links, at every width. The wheel lights every topic touched. At rest its threads are decoration
+  (they show that topics share lines, and nothing is read from one thread); the table under the Wisdom
+  Map's wheel carries the same facts in words.
+- Selected text is never the thread's red: it takes a dark yellow ground on ink and on a book cover.
+- A wide table scrolls inside its own box. Its caption stands above the box and wraps; the box fades at
+  the edge it runs past and a line under it says to slide it.
+- An error is said in words and marked with a ringed "!", on the question box, the search page and the
+  connection map alike.
+- One status region per page announces a copy or a keep; the words also show beside the button pressed,
+  and an earlier one is cleared.
+- A page title is 60 characters or fewer and a description 158 or fewer; a page gives several wordings,
+  fullest first, and the shell takes the first that fits.
 - Nothing typed is sent anywhere: inputs carry no `name` and forms no `action`.
 - Hover looks sit inside `@media (hover: hover)`, so a tap never leaves a control looking hovered.
 - Nothing disappears on a timer; a notice stays until it is dismissed.

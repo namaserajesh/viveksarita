@@ -135,7 +135,10 @@ def chapter(site, file):
              '<label><input type="radio" name="size" value="2"> Large</label>'
              '<label><input type="radio" name="size" value="3"> Largest</label></fieldset>'
              f'<p class="jump"><label for="jump">Go to verse</label> <select id="jump">{options}</select>'
-             '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p></div>')
+             '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p>'
+             # the way on without scrolling a long chapter to its end
+             + (f'<p class="tools-next">{site.link(depth, chapters.path(lib, order[here + 1]), "Next: " + E(chapters.title(lib, order[here + 1])["short"]))}</p>'
+                if here + 1 < len(order) else '') + '</div>')
     # A number with a plus sign needs a word where it is met, not only on the Sources page.
     extra_ref = next((v['ref'] for v in verses if '+' in v['ref']), None)
     plus = ''
@@ -156,7 +159,9 @@ def chapter(site, file):
     rail = ''.join(f'<a tabindex="-1" href="#{E(a)}" class="tick{" is-tied" if tied(v) else ""}" data-ref="{E(v["ref"])}"></a>'
                    for a, v in zip(anchors, verses))
     wide = ' reader-wide-num' if max(len(v['ref']) for v in verses) > 12 else ''
-    reader = (f'<section class="reader surface-page{wide}" data-show="both" data-size="1" data-pig="{t["pig"]}" aria-labelledby="text-title">'
+    place = ti['name'] if ti['name'].startswith(text_name.replace(' selection', '')) else f'{text_name}: {ti["short"]}'
+    reader = (f'<section class="reader surface-page{wide}" data-show="both" data-size="1" data-pig="{t["pig"]}" '
+              f'data-path="{E(path)}" data-name="{E(place)}" aria-labelledby="text-title">'
               f'<div class="rail" aria-hidden="true">{rail}</div><div class="wrap thread-in">'
               f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}<div class="rvs">{"".join(blocks)}</div>'
               f'<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div></section>')

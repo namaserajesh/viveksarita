@@ -181,13 +181,13 @@ def main():
         if fresh:
             bad(f'_site is not a fresh build (run tools/build_site.py): {fresh[:5]}')
         # With the public address given: a canonical link and breadcrumb data on the pages, a sitemap of
-        # every page but the search page, and a not-found page whose addresses start at the site's own folder.
+        # every page but the search page and the reader's own kept lines, and a not-found page whose addresses start at the site's own folder.
         named = os.path.join(tmp, 'n')
         subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--site-url', 'https://example.org/library',
                         '--out', named], check=True, stdout=subprocess.DEVNULL)
         locs = re.findall(r'<loc>([^<]+)</loc>', open(os.path.join(named, 'sitemap.xml'), encoding='utf-8').read())
-        if sorted(locs) != sorted('https://example.org/library/' + p for p in pages if p != 'search/'):
-            bad('sitemap.xml does not list every page but the search page, once each')
+        if sorted(locs) != sorted('https://example.org/library/' + p for p in pages if p not in ('search/', 'life/kept/')):
+            bad('sitemap.xml does not list every page but the search page and the kept lines page, once each')
         sample = open(os.path.join(named, 'life', 'mind', 'index.html'), encoding='utf-8').read()
         if '<link rel="canonical" href="https://example.org/library/life/mind/">' not in sample or '"@type":"BreadcrumbList"' not in sample:
             bad('with --site-url, a page has no canonical link or no breadcrumb data')

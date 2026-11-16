@@ -30,3 +30,26 @@
 @media (pointer: coarse) {
   .conn-group a, .conn-open a { display: inline-flex; align-items: center; min-height: var(--target); }
 }
+
+/* The connection map: a line can be picked by its reference; the list and picture hold their space while
+   they load, so the page below does not drop when they arrive; a failure is marked with a sign. */
+.conn-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin-top: var(--space-4); font-size: var(--text-sm); }
+.conn-pick label { color: var(--s-muted); }
+.conn-pick-line { display: inline-flex; gap: var(--space-2); min-width: 0; }
+.conn-pick input {
+  width: 12rem; max-width: 100%; height: var(--target); padding: 0 var(--space-3); font: inherit; color: var(--s-text); background: var(--s-bg);
+  border: 1px solid var(--s-border-control); border-radius: var(--radius-sm, 4px);
+}
+.conn-pick input:focus-visible { outline: 2px solid var(--s-focus); outline-offset: 2px; }
+.conn-pick .btn { min-height: var(--target); padding: 0 var(--space-4); font-size: var(--text-sm); }
+.conn-list:empty { min-height: 32rem; }
+#conn-note.is-error { font-weight: 600; color: var(--s-text); }
+#conn-note.is-error::before {
+  content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
+  font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
+}
+.map-pairs { margin-top: var(--space-5); }
+.map-pairs summary { display: inline-flex; align-items: center; min-height: var(--target); cursor: pointer; font-weight: 500; text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: 0.2em; }
+
+.conn-pick-line { flex-wrap: wrap; max-width: 100%; }
+.conn-pick input { flex: 1 1 8rem; width: auto; min-width: 0; }

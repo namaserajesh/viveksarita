@@ -33,7 +33,8 @@ scriptures/         texts verse by verse (full texts and selections)
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
 docs/               the graph (graph.json, diagrams in README.md), chapter data, and the site's tables:
-                    areas.tsv, caution-labels.tsv, situation-names.tsv, the Ask lexicon, DESIGN.md
+                    areas.tsv, caution-labels.tsv, situation-names.tsv, counsel.tsv (the advice an answer
+                    opens with), the Ask lexicon and its test questions, DESIGN.md
 web/                the site's styles and scripts
 tools/              check_index.py, check_meter.py, build_graph.py; build_site.py, check_site.py, serve.py
 ```
@@ -48,7 +49,7 @@ tools/              check_index.py, check_meter.py, build_graph.py; build_site.p
 
 ## The site
 
-The library is also a life-guide website of 262 pages, written by `tools/build_site.py` from the graph: a
+The library is also a life-guide website of 263 pages, written by `tools/build_site.py` from the graph: a
 question box that answers with up to three verses, seven areas of life (Mind, Relationships, Career, Money,
 Leadership, Karma, Life and death), a reader for every chapter, a Niti section, Topics A to Z, search with
 verse jump, and the Wisdom Map of graphs. It needs only Python 3 and no packages.

@@ -81,13 +81,21 @@ def area(site, area_id):
                 body=cover + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
+SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}
+
+
 def saying(lib, sid, fits=False):
     """A saying from another tradition: its words, where they are from, what they mean."""
     y = lib.nodes[sid]
     m = re.fullmatch(r'(.+?): ["“](.+)["”]', y['label'], re.S)
     source, words = (m.group(1), m.group(2)) if m else (y['tradition'].partition(' (')[0], y['label'])
     more = f' <span class="saying-fits">Fits: {E(y["fits"][0].lower() + y["fits"][1:])}.</span>' if fits and y.get('fits') else ''
-    return (f'<figure class="saying"><blockquote>{C.inline(words.strip())}</blockquote>'
+    # Where the file fixes the language of the Devanagari words, they are marked, so a screen reader reads them in it.
+    lang = SAYING_LANG.get(y['file'].rsplit('/', 1)[-1])
+    said = C.inline(words.strip())
+    if lang:
+        said = re.sub(r'[\u0900-\u097F][\u0900-\u097F\s,;!?\u200c\u200d-]*[\u0900-\u097F]', lambda m: f'<span lang="{lang}">{m.group(0)}</span>', said)
+    return (f'<figure class="saying"><blockquote>{said}</blockquote>'
             f'<figcaption>{C.inline(source)}. {C.inline(y["meaning"].rstrip("."))}.{more}</figcaption></figure>')
 
 
@@ -210,6 +218,30 @@ def lines(site):
                 description=f'{len(ids)} verses that answer real situations, from the Gita, the Niti texts, the Ramayana and the Upanishads, '
                             'with Sanskrit and plain English.',
                 body=cover + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
+
+
+def kept(site):
+    """Kept lines: the verses a reader pressed Keep on, read from the browser's own storage. The page is
+    the same for everyone and holds no one's lines, so search engines are asked to leave it out."""
+    path, depth = 'life/kept/', 2
+    cover = C.cover(site, depth, [('life/', 'Life'), (path, 'Kept lines')], 'Kept lines',
+                    'The lines you pressed Keep on. They are stored in this browser, on this device only: no account, nothing sent anywhere.')
+    body = ('<section class="band surface-page" aria-labelledby="kept-title"><div class="wrap thread-in"><h2 class="vh" id="kept-title">Your kept lines</h2>'
+            '<p class="kept-status" id="kept-status" role="status">Looking for your kept lines.</p>'
+            '<ol class="leaves leaves-small kept" id="kept"></ol>'
+            '<p class="kept-clear" id="kept-clear" hidden><button class="btn btn-quiet" type="button" id="kept-clear-ask">Remove all kept lines</button>'
+            '<span id="kept-clear-sure" hidden> Remove them all from this device? '
+            '<button class="btn btn-quiet" type="button" id="kept-clear-yes">Yes, remove all</button> '
+            '<button class="btn btn-quiet" type="button" id="kept-clear-no">No, keep them</button></span></p>'
+            '<noscript><p class="prose">Kept lines need JavaScript, because they are stored in your browser and nowhere else.</p></noscript>'
+            '</div></section>')
+    nxt = C.where_next(site, depth, [
+        ('life/lines/', 'Lines to live by', 'The lines the guide leans on, to keep from'),
+        ('', 'Ask', 'Say what weighs on you in your own words'),
+        ('about/privacy/', 'Privacy', 'Everything the site keeps, and where')])
+    return page(site, path=path, title='Kept lines | Wisdom Library',
+                description='The verses you kept, stored in your own browser on this device only.',
+                body=cover + body + nxt, styles=('cover', 'verse', 'life'), scripts=('kept',), section='life/', listed=False)
 
 
 def tradition_slug(y):

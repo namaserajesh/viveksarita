@@ -115,6 +115,7 @@ async function ask(question, moveFocus = true) {
   const ctx = { d: A.d };
   const result = answerFor(A, question);
   answerTitle.textContent = writeAnswer(ctx, answerBody, question, result);
+  document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script marks the ones already kept
   // In a crisis the page shows the helplines and steps everything else back: no verse under them, no prompt to type more.
   main.classList.toggle('in-crisis', Boolean(result.crisis));
   if (result.crisis) touches.textContent = '';
@@ -196,6 +197,7 @@ if (round) {
       const leaf = document.createElement('template');
       leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in line
       today.querySelector('.verse-feature').replaceWith(leaf.content);
+      document.dispatchEvent(new Event('leaves'));
       title.textContent = n ? 'Another verse' : 'Today’s verse';
       date.textContent = now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
       date.hidden = Boolean(n);

@@ -122,3 +122,10 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 @media (prefers-reduced-motion: reduce) {
   .btn:active { transform: none; }
 }
+
+/* Keep: a line the reader has kept says so, in words and with a mark, never by color alone. */
+.keep-line[aria-pressed="true"]::before { content: "✓ "; }
+/* Continue reading, above a shelf of texts. */
+.continue { margin-bottom: var(--space-5); font-size: var(--text-md); }
+.continue a { font-weight: 500; }
+@media (pointer: coarse) { .continue a { display: inline-flex; align-items: center; min-height: var(--target); } }

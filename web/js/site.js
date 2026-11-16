@@ -39,10 +39,16 @@ if (menu) {
 // on this site disappears on a timer.
 const notice = document.querySelector('.notice');
 const noticeText = document.getElementById('notice-text');
-export function note(text) {
+export function note(text, href, label) {
   if (!notice) return;
   notice.hidden = false;
   noticeText.textContent = text;
+  if (href) {
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = label;
+    noticeText.append(' ', a);
+  }
 }
 const dismiss = () => { if (notice && !notice.hidden) { noticeText.textContent = ''; notice.hidden = true; return true; } return false; };
 notice?.querySelector('.notice-close').addEventListener('click', dismiss);
@@ -136,3 +142,54 @@ for (const box of document.querySelectorAll('.chart-scroll')) {
 const current = document.querySelector('.section-bar [aria-current]');
 const strip = current?.closest('ul');
 if (strip && strip.scrollWidth > strip.clientWidth) strip.scrollLeft = Math.max(0, current.offsetLeft - strip.clientWidth / 2 + current.offsetWidth / 2);
+
+// ------------------------------------------------------------------ kept lines and the reading place
+// Both live on this device only, in the browser's own storage; nothing is sent anywhere. With storage
+// off, Keep says so and Continue reading is not offered.
+const top = main?.dataset.root || '';
+const page = (path) => top + path.replace(/(^|\/)(#|$)/, (m, slash, rest) => slash + (main?.hasAttribute('data-explicit') ? 'index.html' : '') + rest);
+export function kept() {
+  try { const list = JSON.parse(localStorage.getItem('kept') || '[]'); return Array.isArray(list) ? list.filter((u) => typeof u === 'string') : []; } catch (e) { return []; }
+}
+export function setKept(list) {
+  try { localStorage.setItem('kept', JSON.stringify(list.slice(-300))); return true; } catch (e) { return false; }
+}
+function markKept() {
+  const mine = new Set(kept());
+  for (const b of document.querySelectorAll('.keep-line')) {
+    const on = mine.has(b.dataset.u);
+    b.setAttribute('aria-pressed', String(on));
+    b.textContent = on ? 'Kept' : 'Keep';
+  }
+}
+markKept();
+document.addEventListener('leaves', markKept);
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('.keep-line');
+  if (!b) return;
+  const list = kept(), at = list.indexOf(b.dataset.u), adding = at < 0;
+  if (adding) list.push(b.dataset.u); else list.splice(at, 1);
+  const ok = setKept(list);
+  const said = !ok ? 'This browser has storage switched off, so the line cannot be kept. Copy it instead.'
+    : adding ? 'Kept on this device.' : 'No longer kept.';
+  for (const s of document.querySelectorAll('.copy-status')) s.textContent = '';
+  const status = b.parentElement.querySelector('.copy-status');
+  if (status) status.textContent = said;
+  const live = document.getElementById('copy-live');
+  if (live) { live.textContent = ''; live.textContent = said; }
+  if (ok) markKept();
+  if (ok && adding && list.length === 1) note('Your first kept line. Kept lines stay on this device and are listed on their own page.', page('life/kept/'), 'See kept lines');
+  document.dispatchEvent(new Event('kept'));
+});
+
+// Continue reading: the reader notes the chapter and verse last read; the shelf of texts offers the way back.
+for (const slot of document.querySelectorAll('[data-continue]')) {
+  let place = null;
+  try { place = JSON.parse(localStorage.getItem('reader-place') || 'null'); } catch (e) { /* storage is off */ }
+  if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^[a-z0-9/-]+\/$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) continue;
+  const a = document.createElement('a');
+  a.href = page(place.u + (place.a ? '#' + place.a : ''));
+  a.textContent = place.name + (place.ref ? ', from verse ' + place.ref : '');
+  slot.append('Continue reading: ', a);
+  slot.hidden = false;
+}

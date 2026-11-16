@@ -59,9 +59,10 @@ function draw(d, v) {
 
 function show(d, id) {
   const v = d.v[id];
+  note.classList.remove('is-error');
   if (!v) {
     title.textContent = 'No connections found';
-    note.textContent = 'This line has no ties in the map, or the address names a line that is not there. Open the map from a verse in the reader.';
+    note.textContent = 'This line has no ties in the map, or the address names a line that is not there. Type a reference below, or open the map from a verse in the reader.';
     picture.replaceChildren(); list.replaceChildren();
     return;
   }
@@ -83,6 +84,8 @@ async function fromAddress(moveFocus) {
   let d;
   try { d = await load(); } catch (err) {
     console.error('Wisdom Library: the connection data did not load', err);
+    title.textContent = 'The map did not load';
+    note.classList.add('is-error');
     note.textContent = 'The library did not load. Check your connection, then reload this page.';
     return;
   }
@@ -92,5 +95,30 @@ async function fromAddress(moveFocus) {
   show(d, id);
   if (moveFocus) title.focus({ preventScroll: true });
 }
+// "Show another line": a reference typed the way the search box takes it. The name may be short
+// ("gita", "bg", "vidura") and the number may use dots, colons or spaces.
+const SHORT = { bg: 'gita', bhagavadgita: 'gita', ug: 'uddhava', cn: 'chanakya', vn: 'vidura', kn: 'krishna', ram: 'ramayana' };
+document.getElementById('conn-pick').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const box = document.getElementById('conn-ref');
+  const typed = box.value.toLowerCase().replace(/[^\p{L}\p{N}.:+ ]+/gu, ' ').replace(/\s+/g, ' ').trim();
+  const m = /^(\D+?)\s+(\d[\d.: ]*[a-z+\d]*)$/.exec(typed);
+  let d;
+  try { d = await load(); } catch (err) { return; }
+  let id = null;
+  if (m) {
+    const n = m[2].trim().replace(/\s*[: ]\s*/g, '.');
+    const words = m[1].split(' ').map((w) => SHORT[w] || w);
+    id = Object.keys(d.v).find((k) => { const r = d.v[k].r.toLowerCase(); return (r.endsWith(' ' + n) || r.startsWith(n, r.lastIndexOf(' ') + 1) && /^[a-z+]/.test(r.slice(r.lastIndexOf(' ') + 1 + n.length))) && words.every((w) => r.includes(w)); });
+  }
+  if (!id) {
+    note.classList.add('is-error');
+    note.textContent = m ? 'No line with that reference has ties in the map. Check the number, or try Gita 2.47.' : 'Type a text and a verse number, such as Gita 2.47 or Vidura 5.33.16.';
+    box.focus();
+    return;
+  }
+  box.value = '';
+  location.hash = 'id=' + encodeURIComponent(id);
+});
 addEventListener('hashchange', () => fromAddress(true));
 fromAddress(false);

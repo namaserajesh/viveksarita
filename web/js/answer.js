@@ -31,6 +31,7 @@ function leaf(ctx, x) {
     sanskrit(v.s), el('p', { class: 'leaf-en', text: v.e }), why, record,
     el('div', { class: 'leaf-actions' }, link(ctx.d, v.u, 'Read it in its chapter', 'btn btn-quiet'),
       el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
       el('span', { class: 'copy-status' })));
 }
 
@@ -47,6 +48,7 @@ function source(ctx, x, first) {
     sanskrit(v.s), record,
     el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
       el('span', { class: 'copy-status' })));
 }
 // `xs` are the lines the engine chose from one situation or topic: the counsel is said once, and each

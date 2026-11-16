@@ -106,7 +106,10 @@ def record(site, depth, v):
 
 
 def copy_button(lib, v, cls='btn btn-quiet'):
+    from . import urls
+    # "Keep" lists the line on the reader's own device (the Kept lines page); the site script fills in its state.
     return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}">Copy as a quote</button>'
+            f'<button class="{cls} keep-line" type="button" data-u="{E(urls.verse(v))}" aria-pressed="false">Keep</button>'
             '<span class="copy-status"></span>')
 
 

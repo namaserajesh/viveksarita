@@ -80,6 +80,7 @@ def main():
         for slug in pages_life.traditions(lib):
             pages[f'life/sayings/{slug}/'] = lambda s, slug=slug: pages_life.tradition(s, slug)
         pages['life/quoting-a-line/'] = pages_life.quoting
+        pages['life/kept/'] = pages_life.kept
         pages['topics/'] = pages_topics.index
         for t in lib.topics:
             pages[urls.topic(lib, t['id'])] = lambda s, k=t['id']: pages_topics.topic(s, k)
@@ -116,7 +117,7 @@ def main():
                 'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(lost)}
         data.update(pages_home.days(site))
         if base:
-            listed = [p for p in sorted(pages) if p != 'search/']   # the search page has nothing to index until a word is typed
+            listed = [p for p in sorted(pages) if p not in ('search/', 'life/kept/')]   # nothing to index: one waits for a word, the other shows the reader's own lines
             data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                    + ''.join(f'<url><loc>{X(site.url(p))}</loc></url>\n' for p in listed) + '</urlset>\n')
             data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'

@@ -8,7 +8,8 @@ FONTS = ('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700'
          '&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap')
 SECTIONS = [('life/', 'Life'), ('scriptures/', 'Scriptures'), ('niti/', 'Niti'), ('topics/', 'Topics A to Z'),
             ('wisdom-map/', 'Wisdom Map')]
-MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others')]
+MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
+        ('life/kept/', 'Kept lines')]
 ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
          ('about/privacy/', 'Privacy')]
 # Sets the theme before the first paint, so a saved choice never flashes the other palette.

@@ -124,7 +124,11 @@ def privacy(site):
         '<div><dt>Your question</dt><dd>It is matched to verses inside your browser. It is kept in the part of the address after the # sign, '
         'which browsers do not send to any server, so a page with an answer can be bookmarked. Only the last question is kept.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
-        '<div><dt>Theme and reading choices</dt><dd>Light or dark, and whether the reader shows Sanskrit, English or both, are remembered on this device only.</dd></div>'
+        '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, and whether it shows Sanskrit, English or both, are remembered on this device only.</dd></div>'
+        '<div><dt>Kept lines</dt><dd>When you press Keep under a verse, its address is stored in this browser so the Kept lines page can list it. '
+        'It stays on this device; remove one line or all of them on that page.</dd></div>'
+        '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
+        '“Continue reading”. Only the last place is kept.</dd></div>'
         '<div><dt>Accounts, cookies, analytics</dt><dd>None. There is nothing to sign in to, no cookie is set and no visit is counted.</dd></div>'
         '<div><dt>Fonts</dt><dd>The two typefaces are loaded from Google Fonts for now, so Google’s server sees a request for the font files. '
         'They will be served from this site instead.</dd></div></dl>'), ident='keeps')

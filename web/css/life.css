@@ -73,3 +73,11 @@ html:not(.js) .wall-tools { display: none; }
 
 .wall-more { margin-top: var(--space-6); }
 .wall-none .btn { margin-left: var(--space-3); }
+
+/* Kept lines */
+.kept-status { font-size: var(--text-md); color: var(--s-muted); }
+.kept { margin-top: var(--space-5); }
+.kept-clear { margin-top: var(--space-7); font-size: var(--text-sm); }
+
+/* A button with a sentence on it may take two lines on a very narrow screen; it never runs off it. */
+.wall-more .btn, .wall-none .btn, .kept-clear .btn { max-width: 100%; white-space: normal; padding-block: var(--space-2); line-height: 1.3; text-align: center; }

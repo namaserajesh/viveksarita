@@ -7,7 +7,8 @@ from .layout import page
 
 
 def shelf(site, depth, text_ids):
-    """A row of covers made of type, one per text, each on its own pigment's deep tone."""
+    """A row of covers made of type, one per text, each on its own pigment's deep tone. Above it, a line
+    the site script fills with the chapter and verse this reader last read, if there is one."""
     lib = site.lib
     stats = texts.stats(lib)
     books = []
@@ -21,7 +22,7 @@ def shelf(site, depth, text_ids):
             f'<li class="book" data-pig="{t["pig"]}"><h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
             f'<p class="book-count">{s["verses"]:,} verses in {len(s["files"])} {t["unit"]}</p>'
             f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></li>')
-    return f'<ul class="shelf">{"".join(books)}</ul>'
+    return f'<p class="continue" data-continue hidden></p><ul class="shelf">{"".join(books)}</ul>'
 
 
 def most_used(lib, text_id, count=3):
