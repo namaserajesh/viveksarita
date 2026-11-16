@@ -40,7 +40,7 @@ def about(site):
         'and never offered as an answer.',
         'It is not a counselor or a doctor. If you are in crisis, call <a href="tel:14416">Tele-MANAS 14416</a> (free, 24 hours, India) or '
         '<a href="tel:112">112</a> in an emergency.',
-        'No AI writes the answers. A question is matched in your browser to lines chosen and checked by hand.'),
+        'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
         ident='limits', cls='band-raised')
     made = C.band('How it is made', prose(
         f'The texts, the meanings, the map of situations and the code that builds this site are open: <a href="{REPO}">{REPO.split("//")[1]}</a>. '
