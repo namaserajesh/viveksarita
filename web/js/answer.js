@@ -32,14 +32,14 @@ function leaf(ctx, x) {
   if (x.from && x.kind === 'idea') why = el('p', { class: 'leaf-why' }, 'It is about ', link(ctx.d, x.from.u, x.from.l.toLowerCase()), '.');
   else if (x.from) why = el('p', { class: 'leaf-why' }, 'It answers “' + x.from.d + '” in ', link(ctx.d, d.th[x.from.th].u, d.th[x.from.th].l), '.');
   const record = el('p', { class: 'leaf-record' }, link(ctx.d, d.about.checked, d.status[v.t]));
-  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(ctx.d, d.about.share, 'Good to share'));
+  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(ctx.d, d.about.share, 'Fine to forward'));
   const quote = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
   return el('article', { class: 'leaf' },
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(ctx.d, v.u, v.r)),
     sanskrit(v.s), el('p', { class: 'leaf-en', text: v.e }), gloss(d, v), why, record,
     el('div', { class: 'leaf-actions' }, link(ctx.d, v.u, 'Read it in its chapter', 'btn btn-quiet'),
       el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
-      el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
+      el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
 
@@ -48,7 +48,7 @@ function leaf(ctx, x) {
 function source(ctx, x, first) {
   const v = x.v, d = ctx.d;
   const record = el('p', { class: 'leaf-record' }, link(d, d.about.checked, d.status[v.t]));
-  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(d, d.about.share, 'Good to share'));
+  if (v.g) record.append(el('span', { class: 'sep', 'aria-hidden': 'true', text: ' · ' }), link(d, d.about.share, 'Fine to forward'));
   const quote = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
   return el('div', { class: 'advice-source' },
     el('p', { class: 'advice-from' }, first ? 'This comes from ' : 'And from ', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), ':'),
@@ -56,7 +56,7 @@ function source(ctx, x, first) {
     sanskrit(v.s), record,
     el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
-      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
+      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
 // A line quoted inside the answer: who says it, its meaning in plain words, the Sanskrit under it in a
@@ -70,7 +70,7 @@ function quote(ctx, v, i) {
     el('blockquote', { class: 'quote-en', text: '“' + v.e + '”' }), gloss(d, v), sanskrit(v.s),
     el('div', { class: 'leaf-actions' },
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, text: 'Copy as a quote' }),
-      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Keep' }),
+      el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       link(d, d.about.checked, d.status[v.t], 'quote-record'), el('span', { class: 'copy-status' })));
 }
 

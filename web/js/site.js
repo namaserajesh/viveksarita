@@ -202,7 +202,7 @@ function markKept() {
   for (const b of document.querySelectorAll('.keep-line')) {
     const on = mine.has(b.dataset.u);
     b.setAttribute('aria-pressed', String(on));
-    b.textContent = on ? 'Kept' : 'Keep';
+    b.textContent = on ? 'Saved' : 'Save';
   }
 }
 markKept();
@@ -213,7 +213,7 @@ document.addEventListener('click', (e) => {
   const list = kept(), at = list.indexOf(b.dataset.u), adding = at < 0;
   if (adding) list.push(b.dataset.u); else list.splice(at, 1);
   const ok = setKept(list);
-  const said = ok ? (adding ? 'Kept on this device.' : 'No longer kept.')
+  const said = ok ? (adding ? 'Saved on this device.' : 'No longer saved.')
     : adding ? 'This browser has storage switched off, so the line cannot be kept. Copy it instead.'
       : 'This browser has storage switched off, so the change could not be saved.';
   for (const s of document.querySelectorAll('.copy-status')) s.textContent = '';
@@ -224,7 +224,7 @@ document.addEventListener('click', (e) => {
   // The first time ever, a notice says where kept lines are listed. It is itself announced, so the short line is not said twice.
   let told = true;
   try { told = Boolean(localStorage.getItem('kept-told')); if (!told) localStorage.setItem('kept-told', '1'); } catch (err) { /* storage went away: say nothing more */ }
-  if (adding && !told) note('Your first kept line. Kept lines stay on this device and are listed on their own page.', page('life/kept/'), 'See kept lines');
+  if (adding && !told) note('Your first saved line. Saved lines stay on this device and are listed on their own page.', page('life/kept/'), 'See saved lines');
   else announce(said);
   document.dispatchEvent(new Event('kept'));
 });

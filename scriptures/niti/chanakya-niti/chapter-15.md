@@ -202,7 +202,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 त्वां त्रैलोक्यधरं वहामि कुचयोरग्रेण तद्गण्यते  
 किं वा केशव भाषणेन बहुना पुण्यैर्यशो लभ्यते ॥15.19॥  
 
-EN (ours): You once held up a rather small mountain on earth in your arms as a game, and for that you are always praised in heaven and on earth as the lifter of Govardhana; I carry you, who bear the three worlds, on the tips of my breasts, and that is reckoned as nothing more than that. What use are many words, Keshava: fame comes by merit [reading uncertain] (variant of 15.18).
+EN (ours): A second reading of 15.18, which this edition prints again with one word changed: you held up a rather small mountain as a game and are praised for it in heaven and on earth as the lifter of Govardhana, while my carrying you, who bear the three worlds, on the tips of my breasts is reckoned only as that. What use are many words, Keshava: fame comes by merit [reading uncertain].
 
 Status: doubtful  
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: कुचयोर्गरेण → कुचयोरग्रेण (typo; second Wikisource copy reads कुचयोरग्रेण). Note: second reading of 15.18.

@@ -5,6 +5,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Plainer names (Rajesh Namase, 2026-11-17: change as recommended). In the menu: "Life areas", "Practical
+  wisdom (Niti)", "How ideas connect" (was Wisdom Map; its pages and breadcrumbs too), and "All books" for the
+  shelf. Under a verse: "Text checked" (was "Checked against a second source"), "Save" and "Saved lines" (was
+  Keep, Kept lines), "Fine to forward" (was "Good to share"). How lines are checked says "witness", "sandhi"
+  and "meter" in a plain sentence each, with the scholar's word in brackets. The longer menu row gives way to
+  the search icon below 86rem and to the menu button below 76rem, whose panel then lists the sections.
+- About says the site names no author (Rajesh Namase, 2026-11-17): like the Vedas, which tradition holds to
+  have none, it is the work of thousands of years, of the voices in the texts and of those who kept the record.
+- Chanakya 15.19 says in its first words that it is a second reading of 15.18, which the edition prints twice
+  with one word changed; the two no longer read as a duplicate.
 - An answer reads as one piece and quotes its sources inside it (Rajesh Namase, 2026-11-17: the reader should
   be satisfied after reading the answer, with no robotic feeling, and the answer itself should quote from the
   library's different collections; it should be descriptive and satisfy the intent). In order: the advice,

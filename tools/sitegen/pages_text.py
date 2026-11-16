@@ -96,7 +96,7 @@ def scriptures(site):
     cover = C.cover(site, depth, [(path, 'Scriptures')], 'Scriptures',
                     f'{texts.count_word().capitalize()} texts, {total:,} verses. Every verse is given in Sanskrit with our own plain English meaning, '
                     'and says how it was checked.')
-    books = C.band('The shelf', shelf(site, depth, order), ident='shelf',
+    books = C.band('All books', shelf(site, depth, order), ident='shelf',
                    note=f'The {texts.word(len(texts.SCRIPTURES))} here, the {texts.word(len(texts.NITI))} Niti texts, which also have a section of their own, '
                         f'and {texts.word(len(texts.SHORT))} short selections.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
@@ -112,7 +112,7 @@ def scriptures(site):
     nxt = C.where_next(site, depth, [
         (urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here'),
         ('niti/', 'Niti', 'Chanakya, Vidura and Krishna on living among people'),
-        ('wisdom-map/', 'Wisdom Map', 'How the texts and topics connect')])
+        ('wisdom-map/', 'How ideas connect', 'How the texts and topics connect')])
     return page(site, path=path, title=f'Scriptures: {texts.count_word()} texts in Sanskrit and plain English | Wisdom Library',
                 description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas, three Niti texts and more: {total:,} verses, '
                             'each in Sanskrit with a plain English meaning.',

@@ -4,8 +4,8 @@ import re
 from html import escape as E
 
 STATUS = {
-    'print-checked': 'Checked against a printed edition',
-    'witness-checked': 'Checked against a second source',
+    'print-checked': 'Text checked in print',
+    'witness-checked': 'Text checked',
     'single-source': 'One source only',
     'doubtful': 'Reading in doubt',
 }
@@ -102,15 +102,15 @@ def record(site, depth, v):
     """How the line was checked, in words, linked to the page that explains each status."""
     out = site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]))
     if v.get('group_ok'):
-        out += ' <span class="sep" aria-hidden="true">·</span> ' + site.link(depth, 'life/quoting-a-line/', 'Good to share')
+        out += ' <span class="sep" aria-hidden="true">·</span> ' + site.link(depth, 'life/quoting-a-line/', 'Fine to forward')
     return out
 
 
 def copy_button(lib, v, cls='btn btn-quiet'):
     from . import urls
-    # "Keep" lists the line on the reader's own device (the Kept lines page); the site script fills in its state.
+    # "Save" lists the line on the reader's own device (the Saved lines page); the site script fills in its state.
     return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}">Copy as a quote</button>'
-            f'<button class="{cls} keep-line" type="button" data-u="{E(urls.verse(v))}" aria-pressed="false">Keep</button>'
+            f'<button class="{cls} keep-line" type="button" data-u="{E(urls.verse(v))}" aria-pressed="false">Save</button>'
             '<span class="copy-status"></span>')
 
 

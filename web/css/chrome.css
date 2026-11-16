@@ -117,10 +117,18 @@ html:not(.js) .foot-theme { display: none; }
 }
 
 /* ---------------------------------------------------------------- narrow screens */
-@media (max-width: 68rem) {
+/* The section names say what each holds ("Practical wisdom (Niti)", "How ideas connect"), so the row is long:
+   below 86rem the search field gives way to its icon, and below 76rem the row gives way to the menu button,
+   whose panel then lists the sections too. */
+@media (max-width: 86rem) {
   .site-search { display: none; }
-  .only-narrow { display: inline-grid; }
+  .only-narrow:not(.menu-open) { display: inline-grid; }
   .btn-ask { margin-left: auto; }
+}
+@media (max-width: 76rem) {
+  .site-nav { display: none; }
+  .menu-open { display: inline-grid; }
+  .menu-sections { display: flex; flex-direction: column; gap: 0; }
 }
 @media (max-width: 56rem) {
   .site-nav { display: none; }

@@ -74,7 +74,7 @@ def verse_feature(site, v):
     # card, so the verse and its use sit side by side. The topics and the text check close the left side in
     # one quiet line each: they are for the reader who wants to go further, not the first thing to read.
     rows = ([('Topics' if ' · ' in topics or 'class="sep"' in topics else 'Topic', topics)] if topics else []) + [
-        ('Text check', site.link(0, 'about/how-lines-are-checked/', E(C.STATUS[v['status']])))]
+        ('Check', site.link(0, 'about/how-lines-are-checked/', E(C.STATUS[v['status']])))]
     more = ''.join(f'<div><dt>{k}</dt><dd>{val}</dd></div>' for k, val in rows)
     side = use or (f'<div class="verse-links"><h3>Helps with</h3><ul>{"".join(answers)}</ul></div>' if answers else '')
     return (f'<article class="verse verse-feature"><div class="verse-main">'

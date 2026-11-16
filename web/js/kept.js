@@ -13,7 +13,7 @@ const sure = document.getElementById('kept-clear-sure');
 function empty(text) {
   list.replaceChildren();
   clear.hidden = true;
-  status.textContent = text || 'Nothing kept yet. Press Keep under any verse and it is listed here, on this device only.';
+  status.textContent = text || 'Nothing saved yet. Press Save under any verse and it is listed here, on this device only.';
 }
 
 // Kept lines need the browser's own storage. Where it is switched off, the page says so instead of promising a list.
@@ -33,12 +33,12 @@ const load = () => {
 
 async function show() {
   const mine = ++drawn;
-  if (!storage) { empty('Kept lines need this browser’s storage, which is switched off here. Copy a line as a quote instead.'); return; }
+  if (!storage) { empty('Saved lines need this browser’s storage, which is switched off here. Copy a line as a quote instead.'); return; }
   if (!kept().length) { empty(); return; }
   let d;
   try { d = await load(); } catch (err) {
     console.error('Wisdom Library: the library did not load', err);
-    if (mine === drawn) status.textContent = 'The library did not load, so your kept lines cannot be shown. They are still kept. Check your connection, then reload.';
+    if (mine === drawn) status.textContent = 'The library did not load, so your saved lines cannot be shown. They are still saved. Check your connection, then reload.';
     return;
   }
   if (mine !== drawn) return;
@@ -54,9 +54,9 @@ async function show() {
     el('p', { class: 'leaf-en', text: v.e }),
     el('div', { class: 'leaf-actions' },
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')', text: 'Copy as a quote' }),
-      el('button', { class: 'btn btn-text kept-remove', type: 'button', 'data-u': v.u, 'aria-label': 'Remove ' + v.r + ' from kept lines', text: 'Remove' }),
+      el('button', { class: 'btn btn-text kept-remove', type: 'button', 'data-u': v.u, 'aria-label': 'Remove ' + v.r + ' from saved lines', text: 'Remove' }),
       el('span', { class: 'copy-status' }))))));
-  status.textContent = found.length === 1 ? '1 kept line.' : `${found.length} kept lines, newest first.`;
+  status.textContent = found.length === 1 ? '1 saved line.' : `${found.length} saved lines, newest first.`;
   clear.hidden = false;
 }
 
