@@ -1,0 +1,207 @@
+"""The page shell: head, header, the site menu and the footer. Every page goes through `page()`."""
+import re
+from html import escape as E
+
+from . import components as C
+
+FONTS = ('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700'
+         '&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap')
+SECTIONS = [('life/', 'Life'), ('scriptures/', 'Scriptures'), ('niti/', 'Niti'), ('topics/', 'Topics A to Z'),
+            ('wisdom-map/', 'Wisdom Map')]
+MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
+        ('life/kept/', 'Kept lines')]
+ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
+         ('about/privacy/', 'Privacy')]
+# Sets the theme before the first paint, so a saved choice never flashes the other palette.
+THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');"
+              "if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>")
+
+
+class Site:
+    """What the build knows while it writes pages: the library, and which addresses exist yet."""
+
+    def __init__(self, lib, paths, explicit=False, base=''):
+        self.lib = lib
+        self.paths = set(paths)
+        self.explicit = explicit   # write folder links as folder/index.html, for hosts that do not serve an index
+        self.base = base           # the site's public address with a closing slash, or '' while it has none
+        self.absolute = ''         # set for the not-found page only: every address starts here instead of being relative
+
+    def url(self, path):
+        """The public address of a page, for the canonical link, the breadcrumb data and the sitemap."""
+        return self.base + path
+
+    def up(self, depth):
+        """The way from a page `depth` folders down to the top of the site."""
+        return self.absolute or '../' * depth
+
+    def href(self, depth, path):
+        """A relative address from a page `depth` folders down to `path` (a folder, with an optional #anchor)."""
+        folder, _, frag = path.partition('#')
+        if self.explicit:
+            folder += 'index.html'
+        full = self.up(depth) + folder + ('#' + frag if frag else '')
+        return full or './'
+
+    def built(self, path):
+        return path.split('#')[0] in self.paths
+
+    def attrs(self, depth, path):
+        """The href of an internal link, as an attribute string. A link to a page this build does not
+        write yet is marked, so the browser can say so instead of landing on a missing page."""
+        return f' href="{E(self.href(depth, path))}"' + ('' if self.built(path) else ' data-soon')
+
+    def link(self, depth, path, label, cls='', extra=''):
+        return f'<a{" class=" + chr(34) + cls + chr(34) if cls else ""}{self.attrs(depth, path)}{extra}>{label}</a>'
+
+
+def pages_topics_letters(lib):
+    from . import pages_topics   # here, not at the top: that module imports this one
+    return pages_topics.letters(lib)
+
+
+def bars(lib):
+    """The second row of navigation: each header section's own pages."""
+    return {
+        'life/': [(f'life/{a["slug"]}/', a['name']) for a in lib.areas] + MORE[:2],
+        'scriptures/': [('scriptures/', 'The shelf'), ('scriptures/gita/', 'Bhagavad Gita'), ('scriptures/uddhava-gita/', 'Uddhava Gita'),
+                        ('scriptures/ramayana/', 'Ramayana'), ('scriptures/vedic/', 'Vedic')],
+        'niti/': [('niti/', 'Overview'), ('niti/chanakya/', 'Chanakya'), ('niti/vidura/', 'Vidura'), ('niti/krishna/', 'Krishna'),
+                  ('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
+        'topics/': [('topics/#popular', 'Popular')] + [(f'topics/#{L.lower()}', L) for L in pages_topics_letters(lib)],
+        'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/connections/', 'Connection map'),
+                        ('wisdom-map/cause-and-effect/', 'Cause and effect'), ('wisdom-map/dialogues/', 'Dialogues')],
+    }
+
+
+def _bar(site, depth, section, path):
+    items = bars(site.lib).get(section)
+    if not items:
+        return ''
+    # The item for this page is the longest one its address starts with; a section's own first page matches only itself.
+    here = max((p for p, _ in items if path == p or (p != section and path.startswith(p))), key=len, default=None)
+    links = ''.join('<li>' + site.link(depth, p, E(t), extra=' aria-current="page"' if p == here else '') + '</li>' for p, t in items)
+    label = dict(SECTIONS)[section]
+    az = ' section-bar-az' if section == 'topics/' else ''
+    return f'<nav class="section-bar surface-cover{az}" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
+
+
+def _menu(site, depth):
+    lib = site.lib
+    areas = ''.join(
+        '<li>' + site.link(depth, f'life/{a["slug"]}/',
+                           f'<span class="menu-area-name">{E(a["name"])}</span><span class="menu-area-blurb">{E(a["blurb"])}</span>') + '</li>'
+        for a in lib.areas)
+    more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE)
+    sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in [('#ask', 'Ask a question')] + SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])
+    return (f'<dialog class="site-menu surface-cover" id="site-menu" aria-labelledby="site-menu-title">'
+            f'<div class="wrap site-menu-in"><div class="site-menu-top"><h2 id="site-menu-title">Areas of life</h2>'
+            f'<button class="icon-btn menu-close" type="button" aria-label="Close the menu">{C.CLOSE}</button></div>'
+            f'<ul class="menu-areas">{areas}</ul><ul class="menu-more">{more}</ul>'
+            f'<ul class="menu-sections">{sections}</ul></div></dialog>')
+
+
+def _header(site, depth, section, ask, search=True):
+    nav = []
+    for path, label in SECTIONS:
+        current = ' aria-current="true"' if section == path else ''
+        if path == 'life/':
+            nav.append('<li class="has-menu">' + site.link(depth, path, E(label), extra=current) +
+                       f'<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" '
+                       f'aria-label="Show the areas of life">{C.CHEVRON}</button></li>')
+        else:
+            nav.append('<li>' + site.link(depth, path, E(label), extra=current) + '</li>')
+    home = E(site.href(depth, ''))
+    return (f'<header class="site-header surface-cover"><div class="wrap site-header-in">'
+            f'<a class="brand" href="{home}">{C.MARK}<span>Wisdom Library</span></a>'
+            f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav>'
+            + (f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
+               f'<span class="site-search-icon">{C.SEARCH}</span>'
+               f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false"></form>' if search else '')
+            + (f'<a class="btn btn-ask" href="{E(site.href(depth, "#ask"))}">Ask</a>' if ask else '')
+            + (site.link(depth, 'search/', C.SEARCH, cls='icon-btn only-narrow', extra=' aria-label="Search"') if search else '') +
+            f'<button class="icon-btn only-narrow menu-open" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">{C.MENU}</button>'
+            f'</div></header>{_menu(site, depth)}')
+
+
+def _footer(site, depth):
+    lib = site.lib
+    col = lambda title, items: (f'<div class="foot-col"><h2>{E(title)}</h2><ul>'
+                                + ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in items) + '</ul></div>')
+    life = [(f'life/{a["slug"]}/', a['name']) for a in lib.areas]
+    counts = lib.meta['nodes']
+    return (f'<footer class="site-footer surface-cover" id="site-map"><div class="wrap">'
+            f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
+            f'<nav class="foot-cols" aria-label="Site map">{col("Life", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
+            f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
+            f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line shows its check.</p>'
+            f'<p class="foot-theme"><label for="theme">Theme</label> <select id="theme"><option value="system">System</option>'
+            f'<option value="light">Light</option><option value="dark">Dark</option></select></p></div>'
+            f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text" role="status"></p>'
+            f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
+
+
+def _captions(body):
+    """A wide table scrolls sideways inside its own box. Its caption is lifted out and shown above the box,
+    so it wraps to the screen and is never cut mid-sentence; the table keeps it, unseen, for a screen reader,
+    which is why the copy above the box is hidden from one (it would hear the caption twice)."""
+    return re.sub(r'(<div class="chart-scroll"[^>]*>)(<table[^>]*>)<caption>(.*?)</caption>',
+                  r'<p class="chart-cap" aria-hidden="true">\3</p>\1\2<caption class="vh">\3</caption>', body, flags=re.S)
+
+
+SUFFIX = ' | Wisdom Library'
+TITLE_MAX = 60   # a search result cuts a longer title
+DESC_MAX = 158   # and a longer description
+
+
+def _fit(candidates, limit):
+    """The first wording that fits; a page may give several, fullest first. The last is used if none fits."""
+    candidates = [candidates] if isinstance(candidates, str) else list(candidates)
+    return next((c for c in candidates if len(c) <= limit), candidates[-1])
+
+
+def _fit_title(candidates):
+    """A title keeps the site's name at its end while that fits; a long one drops the name before any of its own words."""
+    candidates = [candidates] if isinstance(candidates, str) else list(candidates)
+    bare = [c[:-len(SUFFIX)] if c.endswith(SUFFIX) else c for c in candidates]
+    for c in bare:   # fullest wording first: with the site's name if that fits, without it before any shorter wording is tried
+        if len(c + SUFFIX) <= TITLE_MAX:
+            return c + SUFFIX
+        if len(c) <= TITLE_MAX:
+            return c
+    return bare[-1]
+
+
+def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True, search=True):
+    """A whole document. `path` is the folder address ('' for the home page). The home page is the
+    question itself, so it drops the header's Ask button: one primary action per page; the search page
+    drops the header's search box for the same reason. A page that is not `listed` (the not-found page)
+    gets no canonical address and asks search engines to leave it out. A title too long for a search
+    result loses the site's name from its end before it loses any of its own words."""
+    depth = path.count('/')
+    up = site.up(depth)
+    title, description = _fit_title(title), _fit(description, DESC_MAX)
+    meta = (f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:type" content="website">'
+            '<meta property="og:site_name" content="Wisdom Library"><meta name="twitter:card" content="summary">'
+            # the browser's own bars take the header's ink, in both themes
+            '<meta name="theme-color" content="#14110f">')
+    if not listed:
+        meta += '<meta name="robots" content="noindex">'
+    elif site.base:
+        meta += f'<link rel="canonical" href="{E(site.url(path))}"><meta property="og:url" content="{E(site.url(path))}">'
+    # Where a page opens on a cover, a browser that fades between pages waits for the cover before it paints,
+    # so the fade never lands on a half-drawn page. Other browsers ignore the line.
+    if 'id="top"' in body:
+        meta += '<link rel="expect" href="#top" blocking="render">'
+    css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css">' for name in ('tokens', 'base', 'chrome', *styles))
+    js = ''.join(f'<script type="module" src="{up}assets/js/{name}.js"></script>' for name in ('site', *scripts))
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(title)}</title>'
+            f'<meta name="description" content="{E(description)}">{meta}<meta name="color-scheme" content="light dark">'
+            f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml">'
+            f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+            f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}</head>'
+            f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
+            f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search)}'
+            f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'
+            f'{_footer(site, depth)}{js}</body></html>')

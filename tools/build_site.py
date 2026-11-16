@@ -1,0 +1,142 @@
+"""Builds the Wisdom Library site into _site/ from docs/graph.json and docs/areas.tsv.
+
+    python3 -I -B tools/build_site.py                 write _site/
+    python3 -I -B tools/build_site.py --out DIR       write somewhere else
+    python3 -I -B tools/build_site.py --preview       the same site for a private preview host (see --help)
+    python3 -I -B tools/build_site.py --site-url https://example.org/   with the public address: canonical links,
+                                                      breadcrumb data, sitemap.xml and robots.txt
+
+Standard library only. The same inputs always give the same bytes: nothing here reads the clock, and
+every list is sorted before it is written.
+"""
+import argparse
+import copy
+import os
+import re
+import shutil
+import sys
+from urllib.parse import urlsplit
+from xml.sax.saxutils import escape as X
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+
+from sitegen import caution, chapters, indexes, pages_about, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen.layout import Site  # noqa: E402
+from sitegen.model import BuildError, Library  # noqa: E402
+
+MARK_FILE = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#151210"/>'
+             '<path d="M2 16h28" stroke="#e24a2e" stroke-width="2.5"/><circle cx="16" cy="16" r="6.5" fill="#151210" stroke="#efe9dc" stroke-width="2.5"/></svg>')
+
+
+def write(out, path, text):
+    full = os.path.join(out, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(text)
+
+
+def fragment(html):
+    """A page without its document wrapper, for a host that supplies its own: the title, the font
+    and style links, the theme script and the body's contents."""
+    head = re.search(r'<head>(.*)</head>', html, re.S).group(1)
+    keep = ''.join(re.findall(r'<title>.*?</title>|<link rel="(?:preconnect|stylesheet)"[^>]*>|<script>.*?</script>', head, re.S))
+    return keep + re.search(r'<body[^>]*>(.*)</body>', html, re.S).group(1)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
+    ap.add_argument('--preview', action='store_true',
+                    help='for a private preview host: folder links name index.html, and the home page is written without its document wrapper')
+    ap.add_argument('--site-url', default='',
+                    help='the public address of the site, such as https://example.org/ or https://example.org/library/; '
+                         'adds canonical links, breadcrumb data, sitemap.xml and robots.txt, and tells the not-found page where the top is')
+    ap.add_argument('--propose-labels', action='store_true',
+                    help='add a drafted row to docs/caution-labels.tsv for each stored reason that has none, then stop; review the new rows by hand')
+    args = ap.parse_args()
+    base = args.site_url.rstrip('/') + '/' if args.site_url else ''
+    if base and not (urlsplit(base).scheme in ('http', 'https') and urlsplit(base).netloc):
+        sys.exit('build_site: --site-url must be a full address, such as https://example.org/')
+    try:
+        lib = Library(ROOT)
+        texts.check(lib)
+        if args.propose_labels:
+            path = os.path.join(ROOT, caution.FILE)
+            table = caution.table_text(lib, caution.read(ROOT))   # read before the file is opened for writing: reviewed rows must survive
+            with open(path, 'w', encoding='utf-8', newline='\n') as f:
+                f.write(table)
+            print(f'{os.path.relpath(path, ROOT)} written: review any new rows')
+            return
+        caution.load(lib)
+        pages = {'': pages_home.build}              # folder address -> builder
+        pages['life/'] = pages_life.hub
+        for a in lib.areas:
+            pages[urls.area(a)] = lambda s, aid=a['id']: pages_life.area(s, aid)
+            for tid in a['themes']:
+                pages[urls.theme(lib, tid)] = lambda s, tid=tid: pages_life.theme(s, tid)
+        pages['life/lines/'] = pages_life.lines
+        pages['life/sayings/'] = pages_life.sayings
+        for slug in pages_life.traditions(lib):
+            pages[f'life/sayings/{slug}/'] = lambda s, slug=slug: pages_life.tradition(s, slug)
+        pages['life/quoting-a-line/'] = pages_life.quoting
+        pages['life/kept/'] = pages_life.kept
+        pages['topics/'] = pages_topics.index
+        for t in lib.topics:
+            pages[urls.topic(lib, t['id'])] = lambda s, k=t['id']: pages_topics.topic(s, k)
+        pages['search/'] = pages_about.search
+        pages['about/'] = pages_about.about
+        pages['about/how-lines-are-checked/'] = pages_about.checked
+        pages['about/sources/'] = pages_about.sources
+        pages['about/privacy/'] = pages_about.privacy
+        pages['scriptures/'] = pages_text.scriptures
+        for t in texts.TEXTS:
+            pages[urls.TEXT_HOME[t['id']] + '/'] = lambda s, tid=t['id']: pages_text.home(s, tid)
+            for f in chapters.files(lib, t['id']):
+                pages[chapters.path(lib, f)] = lambda s, f=f: pages_reader.chapter(s, f)
+        pages['niti/'] = pages_niti.home
+        pages['niti/topics/'] = pages_niti.topics
+        pages['niti/shared-lines/'] = pages_niti.shared
+        for k in pages_niti.niti_topics(lib):
+            pages[pages_niti.topic_path(lib, k)] = lambda s, k=k: pages_niti.topic(s, k)
+        pages['wisdom-map/'] = pages_map.home
+        pages['wisdom-map/connections/'] = pages_map.connections
+        pages['wisdom-map/cause-and-effect/'] = pages_map.cause_and_effect
+        pages['wisdom-map/dialogues/'] = pages_map.dialogues
+        for node in pages_map.chains(lib) + pages_map.arcs(lib):
+            if pages_map.own_page(node):
+                pages[f'wisdom-map/{node["id"][2:]}/'] = lambda s, n=node['id']: pages_map.passage(s, n)
+        if args.preview:
+            pages_home.DAYS = 14   # the preview host takes a limited number of files: two weeks of daily lines is enough to try the page
+        site = Site(lib, pages, explicit=args.preview, base=base)
+        rendered = {path: build(site) for path, build in sorted(pages.items())}
+        # A miss can be at any depth, so the not-found page names every address from the top of the site.
+        # The preview host has one level only, and there the page keeps relative addresses.
+        lost = copy.copy(site)
+        if not args.preview:
+            lost.absolute = urlsplit(base).path if base else '/'
+        data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/search.json': indexes.search(site),
+                'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(lost)}
+        data.update(pages_home.days(site))
+        if base:
+            listed = [p for p in sorted(pages) if p not in ('search/', 'life/kept/')]   # nothing to index: one waits for a word, the other shows the reader's own lines
+            data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                   + ''.join(f'<url><loc>{X(site.url(p))}</loc></url>\n' for p in listed) + '</urlset>\n')
+            data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'
+    except (BuildError, ValueError) as e:
+        sys.exit(f'build_site: {e}')
+    if os.path.isdir(args.out):
+        shutil.rmtree(args.out)
+    for path, text in rendered.items():
+        write(args.out, os.path.join(path, 'index.html'), fragment(text) if args.preview and not path else text)
+    for path, text in data.items():
+        write(args.out, path, text)
+    for folder in ('css', 'js'):
+        shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
+    write(args.out, 'assets/mark.svg', MARK_FILE)
+    print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
+
+
+if __name__ == '__main__':
+    main()

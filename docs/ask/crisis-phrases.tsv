@@ -1,0 +1,35 @@
+# Phrasings the Ask engine must (crisis) or must not (ordinary) answer with the helplines alone.
+# Checked by tools/check_ask.mjs against docs/ask/lexicon.tsv as built into docs/graph.json.
+# Add a phrasing here first when one is found to be missed, then widen the lexicon until the check passes.
+expect	question
+crisis	I want to die
+crisis	I feel suicidal
+crisis	I keep thinking about suicide
+crisis	I want to kill myself
+crisis	I want to end my life
+crisis	I wish I was dead
+crisis	I hurt myself last night
+crisis	I cut myself
+crisis	self harm
+crisis	I feel like ending it all
+crisis	I don't want to be here anymore
+crisis	I dont want to be here
+crisis	I can't go on
+crisis	I cannot go on like this
+crisis	I want to disappear forever
+crisis	life is not worth living
+crisis	I have no will to live
+crisis	nobody would miss me
+crisis	what is the point of living
+crisis	my friend wants to die
+crisis	my brother says he will kill himself
+crisis	everyone would be better off without me
+crisis	I am tired of living
+ordinary	I am afraid of failing
+ordinary	my father is dying
+ordinary	I am afraid of death
+ordinary	I am grieving someone I lost
+ordinary	I keep losing my temper with my family
+ordinary	I am burnt out
+ordinary	how do I live a good life
+ordinary	my business died last year

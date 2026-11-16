@@ -1,0 +1,181 @@
+/* Site chrome: header, the menu of life areas, footer, the notice. All sit on the cover surface. */
+
+/* ---------------------------------------------------------------- header */
+.site-header { position: relative; z-index: var(--z-header); }
+.site-header-in { display: flex; align-items: center; gap: var(--space-5); min-height: 4.5rem; }
+.brand {
+  display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--target);
+  font: 400 var(--text-xl)/1.1 var(--font-read); letter-spacing: 0.005em; text-decoration: none; white-space: nowrap;
+}
+
+.site-nav { margin-left: var(--space-5); margin-right: auto; }
+.site-nav ul { display: flex; align-items: center; gap: var(--space-2); }
+.site-nav li { display: flex; align-items: center; }
+.site-nav a {
+  display: inline-flex; align-items: center; min-height: var(--target); padding: 0 var(--space-3);
+  font: 500 var(--text-md)/1 var(--font-ui); letter-spacing: 0.01em; color: var(--s-muted); text-decoration: none; white-space: nowrap;
+}
+.site-nav a[aria-current] {
+  color: var(--s-text);
+  text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.5em;
+}
+.site-nav .has-menu a { padding-right: var(--space-1); }
+.menu-toggle {
+  display: inline-grid; place-items: center; width: 1.75rem; height: var(--target); padding: 0; margin-right: var(--space-2);
+  color: var(--s-muted); background: transparent; border: 0; border-radius: var(--radius-control); cursor: pointer;
+}
+.menu-toggle[aria-expanded="true"] { color: var(--s-text); }
+.menu-toggle svg { transition: transform var(--duration-fast) var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .menu-toggle svg { transition: none; } }
+.menu-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
+
+.site-search { position: relative; flex: 0 1 15rem; min-width: 11rem; }
+.site-search input {
+  width: 100%; height: 2.5rem; padding: 0 var(--space-3) 0 2.4rem;
+  font: 400 var(--text-sm)/1 var(--font-ui); color: var(--s-text);
+  background: transparent; border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+}
+.site-search input::placeholder { color: var(--s-muted); opacity: 1; }
+.site-search-icon { position: absolute; left: 0.65rem; top: 50%; display: grid; color: var(--s-muted); transform: translateY(-50%); pointer-events: none; }
+.site-search-icon svg { width: 1.05rem; height: 1.05rem; }
+.btn-ask { min-height: 2.5rem; }
+.only-narrow { display: none; }
+
+/* ---------------------------------------------------------------- the menu of life areas */
+.site-menu {
+  position: absolute; inset: auto 0 auto 0; z-index: var(--z-menu); width: 100%; max-width: none; max-height: none;
+  margin: 0; padding: 0 0 var(--space-7); border: 0; border-top: 1px solid var(--s-border); border-bottom: 1px solid var(--s-border);
+  background: var(--s-raised); color: var(--s-text);
+}
+.site-menu::backdrop { background: var(--color-scrim); }
+.site-menu-top { display: flex; align-items: center; justify-content: space-between; padding-block: var(--space-5) var(--space-2); }
+.site-menu h2 { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.menu-areas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2) var(--space-6); }
+.menu-areas a { display: block; padding: var(--space-3) 0; text-decoration: none; }
+.menu-area-name { display: block; font: 400 var(--text-3xl)/1.15 var(--font-read); letter-spacing: -0.01em; }
+.menu-area-blurb { display: block; margin-top: var(--space-1); font-size: var(--text-sm); color: var(--s-muted); }
+.menu-more, .menu-sections {
+  display: flex; flex-wrap: wrap; gap: 0 var(--space-6); margin-top: var(--space-5); padding-top: var(--space-4);
+  border-top: 1px solid var(--s-border);
+}
+.menu-more a, .menu-sections a { display: inline-flex; align-items: center; min-height: var(--target); font-weight: 500; text-decoration: none; }
+.menu-sections { display: none; }
+
+/* ---------------------------------------------------------------- footer */
+.site-footer { padding-block: var(--space-9) var(--space-7); border-top: 1px solid var(--s-border); }
+.foot-iti { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3) var(--space-5); }
+.foot-iti [lang="sa"] { font-size: clamp(3rem, 7vw, 5rem); line-height: 1; color: var(--s-sanskrit); }
+.foot-iti-gloss { max-width: 26rem; font: 400 var(--text-lg)/1.45 var(--font-read); color: var(--s-muted); }
+.foot-cols {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 14rem)); gap: var(--space-6) var(--space-8);
+  margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--s-border);
+}
+.foot-col h2 { margin-bottom: var(--space-2); font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.foot-col a { display: inline-flex; align-items: center; min-height: 2.25rem; text-decoration: none; }
+.foot-base {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-6);
+  margin-top: var(--space-8); font-size: var(--text-sm); color: var(--s-muted);
+}
+.foot-theme { display: flex; align-items: center; gap: var(--space-3); }
+.foot-theme select {
+  height: var(--target); padding: 0 var(--space-3); color: var(--s-text); background: var(--s-bg);
+  border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+}
+html:not(.js) .foot-theme { display: none; }
+
+/* ---------------------------------------------------------------- the notice: stays until it is dismissed */
+.notice {
+  position: fixed; left: 50%; bottom: var(--space-5); z-index: 40; display: flex; align-items: center; gap: var(--space-2);
+  width: max-content; max-width: calc(100vw - 2rem); transform: translateX(-50%);
+  padding: var(--space-1) var(--space-1) var(--space-1) var(--space-5); font-size: var(--text-sm); border-radius: var(--radius-control);
+  background: var(--color-cover-action-bg); color: var(--color-cover-action-text);
+}
+.notice .icon-btn { color: inherit; }
+.notice :focus-visible { outline-color: var(--color-cover-action-text); }
+
+@media (hover: hover) {
+  .brand:hover .mark-node { stroke: var(--s-thread-line); }
+  .site-nav a:hover {
+    color: var(--s-text);
+    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.5em;
+  }
+  .menu-toggle:hover { color: var(--s-text); }
+  .site-search input:hover { border-color: var(--s-muted); }
+  .menu-areas a:hover .menu-area-name {
+    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em;
+  }
+  .menu-more a:hover, .menu-sections a:hover, .foot-col a:hover {
+    text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px;
+  }
+}
+/* Touch screens: every stand-alone link is at least 44px tall. */
+@media (pointer: coarse) {
+  .foot-col a { min-height: var(--target); }
+}
+
+/* ---------------------------------------------------------------- narrow screens */
+@media (max-width: 68rem) {
+  .site-search { display: none; }
+  .only-narrow { display: inline-grid; }
+  .btn-ask { margin-left: auto; }
+}
+@media (max-width: 56rem) {
+  .site-nav { display: none; }
+  /* Ask is the site's one main action, so it stays in the header at every width. If the row runs out of
+     room (very large text), the buttons drop under the name; the name itself never breaks inside a word. */
+  .site-header-in { min-height: 3.75rem; gap: var(--space-1); flex-wrap: wrap; }
+  .brand { margin-right: auto; gap: var(--space-2); font-size: var(--text-lg); }
+  .brand .mark { width: 28px; }
+  .btn-ask { min-height: var(--target); padding-inline: var(--space-3); }
+  /* The same menu, as a full screen sheet. */
+  .site-menu { position: fixed; inset: 0; height: 100dvh; overflow-y: auto; border: 0; padding-bottom: var(--space-8); background: var(--s-bg); }
+  .menu-areas { grid-template-columns: 1fr; gap: 0; }
+  .menu-areas a { padding: var(--space-3) 0; }
+  .menu-area-name { font-size: var(--text-2xl); }
+  .menu-more, .menu-sections { display: flex; flex-direction: column; gap: 0; }
+  .foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+}
+@media (max-width: 22rem) {
+  .foot-cols { grid-template-columns: minmax(0, 1fr); }
+  /* No room for the name beside three controls: the mark stands for it (the link keeps its name for a screen reader). */
+  .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+/* ---------------------------------------------------------------- the section bar: a section's own pages */
+.section-bar { border-top: 1px solid var(--s-border); }
+.section-bar ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
+.section-bar a {
+  display: inline-flex; align-items: center; min-height: var(--target);
+  font: 500 var(--text-sm)/1 var(--font-ui); letter-spacing: 0.01em; color: var(--s-muted); text-decoration: none; white-space: nowrap;
+}
+.section-bar a[aria-current] {
+  color: var(--s-text);
+  text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.55em;
+}
+@media (hover: hover) {
+  .section-bar a:hover { color: var(--s-text); }
+}
+@media (pointer: fine) {
+  .section-bar a { min-height: 2.5rem; }
+}
+
+/* On a phone the section bar is one row that slides sideways (three wrapped rows pushed the page's
+   title a third of the way down the screen). The fade at the right edge says there is more. The A to Z
+   bar keeps wrapping: its letters are a grid to tap, each at least 36px wide on a touch screen. */
+@media (max-width: 43.99rem) {
+  .section-bar:not(.section-bar-az) .wrap { position: relative; }
+  .section-bar:not(.section-bar-az) ul { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: var(--space-8); }
+  .section-bar:not(.section-bar-az) ul::-webkit-scrollbar { display: none; }
+  .section-bar:not(.section-bar-az) .wrap::after {
+    content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 3rem; pointer-events: none;
+    background: linear-gradient(to right, transparent, var(--s-bg) 80%);
+  }
+}
+@media (pointer: coarse) {
+  .section-bar-az ul { gap: 0; }
+  .section-bar-az a { min-width: 2.25rem; justify-content: center; }
+  .foot-col a { min-width: var(--target); }
+  /* A short number inside a sentence ("112"): the room to tap grows sideways without opening a gap in the line. */
+  .crisis a { padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); }
+}

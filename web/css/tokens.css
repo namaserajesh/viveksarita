@@ -1,0 +1,249 @@
+/* Design tokens, in three layers. The rules and the reasons are in docs/DESIGN.md; this file is the
+   source of truth for the values.
+   1. Primitives: raw scales, never used directly by a component.
+   2. Semantic roles: what a color or size is for. Dark mode overrides this layer only.
+   3. Surface tokens (--s-*): what a component reads. A surface class points them at semantic roles. */
+
+/* Stand-in faces. Until the two web fonts arrive, text is set in a font already on the device. Each
+   stand-in is that local font given the web font's own measure (its width, and how far it rises and
+   falls), so lines break in the same places and keep the same height, and the page does not move when
+   the web font takes over. Measured in Chrome on 2026-11-16: the width of running text and the font's
+   box at 100px, the web font against each local font. A device without the local font skips the face. */
+@font-face { font-family: "Tiro stand-in 1"; src: local("Iowan Old Style"); size-adjust: 98.8%; ascent-override: 76.9%; descent-override: 24.3%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in 2"; src: local("Georgia"); size-adjust: 100.27%; ascent-override: 75.8%; descent-override: 23.9%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in 3"; src: local("Noto Serif"); size-adjust: 93%; ascent-override: 81.7%; descent-override: 25.8%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in deva 1"; src: local("Kohinoor Devanagari"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF, U+200C-200D, U+25CC; size-adjust: 98.63%; ascent-override: 77.1%; descent-override: 24.3%; line-gap-override: 0%; }
+@font-face { font-family: "Tiro stand-in deva 2"; src: local("Noto Sans Devanagari"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF, U+200C-200D, U+25CC; size-adjust: 101.1%; ascent-override: 75.2%; descent-override: 23.7%; line-gap-override: 0%; }
+@font-face { font-family: "Anek stand-in"; src: local("Roboto"); size-adjust: 92.28%; ascent-override: 97.5%; descent-override: 21.7%; line-gap-override: 0%; }
+
+:root {
+  /* 1. Primitives. The palette comes from manuscript materials: lampblack ink, paper, vermilion for
+     rubrics, orpiment yellow for display Sanskrit. */
+  --ink-950: hsl(28 14% 7%);
+  --ink-900: hsl(28 12% 10%);
+  --ink-850: hsl(28 10% 13.5%);
+  --ink-750: hsl(30 8% 20%);
+  --ink-600: hsl(32 7% 36%);
+  --ink-500: hsl(33 7% 44%);
+  --stone-500: hsl(34 8% 54%);
+  --stone-400: hsl(36 9% 64%);
+  --stone-300: hsl(38 12% 74%);
+  --paper-200: hsl(40 18% 85%);
+  --paper-100: hsl(43 26% 92%);
+  --paper-50: hsl(45 30% 96.5%);
+  --vermilion-400: hsl(10 88% 62%);
+  --vermilion-500: hsl(9 84% 54%);
+  --vermilion-700: hsl(7 80% 38%);
+  --vermilion-300: hsl(10 90% 72%);   /* red as small text on the dark page: 7:1 */
+  --orpiment-300: hsl(43 86% 70%);
+  --orpiment-900: hsl(42 55% 20%);    /* a selection behind light text: never the thread's red */
+  --orpiment-400: hsl(42 80% 61%);
+  --orpiment-700: hsl(38 82% 30%);
+
+  /* A pigment per text, in the library's fixed order. Checked as a set (color-blind separation,
+     contrast against paper and ink) with the dataviz validator; the pair of values is the mark color
+     and a deep tone for a cover. Used on covers, tags and charts only. */
+  --pig-gita: #3f63c9;      --pig-gita-deep: #24356f;
+  --pig-uddhava: #a85a32;   --pig-uddhava-deep: #62301a;
+  --pig-ramayana: #0b96ab;  --pig-ramayana-deep: #06505c;
+  --pig-vedic: #b47f14;     --pig-vedic-deep: #65470a;
+  --pig-chanakya: #8a66dd;  --pig-chanakya-deep: #46318a;
+  --pig-vidura: #3d9a5a;    --pig-vidura-deep: #1e4f2f;
+  --pig-krishna: #b0559a;   --pig-krishna-deep: #672c59;
+  --pig-slate: #6f7b8a;     --pig-slate-deep: #3c444e;   /* short selections share this one */
+
+  /* Magnitude on a chart: one hue, five steps, pale to deep. Dark mode has its own steps. */
+  --seq-0: transparent;
+  --seq-1: hsl(42 60% 91%);
+  --seq-2: hsl(42 72% 82%);
+  --seq-3: hsl(41 80% 71%);
+  --seq-4: hsl(39 84% 60%);
+  --seq-5: hsl(36 88% 48%);
+  /* An ordered scale (how a line was checked): one ink, three steps. */
+  --ord-1: var(--ink-950);
+  --ord-2: var(--ink-600);
+  --ord-3: var(--stone-500);
+
+  /* 2. Semantic roles: pages (paper in light mode). */
+  --color-bg: var(--paper-50);
+  --color-raised: hsl(45 34% 98.5%);
+  --color-text: var(--ink-900);
+  --color-text-muted: var(--ink-600);
+  --color-border: var(--paper-200);
+  --color-border-control: var(--ink-500);
+  --color-thread: var(--vermilion-700);        /* red as text: 4.5:1 on paper */
+  --color-thread-line: var(--vermilion-500);   /* red as a line: 3:1 is enough, so it can stay bright */
+  --color-sanskrit: var(--ink-950);
+  --color-action-bg: var(--ink-950);
+  --color-action-text: var(--paper-50);
+  --color-action-hover: var(--ink-750);
+  --color-focus: var(--ink-950);
+  --color-selection: hsl(42 86% 78%);
+
+  /* Semantic roles: covers. A cover is ink in both themes, like a book's binding. */
+  --color-cover-bg: var(--ink-950);
+  --color-cover-raised: var(--ink-900);
+  --color-cover-text: var(--paper-100);
+  --color-cover-muted: var(--stone-400);
+  --color-cover-faint: var(--stone-500);       /* text that steps back, still 4.5:1 on ink */
+  --color-cover-border: var(--ink-750);
+  --color-cover-border-control: var(--ink-500);
+  --color-cover-thread: var(--vermilion-400);
+  --color-cover-thread-line: var(--vermilion-500);
+  --color-cover-sanskrit: var(--orpiment-400);
+  --color-cover-action-bg: var(--paper-100);
+  --color-cover-action-text: var(--ink-950);
+  --color-cover-action-hover: hsl(45 40% 99%);
+  --color-cover-focus: var(--orpiment-300);
+  --color-cover-selection: var(--orpiment-900);
+  --color-cover-foot: transparent;      /* the line under a cover: only the dark page needs it */
+  --color-scrim: hsl(28 14% 4% / 0.6);  /* behind the menu sheet */
+
+  /* Type. One family for everything that is read (Devanagari and its own Latin), one for controls. */
+  --font-read: "Tiro Devanagari Sanskrit", "Tiro stand-in 1", "Tiro stand-in 2", "Tiro stand-in 3", "Tiro stand-in deva 1", "Tiro stand-in deva 2", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-ui: "Anek Latin", "Anek stand-in", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9063rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-display: clamp(2.5rem, 1.1rem + 4.2vw, 4.25rem);
+
+  /* Space: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  --radius-control: 2px;          /* nearly square: a formal voice, the same on every control */
+  --target: 2.75rem;              /* every control is at least 44px tall */
+  --wrap: 77rem;
+  --gutter: clamp(1.25rem, 3.4vw, 2.75rem);
+  --thread-pad: 2rem;             /* room the content gives up on its left for the red thread */
+  --thread-off: 2rem;             /* how far left of the content the thread runs */
+  --duration-fast: 150ms;
+  --duration-thread: 700ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --z-header: 20;
+  --z-menu: 30;
+}
+
+/* On a phone the thread runs inside the page's own side gutter, so the content keeps its full width. */
+@media (max-width: 43.99rem) {
+  :root { --thread-pad: 0rem; --thread-off: 1rem; }
+}
+
+/* Dark mode changes the pages only. Base and raised tiers; the raised one is lighter, because lighter is closer. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-bg: var(--ink-900);
+    --color-raised: var(--ink-850);
+    --color-text: var(--paper-100);
+    --color-text-muted: var(--stone-400);
+    --color-border: var(--ink-750);
+    --color-border-control: var(--ink-500);
+    --color-thread: var(--vermilion-300);
+    --color-cover-foot: var(--ink-500);
+    --pig-gita: #5b7fe0;   /* the one pigment under 3:1 on the dark raised band is lifted here */
+    --color-sanskrit: var(--orpiment-300);
+    --color-action-bg: var(--paper-100);
+    --color-action-text: var(--ink-950);
+    --color-action-hover: hsl(45 40% 99%);
+    --color-focus: var(--orpiment-300);
+    --color-selection: var(--orpiment-900);
+    --seq-1: hsl(40 18% 14%);
+    --seq-2: hsl(40 32% 18%);
+    --seq-3: hsl(40 46% 22%);
+    --seq-4: hsl(40 58% 26.5%);
+    --seq-5: hsl(40 70% 31%);
+    --ord-1: var(--paper-100);
+    --ord-2: var(--stone-400);
+    --ord-3: var(--ink-500);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: var(--ink-900);
+  --color-raised: var(--ink-850);
+  --color-text: var(--paper-100);
+  --color-text-muted: var(--stone-400);
+  --color-border: var(--ink-750);
+  --color-border-control: var(--ink-500);
+  --color-thread: var(--vermilion-300);
+  --color-cover-foot: var(--ink-500);
+  --pig-gita: #5b7fe0;
+  --color-sanskrit: var(--orpiment-300);
+  --color-action-bg: var(--paper-100);
+  --color-action-text: var(--ink-950);
+  --color-action-hover: hsl(45 40% 99%);
+  --color-focus: var(--orpiment-300);
+  --color-selection: var(--orpiment-900);
+  --seq-1: hsl(40 18% 14%);
+  --seq-2: hsl(40 32% 18%);
+  --seq-3: hsl(40 46% 22%);
+  --seq-4: hsl(40 58% 26.5%);
+  --seq-5: hsl(40 70% 31%);
+  --ord-1: var(--paper-100);
+  --ord-2: var(--stone-400);
+  --ord-3: var(--ink-500);
+}
+:root[data-theme="light"] { color-scheme: light; }
+
+/* 3. Surface tokens. Components read only these. */
+.surface-page {
+  --s-bg: var(--color-bg);
+  --s-raised: var(--color-raised);
+  --s-text: var(--color-text);
+  --s-muted: var(--color-text-muted);
+  --s-faint: var(--color-text-muted);
+  --s-border: var(--color-border);
+  --s-border-control: var(--color-border-control);
+  --s-thread: var(--color-thread);
+  --s-thread-line: var(--color-thread-line);
+  --s-sanskrit: var(--color-sanskrit);
+  --s-action-bg: var(--color-action-bg);
+  --s-action-text: var(--color-action-text);
+  --s-action-hover: var(--color-action-hover);
+  --s-focus: var(--color-focus);
+  --s-selection: var(--color-selection);
+}
+.surface-cover {
+  --s-bg: var(--color-cover-bg);
+  --s-raised: var(--color-cover-raised);
+  --s-text: var(--color-cover-text);
+  --s-muted: var(--color-cover-muted);
+  --s-faint: var(--color-cover-faint);
+  --s-border: var(--color-cover-border);
+  --s-border-control: var(--color-cover-border-control);
+  --s-thread: var(--color-cover-thread);
+  --s-thread-line: var(--color-cover-thread-line);
+  --s-sanskrit: var(--color-cover-sanskrit);
+  --s-action-bg: var(--color-cover-action-bg);
+  --s-action-text: var(--color-cover-action-text);
+  --s-action-hover: var(--color-cover-action-hover);
+  --s-focus: var(--color-cover-focus);
+  --s-selection: var(--color-cover-selection);
+}
+.surface-page, .surface-cover {
+  background: var(--s-bg);
+  color: var(--s-text);
+}
+
+/* Which pigment an element wears. */
+[data-pig="gita"] { --pig: var(--pig-gita); --pig-deep: var(--pig-gita-deep); }
+[data-pig="uddhava"] { --pig: var(--pig-uddhava); --pig-deep: var(--pig-uddhava-deep); }
+[data-pig="ramayana"] { --pig: var(--pig-ramayana); --pig-deep: var(--pig-ramayana-deep); }
+[data-pig="vedic"] { --pig: var(--pig-vedic); --pig-deep: var(--pig-vedic-deep); }
+[data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); }
+[data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); }
+[data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); }
+[data-pig="arthashastra"], [data-pig="vasistha"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); }

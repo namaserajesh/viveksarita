@@ -1,0 +1,162 @@
+// Search: words, Sanskrit, topics and verse references, all worked out in the browser. The data is
+// fetched on the first search. A reference such as "Gita 2.47" is offered first, under "Jump to".
+
+import { address, el, link, root } from './dom.js';
+
+const form = document.getElementById('search');
+const box = document.getElementById('search-q');
+const status = document.getElementById('search-status');
+const results = document.getElementById('search-results');
+const filters = document.getElementById('search-filters');
+const textFilter = document.getElementById('search-text');
+const LIMIT = 30;
+const resting = [...results.childNodes].map((n) => n.cloneNode(true));   // the examples shown before any search
+
+const norm = (t) => t.toLowerCase().normalize('NFC').replace(/[’‘]/g, "'").replace(/[^\p{L}\p{M}\p{N}.+' ]+/gu, ' ').replace(/\s+/g, ' ').trim();
+
+let loading = null;
+function load() {
+  if (!loading) {
+    loading = fetch(root + 'assets/data/search.json')
+      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then((d) => {
+        d.v.forEach((v) => { v.hay = norm(v.r + ' ' + v.e + ' ' + v.s); v.ref = norm(v.r); });
+        d.s.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
+        d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + x.g); });
+        d.th.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
+        d.y.forEach((x) => { x.hay = norm(x.l + ' ' + x.m + ' ' + x.t); });
+        return d;
+      })
+      .catch((err) => { loading = null; throw err; });
+  }
+  return loading;
+}
+
+
+// A typed reference: a text's name or short name, then a verse number. A verse stored in two halves
+// (12.82.30 as "abcd" and "ef") is found by its number and opens at its first half.
+// The number may be typed with dots, colons or spaces ("2.47", "2:47", "2 47"). Returns the verses to
+// offer, and `miss` when the words were a reference to a text we hold but no verse has that number.
+const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti', Arthashastra: 'the Arthashastra selection', 'Yoga Vasistha': 'the Yoga Vasistha selection' };
+const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.').replace(/\.+$/, '');
+const NUMBER = /^\d+(\.\d+)*[a-z+\d]*$/;   // what a verse number looks like once typed forms are folded
+function jumps(d, q) {
+  const exact = d.v.filter((v) => v.ref === q);
+  if (exact.length) return { hits: exact };
+  for (const [name, text] of d.alias) {
+    if (!q.startsWith(name + ' ')) continue;
+    const n = number(q.slice(name.length + 1));
+    if (!/^\d/.test(n)) return { hits: [] };
+    const mine = d.v.filter((v) => v.x === text);
+    const find = (num) => {
+      const hit = mine.filter((v) => v.n === num);
+      return hit.length ? hit : mine.filter((v) => v.n.startsWith(num) && /^[a-z+]/.test(v.n.slice(num.length))).slice(0, 5);
+    };
+    let hits = find(n);
+    // Vidura's counsel is chapters 33 to 40 of the Mahabharata's fifth book; "Vidura 1.5" means its first chapter, verse 5.
+    const own = text === 'Vidura' && /^([1-8])\.(\d+)$/.exec(n);
+    if (!hits.length && own) hits = find(`5.${32 + Number(own[1])}.${own[2]}`);
+    if (hits.length) return { hits };
+    return NUMBER.test(n) ? { hits: [], miss: `There is no verse ${n} in ${LABEL[text] || text}. Check the number, or open the text and pick the chapter.` } : { hits: [] };
+  }
+  // A name we keep no short form for ("katha 1.3.14" for Katha Upanishad 1.3.14): the words before the number must all be in the reference.
+  // Only a number with a dot counts here, and every word must be a real word, so "verse 3" or "a 1.1" stay ordinary searches.
+  const m = /^([^\d]+?)\s+(\d[\d.:\s]*)$/.exec(q);
+  if (m && number(m[2]).includes('.') && m[1].split(' ').every((w) => w.length >= 3)) {
+    const n = number(m[2]), words = m[1].split(' ');
+    const hits = d.v.filter((v) => v.ref.endsWith(' ' + n) && words.every((w) => v.ref.includes(w))).slice(0, 5);
+    if (hits.length) return { hits };
+  }
+  return { hits: [] };
+}
+
+function group(title, items, total) {
+  if (!items.length) return null;
+  const more = total > items.length ? el('p', { class: 'search-more', text: `Showing ${items.length} of ${total.toLocaleString('en-US')}. Add a word to narrow it.` }) : null;
+  return el('section', { class: 'search-group' }, el('h3', { text: `${title} (${total.toLocaleString('en-US')})` }), el('ul', {}, ...items), more);
+}
+
+function verseItem(d, v) {
+  return el('li', { class: 'search-verse' },
+    el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.x], 'aria-hidden': 'true' }), link(d, v.u, v.r)),
+    el('p', { class: 'search-sa', lang: 'sa', text: v.s.split('\n').join(' ') }),
+    el('p', { class: 'search-en', text: v.e }),
+    v.c ? el('p', { class: 'search-care', text: 'A hard verse: read with care. It is shown in its chapter under a caution label.' }) : null);
+}
+
+let asked = 0;
+async function run(q, go) {
+  const mine = ++asked;
+  const words = norm(q).split(' ').filter(Boolean);
+  if (!words.length) {
+    status.classList.remove('is-error');
+    status.textContent = 'Results appear as you type. Nothing you type leaves this page.';
+    results.replaceChildren(...resting.map((n) => n.cloneNode(true)));
+    filters.hidden = true;
+    return;
+  }
+  status.classList.remove('is-error');
+  status.textContent = 'Searching…';
+  let d;
+  try { d = await load(); } catch (err) {
+    console.error('Wisdom Library: the search data did not load', err);
+    if (mine === asked) {
+      status.classList.add('is-error');
+      status.textContent = 'The library did not load. Check your connection, then search again.';
+      results.replaceChildren();
+      filters.hidden = true;
+    }
+    return;
+  }
+  if (mine !== asked) return;
+  const found = jumps(d, norm(q)), jump = found.hits;
+  // Arriving from the header with a reference: go straight to the verse, and leave no stop on the way back.
+  if (go && jump.length) { location.replace(address(d, jump[0].u).href); return; }
+  const has = (x) => words.every((w) => x.hay.includes(w));
+  const only = textFilter.value;
+  const verses = d.v.filter((v) => (!only || v.x === only) && has(v));
+  const sits = d.s.filter(has), topics = d.k.filter(has), themes = d.th.filter(has), sayings = d.y.filter(has);
+  const total = jump.length + verses.length + sits.length + topics.length + themes.length + sayings.length;
+  filters.hidden = false;
+  results.replaceChildren(...[
+    group('Jump to', jump.map((v) => el('li', {}, link(d, v.u, v.r, 'search-jump'), el('span', { class: 'search-what', text: ' ' + v.e }))), jump.length),
+    group('Topics', topics.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what' }, ' ', el('span', { lang: 'sa', text: x.sa }), ` ${x.g} (${x.n} lines)`))), topics.length),
+    group('Themes', themes.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ' in ' + x.a }))), themes.length),
+    group('Situations', sits.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ' in ' + x.a }))), sits.length),
+    group('Verses', verses.slice(0, LIMIT).map((v) => verseItem(d, v)), verses.length),
+    group('Sayings', sayings.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ` ${x.m}. ${x.t}` }))), sayings.length),
+  ].filter(Boolean));
+  if (!total) results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Nothing matches those words in that text. Set Text back to All texts, or try fewer words.' : 'Nothing matches those words. Try fewer words, another spelling, or a topic from Topics A to Z.') }));
+  status.textContent = total ? `${total.toLocaleString('en-US')} ${total === 1 ? 'result' : 'results'} for “${q}”.` : `No results for “${q}”.`;
+  return jump;
+}
+
+let typing = 0;
+const setHash = (q) => history.replaceState(null, '', q ? '#q=' + encodeURIComponent(q) : location.pathname);
+box.addEventListener('input', () => {
+  clearTimeout(typing);
+  typing = setTimeout(() => { const q = box.value.trim(); setHash(q); run(q, false); }, 200);
+});
+textFilter.addEventListener('change', () => run(box.value.trim(), false));
+// Enter opens the first "Jump to" result when the words are a reference; otherwise it runs the search.
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  clearTimeout(typing);
+  const q = box.value.trim();
+  setHash(q);
+  const jump = await run(q, false);
+  if (jump && jump.length) results.querySelector('.search-jump')?.click();
+});
+
+function fromAddress() {
+  const m = /^#q=([^&]*)(&go=1)?$/.exec(location.hash);
+  if (!m) return;
+  let q = '';
+  try { q = decodeURIComponent(m[1]).slice(0, 200).trim(); } catch (err) { return; }
+  box.value = q;
+  if (m[2]) setHash(q);
+  run(q, Boolean(m[2]));
+}
+addEventListener('hashchange', fromAddress);
+fromAddress();
+if (!location.hash) box.focus();

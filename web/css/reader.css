@@ -1,0 +1,111 @@
+/* The reader: a chapter, Sanskrit and meaning side by side, each verse a small knot on the thread. */
+
+.reader > .thread-in { padding-block: var(--space-5) var(--space-8); }
+.reader-tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-7); padding-bottom: var(--space-3); border-bottom: 1px solid var(--s-border-control); font-size: var(--text-sm); }
+html:not(.js) .reader-tools { display: none; }
+.show { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-4); min-width: 0; margin: 0; padding: 0; border: 0; }
+.show legend { float: left; margin-right: var(--space-4); padding: 0; line-height: var(--target); color: var(--s-muted); }
+.tools-next { margin-left: auto; }
+.tools-next a { display: inline-flex; align-items: center; min-height: var(--target); }
+.show label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target); cursor: pointer; }
+.show input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--s-text); }
+.jump { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); min-width: 0; }
+.jump label { color: var(--s-muted); }
+.jump .btn { min-height: var(--target); padding: 0 var(--space-4); font-size: var(--text-sm); }
+.jump select {
+  max-width: 100%; height: var(--target); padding: 0 var(--space-3); color: var(--s-text); background: var(--s-bg);
+  border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+}
+
+/* A verse. One column on a phone; from 62rem the number, the Sanskrit and the meaning stand side by side. */
+.rv { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); padding-block: var(--space-6); border-bottom: 1px solid var(--s-border); scroll-margin-top: 0.5rem; }
+/* From tablet width the tools ride at the top of the screen, so the display can be changed mid-chapter. */
+@media (min-width: 44rem) {
+  .reader-tools { position: sticky; top: 0; z-index: 2; padding-top: var(--space-2); background: var(--s-bg); }
+  .rv { scroll-margin-top: 8.5rem; }   /* the tools stand in two rows at this width */
+}
+@media (min-width: 72rem) {
+  .rv { scroll-margin-top: 4.5rem; }   /* and in one row from here */
+}
+.rv::before {   /* this verse's knot on the chapter's thread */
+  content: ""; position: absolute; left: calc(-1 * var(--thread-off) + 2px); top: calc(var(--space-6) + 0.3rem); width: 8px; height: 8px;
+  border-radius: 50%; background: var(--s-thread-line); box-shadow: 0 0 0 3px var(--s-bg);
+}
+.rv-num { font: 600 var(--text-sm)/1.4 var(--font-ui); color: var(--s-thread); }
+.rv-num a { text-decoration: none; }
+.rv:target .rv-num a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.rv-section { margin-top: var(--space-7); padding-bottom: var(--space-3); font: 400 var(--text-xl)/1.3 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
+.rv-num { overflow-wrap: break-word; }
+.rv-speaker { margin-bottom: var(--space-1); font-size: 1.125rem; font-style: italic; color: var(--s-muted); }
+.rv .sa { margin-top: 0; font-size: calc(clamp(1.25rem, 1.05rem + 0.7vw, 1.5rem) * var(--read-scale, 1)); line-height: 1.65; }
+.rv-meaning { max-width: 36rem; font: 400 var(--text-lg)/1.6 var(--font-read); font-size: calc(var(--text-lg) * var(--read-scale, 1)); text-wrap: pretty; }
+/* The reader's own text size: the Sanskrit and the meaning grow together; the notes under a verse keep theirs. */
+.reader[data-size="2"] { --read-scale: 1.2; }
+.reader[data-size="3"] { --read-scale: 1.45; }
+.reader-note { max-width: 44rem; margin-top: var(--space-4); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
+.rv-care .sa { color: var(--s-muted); }   /* a hard verse steps back; its label says why */
+.rv-caution {
+  display: flex; gap: var(--space-3); max-width: 36rem; margin-top: var(--space-3); padding: var(--space-3) var(--space-4);
+  font-size: var(--text-sm); line-height: 1.5; border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+}
+.sign { display: inline-grid; place-items: center; flex: none; width: 1.3rem; height: 1.3rem; font-size: 0.8rem; font-weight: 700; border: 2px solid currentColor; border-radius: 50%; }
+.rv-own { max-width: 36rem; margin-top: var(--space-3); font-size: var(--text-sm); color: var(--s-muted); }
+.rv-ties { display: grid; gap: var(--space-1); max-width: 36rem; margin: var(--space-3) 0 0; font-size: var(--text-sm); line-height: 1.5; }
+.rv-ties div { display: grid; grid-template-columns: 4.75rem minmax(0, 1fr); gap: var(--space-2); }
+.rv-ties dt { color: var(--s-muted); }
+.rv-ties dd { margin: 0; }
+.rv-check { max-width: 36rem; margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
+.rv-check summary { width: fit-content; cursor: pointer; }
+.rv-check p { margin-top: var(--space-1); }
+.rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-3); margin-top: var(--space-2); font-size: var(--text-sm); }
+.rv-actions .copy-status { flex-basis: auto; min-height: 0; }
+.reader[data-show="sa"] .rv-meaning, .reader[data-show="en"] .rv-sa { display: none; }
+
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-5); margin-top: var(--space-7); }
+.pager a { display: grid; gap: 2px; min-height: var(--target); text-decoration: none; }
+.pager-next { margin-left: auto; text-align: right; }
+.pager-word { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.pager-name { font: 400 var(--text-xl)/1.25 var(--font-read); }
+
+.rail { display: none; }
+
+@media (hover: hover) {
+  .rv-num a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+  .pager a:hover .pager-name { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+}
+@media (pointer: coarse) {
+  .rv-num a, .rv-ties a { display: inline-flex; align-items: center; min-height: var(--target); }
+  .rv-check summary { min-height: var(--target); display: flex; align-items: center; }
+}
+@media (min-width: 62rem) {
+  .rv { grid-template-columns: 5.5rem minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-6); }
+  .reader[data-show="sa"] .rv, .reader[data-show="en"] .rv { grid-template-columns: 5.5rem minmax(0, 40rem); }
+  .reader[data-show="sa"] .rv-en { grid-column: 2; }
+  .reader-wide-num .rv { grid-template-columns: 9rem minmax(0, 1fr) minmax(0, 1fr); }
+  .reader-wide-num[data-show="sa"] .rv, .reader-wide-num[data-show="en"] .rv { grid-template-columns: 9rem minmax(0, 40rem); }
+}
+/* The chapter thread at the side: one tick per verse, longer where a verse has ties, and the place being
+   read marked. For a mouse on a wide screen only; a keyboard has the verse headings and "Go to verse". */
+@media (min-width: 75rem) and (hover: hover) and (pointer: fine) {
+  /* It rides down the right edge while the chapter is on screen. The negative margin gives its height
+     back, so the text beside it starts at the top of the section as it does without the rail. */
+  html.js .rail { position: sticky; top: 14vh; z-index: 1; display: flex; flex-direction: column; width: 3rem; height: 72vh; margin: 0 0 -72vh auto; }
+  .rail::before { content: ""; position: absolute; right: 1.25rem; top: 0; bottom: 0; width: 2px; background: var(--s-thread-line); }
+  .tick { position: relative; flex: 1 1 0; min-height: 0; }
+  .tick::before { content: ""; position: absolute; right: 1.25rem; top: 50%; width: 7px; height: 1px; background: var(--s-border-control); }
+  .tick.is-tied::before { width: 13px; background: var(--s-text); }
+  .tick:hover::before, .tick.is-here::before { width: 20px; height: 3px; margin-top: -1px; background: var(--s-text); }
+  .tick:hover::after {   /* the reference appears under the pointer only, so it never sits on the text */
+    content: attr(data-ref); position: absolute; right: 2.9rem; top: 50%; padding: 1px var(--space-2); transform: translateY(-50%);
+    z-index: 1; font: 600 0.75rem/1.3 var(--font-ui); white-space: nowrap; color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border); border-radius: var(--radius-control);
+  }
+}
+
+/* Very narrow, or very large text: a tie's label stands above its links instead of beside them. */
+@media (max-width: 22rem) { .rv-ties div { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+
+/* On a phone a group's name stands on its own line, so its three choices share the next one. */
+@media (max-width: 30rem) {
+  .show legend { float: none; width: 100%; margin: 0; line-height: 1.6; }
+  .tools-next { margin-left: 0; }
+}

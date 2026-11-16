@@ -1,0 +1,67 @@
+// The reader: what to show (Sanskrit, English or both), the text size, jumping to a verse, and the chapter thread
+// at the side, which marks where you are and jumps where you click.
+
+const reader = document.querySelector('.reader');
+
+// What to show is remembered on this device only.
+const radios = [...reader.querySelectorAll('input[name="show"]')];
+let saved = 'both';
+try { saved = localStorage.getItem('reader-show') || 'both'; } catch (e) { /* storage is off: both are shown */ }
+if (!['both', 'sa', 'en'].includes(saved)) saved = 'both';
+const setShow = (v) => { reader.dataset.show = v; radios.forEach((r) => { r.checked = r.value === v; }); };
+setShow(saved);
+// Keep the reader's place: the verse at the top of the screen stays there when the layout changes.
+function keepPlace(change) {
+  const top = [...reader.querySelectorAll('.rv')].find((v) => v.getBoundingClientRect().bottom > 80);
+  const before = top ? top.getBoundingClientRect().top : 0;
+  change();
+  if (top) scrollBy(0, top.getBoundingClientRect().top - before);
+}
+radios.forEach((r) => r.addEventListener('change', () => {
+  keepPlace(() => setShow(r.value));
+  try { localStorage.setItem('reader-show', r.value); } catch (e) { /* not remembered */ }
+}));
+
+// Text size, for the Sanskrit and the meaning; the notes under a verse keep their size. Remembered the same way.
+const sizes = [...reader.querySelectorAll('input[name="size"]')];
+let size = '1';
+try { size = localStorage.getItem('reader-size') || '1'; } catch (e) { /* storage is off: the regular size */ }
+if (!['1', '2', '3'].includes(size)) size = '1';
+const setSize = (v) => { reader.dataset.size = v; sizes.forEach((r) => { r.checked = r.value === v; }); };
+setSize(size);
+sizes.forEach((r) => r.addEventListener('change', () => {
+  keepPlace(() => setSize(r.value));
+  try { localStorage.setItem('reader-size', r.value); } catch (e) { /* not remembered */ }
+}));
+
+// Go to verse: the address changes, so the place can be shared, and focus lands on the verse's number.
+// Choosing in the list changes nothing by itself (arrow keys step through it); Go, or Enter in the list, jumps.
+const jump = document.getElementById('jump');
+function go() {
+  const verse = document.getElementById(jump.value);
+  if (!verse) return;
+  // Setting an address that is already there does not scroll, so the verse is brought into view by hand.
+  if (location.hash === '#' + jump.value) verse.scrollIntoView(); else location.hash = jump.value;
+  verse.querySelector('.rv-num a').focus({ preventScroll: true });
+}
+document.getElementById('jump-go').addEventListener('click', go);
+jump.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+
+// The chapter thread: one tick per verse; the tick for the verse being read is marked.
+const ticks = new Map([...reader.querySelectorAll('.tick')].map((t) => [t.getAttribute('href').slice(1), t]));
+let here = null;
+const seen = new Set();
+const watch = new IntersectionObserver((entries) => {
+  for (const e of entries) { if (e.isIntersecting) seen.add(e.target.id); else seen.delete(e.target.id); }
+  const first = [...reader.querySelectorAll('.rv')].find((v) => seen.has(v.id));
+  if (!first || first.id === here) return;
+  jump.value = first.id;   // the list follows the reader, so Go starts from here
+  ticks.get(here)?.classList.remove('is-here');
+  here = first.id;
+  ticks.get(here)?.classList.add('is-here');
+  // The place is noted on this device, so the shelf of texts can offer "Continue reading" next time.
+  try {
+    localStorage.setItem('reader-place', JSON.stringify({ u: reader.dataset.path, a: here, name: reader.dataset.name, ref: ticks.get(here)?.dataset.ref || '' }));
+  } catch (e) { /* storage is off: nothing is noted */ }
+}, { rootMargin: '-20% 0px -60% 0px' });
+reader.querySelectorAll('.rv').forEach((v) => watch.observe(v));

@@ -1,0 +1,20 @@
+# Everyday questions and the situation whose advice must lead the answer. tools/check_ask.mjs asks each
+# one of the built site's Ask data (after tools/build_site.py) and fails if another situation leads.
+# Add a row whenever a real question was answered from the wrong place and the lexicon was fixed for it.
+lead	question
+s:4:do-the-work-not-for-credit	My boss takes credit for my work and I feel angry
+s:L3:grieving-someone-i-lost	My mother passed away and I cannot stop crying
+s:L3:grieving-someone-i-lost	my wife passed away
+s:L3:lost-money-a-job-or-a-home	I lost my job and I am worried about money
+s:L9:lonely	I feel lonely
+s:L4:my-mind-will-not-settle	I can't sleep because of overthinking
+s:L1:before-a-big-step	should I quit my job to start a business
+s:L8:envious-of-someone-s-success	I am jealous of my colleague's promotion
+s:L14:proud-after-a-success	I got promoted and feel proud
+s:L9:let-down-by-family	my son does not listen to me
+s:8:no-one-wins-a-fight-between-neighbors	My husband and I fight every day
+s:L12:too-much-or-too-little	I eat too much
+s:L2:afraid-to-start-in-case-i-fail	I am afraid of failing my exam
+s:L1:tempted-to-decide-by-horoscope-or-auspicious-times	My family wants to match horoscopes before the wedding
+s:L1:tempted-to-decide-by-horoscope-or-auspicious-times	The astrologer says this is a bad time to start my business
+s:L1:tempted-to-decide-by-horoscope-or-auspicious-times	Should I wait for an auspicious date

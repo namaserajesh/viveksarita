@@ -1,62 +1,118 @@
-# Explorer design notes
+# Site design notes
 
-**Source of truth:** the `:root` token block at the top of `docs/index.html`. This file holds the rules and
-the reasons; when the two disagree, the code wins and this file is corrected.
+**Source of truth for values:** `web/css/tokens.css`. This file holds the rules and the reasons; when the
+two disagree, the code wins and this file is corrected. It covers the site built by `tools/build_site.py`.
+The earlier single-page explorer (`docs/index.html`) was removed in 1.2.0 once the site covered it; its
+notes are in this file's git history.
 
-## The surfaces
+## The idea: sutra, the thread
 
-One page, three surfaces. Life guidance comes first (Rajesh Namase, 2026-11-15); replying in a group is a
-feature behind a disclosure. The page opens on Ask and Guidance (Rajesh Namase, 2026-11-15: "New explorer
-home").
+*Sutra* means thread. A pothi is leaves tied on a thread, a *grantha* (book) is "what is tied", and the
+library's graph is threads between verses. Every rule below follows from that.
 
-| Surface | Visitor mode | What it does differently |
+| Element | Rule | Reason |
 |---|---|---|
-| Ask and Guidance (first screen) | Operate | Two tabs. Ask: one question box whose label is the page's headline, set in the reading face; example questions; a privacy line that states exactly where the question goes. Guidance: the life feelings and themes as chips |
-| Answer | Read | A calm reading column (about 40rem): the question restated, then up to three lines, each with its Sanskrit, our meaning and why it was chosen. Fewer lines when the match is narrow; never padding |
-| Explore the library | Operate | Search, the group filter, the connection map, the detail card and Browse, as before |
+| The mark | One node on a thread | The string hole of a manuscript leaf, and a node on a graph edge |
+| Red (vermilion) | Marks the thread and the rubrics only: the line under the question, the line that ties the question to a verse, the threads of the wheel, verse references, dandas, the underline of a link under the pointer (a link is a thread to another page), and the underline of the current section in the header and the section bar (where you are on the thread). Never a button, never an error, never a focus ring | Scribes set structure in red (rubrication); a color that means one thing can be trusted |
+| Covers and pages | A cover is ink in both themes: the header, the footer, the opening band of a hub. A page is paper in light mode and dark in dark mode. Dark mode changes pages only | A book's binding does not change with the reading light |
+| Sanskrit | The verse is the image: set large, as stored, with its dandas in red. On a cover it is orpiment yellow; on paper it is ink | No stock art and no drawn ornament; the material is the text and the real data |
+| Buttons | Solid ink on paper, paper on ink. One primary action per page; the home page is the question, so its header drops the Ask button | The primary action must not compete with the red thread |
+| Errors | Said in words and marked with a sign, in the text color | Red already has a meaning here |
+| Radius | 2px on every control | A formal voice; one radius family |
 
-## Tokens (names follow `--{category}-{item}-{variant}`)
+## Surfaces and visitor modes
 
-| Group | Tokens | Rule |
+| Surface | Mode | What it does |
 |---|---|---|
-| Color roles | `--color-bg`, `-surface`, `-text`, `-text-muted`, `-border`, `-border-control`, `-placeholder`, `-edge`, `-focus`, `-selection` | Text roles at 4.5:1 or more, control borders and map lines at 3:1 or more, in both palettes |
-| Action | `--color-accent`, `-accent-strong` (hover), `-on-accent`, `-accent-soft` | The accent means "act here" only: buttons, links, the current chip. Never a type or a status |
-| Status | `--color-safe`, `-private`, `-warn` (+ `-soft`) | Every status is also written in words; color never carries it alone |
-| Node types | `--color-type-<type>` | Distinct hues for verse, situation, feeling, theme, saying, chain, arc, idea, text; used only as a small dot or a map mark, with the type written beside it |
-| Space | `--space-1` to `--space-6` (0.25 to 2.5rem) | |
-| Radius | `--radius-control` 8px, `-card` 10px, `-pill` 1.25rem, `-badge` 6px | Pills use 1.25rem so a wrapped label never runs into a curve |
-| Type | `--text-xs` 12px, `-sm` 14px, `-md` 16px, `-lg` 18px, `-xl` 20px, `-2xl` 26px, `-3xl` 36px | Seven steps; `-3xl` is only the question headline |
-| Faces | `--font-sans` (UI), `--font-reading` (answers, the headline, the wordmark), `--font-deva` (Sanskrit) | The reading face is a system serif stack (Iowan Old Style, Palatino, Georgia): no download, and a book's voice for counsel |
-| Motion | `--duration-fast` 150ms | Only a 1px press on the primary button, off under reduced motion |
-| Target | `--target` 2.75rem | Every control is at least 44px tall |
+| Home cover (question, topics wheel, seven areas) | Operate | The question is the page's headline and the label of its box. The wheel shows every topic by area of life; typing lights the topics the words touch and names them under the question. On phones the starting points and the areas come before the wheel, which is a picture there. The header keeps the Ask button at every width (the home page and the search page are the two that drop it: each is its own one action) |
+| Today's verse, and every verse | Read | The Sanskrit, our meaning, and beside them the apparatus: topic, what the line answers, how it was checked. Today’s verse is one of the best lines of the map (fit for guidance, checked against a second source), a different one for each date on the reader’s own calendar; the page is built with one line under the heading "A verse to begin with", and the heading says "Today’s verse" only once the day’s line has replaced it. Under the meaning it names the situation the line is the best answer to and gives that situation’s advice. "Another verse" turns to the next line of the round and moves focus to the heading. Every verse fit for guidance has two actions: Copy as a quote, and Keep |
+| Header, menu of life areas, footer | Operate | The same on every page. The menu is one component: a panel under the header on wide screens, a full screen sheet on narrow ones |
+| The answer (home, after a question) | Read | Plain advice first (Rajesh Namase, 2026-11-16: a person who asks wants an answer about their own situation, not a verse to interpret). The thread is drawn down from the question and ties to up to three parts. The advice is the headline: the question is echoed above it in one quiet line. The first part is the answer: "This reads as" the situation or topic, then what its lines advise (`docs/counsel.tsv`: the situation understood, one way to see it, one thing to do today, 30 to 55 words, said to the reader the way a teacher answers one person; it names no text and no speaker, because the source stands right under it) set in two parts, the reading and then its last sentence under "A step to take", then the verse it comes from as the source: reference, our meaning, the Sanskrit in a quieter size, the record. A further part ("It may also be") is the same a size down, with its verses folded under one line, so the page reads as one answer and two alternatives, never three answers. A situation with no written advice shows its verse as before and never leads when another part has advice. "Ask another question" returns to the empty box. Focus moves to the answer's heading. A crisis phrase gets the helplines and no verse; no match gets one line on asking; a question in another script is told that Ask reads English and offered the search |
+| Section bar and breadcrumbs | Operate | The bar under the header lists a section's own pages; breadcrumbs sit at the top of each cover |
+| Cover of a hub (area, theme, Niti, chapter, Wisdom Map) | Scan | Where you are, the title in very large type, one or two lines of what is here. A text's chapter wears its pigment along the top edge and shows its own Sanskrit name as the image |
+| Bands | Scan, then read | The parts of a page on paper, each tied to the thread by a knot at its heading. Every page ends with "Where next" |
+| A leaf (a verse on a guidance surface) | Read | Reference in red with the text's pigment beside it, the Sanskrit, our meaning, why it is here, the record, and copy as a quote. The builder refuses to put a line unfit for guidance on a leaf |
+| The reader (a chapter) | Read | Number, Sanskrit and meaning side by side on wide screens, stacked on phones. Each verse is a small knot on the thread and carries its speaker, its ties and its check note. A hard verse steps back and wears a caution label with its reason; a verse kept only for the record says so The tools above the text choose what is shown (Sanskrit, English or both) and one of three text sizes for the verse and its meaning; both are remembered on the device. The verse number is a link and the landing place of "Go to verse", but not a tab stop |
+| The shelf (texts as covers) | Scan | One cover per text, made of type, on the pigment's deep tone |
+| Charts | Compare | Each chart is its own table: the numbers are in the cells and color only repeats them |
+| A text's home | Scan | Its chapters as rows, each with a strip that shows its length and the verses the map uses; how its verses are numbered; the lines people lean on; how it was checked |
+| A Niti topic | Compare | What Chanakya, Vidura and Krishna each say, in three columns that stack on a phone |
+| Topics A to Z | Scan, find | The most-used topics as large Sanskrit words, then every topic, theme and area under its letter |
+| Lines to live by | Scan, filter | Every line the map uses as an answer, thirty at a time; filters for area, topic, text and "good to share" narrow the wall and say how many match. A choice that would leave no line is grayed out; the empty state has "Show all lines" |
+| Kept lines | Read | The verses a reader pressed Keep on, newest first, read from the browser’s own storage and shown whole. Remove has Undo; Remove all asks once, on the page. The page is the same for everyone, so search engines are asked to leave it out |
+| Continue reading | Operate | The reader notes the last chapter and verse on the device; the line above a shelf of texts offers the way back |
+| Search | Operate | One box for words, Sanskrit, topics and references; a reference is offered first and the header box goes straight to it. A number may be typed with dots, colons or spaces; Vidura may be cited by its own chapter number; a number no verse has gets a sentence saying so. Nothing typed is sent anywhere |
+| Connection map | Explore | One line at the center, its ties in four tidy columns (topics, answers, the same line elsewhere, the ladder it is a step of). The list beside it is the same data and is what a keyboard uses. Another line is picked by typing its reference |
+| Shared lines, ladders, dialogues | Read | Record surfaces, like the reader: a hard verse may appear, stepped back and labeled, and is never styled as an answer |
 
-Dark mode overrides the color roles only: under `prefers-color-scheme: dark`, and again under
-`:root[data-theme="dark"]` so the Theme picker (System, Light, Dark; stored in `localStorage`) wins either way.
-Fonts: the system UI face, a system serif for reading, and Noto Sans Devanagari then the system
-Devanagari faces for Sanskrit (`lang="sa"`). No web fonts, shadows, gradients, glows, emoji or icon bullets.
+## Tokens
+
+Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`--color-*`, with a separate
+`--color-cover-*` set), and surface tokens (`--s-*`) that components read. A surface class (`.surface-page`,
+`.surface-cover`) points the surface tokens at the right roles. Dark mode overrides semantic page roles only.
+
+| Group | Rule |
+|---|---|
+| Palette | From manuscript materials: lampblack ink, paper, vermilion, orpiment yellow. Every text pair is 4.5:1 or more and every control border and every line that carries meaning (the thread, a chart mark) 3:1 or more, in both themes; hairline dividers between rows are decoration and are lighter; text that steps back uses `--s-faint`, which still passes, never opacity |
+| Red, twice | `--s-thread` is red as text (4.5:1); `--s-thread-line` is red as a line (3:1), so the thread keeps one bright shade across cover and page |
+| Type | `--font-read` (Tiro Devanagari Sanskrit: its Devanagari and its own Latin) for everything read; `--font-ui` (Anek Latin) for controls. Sizes are a fixed scale in rem |
+| Thread geometry | `--thread-pad` is the room content gives up for the thread, `--thread-off` how far left of the content it runs. On phones the thread runs inside the page's own side gutter, so content keeps its width |
+| Targets | 44px on touch screens; pointer-only rows may be 36px |
+| Motion | 150ms state changes, and one drawn moment: the thread coming down to an answer (700ms), which says "this came from your question"; the parts tie on inside that moment (220ms each, the last settling at 500ms). None under reduced motion |
+| Pigments | One per text, in the library's fixed order (`--pig-*`, with a deep tone for a cover). Checked as a set with the dataviz palette validator on paper and on ink: color-blind separation of neighbors 10.6 or more, 3:1 against both surfaces. The red family is left out, since red is the thread. A short selection (a few passages, `texts.SHORT`) does not get a hue of its own: all of them share one slate (`--pig-slate`, 3.66:1 or more on the four page surfaces), so the set stays at seven hues and a new hue is earned by a text that has grown |
+| Magnitude | `--seq-1` to `--seq-5`: one hue, pale to deep, with its own steps in dark mode. Cell text stays in the text color and passes 4.5:1 on every step |
+| Order | `--ord-1` to `--ord-3`: one ink in three steps, for how a line was checked |
 
 ## Rules
 
-- Ask routes a question to curated material only: everyday words in `docs/ask/lexicon.tsv` point at
-  themes, situations and ideas, and the lines offered are those situations' best lines and reviewed idea
-  tags. A line flagged for what it says (`guide_ok` false) is never offered. A crisis phrase shows the
-  helpline and nothing else. No model writes an answer until an AI service is approved and wired; the
-  privacy line changes with it.
-- The tabs follow the WAI-ARIA pattern (roving tabindex, arrow keys, Home and End); the selected tab is an
-  underline drawn with a border, so forced-colors mode keeps it.
-- Enter asks and Shift and Enter adds a line, with the input-method guard (`isComposing`, `keyCode` 229).
+- The wheel is drawn at build time (`tools/sitegen/wheel.py`) from the same data as the topic pages, so it
+  never moves in the browser. It is one stop in the tab order; arrow keys move around the ring. On phones
+  it is a picture without names (55 dots are too small to tap). Under the question there is one quiet line:
+  at rest it says what comes back; while a question is typed it names the three topics the words point at
+  most, as links, at every width. The wheel lights every topic touched. At rest its threads are decoration
+  (they show that topics share lines, and nothing is read from one thread); the table under the Wisdom
+  Map's wheel carries the same facts in words.
+- Advice has one shape wherever it appears (an answer, a situation on a theme page, a topic page, today's
+  verse): the reading of the situation, then "A step to take" marked with the thread's ring, then the
+  verse as the source, with our meaning ahead of a quieter Sanskrit. The verse is the image on covers, in
+  the reader and as today's verse; where a person came for guidance, the guidance is.
+- The page does not move when the web fonts arrive. Until they do, text is set in a font on the device,
+  given the web font's own measure by a stand-in face in `web/css/tokens.css` (width, rise and fall,
+  measured in Chrome on 2026-11-16 for Iowan Old Style, Georgia, Noto Serif, Kohinoor Devanagari, Noto Sans
+  Devanagari and Roboto). With the font files held back 1.2 seconds, the shift on a topic page fell from
+  0.36 to under 0.001. Windows fonts (Segoe UI, Nirmala UI) are not measured yet.
+- In forced colors (a high-contrast mode chosen on the device) chart marks and pigment squares keep their
+  fill, and the numbers beside them carry the same facts.
+- Selected text is never the thread's red: it takes a dark yellow ground on ink and on a book cover.
+- A wide table scrolls inside its own box. Its caption stands above the box and wraps; the box fades at
+  the edge it runs past and a line under it says to slide it.
+- An error is said in words and marked with a ringed "!", on the question box, the search page and the
+  connection map alike.
+- One status region per page announces a copy or a keep; the words also show beside the button pressed,
+  and an earlier one is cleared.
+- A page title is 60 characters or fewer and a description 158 or fewer; a page gives several wordings,
+  fullest first, and the shell takes the first that fits.
+- Nothing typed is sent anywhere: inputs carry no `name` and forms no `action`.
+- Hover looks sit inside `@media (hover: hover)`, so a tap never leaves a control looking hovered.
+- Nothing disappears on a timer; a notice stays until it is dismissed.
+- A link to a page a partial build has not written carries `data-soon` and says so instead of opening a
+  missing page.
+- Going from page to page is a short fade where the browser supports it, and only when the reader has not
+  asked for less motion. Firefox has no page-to-page fade yet and changes pages as it always has. Pages
+  that open on a cover wait for the cover before the fade, so it never lands on a half-drawn page.
+- The question box asks writing-helper extensions to stay out (they would send the words to their own
+  servers); the question itself never leaves the browser.
+- Situations whose map label carries group wording or a posting note in brackets get a plain name on the
+  site, from `docs/situation-names.tsv`; the note is shown under the heading as a note on quoting the line.
+  The Ask engine still matches on the map's own label.
+- The not-found page names every address from the top of the site, because a miss can be at any depth.
+- The crisis line (Tele-MANAS 14416, from the Ministry of Health's own posts, checked 2026-11-15) sits
+  directly under the question, because the page invites questions about grief, fear and death.
 
-- The map is decoration (`aria-hidden`); the list of buttons in the detail card holds the same first-step
-  links and is the accessible path. Every map mark has a `<title>` and a tap area of at least 44px.
-- Private lines are a hollow ring on the map and carry a "Private" or "Do not quote in a group" badge in
-  every list; "Quoting in a group?" hides them everywhere, chain steps included, and says how many it hid.
-- The small uppercase type label above a heading is wayfinding (which kind of entry this is), set in the
-  muted color with a type dot; it is the one eyebrow on the page and is kept for that reason.
-- The view lives in the hash: `id`, `via` (the chain or arc being stepped through), `q` and `safe=1`.
-- Focus moves to the entry heading after every navigation except the first load; one status region
-  announces search counts and filter changes.
-- Every state is written: loading, load error with retry, no JavaScript, an unknown link, no search
-  results, an empty query, no links left after filtering, a verse with no curated links (nearby verses and
-  the text's README are offered), more links than shown (a Show all button).
-- The crisis line (Tele-MANAS 14416, from the Ministry of Health's own posts, checked 2026-11-15) stays in the
-  header because the page offers guidance on grief, fear and death.
+## Recorded exceptions to our own checklists
+
+| Item | Why it stays |
+|---|---|
+| Off-white paper background | From the manuscript-paper system, with ink and red rubrics; chosen for that, and never pure white |
+| A red line down the left of the page | It is the thread tying the question to the verse below, present at every width; it is on no card |
+| Seven text colors, and one slate for short selections | Wayfinding, like line colors on a transit map: covers, small tags and charts only, and always beside the text's written name. Pages stay ink and red |

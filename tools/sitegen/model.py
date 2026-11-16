@@ -1,0 +1,214 @@
+"""Loads docs/graph.json and docs/areas.tsv into the shapes the pages use.
+
+The graph is the only source of verse text: nothing here retypes or edits a line. Every list is sorted,
+so two builds of the same inputs give the same bytes.
+"""
+import collections
+import itertools
+import json
+import os
+import re
+
+
+class BuildError(Exception):
+    """A problem in the inputs that must stop the build."""
+
+
+def slug(text):
+    """A URL segment from a label. Never shortened: two long labels must not collide."""
+    s = re.sub(r'[^a-z0-9]+', '-', text.lower().replace("'", '')).strip('-')
+    if not s:
+        raise BuildError(f'empty slug for {text!r}')
+    return s
+
+
+class Library:
+    def __init__(self, root):
+        self.root = root
+        graph = json.load(open(os.path.join(root, 'docs', 'graph.json'), encoding='utf-8'))
+        self.meta = graph['meta']
+        self.nodes = {n['id']: n for n in graph['nodes']}
+        self.edges = graph['edges']
+        self._out = collections.defaultdict(list)
+        self._in = collections.defaultdict(list)
+        for e in self.edges:
+            self._out[(e['s'], e['type'])].append(e['t'])
+            self._in[(e['t'], e['type'])].append(e['s'])
+        self.topics = sorted((n for n in self.nodes.values() if n['type'] == 'concept'), key=lambda n: n['id'])
+        self.themes = {n['id']: n for n in self.nodes.values() if n['type'] == 'theme'}
+        # Verses in reading order, by file and by text, built once.
+        self.verses = sorted((n for n in self.nodes.values() if n['type'] == 'verse'), key=lambda v: (v['file'], v['line']))
+        self.by_file = collections.defaultdict(list)
+        for v in self.verses:
+            self.by_file[v['file']].append(v)
+        self._load_areas()
+        self._name_situations()
+        self._load_counsel()
+        self._count_topics()
+        self._curate()
+
+    # ------------------------------------------------------------ graph access
+
+    def out(self, node_id, edge_type):
+        return self._out.get((node_id, edge_type), [])
+
+    def into(self, node_id, edge_type):
+        return self._in.get((node_id, edge_type), [])
+
+    def of_type(self, node_type):
+        return sorted((n for n in self.nodes.values() if n['type'] == node_type), key=lambda n: n['id'])
+
+    # ------------------------------------------------------------ areas
+
+    def _load_areas(self):
+        path = os.path.join(self.root, 'docs', 'areas.tsv')
+        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8')
+                if line.strip() and not line.startswith('#')]
+        header, rows = rows[0], rows[1:]
+        if header != ['kind', 'id', 'area', 'name', 'blurb', 'topics']:
+            raise BuildError(f'areas.tsv: unexpected header {header}')
+        self.areas, self.theme_area, self.topic_area, self.theme_name = [], {}, {}, {}
+        by_id = {}
+        for n, cells in enumerate(rows, 1):
+            cells += [''] * (6 - len(cells))
+            kind, rid, area, name, blurb, topics = (c.strip() for c in cells[:6])
+            if kind == 'area':
+                if rid in by_id:
+                    raise BuildError(f'areas.tsv: area {rid} listed twice')
+                a = {'id': rid, 'name': name, 'blurb': blurb, 'slug': slug(name), 'themes': [], 'topics': []}
+                for t in filter(None, (x.strip() for x in topics.split(','))):
+                    kid = f'k:{t}'
+                    if kid not in self.nodes:
+                        raise BuildError(f'areas.tsv: unknown topic {t} under {rid}')
+                    if kid in self.topic_area:
+                        raise BuildError(f'areas.tsv: topic {t} is under two areas')
+                    self.topic_area[kid] = rid
+                    a['topics'].append(kid)
+                by_id[rid] = a
+                self.areas.append(a)
+            elif kind == 'theme':
+                tid = f'th:{rid}'
+                if tid not in self.themes:
+                    raise BuildError(f'areas.tsv: unknown theme {rid}')
+                if tid in self.theme_area:
+                    raise BuildError(f'areas.tsv: theme {rid} is under two areas')
+                if area not in by_id:
+                    raise BuildError(f'areas.tsv: theme {rid} names area {area!r} before it is defined')
+                self.theme_area[tid] = area
+                self.theme_name[tid] = name or self.themes[tid]['label']
+                by_id[area]['themes'].append(tid)
+            else:
+                raise BuildError(f'areas.tsv row {n}: unknown kind {kind!r}')
+        missing = sorted(set(self.themes) - set(self.theme_area))
+        if missing:
+            raise BuildError(f'areas.tsv: themes under no area: {missing}')
+        missing = sorted({t['id'] for t in self.topics} - set(self.topic_area))
+        if missing:
+            raise BuildError(f'areas.tsv: topics under no area: {missing}')
+        self.area_by_id = by_id
+
+    def _name_situations(self):
+        """docs/situation-names.tsv gives some situations a plainer name for the site. The node's `label`
+        becomes that name; `map_label` keeps MAP.md's own words, which the Ask engine still matches on,
+        and `note` is the caution the label carried in brackets."""
+        path = os.path.join(self.root, 'docs', 'situation-names.tsv')
+        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+        if rows[0] != ['id', 'map_label', 'name', 'note']:
+            raise BuildError(f'situation-names.tsv: unexpected header {rows[0]}')
+        for n in self.nodes.values():
+            if n['type'] in ('situation', 'feeling'):
+                n['map_label'], n['note'] = n['label'], ''
+        seen = set()
+        for cells in rows[1:]:
+            sid, map_label, name, note = (c.strip() for c in (cells + [''] * 4)[:4])
+            node = self.nodes.get(sid)
+            if node is None or node['type'] not in ('situation', 'feeling'):
+                raise BuildError(f'situation-names.tsv: unknown situation or starting point {sid}')
+            if sid in seen:
+                raise BuildError(f'situation-names.tsv: {sid} listed twice')
+            if node['map_label'] != map_label:
+                raise BuildError(f'situation-names.tsv: {sid} is now {node["map_label"]!r} in MAP.md; look at its row again')
+            if not name:
+                raise BuildError(f'situation-names.tsv: {sid} has no name')
+            seen.add(sid)
+            node['label'], node['note'] = name, note
+
+    def _load_counsel(self):
+        """docs/counsel.tsv: what the lines of a situation or a topic advise, in plain words. One that has
+        a row opens with it wherever it answers someone; one without a row shows its lines as before."""
+        path = os.path.join(self.root, 'docs', 'counsel.tsv')
+        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+        if rows[0] != ['id', 'counsel']:
+            raise BuildError(f'counsel.tsv: unexpected header {rows[0]}')
+        for n in self.nodes.values():
+            if n['type'] in ('situation', 'concept'):
+                n['counsel'] = ''
+        for cells in rows[1:]:
+            sid, text = (c.strip() for c in (cells + [''] * 2)[:2])
+            node = self.nodes.get(sid)
+            if node is None or node['type'] not in ('situation', 'concept'):
+                raise BuildError(f'counsel.tsv: unknown situation or topic {sid}')
+            if node['counsel']:
+                raise BuildError(f'counsel.tsv: {sid} listed twice')
+            if not 100 <= len(text) <= 450 or not text.endswith(('.', '?')):
+                raise BuildError(f'counsel.tsv: {sid}: counsel is two to four full sentences (100 to 450 characters)')
+            if any(mark in text for mark in ('—', '–', '―', '--', '!')):
+                raise BuildError(f'counsel.tsv: {sid}: counsel is plain speech, with no dash and no exclamation mark')
+            # The advice speaks to the reader in the site's own voice; the verse under it carries the name.
+            named = re.search(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)', text)
+            if named:
+                raise BuildError(f'counsel.tsv: {sid}: counsel names {named.group(0)}; it names no text and no speaker')
+            if node['type'] == 'situation':
+                backed = self.guidance(sid, 'best') or self.guidance(sid, 'also')
+            else:
+                backed = any(self.nodes[v].get('guide_ok') for v in self.into(sid, 'teaches'))
+            if not backed:
+                raise BuildError(f'counsel.tsv: {sid} has no line fit for guidance to stand behind its counsel')
+            # The last sentence is the one thing to do; the site sets it apart as "A step to take".
+            sentences = re.split(r'(?<=[.?])\s+', text)
+            if len(sentences) < 3:
+                raise BuildError(f'counsel.tsv: {sid}: counsel needs the situation, a way to see it, and a last sentence that is the step to take')
+            node['counsel'] = text
+            node['counsel_parts'] = (' '.join(sentences[:-1]), sentences[-1])
+
+    # ------------------------------------------------------------ topics
+
+    def _count_topics(self):
+        """Lines per topic and pairs of topics that share a line. Only lines fit for guidance count."""
+        self.topic_lines = collections.Counter()
+        by_verse = collections.defaultdict(set)
+        for e in self.edges:
+            if e['type'] == 'teaches' and self.nodes[e['s']].get('guide_ok'):
+                self.topic_lines[e['t']] += 1
+                by_verse[e['s']].add(e['t'])
+        self.topic_pairs = collections.Counter()
+        for topics in by_verse.values():
+            for a, b in itertools.combinations(sorted(topics), 2):
+                self.topic_pairs[(a, b)] += 1
+
+    def _curate(self):
+        """Curated lines: the ones MAP.md gives as the best or a further line for a situation, and are
+        fit for guidance. `curated[verse id]` lists the situations, best first."""
+        self.curated = {}
+        for kind in ('best', 'also'):
+            for e in self.edges:
+                if e['type'] == kind and self.nodes[e['t']].get('guide_ok'):
+                    sits = self.curated.setdefault(e['t'], [])
+                    if e['s'] not in sits:
+                        sits.append(e['s'])
+
+    def guidance(self, situation_id, kind):
+        """A situation's lines of one kind ('best' or 'also') that may be shown as guidance."""
+        return [self.nodes[v] for v in self.out(situation_id, kind) if self.nodes[v].get('guide_ok')]
+
+    def topic_slug(self, topic_id):
+        return slug(self.nodes[topic_id]['label'])
+
+    def verse_topics(self, verse_id):
+        return sorted(self.out(verse_id, 'teaches'), key=lambda k: (-self.topic_lines[k], k))
+
+    def verse_situations(self, verse_id):
+        """Situations this line answers: as the best line first, then as a further line."""
+        best = sorted(self.into(verse_id, 'best'))
+        also = sorted(s for s in self.into(verse_id, 'also') if s not in best)
+        return best + also

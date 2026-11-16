@@ -5,7 +5,6 @@
 ![English](https://img.shields.io/badge/English-our%20own%20meanings-green)
 [![Checks](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml/badge.svg)](https://github.com/namaserajesh/wisdom-library/actions/workflows/checks.yml)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)](LICENSE)
-[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
 
 Life guidance from the Bhagavad Gita, the Niti texts, the Ramayana and the Upanishads, checked verse by
 verse: what the texts say when you cannot decide, are afraid of failing, have lost someone, cannot settle
@@ -34,8 +33,11 @@ scriptures/         texts verse by verse (full texts and selections)
   vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads, Vedanga Jyotisha (45)
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
-docs/               the graph: graph.json, diagrams (README.md) and the explorer (index.html)
-tools/              check_index.py, check_meter.py, build_graph.py
+docs/               the graph (graph.json, diagrams in README.md), chapter data, and the site's tables:
+                    areas.tsv, caution-labels.tsv, situation-names.tsv, counsel.tsv (the advice an answer
+                    opens with), the Ask lexicon and its test questions, DESIGN.md
+web/                the site's styles and scripts
+tools/              check_index.py, check_meter.py, build_graph.py; build_site.py, check_site.py, serve.py
 ```
 
 | Folder | Start here |
@@ -43,7 +45,26 @@ tools/              check_index.py, check_meter.py, build_graph.py
 | Scriptures | [`scriptures/README.md`](scriptures/README.md) |
 | Sayings | [`sayings/README.md`](sayings/README.md) |
 | Words | [`words/word-bank.md`](words/word-bank.md) |
-| Graph | [`docs/README.md`](docs/README.md) (diagrams) and the [explorer](https://namaserajesh.github.io/wisdom-library/) |
+| Graph | [`docs/README.md`](docs/README.md) (diagrams) |
+| Site | [The site](#the-site): build it and open it on your own computer |
+
+## The site
+
+The library is also a life-guide website of 269 pages, written by `tools/build_site.py` from the graph: a
+question box that answers with up to three verses, seven areas of life (Mind, Relationships, Career, Money,
+Leadership, Karma, Life and death), a reader for every chapter, a Niti section, Topics A to Z, search with
+verse jump, and the Wisdom Map of graphs. It needs only Python 3 and no packages.
+
+```
+python3 -I -B tools/serve.py          # builds _site/ and serves it at http://127.0.0.1:8770/
+python3 -I -B tools/build_site.py     # builds _site/ only
+python3 -I -B tools/check_site.py --strict && node tools/check_ask.mjs
+```
+
+Everything a visitor types (a question, a search) is worked out in the browser and sent nowhere. Verses
+flagged for what they say (caste, misogyny, threats and the like) appear in the reader under a caution
+label and are never offered as guidance; the labels are in `docs/caution-labels.tsv`. Design rules and
+the reasons behind them: [`docs/DESIGN.md`](docs/DESIGN.md).
 
 ## Where it is used
 
@@ -90,15 +111,22 @@ both checkers at 0 problems. AI output at any stage is a lead until a witness sh
 
 ## Contributing
 
-Corrections, sources and new sayings are welcome. Every change needs a source a reader can check: read
-[`CONTRIBUTING.md`](CONTRIBUTING.md), run the two checks, and open a pull request or an issue. Everyone
-follows the [Code of Conduct](CODE_OF_CONDUCT.md); report private problems as described in
-[`SECURITY.md`](SECURITY.md).
+The repository is private since 2026-11-16 (Rajesh Namase, 2026-11-16), so pull requests and issues from
+outside are closed. Every change still needs a source a reader can check and both checks at 0 problems:
+[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method.
 
 ## License
 
-Texts, meanings and documentation: [CC BY-SA 4.0](LICENSE). Most Sanskrit base texts come from Sanskrit
-Wikisource under the same license, and the Bhagavad Gita's from the gita/gita dataset (Unlicense);
-each text's README credits its sources and their terms. Code in `tools/`: [MIT](tools/LICENSE).
+The Sanskrit texts and our English meanings: [CC BY-SA 4.0](LICENSE). Most Sanskrit base texts come from
+Sanskrit Wikisource under the same license, and the Bhagavad Gita's from the gita/gita dataset (Unlicense);
+each text's README credits its sources and their terms. Pages of the site that show a verse and its
+meaning stay under CC BY-SA 4.0.
+
+Version 1.0.0 was published on 2026-11-15 with its texts, meanings and documentation under CC BY-SA 4.0
+and its two checkers in `tools/` under [MIT](tools/LICENSE). Those terms stay for anyone who has that
+version. Work added since then is not licensed to others, all rights reserved: the site (`web/`,
+`tools/build_site.py`, `tools/sitegen/`), the graph and its builder, the Ask lexicon, the advice in
+`docs/counsel.tsv`, the area and name tables, and the design (Rajesh Namase, 2026-11-16: the repository
+goes private to keep what makes the site its own).
 
 Not legal, religious or medical advice.

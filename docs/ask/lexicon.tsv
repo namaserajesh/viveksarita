@@ -5,7 +5,7 @@
 # target must exist (tools/build_graph.py fails otherwise). "crisis" cues show the helpline first and
 # nothing else.
 target	cues
-crisis	suicide, suicidal, kill myself, killing myself, end my life, ending my life, take my life, want to die, wish i were dead, wish i was dead, better off dead, no reason to live, not want to live, don't want to live, do not want to live, self harm, self-harm, hurt myself, harm myself, cut myself
+crisis	suicide, suicidal, kill myself, killing myself, end my life, ending my life, take my life, want to die, wish i were dead, wish i was dead, better off dead, no reason to live, not want to live, don't want to live, do not want to live, self harm, self-harm, hurt myself, harm myself, cut myself, wants to die, wanted to die, wanting to die, want to end it, wants to end it, end it all, ending it all, end my own life, kill himself, kill herself, kill themselves, killing himself, killing herself, end his life, end her life, take his life, take her life, not worth living, no will to live, no point in living, point of living, no reason to go on, tired of living, give up on life, can't go on, cant go on, cannot go on, don't want to be here, dont want to be here, do not want to be here, dont want to live, want to disappear, wish i could disappear, nobody would miss me, no one would miss me, better off without me, wish i had never been born, wish i was never born
 th:L1	decide, decision, choose, choice, confused, confusion, dilemma, torn, unsure what to do, which way, should i, crossroads, doubt
 th:L2	afraid, scared, fear, frightened, anxious, anxiety, nervous, worried, panic, fail, failure, exam, exams, interview, rejected, rejection, what people say, what will people think, setback, lose heart
 th:L3	grief, grieve, grieving, mourn, mourning, loss, lost, died, death of, passed away, miss him, miss her, funeral, widow, bereaved
@@ -58,3 +58,13 @@ s:L11:afraid-of-death	scared of dying, afraid of dying, fear of death, afraid to
 s:L14:proud-after-a-success	promoted, promotion, award, topped, got selected, cleared
 s:L9:lonely	lonely, loneliness, alone, no friends, new city, isolated
 s:L1:torn-between-two-choices	two options, two choices, either, or should i
+s:L12:too-much-or-too-little	eat, eating, overeating, overeat, diet, dieting, weight, binge, junk food
+s:4:do-the-work-not-for-credit	takes credit, took credit, taking credit, no recognition, unappreciated, not appreciated
+s:12:a-property-or-boundary-dispute	property, inheritance, land dispute, boundary, my share, ancestral
+s:L8:envious-of-someone-s-success	jealous of, envious of, jealous, jealousy, envy, envious, got ahead of me, doing better than me
+s:L1:before-a-big-step	quit my job, should i quit, resign, resigning, start a business, startup, big decision, move abroad, change career, career change, switch jobs, job offer, get married
+s:3:sweet-to-your-face-against-you-behind-your-back	betrayed, betrayal, backstabbed, stabbed me in the back, behind my back, two faced, talks behind
+s:L9:let-down-by-family	does not listen, doesn't listen, won't listen, never listens, ignores me, disrespect, disrespects, ungrateful, takes me for granted, in-laws, mother-in-law
+s:8:no-one-wins-a-fight-between-neighbors	fight every day, we fight, keep fighting, always fighting, arguing, argue, argument, arguments, husband and i, wife and i, marriage
+s:L1:tempted-to-decide-by-horoscope-or-auspicious-times	horoscope, horoscopes, kundli, kundali, astrology, astrologer, jyotish, muhurat, muhurta, auspicious time, auspicious date, auspicious day, good date, zodiac, rahu, shani, manglik, mangal dosha, panchang, what the stars say
+k:jyotisha	horoscope, horoscopes, kundli, kundali, astrology, astrologer, jyotish, muhurat, muhurta, auspicious, zodiac, panchang

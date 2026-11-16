@@ -23,6 +23,73 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   4.4.5 on the 1916 Panini Office print (read twice, now `print-checked`); their first bases were copies
   of non-commercial e-texts, which CONTRIBUTING rule 4 keeps out. Arthashastra 9.4.25 is `doubtful`: one
   word of the print is Sanskrit in neither reading.
+- The site takes in the astrology and prediction passages (269 pages): the Arthashastra and Yoga Vasistha
+  selections sit on the Scriptures shelf as short selections that share one slate pigment; the idea
+  `jyotisha` joins the Karma area; the new situation has everyday words in the Ask lexicon, one advice
+  text and three everyday questions in the Ask check. A new text or idea needs a row in
+  `tools/sitegen/texts.py` and `tools/sitegen/urls.py`, or in `docs/areas.tsv`; the build says which.
+- Ask: when the map's best line for a situation is not fit for guidance, its first fit line answers at
+  full weight (six situations), so the situation leads the answer it was matched for.
+- The repository is private (Rajesh Namase, 2026-11-16). The About and Sources pages no longer link to
+  it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
+  to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
+  records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
+
+### Fixed
+- `tools/build_site.py --propose-labels` read `docs/caution-labels.tsv` after opening it for writing, so
+  every row was drafted again from keywords and three hand-reviewed labels were lost on each run. It now
+  reads first, and the three rows are restored.
+- The home page named its starting points by their place in the map's list, which moves when a row is
+  added to `MAP.md`. It now names them by label, and the build stops if one is missing.
+
+## [1.2.0] - 2026-11-16
+
+### Added
+- The site: `tools/build_site.py` writes a life-guide website of 263 static pages into `_site/` from
+  `docs/graph.json`, with no packages (Rajesh Namase, 2026-11-15: a life guide, organized by seven areas
+  of life). Home is a question box that answers with up to three verses; then Life (7 areas, 28 themes,
+  Lines to live by, Sayings, Quoting a line to others), Scriptures and Niti (7 texts, 89 chapters in a
+  reader with Sanskrit and English side by side), Topics A to Z, the Wisdom Map (connection map, ladders,
+  dialogues, charts), search with verse jump, and About pages.
+- `docs/areas.tsv` (themes and topics under the seven areas), `docs/caution-labels.tsv` (the label shown
+  for each stored reason a verse is kept out of guidance), `docs/situation-names.tsv` (plain names for
+  situations whose map label carries group wording) and `docs/chapters.json` (chapter titles, context,
+  speakers and check notes, written by `tools/build_graph.py`).
+- `tools/check_site.py` (links, anchors, one heading and one title per page, no line unfit for guidance on
+  a guidance surface, nothing typed can be submitted, identical bytes on two builds), `tools/check_ask.mjs`
+  (31 crisis and ordinary phrasings through the real Ask engine) and `tools/serve.py` (the site on this
+  computer, with the not-found page a host would serve). All three checks run in the one CI job.
+- With `--site-url`, the build adds canonical links, breadcrumb data, `sitemap.xml` and `robots.txt`.
+- Answers open with advice in plain words (Rajesh Namase, 2026-11-16): `docs/counsel.tsv` holds what the
+  lines of a situation or topic advise, addressed to the reader: the situation understood, one way to see
+  it from the lines, one thing to do today. It talks to the person and names no text or speaker; the
+  verse under it carries the reference, and the build refuses a text that names one. 238 texts cover 184
+  situations and 54 of the 55 topics (Devotion has none: its lines are worship, and advice there would
+  tell a reader what to believe); each was checked against its own lines by a second reader, twice. The advice is the headline of an answer, set as the
+  reading and then "A step to take"; further readings follow a size down. Theme pages use the same shape,
+  with the verse as the source. The same text heads each situation on its theme page, each topic
+  page, and today's verse.
+- Keep: a verse can be kept on the reader's own device and read back on the Kept lines page. Continue
+  reading: the shelf of texts offers the chapter and verse last read. "Another verse" under today's verse.
+- `docs/ask/everyday-questions.tsv`: everyday questions with the situation that must lead each answer,
+  checked by `tools/check_ask.mjs` against the built site.
+- Design review of 2026-11-16 (20 checks, five read-only auditors), fixed: the Ask button stays in the
+  phone header; the wheel leaves the tab order on phones; touch targets, long words at 200% text and
+  wide tables on phones; a calmer dark mode; search takes more reference forms; Lines to live by opens
+  thirty at a time and cannot be filtered to nothing; titles and descriptions fit a search result; the
+  page no longer moves when the web fonts arrive (stand-in faces with the web fonts' own measure); chart
+  marks survive forced colors.
+
+### Changed
+- The Ask engine moved from the explorer into `web/js/ask.js` with its scoring unchanged; the crisis cues
+  in `docs/ask/lexicon.tsv` were widened after a review found common phrasings it missed.
+- Today's verse on the home page is one of 168 best lines, a different one each day.
+
+### Removed
+- `docs/index.html`, the single-page explorer. The site covers what it did: starting points, themes,
+  ladders and dialogues, search, a verse's connections, and how each connection is known (now on the
+  "How lines are checked" page). Its "safe only" search filter is now the "Good to share" switch on
+  Lines to live by.
 
 ## [1.1.0] - 2026-11-15
 

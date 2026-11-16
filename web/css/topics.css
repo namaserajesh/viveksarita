@@ -1,0 +1,24 @@
+/* Topics A to Z: the popular topics as large Sanskrit words, then every entry under its letter. */
+.word-count { font-variant-numeric: tabular-nums; color: var(--s-faint); }
+.az { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: var(--space-6) var(--space-7); margin-top: var(--space-6); }
+.az-group { scroll-margin-top: 1rem; }
+.az-letter { padding-bottom: var(--space-2); font: 400 var(--text-3xl)/1 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
+.az-group li { padding-block: var(--space-3); border-bottom: 1px solid var(--s-border); }
+.az-name { font: 400 var(--text-xl)/1.25 var(--font-read); text-decoration: none; }
+.az-count { margin-left: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); white-space: nowrap; }
+.az-what { margin-top: 2px; font-size: var(--text-sm); line-height: 1.45; color: var(--s-muted); }
+.az-what [lang="sa"] { font-size: 1.1em; }
+.near { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 var(--space-7); max-width: 60rem; margin-top: var(--space-4); }
+.near li { padding-block: var(--space-3); border-bottom: 1px solid var(--s-border); }
+.says-count { font: 500 var(--text-sm)/1.3 var(--font-ui); letter-spacing: 0; color: var(--s-muted); white-space: nowrap; }
+@media (hover: hover) {
+  .az-name:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+}
+@media (pointer: coarse) {
+  .az-name { display: inline-flex; align-items: center; min-height: var(--target); }
+}
+
+/* What the topic's lines advise, said to the reader, ahead of the lines themselves. */
+.topic-counsel { margin-top: var(--space-4); }
+.topic-counsel p { font-size: var(--text-2xl); line-height: 1.4; }
+@media (max-width: 43.99rem) { .topic-counsel p { font-size: var(--text-xl); line-height: 1.45; } }
