@@ -12,7 +12,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   already in the library, and a starting point, "Asking what life is finally for". On the site it is the
   last area, with Devotion, Faith and Detachment moved to it from Life and death; each situation has an
   advice text, read by a second reader, whose corrections are applied (they also replaced the advice for the
-  horoscope situation). Ask has routes and eight everyday questions for it. Not yet done: an idea `moksha`
+  horoscope situation). Ask has routes for it, narrow enough that an everyday "trapped in my job", "bound to
+  fail" or "which path in my career" is not answered from Moksha; the checks ask those questions too. Not yet done: an idea `moksha`
   of its own, which needs the tagging passes of `tools/concept_review.py`.
 - Astrology and prediction: 15 passages on what the scriptures say about the stars, auspicious times and
   foretelling. The Vedanga Jyotisha's praise of jyotisha as the reckoning of time for the rites (35, 36);
@@ -43,6 +44,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
   to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
+
+### Changed
+- Ask answers a question about being beaten or abused at home ("my husband beats me", "abusive husband",
+  "domestic violence") with the helplines alone, as it does for self-harm: a verse on restraint is the wrong
+  first answer to someone in danger. Before, such a question was answered from a line about quarrels.
 
 ### Fixed
 - The wheel cut off an area's name when the area had few topics; each area now gets at least the arc its
