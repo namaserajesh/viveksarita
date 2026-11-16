@@ -32,6 +32,7 @@ Start from what you face, then open the rows named. The idea of starting from wh
 | Worried about money | [Money](#l10-money): "Worried about money", "Spending more than I earn", "Fortune up and down" |
 | Lonely, or let down by family | [Family and friends](#l9-family-and-friends): "Lonely", "Let down by family", "A rift with a brother or sister" |
 | Proud after a success | [Success and humility](#l14-success-and-humility): "Proud after a success", "Success going to my head" |
+| Asking what life is finally for | [Moksha: freedom, the final aim](#l15-moksha-freedom-the-final-aim): "What is life finally for?", "Free while still living", "What keeps me bound" |
 | Putting things off | [Discipline and habits](#l12-discipline-and-habits): "Putting things off", "Lying low"; [Work and effort](#l5-work-and-effort): "Wishing instead of working" |
 
 ## Themes
@@ -52,6 +53,7 @@ Start from what you face, then open the rows named. The idea of starting from wh
 - L12. [Discipline and habits](#l12-discipline-and-habits)
 - L13. [Mistakes and starting again](#l13-mistakes-and-starting-again)
 - L14. [Success and humility](#l14-success-and-humility)
+- L15. [Moksha: freedom, the final aim](#l15-moksha-freedom-the-final-aim)
 
 **[Replying in a group](#replying-in-a-group)** (start from [how you feel](#how-do-you-feel))
 
@@ -210,6 +212,19 @@ For your own grief, in your own time. Never press these lines on someone newly b
 | Steady through a win or a loss | Krishna Niti 12.223.22 (A): "न हृष्यत्यर्थलाभेषु नालाभे तु व्यथत्यपि।" (he does not exult at gains or grieve at a loss) | Gita 2.48 (file): "सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥" (staying even in success and failure: this evenness is called yoga) | n/a | Yes |
 | Sharing the credit and the gains | Ramayana 2.100.76 (A): "कच्चित् स्वादु कृतं भोज्यमेको नाश्नासि राघव / कच्चिदाशंसमानेभ्यो मित्रेभ्यः सम्प्रयच्छसि" (I hope you do not eat tasty food alone? Do you share it with friends who hope for it?) | Vidura 5.33.40 (file): "एकः सम्पन्नमश्नाति वस्ते वासश्च शोभनम् / योऽसंविभज्य भृत्येभ्यः को नृशंसतरस्ततः" (who is crueler than the one who alone eats rich food and wears fine clothes without sharing with those who depend on him?) | n/a | Yes |
 | Success going to my head | Vidura 5.34.12 (file): "न राज्यं प्राप्तमित्येव वर्तितव्यमसाम्प्रतम् / श्रियं ह्यविनयो हन्ति जरा रूपमिवोत्तमम्" (do not behave badly just because you have gained a kingdom; misconduct kills good fortune as old age kills beauty) | Gita 16.3 (file): "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।" (vigor, forgiveness, fortitude, purity, freedom from malice and from excessive pride) | n/a | Private |
+
+## L15. Moksha: freedom, the final aim
+
+The fourth aim of life after right conduct, wealth and pleasure (Rajesh Namase, 2026-11-16: the ultimate goal of life was missing from the map). These lines are counsel for one's own life; they state a belief of the tradition, so none is group-safe.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| What is life finally for? | Gita 16.22 (file): "आचरत्यात्मनः श्रेयस्ततो याति परां गतिम्॥" (acts for his own good and so reaches the supreme goal; the first line says he is freed from three doors of darkness, which 16.21 names) | Gita 16.21 (file): "कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्॥" (desire, anger and greed: give up these three); Chanakya 13.10 (file): "अजागलस्तनस्येव तस्य जन्म निरर्थकम्॥" (such a birth is wasted; the first line names what it lacks: even one of the four aims, right conduct, wealth, pleasure and liberation) | n/a | Private |
+| Free while still living | Gita 5.19 (file): "इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः।" (those whose minds rest in evenness have won here, in this life) | Gita 5.28 (file): "विगतेच्छाभयक्रोधो यः सदा मुक्त एव सः॥" (free of desire, fear and anger, such a one is free already) | n/a | Private |
+| What keeps me bound | Chanakya 13.12 (file): "मन एव मनुष्याणां कारणं बन्धमोक्षयोः॥" (the mind alone is the cause of both bondage and freedom; the first line: clinging to sense objects binds, a mind free of them frees) | Gita 5.12 (file): "अयुक्तः कामकारेण फले सक्तो निबध्यते॥" (driven by desire and attached to the result, one is bound) | n/a | Private |
+| Seeking it without leaving work and home | Gita 3.4 (file): "न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते।" (a person does not reach freedom from action by not acting; the second line: nor perfection by renunciation alone) | Gita 5.10 (file): "लिप्यते न स पापेन पद्मपत्रमिवाम्भसा॥" (he is not stained, as a lotus leaf is not wetted by water; the first line: acting while giving up attachment) | n/a | Private |
+| Which path suits me: knowledge, work or devotion | Uddhava 11.20.6 (file): "ज्ञानं कर्म च भक्तिश्च नोपायोऽन्योऽस्ति कुत्रचित्॥" (knowledge, action and devotion: there is no other means anywhere) | Uddhava 11.20.7 (file): "निर्विण्णानां ज्ञानयोगो न्यासिनामिह कर्मसु ।" (the yoga of knowledge for those weary of actions; the second line: the yoga of action for those not weary, who still desire); Uddhava 11.20.8 (file): "न निर्विण्णो नातिसक्तो भक्तियोगोऽस्य सिद्धिदः॥" (neither weary of the world nor too attached to it: for such a one the yoga of devotion brings success) | n/a | Private |
+| The wish for it fades when life gets busy | Chanakya 14.6 (file): "सा सर्वदैव तिष्ठेच्चेत्को न मुच्येत बन्धनात्॥" (if that frame of mind stayed always, who would not be freed from bondage? The first line names when it comes: at a discourse, at a cremation ground, in illness) | Gita 6.23 (file): "स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा॥" (it is to be practiced with resolve, with a mind that does not lose heart) | n/a | Private |
 
 ## Replying in a group
 

@@ -33,7 +33,7 @@ def index(site):
     path, depth = 'topics/', 1
     cover = C.cover(site, depth, [(path, 'Topics A to Z')], 'Topics A to Z',
                     f'{len(lib.topics)} topics in everyday words, each with its Sanskrit term and every line that teaches it. '
-                    f'The {len(lib.themes)} themes and seven areas of Life are listed under their own names too.')
+                    f'The {len(lib.themes)} themes and {texts.word(len(lib.areas))} areas of Life are listed under their own names too.')
     top = sorted(lib.topics, key=lambda t: (-lib.topic_lines[t['id']], t['id']))[:POPULAR]
     words = ''.join('<li>' + site.link(depth, urls.topic(lib, t['id']), f'<span class="word-sa" lang="sa">{E(t["sa"])}</span>'
                                                                          f'<span class="word-en">{E(t["label"])} <span class="word-count">{lib.topic_lines[t["id"]]}</span></span>') + '</li>' for t in top)

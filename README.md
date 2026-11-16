@@ -50,9 +50,9 @@ tools/              check_index.py, check_meter.py, build_graph.py; build_site.p
 
 ## The site
 
-The library is also a life-guide website of 269 pages, written by `tools/build_site.py` from the graph: a
-question box that answers with up to three verses, seven areas of life (Mind, Relationships, Career, Money,
-Leadership, Karma, Life and death), a reader for every chapter, a Niti section, Topics A to Z, search with
+The library is also a life-guide website of 271 pages, written by `tools/build_site.py` from the graph: a
+question box that answers with up to three verses, eight areas of life (Mind, Relationships, Career, Money,
+Leadership, Karma, Life and death, Moksha), a reader for every chapter, a Niti section, Topics A to Z, search with
 verse jump, and the Wisdom Map of graphs. It needs only Python 3 and no packages.
 
 ```
