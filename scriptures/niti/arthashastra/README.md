@@ -6,7 +6,8 @@ the chapter on losses, expenses and gains. Added 2026-11-16 for the astrology an
 Vedanga Jyotisha (`../../vedic/vedanga-jyotisha.md`) and the Yoga Vasistha (`../../vedanta/yoga-vasistha/`).
 
 **Build status.** Stages 1 and 2 (ingest and check) are done: the Sanskrit and its status words. The meaning (stage 3) is
-written for 9.4.26 (checked against R. Shamasastry's English of 1915); 9.4.25's is still to write.
+written for both passages, checked against R. Shamasastry's English of 1915 (pp. 378 to 379); 9.4.25's carries
+"[reading uncertain]" at the corrupt word, read with Kangle.
 Indexes, the do-not-use list and MAP rows (stage 4) and the fresh-context review (stage 5) are not done yet, so nothing
 here is ready to quote in a group.
 
@@ -63,6 +64,5 @@ of both prints by two readers who agree on every letter but one conjunct, so it 
 
 ## Not yet done
 
-- The meaning of 9.4.25 (stage 3), checked against R. Shamasastry's English, 1915, and marked "[reading uncertain]" at the disputed word.
 - Index A and B, the do-not-use list and MAP rows (stage 4).
 - A fresh-context review (stage 5).

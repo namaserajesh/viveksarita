@@ -1,7 +1,7 @@
 # Scriptures: full texts, verse by verse
 
 Each text is stored in full or as a selection: Sanskrit checked against at least one independent witness, our own one-line
-English meaning on every verse (Arthashastra 9.4.25, added on 2026-11-16, awaits its own), a Check line saying what was verified, and a README with numbering,
+English meaning on every verse, a Check line saying what was verified, and a README with numbering,
 sources, corrections, Index A (fit to quote in a mixed group), Index B (private counsel) and the verses
 never to use in a group.
 
