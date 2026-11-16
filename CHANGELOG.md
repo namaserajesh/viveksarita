@@ -36,6 +36,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- Ask found nothing for "how to be successful in carrer" (Rajesh Namase, 2026-11-16). Three causes, fixed
+  as a class: a misspelled word is now read as the one known word a single slip away, when the question
+  as typed finds nothing (and always when the reading is a crisis phrasing), and the answer says how it
+  was read; the verbs of a "how to" question (deal, handle, raise, become, improve) no longer pull an
+  answer from a situation that merely shares the word; and goal questions (be successful, be happy, be
+  confident, become rich, save money, focus on studies, a toxic boss, office politics, a better person)
+  lead from the situation whose advice fits. 14 everyday questions and 3 phrasings join the Ask check.
+  Still without an answer: questions on raising children, since the map has no parenting situation.
 - `tools/build_site.py --propose-labels` read `docs/caution-labels.tsv` after opening it for writing, so
   every row was drafted again from keywords and three hand-reviewed labels were lost on each run. It now
   reads first, and the three rows are restored.

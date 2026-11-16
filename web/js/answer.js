@@ -78,6 +78,9 @@ export function writeAnswer(ctx, body, question, result) {
     return 'Please talk to someone now';
   }
   const lines = result.lines.slice(0, 3);
+  // When a misspelled word was read as a known one, say so: the reader can see why this answer came.
+  const read = result.read && result.read.length
+    ? el('p', { class: 'answer-read', text: 'Read ' + result.read.map(([from, as]) => '“' + from + '” as “' + as + '”').join(' and ') + '.' }) : null;
   if (!lines.length) {
     body.replaceChildren(
       el('p', { class: 'answer-none', text: 'Try saying it another way, name the feeling, or choose a starting point or an area of life above. The Gita’s own advice on finding an answer is to keep asking:' }),
@@ -101,7 +104,7 @@ export function writeAnswer(ctx, body, question, result) {
   for (const s of result.situations) push(s.u, s.d);
   for (const t of result.themes.slice(0, 2)) push(t.u, t.l);
   for (const k of result.ideas.slice(0, 3)) push(k.u, k.l);
-  body.replaceChildren(list,
+  body.replaceChildren(read, list,
     more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null,
     el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' })));
   return lines.some(advised) ? 'For “' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
