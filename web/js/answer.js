@@ -104,8 +104,9 @@ export function writeAnswer(ctx, body, question, result) {
   for (const s of result.situations) push(s.u, s.d);
   for (const t of result.themes.slice(0, 2)) push(t.u, t.l);
   for (const k of result.ideas.slice(0, 3)) push(k.u, k.l);
-  body.replaceChildren(read, list,
+  // replaceChildren writes a null as the word "null", so the parts that are absent are left out.
+  body.replaceChildren(...[read, list,
     more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null,
-    el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' })));
+    el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }))].filter(Boolean));
   return lines.some(advised) ? 'For “' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
 }
