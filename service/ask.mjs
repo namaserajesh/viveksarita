@@ -67,7 +67,7 @@ const BARE_NUMBER = /(?<![$₹£€\d.,])\b\d{1,3}[.:/]\d{1,3}\b(?!\s*(?:am|pm|a
 // A dotted number after "at" ("at 2.47") is still read, since that is how a verse is cited.
 const CLOCK = /\b(?:at|by|until|till|around|before|after|from)\s+\d{1,2}:\d{2}\b/gi;
 const SPEECH = '(?:says?|said|teach(?:es)?|taught|tells?|told|declares?|puts? it|states?|reminds?|advises?|instructs?|warns?|writes?|holds?)';
-const SPEAKERS = ['Arjuna', 'Rama', 'Kautilya', 'Krsna', 'Krshna', 'scripture', 'scriptures'];   // voices besides the texts' own names
+const SPEAKERS = ['Arjuna', 'Rama', 'Kautilya', 'Krishna', 'Krsna', 'Krshna', 'Vidura', 'Chanakya', 'Uddhava', 'Vasistha', 'scripture', 'scriptures'];   // voices whether or not the pack names them
 // Names of people among the voices. A person in the question may share one ("my son Krishna"): for that
 // request the name is the person's own word and leaves every voice pattern. A text's title never does.
 const PERSONS = new Set(['krishna', 'krsna', 'krshna', 'vidura', 'chanakya', 'uddhava', 'arjuna', 'rama', 'kautilya', 'vasistha']);
