@@ -22,7 +22,8 @@ worker. The meanings were read a second time on 2026-11-20 by a separate reader,
 corrected ovis were re-read after the print corrections. Counted from the files: 27 of the 100 English
 lines differ from the first draft and 73 stand as first written; two are marked "[meaning
 unsettled]" (11.5.23, 12.10.35), and seven keep a word unsettled (11.5.18, 11.5.21, 12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11). Those nine are the open
-ovis; each Check line, after "Our meaning:", gives the reading's answer or names the senses still open. Stage 4 is not done on purpose:
+ovis; each Check line, after "Our meaning:", gives the reading's answer or names the senses still open. The print check
+was finished the same day: a second reader read the Dev page images for all 100 ovis (see Verification). Stage 4 is not done on purpose:
 no ovi is in an index, in `MAP.md`, in a curated list or in the topic tags. Stage 5, the fresh-context review, is
 still to come.
 
@@ -102,45 +103,55 @@ before the line goes into `sayings/misattributed.md`; it is not quoted here.
 | Part | Source | Rights and use |
 |---|---|---|
 | Base text | Marathi Wikibooks, fetched 2026-11-20: दासबोध/दशक अकरावा (rev. 36658) and दासबोध/दशक बारावा (rev. 36664). Marathi Wikisource moved the text to Wikibooks on 2026-08-20; its readings follow S. S. Dev's edition, made from Kalyanswami's manuscript (verified on sample lines, inferred for the whole) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution. Copied by script, line for line |
-| Print check | S. S. Dev's edition, 6th printing, Shaka 1847 (1925/26), archive.org `ksu.k1776.shrimatdasbodhap0000unse`: printed pp. 415 to 417 and 447 to 453 (leaves n526 to n528, n558 to n564), page images read once on 2026-11-20 | The verse text is public domain. Read to compare the verse text only; the editor's footnotes on those pages were not copied or used for our meanings |
+| Print check | S. S. Dev's edition, 6th printing, Shaka 1847 (1925/26), archive.org `ksu.k1776.shrimatdasbodhap0000unse`: printed pp. 415 to 417 and 447 to 453 (leaves n526 to n528, n558 to n564), page images read twice, independently, on 2026-11-20 | The verse text is public domain. Read to compare the verse text only; the editor's footnotes on those pages were not copied or used for our meanings |
 | Second witness | *Shri Dasbodh*, Bhat ani Mandali, Pune, October 1915 (a different print line), archive.org `Shri.Dasbodh.of.Shri.Samartha.Ramdas.Marathi`: printed pp. 268 to 269 and 288 to 292 (leaves n302, n303, n322 to n326), page images read once on 2026-11-20 | Public domain mark on archive.org. Read to compare; nothing copied beyond the variants recorded here |
 | Meanings | Our own, written from the Marathi | No English translation of the Dasbodh was opened or consulted (modern translations are in copyright) |
 
 **Spelling conventions not counted as differences.** The base page writes म्ह where
 Dev has ह्म, runs चि and च onto the word before, and differs in places on an anusvara, a long or short i or u,
 ब for व (बिघडलें, Dev विघडलें), ल for ळ (दुर्बल, Dev दुर्बळ), द्ध for Dev's ध्य (युद्ध), a zero-width joiner in
-यत्‌न, and word spacing (12.10.9). The 1915 print modernizes throughout: ए for ये, न द्यावा for नेदावा, संबंध for
+यत्‌न, the eyelash r (र्य in दुसर्या, बर्या, where Dev prints the eyelash ऱ्य: the printed letter is the same and only
+the Unicode sequence differs), and word spacing (12.10.9). The 1915 print modernizes throughout: ए for ये, न द्यावा for नेदावा, संबंध for
 संमंध, क्षमा for क्ष्मा, यत्न for येत्न. Its word-level variants are recorded on each Check line.
 
 ## Verification
 
 | Samasa | print-checked | witness-checked | single-source | doubtful |
 |---|---|---|---|---|
-| 11.5 | 0 | 25 | 0 | 2 |
-| 12.9 | 0 | 28 | 0 | 2 |
-| 12.10 | 0 | 43 | 0 | 0 |
-| All | 0 | 96 | 0 | 4 |
+| 11.5 | 20 | 5 | 0 | 2 |
+| 12.9 | 24 | 4 | 0 | 2 |
+| 12.10 | 36 | 6 | 0 | 1 |
+| All | 80 | 15 | 0 | 5 |
 
 How the prints were read (2026-11-20): one worker read every ovi once in full in both prints. A second reader then
-read the Dev page images independently for the 15 ovis where the base differed from Dev, and spot-checked 13
-others; a second read of the remaining 72 is running. Where both reads of Dev agree against the base and the 1915
+read the Dev page images independently for all 100 ovis: the disputed words of the 15 ovis where the base differed
+from Dev, 13 whole ovis as a spot check, and the remaining 72 whole ovis (of these, 68 agree, one differs and
+in three one letter is not legible). The 1915 print was read once in full, by the first worker; the second reader
+opened its pages only where Dev differed from the base. Where both reads of Dev agree against the base and the 1915
 print sides with Dev, the base is corrected (13 ovis, 16 words; see Corrections log). In 11.5.5 the base typed the
 wrong sibilant in a conjunct in three words; it occurs in this one ovi only, so it is corrected as a slip, not
 counted as a spelling habit.
 
 The rule applied: an ovi that agrees with the Dev print, apart from the spelling conventions above, is
-`witness-checked`, with the 1915 print's variants recorded as readings of another print line. An ovi where the base
+`witness-checked`, with the 1915 print's variants recorded as readings of another print line. It is `print-checked`
+when both reads of the Dev page covered the whole ovi and both agree with the base. That is the library's own
+definition, "Agrees with a scanned printed edition named in the text's README, read twice independently with
+matching results", and its rule that "a print read twice moves a verse to `print-checked`" (`../../README.md`,
+status words); the Dev print is the edition named here, and the 1915 print is compared as well. 80 ovis meet it.
+15 stay `witness-checked` (11.5.4, 11.5.11, 11.5.14, 11.5.18, 11.5.21, 12.9.3, 12.9.16, 12.9.25, 12.9.26, 12.10.19, 12.10.20, 12.10.23, 12.10.24, 12.10.35, 12.10.42): in the 12 corrected ovis the second read covered only the corrected words,
+so the rest of each ovi has one read, and in three ovis one letter of Dev is not legible. An ovi where the base
 differs from the Dev print in a letter beyond those conventions is `doubtful`, whatever the 1915 print reads,
-because the base claims to follow Dev. No ovi is `print-checked`: the second reads so far covered the disputed
-words and a spot check, not each whole ovi, and a status rises to print-checked only on two independent reads
-(`../../README.md`, status words).
+because the base claims to follow Dev.
 
 ## Differences between the base and the Dev print
 
-The four ovis that stay `doubtful` after the second read of the Dev print. In 11.5.15 and 12.9.1 the two prints
-differ from each other. In 12.9.27 the first read's other difference turned out to be a footnote numeral; the one
-left is the second word, and the 1915 print's agreement with the base is not independent, since it uses the shorter
-form throughout. 11.5.17 is a difference the first read missed and the spot check found.
+The five ovis that stay `doubtful` after the second read of the Dev print (11.5.15, 11.5.17, 12.9.1, 12.9.27, 12.10.34). In 11.5.15 and 12.9.1 the
+two prints differ from each other. In 12.9.27 the first read's other difference turned out to be a footnote numeral;
+the one left is the second word, and the 1915 print's agreement with the base is not independent, since it uses the
+shorter form throughout. 11.5.17 is a difference the first read missed and the spot check found. 12.10.34 is one the
+first read missed and the second read of the remaining ovis found: Dev lacks a long vowel that the base and the 1915
+print have, which the second reader judges most likely a misprint in Dev, since the verb (to ask) needs it. In
+11.5.17 and 12.10.34 the base reading is kept until the difference is settled.
 
 | Ovi | Dev print | 1915 print |
 |---|---|---|
@@ -148,6 +159,19 @@ form throughout. 11.5.17 is a difference the first read missed and the spot chec
 | 11.5.17 | प्राचितीस for प्रचितीस (found by the second reader) | as the base on this vowel |
 | 12.9.1 | वेस्तें for वेस्त; दुर्बळ for दुर्बल | ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त |
 | 12.9.27 | काये for काय (the first read's other difference was a footnote numeral) | as the base, not independently |
+| 12.10.34 | मगावें for मागावें (found by the second reader; most likely a misprint in Dev) | as the base on this vowel |
+
+## Letters not legible in the Dev scan
+
+In three ovis the second reader could not make out one letter of the Dev print. The first read had all three as
+agreeing with the base, and the 1915 print agrees with the base on each letter. They stay `witness-checked` until a
+better scan of the Dev pages settles them.
+
+| Ovi | Base word | What the second read saw in Dev | 1915 print |
+|---|---|---|---|
+| 11.5.21 | हिरवटासी | the fourth letter of the word looks closed at the bottom, like the aspirated retroflex ṭha rather than the open ṭa of another word on the same line, but it is heavily inked and a filled ṭa would look the same | as the base |
+| 12.9.26 | न्यावी | the last vowel sign of the word is a plain stem with a short tick, not the arching long-i hook seen elsewhere on the page: either a long a with an anusvara or a long i whose hook broke off; the second reader judges the broken long i likelier, since the line needs the feminine form | as the base |
+| 12.10.42 | विवेकी | the e-sign over the second va of the word shows only as a faint grey trace, most likely worn type, since the same line prints the sign clearly in another word | as the base |
 
 ## Corrections log
 
@@ -176,11 +200,16 @@ root in 12.10.8.
 | 11.5.5 | आक्शप | आक्षप |
 | 11.5.5 | क्श्मा | क्ष्मा |
 
+Status changes on 2026-11-20, after the second reader's whole-ovi reads of the Dev print: 80 ovis rose from
+`witness-checked` to `print-checked`, and 12.10.34 went from `witness-checked` to `doubtful`. No word was corrected
+in that pass.
+
 ## Not yet done
 
 - A third reading for the nine open ovis (11.5.18, 11.5.21, 11.5.23, 12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11, 12.10.35); a dictionary of old Marathi would likely settle most
   of the words.
-- A second read of the Dev pages for the 72 ovis not yet read twice (running), and a decision on the four doubtful
-  ovis.
+- A better scan of the Dev pages for the three letters not legible (11.5.21, 12.9.26, 12.10.42); a second
+  whole-ovi read of the Dev pages for the 12 corrected ovis, after which they could rise to `print-checked`; and a
+  decision on the five doubtful ovis.
 - Stage 4 (indexes, `MAP.md`, topic tags) and stage 5 (fresh-context review).
 - The other six samasas of the selection.

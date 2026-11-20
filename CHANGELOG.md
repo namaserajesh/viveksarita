@@ -27,6 +27,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - After the print corrections the meanings reader re-read the corrected ovis (2026-11-20): 12.10.35's corrected word
   leaves its sense unsettled, so it is marked "[meaning unsettled]" and kept out of guidance; 12.10.20, 11.5.21 and
   12.9.24 get plainer English; 12.9.25 stands. Nine ovis are now open for a third reading.
+- The Dasbodh's print check is finished: a second reader read the Dev page images for all 100 ovis on 2026-11-20
+  (the remaining 72 whole, 68 agreeing). Every Check line now says the Dev page was read twice, independently.
+  80 ovis, read whole twice with matching results, rise to `print-checked` under the library's definition of that
+  status; 12.10.34 becomes `doubtful` (Dev lacks a long vowel that the base and the 1915 print have, most likely a
+  misprint in Dev; the base is kept); 11.5.21, 12.9.26 and 12.10.42 stay `witness-checked` with one letter not legible
+  in the Dev scan. The README names one more encoding habit not counted, the eyelash r. No Marathi line changed.
+  Statuses now: 80 `print-checked`, 15 `witness-checked`, 5 `doubtful`.
 - The site marks the Dasbodh's verses and titles `lang="mr"` (a `lang` field in `tools/sitegen/texts.py`, carried
   into the search, saved-lines, connections and answer data); its reader offers "Marathi" where others offer
   "Sanskrit". Copy that called every text Sanskrit now names both languages. `tools/check_meter.py` skips the
