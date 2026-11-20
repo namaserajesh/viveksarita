@@ -5,7 +5,7 @@
 const CHOICES = [
 /*CHOICES*/
 ];
-const STAMP = 'Wisdom Library /*STAMP*/, memorable design pass';
+const STAMP = 'Wisdom Library /*STAMP*/, design round two';
 const framed = window.name === 'dz-phone';   // this copy of the page is the one shown inside the phone frame
 const html = document.documentElement;
 const main = document.getElementById('main');
@@ -142,9 +142,8 @@ function build() {
       el('button', { class: 'dz-copy', type: 'button', text: 'Copy choices' }),
       out,
       el('details', { class: 'dz-about' }, el('summary', { text: 'About this version' }),
-        el('p', { text: 'Decided and in place: the site as it stands on the main branch (the thread, the covers, the answer).' }),
-        el('p', { text: 'Open: the six rows above. Live is the site as it is today; Upgraded is the new version. Nothing is settled until the text from Copy choices comes back.' }),
-        el('p', { text: 'Also in this build, with no switch because they are repairs: the verse rail of a chapter no longer runs over the footer, and a page prints as a clean leaf.' }),
+        el('p', { text: 'Decided and in place: the thread, the covers, the answer, and the six pieces of the first pass (cover verse, missing page, chapter close, line as a picture, empty states, back to the top).' }),
+        el('p', { text: 'Open: the rows above. Live is the site as it is today; Upgraded is the new version. Nothing is settled until the text from Copy choices comes back.' }),
         el('p', { text: 'Every verse, count and name on these pages comes from the library’s own data. ' + STAMP + '.' }))));
   document.body.append(panel);
 

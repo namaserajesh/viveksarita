@@ -5,7 +5,7 @@ import json
 from html import escape as E
 
 from . import components as C
-from . import icons, pages_text, texts, urls, wheel
+from . import design, icons, pages_text, texts, urls, wheel
 from .layout import page
 from .model import BuildError
 
@@ -148,6 +148,7 @@ def build(site):
         'open an area of life above, or today’s verse below.</p></noscript>'
         f'<section class="today surface-page" aria-labelledby="today-title" data-days="{len(daily(lib))}"><div class="wrap today-in">'
         '<div class="today-head"><div><h2 id="today-title" tabindex="-1">A verse to begin with</h2><p class="today-date" id="today-date" hidden></p></div>'
+        + design.pick(site, 'today', '', '<div class="today-week" id="today-week" hidden></div>') +
         '<button class="btn btn-quiet" id="today-next" type="button" hidden>Another verse</button></div>'
         f'{verse_feature(site, lib.nodes[TODAY])}</div></section>'
         + C.band('The texts', pages_text.shelf(site, 0, [t['id'] for t in texts.TEXTS]), ident='texts',

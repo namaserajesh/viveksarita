@@ -155,6 +155,18 @@ he picks.
 | Empty states | Saved lines with nothing saved offers one line to keep first; a search that finds nothing lists the topics with the most lines (a count, never a claim about what people open) and the way to the question box | An empty state is a place to start from |
 | Back to the top | The mark turned upright: the ring, a red thread for the shaft, the way up. It appears a screen and a half down, wears the cover's ink on every page, and stands above the reader's own corner link on a phone | Chapters run to twenty screens |
 
+### Round two: the core screens (open)
+
+Rajesh Namase, 2026-11-20, after the six pieces: "still it's not at the level where people will bookmark it or
+will discuss its design. So let's try harder." The first pass worked at the edges; the pages a reader spends
+time on were still well-set documents. This round gives the core its own moments. Each is open until he picks.
+
+| Piece | Rule | Reason |
+|---|---|---|
+| Leaf by leaf | A chapter can be read one verse at a time on a full screen that is a cover in both themes: the text's pigment along the top, the thread at the left with a knot at the verse's number, the Sanskrit at display size, our meaning under it, a hard verse under its caution label. The thread along the foot is a slider: where this leaf is, and a way through the chapter. Arrow keys, a swipe (touch only) or the two round buttons turn the leaf; the place is noted as on the chapter page; closing lands on the verse that was being read. The last leaf is the chapter's own close and the way to the next | A manuscript is read leaf by leaf. A chapter page is a reference; this is reading |
+| Today's leaf | Today's verse stands on the deep pigment of its own text: meaning as the headline, Sanskrit in the cover's yellow, dandas in the paper color (red does not carry on every pigment), the advice on a paper card. Beside the heading, the past week on a thread of seven knots; a knot shows that day's line | The home page should be different tomorrow, and say so in color. A week to step back through is a reason to return |
+| Theme choice (decided) | Three options side by side, the chosen one filled: radio buttons in one frame | A list that must be opened hides two of three options |
+
 ## Recorded exceptions to our own checklists
 
 | Item | Why it stays |

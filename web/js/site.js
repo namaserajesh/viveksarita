@@ -128,9 +128,11 @@ const theme = document.getElementById('theme');
 if (theme) {
   let saved = 'system';
   try { saved = localStorage.getItem('theme') || 'system'; } catch (e) { /* storage is off: the device setting applies */ }
-  theme.value = ['light', 'dark'].includes(saved) ? saved : 'system';
+  const options = [...theme.querySelectorAll('input[name="theme"]')];
+  const choice = ['light', 'dark'].includes(saved) ? saved : 'system';
+  options.forEach((o) => { o.checked = o.value === choice; });
   theme.addEventListener('change', () => {
-    const v = theme.value;
+    const v = options.find((o) => o.checked)?.value || 'system';
     if (v === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = v;
     try { if (v === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', v); } catch (e) { /* not remembered */ }
   });

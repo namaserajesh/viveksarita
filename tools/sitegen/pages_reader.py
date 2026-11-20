@@ -3,7 +3,7 @@ record and its ties. Hard verses are shown, as the text has them, under a cautio
 import collections
 from html import escape as E
 
-from . import caution, chapters, texts, urls
+from . import caution, chapters, design, texts, urls
 from . import components as C
 from .layout import page
 from .model import BuildError
@@ -112,6 +112,11 @@ def chapter(site, file):
         lede += f' {care} {"is a hard verse" if care == 1 else "are hard verses"}, shown as the text has {"it" if care == 1 else "them"} under a caution label.'
     if record:
         lede += f' {record} more {"is" if record == 1 else "are"} kept for the record or for private reading, and marked.'
+    # Leaf by leaf: the chapter one verse at a time (web/js/byleaf.js). The script shows the two ways in when it is ready.
+    by_leaf = design.pick(site, 'byleaf', '', '<p class="cover-actions" data-byleaf-row hidden><button class="btn" type="button" data-byleaf>Read leaf by leaf</button>'
+                          '<span class="cover-actions-note">One verse at a time, like the leaves of a manuscript.</span></p>')
+    by_leaf_tool = design.pick(site, 'byleaf', '', '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>')
+    extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
                     E(ti['name']), lede, display=f'<p class="cover-sa" lang="sa">{E(ti["sa"])}</p>' if ti['sa'] else '', extra=extra, pig=t['pig'])
 
@@ -145,6 +150,7 @@ def chapter(site, file):
              '<label><input type="radio" name="size" value="3"> Largest</label></fieldset>'
              f'<p class="jump"><label for="jump">Go to verse</label> <select id="jump">{options}</select>'
              '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p>'
+             + by_leaf_tool
              # the way on without scrolling a long chapter to its end
              + (f'<p class="tools-next">{site.link(depth, chapters.path(lib, order[here + 1]), "Next: " + E(chapters.title(lib, order[here + 1])["short"]))}</p>'
                 if here + 1 < len(order) else '') + '</div>')
@@ -197,4 +203,4 @@ def chapter(site, file):
                 description=[f'{ti["name"]}{where}: {told}, the topics each teaches and how each line was checked.',
                              f'{ti["name"]}: {told}, the topics each teaches and how each line was checked.',
                              f'{ti["name"]}: {told}.', f'{ti["short"]}, {text_name}: {told}.'],
-                body=cover + reader + nxt, styles=('cover', 'verse', 'reader'), scripts=('reader',), section=section)
+                body=cover + reader + nxt, styles=('cover', 'verse', 'reader', 'byleaf'), scripts=('reader', 'byleaf'), section=section)
