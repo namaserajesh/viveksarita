@@ -1,6 +1,6 @@
 /* The answer, written under the question box in the hero's left column. The thread comes down from the box
    (home.css draws it on .ask-flow) and each part is tied on with a knot: the lines quoted as cards, a further
-   reading as a card, the step to take as a night card at the close. The shapes inside (advice, quotes as cards,
+   reading as a card, what to do next as a night card at the close. The shapes inside (advice, quotes as cards,
    the step to take, "It sounds like") have one look everywhere and live in verse.css; this sheet holds only what
    the home page's column adds: the knots on the thread, the sizes, and the motion. */
 
@@ -38,6 +38,11 @@
 .advice-fold .advice-source:first-of-type { margin-top: var(--space-2); }
 .answer .leaf .sa { font-size: clamp(1.375rem, 1rem + 1.2vw, 1.875rem); }
 .answer .leaf-en { font-size: var(--text-lg); }
+
+.answer .answer-longer { max-width: none; }
+/* The way on to the item's own page, one quiet line under the course. */
+.answer-on { margin-top: var(--space-4); font: 400 var(--text-md)/1.4 var(--font-ui); }
+.answer-on a { display: inline-flex; align-items: center; min-height: var(--target); text-decoration-color: var(--s-border-control); }
 
 .answer-again { margin-top: var(--space-6); }
 .answer-read { margin-top: var(--space-3); font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }

@@ -95,10 +95,20 @@ function quotesFor(d, xs) {
   return picked;
 }
 
+// The close of an answer, the same words and markup as components.step: an item with next steps (`n`) gets
+// its course of three under one heading, as an ordered list; one without keeps its one step to take.
+const WHEN = ['Today', 'This week', 'If it keeps coming back'];
+function course(s) {
+  return el('div', { class: 'answer-step answer-course' }, el('h4', { class: 'course-title', text: 'What to do next' }),
+    el('ol', { class: 'course', role: 'list' }, ...[s.c[1], ...s.n].map((text, i) =>
+      el('li', {}, el('span', { class: 'course-when', text: WHEN[i] }), ' ', el('span', { class: 'course-do', text })))));
+}
+
 // `xs` are the lines the engine chose from one situation or topic. The first part of an answer is the
-// answer, and it reads as one piece: the advice, the first line quoted, the longer explanation where one
-// is written, the other lines, a saying from another tradition, and the step to take as its close.
-// A further part is a second reading of the question, set smaller, with its verses folded away.
+// answer, and it reads as one piece: the advice, the first line quoted, the longer answer where one is
+// written, the other lines, a saying from another tradition, what to do next as its close, and one quiet
+// line to the item's own page. A further part is a second reading of the question, set smaller, with its
+// verses folded away; it keeps its one step, so the person is given one course, by the answer they read.
 function advice(ctx, xs, first) {
   const d = ctx.d, s = xs[0].from, name = s.d || s.l;
   const step = (cls) => el('div', { class: cls }, el('p', { class: 'counsel-step' }, el('span', { class: 'counsel-step-label', text: 'A step to take' }), ' ', s.c[1]));
@@ -110,14 +120,18 @@ function advice(ctx, xs, first) {
       el('details', { class: 'advice-fold' }, el('summary', { text: xs.length > 1 ? 'The verses this comes from' : 'The verse this comes from' }), ...sources));
   }
   const quotes = quotesFor(d, xs).map((v, i) => quote(ctx, v, i));
+  const longer = s.x ? el('div', { class: 'answer-longer' }, el('h4', { class: 'longer-title', text: 'The longer answer' }),
+    ...s.x.map((p) => el('p', { class: 'answer-explain', text: p }))) : null;
   return el('article', { class: 'advice' }, ...[
     el('h3', { class: 'advice-about' }, 'It sounds like: ', link(d, s.u, name)),
     el('p', { class: 'answer-lead', text: s.c[0] }),
     quotes[0],
-    ...(s.x || []).map((p) => el('p', { class: 'answer-explain', text: p })),
+    longer,
     ...quotes.slice(1),
     s.y === undefined ? null : saying(d, d.y[s.y]),
-    step('answer-step')].filter(Boolean));
+    s.n ? course(s) : step('answer-step'),
+    // after a long answer the chip at its head is screens away: the way on to the item's page, once more, at the close
+    el('p', { class: 'answer-on' }, link(d, s.u, 'More on “' + name + '”'))].filter(Boolean));
 }
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];

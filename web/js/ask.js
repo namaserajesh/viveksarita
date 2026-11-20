@@ -23,12 +23,19 @@ export function indexAsk(d) {
 }
 
 // Fetches and indexes the data once. A failed fetch is forgotten, so asking again tries again.
+// The longer answers and the next steps come in a file of their own (answer-text.json), fetched at the same
+// time and added to their situations and topics as `x` and `n`. It is not needed to answer: if it fails, an
+// answer is drawn without them, ending on its one step to take.
 let loading = null;
 export function loadAsk(root) {
   if (!loading) {
-    loading = fetch(root + 'assets/data/ask.json')
-      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(indexAsk)
+    const json = (r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
+    const more = fetch(root + 'assets/data/answer-text.json').then(json).catch((err) => { console.warn('Wisdom Library: the longer answers did not load', err); return {}; });
+    loading = Promise.all([fetch(root + 'assets/data/ask.json').then(json), more])
+      .then(([d, text]) => {
+        for (const item of [...d.s, ...d.k]) if (text[item.i]) Object.assign(item, text[item.i]);
+        return indexAsk(d);
+      })
       .catch((err) => { loading = null; throw err; });
   }
   return loading;

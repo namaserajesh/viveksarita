@@ -14,6 +14,12 @@ class BuildError(Exception):
     """A problem in the inputs that must stop the build."""
 
 
+# Our own words (the advice, the longer answer, the next steps) speak in the site's voice and name no text and
+# no speaker: the lines quoted beside them carry the names.
+NAMED = re.compile(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)')
+PLAIN_MARKS = ('—', '–', '―', '--', '!')
+
+
 def slug(text):
     """A URL segment from a label. Never shortened: two long labels must not collide."""
     s = re.sub(r'[^a-z0-9]+', '-', text.lower().replace("'", '')).strip('-')
@@ -45,6 +51,7 @@ class Library:
         self._name_situations()
         self._load_counsel()
         self._load_explain()
+        self._load_next()
         self._load_glossary()
         self._count_topics()
         self._curate()
@@ -231,12 +238,52 @@ class Library:
             paras = [p.strip() for p in text.split(' ¶ ')]
             if not 300 <= len(text) <= 1100 or len(paras) > 3 or not all(p.endswith(('.', '?')) for p in paras):
                 raise BuildError(f'explain.tsv: {sid}: an explanation is one to three paragraphs of full sentences (300 to 1,100 characters)')
-            if any(mark in text for mark in ('—', '–', '―', '--', '!')):
+            if any(mark in text for mark in PLAIN_MARKS):
                 raise BuildError(f'explain.tsv: {sid}: an explanation is plain speech, with no dash and no exclamation mark')
-            named = re.search(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)', text)
+            named = NAMED.search(text)
             if named:
                 raise BuildError(f'explain.tsv: {sid}: names {named.group(0)}; the lines quoted beside it carry the names')
             node['explain'] = paras
+
+    NEXT_MAX = 220   # characters in one step: a step is read at a glance
+
+    def _load_next(self):
+        """docs/next.tsv: the two steps that follow the one an item's advice ends on (Rajesh Namase, 2026-11-20:
+        an answer should tell the person the next course of action). With the advice's last sentence they make a
+        course of three: today, this week, and if it keeps coming back. Each is one sentence a person can act on,
+        in the advice's voice. An item without a row keeps its one step."""
+        path = os.path.join(self.root, 'docs', 'next.tsv')
+        rows = [(n, line.rstrip('\n').split('\t')) for n, line in enumerate(open(path, encoding='utf-8'), 1)
+                if line.strip() and not line.startswith('#')]   # with the file's own line numbers, for the errors
+        if rows[0][1] != ['id', 'next']:
+            raise BuildError(f'next.tsv: unexpected header {rows[0][1]}')
+        for n in self.nodes.values():
+            if n['type'] in ('situation', 'concept'):
+                n['next'] = []
+        for line, cells in rows[1:]:
+            sid, text = (c.strip() for c in (cells + [''] * 2)[:2])
+            where = f'next.tsv line {line} ({sid or "no id"})'
+            node = self.nodes.get(sid)
+            if node is None or node['type'] not in ('situation', 'concept'):
+                raise BuildError(f'{where}: unknown situation or topic')
+            if node['next']:
+                raise BuildError(f'{where}: listed twice')
+            if not node['counsel']:
+                raise BuildError(f'{where}: has next steps and no advice in counsel.tsv, so there is no first step for them to follow')
+            parts = [p.strip() for p in text.split(' ¶ ')]
+            if len(parts) != 2:
+                raise BuildError(f'{where}: needs exactly two steps joined by " ¶ " (this week, then if it keeps coming back); found {len(parts)}')
+            for label, p in zip(('this week', 'if it keeps coming back'), parts):
+                if not 20 <= len(p) <= self.NEXT_MAX:
+                    raise BuildError(f'{where}: the "{label}" step is {len(p)} characters; a step is 20 to {self.NEXT_MAX}')
+                if not p.endswith(('.', '?')) or len(re.split(r'(?<=[.?])\s+', p)) != 1:
+                    raise BuildError(f'{where}: the "{label}" step is one full sentence, ending in a full stop')
+                if any(mark in p for mark in PLAIN_MARKS):
+                    raise BuildError(f'{where}: the "{label}" step is plain speech, with no dash and no exclamation mark')
+                named = NAMED.search(p)
+                if named:
+                    raise BuildError(f'{where}: the "{label}" step names {named.group(0)}; it names no text and no speaker')
+            node['next'] = parts
 
     # ------------------------------------------------------------ topics
 

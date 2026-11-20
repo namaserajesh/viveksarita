@@ -120,6 +120,18 @@ def main():
     for v in data['conn']['v'].values():
         if not by_ref[v['r']]['guide_ok']:
             bad(f'conn.json has a line unfit for guidance at its center: {v["r"]}')
+    # The longer answers and the next steps live in answer-text.json, never in ask.json (whose guidance content
+    # names the build the answer service's pack carries); each belongs to a situation or topic that has advice.
+    text = json.load(open(os.path.join(SITE, 'assets', 'data', 'answer-text.json'), encoding='utf-8'))
+    advised = {x['i'] for group in ('s', 'k') for x in data['ask'][group] if 'c' in x}
+    for x in (x for group in ('s', 'k') for x in data['ask'][group]):
+        if 'x' in x or 'n' in x:
+            bad(f'ask.json carries a longer answer or next steps for {x["i"]}; they belong in answer-text.json')
+    for i, row in text.items():
+        if i not in advised:
+            bad(f'answer-text.json has text for {i}, which has no advice in ask.json to open the answer')
+        if 'n' in row and len(row['n']) != 2:
+            bad(f'answer-text.json: {i} has {len(row["n"])} next steps; a course has two after today\'s')
 
     # The answer service's copy of the library: the pack carries the site's build id, holds only lines fit
     # for guidance, and names each by its place in ask.json (so a mark the model writes draws that very line
