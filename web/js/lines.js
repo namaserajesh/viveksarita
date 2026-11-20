@@ -9,6 +9,7 @@ const count = document.getElementById('wall-count');
 const none = document.getElementById('wall-none');
 const more = document.getElementById('wall-more');
 const reset = document.getElementById('wall-reset');
+const why = document.getElementById('wall-share-why');
 const STEP = 30;
 let open = STEP;
 
@@ -26,14 +27,34 @@ function apply() {
   for (const [select, key] of [[area, 'area'], [topic, 'topic'], [text, 'text']]) {
     for (const o of select.options) o.disabled = Boolean(o.value) && o.value !== select.value && !rows.some((r) => pass(r, { ...f, [key]: o.value }));
   }
+  // The same for the tick box: where no line of the present choice is marked for forwarding, it cannot be ticked,
+  // and a short line says why.
+  const dead = !share.checked && !rows.some((r) => pass(r, { ...f, share: true }));
+  share.disabled = dead;
+  why.hidden = !dead;
   const all = match.length === rows.length;
-  count.textContent = !match.length ? 'No line matches these choices' : all ? `All ${rows.length} lines` : `${match.length} of ${rows.length} lines match`;
+  count.textContent = !match.length ? '' : all ? `All ${rows.length} lines` : `${match.length} of ${rows.length} lines match`;
   none.hidden = match.length > 0;
   const left = match.length - Math.min(open, match.length);
   more.hidden = left === 0;
   more.textContent = left > STEP ? `Show ${STEP} more lines (${left} left)` : `Show the last ${left} ${left === 1 ? 'line' : 'lines'}`;
 }
-[area, topic, text, share].forEach((c) => c.addEventListener('change', () => { open = STEP; apply(); }));
+// The choices are kept in the # part of the address (which a browser never sends to a server), so a reload,
+// a shared link or Back brings the same wall.
+const KEYS = [[area, 'area'], [topic, 'topic'], [text, 'text']];
+function keep() {
+  const f = chosen(), parts = KEYS.filter(([c]) => c.value).map(([c, k]) => k + '=' + encodeURIComponent(c.value));
+  if (f.share) parts.push('share=1');
+  history.replaceState(null, '', parts.length ? '#' + parts.join('&') : location.pathname + location.search);
+}
+function fromAddress() {
+  if (!/^#(?:area|topic|text|share)=/.test(location.hash)) return false;
+  const got = new URLSearchParams(location.hash.slice(1));
+  for (const [c, k] of KEYS) { const v = got.get(k) || ''; c.value = [...c.options].some((o) => o.value === v) ? v : ''; }
+  share.checked = got.get('share') === '1';
+  return true;
+}
+[area, topic, text, share].forEach((c) => c.addEventListener('change', () => { open = STEP; apply(); keep(); }));
 more.addEventListener('click', () => {
   const first = rows.filter((r) => pass(r, chosen()))[open];
   open += STEP;
@@ -42,5 +63,10 @@ more.addEventListener('click', () => {
   const a = first && first.li.querySelector('a');
   if (a) a.focus();
 });
-reset.addEventListener('click', () => { area.value = ''; topic.value = ''; text.value = ''; share.checked = false; open = STEP; apply(); area.focus(); });
-apply();   // a reload may bring back the browser's remembered choices
+reset.addEventListener('click', () => { area.value = ''; topic.value = ''; text.value = ''; share.checked = false; open = STEP; apply(); keep(); area.focus(); });
+fromAddress();
+apply();
+// Coming back to the page (Back, or a restored tab), the browser may put the controls back after this script
+// ran: the wall is drawn again from what they show, or from the address when it names the choices.
+addEventListener('pageshow', () => { fromAddress(); apply(); });
+addEventListener('hashchange', () => { if (fromAddress()) { open = STEP; apply(); } });

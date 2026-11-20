@@ -175,10 +175,14 @@ export function writeAnswer(ctx, body, question, result) {
   const read = result.read && result.read.length
     ? el('p', { class: 'answer-read', text: 'Read ' + result.read.map(([from, as]) => '“' + from + '” as “' + as + '”').join(' and ') + '.' }) : null;
   if (!lines.length) {
-    body.replaceChildren(
-      el('p', { class: 'answer-none', text: 'Try saying it another way, name the feeling, or choose a starting point or an area of life on this page. The Gita’s own advice on finding an answer is to keep asking:' }),
+    // `ctx.starts` (the home page gives it) returns a few starting points, so the way on is inside the answer.
+    const starts = ctx.starts ? ctx.starts() : null;
+    body.replaceChildren(...[
+      el('p', { class: 'answer-none', text: starts ? 'Try saying it another way, name the feeling, or start from one of these:' : 'Try saying it another way, or name the feeling.' }),
+      starts,
+      el('p', { class: 'answer-none', text: 'The Gita’s own advice on finding an answer is to keep asking:' }),
       el('ol', { class: 'answer-lines' }, el('li', {}, leaf(ctx, { v: ctx.d.v[ctx.d.none] }))),
-      again());
+      again()].filter(Boolean));
     return 'Nothing in the library matches those words yet';
   }
   const advised = (x) => x.from && x.from.c;

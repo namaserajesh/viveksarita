@@ -205,7 +205,7 @@ def svg(lib, topic_attrs, area_attrs, dial=False):
     dot = {t: 2.2 + 4.4 * math.sqrt(p['lines'] / biggest) for t, p in places.items()}
     out = [f'<svg class="wheel{" wheel-dial" if dial else ""}" viewBox="{-BOX} {-BOX} {BOX * 2} {BOX * 2}" width="{BOX * 2}" height="{BOX * 2}" '
            'role="group" aria-label="The topics of the library on a wheel, grouped by area of life. '
-           'A thread joins two topics that share lines. Use the arrow keys to move from topic to topic.">']
+           'A thread joins two topics that share lines. Use the arrow keys to move from topic to topic, and Page Up or Page Down to move from area to area.">']
     if dial:
         out.append(f'<circle class="dial-rim" r="{BOX - 0.5}" aria-hidden="true"/>')
     out.append('<g class="wheel-threads" aria-hidden="true">')

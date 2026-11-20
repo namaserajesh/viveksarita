@@ -181,11 +181,11 @@ def cont_card(site):
             '<div class="cont-body" id="cont-rest"><p class="cont-note">Open any chapter and your place is kept here, on this device only.</p>'
             f'<p class="cont-name"><b>{E(lib.nodes["t:Gita"]["label"])}</b><span>{s["verses"]:,} verses in {texts.parts("Gita", len(gita))}</span></p>'
             f'{strip(len(gita), 0)}'
-            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Start reading" + ARROW, cls="btn")}</p></div>'
+            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Start reading" + ARROW, cls="btn btn-quiet")}</p></div>'
             '<div class="cont-body" id="cont-place" hidden><p class="cont-note">The place you stopped, kept on this device.</p>'
             '<p class="cont-name"><b id="cont-name"></b><span id="cont-ref"></span></p><div id="cont-strip"></div>'
             # the script sets the address of the kept place; until then the link opens the same first chapter
-            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Continue" + ARROW, cls="btn", extra=" id=" + chr(34) + "cont-go" + chr(34))}</p></div>'
+            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Continue" + ARROW, cls="btn btn-quiet", extra=" id=" + chr(34) + "cont-go" + chr(34))}</p></div>'
             f'<script type="application/json" id="cont-data">{data}</script></article>')
 
 
@@ -250,7 +250,7 @@ def build(site):
         f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#read-title">Skip the topic dial</a>'
         f'<div class="home-dial wheel-disc surface-cover">{wheel.box(site, 0, dial=True)}</div>'
         '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up, '
-        'tied to the hub.<span class="wheel-keys"> Point at a topic, or tab to the dial and use the arrow keys.</span></p>'
+        'tied to the hub.<span class="wheel-keys"> Point at a topic, or tab to the dial and use the arrow keys; Page Up and Page Down move from area to area.</span></p>'
         f'{topic_list(site)}</div>'
         '</div></section>')
 

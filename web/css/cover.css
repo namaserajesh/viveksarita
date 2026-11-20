@@ -14,7 +14,7 @@
 .cover-head .ic-cover { display: block; width: 3.25rem; height: 3.25rem; margin-bottom: var(--space-4); color: var(--s-text); }
 /* A page's title is a display heading: the sans at its heavy weight. What is read stays in the reading face. */
 .cover-title {
-  font: var(--weight-display) clamp(2.75rem, 1.3rem + 5.4vw, 5.25rem)/0.98 var(--font-ui); letter-spacing: var(--tracking-display); text-wrap: balance; overflow-wrap: break-word;
+  font: var(--weight-display) var(--text-title-hub)/0.98 var(--font-ui); letter-spacing: var(--tracking-display); text-wrap: balance; overflow-wrap: break-word;
 }
 /* A text's or a chapter's own Sanskrit name is the image of its band: the Sanskrit is the display line, the
    English title its caption. */
@@ -26,7 +26,7 @@
 /* A topic's title: the everyday word is the title; its Sanskrit term is the second line. */
 .cover-term { margin-top: var(--space-3); font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem); line-height: 1.3; color: var(--s-sanskrit); }
 /* One or two lines of what is here, in the interface face, as the home page says what the site is. */
-.cover-lede { max-width: 38rem; margin-top: var(--space-5); font: 400 clamp(1.0625rem, 1rem + 0.3vw, 1.25rem)/1.55 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
+.cover-lede { max-width: 38rem; margin-top: var(--space-5); font: 400 var(--text-lede)/1.55 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
 .cover-lede a { color: var(--s-text); }
 .cover h2 { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 
@@ -122,7 +122,7 @@
 .band-raised { --s-bg: var(--s-wash); background: var(--s-bg); }
 /* A band after a band of another ground starts at its own top padding. */
 .band-raised + .band > .thread-in, .surface-cover + .band > .thread-in, .band + .band-raised > .thread-in, .band + .surface-cover > .thread-in { padding-top: var(--space-8); }
-.band-title { font: var(--weight-display) clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem)/1.1 var(--font-ui); letter-spacing: -0.03em; text-wrap: balance; }
+.band-title { font: var(--weight-display) var(--text-title-band)/1.1 var(--font-ui); letter-spacing: -0.03em; text-wrap: balance; }
 .band-note { max-width: 40rem; margin-top: var(--space-3); font: 400 var(--text-md)/1.55 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
 
 /* ---------------------------------------------------------------- tiles (the home page's area tiles)
@@ -136,11 +136,11 @@
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out);
 }
 .tile .ic { width: 2.25rem; height: 2.25rem; margin-bottom: var(--space-2); color: var(--s-text); }
-.tile h3, .tile h2 { font: 650 var(--text-lg)/1.2 var(--font-ui); letter-spacing: -0.02em; color: var(--s-text); }
+.tile h3, .tile h2 { font: 600 var(--text-lg)/1.2 var(--font-ui); letter-spacing: -0.02em; color: var(--s-text); }
 .tile h3 a, .tile h2 a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); text-decoration: none; }
 .tile h3 a::after, .tile h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }   /* the whole tile is the link */
 .tile a:focus-visible { outline: none; }
-.tile:has(a:focus-visible) { outline: 2px solid var(--s-focus); outline-offset: 3px; }
+.tile:has(a:focus-visible) { outline: 2px solid var(--s-focus); outline-offset: -1px; }   /* on the tile's own edge: one ring */
 .tile .ui-ic { width: 1rem; height: 1rem; color: var(--s-faint); opacity: 0; transition: opacity var(--duration-fast) var(--ease-out); }
 .tile:has(a:focus-visible) .ui-ic { opacity: 1; }
 .tile-sa { font: 400 var(--text-lg)/1.35 var(--font-read); color: var(--s-sanskrit); }
@@ -161,7 +161,7 @@
   background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out);
 }
-.next-name { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 650 var(--text-lg)/1.25 var(--font-ui); letter-spacing: -0.02em; }
+.next-name { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 600 var(--text-lg)/1.25 var(--font-ui); letter-spacing: -0.02em; }
 .next-name .ui-ic { width: 1rem; height: 1rem; color: var(--s-faint); }
 .next-what { display: block; font-size: var(--text-sm); line-height: 1.45; color: var(--s-muted); }
 
@@ -201,7 +201,7 @@
   .tiles-4 .tile-counts { flex-direction: column; gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .tile, .next-tile, .search-line { transition: none; }
+  .tile, .next-tile, .search-line { transition-property: border-color, box-shadow; }   /* the edge and the shadow still fade; nothing moves */
   .tile:hover, .next-tile:hover { translate: none; }
 }
 
@@ -224,3 +224,8 @@
   .cover-book, .cover-card { background: #fff; box-shadow: none; }
   .cover-art { display: none; }
 }
+
+/* A page whose first band has no heading of its own to show (search, saved lines, the wall of lines) keeps
+   that band close under the opening one, so the two read as one place and not as a gap. */
+.cover:has(+ .band h2.vh:first-child) .cover-in { padding-bottom: var(--space-6); }
+.cover + .band:has(h2.vh:first-child) > .thread-in { padding-top: var(--space-5); }

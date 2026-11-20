@@ -40,8 +40,10 @@ const rows = data.rows.map((r) => ({
 const ownWords = Object.entries(data.words).map(([id, text]) => [id, [...stems(text)]]);
 
 // Topic id -> how strongly the typed words point at it (a phrase counts double, the topic's own name most).
+// "Giving up" is one idea and has nothing to do with the topic Giving, so the pair is read as "quit".
+const GIVE_UP = /\b(?:giv(?:e|es|ing|en)|gave)(?:\s+(?:it|them|this|that))?\s+up\b/gi;
 function touched(question) {
-  const text = cleanText(question), q = stems(question), lit = new Map();
+  const text = cleanText(question), q = stems(question.replace(GIVE_UP, ' quit ')), lit = new Map();
   if (!q.size) return lit;
   const add = (t, n) => lit.set(t, (lit.get(t) || 0) + n);
   for (const r of rows) {
@@ -96,6 +98,7 @@ const ROOM = Number(box.maxLength) || 500;
 box.addEventListener('input', () => {
   grow();
   error.replaceChildren();
+  box.removeAttribute('aria-invalid');
   clearTimeout(typing);
   // After a pause in typing, so a screen reader hears one line, not one per key. Near the limit that line
   // counts down, so the box never just stops taking letters; the wheel keeps following the words.
@@ -147,7 +150,9 @@ function show(A, question, result, moveFocus) {
   clearTimeout(slow);
   button.removeAttribute('aria-busy');
   buttonName.textContent = 'Ask';
-  answerTitle.textContent = writeAnswer({ d: A && A.d }, answerBody, question, result);
+  answerTitle.textContent = writeAnswer({ d: A && A.d, starts }, answerBody, question, result);
+  // When nothing matched, the answer's heading already says so: the line under the box does not say it twice.
+  if (!result.crisis && !result.lines.length) touches.textContent = '';
   document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script marks the ones already kept
   // In a crisis the page shows the helplines and steps everything else back: no verse under them, no lit
   // topics, no prompt to type more, and the wheel and the reading band out of the way.
@@ -170,6 +175,7 @@ form.addEventListener('submit', (e) => {
   const question = box.value.trim();
   if (!question) {
     error.textContent = 'Write a few words first, or choose a starting point below.';
+    box.setAttribute('aria-invalid', 'true');
     box.focus();
     return;
   }
@@ -180,31 +186,59 @@ form.addEventListener('submit', (e) => {
     find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
     find.textContent = 'search for these words';
     error.append('Ask reads English for now. Write it in English, or ', find, ' (search reads Sanskrit).');
+    box.setAttribute('aria-invalid', 'true');
     box.focus();
     return;
   }
   clearTimeout(typing);
   read();
-  // The question is kept in the # part of the address, which a browser never sends to a server. It replaces
-  // the last one instead of adding a history entry, so the browser keeps one question, not a trail of them.
-  // A crisis phrase is not kept in the address at all: the address bar and the history are seen by others.
-  if (!answerFor(preCrisis, question).crisis) history.replaceState(null, '', '#q=' + encodeURIComponent(question));
-  else if (location.hash) history.replaceState(null, '', location.pathname);
+  // The question is kept in the # part of the address, which a browser never sends to a server. Each new
+  // question is one step in the browser's history, so Back returns to the question before it (or to the empty
+  // box) and never off the site. A crisis phrase is not kept in the address at all: the address bar and the
+  // history are seen by others. Its step holds the plain address, so Back still returns to the empty box.
+  if (!answerFor(preCrisis, question).crisis) keep(question);
+  else if (history.state && history.state.held) history.replaceState({ held: true }, '', HOME);
+  else history.pushState({ held: true }, '', HOME);
   ask(question);
 });
 
-// A starting point fills the question and asks it at once, the same path typed words take.
-for (const b of document.querySelectorAll('.start')) {
-  b.addEventListener('click', () => {
-    box.value = b.dataset.ask;
-    grow();
-    form.requestSubmit();
-  });
+// The page's own address without a question, and the step that keeps a question (or the empty box) in the history.
+const HOME = location.pathname + location.search;
+function keep(question) {
+  const to = question ? '#q=' + encodeURIComponent(question) : HOME;
+  const here = question ? location.hash === to : !location.hash && !history.state;
+  history[here ? 'replaceState' : 'pushState'](null, '', to);
 }
 
-// "Ask another question" under an answer: the page goes back to the empty question.
+// A starting point fills the question and asks it at once, the same path typed words take. One listener for
+// the page, because an answer that found nothing offers starting points of its own.
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('.start[data-ask]');
+  if (!b) return;
+  box.value = b.dataset.ask;
+  grow();
+  form.requestSubmit();
+});
+// The first four starting points, copied for an answer that found nothing.
+function starts() {
+  const list = document.createElement('ul');
+  list.className = 'answer-starts';
+  for (const b of [...document.querySelectorAll('.starts .start[data-ask]')].slice(0, 4)) {
+    const item = document.createElement('li');
+    item.append(b.cloneNode(true));
+    list.append(item);
+  }
+  return list.children.length ? list : null;
+}
+
+// "Ask another question" under an answer: the page goes back to the empty question, as one more step in the
+// history. Back from an answer does the same without adding a step.
 answer.addEventListener('click', (e) => {
   if (!e.target.closest('.ask-again')) return;
+  keep('');
+  rest();
+});
+function rest() {
   asked++;   // an answer still on its way is dropped, and the button goes back to rest
   clearTimeout(slow);
   button.removeAttribute('aria-busy');
@@ -213,12 +247,13 @@ answer.addEventListener('click', (e) => {
   flow.classList.remove('is-drawn');
   main.classList.remove('in-crisis', 'is-answered');
   box.value = '';
+  box.removeAttribute('aria-invalid');
+  error.replaceChildren();
   grow();
   read();
-  history.replaceState(null, '', location.pathname);
   document.getElementById('top').scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
   box.focus({ preventScroll: true });
-});
+}
 
 // Today's verse: the library's best lines take turns, one for each date on the reader's own calendar.
 // The page is built with one of them; the day's line is fetched and put in its place. If that fails,
@@ -347,7 +382,9 @@ if (linesCard) {
 // A question carried in the address (from a starting point on another page, or a saved link) is asked on arrival.
 function fromAddress() {
   const m = /^#q=(.*)$/.exec(location.hash);
-  if (!m) return;
+  // Back to the plain address while an answer shows: the empty box again. (Another # on the page, such as the
+  // skip link's, leaves the answer alone.)
+  if (!m) { if (!location.hash && !answer.hidden) rest(); return; }
   let question = '';
   try { question = decodeURIComponent(m[1]).slice(0, 500).trim(); } catch (err) { return; }
   if (!question || question === box.value.trim() && !answer.hidden) return;
@@ -357,4 +394,5 @@ function fromAddress() {
   ask(question);
 }
 addEventListener('hashchange', fromAddress);
+addEventListener('popstate', fromAddress);
 fromAddress();

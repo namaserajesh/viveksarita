@@ -72,7 +72,8 @@ def home(site, text_id):
     used = sum(1 for v in lib.verses if v['text'] == text_id and v['id'] in lib.curated)
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
-                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=covers.drawing(lib, text_id))
+                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=covers.drawing(lib, text_id),
+                    extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + '</p>')
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []
     for f in files:
@@ -82,7 +83,7 @@ def home(site, text_id):
         context = next((p for p in intro if p.startswith('**Context.**')), '')
         rows.append(
             f'<li class="chapter"><div class="chapter-head">{site.link(depth, chapters.path(lib, f), E(ti["short"]), cls="chapter-name")}'
-            + (f' <span class="chapter-sa" lang="{lang}">{E(ti["sa"])}</span>' if ti['sa'] else '')
+            + (f' <span class="chapter-sa" lang="{lang}">{E(ti["sa"])}</span>' if ti['sa'] else '')   # an inline block: a long compound moves to the next line whole
             + (f'<p class="chapter-place">{E(ti["place"][0].upper() + ti["place"][1:])}</p>' if ti['place'] else '') + '</div>'
             f'<div class="chapter-strip">{charts.strip(lib, verses, widest)}'
             f'<p class="chapter-count">{C.count(len(verses), "verse")}' + (f', {marked} in the map' if marked else '') + '</p></div>'
@@ -131,7 +132,7 @@ def scriptures(site):
         (urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here'),
         ('niti/', 'Niti', 'Chanakya, Vidura and Krishna on living among people'),
         ('wisdom-map/', 'How ideas connect', 'How the texts and topics connect')])
-    return page(site, path=path, title=f'Scriptures: {texts.count_word()} texts in {texts.languages()}, with plain English | Wisdom Library',
+    return page(site, path=path, title=[f'Scriptures: {texts.count_word()} texts with plain English meanings', f'Scriptures: {texts.count_word()} texts in plain English'],
                 description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas, three Niti texts and more: {total:,} verses, '
-                            f'each in its own language ({texts.languages()}) with a plain English meaning.',
+                            'each in its own language with a plain English meaning.',
                 body=cover + books + by_text + checked + nxt, styles=('cover', 'shelf', 'charts'), section='scriptures/')

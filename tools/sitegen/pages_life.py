@@ -272,7 +272,8 @@ def lines(site):
              + ''.join(opt(k[2:], lib.nodes[k]['label']) for k in used_topics) + '</select></p>'
              '<p><label for="wall-text">Text</label> <select id="wall-text"><option value="">All texts</option>'
              + ''.join(opt(t['pig'], lib.nodes['t:' + t['id']]['label']) for t in used_texts) + '</select></p>'
-             '<p class="wall-share"><label><input type="checkbox" id="wall-share"> Fine to forward in a group</label></p>'
+             '<p class="wall-share"><label><input type="checkbox" id="wall-share" aria-describedby="wall-share-why"> Fine to forward in a group</label> '
+             '<span class="wall-share-why" id="wall-share-why" hidden>None of these lines is marked for forwarding.</span></p>'
              f'<p class="wall-count" id="wall-count" role="status">All {len(ids)} lines</p></div>')
     shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Lines to live by')], 'Lines to live by',
@@ -281,7 +282,7 @@ def lines(site):
     wall = (f'<section class="band surface-page" aria-labelledby="wall-title"><div class="wrap thread-in"><h2 class="vh" id="wall-title">The lines</h2>'
             f'{tools}<ol class="wall" id="wall">{"".join(items)}</ol>'
             '<p class="wall-more"><button class="btn btn-quiet" id="wall-more" type="button" hidden>Show more lines</button></p>'
-            '<p class="wall-none" id="wall-none" hidden>No line matches all of those choices. '
+            '<p class="wall-none" id="wall-none" role="status" hidden>No line matches all of those choices. '
             '<button class="btn btn-quiet" id="wall-reset" type="button">Show all lines</button></p></div></section>')
     nxt = C.where_next(site, depth, [
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),

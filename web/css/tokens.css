@@ -30,7 +30,7 @@
   --lt-hair: oklch(88.5% 0.022 78);         --dk-hair: oklch(31% 0.014 60);          /* hairline dividers: decoration */
   --lt-edge: oklch(60% 0.026 65);           --dk-edge: oklch(56% 0.02 65);           /* a boundary that must show: 3:1 */
   --lt-thread: oklch(59% 0.195 33);         --dk-thread: oklch(66% 0.18 36);         /* red as a line: 3:1 */
-  --lt-thread-text: oklch(49% 0.175 32);    --dk-thread-text: oklch(73% 0.15 40);    /* red as text: 4.5:1 */
+  --lt-thread-text: oklch(49% 0.175 32);    --dk-thread-text: oklch(76% 0.145 40);    /* red as text: 4.5:1 */
   --lt-orpiment: oklch(81% 0.135 82);       --dk-orpiment: oklch(84% 0.13 85);       /* Sanskrit and focus on dark grounds */
   --lt-night: oklch(19.5% 0.016 55);        --dk-night: oklch(12% 0.01 55);          /* a cover */
   --lt-night-2: oklch(25% 0.017 55);        --dk-night-2: oklch(17% 0.012 55);       /* raised on a cover */
@@ -77,6 +77,7 @@
   /* Semantic roles: covers (the opening band of a hub, a book, a picture of a line). A cover is night in both
      themes, a shade darker in the dark one. The two mixes follow --color-cover-bg, so they follow the theme. */
   --color-cover-bg: var(--lt-night);
+  --color-cover-edge: transparent;   /* a night band's top and bottom rule: needed only where the page itself is dark */
   --color-cover-raised: var(--lt-night-2);
   --color-cover-text: var(--night-text);
   --color-cover-muted: var(--night-muted);
@@ -127,6 +128,7 @@
   --font-ui: "Anek Latin", "Anek stand-in", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --weight-display: 700;          /* display headings in --font-ui; the font link requests 400 to 700 */
   --tracking-display: -0.035em;
+  --text-2xs: 0.75rem;            /* a label under a mark: a week's day, a rail's number */
   --text-xs: 0.8125rem;
   --text-sm: 0.9063rem;
   --text-md: 1rem;
@@ -138,7 +140,12 @@
   --text-sa-md: 1.5rem;           /* Sanskrit on its own line in a small space */
   --text-input: 1.5rem;           /* the question box and the search box */
   --text-input-sm: 1.25rem;       /* the question box on a phone */
-  --text-display: clamp(2.5rem, 1.1rem + 4.2vw, 4.25rem);
+  /* Display roles: each large title has one size, named here, so no page sets a private one. */
+  --text-title-home: clamp(2.6rem, 1.1rem + 5vw, 5.25rem);        /* the home page's question */
+  --text-title-hub: clamp(2.75rem, 1.3rem + 5.4vw, 5.25rem);      /* a hub's opening title */
+  --text-title-band: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem);      /* a band's heading */
+  --text-title-answer: clamp(1.625rem, 1.2rem + 1.4vw, 2.25rem);  /* an answer's heading */
+  --text-lede: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);           /* the opening lines under a title */
 
   /* Space: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128. */
   --space-1: 0.25rem;
@@ -203,7 +210,7 @@
     --color-action-hover: color-mix(in oklab, var(--dk-ink) 70%, white);
     --color-focus: var(--dk-orpiment); --color-selection: var(--dk-selection);
     --color-cover-bg: var(--dk-night); --color-cover-raised: var(--dk-night-2); --color-cover-action-text: var(--dk-night);
-    --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair);
+    --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair); --color-cover-edge: var(--dk-hair);
     --color-dial: var(--dk-raised); --color-dial-hub: color-mix(in oklab, var(--night-text) 9%, var(--dk-raised));
     --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
     --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);
@@ -223,7 +230,7 @@
   --color-action-hover: color-mix(in oklab, var(--dk-ink) 70%, white);
   --color-focus: var(--dk-orpiment); --color-selection: var(--dk-selection);
   --color-cover-bg: var(--dk-night); --color-cover-raised: var(--dk-night-2); --color-cover-action-text: var(--dk-night);
-  --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair);
+  --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair); --color-cover-edge: var(--dk-hair);
   --color-dial: var(--dk-raised); --color-dial-hub: color-mix(in oklab, var(--night-text) 9%, var(--dk-raised));
   --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
   --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);

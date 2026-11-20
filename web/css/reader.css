@@ -15,10 +15,6 @@ html:not(.js) .reader-tools { display: none; }
 .jump { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); min-width: 0; }
 .jump label { color: var(--s-muted); }
 .jump .btn { min-height: var(--target); padding: 0 var(--space-4); font-size: var(--text-sm); }
-.jump select {
-  max-width: 100%; height: var(--target); padding: 0 var(--space-3); color: var(--s-text); background: var(--s-bg);
-  border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
-}
 .tools-byleaf .btn { min-height: var(--target); font-size: var(--text-sm); }
 
 /* A verse. One column on a phone; from 62rem the number, the Sanskrit and the meaning stand side by side. */
@@ -53,7 +49,7 @@ html:not(.js) .reader-tools { display: none; }
 .glossary { max-width: 44rem; margin-top: var(--space-4); font-size: var(--text-sm); line-height: 1.5; }
 .glossary summary { width: fit-content; padding-block: var(--space-2); cursor: pointer; }
 .glossary dl { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); margin-top: var(--space-2); padding-left: var(--space-4); border-left: 1px solid var(--s-border); }
-.glossary dl > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: var(--space-3); }
+.glossary dl > div { display: grid; grid-template-columns: minmax(0, 8.5rem) minmax(0, 1fr); gap: var(--space-3); }
 .glossary dt { font-weight: 600; }
 .glossary dd { color: var(--s-muted); }
 .reader-note { max-width: 44rem; margin-top: var(--space-4); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
@@ -128,7 +124,7 @@ html:not(.js) .reader-tools { display: none; }
   .tick:hover::before, .tick.is-here::before { width: 20px; height: 3px; margin-top: -1px; background: var(--s-text); }
   .tick:hover::after {   /* the reference appears under the pointer only, so it never sits on the text */
     content: attr(data-ref); position: absolute; right: 2.9rem; top: 50%; padding: 1px var(--space-2); transform: translateY(-50%);
-    z-index: 1; font: 600 0.75rem/1.3 var(--font-ui); white-space: nowrap; color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border); border-radius: var(--radius-control);
+    z-index: 1; font: 600 var(--text-2xs)/1.3 var(--font-ui); white-space: nowrap; color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border); border-radius: var(--radius-control);
   }
 }
 

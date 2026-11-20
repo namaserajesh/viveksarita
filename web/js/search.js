@@ -131,8 +131,13 @@ async function run(q, go) {
     group('Verses', verses.slice(0, LIMIT).map((v) => verseItem(d, v)), verses.length),
     group('Sayings', sayings.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ` ${x.m}. ${x.t}` }))), sayings.length),
   ].filter(Boolean));
+  // A reference to a verse we do not hold says so first, above whatever the words also found.
+  if (total && found.miss) results.prepend(el('p', { class: 'prose search-miss', text: found.miss + ' These hold the same words:' }));
+  // With nothing found the Text choice is shown only when it is what narrowed the search.
+  filters.hidden = !total && !only;
   if (!total) {
-    results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Nothing matches those words in that text. Set Text back to All texts, or try fewer words.' : 'Nothing matches those words. Try fewer words, another spelling, or a topic from Topics A to Z.') }));
+    // The line above already says that nothing was found; this one says what to do.
+    results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Set Text back to All texts, or try fewer words.' : 'Try fewer words, another spelling, or a topic from Topics A to Z.') }));
     // A search that finds nothing still leaves a way on: the topics with the most lines, and the question box.
     if (!found.miss && !only) {
       const most = [...d.k].sort((a, b) => b.n - a.n || a.l.localeCompare(b.l)).slice(0, 8);
@@ -173,8 +178,11 @@ function fromAddress(arrived) {
   // load the browser may have put back the reader's own choice (Back from a result): that is left alone.
   if (m[2] || arrived) textFilter.value = '';
   if (m[2]) setHash(q);
-  run(q, Boolean(m[2]));
+  // Arriving with a search already made (the header box, a link, Back): focus goes to the line that says
+  // how many results there are, so Tab walks the results next and not the header again.
+  run(q, Boolean(m[2])).then(() => { if (document.activeElement === document.body || arrived) status.focus({ preventScroll: true }); });
 }
+status.tabIndex = -1;
 addEventListener('hashchange', () => fromAddress(true));
 fromAddress(false);
 if (!location.hash) box.focus();

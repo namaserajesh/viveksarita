@@ -29,11 +29,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
   clip-path: inset(50%); white-space: nowrap; border: 0;
 }
 .skip {
-  position: absolute; left: var(--gutter); top: -4rem; z-index: var(--z-skip); padding: var(--space-3) var(--space-5);
+  position: absolute; left: var(--gutter); top: 0; transform: translateY(-120%); z-index: var(--z-skip); padding: var(--space-3) var(--space-5);
   font-weight: 600; text-decoration: none;
   background: var(--color-action-bg); color: var(--color-action-text); border-radius: var(--radius-pill);
 }
-.skip:focus { top: var(--space-3); }
+.skip:focus { top: var(--space-3); transform: none; }
 
 /* A link is a thread to another page: its underline turns red under the pointer. */
 a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset);
@@ -41,6 +41,84 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
 /* The ring follows each control's own corners (a pill stays a pill), so it sets no radius of its own. */
 :focus-visible { outline: 2px solid var(--s-focus, var(--color-focus)); outline-offset: 3px; }
 ::selection { background: var(--s-selection, var(--color-selection)); color: var(--s-text, var(--color-text)); }
+
+/* ---------------------------------------------------------------- native elements, in the theme
+   Rajesh Namase, 2026-11-20: no browser-default looks. Every native element the site uses takes its look
+   from the surface tokens here; a page adds only its own sizes. The selectors are :where(), so any page rule
+   still wins. */
+:where(select, input:not([type="checkbox"], [type="radio"], [type="range"]), textarea) {
+  color: var(--s-text); background-color: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+}
+::placeholder { color: var(--s-faint); opacity: 1; }
+/* A list to choose from: the field's look, with a caret drawn in the text's own color. */
+:where(select) {
+  -webkit-appearance: none; appearance: none; max-width: 100%; height: var(--target); padding: 0 2.25rem 0 var(--space-3); cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: right 1.0625rem center, right 0.75rem center; background-size: 0.3125rem 0.3125rem; background-repeat: no-repeat;
+}
+/* Where the browser lets a page draw the open list (and the pointer is a mouse; a phone keeps its own picker,
+   which is the better control on a touch screen), the list is ours too: a raised card of rows. */
+@supports (appearance: base-select) {
+  @media (pointer: fine) {
+    select, select::picker(select) { appearance: base-select; }
+    select { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-right: var(--space-3); background-image: none; }
+    /* The caret is the site's own chevron (the same one a fold shows), drawn from two edges. */
+    select::picker-icon { content: ""; flex: none; width: 0.4375rem; height: 0.4375rem; margin: -0.1875rem 0.125rem 0; color: var(--s-muted); border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; rotate: 45deg; transition: rotate var(--duration-fast) var(--ease-out), margin var(--duration-fast) var(--ease-out); }
+    select:open::picker-icon { margin-top: 0.1875rem; rotate: 225deg; }
+    select::picker(select) {
+      margin-block: var(--space-1); padding: var(--space-1); max-block-size: min(22rem, 60vh); overflow-y: auto; overscroll-behavior: contain;
+      font: 500 var(--text-sm)/1.2 var(--font-ui); color: var(--s-text); background: var(--s-raised);
+      border: 1px solid var(--s-border-control); border-radius: var(--radius-control); box-shadow: var(--shadow-float);
+      scrollbar-width: thin; scrollbar-color: var(--s-border-control) transparent;
+    }
+    select option {
+      display: flex; align-items: center; gap: var(--space-2); min-height: 2.25rem; padding: 0 var(--space-3); border-radius: 8px;
+      font-variant-numeric: tabular-nums; cursor: pointer; outline-offset: -2px;
+    }
+    select option::checkmark { order: 1; margin-left: auto; color: var(--s-text); }
+    select option:checked { font-weight: 600; }
+    select option:hover, select option:focus-visible { background: color-mix(in oklab, var(--s-text) 9%, transparent); }
+    select option:disabled { color: var(--s-faint); cursor: default; background: none; }
+  }
+}
+/* A tick box: the field's edge, an ink fill when ticked, the tick in the paper color. */
+:where(input[type="checkbox"]) {
+  -webkit-appearance: none; appearance: none; flex: none; display: inline-grid; place-content: center; width: 1.25rem; height: 1.25rem; margin: 0;
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: 6px; cursor: pointer;
+}
+:where(input[type="checkbox"])::before {
+  content: ""; width: 0.75rem; height: 0.75rem; background: var(--s-action-text); scale: 0;
+  clip-path: polygon(14% 52%, 0 66%, 38% 100%, 100% 22%, 86% 10%, 37% 70%);
+}
+:where(input[type="checkbox"]):checked { background: var(--s-action-bg); border-color: var(--s-action-bg); }
+:where(input[type="checkbox"]):checked::before { scale: 1; }
+:where(input[type="checkbox"]):disabled { background: transparent; border-style: dashed; cursor: default; }
+/* A search field's own clear mark, drawn in the text color. */
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none; appearance: none; width: 0.875rem; height: 0.875rem; margin-left: var(--space-2); cursor: pointer; background: var(--s-muted);
+  clip-path: polygon(12% 0, 50% 38%, 88% 0, 100% 12%, 62% 50%, 100% 88%, 88% 100%, 50% 62%, 12% 100%, 0 88%, 38% 50%, 0 12%);
+}
+/* What opens and closes: no browser triangle; a small drawn chevron that turns when open. */
+summary { list-style: none; cursor: pointer; }
+summary::-webkit-details-marker { display: none; }
+:where(summary)::before {
+  content: ""; display: inline-block; flex: none; width: 0.4375rem; height: 0.4375rem; margin-right: 0.625rem; vertical-align: 0.1em;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; rotate: -45deg;
+  transition: rotate var(--duration-fast) var(--ease-out);
+}
+:where(details[open] > summary)::before { rotate: 45deg; }
+/* A key, a marked word, a rule, a dialog, a scroll bar. */
+:where(kbd) { padding: 0.0625rem 0.375rem; font: 500 var(--text-2xs)/1.4 var(--font-ui); color: var(--s-muted); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: 6px; }
+:where(mark) { color: inherit; background: var(--s-selection, var(--color-selection)); }
+:where(hr) { height: 0; margin: 0; border: 0; border-top: 1px solid var(--s-border); }
+:where(abbr[title]) { text-decoration: underline dotted; text-decoration-color: var(--s-muted); cursor: help; }
+:where(dialog) { color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-lg); }
+html { scrollbar-color: var(--color-border-control) var(--color-bg); }
+
+/* A control that has an edge of its own shows focus on that edge: one ring, never an edge with a second ring
+   standing off it (Rajesh Namase, 2026-11-20). A solid button has no edge to show, so its ring stands off. */
+:where(input, select, textarea, .btn-quiet, .icon-btn, .pill, .start, .start-all, .btn-text):focus-visible { outline-offset: -1px; }
 .surface-cover ::selection { background: var(--color-cover-selection); color: var(--color-cover-text); }
 textarea, input { caret-color: var(--s-text, currentColor); }
 
@@ -55,7 +133,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   border: 1px solid var(--s-action-bg); border-radius: var(--radius-pill); cursor: pointer;
   transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
 }
-.btn:active { transform: scale(0.97); }
+.btn:active, .start:active, .start-all:active, .pill:active { transform: scale(0.97); box-shadow: none; }
 .btn[aria-busy="true"] { cursor: progress; background: var(--s-muted); border-color: var(--s-muted); }
 .btn-quiet { background: var(--s-raised); color: var(--s-text); border-color: var(--s-border-control); font-weight: 500; }
 .icon-btn {
@@ -85,6 +163,8 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
+.start { border-color: var(--s-border-control); }   /* a starting point asks a question: its edge is the control edge on every page */
+.start, .pill { max-width: 100%; overflow-wrap: anywhere; }
 .start-all { color: var(--s-muted); background: transparent; border-style: dashed; border-color: var(--s-border-control); }
 
 /* The thread: one red line down the left of a page, and a knot where each part begins. */
@@ -101,13 +181,13 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 
 /* A text's pigment beside its name. The name is always written; the color only repeats it. */
 .pig { display: inline-block; flex: none; width: 0.625rem; height: 0.625rem; border-radius: 1px; background: var(--pig); }
-.text-tag { display: inline-flex; align-items: center; gap: 0.45em; white-space: nowrap; }
+.text-tag { display: inline-flex; align-items: center; gap: 0.45em; font-size: var(--text-sm); white-space: nowrap; }
 .sep { color: var(--s-muted); }
 /* A small text button, for an action repeated many times on a page: a pill with a hairline edge, since its
    words say what it is. */
 .btn-text {
-  min-height: 2rem; padding: 0 var(--space-3); font-weight: 500; font-size: inherit; color: var(--s-text);
-  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
+  min-height: 2.5rem; padding: 0 var(--space-4); font-weight: 500; font-size: inherit; color: var(--s-text);
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill);
 }
 
 /* Pointer-only looks. Guarded, so a tap on a touch screen never leaves a control looking hovered. */
@@ -117,8 +197,9 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   .btn-quiet:hover { background: var(--s-raised); border-color: var(--s-text); }
   .icon-btn:hover { border-color: var(--s-text); }
   select:hover { border-color: var(--s-muted); }
-  .surface-cover .btn:hover { box-shadow: 0 0 0 2px var(--s-bg), 0 0 0 3px var(--s-action-hover); }   /* the fill barely changes on ink, so a ring says it */
-  .start:hover, .pill:hover, .btn-text:hover { border-color: var(--s-border-control); box-shadow: var(--shadow-lift); }
+  .surface-cover .btn:hover, .surface-pig .btn:hover { box-shadow: 0 0 0 2px var(--s-bg), 0 0 0 3px var(--s-action-hover); }   /* the fill barely changes on ink or on a pigment, so a ring says it */
+  .start:hover, .btn-text:hover { border-color: var(--s-text); box-shadow: var(--shadow-lift); }
+  .pill:hover { border-color: var(--s-border-control); box-shadow: var(--shadow-lift); }
   .start-all:hover { color: var(--s-text); border-color: var(--s-text); }
   .btn-text.btn:hover { background: var(--s-raised); }
 }
@@ -127,7 +208,12 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   .start, .start-all, .pill { min-height: 2.25rem; }
 }
 @media (pointer: coarse) {
-  .btn-text { min-height: var(--target); }
+  .btn-text, .leaf-actions .btn-quiet { min-height: var(--target); }
+  /* A headline that is a link, and a fold's own line, are at least a finger tall; a short link is a finger wide. */
+  .advice-about a, .ladder-name a, a.search-name, a.search-jump { display: inline-flex; align-items: center; min-height: var(--target); }
+  .glossary summary, .twin summary, .cover-sources summary { min-height: var(--target); display: flex; align-items: center; }
+  .rv-num a, .section-bar a, .crumbs a, .brand { min-width: var(--target); }
+  select { font-size: max(1rem, 16px); }   /* under 16px a phone zooms the page when the list is opened, and leaves it zoomed */
   /* A link made 44px tall is a box, and a box does not break across lines the way plain text does:
      it may be as wide as its line and no wider, and a long word inside it breaks instead of being cut. */
   main a, .site-footer a { max-width: 100%; overflow-wrap: anywhere; }
@@ -136,7 +222,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   .chart-scroll a { overflow-wrap: normal; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .btn:active { transform: none; }
+  .btn:active, .start:active, .start-all:active, .pill:active { transform: none; }
 }
 /* In forced colors a fill is lost, so every pill and round button keeps a drawn edge. */
 @media (forced-colors: active) {
@@ -148,19 +234,19 @@ textarea, input { caret-color: var(--s-text, currentColor); }
    tools). Each is a radio button, so the arrow keys move between them and a screen reader says "1 of 3". */
 .seg { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); min-width: 0; margin: 0; padding: 0; border: 0; }
 .seg legend { float: left; margin-right: var(--space-3); padding: 0; line-height: var(--target); }
-.seg-in { display: flex; }
+.seg-in { display: flex; flex-wrap: wrap; max-width: 100%; row-gap: var(--space-1); }
 .seg label { position: relative; display: block; cursor: pointer; }
 .seg label + label { margin-left: -1px; }   /* the options share their inner borders */
 .seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .seg span {
-  display: grid; place-items: center; min-width: 4.5rem; min-height: var(--target); padding: 0 var(--space-4);
+  display: grid; place-items: center; min-width: min(4.5rem, 100%); min-height: var(--target); padding: 0 var(--space-4);
   font: 500 var(--text-sm)/1 var(--font-ui); color: var(--s-muted); background: var(--s-raised); border: 1px solid var(--s-border-control);
   transition: background-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
 }
 .seg label:first-of-type span { border-radius: var(--radius-pill) 0 0 var(--radius-pill); }
 .seg label:last-of-type span { border-radius: 0 var(--radius-pill) var(--radius-pill) 0; }
 .seg input:checked + span { position: relative; font-weight: 600; color: var(--s-action-text); background: var(--s-action-bg); border-color: var(--s-action-bg); }
-.seg input:focus-visible + span { position: relative; z-index: 1; outline: 2px solid var(--s-focus); outline-offset: 2px; }
+.seg input:focus-visible + span { position: relative; z-index: 1; outline: 2px solid var(--s-focus); outline-offset: -1px; }
 @media (hover: hover) { .seg input:not(:checked):hover + span { position: relative; color: var(--s-text); border-color: var(--s-text); } }
 @media (forced-colors: active) { .seg input:checked + span { color: HighlightText; background: Highlight; border-color: Highlight; forced-color-adjust: none; } }
 
@@ -188,11 +274,30 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 @media print {
   :root { --color-bg: #fff; --color-raised: #fff; --color-wash: #fff; }
   .site-header, .section-bar, .site-menu, .site-footer, .skip, .notice, .band-next, .reader-tools, .rail, .to-tools, .pager,
-  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-pills, .cover-find, .cover-actions, .ask, .home-wheel { display: none !important; }
-  .surface-cover, .surface-pig { --s-bg: #fff; --s-raised: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--lt-thread-text); --s-thread-line: var(--lt-thread); color: #000; background: #fff; }
+  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-pills, .cover-find, .cover-actions, .ask, .home-wheel,
+  .starts, .crisis, .today-week, .today-more, .verse-actions, .leaf-actions, .wall-tools, .wall-more, .jump, .ask-again, .answer-starts, .to-top, .book-foot, .card-foot, .pager-count { display: none !important; }
+  .book, .answer-step, .today-card, .cover-card, .cover-book { color: #000; background: #fff !important; box-shadow: none; border: 1px solid #bbb; }
+  .book-art, .cover-art { display: none; }
+  .surface-cover, .surface-pig, .book, .answer-step { --s-bg: #fff; --s-raised: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--lt-thread-text); --s-thread-line: var(--lt-thread); color: #000; background: #fff; }
   body { background: #fff; }
   a { text-decoration: none; }
   .rv, .leaf, .quote, .saying { break-inside: avoid; }
   h1, h2, h3, .counsel-step-label { break-after: avoid; }
   details:not([open]) { display: none; }   /* a fold left closed has nothing to print but its own heading */
 }
+
+/* A long word never widens its box: it breaks where it must (a 200% text size on a phone, a long Sanskrit
+   compound in a narrow column). A button may take two lines on a narrow screen rather than run off it. */
+body { overflow-wrap: break-word; }
+@media (max-width: 30rem) {
+  .btn, .btn-text { max-width: 100%; white-space: normal; text-align: center; line-height: 1.25; padding-block: var(--space-2); }
+}
+/* A night band on a dark page is marked by a rule above and below, since the two grounds are close. */
+.band.surface-cover, .site-footer.surface-cover { box-shadow: inset 0 1px 0 var(--color-cover-edge), inset 0 -1px 0 var(--color-cover-edge); }
+/* Inside a grid or a flex row a box is by default as wide as its longest word. These are the boxes that hold
+   long words or fixed-size controls: each may shrink to its track, and its words break where they must. */
+.tile, .hub-group, .hub-group ul, .hub-group li, .home-card, .wall > li, .leaf, .leaves > li, .line-item { min-width: 0; }
+.tile h3 a, .tile h2 a, .hub-group h3 a, .leaf-ref, .leaf-ref a { min-width: 0; overflow-wrap: anywhere; }
+.tile h3 a > svg, .tile h2 a > svg, .hub-group h3 a > svg { flex: none; }
+.pager { flex-wrap: wrap; max-width: 100%; }
+@media (max-width: 30rem) { .text-tag { white-space: normal; } }

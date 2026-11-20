@@ -77,6 +77,14 @@ export function initWheel(wheel) {
     if (step) next = current + step;
     else if (e.key === 'Home') next = 0;
     else if (e.key === 'End') next = links.length - 1;
+    else if (e.key === 'PageDown' || e.key === 'PageUp') {
+      // Area to area: the first topic of the next area, or of the one before.
+      const n = links.length, at = (i) => links[(i + n) % n].dataset.area, here = at(current);
+      let i = current;
+      if (e.key === 'PageDown') { do i++; while (at(i) === here && i < current + n); }
+      else { do i--; while (at(i) === here && i > current - n); while (at(i - 1) === at(i) && i > current - n) i--; }
+      next = i;
+    }
     if (next === null || !e.target.closest('.wheel-topic')) return;
     e.preventDefault();
     setCurrent(next);

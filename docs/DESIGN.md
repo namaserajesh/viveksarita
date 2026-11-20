@@ -220,6 +220,37 @@ footer drops its own closing word, which the chapter's close has just said.
 | Today's leaf | Today's verse stands on the deep pigment of its own text: meaning as the headline, Sanskrit in the cover's yellow, dandas in the paper color (red does not carry on every pigment), the advice on a paper card. Beside the heading, the past week on a thread of seven knots; a knot shows that day's line | The home page should be different tomorrow, and say so in color. A week to step back through is a reason to return |
 | Theme choice (decided) | Three options side by side, the chosen one filled: radio buttons in one frame. They hold the choice. The header's round button (Rajesh Namase, 2026-11-20) sets Light or Dark there, through the same code and the same stored key, and its name follows the look the page has, also when the device changes its own setting while System is chosen | A list that must be opened hides two of three options; one press in the header is the quick way, and one place holds the state, so the two never disagree |
 
+## The review of 2026-11-20 and what it settled
+
+The theme was reviewed against our 20 checks by five read-only readers; the list (1 Blocker, 5 High, 26
+Medium, 7 Low, 11 Nit) went to Rajesh, who answered "Fix all" (Rajesh Namase, 2026-11-20) and settled the
+open choices the same day. These are the rules that came out of it.
+
+| Rule | Reason |
+|---|---|
+| An answer takes the full width of the page, with the question in its box above it; the dial steps away while an answer shows (Rajesh Namase, 2026-11-20: "answer should be full width. Show the question at top"). Prose keeps a reading measure of 46rem; a quoted line is a card across the full width, its meaning at the left and its Sanskrit at the right | The answer is what the reader came for; beside the dial it was a narrow column. Hiding the dial is our reading of the ask (inferred) |
+| In a crisis the question and the help lines stand alone in the middle of the page (Rajesh Namase, 2026-11-20, choice 2B) | Nothing competes with the help lines, and the page looks finished |
+| Six starting points on a wide screen, four on a phone, each followed by the way to all of them (Rajesh Namase, 2026-11-20, choice 1C) | The desktop has the room; the phone reaches the dial one row sooner |
+| The same-hue corner glow on a pigment card stays (Rajesh Namase, 2026-11-20: "keep") | It is the light of the text's own pigment, on today's card, a line's card, the books and a text's opening band |
+| No element wears the browser's own look (Rajesh Namase, 2026-11-20: "don't use browser CSS"). Fields, lists to choose from, tick boxes, the search clear mark, folds, `kbd`, `mark`, `hr`, `dialog` and the scroll bar are drawn from the surface tokens in `base.css`; a page adds only sizes. Where the browser allows it and the pointer is a mouse, the open list of a `select` is ours too (`appearance: base-select`); a phone keeps its own picker, and a browser without the feature keeps its own list | One look across the site; the phone's picker is the better control on a touch screen (ours, inferred) |
+| One focus ring (Rajesh Namase, 2026-11-20: "Fix double border issue across the site"): a control with an edge of its own shows focus on that edge (`outline-offset: -1px`); only a solid button, which has no edge, carries a ring standing off it | An edge with a second ring around it read as a double border |
+| Each question is one step in the browser's history; "Ask another question" is one more; a crisis question keeps nothing in the address and still takes a step, so Back returns to the empty box. Leaf by leaf takes a step when it opens, and Back closes it | Back after an answer used to leave the site |
+| An answer that found nothing carries four starting points of its own | Its words pointed at starting points the answered page had hidden |
+| The wall of lines keeps its choices in the `#` part of the address, never offers a choice that leaves nothing (the tick box included, with a line saying why), and is drawn again from its controls when the page is shown | Reload and a shared link kept nothing; the tick box could empty the wall |
+| One control for what can be done with a line (copy, save, share): 40px, the control edge, 44px on a touch screen. A starting point has the control edge on every page | Three looks for the same three actions |
+| Four weights in the interface face: 400, 500, 600, 700. Display sizes have role tokens (`--text-title-home`, `-hub`, `-band`, `-answer`, `--text-lede`) and the smallest label is `--text-2xs` | 600 and 650 were not a visible step; sizes were set privately page by page |
+| A night band on a dark page has a hairline rule above and below (`--color-cover-edge`) | The two grounds are 1.05:1 apart |
+| At any text size nothing runs off the screen: a box inside a grid or a row may shrink to its track, long words break, a button may take two lines on a narrow screen, and the week's row and the theme switch wrap | WCAG 1.4.10 failed at 320px on today's card; 200% text overflowed on a phone |
+| The label is "Saved lines" and "Save"; the address stays `life/kept/` | Addresses do not change once made; only the words did |
+
+Not changed, with the reason: the wall of lines still ships all 290 cards (76 KB compressed; cards past the
+first 30 are not laid out, and holding them back would take them from a reader without JavaScript and from a
+search engine); the Enter hint in the question box stays on a phone (Enter asks there too); four status lines
+on the home page stay separate (each belongs to a different card); components that build a surface of their
+own (a card on a pigment, the notice, a book) read the `--color-*` roles directly, since `--s-*` is what they
+set; the drawn marks for each text in `icons.py` are kept though no page uses them now; the About link stays
+in the menu and the footer.
+
 ## Recorded exceptions to our own checklists
 
 | Item | Why it stays |

@@ -42,7 +42,6 @@
   width: 12rem; max-width: 100%; height: var(--target); padding: 0 var(--space-3); font: inherit; color: var(--s-text); background: var(--s-bg);
   border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
 }
-.conn-pick input:focus-visible { outline: 2px solid var(--s-focus); outline-offset: 2px; }
 .conn-pick .btn { min-height: var(--target); padding: 0 var(--space-4); font-size: var(--text-sm); }
 .conn-list:empty { min-height: 32rem; }
 #conn-note.is-error { font-weight: 600; color: var(--s-text); }

@@ -32,9 +32,9 @@
 .gloss { max-width: 36rem; margin-top: var(--space-2); font: var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); }
 .gloss b { font-weight: 600; color: var(--s-text); }
 .leaf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-4); }
-.leaf-actions .btn-quiet { min-height: 2.5rem; padding: 0 var(--space-4); font-size: var(--text-sm); }
-.leaf-actions .btn-text { font-size: var(--text-sm); }
-.leaf .copy-status:empty { display: none; }   /* the page's one status region announces; an empty row would leave loose space */
+/* What can be done with a line (copy, save, share) is one control everywhere: 40px, the control edge, 44px on a touch screen. */
+.leaf-actions .btn-quiet, .leaf-actions .btn-text { min-height: 2.5rem; padding: 0 var(--space-4); font-size: var(--text-sm); font-weight: 500; }
+.leaf .copy-status:empty, .verse-feature .copy-status:empty { display: none; }   /* the page's one status region announces; an empty row would leave loose space */
 .leaf-small .sa { font-size: 1.1875rem; line-height: 1.55; }
 .leaf-small .leaf-ref { font-size: var(--text-sm); }
 .leaf-small .leaf-en { margin-top: var(--space-3); font-size: var(--text-md); }
@@ -70,8 +70,6 @@
 @media (pointer: coarse) { .advice-from a { display: inline-flex; align-items: center; min-height: var(--target); } }
 
 /* A fold that opens on request shows that it does: a mark that turns when it is open. */
-.advice-fold summary::before, .map-pairs summary::before { content: "▸"; content: "▸" / ""; margin-right: var(--space-2); }
-.advice-fold[open] > summary::before, .map-pairs[open] > summary::before { content: "▾"; content: "▾" / ""; }
 .advice-fold summary, .map-pairs summary { list-style: none; }
 .advice-fold summary::-webkit-details-marker, .map-pairs summary::-webkit-details-marker { display: none; }
 
