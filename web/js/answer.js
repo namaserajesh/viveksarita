@@ -176,7 +176,7 @@ export function writeAnswer(ctx, body, question, result) {
     ? el('p', { class: 'answer-read', text: 'Read ' + result.read.map(([from, as]) => '“' + from + '” as “' + as + '”').join(' and ') + '.' }) : null;
   if (!lines.length) {
     body.replaceChildren(
-      el('p', { class: 'answer-none', text: 'Try saying it another way, name the feeling, or choose a starting point or an area of life above. The Gita’s own advice on finding an answer is to keep asking:' }),
+      el('p', { class: 'answer-none', text: 'Try saying it another way, name the feeling, or choose a starting point or an area of life on this page. The Gita’s own advice on finding an answer is to keep asking:' }),
       el('ol', { class: 'answer-lines' }, el('li', {}, leaf(ctx, { v: ctx.d.v[ctx.d.none] }))),
       again());
     return 'Nothing in the library matches those words yet';

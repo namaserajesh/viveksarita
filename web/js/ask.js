@@ -34,6 +34,14 @@ export function loadAsk(root) {
   return loading;
 }
 
+// The crisis rule needs only the lexicon and the words the engine knows. The home page carries both (`rows`,
+// the lexicon's cues with the crisis rows marked; `sits`, the situations' map labels), so a crisis phrase is
+// found on the device before anything is fetched: answerFor(crisisIndex(rows, sits), question).crisis.
+export function crisisIndex(rows, sits) {
+  return indexAsk({ lex: rows.map((r) => ({ target: r.crisis ? 'crisis' : '', cues: r.cues })),
+    s: sits.map((l) => ({ i: '', l, th: '', b: [], o: [] })), k: [], th: {}, v: [] });
+}
+
 // Returns { crisis } or { lines: [{ v, from, kind }], themes, ideas, situations }, ranked by how well
 // the curated material matches the question. Only lines fit for guidance are in the data at all.
 export function answerFor(A, question) {

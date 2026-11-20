@@ -1,14 +1,18 @@
-// The home page: the question box, the topics wheel that answers to it, and the answer itself.
+// The home page: the question box, the topics wheel that answers to it, the answer itself, and the
+// reading band under them (today's verse, the place kept on this device, a few lines to live by).
 
 import { cleanText, stem, stems } from './ask-core.js';
-import { answerFor, loadAsk } from './ask.js';
+import { answerFor, crisisIndex, loadAsk } from './ask.js';
 import { writeAnswer } from './answer.js';
 import { initWheel } from './wheel.js';
-import { note } from './site.js';
+import { note, readingPlace } from './site.js';
 
 const form = document.getElementById('ask');
 const box = document.getElementById('ask-q');
 const button = form.querySelector('button[type="submit"]');
+// The send button is a round arrow; its name is in a hidden span, so the busy state changes the name and never the icon.
+const buttonName = document.getElementById('ask-send-name');
+const flow = document.getElementById('ask-flow');
 const error = document.getElementById('ask-error');
 const touches = document.getElementById('ask-touches');
 const answer = document.getElementById('answer');
@@ -22,7 +26,10 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const data = JSON.parse(document.getElementById('wheel-data').textContent);
 const wheel = initWheel(document.querySelector('.wheel'));
 const links = wheel.links;
-const resting = { touches: touches.textContent };
+const resting = { touches: '' };   // at rest the line is empty and keeps its height; the privacy line above it stays
+// The crisis rule, read on the device from the lexicon this page carries: a crisis phrase is answered with the
+// help lines before anything is fetched, so it never reaches the network at all.
+const preCrisis = crisisIndex(data.rows, data.sits);
 
 // The same matching the Ask engine uses: a phrase cue is found in the whole sentence, a word cue by its stem.
 const rows = data.rows.map((r) => ({
@@ -45,6 +52,7 @@ function touched(question) {
   return lit;
 }
 
+const el = (tag, cls) => { const e = document.createElement(tag); e.className = cls; e.setAttribute('aria-hidden', 'true'); return e; };
 let lit = new Map();      // topics the typed question touches, with their strength
 const SHOWN = 3;          // the wheel lights every topic touched; the line under the box names the strongest few
 
@@ -56,7 +64,8 @@ function sayTouches(question) {
   }
   const hits = links.filter((a) => lit.has(a.dataset.topic))
     .sort((a, b) => lit.get(b.dataset.topic) - lit.get(a.dataset.topic)).slice(0, SHOWN);
-  touches.append('About: ');
+  touches.append(el('span', 'ask-touches-ring'), lit.size > SHOWN ? `Your words touch ${lit.size} topics, most of all: `
+    : `Your words touch ${lit.size === 1 ? 'one topic' : lit.size === 2 ? 'two topics' : 'three topics'}: `);
   hits.forEach((a, i) => {
     const link = document.createElement('a');
     link.href = a.getAttribute('href');
@@ -70,8 +79,12 @@ function sayTouches(question) {
 }
 
 // ------------------------------------------------------------------ the question
+// The thread under an answer starts at the box's lower edge, wherever that is: the box is one line while an
+// answer shows and opens again when the cursor is put in it.
+const askline = box.closest('.askline');
+new ResizeObserver(() => flow.style.setProperty('--box-h', askline.offsetHeight + 'px')).observe(askline);
 // The whole box is the field: a click on its edge or beside the button puts the cursor in the question.
-box.closest('.askline').addEventListener('click', (e) => { if (e.target === e.currentTarget) box.focus(); });
+box.closest('.askline').addEventListener('click', (e) => { if (e.target === e.currentTarget || e.target.closest('.ask-bar, .ask-hint') && !e.target.closest('button')) box.focus(); });
 function grow() {
   if (CSS.supports('field-sizing', 'content')) return;   // the browser sizes the box itself
   box.style.height = 'auto';
@@ -107,11 +120,13 @@ let asked = 0;
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 async function ask(question, moveFocus = true) {
   const mine = ++asked;
+  // A crisis phrase is found here, on the device, and answered at once: no data is fetched for it.
+  if (answerFor(preCrisis, question).crisis) { show(null, question, { crisis: true }, moveFocus); return; }
   button.setAttribute('aria-busy', 'true');
   // On a slow connection the first question waits for the library: after a moment the button and the line say so.
   clearTimeout(slow);
-  slow = setTimeout(() => { button.textContent = 'Asking…'; touches.textContent = 'Finding lines for your question.'; }, 300);
-  const rest = () => { clearTimeout(slow); button.removeAttribute('aria-busy'); button.textContent = 'Ask'; };
+  slow = setTimeout(() => { buttonName.textContent = 'Asking…'; touches.textContent = 'Finding lines for your question.'; }, 300);
+  const rest = () => { clearTimeout(slow); button.removeAttribute('aria-busy'); buttonName.textContent = 'Ask'; };
   let A;
   try {
     A = await loadAsk(root);
@@ -123,19 +138,29 @@ async function ask(question, moveFocus = true) {
   if (mine !== asked) return;   // a newer question was asked while this one waited
   rest();
   read();
-  const ctx = { d: A.d };
-  const result = answerFor(A, question);
-  answerTitle.textContent = writeAnswer(ctx, answerBody, question, result);
+  show(A, question, answerFor(A, question), moveFocus);
+}
+
+// Writes the answer under the box. The heading and the starting points step away and the box becomes one
+// line holding the question; the thread is drawn from the box down the answer's parts.
+function show(A, question, result, moveFocus) {
+  clearTimeout(slow);
+  button.removeAttribute('aria-busy');
+  buttonName.textContent = 'Ask';
+  answerTitle.textContent = writeAnswer({ d: A && A.d }, answerBody, question, result);
   document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script marks the ones already kept
-  // In a crisis the page shows the helplines and steps everything else back: no verse under them, no prompt to type more.
+  // In a crisis the page shows the helplines and steps everything else back: no verse under them, no lit
+  // topics, no prompt to type more, and the wheel and the reading band out of the way.
   main.classList.toggle('in-crisis', Boolean(result.crisis));
-  touches.textContent = result.crisis ? '' : resting.touches;
+  // An answer keeps the line that names what the words touched; a crisis clears it with the lit topics.
+  if (result.crisis) { clearTimeout(typing); lit = new Map(); wheel.setLit(new Set()); touches.textContent = ''; }
+  main.classList.add('is-answered');
   answer.hidden = false;
-  answer.classList.remove('is-drawn');
-  void answer.offsetWidth;            // restart the thread's drawing for a new answer
-  answer.classList.add('is-drawn');
+  flow.classList.remove('is-drawn');
+  void flow.offsetWidth;            // restart the thread's drawing for a new answer
+  flow.classList.add('is-drawn');
   if (moveFocus) {
-    answer.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
+    form.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
     answerTitle.focus({ preventScroll: true });
   }
 }
@@ -162,7 +187,9 @@ form.addEventListener('submit', (e) => {
   read();
   // The question is kept in the # part of the address, which a browser never sends to a server. It replaces
   // the last one instead of adding a history entry, so the browser keeps one question, not a trail of them.
-  history.replaceState(null, '', '#q=' + encodeURIComponent(question));
+  // A crisis phrase is not kept in the address at all: the address bar and the history are seen by others.
+  if (!answerFor(preCrisis, question).crisis) history.replaceState(null, '', '#q=' + encodeURIComponent(question));
+  else if (location.hash) history.replaceState(null, '', location.pathname);
   ask(question);
 });
 
@@ -181,14 +208,15 @@ answer.addEventListener('click', (e) => {
   asked++;   // an answer still on its way is dropped, and the button goes back to rest
   clearTimeout(slow);
   button.removeAttribute('aria-busy');
-  button.textContent = 'Ask';
+  buttonName.textContent = 'Ask';
   answer.hidden = true;
-  main.classList.remove('in-crisis');
+  flow.classList.remove('is-drawn');
+  main.classList.remove('in-crisis', 'is-answered');
   box.value = '';
   grow();
   read();
   history.replaceState(null, '', location.pathname);
-  form.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
+  document.getElementById('top').scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
   box.focus({ preventScroll: true });
 });
 
@@ -204,6 +232,7 @@ if (round) {
   const title = document.getElementById('today-title');
   const date = document.getElementById('today-date');
   const next = document.getElementById('today-next');
+  const more = document.getElementById('today-more');
   let turn = 0, shown = 0;
   // The past week on a thread: seven knots, the last one today. A knot shows the line that day had.
   const week = document.getElementById('today-week');
@@ -236,6 +265,8 @@ if (round) {
       if (mine !== shown) return;   // a later press has already asked for another line
       const leaf = document.createElement('template');
       leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in line
+      const line = leaf.content.querySelector('.verse-feature');
+      if (line) today.dataset.pig = line.dataset.pig;   // the card wears the pigment of the line it shows
       today.querySelector('.verse-feature').replaceWith(leaf.content);
       document.dispatchEvent(new Event('leaves'));
       const then = new Date(now.getFullYear(), now.getMonth(), now.getDate() + Math.min(n, 0));
@@ -243,7 +274,7 @@ if (round) {
       date.textContent = then.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
       date.hidden = n > 0;
       for (const knot of knots) knot.setAttribute('aria-pressed', String(n <= 0 && Number(knot.dataset.back) === -n));
-      next.hidden = false;
+      more.hidden = false;
       if (moveFocus) title.focus();   // the heading is read out, and the new verse follows it
     })
     .catch((err) => {
@@ -252,6 +283,40 @@ if (round) {
     });
   show(0, false);
   next.addEventListener('click', () => { turn = (turn + 1) % round; show(turn, true); });
+}
+
+// Continue reading: the place the reader page keeps on this device. With nothing kept (or storage off) the card
+// keeps its resting offer, the first chapter of the Gita.
+const place = readingPlace();
+if (place) {
+  document.getElementById('cont-name').textContent = place.name;
+  document.getElementById('cont-ref').textContent = place.ref ? 'At verse ' + place.ref : '';
+  document.getElementById('cont-go').href = place.href;
+  document.getElementById('cont-rest').hidden = true;
+  document.getElementById('cont-place').hidden = false;
+}
+
+// Lines to live by: a small turner through the lines the page was built with. Without this script the first
+// line shows, with the link to all of them. The new line's reference is said once through the card's status line.
+const linesCard = document.querySelector('.lines-card');
+if (linesCard) {
+  const items = [...linesCard.querySelectorAll('.line-item')];
+  const pager = linesCard.querySelector('.pager');
+  const count = linesCard.querySelector('.pager-count');
+  const live = document.getElementById('lines-live');
+  let at = 0;
+  if (items.length > 1) {
+    pager.hidden = false;
+    pager.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-step]');
+      if (!b) return;
+      items[at].hidden = true;
+      at = (at + Number(b.dataset.step) + items.length) % items.length;
+      items[at].hidden = false;
+      count.textContent = `${at + 1} of ${items.length}`;
+      live.textContent = `Line ${at + 1} of ${items.length}: ${items[at].querySelector('.leaf-ref a').textContent}`;
+    });
+  }
 }
 
 // A question carried in the address (from a starting point on another page, or a saved link) is asked on arrival.

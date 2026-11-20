@@ -219,15 +219,22 @@ def hub(site):
                 body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
 
 
+def wall_order(lib):
+    """Every line the map uses as an answer, in the wall's order: by the first area of life it answers in,
+    then the lines that answer most situations first, then the text's own order."""
+    area_order = {a['id']: i for i, a in enumerate(lib.areas)}
+
+    def first_area(vid):
+        return min(area_order[lib.theme_area[lib.nodes[s]['theme']]] for s in lib.curated[vid])
+    return sorted(lib.curated, key=lambda vid: (first_area(vid), -len(lib.curated[vid]), lib.nodes[vid]['file'], lib.nodes[vid]['line']))
+
+
 def lines(site):
     """Lines to live by: every line the map uses as an answer, to filter by area, topic and text."""
     lib = site.lib
     path, depth = 'life/lines/', 2
     area_order = {a['id']: i for i, a in enumerate(lib.areas)}
-
-    def first_area(vid):
-        return min(area_order[lib.theme_area[lib.nodes[s]['theme']]] for s in lib.curated[vid])
-    ids = sorted(lib.curated, key=lambda vid: (first_area(vid), -len(lib.curated[vid]), lib.nodes[vid]['file'], lib.nodes[vid]['line']))
+    ids = wall_order(lib)
     items = []
     for vid in ids:
         v = lib.nodes[vid]

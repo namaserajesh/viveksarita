@@ -114,10 +114,11 @@ for (const form of document.querySelectorAll('.site-search, form[data-search]'))
     location.href = page + (q ? '#q=' + encodeURIComponent(q) + '&go=1' : '');
   });
 }
-// "/" puts the cursor in the search box, from anywhere outside a text field.
+// "/" puts the cursor in the page's own box, from anywhere outside a text field: the question box on the home
+// page, the search box everywhere else.
 document.addEventListener('keydown', (e) => {
   if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
-  const box = document.getElementById('search-q') || document.getElementById('site-q');
+  const box = document.getElementById('ask-q') || document.getElementById('search-q') || document.getElementById('site-q');
   if (!box || box.offsetParent === null) return;
   e.preventDefault();
   box.focus();
@@ -233,14 +234,20 @@ document.addEventListener('click', (e) => {
   document.dispatchEvent(new Event('kept'));
 });
 
-// Continue reading: the reader notes the chapter and verse last read; the shelf of texts offers the way back.
-for (const slot of document.querySelectorAll('[data-continue]')) {
+// Continue reading: the reader notes the chapter and verse last read; the shelf of texts (and the home page's
+// card) offers the way back. Returns { href, name, ref } or null when nothing usable is kept.
+export function readingPlace() {
   let place = null;
   try { place = JSON.parse(localStorage.getItem('reader-place') || 'null'); } catch (e) { /* storage is off */ }
   // The stored address must be folders of this site and nothing else: no empty segment, so it can never name another host.
-  if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^(?:[a-z0-9-]+\/)+$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) continue;
+  if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^(?:[a-z0-9-]+\/)+$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) return null;
+  return { href: page(place.u + (place.a ? '#' + place.a : '')), name: place.name, ref: typeof place.ref === 'string' ? place.ref : '' };
+}
+for (const slot of document.querySelectorAll('[data-continue]')) {
+  const place = readingPlace();
+  if (!place) continue;
   const a = document.createElement('a');
-  a.href = page(place.u + (place.a ? '#' + place.a : ''));
+  a.href = place.href;
   a.textContent = place.name + (place.ref ? ', from verse ' + place.ref : '');
   slot.append('Continue reading: ', a);
   slot.hidden = false;
