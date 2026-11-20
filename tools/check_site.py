@@ -7,7 +7,9 @@ Every internal link and anchor resolves; every verse has exactly one anchor; eac
 title of its own and a description; no line unfit for guidance is on a leaf, in the Ask data, at the
 center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text;
-two builds give the same bytes; and the preview build's links resolve. It reads the built files and
+the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
+by its place in ask.json; two builds give the same bytes, in _site/ and in service/; and the preview
+build's links resolve. It reads the built files and
 does not run the scripts. Standard library only.
 """
 import collections
@@ -117,6 +119,36 @@ def main():
         if not by_ref[v['r']]['guide_ok']:
             bad(f'conn.json has a line unfit for guidance at its center: {v["r"]}')
 
+    # The answer service's copy of the library: the pack carries the site's build id, holds only lines fit
+    # for guidance, and names each by its place in ask.json (so a mark the model writes draws that very line
+    # on the page); library.mjs carries the same pack, byte for byte.
+    service = {name: os.path.join(ROOT, 'service', name) for name in ('pack.txt', 'library.mjs')}
+    if not all(map(os.path.exists, service.values())):
+        bad('service/pack.txt or service/library.mjs is missing (run tools/build_site.py)')
+    else:
+        packed = open(service['pack.txt'], encoding='utf-8').read()
+        if packed.partition('\n')[0] != f"BUILD {data['ask']['id']}":
+            bad(f"the answer pack is not build {data['ask']['id']} (run tools/build_site.py)")
+        section, rows = '', 0
+        for row in packed.split('\n'):
+            if row.startswith('LINES:'):
+                section = 'lines'
+            elif not row.strip():
+                section = ''
+            elif section == 'lines':
+                rows += 1
+                num, ref = row.split(' | ')[:2]
+                v = data['ask']['v'][int(num)] if int(num) < len(data['ask']['v']) else None
+                if v is None or v['r'] != ref:
+                    bad(f'the answer pack names a line by a number that means another line on the page: {row[:60]}')
+                elif not by_ref[ref]['guide_ok']:
+                    bad(f'the answer pack holds a line unfit for guidance: {ref}')
+        if not rows:
+            bad('the answer pack holds no lines')
+        module = open(service['library.mjs'], encoding='utf-8').read()
+        if f'export const BUILD = "{data["ask"]["id"]}";' not in module or f'export const PACK = {json.dumps(packed, ensure_ascii=False)};' not in module:
+            bad('service/library.mjs does not carry the same build and pack (run tools/build_site.py)')
+
     # Addresses the scripts build from the data files resolve like any other link.
     def data_path(where, target):
         folder, _, frag = target.partition('#')
@@ -166,11 +198,17 @@ def main():
         for href in re.findall(r'<a\b[^>]*?\shref="([^"]*)"', html):
             data_path(f'today/{name}', href)
 
-    # The same inputs give the same bytes.
+    # The same inputs give the same bytes. Each build also rewrites the service's files, which must come out
+    # the same every time and match what is there now (a cache hit needs the very same prefix bytes).
+    def service_bytes():
+        return {name: open(p, 'rb').read() if os.path.exists(p) else None for name, p in service.items()}
+    service_now = service_bytes()
     with tempfile.TemporaryDirectory() as tmp:
         for name in ('a', 'b'):
             subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--out', os.path.join(tmp, name)],
                            check=True, stdout=subprocess.DEVNULL)
+            if service_bytes() != service_now:
+                bad(f'build {name} wrote other bytes to service/ than are there now (run tools/build_site.py, then check again)')
 
         def differ(cmp):
             return cmp.diff_files + cmp.left_only + cmp.right_only + [f for sub in cmp.subdirs.values() for f in differ(sub)]

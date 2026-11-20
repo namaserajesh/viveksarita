@@ -90,6 +90,25 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Added
+- The answer service, phase 2 of the approved plan (Rajesh Namase, 2026-11-16): `service/ask.mjs`, one
+  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 48 cases, both writer
+  modes). A crisis phrasing gets the help lines from the page's own check and never reaches the model.
+  Limits: question length, the build id, the month's spend (stops at 90% of $5), and at most two earlier
+  turns, each signed by the service so none can be forged. Two modes from one setting: the default has
+  Haiku 5.5 read the whole pack and pick the lines, then Sonnet 5.5 write from those lines alone
+  (`docs/ask/picker-rules.md`); `single` has Haiku 5.5 read and write. Every finished line is checked before
+  it leaves: unknown marks, Sanskrit in any script or in Roman letters with diacritics, a verse number in
+  prose, a long quotation and any name on a list kept outside the repo are removed; a refusal, a cut-off or
+  a malformed reply withdraws the answer. The question log keeps 30 days, with emails and long numbers
+  blanked and no address or identity; a crisis is never logged. The build also writes `service/library.mjs`.
+  `service/dev.mjs`, `functions/api/ask.js`, `service/package.json` and `wrangler.toml` are written and not
+  run: nothing is installed or deployed, and no model has been called.
+- The answer eval: `tools/eval_ask.mjs` and `docs/ask/eval/questions.tsv`, with the 98 questions the repo
+  already had as the tuning set (today's engine: 97 right). The held-out and extra crisis sets are left
+  empty for an agent that has never seen the repo. The AI arm prints its cost and runs only with
+  `--yes-spend` and the key file. `tools/check_ask.mjs` now proves that the service reads every question as
+  the page does and that no crisis phrasing reaches the model; `tools/check_site.py` that the pack holds
+  only lines fit for guidance, numbered as the page numbers them, and that every build writes it alike.
 - Groundwork for answers written for the question itself (plan approved by Rajesh Namase, 2026-11-16: the
   word-matching engine is not strong enough; a guide that understands the question, quoting only checked
   lines). `docs/ask/guide-rules.md` holds the rules the guide answers under: its bounds (danger, health, law,

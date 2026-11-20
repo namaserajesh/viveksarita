@@ -66,6 +66,31 @@ flagged for what they say (caste, misogyny, threats and the like) appear in the 
 label and are never offered as guidance; the labels are in `docs/caution-labels.tsv`. Design rules and
 the reasons behind them: [`docs/DESIGN.md`](docs/DESIGN.md).
 
+## The answer service (not live yet)
+
+The question box will answer with guidance written for the exact question, quoting only the library's
+checked lines (plan approved by Rajesh Namase, 2026-11-16). Phase 2 of 5 is built: the service and its
+eval, with no page and no key. `service/ask.mjs` is the one handler. It sends the help lines, and nothing
+to the model, for a crisis phrasing (the page's own check, imported unchanged); checks the question's
+length, the build id and the month's spend; asks the model with the rules and the library pack as a cached
+prefix; and checks every finished line before it leaves: a line mark the pack does not hold, Sanskrit in
+any script, a verse number in prose, a long quotation or a name on the private list is removed. A refusal
+withdraws the answer and the page answers on the device. Earlier turns of a visit are accepted only with
+the signature the service gave them. The question log keeps the question for 30 days with emails and long
+numbers blanked, and no address or identity.
+
+```
+node --test "service/test/*.test.mjs"   # the handler on canned replies: no network, no key, no package
+node tools/eval_ask.mjs                 # the eval on today's on-device engine: free
+node tools/eval_ask.mjs --ai            # the AI eval's cost; it runs only with --yes-spend and the key file
+```
+
+The build writes what the service reads to `service/library.mjs` (not in git). The site itself still needs
+no packages; the service has one, the official Anthropic SDK, named in `service/package.json` and
+installed only to run `service/dev.mjs` or to deploy (`functions/api/ask.js`, `wrangler.toml`; nothing
+is deployed yet). The rules the model answers under are `docs/ask/guide-rules.md` and
+`docs/ask/picker-rules.md`; the eval's questions are `docs/ask/eval/questions.tsv`.
+
 ## Where it is used
 
 For decisions, writing, talks and group discussions: start at the map, then open the texts and sayings it
