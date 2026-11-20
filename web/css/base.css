@@ -10,7 +10,7 @@
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; }
 body {
   margin: 0;
-  background: var(--color-cover-bg);   /* the header and footer are covers; overscroll shows the same ink */
+  background: var(--color-bg);   /* the header is paper, so overscroll above it shows the same paper */
   color: var(--color-text);
   font: 400 var(--text-md)/1.5 var(--font-ui);
   font-variant-numeric: tabular-nums;
@@ -29,35 +29,39 @@ button, input, select, textarea { font: inherit; color: inherit; }
   clip-path: inset(50%); white-space: nowrap; border: 0;
 }
 .skip {
-  position: absolute; left: var(--gutter); top: -4rem; z-index: var(--z-skip); padding: var(--space-3) var(--space-4);
-  background: var(--color-cover-action-bg); color: var(--color-cover-action-text); border-radius: var(--radius-control);
+  position: absolute; left: var(--gutter); top: -4rem; z-index: var(--z-skip); padding: var(--space-3) var(--space-5);
+  font-weight: 600; text-decoration: none;
+  background: var(--color-action-bg); color: var(--color-action-text); border-radius: var(--radius-pill);
 }
 .skip:focus { top: var(--space-3); }
-.skip { --s-focus: var(--color-cover-focus); }   /* it stands over the ink header, so its ring is the cover's */
 
 /* A link is a thread to another page: its underline turns red under the pointer. */
 a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset);
   text-decoration-color: var(--s-muted, currentColor); }
-:focus-visible { outline: 2px solid var(--s-focus, var(--color-focus)); outline-offset: 3px; border-radius: var(--radius-control); }
-::selection { background: var(--s-selection, var(--color-selection)); color: inherit; }
+/* The ring follows each control's own corners (a pill stays a pill), so it sets no radius of its own. */
+:focus-visible { outline: 2px solid var(--s-focus, var(--color-focus)); outline-offset: 3px; }
+::selection { background: var(--s-selection, var(--color-selection)); color: var(--s-text, var(--color-text)); }
 .surface-cover ::selection { background: var(--color-cover-selection); color: var(--color-cover-text); }
 textarea, input { caret-color: var(--s-text, currentColor); }
 
-/* Buttons. One primary look: solid ink on paper, paper on ink. Red is never a button. */
+/* Buttons. One primary look: a solid ink pill on paper, a paper pill on a cover. Red is never a button.
+   The quiet button is the second action: the raised fill inside a 3:1 edge. A round icon button carries no
+   words, so its edge is 3:1 as well. */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); flex: none;
   min-height: var(--target); padding: 0 var(--space-5);
-  font: 600 var(--text-md)/1 var(--font-ui); letter-spacing: 0.01em; text-decoration: none; white-space: nowrap;
+  font: 600 var(--text-md)/1 var(--font-ui); letter-spacing: 0.005em; text-decoration: none; white-space: nowrap;
   color: var(--s-action-text); background: var(--s-action-bg);
-  border: 1px solid var(--s-action-bg); border-radius: var(--radius-control); cursor: pointer;
+  border: 1px solid var(--s-action-bg); border-radius: var(--radius-pill); cursor: pointer;
   transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
 }
-.btn:active { transform: translateY(1px); }
+.btn:active { transform: scale(0.97); }
 .btn[aria-busy="true"] { cursor: progress; background: var(--s-muted); border-color: var(--s-muted); }
-.btn-quiet { background: transparent; color: var(--s-text); border-color: var(--s-border-control); font-weight: 500; }
+.btn-quiet { background: var(--s-raised); color: var(--s-text); border-color: var(--s-border-control); font-weight: 500; }
 .icon-btn {
   display: inline-grid; place-items: center; flex: none; width: var(--target); height: var(--target); padding: 0;
-  color: var(--s-text); background: transparent; border: 0; border-radius: var(--radius-control); cursor: pointer; text-decoration: none;
+  color: var(--s-text); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill);
+  cursor: pointer; text-decoration: none;
 }
 
 /* The mark: one node on a thread. */
@@ -70,13 +74,14 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 [lang="mr"] { font-family: var(--font-read-mr); }
 .danda { color: var(--s-thread); white-space: nowrap; }
 
-/* A starting point: a plain underlined line of text that asks its question. */
+/* A starting point: a pill that asks its question. Its words say what it is, so a hairline is its edge. */
 .start, .start-all {
-  display: inline-flex; align-items: center; min-height: var(--target); padding: 0; text-align: left;
-  font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); background: none; border: 0; cursor: pointer;
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset-btn); text-decoration-color: var(--s-border-control);
+  display: inline-flex; align-items: center; min-height: var(--target); padding: var(--space-2) var(--space-4); text-align: left;
+  font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); text-decoration: none; cursor: pointer;
+  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
+  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
-.start-all { color: var(--s-muted); }
+.start-all { color: var(--s-muted); background: transparent; border-style: dashed; border-color: var(--s-border-control); }
 
 /* The thread: one red line down the left of a page, and a knot where each part begins. */
 .thread-in { position: relative; padding-left: calc(var(--gutter) + var(--thread-pad)); }
@@ -94,21 +99,24 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .pig { display: inline-block; flex: none; width: 0.625rem; height: 0.625rem; border-radius: 1px; background: var(--pig); }
 .text-tag { display: inline-flex; align-items: center; gap: 0.45em; white-space: nowrap; }
 .sep { color: var(--s-muted); }
-/* A button that reads as a line of text, for an action repeated many times on a page. */
+/* A small text button, for an action repeated many times on a page: a pill with a hairline edge, since its
+   words say what it is. */
 .btn-text {
-  min-height: 2rem; padding: 0; font-weight: 500; font-size: inherit; color: var(--s-text); background: none; border: 0;
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--underline-offset-btn); text-decoration-color: var(--s-border-control);
+  min-height: 2rem; padding: 0 var(--space-3); font-weight: 500; font-size: inherit; color: var(--s-text);
+  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
 }
 
 /* Pointer-only looks. Guarded, so a tap on a touch screen never leaves a control looking hovered. */
 @media (hover: hover) {
   a:hover { text-decoration-color: var(--s-thread-line, currentColor); text-decoration-thickness: 2px; }
   .btn:hover { background: var(--s-action-hover); border-color: var(--s-action-hover); }
-  .btn-quiet:hover { background: transparent; border-color: var(--s-text); }
-  .icon-btn:hover { color: var(--s-muted); }
+  .btn-quiet:hover { background: var(--s-raised); border-color: var(--s-text); }
+  .icon-btn:hover { border-color: var(--s-text); }
   select:hover { border-color: var(--s-muted); }
   .surface-cover .btn:hover { box-shadow: 0 0 0 2px var(--s-bg), 0 0 0 3px var(--s-action-hover); }   /* the fill barely changes on ink, so a ring says it */
-  .start:hover, .start-all:hover, .btn-text:hover { text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; background: none; }
+  .start:hover, .btn-text:hover { border-color: var(--s-border-control); box-shadow: var(--shadow-lift); }
+  .start-all:hover { color: var(--s-text); border-color: var(--s-text); }
+  .btn-text.btn:hover { background: var(--s-raised); }
 }
 /* A mouse does not need a 44px row; touch screens keep it. */
 @media (pointer: fine) {
@@ -125,6 +133,10 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 }
 @media (prefers-reduced-motion: reduce) {
   .btn:active { transform: none; }
+}
+/* In forced colors a fill is lost, so every pill and round button keeps a drawn edge. */
+@media (forced-colors: active) {
+  .btn, .icon-btn, .start, .start-all, .btn-text { border: 1px solid ButtonText; }
 }
 
 /* Keep: a line the reader has kept says so, in words and with a mark, never by color alone. */
@@ -149,10 +161,10 @@ textarea, input { caret-color: var(--s-text, currentColor); }
    control stay behind; the text is ink on white, the thread and the rubrics keep their red, and a link
    is not underlined, since paper cannot follow it. */
 @media print {
-  :root { --color-bg: #fff; --color-raised: #fff; }
+  :root { --color-bg: #fff; --color-raised: #fff; --color-wash: #fff; }
   .site-header, .section-bar, .site-menu, .site-footer, .skip, .notice, .band-next, .reader-tools, .rail, .to-tools, .pager,
   .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-jump, .cover-starts, .cover-find, .ask, .home-wheel { display: none !important; }
-  .surface-cover { --s-bg: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--vermilion-700); color: #000; background: #fff; }
+  .surface-cover { --s-bg: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--lt-thread-text); color: #000; background: #fff; }
   body { background: #fff; }
   a { text-decoration: none; }
   .rv, .leaf, .quote, .saying { break-inside: avoid; }

@@ -48,7 +48,7 @@
 .bar-cell { width: 42%; min-width: 9rem; }
 .bar { display: flex; gap: 2px; height: 0.875rem; }
 .ord { min-width: 2px; }
-.bar .ord:last-child { border-radius: 0 var(--radius-control) var(--radius-control) 0; }
+.bar .ord:last-child { border-radius: 0 var(--radius-mark) var(--radius-mark) 0; }
 .ord-1 { background: var(--ord-1); }
 .ord-2 { background: var(--ord-2); }
 .ord-3 { background: var(--ord-3); }
@@ -65,7 +65,7 @@
   content: ""; position: absolute; left: calc(-1 * var(--space-6)); top: 0.7rem; width: 12px; height: 12px;
   border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
 }
-.band-raised .rung::before { background: var(--s-raised); }
+.band-raised .rung::before { background: var(--s-bg); }
 .rung:not(:last-child)::after {
   content: ""; position: absolute; left: calc(-1 * var(--space-6) + 5px); top: calc(0.7rem + 12px); bottom: -0.7rem; width: 2px; background: var(--s-thread-line);
 }
@@ -94,13 +94,13 @@
 
 /* A bar split by text: each part in its text's pigment, 2px of the surface between parts. */
 .seg { min-width: 2px; background: var(--pig); }
-.bar .seg:last-child { border-radius: 0 var(--radius-control) var(--radius-control) 0; }
+.bar .seg:last-child { border-radius: 0 var(--radius-mark) var(--radius-mark) 0; }
 .bars-wide .bar-cell { width: 34%; }
 
 /* Small columns, one per chapter. */
 .cols-cell { width: 40%; min-width: 9rem; }
 .cols { display: flex; align-items: flex-end; gap: 2px; height: 2.25rem; border-bottom: 1px solid var(--s-border-control); }
-.col { flex: 1 1 0; min-width: 2px; max-width: 1rem; background: var(--pig); border-radius: var(--radius-control) var(--radius-control) 0 0; }
+.col { flex: 1 1 0; min-width: 2px; max-width: 1rem; background: var(--pig); border-radius: var(--radius-mark) var(--radius-mark) 0 0; }
 .col-none { height: 0; background: none; }
 .bars-homes td:last-child { white-space: nowrap; }
 

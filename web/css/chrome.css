@@ -1,11 +1,12 @@
-/* Site chrome: header, the menu of life areas, footer, the notice. All sit on the cover surface. */
+/* Site chrome: header, the menu of life areas, footer, the notice. The header sits on the paper of the page,
+   the menu on the raised tier, the footer on the wash, opened by the red thread. */
 
 /* ---------------------------------------------------------------- header */
 .site-header { position: relative; z-index: var(--z-header); }
 .site-header-in { display: flex; align-items: center; gap: var(--space-5); min-height: 4.5rem; }
 .brand {
   display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--target);
-  font: 400 var(--text-xl)/1.1 var(--font-read); letter-spacing: 0.005em; text-decoration: none; white-space: nowrap;
+  font: 650 var(--text-lg)/1.1 var(--font-ui); letter-spacing: -0.015em; text-decoration: none; white-space: nowrap;
 }
 
 .site-nav { margin-left: var(--space-5); margin-right: auto; }
@@ -14,6 +15,7 @@
 .site-nav a {
   display: inline-flex; align-items: center; min-height: var(--target); padding: 0 var(--space-3);
   font: 500 var(--text-md)/1 var(--font-ui); letter-spacing: 0.01em; color: var(--s-muted); text-decoration: none; white-space: nowrap;
+  border-radius: var(--radius-sm);
 }
 .site-nav a[aria-current] {
   color: var(--s-text);
@@ -22,7 +24,7 @@
 .site-nav .has-menu a { padding-right: var(--space-1); }
 .menu-toggle {
   display: inline-grid; place-items: center; width: 1.75rem; height: var(--target); padding: 0; margin-right: var(--space-2);
-  color: var(--s-muted); background: transparent; border: 0; border-radius: var(--radius-control); cursor: pointer;
+  color: var(--s-muted); background: transparent; border: 0; border-radius: var(--radius-pill); cursor: pointer;
 }
 .menu-toggle[aria-expanded="true"] { color: var(--s-text); }
 .menu-toggle svg { transition: transform var(--duration-fast) var(--ease-out); }
@@ -31,22 +33,23 @@
 html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
 
 .site-search { position: relative; flex: 0 1 15rem; min-width: 11rem; }
+/* A field: the raised fill inside a 3:1 edge, rounded as a pill. */
 .site-search input {
-  width: 100%; height: 2.5rem; padding: 0 var(--space-3) 0 2.4rem;
+  width: 100%; height: var(--target); padding: 0 var(--space-4) 0 2.6rem;
   font: 400 var(--text-sm)/1 var(--font-ui); color: var(--s-text);
-  background: transparent; border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill);
 }
-.site-search input::placeholder { color: var(--s-muted); opacity: 1; }
-.site-search-icon { position: absolute; left: 0.65rem; top: 50%; display: grid; color: var(--s-muted); transform: translateY(-50%); pointer-events: none; }
+.site-search input::placeholder { color: var(--s-faint); opacity: 1; }
+.site-search-icon { position: absolute; left: 0.95rem; top: 50%; display: grid; color: var(--s-faint); transform: translateY(-50%); pointer-events: none; }
 .site-search-icon svg { width: 1.05rem; height: 1.05rem; }
-.btn-ask { min-height: 2.5rem; }
+.btn-ask { min-height: var(--target); }
 .only-narrow { display: none; }
 
 /* ---------------------------------------------------------------- the menu of life areas */
 .site-menu {
   position: absolute; inset: auto 0 auto 0; z-index: var(--z-menu); width: 100%; max-width: none; max-height: none;
   margin: 0; padding: 0 0 var(--space-7); border: 0; border-top: 1px solid var(--s-border); border-bottom: 1px solid var(--s-border);
-  background: var(--s-raised); color: var(--s-text);
+  background: var(--s-raised); color: var(--s-text); box-shadow: var(--shadow-float);
 }
 .site-menu::backdrop { background: var(--color-scrim); }
 .site-menu-top { display: flex; align-items: center; justify-content: space-between; padding-block: var(--space-5) var(--space-2); }
@@ -55,7 +58,7 @@ html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
 .menu-areas a { display: block; padding: var(--space-3) 0; text-decoration: none; }
 .menu-areas .ic { display: block; margin-bottom: var(--space-2); color: var(--s-muted); }
 .menu-area-words { display: block; min-width: 0; }
-.menu-area-name { display: block; font: 400 var(--text-3xl)/1.15 var(--font-read); letter-spacing: -0.01em; }
+.menu-area-name { display: block; font: 650 var(--text-2xl)/1.15 var(--font-ui); letter-spacing: -0.02em; }
 .menu-area-blurb { display: block; margin-top: var(--space-1); font-size: var(--text-sm); color: var(--s-muted); }
 .menu-more, .menu-sections {
   display: flex; flex-wrap: wrap; gap: 0 var(--space-6); margin-top: var(--space-5); padding-top: var(--space-4);
@@ -64,8 +67,10 @@ html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
 .menu-more a, .menu-sections a { display: inline-flex; align-items: center; min-height: var(--target); font-weight: 500; text-decoration: none; }
 .menu-sections { display: none; }
 
-/* ---------------------------------------------------------------- footer */
-.site-footer { padding-block: var(--space-9) var(--space-7); border-top: 1px solid var(--s-border); }
+/* ---------------------------------------------------------------- footer
+   The wash, opened by the thread: a 1.5px red rule along its top edge. */
+.site-footer { --s-bg: var(--s-wash); position: relative; padding-block: var(--space-8) var(--space-6); background: var(--s-bg); }
+.site-footer::before { content: ""; position: absolute; top: 0; right: 0; left: 0; height: 1.5px; background: var(--s-thread-line); }
 .foot-iti { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-3) var(--space-5); }
 .foot-iti [lang="sa"] { font-size: clamp(3rem, 7vw, 5rem); line-height: 1; color: var(--s-sanskrit); }
 .foot-iti-gloss { max-width: 26rem; font: 400 var(--text-lg)/1.45 var(--font-read); color: var(--s-muted); }
@@ -73,11 +78,11 @@ html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-6) var(--grid-gap);
   margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--s-border);
 }
-.foot-col h2 { margin-bottom: var(--space-2); font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.foot-col h2 { margin-bottom: var(--space-2); font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-faint); }
 .foot-col a { display: inline-flex; align-items: center; min-height: 2.25rem; text-decoration: none; }
 .foot-base {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-6);
-  margin-top: var(--space-8); font-size: var(--text-sm); color: var(--s-muted);
+  margin-top: var(--space-7); padding-top: var(--space-5); border-top: 1px solid var(--s-border); font-size: var(--text-sm); color: var(--s-muted);
 }
 /* The theme: three options side by side in one frame, the chosen one filled. Each is a radio button, so the
    arrow keys move between them and a screen reader says "1 of 3". */
@@ -91,8 +96,9 @@ html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
   font: 500 var(--text-sm)/1 var(--font-ui); color: var(--s-muted); border: 1px solid var(--s-border-control);
   transition: background-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
 }
-.foot-theme label:first-of-type span { border-radius: var(--radius-control) 0 0 var(--radius-control); }
-.foot-theme label:last-of-type span { border-radius: 0 var(--radius-control) var(--radius-control) 0; }
+.foot-theme span { background: var(--s-raised); }
+.foot-theme label:first-of-type span { border-radius: var(--radius-pill) 0 0 var(--radius-pill); }
+.foot-theme label:last-of-type span { border-radius: 0 var(--radius-pill) var(--radius-pill) 0; }
 .foot-theme input:checked + span { position: relative; font-weight: 600; color: var(--s-action-text); background: var(--s-action-bg); border-color: var(--s-action-bg); }
 .foot-theme input:focus-visible + span { position: relative; outline: 2px solid var(--s-focus); outline-offset: 2px; }
 @media (hover: hover) { .foot-theme input:not(:checked):hover + span { color: var(--s-text); border-color: var(--s-text); position: relative; } }
@@ -101,14 +107,15 @@ html:not(.js) .foot-theme { display: none; }
 body:has(.colophon) .foot-iti { display: none; }
 
 /* ---------------------------------------------------------------- the notice: stays until it is dismissed */
+/* A solid ink pill at the foot of the screen, like the main button. */
 .notice {
-  position: fixed; left: 50%; bottom: var(--space-5); z-index: var(--z-notice); display: flex; align-items: center; gap: var(--space-2);
+  position: fixed; left: 50%; bottom: calc(var(--space-5) + env(safe-area-inset-bottom, 0px)); z-index: var(--z-notice); display: flex; align-items: center; gap: var(--space-2);
   width: max-content; max-width: calc(100vw - 2rem); transform: translateX(-50%);
-  padding: var(--space-1) var(--space-1) var(--space-1) var(--space-5); font-size: var(--text-sm); border-radius: var(--radius-control);
-  background: var(--color-cover-action-bg); color: var(--color-cover-action-text);
+  padding: var(--space-1) var(--space-1) var(--space-1) var(--space-5); font-size: var(--text-sm); border-radius: var(--radius-pill);
+  background: var(--color-action-bg); color: var(--color-action-text); box-shadow: var(--shadow-float);
 }
-.notice .icon-btn { color: inherit; }
-.notice :focus-visible { outline-color: var(--color-cover-action-text); }
+.notice .icon-btn { color: inherit; background: transparent; border-color: transparent; }
+.notice :focus-visible { outline-color: var(--color-action-text); outline-offset: -4px; }
 
 @media (hover: hover) {
   .brand:hover .mark-node { stroke: var(--s-thread-line); }
@@ -117,7 +124,7 @@ body:has(.colophon) .foot-iti { display: none; }
     text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset-nav);
   }
   .menu-toggle:hover { color: var(--s-text); }
-  .site-search input:hover { border-color: var(--s-muted); }
+  .site-search input:hover { border-color: var(--s-text); }
   .menu-areas a:hover .menu-area-name {
     text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset);
   }
@@ -153,7 +160,7 @@ body:has(.colophon) .foot-iti { display: none; }
   .brand .mark { width: 28px; }
   .btn-ask { min-height: var(--target); padding-inline: var(--space-3); }
   /* The same menu, as a full screen sheet. */
-  .site-menu { position: fixed; inset: 0; height: 100dvh; overflow-y: auto; border: 0; padding-bottom: var(--space-8); background: var(--s-bg); }
+  .site-menu { position: fixed; inset: 0; height: 100dvh; overflow-y: auto; border: 0; padding-bottom: var(--space-8); background: var(--s-bg); box-shadow: none; }
   .menu-areas { grid-template-columns: 1fr; gap: 0; }
   .menu-areas a { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-4); align-items: start; padding: var(--space-3) 0; }
   .menu-areas .ic { margin: 0.1rem 0 0; }
@@ -168,7 +175,7 @@ body:has(.colophon) .foot-iti { display: none; }
 }
 
 /* ---------------------------------------------------------------- the section bar: a section's own pages */
-.section-bar { border-top: 1px solid var(--s-border); }
+.section-bar { border-block: 1px solid var(--s-border); }
 .section-bar ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
 .section-bar a {
   display: inline-flex; align-items: center; min-height: var(--target);
@@ -208,12 +215,12 @@ body:has(.colophon) .foot-iti { display: none; }
 
 /* ---------------------------------------------------------------- back to the top
    The site's mark turned upright: the ring, the red thread, and the way up. It waits at the corner of a
-   long page once the reader is well down it. It wears the cover's ink on every page, so it shows on paper
-   and, by its border, on the ink of the footer. */
+   long page once the reader is well down it. It wears the cover's night on every page, a round button that
+   stands out on paper, on the footer's wash and, by its border, on a cover. */
 .to-top {
   position: fixed; right: max(var(--space-4), env(safe-area-inset-right, 0px)); bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
   z-index: var(--z-sticky); display: grid; place-items: center; width: var(--target); height: var(--target); padding: 0;
-  color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-control); cursor: pointer;
+  color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill); cursor: pointer;
 }
 .to-top-thread { fill: none; stroke: var(--s-thread-line); stroke-width: 2; }
 .to-top:active { transform: translateY(1px); }

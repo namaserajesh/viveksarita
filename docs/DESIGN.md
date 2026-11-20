@@ -14,11 +14,11 @@ library's graph is threads between verses. Every rule below follows from that.
 |---|---|---|
 | The mark | One node on a thread | The string hole of a manuscript leaf, and a node on a graph edge |
 | Red (vermilion) | Marks the thread and the rubrics only: the line under the question, the line that ties the question to a verse, the threads of the wheel, verse references, dandas, the underline of a link under the pointer (a link is a thread to another page), and the underline of the current section in the header and the section bar (where you are on the thread). Never a button, never an error, never a focus ring | Scribes set structure in red (rubrication); a color that means one thing can be trusted |
-| Covers and pages | A cover is ink in both themes: the header, the footer, the opening band of a hub. A page is paper in light mode and dark in dark mode. Dark mode changes pages only | A book's binding does not change with the reading light |
+| Covers and pages | Rajesh Namase, 2026-11-20, choosing this theme: the header sits on the page's paper and the footer on the wash, opened by a 1.5px red rule; neither is a cover any longer. A cover is night in both themes: the opening band of a hub, a book on the shelf, a line as a picture, leaf by leaf. A page is paper in light mode and dark in dark mode, and the header and footer change with it; a cover goes a shade darker in dark mode, so it still reads as the binding against the dark page | The page is the product and the header belongs to it; the binding is kept for the places where a text is the image |
 | Sanskrit | The verse is the image: set large, as stored, with its dandas in red. On a cover it is orpiment yellow; on paper it is ink | No stock art and no drawn ornament; the material is the text and the real data |
-| Buttons | Solid ink on paper, paper on ink. One primary action per page; the home page is the question, so its header drops the Ask button | The primary action must not compete with the red thread |
+| Buttons | A solid ink pill on paper, a paper pill on a cover. The second action is the quiet pill: the raised fill inside a 3:1 edge. An icon-only button is round, on the raised fill, inside a 3:1 edge. One primary action per page; the home page is the question, so its header drops the Ask button | The primary action must not compete with the red thread |
 | Errors | Said in words and marked with a sign, in the text color | Red already has a meaning here |
-| Radius | 2px on every control | A formal voice; one radius family |
+| Radius | One small scale (Rajesh Namase, 2026-11-20): 12px for a field, a select or a small panel; 16px for a card inside a card; 22px for a card or a dialog; 28px for a large card (a book cover, today's leaf); a full pill for buttons, pills and round icon buttons. Chart marks keep 2px. The focus ring follows each control's own corners | Soft corners say "pick me up"; data stays crisp |
 
 ## Surfaces and visitor modes
 
@@ -47,21 +47,24 @@ library's graph is threads between verses. Every rule below follows from that.
 
 ## Tokens
 
-Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`--color-*`, with a separate
-`--color-cover-*` set), and surface tokens (`--s-*`) that components read. A surface class (`.surface-page`,
-`.surface-cover`) points the surface tokens at the right roles. Dark mode overrides semantic page roles only.
+Three layers in `web/css/tokens.css`: primitives (raw values in OKLCH, a light `--lt-*` and a dark `--dk-*` of
+each, all on `:root`), semantic roles (`--color-*`, with a separate `--color-cover-*` set), and surface tokens
+(`--s-*`) that components read. A surface class (`.surface-page`, `.surface-cover`) points the surface tokens at
+the right roles; the wash band (`.band-raised`) and the footer point `--s-bg` at `--s-wash`. Dark mode re-points
+the semantic roles at the dark primitives, for pages and covers alike; no primitive is redefined anywhere.
 
 | Group | Rule |
 |---|---|
-| Palette | From manuscript materials: lampblack ink, paper, vermilion, orpiment yellow. Every text pair is 4.5:1 or more and every control border and every line that carries meaning (the thread, a chart mark) 3:1 or more, in both themes; hairline dividers between rows are decoration and are lighter; text that steps back uses `--s-faint`, which still passes, never opacity |
+| Palette | From manuscript materials: lampblack ink, paper, vermilion, orpiment yellow (Rajesh Namase, 2026-11-20: the recolored theme). Grounds: paper, raised (cards, fields, pills; lighter than the page in both themes), wash (an alternate band, the footer; in dark mode 4.2 L above the page, so the band shows), night (a cover). Every text pair is 4.5:1 or more and every line that carries meaning (the thread, a chart mark) 3:1 or more, in both themes, checked by script against the final tokens; the weakest are a control edge on the light wash (3.26:1), on the dark raised tier (3.55:1) and the cover's yellow on Vidura's deep tone (4.56:1). A field, an icon-only button and a state marker (the focus ring, a pressed knot, the chosen theme) keep a 3:1 edge; a pill, a tag or a text button is named by its own words, so a hairline is enough (WCAG 1.4.11 asks for 3:1 only where the edge is what identifies the control). Hairline dividers are decoration. Text that steps back uses `--s-faint`, which still passes, never opacity. Selection is an orpiment tint with ink text |
 | Red, twice | `--s-thread` is red as text (4.5:1); `--s-thread-line` is red as a line (3:1), so the thread keeps one bright shade across cover and page |
-| Type | `--font-read` (Tiro Devanagari Sanskrit: its Devanagari and its own Latin) for everything read, and `--font-read-mr` (the same family's Marathi cut, Tiro Devanagari Marathi, then `--font-read`) for text marked `lang="mr"`; `--font-ui` (Anek Latin) for controls. Sizes are a fixed scale in rem |
+| Type | `--font-read` (Tiro Devanagari Sanskrit: its Devanagari and its own Latin) for everything read (advice, meanings, verses, quotes), and `--font-read-mr` (the same family's Marathi cut, Tiro Devanagari Marathi, then `--font-read`) for text marked `lang="mr"`; `--font-ui` (Anek Latin) for controls and, since Rajesh Namase, 2026-11-20, for display headings: a page's title and a band's heading, at `--weight-display` (700) with tight tracking. A text's or a chapter's own Sanskrit name stays in the reading face. Sizes are a fixed scale in rem |
 | Thread geometry | `--thread-pad` is the room content gives up for the thread, `--thread-off` how far left of the content it runs. On phones the thread runs inside the page's own side gutter, so content keeps its width |
 | Targets | 44px on touch screens; pointer-only rows may be 36px |
 | Motion | 150ms state changes, and one drawn moment: the thread coming down to an answer (700ms), which says "this came from your question"; the parts tie on inside that moment (220ms each, the last settling at 500ms). None under reduced motion |
-| Pigments | One per text, in the library's fixed order (`--pig-*`, with a deep tone for a cover). Checked as a set with the dataviz palette validator on paper and on ink: color-blind separation of neighbors 10.6 or more, 3:1 against both surfaces. The red family is left out, since red is the thread. A short selection (a few passages, `texts.SHORT`) does not get a hue of its own: all of them share one slate (`--pig-slate`, 3.66:1 or more on the four page surfaces), so the set stays at seven hues and a new hue is earned by a text that has grown |
-| Magnitude | `--seq-1` to `--seq-5`: one hue, pale to deep, with its own steps in dark mode. Cell text stays in the text color and passes 4.5:1 on every step |
-| Order | `--ord-1` to `--ord-3`: one ink in three steps, for how a line was checked |
+| Pigments | One per text, in the library's fixed order: a mark for each theme (`--pig-*`: charts, tags, a cover's top edge), a deep tone for a book cover and today's leaf (`--pig-*-deep`) and a soft tone for secondary text on it (`--pig-*-soft`). The marks were retuned within the theme's hues (2026-11-20) and pass the dataviz palette validator as a set on paper, raised and wash in both themes: neighbors' color-blind separation 12.4 (light) and 8.0 (dark), normal-vision separation 17.9 and 19.3, every mark 3:1 or more. Every series is also named in words. On a deep tone the cover's text is 4.5:1 or more, its soft tone 4.81:1 or more, its yellow Sanskrit 4.56:1 or more; the deep tones of shelf neighbors stay apart under the three color-blind simulations (0.058 OKLab or more). The red family is left out, since red is the thread. A short selection (a few passages, `texts.SHORT`) does not get a hue of its own: all of them share one slate (`--pig-slate`, 3.98:1 or more on the page surfaces), so the set stays at seven hues and a new hue is earned by a text that has grown |
+| Magnitude | `--seq-1` to `--seq-5`: the orpiment hue, pale to deep, with its own steps in dark mode. Cell text stays in the text color and passes 4.5:1 on every step (6.61:1 at the weakest) |
+| Order | `--ord-1` to `--ord-3`: one ink in three steps (text, faint text, control edge), for how a line was checked; each 3:1 or more on every page ground |
+| Depth | No resting shadow on a page. A small lift (`--shadow-lift`) answers the pointer on a pill; the large one (`--shadow-float`) is for what floats over the page: the menu panel, a dialog, the notice, and later the question box, the dial and today's card |
 
 ## Rules
 
@@ -104,7 +107,7 @@ it, as beside every heading (Rajesh Namase, 2026-11-17: the line was mixing with
   0.36 to under 0.001. Windows fonts (Segoe UI, Nirmala UI) are not measured yet.
 - In forced colors (a high-contrast mode chosen on the device) chart marks and pigment squares keep their
   fill, and the numbers beside them carry the same facts.
-- Selected text is never the thread's red: it takes a dark yellow ground on ink and on a book cover.
+- Selected text is never the thread's red: it takes an orpiment tint with ink text on a page, and a dark yellow ground on a cover and on a book.
 - A wide table scrolls inside its own box. Its caption stands above the box and wraps; the box fades at
   the edge it runs past and a line under it says to slide it.
 - An error is said in words and marked with a ringed "!", on the question box, the search page and the
@@ -151,9 +154,9 @@ he picks.
 | Cover verse | A theme, a topic and an area of life carry one of their own lines on the cover, beside the opening lines on the grid's last five columns, under them on a narrow screen. The line is the page's first best line that is fit for guidance and sets in a few short lines. The title stays English and stays the largest thing | "The verse is the image" held for texts and chapters only; the other covers were a title on empty ink |
 | Missing page | Says it in the library's terms (leaves, the thread), carries Gita 2.16, shows an open ring for its knot, and holds a search box. The line is named in the builder, which stops if it is ever unfit for guidance | A missing page is read by people who followed an old link: it should be the site, and useful |
 | Chapter close | *iti* in the Sanskrit color, "Here ends" the chapter, on a filled knot. The last chapter closes the text with its count of verses | Manuscripts close this way; the footer already explains the word, and here it does its real work |
-| A line as a picture | A 1080 square on the cover's ink in both themes: the text's pigment along the top edge, the thread with a knot at the reference, the Sanskrit as stored with its dandas in red, our meaning, the mark and the name. Drawn in the browser from the tokens; one main action in its dialog (share where the device can, save where it cannot) | A line passed on carries the site's look with it. A cover does not change with the reading light, and the picture is a cover |
+| A line as a picture | A 1080 square on the cover's night (a shade darker when the page is dark): the text's pigment along the top edge, the thread with a knot at the reference, the Sanskrit as stored with its dandas in red, our meaning, the mark and the name. Drawn in the browser from the tokens; one main action in its dialog (share where the device can, save where it cannot) | A line passed on carries the site's look with it. A cover does not change with the reading light, and the picture is a cover |
 | Empty states | Saved lines with nothing saved offers one line to keep first; a search that finds nothing lists the topics with the most lines (a count, never a claim about what people open) and the way to the question box | An empty state is a place to start from |
-| Back to the top | The mark turned upright: the ring, a red thread for the shaft, the way up. It appears a screen and a half down, wears the cover's ink on every page, and stands above the reader's own corner link on a phone | Chapters run to twenty screens |
+| Back to the top | The mark turned upright: the ring, a red thread for the shaft, the way up. It appears a screen and a half down, a round button in the cover's night on every page, and stands above the reader's own corner link on a phone | Chapters run to twenty screens |
 
 ### Round two: the core screens
 

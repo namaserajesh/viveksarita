@@ -16,93 +16,113 @@
 @font-face { font-family: "Tiro stand-in deva 2"; src: local("Noto Sans Devanagari"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF, U+200C-200D, U+25CC; size-adjust: 101.1%; ascent-override: 75.2%; descent-override: 23.7%; line-gap-override: 0%; }
 @font-face { font-family: "Anek stand-in"; src: local("Roboto"); size-adjust: 92.28%; ascent-override: 97.5%; descent-override: 21.7%; line-gap-override: 0%; }
 
+/* 1. Primitives: every raw value, light (lt) and dark (dk), each defined once here on :root. Nothing below
+   redefines a primitive; dark mode re-points the semantic roles at the dk set. The palette is from manuscript
+   materials (lampblack ink, paper, vermilion for rubrics, orpiment yellow for display Sanskrit), set in OKLCH
+   and checked by script for contrast and color-blind separation (docs/DESIGN.md, Tokens). */
 :root {
-  /* 1. Primitives. The palette comes from manuscript materials: lampblack ink, paper, vermilion for
-     rubrics, orpiment yellow for display Sanskrit. */
-  --ink-950: hsl(28 14% 7%);
-  --ink-900: hsl(28 12% 10%);
-  --ink-850: hsl(28 10% 13.5%);
-  --ink-750: hsl(30 8% 20%);
-  --ink-600: hsl(32 7% 36%);
-  --ink-500: hsl(33 7% 44%);
-  --stone-500: hsl(34 8% 54%);
-  --stone-400: hsl(36 9% 64%);
-  --stone-300: hsl(38 12% 74%);
-  --paper-200: hsl(40 18% 85%);
-  --paper-100: hsl(43 26% 92%);
-  --paper-50: hsl(45 30% 96.5%);
-  --vermilion-400: hsl(10 88% 62%);
-  --vermilion-500: hsl(9 84% 54%);
-  --vermilion-700: hsl(7 80% 38%);
-  --vermilion-300: hsl(10 90% 74%);   /* red as small text in the dark: 7.98:1 on the page, 7.22:1 on a raised band */
-  --orpiment-300: hsl(43 86% 70%);
-  --orpiment-900: hsl(42 55% 20%);    /* a selection behind light text: never the thread's red */
-  --orpiment-400: hsl(42 80% 61%);
-  --orpiment-700: hsl(38 82% 30%);
+  --lt-paper: oklch(96.4% 0.016 82);        --dk-paper: oklch(16.5% 0.012 60);       /* the page */
+  --lt-raised: oklch(98.9% 0.007 85);       --dk-raised: oklch(23.8% 0.014 60);      /* cards, fields, pills */
+  --lt-wash: oklch(93.4% 0.026 80);         --dk-wash: oklch(20.7% 0.018 70);        /* an alternate band, the footer: 4.2 L above the dark page */
+  --lt-ink: oklch(22% 0.02 55);             --dk-ink: oklch(93% 0.018 85);           /* text, headlines, solid buttons */
+  --lt-ink-2: oklch(40% 0.022 58);          --dk-ink-2: oklch(79% 0.02 80);          /* secondary text */
+  --lt-ink-3: oklch(48.5% 0.02 62);         --dk-ink-3: oklch(71% 0.02 76);          /* text that steps back, still 4.5:1 */
+  --lt-hair: oklch(88.5% 0.022 78);         --dk-hair: oklch(31% 0.014 60);          /* hairline dividers: decoration */
+  --lt-edge: oklch(60% 0.026 65);           --dk-edge: oklch(56% 0.02 65);           /* a boundary that must show: 3:1 */
+  --lt-thread: oklch(59% 0.195 33);         --dk-thread: oklch(66% 0.18 36);         /* red as a line: 3:1 */
+  --lt-thread-text: oklch(49% 0.175 32);    --dk-thread-text: oklch(73% 0.15 40);    /* red as text: 4.5:1 */
+  --lt-orpiment: oklch(81% 0.135 82);       --dk-orpiment: oklch(84% 0.13 85);       /* Sanskrit and focus on dark grounds */
+  --lt-night: oklch(19.5% 0.016 55);        --dk-night: oklch(12% 0.01 55);          /* a cover */
+  --lt-night-2: oklch(25% 0.017 55);        --dk-night-2: oklch(17% 0.012 55);       /* raised on a cover */
+  --night-text: oklch(93.5% 0.02 85);       --night-muted: oklch(77% 0.028 80);      /* text on a cover and on every deep tone */
+  --lt-selection: oklch(87% 0.085 84);      --dk-selection: oklch(42% 0.075 80);     /* an orpiment tint: never the thread's red */
 
-  /* A pigment per text, in the library's fixed order. Checked as a set (color-blind separation,
-     contrast against paper and ink) with the dataviz validator; the pair of values is the mark color
-     and a deep tone for a cover. Used on covers, tags and charts only. */
-  --pig-gita: #3f63c9;      --pig-gita-deep: #24356f;
-  --pig-uddhava: #a85a32;   --pig-uddhava-deep: #62301a;
-  --pig-ramayana: #0b96ab;  --pig-ramayana-deep: #06505c;
-  --pig-vedic: #b47f14;     --pig-vedic-deep: #65470a;
-  --pig-chanakya: #8a66dd;  --pig-chanakya-deep: #46318a;
-  --pig-vidura: #3d9a5a;    --pig-vidura-deep: #1e4f2f;
-  --pig-krishna: #b0559a;   --pig-krishna-deep: #672c59;
-  --pig-slate: #6f7b8a;     --pig-slate-deep: #3c444e;   /* short selections share this one */
+  /* A pigment per text, in the library's fixed order: a mark for each theme (charts, tags, a cover's top
+     edge), a deep tone for a book cover and today's leaf, and a soft tone for secondary text on the deep one.
+     The marks pass the dataviz palette validator as a set in both themes. The red family is left out. */
+  --p-gita-lt: oklch(53.5% 0.11 267);     --p-gita-dk: oklch(62.5% 0.14 268);     --p-gita-deep: oklch(33.5% 0.086 268);   --p-gita-soft: oklch(87% 0.035 268);
+  --p-uddhava-lt: oklch(56.5% 0.1 48);    --p-uddhava-dk: oklch(66% 0.11 46);     --p-uddhava-deep: oklch(36.5% 0.078 50); --p-uddhava-soft: oklch(87% 0.035 50);
+  --p-ramayana-lt: oklch(60% 0.1 207);    --p-ramayana-dk: oklch(66% 0.11 206);   --p-ramayana-deep: oklch(34% 0.062 205); --p-ramayana-soft: oklch(87% 0.035 205);
+  --p-vedic-lt: oklch(56.5% 0.11 93);     --p-vedic-dk: oklch(65.5% 0.12 92);     --p-vedic-deep: oklch(42% 0.084 90);     --p-vedic-soft: oklch(87% 0.035 90);
+  --p-chanakya-lt: oklch(52.5% 0.12 299); --p-chanakya-dk: oklch(64.5% 0.11 304); --p-chanakya-deep: oklch(38% 0.1 300);   --p-chanakya-soft: oklch(87% 0.035 300);
+  --p-vidura-lt: oklch(52% 0.14 150);     --p-vidura-dk: oklch(64.5% 0.12 152);   --p-vidura-deep: oklch(41.5% 0.078 152); --p-vidura-soft: oklch(87% 0.035 152);
+  --p-krishna-lt: oklch(58% 0.15 337);    --p-krishna-dk: oklch(63% 0.14 343);    --p-krishna-deep: oklch(27.5% 0.09 345); --p-krishna-soft: oklch(87% 0.035 345);
+  --p-slate-lt: oklch(55% 0.03 250);      --p-slate-dk: oklch(66% 0.03 250);      --p-slate-deep: oklch(42% 0.028 250);    --p-slate-soft: oklch(87% 0.035 250);   /* short selections share this one */
 
-  /* Magnitude on a chart: one hue, five steps, pale to deep. Dark mode has its own steps. */
-  --seq-0: transparent;
-  --seq-1: hsl(42 60% 91%);
-  --seq-2: hsl(42 72% 82%);
-  --seq-3: hsl(41 80% 71%);
-  --seq-4: hsl(39 84% 60%);
-  --seq-5: hsl(36 88% 48%);
-  /* An ordered scale (how a line was checked): one ink, three steps. */
-  --ord-1: var(--ink-950);
-  --ord-2: var(--ink-600);
-  --ord-3: var(--stone-500);
+  /* Magnitude on a chart: the orpiment hue, five steps, pale to deep, with its own steps in the dark. */
+  --seq-1-lt: oklch(95% 0.03 86);     --seq-1-dk: oklch(22.5% 0.022 78);
+  --seq-2-lt: oklch(90% 0.06 85);     --seq-2-dk: oklch(27.5% 0.04 80);
+  --seq-3-lt: oklch(84.5% 0.095 83);  --seq-3-dk: oklch(32.5% 0.058 80);
+  --seq-4-lt: oklch(78% 0.125 80);    --seq-4-dk: oklch(37.5% 0.074 78);
+  --seq-5-lt: oklch(71% 0.14 75);     --seq-5-dk: oklch(42.5% 0.088 76);
 
-  /* 2. Semantic roles: pages (paper in light mode). */
-  --color-bg: var(--paper-50);
-  --color-raised: hsl(45 34% 98.5%);
-  --color-text: var(--ink-900);
-  --color-text-muted: var(--ink-600);
-  --color-border: var(--paper-200);
-  --color-border-control: var(--ink-500);
-  --color-thread: var(--vermilion-700);        /* red as text: 4.5:1 on paper */
-  --color-thread-line: var(--vermilion-500);   /* red as a line: 3:1 is enough, so it can stay bright */
-  --color-sanskrit: var(--ink-950);
-  --color-action-bg: var(--ink-950);
-  --color-action-text: var(--paper-50);
-  --color-action-hover: var(--ink-750);
-  --color-focus: var(--ink-950);
-  --color-selection: hsl(42 86% 70%);
+  /* 2. Semantic roles: pages (paper in light mode). Dark mode re-points this layer only. */
+  --color-bg: var(--lt-paper);
+  --color-raised: var(--lt-raised);
+  --color-wash: var(--lt-wash);
+  --color-text: var(--lt-ink);
+  --color-text-muted: var(--lt-ink-2);
+  --color-text-faint: var(--lt-ink-3);
+  --color-border: var(--lt-hair);
+  --color-border-control: var(--lt-edge);
+  --color-thread: var(--lt-thread-text);       /* red as text: 4.5:1 on paper, raised and wash */
+  --color-thread-line: var(--lt-thread);       /* red as a line: 3:1 is enough, so it can stay bright */
+  --color-sanskrit: var(--lt-ink);
+  --color-action-bg: var(--lt-ink);
+  --color-action-text: var(--lt-raised);
+  --color-action-hover: color-mix(in oklab, var(--color-action-bg) 86%, var(--color-bg));
+  --color-focus: var(--lt-ink);
+  --color-selection: var(--lt-selection);
 
-  /* Semantic roles: covers. A cover is ink in both themes, like a book's binding. */
-  --color-cover-bg: var(--ink-950);
-  --color-cover-raised: var(--ink-900);
-  --color-cover-text: var(--paper-100);
-  --color-cover-muted: var(--stone-400);
-  --color-cover-faint: var(--stone-500);       /* text that steps back, still 4.5:1 on ink */
-  --color-cover-border: var(--ink-750);
-  --color-cover-border-control: var(--ink-500);
-  --color-cover-thread: var(--vermilion-400);
-  --color-cover-thread-line: var(--vermilion-500);
-  --color-cover-sanskrit: var(--orpiment-400);
-  --color-cover-action-bg: var(--paper-100);
-  --color-cover-action-text: var(--ink-950);
-  --color-cover-action-hover: hsl(45 40% 99%);
-  --color-cover-focus: var(--orpiment-300);
-  --color-cover-selection: var(--orpiment-900);
+  /* Semantic roles: covers (the opening band of a hub, a book, a picture of a line). A cover is night in both
+     themes, a shade darker in the dark one. The two mixes follow --color-cover-bg, so they follow the theme. */
+  --color-cover-bg: var(--lt-night);
+  --color-cover-raised: var(--lt-night-2);
+  --color-cover-text: var(--night-text);
+  --color-cover-muted: var(--night-muted);
+  --color-cover-faint: var(--night-muted);      /* text that steps back, still 4.5:1 on night */
+  --color-cover-border: color-mix(in oklab, var(--night-text) 16%, var(--color-cover-bg));
+  --color-cover-border-control: color-mix(in oklab, var(--night-text) 55%, var(--color-cover-bg));
+  --color-cover-thread: var(--dk-thread-text);
+  --color-cover-thread-line: var(--color-thread-line);
+  --color-cover-sanskrit: var(--lt-orpiment);
+  --color-cover-action-bg: var(--night-text);
+  --color-cover-action-text: var(--lt-night);
+  --color-cover-action-hover: color-mix(in oklab, var(--night-text) 70%, white);
+  --color-cover-focus: var(--lt-orpiment);
+  --color-cover-selection: var(--dk-selection);
   --color-cover-foot: transparent;      /* the line under a cover: only the dark page needs it */
-  --color-scrim: hsl(28 14% 4% / 0.6);  /* behind the menu sheet */
+  --color-scrim: oklch(12% 0.01 55 / 0.6);   /* behind the menu sheet and a dialog */
 
-  /* Type. One family for everything that is read (Devanagari and its own Latin), one for controls. */
+  /* Pigments as roles: the mark follows the theme; deep and soft are the same in both. */
+  --pig-gita: var(--p-gita-lt);         --pig-gita-deep: var(--p-gita-deep);         --pig-gita-soft: var(--p-gita-soft);
+  --pig-uddhava: var(--p-uddhava-lt);   --pig-uddhava-deep: var(--p-uddhava-deep);   --pig-uddhava-soft: var(--p-uddhava-soft);
+  --pig-ramayana: var(--p-ramayana-lt); --pig-ramayana-deep: var(--p-ramayana-deep); --pig-ramayana-soft: var(--p-ramayana-soft);
+  --pig-vedic: var(--p-vedic-lt);       --pig-vedic-deep: var(--p-vedic-deep);       --pig-vedic-soft: var(--p-vedic-soft);
+  --pig-chanakya: var(--p-chanakya-lt); --pig-chanakya-deep: var(--p-chanakya-deep); --pig-chanakya-soft: var(--p-chanakya-soft);
+  --pig-vidura: var(--p-vidura-lt);     --pig-vidura-deep: var(--p-vidura-deep);     --pig-vidura-soft: var(--p-vidura-soft);
+  --pig-krishna: var(--p-krishna-lt);   --pig-krishna-deep: var(--p-krishna-deep);   --pig-krishna-soft: var(--p-krishna-soft);
+  --pig-slate: var(--p-slate-lt);       --pig-slate-deep: var(--p-slate-deep);       --pig-slate-soft: var(--p-slate-soft);
+
+  /* Magnitude and order as roles. The ordered scale (how a line was checked) is one ink in three steps;
+     it reads the text roles, so it follows the theme by itself. */
+  --seq-0: transparent;
+  --seq-1: var(--seq-1-lt); --seq-2: var(--seq-2-lt); --seq-3: var(--seq-3-lt); --seq-4: var(--seq-4-lt); --seq-5: var(--seq-5-lt);
+  --ord-1: var(--color-text);
+  --ord-2: var(--color-text-faint);
+  --ord-3: var(--color-border-control);
+
+  /* Depth. No resting shadow on the pages; the large one is kept for the few surfaces that float. */
+  --shadow-lift: 0 1px 2px oklch(30% 0.03 55 / 0.06), 0 6px 16px -8px oklch(30% 0.03 55 / 0.1);
+  --shadow-float: 0 1px 2px oklch(30% 0.03 55 / 0.06), 0 12px 28px -10px oklch(30% 0.04 55 / 0.16), 0 40px 80px -32px oklch(30% 0.04 55 / 0.24);
+
+  /* Type. One family for everything that is read (Devanagari and its own Latin), one for controls and
+     display headings. */
   --font-read: "Tiro Devanagari Sanskrit", "Tiro stand-in 1", "Tiro stand-in 2", "Tiro stand-in 3", "Tiro stand-in deva 1", "Tiro stand-in deva 2", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --font-read-mr: "Tiro Devanagari Marathi", var(--font-read);   /* the same family's Marathi cut: its own forms of some letters */
   --font-ui: "Anek Latin", "Anek stand-in", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --weight-display: 700;          /* display headings in --font-ui; the font link requests 400 to 700 */
+  --tracking-display: -0.035em;
   --text-xs: 0.8125rem;
   --text-sm: 0.9063rem;
   --text-md: 1rem;
@@ -128,7 +148,14 @@
   --space-9: 6rem;
   --space-10: 8rem;
 
-  --radius-control: 2px;          /* nearly square: a formal voice, the same on every control */
+  /* Radius: one small scale, and a full pill for buttons, pills and round icon buttons. */
+  --radius-sm: 12px;              /* a field, a select, a small panel */
+  --radius-md: 16px;              /* a card inside a card */
+  --radius-lg: 22px;              /* a card, a dialog */
+  --radius-xl: 28px;              /* a large card: a book cover, today's leaf */
+  --radius-pill: 999px;
+  --radius-control: var(--radius-sm);   /* a boxed control that is not a pill */
+  --radius-mark: 2px;             /* a chart's bar end: data marks stay crisp */
   --target: 2.75rem;              /* every control is at least 44px tall */
   --wrap: 77rem;
   --gutter: clamp(1.25rem, 3.4vw, 2.75rem);
@@ -155,60 +182,46 @@
   :root { --thread-pad: 0rem; --thread-off: 1rem; }
 }
 
-/* Dark mode changes the pages only. Base and raised tiers; the raised one is lighter, because lighter is closer. */
+/* Dark mode re-points the semantic roles at the dark primitives: pages, header and footer, and covers (a shade
+   darker). The raised tier is lighter than the page, because lighter is closer. The same list twice: once for
+   the device's setting, once for the reader's own choice. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --color-bg: var(--ink-900);
-    --color-raised: var(--ink-850);
-    --color-text: var(--paper-100);
-    --color-text-muted: var(--stone-400);
-    --color-border: var(--ink-750);
-    --color-border-control: var(--ink-500);
-    --color-thread: var(--vermilion-300);
-    --color-cover-foot: var(--ink-500);
-    --pig-gita: #5b7fe0;   /* the one pigment under 3:1 on the dark raised band is lifted here */
-    --color-sanskrit: var(--orpiment-300);
-    --color-action-bg: var(--paper-100);
-    --color-action-text: var(--ink-950);
-    --color-action-hover: hsl(45 40% 99%);
-    --color-focus: var(--orpiment-300);
-    --color-selection: var(--orpiment-900);
-    --seq-1: hsl(40 18% 14%);
-    --seq-2: hsl(40 32% 18%);
-    --seq-3: hsl(40 46% 22%);
-    --seq-4: hsl(40 58% 26.5%);
-    --seq-5: hsl(40 70% 31%);
-    --ord-1: var(--paper-100);
-    --ord-2: var(--stone-400);
-    --ord-3: var(--ink-500);
+    --color-bg: var(--dk-paper); --color-raised: var(--dk-raised); --color-wash: var(--dk-wash);
+    --color-text: var(--dk-ink); --color-text-muted: var(--dk-ink-2); --color-text-faint: var(--dk-ink-3);
+    --color-border: var(--dk-hair); --color-border-control: var(--dk-edge);
+    --color-thread: var(--dk-thread-text); --color-thread-line: var(--dk-thread);
+    --color-sanskrit: var(--dk-orpiment);
+    --color-action-bg: var(--dk-ink); --color-action-text: var(--dk-paper);
+    --color-action-hover: color-mix(in oklab, var(--dk-ink) 70%, white);
+    --color-focus: var(--dk-orpiment); --color-selection: var(--dk-selection);
+    --color-cover-bg: var(--dk-night); --color-cover-raised: var(--dk-night-2); --color-cover-action-text: var(--dk-night);
+    --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair);
+    --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
+    --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);
+    --seq-1: var(--seq-1-dk); --seq-2: var(--seq-2-dk); --seq-3: var(--seq-3-dk); --seq-4: var(--seq-4-dk); --seq-5: var(--seq-5-dk);
+    --shadow-lift: 0 1px 2px oklch(0% 0 0 / 0.35), 0 8px 20px -8px oklch(0% 0 0 / 0.45);
+    --shadow-float: 0 2px 4px oklch(0% 0 0 / 0.35), 0 18px 40px -12px oklch(0% 0 0 / 0.55), 0 40px 80px -30px oklch(0% 0 0 / 0.6);
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --color-bg: var(--ink-900);
-  --color-raised: var(--ink-850);
-  --color-text: var(--paper-100);
-  --color-text-muted: var(--stone-400);
-  --color-border: var(--ink-750);
-  --color-border-control: var(--ink-500);
-  --color-thread: var(--vermilion-300);
-  --color-cover-foot: var(--ink-500);
-  --pig-gita: #5b7fe0;
-  --color-sanskrit: var(--orpiment-300);
-  --color-action-bg: var(--paper-100);
-  --color-action-text: var(--ink-950);
-  --color-action-hover: hsl(45 40% 99%);
-  --color-focus: var(--orpiment-300);
-  --color-selection: var(--orpiment-900);
-  --seq-1: hsl(40 18% 14%);
-  --seq-2: hsl(40 32% 18%);
-  --seq-3: hsl(40 46% 22%);
-  --seq-4: hsl(40 58% 26.5%);
-  --seq-5: hsl(40 70% 31%);
-  --ord-1: var(--paper-100);
-  --ord-2: var(--stone-400);
-  --ord-3: var(--ink-500);
+  --color-bg: var(--dk-paper); --color-raised: var(--dk-raised); --color-wash: var(--dk-wash);
+  --color-text: var(--dk-ink); --color-text-muted: var(--dk-ink-2); --color-text-faint: var(--dk-ink-3);
+  --color-border: var(--dk-hair); --color-border-control: var(--dk-edge);
+  --color-thread: var(--dk-thread-text); --color-thread-line: var(--dk-thread);
+  --color-sanskrit: var(--dk-orpiment);
+  --color-action-bg: var(--dk-ink); --color-action-text: var(--dk-paper);
+  --color-action-hover: color-mix(in oklab, var(--dk-ink) 70%, white);
+  --color-focus: var(--dk-orpiment); --color-selection: var(--dk-selection);
+  --color-cover-bg: var(--dk-night); --color-cover-raised: var(--dk-night-2); --color-cover-action-text: var(--dk-night);
+  --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair);
+  --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
+  --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);
+  --seq-1: var(--seq-1-dk); --seq-2: var(--seq-2-dk); --seq-3: var(--seq-3-dk); --seq-4: var(--seq-4-dk); --seq-5: var(--seq-5-dk);
+  --shadow-lift: 0 1px 2px oklch(0% 0 0 / 0.35), 0 8px 20px -8px oklch(0% 0 0 / 0.45);
+  --shadow-float: 0 2px 4px oklch(0% 0 0 / 0.35), 0 18px 40px -12px oklch(0% 0 0 / 0.55), 0 40px 80px -30px oklch(0% 0 0 / 0.6);
 }
 :root[data-theme="light"] { color-scheme: light; }
 
@@ -218,7 +231,8 @@
   --s-raised: var(--color-raised);
   --s-text: var(--color-text);
   --s-muted: var(--color-text-muted);
-  --s-faint: var(--color-text-muted);
+  --s-faint: var(--color-text-faint);
+  --s-wash: var(--color-wash);
   --s-border: var(--color-border);
   --s-border-control: var(--color-border-control);
   --s-thread: var(--color-thread);
@@ -236,6 +250,7 @@
   --s-text: var(--color-cover-text);
   --s-muted: var(--color-cover-muted);
   --s-faint: var(--color-cover-faint);
+  --s-wash: var(--color-cover-raised);
   --s-border: var(--color-cover-border);
   --s-border-control: var(--color-cover-border-control);
   --s-thread: var(--color-cover-thread);
@@ -253,11 +268,11 @@
 }
 
 /* Which pigment an element wears. */
-[data-pig="gita"] { --pig: var(--pig-gita); --pig-deep: var(--pig-gita-deep); }
-[data-pig="uddhava"] { --pig: var(--pig-uddhava); --pig-deep: var(--pig-uddhava-deep); }
-[data-pig="ramayana"] { --pig: var(--pig-ramayana); --pig-deep: var(--pig-ramayana-deep); }
-[data-pig="vedic"] { --pig: var(--pig-vedic); --pig-deep: var(--pig-vedic-deep); }
-[data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); }
-[data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); }
-[data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); }
-[data-pig="arthashastra"], [data-pig="vasistha"], [data-pig="dasbodh"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); }
+[data-pig="gita"] { --pig: var(--pig-gita); --pig-deep: var(--pig-gita-deep); --pig-soft: var(--pig-gita-soft); --pig-glow: var(--p-gita-lt); }
+[data-pig="uddhava"] { --pig: var(--pig-uddhava); --pig-deep: var(--pig-uddhava-deep); --pig-soft: var(--pig-uddhava-soft); --pig-glow: var(--p-uddhava-lt); }
+[data-pig="ramayana"] { --pig: var(--pig-ramayana); --pig-deep: var(--pig-ramayana-deep); --pig-soft: var(--pig-ramayana-soft); --pig-glow: var(--p-ramayana-lt); }
+[data-pig="vedic"] { --pig: var(--pig-vedic); --pig-deep: var(--pig-vedic-deep); --pig-soft: var(--pig-vedic-soft); --pig-glow: var(--p-vedic-lt); }
+[data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); --pig-soft: var(--pig-chanakya-soft); --pig-glow: var(--p-chanakya-lt); }
+[data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); --pig-soft: var(--pig-vidura-soft); --pig-glow: var(--p-vidura-lt); }
+[data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); --pig-soft: var(--pig-krishna-soft); --pig-glow: var(--p-krishna-lt); }
+[data-pig="arthashastra"], [data-pig="vasistha"], [data-pig="dasbodh"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); --pig-soft: var(--pig-slate-soft); --pig-glow: var(--p-slate-lt); }

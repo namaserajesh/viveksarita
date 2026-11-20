@@ -91,7 +91,7 @@ def _bar(site, depth, section, path):
     links = ''.join('<li>' + site.link(depth, p, E(t), extra=mark if p == here else '') + '</li>' for p, t in items)
     label = dict(SECTIONS)[section]
     az = ' section-bar-az' if section == 'topics/' else ''
-    return f'<nav class="section-bar surface-cover{az}" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
+    return f'<nav class="section-bar surface-page{az}" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
 
 
 def _menu(site, depth):
@@ -103,7 +103,7 @@ def _menu(site, depth):
         for a in lib.areas)
     more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE)
     sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in [('#ask', 'Ask a question')] + SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])
-    return (f'<dialog class="site-menu surface-cover" id="site-menu" aria-labelledby="site-menu-title">'
+    return (f'<dialog class="site-menu surface-page" id="site-menu" aria-labelledby="site-menu-title">'
             f'<div class="wrap site-menu-in"><div class="site-menu-top"><h2 id="site-menu-title">Areas of life</h2>'
             f'<button class="icon-btn menu-close" type="button" aria-label="Close the menu">{C.CLOSE}</button></div>'
             f'<ul class="menu-areas">{areas}</ul><ul class="menu-more">{more}</ul>'
@@ -121,7 +121,7 @@ def _header(site, depth, section, ask, search=True):
         else:
             nav.append('<li>' + site.link(depth, path, E(label), extra=current) + '</li>')
     home = E(site.href(depth, ''))
-    return (f'<header class="site-header surface-cover"><div class="wrap site-header-in">'
+    return (f'<header class="site-header surface-page"><div class="wrap site-header-in">'
             f'<a class="brand" href="{home}">{C.MARK}<span>Wisdom Library</span></a>'
             f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav>'
             + (f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
@@ -139,7 +139,7 @@ def _footer(site, depth):
                                 + ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in items) + '</ul></div>')
     life = [(f'life/{a["slug"]}/', a['name']) for a in lib.areas]
     counts = lib.meta['nodes']
-    return (f'<footer class="site-footer surface-cover" id="site-map"><div class="wrap">'
+    return (f'<footer class="site-footer surface-page" id="site-map"><div class="wrap">'
             f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
             f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
             f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
@@ -194,8 +194,10 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
     title, description = _fit_title(title), _fit(description, DESC_MAX)
     meta = (f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:type" content="website">'
             '<meta property="og:site_name" content="Wisdom Library"><meta name="twitter:card" content="summary">'
-            # the browser's own bars take the header's ink, in both themes
-            '<meta name="theme-color" content="#14110f">')
+            # the browser's own bars take the header's paper: the light paper, or the dark one on a dark device
+            # (web/css/tokens.css --lt-paper and --dk-paper as hex)
+            '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f2e7">'
+            '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#120d09">')
     if not listed:
         meta += '<meta name="robots" content="noindex">'
     elif site.base:

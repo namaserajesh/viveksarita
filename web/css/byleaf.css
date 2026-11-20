@@ -10,7 +10,7 @@
   position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0;
   overflow: hidden; color: var(--s-text); background: var(--s-bg); border: 0;
 }
-.byleaf::backdrop { background: var(--color-cover-bg, #14110f); }
+.byleaf::backdrop { background: var(--color-cover-bg); }
 .byleaf-in {
   display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%;
   padding-top: env(safe-area-inset-top, 0px); border-top: 6px solid var(--pig, var(--s-thread-line));

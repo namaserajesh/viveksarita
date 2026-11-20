@@ -9,14 +9,15 @@
 .crumbs [aria-current] { display: inline-flex; align-items: center; min-height: 2rem; color: var(--s-text); }
 .cover-head { margin-top: var(--space-7); }
 .cover-head .ic-cover { display: block; width: 4rem; height: 4rem; margin-bottom: var(--space-4); color: var(--s-muted); }
+/* A page's title is a display heading: the sans at its heavy weight. What is read stays in the reading face. */
 .cover-title {
-  font: 400 clamp(3rem, 1.4rem + 6vw, 6.25rem)/1 var(--font-read); letter-spacing: -0.02em; text-wrap: balance; overflow-wrap: break-word;
+  font: var(--weight-display) clamp(2.75rem, 1.3rem + 5.4vw, 5.75rem)/1 var(--font-ui); letter-spacing: var(--tracking-display); text-wrap: balance; overflow-wrap: break-word;
 }
 /* A cover whose image is its Sanskrit name: the Sanskrit is the display line, the English title its caption. */
 .cover-sa { font-size: clamp(3.5rem, 1.5rem + 9vw, 9rem); line-height: 1.2; color: var(--s-sanskrit); overflow-wrap: anywhere; }
-.cover-sa + .cover-title { margin-top: var(--space-2); font-size: var(--text-3xl); line-height: 1.15; letter-spacing: -0.01em; }
+.cover-sa + .cover-title { margin-top: var(--space-2); font-size: var(--text-3xl); line-height: 1.15; letter-spacing: -0.02em; }
 /* A long title (an episode's name, a long theme) steps down so it reads as a heading and not a wall. */
-.cover-title-long { font-size: clamp(2.25rem, 1.3rem + 3.2vw, 4rem); line-height: 1.06; letter-spacing: -0.015em; }
+.cover-title-long { font-size: clamp(2.125rem, 1.25rem + 3vw, 3.75rem); line-height: 1.06; letter-spacing: -0.03em; }
 .cover-sa + .cover-title-long { font-size: var(--text-3xl); }
 /* A topic's cover: the everyday word is the title; its Sanskrit term is the second line. */
 .cover-term { margin-top: var(--space-3); font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem); line-height: 1.3; color: var(--s-sanskrit); }
@@ -65,8 +66,10 @@
 /* ---------------------------------------------------------------- bands */
 .band > .thread-in { padding-block: var(--space-8); }
 .band + .band > .thread-in { padding-top: var(--space-7); }
-.band-raised { background: var(--s-raised); }
-.band-title { font: 400 var(--text-3xl)/1.15 var(--font-read); letter-spacing: -0.01em; text-wrap: balance; }
+/* The wash band: an alternate part of a page. Its own ground becomes the surface's, so a knot or a fade on it
+   matches it, and a card on it still stands out on the raised tier. */
+.band-raised { --s-bg: var(--s-wash); background: var(--s-bg); }
+.band-title { font: var(--weight-display) clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem)/1.1 var(--font-ui); letter-spacing: -0.03em; text-wrap: balance; }
 .band-note { max-width: 40rem; margin-top: var(--space-3); font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
 
 /* Where next: three ways on. */

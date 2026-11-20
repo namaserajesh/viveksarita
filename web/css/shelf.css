@@ -2,10 +2,10 @@
 
 .shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--grid-gap); margin-top: var(--space-6); }
 .book {
-  /* A book is a small cover: paper-colored type on the pigment's deep tone, in both themes. */
-  --s-text: var(--paper-100); --s-muted: var(--paper-200); --s-focus: var(--orpiment-300); --s-thread-line: var(--paper-100);
+  /* A book is a small cover: the cover's light type on the pigment's deep tone, in both themes. */
+  --s-text: var(--color-cover-text); --s-muted: var(--pig-soft); --s-focus: var(--color-cover-focus); --s-thread-line: var(--color-cover-text);
   position: relative; display: flex; flex-direction: column; min-height: 23rem; padding: var(--space-5) var(--space-5) var(--space-5);
-  color: var(--s-text); background: var(--pig-deep); border-radius: var(--radius-control);
+  color: var(--s-text); background: var(--pig-deep); border-radius: var(--radius-xl);
 }
 /* The text's mark opens its cover, above the name. */
 .book .ic { width: 3.25rem; height: 3.25rem; margin-bottom: var(--space-4); color: var(--s-muted); }
@@ -14,7 +14,7 @@
 .book h3 a { display: block; text-decoration: none; }
 .book h3 a::after { content: ""; position: absolute; inset: 0; }   /* the whole cover opens the text */
 /* A Sanskrit name is never broken inside a word: a long one is set smaller (the builder marks it). */
-.book-sa { display: block; font-size: clamp(1.75rem, 1.3rem + 1.2vw, 2.375rem); line-height: 1.3; color: var(--orpiment-300); overflow-wrap: normal; }
+.book-sa { display: block; font-size: clamp(1.75rem, 1.3rem + 1.2vw, 2.375rem); line-height: 1.3; color: var(--color-cover-sanskrit); overflow-wrap: normal; }
 .book-sa-long { font-size: clamp(1.375rem, 1rem + 0.9vw, 1.75rem); }
 .book-name { display: block; min-width: 0; margin-top: var(--space-1); font: 400 var(--text-2xl)/1.2 var(--font-read); overflow-wrap: break-word; }
 .book-name:first-child { margin-top: 0; font-size: clamp(1.75rem, 1.3rem + 1.2vw, 2.375rem); line-height: 1.3; }
