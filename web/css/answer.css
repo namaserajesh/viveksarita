@@ -46,6 +46,9 @@
 }
 .answer .quote-saying { background: var(--s-wash); }
 .answer .quote .leaf-actions { margin-top: var(--space-3); }
+/* The words beside a pressed button take a row only once there are words: an empty row left loose space under
+   the actions (the page's one status region does the announcing, so nothing is lost while it is empty). */
+.answer .quote .copy-status:empty { display: none; }
 
 /* The step to take closes the answer on the night surface, its label in the cover's yellow. */
 .answer .answer-step {

@@ -241,7 +241,7 @@ export function readingPlace() {
   try { place = JSON.parse(localStorage.getItem('reader-place') || 'null'); } catch (e) { /* storage is off */ }
   // The stored address must be folders of this site and nothing else: no empty segment, so it can never name another host.
   if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^(?:[a-z0-9-]+\/)+$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) return null;
-  return { href: page(place.u + (place.a ? '#' + place.a : '')), name: place.name, ref: typeof place.ref === 'string' ? place.ref : '' };
+  return { href: page(place.u + (place.a ? '#' + place.a : '')), path: place.u, name: place.name, ref: typeof place.ref === 'string' ? place.ref : '' };
 }
 for (const slot of document.querySelectorAll('[data-continue]')) {
   const place = readingPlace();

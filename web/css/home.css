@@ -1,7 +1,8 @@
 /* The home page (Rajesh Namase, 2026-11-20: the approved Composer layout). The hero is on paper: the question
-   as the headline, the question box, the ways in under it, and the topics wheel in the right-hand column; an
+   as the headline, the question box, the ways in under it, and the topics wheel beside them as the dial; an
    answer is written under the box. Then the wash band with today's reading, the eight areas of life, and the
-   texts on the night surface. One column on phones and tablets; from 64rem the wheel stands beside the question. */
+   texts on the night surface. One column on phones and tablets; from 64rem the dial stands beside the question,
+   its hub on the thread that runs across the hero through the box's label ring. */
 
 /* A small interface sign (pages_home.py): the line weight of the marks, never filled. */
 .ui-ic { flex: none; width: 1.125rem; height: 1.125rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
@@ -26,7 +27,8 @@
 
 /* ---------------------------------------------------------------- the question box
    A raised card with a 3:1 edge, the largest radius and the float shadow. Its label carries a small open
-   ring, the knot at which the thread ties the box to the wheel (drawn by the wheel's own step). */
+   ring, the knot at which the thread ties the box to the dial: on wide screens the thread runs across the hero
+   at the ring's height (--thread-ring-y), behind the box and behind the dial. */
 .ask-flow { position: relative; width: 100%; max-width: 46rem; margin-top: var(--space-6); text-align: left; }
 .askline {
   position: relative; display: grid; cursor: text;
@@ -34,7 +36,7 @@
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
 .ask-label {
-  position: absolute; left: var(--space-5); top: 1.125rem; display: flex; align-items: center; gap: var(--space-2);
+  position: absolute; left: var(--space-5); top: calc(var(--thread-ring-y) - 0.375rem - 1px);   /* the ring's middle at --thread-ring-y from the box's top edge */ display: flex; align-items: center; gap: var(--space-2);
   font: 600 0.75rem/1 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--s-faint); cursor: text;
 }
 .ask-ring { flex: none; width: 0.75rem; height: 0.75rem; box-sizing: border-box; border: 2px solid var(--s-thread-line); border-radius: 50%; background: var(--s-raised); }
@@ -47,6 +49,10 @@
 /* One ring, never two: with the keyboard in the box, the box's own edge is drawn in the focus color. */
 .askline:has(textarea:focus-visible) { border-color: var(--s-focus); box-shadow: 0 0 0 1px var(--s-focus), var(--shadow-float); }
 .ask-bar { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) 0.625rem 0.625rem var(--space-5); }
+/* The box measures itself: where it is too narrow for every key hint on one line, the "/" hint goes first, then Shift. */
+.askline { container: askline / inline-size; }
+@container askline (max-width: 34rem) { .askline .ask-hint-slash { display: none; } }
+@container askline (max-width: 26rem) { .askline .ask-hint-more { display: none; } }
 /* How to send, for a reader at a keyboard. Hidden from a screen reader, which has its own ways to submit. */
 .ask-hint { display: flex; flex-wrap: wrap; align-items: center; gap: 0.375rem; font-size: var(--text-xs); color: var(--s-faint); }
 .ask-hint-more, .ask-hint-slash { display: inline-flex; align-items: center; gap: 0.375rem; }
@@ -97,18 +103,50 @@
 .crisis a { color: var(--s-text); white-space: nowrap; }
 .noscript { max-width: 40rem; margin-top: var(--space-4); font-size: var(--text-sm); color: var(--s-muted); }
 
-/* ---------------------------------------------------------------- the wheel's column
-   The dial and the thread through it are the next step's work; for now the wheel stands on a round night
-   surface so its threads and names read on the paper page. */
+/* ---------------------------------------------------------------- the dial's column
+   The wheel on a disc of night with the float shadow: its rim, the area names inside it, the dots in the
+   cover's yellow, the threads in the thread's red, the hub with its counts. On the dark page the disc is lifted
+   one step above the page (--color-dial). Under it, how to read it and every topic as a link. */
 .home-wheel { position: relative; display: grid; justify-items: center; align-content: start; width: 100%; min-width: 0; }
-.home-dial { width: min(100%, 38rem); aspect-ratio: 1; padding: 3.5%; border: 1px solid var(--color-cover-foot); border-radius: 50%; box-shadow: var(--shadow-float); }   /* the edge shows only on the dark page, where night is darker than the page */
+.home-dial {
+  --s-bg: var(--color-dial); --s-raised: var(--color-dial-hub);
+  width: min(100%, 40rem); aspect-ratio: 1; border-radius: 50%; background: var(--s-bg); box-shadow: var(--shadow-float);
+}
 .home-dial .wheel-box { width: 100%; }
+.home-dial .wheel-hub { fill: var(--s-raised); }
+/* The rim knots and the thread's way in to the hub belong to the thread across the hero, which runs on wide screens only. */
+.dial-knots, .dial-in { display: none; }
 .skip-inline {
   position: absolute; left: 50%; top: 0; z-index: 2; translate: -50% 0; display: inline-flex; align-items: center; min-height: var(--target);
   padding: 0 var(--space-4); font-weight: 600; text-decoration: none; color: var(--s-action-text); background: var(--s-action-bg); border-radius: var(--radius-pill);
 }
 .skip-inline:not(:focus) { width: 1px; height: 1px; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
-.wheel-note { max-width: 27rem; margin-top: 0.875rem; font-size: var(--text-xs); line-height: 1.55; text-align: center; color: var(--s-faint); text-wrap: balance; }
+.wheel-note { max-width: 30rem; margin-top: var(--space-4); font-size: var(--text-xs); line-height: 1.55; text-align: center; color: var(--s-faint); text-wrap: balance; }
+/* The arrow keys are named only where a keyboard is likely: a fine pointer that can hover. */
+.wheel-keys { display: none; }
+@media (hover: hover) and (pointer: fine) { .wheel-keys { display: inline; } }
+
+/* Every topic as a link, grouped by area: the way to the topics on a phone, where the dial has no names. */
+.topic-list { width: 100%; max-width: 40rem; margin-top: var(--space-3); }
+.topic-list summary {
+  display: flex; align-items: center; justify-content: center; gap: var(--space-2); width: max-content; min-height: var(--target); margin-inline: auto;
+  padding: 0 1.125rem; font-weight: 600; font-size: var(--text-sm); list-style: none; cursor: pointer;
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill);
+}
+.topic-list summary::-webkit-details-marker { display: none; }
+.topic-list summary::after {
+  content: ""; width: 0.4375rem; height: 0.4375rem; margin-top: -0.25rem; border: solid currentColor; border-width: 0 1.75px 1.75px 0; rotate: 45deg;
+  transition: rotate var(--duration-fast) var(--ease-out);
+}
+.topic-list[open] summary::after { margin-top: 0.25rem; rotate: 225deg; }
+.topic-groups {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: var(--space-4) var(--space-5); margin-top: var(--space-4);
+  padding: var(--space-5); text-align: left; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
+}
+.topic-group { display: grid; align-content: start; gap: var(--space-1); }
+.topic-area { font: italic 400 var(--text-md)/1.4 var(--font-read); color: var(--s-text); }
+.topic-group ul { display: grid; }
+.topic-group li a { display: inline-flex; align-items: center; min-height: 1.75rem; font-size: var(--text-sm); color: var(--s-muted); text-decoration: none; }
 
 /* ---------------------------------------------------------------- an answer, in the left column
    The heading and the ways in step away; the box becomes one line holding the question (it opens again when
@@ -122,10 +160,11 @@
 .is-answered .starts { display: none; }
 .is-answered .ask-flow { --tp: 2.25rem; --tx: 0.6875rem; margin-top: 0; }
 .is-answered .ask-private { display: none; }
-.is-answered .askline:not(:has(textarea:focus)) { grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-radius: var(--radius-pill); }
+/* Up to two lines of the question show, so a long one is never cut through a line; the corners stay soft, not a pill. */
+.is-answered .askline:not(:has(textarea:focus)) { grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-radius: var(--radius-xl); }
 .is-answered .askline:not(:has(textarea:focus)) .ask-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .is-answered .askline:not(:has(textarea:focus)) textarea {
-  min-height: 0; max-height: calc(1.4em + 1.75rem); padding: 0.875rem 0 0.875rem var(--space-5); overflow: hidden; font-size: var(--text-lg); line-height: 1.4;
+  min-height: 0; max-height: calc(2.8em + 1.75rem); padding: 0.875rem 0 0.875rem var(--space-5); overflow: hidden; font-size: var(--text-lg); line-height: 1.4;
 }
 .is-answered .askline:not(:has(textarea:focus)) .ask-bar { padding: 0.4375rem; }
 .is-answered .askline:not(:has(textarea:focus)) .ask-hint { display: none; }
@@ -136,6 +175,8 @@
   background: var(--s-thread-line); transform-origin: top;
 }
 .is-answered .crisis { margin-top: var(--space-7); }
+/* Under an answer the thread runs down the answer, so nothing is left running across the hero. */
+.is-answered .askline::before, .is-answered .dial-knots, .is-answered .dial-in { display: none; }
 /* In a crisis only the help lines stay: no wheel, no lit topics, no reading band with verses on it. */
 .in-crisis .home-wheel, .in-crisis .read-today, .in-crisis .crisis { display: none; }   /* the help lines are the answer itself, so the line under the box would only repeat them */
 
@@ -164,16 +205,26 @@
 .cont-name b { display: block; font: 650 var(--text-lg)/1.3 var(--font-ui); }
 .cont-name span { display: block; font-size: var(--text-sm); color: var(--s-muted); }
 .cont-name span:empty { display: none; }
+/* The kept text's chapters as ticks on a thread, the kept chapter ringed and the ones before it drawn as read. */
+.cont-strip { display: block; width: 100%; height: auto; overflow: visible; }
+.cont-strip line { stroke-linecap: round; }
+.cont-strip .base { stroke: var(--s-border-control); stroke-width: 1.5; }
+.cont-strip .done, .cont-strip .read { stroke: var(--s-thread-line); stroke-width: 2; }
+.cont-strip .tick { stroke: var(--s-border-control); stroke-width: 1.5; }
+.cont-strip .ring { fill: var(--s-raised); stroke: var(--s-thread-line); stroke-width: 2.5; }
 
 .lines-card { grid-column: 8 / span 5; }
 .pager { display: inline-flex; align-items: center; gap: var(--space-1); }
 .pager-count { min-width: 3.5rem; font-size: var(--text-xs); font-weight: 500; text-align: center; color: var(--s-faint); }
 .pager .ui-ic { width: 1.125rem; height: 1.125rem; }
-.lines-list { display: grid; }
+/* The line stands in the middle of the card at a reading size, the way to all of them at its foot, so the card
+   fills the height that today's card gives the column without a gap under its link. */
+.lines-card { grid-template-rows: auto 1fr auto; }
+.lines-list { display: grid; align-content: center; }
 .line-item { display: grid; align-content: start; gap: var(--space-3); }
 .line-item .leaf-ref { gap: var(--space-2); font-size: var(--text-sm); }
-.line-item .sa { margin: 0; font-size: var(--text-lg); line-height: 1.55; }
-.line-item .leaf-en { margin: 0; font-size: var(--text-md); line-height: 1.5; }
+.line-item .sa { margin: 0; font-size: var(--text-xl); line-height: 1.55; }
+.line-item .leaf-en { margin: 0; font-size: var(--text-xl); line-height: 1.45; text-wrap: pretty; }
 .line-why { font-size: var(--text-xs); color: var(--s-faint); }
 .line-why a { color: inherit; }
 
@@ -321,25 +372,52 @@
   .today-week { margin-left: -0.5rem; }
 }
 
-/* ---------------------------------------------------------------- wide: the wheel beside the question */
+/* ---------------------------------------------------------------- wide: the dial beside the question
+   Five of the page's twelve columns for the question (and an answer), seven for the dial: at a 1024 to 1440 wide
+   window the dial is then drawn at a scale of 1 or more, so no topic name is under 12px. The parts of the question
+   column become rows of the hero's own grid, so the dial can stand in the box's row: its hub is pulled up to the
+   height of the box's label ring, where the thread runs across the hero. All of it is CSS, sized from the hero's
+   width (container units), so it holds without JavaScript and does not move when the fonts arrive. */
 @media (min-width: 64rem) {
-  .hero { padding-block: clamp(1.5rem, 4vh, 2.5rem) var(--space-7); }
+  .hero { container-type: inline-size; padding-block: clamp(1.5rem, 4vh, 2.5rem) var(--space-7); }
   .hero::before {
-    -webkit-mask-image: radial-gradient(ellipse 45% 70% at 26% 42%, #000 0%, transparent 75%);
-    mask-image: radial-gradient(ellipse 45% 70% at 26% 42%, #000 0%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 45% 70% at 22% 42%, #000 0%, transparent 75%);
+    mask-image: radial-gradient(ellipse 45% 70% at 22% 42%, #000 0%, transparent 75%);
   }
-  /* Six of the page's twelve columns for the question (and an answer), six for the wheel. No thread runs down
-     the left of the home page at rest, so its twelve columns start at the page's gutter. */
-  .hero-in { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); align-items: start; }
-  .hero-main { grid-column: 1 / span 6; grid-row: 1; align-items: stretch; text-align: left; }
-  .hero-head { justify-items: start; gap: 0.875rem; }
+  .hero-in {
+    --flow-gap: 1.625rem;   /* the heading to the box */
+    --col: calc((min(100cqi, var(--wrap)) - 2 * var(--gutter) - 11 * var(--grid-gap)) / 12);
+    /* Seven columns, or less on a short window, so the whole dial is in view on the first screen. */
+    --dial-d: min(7 * var(--col) + 6 * var(--grid-gap), max(26rem, 100svh - 7rem));
+    grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto auto auto auto 1fr; column-gap: var(--grid-gap); row-gap: 0;
+  }
+  .hero-main { display: contents; text-align: left; }   /* its parts inherit the alignment */
+  .hero-head, .ask-flow, .hero-in > .hero-main > noscript, .starts, .crisis { grid-column: 1 / span 5; }
+  /* The heading's row is at least as tall as the dial reaches above the box, so the dial never rides up under the header. */
+  .hero-head {
+    grid-row: 1; justify-items: start; align-content: end; gap: 0.875rem;
+    min-height: calc(var(--dial-d) / 2 - var(--thread-ring-y) - var(--flow-gap));
+  }
   .hero h1 { font-size: clamp(3rem, 1.4rem + 3.2vw, 4.25rem); }
   .ask-lede { max-width: 31rem; }
-  .ask-flow { max-width: none; margin-top: 1.625rem; }
-  .starts { justify-items: start; }
+  .ask-flow { grid-row: 2; max-width: none; margin-top: var(--flow-gap); }
+  .hero-in > .hero-main > noscript { grid-row: 3; }
+  .starts { grid-row: 4; justify-items: start; }
   .starts ul { justify-content: flex-start; }
-  .crisis { margin-top: var(--space-5); }
-  .home-wheel { grid-column: 7 / span 6; grid-row: 1; padding-top: var(--space-6); }
+  .crisis { grid-row: 5; margin-top: var(--space-5); }
+  .home-wheel { grid-column: 6 / span 7; grid-row: 2 / -1; align-self: start; margin-top: calc(var(--flow-gap) + var(--thread-ring-y) - var(--dial-d) / 2); }
+  .home-dial { width: var(--dial-d); }
+  .dial-knots, .dial-in { display: inline; }
+  /* The thread at rest: one red line across the whole hero at the height of the label ring, behind the box and
+     behind the dial (it is painted under every block of the hero), meeting the dial's rim in a knot on each side. */
+  .askline::before {
+    content: ""; position: absolute; z-index: -1; left: -100vw; right: -100vw; top: calc(var(--thread-ring-y) - 2px); height: 2px;
+    background: var(--s-thread-line); pointer-events: none;
+  }
+  /* Beside an answer the dial stays in view while the cards scroll, sized to the window, and stops at the hero's end. */
+  .is-answered .hero-in { --dial-d: min(7 * var(--col) + 6 * var(--grid-gap), max(22rem, 100svh - 3rem)); }
+  .is-answered .home-wheel { align-self: stretch; margin-top: 0; }
+  .is-answered .home-dial { position: sticky; top: var(--space-5); }
 }
 
 /* ---------------------------------------------------------------- motion */
@@ -357,4 +435,6 @@
   .askline, .crisis, .home-card, .area-tile, .home-dial, .today-card, .today-card .verse-use { border: 1px solid CanvasText; }
   .ask-send { border: 1px solid ButtonText; }
   .ask-ring, .ask-touches-ring { border-color: CanvasText; }
+  .askline::before, .is-answered .ask-flow::before { background: CanvasText; }
+  .cont-strip .done, .cont-strip .read, .cont-strip .ring { stroke: CanvasText; }
 }

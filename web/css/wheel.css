@@ -1,5 +1,7 @@
 /* The topics wheel: every topic on one ring, grouped by area of life, threads between topics that
-   share lines. Drawn at build time (tools/sitegen/wheel.py); used on the home page and the Wisdom Map. */
+   share lines. Drawn at build time (tools/sitegen/wheel.py); used on the home page, where it is the dial, and
+   on the Wisdom Map. Sizes inside the drawing are in its own units (px in SVG text): a name must keep the size the
+   ring was laid out for, so these sizes do not follow the root font size. */
 
 .wheel-box { position: relative; aspect-ratio: 1; }
 .wheel { display: block; width: 100%; height: auto; overflow: visible; }
@@ -8,10 +10,10 @@
 .wheel-area { text-decoration: none; }
 .wheel-area text { font: italic 400 15px var(--font-read); fill: var(--s-text); transition: fill var(--duration-fast) var(--ease-out); }
 .wheel-area-compact { display: none; }
-.wheel-hub { fill: var(--s-bg); stroke: var(--s-border); stroke-width: 1; }
+.wheel-hub { fill: var(--s-bg); stroke: var(--s-border); stroke-width: 1; transition: stroke var(--duration-fast) var(--ease-out); }
 .wheel-topic { cursor: pointer; text-decoration: none; outline: none; }
 .wheel-topic circle { fill: var(--s-sanskrit); stroke: var(--s-bg); stroke-width: 1.5; transition: opacity var(--duration-fast) var(--ease-out); }
-.wheel-topic text { font: 500 12.5px var(--font-ui); letter-spacing: 0.01em; fill: var(--s-muted); transition: fill var(--duration-fast) var(--ease-out); }
+.wheel-topic text { font: 500 12px var(--font-ui); letter-spacing: 0.01em; fill: var(--s-muted); transition: fill var(--duration-fast) var(--ease-out); }
 /* Lit: the typed question touches this topic. Near: it shares lines with the topic being pointed at. */
 .wheel-topic.is-lit text, .wheel-topic.is-near text { fill: var(--s-text); }
 .wheel-topic.is-lit text { font-weight: 700; }
@@ -27,6 +29,17 @@
 .wheel.is-picking .wheel-area:not(.is-lit) text { fill: var(--s-faint); }
 .wheel.is-picking .wheel-topic:not(.is-lit):not(.is-near):not(.is-pointed):not(:focus-visible) circle { opacity: 0.45; }
 
+/* The dial (home page only): its rim, the knots where the thread meets the rim at nine and three o'clock, the
+   thread's way in from the left knot to the hub, and a tie from the hub to each topic. A tie and the way in show
+   while a question touches topics; the ties run inside the ring of dots, where no name is set. */
+.dial-rim { fill: none; stroke: color-mix(in oklab, var(--s-text) 24%, var(--s-bg)); stroke-width: 1; }
+.dial-ties path, .dial-in { fill: none; stroke: var(--s-thread-line); stroke-width: 1.75; opacity: 0; transition: opacity var(--duration-fast) var(--ease-out); }
+.dial-ties path { stroke-dasharray: 4 3.5; stroke-linecap: round; }
+.dial-in { stroke-width: 2; }
+.dial-ties path.is-on, .wheel.is-tied .dial-in { opacity: 1; }
+.wheel.is-tied .wheel-hub { stroke: var(--s-thread-line); stroke-width: 2; }
+.dial-knots circle { fill: var(--s-bg); stroke: var(--s-thread-line); stroke-width: 2; }
+
 .wheel-readout {
   position: absolute; left: 50%; top: 50%; width: 17%; transform: translate(-50%, -50%);
   display: grid; justify-items: center; gap: 2px; text-align: center; pointer-events: none;
@@ -39,15 +52,21 @@
 @media (hover: hover) {
   .wheel-area:hover text { text-decoration: underline; }
 }
-/* Phones: no room for 55 names, so they go and the ring grows into their space. The wheel is a picture there. */
+/* Phones: no room for 56 names, so they go and the ring grows into their space. The wheel is a picture there. */
 @media (max-width: 43.99rem) {
   .wheel-topic text, .wheel-area-full { display: none; }
   .wheel-area-compact { display: inline; }
-  .wheel-area text { font-size: 27px; }
-  .wheel-threads, .wheel-topics, .wheel-hub { transform: scale(1.5); }
+  .wheel-area text { font-size: 21px; }
+  .wheel-threads, .wheel-topics, .wheel-hub, .dial-ties { transform: scale(1.5); }
   .wheel-topics, .wheel-areas { pointer-events: none; }
   .wheel-readout { width: 27%; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .wheel-threads path, .wheel-topic text, .wheel-topic circle, .wheel-area text { transition: none; }
+  .wheel-threads path, .wheel-topic text, .wheel-topic circle, .wheel-area text, .wheel-hub, .dial-ties path, .dial-in { transition: none; }
+}
+/* Forced colors: the wheel is a picture whose colors carry its meaning (lit, tied, pointed), and every pair in it is
+   checked for contrast, so it keeps its own colors on its own disc, inside an edge in the text color. Left to the
+   system, the disc would turn to the system background while the names kept their night colors. */
+@media (forced-colors: active) {
+  .wheel-box { forced-color-adjust: none; background: var(--s-bg); border-radius: 50%; outline: 1px solid CanvasText; }
 }

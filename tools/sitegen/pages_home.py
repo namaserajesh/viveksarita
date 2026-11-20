@@ -166,22 +166,54 @@ def lines_card(site):
             f'<p class="card-foot">{site.link(0, "life/lines/", f"All {len(order)} lines" + ARROW, cls="card-link")}</p></article>')
 
 
+def strip(n, at):
+    """A text's chapters as ticks on a thread, the kept chapter (counted from 0) marked by a ring and the ones
+    before it drawn as read. home.js draws the same strip for the place a reader kept; keep the two alike."""
+    w, pad = 440, 8
+    step = (w - pad * 2) / max(1, n - 1)
+    x = lambda i: pad + i * step
+    marks = ''.join(f'<line class="{"read" if i <= at else "tick"}" x1="{x(i):.1f}" x2="{x(i):.1f}" y1="10" y2="26"/>' for i in range(n))
+    return (f'<svg class="cont-strip" viewBox="0 0 {w} 36" aria-hidden="true" focusable="false">'
+            f'<line class="base" x1="{pad}" x2="{w - pad}" y1="18" y2="18"/><line class="done" x1="{pad}" x2="{x(at):.1f}" y1="18" y2="18"/>'
+            f'{marks}<circle class="ring" cx="{x(at):.1f}" cy="18" r="6"/></svg>')
+
+
 def cont_card(site):
-    """Continue reading: the chapter and verse this reader last read, kept on the device by the reader page.
-    At rest (nothing kept yet, or storage switched off) it offers the first chapter of the Gita."""
+    """Continue reading: the chapter and verse this reader last read, kept on the device by the reader page, with
+    its text's chapters as a strip. At rest (nothing kept yet, or storage switched off) it offers the first chapter
+    of the Gita, the marker at its start. The page carries each text's chapter addresses, so the script can find
+    the kept chapter's place among them."""
     from . import chapters
     lib = site.lib
     s = texts.stats(lib)['Gita']
-    first = chapters.files(lib, 'Gita')[0]
+    gita = chapters.files(lib, 'Gita')
+    books = [[t['unit'], [chapters.path(lib, f) for f in chapters.files(lib, t['id'])]]
+             for t in texts.TEXTS if texts.stats(lib)[t['id']]['verses']]
+    data = json.dumps(books, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     return ('<article class="home-card cont-card" aria-labelledby="cont-title"><div class="card-head"><h3 id="cont-title">Continue reading</h3>'
             '<span class="tag">On this device</span></div>'
             '<div class="cont-body" id="cont-rest"><p class="cont-note">Open any chapter and your place is kept here, on this device only.</p>'
-            f'<p class="cont-name"><b>{E(lib.nodes["t:Gita"]["label"])}</b><span>{s["verses"]:,} verses in {texts.parts("Gita", len(s["files"]))}</span></p>'
-            f'<p class="card-foot">{site.link(0, chapters.path(lib, first), "Start reading" + ARROW, cls="btn")}</p></div>'
+            f'<p class="cont-name"><b>{E(lib.nodes["t:Gita"]["label"])}</b><span>{s["verses"]:,} verses in {texts.parts("Gita", len(gita))}</span></p>'
+            f'{strip(len(gita), 0)}'
+            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Start reading" + ARROW, cls="btn")}</p></div>'
             '<div class="cont-body" id="cont-place" hidden><p class="cont-note">The place you stopped, kept on this device.</p>'
-            '<p class="cont-name"><b id="cont-name"></b><span id="cont-ref"></span></p>'
+            '<p class="cont-name"><b id="cont-name"></b><span id="cont-ref"></span></p><div id="cont-strip"></div>'
             # the script sets the address of the kept place; until then the link opens the same first chapter
-            f'<p class="card-foot">{site.link(0, chapters.path(lib, first), "Continue" + ARROW, cls="btn", extra=" id=" + chr(34) + "cont-go" + chr(34))}</p></div></article>')
+            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Continue" + ARROW, cls="btn", extra=" id=" + chr(34) + "cont-go" + chr(34))}</p></div>'
+            f'<script type="application/json" id="cont-data">{data}</script></article>')
+
+
+def topic_list(site):
+    """Every topic on the dial as a link, grouped by area, in a disclosure under it: the way to the topics on a
+    phone, where the dial is a picture without names, and a plain list for anyone who prefers one."""
+    lib = site.lib
+    groups = []
+    for a in lib.areas:
+        items = ''.join(f'<li>{site.link(0, urls.topic(lib, k), E(lib.nodes[k]["label"]))}</li>'
+                        for k in sorted(a['topics'], key=lambda k: lib.nodes[k]['label'].lower()))
+        groups.append(f'<li class="topic-group">{site.link(0, urls.area(a), E(a["name"]), cls="topic-area")}<ul>{items}</ul></li>')
+    return (f'<details class="topic-list"><summary>List the {len(lib.topics)} topics</summary>'
+            f'<ul class="topic-groups">{"".join(groups)}</ul></details>')
 
 
 def build(site):
@@ -197,7 +229,7 @@ def build(site):
     data = json.dumps(wheel_data(lib), ensure_ascii=False, separators=(',', ':'), sort_keys=True).replace('</', '<\\/')
 
     # The hero, on paper: the question is the page's headline, the box under it carries its own label, and
-    # the wheel of topics stands in the right-hand column. An answer is written under the box, in the left column.
+    # the topics wheel stands beside it as the dial. An answer is written under the box, in the left column.
     hint = ('<p class="ask-hint" aria-hidden="true"><kbd>Enter</kbd> to ask'
             '<span class="ask-hint-more"><span class="ask-hint-dot"></span><kbd>Shift</kbd> + <kbd>Enter</kbd> for a new line</span>'
             '<span class="ask-hint-slash"><span class="ask-hint-dot"></span><kbd>/</kbd> to come back here</span></p>')
@@ -227,10 +259,13 @@ def build(site):
         f'<div class="starts"><h2 id="starts-title">Not sure how to put it? Start from one of these</h2><ul aria-labelledby="starts-title">{starts}'
         f'<li>{site.link(0, "life/", f"All {feelings} starting points" + ARROW, cls="start-all")}</li></ul></div>'
         f'<p class="crisis">{CRISIS}</p></div>'
-        # The wheel's column. The next step turns it into the dial and runs the thread from the box through it.
-        f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#read-title">Skip the topic wheel</a>'
-        f'<div class="home-dial surface-cover">{wheel.box(site, 0)}</div>'
-        '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up.</p></div>'
+        # The dial: the wheel on a disc of night, its hub on the thread that runs across the hero at the height of the
+        # box's label ring. Under it, how to read it (the arrow keys named only where a keyboard is likely) and every topic as a link.
+        f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#read-title">Skip the topic dial</a>'
+        f'<div class="home-dial surface-cover">{wheel.box(site, 0, dial=True)}</div>'
+        '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up, '
+        'tied to the hub.<span class="wheel-keys"> Point at a topic, or tab to the dial and use the arrow keys.</span></p>'
+        f'{topic_list(site)}</div>'
         '</div></section>')
 
     pig = texts.BY_ID[lib.nodes[TODAY]['text']]['pig']

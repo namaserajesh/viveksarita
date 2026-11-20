@@ -287,10 +287,35 @@ if (round) {
 
 // Continue reading: the place the reader page keeps on this device. With nothing kept (or storage off) the card
 // keeps its resting offer, the first chapter of the Gita.
+// The kept chapter is found among its text's chapters (the page carries their addresses), and the strip shows
+// that text's chapters with the kept one ringed. The same drawing as strip() in pages_home.py.
+function strip(n, at) {
+  const ns = 'http://www.w3.org/2000/svg', w = 440, pad = 8, step = (w - pad * 2) / Math.max(1, n - 1), x = (i) => (pad + i * step).toFixed(1);
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('class', 'cont-strip');
+  svg.setAttribute('viewBox', `0 0 ${w} 36`);
+  svg.setAttribute('aria-hidden', 'true');
+  const add = (tag, attrs) => { const e = document.createElementNS(ns, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); svg.append(e); };
+  add('line', { class: 'base', x1: pad, x2: w - pad, y1: 18, y2: 18 });
+  add('line', { class: 'done', x1: pad, x2: x(at), y1: 18, y2: 18 });
+  for (let i = 0; i < n; i++) add('line', { class: i <= at ? 'read' : 'tick', x1: x(i), x2: x(i), y1: 10, y2: 26 });
+  add('circle', { class: 'ring', cx: x(at), cy: 18, r: 6 });
+  return svg;
+}
 const place = readingPlace();
 if (place) {
   document.getElementById('cont-name').textContent = place.name;
-  document.getElementById('cont-ref').textContent = place.ref ? 'At verse ' + place.ref : '';
+  let where = place.ref ? 'At verse ' + place.ref : '';
+  try {
+    for (const [unit, paths] of JSON.parse(document.getElementById('cont-data').textContent)) {
+      const at = paths.indexOf(place.path);
+      if (at < 0) continue;
+      document.getElementById('cont-strip').append(strip(paths.length, at));
+      where = (where ? where + ', ' : '') + `${at + 1} of ${paths.length} ${unit}`;
+      break;
+    }
+  } catch (err) { /* without the chapter list the card still names the place */ }
+  document.getElementById('cont-ref').textContent = where;
   document.getElementById('cont-go').href = place.href;
   document.getElementById('cont-rest').hidden = true;
   document.getElementById('cont-place').hidden = false;

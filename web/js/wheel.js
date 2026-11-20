@@ -1,5 +1,6 @@
 // The topics wheel: pointing at a topic shows what it is tied to, the arrow keys move around the ring,
-// and a page may light the topics a question touches. Used on the home page and the Wisdom Map.
+// and a page may light the topics a question touches. Used on the home page (as the dial, where each lit
+// topic is also tied to the hub) and on the Wisdom Map.
 
 export function initWheel(wheel) {
   const box = wheel.parentElement;
@@ -7,6 +8,7 @@ export function initWheel(wheel) {
   const topics = new Map(links.map((a) => [a.dataset.topic, a]));
   const threads = [...wheel.querySelectorAll('.wheel-threads path')];
   const areas = [...wheel.querySelectorAll('.wheel-area')];
+  const ties = new Map([...wheel.querySelectorAll('.dial-ties path')].map((p) => [p.dataset.topic, p]));   // the dial only
   const readout = {
     sa: box.querySelector('.wheel-readout-sa'),
     name: box.querySelector('.wheel-readout-name'),
@@ -34,6 +36,9 @@ export function initWheel(wheel) {
     if (pointed) litAreas.add(topics.get(pointed).dataset.area);
     areas.forEach((t) => t.classList.toggle('is-lit', litAreas.has(t.dataset.area)));
     wheel.classList.toggle('is-picking', Boolean(pointed) || lit.size > 0);
+    // On the dial each lit topic is tied to the hub, and the thread runs in to the hub from the left knot.
+    for (const [id, p] of ties) p.classList.toggle('is-on', lit.has(id));
+    wheel.classList.toggle('is-tied', ties.size > 0 && lit.size > 0);
 
     if (pointed) {
       const a = topics.get(pointed);

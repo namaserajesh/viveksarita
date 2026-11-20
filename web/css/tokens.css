@@ -92,6 +92,10 @@
   --color-cover-focus: var(--lt-orpiment);
   --color-cover-selection: var(--dk-selection);
   --color-cover-foot: transparent;      /* the line under a cover: only the dark page needs it */
+  /* The home page's dial: a disc of night on the page. On the dark page it is lifted one step above the page
+     (the raised night tone), never darker than it; its hub is one step above the disc. */
+  --color-dial: var(--lt-night);
+  --color-dial-hub: var(--lt-night-2);
   --color-scrim: oklch(12% 0.01 55 / 0.6);   /* behind the menu sheet and a dialog */
 
   /* Pigments as roles: the mark follows the theme; deep and soft are the same in both. */
@@ -162,6 +166,8 @@
   --grid-gap: 2rem;               /* the one gutter between columns: every row of columns sits on the same 12 lines */
   --thread-pad: 2rem;             /* room the content gives up on its left for the red thread */
   --thread-off: 2rem;             /* how far left of the content the thread runs */
+  --thread-ring-y: 1.5rem;        /* the home page's question box: from its top edge to the middle of its label ring, where
+                                     the thread runs across the hero at rest and the dial's hub sits */
   --duration-fast: 150ms;
   --duration-thread: 700ms;
   --duration-tie: 220ms;          /* one answer line tying on to the thread */
@@ -198,6 +204,7 @@
     --color-focus: var(--dk-orpiment); --color-selection: var(--dk-selection);
     --color-cover-bg: var(--dk-night); --color-cover-raised: var(--dk-night-2); --color-cover-action-text: var(--dk-night);
     --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair);
+    --color-dial: var(--dk-raised); --color-dial-hub: color-mix(in oklab, var(--night-text) 9%, var(--dk-raised));
     --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
     --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);
     --seq-1: var(--seq-1-dk); --seq-2: var(--seq-2-dk); --seq-3: var(--seq-3-dk); --seq-4: var(--seq-4-dk); --seq-5: var(--seq-5-dk);
@@ -217,6 +224,7 @@
   --color-focus: var(--dk-orpiment); --color-selection: var(--dk-selection);
   --color-cover-bg: var(--dk-night); --color-cover-raised: var(--dk-night-2); --color-cover-action-text: var(--dk-night);
   --color-cover-sanskrit: var(--dk-orpiment); --color-cover-focus: var(--dk-orpiment); --color-cover-foot: var(--dk-hair);
+  --color-dial: var(--dk-raised); --color-dial-hub: color-mix(in oklab, var(--night-text) 9%, var(--dk-raised));
   --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
   --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);
   --seq-1: var(--seq-1-dk); --seq-2: var(--seq-2-dk); --seq-3: var(--seq-3-dk); --seq-4: var(--seq-4-dk); --seq-5: var(--seq-5-dk);

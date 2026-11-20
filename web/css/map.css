@@ -1,5 +1,5 @@
 /* Wisdom Map. */
-.map-wheel-box { max-width: 46rem; margin: var(--space-6) auto 0; }
+.map-wheel-box { max-width: 40rem; margin: var(--space-6) auto 0; }
 .map-wheel .chart-take { color: var(--s-text); }
 
 /* The connection map: the picture on wide screens, the list always. */
