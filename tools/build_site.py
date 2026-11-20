@@ -135,6 +135,9 @@ def main():
     for folder in ('css', 'js'):
         shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
     write(args.out, 'assets/mark.svg', MARK_FILE)
+    # The answer service's copy of the library. It sits outside the site folder: nothing in it is secret, but the
+    # site serves only what a page loads.
+    write(ROOT, 'service/pack.txt', indexes.pack(data['assets/data/ask.json']))
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
 
 

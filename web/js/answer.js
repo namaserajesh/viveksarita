@@ -61,12 +61,13 @@ function source(ctx, x, first) {
 }
 // A line quoted inside the answer: who says it, its meaning in plain words, the Sanskrit under it in a
 // quieter size, and what can be done with it. The reference is the link to its chapter.
+// `plain` leaves the lead-in to the sentence before it: the caption is the reference alone.
 const SAYS = [' puts it this way:', ' adds:', ':'];
-function quote(ctx, v, i) {
+function quote(ctx, v, i, plain) {
   const d = ctx.d;
   const copy = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
   return el('figure', { class: 'quote' },
-    el('figcaption', { class: 'quote-by' }, i > 1 ? 'And ' : '', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), SAYS[Math.min(i, 2)]),
+    el('figcaption', { class: 'quote-by' }, i > 1 && !plain ? 'And ' : '', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), plain ? '' : SAYS[Math.min(i, 2)]),
     el('blockquote', { class: 'quote-en', text: '“' + v.e + '”' }), gloss(d, v), sanskrit(v.s),
     el('div', { class: 'leaf-actions' },
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, text: 'Copy as a quote' }),
@@ -120,18 +121,54 @@ function advice(ctx, xs, first) {
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
+// The help lines, alone: for a crisis phrase read on the device, and for one the guide reads.
+function crisis(body) {
+  body.replaceChildren(el('div', { class: 'answer-crisis' },
+    el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
+    el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
+      el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
+    el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
+      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
+  return 'Please talk to someone now';
+}
+
+const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }));
+
+// An answer the guide wrote for this very question. `g` is its reply as web/js/guide.js read it: what the
+// person is living through, paragraphs of guidance, and between them marks that name a line or a saying
+// by its place in the Ask data. Every quote is drawn here from that data, so a mark the data does not
+// have draws nothing. Returns the heading's text, or null when the reply holds no answer to show and the
+// answer worked out on the device should stand in.
+export function writeGuide(ctx, body, question, g) {
+  const d = ctx.d;
+  if (g.kind === 'crisis') return crisis(body);
+  if (g.kind === 'unclear' && g.ask) { body.replaceChildren(el('p', { class: 'answer-none', text: g.ask }), again()); return 'One question first'; }
+  if (g.kind === 'off-topic' && g.say) { body.replaceChildren(el('p', { class: 'answer-none', text: g.say }), again()); return 'This guide answers questions about living'; }
+  const parts = [];
+  let lead = true;
+  for (const part of g.parts) {
+    if (part.p) { parts.push(el('p', { class: lead ? 'answer-lead' : 'answer-explain', text: part.p })); lead = false; }
+    else if (part.v !== undefined && d.v[part.v]) parts.push(quote(ctx, d.v[part.v], 2, true));
+    else if (part.s !== undefined && d.y[part.s]) parts.push(saying(d, d.y[part.s]));
+  }
+  if (g.kind !== 'answer' || lead) return null;
+  const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
+  const next = g.next.length ? el('div', { class: 'answer-more answer-next' }, el('h3', { text: 'You might ask next' }),
+    el('ul', {}, ...g.next.map((q) => el('li', {}, el('button', { class: 'btn btn-quiet ask-next', type: 'button', 'data-q': q, text: q }))))) : null;
+  body.replaceChildren(...[
+    el('ol', { class: 'answer-lines' }, el('li', {}, el('article', { class: 'advice advice-guide' }, ...[
+      g.reading ? el('p', { class: 'answer-reading', text: g.reading }) : null,
+      ...parts,
+      g.step ? el('div', { class: 'answer-step' }, el('p', { class: 'counsel-step' }, el('span', { class: 'counsel-step-label', text: 'A step to take' }), ' ', g.step)) : null,
+    ].filter(Boolean)))),
+    next, again()].filter(Boolean));
+  return 'For “' + said + '”';
+}
+
 // `ctx` is { d }, the Ask data; `result` is what the engine returned. Returns the heading's text.
 export function writeAnswer(ctx, body, question, result) {
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
-  if (result.crisis) {
-    body.replaceChildren(el('div', { class: 'answer-crisis' },
-      el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
-      el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
-        el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
-      el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
-        el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
-    return 'Please talk to someone now';
-  }
+  if (result.crisis) return crisis(body);
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.
   const read = result.read && result.read.length
@@ -140,7 +177,7 @@ export function writeAnswer(ctx, body, question, result) {
     body.replaceChildren(
       el('p', { class: 'answer-none', text: 'Try saying it another way, name the feeling, or choose a starting point or an area of life above. The Gita’s own advice on finding an answer is to keep asking:' }),
       el('ol', { class: 'answer-lines' }, el('li', {}, leaf(ctx, { v: ctx.d.v[ctx.d.none] }))),
-      el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' })));
+      again());
     return 'Nothing in the library matches those words yet';
   }
   const advised = (x) => x.from && x.from.c;
@@ -162,6 +199,6 @@ export function writeAnswer(ctx, body, question, result) {
   // replaceChildren writes a null as the word "null", so the parts that are absent are left out.
   body.replaceChildren(...[read, list,
     more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null,
-    el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }))].filter(Boolean));
+    again()].filter(Boolean));
   return lines.some(advised) ? 'For “' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
 }

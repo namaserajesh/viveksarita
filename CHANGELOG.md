@@ -90,6 +90,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Added
+- Groundwork for answers written for the question itself (plan approved by Rajesh Namase, 2026-11-16: the
+  word-matching engine is not strong enough; a guide that understands the question, quoting only checked
+  lines). `docs/ask/guide-rules.md` holds the rules the guide answers under: its bounds (danger, health, law,
+  money, belief), its voice, how it may quote, and the exact shape of a reply. The builder writes the library
+  as the guide reads it to `service/pack.txt` (not served, not in git): every situation and every line a
+  situation cites, then topic lines in turn up to 240,000 characters. A line is named only by its number,
+  which is its place in `ask.json`; `ask.json` and the pack carry the same build id. `web/js/guide.js` reads a
+  reply into parts, and `writeGuide` in `web/js/answer.js` draws it in the answer's own shapes, each quote
+  from the page's checked text. Nothing calls a model yet: no service, no key, no change to what Ask does.
 - "The dishonest seem to prosper" (theme L8), for questions such as how karma works and why the corrupt look
   happy: Chanakya 15.6, Vidura 5.34.66 and 5.35.51, Gita 18.38, with advice and an explanation.
 - `docs/explain.tsv`: the longer answer to what a person in a situation is asking (how it works, why it is

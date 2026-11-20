@@ -3,7 +3,13 @@ everyday-word lexicon, the situations with their lines, the topics with theirs, 
 verse once. Only lines fit for guidance are written, so the engine cannot offer any other.
 
 Lists keep the graph's own order, because the engine breaks ties by the order it meets things in.
+
+`pack` writes the same guidance content as plain text for the answer service: the model reads it and may
+point at a line only by its number, which is the line's place in `ask.json`, so the page draws every quote
+from checked text. `build_id` names the content, so the page and the service can tell they hold the same
+numbers.
 """
+import hashlib
 import json
 
 from . import components as C
@@ -63,7 +69,70 @@ def ask(site):
             'y': says,
             'gl': [[lib.glossary[i]['word'], lib.glossary[i]['gloss']] for i in sorted(gl, key=gl.get)],
             'built': sorted(site.paths), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
+    data['id'] = build_id(data)
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+
+
+def build_id(data):
+    """Twelve hex digits naming the guidance content alone (situations, topics, lines, sayings), so a preview
+    build and a full build of the same content share one id."""
+    core = json.dumps([data['s'], data['k'], data['v'], data['y']], ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    return hashlib.sha256(core.encode('utf-8')).hexdigest()[:12]
+
+
+# The pack's ceiling, in characters. The model's price rises fivefold above 100,000 prompt tokens; at a
+# pessimistic three characters a token this is 80,000, which leaves room for the rules and the question.
+PACK_LIMIT = 240_000
+
+
+def pack(ask_json):
+    """The library as the answer model reads it, from the very data the page loads. Every situation and
+    every line a situation cites goes in; lines that only a topic cites follow, one from each topic in turn,
+    until the ceiling. Raises ValueError when the cited lines alone pass the ceiling."""
+    d = json.loads(ask_json)
+    one = lambda text: ' '.join(str(text).split())   # one line each: a row must never break
+    cited = {i for s in d['s'] for i in s['b'] + s['o']} | ({d['none']} if d['none'] is not None else set())
+    line = lambda i: f"{i} | {d['v'][i]['r']} | {one(d['v'][i]['e'])}"
+
+    def situation(s):
+        row = [one(s['d']), f"{s['a']} > {d['th'][s['th']]['l']}", 'lines ' + ', '.join(map(str, s['b'] + s['o']))]
+        if 'y' in s:
+            row.append(f"saying s{s['y']}")
+        if 'c' in s:
+            row.append('our advice: ' + one(' '.join(s['c'])))
+        return '- ' + ' | '.join(row)
+
+    sayings = [f"s{n} | {one(y['w'])} | {one(y['m'])}" for n, y in enumerate(d['y'])]
+    listed = {}   # a line's number is written once in the list of every topic that has it
+    for k in d['k']:
+        for i in set(k['v']):
+            listed[i] = listed.get(i, 0) + 1
+    cost = lambda i: len(line(i)) + 1 + listed.get(i, 0) * (len(str(i)) + 2)
+    head = ['SITUATIONS: name | area > theme | its lines, best first | a saying, if one fits | the advice we wrote for it',
+            'TOPICS: name | its lines', 'LINES: number | reference | meaning', 'SAYINGS FROM OTHER TRADITIONS: number | who | meaning']
+    size = (len(f"BUILD {d['id']}") + 2 + sum(len(h) + 2 for h in head) + sum(len(situation(s)) + 1 for s in d['s'])
+            + sum(len(r) + 1 for r in sayings) + sum(len(f"- {one(k['l'])} | lines ") + 1 for k in d['k']) + sum(map(cost, cited)))
+    if size > PACK_LIMIT:
+        raise ValueError(f'the answer pack is {size:,} characters before any topic line, over its ceiling of {PACK_LIMIT:,}')
+    chosen, queues = set(cited), [[i for i in k['v'] if i not in cited] for k in d['k']]
+    while any(queues):   # one line from each topic in turn, so no topic is left bare when the ceiling comes
+        for q in queues:
+            while q and q[0] in chosen:
+                q.pop(0)
+            if not q:
+                continue
+            if size + cost(q[0]) > PACK_LIMIT:
+                queues = []
+                break
+            size += cost(q[0])
+            chosen.add(q.pop(0))
+    # The Sanskrit term of a topic is left out: the model is to see no Sanskrit it could copy.
+    topics = [f"- {one(k['l'])} | lines " + ', '.join(str(i) for i in k['v'] if i in chosen) for k in d['k']]
+    text = '\n'.join([f"BUILD {d['id']}", '', head[0], *map(situation, d['s']), '', head[1], *topics, '',
+                      head[2], *(line(i) for i in sorted(chosen)), '', head[3], *sayings, ''])
+    if len(text) > PACK_LIMIT:
+        raise ValueError(f'the answer pack came to {len(text):,} characters, over its ceiling of {PACK_LIMIT:,}')
+    return text
 
 
 def search(site):
