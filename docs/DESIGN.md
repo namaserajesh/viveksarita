@@ -307,6 +307,12 @@ the repository; `tools/make_covers.py` turns the masters into the WebP files in 
 | Every painting has words of its own (alt). In forced colors the picture keeps to its band; in print it is left out | A picture is content here, not ornament |
 | The share card (1200 x 630) and the icons (32, 180, 192, 512) are drawn by `tools/make_share.py` from the Gita's painting, the mark and the home page's question. The card is named in a page only once the site has a public address | A shared link had no picture; an address is needed for one |
 
+**A plate crops past the painting's shaded sides (Rajesh Namase, 2026-11-20: "Why edges are not straight").** Each
+painting darkens softly toward its left and right sides; inside a plate that shading made the plate's sides look
+bowed. The plate shows the picture at 1.2 times, about its subject's height, so the shaded strips fall outside it,
+and a one-pixel light line draws the plate's edge. A shelf cover keeps the whole width: there the shading runs
+into the cover's own ground.
+
 ## Recorded exceptions to our own checklists
 
 | Item | Why it stays |
