@@ -1,0 +1,294 @@
+{
+ "Arthashastra": {
+  "alt": "A seal ring and a tied scroll on a stone ledge.",
+  "base": 0.68,
+  "bright": 0.0307,
+  "files": [
+   {
+    "bytes": 6026,
+    "file": "arthashastra-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 24320,
+    "file": "arthashastra-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(17 26 34)",
+  "fx": 0.5,
+  "fy": 0.585,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0076,
+   "files": [
+    {
+     "bytes": 14212,
+     "file": "arthashastra-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.47,
+   "fy": 0.52,
+   "side": "rgb(15 22 29)"
+  },
+  "top": "rgb(27 37 47)"
+ },
+ "Chanakya": {
+  "alt": "A teacher and a student on a terrace at twilight, a city on a river plain below.",
+  "base": 0.725,
+  "bright": 0.0096,
+  "files": [
+   {
+    "bytes": 12092,
+    "file": "chanakya-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 47422,
+    "file": "chanakya-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(22 1 31)",
+  "fx": 0.3,
+  "fy": 0.6,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(29 3 43)"
+ },
+ "Dasbodh": {
+  "alt": "A hilltop fort with a saffron pennant above misty slopes.",
+  "base": 0.68,
+  "bright": 0.0571,
+  "files": [
+   {
+    "bytes": 10274,
+    "file": "dasbodh-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 49438,
+    "file": "dasbodh-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(28 35 44)",
+  "fx": 0.66,
+  "fy": 0.4,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0077,
+   "files": [
+    {
+     "bytes": 16998,
+     "file": "dasbodh-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.55,
+   "fy": 0.47,
+   "side": "rgb(14 22 32)"
+  },
+  "top": "rgb(38 47 58)"
+ },
+ "Gita": {
+  "alt": "A chariot with four white horses on a wide plain at dusk, two figures in it, a low sun behind.",
+  "base": 0.68,
+  "bright": 0.013,
+  "files": [
+   {
+    "bytes": 10572,
+    "file": "gita-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 41718,
+    "file": "gita-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(5 6 35)",
+  "fx": 0.49,
+  "fy": 0.55,
+  "show": 0.46,
+  "show_big": 0.6,
+  "top": "rgb(10 15 50)"
+ },
+ "Krishna Niti": {
+  "alt": "One standing figure in yellow speaking in a great court hall, elders seated on both sides.",
+  "base": 0.6,
+  "bright": 0.0082,
+  "files": [
+   {
+    "bytes": 13604,
+    "file": "krishna-niti-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 54524,
+    "file": "krishna-niti-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(29 0 5)",
+  "fx": 0.5,
+  "fy": 0.42,
+  "show": 0.41,
+  "show_big": 0.5,
+  "top": "rgb(46 4 6)"
+ },
+ "Ramayana": {
+  "alt": "A thatched hut in a forest clearing at dawn, a bow against its wall, two seated figures.",
+  "base": 0.665,
+  "bright": 0.0205,
+  "files": [
+   {
+    "bytes": 20492,
+    "file": "ramayana-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 83412,
+    "file": "ramayana-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(1 17 21)",
+  "fx": 0.5,
+  "fy": 0.5,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(3 30 32)"
+ },
+ "Uddhava": {
+  "alt": "Two men seated under a great tree on a shore at sunset.",
+  "base": 0.7,
+  "bright": 0.014,
+  "files": [
+   {
+    "bytes": 13434,
+    "file": "uddhava-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 59748,
+    "file": "uddhava-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(17 3 2)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(29 8 2)"
+ },
+ "Vedic": {
+  "alt": "Three seated figures around a small fire on a river bank before sunrise.",
+  "base": 0.665,
+  "bright": 0.0228,
+  "files": [
+   {
+    "bytes": 6086,
+    "file": "vedic-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 22728,
+    "file": "vedic-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(22 14 4)",
+  "fx": 0.47,
+  "fy": 0.57,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(41 29 8)"
+ },
+ "Vidura": {
+  "alt": "An old king on a low throne and his counselor on the floor, one lamp between them, in a dark pillared hall.",
+  "base": 0.64,
+  "bright": 0.0072,
+  "files": [
+   {
+    "bytes": 8970,
+    "file": "vidura-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 38274,
+    "file": "vidura-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(4 11 6)",
+  "fx": 0.5,
+  "fy": 0.52,
+  "show": 0.41,
+  "show_big": 0.5,
+  "top": "rgb(7 14 7)"
+ },
+ "Yoga Vasistha": {
+  "alt": "A sage and a prince seated at a mountain cave at dawn.",
+  "base": 0.68,
+  "bright": 0.05,
+  "files": [
+   {
+    "bytes": 8252,
+    "file": "yoga-vasistha-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 31038,
+    "file": "yoga-vasistha-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(23 30 41)",
+  "fx": 0.8,
+  "fy": 0.5,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0054,
+   "files": [
+    {
+     "bytes": 17536,
+     "file": "yoga-vasistha-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.5,
+   "fy": 0.5,
+   "side": "rgb(11 17 25)"
+  },
+  "top": "rgb(33 42 54)"
+ }
+}

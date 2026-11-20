@@ -11,6 +11,7 @@ every list is sorted before it is written.
 """
 import argparse
 import copy
+import json
 import os
 import re
 import shutil
@@ -142,9 +143,15 @@ def main():
         write(args.out, os.path.join(path, 'index.html'), fragment(text) if args.preview and not path else text)
     for path, text in data.items():
         write(args.out, path, text)
-    for folder in ('css', 'js'):
+    for folder in ('css', 'js', 'img'):
         shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
     write(args.out, 'assets/mark.svg', MARK_FILE)
+    # What a phone needs to keep the site on its home screen: the name and the mark. Addresses are relative to this file.
+    write(args.out, 'assets/site.webmanifest', json.dumps({
+        'name': 'Wisdom Library', 'short_name': 'Wisdom', 'start_url': '../', 'scope': '../', 'display': 'browser',
+        'background_color': '#f9f2e7', 'theme_color': '#f9f2e7',
+        'icons': [{'src': 'img/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'img/icon-512.png', 'sizes': '512x512', 'type': 'image/png'}]},
+        indent=1) + '\n')
     # The answer service's copy of the library. It sits outside the site folder: nothing in it is secret, but the
     # site serves only what a page loads.
     # library.mjs is the same pack with the rules and the crisis check's lexicon, as the service imports it.

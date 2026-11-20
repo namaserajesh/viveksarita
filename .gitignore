@@ -12,3 +12,7 @@ service/pack.txt
 service/library.mjs
 service/node_modules/
 eval-results/
+# The site's own pictures are the one exception: painted covers, the share image, the icons.
+!web/img/**/*.webp
+!web/img/**/*.png
+!web/img/**/*.jpg

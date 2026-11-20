@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Painted covers (Rajesh Namase, 2026-11-20: painted, after seeing both on the real shelf): each of the ten texts
+  has a painted scene in one style of our own, on its cover on the home page, the Scriptures and Niti shelves,
+  and as a plate in the text's own opening band; the three short selections carry a square close-up. The picture
+  runs under the cover's words, and the site check holds the words' colors against each painting (4.5:1 at the
+  least). `tools/make_covers.py` makes the site's files (596 KB of WebP in all) from masters kept outside the
+  repository; a text without a painting keeps its drawing.
+- A share card, a phone's home-screen icon, a PNG icon for browsers that take no SVG, and a web manifest. The
+  share card is named in a page once the site has a public address (`--site-url`).
 - The Dasbodh of Samarth Ramdas, the library's first Marathi text: a pilot of three whole samasas, 11.5, 12.9 and
   12.10 (100 ovis), in `scriptures/marathi-saints/dasbodh/`, from a selection of nine (Rajesh Namase, 2026-11-20:
   "go-ahead for a selection first"). The Marathi is copied by script from Marathi Wikibooks (CC BY-SA 4.0); every

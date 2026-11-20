@@ -117,7 +117,9 @@ def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', 
     head = f'<div class="cover-head">{display}<h1 class="cover-title knot{long}">{title}</h1>{term}</div>'
     if pig:
         surface, wear = 'cover-book surface-pig', f' data-pig="{pig}"'
-        art = f'<div class="cover-art" aria-hidden="true">{art}</div>' if art else ''
+        # A painting is a picture with words of its own (its alt); a drawing made of counts is decoration.
+        painted = art.startswith('<img')
+        art = (f'<div class="cover-art{" cover-plate" if painted else ""}"{"" if painted else " aria-hidden=" + chr(34) + "true" + chr(34)}>{art}</div>') if art else ''
         main = f'<div class="cover-book-main{" has-art" if art else ""}"><div class="cover-words">{head}{words}{extra}</div>{art}</div>'
     else:
         surface, wear = 'surface-page', ''

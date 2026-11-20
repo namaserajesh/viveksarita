@@ -151,3 +151,46 @@
   .book-key i { background: Highlight; }
   .book:has(h3 a:focus-visible) { outline-color: Highlight; }
 }
+
+/* ---------------------------------------------------------------- painted covers
+   A text with a painting (tools/make_covers.py) wears it instead of the drawing. The scene's ground line sits
+   at the foot of the picture band and the picture goes on under the words, fading into the cover's own ground,
+   which continues the picture's edge colors: one picture from the top of the cover to its foot, with the words
+   on its quiet lower part. Each painting was made with that part dark, and the site check holds the cover's
+   text colors against the brightest ground a word can meet there. */
+.book.has-paint {
+  container-type: inline-size; background: linear-gradient(var(--ptop), var(--pfloor) 72%);
+  --s-muted: oklch(87% 0.03 85);   /* the cover's second text on any painting's floor: 8.5:1 at the least */
+}
+.has-paint > .book-art {
+  z-index: -1; min-height: 0; overflow: visible; background: none;
+  /* The band shows the same share of every painting, whatever the cover's width (a painting is half again as tall as it is wide). */
+  flex: 1 0 min(var(--show) * 1.5 * (100cqw + 2 * var(--pad)), var(--art-max, 100rem));
+}
+.book-paint {
+  position: absolute; left: 0; bottom: calc(-1 * (1 - var(--base)) * 150cqw); display: block; width: 100%; max-width: none; height: auto;
+  /* Both ends fade into the cover's ground: the foot under the words, and the top where a tall cover shows more than the picture holds. */
+  -webkit-mask-image: linear-gradient(transparent, #000 9%, #000 84%, transparent); mask-image: linear-gradient(transparent, #000 9%, #000 84%, transparent);
+}
+/* A slim cover: the square close-up at the left, fading into the cover, the words beside it. */
+.book-slim.has-paint {
+  container-type: normal; grid-template-columns: 38% minmax(0, 1fr); grid-template-rows: 1fr 1fr; align-content: stretch; gap: var(--space-1) 0;
+  min-height: 5.75rem; padding: 0; background: var(--pside);
+}
+.book-slim.has-paint > h3 { grid-area: 1 / 2; align-self: end; padding: var(--space-3) var(--space-4) 0 var(--space-3); }
+.book-slim.has-paint > .book-count { grid-area: 2 / 2; align-self: start; padding: 0 var(--space-4) var(--space-3) var(--space-3); }
+.book-slim.has-paint .book-art { grid-area: 1 / 1 / 3 / 2; position: relative; z-index: -1; align-self: stretch; width: auto; height: auto; margin: 0; overflow: hidden; }
+.book-slim .book-paint {
+  inset: 0; bottom: auto; width: 100%; height: 100%; object-fit: cover; object-position: calc(var(--fx) * 100%) calc(var(--fy) * 100%);
+  -webkit-mask-image: linear-gradient(90deg, #000 50%, transparent); mask-image: linear-gradient(90deg, #000 50%, transparent);
+}
+/* Medium widths: the large cover runs the full row, so its band is held to a height and shows the scene's own level. */
+@media (min-width: 40rem) and (max-width: 71.99rem) {
+  .shelf-bento .book-big.has-paint { display: flex; min-height: 0; --art-max: 22rem; }
+  .shelf-bento .book-big.has-paint .book-art { margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) var(--space-4); }
+}
+@media (forced-colors: active) {
+  /* The cover's ground becomes the system's: the picture keeps to its band and ends there. */
+  .has-paint > .book-art { overflow: hidden; }
+  .book-paint { -webkit-mask-image: none; mask-image: none; }
+}
