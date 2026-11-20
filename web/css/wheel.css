@@ -4,6 +4,10 @@
    ring was laid out for, so these sizes do not follow the root font size. */
 
 .wheel-box { position: relative; aspect-ratio: 1; }
+/* The wheel as an object on the page: a disc of night with the float shadow (the home page's dial, the Wisdom Map).
+   On the dark page it takes the raised tone that cards have, so it reads as an object and is never darker than the page. */
+.wheel-disc { --s-bg: var(--color-dial); --s-raised: var(--color-dial-hub); aspect-ratio: 1; border-radius: 50%; background: var(--s-bg); box-shadow: var(--shadow-float); }
+@media (forced-colors: active) { .wheel-disc { border: 1px solid CanvasText; } }
 .wheel { display: block; width: 100%; height: auto; overflow: visible; }
 .wheel-threads path { fill: none; stroke: var(--s-thread-line); opacity: 0.5; transition: opacity var(--duration-fast) var(--ease-out); }
 .wheel-arc { fill: none; stroke: var(--s-border-control); stroke-width: 1; }

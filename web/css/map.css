@@ -1,6 +1,6 @@
 /* Wisdom Map. */
 .map-wheel-box { max-width: 40rem; margin: var(--space-6) auto 0; }
-.map-wheel .chart-take { color: var(--s-text); }
+.map-wheel-box .wheel-hub { fill: var(--s-raised); }
 
 /* The connection map: the picture on wide screens, the list always. */
 .conn { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6) var(--grid-gap); margin-top: var(--space-6); }

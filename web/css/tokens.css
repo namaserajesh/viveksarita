@@ -270,10 +270,32 @@
   --s-focus: var(--color-cover-focus);
   --s-selection: var(--color-cover-selection);
 }
-.surface-page, .surface-cover {
+/* The deep pigment of a text (data-pig on the same element or above it): today's card on the home page, a line's
+   card in a hub's opening band, and the opening band of a text's own pages. The cover's light type on the deep
+   tone; the thread and the dandas take the paper color, since red does not carry on every pigment. */
+.surface-pig {
+  --s-bg: var(--pig-deep, var(--color-cover-bg));
+  --s-raised: var(--pig-deep, var(--color-cover-bg));
+  --s-wash: var(--pig-deep, var(--color-cover-bg));
+  --s-text: var(--color-cover-text);
+  --s-muted: var(--pig-soft, var(--color-cover-muted));
+  --s-faint: var(--pig-soft, var(--color-cover-muted));
+  --s-border: color-mix(in oklab, var(--color-cover-text) 26%, transparent);
+  --s-border-control: color-mix(in oklab, var(--color-cover-text) 60%, transparent);
+  --s-thread: var(--color-cover-text);
+  --s-thread-line: var(--color-cover-text);
+  --s-sanskrit: var(--color-cover-sanskrit);
+  --s-action-bg: var(--color-cover-action-bg);
+  --s-action-text: var(--color-cover-action-text);
+  --s-action-hover: var(--color-cover-action-hover);
+  --s-focus: var(--color-cover-focus);
+  --s-selection: var(--color-cover-selection);
+}
+.surface-page, .surface-cover, .surface-pig {
   background: var(--s-bg);
   color: var(--s-text);
 }
+.surface-pig ::selection { background: var(--s-selection); color: var(--s-text); }
 
 /* Which pigment an element wears. */
 [data-pig="gita"] { --pig: var(--pig-gita); --pig-deep: var(--pig-gita-deep); --pig-soft: var(--pig-gita-soft); --pig-glow: var(--p-gita-lt); }

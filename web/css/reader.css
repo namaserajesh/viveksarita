@@ -1,14 +1,17 @@
 /* The reader: a chapter, Sanskrit and meaning side by side, each verse a small knot on the thread. */
 
 .reader > .thread-in { padding-block: var(--space-5) var(--space-8); }
-.reader-tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-7); padding-bottom: var(--space-3); border-bottom: 1px solid var(--s-border-control); font-size: var(--text-sm); }
+/* The tools above the text, in the new control look: a raised bar with a large radius, holding the choices as
+   segmented pills (.seg, base.css), "Go to verse" as a rounded field, and the quiet buttons. */
+.reader-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-6); padding: var(--space-3) var(--space-4) var(--space-3) var(--space-5);
+  font-size: var(--text-sm); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-xl);
+}
 html:not(.js) .reader-tools { display: none; }
-.show { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-4); min-width: 0; margin: 0; padding: 0; border: 0; }
-.show legend { float: left; margin-right: var(--space-4); padding: 0; line-height: var(--target); color: var(--s-muted); }
+.reader-tools .seg legend { color: var(--s-muted); }
+.reader-tools .seg span { min-width: 0; padding: 0 0.875rem; }
 .tools-next { margin-left: auto; }
-.tools-next a { display: inline-flex; align-items: center; min-height: var(--target); }
-.show label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target); cursor: pointer; }
-.show input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--s-text); }
+.tools-next a { display: inline-flex; align-items: center; min-height: var(--target); font-weight: 500; }
 .jump { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); min-width: 0; }
 .jump label { color: var(--s-muted); }
 .jump .btn { min-height: var(--target); padding: 0 var(--space-4); font-size: var(--text-sm); }
@@ -16,6 +19,7 @@ html:not(.js) .reader-tools { display: none; }
   max-width: 100%; height: var(--target); padding: 0 var(--space-3); color: var(--s-text); background: var(--s-bg);
   border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
 }
+.tools-byleaf .btn { min-height: var(--target); font-size: var(--text-sm); }
 
 /* A verse. One column on a phone; from 62rem the number, the Sanskrit and the meaning stand side by side. */
 .rv { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); padding-block: var(--space-6); border-bottom: 1px solid var(--s-border); scroll-margin-top: 0.5rem; }
@@ -27,11 +31,9 @@ html:not(.js) .reader-tools { display: none; }
 @media (min-width: 44rem) { .to-tools { display: none; } }
 /* From tablet width the tools ride at the top of the screen, so the display can be changed mid-chapter. */
 @media (min-width: 44rem) {
-  .reader-tools { position: sticky; top: 0; z-index: var(--z-sticky); padding-top: var(--space-2); background: var(--s-bg); }
-  .rv { scroll-margin-top: 8.5rem; }   /* the tools stand in two rows at this width */
-}
-@media (min-width: 72rem) {
-  .rv { scroll-margin-top: 4.5rem; }   /* and in one row from here */
+  /* It rides with a strip of the page's own ground above it, so the text never shows over its top edge. */
+  .reader-tools { position: sticky; top: var(--space-2); z-index: var(--z-sticky); box-shadow: 0 calc(-1 * var(--space-2)) 0 var(--space-2) var(--s-bg), var(--shadow-lift); }
+  .rv { scroll-margin-top: 9.5rem; }   /* the tools' bar stands in two rows (126px measured at 800 to 1280 wide), plus its gap */
 }
 .rv::before {   /* this verse's knot on the chapter's thread */
   content: ""; position: absolute; left: calc(-1 * var(--thread-off) + 2px); top: calc(var(--space-6) + 0.3rem); width: 8px; height: 8px;
@@ -135,6 +137,8 @@ html:not(.js) .reader-tools { display: none; }
 
 /* On a phone a group's name stands on its own line, so its three choices share the next one. */
 @media (max-width: 30rem) {
-  .show legend { float: none; width: 100%; margin: 0; line-height: 1.6; }
+  .reader-tools { padding-inline: var(--space-4); }
+  .reader-tools .seg legend { float: none; width: 100%; margin: 0; line-height: 1.6; }
   .tools-next { margin-left: 0; }
 }
+@media (forced-colors: active) { .reader-tools { border: 1px solid CanvasText; } }

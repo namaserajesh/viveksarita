@@ -4,8 +4,6 @@
    texts on the night surface. One column on phones and tablets; from 64rem the dial stands beside the question,
    its hub on the thread that runs across the hero through the box's label ring. */
 
-/* A small interface sign (pages_home.py): the line weight of the marks, never filled. */
-.ui-ic { flex: none; width: 1.125rem; height: 1.125rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------------------------------------------------------------- the hero */
 .hero { position: relative; isolation: isolate; overflow-x: clip; padding-block: clamp(2.5rem, 7vh, 5rem) var(--space-8); }
@@ -108,10 +106,7 @@
    cover's yellow, the threads in the thread's red, the hub with its counts. On the dark page the disc is lifted
    one step above the page (--color-dial). Under it, how to read it and every topic as a link. */
 .home-wheel { position: relative; display: grid; justify-items: center; align-content: start; width: 100%; min-width: 0; }
-.home-dial {
-  --s-bg: var(--color-dial); --s-raised: var(--color-dial-hub);
-  width: min(100%, 40rem); aspect-ratio: 1; border-radius: 50%; background: var(--s-bg); box-shadow: var(--shadow-float);
-}
+.home-dial { width: min(100%, 40rem); }   /* the disc itself is .wheel-disc (wheel.css) */
 .home-dial .wheel-box { width: 100%; }
 .home-dial .wheel-hub { fill: var(--s-raised); }
 /* The rim knots and the thread's way in to the hub belong to the thread across the hero, which runs on wide screens only. */
@@ -231,20 +226,13 @@
 /* Today's verse: the card stands on the deep pigment of its own text, with the light of that pigment in one
    corner. The meaning is the headline, the Sanskrit is in the cover's yellow, the dandas and the week's thread
    in the paper color (red does not carry on every pigment), and what to do with the line is a paper card. */
-.today-card {
-  --s-bg: var(--pig-deep, var(--color-cover-bg)); --s-raised: var(--pig-deep, var(--color-cover-bg)); --s-text: var(--color-cover-text);
-  --s-muted: var(--pig-soft, var(--color-cover-muted)); --s-faint: var(--pig-soft, var(--color-cover-muted));
-  --s-border: color-mix(in oklab, var(--color-cover-text) 26%, transparent); --s-border-control: color-mix(in oklab, var(--color-cover-text) 60%, transparent);
-  --s-thread: var(--color-cover-text); --s-thread-line: var(--color-cover-text); --s-sanskrit: var(--color-cover-sanskrit);
-  --s-action-bg: var(--color-cover-action-bg); --s-action-text: var(--color-cover-action-text); --s-action-hover: var(--color-cover-action-hover);
-  --s-focus: var(--color-cover-focus); --s-selection: var(--color-cover-selection);
+.today-card {   /* its colors come from .surface-pig (tokens.css) */
   grid-column: 1 / span 7; grid-row: span 2; display: grid; align-content: start; gap: var(--space-5); min-width: 0;
   padding: clamp(1.25rem, 0.5rem + 2.6vw, 2.25rem); color: var(--s-text); border-radius: var(--radius-xl); box-shadow: var(--shadow-float);
   /* The light sits in the corner the week stands in, and is spent before the Sanskrit: the yellow keeps 4.5:1 on
      the deep tone alone, and the week's labels keep 4.9:1 at the light's brightest (24% of the text's own mark). */
   background: radial-gradient(60% 30% at 92% 0%, color-mix(in oklab, var(--pig-glow, var(--color-cover-raised)) 24%, var(--s-bg)) 0%, var(--s-bg) 100%) var(--s-bg);
 }
-.today-card ::selection { background: var(--s-selection); color: var(--s-text); }
 .today-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--space-4) var(--space-6); }
 .today-head h3 { font: 650 var(--text-lg)/1.2 var(--font-ui); letter-spacing: -0.01em; }
 .today-head h3:focus { outline: none; }   /* focus is sent here by the script so the new verse is read from its heading */
@@ -296,29 +284,6 @@
 /* "Another verse" belongs to the verse above it: it sits closer than the card's own gap. */
 .today-more { margin: calc(var(--space-3) - var(--space-5)) 0 0; }
 
-/* ---------------------------------------------------------------- eight areas of life */
-.area-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); }
-.area-tile {
-  position: relative; display: grid; grid-template-rows: auto auto 1fr auto auto; gap: 0.375rem; min-width: 0; padding: 1.25rem 1.25rem 1.125rem;
-  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
-  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out);
-}
-.area-tile .ic { width: 2.25rem; height: 2.25rem; margin-bottom: var(--space-2); color: var(--s-text); }
-.area-tile h3 { font: 650 var(--text-lg)/1.2 var(--font-ui); letter-spacing: -0.02em; }
-.area-tile h3 a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); text-decoration: none; }
-.area-tile h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }   /* the whole tile is the link */
-.area-tile h3 a:focus-visible { outline: none; }
-.area-tile:has(h3 a:focus-visible) { outline: 2px solid var(--s-focus); outline-offset: 3px; }
-.area-tile:has(h3 a:focus-visible) h3 .ui-ic { opacity: 1; }
-.area-tile h3 .ui-ic { color: var(--s-faint); opacity: 0; transition: opacity var(--duration-fast) var(--ease-out); }
-.area-blurb { font-size: var(--text-sm); color: var(--s-muted); }
-.ticks { display: block; width: 100%; height: 1.125rem; margin-top: var(--space-3); overflow: visible; }
-.ticks line { stroke-width: 1.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.ticks .on { stroke: var(--s-muted); }
-.ticks .off { stroke: var(--s-border); }
-.area-counts { display: flex; justify-content: space-between; gap: var(--space-2); font-size: var(--text-xs); color: var(--s-faint); }
-.area-counts b { font-weight: 600; color: var(--s-text); }
-
 /* ---------------------------------------------------------------- the texts, on the night surface */
 .home-texts .band-note { color: var(--s-muted); }
 
@@ -331,9 +296,6 @@
   .week-knot:hover { color: var(--s-text); }
   .week-knot:hover::before { border-width: 3px; }
   .today-card .verse-ref a:hover { background: color-mix(in oklab, var(--color-cover-text) 20%, transparent); }
-  .area-tile:hover { translate: 0 -2px; border-color: var(--s-border-control); box-shadow: var(--shadow-lift); }
-  .area-tile:hover h3 .ui-ic { opacity: 1; }
-  .area-tile:hover .ticks .on { stroke: var(--s-thread-line); }
 }
 @media (pointer: coarse) {
   .crisis a, .ask-touches a, .line-why a, .today-card .verse-more a, .today-card .verse-use h4 a { display: inline-flex; align-items: center; min-height: var(--target); }
@@ -349,7 +311,6 @@
   .read-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: none; }
   .today-card { grid-column: 1 / -1; grid-row: auto; }
   .cont-card, .lines-card { grid-column: span 3; }
-  .area-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 43.99rem) {
   .home-dial { width: min(100%, 24rem); }
@@ -363,12 +324,6 @@
   .ask-hint-more { display: none; }
   .read-grid { grid-template-columns: minmax(0, 1fr); }
   .cont-card, .lines-card { grid-column: auto; }
-  .area-tiles { gap: 0.625rem; }
-  .area-tile { padding: var(--space-4); }
-  .area-tile .ic { width: 1.875rem; height: 1.875rem; margin-bottom: var(--space-1); }
-  .area-tile h3 { font-size: 1.0625rem; }
-  .area-blurb { font-size: var(--text-xs); }
-  .area-counts { flex-direction: column; gap: 0; }
   .today-head { flex-direction: column; }
   .today-week { margin-left: -0.5rem; }
 }
@@ -427,13 +382,12 @@
 @media (prefers-reduced-motion: reduce) {
   .ask-flow.is-drawn::before { animation: none; }
   .ask-send:active { transform: none; }
-  .area-tile, .askline { transition: none; }
-  .area-tile:hover { translate: none; }
+  .askline { transition: none; }
 }
 
 /* In forced colors fills and shadows are lost: every card, the box, the dial and the send button keep a drawn edge. */
 @media (forced-colors: active) {
-  .askline, .crisis, .home-card, .area-tile, .home-dial, .today-card, .today-card .verse-use { border: 1px solid CanvasText; }
+  .askline, .crisis, .home-card, .home-dial, .today-card, .today-card .verse-use { border: 1px solid CanvasText; }
   .ask-send { border: 1px solid ButtonText; }
   .ask-ring, .ask-touches-ring { border-color: CanvasText; }
   .askline::before, .is-answered .ask-flow::before { background: CanvasText; }

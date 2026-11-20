@@ -11,7 +11,6 @@
 /* A wide table of bars slid sideways keeps its row names in view, so each number still has its name beside it.
    The names stay put, so the left edge is not faded over them. */
 .bars-wide tbody th:first-child, .bars-wide thead th:first-child { position: sticky; left: 0; z-index: var(--z-sticky); padding-right: var(--space-3); background: var(--s-bg); }
-.band-raised .bars-wide tbody th, .band-raised .bars-wide thead th:first-child { background: var(--s-raised); }
 .chart-scroll.can-left:has(.bars-wide) { -webkit-mask-image: none; mask-image: none; }
 .chart-scroll.can-left.can-right:has(.bars-wide) { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent); }
 .chart-hint { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }

@@ -93,42 +93,83 @@ def emblem(candidates):
 
 
 def cover_verse(site, depth, v):
-    """One line set on a cover as its image: the Sanskrit in the cover's yellow, then where it is from
-    and our meaning. Never called for a line unfit for guidance."""
-    from . import urls
+    """One line set in a hub's opening band as a card on the deep pigment of its own text, in the manner of
+    today's card on the home page, smaller: the reference as a chip, our meaning as the headline, the Sanskrit
+    in the cover's yellow. Never called for a line unfit for guidance."""
+    from . import texts, urls
     if not v.get('guide_ok'):
         raise ValueError(f'{v["id"]} is not fit for guidance and cannot be set on a cover')
-    return (f'<figure class="cover-verse">{verse_text(v)}<figcaption>'
-            f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)), cls="cover-verse-ref")} '
-            f'<span class="cover-verse-en">{E(v["en"])}</span></figcaption></figure>')
+    return (f'<figure class="cover-card surface-pig" data-pig="{texts.BY_ID[v["text"]]["pig"]}">'
+            f'<p class="verse-ref">{site.link(depth, urls.verse(v), E(reference(site.lib, v)))}</p>'
+            f'<blockquote class="cover-card-en">{E(v["en"])}</blockquote>{verse_text(v)}</figure>')
 
 
-def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig='', verse=None, cls=''):
-    """The band a hub opens on: where you are, the title in very large type, one or two lines of what
-    is here. `display` is Sanskrit set as the cover's image (a text's own name); `term` is a Sanskrit word set
-    under an English title as its second line (a topic); `verse` is one of the page's own lines, set beside
-    the opening lines as the cover's image; `extra` is anything else the cover holds."""
-    wear = f' data-pig="{pig}"' if pig else ''
+def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig='', verse=None, cls='', art=''):
+    """The band a page opens on: where you are, the title in very large type, one or two lines of what is
+    here. A hub's band is paper, like the home page's hero (Rajesh Namase, 2026-11-20). A text's own pages
+    (`pig` given) open on the deep pigment of that text instead, the one binding left on an inner page:
+    `art` is the text's drawn figure (covers.py), set beside the words. `display` is Sanskrit or a mark set
+    above the title (a text's or a chapter's own name, an area's mark); `term` is a Sanskrit word set under an
+    English title as its second line; `verse` is one of the page's own lines, set as a card beside the opening
+    lines; `extra` is anything else the band holds."""
     words = f'<p class="cover-lede">{lede}</p>' if lede else ''
-    if verse:
-        words = f'<div class="cover-main">{words}{cover_verse(site, depth, verse)}</div>'
-    return (f'<section class="cover surface-cover{" " + cls if cls else ""}" id="top"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
-            f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1>{term}</div>'
-            f'{words}{extra}</div></section>')
+    long = ' cover-title-long' if len(re.sub('<[^>]+>', '', title)) > 22 else ''
+    head = f'<div class="cover-head">{display}<h1 class="cover-title knot{long}">{title}</h1>{term}</div>'
+    if pig:
+        surface, wear = 'cover-book surface-pig', f' data-pig="{pig}"'
+        art = f'<div class="cover-art" aria-hidden="true">{art}</div>' if art else ''
+        main = f'<div class="cover-book-main{" has-art" if art else ""}"><div class="cover-words">{head}{words}{extra}</div>{art}</div>'
+    else:
+        surface, wear = 'surface-page', ''
+        if verse:
+            main = f'{head}<div class="cover-main"><div class="cover-words">{words}{extra}</div>{cover_verse(site, depth, verse)}</div>'
+        else:
+            main = f'{head}{words}{extra}'
+    return (f'<section class="cover {surface}{" " + cls if cls else ""}" id="top"{wear}><div class="wrap thread-in cover-in">'
+            f'{crumbs(site, depth, trail)}{main}</div></section>')
 
 
-def band(title, body, *, ident, cls='', note=''):
-    """One section of a page on paper, tied to the thread by a knot at its heading."""
-    return (f'<section class="band surface-page {cls}" aria-labelledby="{ident}"><div class="wrap thread-in">'
+def band(title, body, *, ident, cls='', note='', surface='page'):
+    """One section of a page, tied to the thread by a knot at its heading: on paper, or (`surface` 'cover')
+    on the night band that holds a shelf of texts, as on the home page."""
+    return (f'<section class="band surface-{surface} {cls}" aria-labelledby="{ident}"><div class="wrap thread-in">'
             f'<h2 class="band-title knot" id="{ident}">{title}</h2>' + (f'<p class="band-note">{note}</p>' if note else '')
             + f'{body}</div></section>')
 
 
 def where_next(site, depth, links):
-    """Three ways on from this page, so no page is a dead end. `links` is (path, label, what it is)."""
-    items = ''.join('<li>' + site.link(depth, p, f'<span class="next-name">{E(label)}</span><span class="next-what">{E(what)}</span>') + '</li>'
+    """Three ways on from this page, so no page is a dead end, as three tiles. `links` is (path, label, what it is)."""
+    items = ''.join('<li>' + site.link(depth, p, f'<span class="next-name">{E(label)}{ARROW}</span><span class="next-what">{E(what)}</span>',
+                                       cls='next-tile') + '</li>'
                     for p, label, what in links)
     return band('Where next', f'<ul class="next">{items}</ul>', ident='where-next', cls='band-next')
+
+
+def ui(path, cls='ui-ic'):
+    """A small interface sign on a 24 grid, in the line weight of the marks. Each sits beside words or inside
+    a control that has its own name, so each is hidden from a screen reader."""
+    return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{path}</svg>'
+
+
+ARROW = ui('<path d="M5 12h14M13 6l6 6-6 6"/>')
+
+
+def ticks(n, most):
+    """One tick per situation, on one scale for every tile of a row, so the strips compare at a glance. The
+    count is written beside the strip in words; the strip only repeats it."""
+    step = 270 / most
+    out = ''.join(f'<line class="{"on" if i < n else "off"}" x1="{i * step + 1:.1f}" x2="{i * step + 1:.1f}" '
+                  f'y1="{3 if i < n else 6}" y2="{15 if i < n else 12}"/>' for i in range(most))
+    return f'<svg class="ticks" viewBox="0 0 272 18" preserveAspectRatio="none" aria-hidden="true" focusable="false">{out}</svg>'
+
+
+def tile(site, depth, path, name, blurb='', *, mark='', strip='', counts=(), sa='', heading='h3'):
+    """A tile, as the home page sets the areas of life: a mark, the name (the whole tile is its link), what it
+    holds, a strip that repeats a count, and the counts in words. `counts` is a list of HTML snippets."""
+    term = f'<span class="tile-sa" lang="sa">{E(sa)}</span>' if sa else ''
+    foot = (f'<p class="tile-counts">{"".join(f"<span>{c}</span>" for c in counts)}</p>') if counts else ''
+    return (f'<li class="tile">{mark}<{heading}>{site.link(depth, path, name + ARROW)}</{heading}>{term}'
+            + (f'<p class="tile-blurb">{blurb}</p>' if blurb else '') + f'{strip}{foot}</li>')
 
 
 # ------------------------------------------------------------------ a verse on a leaf

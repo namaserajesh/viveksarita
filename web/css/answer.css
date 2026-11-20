@@ -1,7 +1,8 @@
 /* The answer, written under the question box in the hero's left column. The thread comes down from the box
    (home.css draws it on .ask-flow) and each part is tied on with a knot: the lines quoted as cards, a further
-   reading as a card, the step to take as a night card at the close. The shapes inside (advice, quotes,
-   sayings) are shared with the theme pages in verse.css; here they are restyled for this column only. */
+   reading as a card, the step to take as a night card at the close. The shapes inside (advice, quotes as cards,
+   the step to take, "It sounds like") have one look everywhere and live in verse.css; this sheet holds only what
+   the home page's column adds: the knots on the thread, the sizes, and the motion. */
 
 .answer { position: relative; margin-top: var(--space-4); }
 .answer-top { margin-bottom: var(--space-5); padding-bottom: var(--space-5); border-bottom: 1px solid var(--s-border); }
@@ -15,15 +16,12 @@
 .answer-lines { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); margin-top: var(--space-4); }
 .answer-lines > li { position: relative; }
 
-/* "It sounds like": the situation the question reads as, as a chip that opens its page. */
-.advice-about { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); font: 400 var(--text-md)/1.3 var(--font-ui); color: var(--s-muted); }
-.advice-about a {
-  display: inline-flex; align-items: center; min-height: 2rem; padding: 0 var(--space-3); font-weight: 500; color: var(--s-text); text-decoration: none;
-  background: var(--s-wash); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
-}
 .answer .answer-lead { max-width: none; margin-top: var(--space-4); font-size: var(--text-xl); line-height: 1.55; }
 .answer .answer-explain { max-width: none; }
 .answer .counsel { max-width: none; }
+/* In the narrow column every card takes the column's full width (the shared shapes are in verse.css). */
+.answer .quote, .answer .answer-step, .answer .advice-also, .answer .leaf { max-width: none; }
+.answer .leaf { padding: 1.25rem 1.375rem; }
 
 /* Each knot ties a part to the thread, which runs --tx from the column's left edge. */
 .answer .quote, .answer .answer-step, .answer-lines > li:has(> .leaf), .answer-lines > li + li { position: relative; }
@@ -33,40 +31,6 @@
 }
 .answer .answer-step::before { background: var(--color-text); }   /* the close of the answer: a filled knot */
 
-/* A line quoted inside the answer: a card, its meaning first, the Sanskrit in a quiet box under it. */
-.answer .quote {
-  display: block; margin-top: var(--space-5); padding: 1.25rem 1.375rem 1rem;
-  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
-}
-.answer .quote-by a { font-weight: 600; }
-.answer .quote-en { max-width: none; font-size: var(--text-xl); line-height: 1.45; }
-.answer .quote .sa, .answer .quote:not(.quote-saying) > .sa {
-  margin-top: var(--space-3); padding: 0.875rem 1.125rem; font-size: var(--text-lg); line-height: 1.6; color: var(--s-sanskrit);
-  background: var(--s-wash); border-radius: var(--radius-md);
-}
-.answer .quote-saying { background: var(--s-wash); }
-.answer .quote .leaf-actions { margin-top: var(--space-3); }
-/* The words beside a pressed button take a row only once there are words: an empty row left loose space under
-   the actions (the page's one status region does the announcing, so nothing is lost while it is empty). */
-.answer .quote .copy-status:empty { display: none; }
-
-/* The step to take closes the answer on the night surface, its label in the cover's yellow. */
-.answer .answer-step {
-  --s-bg: var(--color-cover-bg); --s-raised: var(--color-cover-raised); --s-text: var(--color-cover-text); --s-muted: var(--color-cover-muted);
-  --s-faint: var(--color-cover-faint); --s-border: var(--color-cover-border); --s-thread: var(--color-cover-thread); --s-thread-line: var(--color-cover-thread-line);
-  --s-focus: var(--color-cover-focus); --s-selection: var(--color-cover-selection);
-  max-width: none; margin-top: var(--space-6); padding: 1.375rem var(--space-5); color: var(--s-text); background: var(--s-bg);
-  border: 0; border-radius: var(--radius-lg); box-shadow: var(--shadow-float);
-}
-.answer .answer-step ::selection { background: var(--s-selection); color: var(--s-text); }
-.answer .answer-step .counsel-step-label { color: var(--color-cover-sanskrit); font-weight: 600; }
-.answer .answer-step .counsel-step-label::before { border-color: var(--color-cover-sanskrit); }
-
-/* A further reading of the question, a size down, its verses folded under one line; and a verse that stands
-   alone (no advice written for its situation, or no match) on a card of its own. */
-.answer .advice-also, .answer .leaf {
-  max-width: none; padding: 1.25rem 1.375rem; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
-}
 .advice .counsel { margin-top: var(--space-3); }
 .advice-also .counsel p { font-size: var(--text-lg); line-height: 1.55; }
 .advice-fold { margin-top: var(--space-3); }
@@ -101,15 +65,11 @@
 @media (prefers-reduced-motion: reduce) {
   .ask-flow.is-drawn .answer-lines > li { animation: none; }
 }
-@media (hover: hover) {
-  .advice-about a:hover { border-color: var(--s-border-control); }
-}
 @media (max-width: 43.99rem) {
-  .answer .quote, .answer .advice-also, .answer .leaf { padding: 1.125rem 1.125rem 0.75rem; }
-  .answer .quote .sa { padding: 0.75rem 0.875rem; font-size: 1.0625rem; }
+  .answer .leaf { padding: 1.125rem 1.125rem 0.75rem; }
   .answer .answer-lead { font-size: var(--text-lg); }
 }
 @media (forced-colors: active) {
-  .answer .quote, .answer .answer-step, .answer .advice-also, .answer .leaf, .answer-crisis, .advice-about a { border: 1px solid CanvasText; }
+  .answer-crisis { border: 1px solid CanvasText; }
   .answer .quote::before, .answer .answer-step::before, .answer-lines > li:has(> .leaf)::before, .answer-lines > li + li::before { border-color: CanvasText; background: Canvas; }
 }

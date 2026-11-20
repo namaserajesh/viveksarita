@@ -149,10 +149,10 @@ def _footer(site, depth):
             f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
             f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
-            f'<fieldset class="foot-theme" id="theme"><legend>Theme</legend>'
+            f'<fieldset class="seg foot-theme" id="theme"><legend>Theme</legend><div class="seg-in">'
             f'<label><input type="radio" name="theme" value="system" checked><span>System</span></label>'
             f'<label><input type="radio" name="theme" value="light"><span>Light</span></label>'
-            f'<label><input type="radio" name="theme" value="dark"><span>Dark</span></label></fieldset></div>'
+            f'<label><input type="radio" name="theme" value="dark"><span>Dark</span></label></div></fieldset></div>'
             f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 

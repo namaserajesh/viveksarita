@@ -17,25 +17,31 @@
   .verse-ref a { display: inline-flex; align-items: center; min-height: var(--target); }
 }
 
-/* ---------------------------------------------------------------- a verse on a leaf (guidance surfaces) */
-.leaves { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-8); margin-top: var(--space-6); }
-.leaf { max-width: 46rem; }
+/* ---------------------------------------------------------------- a verse on a leaf (guidance surfaces)
+   A leaf is a card on the raised tier, the way the home page sets its lines: the reference, the Sanskrit, our
+   meaning, why it is here, the record, and what can be done with it. Leaves stand in a grid of cards. */
+.leaves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); align-items: start; }
+.leaf { max-width: 46rem; padding: 1.25rem 1.375rem 1.125rem; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
 .leaf-ref, .pair-ref { display: flex; align-items: center; gap: var(--space-2); font: 600 var(--text-md)/1.3 var(--font-ui); color: var(--s-thread); }
 .leaf-ref a, .pair-ref a { text-decoration: none; }
-.leaf .sa { margin-top: var(--space-2); font-size: clamp(1.375rem, 1rem + 1.5vw, 2.125rem); }
+.leaf .sa { margin-top: var(--space-2); font-size: clamp(1.25rem, 1rem + 0.6vw, 1.5rem); line-height: 1.55; }
 .leaf-en { max-width: 36rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
 .leaf-why, .leaf-record { max-width: 36rem; margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .leaf-why { margin-top: var(--space-3); color: var(--s-text); }
 /* Who a name is and what a kept Sanskrit word means, under the meaning that uses it. */
 .gloss { max-width: 36rem; margin-top: var(--space-2); font: var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); }
 .gloss b { font-weight: 600; color: var(--s-text); }
-.leaf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin-top: var(--space-4); }
+.leaf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-4); }
 .leaf-actions .btn-quiet { min-height: 2.5rem; padding: 0 var(--space-4); font-size: var(--text-sm); }
 .leaf-actions .btn-text { font-size: var(--text-sm); }
-.leaf-small .sa { font-size: 1.25rem; line-height: 1.55; }
+.leaf .copy-status:empty { display: none; }   /* the page's one status region announces; an empty row would leave loose space */
+.leaf-small .sa { font-size: 1.1875rem; line-height: 1.55; }
+.leaf-small .leaf-ref { font-size: var(--text-sm); }
 .leaf-small .leaf-en { margin-top: var(--space-3); font-size: var(--text-md); }
-.leaf-small .leaf-actions { margin-top: var(--space-2); }
-.leaves-small { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-6) var(--grid-gap); margin-top: var(--space-4); }
+.leaf-small .leaf-actions { margin-top: var(--space-3); }
+.leaves-small { margin-top: var(--space-5); }
+/* A single leaf (a band holding one line) keeps a reading measure. */
+.leaves > .leaf:only-child { grid-column: 1 / -1; }
 
 @media (hover: hover) {
   .leaf-ref a:hover, .pair-ref a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
@@ -70,39 +76,68 @@
 .advice-fold summary::-webkit-details-marker, .map-pairs summary::-webkit-details-marker { display: none; }
 
 /* ---------------------------------------------------------------- an answer, wherever it is read
-   One piece: the advice, the lines themselves quoted inside it, the longer explanation, a saying from
-   another tradition, and the step to take as its close. The Ask answer and a situation's section on a
-   theme page share these shapes. Running text keeps to a reading measure; a quote sets its Sanskrit
-   beside its meaning where the screen has room. */
+   One piece, with one look wherever it appears (the Ask answer on the home page, a situation on a theme page,
+   a topic's advice): the advice, the lines quoted as cards (our meaning first, the Sanskrit in a quiet wash box
+   under it, the actions as pills), the longer explanation, a saying from another tradition, and the step to take
+   as a night card at the close. answer.css adds only what the home page's narrow column needs. */
 .answer-lead, .answer-explain, .answer-step { max-width: 42rem; }
 .answer-lead { margin-top: var(--space-3); font: 400 var(--text-2xl)/1.4 var(--font-read); text-wrap: pretty; }
 .answer-explain { margin-top: var(--space-6); font: 400 var(--text-lg)/1.65 var(--font-read); text-wrap: pretty; }
 .answer-explain + .answer-explain { margin-top: var(--space-4); }
-.quote { margin: var(--space-6) 0 0; padding-left: var(--space-5); border-left: 2px solid var(--s-border-control); }
+/* A line quoted inside an answer: a card, its meaning first, the Sanskrit in a quiet box under it. */
+.quote {
+  display: block; max-width: 42rem; margin: var(--space-5) 0 0; padding: 1.25rem 1.375rem 1rem;
+  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
+}
 .quote-by { font: 500 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
-.quote-by a { color: var(--s-text); }
+.quote-by a { font-weight: 600; color: var(--s-text); }
 .quote-by .pig { margin-right: var(--space-1); }
-.quote-en { max-width: 40rem; margin: var(--space-2) 0 0; font: 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
-.quote-own { font-size: var(--text-2xl); line-height: 1.5; color: var(--s-sanskrit); }
+.quote-en { max-width: none; margin: var(--space-2) 0 0; font: 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
+.quote-own { color: var(--s-sanskrit); }   /* a saying in its own language: the size of a meaning, in the Sanskrit color */
 .quote-means { margin-top: var(--space-1); font: 400 var(--text-lg)/1.5 var(--font-read); }
-.quote .sa { margin-top: var(--space-3); font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.25rem); line-height: 1.6; color: var(--s-muted); }
-.quote .leaf-actions { gap: var(--space-2); margin-top: var(--space-2); font-size: var(--text-sm); }
+.quote .sa {
+  margin-top: var(--space-3); padding: 0.875rem 1.125rem; font-size: var(--text-lg); line-height: 1.6; color: var(--s-sanskrit);
+  background: var(--s-wash); border-radius: var(--radius-md);
+}
+.quote-saying { background: var(--s-wash); }
+.quote .leaf-actions { gap: var(--space-2); margin-top: var(--space-3); font-size: var(--text-sm); }
+.quote .copy-status:empty { display: none; }
 .quote-record { color: var(--s-muted); }
-.answer-step { margin-top: var(--space-7); padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
+/* On the wash band a quote's wash box and a saying's card would vanish into the ground: they take the page's paper. */
+.band-raised .quote .sa, .band-raised .quote-saying { background: var(--color-bg); }
+/* "It sounds like": the situation an answer reads the question as, as a chip that opens its page. */
+.advice-about { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); font: 400 var(--text-md)/1.3 var(--font-ui); color: var(--s-muted); }
+.advice-about a {
+  display: inline-flex; align-items: center; min-height: 2rem; padding: 0 var(--space-3); font-weight: 500; color: var(--s-text); text-decoration: none;
+  background: var(--s-wash); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
+}
+/* The step to take closes an answer on the night surface, its label in the cover's yellow. */
+.answer-step {
+  --s-bg: var(--color-cover-bg); --s-raised: var(--color-cover-raised); --s-text: var(--color-cover-text); --s-muted: var(--color-cover-muted);
+  --s-faint: var(--color-cover-faint); --s-border: var(--color-cover-border); --s-thread: var(--color-cover-thread); --s-thread-line: var(--color-cover-thread-line);
+  --s-focus: var(--color-cover-focus); --s-selection: var(--color-cover-selection);
+  margin-top: var(--space-6); padding: 1.375rem var(--space-5); color: var(--s-text); background: var(--s-bg);
+  border: 0; border-radius: var(--radius-lg); box-shadow: var(--shadow-float);
+}
+.answer-step ::selection { background: var(--s-selection); color: var(--s-text); }
 .answer-step .counsel-step { margin-top: 0; font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
+.answer-step .counsel-step-label { color: var(--color-cover-sanskrit); font-weight: 600; }
+.answer-step .counsel-step-label::before { border-color: var(--color-cover-sanskrit); }
+/* A further reading of the question, a size down, and a verse that stands alone, each on a card of its own. */
+.advice-also { max-width: 42rem; padding: 1.25rem 1.375rem; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
 .sit .advice { margin-top: var(--space-4); }
 .sit .answer-lead { margin-top: 0; }
+@media (hover: hover) {
+  .advice-about a:hover { border-color: var(--s-border-control); }
+}
 @media (pointer: coarse) { .quote-by a, .quote-record { display: inline-flex; align-items: center; min-height: var(--target); } }
 @media (max-width: 43.99rem) {
   .answer-lead { font-size: var(--text-xl); line-height: 1.45; }
-  .quote { padding-left: var(--space-4); }
-  .quote-en { font-size: var(--text-lg); }
+  .quote, .advice-also, .leaf { padding: 1.125rem 1.125rem 0.75rem; }
+  .quote .sa { padding: 0.875rem 1.125rem; }
 }
-@media (min-width: 62rem) {
-  /* The meaning on the reading measure, the Sanskrit in the room beside it. */
-  .quote:not(.quote-saying) { display: grid; grid-template-columns: minmax(0, calc(42rem - var(--space-5) - 2px)) minmax(0, 1fr); column-gap: var(--grid-gap); align-items: start; }
-  .quote:not(.quote-saying) > * { grid-column: 1; }
-  .quote:not(.quote-saying) > .sa { grid-column: 2; grid-row: 1 / span 4; margin-top: var(--space-5); color: var(--s-sanskrit); }
+@media (forced-colors: active) {
+  .leaf, .quote, .answer-step, .advice-also, .advice-about a { border: 1px solid CanvasText; }
 }
 
 /* ---------------------------------------------------------------- a line as a picture

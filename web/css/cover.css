@@ -1,67 +1,118 @@
-/* A cover is the band a hub opens on; bands are the parts of a page below it. Both hang on the thread. */
+/* The band a page opens on, and the bands below it. Both hang on the thread.
+   Rajesh Namase, 2026-11-20, choosing the home page's design as the site's theme: a hub's opening band is paper,
+   like the home page's hero; a text's own pages open on that text's deep pigment, the one binding left on an
+   inner page. Tiles, pills and the Where next tiles are the home page's own, shared here (this sheet is loaded on
+   every page, the home page included). */
 
-/* ---------------------------------------------------------------- the cover */
-.cover[data-pig] { border-top: 8px solid var(--pig); }   /* a text wears its pigment along the top edge */
+/* ---------------------------------------------------------------- the opening band */
 .cover-in { padding-block: var(--space-5) var(--space-8); }
 .crumbs ol { display: flex; flex-wrap: wrap; gap: 0 var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
 .crumbs li + li::before { content: "/"; content: "/" / ""; margin-right: var(--space-2); color: var(--s-faint); }   /* the empty alternative text keeps the slash out of a screen reader */
 .crumbs a { display: inline-flex; align-items: center; min-height: 2rem; color: var(--s-muted); text-decoration: none; }
 .crumbs [aria-current] { display: inline-flex; align-items: center; min-height: 2rem; color: var(--s-text); }
 .cover-head { margin-top: var(--space-7); }
-.cover-head .ic-cover { display: block; width: 4rem; height: 4rem; margin-bottom: var(--space-4); color: var(--s-muted); }
+.cover-head .ic-cover { display: block; width: 3.25rem; height: 3.25rem; margin-bottom: var(--space-4); color: var(--s-text); }
 /* A page's title is a display heading: the sans at its heavy weight. What is read stays in the reading face. */
 .cover-title {
-  font: var(--weight-display) clamp(2.75rem, 1.3rem + 5.4vw, 5.75rem)/1 var(--font-ui); letter-spacing: var(--tracking-display); text-wrap: balance; overflow-wrap: break-word;
+  font: var(--weight-display) clamp(2.75rem, 1.3rem + 5.4vw, 5.25rem)/0.98 var(--font-ui); letter-spacing: var(--tracking-display); text-wrap: balance; overflow-wrap: break-word;
 }
-/* A cover whose image is its Sanskrit name: the Sanskrit is the display line, the English title its caption. */
-.cover-sa { font-size: clamp(3.5rem, 1.5rem + 9vw, 9rem); line-height: 1.2; color: var(--s-sanskrit); overflow-wrap: anywhere; }
-.cover-sa + .cover-title { margin-top: var(--space-2); font-size: var(--text-3xl); line-height: 1.15; letter-spacing: -0.02em; }
+/* A text's or a chapter's own Sanskrit name is the image of its band: the Sanskrit is the display line, the
+   English title its caption. */
+.cover-sa { font-size: clamp(3.25rem, 1.5rem + 7vw, 7.5rem); line-height: 1.2; color: var(--s-sanskrit); overflow-wrap: anywhere; }
+.cover-sa + .cover-title { margin-top: var(--space-2); font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem); line-height: 1.1; letter-spacing: -0.03em; }
 /* A long title (an episode's name, a long theme) steps down so it reads as a heading and not a wall. */
-.cover-title-long { font-size: clamp(2.125rem, 1.25rem + 3vw, 3.75rem); line-height: 1.06; letter-spacing: -0.03em; }
-.cover-sa + .cover-title-long { font-size: var(--text-3xl); }
-/* A topic's cover: the everyday word is the title; its Sanskrit term is the second line. */
-.cover-term { margin-top: var(--space-3); font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem); line-height: 1.3; color: var(--s-sanskrit); }
-.cover-lede { max-width: 40rem; margin-top: var(--space-5); font: 400 var(--text-xl)/1.5 var(--font-read); text-wrap: pretty; }
+.cover-title-long { font-size: clamp(2.125rem, 1.25rem + 3vw, 3.75rem); line-height: 1.04; letter-spacing: -0.03em; }
+.cover-sa + .cover-title-long { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.125rem); }
+/* A topic's title: the everyday word is the title; its Sanskrit term is the second line. */
+.cover-term { margin-top: var(--space-3); font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem); line-height: 1.3; color: var(--s-sanskrit); }
+/* One or two lines of what is here, in the interface face, as the home page says what the site is. */
+.cover-lede { max-width: 38rem; margin-top: var(--space-5); font: 400 clamp(1.0625rem, 1rem + 0.3vw, 1.25rem)/1.55 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
+.cover-lede a { color: var(--s-text); }
 .cover h2 { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 
-/* A cover's own line: one verse of the page set on its cover as the image, the Sanskrit in the cover's
-   yellow with its dandas in red, then where it is from and what it means. Beside the opening lines on a
-   wide screen, on the grid's last five columns; under them on a narrow one. */
-.cover-verse { max-width: 34rem; margin-top: var(--space-6); }
-.cover-verse .sa { margin: 0; font-size: clamp(1.25rem, 1rem + 0.8vw, 1.625rem); line-height: 1.55; color: var(--s-sanskrit); overflow-wrap: anywhere; }
-.cover-verse .sa-line { display: block; padding-left: 1em; text-indent: -1em; }
-.cover-verse figcaption { margin-top: var(--space-3); font: 400 var(--text-md)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
-.cover-verse-ref { margin-right: var(--space-1); font: 600 var(--text-sm)/1.5 var(--font-ui); color: var(--s-thread); text-decoration: none; }
+/* A line of the page set in its opening band: a card on the deep pigment of its own text (.surface-pig), like
+   today's card on the home page, smaller. The reference as a chip, our meaning as the headline, the Sanskrit in
+   the cover's yellow with its dandas in the paper color. On a wide screen it stands on the grid's last five
+   columns beside the opening lines; on a narrow one under them. */
+.cover-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6) var(--grid-gap); align-items: start; }
+.cover-card {
+  display: grid; gap: var(--space-4); max-width: 34rem; margin: var(--space-6) 0 0; padding: clamp(1.25rem, 0.8rem + 1.6vw, 1.75rem);
+  border-radius: var(--radius-xl); box-shadow: var(--shadow-float);
+  /* The light of the pigment in the corner the chip does not stand in, as on today's card: spent long before the
+     Sanskrit, whose yellow keeps 4.5:1 only on the deep tone alone. */
+  background: radial-gradient(60% 30% at 100% 0%, color-mix(in oklab, var(--pig-glow, var(--color-cover-raised)) 22%, var(--s-bg)) 0%, var(--s-bg) 100%) var(--s-bg);
+}
+.cover-card .verse-ref { justify-self: start; font: 600 var(--text-sm)/1.3 var(--font-ui); }
+.cover-card .verse-ref a {
+  display: inline-flex; align-items: center; gap: var(--space-2); min-height: 2rem; padding: 0 0.875rem 0 0.625rem; color: var(--s-text); text-decoration: none;
+  background: color-mix(in oklab, var(--color-cover-text) 12%, transparent); border-radius: var(--radius-pill);
+}
+.cover-card .verse-ref a::before { content: ""; flex: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--s-sanskrit); }
+.cover-card-en { margin: 0; font: 400 clamp(1.25rem, 1.05rem + 0.6vw, 1.5rem)/1.35 var(--font-read); letter-spacing: -0.005em; text-wrap: pretty; }
+.cover-card .sa { margin: 0; font: 400 clamp(1.0625rem, 1rem + 0.3vw, 1.25rem)/1.6 var(--font-read); color: var(--s-sanskrit); overflow-wrap: anywhere; }
+.cover-card .sa-line { display: block; padding-left: 1em; text-indent: -1em; }
+.cover-card .danda { color: var(--s-thread); }
 @media (min-width: 64rem) {
-  .cover-main { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); align-items: start; }
-  .cover-main > .cover-lede { grid-column: 1 / span 7; }
-  .cover-main > .cover-verse { grid-column: 8 / span 5; margin-top: var(--space-5); }
+  .cover-main { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .cover-main > .cover-words { grid-column: 1 / span 7; }
+  .cover-main > .cover-card { grid-column: 8 / span 5; margin-top: var(--space-5); }
+}
+
+/* Topics and starting points in an opening band: pills (base.css), each topic with its Sanskrit term. */
+.cover-pills { margin-top: var(--space-6); }
+.cover-pills ul { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+.cover-pills + .cover-pills { margin-top: var(--space-5); }
+.pill .word-sa { font: 400 var(--text-md)/1 var(--font-read); color: var(--s-muted); }
+.pill .word-sa::before { content: "·"; content: "·" / ""; margin-inline: 0.4em; color: var(--s-faint); }
+.cover-sources { max-width: 44rem; margin-top: var(--space-5); font-size: var(--text-sm); color: var(--s-muted); }
+.cover-sources summary { width: fit-content; min-height: 2.25rem; padding-block: var(--space-2); color: var(--s-text); cursor: pointer; }
+.cover-sources p { margin-top: var(--space-2); line-height: 1.6; }
+.cover-sources a { color: var(--s-text); }
+
+/* ---------------------------------------------------------------- a text's own pages: the binding
+   The band is the text's deep pigment (.surface-pig). The drawing is the figure the builder draws from the text's
+   own numbers (covers.py), set beside the words on a wide screen and above them on a narrow one, with the light of
+   the pigment as a halo behind it only: no word is ever set over the drawing or its light, so the yellow Sanskrit
+   keeps 4.5:1 on the deep tone alone. */
+.cover-book-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5) var(--grid-gap); }
+.cover-book .cover-head { margin-top: var(--space-6); }
+.cover-art {
+  position: relative; container-type: size; order: -1; height: 11rem; margin-top: var(--space-5); pointer-events: none;
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--pig-glow) 24%, transparent) 0%, transparent 100%);
+}
+.cover-art .art { position: absolute; display: block; overflow: visible; }
+.cover-art .art-radial { --d: min(100cqh, 100cqw); top: 0; left: 0; width: var(--d); height: var(--d); }
+.cover-art .art-rows { inset: 0; width: 100%; height: 100%; }
+.cover-art .art-thread-fig { left: 0; top: 50%; width: 100%; height: 3rem; translate: 0 -50%; }
+.cover-book .cover-lede a { color: var(--s-text); }
+.cover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-4); margin-top: var(--space-6); }
+.cover-actions-note { font-size: var(--text-sm); color: var(--s-muted); }
+@media (min-width: 64rem) {
+  .cover-book-main.has-art { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: center; }
+  .cover-book-main.has-art > .cover-words { grid-column: 1 / span 7; }
+  .cover-book-main.has-art > .cover-art { grid-column: 8 / span 5; order: 0; height: 22rem; margin: var(--space-5) 0 0; }
+  .cover-art .art-radial { left: auto; right: 0; }
+  .cover-art .art-rows { inset: auto 0 auto 0; top: 50%; height: 12rem; translate: 0 -50%; }
 }
 
 /* The not-found page: the knot at its title is a ring left open, the string hole of a leaf that is not
-   there; and the cover holds a search box. */
+   there; and the band holds a search box. */
 .cover-missing .cover-title.knot::before { border-right-color: transparent; rotate: -45deg; }
 .cover-find { max-width: 40rem; margin-top: var(--space-7); }
 .cover-find label { display: block; font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
-.cover-find .search-line { display: flex; align-items: flex-end; gap: var(--space-3); margin-top: var(--space-2); padding-bottom: var(--space-3); border-bottom: 2px solid var(--s-thread-line); }
-.cover-find input { flex: 1 1 0; min-width: 0; padding: var(--space-2) 0; font: 400 var(--text-input)/1.4 var(--font-read); color: var(--s-text); background: transparent; border: 0; outline: 0; }
-.cover-find input::placeholder { color: var(--s-faint); opacity: 1; }
-.cover-find .search-line:has(input:focus-visible) { outline: 2px solid var(--s-focus); outline-offset: 3px; }
 
-/* The topics of an area: each in its everyday word, with the Sanskrit term under it. */
-.cover-words { margin-top: var(--space-7); }
-.cover-words ul { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); margin-top: var(--space-3); }
-.cover-words a { display: block; text-decoration: none; }
-.word-en { display: block; font: 400 var(--text-2xl)/1.25 var(--font-read); }
-.word-sa { display: block; margin-top: 2px; font-size: var(--text-sa-sm); line-height: 1.4; color: var(--s-sanskrit); }
-.cover-starts { margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
-.cover-starts ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); margin-top: var(--space-1); }
-.cover-jump { margin-top: var(--space-6); }
-.cover-jump ol { display: grid; gap: 0 var(--grid-gap); margin-top: var(--space-1); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
-.cover-jump a { display: inline-flex; align-items: center; min-height: 2.25rem; font: 400 var(--text-lg)/1.3 var(--font-read); text-decoration-color: var(--s-border-control); }
-.cover-sources { max-width: 44rem; margin-top: var(--space-5); font-size: var(--text-sm); color: var(--s-muted); }
-.cover-sources summary { width: fit-content; padding-block: var(--space-2); color: var(--s-text); cursor: pointer; }
-.cover-sources p { margin-top: var(--space-2); line-height: 1.6; }
+/* A search box, on the search page and the not-found page: the question box's look (a raised card, the largest
+   radius, the 3:1 edge, the float shadow), with no label ring and no thread through it. */
+.search-line {
+  display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-3); padding: 0.5rem 0.5rem 0.5rem var(--space-5);
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-xl); box-shadow: var(--shadow-float);
+  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+}
+.search-line input { flex: 1 1 0; min-width: 0; padding: var(--space-2) 0; font: 400 var(--text-input)/1.4 var(--font-read); color: var(--s-text); background: transparent; border: 0; outline: 0; }
+.search-line input::placeholder { color: var(--s-muted); opacity: 1; }
+/* One ring, never two: with the keyboard in the box, the box's own edge is drawn in the focus color. */
+.search-line:has(input:focus-visible) { border-color: var(--s-focus); box-shadow: 0 0 0 1px var(--s-focus), var(--shadow-float); }
+@media (hover: hover) { .search-line:hover:not(:has(input:focus-visible)) { border-color: var(--s-muted); } }
 
 /* ---------------------------------------------------------------- bands */
 .band > .thread-in { padding-block: var(--space-8); }
@@ -69,36 +120,107 @@
 /* The wash band: an alternate part of a page. Its own ground becomes the surface's, so a knot or a fade on it
    matches it, and a card on it still stands out on the raised tier. */
 .band-raised { --s-bg: var(--s-wash); background: var(--s-bg); }
+/* A band after a band of another ground starts at its own top padding. */
+.band-raised + .band > .thread-in, .surface-cover + .band > .thread-in, .band + .band-raised > .thread-in, .band + .surface-cover > .thread-in { padding-top: var(--space-8); }
 .band-title { font: var(--weight-display) clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem)/1.1 var(--font-ui); letter-spacing: -0.03em; text-wrap: balance; }
-.band-note { max-width: 40rem; margin-top: var(--space-3); font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
+.band-note { max-width: 40rem; margin-top: var(--space-3); font: 400 var(--text-md)/1.55 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
 
-/* Where next: three ways on. */
-.next { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-5) var(--grid-gap); margin-top: var(--space-5); }
-.next a { display: block; height: 100%; padding-top: var(--space-3); border-top: 1px solid var(--s-border-control); text-decoration: none; }
-.next-name { display: block; font: 400 var(--text-2xl)/1.2 var(--font-read); }
-.next-what { display: block; margin-top: var(--space-1); font-size: var(--text-sm); color: var(--s-muted); }
+/* ---------------------------------------------------------------- tiles (the home page's area tiles)
+   The whole tile is its name's link; the mark, what it holds, a strip that repeats a count, the counts. */
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); }
+.tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.home .tiles-4 { margin-top: 0; }
+.tile {
+  position: relative; display: flex; flex-direction: column; gap: 0.375rem; min-width: 0; padding: 1.25rem 1.25rem 1.125rem;
+  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
+  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out);
+}
+.tile .ic { width: 2.25rem; height: 2.25rem; margin-bottom: var(--space-2); color: var(--s-text); }
+.tile h3, .tile h2 { font: 650 var(--text-lg)/1.2 var(--font-ui); letter-spacing: -0.02em; color: var(--s-text); }
+.tile h3 a, .tile h2 a { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); text-decoration: none; }
+.tile h3 a::after, .tile h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }   /* the whole tile is the link */
+.tile a:focus-visible { outline: none; }
+.tile:has(a:focus-visible) { outline: 2px solid var(--s-focus); outline-offset: 3px; }
+.tile .ui-ic { width: 1rem; height: 1rem; color: var(--s-faint); opacity: 0; transition: opacity var(--duration-fast) var(--ease-out); }
+.tile:has(a:focus-visible) .ui-ic { opacity: 1; }
+.tile-sa { font: 400 var(--text-lg)/1.35 var(--font-read); color: var(--s-sanskrit); }
+.tile-blurb { flex: 1 0 auto; font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); text-wrap: pretty; }   /* it takes the spare height, so a row's strips and counts line up at the foot */
+.ticks { display: block; width: 100%; height: 1.125rem; margin-top: var(--space-3); overflow: visible; }
+.ticks line { stroke-width: 1.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.ticks .on { stroke: var(--s-muted); }
+.ticks .off { stroke: var(--s-border); }
+.tile-counts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-3); font-size: var(--text-xs); color: var(--s-faint); }
+.tile-counts b { font-weight: 600; color: var(--s-text); }
+.tile-counts:has(> span:nth-child(3)) { justify-content: flex-start; }   /* three counts read as one row, not spread to the edges */
+.tile-counts .pig { margin-right: 0.3em; }
+
+/* Where next: three ways on, as three tiles. */
+.next { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-5); }
+.next-tile {
+  display: grid; align-content: start; gap: var(--space-1); height: 100%; min-height: var(--target); padding: 1.125rem 1.25rem; text-decoration: none;
+  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg);
+  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out);
+}
+.next-name { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 650 var(--text-lg)/1.25 var(--font-ui); letter-spacing: -0.02em; }
+.next-name .ui-ic { width: 1rem; height: 1rem; color: var(--s-faint); }
+.next-what { display: block; font-size: var(--text-sm); line-height: 1.45; color: var(--s-muted); }
 
 @media (hover: hover) {
   .crumbs a:hover { color: var(--s-text); text-decoration: underline; }
-  .cover-verse-ref:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
-  .cover-words a:hover .word-en { color: var(--s-text); text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; }
-  .next a:hover .next-name { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
+  .cover-card .verse-ref a:hover { background: color-mix(in oklab, var(--color-cover-text) 20%, transparent); }
+  .tile:hover, .next-tile:hover { translate: 0 -2px; border-color: var(--s-border-control); box-shadow: var(--shadow-lift); }
+  .tile:hover .ui-ic { opacity: 1; }
+  .tile:hover .ticks .on { stroke: var(--s-thread-line); }
+  .next-tile:hover .next-name .ui-ic { color: var(--s-text); }
 }
 @media (pointer: coarse) {
-  .crumbs a, .crumbs [aria-current] { min-height: var(--target); }
-  .cover-jump a { min-height: var(--target); }
+  .crumbs a, .crumbs [aria-current], .cover-sources summary { min-height: var(--target); }
+  .cover-card .verse-ref a { min-height: var(--target); }
+}
+@media (max-width: 63.99rem) {
+  .tiles, .tiles-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 47.99rem) {
+  .next { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 43.99rem) {
   .cover-in { padding-bottom: var(--space-7); }
   .cover-head { margin-top: var(--space-6); }
   .band > .thread-in { padding-block: var(--space-7); }
+  .band-raised + .band > .thread-in, .surface-cover + .band > .thread-in, .band + .band-raised > .thread-in, .band + .surface-cover > .thread-in { padding-top: var(--space-7); }
+  .search-line { padding-left: 1.125rem; }
+  .search-line input { font-size: var(--text-input-sm); }
+}
+@media (max-width: 40rem) {
+  .tiles { grid-template-columns: minmax(0, 1fr); }
+  .tiles-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.625rem; }
+  .tiles-4 .tile { padding: var(--space-4); }
+  .tiles-4 .tile .ic { width: 1.875rem; height: 1.875rem; margin-bottom: var(--space-1); }
+  .tiles-4 .tile h3 { font-size: 1.0625rem; }
+  .tiles-4 .tile-blurb { font-size: var(--text-xs); }
+  .tiles-4 .tile-counts { flex-direction: column; gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile, .next-tile, .search-line { transition: none; }
+  .tile:hover, .next-tile:hover { translate: none; }
 }
 
-/* In dark mode a cover and the page under it are nearly the same ink, so the cover ends on a line. */
-.cover { border-bottom: 1px solid var(--color-cover-foot); }
-
-/* In forced colors a band's ground is lost: a cover and a wash band keep a drawn edge where they meet the page. */
+/* In forced colors a ground and a shadow are lost: a card, a tile, the search box, a pigment band and a wash
+   band keep a drawn edge. */
 @media (forced-colors: active) {
-  .cover { border-bottom: 1px solid CanvasText; }
-  .band-raised { border-block: 1px solid CanvasText; }
+  .cover-card, .tile, .next-tile, .search-line { border: 1px solid CanvasText; }
+  .cover-book, .band-raised, .band.surface-cover { border-block: 1px solid CanvasText; }
+  .cover-book, .cover-card {
+    --s-bg: Canvas; --s-raised: Canvas; --s-text: CanvasText; --s-muted: CanvasText; --s-faint: CanvasText; --s-sanskrit: CanvasText;
+    --s-thread: CanvasText; --s-thread-line: CanvasText; --s-border: CanvasText; --s-border-control: CanvasText; --s-focus: Highlight;
+    color: CanvasText; background: Canvas;
+  }
+  .cover-art .art-ray, .cover-art .art-hub, .cover-art .art-thread { stroke: CanvasText; }
+  .cover-art .art-map { stroke: Highlight; }
+}
+
+/* On paper a pigment band and a line's card print as ink on white, like a cover. */
+@media print {
+  .cover-book, .cover-card { background: #fff; box-shadow: none; }
+  .cover-art { display: none; }
 }

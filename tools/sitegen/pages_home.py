@@ -24,13 +24,8 @@ CRISIS = ('In crisis, or thinking of harming yourself? Call your local emergency
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
 
 
-def _ui(path, cls='ui-ic'):
-    """A small interface sign on a 24 grid, in the line weight of the marks. Each sits beside words or inside
-    a control that has its own name, so each is hidden from a screen reader."""
-    return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{path}</svg>'
-
-
-ARROW = _ui('<path d="M5 12h14M13 6l6 6-6 6"/>')
+_ui = C.ui
+ARROW = C.ARROW
 BACK = _ui('<path d="M19 12H5M11 6l-6 6 6 6"/>')
 UP = _ui('<path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/>')
 LOCK = _ui('<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>')
@@ -130,15 +125,6 @@ def start_area(lib, feeling):
     for sid in lib.out(feeling['id'], 'opens'):
         return lib.theme_area[lib.nodes[sid]['theme']]
     return ''
-
-
-def ticks(n, most):
-    """One tick per situation, on one scale for every area, so the strips compare at a glance. The count is
-    written beside the strip in words; the strip only repeats it."""
-    step = 270 / most
-    out = ''.join(f'<line class="{"on" if i < n else "off"}" x1="{i * step + 1:.1f}" x2="{i * step + 1:.1f}" '
-                  f'y1="{3 if i < n else 6}" y2="{15 if i < n else 12}"/>' for i in range(most))
-    return f'<svg class="ticks" viewBox="0 0 272 18" preserveAspectRatio="none" aria-hidden="true" focusable="false">{out}</svg>'
 
 
 def lines_card(site):
@@ -262,14 +248,14 @@ def build(site):
         # The dial: the wheel on a disc of night, its hub on the thread that runs across the hero at the height of the
         # box's label ring. Under it, how to read it (the arrow keys named only where a keyboard is likely) and every topic as a link.
         f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#read-title">Skip the topic dial</a>'
-        f'<div class="home-dial surface-cover">{wheel.box(site, 0, dial=True)}</div>'
+        f'<div class="home-dial wheel-disc surface-cover">{wheel.box(site, 0, dial=True)}</div>'
         '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up, '
         'tied to the hub.<span class="wheel-keys"> Point at a topic, or tab to the dial and use the arrow keys.</span></p>'
         f'{topic_list(site)}</div>'
         '</div></section>')
 
     pig = texts.BY_ID[lib.nodes[TODAY]['text']]['pig']
-    today = (f'<article class="today today-card" aria-labelledby="today-title" data-days="{len(daily(lib))}" data-pig="{pig}">'
+    today = (f'<article class="today today-card surface-pig" aria-labelledby="today-title" data-days="{len(daily(lib))}" data-pig="{pig}">'
              '<div class="today-head"><div><h3 id="today-title" tabindex="-1">A verse to begin with</h3><p class="today-date" id="today-date" hidden></p></div>'
              '<div class="today-week" id="today-week" hidden></div></div>'
              f'{verse_feature(site, lib.nodes[TODAY])}'
@@ -279,18 +265,11 @@ def build(site):
             '<p class="band-note">A verse for each day, the place you stopped reading, and lines worth keeping.</p></div>'
             f'<div class="read-grid">{today}{cont_card(site)}{lines_card(site)}</div></div></section>')
 
-    most = max(sum(len(lib.out(t, 'has')) for t in a['themes']) for a in lib.areas)
-    tiles = []
-    for a in lib.areas:
-        n = sum(len(lib.out(t, 'has')) for t in a['themes'])
-        tiles.append(f'<li class="area-tile">{icons.area(a["id"])}<h3>{site.link(0, urls.area(a), E(a["name"]) + ARROW)}</h3>'
-                     f'<p class="area-blurb">{E(a["blurb"])}</p>{ticks(n, most)}'
-                     f'<p class="area-counts"><span><b>{n}</b> {"situation" if n == 1 else "situations"}</span>'
-                     f'<span>{C.count(len(a["themes"]), "theme")}</span></p></li>')
+    from . import pages_life
     areas = ('<section class="home-band surface-page home-areas" aria-labelledby="areas-title"><div class="wrap">'
              f'<div class="band-head"><h2 class="band-title" id="areas-title">{texts.word(len(lib.areas)).capitalize()} areas of life</h2>'
              f'{site.link(0, "life/", "All life areas" + ARROW, cls="card-link")}</div>'
-             f'<ul class="area-tiles">{"".join(tiles)}</ul></div></section>')
+             f'{pages_life.area_tiles(site, 0)}</div></section>')
 
     note = (f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} situations people bring to them, '
             f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')

@@ -64,6 +64,9 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   cursor: pointer; text-decoration: none;
 }
 
+/* A small interface sign (components.ui): the line weight of the marks, never filled. */
+.ui-ic { flex: none; width: 1.125rem; height: 1.125rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+
 /* The mark: one node on a thread. */
 .mark { flex: none; }
 .mark-thread { stroke: var(--s-thread-line); stroke-width: 2; fill: none; }
@@ -74,8 +77,9 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 [lang="mr"] { font-family: var(--font-read-mr); }
 .danda { color: var(--s-thread); white-space: nowrap; }
 
-/* A starting point: a pill that asks its question. Its words say what it is, so a hairline is its edge. */
-.start, .start-all {
+/* A starting point: a pill that asks its question; and any other pill that opens a page (a topic, a place on the
+   page). Its words say what it is, so a hairline is its edge. */
+.start, .start-all, .pill {
   display: inline-flex; align-items: center; min-height: var(--target); padding: var(--space-2) var(--space-4); text-align: left;
   font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); text-decoration: none; cursor: pointer;
   background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
@@ -114,13 +118,13 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   .icon-btn:hover { border-color: var(--s-text); }
   select:hover { border-color: var(--s-muted); }
   .surface-cover .btn:hover { box-shadow: 0 0 0 2px var(--s-bg), 0 0 0 3px var(--s-action-hover); }   /* the fill barely changes on ink, so a ring says it */
-  .start:hover, .btn-text:hover { border-color: var(--s-border-control); box-shadow: var(--shadow-lift); }
+  .start:hover, .pill:hover, .btn-text:hover { border-color: var(--s-border-control); box-shadow: var(--shadow-lift); }
   .start-all:hover { color: var(--s-text); border-color: var(--s-text); }
   .btn-text.btn:hover { background: var(--s-raised); }
 }
 /* A mouse does not need a 44px row; touch screens keep it. */
 @media (pointer: fine) {
-  .start, .start-all { min-height: 2.25rem; }
+  .start, .start-all, .pill { min-height: 2.25rem; }
 }
 @media (pointer: coarse) {
   .btn-text { min-height: var(--target); }
@@ -136,9 +140,29 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 }
 /* In forced colors a fill is lost, so every pill and round button keeps a drawn edge. */
 @media (forced-colors: active) {
-  .btn, .icon-btn, .start, .start-all, .btn-text { border: 1px solid ButtonText; }
+  .btn, .icon-btn, .start, .start-all, .pill, .btn-text { border: 1px solid ButtonText; }
   .skip { border: 1px solid LinkText; }
 }
+
+/* A choice of a few: the options side by side in one frame, the chosen one filled (the footer's theme, the reader's
+   tools). Each is a radio button, so the arrow keys move between them and a screen reader says "1 of 3". */
+.seg { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); min-width: 0; margin: 0; padding: 0; border: 0; }
+.seg legend { float: left; margin-right: var(--space-3); padding: 0; line-height: var(--target); }
+.seg-in { display: flex; }
+.seg label { position: relative; display: block; cursor: pointer; }
+.seg label + label { margin-left: -1px; }   /* the options share their inner borders */
+.seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.seg span {
+  display: grid; place-items: center; min-width: 4.5rem; min-height: var(--target); padding: 0 var(--space-4);
+  font: 500 var(--text-sm)/1 var(--font-ui); color: var(--s-muted); background: var(--s-raised); border: 1px solid var(--s-border-control);
+  transition: background-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
+}
+.seg label:first-of-type span { border-radius: var(--radius-pill) 0 0 var(--radius-pill); }
+.seg label:last-of-type span { border-radius: 0 var(--radius-pill) var(--radius-pill) 0; }
+.seg input:checked + span { position: relative; font-weight: 600; color: var(--s-action-text); background: var(--s-action-bg); border-color: var(--s-action-bg); }
+.seg input:focus-visible + span { position: relative; z-index: 1; outline: 2px solid var(--s-focus); outline-offset: 2px; }
+@media (hover: hover) { .seg input:not(:checked):hover + span { position: relative; color: var(--s-text); border-color: var(--s-text); } }
+@media (forced-colors: active) { .seg input:checked + span { color: HighlightText; background: Highlight; border-color: Highlight; forced-color-adjust: none; } }
 
 /* Keep: a line the reader has kept says so, in words and with a mark, never by color alone. */
 .keep-line[aria-pressed="true"]::before { content: "✓ "; content: "✓ " / ""; }   /* the mark is for the eye; the pressed state is what is read out */
@@ -164,8 +188,8 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 @media print {
   :root { --color-bg: #fff; --color-raised: #fff; --color-wash: #fff; }
   .site-header, .section-bar, .site-menu, .site-footer, .skip, .notice, .band-next, .reader-tools, .rail, .to-tools, .pager,
-  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-jump, .cover-starts, .cover-find, .ask, .home-wheel { display: none !important; }
-  .surface-cover { --s-bg: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--lt-thread-text); color: #000; background: #fff; }
+  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-pills, .cover-find, .cover-actions, .ask, .home-wheel { display: none !important; }
+  .surface-cover, .surface-pig { --s-bg: #fff; --s-raised: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--lt-thread-text); --s-thread-line: var(--lt-thread); color: #000; background: #fff; }
   body { background: #fff; }
   a { text-decoration: none; }
   .rv, .leaf, .quote, .saying { break-inside: avoid; }

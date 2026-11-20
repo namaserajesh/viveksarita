@@ -41,11 +41,10 @@ def index(site):
                     f'{len(lib.topics)} topics in everyday words, each with its Sanskrit term and every line that teaches it. '
                     f'The {len(lib.themes)} themes and {texts.word(len(lib.areas))} areas of Life are listed under their own names too.')
     top = sorted(lib.topics, key=lambda t: (-lib.topic_lines[t['id']], t['id']))[:POPULAR]
-    words = ''.join('<li>' + site.link(depth, urls.topic(lib, t['id']), f'<span class="word-sa" lang="sa">{E(t["sa"])}</span>'
-                                                                         f'<span class="word-en">{E(t["label"])} <span class="word-count">{lib.topic_lines[t["id"]]}</span></span>') + '</li>' for t in top)
-    popular = (f'<section class="band surface-cover" id="popular" aria-labelledby="popular-title"><div class="wrap thread-in">'
-               f'<h2 class="band-title knot" id="popular-title">Popular</h2><p class="band-note">The {POPULAR} topics with the most lines.</p>'
-               f'<nav class="cover-words" aria-label="Popular topics"><ul>{words}</ul></nav></div></section>')
+    tiles = ''.join(C.tile(site, depth, urls.topic(lib, t['id']), E(t['label']), E(t['gloss']), sa=t['sa'],
+                           counts=[f'<b>{lib.topic_lines[t["id"]]}</b> lines']) for t in top)
+    popular = C.band('Popular', f'<ul class="tiles tiles-4">{tiles}</ul>', ident='popular-title', note=f'The {POPULAR} topics with the most lines.')
+    popular = popular.replace('<section class="band', '<section id="popular" class="band', 1)
     groups = collections.defaultdict(list)
     for label, where, what, n in entries(lib):
         count = f' <span class="az-count">{n} lines</span>' if n is not None else ''
@@ -76,7 +75,9 @@ def topic(site, k):
                     term=f'<p class="cover-term" lang="sa">{E(node["sa"])}</p>',
                     # the cover's line: a line the map uses as an answer comes first, as on the page below
                     verse=C.emblem(sorted(lines, key=lambda v: (v['id'] not in lib.curated, shelf[v['text']], v['file'], v['line']))))
-    plain = C.band('In plain words', C.counsel(node, 'topic-counsel'), ident='plain') if node['counsel'] else ''
+    # The topic's advice in the one shape advice has everywhere: the reading, then the step to take as the close.
+    plain = (C.band('In plain words', f'<div class="advice topic-advice"><p class="answer-lead">{E(node["counsel_parts"][0])}</p>{C.step(node)}</div>',
+                    ident='plain') if node['counsel'] else '')
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
     sections = []

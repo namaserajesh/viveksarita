@@ -72,7 +72,7 @@ def home(site, text_id):
     used = sum(1 for v in lib.verses if v['text'] == text_id and v['id'] in lib.curated)
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
-                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'])
+                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=covers.drawing(lib, text_id))
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []
     for f in files:
@@ -93,7 +93,8 @@ def home(site, text_id):
     numbering = C.band('How its verses are numbered', f'<p class="prose">{E(t["numbering"])}</p>', ident='numbering', cls='band-raised')
     lines = most_used(lib, text_id)
     used_band = C.band('Lines people lean on', f'<div class="leaves">{"".join(C.leaf(site, depth, v) for v in lines)}</div>', ident='lines') if lines else ''
-    checked = C.band('How it was checked', charts.status_bars(site, depth, [text_id]), ident='checked', cls='band-raised')
+    # The wash alternates with paper; a text with no lines in the map has no band between the two, so its last one stays paper.
+    checked = C.band('How it was checked', charts.status_bars(site, depth, [text_id]), ident='checked', cls='band-raised' if used_band else '')
     others = [x for x in (texts.NITI if section == 'niti/' else texts.SCRIPTURES) if x != text_id]
     nxt = C.where_next(site, depth, [
         (chapters.path(lib, files[0]), chapters.title(lib, files[0])['name'], 'Start at the beginning'),
@@ -113,7 +114,7 @@ def scriptures(site):
     cover = C.cover(site, depth, [(path, 'Scriptures')], 'Scriptures',
                     f'{texts.count_word().capitalize()} texts, {total:,} verses. Every verse is given in its own language ({texts.languages()}) with our own plain English meaning, '
                     'and says how it was checked.')
-    books = C.band('All books', shelf(site, depth, order), ident='shelf',
+    books = C.band('All books', shelf(site, depth, order), ident='shelf', surface='cover',
                    note=f'The {texts.word(len(texts.SCRIPTURES))} here, the {texts.word(len(texts.NITI))} Niti texts, which also have a section of their own, '
                         f'and {texts.word(len(texts.SHORT))} short selections.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
