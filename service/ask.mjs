@@ -32,6 +32,12 @@ const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
 // window, a stream that never said why) withdraws the answer.
 const DONE = new Set(['end_turn', 'stop_sequence']);
 const LABEL = /^(KIND|READING|STEP|NEXT|ASK|SAY):\s*(.*)$/;
+// The KIND line however a model may dress it: "Kind: crisis", "KIND : crisis", "**KIND:** crisis",
+// "**KIND: crisis**", "- KIND: crisis", "# KIND: crisis". Returns the kind as written, case-folded, or null.
+export function readKind(line) {
+  const m = /^[\s*_#>`-]*kind[\s*_`]*:[\s*_`]*(.*?)[\s*_#`.]*$/i.exec(String(line));
+  return m ? m[1].trim().toLowerCase() : null;
+}
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
 const MAX_LINE_MARKS = 3, MAX_SAYINGS = 1;      // the rules allow two or three lines and one saying
 const LONG_QUOTE = 8;      // words inside quotation marks that read as a quoted passage
@@ -43,8 +49,10 @@ const INDIC = /[\u0900-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF]/;   // Devanagari and t
 const DIACRITIC = /[āīūṛṝḷḹṅñṭḍṇśṣṃṁḥĀĪŪṚṜḶḸṄÑṬḌṆŚṢṂṀḤ]/;   // Sanskrit in Roman letters with its marks
 const MARK_BELOW = /[\u0304\u0310\u0323\u0325\u0331]/;      // the same marks written apart: macron, candrabindu, dot, ring and line below
 const THREE_PART = /\b\d{1,3}\.\d{1,3}\.\d{1,3}\b/g;        // "11.23.30"; a date with a four-digit year is not one
-// "15.08.26": a day, a month and a two-digit year. Passes unless its sentence names a text.
-const isDate = (m) => { const [d, mo, y] = m.split('.').map(Number); return d >= 1 && d <= 31 && mo >= 1 && mo <= 12 && m.split('.')[2].length === 2 && y >= 0; };
+// "on 15.08.26": a day, a month and a two-digit year, after a word that introduces a date. Read in fault(),
+// where a number the pack cites is never a date (34 of its references, such as 11.7.37, look like one).
+const DATE_WORD = /\b(?:on|by|dated|until|till|since|before|after|from|due)\s+(?:the\s+)?$/i;
+const isDate = (m) => { const [d, mo] = m.split('.').map(Number); return d >= 1 && d <= 31 && mo >= 1 && mo <= 12 && m.split('.')[2].length === 2; };
 const SHORT_REF = /\b(?:BG|CN|VN|UG|KN|YV)\s*\d+\s*[.:/]\s*\d+/;
 const VERSE_WORD = '(?:verses?|slokas?|shlokas?|stanzas?|cantos?|adhyayas?|sutras?|mantras?)';
 const NUMBER_WORD = '(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[a-z]+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)';
@@ -55,6 +63,9 @@ const NUMBERED_WORD = new RegExp(`\\b(?:verses?|slokas?|shlokas?|adhyayas?)\\s+$
 const ORDINAL_VERSE = new RegExp(`\\b${ORDINAL}\\s+${VERSE_WORD}\\b`, 'i');                          // "the forty-seventh verse"
 const CHAPTER = '(?:chapters?|books?|kandas?|parvas?)';
 const BARE_NUMBER = /(?<![$₹£€\d.,])\b\d{1,3}[.:/]\d{1,3}\b(?!\s*(?:am|pm|a\.m|p\.m|%|percent|hours?|hrs?|minutes?|mins?|km|kg|rupees?|dollars?|lakhs?|crores?)\b)/i;
+// A clock time after a word of time ("at 4:15", "by 9:30"): taken out before BARE_NUMBER reads a sentence.
+// A dotted number after "at" ("at 2.47") is still read, since that is how a verse is cited.
+const CLOCK = /\b(?:at|by|until|till|around|before|after|from)\s+\d{1,2}:\d{2}\b/gi;
 const SPEECH = '(?:says?|said|teach(?:es)?|taught|tells?|told|declares?|puts? it|states?|reminds?|advises?|instructs?|warns?|writes?|holds?)';
 const SPEAKERS = ['Arjuna', 'Rama', 'Kautilya', 'Krsna', 'Krshna', 'scripture', 'scriptures'];   // voices besides the texts' own names
 // Names of people among the voices. A person in the question may share one ("my son Krishna"): for that
@@ -62,6 +73,7 @@ const SPEAKERS = ['Arjuna', 'Rama', 'Kautilya', 'Krsna', 'Krshna', 'scripture', 
 const PERSONS = new Set(['krishna', 'krsna', 'krshna', 'vidura', 'chanakya', 'uddhava', 'arjuna', 'rama', 'kautilya', 'vasistha']);
 // Text names that are everyday words too: kept out, so "yoga 20 minutes" and "katha" stay plain words.
 const COMMON = new Set(['Yoga', 'Isha', 'Katha']);
+const TEXT_WORD = /\b(?:texts?|verses?|scriptures?|slokas?|shlokas?|sutras?)\b/i;   // a quotation opened beside these is a passage
 const QUOTES = { '"': '"', '“': '”', '«': '»', '„': '“' };   // an opening mark and the mark that closes it
 
 // The narrowed pack the writer reads opens with this, so it knows why it sees so few lines.
@@ -127,13 +139,15 @@ export function makeScreen(pack, library) {
   for (const w of sanskrit) for (let i = 0; i + 5 <= w.length; i++) grams.add(w.slice(i, i + 5));
   const cache = new Map();
 
-  // The patterns that name a text or a voice, less any person's name the question itself uses.
+  // The patterns that name a text or a voice. A private person in the question who shares a voice's name
+  // (`drop`) leaves only the paraphrase patterns: a number or a chapter beside the name is still a reference.
   function patterns(drop) {
     const keep = (n) => !drop.has(n.toLowerCase());
-    const names = pack.names.filter(keep).map(escape).join('|');
-    const voices = [names, ...SPEAKERS.filter(keep).map(escape)].filter(Boolean).join('|');
+    const names = pack.names.map(escape).join('|');
+    const voices = [names, ...SPEAKERS.map(escape)].filter(Boolean).join('|');
+    const said = [...pack.names, ...SPEAKERS].filter(keep).map(escape).join('|');
     if (!voices) return {};
-    const v = `(?:${voices})`;
+    const v = `(?:${voices})`, w = said ? `(?:${said})` : '(?!x)x';   // w: voices that can still be quoted
     return {
       // A text's name beside a number: "Gita 2.47", "the Gita, 2.47", "Gita (2.47)", "Gita's 11.7.37", "Gita II.47", "Gita 2/47".
       named: names ? new RegExp(`\\b(?:${names})(?:['\u2019]s)?[\\s,;:(\\[]*(?:(?:chapter|ch\\.?|verse|v\\.?|sloka|shloka)\\s*)?(?:\\d+\\s*[.:/]\\s*\\d+|[ivxlc]+\\s*[.:/]\\s*\\d+)`, 'i') : null,
@@ -144,22 +158,37 @@ export function makeScreen(pack, library) {
         + `|\\b(?:${ORDINAL}\\s+${CHAPTER}|chapters?\\s+${NUMBER_WORD})\\s+of\\s+(?:the\\s+)?${v}\\b`, 'i'),
       // A passage set after a voice ("The Gita says that ..."), after the verb ("..., says the Gita: ..."),
       // or before it ("Do your work ..., the Gita says.").
-      speech: new RegExp(`\\b${v}\\b[^.!?]{0,40}?\\b${SPEECH}\\b(.*)$`, 'i'),
-      saysThe: new RegExp(`\\b${SPEECH}\\s+(?:the\\s+)?${v}\\b(.*)$`, 'i'),
-      before: new RegExp(`^(.*?)[,;:]?\\s*(?:the\\s+)?${v}\\s+${SPEECH}\\b\\W*$`, 'i'),
-      according: new RegExp(`\\baccording to (?:the )?${v}\\b(.*)$`, 'i'),
+      speech: new RegExp(`\\b${w}\\b[^.!?]{0,40}?\\b${SPEECH}\\b(.*)$`, 'i'),
+      saysThe: new RegExp(`\\b${SPEECH}\\s+(?:the\\s+)?${w}\\b(.*)$`, 'i'),
+      before: new RegExp(`^(.*?)[,;:]?\\s*(?:the\\s+)?${w}\\s+${SPEECH}\\b\\W*$`, 'i'),
+      // "..., as the Gita says, ...": the passage is both sides of the attribution.
+      asSays: new RegExp(`^(.*?)[,;]\\s*as\\s+(?:the\\s+)?${w}\\s+${SPEECH}\\b[,;]?(.*)$`, 'i'),
+      according: new RegExp(`\\baccording to (?:the )?${w}\\b(.*)$`, 'i'),
     };
   }
+  // The numbers the pack cites, from its references ("Uddhava Gita 11.7.37" gives 11.7.37).
+  const cited = [...pack.lines.values()].map((row) => (/^\d+ \| [^|]*?(\d+(?:\.\d+)+)\s*\|/.exec(row) || [])[1]).filter(Boolean);
   return {
-    english, sanskrit, grams,
+    english, sanskrit, grams, cited,
     for(question) {
-      const asked = new Set(String(question).toLowerCase().split(/[^a-z]+/));
-      const drop = new Set([...pack.names, ...SPEAKERS].map((n) => n.toLowerCase()).filter((n) => PERSONS.has(n) && asked.has(n)));
+      const drop = new Set([...pack.names, ...SPEAKERS].map((n) => n.toLowerCase()).filter((n) => PERSONS.has(n) && privatePerson(question, n)));
       const key = [...drop].sort().join(' ');
       if (!cache.has(key)) cache.set(key, patterns(drop));
       return cache.get(key);
     },
   };
+}
+
+// A private person: the name follows a word of kinship or belonging ("my son Krishna", "our friend Rama",
+// "a girl named Sita"). A question about what the figure says, teaches or means ("What does Krishna say
+// about anger?", "according to Krishna") asks about the text's speaker, so the name stays a voice.
+const KIN = '(?:son|daughter|husband|wife|brother|sister|friend|boss|father|mother|dad|mom|mum|uncle|aunt|cousin|nephew|niece|colleague|'
+  + 'neighbou?r|partner|boyfriend|girlfriend|manager|teacher|student|child|kid|baby|grandson|granddaughter|grandfather|grandmother|fianc[eé]e?|in-law)';
+function privatePerson(question, name) {
+  const q = String(question).toLowerCase(), n = escape(name);
+  if (new RegExp(`\\bwhat\\s+(?:does|did|do|would|can)\\s+(?:lord\\s+|sri\\s+|shri\\s+)?${n}\\s+(?:say|teach|mean|tell|think)`).test(q)) return false;
+  if (new RegExp(`\\b(?:according to|teachings? of|advice of|words of)\\s+(?:lord\\s+)?${n}\\b`).test(q)) return false;
+  return new RegExp(`\\b(?:(?:my|our|his|her|their|your)\\s+(?:\\w+\\s+)?${KIN}|named|called)\\s+${n}\\b`).test(q);
 }
 
 // A piece of a joined word (sandhi joins words, and people split them anew when typing), for a word of seven
@@ -193,19 +222,22 @@ export function lineChecker({ screen, known, names, question }) {
   function fault(prose) {
     if (INDIC.test(prose)) return 'script';
     if (DIACRITIC.test(prose.normalize('NFC')) || MARK_BELOW.test(prose.normalize('NFD'))) return 'diacritics';
-    // A plausible date passes here; one in a sentence that names a text is caught by BARE_NUMBER below.
-    const threePart = (prose.match(THREE_PART) || []).some((m) => !isDate(m));
+    // A date passes here only after a date word and only if the pack cites no such number; one in a sentence
+    // that names a text is caught by BARE_NUMBER below.
+    const threePart = [...prose.matchAll(THREE_PART)].some((m) => !isDate(m[0]) || !DATE_WORD.test(prose.slice(0, m.index))
+      || screen.cited.some((c) => c === m[0] || c.endsWith('.' + m[0])));
     if (threePart || SHORT_REF.test(prose) || NUMBERED.test(prose) || NUMBERED_WORD.test(prose) || ORDINAL_VERSE.test(prose)
       || (v.named && v.named.test(prose))) return 'reference';
     const count = (text) => words(text).split(' ').filter(Boolean).length;
     for (const sentence of prose.split(/(?<=[.!?])\s+/)) {
       if (!v.voice || !v.voice.test(sentence)) continue;
-      if (v.chapter.test(sentence) || BARE_NUMBER.test(sentence)) return 'reference';
+      if (v.chapter.test(sentence) || BARE_NUMBER.test(sentence.replace(CLOCK, ' '))) return 'reference';
       // A long passage set beside a voice. A lead-in that ends on a colon points at a mark and is kept.
       if (/:\s*$/.test(sentence)) continue;
       const after = v.speech.exec(sentence) || v.saysThe.exec(sentence) || v.according.exec(sentence);
-      const before = v.before.exec(sentence);
-      if ((after && count(after[1]) >= LONG_PASSAGE) || (before && count(before[1]) >= LONG_PASSAGE)) return 'paraphrase';
+      const before = v.before.exec(sentence), around = v.asSays.exec(sentence);
+      if ((after && count(after[1]) >= LONG_PASSAGE) || (before && count(before[1]) >= LONG_PASSAGE)
+        || (around && count(around[1]) + count(around[2]) >= LONG_PASSAGE)) return 'paraphrase';
     }
     // A verse typed in plain letters: two or more whole words of the library's Sanskrit, distinct, making
     // with any pieces of joined words at least three in ten of the line's longer words.
@@ -246,9 +278,12 @@ export function lineChecker({ screen, known, names, question }) {
   // dropped. 'short': it closed and was short. 'open': it never closed (a stray mark, a paragraph's end, a
   // KIND line, three lines without a close), so each line stands on its own and only the line that opened it
   // is judged by the words after its opening mark.
+  // A quotation opened in a line that names a voice or a text ("The Gita says "...") is judged whole even when
+  // it never closes, and is never let go at three lines: it is a quoted passage, not a stray mark.
   function settle(how) {
     if (!span) return [];
     const opened = span.first;
+    if (how === 'open' && span.voiced && tooLong(span.text)) how = 'long';
     const held = span.held.map((r, i) => (how === 'long' || (how === 'open' && i === 0 && tooLong(opened)) ? quoted(r) : r));
     span = null;
     return held;
@@ -256,7 +291,7 @@ export function lineChecker({ screen, known, names, question }) {
 
   function judge(raw) {
     // A KIND line is never held: it closes any open quotation, so a crisis is read the moment it comes.
-    if (/^\s*KIND:/.test(raw)) return [...settle('open'), check(raw)];
+    if (readKind(raw) !== null) return [...settle('open'), check(raw)];
     const r = check(raw);
     if (!r.prose) {
       if (!span) return [r];
@@ -266,11 +301,12 @@ export function lineChecker({ screen, known, names, question }) {
     }
     let long = false, out = [], start = 0;
     const p = r.prose;
+    const voiced = Boolean((v.voice && v.voice.test(p)) || TEXT_WORD.test(p));
     for (let i = 0; i < p.length; i++) {
       const ch = p[i];
       if (span) {
         // A closing single mark is one no letter follows: the mark in "don\u2019t" is an apostrophe.
-        const closes = span.closer === '\u2019' ? ch === '\u2019' && !/[A-Za-z]/.test(p[i + 1] || '')
+        const closes = span.closer === '\u2019' || span.closer === "'" ? ch === span.closer && !/[A-Za-z]/.test(p[i + 1] || '')
           : ch === span.closer || (ch === '"' && span.closer !== '"');
         if (closes) {
           const isLong = tooLong(span.text);
@@ -284,9 +320,11 @@ export function lineChecker({ screen, known, names, question }) {
       } else if (ch === '"' && /\d/.test(p[i - 1] || '')) {
         // 6" is six inches, not a quotation.
       } else if (ch === '\u2018' && (i === 0 || /[\s(\[\u201c"]/.test(p[i - 1]))) {
-        span = { closer: '\u2019', text: '', first: '', opening: true, held: [] };   // a single mark at a word's start
+        span = { closer: '\u2019', text: '', first: '', opening: true, voiced, held: [] };   // a single mark at a word's start
+      } else if (ch === "'" && (i === 0 || /[\s(\[\u201c"]/.test(p[i - 1])) && /[A-Za-z]/.test(p[i + 1] || '')) {
+        span = { closer: "'", text: '', first: '', opening: true, voiced, held: [] };   // a straight single mark at a word's start
       } else if (QUOTES[ch]) {
-        span = { closer: QUOTES[ch], text: '', first: '', opening: true, held: [] };
+        span = { closer: QUOTES[ch], text: '', first: '', opening: true, voiced, held: [] };
       } else if (ch === '\u201d' || ch === '\u00bb') {   // a closing mark with no opener: the line's start opened it
         long ||= tooLong(p.slice(start, i));
         start = i + 1;
@@ -297,7 +335,7 @@ export function lineChecker({ screen, known, names, question }) {
     span.text += ' ';
     span.opening = false;
     span.held.push(mine);
-    if (span.held.length >= 3) out.push(...settle('open'));   // three lines without a close: no quotation
+    if (span.held.length >= 3 && !span.voiced) out.push(...settle('open'));   // three lines without a close: a stray mark
     return out;
   }
 
@@ -331,17 +369,19 @@ function shaper(record) {
       if (r.dropped) record.dropped++;
       for (let text of r.lines) {
         if (s.halt) return out;
-        const k = /^KIND:\s*(.*)$/.exec(text);
-        const said = k ? k[1].trim().toLowerCase() : '';
-        if (k && /\bcrisis\b/.test(said)) { s.crisis = record.crisis = true; s.halt = true; record.kind = 'crisis'; return out; }
+        const said = readKind(text);
+        const crisis = () => { s.crisis = record.crisis = true; s.halt = true; record.kind = 'crisis'; return out; };
+        if (said !== null && /\bcrisis\b/.test(said)) return crisis();
         if (s.dead) continue;   // a malformed reply shows nothing, but is read on for a crisis
         if (!s.kind) {
           if (!text) continue;
-          s.kind = k && KINDS.has(said) ? said : 'malformed';
+          // The last net: a reply with no readable KIND whose first line still says crisis is a crisis.
+          if ((said === null || !KINDS.has(said)) && /crisis/i.test(text)) return crisis();
+          s.kind = said !== null && KINDS.has(said) ? said : 'malformed';
           record.kind = s.kind;
           if (s.kind === 'malformed') { s.dead = true; continue; }
           text = `KIND: ${s.kind}`;   // the page reads one spelling
-        } else if (k) { record.dropped++; continue; }   // a second KIND line has no place in the shape
+        } else if (said !== null) { record.dropped++; continue; }   // a second KIND line has no place in the shape
         if (/^\[\[s?\d+\]\]$/.test(text)) s.marks++;
         else if (/^(ASK|SAY):\s*\S/.test(text)) s.asks++;
         else if (text && !LABEL.test(text)) s.paragraphs++;
@@ -591,7 +631,7 @@ export function makeAsk(config) {
     const check = lineChecker({ screen, known: all, names, question: q });
     const shape = shaper(record);
     const results = [...check.push(text + '\n'), ...check.end()]
-      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || /^(KIND|ASK|SAY):/.test(l)) }));
+      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || readKind(l) !== null || /^(ASK|SAY):/.test(l)) }));
     const events = shape.take(results);
     if (shape.crisis) { yield { t: 'crisis' }; return; }
     if (!['unclear', 'off-topic'].includes(shape.kind) || !shape.asks) { record.withdrawn = 'empty'; yield { t: 'withdraw', why: 'empty' }; return; }
@@ -606,24 +646,27 @@ const stopWhy = (stop) => (stop === 'refusal' ? 'refusal' : stop === 'max_tokens
 // most three lines and one saying, each once. A KIND line that says crisis anywhere makes it a crisis.
 export function readPick(text, known) {
   const out = { kind: '', lines: [], sayings: [] };
-  for (const raw of String(text).split('\n')) {
-    const line = raw.trim();
-    const m = /^(KIND|LINES|SAYING):\s*(.*)$/.exec(line);
-    if (!m) continue;
-    if (m[1] === 'KIND') {
-      const said = m[2].trim().toLowerCase();
+  const rows = String(text).split('\n');
+  for (const raw of rows) {
+    const said = readKind(raw);
+    if (said !== null) {
       if (/\bcrisis\b/.test(said)) out.kind = 'crisis';
       else if (!out.kind) out.kind = KINDS.has(said) ? said : '';
       continue;
     }
-    for (const tok of m[2].split(/[,\s]+/)) {
+    const m = /^[\s*_#>`-]*(LINES|SAYING)[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
+    if (!m) continue;
+    const label = m[1].toUpperCase();
+    for (const tok of m[2].split(/[,\s*_`]+/)) {
       const t = /^(?:\[\[)?(s?)(\d{1,5})(?:\]\])?$/.exec(tok);
       if (!t) continue;
       const n = Number(t[2]);
-      if (m[1] === 'LINES' && !t[1] && known.lines.has(n) && !out.lines.includes(n) && out.lines.length < MAX_LINE_MARKS) out.lines.push(n);
-      if (m[1] === 'SAYING' && t[1] && known.sayings.has(n) && !out.sayings.includes(n) && out.sayings.length < MAX_SAYINGS) out.sayings.push(n);
+      if (label === 'LINES' && !t[1] && known.lines.has(n) && !out.lines.includes(n) && out.lines.length < MAX_LINE_MARKS) out.lines.push(n);
+      if (label === 'SAYING' && t[1] && known.sayings.has(n) && !out.sayings.includes(n) && out.sayings.length < MAX_SAYINGS) out.sayings.push(n);
     }
   }
+  // The last net, as in the writer's shape: no readable kind, and the first line says crisis.
+  if (!out.kind && /crisis/i.test(rows.find((l) => l.trim()) || '')) out.kind = 'crisis';
   return out;
 }
 

@@ -91,7 +91,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Added
 - The answer service, phase 2 of the approved plan (Rajesh Namase, 2026-11-16): `service/ask.mjs`, one
-  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 96 cases, both writer
+  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 112 cases, both writer
   modes). A crisis phrasing gets the help lines from the page's own check and never reaches the model.
   Limits: question length, the build id, the month's spend (stops at 90% of $5), and at most two earlier
   turns, each signed by the service so none can be forged. Two modes from one setting: the default has
@@ -111,7 +111,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a malformed opening is still the help lines; plain-letter Sanskrit counts whole words only (pieces of
   joined words made "assistant" and "humanity" read as Sanskrit); a person in the question called Krishna or
   Rama keeps honest lines about them; a quote that never closes no longer swallows its paragraph; a date
-  such as 15.08.26 passes; a broken-off stream is charged for what it wrote.
+  such as 15.08.26 passes; a broken-off stream is charged for what it wrote. After the third round: a KIND
+  line is read however it is dressed, and a reply whose first line says crisis is a crisis; a name the
+  visitor asks about as the figure ("What does Krishna say") stays a voice everywhere, and a private person
+  ("my son Krishna") leaves only the passage rules; a quotation opened beside a text's name or the word
+  "text" is judged whole however many lines it runs or if it never closes; a three-part number is a date
+  only after a date word and never when the pack cites it; a passage around "as the Gita says" and one in
+  straight single quotes are caught.
 - The answer pack gives each English proverb its own words as its meaning. The English proverbs table has
   no meaning column, so ten sayings reached the model as a number and a name with nothing to say; a saying
   in another language with no meaning written would now be left out with its mentions. The build also writes `service/library.mjs`.

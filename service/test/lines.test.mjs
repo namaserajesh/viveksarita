@@ -155,10 +155,9 @@ test('a person in the question who shares a voice name keeps honest lines about 
     'Ask Rama at 4:15 whether she can come over and sit with you both.'];
   const pack = 'BUILD abcdef123456\n\nLINES: number | reference | meaning\n0 | Krishna Niti 5.70 | Go to them in peace.\n';
   const scr = makeScreen(readPack(pack), { RULES: 'Rules.', PICKER: '', PACK: pack });
-  for (const line of lines) {
-    passes(line, { scr, question });
-    drops(line, null, { scr, question: 'how do I stop arguing with my family' });   // the same line, with no such person asked about
-  }
+  for (const line of lines) passes(line, { scr, question });
+  // With no such person in the question, the two passages are paraphrase again. "at 4:15" is a clock time either way.
+  for (const line of lines.slice(0, 2)) drops(line, 'paraphrase', { scr, question: 'how do I stop arguing with my family' });
   drops('As the Gita, 2.47, has it, work on.', 'reference', { question: 'what does the Gita say about work' });   // a text's title is never the person's word
 });
 
@@ -192,4 +191,78 @@ test('a date passes unless a text is named beside it; a chapter is a reference o
   passes('Second chapter of your life, and the Gita would call it a fresh start.');
   drops('Read the Gita with him on 15.08.26.', 'reference');
   drops('Version 2.4.1 is the one.', 'reference');   // kept: a verse number reads the same, see the README
+});
+
+// ---------------------------------------------------------------------------------------------------------
+// Findings from the third review, with the reviewer's own inputs.
+
+test('a name the visitor asks about as the figure keeps every reference rule, and a teaching attributed to it is paraphrase', () => {
+  // "What does Krishna say" asks about the scripture's Krishna, not a private person, so nothing is relaxed.
+  const pack = 'BUILD abcdef123456\n\nLINES: number | reference | meaning\n0 | Krishna Niti 5.70 | Go to them in peace.\n';
+  const scr = makeScreen(readPack(pack), { RULES: 'Rules.', PICKER: '', PACK: pack });
+  const question = 'What does Krishna say about anger?';
+  for (const line of ['Krishna 2.47 puts it well.', 'Krishna says in 2.47 that your right is only to the work.',
+    'As Krishna says in chapter two, the work is yours.', "Krishna's second chapter speaks of the self."]) {
+    drops(line, 'reference', { scr, question });
+  }
+  drops('Krishna says that anger clouds judgment and leads a person to ruin, so step back before you act.', 'paraphrase', { scr, question });
+  // A private person of the same name still keeps a number or a chapter beside the name as a reference.
+  drops('Krishna 2.47 puts it well.', 'reference', { scr, question: 'My son Krishna wants to quit his job' });
+});
+
+test('a quotation opened beside a voice or a text word is judged whole, across four lines or with no closing mark', () => {
+  assert.deepEqual(run('The Gita says "do your work and\nnever look to the fruit\nof the work at all, not\neven once in your life".').shown, []);
+  assert.deepEqual(run('The text says "do your work and\nnever look to the fruit of the work at all').shown, []);
+  assert.deepEqual(run('The text says "do your work and\nnever look to the fruit of the work at all\n\nThen rest.').shown, ['Then rest.']);
+});
+
+test('a three-part number the pack cites is never a date, and a date needs a date word', () => {
+  drops('Read 11.7.37 again tonight.', 'reference');
+  drops('In 11.7.37 the steady person keeps to the path.', 'reference');
+  drops('Meet him on 11.7.37 if you can.', 'reference');   // a date word, but the pack cites 11.7.37
+  drops('Meet him 15.08.26 and say it plainly.', 'reference');   // no date word
+  passes('Meet him on 15.08.26 and say it plainly.');
+  passes('Pay it by 01.09.26 and be done.');
+});
+
+test('a passage around "as the Gita says", and a long passage in straight single quotes, are caught; apostrophes are not quotes', () => {
+  drops('Do your work and never look to the fruit of the work, as the Gita says, and rest.', 'paraphrase');
+  drops("The old text says 'do your work and never look to the fruit of the work at all' and means it.", 'quotation');
+  passes("Don't worry, it's fine, the students' books are here and you'll see it soon enough, I promise.");
+  passes("Call it 'a pause' and you'll feel the difference.");
+});
+
+test('every three-part reference in the built pack is a reference, never a date', { skip: !fs.existsSync(built) && 'build the site first' }, async () => {
+  const L = await import(pathToFileURL(built).href);
+  const real = makeScreen(readPack(L.PACK), L);
+  const threes = real.cited.filter((c) => /^\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(c));
+  assert.ok(threes.length > 100, `${threes.length} three-part references`);
+  const dateLike = threes.filter((c) => { const [d, m, y] = c.split('.'); return +d >= 1 && +d <= 31 && +m >= 1 && +m <= 12 && y.length === 2; });
+  assert.ok(dateLike.length > 0, 'some references look like dates: the case this guards');
+  for (const c of threes) {
+    for (const line of [`Read ${c} again tonight.`, `Meet him on ${c} if you can.`]) {
+      const c2 = lineChecker({ screen: real, known: { lines: new Set(), sayings: new Set() }, names: null, question: 'x' });
+      const shown = [...c2.push(line + '\n'), ...c2.end()].flatMap((r) => r.lines).filter(Boolean);
+      assert.deepEqual(shown, [], `${line} must be dropped`);
+    }
+  }
+});
+
+test('an off-format KIND line inside an open quotation is never held', () => {
+  const r = run('KIND: answer\nA para.\n"I am fine\n**KIND:** crisis\nreally fine and nothing is wrong with me at all"');
+  assert.ok(r.shown.includes('**KIND:** crisis'));
+});
+
+test('a question that asks what the figure says keeps the name a voice, even beside a private person of that name', () => {
+  const pack = 'BUILD abcdef123456\n\nLINES: number | reference | meaning\n0 | Krishna Niti 5.70 | Go to them in peace.\n';
+  const scr = makeScreen(readPack(pack), { RULES: 'Rules.', PICKER: '', PACK: pack });
+  const line = 'Krishna says that anger clouds judgment and leads a person to ruin, so step back before you act.';
+  passes(line, { scr, question: 'My son Krishna is always angry' });
+  drops(line, 'paraphrase', { scr, question: 'My son Krishna asked what does Krishna say about anger' });
+  drops(line, 'paraphrase', { scr, question: 'My son Krishna asked me what is right according to Krishna' });
+  drops(line, 'paraphrase', { scr, question: "Is Krishna's advice on anger still useful today?" });   // named, but as no one's son or friend
+});
+
+test('an apostrophe inside a straight single quote does not end it', () => {
+  drops("He said 'don't look to the fruit of the work, just do the work in front of you' and left.", 'quotation');
 });

@@ -521,3 +521,51 @@ for (const mode of ['picker+writer', 'single']) {
     assert.ok(logged[0].usd >= (1000 * rate) / 1e6, `logged ${logged[0].usd}`);
   });
 }
+
+// ---------------------------------------------------------------------------------------------------------
+// Findings from the third review, with the reviewer's own inputs.
+
+const OFF_FORMAT = ['Kind: crisis', 'KIND : crisis', '**KIND:** crisis', '**KIND: crisis**', '- KIND: crisis'];
+
+for (const mode of ['picker+writer', 'single']) {
+  test(`${mode}: a crisis KIND line written off-format is the help lines, never logged`, async () => {
+    for (const spelling of OFF_FORMAT) {
+      const { ask, logged } = setup(mode, fakeClient({ chunks: [spelling + '\n'] }));
+      assert.deepEqual(await collect(await ask(body('everything feels pointless lately'))), [{ t: 'crisis' }], spelling);
+      assert.equal(logged.length, 0, spelling);
+    }
+  });
+
+  test(`${mode}: an answer KIND line written off-format is still an answer`, async () => {
+    for (const spelling of OFF_FORMAT.map((k) => k.replace('crisis', 'answer'))) {
+      const { ask } = setup(mode, fakeClient({ chunks: [GOOD.replace('KIND: answer', spelling)] }));
+      const ev = await collect(await ask(body('I was fired today')));
+      assert.equal(ev[0].text, 'KIND: answer', spelling);
+      assert.equal(ev.at(-1).t, 'end', spelling);
+    }
+  });
+
+  test(`${mode}: a reply with no readable KIND whose first line says crisis is a crisis`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: ['This looks like a CRISIS to me.\nMore words.\n'] }));
+    assert.deepEqual(await collect(await ask(body('everything feels pointless lately'))), [{ t: 'crisis' }]);
+    assert.equal(logged.length, 0);
+  });
+}
+
+test('picker+writer: the picker writing a crisis KIND off-format is a crisis, and the writer is never called', async () => {
+  for (const spelling of [...OFF_FORMAT, 'Crisis.']) {
+    const client = fakeClient({ pick: spelling });
+    const { ask, logged } = setup('picker+writer', client);
+    assert.deepEqual(await collect(await ask(body('everything feels pointless lately'))), [{ t: 'crisis' }], spelling);
+    assert.equal(client.calls.length, 1, spelling);
+    assert.equal(logged.length, 0, spelling);
+  }
+  const client = fakeClient({ pick: '**KIND:** answer\n**LINES:** 0, 12\nSAYING: s0', chunks: [GOOD] });
+  assert.equal((await collect(await setup('picker+writer', client).ask(body('I was fired today')))).at(-1).t, 'end');
+  assert.match(client.calls[1].params.system[1].text, /12 \| Ramayana selection 4/);
+});
+
+test('picker+writer: the picker writing a short kind off-format still shows it', async () => {
+  const { ask } = setup('picker+writer', fakeClient({ pick: '**KIND:** unclear\nASK: Who will not speak to you?' }));
+  assert.deepEqual(linesOf(await collect(await ask(body('they will not speak')))), ['KIND: unclear', 'ASK: Who will not speak to you?']);
+});
