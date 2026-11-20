@@ -11,6 +11,7 @@ numbers.
 """
 import hashlib
 import json
+import re
 
 from . import components as C
 from . import texts, urls
@@ -96,15 +97,20 @@ def pack(ask_json):
     cited = {i for s in d['s'] for i in s['b'] + s['o']} | ({d['none']} if d['none'] is not None else set())
     line = lambda i: f"{i} | {d['v'][i]['r']} | {one(d['v'][i]['e'])}"
 
+    # What the model is told a saying means. An English saying's own words are its plain meaning (the English
+    # proverbs table has no meaning column); a saying in another language with no meaning written is left
+    # out, with its mentions, since the model would see a number and nothing else.
+    said = {n: one(y['m'] or ('' if y.get('g') else y['q'])) for n, y in enumerate(d['y'])}
+
     def situation(s):
         row = [one(s['d']), f"{s['a']} > {d['th'][s['th']]['l']}", 'lines ' + ', '.join(map(str, s['b'] + s['o']))]
-        if 'y' in s:
+        if 'y' in s and said[s['y']]:
             row.append(f"saying s{s['y']}")
         if 'c' in s:
             row.append('our advice: ' + one(' '.join(s['c'])))
         return '- ' + ' | '.join(row)
 
-    sayings = [f"s{n} | {one(y['w'])} | {one(y['m'])}" for n, y in enumerate(d['y'])]
+    sayings = [f"s{n} | {one(y['w'])} | {said[n]}" for n, y in enumerate(d['y']) if said[n]]
     listed = {}   # a line's number is written once in the list of every topic that has it
     for k in d['k']:
         for i in set(k['v']):
@@ -135,6 +141,80 @@ def pack(ask_json):
     if len(text) > PACK_LIMIT:
         raise ValueError(f'the answer pack came to {len(text):,} characters, over its ceiling of {PACK_LIMIT:,}')
     return text
+
+
+def model_text(doc):
+    """What a rules file gives the model: everything below its first `---` line, as written."""
+    head, sep, body = doc.partition('\n---\n')
+    if not sep:
+        raise ValueError('a rules file for the answer service has no --- line above the text the model reads')
+    return body.strip() + '\n'
+
+
+# Devanagari to plain Roman letters, the way the texts are commonly typed without marks (sh for both
+# sibilants, ch for the aspirated c). Written as code points: the table is the script's alphabet, not text.
+_VOWELS = {0x0905: 'a', 0x0906: 'a', 0x0907: 'i', 0x0908: 'i', 0x0909: 'u', 0x090A: 'u', 0x090B: 'ri', 0x0960: 'ri',
+           0x090C: 'li', 0x0961: 'li', 0x090F: 'e', 0x0910: 'ai', 0x0913: 'o', 0x0914: 'au'}
+_SIGNS = {0x093E: 'a', 0x093F: 'i', 0x0940: 'i', 0x0941: 'u', 0x0942: 'u', 0x0943: 'ri', 0x0944: 'ri', 0x0962: 'li',
+          0x0963: 'li', 0x0947: 'e', 0x0948: 'ai', 0x094B: 'o', 0x094C: 'au'}
+_CONSONANTS = dict(zip(range(0x0915, 0x093A), ['k', 'kh', 'g', 'gh', 'n', 'c', 'ch', 'j', 'jh', 'n', 't', 'th', 'd', 'dh', 'n',
+                                              't', 'th', 'd', 'dh', 'n', 'n', 'p', 'ph', 'b', 'bh', 'm', 'y', 'r', 'r', 'l',
+                                              'l', 'l', 'v', 'sh', 'sh', 's', 'h']))
+_MARKS = {0x0901: 'm', 0x0902: 'm', 0x0903: 'h'}   # candrabindu, anusvara, visarga
+
+
+def plain_roman(sa):
+    out, bare = [], False   # `bare`: the last letter is a consonant still holding its inherent a
+    for ch in sa:
+        c = ord(ch)
+        if c in _CONSONANTS:
+            out += [_CONSONANTS[c], 'a']
+            bare = True
+            continue
+        if c in _SIGNS and bare:
+            out[-1] = _SIGNS[c]
+        elif c == 0x094D and bare:   # virama: the consonant stands without a vowel
+            out.pop()
+        elif c in _VOWELS:
+            out.append(_VOWELS[c])
+        elif c in _MARKS:
+            out.append(_MARKS[c])
+        elif c != 0x093C:            # nukta changes nothing here; anything else ends a word
+            out.append(' ')
+        bare = False
+    return ''.join(out)
+
+
+def fold_roman(word):
+    """One spelling for the many ways a Sanskrit word is typed in plain letters. service/ask.mjs (foldRoman)
+    folds the same way, step for step; change both or neither."""
+    w = re.sub(r'[^a-z]', '', word.lower())
+    for a, b in (('chh', 'ch'), ('ch', 'c'), ('sh', 's'), ('ri', 'r'), ('w', 'v'), ('ee', 'i'), ('oo', 'u')):
+        w = w.replace(a, b)
+    return re.sub(r'(.)\1+', r'\1', w)
+
+
+def sanskrit_words(lib):
+    """Every word of five letters or more in the library's Sanskrit, typed plainly and folded: the service
+    drops a line written in these words (a verse typed in Roman letters without its marks)."""
+    return sorted({f for v in lib.verses for w in plain_roman(v['sa']).split() if len(f := fold_roman(w)) >= 5})
+
+
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit):
+    """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
+    server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
+    very lexicon and situation names the page's engine reads, so both read a question alike."""
+    d = json.loads(ask_json)
+    lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
+           'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
+    js = lambda value: json.dumps(value, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    return ('// Written by tools/build_site.py from the same data as assets/data/ask.json. Do not edit; rebuild.\n'
+            f'export const BUILD = {js(d["id"])};\n'
+            f'export const RULES = {js(model_text(rules_doc))};\n'
+            f'export const PICKER = {js(model_text(picker_doc))};\n'
+            f'export const PACK = {js(pack_text)};\n'
+            f'export const ASK_LEX = {js(lex)};\n'
+            f'export const SANSKRIT = {js(' '.join(sanskrit))};\n')
 
 
 def search(site):

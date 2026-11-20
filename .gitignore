@@ -9,3 +9,6 @@ __pycache__/
 *.pyc
 _site/
 service/pack.txt
+service/library.mjs
+service/node_modules/
+eval-results/

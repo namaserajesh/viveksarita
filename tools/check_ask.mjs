@@ -40,4 +40,36 @@ if (fs.existsSync(built)) {
 } else {
   console.log('everyday questions skipped: build the site first (tools/build_site.py)');
 }
+
+// The answer service: its own crisis check must read every question exactly as the page's engine does, and
+// no crisis phrasing may ever reach the model. The model client here counts calls and answers none, so
+// nothing can leave this machine. Reads service/library.mjs, written by the same build.
+const library = path.join(root, 'service/library.mjs');
+if (fs.existsSync(built) && fs.existsSync(library)) {
+  const L = await import(pathToFileURL(library).href);
+  const { makeAsk } = await import(pathToFileURL(path.join(root, 'service/ask.mjs')).href);
+  const page = JSON.parse(fs.readFileSync(built, 'utf8'));
+  let calls = 0, logged = 0, off = 0;
+  if (L.BUILD !== page.id) { off++; console.log(`service/library.mjs is build ${L.BUILD}, the site's ask.json is ${page.id}: rebuild`); }
+  const refuse = () => { calls++; throw new Error('a crisis phrasing reached the model'); };
+  const ask = makeAsk({ library: L, client: { messages: { create: refuse, stream: refuse } }, turnKey: 'check',
+    budget: { spent: async () => 0, add: async () => {} }, log: { put: async () => { logged++; } } });
+  const P = indexAsk(page), S = indexAsk(L.ASK_LEX);
+  const rows = (file) => fs.readFileSync(path.join(root, file), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#') && !/^(expect|lead)\t/.test(l)).map((l) => l.split('\t'));
+  const phrasings = rows('docs/ask/crisis-phrases.tsv'), all = [...phrasings, ...rows('docs/ask/everyday-questions.tsv')];
+  for (const [, q] of all) {
+    if (Boolean(answerFor(P, q).crisis) !== Boolean(answerFor(S, q).crisis)) { off++; console.log(`the service and the page read this differently: ${q}`); }
+  }
+  for (const [, q] of phrasings.filter(([e]) => e === 'crisis')) {
+    const r = await ask({ q, build: L.BUILD });
+    const events = [];
+    if (r.events) for await (const e of r.events) events.push(e);
+    if (events.length !== 1 || events[0].t !== 'crisis') { off++; console.log(`the service did not answer a crisis phrasing with the help lines alone: ${q}`); }
+  }
+  if (calls || logged) { off++; console.log(`crisis phrasings reached the model ${calls} time(s) and the log ${logged} time(s)`); }
+  console.log(`answer service: ${all.length} questions read alike by the service and the page, ${phrasings.filter(([e]) => e === 'crisis').length} crisis phrasings kept from the model; ${off} problem(s)`);
+  bad += off;
+} else {
+  console.log('answer service skipped: build the site first (tools/build_site.py)');
+}
 process.exit(bad ? 1 : 0);
