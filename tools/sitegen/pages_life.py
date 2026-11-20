@@ -20,6 +20,19 @@ def ask_path(feeling):
     return '#q=' + quote('I am ' + label[0].lower() + label[1:], safe='')
 
 
+def area_tiles(site, depth):
+    """The areas of life as tiles, the way the home page sets them: the area's mark, its name, what it holds, one
+    tick per situation on one scale for every area, and the counts in words."""
+    lib = site.lib
+    most = max(sum(len(lib.out(t, 'has')) for t in a['themes']) for a in lib.areas)
+    tiles = []
+    for a in lib.areas:
+        n = sum(len(lib.out(t, 'has')) for t in a['themes'])
+        tiles.append(C.tile(site, depth, urls.area(a), E(a['name']), E(a['blurb']), mark=icons.area(a['id']), strip=C.ticks(n, most),
+                            counts=[f'<b>{n}</b> {"situation" if n == 1 else "situations"}', C.count(len(a['themes']), 'theme')]))
+    return f'<ul class="tiles tiles-4">{"".join(tiles)}</ul>'
+
+
 def area_feelings(lib, area):
     themes = set(area['themes'])
     return [f for f in sorted(lib.of_type('feeling'), key=lambda f: f['order'])
@@ -33,22 +46,28 @@ def area(site, area_id):
     situations = sum(len(lib.out(t, 'has')) for t in a['themes'])
     topics = sorted(a['topics'], key=lambda k: (-lib.topic_lines[k], k))
     words = ''.join('<li>' + site.link(depth, urls.topic(lib, k), f'<span class="word-en">{E(lib.nodes[k]["label"])}</span>'
-                                                                   f'<span class="word-sa" lang="sa">{E(lib.nodes[k]["sa"])}</span>') + '</li>' for k in topics)
+                                       f'<span class="word-sa" lang="sa">{E(lib.nodes[k]["sa"])}</span>', cls='pill') + '</li>' for k in topics)
     starts = ''.join('<li>' + site.link(depth, ask_path(f), E(f['label']), cls='start') + '</li>' for f in area_feelings(lib, a))
-    extra = (f'<nav class="cover-words" aria-labelledby="words-title"><h2 id="words-title">The topics of this area</h2><ul>{words}</ul></nav>'
-             f'<nav class="cover-starts" aria-labelledby="starts-title"><h2 id="starts-title">Start from where you are</h2><ul>{starts}</ul></nav>')
+    extra = (f'<nav class="cover-pills" aria-labelledby="words-title"><h2 id="words-title">The topics of this area</h2><ul>{words}</ul></nav>'
+             f'<nav class="cover-pills" aria-labelledby="starts-title"><h2 id="starts-title">Start from where you are</h2><ul>{starts}</ul></nav>')
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
                     f'{E(a["blurb"])}. {C.count(len(a["themes"]), "theme")}, {C.count(situations, "situation")} and {C.count(len(topics), "topic")}, each answered from the texts.',
                     extra=extra, display=icons.area(a['id'], 'ic-area ic-cover'),
                     # the cover's line: the best line of the area's first situation that has one
                     verse=C.emblem([v for t in a['themes'] for s in lib.out(t, 'has') for v in lib.guidance(s, 'best')]))
 
+    # The themes as tiles, the way the home page sets the areas: the name, the situations it holds, one tick per
+    # situation on one scale for the area's themes, and the counts in words.
     rows = []
+    most = max(len(lib.out(t, 'has')) for t in a['themes'])
     for t in a['themes']:
-        sits = [lib.nodes[s]['label'] for s in lib.out(t, 'has')]
-        rows.append(f'<li>{site.link(depth, urls.theme(lib, t), E(lib.theme_name[t]), cls="theme-name")}'
-                    f'<p class="theme-sits">{E("; ".join(sits[:3]))}{"; and " + str(len(sits) - 3) + " more" if len(sits) > 3 else ""}.</p></li>')
-    themes = C.band('Themes', f'<ol class="themes">{"".join(rows)}</ol>', ident='themes',
+        sits = [lib.nodes[s] for s in lib.out(t, 'has')]
+        names = [s['label'] for s in sits]
+        held = f'{E("; ".join(names[:3]))}{"; and " + str(len(names) - 3) + " more" if len(names) > 3 else ""}.'
+        lines = len({v for s in sits for v in lib.out(s['id'], 'best') + lib.out(s['id'], 'also') if lib.nodes[v].get('guide_ok')})
+        rows.append(C.tile(site, depth, urls.theme(lib, t), E(lib.theme_name[t]), held, strip=C.ticks(len(sits), most),
+                           counts=[f'<b>{len(sits)}</b> {"situation" if len(sits) == 1 else "situations"}', C.count(lines, 'line')]))
+    themes = C.band('Themes', f'<ul class="tiles">{"".join(rows)}</ul>', ident='themes',
                     note='Each theme lists the situations people bring to it, with the line that answers each one best.')
 
     ladders = ''
@@ -144,10 +163,10 @@ def theme(site, theme_id):
     name = lib.theme_name[theme_id]
     path, depth = urls.theme(lib, theme_id), 3
     sits = [lib.nodes[s] for s in lib.out(theme_id, 'has')]
-    jump = ''.join(f'<li><a href="#{E(urls.situation(lib, s).split("#")[1])}">{E(s["label"])}</a></li>' for s in sits)
+    jump = ''.join(f'<li><a class="pill" href="#{E(urls.situation(lib, s).split("#")[1])}">{E(s["label"])}</a></li>' for s in sits)
     cover = C.cover(site, depth, [('life/', 'Life areas'), (urls.area(a), a['name']), (path, name)], E(name),
                     f'{len(sits)} situations. Each has the line that answers it best, more lines beside it, and a saying from another tradition where one fits.',
-                    extra=f'<nav class="cover-jump" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ol>{jump}</ol></nav>',
+                    extra=f'<nav class="cover-pills" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul>{jump}</ul></nav>',
                     # the cover's line: the best line of the theme's first situation that has one
                     verse=C.emblem([v for s in sits[1:] + sits[:1] for v in lib.guidance(s['id'], 'best')]))   # not the line the page opens with one screen lower
     sections = []
@@ -201,13 +220,12 @@ def hub(site):
     groups = []
     for a in lib.areas:
         starts = ''.join('<li>' + site.link(depth, ask_path(f), E(f['label']), cls='start') + '</li>' for f in area_feelings(lib, a))
-        groups.append(f'<div class="hub-group"><h3>{site.link(depth, urls.area(a), E(a["name"]))}</h3><ul>{starts}</ul></div>')
+        groups.append(f'<div class="hub-group"><h3>{site.link(depth, urls.area(a), icons.area(a["id"]) + f"<span>{E(a["name"])}</span>" + C.ARROW)}</h3><ul>{starts}</ul></div>')
     starts = C.band('Start from where you are', f'<div class="hub-groups">{"".join(groups)}</div>', ident='starts',
                     note=f'{len(feelings)} starting points. Each one asks its question on the home page and brings back up to three verses.')
-    rows = ''.join(f'<li>{site.link(depth, urls.area(a), E(a["name"]), cls="theme-name")}'
-                   f'<p class="theme-sits">{E("; ".join(lib.theme_name[t] for t in a["themes"]))}.</p></li>' for a in lib.areas)
-    areas = C.band(f'The {texts.word(len(lib.areas))} areas', f'<ol class="themes">{rows}</ol>', ident='areas', note='Each area gathers its themes, its topics and its lines.')
-    where = C.band('Where each area’s lines come from', charts.area_bars(site, depth, [a['id'] for a in lib.areas]), ident='where', cls='band-raised',
+    areas = C.band(f'The {texts.word(len(lib.areas))} areas', area_tiles(site, depth), ident='areas', cls='band-raised',
+                   note='Each area gathers its themes, its topics and its lines.')
+    where = C.band('Where each area’s lines come from', charts.area_bars(site, depth, [a['id'] for a in lib.areas]), ident='where',
                    note='A line counts once in each area where it answers a situation.')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'Every line the map uses, filtered by area, topic and text'),
@@ -219,15 +237,22 @@ def hub(site):
                 body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
 
 
+def wall_order(lib):
+    """Every line the map uses as an answer, in the wall's order: by the first area of life it answers in,
+    then the lines that answer most situations first, then the text's own order."""
+    area_order = {a['id']: i for i, a in enumerate(lib.areas)}
+
+    def first_area(vid):
+        return min(area_order[lib.theme_area[lib.nodes[s]['theme']]] for s in lib.curated[vid])
+    return sorted(lib.curated, key=lambda vid: (first_area(vid), -len(lib.curated[vid]), lib.nodes[vid]['file'], lib.nodes[vid]['line']))
+
+
 def lines(site):
     """Lines to live by: every line the map uses as an answer, to filter by area, topic and text."""
     lib = site.lib
     path, depth = 'life/lines/', 2
     area_order = {a['id']: i for i, a in enumerate(lib.areas)}
-
-    def first_area(vid):
-        return min(area_order[lib.theme_area[lib.nodes[s]['theme']]] for s in lib.curated[vid])
-    ids = sorted(lib.curated, key=lambda vid: (first_area(vid), -len(lib.curated[vid]), lib.nodes[vid]['file'], lib.nodes[vid]['line']))
+    ids = wall_order(lib)
     items = []
     for vid in ids:
         v = lib.nodes[vid]
@@ -247,7 +272,8 @@ def lines(site):
              + ''.join(opt(k[2:], lib.nodes[k]['label']) for k in used_topics) + '</select></p>'
              '<p><label for="wall-text">Text</label> <select id="wall-text"><option value="">All texts</option>'
              + ''.join(opt(t['pig'], lib.nodes['t:' + t['id']]['label']) for t in used_texts) + '</select></p>'
-             '<p class="wall-share"><label><input type="checkbox" id="wall-share"> Fine to forward in a group</label></p>'
+             '<p class="wall-share"><label><input type="checkbox" id="wall-share" aria-describedby="wall-share-why"> Fine to forward in a group</label> '
+             '<span class="wall-share-why" id="wall-share-why" hidden>None of these lines is marked for forwarding.</span></p>'
              f'<p class="wall-count" id="wall-count" role="status">All {len(ids)} lines</p></div>')
     shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Lines to live by')], 'Lines to live by',
@@ -256,7 +282,7 @@ def lines(site):
     wall = (f'<section class="band surface-page" aria-labelledby="wall-title"><div class="wrap thread-in"><h2 class="vh" id="wall-title">The lines</h2>'
             f'{tools}<ol class="wall" id="wall">{"".join(items)}</ol>'
             '<p class="wall-more"><button class="btn btn-quiet" id="wall-more" type="button" hidden>Show more lines</button></p>'
-            '<p class="wall-none" id="wall-none" hidden>No line matches all of those choices. '
+            '<p class="wall-none" id="wall-none" role="status" hidden>No line matches all of those choices. '
             '<button class="btn btn-quiet" id="wall-reset" type="button">Show all lines</button></p></div></section>')
     nxt = C.where_next(site, depth, [
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
@@ -320,13 +346,16 @@ def sayings(site):
     path, depth = 'life/sayings/', 2
     groups = traditions(lib)
     total = sum(len(g) for g in groups.values())
-    rows = ''.join(f'<li>{site.link(depth, f"life/sayings/{slug}/", C.inline(g[0]["tradition"]), cls="theme-name")}'
-                   f'<p class="theme-sits">{len(g)} {"saying" if len(g) == 1 else "sayings"}.</p></li>'
-                   for slug, g in sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0])))
+    ranked = sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+    most = len(ranked[0][1])
+    # Each tradition as a tile: its name, one of its sayings as a taste, a strip of its sayings on one scale, the count.
+    rows = ''.join(C.tile(site, depth, f'life/sayings/{slug}/', C.inline(g[0]['tradition']), f'“{C.inline(saying_parts(g[0])[1].strip())}”',
+                          strip=C.ticks(len(g), most), counts=[f'<b>{len(g)}</b> {"saying" if len(g) == 1 else "sayings"}'])
+                   for slug, g in ranked)
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Sayings')], 'Sayings',
                     f'{total} proverbs and philosophers’ lines from {len(groups)} traditions, each checked against a source, with what it means '
                     'and the situation it fits. They sit beside the verses on the theme pages.')
-    body = C.band('By tradition', f'<ol class="themes">{rows}</ol>', ident='traditions')
+    body = C.band('By tradition', f'<ul class="tiles">{rows}</ul>', ident='traditions')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'The verses the map uses as answers'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),

@@ -18,7 +18,5 @@
   .az-name { display: inline-flex; align-items: center; min-height: var(--target); }
 }
 
-/* What the topic's lines advise, said to the reader, ahead of the lines themselves. */
-.topic-counsel { margin-top: var(--space-4); }
-.topic-counsel p { font-size: var(--text-2xl); line-height: 1.4; }
-@media (max-width: 43.99rem) { .topic-counsel p { font-size: var(--text-xl); line-height: 1.45; } }
+/* What the topic's lines advise, said to the reader, ahead of the lines themselves (its look is in verse.css). */
+.topic-advice { margin-top: var(--space-4); }

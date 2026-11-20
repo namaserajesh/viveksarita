@@ -114,29 +114,57 @@ for (const form of document.querySelectorAll('.site-search, form[data-search]'))
     location.href = page + (q ? '#q=' + encodeURIComponent(q) + '&go=1' : '');
   });
 }
-// "/" puts the cursor in the search box, from anywhere outside a text field.
+// "/" puts the cursor in the page's own box, from anywhere outside a text field: the question box on the home
+// page, the search box everywhere else.
 document.addEventListener('keydown', (e) => {
   if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
-  const box = document.getElementById('search-q') || document.getElementById('site-q');
+  const box = document.getElementById('ask-q') || document.getElementById('search-q') || document.getElementById('site-q');
   if (!box || box.offsetParent === null) return;
   e.preventDefault();
   box.focus();
 });
 
-// Theme: System follows the device; Light and Dark are remembered on this device only.
+// Ctrl K (the Command key and K on a Mac) puts the cursor in the header's search field from anywhere, a text
+// field included; it is a combination, so it never takes a letter typed as text. Where the field is not shown
+// (a narrow screen) it goes to the page's own search box, or opens the search page. The hint inside the field
+// says the Mac's sign on a Mac.
+const mac = /Mac|iPhone|iPad/.test(navigator.userAgentData?.platform || navigator.platform || '');
+if (mac) for (const k of document.querySelectorAll('.site-search-key')) k.textContent = '⌘K';
+document.addEventListener('keydown', (e) => {
+  if (e.key.toLowerCase() !== 'k' || e.altKey || e.shiftKey || !(mac ? e.metaKey && !e.ctrlKey : e.ctrlKey && !e.metaKey)) return;
+  const box = [document.getElementById('site-q'), document.getElementById('search-q')].find((b) => b && b.offsetParent !== null);
+  const way = document.querySelector('.site-header a.only-narrow[href]');
+  if (!box && !way) return;
+  e.preventDefault();
+  if (box) { box.focus(); box.select(); } else way.click();
+});
+
+// Theme: System follows the device; Light and Dark are remembered on this device only. The footer's three
+// options hold the choice; the header's button sets Light or Dark there, and its name always says what a press
+// will do, also when the device changes its own setting while System is chosen.
 const theme = document.getElementById('theme');
-if (theme) {
+const toggle = document.querySelector('.theme-toggle');
+const deviceDark = matchMedia('(prefers-color-scheme: dark)');
+const options = theme ? [...theme.querySelectorAll('input[name="theme"]')] : [];
+const isDark = () => (document.documentElement.dataset.theme || (deviceDark.matches ? 'dark' : 'light')) === 'dark';
+const nameToggle = () => toggle?.setAttribute('aria-label', isDark() ? 'Switch to the light theme' : 'Switch to the dark theme');
+function setTheme(v) {
+  if (v === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = v;
+  try { if (v === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', v); } catch (e) { /* not remembered */ }
+  options.forEach((o) => { o.checked = o.value === v; });
+  nameToggle();
+}
+{
   let saved = 'system';
   try { saved = localStorage.getItem('theme') || 'system'; } catch (e) { /* storage is off: the device setting applies */ }
-  const options = [...theme.querySelectorAll('input[name="theme"]')];
+  // With storage off the boot script set nothing, so the page follows the device and System is the truth.
   const choice = ['light', 'dark'].includes(saved) ? saved : 'system';
   options.forEach((o) => { o.checked = o.value === choice; });
-  theme.addEventListener('change', () => {
-    const v = options.find((o) => o.checked)?.value || 'system';
-    if (v === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = v;
-    try { if (v === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', v); } catch (e) { /* not remembered */ }
-  });
+  nameToggle();
 }
+theme?.addEventListener('change', () => setTheme(options.find((o) => o.checked)?.value || 'system'));
+toggle?.addEventListener('click', () => setTheme(isDark() ? 'light' : 'dark'));
+deviceDark.addEventListener('change', nameToggle);
 
 // Copy a verse in the library's citing format: the reference, the Sanskrit as given, our meaning.
 document.addEventListener('click', async (e) => {
@@ -233,14 +261,20 @@ document.addEventListener('click', (e) => {
   document.dispatchEvent(new Event('kept'));
 });
 
-// Continue reading: the reader notes the chapter and verse last read; the shelf of texts offers the way back.
-for (const slot of document.querySelectorAll('[data-continue]')) {
+// Continue reading: the reader notes the chapter and verse last read; the shelf of texts (and the home page's
+// card) offers the way back. Returns { href, name, ref } or null when nothing usable is kept.
+export function readingPlace() {
   let place = null;
   try { place = JSON.parse(localStorage.getItem('reader-place') || 'null'); } catch (e) { /* storage is off */ }
   // The stored address must be folders of this site and nothing else: no empty segment, so it can never name another host.
-  if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^(?:[a-z0-9-]+\/)+$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) continue;
+  if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^(?:[a-z0-9-]+\/)+$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) return null;
+  return { href: page(place.u + (place.a ? '#' + place.a : '')), path: place.u, name: place.name, ref: typeof place.ref === 'string' ? place.ref : '' };
+}
+for (const slot of document.querySelectorAll('[data-continue]')) {
+  const place = readingPlace();
+  if (!place) continue;
   const a = document.createElement('a');
-  a.href = page(place.u + (place.a ? '#' + place.a : ''));
+  a.href = place.href;
   a.textContent = place.name + (place.ref ? ', from verse ' + place.ref : '');
   slot.append('Continue reading: ', a);
   slot.hidden = false;

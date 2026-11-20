@@ -15,7 +15,7 @@ const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (verses.length && rows.length) {
   const last = verses.length;   // one place past the last verse: the leaf that closes the chapter
-  let at = 0, opened = 0, opener = null;
+  let at = 0, opened = 0, opener = null, stepped = false;   // `stepped`: the open reader holds a step in the browser's history
 
   const where = el('p', { class: 'byleaf-where', id: 'byleaf-title', text: reader.dataset.name || document.title });
   const count = el('p', { class: 'byleaf-count' });
@@ -139,19 +139,28 @@ if (verses.length && rows.length) {
     opener = button;
     dialog.dataset.show = reader.dataset.show || 'both';
     dialog.showModal();          // shown first, so the leaf can be measured against the screen
+    // The open reader is one step in the history, so Back closes it and stays on the chapter.
+    history.pushState({ byleaf: true }, '');
+    stepped = true;
     opened = start();
     show(opened, 0);
   }
   // Closing lands on the verse that was being read, with its address, so the place can be shared.
-  dialog.addEventListener('close', () => {
+  function land() {
     stage.replaceChildren();
     document.dispatchEvent(new Event('leaves'));
     if (at === opened) { opener?.focus(); return; }
     const verse = verses[Math.min(at, last - 1)];
     history.replaceState(null, '', '#' + verse.id);
-    verse.scrollIntoView();
-    verse.querySelector('.rv-num a')?.focus({ preventScroll: true });
+    // After the browser has put back the scroll place of the step it returned to.
+    requestAnimationFrame(() => { verse.scrollIntoView(); verse.querySelector('.rv-num a')?.focus({ preventScroll: true }); });
+  }
+  dialog.addEventListener('close', () => {
+    // Closed by its button or Escape: the reader's own step is taken back first, then the page lands.
+    if (stepped) { stepped = false; addEventListener('popstate', land, { once: true }); history.back(); } else land();
   });
+  // Back while the reader is open closes it.
+  addEventListener('popstate', () => { if (stepped && dialog.open) { stepped = false; dialog.close(); } });
 
   for (const row of rows) {
     row.hidden = false;

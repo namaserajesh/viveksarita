@@ -75,12 +75,37 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
     of seven knots, each opening the line that day had.
 
 ### Fixed
+- Design review of 2026-11-20 (five read-only readers, 20 checks; Rajesh Namase, 2026-11-20: "Fix all"). The
+  Blocker: at 320px today's card pushed its verse past the card and the page scrolled sideways (the week's row
+  set the card's width); the card now has a column that can shrink and the week's row wraps. High: Back after an
+  answer left the site (each question is now one step in the history, and leaf by leaf closes on Back); the
+  answer that found nothing pointed at starting points it had hidden (it now carries four); the footer's theme
+  switch and the reader's segments did not wrap at a large text size; the topic list's rows were 28px tall on a
+  phone. Also: the wall of lines keeps its choices in the address and across a reload, and its tick box can no
+  longer empty it; "Gita 19.1" says there is no such verse before listing what shares the words; a search that
+  arrives from the header moves focus to the count; "giving up" no longer lights the topic Giving; the dial
+  moves area to area with Page Up and Page Down; pressed, hover and off states for pills and the leaf arrows;
+  print keeps covers, today's card and "A step to take" on white and drops the controls; the skip link no
+  longer peeks into the page at a large text size; the to-top button no longer covers the footer's last row.
 - The verse rail beside a chapter ended 72% of a screen too late and ran over the "Where next" band and the
   footer; it now ends with the chapter.
 - An answer that quoted a saying with no meaning of its own (nine sayings, the English proverbs among them) showed
   a lone period under it; the line is now left out.
 
 ### Changed
+- Search drops small words ("fear of failure" is searched as "fear failure") and, when nothing in the library holds
+  every word, lists what holds some of them, the closest first, and says so. A search that may be about the
+  reader's own state (depression, hopeless and the like) shows the help lines above its results.
+- An answer on the home page takes the full width with the question above it, and the dial steps away while it
+  shows; in a crisis the help card stands in the middle of the page; a phone shows four starting points and a
+  wide screen six (Rajesh Namase, 2026-11-20).
+- No element wears the browser's own look: fields, lists to choose from (the open list too, where the browser
+  allows it), tick boxes, folds and the scroll bar are drawn from the theme, and every control shows focus as
+  one ring on its own edge (Rajesh Namase, 2026-11-20: "don't use browser CSS", "Fix double border issue across
+  the site").
+- One control for copy, save and share on every page; one edge for a starting point; four interface weights;
+  role tokens for the display sizes; a rule above and below a night band on a dark page; "Start reading" in the
+  opening band of every text; a shorter title and description for Scriptures.
 - The About page's note on the parallels control reads its counts from the graph instead of saying it found none:
   with the new lines, the fixed random draw now picks one true repeat (Ramayana 6.18.5 and 6.18.22).
 - The theme is chosen from three options side by side (System, Light, Dark) with the chosen one filled; the

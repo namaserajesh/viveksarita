@@ -38,11 +38,11 @@ def home(site):
     cover = C.cover(site, depth, [(path, 'Niti')], 'Niti',
                     f'Niti is the craft of living well among other people: how to speak, whom to trust, when to act and how to lead. '
                     f'Three teachers, {total:,} verses, every one with its Sanskrit and a plain English meaning.',
-                    display=f'<p class="cover-sa" lang="sa" aria-hidden="true">{texts.NITI_WORD[0]}</p>')
-    books = C.band('The three teachers', pages_text.shelf(site, depth, texts.NITI), ident='teachers')
+                    term=f'<p class="cover-term" lang="sa" aria-hidden="true">{texts.NITI_WORD[0]}</p>')
+    books = C.band('The three teachers', pages_text.shelf(site, depth, texts.NITI), ident='teachers', surface='cover')
     line = C.band('A Niti line', f'<div class="leaves">{C.leaf(site, depth, lib.nodes[LINE])}</div>', ident='line')
     topics, chart_body = topics_chart(site, depth)
-    chart = C.band('What each teacher says most about', chart_body, ident='topics',
+    chart = C.band('What each teacher says most about', chart_body, ident='topics', cls='band-raised',
                    note=f'{len(topics)} topics on which at least {MIN_TEXTS} of the three have {MIN_LINES} or more lines. Open a topic to read them side by side.')
     checked = C.band('How these texts were checked', charts.status_bars(site, depth, texts.NITI), ident='checked',
                      note='Every verse was compared with a second source where one exists. A line with one source, or with a reading in doubt, says so wherever it appears.')
@@ -63,7 +63,12 @@ def topics(site):
     cover = C.cover(site, depth, [('niti/', 'Niti'), (path, 'Topics')], 'Niti topics',
                     f'{len(found)} topics on which at least {MIN_TEXTS} of the three teachers have {MIN_LINES} or more lines. '
                     'Each opens as "Chanakya says, Vidura says, Krishna says", side by side.')
-    body = C.band('Topic by teacher', chart_body, ident='topics')
+    counts = charts.topic_counts(lib)
+    tiles = ''.join(C.tile(site, depth, topic_path(lib, k), E(lib.nodes[k]['label']), E(lib.nodes[k]['gloss']), sa=lib.nodes[k]['sa'],
+                           counts=[f'<span class="pig" data-pig="{texts.BY_ID[t]["pig"]}" aria-hidden="true"></span>{E(texts.BY_ID[t]["short"])} <b>{counts[(k, t)]}</b>'
+                                   for t in texts.NITI]) for k in found)
+    body = (C.band('The topics', f'<ul class="tiles tiles-4">{tiles}</ul>', ident='list', note='Each opens as the three teachers put it, side by side. The count beside a name is its lines on the topic.')
+            + C.band('Topic by teacher', chart_body, ident='topics', cls='band-raised'))
     nxt = C.where_next(site, depth, [
         (topic_path(lib, found[0]), lib.nodes[found[0]]['label'], 'The topic the three say most about'),
         ('topics/', 'Topics A to Z', f'Every topic, across all {texts.count_word()} texts'),
@@ -89,7 +94,7 @@ def topic(site, k):
                        f'<span class="pig" aria-hidden="true"></span>{SAYS[tid]} <span class="says-count">{C.count(len(lines), "line")}</span></h2>{body}</section>')
     cover = C.cover(site, depth, [('niti/', 'Niti'), ('niti/topics/', 'Topics'), (path, node['label'])], E(node['label']),
                     f'{E(node["gloss"])}. {C.count(total, "line")} from the three Niti teachers, side by side.',
-                    display=f'<p class="cover-sa" lang="sa">{E(node["sa"])}</p>')
+                    term=f'<p class="cover-term" lang="sa">{E(node["sa"])}</p>')
     body = f'<div class="band surface-page"><div class="wrap thread-in"><div class="says-grid">{"".join(columns)}</div></div></div>'
     found = niti_topics(lib)
     after = found[(found.index(k) + 1) % len(found)]

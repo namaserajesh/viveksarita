@@ -14,6 +14,16 @@ const resting = [...results.childNodes].map((n) => n.cloneNode(true));   // the 
 
 const norm = (t) => t.toLowerCase().normalize('NFC').replace(/[’‘]/g, "'").replace(/[^\p{L}\p{M}\p{N}.+' ]+/gu, ' ').replace(/\s+/g, ' ').trim();
 
+// Small words carry no meaning in a search: "fear of failure" is searched as "fear failure".
+const STOP = new Set('a about am an and are as at be but by can could do does for from had has have he her his how i if in is it just me my of on or our she should so that the their they this to too very was we what when why will with would you your'.split(' '));
+// Words that may mean the reader needs a person now. The help lines are shown above whatever the search finds.
+const HELP = /(?:^| )(?:depress\w*|suicid\w*|hopeless\w*|self harm|kill myself|end my life|want to die)(?: |$)/;
+function helpLine() {
+  const a = (href, text) => el('a', { href, rel: 'noopener', text });
+  return el('p', { class: 'search-help' }, 'If this is about how you feel right now, please talk to someone: call your local emergency number, or find a free helpline in your country at ',
+    a('https://findahelpline.com/', 'findahelpline.com'), '. In India: ', a('tel:14416', 'Tele-MANAS 14416'), ' or ', a('tel:112', '112'), '.');
+}
+
 let loading = null;
 function load() {
   if (!loading) {
@@ -87,7 +97,9 @@ function verseItem(d, v) {
 let asked = 0;
 async function run(q, go) {
   const mine = ++asked;
-  const words = norm(q).split(' ').filter(Boolean);
+  const typed = norm(q).split(' ').filter(Boolean);
+  const keys = typed.filter((w) => !STOP.has(w));
+  const words = keys.length ? keys : typed;   // a search made only of small words is searched as typed
   if (!words.length) {
     status.classList.remove('is-error');
     status.textContent = 'Results appear as you type. Nothing you type leaves this page.';
@@ -112,15 +124,21 @@ async function run(q, go) {
   const found = jumps(d, norm(q)), jump = found.hits;
   // Arriving from the header with a reference: go straight to the verse, and leave no stop on the way back.
   if (go && jump.length) { location.replace(address(d, jump[0].u).href); return; }
-  const has = (x) => words.every((w) => x.hay.includes(w));
   const only = textFilter.value;
+  const hits = (x) => words.filter((w) => x.hay.includes(w)).length;
+  // First every word; when nothing in the library holds them all, anything that holds some of them, the most first.
+  const every = (x) => hits(x) === words.length;
+  const loose = words.length > 1 && !found.hits.length
+    && ![d.s, d.k, d.th, d.y].some((list) => list.some(every)) && !d.v.some((v) => (!only || v.x === only) && every(v));
+  const has = loose ? (x) => hits(x) > 0 : every;
+  const most = (list) => (loose ? list.map((x) => [hits(x), x]).sort((a, b) => b[0] - a[0]).map((x) => x[1]) : list);
   // Book order would put a verse that only carries the word inside a longer word, or in its reference,
   // ahead of the ones that say it: a meaning with every word whole comes first, then a meaning with the
   // word inside another, then the rest. The sort is stable, so each group stays in reading order.
   const whole = words.map((w) => new RegExp('(?:^|[^\\p{L}\\p{N}])' + w.replace(/[.+]/g, '\\$&') + '(?:$|[^\\p{L}\\p{N}])', 'u'));
   const rank = (v) => (whole.every((r) => r.test(v.en)) ? 0 : words.every((w) => v.en.includes(w)) ? 1 : 2);
-  const verses = d.v.filter((v) => (!only || v.x === only) && has(v)).map((v) => [rank(v), v]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
-  const sits = d.s.filter(has), topics = d.k.filter(has), themes = d.th.filter(has), sayings = d.y.filter(has);
+  const verses = most(d.v.filter((v) => (!only || v.x === only) && has(v)).map((v) => [rank(v), v]).sort((a, b) => a[0] - b[0]).map((x) => x[1]));
+  const sits = most(d.s.filter(has)), topics = most(d.k.filter(has)), themes = most(d.th.filter(has)), sayings = most(d.y.filter(has));
   const total = jump.length + verses.length + sits.length + topics.length + themes.length + sayings.length;
   filters.hidden = false;
   results.replaceChildren(...[
@@ -131,8 +149,13 @@ async function run(q, go) {
     group('Verses', verses.slice(0, LIMIT).map((v) => verseItem(d, v)), verses.length),
     group('Sayings', sayings.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ` ${x.m}. ${x.t}` }))), sayings.length),
   ].filter(Boolean));
+  // A reference to a verse we do not hold says so first, above whatever the words also found.
+  if (total && found.miss) results.prepend(el('p', { class: 'prose search-miss', text: found.miss + ' These hold the same words:' }));
+  // With nothing found the Text choice is shown only when it is what narrowed the search.
+  filters.hidden = !total && !only;
   if (!total) {
-    results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Nothing matches those words in that text. Set Text back to All texts, or try fewer words.' : 'Nothing matches those words. Try fewer words, another spelling, or a topic from Topics A to Z.') }));
+    // The line above already says that nothing was found; this one says what to do.
+    results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Set Text back to All texts, or try fewer words.' : 'Try fewer words, another spelling, or a topic from Topics A to Z.') }));
     // A search that finds nothing still leaves a way on: the topics with the most lines, and the question box.
     if (!found.miss && !only) {
       const most = [...d.k].sort((a, b) => b.n - a.n || a.l.localeCompare(b.l)).slice(0, 8);
@@ -142,7 +165,10 @@ async function run(q, go) {
         el('p', {}, 'Or say what is on your mind, and get an answer in plain words: ', link(d, '#ask', 'ask a question'), '.')));
     }
   }
-  status.textContent = total ? `${total.toLocaleString('en-US')} ${total === 1 ? 'result' : 'results'} for “${q}”.` : `No results for “${q}”.`;
+  if (HELP.test(' ' + norm(q) + ' ')) results.prepend(helpLine());
+  status.textContent = !total ? `No results for “${q}”.`
+    : loose ? `Nothing holds every word of “${q}”. ${total.toLocaleString('en-US')} ${total === 1 ? 'result holds' : 'results hold'} some of them, the closest first.`
+      : `${total.toLocaleString('en-US')} ${total === 1 ? 'result' : 'results'} for “${q}”.`;
   return jump;
 }
 
@@ -173,8 +199,11 @@ function fromAddress(arrived) {
   // load the browser may have put back the reader's own choice (Back from a result): that is left alone.
   if (m[2] || arrived) textFilter.value = '';
   if (m[2]) setHash(q);
-  run(q, Boolean(m[2]));
+  // Arriving with a search already made (the header box, a link, Back): focus goes to the line that says
+  // how many results there are, so Tab walks the results next and not the header again.
+  run(q, Boolean(m[2])).then(() => { if (document.activeElement === document.body || arrived) status.focus({ preventScroll: true }); });
 }
+status.tabIndex = -1;
 addEventListener('hashchange', () => fromAddress(true));
 fromAddress(false);
 if (!location.hash) box.focus();

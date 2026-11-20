@@ -1,4 +1,4 @@
-"""The home page: the question, the topics wheel, the areas of life, today's verse."""
+"""The home page: the question and the topics wheel, then today's reading, the areas of life and the texts."""
 import collections
 import hashlib
 import json
@@ -21,11 +21,22 @@ HELPLINES = 'https://findahelpline.com/'
 CRISIS = ('In crisis, or thinking of harming yourself? Call your local emergency number, or find a free helpline in your '
           f'country at <a href="{HELPLINES}" rel="noopener">findahelpline.com</a>. In India: '
           '<a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.')
+LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
+
+
+_ui = C.ui
+ARROW = C.ARROW
+BACK = _ui('<path d="M19 12H5M11 6l-6 6 6 6"/>')
+UP = _ui('<path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/>')
+LOCK = _ui('<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>')
+PREV = _ui('<path d="m14.5 6-6 6 6 6"/>')
+NEXT = _ui('<path d="m9.5 6 6 6-6 6"/>')
 
 
 def wheel_data(lib):
     """What the page needs to light topics as a question is typed: the everyday-word lexicon, each
-    topic's own words, and for a theme or situation the topics its lines teach most."""
+    topic's own words, and for a theme or situation the topics its lines teach most. It also lets the page
+    find a crisis phrase on the device, with no request made."""
     def topics_of(verses):
         seen = collections.Counter(k for v in verses for k in lib.out(v, 'teaches') if lib.nodes[v].get('guide_ok'))
         return [k[2:] for k, _ in sorted(seen.items(), key=lambda kv: (-kv[1], kv[0]))[:3]]
@@ -42,12 +53,17 @@ def wheel_data(lib):
             lit = topics_of(lines(target))
         else:
             lit = []   # a crisis phrase lights nothing
-        rows.append({'cues': row['cues'], 'topics': lit})
+        rows.append({'cues': row['cues'], 'topics': lit, **({'crisis': 1} if target == 'crisis' else {})})
     words = {t['id'][2:]: f"{t['label']} {t['gloss']}" for t in lib.topics}
-    return {'rows': rows, 'words': words}
+    # The situations' map labels, which the Ask engine also learns its words from: with them and the cues the
+    # page reads a question for a crisis exactly as the engine does, before any data is fetched.
+    sits = [s['map_label'] for s in (n for n in lib.nodes.values() if n['type'] == 'situation')]
+    return {'rows': rows, 'words': words, 'sits': sits}
 
 
 def verse_feature(site, v):
+    """Today's verse as the card shows it: the reference, our meaning as the headline, the Sanskrit, what the
+    line is for and the step it advises, then what can be done with it. The day's own file holds the same."""
     lib = site.lib
     if not v.get('guide_ok'):
         raise ValueError(f'{v["id"]} is not fit for guidance and cannot be today\'s verse')
@@ -67,23 +83,21 @@ def verse_feature(site, v):
     for sid in lib.verse_situations(v['id']):
         s = lib.nodes[sid]
         if s['counsel'] and v['id'] in lib.out(sid, 'best'):
-            use = (f'<div class="verse-use"><h3>A line for: {site.link(0, urls.situation(lib, s), E(s["label"]))}</h3>'
+            use = (f'<div class="verse-use"><h4>A line for: {site.link(0, urls.situation(lib, s), E(s["label"]))}</h4>'
                    f'{C.counsel(s)}</div>')
             break
-    # Left: the verse and what can be done with it. Right: what to do about it in one's own life, set as a
-    # card, so the verse and its use sit side by side. The topics and the text check close the left side in
-    # one quiet line each: they are for the reader who wants to go further, not the first thing to read.
-    rows = ([('Topics' if ' · ' in topics or 'class="sep"' in topics else 'Topic', topics)] if topics else []) + [
+    side = use or (f'<div class="verse-use verse-links"><h4>Helps with</h4><ul>{"".join(answers)}</ul></div>' if answers else '')
+    # The topics and the text check close the card in one quiet row: they are for the reader who wants to go
+    # further, not the first thing to read.
+    rows = ([('Topics' if 'class="sep"' in topics else 'Topic', topics)] if topics else []) + [
         ('Check', site.link(0, 'about/how-lines-are-checked/', E(C.STATUS[v['status']])))]
     more = ''.join(f'<div><dt>{k}</dt><dd>{val}</dd></div>' for k, val in rows)
-    side = use or (f'<div class="verse-links"><h3>Helps with</h3><ul>{"".join(answers)}</ul></div>' if answers else '')
-    # The verse says which text it is from in its attribute too: a picture made of it wears that text's pigment.
-    return (f'<article class="verse verse-feature" data-pig="{texts.BY_ID[v["text"]]["pig"]}"><div class="verse-main">'
+    # The verse says which text it is from in its attribute too: the card and a picture made of it wear that text's pigment.
+    return (f'<article class="verse verse-feature" data-pig="{texts.BY_ID[v["text"]]["pig"]}">'
             f'<p class="verse-ref">{site.link(0, urls.verse(v), E(C.reference(lib, v)))}</p>'
-            f'<p class="verse-en">{E(v["en"])}</p>{C.gloss(lib, v)}{C.verse_text(v)}'
-            f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter", cls="btn btn-quiet")}'
+            f'<p class="verse-en">{E(v["en"])}</p>{C.gloss(lib, v)}{C.verse_text(v)}{side}'
+            f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter" + ARROW, cls="btn")}'
             f'{C.copy_button(lib, v)}</div>'
-            f'</div><div class="verse-side">{side}</div>'
             f'<dl class="verse-more">{more}</dl></article>')
 
 
@@ -106,6 +120,88 @@ def days(site):
     return {f'assets/data/today/{i}.html': verse_feature(site, site.lib.nodes[vid]) for i, vid in enumerate(daily(site.lib))}
 
 
+def start_area(lib, feeling):
+    """The area of life a starting point opens into first: its pill wears that area's mark."""
+    for sid in lib.out(feeling['id'], 'opens'):
+        return lib.theme_area[lib.nodes[sid]['theme']]
+    return ''
+
+
+def lines_card(site):
+    """Lines to live by, as a small turner: a fixed set of the map's curated lines in the wall's own order,
+    the ones marked fine to forward. Without JavaScript the first line shows, with the way to all of them."""
+    from . import pages_life
+    lib = site.lib
+    order = pages_life.wall_order(lib)
+    picked = [vid for vid in order if lib.nodes[vid].get('group_ok') and lib.nodes[vid].get('guide_ok')][:LINES_SHOWN]
+    items = []
+    for i, vid in enumerate(picked):
+        v = lib.nodes[vid]
+        sits = [lib.nodes[s] for s in lib.curated[vid]]
+        why = f'Answers “{E(sits[0]["label"])}”' + (f' and {len(sits) - 1} more' if len(sits) > 1 else '') + '.'
+        pig = texts.BY_ID[v['text']]['pig']
+        items.append(f'<li class="line-item" data-pig="{pig}"{" hidden" if i else ""}>'
+                     f'<p class="leaf-ref"><span class="pig" aria-hidden="true"></span>{site.link(0, urls.verse(v), E(C.reference(lib, v)))}</p>'
+                     f'{C.verse_text(v)}<p class="leaf-en">{E(v["en"])}</p>'
+                     f'<p class="line-why">{site.link(0, urls.situation(lib, sits[0]), why)}</p></li>')
+    pager = (f'<div class="pager" hidden><button class="icon-btn" type="button" data-step="-1" aria-label="Previous line">{PREV}</button>'
+             f'<span class="pager-count" aria-hidden="true">1 of {len(items)}</span>'
+             f'<button class="icon-btn" type="button" data-step="1" aria-label="Next line">{NEXT}</button></div>')
+    return (f'<article class="home-card lines-card" aria-labelledby="lines-title"><div class="card-head"><h3 id="lines-title">Lines to live by</h3>{pager}</div>'
+            f'<p class="vh" id="lines-live" role="status"></p><ol class="lines-list">{"".join(items)}</ol>'
+            f'<p class="card-foot">{site.link(0, "life/lines/", f"All {len(order)} lines" + ARROW, cls="card-link")}</p></article>')
+
+
+def strip(n, at):
+    """A text's chapters as ticks on a thread, the kept chapter (counted from 0) marked by a ring and the ones
+    before it drawn as read. home.js draws the same strip for the place a reader kept; keep the two alike."""
+    w, pad = 440, 8
+    step = (w - pad * 2) / max(1, n - 1)
+    x = lambda i: pad + i * step
+    marks = ''.join(f'<line class="{"read" if i <= at else "tick"}" x1="{x(i):.1f}" x2="{x(i):.1f}" y1="10" y2="26"/>' for i in range(n))
+    return (f'<svg class="cont-strip" viewBox="0 0 {w} 36" aria-hidden="true" focusable="false">'
+            f'<line class="base" x1="{pad}" x2="{w - pad}" y1="18" y2="18"/><line class="done" x1="{pad}" x2="{x(at):.1f}" y1="18" y2="18"/>'
+            f'{marks}<circle class="ring" cx="{x(at):.1f}" cy="18" r="6"/></svg>')
+
+
+def cont_card(site):
+    """Continue reading: the chapter and verse this reader last read, kept on the device by the reader page, with
+    its text's chapters as a strip. At rest (nothing kept yet, or storage switched off) it offers the first chapter
+    of the Gita, the marker at its start. The page carries each text's chapter addresses, so the script can find
+    the kept chapter's place among them."""
+    from . import chapters
+    lib = site.lib
+    s = texts.stats(lib)['Gita']
+    gita = chapters.files(lib, 'Gita')
+    books = [[t['unit'], [chapters.path(lib, f) for f in chapters.files(lib, t['id'])]]
+             for t in texts.TEXTS if texts.stats(lib)[t['id']]['verses']]
+    data = json.dumps(books, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    return ('<article class="home-card cont-card" aria-labelledby="cont-title"><div class="card-head"><h3 id="cont-title">Continue reading</h3>'
+            '<span class="tag">On this device</span></div>'
+            '<div class="cont-body" id="cont-rest"><p class="cont-note">Open any chapter and your place is kept here, on this device only.</p>'
+            f'<p class="cont-name"><b>{E(lib.nodes["t:Gita"]["label"])}</b><span>{s["verses"]:,} verses in {texts.parts("Gita", len(gita))}</span></p>'
+            f'{strip(len(gita), 0)}'
+            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Start reading" + ARROW, cls="btn btn-quiet")}</p></div>'
+            '<div class="cont-body" id="cont-place" hidden><p class="cont-note">The place you stopped, kept on this device.</p>'
+            '<p class="cont-name"><b id="cont-name"></b><span id="cont-ref"></span></p><div id="cont-strip"></div>'
+            # the script sets the address of the kept place; until then the link opens the same first chapter
+            f'<p class="card-foot">{site.link(0, chapters.path(lib, gita[0]), "Continue" + ARROW, cls="btn btn-quiet", extra=" id=" + chr(34) + "cont-go" + chr(34))}</p></div>'
+            f'<script type="application/json" id="cont-data">{data}</script></article>')
+
+
+def topic_list(site):
+    """Every topic on the dial as a link, grouped by area, in a disclosure under it: the way to the topics on a
+    phone, where the dial is a picture without names, and a plain list for anyone who prefers one."""
+    lib = site.lib
+    groups = []
+    for a in lib.areas:
+        items = ''.join(f'<li>{site.link(0, urls.topic(lib, k), E(lib.nodes[k]["label"]))}</li>'
+                        for k in sorted(a['topics'], key=lambda k: lib.nodes[k]['label'].lower()))
+        groups.append(f'<li class="topic-group">{site.link(0, urls.area(a), E(a["name"]), cls="topic-area")}<ul>{items}</ul></li>')
+    return (f'<details class="topic-list"><summary>List the {len(lib.topics)} topics</summary>'
+            f'<ul class="topic-groups">{"".join(groups)}</ul></details>')
+
+
 def build(site):
     lib = site.lib
     counts = lib.meta['nodes']
@@ -114,48 +210,75 @@ def build(site):
     if missing:
         raise BuildError(f'pages_home.py: MAP.md has no starting point named {missing}')
     starts = ''.join(f'<li><button class="start" type="button" data-ask="I am {E(f["map_label"][0].lower() + f["map_label"][1:])}">'
-                     f'{E(f["label"])}</button></li>' for f in (by_label[s] for s in STARTS))
+                     f'{icons.area(start_area(lib, f), "ic-start")}{E(f["label"])}</button></li>' for f in (by_label[s] for s in STARTS))
     feelings = len(lib.of_type('feeling'))
-    doors = ''.join('<li>' + site.link(0, urls.area(a), icons.area(a['id']) + f'<span class="door-name">{E(a["name"])}</span>'
-                                                         f'<span class="door-blurb">{E(a["blurb"])}</span>') + '</li>' for a in lib.areas)
     data = json.dumps(wheel_data(lib), ensure_ascii=False, separators=(',', ':'), sort_keys=True).replace('</', '<\\/')
-    body = (
-        '<section class="cover surface-cover home-cover" id="top"><div class="wrap home-cover-in"><div class="home-left">'
-        '<form class="ask" id="ask" novalidate>'
-        '<h1><label for="ask-q">What weighs on you today?</label></h1>'
+
+    # The hero, on paper: the question is the page's headline, the box under it carries its own label, and
+    # the topics wheel stands beside it as the dial. An answer is written under the box, in the left column.
+    hint = ('<p class="ask-hint" aria-hidden="true"><kbd>Enter</kbd> to ask'
+            '<span class="ask-hint-more"><span class="ask-hint-dot"></span><kbd>Shift</kbd> + <kbd>Enter</kbd> for a new line</span>'
+            '<span class="ask-hint-slash"><span class="ask-hint-dot"></span><kbd>/</kbd> to come back here</span></p>')
+    form = (
+        '<form class="ask" id="ask" novalidate><div class="askline">'
+        '<label class="ask-label" for="ask-q"><span class="ask-ring" id="ask-ring" aria-hidden="true"></span>Your question</label>'
+        '<textarea id="ask-q" rows="2" maxlength="500" autocomplete="off" enterkeyhint="send" '
+        'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" '   # a writing-helper extension would send the words to its own servers: it is asked to stay out
+        'placeholder="Say it in your own words" aria-describedby="ask-lede ask-private ask-touches ask-error"></textarea>'
+        f'<div class="ask-bar">{hint}<button class="ask-send" type="submit">{UP}<span class="vh" id="ask-send-name">Ask</span></button></div></div>'
+        '<p class="ask-error" id="ask-error" role="alert"></p>'
+        f'<p class="ask-private" id="ask-private">{LOCK}Private: your question stays on this device.</p>'
+        # While a question is typed this line names the topics its words touch; at rest it is empty and keeps its height.
+        '<p class="ask-touches" id="ask-touches" role="status"></p></form>')
+    answer = ('<section class="answer" id="answer" aria-labelledby="answer-title" hidden>'
+              f'<p class="answer-top"><button class="btn btn-quiet ask-again" type="button">{BACK}Ask another question</button></p>'
+              '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></section>')
+    hero = (
+        '<section class="hero surface-page" id="top" aria-labelledby="home-title"><div class="wrap hero-in"><div class="hero-main">'
+        '<div class="hero-head"><h1 id="home-title">What weighs on you today?</h1>'
         # What the site is, for someone who has never seen it: said once, in plain words, before the box.
         f'<p class="ask-lede" id="ask-lede">Plain advice for your situation, from the Bhagavad Gita, Chanakya, Vidura '
-        f'and {texts.word(len(texts.in_sanskrit()) - 3)} more Sanskrit texts.</p>'
-        '<div class="askline"><span class="thread-node" aria-hidden="true"></span>'
-        '<textarea id="ask-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
-        'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" '   # a writing-helper extension would send the words to its own servers: it is asked to stay out
-        'placeholder="Say it in your own words" aria-describedby="ask-lede ask-touches ask-error"></textarea>'
-        '<button class="btn" type="submit">Ask</button></div>'
-        '<p class="ask-error" id="ask-error" role="alert"></p>'
-        # One line under the box. At rest it says the question is private; while a question is typed it names what the words are about.
-        '<p class="ask-touches" id="ask-touches" role="status">Private: your question stays on this device.</p></form>'
+        f'and {texts.word(len(texts.in_sanskrit()) - 3)} more Sanskrit texts.</p></div>'
+        f'<div class="ask-flow" id="ask-flow">{form}{answer}</div>'
+        '<noscript><p class="noscript">Asking a question needs JavaScript. Everything else on this site reads without it: '
+        'start from today’s verse or an area of life below.</p></noscript>'
         f'<div class="starts"><h2 id="starts-title">Not sure how to put it? Start from one of these</h2><ul aria-labelledby="starts-title">{starts}'
-        f'<li>{site.link(0, "life/", f"All {feelings} starting points", cls="start-all")}</li></ul></div>'
-        f'<p class="crisis">{CRISIS}</p>'
-        f'<nav class="doors" id="doors" aria-labelledby="doors-title"><h2 id="doors-title">Or open an area of life</h2><ul>{doors}</ul></nav></div>'
-        f'<div class="home-wheel"><a class="skip-inline" href="#today-title">Skip the topic wheel</a>{wheel.box(site, 0)}'
-        '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up.</p></div>'
-        '</div></section>'
-        # The answer is written here by the Ask script. Empty and hidden until a question is asked.
-        '<section class="answer surface-page" id="answer" aria-labelledby="answer-title" hidden><div class="wrap answer-in">'
-        '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></div></section>'
-        '<noscript><p class="noscript surface-page">Asking a question needs JavaScript. Everything else on this site reads without it: '
-        'open an area of life above, or today’s verse below.</p></noscript>'
-        f'<section class="today surface-page" aria-labelledby="today-title" data-days="{len(daily(lib))}"><div class="wrap today-in">'
-        '<div class="today-head"><div><h2 id="today-title" tabindex="-1">A verse to begin with</h2><p class="today-date" id="today-date" hidden></p></div>'
-        '<div class="today-week" id="today-week" hidden></div>'
-        '<button class="btn btn-quiet" id="today-next" type="button" hidden>Another verse</button></div>'
-        f'{verse_feature(site, lib.nodes[TODAY])}</div></section>'
-        + C.band('The texts', pages_text.shelf(site, 0, [t['id'] for t in texts.TEXTS]), ident='texts',
-                 note=f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} situations people bring to them, '
-                      f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
-        + f'<script type="application/json" id="wheel-data">{data}</script>')
+        f'<li>{site.link(0, "life/", f"All {feelings} starting points" + ARROW, cls="start-all")}</li></ul></div>'
+        f'<p class="crisis">{CRISIS}</p></div>'
+        # The dial: the wheel on a disc of night, its hub on the thread that runs across the hero at the height of the
+        # box's label ring. Under it, how to read it (the arrow keys named only where a keyboard is likely) and every topic as a link.
+        f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#read-title">Skip the topic dial</a>'
+        f'<div class="home-dial wheel-disc surface-cover">{wheel.box(site, 0, dial=True)}</div>'
+        '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up, '
+        'tied to the hub.<span class="wheel-keys"> Point at a topic, or tab to the dial and use the arrow keys; Page Up and Page Down move from area to area.</span></p>'
+        f'{topic_list(site)}</div>'
+        '</div></section>')
+
+    pig = texts.BY_ID[lib.nodes[TODAY]['text']]['pig']
+    today = (f'<article class="today today-card surface-pig" aria-labelledby="today-title" data-days="{len(daily(lib))}" data-pig="{pig}">'
+             '<div class="today-head"><div><h3 id="today-title" tabindex="-1">A verse to begin with</h3><p class="today-date" id="today-date" hidden></p></div>'
+             '<div class="today-week" id="today-week" hidden></div></div>'
+             f'{verse_feature(site, lib.nodes[TODAY])}'
+             '<p class="today-more" id="today-more" hidden><button class="btn btn-quiet" id="today-next" type="button">Another verse</button></p></article>')
+    read = ('<section class="home-band band-raised surface-page read-today" id="read" aria-labelledby="read-title"><div class="wrap">'
+            '<div class="band-head"><h2 class="band-title" id="read-title" tabindex="-1">Read today</h2>'
+            '<p class="band-note">A verse for each day, the place you stopped reading, and lines worth keeping.</p></div>'
+            f'<div class="read-grid">{today}{cont_card(site)}{lines_card(site)}</div></div></section>')
+
+    from . import pages_life
+    areas = ('<section class="home-band surface-page home-areas" aria-labelledby="areas-title"><div class="wrap">'
+             f'<div class="band-head"><h2 class="band-title" id="areas-title">{texts.word(len(lib.areas)).capitalize()} areas of life</h2>'
+             f'{site.link(0, "life/", "All life areas" + ARROW, cls="card-link")}</div>'
+             f'{pages_life.area_tiles(site, 0)}</div></section>')
+
+    note = (f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} situations people bring to them, '
+            f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
+    shelf = ('<section class="home-band surface-cover home-texts" aria-labelledby="texts"><div class="wrap">'
+             f'<div class="band-head"><h2 class="band-title" id="texts">The texts</h2><p class="band-note">{note}</p></div>'
+             f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False, bento=True)}</div></section>')
+
+    body = hero + read + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
     return page(site, path='', title='Wisdom Library: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
-                body=body, styles=('wheel', 'home', 'verse', 'answer', 'cover', 'shelf'), scripts=('home',), body_class='home', ask=False)
+                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home'), scripts=('home',), body_class='home', ask=False)

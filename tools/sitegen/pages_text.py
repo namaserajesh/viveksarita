@@ -1,40 +1,56 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
 from html import escape as E
 
-from . import chapters, charts, icons, texts, urls
+from . import chapters, charts, covers, texts, urls
 from . import components as C
 from .layout import page
 
 
-def shelf(site, depth, text_ids):
-    """A row of covers made of type, one per text, each on its own pigment's deep tone. Above it, a line
-    the site script fills with the chapter and verse this reader last read, if there is one."""
+# The home page's shelf in its bento, by place among the full texts: the first large, four medium, then wide.
+BENTO = ['book-big', 'book-m', 'book-m', 'book-m', 'book-m']
+
+
+def shelf(site, depth, text_ids, place=True, bento=False):
+    """The texts as covers, one per text, each on its own pigment's deep tone with a drawing made from its
+    own numbers (covers.py). Above it, a line the site script fills with the chapter and verse this reader
+    last read, if there is one; `place` False leaves that line out, for a page that offers the way back in a
+    card of its own (the home page). `bento` lays the covers out as the home page does: the first text large
+    over two rows, then covers of varied widths; otherwise the shelf is a regular grid. The first cover says,
+    in one line, what a mark of its drawing stands for."""
     lib = site.lib
     stats = texts.stats(lib)
     books, slim = [], []
-    # Two or more short selections stand together in one place, each a slim cover half as tall: nine texts
-    # then fill two rows of four, and a selection of a few verses does not claim the room of the Gita.
+    # Two or more short selections stand together in one place as slim covers: a selection of a few verses
+    # does not claim the room of the Gita.
     short = [tid for tid in text_ids if tid in texts.SHORT]
     stack = short if len(short) > 1 else []
+    full = [tid for tid in text_ids if tid not in stack]
     for tid in text_ids:
         t, s = texts.BY_ID[tid], stats[tid]
         name = lib.nodes['t:' + tid]['label']
         count = f'{s["verses"]:,} verses in {texts.parts(tid, len(s["files"]))}'
+        art = f'<div class="book-art">{covers.drawing(lib, tid)}</div>'
         if tid in stack:
-            slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">{icons.text(tid)}'
+            slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">'
                         f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
-                        f'<p class="book-count">{count}</p></div>')
+                        f'<p class="book-count">{count}</p>{art}</div>')
             continue
+        at = full.index(tid)
+        size = (' ' + (BENTO[at] if at < len(BENTO) else 'book-w')) if bento else ''
         long = ' book-sa-long' if len(t['sa'] or '') > 12 else ''   # a long name is set smaller, never broken inside a word
         title = (f'<span class="book-sa{long}" lang="{texts.lang(tid)}">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
+        # The line under the drawing that says what its marks stand for describes a picture a screen reader skips.
+        key = f'<p class="book-key" aria-hidden="true">{covers.key(tid)}</p>' if at == 0 else ''
         first = chapters.files(lib, tid)[0]
         books.append(
-            f'<li class="book" data-pig="{t["pig"]}">{icons.text(tid)}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
-            f'<p class="book-count">{count}</p>'
-            f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></li>')
+            f'<li class="book{size}" data-pig="{t["pig"]}">{art}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3>'
+            f'<p class="book-blurb">{E(t["blurb"])}</p>{key}'
+            f'<div class="book-foot"><p class="book-count">{count}</p>'
+            f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></div></li>')
     if slim:
         books.append(f'<li class="book-stack">{"".join(slim)}</li>')
-    return f'<p class="continue" data-continue hidden></p><ul class="shelf">{"".join(books)}</ul>'
+    kind = 'shelf-bento' if bento else 'shelf-grid'
+    return (f'<p class="continue" data-continue hidden></p>' if place else '') + f'<ul class="shelf {kind}">{"".join(books)}</ul>'
 
 
 def most_used(lib, text_id, count=3):
@@ -56,7 +72,8 @@ def home(site, text_id):
     used = sum(1 for v in lib.verses if v['text'] == text_id and v['id'] in lib.curated)
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
-                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'])
+                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=covers.drawing(lib, text_id),
+                    extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + '</p>')
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []
     for f in files:
@@ -66,7 +83,7 @@ def home(site, text_id):
         context = next((p for p in intro if p.startswith('**Context.**')), '')
         rows.append(
             f'<li class="chapter"><div class="chapter-head">{site.link(depth, chapters.path(lib, f), E(ti["short"]), cls="chapter-name")}'
-            + (f' <span class="chapter-sa" lang="{lang}">{E(ti["sa"])}</span>' if ti['sa'] else '')
+            + (f' <span class="chapter-sa" lang="{lang}">{E(ti["sa"])}</span>' if ti['sa'] else '')   # an inline block: a long compound moves to the next line whole
             + (f'<p class="chapter-place">{E(ti["place"][0].upper() + ti["place"][1:])}</p>' if ti['place'] else '') + '</div>'
             f'<div class="chapter-strip">{charts.strip(lib, verses, widest)}'
             f'<p class="chapter-count">{C.count(len(verses), "verse")}' + (f', {marked} in the map' if marked else '') + '</p></div>'
@@ -77,7 +94,8 @@ def home(site, text_id):
     numbering = C.band('How its verses are numbered', f'<p class="prose">{E(t["numbering"])}</p>', ident='numbering', cls='band-raised')
     lines = most_used(lib, text_id)
     used_band = C.band('Lines people lean on', f'<div class="leaves">{"".join(C.leaf(site, depth, v) for v in lines)}</div>', ident='lines') if lines else ''
-    checked = C.band('How it was checked', charts.status_bars(site, depth, [text_id]), ident='checked', cls='band-raised')
+    # The wash alternates with paper; a text with no lines in the map has no band between the two, so its last one stays paper.
+    checked = C.band('How it was checked', charts.status_bars(site, depth, [text_id]), ident='checked', cls='band-raised' if used_band else '')
     others = [x for x in (texts.NITI if section == 'niti/' else texts.SCRIPTURES) if x != text_id]
     nxt = C.where_next(site, depth, [
         (chapters.path(lib, files[0]), chapters.title(lib, files[0])['name'], 'Start at the beginning'),
@@ -97,7 +115,7 @@ def scriptures(site):
     cover = C.cover(site, depth, [(path, 'Scriptures')], 'Scriptures',
                     f'{texts.count_word().capitalize()} texts, {total:,} verses. Every verse is given in its own language ({texts.languages()}) with our own plain English meaning, '
                     'and says how it was checked.')
-    books = C.band('All books', shelf(site, depth, order), ident='shelf',
+    books = C.band('All books', shelf(site, depth, order), ident='shelf', surface='cover',
                    note=f'The {texts.word(len(texts.SCRIPTURES))} here, the {texts.word(len(texts.NITI))} Niti texts, which also have a section of their own, '
                         f'and {texts.word(len(texts.SHORT))} short selections.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
@@ -114,7 +132,7 @@ def scriptures(site):
         (urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here'),
         ('niti/', 'Niti', 'Chanakya, Vidura and Krishna on living among people'),
         ('wisdom-map/', 'How ideas connect', 'How the texts and topics connect')])
-    return page(site, path=path, title=f'Scriptures: {texts.count_word()} texts in {texts.languages()}, with plain English | Wisdom Library',
+    return page(site, path=path, title=[f'Scriptures: {texts.count_word()} texts with plain English meanings', f'Scriptures: {texts.count_word()} texts in plain English'],
                 description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas, three Niti texts and more: {total:,} verses, '
-                            f'each in its own language ({texts.languages()}) with a plain English meaning.',
+                            'each in its own language with a plain English meaning.',
                 body=cover + books + by_text + checked + nxt, styles=('cover', 'shelf', 'charts'), section='scriptures/')

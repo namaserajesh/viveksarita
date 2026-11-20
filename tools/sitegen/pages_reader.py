@@ -141,14 +141,14 @@ def chapter(site, file):
                 f'<span class="colophon-words">{ended}</span></p>')
     options = ''.join(f'<option value="{E(a)}">{E(v["ref"])}</option>' for a, v in zip(anchors, verses))
     tools = ('<div class="reader-tools" id="reader-tools">'
-             '<fieldset class="show"><legend>Show</legend>'
-             '<label><input type="radio" name="show" value="both" checked> Both</label>'
-             f'<label><input type="radio" name="show" value="sa"> {language}</label>'
-             '<label><input type="radio" name="show" value="en"> English</label></fieldset>'
-             '<fieldset class="show size"><legend>Text size</legend>'
-             '<label><input type="radio" name="size" value="1" checked> Regular</label>'
-             '<label><input type="radio" name="size" value="2"> Large</label>'
-             '<label><input type="radio" name="size" value="3"> Largest</label></fieldset>'
+             '<fieldset class="seg"><legend>Show</legend><div class="seg-in">'
+             '<label><input type="radio" name="show" value="both" checked><span>Both</span></label>'
+             f'<label><input type="radio" name="show" value="sa"><span>{language}</span></label>'
+             '<label><input type="radio" name="show" value="en"><span>English</span></label></div></fieldset>'
+             '<fieldset class="seg"><legend>Text size</legend><div class="seg-in">'
+             '<label><input type="radio" name="size" value="1" checked><span>Regular</span></label>'
+             '<label><input type="radio" name="size" value="2"><span>Large</span></label>'
+             '<label><input type="radio" name="size" value="3"><span>Largest</span></label></div></fieldset>'
              f'<p class="jump"><label for="jump">Go to verse</label> <select id="jump">{options}</select>'
              '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p>'
              + by_leaf_tool

@@ -1,63 +1,90 @@
-/* The answer: the thread comes down from the question and ties to up to three verses. */
+/* The answer, written under the question box in the hero's left column. The thread comes down from the box
+   (home.css draws it on .ask-flow) and each part is tied on with a knot: the lines quoted as cards, a further
+   reading as a card, the step to take as a night card at the close. The shapes inside (advice, quotes as cards,
+   the step to take, "It sounds like") have one look everywhere and live in verse.css; this sheet holds only what
+   the home page's column adds: the knots on the thread, the sizes, and the motion. */
 
-.answer-in { position: relative; padding-block: var(--space-8); padding-left: calc(var(--gutter) + var(--thread-pad)); }
-.answer-in::before {
-  content: ""; position: absolute; left: calc(var(--gutter) + var(--thread-pad) - var(--thread-off) + 5px); top: 0; bottom: 0; width: 2px;
-  background: var(--s-thread-line); transform-origin: top;
+.answer { position: relative; margin-top: var(--space-4); }
+.answer-top { margin-bottom: var(--space-5); padding-bottom: var(--space-5); border-bottom: 1px solid var(--s-border); }
+.answer-top .btn .ui-ic { width: 1rem; height: 1rem; }
+/* The echo of the question is the answer's heading; the reading and the advice follow it. */
+.answer h2 {
+  font: var(--weight-display) var(--text-title-answer)/1.12 var(--font-ui); letter-spacing: -0.03em;
+  text-wrap: balance; overflow-wrap: break-word;
 }
-.answer h2 { max-width: 22em; font: 400 var(--text-3xl)/1.15 var(--font-read); letter-spacing: -0.01em; text-wrap: balance; overflow-wrap: break-word; }
 .answer h2:focus { outline: none; }   /* focus is sent here by the script so the heading is read out; it is not a control */
-.answer-lines { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-8); margin-top: var(--space-7); }
+.answer-lines { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); margin-top: var(--space-4); }
 .answer-lines > li { position: relative; }
-.answer-lines > li::before {   /* the knot that ties this verse to the thread */
-  content: ""; position: absolute; left: calc(-1 * var(--thread-off)); top: 0.3rem; width: 12px; height: 12px;
-  border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
+
+.answer .answer-lead { max-width: none; margin-top: var(--space-4); font-size: var(--text-xl); line-height: 1.55; }
+.answer .answer-explain { max-width: none; }
+.answer .counsel { max-width: none; }
+/* In the narrow column every card takes the column's full width (the shared shapes are in verse.css). */
+.answer .quote, .answer .answer-step, .answer .advice-also, .answer .leaf { max-width: none; }
+.answer .leaf { padding: 1.25rem 1.375rem; }
+
+/* Each knot ties a part to the thread, which runs --tx from the column's left edge. */
+.answer .quote, .answer .answer-step, .answer-lines > li:has(> .leaf), .answer-lines > li + li { position: relative; }
+.answer .quote::before, .answer .answer-step::before, .answer-lines > li:has(> .leaf)::before, .answer-lines > li + li::before {
+  content: ""; position: absolute; left: calc(var(--tx, 0.6875rem) - var(--tp, 2.25rem) - 7px); top: 1.25rem; width: 14px; height: 14px; box-sizing: border-box;
+  border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg); box-shadow: 0 0 0 4px var(--s-bg);
 }
-/* Plain advice first: the advice is the headline of an answer. The question it answers is echoed above
-   it in a quiet line; the verse follows as the source (the shared shapes are in verse.css). */
-.answer:has(.advice) h2 { font: 400 var(--text-xl)/1.35 var(--font-read); letter-spacing: 0; color: var(--s-muted); }
-.answer:has(.advice) .answer-lines { margin-top: var(--space-6); }
-.advice-about { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
-.advice-about a { color: var(--s-text); }
+.answer .answer-step::before { background: var(--s-text); }   /* the close of the answer: a filled knot */
+
 .advice .counsel { margin-top: var(--space-3); }
-/* A second reading of the question: the same shape, a size down, its verses folded under one line. */
 .advice-also .counsel p { font-size: var(--text-lg); line-height: 1.55; }
-.advice-fold { max-width: 40rem; margin-top: var(--space-3); }
+.advice-fold { margin-top: var(--space-3); }
 .advice-fold summary { display: inline-flex; align-items: center; min-height: var(--target); font-size: var(--text-sm); cursor: pointer; text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: var(--underline-offset); }
 .advice-fold .advice-source:first-of-type { margin-top: var(--space-2); }
+.answer .leaf .sa { font-size: clamp(1.375rem, 1rem + 1.2vw, 1.875rem); }
+.answer .leaf-en { font-size: var(--text-lg); }
+
 .answer-again { margin-top: var(--space-6); }
-.answer-read { margin-top: var(--space-4); font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
-.answer .leaf .sa { font-size: clamp(1.5rem, 0.95rem + 2.2vw, 2.625rem); }
-.answer .leaf-en { font-size: var(--text-xl); }
-.answer-more { margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--s-border); }
+.answer-read { margin-top: var(--space-3); font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
+.answer-more { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--s-border); }
 .answer-more h3 { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
-.answer-more ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-6); margin-top: var(--space-1); }
-.answer-more a { display: inline-flex; align-items: center; min-height: var(--target); font: 400 var(--text-xl)/1.3 var(--font-read); text-decoration-color: var(--s-border-control); }
-/* An answer the guide wrote for the question: what it heard, set quietly, then its paragraphs. The first
-   paragraph is long here, so it steps down from the size a two-line piece of advice takes. */
-.answer-reading { max-width: 42rem; font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
+.answer-more ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); margin-top: var(--space-1); }
+.answer-more a { display: inline-flex; align-items: center; min-height: var(--target); font: 400 var(--text-lg)/1.3 var(--font-read); text-decoration-color: var(--s-border-control); }
+/* An answer the guide wrote for the question: what it heard, set quietly, then its paragraphs. */
+.answer-reading { font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
 .advice-guide .answer-lead { font-size: var(--text-xl); line-height: 1.5; }
 .answer-next ul { gap: var(--space-2); margin-top: var(--space-2); }
-.answer-crisis, .answer-none { max-width: 40rem; margin-top: var(--space-5); font: 400 var(--text-xl)/1.5 var(--font-read); }
+/* The help lines: plain words in a bordered card, the numbers in the interface face's real bold. */
+.answer-crisis, .answer-none { margin-top: var(--space-4); font: 400 var(--text-xl)/1.5 var(--font-read); }
+.answer-crisis { padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-lg); }
 .answer-crisis p + p { margin-top: var(--space-4); }
-.answer-crisis a { font: 600 1em/1.5 var(--font-ui); white-space: nowrap; }   /* the reading face has one weight; the numbers take the interface face's real bold */
-.in-crisis .today { display: none; }
-.noscript { margin: 0; padding: var(--space-5) var(--gutter); }
+.answer-crisis a { font: 600 1em/1.5 var(--font-ui); white-space: nowrap; }
 
-/* The thread is drawn, then each verse is tied on in turn. The drawing says "this came from your question". */
-.answer.is-drawn .answer-in::before { animation: thread-draw var(--duration-thread) var(--ease-out) both; }
-.answer.is-drawn .answer-lines > li { animation: tie-on var(--duration-tie) var(--ease-out) both; }
-.answer.is-drawn .answer-lines > li:nth-child(1) { animation-delay: calc(var(--delay-step) * 1.5); }
-.answer.is-drawn .answer-lines > li:nth-child(2) { animation-delay: calc(var(--delay-step) * 2.5); }
-.answer.is-drawn .answer-lines > li:nth-child(3) { animation-delay: calc(var(--delay-step) * 3.5); }
+/* Each part ties on in turn inside the thread's drawing (home.css draws the thread). */
+.ask-flow.is-drawn .answer-lines > li { animation: tie-on var(--duration-tie) var(--ease-out) both; }
+.ask-flow.is-drawn .answer-lines > li:nth-child(1) { animation-delay: calc(var(--delay-step) * 1.5); }
+.ask-flow.is-drawn .answer-lines > li:nth-child(2) { animation-delay: calc(var(--delay-step) * 2.5); }
+.ask-flow.is-drawn .answer-lines > li:nth-child(3) { animation-delay: calc(var(--delay-step) * 3.5); }
 @keyframes thread-draw { from { transform: scaleY(0); } }
 @keyframes tie-on { from { opacity: 0; transform: translateY(0.5rem); } }
 @media (prefers-reduced-motion: reduce) {
-  .answer.is-drawn .answer-in::before, .answer.is-drawn .answer-lines > li { animation: none; }
+  .ask-flow.is-drawn .answer-lines > li { animation: none; }
+}
+/* Wide screens: the answer has the page's width. What is read keeps a reading measure; a quoted line is a wide
+   card with its meaning on the left and its Sanskrit beside it; the further readings stand two to a row. */
+@media (min-width: 64rem) {
+  .answer h2, .answer .answer-lead, .answer .answer-explain, .answer .counsel, .answer .answer-step, .answer .quote-saying, .answer-crisis, .answer-none { max-width: 46rem; }
+  .answer .quote:not(.quote-saying):has(> .sa) { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; }
+  .answer .quote:not(.quote-saying):has(> .sa) > * { grid-column: 1; }
+  .answer .quote:not(.quote-saying):has(> .sa) > .sa { grid-column: 2; grid-row: 1 / span 4; align-self: center; margin-top: 0; }
+  .answer-lines { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .answer-lines > li:first-child, .answer-lines > li:only-child, .answer-lines > li:has(> .advice:not(.advice-also)) { grid-column: 1 / -1; }
 }
 @media (max-width: 43.99rem) {
-  .answer h2 { font-size: var(--text-2xl); }
-  .answer:has(.advice) h2 { font-size: var(--text-lg); }
-  .answer-in { padding-block: var(--space-7); }
-  .advice-also .counsel p { font-size: var(--text-lg); }
+  .answer .leaf { padding: 1.125rem 1.125rem 0.75rem; }
+  .answer .answer-lead { font-size: var(--text-lg); }
 }
+@media (forced-colors: active) {
+  .answer-crisis { border: 1px solid CanvasText; }
+  .answer .quote::before, .answer .answer-step::before, .answer-lines > li:has(> .leaf)::before, .answer-lines > li + li::before { border-color: CanvasText; background: Canvas; }
+}
+
+/* Starting points inside an answer that found nothing. */
+.answer-starts { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-4) 0 var(--space-5); }
+.answer-starts .start { gap: var(--space-2); padding-left: 0.875rem; }
+.answer-starts .ic-start { width: 1.25rem; height: 1.25rem; color: var(--s-muted); }

@@ -72,4 +72,30 @@ if (fs.existsSync(built) && fs.existsSync(library)) {
 } else {
   console.log('answer service skipped: build the site first (tools/build_site.py)');
 }
+
+// The home page finds a crisis phrase on the device, before it fetches the Ask data, from the lexicon and the
+// situation names it carries (web/js/home.js, crisisIndex). It must read every question as the full engine does.
+const home = path.join(root, '_site/index.html');
+if (fs.existsSync(built) && fs.existsSync(home)) {
+  const { crisisIndex } = await import(pathToFileURL(path.join(root, 'web/js/ask.js')).href);
+  const carried = /<script type="application\/json" id="wheel-data">([\s\S]*?)<\/script>/.exec(fs.readFileSync(home, 'utf8'));
+  const W = carried ? JSON.parse(carried[1].replace(/<\\\//g, '</')) : null;
+  let off = 0, asked = 0;
+  if (!W || !W.sits || !W.rows.some((r) => r.crisis)) { off++; console.log('the home page does not carry the crisis rows and situation names'); }
+  else {
+    const H = crisisIndex(W.rows, W.sits), B = indexAsk(JSON.parse(fs.readFileSync(built, 'utf8')));
+    for (const file of ['docs/ask/crisis-phrases.tsv', 'docs/ask/everyday-questions.tsv']) {
+      for (const line of fs.readFileSync(path.join(root, file), 'utf8').split('\n')) {
+        if (!line.trim() || line.startsWith('#') || /^(expect|lead)\t/.test(line)) continue;
+        const q = line.split('\t')[1];
+        asked++;
+        if (Boolean(answerFor(H, q).crisis) !== Boolean(answerFor(B, q).crisis)) { off++; console.log(`the home page's crisis check and the engine read this differently: ${q}`); }
+      }
+    }
+  }
+  console.log(`home page crisis check: ${asked} questions read alike before and after the data loads; ${off} problem(s)`);
+  bad += off;
+} else {
+  console.log('home page crisis check skipped: build the site first (tools/build_site.py)');
+}
 process.exit(bad ? 1 : 0);

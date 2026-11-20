@@ -1,16 +1,5 @@
 /* Life: an area of life and a theme inside it. */
 
-/* The themes of an area, set like a table of contents: the theme, then what people bring to it. */
-.themes { margin-top: var(--space-6); border-top: 1px solid var(--s-border-control); }
-.themes li { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); padding-block: var(--space-4); border-bottom: 1px solid var(--s-border); }
-.theme-name { font: 400 var(--text-2xl)/1.2 var(--font-read); text-decoration: none; }
-.theme-sits { color: var(--s-muted); line-height: 1.5; }
-@media (min-width: 56rem) {
-  .themes li { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); align-items: baseline; }
-  .themes li > :first-child { grid-column: span 4; }
-  .themes li > :last-child { grid-column: span 8; max-width: 44rem; }
-}
-
 /* A situation on a theme page. */
 .sit { scroll-margin-top: 1rem; }
 .sit-sub { margin-top: var(--space-7); font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
@@ -19,41 +8,49 @@
 .saying blockquote { margin: 0; font: italic 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
 .saying figcaption { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 
-@media (hover: hover) {
-  .theme-name:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
-}
-@media (pointer: coarse) {
-  .theme-name { display: inline-flex; align-items: center; min-height: var(--target); }
-}
 
-/* The Life hub: every starting point, grouped by area. */
-.hub-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: var(--space-6) var(--grid-gap); margin-top: var(--space-6); }
-.hub-group h3 { padding-bottom: var(--space-2); font: 400 var(--text-2xl)/1.2 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
-.hub-group h3 a { text-decoration: none; }
-.hub-group ul { margin-top: var(--space-2); }
+/* The Life hub: every starting point, grouped by area, a card per area holding its pills. */
+.hub-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); }
+.hub-group { display: grid; align-content: start; gap: var(--space-4); padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-xl); }
+.hub-group h3 { font: 600 var(--text-lg)/1.2 var(--font-ui); letter-spacing: -0.02em; }
+.hub-group h3 a { display: flex; align-items: center; gap: var(--space-3); min-height: var(--target); text-decoration: none; }
+.hub-group h3 .ic { width: 2rem; height: 2rem; }
+.hub-group h3 .ui-ic { margin-left: auto; width: 1rem; height: 1rem; color: var(--s-faint); }
+.hub-group ul { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+@media (max-width: 63.99rem) { .hub-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .hub-groups { grid-template-columns: minmax(0, 1fr); } .hub-group { padding: var(--space-4); } }
+@media (forced-colors: active) { .hub-group { border: 1px solid CanvasText; } }
 /* What the lines advise, in plain words, before the lines themselves. */
 .sit-counsel { margin-top: var(--space-4); }
 .sit-note { max-width: 38rem; margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
 .sit-none { max-width: 38rem; margin-top: var(--space-4); color: var(--s-muted); }
 
 /* Lines to live by: the wall of lines and its filters. */
-.wall-tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-6); padding-bottom: var(--space-3); font-size: var(--text-sm); border-bottom: 1px solid var(--s-border-control); }
+/* The filters: real form controls set as rounded fields on a raised bar with a large radius, as the reader's tools. */
+.wall-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); padding: var(--space-3) var(--space-4) var(--space-3) var(--space-5);
+  font-size: var(--text-sm); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-xl);
+}
 html:not(.js) .wall-tools { display: none; }
 .wall-tools p { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); min-width: 0; }
 .wall-tools label { color: var(--s-muted); }
-.wall-tools select {
-  max-width: 100%; height: var(--target); padding: 0 var(--space-3); color: var(--s-text); background: var(--s-bg);
-  border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
-}
 .wall-share label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target); color: var(--s-text); cursor: pointer; }
-.wall-share input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--s-text); }
-.wall-count { margin-left: auto; font-weight: 600; }
-.wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: var(--space-7) var(--grid-gap); margin-top: var(--space-6); }
+.wall-count { margin-left: auto; padding-right: var(--space-2); font-weight: 600; }
+/* Every line as a card, three across on a wide screen. */
+.wall { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-5); align-items: start; }
+.wall > li { display: grid; min-width: 0; }
+@media (max-width: 63.99rem) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .wall { grid-template-columns: minmax(0, 1fr); } .wall-count { margin-left: 0; } }
+@media (forced-colors: active) { .wall-tools { border: 1px solid CanvasText; } }
 .wall-none { max-width: 38rem; margin-top: var(--space-6); font: 400 var(--text-lg)/1.5 var(--font-read); }
 
 /* Sayings on their own pages, and the checks before posting. */
-.sayings { display: grid; gap: var(--space-7); max-width: 46rem; }
-.sayings .saying { margin-top: 0; }
+/* A tradition's sayings as cards, two across on a wide screen, as the lines wall sets its lines. */
+.sayings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); align-items: start; }
+.sayings > li { padding: 1.25rem 1.375rem; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
+.sayings .saying { max-width: none; margin-top: 0; }
+@media (max-width: 47.99rem) { .sayings { grid-template-columns: minmax(0, 1fr); } }
+@media (forced-colors: active) { .sayings > li { border: 1px solid CanvasText; } }
 .saying-fits { display: block; margin-top: 2px; }
 .saying-used { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .checks { display: grid; gap: var(--space-5); max-width: 44rem; margin-top: var(--space-6); counter-reset: check; }
@@ -68,7 +65,8 @@ html:not(.js) .wall-tools { display: none; }
 .labels li { padding-block: var(--space-2); border-bottom: 1px solid var(--s-border); }
 .label-count { margin-left: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); white-space: nowrap; }
 @media (hover: hover) {
-  .hub-group h3 a:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
+  .hub-group h3 a:hover span { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
+  .hub-group h3 a:hover .ui-ic { color: var(--s-text); }
 }
 
 @media (pointer: coarse) { .saying-used a { display: inline-flex; align-items: center; min-height: var(--target); margin-right: var(--space-2); } }
@@ -87,3 +85,9 @@ html:not(.js) .wall-tools { display: none; }
 /* Saved lines with nothing saved: one line offered to keep first. */
 .kept-start { max-width: 44rem; margin-top: var(--space-6); }
 .kept-start .sit-sub { margin-top: 0; margin-bottom: var(--space-3); }
+
+/* The tick box that cannot be ticked says why. */
+.wall-share-why { font-size: var(--text-sm); color: var(--s-muted); }
+.wall-share label:has(input:disabled) { color: var(--s-faint); cursor: default; }
+/* Nothing kept yet: the sentence is set at reading size, close under the title. */
+.kept-status { font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-text); }

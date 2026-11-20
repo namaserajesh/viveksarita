@@ -34,12 +34,12 @@ def home(site):
                     'from the library’s own data and has the same facts beside it as a table.')
     take = (f'{E(busiest["label"])} has the most lines ({lib.topic_lines[busiest["id"]]}). The strongest tie is between '
             f'{E(lib.nodes[a]["label"].lower())} and {E(lib.nodes[b]["label"].lower())}, which share {shared} lines.')
-    topics = (f'<section class="band surface-cover map-wheel" aria-labelledby="topics-map"><div class="wrap thread-in">'
+    topics = (f'<section class="band surface-page map-wheel" aria-labelledby="topics-map"><div class="wrap thread-in">'
               f'<h2 class="band-title knot" id="topics-map">What the library talks about</h2>'
               f'<p class="band-note">Each dot is a topic, sized by its lines and grouped by area of life. A thread joins two topics that '
-              f'share three or more lines. Point at a topic, or move through them with the arrow keys, to see what it is tied to.</p>'
+              f'share three or more lines. Point at a topic, or move through them with the arrow keys (Page Up and Page Down go area to area), to see what it is tied to.</p>'
               f'<p class="chart-take">{take}</p>'
-              f'<div class="map-wheel-box">{wheel.box(site, depth)}</div>{charts.wheel_table(site, depth)}</div></section>')
+              f'<div class="map-wheel-box wheel-disc surface-cover">{wheel.box(site, depth)}</div>{charts.wheel_table(site, depth)}</div></section>')
 
     featured = lib.nodes[FEATURED]
     one = C.band('What one line is tied to', (
@@ -106,12 +106,14 @@ def dialogues(site):
     lib = site.lib
     path, depth = 'wisdom-map/dialogues/', 2
     found = arcs(lib)
-    rows = ''.join(f'<li>{site.link(depth, step_path(lib, a["id"]), E(a["label"].partition(" (")[0]), cls="theme-name")}'
-                   f'<p class="theme-sits">{E(a["label"].partition(" (")[2].rstrip(")"))}. {len(a["steps"])} steps, from “{E(a["steps"][0]["gloss"])}” '
-                   f'to “{E(a["steps"][-1]["gloss"])}”.</p></li>' for a in found)
+    most = max(len(a['steps']) for a in found)
+    rows = ''.join(C.tile(site, depth, step_path(lib, a['id']), E(a['label'].partition(' (')[0]),
+                          f'From “{E(a["steps"][0]["gloss"])}” to “{E(a["steps"][-1]["gloss"])}”.', strip=C.ticks(len(a['steps']), most),
+                          counts=[E(a['label'].partition(' (')[2].rstrip(')')), f'<b>{len(a["steps"])}</b> steps'])
+                   for a in found)
     cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (path, 'Dialogues')], 'Dialogues',
                     f'{len(found)} conversations from the texts, each followed step by step: who is troubled, what is said, where it ends.')
-    body = C.band('The dialogues', f'<ol class="themes">{rows}</ol>', ident='dialogues')
+    body = C.band('The dialogues', f'<ul class="tiles">{rows}</ul>', ident='dialogues')
     nxt = C.where_next(site, depth, [
         ('wisdom-map/cause-and-effect/', 'Cause and effect', 'How one thing leads to the next'),
         ('life/leadership/', 'Leadership', 'The area most of these speak to'),
