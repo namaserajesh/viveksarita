@@ -17,9 +17,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # key, the name on the panel, where the block is (a selector the panel scrolls to), a page that has it, what the upgrade is.
 CHOICES = [
-    ('cover', 'Cover verse', '.cover-verse', 'life/mind/fear-and-failure/',
+    ('cover', 'Cover verse', '.cover-verse, .cover-main', 'life/mind/fear-and-failure/',
      'A theme, a topic and an area of life each open with one of their own lines set on the cover.'),
-    ('missing', 'Missing page', '.cover', '404.html',
+    ('missing', 'Missing page', '.cover-missing, [data-was="missing"]', '404.html',
      'The not-found page says it in the library’s voice, quotes the Gita on what is and what is not, and has a search box.'),
     ('colophon', 'Chapter close', '.colophon, .pager', 'scriptures/gita/18/',
      'A chapter ends the way a manuscript does: iti, here it ends; a text’s last chapter closes the whole text with its count.'),

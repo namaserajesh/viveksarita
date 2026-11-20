@@ -65,6 +65,13 @@ function go(choice) {
   const doc = html.hasAttribute('data-phone') ? document.querySelector('.dz-frame')?.contentDocument : document;
   const visible = (n) => { const r = n.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   const found = doc ? [...doc.querySelectorAll(choice.at)].filter((n) => !n.closest('.dz') && visible(n)) : [];
+  // The way back to the top shows only well down a long page: on one, the page is moved down first, so it can be seen.
+  const view = doc?.defaultView;
+  if (choice.key === 'top' && !found.length && view && doc.documentElement.scrollHeight > view.innerHeight * 3 && view.scrollY < view.innerHeight * 1.5) {
+    view.scrollTo(0, view.innerHeight * 2);
+    setTimeout(() => go(choice), 450);
+    return;
+  }
   if (!found.length) {
     const page = root + choice.page + (explicit && choice.page.endsWith('/') ? 'index.html' : '');
     if (html.hasAttribute('data-phone')) document.querySelector('.dz-frame').src = page; else location.href = page;
