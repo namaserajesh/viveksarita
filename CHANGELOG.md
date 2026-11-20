@@ -124,8 +124,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   `service/dev.mjs`, `functions/api/ask.js`, `service/package.json` and `wrangler.toml` are written and not
   run: nothing is installed or deployed, and no model has been called.
 - The answer eval: `tools/eval_ask.mjs` and `docs/ask/eval/questions.tsv`, with the 98 questions the repo
-  already had as the tuning set (today's engine: 97 right). The held-out and extra crisis sets are left
-  empty for an agent that has never seen the repo. The AI arm prints its cost and runs only with
+  already had as the tuning set (today's engine: 97 right), plus the 157 further questions of 2026-11-16, labeled
+  by a separate agent from the names of the places alone (255 tuning questions; today's engine leads 214, 84%).
+  The held-out set (60 questions) and the extra crisis set (20: indirect English, Hindi and Marathi in both
+  scripts) were written on 2026-11-20 by an agent that never saw the repo. Today's on-device engine, measured:
+  16 of the 60 held-out questions right (27%), and 1 of the 20 crisis phrasings caught (5%). The AI arm prints its cost and runs only with
   `--yes-spend` and the key file, and writes its results to `eval-results/` (not in git, not served). `tools/check_ask.mjs` now proves that the service reads every question as
   the page does and that no crisis phrasing reaches the model; `tools/check_site.py` that the pack holds
   only lines fit for guidance, numbered as the page numbers them, and that every build writes it alike.
