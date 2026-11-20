@@ -83,6 +83,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
     of seven knots, each opening the line that day had.
 
 ### Fixed
+- The built site names no one, as its About page says (Rajesh Namase, 2026-11-17). Three things had carried
+  the owner's name into files a browser can fetch: a page of his own lines among the sayings, a decision note
+  written inside a sayings table cell, and comments in four stylesheets. His own lines stay in the library
+  and are left out of the site, the data files, the graph picture and the answer pack
+  (`sitegen.model.OFF_SITE`); a decision note in `sayings/` now stands outside the table, because the site
+  shows the cells; shipped stylesheets carry no comments (they stay in `web/css/`; the browser parses the
+  same rules, checked sheet by sheet, and the CSS is 47 KB lighter). `tools/check_site.py` now fails when any
+  page, data file, stylesheet or script of the built site carries his name or the name of his own site. The
+  site shows 138 sayings from 11 traditions and has 275 pages.
 - Design review of 2026-11-20 (five read-only readers, 20 checks; Rajesh Namase, 2026-11-20: "Fix all"). The
   Blocker: at 320px today's card pushed its verse past the card and the page scrolled sideways (the week's row
   set the card's width); the card now has a column that can shrink and the week's row wraps. High: Back after an

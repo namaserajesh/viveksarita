@@ -80,6 +80,10 @@ the semantic roles at the dark primitives, for pages and covers alike; no primit
 
 ## Rules
 
+**The built site names no one.** A comment in `web/css/` may say who decided a rule and when; the builder
+ships every stylesheet without its comments, and the site check fails on the owner's name in any file a
+browser can fetch. A script's comments do ship, so they give the reason and never a name.
+
 **One grid.** Content sits on twelve columns with one gutter, `--grid-gap` (2rem), measured from the text's left
 edge (after the room the thread takes) to the page's right edge. Every row of columns starts on those lines:
 two columns are six and six, three are four each, four are three each; the reader is one, five and six;

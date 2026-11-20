@@ -75,6 +75,24 @@ def painted_covers(out):
                     bad(f'painted cover {text_id} ({kind}): the {name} has {ratio:.2f}:1 on the picture\'s brightest ground, under 4.5:1')
 
 
+# The site names no author (Rajesh Namase, 2026-11-17). No file a visitor's browser can fetch may carry the
+# owner's name or his own site's name, in a page, a data file, a stylesheet comment or a script.
+NO_AUTHOR = re.compile(r'rajesh|namase', re.I)
+READABLE = ('.html', '.css', '.js', '.mjs', '.json', '.xml', '.txt', '.svg', '.webmanifest')
+
+
+def names_no_one(out):
+    for folder, _, files in os.walk(out):
+        for name in sorted(files):
+            if not name.endswith(READABLE):
+                continue
+            path = os.path.join(folder, name)
+            with open(path, encoding='utf-8') as f:
+                hit = NO_AUTHOR.search(f.read())
+            if hit:
+                bad(f'{os.path.relpath(path, out)}: the built site names its owner ("{hit.group(0)}"); the site names no author')
+
+
 def main():
     strict = '--strict' in sys.argv
     lib = Library(ROOT)
@@ -330,6 +348,7 @@ def main():
                     bad(f'preview build, {os.path.relpath(folder, preview)}: link to a missing file: {href}')
 
     painted_covers(SITE)
+    names_no_one(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:
         if size > MAX_PAGE:
             bad(f'{path}: {size:,} bytes of HTML, over the {MAX_PAGE:,} budget')
