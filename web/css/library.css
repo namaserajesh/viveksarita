@@ -1,0 +1,163 @@
+/* The whole library as one graph (wisdom-map/library/). The picture is one large rounded object of night on the
+   paper page, like the home page's dial; the controls beside it are raised cards. The canvas reads its colors
+   from this object's surface tokens, so it follows the theme. */
+
+/* The HTML twin needs the script; without it the page shows its note and links instead. */
+/* This page is a tool, so its opening band is short and the picture starts inside the first screen. */
+.cover-tool .cover-in { padding-bottom: var(--space-4); }
+.cover-tool .cover-head { margin-top: var(--space-4); }
+.cover-tool .cover-title { font-size: clamp(2rem, 1.4rem + 2.2vw, 3rem); line-height: 1.04; letter-spacing: -0.03em; }
+.cover-tool .cover-lede { max-width: 52rem; margin-top: var(--space-3); font-size: var(--text-base); }
+
+html:not(.js) .lib-app { display: none; }
+.lib-noscript { max-width: 44rem; }
+.lib > .thread-in { padding-top: var(--space-6); }
+
+.lib-stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5) var(--grid-gap); align-items: start; }
+
+/* The object: night in light mode, the raised tone on a dark page (as the dial). Inside it the text pigments take
+   their light marks, which keep 3:1 on night in both themes. */
+.lib-disc {
+  --s-bg: var(--color-dial); --s-raised: var(--color-dial-hub);
+  --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
+  --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);
+  position: relative; aspect-ratio: 1 / 1.08; width: 100%; overflow: hidden;
+  background: var(--s-bg); border-radius: var(--radius-xl); box-shadow: var(--shadow-float);
+}
+.lib-canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
+.lib-canvas:active { cursor: grabbing; }
+.lib-status {
+  position: absolute; left: var(--space-4); top: var(--space-4); right: 4.5rem; margin: 0;
+  font: 500 var(--text-sm)/1.35 var(--font-ui); color: var(--s-muted); pointer-events: none;
+}
+.lib-status.is-error { color: var(--s-text); font-weight: 600; }
+.lib-tools { position: absolute; right: var(--space-3); top: var(--space-3); display: grid; gap: var(--space-2); }
+.lib-tools .ui-ic { width: 1.25rem; height: 1.25rem; }
+.lib-ic-play { display: none; }
+#lib-pause.is-paused .lib-ic-play { display: block; }
+#lib-pause.is-paused .lib-ic-pause { display: none; }
+.lib-hint {
+  position: absolute; left: var(--space-4); right: var(--space-4); bottom: var(--space-3); margin: 0; text-align: center;
+  font: 400 var(--text-xs)/1.35 var(--font-ui); color: var(--s-muted); pointer-events: none;
+}
+
+/* The cards beside the picture. */
+.lib-side { display: grid; gap: var(--space-4); min-width: 0; }
+.lib-card { min-width: 0; padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
+.lib-card-title { font: var(--weight-display) var(--text-xl)/1.2 var(--font-ui); letter-spacing: -0.02em; text-wrap: balance; }
+.lib-card-title:focus { outline: none; }
+.lib-card-note { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
+.lib-form { display: grid; gap: var(--space-2); margin-top: var(--space-3); font-size: var(--text-sm); }
+.lib-form label { color: var(--s-muted); }
+.lib-field { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.lib-form input {
+  flex: 1 1 10rem; min-width: 0; height: var(--target); padding: 0 var(--space-3); font: inherit; font-size: var(--text-md);
+  color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+}
+.lib-form input:focus-visible { outline: 2px solid var(--s-focus); outline-offset: 2px; }
+.lib-form .btn { justify-self: start; margin-top: var(--space-2); }
+.lib-field .btn { margin-top: 0; }
+.lib-say:empty { display: none; }
+.lib-say { margin: 0; font-size: var(--text-sm); }
+.lib-say.is-error { font-weight: 600; color: var(--s-text); }
+.lib-say.is-error::before {
+  content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
+  font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
+}
+
+/* The focus panel: what the point is, its words, its ties as links under headings. */
+.lib-kind { font: 500 var(--text-xs)/1.3 var(--font-ui); letter-spacing: 0.02em; color: var(--s-muted); }
+.lib-focus .lib-card-title { margin-top: var(--space-1); }
+.lib-en { margin-top: var(--space-3); font: 400 var(--text-lg)/1.45 var(--font-read); text-wrap: pretty; }
+.lib-sa { margin-top: var(--space-3); font: 400 var(--text-sa-sm)/1.6 var(--font-read); color: var(--s-sanskrit); overflow-wrap: anywhere; }
+.lib-sa[lang="mr"] { font-family: var(--font-read-mr); }
+.lib-sa .sa-line { display: block; }
+.lib-gloss { margin-top: var(--space-2); font-size: var(--text-md); line-height: 1.45; }
+.lib-small { font-size: var(--text-sm); color: var(--s-muted); }
+.lib-ties { margin-top: var(--space-4); }
+.lib-ties h4 {
+  display: flex; justify-content: space-between; gap: var(--space-3); padding-bottom: var(--space-2);
+  font: 500 var(--text-sm)/1.35 var(--font-ui); color: var(--s-muted); border-bottom: 1px solid var(--s-border-control);
+}
+.lib-ties li { padding-block: var(--space-1); border-bottom: 1px solid var(--s-border); font-size: var(--text-md); line-height: 1.4; }
+.lib-ties li.is-record a { color: var(--s-muted); }
+.lib-count { flex: none; font: 500 var(--text-xs)/1.6 var(--font-ui); color: var(--s-muted); font-variant-numeric: tabular-nums; }
+.lib-focus-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin-top: var(--space-5); }
+.lib-focus-actions .btn-text { display: inline-flex; align-items: center; min-height: var(--target); text-decoration: none; }
+.lib .rv-caution {
+  display: flex; gap: var(--space-3); margin-top: var(--space-3); padding: var(--space-3) var(--space-4);
+  font-size: var(--text-sm); line-height: 1.5; border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+}
+.lib .sign { display: inline-grid; place-items: center; flex: none; width: 1.3rem; height: 1.3rem; font-size: 0.8rem; font-weight: 700; border: 2px solid currentColor; border-radius: 50%; }
+.lib .rv-own { margin-top: var(--space-3); font-size: var(--text-sm); color: var(--s-muted); }
+
+/* The path: presets as pills, the route as an ordered list of sentences. */
+.lib-presets-title { margin-top: var(--space-4); }
+.lib-presets { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+.lib-preset { font-size: var(--text-sm); }
+.lib-route:not(:empty) { margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--s-border); }
+.lib-route h4 { font: 600 var(--text-md)/1.35 var(--font-ui); }
+.lib-route h4:focus { outline: none; }
+.lib-steps { margin-top: var(--space-3); padding-left: 0; counter-reset: step; }
+.lib-steps li {
+  position: relative; padding: var(--space-2) 0 var(--space-2) 2.25rem; font: 400 var(--text-md)/1.45 var(--font-read);
+  counter-increment: step; border-left: 2px solid var(--s-thread-line); margin-left: 0.6rem;
+}
+.lib-steps li::before {
+  content: counter(step); position: absolute; left: -0.75rem; top: 0.45rem; display: grid; place-items: center; width: 1.4rem; height: 1.4rem;
+  font: 600 var(--text-xs)/1 var(--font-ui); color: var(--s-text); background: var(--s-raised); border: 2px solid var(--s-thread-line); border-radius: 50%;
+}
+
+/* The legend: real checkboxes, each with the shape the picture draws, on a chip of the picture's own night. */
+.lib-set { min-width: 0; margin: var(--space-4) 0 0; padding: 0; border: 0; }
+.lib-set legend { padding: 0; margin-bottom: var(--space-2); font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.lib-check { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-3); min-height: var(--target); cursor: pointer; }
+.lib-check input { width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--s-action-bg); }
+.lib-check-name { font-size: var(--text-md); line-height: 1.3; }
+.lib-check-what { display: block; font-size: var(--text-xs); color: var(--s-muted); line-height: 1.35; }
+.lib-swatch, .lib-line {
+  --s-bg: var(--color-dial);
+  position: relative; display: block; width: 1.75rem; height: 1.75rem; border-radius: 50%; background: var(--s-bg);
+}
+.lib-swatch::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.lib-swatch-t::after { width: 0.95rem; height: 0.95rem; border: 2.5px solid var(--color-cover-text); border-radius: 50%; }
+.lib-swatch-v::after { width: 0.25rem; height: 0.25rem; background: var(--color-cover-muted); }
+.lib-swatch-k::after { width: 0.6rem; height: 0.6rem; background: var(--color-cover-sanskrit); border-radius: 50%; }
+.lib-swatch-s::after { width: 0.42rem; height: 0.42rem; background: var(--color-cover-text); border-radius: 50%; }
+.lib-swatch-f::after { width: 0.6rem; height: 0.6rem; border: 2px solid var(--color-cover-sanskrit); border-radius: 50%; }
+.lib-swatch-h::after { width: 0.55rem; height: 0.55rem; background: var(--color-cover-text); }
+.lib-swatch-y::after { width: 0.34rem; height: 0.34rem; background: var(--p-slate-dk); border-radius: 50%; }
+.lib-swatch-c::after { width: 0.5rem; height: 0.5rem; background: var(--color-cover-muted); transform: translate(-50%, -50%) rotate(45deg); }
+.lib-line { border-radius: var(--radius-pill); height: 1rem; }
+.lib-line::after { content: ""; position: absolute; left: 0.3rem; right: 0.3rem; top: 50%; border-top: 2px solid var(--color-cover-text); }
+.lib-line-tagged::after { border-top-color: var(--color-cover-sanskrit); }
+.lib-line-derived::after { border-top-style: dotted; }
+.lib-line-structure::after { border-top-color: var(--color-cover-muted); }
+.lib-color { margin-top: var(--space-4); }
+.lib-color legend { font: 500 var(--text-sm)/var(--target) var(--font-ui); color: var(--s-muted); }
+.lib-color .seg span { min-width: 0; }
+.lib-key { margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
+.lib-key-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: var(--space-1) var(--space-3); margin-bottom: var(--space-2); color: var(--s-text); }
+.lib-areas li { display: flex; align-items: center; gap: var(--space-2); }
+.lib-area-dot { flex: none; width: 0.75rem; height: 0.75rem; border-radius: 50%; outline: 3px solid var(--color-dial); outline-offset: 0; margin: 3px; }
+
+/* Wide screens: the picture on eight columns and in view while the cards scroll beside it. */
+@media (min-width: 62rem) {
+  .lib-stage { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .lib-disc { grid-column: span 8; aspect-ratio: auto; height: min(52rem, calc(100svh - 6rem)); position: sticky; top: 1.5rem; }
+  .lib-side { grid-column: span 4; }
+}
+@media (hover: hover) {
+  .lib-check:hover .lib-check-name { text-decoration: underline; text-decoration-color: var(--s-border-control); }
+}
+@media (pointer: coarse) {
+  .lib-ties a, .lib-steps a { display: inline-flex; align-items: center; min-height: var(--target); }
+}
+/* Forced colors: the picture keeps its own colors on its own ground, inside an edge in the text color, as the
+   wheel does; everything it shows is also in the HTML beside it. */
+@media (forced-colors: active) {
+  .lib-disc, .lib-swatch, .lib-line { forced-color-adjust: none; }
+  .lib-disc { outline: 1px solid CanvasText; }
+  .lib-card { border: 1px solid CanvasText; }
+  .lib-steps li { border-left-color: CanvasText; }
+}

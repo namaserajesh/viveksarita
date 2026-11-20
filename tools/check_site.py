@@ -4,8 +4,8 @@
     python3 -I -B tools/check_site.py --strict   also fail on links to pages not built yet
 
 Every internal link and anchor resolves; every verse has exactly one anchor; each page has one h1, a
-title of its own and a description; no line unfit for guidance is on a leaf, in the Ask data, at the
-center of a connection map or on a ladder among answers; the addresses in the data files resolve;
+title of its own and a description; no line unfit for guidance is on a leaf, in the Ask data, able to
+stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; two builds give the same bytes, in _site/ and in service/; and the preview
@@ -26,6 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
+from sitegen import pages_graph  # noqa: E402
 from sitegen import urls  # noqa: E402
 from sitegen.model import Library  # noqa: E402
 
@@ -113,13 +114,21 @@ def main():
             for ref in re.findall(r'<p class="rung-ref"><a[^>]*>([^<]+)</a>', html):
                 if not by_ref[ref]['guide_ok']:
                     bad(f'{path}: a ladder step unfit for guidance stands among answers: {ref}')
-    data = {name: json.load(open(os.path.join(SITE, 'assets', 'data', name + '.json'), encoding='utf-8')) for name in ('ask', 'search', 'conn')}
+    data = {name: json.load(open(os.path.join(SITE, 'assets', 'data', name + '.json'), encoding='utf-8')) for name in ('ask', 'search', 'library')}
     for v in data['ask']['v']:
         if not by_ref[v['r']]['guide_ok']:
             bad(f'ask.json holds a line unfit for guidance: {v["r"]}')
-    for v in data['conn']['v'].values():
-        if not by_ref[v['r']]['guide_ok']:
-            bad(f'conn.json has a line unfit for guidance at its center: {v["r"]}')
+    # library.json: a verse may stand at the center of the connection map, or be told as an answer, only when its
+    # flag says it is fit for guidance; the flag must match the graph, verse by verse.
+    lg = data['library']
+    first = len(lg['ids'])
+    reading = pages_graph.reading(lib)
+    if len(lg['g']) != len(reading) or lg['l'][first:] != [v['ref'] for v in reading]:
+        bad('library.json: its verses are not the library\'s verses in reading order')
+    else:
+        for v, flag in zip(reading, lg['g']):
+            if (flag == '1') != bool(v['guide_ok']):
+                bad(f'library.json marks {v["id"]} as {"fit" if flag == "1" else "unfit"} for guidance, and the graph does not')
     # The longer answers and the next steps live in answer-text.json, never in ask.json (whose guidance content
     # names the build the answer service's pack carries); each belongs to a situation or topic that has advice.
     text = json.load(open(os.path.join(SITE, 'assets', 'data', 'answer-text.json'), encoding='utf-8'))
@@ -194,11 +203,24 @@ def main():
     for group in ('v', 's', 'k', 'th', 'y'):
         for x in data['search'][group]:
             data_path('search.json', x['u'])
-    for v in data['conn']['v'].values():
-        data_path('conn.json', v['u'])
-        for group in ('k', 'a', 'o', 'c'):
-            for _, target in v[group]:
-                data_path('conn.json', target)
+    # The pages library.json names: every point's page, every chapter and area, and every verse's place, which the
+    # page builds as the chapter's address and 'v' plus the reference made into a slug (graph.js, slug()).
+    for target in lg['u']:
+        if target and not target.startswith('#'):
+            data_path('library.json', target)
+    for _, target in lg['chap']:
+        data_path('library.json', target)
+    for target in lg['areap']:
+        data_path('library.json', target)
+    js_slug = lambda r: re.sub(r'^-+|-+$', '', re.sub(r'[^a-z0-9]+', '-', r.lower().replace("'", '')))
+    for k, v in enumerate(reading):
+        built = lg['chap'][lg['vc'][k]][1] + '#v' + js_slug(v['ref'])
+        if built != urls.verse(v):
+            bad(f'library.json: the page would send {v["id"]} to {built}, and its place is {urls.verse(v)}')
+            break
+    for a, b in lg['presets']:
+        if a not in lg['ids'] or b not in lg['ids']:
+            bad(f'library.json: a preset names a point that is not listed: {a} or {b}')
     missing = os.path.join(SITE, '404.html')
     lost = open(missing, encoding='utf-8').read() if os.path.exists(missing) else ''
     if not re.search(r'<meta name="description" content="[^"]{40,}"', lost):

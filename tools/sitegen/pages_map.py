@@ -1,12 +1,11 @@
 """Wisdom Map: the library's graphs in one place, the connection map for any line, the
 cause-and-effect ladders and the dialogues."""
-import json
 from html import escape as E
 
-from . import charts, texts, urls, wheel
+from . import charts, pages_graph, texts, urls, wheel
 from . import components as C
 from .layout import page
-from .pages_reader import step_path, ties
+from .pages_reader import step_path
 
 FEATURED = 'v:Gita 2.47'   # the line the connection map opens on when none is named
 
@@ -41,6 +40,16 @@ def home(site):
               f'<p class="chart-take">{take}</p>'
               f'<div class="map-wheel-box wheel-disc surface-cover">{wheel.box(site, depth)}</div>{charts.wheel_table(site, depth)}</div></section>')
 
+    whole = C.band('The whole library on one picture', (
+        f'<div class="map-whole"><a class="map-still" {site.attrs(depth, "wisdom-map/library/").strip()}>'
+        f'<span class="map-still-disc">{pages_graph.still(site, depth)}</span>'
+        f'<span class="map-still-go">Turn it, find a point, find a path{C.ARROW}</span></a>'
+        f'<div class="map-whole-words"><p class="prose">The {counts["text"]} texts stand on a ring with their {counts["verse"]:,} verses opening out from each; '
+        f'the {counts["concept"]} topics, {counts["situation"]} situations and {counts["feeling"]} starting points sit in the middle, tied to the lines that answer them. '
+        f'The picture here shows the texts and the topics, with a line from each topic to the two texts that teach it most.</p>'
+        f'<p class="prose">{site.link(depth, "wisdom-map/library/", "Open the whole library")}: turn it, choose any point to see its ties, '
+        f'or find the path from a feeling to a topic, told step by step. {site.link(depth, "wisdom-map/connections/", "The connection map")} puts one point '
+        'in the middle and its ties around it as cards.</p></div></div>'), ident='whole')
     featured = lib.nodes[FEATURED]
     one = C.band('What one line is tied to', (
         f'<p class="prose">Every verse in the map has its own picture: its topics, the situations it answers, the same line in another text and '
@@ -82,7 +91,7 @@ def home(site):
     return page(site, path=path, title='How ideas connect: the topics and texts on one map | Wisdom Library',
                 description=f'{counts["concept"]} topics on one wheel with the threads between them, cause-and-effect ladders, '
                             'which text teaches what, and the lines two texts share.',
-                body=cover + ladders + one + topics + by_text + areas + same + nxt,
+                body=cover + whole + ladders + one + topics + by_text + areas + same + nxt,
                 styles=('cover', 'verse', 'wheel', 'shelf', 'life', 'charts', 'map'), scripts=('map',), section='wisdom-map/')
 
 
@@ -147,44 +156,32 @@ def passage(site, node_id):
 
 
 def connections(site):
+    """The connection map: one point in the middle as a card, its ties around it as cards, read from the
+    center outward (connections.js draws it from library.json, the same data as the whole-library graph)."""
     lib = site.lib
     path, depth = 'wisdom-map/connections/', 2
     v = lib.nodes[FEATURED]
     cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (path, 'Connection map')], 'Connection map',
-                    'One line at the center, and everything it is tied to: its topics, the situations it answers, the same line elsewhere, '
-                    'the ladder it is a step of. Every point is a link.')
-    body = ('<section class="band surface-page" aria-labelledby="conn-title"><div class="wrap thread-in">'
+                    'One point in the middle and everything it is tied to, as cards: on the left what leads to it, on the right what follows '
+                    'from it. A verse, a topic, a situation, a starting point or a theme can stand in the middle; any card can take its place.')
+    body = ('<section class="band surface-page conn-band" aria-labelledby="conn-title"><div class="wrap thread-in">'
             f'<h2 class="band-title knot" id="conn-title" tabindex="-1">{E(C.reference(lib, v))}</h2>'
-            '<p class="band-note" id="conn-note" role="status">Loading this line’s connections.</p>'
-            '<form class="conn-pick" id="conn-pick" novalidate><label for="conn-ref">Show another line</label>'
-            '<span class="conn-pick-line"><input id="conn-ref" type="text" autocomplete="off" spellcheck="false" placeholder="Gita 2.47" enterkeyhint="go">'
-            '<button class="btn btn-quiet" type="submit">Show</button></span></form>'
-            '<div class="conn"><div class="conn-picture" id="conn-picture" aria-hidden="true"></div><div class="conn-list" id="conn-list"></div></div>'
-            f'<noscript><p class="prose">The connection map needs JavaScript. The same ties are listed under each verse in its chapter.</p></noscript>'
-            f'<p class="chart-foot">Open another line from any verse in the reader, or {site.link(depth, "search/", "search for one")}.</p>'
+            '<p class="band-note" id="conn-note" role="status">Loading this point’s ties.</p>'
+            '<form class="conn-pick" id="conn-pick" novalidate><label for="conn-ref">Show another point</label>'
+            '<span class="conn-pick-line"><input id="conn-ref" type="text" list="conn-names" autocomplete="off" spellcheck="false" placeholder="Gita 2.47, Effort" enterkeyhint="go">'
+            '<button class="btn btn-quiet" type="submit">Show</button></span></form><datalist id="conn-names"></datalist>'
+            '<p class="conn-key" aria-hidden="true"><span class="conn-key-solid"></span>Solid: a tie from the map, a topic tag or the text’s own order '
+            '<span class="conn-key-dotted"></span>Dotted: worked out, the same line found in the Sanskrit or a tie that runs through the point’s lines</p>'
+            '<div class="conn-board" id="conn-board"><svg class="conn-wires" id="conn-wires" aria-hidden="true" focusable="false"></svg></div>'
+            '<noscript><p class="prose">The connection map is drawn by the browser, and JavaScript is off. The same ties are listed under each verse in its chapter, '
+            f'and every topic’s lines on its page in {site.link(depth, "topics/", "Topics A to Z")}.</p></noscript>'
+            f'<p class="chart-foot">See the whole library at once on {site.link(depth, "wisdom-map/library/", "one graph you can turn")}, '
+            f'or {site.link(depth, "search/", "search for a line")}.</p>'
             '</div></section>')
     nxt = C.where_next(site, depth, [
-        ('wisdom-map/', 'How ideas connect', 'All graphs'),
+        ('wisdom-map/library/', 'The whole library', 'Every point on one graph, and the path between two'),
         ('life/lines/', 'Lines to live by', 'The lines the map uses as answers'),
         ('topics/', 'Topics A to Z', 'Every topic, with its lines')])
-    return page(site, path=path, title='Connection map: what one line is tied to | Wisdom Library',
-                description='Pick a verse and see what it is tied to: its topics, the situations it answers, the same line in another text and the ladder it belongs to.',
+    return page(site, path=path, title='Connection map: one point and its ties | Wisdom Library',
+                description='Put a verse, topic or situation in the middle and see its ties as cards: what leads to it on the left, what follows from it on the right.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'charts', 'map'), scripts=('connections',), section='wisdom-map/')
-
-
-def connection_data(site):
-    """`conn.json`: for every line fit for guidance that has a tie, what it is tied to, ready to draw."""
-    lib = site.lib
-    same, steps = ties(lib)
-    out = {}
-    for v in lib.verses:
-        if not v['guide_ok']:
-            continue
-        k = [[lib.nodes[t]['label'], urls.topic(lib, t)] for t in lib.verse_topics(v['id'])]
-        a = [[lib.nodes[s]['label'], urls.situation(lib, lib.nodes[s])] for s in lib.verse_situations(v['id'])]
-        o = [[C.reference(lib, lib.nodes[x]), urls.verse(lib.nodes[x])] for x in sorted(same[v['id']])]
-        c = [[lib.nodes[x]['label'].partition(' (')[0], step_path(lib, x)] for x in steps[v['id']]]
-        if k or a or o or c:
-            out[v['id'][2:]] = {'r': C.reference(lib, v), 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'p': texts.BY_ID[v['text']]['pig'],
-                                'k': k, 'a': a, 'o': o, 'c': c, **({'l': texts.lang(v['text'])} if texts.lang(v['text']) != 'sa' else {})}
-    return json.dumps({'v': out, 'built': sorted(site.paths), 'first': FEATURED[2:]}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)

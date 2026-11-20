@@ -1,6 +1,7 @@
 # Library checks: verses, indexes, map citations, status words, syllable counts, that the graph and
-# chapter data (docs/graph.json, docs/README.md, docs/chapters.json) were rebuilt after any source
-# change, and that the site builds clean (links, anchors, the guidance gate, crisis phrasings).
+# chapter data (docs/graph.json, docs/README.md, docs/chapters.json) and the graph's layout
+# (docs/layout.json) were rebuilt after any source change, and that the site builds clean (links,
+# anchors, the guidance gate, crisis phrasings).
 # Minutes: one job. Python needs no packages and no setup step (ubuntu-latest ships python3); the one
 # Node script uses the Node the runner ships, so it stays a step here and not a second job. Positive
 # paths; concurrency cancels superseded runs. Not optimized on purpose: no matrix (one Python is
@@ -41,6 +42,8 @@ jobs:
           grep -q '^0 line(s) flagged$' meter.log
       - name: Graph is up to date
         run: python3 -I -B tools/build_graph.py --check
+      - name: Graph layout is up to date
+        run: python3 -I -B tools/build_layout.py --check
       - name: Crisis phrasings are routed to the helplines
         run: node tools/check_ask.mjs
       - name: Site builds and checks clean

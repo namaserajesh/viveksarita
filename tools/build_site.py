@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import caution, chapters, design, indexes, pages_about, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import caution, chapters, design, indexes, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -104,6 +104,7 @@ def main():
         for k in pages_niti.niti_topics(lib):
             pages[pages_niti.topic_path(lib, k)] = lambda s, k=k: pages_niti.topic(s, k)
         pages['wisdom-map/'] = pages_map.home
+        pages['wisdom-map/library/'] = pages_graph.library
         pages['wisdom-map/connections/'] = pages_map.connections
         pages['wisdom-map/cause-and-effect/'] = pages_map.cause_and_effect
         pages['wisdom-map/dialogues/'] = pages_map.dialogues
@@ -121,8 +122,9 @@ def main():
             lost.absolute = urlsplit(base).path if base else '/'
         data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/answer-text.json': indexes.answer_text(site),
                 'assets/data/search.json': indexes.search(site),
-                'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(lost)}
+                'assets/data/library.json': pages_graph.data(site), '404.html': pages_about.missing(lost)}
         data.update(pages_home.days(site))
+        data.update(pages_graph.words(site))
         if args.design:
             if base:
                 sys.exit('build_site: --design is for looking at open choices and cannot be combined with --site-url')
