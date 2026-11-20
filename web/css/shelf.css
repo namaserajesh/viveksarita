@@ -10,6 +10,9 @@
   --pad: var(--space-5);
   position: relative; isolation: isolate; display: flex; flex-direction: column; min-width: 0; padding: var(--pad); overflow: hidden;
   color: var(--s-text); background: var(--pig-deep); border-radius: var(--radius-xl);
+  /* On a dark page a cover whose ground is near black (a night painting's floor) would lose its lower edge, so
+     every cover carries the night edge there. It is an outline because a painting covers the cover's own box. */
+  outline: 1px solid var(--color-cover-edge); outline-offset: -1px;
 }
 
 /* The drawing has a band of its own at the top of the cover, out to the cover's edges, and takes any height the
