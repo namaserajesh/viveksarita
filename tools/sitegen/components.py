@@ -26,14 +26,21 @@ def count(n, word):
     return f'{n:,} {word}' + ('' if n == 1 else 's')
 
 
-def sanskrit(text, cls='sa'):
+def sanskrit(text, cls='sa', lang='sa'):
     """A verse as stored, one line per stored line. The dandas are wrapped so they can be set in
-    red, as a scribe rubricates them; no character is added, dropped or changed."""
+    red, as a scribe rubricates them; no character is added, dropped or changed. `lang` is the verse's
+    language tag ('mr' for the Marathi Dasbodh); the class stays `sa`, which styles any verse text."""
     lines = []
     for line in text.split('\n'):
         marked = re.sub(r'( ?(?:॥|।))', r'<span class="danda">\1</span>', E(line))   # the space before a danda goes with it, so it never starts a line
         lines.append(f'<span class="sa-line">{marked}</span>')
-    return f'<p class="{cls}" lang="sa">{"".join(lines)}</p>'
+    return f'<p class="{cls}" lang="{lang}">{"".join(lines)}</p>'
+
+
+def verse_text(v, cls='sa'):
+    """A verse node's own text, marked with its text's language."""
+    from . import texts
+    return sanskrit(v['sa'], cls, texts.lang(v['text']))
 
 
 def sanskrit_inline(text):
@@ -86,7 +93,7 @@ def cover_verse(site, depth, v):
     from . import urls
     if not v.get('guide_ok'):
         raise ValueError(f'{v["id"]} is not fit for guidance and cannot be set on a cover')
-    return (f'<figure class="cover-verse">{sanskrit(v["sa"])}<figcaption>'
+    return (f'<figure class="cover-verse">{verse_text(v)}<figcaption>'
             f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)), cls="cover-verse-ref")} '
             f'<span class="cover-verse-en">{E(v["en"])}</span></figcaption></figure>')
 
@@ -171,7 +178,7 @@ def quote(site, depth, v, i=0):
     t = texts.BY_ID[v['text']]
     return (f'<figure class="quote"><figcaption class="quote-by">{"And " if i > 1 else ""}<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}</figcaption>'
-            f'<blockquote class="quote-en">“{E(v["en"])}”</blockquote>{gloss(lib, v)}{sanskrit(v["sa"])}'
+            f'<blockquote class="quote-en">“{E(v["en"])}”</blockquote>{gloss(lib, v)}{verse_text(v)}'
             # the record sits in the row of actions, ahead of the place where "Copied" is announced
             + '<div class="leaf-actions">' + copy_button(lib, v, 'btn btn-text').replace(
                 '<span class="copy-status">', site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record') + '<span class="copy-status">')
@@ -194,7 +201,7 @@ def source(site, depth, v, first=True):
     t = texts.BY_ID[v['text']]
     return (f'<div class="advice-source"><p class="advice-from">{"This comes from" if first else "And from"} '
             f'<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>{site.link(depth, urls.verse(v), E(reference(lib, v)))}:</p>'
-            f'<p class="advice-en">“{E(v["en"])}”</p>{gloss(lib, v)}{sanskrit(v["sa"])}'
+            f'<p class="advice-en">“{E(v["en"])}”</p>{gloss(lib, v)}{verse_text(v)}'
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">{copy_button(lib, v, "btn btn-text")}</div></div>')
 
@@ -210,7 +217,7 @@ def leaf(site, depth, v, *, why='', small=False):
     return (f'<article class="leaf{" leaf-small" if small else ""}">'
             f'<p class="leaf-ref"><span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
-            f'{sanskrit(v["sa"])}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}'
+            f'{verse_text(v)}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}'
             + (f'<p class="leaf-why">{why}</p>' if why else '') +
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">'

@@ -6,7 +6,7 @@ GitaViswa repo review (2026-11-15, "anchor assertions"); this code is our own.
 
 Also checks MAP.md (added 2026-11-15):
 - every citation written as  Gita 2.63 (A): "..."  (prefixes Gita, Uddhava,
-  Chanakya, Vidura, Krishna Niti, Ramayana, Arthashastra, Yoga Vasistha, and the
+  Chanakya, Vidura, Krishna Niti, Ramayana, Arthashastra, Yoga Vasistha, Dasbodh, and the
   Vedic texts by full name such as Rigveda, Isha Upanishad or Vedanga Jyotisha;
   tag A, B or file) quotes words that occur in the
   cited verse;
@@ -51,6 +51,7 @@ TEXTS = {
     'Ramayana': 'scriptures/ramayana',
     'Arthashastra': 'scriptures/niti/arthashastra',
     'Yoga Vasistha': 'scriptures/vedanta/yoga-vasistha',
+    'Dasbodh': 'scriptures/marathi-saints/dasbodh',   # Marathi, not Sanskrit (added 2026-11-20)
 }
 # The Vedic selection keys each verse by its full heading ("Rigveda 10.191.2"),
 # so a citation's text name is part of the reference (added 2026-11-15).
@@ -61,7 +62,7 @@ for _v in VEDIC:
     TEXTS[_v] = 'scriptures/vedic'
 STATUSES = ('doubtful', 'single-source', 'witness-checked', 'print-checked')  # lowest to highest
 GROUP_OK = {'witness-checked', 'print-checked'}
-CITE = re.compile(r'(' + '|'.join(VEDIC) + r'|Krishna Niti|Ramayana|Arthashastra|Yoga Vasistha|Gita|Uddhava|Chanakya|Vidura) (\d+(?:\.\d+){0,2}(?:, verse \d+)?(?: \(peace chant\))?) \((A|B|file)\): "([^"]+)"')
+CITE = re.compile(r'(' + '|'.join(VEDIC) + r'|Krishna Niti|Ramayana|Arthashastra|Yoga Vasistha|Dasbodh|Gita|Uddhava|Chanakya|Vidura) (\d+(?:\.\d+){0,2}(?:, verse \d+)?(?: \(peace chant\))?) \((A|B|file)\): "([^"]+)"')
 
 def key(head):
     """Verse key from a heading: the number for numbered texts, else the full heading without ' (excerpt)'."""

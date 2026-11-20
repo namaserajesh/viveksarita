@@ -27,7 +27,10 @@ function parts(button) {
     .find((ls) => ls.join(' ') === joined) : null;
   if (!lines) lines = joined.split(/(?<=।)\s+/);   // not found whole on the page: break after each single danda
   const wears = (box && box.querySelector('.pig[data-pig]')) || button.closest('[data-pig]');
-  return { ref, en, lines, pig: wears ? getComputedStyle(wears).getPropertyValue('--pig').trim() : '' };
+  // The verse's language, from its own lang mark on the page: Sanskrit unless it says Marathi.
+  const own = box && box.querySelector('.sa');
+  const language = own && own.lang === 'mr' ? 'Marathi' : 'Sanskrit';
+  return { ref, en, lines, language, pig: wears ? getComputedStyle(wears).getPropertyValue('--pig').trim() : '' };
 }
 
 // The cover's colors, resolved from the tokens by a probe that wears the cover surface.
@@ -161,7 +164,7 @@ export async function show(button) {
   const img = d.querySelector('.pic-img'), status = d.querySelector('.pic-status');
   const share = d.querySelector('.pic-share'), save = d.querySelector('.pic-save'), copy = d.querySelector('.pic-copy');
   img.src = shown;
-  img.alt = `${v.ref}, in Sanskrit, with its meaning: ${v.en}`;
+  img.alt = `${v.ref}, in ${v.language}, with its meaning: ${v.en}`;
   status.textContent = '';
   save.href = shown;
   save.download = name;

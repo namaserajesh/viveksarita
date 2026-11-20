@@ -1,6 +1,6 @@
 # Scriptures: full texts, verse by verse
 
-Each text is stored in full or as a selection: Sanskrit checked against at least one independent witness, our own one-line
+Each text is stored in full or as a selection: its original (Sanskrit, or Marathi for the Dasbodh) checked against at least one independent witness, our own one-line
 English meaning on every verse, a Check line saying what was verified, and a README with numbering,
 sources, corrections, Index A (fit to quote in a mixed group), Index B (private counsel) and the verses
 never to use in a group.
@@ -15,6 +15,7 @@ never to use in a group.
 | Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
+| Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Vedic | [Vedic selection](vedic/README.md) | 45 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
@@ -64,6 +65,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vedic selection | 44 | 0 | 0 | 1 (Brihadaranyaka 4.4.5, its 1916 print read twice) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
+| Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.

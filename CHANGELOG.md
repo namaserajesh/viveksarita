@@ -5,6 +5,43 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The Dasbodh of Samarth Ramdas, the library's first Marathi text: a pilot of three whole samasas, 11.5, 12.9 and
+  12.10 (100 ovis), in `scriptures/marathi-saints/dasbodh/`, from a selection of nine (Rajesh Namase, 2026-11-20:
+  "go-ahead for a selection first"). The Marathi is copied by script from Marathi Wikibooks (CC BY-SA 4.0); every
+  ovi was compared once with page images of S. S. Dev's print and the 1915 Pune print: 85 `witness-checked`, 15
+  `doubtful` where the base differs from Dev. Our meanings were written without any translation and wait for a
+  second reader, so no ovi is in an index, `MAP.md` or the topic tags yet. 12.9.17 to 12.9.27 (a kirtan leader's
+  conduct) and 11.5.17 are not offered as guidance.
+- The Dasbodh's English meanings were read a second time on 2026-11-20 by a separate reader, from the Marathi
+  alone: 26 meaning lines changed (16 reworded, 5 with an unsettled word put in neutral terms, 11.5.23 marked
+  unsettled between the two readers, and 12.9.6, 12.10.15, 12.10.17, 12.10.29 made plainer). Answered questions
+  are now dated answers on the Check lines; the eight still open are listed in the text's README. 11.5.23 is kept
+  out of guidance until a third reading; 11.5.20, 11.5.21 and 12.10.42 become private counsel; 12.10.28 joins
+  the devotional lines. No Marathi line, status or print comparison changed.
+- The Dasbodh's base text is corrected in 16 words of 13 ovis to the reading of S. S. Dev's print, after a second,
+  independent read of the Dev page images agreed with the first and the 1915 print sided with Dev; each Check line
+  records the base's own word, and the README lists them under Corrections log. Three of the words (11.5.5) are a
+  wrong sibilant typed in one ovi, so the README no longer counts it as a spelling habit of the base. The second
+  read also found a missed difference in 11.5.17 and showed that the first read's other difference in 12.9.27 was a
+  footnote numeral. Statuses now: 96 `witness-checked`, 4 `doubtful`.
+- After the print corrections the meanings reader re-read the corrected ovis (2026-11-20): 12.10.35's corrected word
+  leaves its sense unsettled, so it is marked "[meaning unsettled]" and kept out of guidance; 12.10.20, 11.5.21 and
+  12.9.24 get plainer English; 12.9.25 stands. Nine ovis are now open for a third reading.
+- The Dasbodh's print check is finished: a second reader read the Dev page images for all 100 ovis on 2026-11-20
+  (the remaining 72 whole, 68 agreeing). Every Check line now says the Dev page was read twice, independently.
+  80 ovis, read whole twice with matching results, rise to `print-checked` under the library's definition of that
+  status; 12.10.34 becomes `doubtful` (Dev lacks a long vowel that the base and the 1915 print have, most likely a
+  misprint in Dev; the base is kept); 11.5.21, 12.9.26 and 12.10.42 stay `witness-checked` with one letter not legible
+  in the Dev scan. The README names one more encoding habit not counted, the eyelash r. No Marathi line changed.
+  Statuses now: 80 `print-checked`, 15 `witness-checked`, 5 `doubtful`.
+- The site marks the Dasbodh's verses and titles `lang="mr"` (a `lang` field in `tools/sitegen/texts.py`, carried
+  into the search, saved-lines, connections and answer data); its reader offers "Marathi" where others offer
+  "Sanskrit". Copy that called every text Sanskrit now names both languages. `tools/check_meter.py` skips the
+  Marathi folder by name (`NO_METER`); the Sanskrit texts are checked as before.
+- Marathi text is set in the reading family's Marathi cut (`--font-read-mr`, a `[lang="mr"]` rule in
+  `web/css/base.css`). Until this, the reading face was tied to `lang="sa"` only, so the Dasbodh's verses and titles
+  fell back to the controls' typeface (seen in a browser, 2026-11-20). When the fonts are self-hosted this adds
+  two files to the list.
 - A design pass for a site worth remembering (Rajesh Namase, 2026-11-20: a design people will bookmark, remember
   and talk about). Six pieces. Each was judged on the real pages beside the version the site had before, through
   a panel that switched every piece between the two; he kept all six (Rajesh Namase, 2026-11-20: "All
@@ -40,8 +77,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Fixed
 - The verse rail beside a chapter ended 72% of a screen too late and ran over the "Where next" band and the
   footer; it now ends with the chapter.
+- An answer that quoted a saying with no meaning of its own (nine sayings, the English proverbs among them) showed
+  a lone period under it; the line is now left out.
 
 ### Changed
+- The About page's note on the parallels control reads its counts from the graph instead of saying it found none:
+  with the new lines, the fixed random draw now picks one true repeat (Ramayana 6.18.5 and 6.18.22).
 - The theme is chosen from three options side by side (System, Light, Dark) with the chosen one filled; the
   list that had to be opened is gone (Rajesh Namase, 2026-11-20: "this is not proper").
 - Ask reaches more everyday questions (Rajesh Namase, 2026-11-17: check deeply, and test different questions).

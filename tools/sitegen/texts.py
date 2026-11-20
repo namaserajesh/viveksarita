@@ -3,6 +3,9 @@ on covers, tags and charts. Adding a text is one row here plus its files.
 
 `sa` is the text's own title in Devanagari, copied from where the repo attests it (never typed from
 memory); a text without an attested title shows its English name alone.
+
+`lang` is the language its verses and title are written in, as an HTML language tag: 'sa' (Sanskrit) unless the
+row says otherwise. The Dasbodh is Marathi ('mr'), added 2026-11-20; the site marks its text lang="mr".
 """
 import collections
 import os
@@ -36,13 +39,16 @@ TEXTS = [
     {'numbering': 'Cited by the vulgate text as book, sarga and verse: 2.8.18 is book 2, sarga 8, verse 18.',
      'id': 'Yoga Vasistha', 'pig': 'vasistha', 'short': 'Yoga Vasistha', 'sa': None, 'attested': None,
      'blurb': 'Vasistha’s teaching to Rama on effort and destiny: a short selection.', 'unit': 'passages'},
+    {'numbering': 'Cited by dashaka, samasa and ovi, as on the Marathi Wikibooks pages: 12.10.39 is dashaka 12, samasa 10, ovi 39.',
+     'id': 'Dasbodh', 'pig': 'dasbodh', 'short': 'Dasbodh', 'sa': 'दासबोध', 'attested': 'scriptures/marathi-saints/dasbodh/README.md', 'lang': 'mr',
+     'blurb': 'Samarth Ramdas’s Marathi teaching on effort, conduct and leading people: a selection of three samasas.', 'unit': 'samasas'},
 ]
 BY_ID = {t['id']: t for t in TEXTS}
 NITI = ['Chanakya', 'Vidura', 'Krishna Niti']
 SCRIPTURES = ['Gita', 'Uddhava', 'Ramayana', 'Vedic']
 # Short selections: a few passages each. They sit on the shelf after the others and share one quiet
 # pigment (slate) until one grows into a text of its own.
-SHORT = ['Arthashastra', 'Yoga Vasistha']
+SHORT = ['Arthashastra', 'Yoga Vasistha', 'Dasbodh']
 _WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
 
 
@@ -55,6 +61,30 @@ def parts(text_id, n):
     """'18 chapters', '1 passage': a count of a text's parts in its own unit."""
     unit = BY_ID[text_id]['unit']
     return f'{n:,} {unit[:-1] if n == 1 else unit}'
+
+
+LANGUAGES = {'sa': 'Sanskrit', 'mr': 'Marathi'}
+
+
+def lang(text_id):
+    """The HTML language tag of a text's verses and title: 'sa' unless its row names another."""
+    return BY_ID[text_id].get('lang', 'sa')
+
+
+def language(text_id):
+    """The name of a text's language, as the site's copy writes it: 'Sanskrit', 'Marathi'."""
+    return LANGUAGES[lang(text_id)]
+
+
+def languages():
+    """The library's languages in shelf order, joined for a sentence: 'Sanskrit and Marathi'."""
+    names = list(dict.fromkeys(language(t['id']) for t in TEXTS))
+    return names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+
+
+def in_sanskrit():
+    """The texts written in Sanskrit, in shelf order."""
+    return [t['id'] for t in TEXTS if lang(t['id']) == 'sa']
 
 
 def compared():
@@ -81,6 +111,8 @@ def check(lib):
     if sorted(SCRIPTURES + NITI + SHORT) != sorted(BY_ID):
         raise BuildError('texts.py: every text belongs to exactly one of SCRIPTURES, NITI and SHORT')
     for t in TEXTS:
+        if t.get('lang', 'sa') not in LANGUAGES:
+            raise BuildError(f"texts.py: {t['id']} has a language the site cannot name: {t['lang']}")
         if t['sa'] and t['sa'] not in open(os.path.join(lib.root, t['attested']), encoding='utf-8').read():
             raise BuildError(f"texts.py: {t['sa']} is not in {t['attested']}")
         if f"t:{t['id']}" not in lib.nodes:

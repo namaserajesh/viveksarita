@@ -112,7 +112,7 @@ def ladder(site, depth, chain_id, *, heading='h3', link=False, guidance=False):
             raise ValueError(f'{chain_id}: {v["id"]} is not fit for guidance and cannot stand on a guidance page')
         mark = caution.mark(v)
         care = f'<p class="rung-care">{E(mark[1])}</p>' if mark else ''
-        steps.append(f'<li class="rung{" rung-hard" if hard(v) else ""}"><p class="rung-sa" lang="sa">{C.sanskrit_inline(st.get("quote") or v["sa"])}</p>'
+        steps.append(f'<li class="rung{" rung-hard" if hard(v) else ""}"><p class="rung-sa" lang="{texts.lang(v["text"])}">{C.sanskrit_inline(st.get("quote") or v["sa"])}</p>'
                      f'<p class="rung-en">{E(st["gloss"][0].upper() + st["gloss"][1:])}.</p>{care}'
                      f'<p class="rung-ref">{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p></li>')
     title = site.link(depth, step_path(lib, chain_id), E(name)) if link and (chain['type'] == 'arc' or len(chain['steps']) > 1) else E(name)
@@ -192,7 +192,7 @@ def pair_list(site, depth, pairs):
             mark = caution.mark(v)
             care = f'<p class="pair-care">{E(mark[1])}</p>' if mark else ''
             sides += (f'<div class="pair-side{" pair-hard" if hard(v) else ""}"><p class="pair-ref"><span class="pig" data-pig="{texts.BY_ID[v["text"]]["pig"]}" aria-hidden="true"></span>'
-                      f'{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p>{C.sanskrit(v["sa"])}<p class="pair-en">{E(v["en"])}</p>{care}</div>')
+                      f'{site.link(depth, urls.verse(v), E(C.reference(lib, v)))}</p>{C.verse_text(v)}<p class="pair-en">{E(v["en"])}</p>{care}</div>')
         out.append(f'<li class="pair"><p class="pair-kind">{"The same line" if same else "Nearly the same line"}</p><div class="pair-sides">{sides}</div></li>')
     return f'<ol class="pairs">{"".join(out)}</ol>'
 

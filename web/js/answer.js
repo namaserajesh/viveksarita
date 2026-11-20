@@ -5,8 +5,9 @@
 
 import { el, link } from './dom.js';
 
-function sanskrit(text) {
-  const p = el('p', { class: 'sa', lang: 'sa' });
+// `lang` is the verse's language tag: Sanskrit unless the data says otherwise (the Marathi Dasbodh carries 'mr').
+function sanskrit(text, lang) {
+  const p = el('p', { class: 'sa', lang: lang || 'sa' });
   for (const line of text.split('\n')) {
     const span = el('span', { class: 'sa-line' });
     // The space before a danda goes with it, so a danda never starts a line by itself.
@@ -36,7 +37,7 @@ function leaf(ctx, x) {
   const quote = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
   return el('article', { class: 'leaf' },
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(ctx.d, v.u, v.r)),
-    sanskrit(v.s), el('p', { class: 'leaf-en', text: v.e }), gloss(d, v), why, record,
+    sanskrit(v.s, v.l), el('p', { class: 'leaf-en', text: v.e }), gloss(d, v), why, record,
     el('div', { class: 'leaf-actions' }, link(ctx.d, v.u, 'Read it in its chapter', 'btn btn-quiet'),
       el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
@@ -53,7 +54,7 @@ function source(ctx, x, first) {
   return el('div', { class: 'advice-source' },
     el('p', { class: 'advice-from' }, first ? 'This comes from ' : 'And from ', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), ':'),
     el('p', { class: 'advice-en', text: '“' + v.e + '”' }), gloss(d, v),
-    sanskrit(v.s), record,
+    sanskrit(v.s, v.l), record,
     el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
@@ -68,7 +69,7 @@ function quote(ctx, v, i, plain) {
   const copy = v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')';
   return el('figure', { class: 'quote' },
     el('figcaption', { class: 'quote-by' }, i > 1 && !plain ? 'And ' : '', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), plain ? '' : SAYS[Math.min(i, 2)]),
-    el('blockquote', { class: 'quote-en', text: '“' + v.e + '”' }), gloss(d, v), sanskrit(v.s),
+    el('blockquote', { class: 'quote-en', text: '“' + v.e + '”' }), gloss(d, v), sanskrit(v.s, v.l),
     el('div', { class: 'leaf-actions' },
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
@@ -81,7 +82,7 @@ function saying(d, y) {
   if (y.g) words.lang = y.g;
   return el('figure', { class: 'quote quote-saying' },
     el('figcaption', { class: 'quote-by' }, link(d, y.u, y.w), y.s ? ', from another tradition:' : ':'),
-    words, el('p', { class: 'quote-means', text: y.m + '.' }));
+    words, y.m ? el('p', { class: 'quote-means', text: y.m + '.' }) : null);   // an English proverb needs no meaning under it
 }
 
 // Up to three lines for the answer to quote: the ones the engine chose, then the situation's other lines,

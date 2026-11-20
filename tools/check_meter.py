@@ -6,6 +6,9 @@ Idea from the GitaViswa repo review (2026-11-15); this code is our own.
 
 Usage: python3 tools/check_meter.py [path ...]   (default: every chapter file under scriptures/)
 Each Sanskrit line in a chapter file is one half-verse (two padas) or, in long meters, one pada.
+
+Folders in NO_METER hold verse in another language and are skipped by name (added 2026-11-20): Marathi ovi,
+as in the Dasbodh, has no fixed syllable count. Every Sanskrit text is checked exactly as before.
 """
 import re, sys, glob, os, importlib.util
 
@@ -18,6 +21,9 @@ VIRAMA = '्'
 # Syllables per line: one pada of a long meter, or two padas of a short one.
 OK = {8, 11, 12, 13, 14, 15, 17, 19, 21,  # single pada (4-line layouts; 13 = praharshini)
       16, 22, 23, 24, 26, 28, 30, 34, 38, 42}  # two padas per line (anustubh 16, tristubh 22, jagati 24 ...)
+
+NO_METER = ('scriptures/marathi-saints/',)   # Marathi ovi: no fixed count (Dasbodh)
+
 
 def syllables(line):
     n = 0
@@ -51,6 +57,11 @@ def main(paths):
         paths = sorted(glob.glob(f'{root}/scriptures/**/*.md', recursive=True))
         paths = [p for p in paths if not p.endswith('README.md')]
     paths = [p for p in paths if not p.endswith('README.md')]
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    skipped = [p for p in paths if any(os.path.relpath(os.path.abspath(p), root).startswith(d) for d in NO_METER)]
+    paths = [p for p in paths if p not in skipped]
+    if skipped:
+        print(f'{len(skipped)} file(s) skipped: not Sanskrit meter ({", ".join(NO_METER)})', file=sys.stderr)
     flagged, seen = 0, set()
     for p in paths:
         for ref, body in verse_lines(p):

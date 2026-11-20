@@ -184,5 +184,5 @@ def connection_data(site):
         c = [[lib.nodes[x]['label'].partition(' (')[0], step_path(lib, x)] for x in steps[v['id']]]
         if k or a or o or c:
             out[v['id'][2:]] = {'r': C.reference(lib, v), 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'p': texts.BY_ID[v['text']]['pig'],
-                                'k': k, 'a': a, 'o': o, 'c': c}
+                                'k': k, 'a': a, 'o': o, 'c': c, **({'l': texts.lang(v['text'])} if texts.lang(v['text']) != 'sa' else {})}
     return json.dumps({'v': out, 'built': sorted(site.paths), 'first': FEATURED[2:]}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
