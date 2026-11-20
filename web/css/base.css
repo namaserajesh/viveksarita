@@ -137,6 +137,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 /* In forced colors a fill is lost, so every pill and round button keeps a drawn edge. */
 @media (forced-colors: active) {
   .btn, .icon-btn, .start, .start-all, .btn-text { border: 1px solid ButtonText; }
+  .skip { border: 1px solid LinkText; }
 }
 
 /* Keep: a line the reader has kept says so, in words and with a mark, never by color alone. */

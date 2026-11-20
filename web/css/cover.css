@@ -96,3 +96,9 @@
 
 /* In dark mode a cover and the page under it are nearly the same ink, so the cover ends on a line. */
 .cover { border-bottom: 1px solid var(--color-cover-foot); }
+
+/* In forced colors a band's ground is lost: a cover and a wash band keep a drawn edge where they meet the page. */
+@media (forced-colors: active) {
+  .cover { border-bottom: 1px solid CanvasText; }
+  .band-raised { border-block: 1px solid CanvasText; }
+}

@@ -234,3 +234,10 @@ body:has(.colophon) .foot-iti { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .to-top:active { transform: none; } }
 @media print { .to-top { display: none; } }
+
+/* In forced colors fills, shadows and the footer's red rule (a background) are lost: each keeps a drawn edge. */
+@media (forced-colors: active) {
+  .site-footer { border-top: 2px solid CanvasText; }
+  .site-menu { border: 1px solid CanvasText; }
+  .notice { border: 1px solid CanvasText; }
+}

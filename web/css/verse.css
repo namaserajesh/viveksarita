@@ -231,3 +231,8 @@
   .pic:not([open]) { opacity: 0; scale: 0.97; }
   @starting-style { .pic[open] { opacity: 0; scale: 0.97; } }
 }
+
+/* In forced colors fills and shadows are lost: today's leaf, its card and the picture keep drawn edges. */
+@media (forced-colors: active) {
+  .today .verse-feature, .today .verse-feature .verse-use { border: 1px solid CanvasText; }
+}

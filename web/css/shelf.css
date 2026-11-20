@@ -62,3 +62,6 @@
 /* A book cover is a dark surface standing on the page: selected text keeps the cover's own highlight. */
 .book ::selection { background: var(--color-cover-selection); color: var(--color-cover-text); }
 @media (pointer: coarse) { .book h3 a { min-height: var(--target); } }
+
+/* In forced colors a fill is lost: a book keeps a drawn edge. */
+@media (forced-colors: active) { .book { border: 1px solid CanvasText; } }
