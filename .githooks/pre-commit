@@ -14,8 +14,9 @@ check "Aadhaar"  '\b[2-9][0-9]{3}[ -]?[0-9]{4}[ -]?[0-9]{4}\b'
 check "mobile"   '(\+91[ -]?|\b0?)[6-9][0-9]{9}\b'
 check "email"    '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'
 check "IFSC"     '\b[A-Z]{4}0[A-Z0-9]{6}\b'
-# Binary or scan files must never be staged, whatever .gitignore says.
-if git diff --cached --name-only | grep -iqE '\.(pdf|tiff?|jpe?g|png|webp|heic)$'; then
+# Binary or scan files must never be staged, whatever .gitignore says. The one exception is the site's own
+# pictures under web/img/ (painted covers, the share card, the icons): Rajesh Namase, 2026-11-20.
+if git diff --cached --name-only | grep -v '^web/img/' | grep -iqE '\.(pdf|tiff?|jpe?g|png|webp|heic)$'; then
   echo "pre-commit: a scan or image file is staged"; fail=1
 fi
 if [ $fail -ne 0 ]; then

@@ -198,7 +198,11 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
     up = site.up(depth)
     title, description = _fit_title(title), _fit(description, DESC_MAX)
     meta = (f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:type" content="website">'
-            '<meta property="og:site_name" content="Wisdom Library"><meta name="twitter:card" content="summary">'
+            '<meta property="og:site_name" content="Wisdom Library">'
+            # The share card needs a full address, so it is named only once the site has one; until then a link shows words alone.
+            + (f'<meta property="og:image" content="{E(site.base)}assets/img/share.jpg"><meta property="og:image:width" content="1200">'
+               '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="Wisdom Library: What weighs on you today?">'
+               '<meta name="twitter:card" content="summary_large_image">' if site.base else '<meta name="twitter:card" content="summary">') +
             # the browser's own bars take the header's paper: the light paper, or the dark one on a dark device
             # (web/css/tokens.css --lt-paper and --dk-paper as hex)
             '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f2e7">'
@@ -218,7 +222,8 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(title)}</title>'
             f'<meta name="description" content="{E(description)}">{meta}<meta name="color-scheme" content="light dark">'
-            f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml">'
+            f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml"><link rel="icon" href="{up}assets/img/icon-32.png" sizes="32x32" type="image/png">'
+            f'<link rel="apple-touch-icon" href="{up}assets/img/icon-180.png"><link rel="manifest" href="{up}assets/site.webmanifest">'
             f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}{design.head(up) if site.design else ""}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'

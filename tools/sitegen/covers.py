@@ -128,3 +128,51 @@ def key(text_id):
     unit = texts.BY_ID[text_id]['unit']
     kind = 'radial' if text_id in RADIAL else 'rows' if text_id in ROWS else 'thread'
     return KEY[kind].format(unit=unit, one=unit[:-1])
+
+
+# ---------------------------------------------------------------- painted covers
+# A text may have a painted scene (Rajesh Namase, 2026-11-20: painted, after seeing both on the real shelf).
+# tools/make_covers.py makes the files in web/img/covers/ and writes docs/covers.json; a text without a
+# painting keeps the drawing above.
+_PAINT = None
+
+
+def paintings():
+    global _PAINT
+    if _PAINT is None:
+        import json, os
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'docs', 'covers.json')
+        try:
+            with open(path, encoding='utf-8') as f:
+                _PAINT = json.load(f)
+        except FileNotFoundError:
+            _PAINT = {}
+    return _PAINT
+
+
+def paint(text_id):
+    return paintings().get(text_id)
+
+
+def _img(up, files, alt, cls, sizes, lazy=True, style=''):
+    from html import escape as E
+    big = files[-1]
+    srcset = ', '.join(f'{up}assets/img/covers/{x["file"]} {x["w"]}w' for x in files)
+    return (f'<img class="{cls}" src="{up}assets/img/covers/{files[0]["file"]}" srcset="{srcset}" sizes="{sizes}" width="{big["w"]}" height="{big["h"]}" '
+            f'alt="{E(alt)}"{" style=" + chr(34) + style + chr(34) if style else ""}{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""} decoding="async">')
+
+
+def painting(up, text_id, *, sizes, cls='book-paint', square=False, lazy=True, style=''):
+    """The painted scene of a text as an image: the tall painting, or its square close-up for a slim cover."""
+    p = paint(text_id)
+    return _img(up, p['square']['files'] if square else p['files'], p['alt'], cls, sizes, lazy, style)
+
+
+def wear(text_id, *, big=False, square=False):
+    """The inline custom properties a painted cover needs: where the scene's ground line is, how much of the
+    picture shows above it, and the picture's own edge colors, which the cover's ground continues."""
+    p = paint(text_id)
+    if square:
+        q = p['square']
+        return f'--fx:{q["fx"]};--fy:{q["fy"]};--pside:{q["side"]}'
+    return f'--base:{p["base"]};--show:{p["show_big"] if big else p["show"]};--fy:{p["fy"]};--ptop:{p["top"]};--pfloor:{p["floor"]}'

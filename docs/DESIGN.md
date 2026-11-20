@@ -289,6 +289,29 @@ the search for a point, then "What is drawn" (the filters for points and ties, a
 outside. The chosen point's card stands over the picture's right side and scrolls inside itself. A round
 button fills the screen through the browser's own full-screen mode where it has one. On a narrow screen the
 same parts stack: the search and the two folds, the picture, then the chosen point's card.
+## Painted covers
+
+Rajesh Namase, 2026-11-20, after seeing a painted and a drawn shelf side by side on the real page: painted.
+Each text has one painted scene in a single style of our own (a small scene in a wide quiet space, lit by one
+low light, in the text's own color, its lower third left dark), made as an image and kept as a master outside
+the repository; `tools/make_covers.py` turns the masters into the WebP files in `web/img/covers/` and writes
+`docs/covers.json`. The site build needs neither the masters nor an image library.
+
+| Rule | Reason |
+|---|---|
+| On a cover the scene's ground line sits at the foot of the picture band and the picture goes on under the words, fading at both ends into the cover's ground, which continues the picture's own edge colors | One picture from the top of the cover to its foot; no box inside the box |
+| The words stand on the painting's dark lower part. `tools/check_site.py` holds the cover's two text colors against the brightest ground a word can meet on each painting (measured by the tool): 4.5:1 at the least; the covers shown today keep 7.9:1 or more | The rule "no text over a picture" gives way here, and the check is what makes that safe |
+| A short selection's slim cover carries a square close-up at its left, fading into the cover | A tall scene cropped to a strip showed nothing |
+| A text's own opening band shows its painting as a plate beside the title, cropped around the scene | The shelf and the text's page show the same picture |
+| A text without a painting keeps the drawing made from its own counts (`covers.py`), and the line that explains the drawing's marks is shown only then | New texts arrive before their paintings |
+| Every painting has words of its own (alt). In forced colors the picture keeps to its band; in print it is left out | A picture is content here, not ornament |
+| The share card (1200 x 630) and the icons (32, 180, 192, 512) are drawn by `tools/make_share.py` from the Gita's painting, the mark and the home page's question. The card is named in a page only once the site has a public address | A shared link had no picture; an address is needed for one |
+
+**A plate crops past the painting's shaded sides (Rajesh Namase, 2026-11-20: "Why edges are not straight").** Each
+painting darkens softly toward its left and right sides; inside a plate that shading made the plate's sides look
+bowed. The plate shows the picture at 1.2 times, about its subject's height, so the shaded strips fall outside it,
+and a one-pixel light line draws the plate's edge. A shelf cover keeps the whole width: there the shading runs
+into the cover's own ground.
 
 ## Recorded exceptions to our own checklists
 

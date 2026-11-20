@@ -29,8 +29,16 @@ def shelf(site, depth, text_ids, place=True, bento=False):
         t, s = texts.BY_ID[tid], stats[tid]
         name = lib.nodes['t:' + tid]['label']
         count = f'{s["verses"]:,} verses in {texts.parts(tid, len(s["files"]))}'
+        p = covers.paint(tid)
+        up = site.up(depth)
         art = f'<div class="book-art">{covers.drawing(lib, tid)}</div>'
         if tid in stack:
+            if p and p.get('square'):
+                pic = covers.painting(up, tid, sizes='10rem', square=True)
+                slim.append(f'<div class="book book-slim has-paint" data-pig="{t["pig"]}" style="{covers.wear(tid, square=True)}">'
+                            f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
+                            f'<p class="book-count">{count}</p><div class="book-art">{pic}</div></div>')
+                continue
             slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">'
                         f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
                         f'<p class="book-count">{count}</p>{art}</div>')
@@ -40,10 +48,18 @@ def shelf(site, depth, text_ids, place=True, bento=False):
         long = ' book-sa-long' if len(t['sa'] or '') > 12 else ''   # a long name is set smaller, never broken inside a word
         title = (f'<span class="book-sa{long}" lang="{texts.lang(tid)}">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
         # The line under the drawing that says what its marks stand for describes a picture a screen reader skips.
-        key = f'<p class="book-key" aria-hidden="true">{covers.key(tid)}</p>' if at == 0 else ''
+        key = f'<p class="book-key" aria-hidden="true">{covers.key(tid)}</p>' if at == 0 and not p else ''
         first = chapters.files(lib, tid)[0]
+        worn = ''
+        if p:
+            # How wide the cover is drawn, so the browser fetches the smaller file where it is enough.
+            big = bento and at == 0
+            sizes = ('(min-width: 72rem) 37rem, 92vw' if big else '(min-width: 72rem) 24rem, (min-width: 40rem) 46vw, 92vw')
+            art = f'<div class="book-art">{covers.painting(up, tid, sizes=sizes)}</div>'
+            size += ' has-paint'
+            worn = f' style="{covers.wear(tid, big=big)}"'
         books.append(
-            f'<li class="book{size}" data-pig="{t["pig"]}">{art}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3>'
+            f'<li class="book{size}" data-pig="{t["pig"]}"{worn}>{art}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3>'
             f'<p class="book-blurb">{E(t["blurb"])}</p>{key}'
             f'<div class="book-foot"><p class="book-count">{count}</p>'
             f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></div></li>')
@@ -70,9 +86,12 @@ def home(site, text_id):
     s = texts.stats(lib)[text_id]
     files = chapters.files(lib, text_id)
     used = sum(1 for v in lib.verses if v['text'] == text_id and v['id'] in lib.curated)
+    plate = (covers.painting(site.up(depth), text_id, sizes='(min-width: 64rem) 30rem, 92vw', cls='cover-paint', lazy=False,
+                             style=f'--fy:{covers.paint(text_id)["fy"]}')
+             if covers.paint(text_id) else '')
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
-                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=covers.drawing(lib, text_id),
+                    display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=plate if plate else covers.drawing(lib, text_id),
                     extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + '</p>')
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []

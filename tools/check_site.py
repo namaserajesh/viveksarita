@@ -39,6 +39,42 @@ def bad(msg):
     problems.append(msg)
 
 
+def _lum(L, C, h):
+    """Relative luminance of an OKLCH color (the form the tokens are written in)."""
+    import math
+    a, b = C * math.cos(math.radians(h)), C * math.sin(math.radians(h))
+    l, m, s = (L + .3963377 * a + .2158037 * b) ** 3, (L - .1055613 * a - .0638541 * b) ** 3, (L - .0894841 * a - 1.2914855 * b) ** 3
+    r = 4.0767416 * l - 3.3077115 * m + .2309699 * s
+    g = -1.2684380 * l + 2.6097574 * m - .3413193 * s
+    bl = -.0041960 * l - .7034186 * m + 1.7076147 * s
+    return .2126 * max(r, 0) + .7152 * max(g, 0) + .0722 * max(bl, 0)
+
+
+# The colors a painted cover's words wear (web/css/shelf.css and tokens.css): the second text, and the dimmer of the two Sanskrit yellows.
+COVER_TEXT = {'second text': _lum(.87, .03, 85), 'Sanskrit name': _lum(.81, .135, 82)}
+
+
+def painted_covers(out):
+    """Every picture the builder names is in the built site, and a cover's words keep 4.5:1 on the brightest
+    ground of its painting that a word can meet (measured by tools/make_covers.py)."""
+    path = os.path.join(ROOT, 'docs', 'covers.json')
+    if not os.path.exists(path):
+        return
+    for text_id, p in json.load(open(path, encoding='utf-8')).items():
+        if not p.get('alt'):
+            bad(f'painted cover {text_id}: no words for the picture (alt)')
+        for kind, part in (('painting', p), ('square', p.get('square'))):
+            if not part:
+                continue
+            for x in part['files']:
+                if not os.path.isfile(os.path.join(out, 'assets', 'img', 'covers', x['file'])):
+                    bad(f'painted cover {text_id}: {x["file"]} is not in the built site')
+            for name, lum in COVER_TEXT.items():
+                ratio = (lum + .05) / (part['bright'] + .05)
+                if ratio < 4.5:
+                    bad(f'painted cover {text_id} ({kind}): the {name} has {ratio:.2f}:1 on the picture\'s brightest ground, under 4.5:1')
+
+
 def main():
     strict = '--strict' in sys.argv
     lib = Library(ROOT)
@@ -293,6 +329,7 @@ def main():
                 if not re.match(r'[a-z][a-z0-9+.-]*:', href) and not os.path.isfile(os.path.normpath(os.path.join(folder, href))):
                     bad(f'preview build, {os.path.relpath(folder, preview)}: link to a missing file: {href}')
 
+    painted_covers(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:
         if size > MAX_PAGE:
             bad(f'{path}: {size:,} bytes of HTML, over the {MAX_PAGE:,} budget')
