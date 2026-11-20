@@ -55,7 +55,7 @@ Three layers in `web/css/tokens.css`: primitives (raw scales), semantic roles (`
 |---|---|
 | Palette | From manuscript materials: lampblack ink, paper, vermilion, orpiment yellow. Every text pair is 4.5:1 or more and every control border and every line that carries meaning (the thread, a chart mark) 3:1 or more, in both themes; hairline dividers between rows are decoration and are lighter; text that steps back uses `--s-faint`, which still passes, never opacity |
 | Red, twice | `--s-thread` is red as text (4.5:1); `--s-thread-line` is red as a line (3:1), so the thread keeps one bright shade across cover and page |
-| Type | `--font-read` (Tiro Devanagari Sanskrit: its Devanagari and its own Latin) for everything read; `--font-ui` (Anek Latin) for controls. Sizes are a fixed scale in rem |
+| Type | `--font-read` (Tiro Devanagari Sanskrit: its Devanagari and its own Latin) for everything read, and `--font-read-mr` (the same family's Marathi cut, Tiro Devanagari Marathi, then `--font-read`) for text marked `lang="mr"`; `--font-ui` (Anek Latin) for controls. Sizes are a fixed scale in rem |
 | Thread geometry | `--thread-pad` is the room content gives up for the thread, `--thread-off` how far left of the content it runs. On phones the thread runs inside the page's own side gutter, so content keeps its width |
 | Targets | 44px on touch screens; pointer-only rows may be 36px |
 | Motion | 150ms state changes, and one drawn moment: the thread coming down to an answer (700ms), which says "this came from your question"; the parts tie on inside that moment (220ms each, the last settling at 500ms). None under reduced motion |

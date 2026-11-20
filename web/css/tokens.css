@@ -101,6 +101,7 @@
 
   /* Type. One family for everything that is read (Devanagari and its own Latin), one for controls. */
   --font-read: "Tiro Devanagari Sanskrit", "Tiro stand-in 1", "Tiro stand-in 2", "Tiro stand-in 3", "Tiro stand-in deva 1", "Tiro stand-in deva 2", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-read-mr: "Tiro Devanagari Marathi", var(--font-read);   /* the same family's Marathi cut: its own forms of some letters */
   --font-ui: "Anek Latin", "Anek stand-in", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --text-xs: 0.8125rem;
   --text-sm: 0.9063rem;

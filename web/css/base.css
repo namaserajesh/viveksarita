@@ -67,6 +67,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 
 /* Sanskrit, wherever it appears. Dandas are rubricated, as a scribe sets them. */
 [lang="sa"] { font-family: var(--font-read); }
+[lang="mr"] { font-family: var(--font-read-mr); }
 .danda { color: var(--s-thread); white-space: nowrap; }
 
 /* A starting point: a plain underlined line of text that asks its question. */

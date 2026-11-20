@@ -16,6 +16,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   into the search, saved-lines, connections and answer data); its reader offers "Marathi" where others offer
   "Sanskrit". Copy that called every text Sanskrit now names both languages. `tools/check_meter.py` skips the
   Marathi folder by name (`NO_METER`); the Sanskrit texts are checked as before.
+- Marathi text is set in the reading family's Marathi cut (`--font-read-mr`, a `[lang="mr"]` rule in
+  `web/css/base.css`). Until this, the reading face was tied to `lang="sa"` only, so the Dasbodh's verses and titles
+  fell back to the controls' typeface (seen in a browser, 2026-11-20). When the fonts are self-hosted this adds
+  two files to the list.
 - A design pass for a site worth remembering (Rajesh Namase, 2026-11-20: a design people will bookmark, remember
   and talk about). Six pieces. Each was judged on the real pages beside the version the site had before, through
   a panel that switched every piece between the two; he kept all six (Rajesh Namase, 2026-11-20: "All
