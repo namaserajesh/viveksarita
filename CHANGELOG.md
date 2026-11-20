@@ -93,6 +93,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a lone period under it; the line is now left out.
 
 ### Changed
+- Search drops small words ("fear of failure" is searched as "fear failure") and, when nothing in the library holds
+  every word, lists what holds some of them, the closest first, and says so. A search that may be about the
+  reader's own state (depression, hopeless and the like) shows the help lines above its results.
 - An answer on the home page takes the full width with the question above it, and the dial steps away while it
   shows; in a crisis the help card stands in the middle of the page; a phone shows four starting points and a
   wide screen six (Rajesh Namase, 2026-11-20).

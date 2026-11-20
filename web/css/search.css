@@ -40,3 +40,5 @@
 
 .search-miss { margin-bottom: var(--space-5); }
 .search-status:focus { outline: none; }   /* focus is sent here by the script so the count is read first; it is not a control */
+/* The help lines, above the results of a search that may be about the reader's own state. */
+.search-help { max-width: 46rem; margin-bottom: var(--space-5); padding: var(--space-4) var(--space-5); font: 400 var(--text-md)/1.55 var(--font-read); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-md); }
