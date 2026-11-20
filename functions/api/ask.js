@@ -1,0 +1,46 @@
+// /api/ask on the site's own address: a Cloudflare Pages Function that runs the answer service's one
+// handler (service/ask.mjs). Nothing here decides anything about an answer; it only connects the handler
+// to the key, the month's spend and the question log. Not deployed until phase 5 of the plan.
+//
+// Settings, all on the Pages project, none in the repo:
+//   ANTHROPIC_API_KEY  secret: the API key (its workspace carries the Console spend limit, the hard stop)
+//   TURN_KEY           secret: signs earlier turns, so a follow-up cannot carry words the guide never said
+//   VOICE_NAMES        secret: names no line of an answer may carry, one a line
+//   ASK_MODE           'picker+writer' (default) or 'single'
+//   ASK_OFF            '1' switches the service off: every question is answered on the device
+//   ASK_KV             KV namespace: the month's spend and the thirty-day question log
+// Rate limits are Cloudflare's own rule on this path, so no address is ever stored here.
+
+import { makeAsk, handleRequest } from '../../service/ask.mjs';
+import * as library from '../../service/library.mjs';
+import { makeClient } from '../../service/client.mjs';
+
+const DAY = 86_400;
+let ask = null;   // built once for each running copy of the function
+
+function build(env) {
+  const month = () => 'spend:' + new Date().toISOString().slice(0, 7);
+  return makeAsk({
+    library,
+    client: env.ASK_OFF === '1' || !env.ANTHROPIC_API_KEY ? null : makeClient(env.ANTHROPIC_API_KEY),
+    mode: env.ASK_MODE || 'picker+writer',
+    names: String(env.VOICE_NAMES || '').split('\n').map((n) => n.trim()).filter(Boolean),
+    turnKey: env.TURN_KEY,
+    // Not atomic: two answers at once can both read the same total. The counter switches answers off near
+    // the cap; the Console spend limit is what cannot be passed.
+    budget: {
+      spent: async () => Number(await env.ASK_KV.get(month())) || 0,
+      add: async (usd) => {
+        const key = month();
+        await env.ASK_KV.put(key, String((Number(await env.ASK_KV.get(key)) || 0) + usd), { expirationTtl: 40 * DAY });
+      },
+    },
+    // Each question is its own entry under a random name: nothing links one person's questions.
+    log: { put: (entry) => env.ASK_KV.put(`log:${entry.day}:${crypto.randomUUID()}`, JSON.stringify(entry), { expirationTtl: 30 * DAY }) },
+  });
+}
+
+export async function onRequestPost({ request, env }) {
+  ask ||= build(env);
+  return handleRequest(ask, request);
+}

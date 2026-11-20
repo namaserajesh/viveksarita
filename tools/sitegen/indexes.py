@@ -135,6 +135,30 @@ def pack(ask_json):
     return text
 
 
+def model_text(doc):
+    """What a rules file gives the model: everything below its first `---` line, as written."""
+    head, sep, body = doc.partition('\n---\n')
+    if not sep:
+        raise ValueError('a rules file for the answer service has no --- line above the text the model reads')
+    return body.strip() + '\n'
+
+
+def service_module(ask_json, pack_text, rules_doc, picker_doc):
+    """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
+    server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
+    very lexicon and situation names the page's engine reads, so both read a question alike."""
+    d = json.loads(ask_json)
+    lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
+           'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
+    js = lambda value: json.dumps(value, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    return ('// Written by tools/build_site.py from the same data as assets/data/ask.json. Do not edit; rebuild.\n'
+            f'export const BUILD = {js(d["id"])};\n'
+            f'export const RULES = {js(model_text(rules_doc))};\n'
+            f'export const PICKER = {js(model_text(picker_doc))};\n'
+            f'export const PACK = {js(pack_text)};\n'
+            f'export const ASK_LEX = {js(lex)};\n')
+
+
 def search(site):
     """`search.json`: every verse, situation, topic, theme and verified saying, for the search page.
     A hard verse is included, since finding is not guidance, and is marked so the result can say so."""
