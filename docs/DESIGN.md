@@ -168,6 +168,9 @@ back), hidden from a screen reader; a phone shows only Enter.
   for an item that has next steps, and "A step to take" marked with the thread's ring for one that has a single
   step; today's card always keeps the single step under its advice. The verse is the image on covers, in the
   reader and as today's verse; where a person came for guidance, the guidance is.
+- The web fonts come from the site itself (`web/fonts/`, cut by script so a page fetches only what its text
+  needs; the header's face is preloaded). No page loads a file from another host, and the site check holds
+  that line.
 - The page does not move when the web fonts arrive. Until they do, text is set in a font on the device,
   given the web font's own measure by a stand-in face in `web/css/tokens.css` (width, rise and fall,
   measured in Chrome on 2026-11-16 for Iowan Old Style, Georgia, Noto Serif, Kohinoor Devanagari, Noto Sans

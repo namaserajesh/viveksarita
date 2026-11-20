@@ -167,7 +167,7 @@ def main():
         write(args.out, os.path.join(path, 'index.html'), fragment(text) if args.preview and not path else text)
     for path, text in data.items():
         write(args.out, path, text)
-    for folder in ('css', 'js', 'img'):
+    for folder in ('css', 'js', 'img', 'fonts'):
         shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
     # A stylesheet's comments are notes for whoever edits it (the reason for a rule, who decided it and when).
     # They stay in web/css/ and never ship: the site names no one, and a reader's browser has no use for them.

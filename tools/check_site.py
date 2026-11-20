@@ -93,6 +93,32 @@ def names_no_one(out):
                 bad(f'{os.path.relpath(path, out)}: the built site names its owner ("{hit.group(0)}"); the site names no author')
 
 
+# The privacy page says no page asks another company's server for anything. A page may link out (an <a>), and may
+# name its own public address (canonical, the share card); it never loads a file from another host.
+LOADS = re.compile(r'<(?:link|script|img|source|iframe|video|audio|object|embed)\b[^>]*?\s(?:src|href|srcset|poster|data)="(https?:)?//[^"]*"[^>]*>', re.I)
+OWN_ADDRESS = re.compile(r'<link\b[^>]*\srel="(?:canonical|alternate)"', re.I)
+
+
+def loads_nothing_from_outside(out):
+    for folder, _, files in os.walk(out):
+        for name in sorted(files):
+            path = os.path.join(folder, name)
+            rel = os.path.relpath(path, out)
+            if name.endswith('.html'):
+                with open(path, encoding='utf-8') as f:
+                    for m in LOADS.finditer(f.read()):
+                        if not OWN_ADDRESS.match(m.group(0)):
+                            bad(f'{rel}: loads a file from another host: {m.group(0)[:120]}')
+            elif name.endswith('.css'):
+                with open(path, encoding='utf-8') as f:
+                    css = f.read()
+                if re.search(r'url\(\s*["\']?(?:https?:)?//', css) or re.search(r'@import', css):
+                    bad(f'{rel}: a stylesheet loads a file from another host or imports another sheet')
+                for ref in re.findall(r'url\("(\.\./fonts/[^"]+)"\)', css):
+                    if not os.path.isfile(os.path.normpath(os.path.join(folder, ref))):
+                        bad(f'{rel}: names a font file that was not built: {ref}')
+
+
 def main():
     strict = '--strict' in sys.argv
     lib = Library(ROOT)
@@ -349,6 +375,7 @@ def main():
 
     painted_covers(SITE)
     names_no_one(SITE)
+    loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:
         if size > MAX_PAGE:
             bad(f'{path}: {size:,} bytes of HTML, over the {MAX_PAGE:,} budget')

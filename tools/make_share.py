@@ -17,7 +17,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from build_site import MARK_FILE  # noqa: E402
-from sitegen.layout import FONTS  # noqa: E402
+from sitegen.layout import FIRST_FONT  # noqa: E402
 
 OUT = os.path.join(ROOT, 'web', 'img')
 QUESTION = 'What weighs on you today?'
@@ -28,7 +28,10 @@ def card():
     with open(os.path.join(OUT, 'covers', 'gita-1024.webp'), 'rb') as f:
         paint = base64.b64encode(f.read()).decode()
     mark = MARK_FILE.replace('<rect width="32" height="32" fill="#151210"/>', '').replace('fill="#151210"', 'fill="none"')
-    return f'''<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}"><style>
+    with open(os.path.join(ROOT, 'web', 'fonts', FIRST_FONT), 'rb') as f:
+        face = base64.b64encode(f.read()).decode()
+    return f'''<!doctype html><meta charset="utf-8"><style>
+@font-face {{ font-family: "Anek Latin"; font-weight: 400 700; src: url(data:font/woff2;base64,{face}) format("woff2"); }}
 html, body {{ margin: 0; }}
 .card {{ position: relative; width: 1200px; height: 630px; overflow: hidden; background: rgb(5 6 35); color: oklch(93.5% 0.02 85); font-family: "Anek Latin", sans-serif; }}
 .card img {{ position: absolute; right: -40px; top: -490px; width: 860px; height: auto; }}
