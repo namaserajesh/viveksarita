@@ -142,8 +142,8 @@ def privacy(site):
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
         '“Continue reading”. Only the last place is kept.</dd></div>'
         '<div><dt>Accounts, cookies, analytics</dt><dd>None. There is nothing to sign in to, no cookie is set and no visit is counted.</dd></div>'
-        '<div><dt>Fonts</dt><dd>The two typefaces are loaded from Google Fonts for now, so Google’s server sees a request for the font files. '
-        'They will be served from this site instead.</dd></div></dl>'), ident='keeps')
+        '<div><dt>Fonts and pictures</dt><dd>Every file a page uses, its typefaces and pictures included, comes from this site. '
+        'No page asks another company’s server for anything.</dd></div></dl>'), ident='keeps')
     nxt = C.where_next(site, depth, [
         ('about/', 'About', 'What this guide is'),
         ('', 'Ask', 'Say what weighs on you in your own words'),

@@ -6,8 +6,9 @@ from . import components as C
 from . import design
 from . import icons
 
-FONTS = ('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700'
-         '&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap')
+# The one font file every page's first screen needs (the header and the headings): fetched before the stylesheet
+# that names it has been read. The other faces are found through web/css/tokens.css as a page's text asks for them.
+FIRST_FONT = 'anek-latin-variable-latin.woff2'
 SECTIONS = [('life/', 'Life areas'), ('scriptures/', 'Scriptures'), ('niti/', 'Practical wisdom (Niti)'), ('topics/', 'Topics A to Z'),
             ('wisdom-map/', 'How ideas connect')]
 MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
@@ -224,8 +225,8 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             f'<meta name="description" content="{E(description)}">{meta}<meta name="color-scheme" content="light dark">'
             f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml"><link rel="icon" href="{up}assets/img/icon-32.png" sizes="32x32" type="image/png">'
             f'<link rel="apple-touch-icon" href="{up}assets/img/icon-180.png"><link rel="manifest" href="{up}assets/site.webmanifest">'
-            f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-            f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}{design.head(up) if site.design else ""}</head>'
+            f'<link rel="preload" href="{up}assets/fonts/{FIRST_FONT}" as="font" type="font/woff2" crossorigin>'
+            f'{css}{THEME_BOOT}{design.head(up) if site.design else ""}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
             f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search)}'
             f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'

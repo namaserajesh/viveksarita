@@ -110,6 +110,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a lone period under it; the line is now left out.
 
 ### Changed
+- The typefaces are served from the site itself (Rajesh Namase, 2026-11-20). `web/fonts/` holds the 15 WOFF2
+  files the pages used to fetch from Google Fonts (Anek Latin, Tiro Devanagari Sanskrit, Tiro Devanagari
+  Marathi; 569 KB in all, each family with its SIL Open Font License beside it), declared in
+  `web/css/tokens.css` with the same script ranges, so a page still fetches only the files its text needs
+  (four on the home page). The header's face is preloaded. No page asks another host for anything now: the
+  privacy page says so, and `tools/check_site.py` fails on any page or stylesheet that loads a file from
+  another host. Measured in Chrome on eight kinds of page at 1280 and 390 against the old build: every text
+  box and page height is the same to the pixel.
 - The whole library's picture runs the full width and a screen's height, with the search, the filters and the
   path finder in one bar above it and the chosen point's card over its right side; a button fills the screen
   (Rajesh Namase, 2026-11-20: "Show it full screen and show filters etc at the top").
