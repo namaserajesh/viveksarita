@@ -106,13 +106,14 @@ document.addEventListener('click', (e) => {
 // The header search carries no name and no action, so nothing typed is ever sent to a server. It opens
 // the search page with the words after the # sign; a verse reference goes straight to the verse from there.
 const main = document.getElementById('main');
-const searchForm = document.querySelector('.site-search');
-searchForm?.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const q = document.getElementById('site-q').value.trim();
-  const page = (main?.dataset.root || '') + 'search/' + (main?.hasAttribute('data-explicit') ? 'index.html' : '');
-  location.href = page + (q ? '#q=' + encodeURIComponent(q) + '&go=1' : '');
-});
+for (const form of document.querySelectorAll('.site-search, form[data-search]')) {   // the header's box, and the one on the not-found page
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const q = form.querySelector('input').value.trim();
+    const page = (main?.dataset.root || '') + 'search/' + (main?.hasAttribute('data-explicit') ? 'index.html' : '');
+    location.href = page + (q ? '#q=' + encodeURIComponent(q) + '&go=1' : '');
+  });
+}
 // "/" puts the cursor in the search box, from anywhere outside a text field.
 document.addEventListener('keydown', (e) => {
   if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
@@ -224,7 +225,8 @@ document.addEventListener('click', (e) => {
   // The first time ever, a notice says where kept lines are listed. It is itself announced, so the short line is not said twice.
   let told = true;
   try { told = Boolean(localStorage.getItem('kept-told')); if (!told) localStorage.setItem('kept-told', '1'); } catch (err) { /* storage went away: say nothing more */ }
-  if (adding && !told) note('Your first saved line. Saved lines stay on this device and are listed on their own page.', page('life/kept/'), 'See saved lines');
+  // The saved lines page itself needs no pointer to itself.
+  if (adding && !told && !document.getElementById('kept')) note('Your first saved line. Saved lines stay on this device and are listed on their own page.', page('life/kept/'), 'See saved lines');
   else announce(said);
   document.dispatchEvent(new Event('kept'));
 });
@@ -240,4 +242,68 @@ for (const slot of document.querySelectorAll('[data-continue]')) {
   a.textContent = place.name + (place.ref ? ', from verse ' + place.ref : '');
   slot.append('Continue reading: ', a);
   slot.hidden = false;
+}
+
+// ------------------------------------------------------------------ a line as a picture
+// Every verse that can be copied as a quote can also be made into a picture to share. The button is added
+// here, beside the others, because the picture is drawn in the browser and needs this script anyway; the
+// drawing code is fetched the first time a button is pressed.
+function addPictures() {
+  for (const copy of document.querySelectorAll('.copy-quote')) {
+    const row = copy.parentElement;
+    if (row.querySelector('.leaf-pic')) continue;
+    // A fragment's meaning carries the editor's own notes (an opening "...", a remark in square brackets): right
+    // on the page, beside its record, and wrong on a picture that travels alone. Such a line is copied, not pictured.
+    const quote = copy.dataset.quote || '', meaning = quote.slice(quote.indexOf('" (') + 3);
+    if (meaning.startsWith('...') || meaning.startsWith('…') || meaning.includes('[')) continue;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = copy.className.replace('copy-quote', 'leaf-pic');
+    b.textContent = 'Share as a picture';
+    b.dataset.up = 'picture';
+    (row.querySelector('.keep-line, .kept-remove') || copy).after(b);
+  }
+}
+addPictures();
+document.addEventListener('leaves', addPictures);
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('.leaf-pic');
+  if (!b) return;
+  try {
+    const { show } = await import('./picture.js');
+    await show(b);
+  } catch (err) {
+    console.error('Wisdom Library: the picture could not be made', err);
+    const status = b.parentElement.querySelector('.copy-status');
+    for (const st of document.querySelectorAll('.copy-status')) st.textContent = '';
+    const said = 'The picture could not be made here. Copy the line as a quote instead.';
+    if (status) status.textContent = said;
+    announce(said);
+  }
+});
+
+// ------------------------------------------------------------------ back to the top
+// On a long page a small knot on a thread waits at the corner once the reader is well down the page, and
+// takes them back to the top. It is the site's mark turned upright: the ring, the red thread, and the way up.
+if (main) {
+  const up = document.createElement('button');
+  up.type = 'button';
+  up.className = 'to-top surface-cover';
+  up.hidden = true;
+  up.dataset.up = 'top';
+  up.setAttribute('aria-label', 'Back to the top of the page');
+  up.innerHTML = '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path class="to-top-thread" d="M12 5.5v10.2"/>'
+    + '<path d="m5.5 10.5 6.5-6.5 6.5 6.5" fill="none" stroke="currentColor" stroke-width="2"/>'
+    + '<circle cx="12" cy="19" r="3.4" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+  main.after(up);   // it follows the content in the tab order, ahead of the footer; from a keyboard the Home key is the short way up
+  let waiting = false;
+  const place = () => { waiting = false; up.hidden = scrollY < innerHeight * 1.5; };
+  addEventListener('scroll', () => { if (!waiting) { waiting = true; requestAnimationFrame(place); } }, { passive: true });
+  place();
+  up.addEventListener('click', () => {
+    scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    // The button is about to go: focus moves to the top of the content, so the next Tab starts from there.
+    main.tabIndex = -1;
+    main.focus({ preventScroll: true });
+  });
 }

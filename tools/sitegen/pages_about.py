@@ -2,7 +2,7 @@
 import collections
 from html import escape as E
 
-from . import chapters, charts, texts, urls
+from . import chapters, charts, design, texts, urls
 from . import components as C
 from .layout import page
 
@@ -172,11 +172,26 @@ def search(site):
                 body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False)
 
 
+MISSING_LINE = 'v:Gita 2.16'
+
+
 def missing(site):
     """The page a host serves for an address that does not exist. The miss can be at any depth, so the
     build gives this page a site whose addresses all start at the top (`Site.absolute`)."""
-    body = C.cover(site, 0, [('404', 'Not found')], 'This leaf is missing',
-                   'There is no page at this address. It may have moved, or the link may be mistyped.')
+    was = C.cover(site, 0, [('404', 'Not found')], 'This leaf is missing',
+                  'There is no page at this address. It may have moved, or the link may be mistyped.')
+    # The line the cover carries is the Gita on what is and what is not. It is named here, not chosen by a
+    # rule, and the build stops if the library ever marks it unfit for guidance.
+    line = site.lib.nodes[MISSING_LINE]
+    find = ('<form class="cover-find" data-search role="search"><label for="find-q">Look for it: a word, a topic, or a reference such as Gita 2.47</label>'
+            '<div class="search-line"><input id="find-q" type="search" placeholder="anger, or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false">'
+            '<button class="btn" type="submit">Search</button></div></form>')
+    up = C.cover(site, 0, [('404', 'Not found')], 'This leaf is missing',
+                 'Old manuscripts lose leaves to time. Nothing is tied to the thread at this address: it may have moved, or the link may be mistyped.',
+                 verse=line, verse_choice='', extra=find, cls='cover-missing')
+    if site.design:
+        up = up.replace(' id="top"', '', 1)   # both covers stand in the page while the choice is open; one of them owns the page's top
+    body = design.pick(site, 'missing', was, up)
     nxt = C.where_next(site, 0, [
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('search/', 'Search', 'Find a word or a verse number'),

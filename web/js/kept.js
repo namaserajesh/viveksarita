@@ -10,10 +10,18 @@ const clear = document.getElementById('kept-clear');
 const ask = document.getElementById('kept-clear-ask');
 const sure = document.getElementById('kept-clear-sure');
 
+// With nothing saved, the page offers one line to keep first; the builder wrote it into the page.
+const start = document.getElementById('kept-start');
 function empty(text) {
   list.replaceChildren();
   clear.hidden = true;
   status.textContent = text || 'Nothing saved yet. Press Save under any verse and it is listed here, on this device only.';
+  if (start) {
+    start.hidden = Boolean(text);   // a message about storage being off is no place for an offer to save
+    // The offered line may have been saved and removed since it was last shown: its button and its status start clean.
+    for (const st of start.querySelectorAll('.copy-status')) st.textContent = '';
+    document.dispatchEvent(new Event('leaves'));
+  }
 }
 
 // Kept lines need the browser's own storage. Where it is switched off, the page says so instead of promising a list.
@@ -58,6 +66,12 @@ async function show() {
       el('span', { class: 'copy-status' }))))));
   status.textContent = found.length === 1 ? '1 saved line.' : `${found.length} saved lines, newest first.`;
   clear.hidden = false;
+  // The line offered while the list was empty goes once something is saved. If its Save button was the one
+  // pressed, focus would go with it: it moves to the line just saved, in the list.
+  const pressed = Boolean(start && start.contains(document.activeElement));
+  if (start) start.hidden = true;
+  document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script adds what each can do
+  if (pressed) list.querySelector('a')?.focus();
 }
 
 // Removing one line: it goes at once and can be put back with Undo, so nothing is lost to a slip. Undo
@@ -96,4 +110,6 @@ document.getElementById('kept-clear-yes').addEventListener('click', () => {
   empty();
   offerUndo('All removed.');
 });
+// A line saved from the page itself (the one offered while the list is empty) is listed at once.
+document.addEventListener('kept', show);
 show();

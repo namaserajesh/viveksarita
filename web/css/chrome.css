@@ -191,3 +191,25 @@ html:not(.js) .foot-theme { display: none; }
   /* A short number inside a sentence ("112"): the room to tap grows sideways without opening a gap in the line. */
   .crisis a { padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); }
 }
+
+/* ---------------------------------------------------------------- back to the top
+   The site's mark turned upright: the ring, the red thread, and the way up. It waits at the corner of a
+   long page once the reader is well down it. It wears the cover's ink on every page, so it shows on paper
+   and, by its border, on the ink of the footer. */
+.to-top {
+  position: fixed; right: max(var(--space-4), env(safe-area-inset-right, 0px)); bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
+  z-index: var(--z-sticky); display: grid; place-items: center; width: var(--target); height: var(--target); padding: 0;
+  color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-control); cursor: pointer;
+}
+.to-top-thread { fill: none; stroke: var(--s-thread-line); stroke-width: 2; }
+.to-top:active { transform: translateY(1px); }
+/* On a phone the reader keeps its own link at this corner; the knot stands above it. */
+@media (max-width: 43.99rem) { body:has(.to-tools:not([hidden])) .to-top { bottom: calc(var(--space-4) + 3.5rem + env(safe-area-inset-bottom, 0px)); } }
+@media (hover: hover) { .to-top:hover { border-color: var(--s-text); } }
+@media (prefers-reduced-motion: no-preference) {
+  .to-top { transition: opacity var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out), display var(--duration-fast) allow-discrete; }
+  .to-top[hidden] { opacity: 0; translate: 0 6px; }
+  @starting-style { .to-top:not([hidden]) { opacity: 0; translate: 0 6px; } }
+}
+@media (prefers-reduced-motion: reduce) { .to-top:active { transform: none; } }
+@media print { .to-top { display: none; } }

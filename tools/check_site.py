@@ -52,6 +52,8 @@ def main():
         sizes.append((len(html.encode('utf-8')), path))
         if '�' in html:
             bad(f'{path}: garbled text (a replacement character)')
+        if ' data-was="' in html or 'assets/design/' in html:
+            bad(f'{path}: this is a build made with --design, which is for judging open choices and never for publishing')
         if len(re.findall(r'<h1[\s>]', html)) != 1:
             bad(f'{path}: {len(re.findall(r"<h1[ >]", html))} h1 elements')
         title = re.search(r'<title>(.*?)</title>', html, re.S)

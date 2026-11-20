@@ -73,6 +73,16 @@ html:not(.js) .reader-tools { display: none; }
 .rv-actions .copy-status { flex-basis: auto; min-height: 0; }
 .reader[data-show="sa"] .rv-meaning, .reader[data-show="en"] .rv-sa { display: none; }
 
+/* The chapter's close, as in a manuscript: iti, "here it ends". Its knot on the thread is filled: the
+   thread is tied off here. */
+.colophon { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2) var(--space-4); margin-top: var(--space-7); }
+.colophon::before {
+  content: ""; position: absolute; left: calc(-1 * var(--thread-off)); top: calc(0.5lh - 6px); width: 12px; height: 12px;
+  border: 2px solid var(--s-thread-line); border-radius: 50%; background: var(--s-thread-line);
+}
+.colophon-iti { font: 400 var(--text-3xl)/1.2 var(--font-read); color: var(--s-sanskrit); }
+.colophon-words { font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
+.colophon + .pager { margin-top: var(--space-6); }
 .pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-5); margin-top: var(--space-7); }
 .pager a { display: grid; gap: 2px; min-height: var(--target); text-decoration: none; }
 .pager-next { margin-left: auto; text-align: right; }
@@ -106,6 +116,7 @@ html:not(.js) .reader-tools { display: none; }
 @media (min-width: 75rem) and (hover: hover) and (pointer: fine) {
   /* It rides down the right edge while the chapter is on screen. The negative margin gives its height
      back, so the text beside it starts at the top of the section as it does without the rail. */
+  .reader { overflow-y: clip; }   /* the rail ends where the chapter does; before, it rode on over the next band and the footer */
   html.js .rail { position: sticky; top: 14vh; z-index: 1; display: flex; flex-direction: column; width: 3rem; height: 72vh; margin: 0 0 -72vh auto; }
   .rail::before { content: ""; position: absolute; right: 1.25rem; top: 0; bottom: 0; width: 2px; background: var(--s-thread-line); }
   .rail-label { position: absolute; right: 0; bottom: calc(100% + var(--space-2)); font: var(--text-xs)/1 var(--font-ui); color: var(--s-muted); }

@@ -70,9 +70,12 @@ def topic(site, k):
     path, depth = urls.topic(lib, k), 2
     lines = [lib.nodes[v] for v in lib.into(k, 'teaches') if lib.nodes[v].get('guide_ok')]
     total = len(lines)
+    shelf = {t['id']: i for i, t in enumerate(texts.TEXTS)}   # the library's own order of texts
     cover = C.cover(site, depth, [('topics/', 'Topics A to Z'), (path, node['label'])], E(node['label']),
                     f'{E(node["gloss"])}. {C.count(total, "line")} {"teaches" if total == 1 else "teach"} it. It belongs to {site.link(depth, urls.area(area), E(area["name"]))}.',
-                    term=f'<p class="cover-term" lang="sa">{E(node["sa"])}</p>')
+                    term=f'<p class="cover-term" lang="sa">{E(node["sa"])}</p>',
+                    # the cover's line: a line the map uses as an answer comes first, as on the page below
+                    verse=C.emblem(sorted(lines, key=lambda v: (v['id'] not in lib.curated, shelf[v['text']], v['file'], v['line']))))
     plain = C.band('In plain words', C.counsel(node, 'topic-counsel'), ident='plain') if node['counsel'] else ''
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')

@@ -4,6 +4,34 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- A design pass for a site worth remembering (Rajesh Namase, 2026-11-20: a design people will bookmark, remember
+  and talk about). Six pieces, each still open until he picks, and each shown beside the version the site has
+  today in a build made with `python3 -I -B tools/build_site.py --design`, which adds a "Design control" panel
+  (Live or Upgraded per piece, a name that goes to the block, Desktop or Phone width, Copy choices). An
+  ordinary build writes the upgraded pieces alone and knows nothing of the panel (`tools/sitegen/design.py`).
+  - **Cover verse.** A theme, a topic and an area of life each open with one of their own lines set on the
+    cover: the Sanskrit in the cover's yellow, its dandas in red, the reference and our meaning under it (93
+    covers). The line is the first best line of the page that sets in a few short lines.
+  - **Missing page.** "This leaf is missing" now says why in the library's own terms, carries Gita 2.16 (the
+    unreal never comes into being, and the real never ceases to be), wears an open ring where its knot would
+    be, and has a search box.
+  - **Chapter close.** A chapter ends as a manuscript does: *iti*, "here ends" the chapter, on a knot that is
+    filled, where the thread is tied off. A text's last chapter closes the whole text with its count.
+  - **A line as a picture.** Every verse that can be copied as a quote can be made into a square picture to
+    share: the cover's ink, the text's pigment along the top, the thread and its knot, the Sanskrit as
+    stored, our meaning, the library's name. It is drawn in the browser from the page's own tokens
+    (`web/js/picture.js`); nothing is sent anywhere.
+  - **Empty states.** Saved lines with nothing saved offers a first line to keep (Gita 2.47); a search that
+    finds nothing lists the topics with the most lines and the way to the question box.
+  - **Back to the top.** On a long page the site's mark, turned upright, waits at the corner and takes the
+    reader back to the top; focus goes to the start of the content.
+- A page prints as a clean leaf: the header, menus, footer and controls stay behind.
+
+### Fixed
+- The verse rail beside a chapter ended 72% of a screen too late and ran over the "Where next" band and the
+  footer; it now ends with the chapter.
+
 ### Changed
 - Ask reaches more everyday questions (Rajesh Namase, 2026-11-17: check deeply, and test different questions).
   Seven situations are new, each with its lines, advice and a longer explanation: a child who will not listen,

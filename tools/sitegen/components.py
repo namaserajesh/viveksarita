@@ -72,14 +72,40 @@ def crumbs(site, depth, trail):
     return f'<nav class="crumbs" aria-label="You are here"><ol>{"".join(items)}</ol></nav>{data}'
 
 
-def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig=''):
+def emblem(candidates):
+    """The line a cover carries, from the lines its page already gives, in their order: the first that
+    is fit for guidance and sets in a few short lines; failing that, the first that is fit at all."""
+    fit = [v for v in candidates if v.get('guide_ok')]
+    short = [v for v in fit if v['sa'].count('\n') < 4 and len(v['sa']) <= 130 and len(v['en']) <= 180]
+    return (short or fit or [None])[0]
+
+
+def cover_verse(site, depth, v):
+    """One line set on a cover as its image: the Sanskrit in the cover's yellow, then where it is from
+    and our meaning. Never called for a line unfit for guidance."""
+    from . import urls
+    if not v.get('guide_ok'):
+        raise ValueError(f'{v["id"]} is not fit for guidance and cannot be set on a cover')
+    return (f'<figure class="cover-verse">{sanskrit(v["sa"])}<figcaption>'
+            f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)), cls="cover-verse-ref")} '
+            f'<span class="cover-verse-en">{E(v["en"])}</span></figcaption></figure>')
+
+
+def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig='', verse=None, verse_choice='cover', cls=''):
     """The band a hub opens on: where you are, the title in very large type, one or two lines of what
     is here. `display` is Sanskrit set as the cover's image (a text's own name); `term` is a Sanskrit word set
-    under an English title as its second line (a topic); `extra` is anything else the cover holds."""
+    under an English title as its second line (a topic); `verse` is one of the page's own lines, set beside
+    the opening lines as the cover's image; `extra` is anything else the cover holds."""
+    from . import design
     wear = f' data-pig="{pig}"' if pig else ''
-    return (f'<section class="cover surface-cover" id="top"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
+    words = f'<p class="cover-lede">{lede}</p>' if lede else ''
+    if verse:
+        # While the cover's line is an open choice (design.py), it is a piece that can be switched off.
+        piece = cover_verse(site, depth, verse)
+        words = f'<div class="cover-main">{words}{design.pick(site, verse_choice, "", piece) if verse_choice else piece}</div>'
+    return (f'<section class="cover surface-cover{" " + cls if cls else ""}" id="top"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
             f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1>{term}</div>'
-            + (f'<p class="cover-lede">{lede}</p>' if lede else '') + f'{extra}</div></section>')
+            f'{words}{extra}</div></section>')
 
 
 def band(title, body, *, ident, cls='', note=''):

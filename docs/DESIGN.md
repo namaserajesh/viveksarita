@@ -127,8 +127,31 @@ it, as beside every heading (Rajesh Namase, 2026-11-17: the line was mixing with
   site, from `docs/situation-names.tsv`; the note is shown under the heading as a note on quoting the line.
   The Ask engine still matches on the map's own label.
 - The not-found page names every address from the top of the site, because a miss can be at any depth.
+- The chapter thread at the side ends with the chapter: the reader clips it, so it never rides on over the
+  next band or the footer.
+- On paper a page is a leaf: the header, the menus, the footer and every control stay behind, covers print
+  as ink on white, and the thread and the rubrics keep their red.
 - The crisis line (Tele-MANAS 14416, from the Ministry of Health's own posts, checked 2026-11-15) sits
   directly under the question, because the page invites questions about grief, fear and death.
+
+## Open choices (design pass of 2026-11-20)
+
+Rajesh Namase, 2026-11-20: a design people bookmark, remember and talk about. The site was graded first: a
+designed screen with almost none of the generated-design tells, so nothing is redesigned. What it lacked was
+memory at the edges: covers that differ only by their title, with two fifths of their width empty; a missing
+page, empty states and a chapter's end in one gray sentence each; a line that could be shared only as text.
+Six pieces answer that. Each is **open until he picks** and is judged on the real pages in a build made with
+`--design`, where a panel switches every piece between Live and Upgraded (`tools/sitegen/design.py`). A piece
+he keeps moves into the tables above; one he drops leaves the code.
+
+| Piece | Rule | Reason |
+|---|---|---|
+| Cover verse | A theme, a topic and an area of life carry one of their own lines on the cover, beside the opening lines on the grid's last five columns, under them on a narrow screen. The line is the page's first best line that is fit for guidance and sets in a few short lines. The title stays English and stays the largest thing | "The verse is the image" held for texts and chapters only; the other covers were a title on empty ink |
+| Missing page | Says it in the library's terms (leaves, the thread), carries Gita 2.16, shows an open ring for its knot, and holds a search box. The line is named in the builder, which stops if it is ever unfit for guidance | A missing page is read by people who followed an old link: it should be the site, and useful |
+| Chapter close | *iti* in the Sanskrit color, "Here ends" the chapter, on a filled knot. The last chapter closes the text with its count of verses | Manuscripts close this way; the footer already explains the word, and here it does its real work |
+| A line as a picture | A 1080 square on the cover's ink in both themes: the text's pigment along the top edge, the thread with a knot at the reference, the Sanskrit as stored with its dandas in red, our meaning, the mark and the name. Drawn in the browser from the tokens; one main action in its dialog (share where the device can, save where it cannot) | A line passed on carries the site's look with it. A cover does not change with the reading light, and the picture is a cover |
+| Empty states | Saved lines with nothing saved offers one line to keep first; a search that finds nothing lists the topics with the most lines (a count, never a claim about what people open) and the way to the question box | An empty state is a place to start from |
+| Back to the top | The mark turned upright: the ring, a red thread for the shaft, the way up. It appears a screen and a half down, wears the cover's ink on every page, and stands above the reader's own corner link on a phone | Chapters run to twenty screens |
 
 ## Recorded exceptions to our own checklists
 

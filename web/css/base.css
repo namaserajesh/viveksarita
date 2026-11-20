@@ -143,3 +143,18 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .ic-dot { fill: currentColor; stroke: none; }
 .ic-node { stroke: var(--s-thread); stroke-width: 2px; fill: var(--s-bg); }
 @media (forced-colors: active) { .ic-node { stroke: currentColor; fill: Canvas; } }
+
+/* On paper: a chapter or a line prints as a clean leaf. The header, the menus, the footer and every
+   control stay behind; the text is ink on white, the thread and the rubrics keep their red, and a link
+   is not underlined, since paper cannot follow it. */
+@media print {
+  :root { --color-bg: #fff; --color-raised: #fff; }
+  .site-header, .section-bar, .site-menu, .site-footer, .skip, .notice, .band-next, .reader-tools, .rail, .to-tools, .pager,
+  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-jump, .cover-starts, .cover-find, .ask, .home-wheel { display: none !important; }
+  .surface-cover { --s-bg: #fff; --s-text: #000; --s-muted: #444; --s-faint: #555; --s-sanskrit: #000; --s-border: #bbb; --s-thread: var(--vermilion-700); color: #000; background: #fff; }
+  body { background: #fff; }
+  a { text-decoration: none; }
+  .rv, .leaf, .quote, .saying { break-inside: avoid; }
+  h1, h2, h3, .counsel-step-label { break-after: avoid; }
+  details:not([open]) { display: none; }   /* a fold left closed has nothing to print but its own heading */
+}

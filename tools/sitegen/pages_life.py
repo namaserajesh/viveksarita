@@ -4,7 +4,7 @@ import re
 from html import escape as E
 from urllib.parse import quote
 
-from . import charts, icons, texts, urls
+from . import charts, design, icons, texts, urls
 from . import components as C
 from .layout import page
 
@@ -39,7 +39,9 @@ def area(site, area_id):
              f'<nav class="cover-starts" aria-labelledby="starts-title"><h2 id="starts-title">Start from where you are</h2><ul>{starts}</ul></nav>')
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
                     f'{E(a["blurb"])}. {C.count(len(a["themes"]), "theme")}, {C.count(situations, "situation")} and {C.count(len(topics), "topic")}, each answered from the texts.',
-                    extra=extra, display=icons.area(a['id'], 'ic-area ic-cover'))
+                    extra=extra, display=icons.area(a['id'], 'ic-area ic-cover'),
+                    # the cover's line: the best line of the area's first situation that has one
+                    verse=C.emblem([v for t in a['themes'] for s in lib.out(t, 'has') for v in lib.guidance(s, 'best')]))
 
     rows = []
     for t in a['themes']:
@@ -145,7 +147,9 @@ def theme(site, theme_id):
     jump = ''.join(f'<li><a href="#{E(urls.situation(lib, s).split("#")[1])}">{E(s["label"])}</a></li>' for s in sits)
     cover = C.cover(site, depth, [('life/', 'Life areas'), (urls.area(a), a['name']), (path, name)], E(name),
                     f'{len(sits)} situations. Each has the line that answers it best, more lines beside it, and a saying from another tradition where one fits.',
-                    extra=f'<nav class="cover-jump" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ol>{jump}</ol></nav>')
+                    extra=f'<nav class="cover-jump" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ol>{jump}</ol></nav>',
+                    # the cover's line: the best line of the theme's first situation that has one
+                    verse=C.emblem([v for s in sits for v in lib.guidance(s['id'], 'best')]))
     sections = []
     for s in sits:
         ident = urls.situation(lib, s).split('#')[1]
@@ -264,6 +268,10 @@ def lines(site):
                 body=cover + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
 
 
+# The line offered on the Saved lines page while nothing is saved. Named here; the build stops if it is ever unfit for guidance.
+KEPT_FIRST = 'v:Gita 2.47'
+
+
 def kept(site):
     """Kept lines: the verses a reader pressed Keep on, read from the browser's own storage. The page is
     the same for everyone and holds no one's lines, so search engines are asked to leave it out."""
@@ -272,6 +280,8 @@ def kept(site):
                     'The lines you pressed Save on. They are stored in this browser, on this device only: no account, nothing sent anywhere.')
     body = ('<section class="band surface-page" aria-labelledby="kept-title"><div class="wrap thread-in"><h2 class="vh" id="kept-title">Your saved lines</h2>'
             '<p class="kept-status" id="kept-status" role="status">Looking for your saved lines.</p>'
+            + design.pick(site, 'empty', '', f'<div class="kept-start" id="kept-start" hidden><h3 class="sit-sub">A line to keep first</h3>'
+                          f'{C.leaf(site, depth, site.lib.nodes[KEPT_FIRST], small=True)}</div>') +
             '<ol class="leaves leaves-small kept" id="kept"></ol>'
             '<p class="kept-clear" id="kept-clear" hidden><button class="btn btn-quiet" type="button" id="kept-clear-ask">Remove all saved lines</button>'
             '<span id="kept-clear-sure" hidden> Remove them all from this device? '
