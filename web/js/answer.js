@@ -82,7 +82,7 @@ function saying(d, y) {
   if (y.g) words.lang = y.g;
   return el('figure', { class: 'quote quote-saying' },
     el('figcaption', { class: 'quote-by' }, link(d, y.u, y.w), y.s ? ', from another tradition:' : ':'),
-    words, el('p', { class: 'quote-means', text: y.m + '.' }));
+    words, y.m ? el('p', { class: 'quote-means', text: y.m + '.' }) : null);   // an English proverb needs no meaning under it
 }
 
 // Up to three lines for the answer to quote: the ones the engine chose, then the situation's other lines,

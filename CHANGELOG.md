@@ -51,6 +51,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Fixed
 - The verse rail beside a chapter ended 72% of a screen too late and ran over the "Where next" band and the
   footer; it now ends with the chapter.
+- An answer that quoted a saying with no meaning of its own (nine sayings, the English proverbs among them) showed
+  a lone period under it; the line is now left out.
 
 ### Changed
 - The About page's note on the parallels control reads its counts from the graph instead of saying it found none:
