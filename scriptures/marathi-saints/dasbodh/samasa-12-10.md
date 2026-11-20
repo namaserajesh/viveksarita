@@ -1,6 +1,6 @@
 # Dasbodh 12.10: उत्तमपुरुषनिरूपण (the good person)
 
-**Context.** The marks of the excellent person: sharing, gentle speech, effort, forgiveness, and walking as one talks. The samasa closes on what a community needs: good qualities, and the power to awaken others.
+**Context.** The marks of the excellent person: sharing, gentle speech, effort, forgiveness, and walking as one talks. A devotional passage (12.10.31 to 12.10.35) turns to building a following for worship, and the samasa closes on what a community needs: good qualities, and the power to awaken others.
 
 43 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
 
@@ -17,7 +17,7 @@ Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20
 तैसें ज्ञानें तृप्त व्हावें। तेंचि ज्ञान जनास सांगावें ।  
 तरतेन बुडों नेदावें । बुडतयासी ॥ १२.१०.२ ॥  
 
-EN (ours): In the same way, be satisfied with knowledge, and tell that knowledge to people; one who can swim must not let a drowning man drown.
+EN (ours): In the same way, fill yourself with knowledge, then pass that knowledge on to people; one who can swim must not let a drowning person drown.
 
 Status: witness-checked  
 Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads जनांस for जनास; बुडों न द्यावें.
@@ -35,7 +35,7 @@ Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20
 स्नान संध्या देवार्चन । येकाग्र करावें जपध्यान ।  
 हरिकथा निरूपण । केलें पाहिजे ॥ १२.१०.४ ॥  
 
-EN (ours): Bathing, the twilight prayer, worship, prayer and meditation with a single mind, and telling God's story: these must be done.
+EN (ours): Bathing, the evening and morning prayers, worship, repeating God's name and meditating with a single mind, and telling God's story: these must be done.
 
 Status: witness-checked  
 Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads देवतार्चन for देवार्चन.
@@ -58,7 +58,7 @@ Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20
 EN (ours): Know who is stuck and who is in distress; help as far as you can; speak gently to everyone.
 
 Status: witness-checked  
-Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads गांजलें for जाकसलें; मृदुवचन for मृदवचनें. Our meaning: जाकसलें taken as "in distress, harassed" (the 1915 print has गांजलें). For a second reader.
+Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads गांजलें for जाकसलें; मृदुवचन for मृदवचनें. Our meaning: second reading, 2026-11-20: confirmed, agreeing with the 1915 print's word.
 
 ## 12.10.7
 दुसर्याच्या दुःखें दुःखवावें । परसंतोषें सुखी व्हावें ।  
@@ -76,13 +76,13 @@ Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20
 EN (ours): Forgive the wrongs of many; do the work of many; let strangers become as close as your own.
 
 Status: witness-checked  
-Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads आपल्यापरी for आपल्यापरीस; पारिखे for पारखे. Our meaning: आपल्यापरीस व्हावे पारखे जन is unclear: taken as "let strangers become (close) as one's own". For a second reader.
+Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads आपल्यापरी for आपल्यापरीस; पारिखे for पारखे. Our meaning: a second reading on 2026-11-20 left आपल्यापरीस unsettled: as close as one's own (followed here, as the 1915 reading points) or dearer than one's own.
 
 ## 12.10.9
 दुसर्याचें अंतरजाणावें । तदनुसारचि वर्तावें।  
 लोकांस परीक्षित जावें । नाना प्रकारें ॥ १२.१०.९ ॥  
 
-EN (ours): Know what is in another person's mind and act accordingly; keep judging people in many ways.
+EN (ours): Know what is in another person's mind and act accordingly; keep assessing people in many ways.
 
 Status: witness-checked  
 Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees (the base runs अंतरजाणावें together). 1915 print, printed p. 290: agrees.
@@ -100,10 +100,10 @@ Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20
 आलस्य अवघाच दवडावा । येत्‌न उदंडचि करावा ।  
 शब्दमत्सर न करावा । कोणीयेकाचा ॥ १२.१०.११ ॥  
 
-EN (ours): Drive out laziness entirely; make great effort; never be jealous of anyone's words.
+EN (ours): Drive out laziness entirely; make great effort; never carp at what anyone says out of envy.
 
 Status: witness-checked  
-Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads आळस for आलस्य. Our meaning: शब्दमत्सर taken as "jealousy in words, sniping". For a second reader.
+Check: Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads आळस for आलस्य. Our meaning: a second reading on 2026-11-20 left शब्दमत्सर unsettled: envy of what another says, or envious carping in words (followed here, as the neighboring ovis lean).
 
 ## 12.10.12
 उत्तम पदार्थ दुसर्यास द्यावा । शब्द निवडून बोलावा ।  
@@ -129,7 +129,7 @@ Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20
 नेमकपणें वर्तों लागला । तो बहुतांस कळों आला ।  
 सर्व आर्जवी तयाला । काये उणें ॥ १२.१०.१४ ॥  
 
-EN (ours): He began to act with precision, and many came to know him; everyone is gentle with him; what can he lack?
+EN (ours): One who begins to act with precision becomes known to many; everyone seeks him out; what can he lack?
 
 Status: witness-checked  
 Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: agrees.
@@ -138,7 +138,7 @@ Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20
 ऐसा उत्तम गुणी विशेष । तयास म्हणावें पुरुष ।  
 जयाच्या भजनें जगदीश । तृप्त होये ॥ १२.१०.१५ ॥  
 
-EN (ours): Such a man, rich in good qualities, deserves to be called a man; by his worship the Lord of the world is pleased.
+EN (ours): Such a person, rich in good qualities, deserves to be called a true person; by their worship the Lord of the world is pleased.
 
 Status: witness-checked  
 Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads उत्तमगुणी as one word.
@@ -158,7 +158,7 @@ Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20
 उत्तम गुणीं श्रृंघारला । ज्ञानवैराग्यें शोभला ।  
 तोची येक जाणावा भला । भूमंडळीं ॥ १२.१०.१७ ॥  
 
-EN (ours): Adorned with good qualities, graced by knowledge and detachment: know him alone to be the good man on earth.
+EN (ours): Adorned with good qualities, graced by knowledge and detachment: know that one alone to be the good person on earth.
 
 Status: witness-checked  
 Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees, with तो चि for तोची. 1915 print, printed p. 291: reads शृंगारिला for श्रृंघारला.
@@ -188,7 +188,7 @@ Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20
 EN (ours): [reading uncertain: the base has स्मासीळ; both prints read क्षमासीळ or क्षमाशील, followed here] Do not wound another person's heart; never let a mistake happen; the forgiving man's worth suffers no loss.
 
 Status: doubtful  
-Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads क्षमासीळ for स्मासीळ. 1915 print, printed p. 291: reads क्षमाशील for स्मासीळ; कोण नाहीं for हानी नाहीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: तुका taken as "weight, worth". For a second reader.
+Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads क्षमासीळ for स्मासीळ. 1915 print, printed p. 291: reads क्षमाशील for स्मासीळ; कोण नाहीं for हानी नाहीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, weight or stature.
 
 ## 12.10.21
 आपलें अथवा परावें । कार्य अवघेंच करावें ।  
@@ -221,7 +221,7 @@ Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20
 आपणास चिमोट घेतला । तेणें कासाविस जाला ।  
 आपणावरून दुसर्याला । राखत जावें ॥ १२.१०.२४ ॥  
 
-EN (ours): Pinch yourself and you wince; judge others by yourself, and protect them.
+EN (ours): Pinch yourself and you squirm; so go by your own case and keep others from hurt.
 
 Status: doubtful  
 Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads चिमोटा for चिमोट. 1915 print, printed p. 291: reads चिमोटा for चिमोट; राखीत. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
@@ -262,11 +262,13 @@ EN (ours): Hypocrisy, arrogance, pride, anger and harsh speech: these are the ma
 Status: witness-checked  
 Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: reads आणि.
 
+**Do not use in groups:** devotional: it names the Bhagavad Gita, so keep it for a group that shares the tradition.
+
 ## 12.10.29
 जो उत्तम गुणें शोभला । तोचि पुरुष माहा भला ।  
 कित्येक लोक तयाला । शोधीत फिरती ॥ १२.१०.२९ ॥  
 
-EN (ours): He who is graced with good qualities is the truly good man; many people go about searching for him.
+EN (ours): One who is graced with good qualities is truly a good person; many people go about searching for such a person.
 
 Status: witness-checked  
 Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: reads उत्तमगुणें; महा.
@@ -308,7 +310,7 @@ Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20
 आपण आवचितें मरोन जावें । मग भजन कोणें करावें ।  
 याकारणें भजनास लावावे । बहुत लोक ॥ १२.१०.३३ ॥  
 
-EN (ours): I may die suddenly; then who will carry on the worship? That is why many people should be brought to worship.
+EN (ours): One may die suddenly; then who will carry on the worship? That is why many people should be brought to worship.
 
 Status: witness-checked  
 Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: reads अवचितें.
@@ -330,10 +332,10 @@ Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20
 याकारणें समुदाव । जाला पाहिजे मोहोछाव ।  
 हातोहातीं देवाधिदेव । वोळेसा करावा ॥ १२.१०.३५ ॥  
 
-EN (ours): That is why a community must form, with great festivity, and the God of gods be made gracious from hand to hand.
+EN (ours): That is why a community must form, with great festivity, and the God of gods be made gracious at once.
 
 Status: doubtful  
-Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: reads हातोपातीं for हातोहातीं. 1915 print, printed p. 291 to 292: reads महोत्सव for मोहोछाव; हातोपातीं for हातोहातीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: हातोहातीं (Dev हातोपातीं) taken as "from hand to hand, at once"; वोळेसा as "gracious, favorable". For a second reader.
+Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: reads हातोपातीं for हातोहातीं. 1915 print, printed p. 291 to 292: reads महोत्सव for मोहोछाव; हातोपातीं for हातोहातीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: gracious confirmed; the idiom means at once.
 
 **Do not use in groups:** devotional: keep it for a group that shares the tradition.
 
@@ -353,7 +355,7 @@ Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20
 EN (ours): What brings many people to devotion is this ready power to awaken others; one must win the hearts of many.
 
 Status: witness-checked  
-Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: agrees. 1915 print, printed p. 292: agrees. Our meaning: प्रबोधशक्ति taken as "the power to awaken, to teach". For a second reader.
+Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: agrees. 1915 print, printed p. 292: agrees. Our meaning: second reading, 2026-11-20: confirmed, the power to rouse and teach.
 
 ## 12.10.38
 मागा बोलिले उत्तम गुण । तयास मानिती प्रमाण ।  
@@ -389,7 +391,7 @@ Check: Dev print, printed p. 453 (leaf n564), page image read once on 2026-11-20
 EN (ours): So keep companions with you; teach them while respecting their views; slowly, with discernment, lead them to the end.
 
 Status: witness-checked  
-Check: Dev print, printed p. 453 (leaf n564), page image read once on 2026-11-20: agrees. 1915 print, printed p. 292: reads शिष्य करावे for शिकवावे; शेवटा. Our meaning: मानत मानत taken as "respecting them, going along with them". For a second reader.
+Check: Dev print, printed p. 453 (leaf n564), page image read once on 2026-11-20: agrees. 1915 print, printed p. 292: reads शिष्य करावे for शिकवावे; शेवटा. Our meaning: second reading, 2026-11-20: confirmed, going along with them as you go.
 
 ## 12.10.42
 परंतु हे विवेकाचीं कामें । विवेकी करील नेमें ।  
@@ -400,6 +402,8 @@ EN (ours): But these are tasks of discernment, and the discerning do them by met
 Status: witness-checked  
 Check: Dev print, printed p. 453 (leaf n564), page image read once on 2026-11-20: agrees. 1915 print, printed p. 292: reads हीं for हे; करतील for करील.
 
+**Do not use in groups:** private counsel only: aimed at people it calls the undiscerning poor things who only quarrel.
+
 ## 12.10.43
 बहुतांसीं भांडतां येकला । शैन्यावांचून पुरवला ।  
 याकारणें बहुतांला । राजी राखावें ॥ १२.१०.४३ ॥  
@@ -407,4 +411,4 @@ Check: Dev print, printed p. 453 (leaf n564), page image read once on 2026-11-20
 EN (ours): A lone man who quarrels with many, with no army behind him, is worn down; that is why you must keep many people content.
 
 Status: witness-checked  
-Check: Dev print, printed p. 453 (leaf n564), page image read once on 2026-11-20: agrees. 1915 print, printed p. 292: reads सैन्यावांचून for शैन्यावांचून. Our meaning: पुरवला taken as "worn down, finished". For a second reader.
+Check: Dev print, printed p. 453 (leaf n564), page image read once on 2026-11-20: agrees. 1915 print, printed p. 292: reads सैन्यावांचून for शैन्यावांचून. Our meaning: second reading, 2026-11-20: confirmed; the lone fighter loses.

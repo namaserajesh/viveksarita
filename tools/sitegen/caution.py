@@ -37,6 +37,7 @@ LABELS = [
 OWN = [
     ('Speaks from within one faith', r'religion-specific|devotional|same-faith|ritual|vedic'),
     ('Private counsel, not for quoting at someone', r'private counsel'),
+    ('Its meaning is not yet settled', r'meaning is unsettled'),   # Dasbodh 11.5.23: two readers disagree (2026-11-20)
 ]
 KNOWN = {label for label, _ in LABELS} | {FALLBACK}
 TABLE = {}

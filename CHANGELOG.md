@@ -12,6 +12,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   `doubtful` where the base differs from Dev. Our meanings were written without any translation and wait for a
   second reader, so no ovi is in an index, `MAP.md` or the topic tags yet. 12.9.17 to 12.9.27 (a kirtan leader's
   conduct) and 11.5.17 are not offered as guidance.
+- The Dasbodh's English meanings were read a second time on 2026-11-20 by a separate reader, from the Marathi
+  alone: 26 meaning lines changed (16 reworded, 5 with an unsettled word put in neutral terms, 11.5.23 marked
+  unsettled between the two readers, and 12.9.6, 12.10.15, 12.10.17, 12.10.29 made plainer). Answered questions
+  are now dated answers on the Check lines; the eight still open are listed in the text's README. 11.5.23 is kept
+  out of guidance until a third reading; 11.5.20, 11.5.21 and 12.10.42 become private counsel; 12.10.28 joins
+  the devotional lines. No Marathi line, status or print comparison changed.
 - The site marks the Dasbodh's verses and titles `lang="mr"` (a `lang` field in `tools/sitegen/texts.py`, carried
   into the search, saved-lines, connections and answer data); its reader offers "Marathi" where others offer
   "Sanskrit". Copy that called every text Sanskrit now names both languages. `tools/check_meter.py` skips the

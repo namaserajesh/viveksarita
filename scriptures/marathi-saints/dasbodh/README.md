@@ -18,9 +18,12 @@ The devotional and metaphysical dashakas are left out on purpose: the site is a 
 samasas are the book's plainest counsel on effort, conduct and living with people.
 
 **Build status.** Stages 1 to 3 (ingest, check against two prints, meanings) were done on 2026-11-20 by one
-worker. Stage 4 is not done on purpose: no ovi is in an index, in `MAP.md`, in a curated list or in the topic tags,
-and none will be until a second reader has gone through the meanings (the open questions are on each Check line,
-after "Our meaning:"). Stage 5, the fresh-context review, is still to come.
+worker. The meanings were read a second time on 2026-11-20 by a separate reader, from the Marathi alone: 76 sound,
+16 reworded, 1 unsettled between the two readers (11.5.23), and 7 with a word left unsettled (11.5.18, 11.5.21,
+12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11). Those eight are the open ovis; each Check line, after "Our
+meaning:", gives the second reading's answer or names the two senses still open. Stage 4 is not done on purpose:
+no ovi is in an index, in `MAP.md`, in a curated list or in the topic tags. Stage 5, the fresh-context review, is
+still to come.
 
 ## Who speaks
 
@@ -30,7 +33,10 @@ Ramdas speaks throughout, as the teacher, to his listeners, whom he addresses di
 
 **12.9, ovis 17 to 27, are a kirtan leader's conduct**: how one who tells God's story to an audience should
 sing, keep rhythm, hold the audience and live as he speaks. They are flagged in the file, kept as the text has
-them, and not offered as general guidance, even where a line (12.9.23, "walk as you talk") reads well on its own.
+them, and not offered as general guidance. For "walk as you talk", use 12.10.39, which says the same outside the
+kirtan setting. The second reader (2026-11-20) suggested a finer split, recorded here as an opinion for a later
+decision: keep 12.9.18, 19, 22 and 26 out as performance or devotional; treat 12.9.17, 21, 24 and 25 as devotional
+lines usable where the tradition is shared; release 12.9.23 or route it to 12.10.39; 12.9.20 and 27 add little.
 
 ## Numbering
 
@@ -48,7 +54,7 @@ Marathi ovi has no fixed syllable count, so `tools/check_meter.py` skips this fo
 
 ## How to use a line
 
-Not yet. No line is offered for quoting or as guidance until stage 4, after the second reader. When it comes:
+Not yet. No line is offered for quoting or as guidance until stage 4. When it comes:
 quote the Marathi exactly from the file with its number, and give our meaning in the same message; in a
 mixed-faith group, use only lines that do not name God.
 
@@ -64,11 +70,20 @@ None yet (stage 4).
 
 | Ovis | Why |
 |---|---|
-| 11.5.17 | Advice to take a harmful step covertly, through others. Not offered as guidance |
-| 12.9.1, 12.9.2, 12.9.6 | Said to a person in poverty, they call him lazy, foolish and luckless. Private counsel only; never in reply to someone who is poor |
+| 11.5.17 | Advice to do someone harm covertly, by other hands. Not offered as guidance |
+| 11.5.23 | Its meaning is unsettled between two readers (help for the fighter, or pushing away the one who wants to fight). Not offered as guidance until a third reading settles it |
+| 11.5.20 | Testing people, dropping some and humbling their pride: hard counsel for a leader, no license to use people. Private counsel only |
+| 11.5.21 | Read at someone, it labels them; its two words are not yet settled. Private counsel only |
+| 12.9.1, 12.9.6 | Said to a person in poverty, 12.9.1 calls him lazy, gluttonous and foolish, and 12.9.6 calls him a wretch. Private counsel only; never in reply to someone who is poor |
+| 12.9.2 | Describes destitution and calls the man unfortunate: pity, not contempt, but it would still wound a poor person. Private counsel only; never in reply to someone who is poor |
 | 12.9.17 to 12.9.27 | A kirtan leader's conduct, not general guidance. Not offered as guidance |
 | 12.10.30 | "Learning without action is a dog's vomit": aimed at a person, an insult. Private counsel only |
-| 12.9.9, 12.9.12, 12.10.4, 12.10.13, 12.10.15, 12.10.31 to 12.10.35 | Devotional (worship, prayer, God's name): only where the audience shares the tradition |
+| 12.10.42 | Calls the undiscerning "poor things" who only quarrel; sent into a group it reads as contempt. Private counsel only |
+| 12.9.9, 12.9.12, 12.10.4, 12.10.13, 12.10.15, 12.10.28, 12.10.31 to 12.10.35 | Devotional (worship, prayer, God's name, or naming a scripture, as 12.10.28 names the Bhagavad Gita): only where the audience shares the tradition |
+
+Two more notes for stage 4. 11.5.19 is quoted whole only: its first line (manage much, but let no one know it)
+needs its second (never set your heart on others' pain). 12.9.11 (going far off to relieve oneself) is advice of
+its time and does not go into an index.
 
 No ovi in these three samasas ranks people by caste or birth, speaks of women, or belittles another faith.
 Two of the six still to come carry such lines (2.2.3 and 2.2.39; 19.3.2 blames poverty on sin), and are marked
@@ -140,7 +155,8 @@ None: every stored word is as on the base pages.
 
 ## Not yet done
 
-- A second reader for the meanings (each doubt is on its Check line after "Our meaning:").
+- A third reading for the eight open ovis (11.5.18, 11.5.21, 11.5.23, 12.9.20, 12.9.24, 12.9.26, 12.10.8,
+  12.10.11); a dictionary of old Marathi would likely settle most of the words.
 - A second, independent read of the Dev pages for the 15 differences, then corrections by a separate worker.
 - Stage 4 (indexes, `MAP.md`, topic tags) and stage 5 (fresh-context review).
 - The other six samasas of the selection.

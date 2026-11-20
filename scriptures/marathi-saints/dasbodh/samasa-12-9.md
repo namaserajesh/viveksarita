@@ -1,6 +1,6 @@
 # Dasbodh 12.9: यत्‌नशिकवण (teaching on effort)
 
-**Context.** A destitute man asks what he should do; the answer is effort: rising early, study, clean habits, honest work and careful speech. Ovis 17 to 27 turn to the conduct of a kirtan leader, who tells God's story to an audience with music; they are kept as the text has them and are not offered as general guidance. Ovis 28 to 30 return to effort.
+**Context.** A destitute man asks what he should do; the answer is effort: rising early, study, clean habits, work and careful speech. Ovis 17 to 27 turn to the conduct of a kirtan leader, who tells God's story to an audience with music; they are kept as the text has them and are not offered as general guidance. Ovis 28 to 30 close on good sense and effort.
 
 30 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
 
@@ -8,10 +8,10 @@
 दुर्बल नाचारी वोडगस्त । आळसी खादाड रिणगस्त ।  
 मूर्खपणें अवघें वेस्त । कांहींच नाहीं ॥ १२.९.१ ॥  
 
-EN (ours): Weak, helpless, weighed down, lazy, greedy for food, in debt, everything ruined by foolishness: he has nothing at all.
+EN (ours): Poor, helpless, hard up, lazy, gluttonous, in debt, everything in a mess through his own foolishness: he has nothing at all.
 
 Status: doubtful  
-Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: वोडगस्त taken as "weighed down, burdened"; वेस्त (Dev वेस्तें) as "ruined, in disorder". For a second reader.
+Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: hard up, short of money; in disarray rather than ruined.
 
 **Do not use in groups:** private counsel only: aimed at a person in poverty it calls them lazy, foolish and luckless.
 
@@ -30,10 +30,10 @@ Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20
 सोएयेरे नाहीं धायेरे नाहीं । इष्ट नाहीं मित्र नाहीं ।  
 पाहातां कोठें वोळखी नाहीं । आश्रयेंविण परदेसी ॥ १२.९.३ ॥  
 
-EN (ours): No in-laws, no foster kin, no well-wishers, no friends; look anywhere and no one knows him: a stranger with no shelter.
+EN (ours): No relatives, no kinsfolk, no well-wishers, no friends; look anywhere and no one knows him: a stranger with nowhere to turn.
 
 Status: doubtful  
-Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads सोयेरे for सोएयेरे. 1915 print, printed p. 288: reads सोयरें, धायरें; ओळख for वोळखी; परदेशी. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: धायेरे taken as "kin through a wet nurse, foster kin". For a second reader.
+Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads सोयेरे for सोएयेरे. 1915 print, printed p. 288: reads सोयरें, धायरें; ओळख for वोळखी; परदेशी. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: the pair is a jingle for relatives and kinsfolk, not two kinds of kin.
 
 ## 12.9.4
 तेणें कैसें करावें । काये जीवेंसीं धरावें ।  
@@ -57,12 +57,12 @@ Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20
 लाहान थोर काम कांहीं । केल्यावेगळें होत नाहीं ।  
 करंट्या सावध पाहीं । सदेव होसी ॥ १२.९.६ ॥  
 
-EN (ours): No work, large or small, gets done without doing it. Look, you luckless one: be alert, and you will become fortunate.
+EN (ours): No work, large or small, gets done without doing it. Look, you wretched fellow: be alert, and you will become fortunate.
 
 Status: witness-checked  
 Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: agrees, with लाहानथोर as one word. 1915 print, printed p. 288: reads काम नाहीं for काम कांहीं; केल्याविणें for केल्यावेगळें; सदैव for सदेव.
 
-**Do not use in groups:** private counsel only: aimed at a person in poverty it calls them luckless.
+**Do not use in groups:** private counsel only: aimed at a person in poverty it calls them a wretch.
 
 ## 12.9.7
 अंतरीं नाहीं सावधानता । येत्न ठाकेना पुरता ।  
@@ -89,7 +89,7 @@ Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20
 EN (ours): Rise early in the morning; say the morning prayers; and every day, by rule, recite what you have learned by heart.
 
 Status: witness-checked  
-Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads करावें for स्मरावें (second line). Our meaning: प्रातःस्मरामि taken as the morning hymns that begin with these words. For a second reader.
+Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads करावें for स्मरावें (second line). Our meaning: second reading, 2026-11-20: confirmed.
 
 **Do not use in groups:** devotional: keep it for a group that shares the tradition.
 
@@ -129,7 +129,7 @@ Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20
 EN (ours): Eat a little fruit, then go about your work; and keep treating people, your own and strangers alike, as your own.
 
 Status: witness-checked  
-Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads व्यवसाय for वेवसाये. Our meaning: लोक आपला परावा म्हणत जावा is unclear: taken as "keep calling people, one's own and strangers, one's own"; it could mean "keep winning people over, one's own and others". For a second reader.
+Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads व्यवसाय for वेवसाये. Our meaning: second reading, 2026-11-20: the two readings converge: keep making people your own, strangers as well as your own circle.
 
 ## 12.9.14
 सुंदर अक्षर ल्याहावें । पष्ट नेमस्त वाचावें ।  
@@ -173,10 +173,10 @@ Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20
 ताळ धाटी मुद्रा शुद्ध । अर्थ प्रमये अन्वये शुद्ध ।  
 गद्यपद्यें दृष्टांत शुद्ध । अन्वयाचे ॥ १२.९.१८ ॥  
 
-EN (ours): Rhythm, tune and gesture correct; meaning, proposition and construction correct; prose, verse and examples correct, each in its order.
+EN (ours): Rhythm, tune and gesture correct; meaning, subject and sentence structure correct; prose, verse and examples correct and fitted to the argument.
 
 Status: witness-checked  
-Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads अर्थप्रमेय अन्वय for अर्थ प्रमये अन्वये. Our meaning: ताळ, धाटी, मुद्रा taken as rhythm, tune and gesture; अन्वयाचे ("of the order") read loosely. For a second reader.
+Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads अर्थप्रमेय अन्वय for अर्थ प्रमये अन्वये. Our meaning: second reading, 2026-11-20: the three terms confirmed; the closing word ties the prose, verse and examples to the argument.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
@@ -195,10 +195,10 @@ Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20
 बहुतांचें समाधान राखावें । बहुतांस मानेल तें बोलावें ।  
 विलग पडों नेदावें । कथेमधें ॥ १२.९.२० ॥  
 
-EN (ours): Keep many people satisfied; say what many will accept; do not let anyone feel left out during the telling.
+EN (ours): Keep many people satisfied; say what many will accept; let nothing come apart during the telling.
 
 Status: witness-checked  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads करावें for बोलावें (first line); कथेमध्यें.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads करावें for बोलावें (first line); कथेमध्यें. Our meaning: a second reading on 2026-11-20 left विलग unsettled: a person left out, or a gap in the telling.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
@@ -209,7 +209,7 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 EN (ours): Do not weary people with too much; open up people's hearts; then the chanting of the Name arises of itself.
 
 Status: witness-checked  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads हृदय; स्वभावेंचि होय. Our meaning: वाजी taken as "weariness, boredom". For a second reader.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: reads हृदय; स्वभावेंचि होय. Our meaning: second reading, 2026-11-20: confirmed.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
@@ -239,10 +239,10 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 युक्तिवीण साजिरा योग । तो दुराशेचा रोग ।  
 संगतीच्या लोकांचा भोग । उभा ठेला ॥ १२.९.२४ ॥  
 
-EN (ours): A yoga that looks fine but lacks skill is a disease of false hope; the people who keep its company are the ones who suffer for it.
+EN (ours): A fine-looking practice without sound method is a sickness of false hope; it is the people around him who end up suffering for it.
 
 Status: witness-checked  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees. Our meaning: युक्ति taken as "skill, right method"; भोग उभा ठेला as "suffering arises for them". For a second reader.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees. Our meaning: a second reading on 2026-11-20 left योग unsettled: a spiritual discipline, or simply an undertaking; skill and method confirmed.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
@@ -264,7 +264,7 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 EN (ours): People accept one whose mind is detached, and his telling of the story above all; carry the story of Rama through the universe and beyond.
 
 Status: witness-checked  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees. Our meaning: a second reading on 2026-11-20 left मानवे unsettled: people accept the detached one (followed here), or people suit the detached one.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
@@ -275,7 +275,7 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 EN (ours): Where the leadership is complete and the singing is musical, what can be lacking in glory? People gather like the stars in the sky.
 
 Status: doubtful  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: reads संगीतें for संगीत; काये for काय. 1915 print, printed p. 289: agrees with the base (संगीत, काय). The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: सांग महंती taken as "complete leadership". For a second reader.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: reads संगीतें for संगीत; काये for काय. 1915 print, printed p. 289: agrees with the base (संगीत, काय). The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, leadership complete in all its parts.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
@@ -283,10 +283,10 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 आकलबंद नाहीं जेथें । अवघेंचि विश्कळित तेथें ।  
 येकें आकलेविण तें । काये आहे ॥ १२.९.२८ ॥  
 
-EN (ours): Where there is no order, everything falls apart there; without good sense, what is there at all?
+EN (ours): Where there is no good sense, everything falls apart; without good sense, what is there at all?
 
 Status: witness-checked  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289 to 290: reads अकलबंद; विस्कळित; अकलेविण. Our meaning: आकलबंद taken as "order, organization"; आकल as "good sense, understanding". For a second reader.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289 to 290: reads अकलबंद; विस्कळित; अकलेविण. Our meaning: second reading, 2026-11-20: both words are built on the root for good sense; the first is good sense, not order.
 
 ## 12.9.29
 घालून अकलेचा पवाड । व्हावें ब्रह्मांडाहून जाड ।  
@@ -295,7 +295,7 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 EN (ours): Put forth a wide sweep of understanding and grow greater than the universe; then where would wretched misfortune come from?
 
 Status: witness-checked  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads वाड for जाड. Our meaning: पवाड taken as "a wide sweep"; जाड (1915: वाड) as "great". For a second reader.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads वाड for जाड. Our meaning: second reading, 2026-11-20: acceptable; the first word is rather a feat, a full display of understanding.
 
 ## 12.9.30
 येथें आशंका फिटली । बुद्धि येत्‌नीं प्रवेशली ।  
