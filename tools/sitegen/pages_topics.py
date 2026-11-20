@@ -75,9 +75,10 @@ def topic(site, k):
                     term=f'<p class="cover-term" lang="sa">{E(node["sa"])}</p>',
                     # the cover's line: a line the map uses as an answer comes first, as on the page below
                     verse=C.emblem(sorted(lines, key=lambda v: (v['id'] not in lib.curated, shelf[v['text']], v['file'], v['line']))))
-    # The topic's advice in the one shape advice has everywhere: the reading, then the step to take as the close.
-    plain = (C.band('In plain words', f'<div class="advice topic-advice"><p class="answer-lead">{E(node["counsel_parts"][0])}</p>{C.step(node)}</div>',
-                    ident='plain') if node['counsel'] else '')
+    # The topic's advice in the one shape advice has everywhere: the reading, the longer answer whole (a topic
+    # page holds one answer), then what to do next as the close.
+    plain = (C.band('In plain words', f'<div class="advice topic-advice"><p class="answer-lead">{E(node["counsel_parts"][0])}</p>'
+                    f'{C.explain(node, "h3")}{C.step(node, "h3")}</div>', ident='plain') if node['counsel'] else '')
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
     sections = []

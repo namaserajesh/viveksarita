@@ -180,12 +180,13 @@ def theme(site, theme_id):
             body = ('<p class="sit-none">The lines the map keeps for this situation are hard verses. They can be read in their chapters, '
                     'under a caution label, and are not offered here as guidance.</p>')
         elif s['counsel']:
-            # The same shape an answer has: the advice, the first line quoted, the longer explanation, the
-            # other lines, a saying from another tradition, and the step to take as the close.
+            # The same shape an answer has: the advice, the first line quoted, the longer answer (folded here,
+            # where a page holds many answers), the other lines, a saying from another tradition, and what to do
+            # next as the close.
             quotes = [C.quote(site, depth, v, i) for i, v in enumerate(lines)]
             body = (f'<div class="advice"><p class="answer-lead">{E(s["counsel_parts"][0])}</p>{quotes[0]}'
-                    + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in s['explain']) + ''.join(quotes[1:])
-                    + ''.join(saying_quote(site, depth, y) for y in said) + C.step(s) + '</div>')
+                    + C.explain_fold(s) + ''.join(quotes[1:])
+                    + ''.join(saying_quote(site, depth, y) for y in said) + C.step(s, 'h3') + '</div>')
         else:   # no advice written yet: the lines stand whole
             body = ''.join(C.leaf(site, depth, v) for v in lines[:1])
             if lines[1:]:

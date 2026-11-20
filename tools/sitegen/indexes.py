@@ -1,6 +1,6 @@
 """Data files the browser loads on first use. `ask.json` holds everything the Ask engine reads: the
 everyday-word lexicon, the situations with their lines, the topics with theirs, and each reachable
-verse once. Only lines fit for guidance are written, so the engine cannot offer any other.
+verse once; `answer-text.json`, fetched beside it, holds the longer answers and the next steps. Only lines fit for guidance are written, so the engine cannot offer any other.
 
 Lists keep the graph's own order, because the engine breaks ties by the order it meets things in.
 
@@ -53,8 +53,7 @@ def ask(site):
                            'u': urls.situation(lib, s), 'a': area['name'], 'b': best, 'o': also})
         if s['counsel']:
             situations[-1]['c'] = list(s['counsel_parts'])   # what its lines advise, then the step to take: an answer opens with it
-            if s['explain']:
-                situations[-1]['x'] = s['explain']           # the longer answer to what is being asked, set between the lines quoted
+            # the longer answer and the next steps are in answer-text.json (see `answer_text`)
             # one verified saying from another tradition, quoted in the answer beside the lines
             for y in lib.out(s['id'], 'mixed'):
                 if lib.nodes[y].get('verified'):
@@ -64,7 +63,7 @@ def ask(site):
                     situations[-1]['y'] = said[y]
                     break
     topics = [{'i': t['id'], 'l': t['label'], 'sa': t['sa'], 'u': urls.topic(lib, t['id']), 'v': refs(lib.into(t['id'], 'teaches')),
-               **({'c': list(t['counsel_parts'])} if t['counsel'] else {}), **({'x': t['explain']} if t['counsel'] and t['explain'] else {})}
+               **({'c': list(t['counsel_parts'])} if t['counsel'] else {})}
               for t in (n for n in lib.nodes.values() if n['type'] == 'concept')]
     themes = {t: {'l': lib.theme_name[t], 'u': urls.theme(lib, t)} for t in sorted(lib.themes)}
     none = ref(NO_MATCH)
@@ -74,6 +73,20 @@ def ask(site):
             'built': sorted(site.paths), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
     data['id'] = build_id(data)
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+
+
+def answer_text(site):
+    """`answer-text.json`: the longer answer (`x`, its paragraphs) and the two steps after today's (`n`) of every
+    situation and topic that has them, by id. The page fetches it beside ask.json and adds them to the items.
+    They are kept out of ask.json on purpose: the build id is a hash of ask.json's guidance content and is the
+    first line of the answer service's pack, so text the engine and the model never read would otherwise change
+    the pack's bytes (and void its prompt cache) whenever a longer answer or a step is edited."""
+    out = {}
+    for n in sorted((n for n in site.lib.nodes.values() if n['type'] in ('situation', 'concept') and n['counsel']), key=lambda n: n['id']):
+        row = {**({'x': n['explain']} if n['explain'] else {}), **({'n': n['next']} if n['next'] else {})}
+        if row:
+            out[n['id']] = row
+    return json.dumps(out, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 
 def build_id(data):

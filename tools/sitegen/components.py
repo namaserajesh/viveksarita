@@ -231,10 +231,41 @@ def quote(site, depth, v, i=0):
             + '</div></figure>')
 
 
-def step(node):
-    """The one thing to do, set apart as the close of an answer."""
-    return (f'<div class="answer-step"><p class="counsel-step"><span class="counsel-step-label">{STEP}</span> '
-            f'{E(node["counsel_parts"][1])}</p></div>')
+# The course of action an answer closes on (Rajesh Namase, 2026-11-20): the step the advice ends on, then the
+# two from docs/next.tsv. web/js/answer.js writes the same words and the same markup.
+COURSE = 'What to do next'
+WHEN = ('Today', 'This week', 'If it keeps coming back')
+LONGER = 'The longer answer'
+
+
+def step(node, heading='h3'):
+    """The close of an answer, on the night card. An item with next steps gets its course of three under one
+    heading, as an ordered list tied down the card by the thread's rings; one without keeps its one step.
+    The list says role="list" because base.css takes its markers off, and Safari then stops announcing a list."""
+    if not node['next']:
+        return (f'<div class="answer-step"><p class="counsel-step"><span class="counsel-step-label">{STEP}</span> '
+                f'{E(node["counsel_parts"][1])}</p></div>')
+    steps = ''.join(f'<li><span class="course-when">{when}</span> <span class="course-do">{E(text)}</span></li>'
+                    for when, text in zip(WHEN, (node['counsel_parts'][1], *node['next'])))
+    return (f'<div class="answer-step answer-course"><{heading} class="course-title">{COURSE}</{heading}>'
+            f'<ol class="course" role="list">{steps}</ol></div>')
+
+
+def explain(node, heading='h3'):
+    """The longer answer, whole, under its plain heading (a topic page, which has one)."""
+    if not node['explain']:
+        return ''
+    return (f'<div class="answer-longer"><{heading} class="longer-title">{LONGER}</{heading}>'
+            + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in node['explain']) + '</div>')
+
+
+def explain_fold(node):
+    """The longer answer behind a disclosure, closed by default, where a page holds many answers (a theme
+    page), so the page stays one that can be scanned. A real details element: it opens without script."""
+    if not node['explain']:
+        return ''
+    return ('<details class="longer-fold"><summary>Read the longer answer</summary>'
+            + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in node['explain']) + '</details>')
 
 
 def source(site, depth, v, first=True):

@@ -119,7 +119,8 @@ def main():
         lost = copy.copy(site)
         if not args.preview:
             lost.absolute = urlsplit(base).path if base else '/'
-        data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/search.json': indexes.search(site),
+        data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/answer-text.json': indexes.answer_text(site),
+                'assets/data/search.json': indexes.search(site),
                 'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(lost)}
         data.update(pages_home.days(site))
         if args.design:
