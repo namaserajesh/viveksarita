@@ -97,6 +97,8 @@ html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
 .foot-theme input:focus-visible + span { position: relative; outline: 2px solid var(--s-focus); outline-offset: 2px; }
 @media (hover: hover) { .foot-theme input:not(:checked):hover + span { color: var(--s-text); border-color: var(--s-text); position: relative; } }
 html:not(.js) .foot-theme { display: none; }
+/* A chapter closes with its own iti; the footer does not say it a second time one screen lower. */
+body:has(.colophon) .foot-iti { display: none; }
 
 /* ---------------------------------------------------------------- the notice: stays until it is dismissed */
 .notice {

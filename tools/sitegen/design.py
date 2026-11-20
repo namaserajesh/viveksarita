@@ -17,11 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # key, the name on the panel, where the block is (a selector the panel scrolls to), a page that has it, what the upgrade is.
 CHOICES = [
-    ('byleaf', 'Leaf by leaf', '[data-byleaf-row]', 'scriptures/gita/2/',
-     'A chapter can be read one verse at a time on a full screen: the arrow keys, a swipe or the thread along the foot turn the leaves.'),
-    ('today', 'Today’s leaf', '.today .verse-feature', '',
-     'Today’s verse is a leaf in the color of its text, and the past week waits on a thread beside it.'),
-]
+]   # none open: the six of the first pass and the two of round two were all kept (Rajesh Namase, 2026-11-20)
 KEYS = [c[0] for c in CHOICES]
 
 

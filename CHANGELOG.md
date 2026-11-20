@@ -28,7 +28,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
     reader back to the top; focus goes to the start of the content.
 - A page prints as a clean leaf: the header, menus, footer and controls stay behind.
 - A second round on the core screens (Rajesh Namase, 2026-11-20: still not at the level where people bookmark
-  it or talk about its design). Two pieces, each open until he picks and switchable in a `--design` build:
+  it or talk about its design). Two pieces, judged beside the earlier version and both kept:
   - **Leaf by leaf.** A chapter can be read one verse at a time on a full screen, the way a manuscript is
     read: the text's pigment along the top, the thread with a knot at the verse's number, the Sanskrit large,
     our meaning under it. The arrow keys, a swipe, two buttons or the thread along the foot turn the leaves;

@@ -149,7 +149,7 @@ def theme(site, theme_id):
                     f'{len(sits)} situations. Each has the line that answers it best, more lines beside it, and a saying from another tradition where one fits.',
                     extra=f'<nav class="cover-jump" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ol>{jump}</ol></nav>',
                     # the cover's line: the best line of the theme's first situation that has one
-                    verse=C.emblem([v for s in sits for v in lib.guidance(s['id'], 'best')]))
+                    verse=C.emblem([v for s in sits[1:] + sits[:1] for v in lib.guidance(s['id'], 'best')]))   # not the line the page opens with one screen lower
     sections = []
     for s in sits:
         ident = urls.situation(lib, s).split('#')[1]

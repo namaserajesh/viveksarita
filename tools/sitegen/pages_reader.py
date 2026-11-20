@@ -3,7 +3,7 @@ record and its ties. Hard verses are shown, as the text has them, under a cautio
 import collections
 from html import escape as E
 
-from . import caution, chapters, design, texts, urls
+from . import caution, chapters, texts, urls
 from . import components as C
 from .layout import page
 from .model import BuildError
@@ -113,9 +113,9 @@ def chapter(site, file):
     if record:
         lede += f' {record} more {"is" if record == 1 else "are"} kept for the record or for private reading, and marked.'
     # Leaf by leaf: the chapter one verse at a time (web/js/byleaf.js). The script shows the two ways in when it is ready.
-    by_leaf = design.pick(site, 'byleaf', '', '<p class="cover-actions" data-byleaf-row hidden><button class="btn" type="button" data-byleaf>Read leaf by leaf</button>'
-                          '<span class="cover-actions-note">One verse at a time, like the leaves of a manuscript.</span></p>')
-    by_leaf_tool = design.pick(site, 'byleaf', '', '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>')
+    by_leaf = ('<p class="cover-actions" data-byleaf-row hidden><button class="btn" type="button" data-byleaf>Read leaf by leaf</button>'
+               '<span class="cover-actions-note">One verse at a time, like the leaves of a manuscript.</span></p>')
+    by_leaf_tool = '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>'
     extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
                     E(ti['name']), lede, display=f'<p class="cover-sa" lang="sa">{E(ti["sa"])}</p>' if ti['sa'] else '', extra=extra, pig=t['pig'])

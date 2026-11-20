@@ -131,14 +131,14 @@
   .today-head > .btn { grid-column: 8 / span 5; justify-self: end; align-self: end; }
 }
 
-/* ---------------------------------------------------------------- today's leaf (an open choice: design.py, key "today")
+/* ---------------------------------------------------------------- today's leaf
    Today's verse is a leaf in the color of its text: the deep pigment for its ground, the meaning as its
    headline, the Sanskrit in the cover's yellow, and what to do with the line on a paper card laid on it.
    The past week waits on a short thread beside the heading: seven knots, the last one today. */
-html:not([data-live~="today"]) .today h2 { font: 400 var(--text-2xl)/1.2 var(--font-read); color: var(--s-text); }
-html:not([data-live~="today"]) .today-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-4) var(--space-6); }
-html:not([data-live~="today"]) .today-head > div:first-child { flex: 1 1 14rem; }
-html:not([data-live~="today"]) .today-head > .btn { justify-self: auto; }
+.today h2 { font: 400 var(--text-2xl)/1.2 var(--font-read); color: var(--s-text); }
+.today-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-4) var(--space-6); }
+.today-head > div:first-child { flex: 1 1 14rem; }
+.today-head > .btn { justify-self: auto; }
 .today-week { flex: none; max-width: 100%; }
 .today-week ol { position: relative; display: flex; margin: 0; padding: 0; list-style: none; }
 .today-week ol::before { content: ""; position: absolute; top: 0.6875rem; right: 1.375rem; left: 1.375rem; height: 2px; background: var(--s-thread-line); }
@@ -151,7 +151,7 @@ html:not([data-live~="today"]) .today-head > .btn { justify-self: auto; }
 .week-knot[aria-pressed="true"]::before { background: var(--s-text); }
 @media (hover: hover) { .week-knot:hover { color: var(--s-text); } .week-knot:hover::before { border-width: 3px; } }
 
-html:not([data-live~="today"]) .today .verse-feature {
+.today .verse-feature {
   --s-bg: var(--pig-deep, var(--color-cover-bg)); --s-raised: var(--pig-deep, var(--color-cover-bg)); --s-text: var(--color-cover-text);
   --s-muted: color-mix(in srgb, var(--color-cover-text) 80%, var(--s-bg)); --s-faint: color-mix(in srgb, var(--color-cover-text) 80%, var(--s-bg));
   --s-border: color-mix(in srgb, var(--color-cover-text) 26%, transparent); --s-border-control: color-mix(in srgb, var(--color-cover-text) 60%, transparent);
@@ -160,19 +160,19 @@ html:not([data-live~="today"]) .today .verse-feature {
   --s-focus: var(--color-cover-focus); --s-selection: var(--color-cover-selection);
   padding: clamp(1.25rem, 0.5rem + 3.4vw, 3.5rem); color: var(--s-text); background: var(--s-bg); border-radius: 4px;
 }
-html:not([data-live~="today"]) .today .verse-feature ::selection { background: var(--s-selection); color: var(--s-text); }
-html:not([data-live~="today"]) .today .verse-feature .verse-ref { font-size: var(--text-md); letter-spacing: 0.01em; }
-html:not([data-live~="today"]) .today .verse-feature .verse-en { margin-top: var(--space-3); font-size: clamp(1.625rem, 1.15rem + 1.7vw, 2.625rem); line-height: 1.24; text-wrap: balance; }
-html:not([data-live~="today"]) .today .verse-feature .sa { margin-top: var(--space-5); font-size: clamp(1.3125rem, 1rem + 1.1vw, 2rem); line-height: 1.55; }
-html:not([data-live~="today"]) .today .verse-feature .gloss { color: var(--s-muted); }
-html:not([data-live~="today"]) .today .verse-feature .verse-use {
+.today .verse-feature ::selection { background: var(--s-selection); color: var(--s-text); }
+.today .verse-feature .verse-ref { font-size: var(--text-md); letter-spacing: 0.01em; }
+.today .verse-feature .verse-en { margin-top: var(--space-3); font-size: clamp(1.625rem, 1.15rem + 1.7vw, 2.625rem); line-height: 1.24; text-wrap: balance; }
+.today .verse-feature .sa { margin-top: var(--space-5); font-size: clamp(1.3125rem, 1rem + 1.1vw, 2rem); line-height: 1.55; }
+.today .verse-feature .gloss { color: var(--s-muted); }
+.today .verse-feature .verse-use {
   --s-bg: var(--color-raised); --s-raised: var(--color-raised); --s-text: var(--color-text); --s-muted: var(--color-text-muted); --s-faint: var(--color-text-muted);
   --s-border: var(--color-border); --s-border-control: var(--color-border-control); --s-thread: var(--color-thread); --s-thread-line: var(--color-thread-line);
   --s-focus: var(--color-focus);
   padding: var(--space-5) var(--space-5) var(--space-6); color: var(--s-text); background: var(--s-bg); border: 0; border-radius: 3px;
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.2), 0 14px 32px -12px rgb(0 0 0 / 0.45);
 }
-html:not([data-live~="today"]) .today .verse-feature .verse-more { border-top-color: var(--s-border); }
+.today .verse-feature .verse-more { border-top-color: var(--s-border); }
 
 /* ---------------------------------------------------------------- an answer, wherever it is read
    One piece: the advice, the lines themselves quoted inside it, the longer explanation, a saying from

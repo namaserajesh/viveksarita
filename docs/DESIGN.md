@@ -155,11 +155,14 @@ he picks.
 | Empty states | Saved lines with nothing saved offers one line to keep first; a search that finds nothing lists the topics with the most lines (a count, never a claim about what people open) and the way to the question box | An empty state is a place to start from |
 | Back to the top | The mark turned upright: the ring, a red thread for the shaft, the way up. It appears a screen and a half down, wears the cover's ink on every page, and stands above the reader's own corner link on a phone | Chapters run to twenty screens |
 
-### Round two: the core screens (open)
+### Round two: the core screens
 
 Rajesh Namase, 2026-11-20, after the six pieces: "still it's not at the level where people will bookmark it or
 will discuss its design. So let's try harder." The first pass worked at the edges; the pages a reader spends
-time on were still well-set documents. This round gives the core its own moments. Each is open until he picks.
+time on were still well-set documents. This round gives the core its own moments. He kept both ("Upgraded").
+Two small points of the first pass were settled the same day on his "do the needful": a theme cover takes its
+line from a later situation, so it is not the line the page opens with one screen lower; and a chapter page's
+footer drops its own closing word, which the chapter's close has just said.
 
 | Piece | Rule | Reason |
 |---|---|---|
