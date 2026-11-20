@@ -46,6 +46,30 @@ def fragment(html):
     return keep + re.search(r'<body[^>]*>(.*)</body>', html, re.S).group(1)
 
 
+def without_comments(css):
+    """A stylesheet with its comments taken out. Quoted strings are copied whole, so a comment mark inside one
+    (a data address, a `content` value) is left alone; lines a comment emptied are dropped."""
+    out, i, n = [], 0, len(css)
+    while i < n:
+        c = css[i]
+        if c in '"\'':
+            j = i + 1
+            while j < n and css[j] != c:
+                j += 2 if css[j] == '\\' else 1
+            out.append(css[i:j + 1])
+            i = j + 1
+        elif css.startswith('/*', i):
+            j = css.find('*/', i + 2)
+            if j < 0:
+                raise BuildError('a stylesheet has a comment that never closes')
+            i = j + 2
+        else:
+            out.append(c)
+            i += 1
+    lines = [line.rstrip() for line in ''.join(out).split('\n')]
+    return '\n'.join(line for line in lines if line) + '\n'
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
@@ -145,6 +169,15 @@ def main():
         write(args.out, path, text)
     for folder in ('css', 'js', 'img'):
         shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
+    # A stylesheet's comments are notes for whoever edits it (the reason for a rule, who decided it and when).
+    # They stay in web/css/ and never ship: the site names no one, and a reader's browser has no use for them.
+    for name in sorted(os.listdir(os.path.join(args.out, 'assets', 'css'))):
+        if name.endswith('.css'):
+            sheet = os.path.join(args.out, 'assets', 'css', name)
+            with open(sheet, encoding='utf-8') as f:
+                text = f.read()
+            with open(sheet, 'w', encoding='utf-8') as f:
+                f.write(without_comments(text))
     write(args.out, 'assets/mark.svg', MARK_FILE)
     # What a phone needs to keep the site on its home screen: the name and the mark. Addresses are relative to this file.
     write(args.out, 'assets/site.webmanifest', json.dumps({

@@ -28,13 +28,21 @@ def slug(text):
     return s
 
 
+# Source files the library keeps and the public site never shows. The site names no author (Rajesh Namase,
+# 2026-11-17), so his own lines stay off it (Rajesh Namase, 2026-11-20: "Stay off"). tools/check_site.py
+# holds the built site to the same rule.
+OFF_SITE = frozenset({'sayings/rajesh-own-lines.md'})
+
+
 class Library:
     def __init__(self, root):
         self.root = root
         graph = json.load(open(os.path.join(root, 'docs', 'graph.json'), encoding='utf-8'))
         self.meta = graph['meta']
-        self.nodes = {n['id']: n for n in graph['nodes']}
-        self.edges = graph['edges']
+        # The site names no author, so the owner's own lines never reach it: their nodes and every edge that
+        # touches one are left out here, before any page, data file or the answer pack is made.
+        self.nodes = {n['id']: n for n in graph['nodes'] if n.get('file') not in OFF_SITE}
+        self.edges = [e for e in graph['edges'] if e['s'] in self.nodes and e['t'] in self.nodes]
         self._out = collections.defaultdict(list)
         self._in = collections.defaultdict(list)
         for e in self.edges:

@@ -41,6 +41,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
 from sitegen import chapters, texts  # noqa: E402
+from sitegen.model import OFF_SITE  # noqa: E402
 
 OUT = os.path.join(ROOT, 'docs', 'layout.json')
 SEED = 20261120
@@ -58,6 +59,10 @@ FREE = ('concept', 'situation', 'theme', 'feeling', 'saying', 'chain', 'arc')
 
 def load():
     graph = json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))
+    # The picture is of the site's graph, so it leaves out what the site leaves out (sitegen.model.OFF_SITE).
+    graph['nodes'] = [n for n in graph['nodes'] if n.get('file') not in OFF_SITE]
+    kept = {n['id'] for n in graph['nodes']}
+    graph['edges'] = [e for e in graph['edges'] if e['s'] in kept and e['t'] in kept]
     areas = []
     for line in open(os.path.join(ROOT, 'docs', 'areas.tsv'), encoding='utf-8'):
         cells = line.rstrip('\n').split('\t')
