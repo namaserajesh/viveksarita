@@ -296,7 +296,7 @@ def build(site):
             f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
     shelf = ('<section class="home-band surface-cover home-texts" aria-labelledby="texts"><div class="wrap">'
              f'<div class="band-head"><h2 class="band-title" id="texts">The texts</h2><p class="band-note">{note}</p></div>'
-             f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False)}</div></section>')
+             f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False, bento=True)}</div></section>')
 
     body = hero + read + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
     return page(site, path='', title='Wisdom Library: a life guide from the Gita and Niti texts',

@@ -124,20 +124,47 @@ document.addEventListener('keydown', (e) => {
   box.focus();
 });
 
-// Theme: System follows the device; Light and Dark are remembered on this device only.
+// Ctrl K (the Command key and K on a Mac) puts the cursor in the header's search field from anywhere, a text
+// field included; it is a combination, so it never takes a letter typed as text. Where the field is not shown
+// (a narrow screen) it goes to the page's own search box, or opens the search page. The hint inside the field
+// says the Mac's sign on a Mac.
+const mac = /Mac|iPhone|iPad/.test(navigator.userAgentData?.platform || navigator.platform || '');
+if (mac) for (const k of document.querySelectorAll('.site-search-key')) k.textContent = '⌘K';
+document.addEventListener('keydown', (e) => {
+  if (e.key.toLowerCase() !== 'k' || e.altKey || e.shiftKey || !(mac ? e.metaKey && !e.ctrlKey : e.ctrlKey && !e.metaKey)) return;
+  const box = [document.getElementById('site-q'), document.getElementById('search-q')].find((b) => b && b.offsetParent !== null);
+  const way = document.querySelector('.site-header a.only-narrow[href]');
+  if (!box && !way) return;
+  e.preventDefault();
+  if (box) { box.focus(); box.select(); } else way.click();
+});
+
+// Theme: System follows the device; Light and Dark are remembered on this device only. The footer's three
+// options hold the choice; the header's button sets Light or Dark there, and its name always says what a press
+// will do, also when the device changes its own setting while System is chosen.
 const theme = document.getElementById('theme');
-if (theme) {
+const toggle = document.querySelector('.theme-toggle');
+const deviceDark = matchMedia('(prefers-color-scheme: dark)');
+const options = theme ? [...theme.querySelectorAll('input[name="theme"]')] : [];
+const isDark = () => (document.documentElement.dataset.theme || (deviceDark.matches ? 'dark' : 'light')) === 'dark';
+const nameToggle = () => toggle?.setAttribute('aria-label', isDark() ? 'Switch to the light theme' : 'Switch to the dark theme');
+function setTheme(v) {
+  if (v === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = v;
+  try { if (v === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', v); } catch (e) { /* not remembered */ }
+  options.forEach((o) => { o.checked = o.value === v; });
+  nameToggle();
+}
+{
   let saved = 'system';
   try { saved = localStorage.getItem('theme') || 'system'; } catch (e) { /* storage is off: the device setting applies */ }
-  const options = [...theme.querySelectorAll('input[name="theme"]')];
+  // With storage off the boot script set nothing, so the page follows the device and System is the truth.
   const choice = ['light', 'dark'].includes(saved) ? saved : 'system';
   options.forEach((o) => { o.checked = o.value === choice; });
-  theme.addEventListener('change', () => {
-    const v = options.find((o) => o.checked)?.value || 'system';
-    if (v === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = v;
-    try { if (v === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', v); } catch (e) { /* not remembered */ }
-  });
+  nameToggle();
 }
+theme?.addEventListener('change', () => setTheme(options.find((o) => o.checked)?.value || 'system'));
+toggle?.addEventListener('click', () => setTheme(isDark() ? 'light' : 'dark'));
+deviceDark.addEventListener('change', nameToggle);
 
 // Copy a verse in the library's citing format: the reference, the Sanskrit as given, our meaning.
 document.addEventListener('click', async (e) => {

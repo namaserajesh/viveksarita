@@ -293,7 +293,8 @@
 .today-card .verse-more dd { margin: 0; }
 .today-card .verse-more a { color: var(--s-text); }
 .today-card .verse-more .sep { margin-inline: var(--space-1); color: var(--s-muted); }
-.today-more { margin: 0; }
+/* "Another verse" belongs to the verse above it: it sits closer than the card's own gap. */
+.today-more { margin: calc(var(--space-3) - var(--space-5)) 0 0; }
 
 /* ---------------------------------------------------------------- eight areas of life */
 .area-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4) var(--grid-gap); }

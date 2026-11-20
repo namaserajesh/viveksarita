@@ -18,6 +18,11 @@ CHEVRON = '<svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><p
 SEARCH = ('<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" '
           'stroke-width="1.6"/><path d="m13 13 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>')
 MENU = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M2 6h16M2 14h16" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+# The theme button's two signs: the sun shows while the page is light, the moon while it is dark (chrome.css).
+SUN = ('<svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">'
+       '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></g></svg>')
+MOON = ('<svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">'
+        '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>')
 CLOSE = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m4 4 12 12M16 4 4 16" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
 
 

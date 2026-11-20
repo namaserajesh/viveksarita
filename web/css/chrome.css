@@ -3,18 +3,18 @@
 
 /* ---------------------------------------------------------------- header */
 .site-header { position: relative; z-index: var(--z-header); }
-.site-header-in { display: flex; align-items: center; gap: var(--space-5); min-height: 4.5rem; }
+.site-header-in { display: flex; align-items: center; gap: var(--space-4); min-height: 4.5rem; }
 .brand {
   display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--target);
   font: 650 var(--text-lg)/1.1 var(--font-ui); letter-spacing: -0.015em; text-decoration: none; white-space: nowrap;
 }
 
-.site-nav { margin-left: var(--space-5); margin-right: auto; }
-.site-nav ul { display: flex; align-items: center; gap: var(--space-2); }
+.site-nav { margin-left: var(--space-2); }
+.site-nav ul { display: flex; align-items: center; gap: 0.125rem; }
 .site-nav li { display: flex; align-items: center; }
 .site-nav a {
-  display: inline-flex; align-items: center; min-height: var(--target); padding: 0 var(--space-3);
-  font: 500 var(--text-md)/1 var(--font-ui); letter-spacing: 0.01em; color: var(--s-muted); text-decoration: none; white-space: nowrap;
+  display: inline-flex; align-items: center; min-height: var(--target); padding: 0 var(--space-2);
+  font: 500 0.9375rem/1 var(--font-ui); letter-spacing: 0.005em; color: var(--s-muted); text-decoration: none; white-space: nowrap;
   border-radius: var(--radius-sm);
 }
 .site-nav a[aria-current] {
@@ -23,7 +23,7 @@
 }
 .site-nav .has-menu a { padding-right: var(--space-1); }
 .menu-toggle {
-  display: inline-grid; place-items: center; width: 1.75rem; height: var(--target); padding: 0; margin-right: var(--space-2);
+  display: inline-grid; place-items: center; width: 1.75rem; height: var(--target); padding: 0; margin-right: var(--space-1);
   color: var(--s-muted); background: transparent; border: 0; border-radius: var(--radius-pill); cursor: pointer;
 }
 .menu-toggle[aria-expanded="true"] { color: var(--s-text); }
@@ -32,18 +32,44 @@
 .menu-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
 html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
 
-.site-search { position: relative; flex: 0 1 15rem; min-width: 11rem; }
+/* The tools at the right end: the search field, Ask, the theme button and, on narrow screens, the search and menu buttons. */
+.site-tools { display: flex; flex: 1 1 auto; align-items: center; justify-content: flex-end; gap: var(--space-2); min-width: 0; }
+.site-search { position: relative; flex: 0 1 15rem; min-width: 12rem; container: site-search / inline-size; }
 /* A field: the raised fill inside a 3:1 edge, rounded as a pill. */
 .site-search input {
-  width: 100%; height: var(--target); padding: 0 var(--space-4) 0 2.6rem;
+  width: 100%; height: var(--target); padding: 0 4rem 0 2.6rem; text-overflow: ellipsis;
   font: 400 var(--text-sm)/1 var(--font-ui); color: var(--s-text);
   background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill);
 }
 .site-search input::placeholder { color: var(--s-faint); opacity: 1; }
 .site-search-icon { position: absolute; left: 0.95rem; top: 50%; display: grid; color: var(--s-faint); transform: translateY(-50%); pointer-events: none; }
 .site-search-icon svg { width: 1.05rem; height: 1.05rem; }
+/* The key that brings the cursor here, inside the field's right end: Ctrl K, or the Mac's sign on a Mac. Only
+   where the site script runs (it is the script that answers the key) and a keyboard is likely. */
+.site-search-key {
+  position: absolute; right: 0.5rem; top: 50%; display: inline-grid; place-items: center; min-width: 1.5rem; height: 1.5rem; padding: 0 0.375rem;
+  font: 600 0.75rem/1 var(--font-ui); color: var(--s-faint); background: var(--s-raised); transform: translateY(-50%); pointer-events: none;
+  border: 1px solid var(--s-border-control); border-bottom-width: 2px; border-radius: calc(var(--radius-sm) / 2);
+}
+html:not(.js) .site-search-key { display: none; }
+@media (pointer: coarse) { .site-search-key { display: none; } .site-search input { padding-right: var(--space-4); } }
+/* A field squeezed by the section names keeps its words and lets the hint go. */
+@container site-search (max-width: 13.5rem) {
+  .site-search-key { display: none; }
+  .site-search input { padding-right: var(--space-3); }
+}
 .btn-ask { min-height: var(--target); }
 .only-narrow { display: none; }
+/* The theme button shows the look the page has now: the sun on a light page, the moon on a dark one. Its name
+   says what a press will do. Without the site script it does nothing, so it is not shown. */
+.theme-toggle .ic-moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .ic-moon { display: block; }
+:root[data-theme="dark"] .theme-toggle .ic-sun { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .ic-moon { display: block; }
+  :root:not([data-theme="light"]) .theme-toggle .ic-sun { display: none; }
+}
+html:not(.js) .theme-toggle { display: none; }
 
 /* ---------------------------------------------------------------- the menu of life areas */
 .site-menu {
@@ -139,12 +165,11 @@ body:has(.colophon) .foot-iti { display: none; }
 
 /* ---------------------------------------------------------------- narrow screens */
 /* The section names say what each holds ("Practical wisdom (Niti)", "How ideas connect"), so the row is long:
-   below 86rem the search field gives way to its icon, and below 76rem the row gives way to the menu button,
-   whose panel then lists the sections too. */
-@media (max-width: 86rem) {
+   below 76rem it gives way to the menu button, whose panel then lists the sections too, and below 64rem the
+   search field gives way to its icon. */
+@media (max-width: 63.99rem) {
   .site-search { display: none; }
   .only-narrow:not(.menu-open) { display: inline-grid; }
-  .btn-ask { margin-left: auto; }
 }
 @media (max-width: 76rem) {
   .site-nav { display: none; }
@@ -156,6 +181,7 @@ body:has(.colophon) .foot-iti { display: none; }
   /* Ask is the site's one main action, so it stays in the header at every width. If the row runs out of
      room (very large text), the buttons drop under the name; the name itself never breaks inside a word. */
   .site-header-in { min-height: 3.75rem; gap: var(--space-1); flex-wrap: wrap; }
+  .site-tools { gap: var(--space-1); }
   .brand { margin-right: auto; gap: var(--space-2); font-size: var(--text-lg); }
   .brand .mark { width: 28px; }
   .btn-ask { min-height: var(--target); padding-inline: var(--space-3); }
@@ -167,6 +193,11 @@ body:has(.colophon) .foot-iti { display: none; }
   .menu-area-name { font-size: var(--text-2xl); }
   .menu-more, .menu-sections { display: flex; flex-direction: column; gap: 0; }
   .foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+}
+/* A phone too narrow for the name and four round controls: where Ask is in the header, the theme button gives
+   way (the footer's choice is still there), so the row never breaks in two. */
+@media (max-width: 24.99rem) {
+  .site-tools:has(.btn-ask) .theme-toggle { display: none; }
 }
 @media (max-width: 22rem) {
   .foot-cols { grid-template-columns: minmax(0, 1fr); }

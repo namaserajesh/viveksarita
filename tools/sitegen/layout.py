@@ -121,16 +121,21 @@ def _header(site, depth, section, ask, search=True):
         else:
             nav.append('<li>' + site.link(depth, path, E(label), extra=current) + '</li>')
     home = E(site.href(depth, ''))
+    # The key hint is written for any keyboard; the site script turns it into the Mac's sign on a Mac. It is a hint
+    # for the eye only: a screen reader has its own ways to the search box.
     return (f'<header class="site-header surface-page"><div class="wrap site-header-in">'
             f'<a class="brand" href="{home}">{C.MARK}<span>Wisdom Library</span></a>'
-            f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav>'
+            f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav><div class="site-tools">'
             + (f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
                f'<span class="site-search-icon">{C.SEARCH}</span>'
-               f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false"></form>' if search else '')
+               f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false">'
+               f'<kbd class="site-search-key" aria-hidden="true">Ctrl K</kbd></form>' if search else '')
             + (f'<a class="btn btn-ask" href="{E(site.href(depth, "#ask"))}">Ask</a>' if ask else '')
             + (site.link(depth, 'search/', C.SEARCH, cls='icon-btn only-narrow', extra=' aria-label="Search"') if search else '') +
+            # Light or dark at one press. The footer's three-way choice holds the state; this sets Light or Dark there.
+            f'<button class="icon-btn theme-toggle" type="button" aria-label="Switch to the dark theme">{C.SUN}{C.MOON}</button>'
             f'<button class="icon-btn only-narrow menu-open" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">{C.MENU}</button>'
-            f'</div></header>{_menu(site, depth)}')
+            f'</div></div></header>{_menu(site, depth)}')
 
 
 def _footer(site, depth):

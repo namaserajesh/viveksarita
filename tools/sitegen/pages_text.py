@@ -1,41 +1,56 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
 from html import escape as E
 
-from . import chapters, charts, icons, texts, urls
+from . import chapters, charts, covers, texts, urls
 from . import components as C
 from .layout import page
 
 
-def shelf(site, depth, text_ids, place=True):
-    """A row of covers made of type, one per text, each on its own pigment's deep tone. Above it, a line
-    the site script fills with the chapter and verse this reader last read, if there is one; `place` False
-    leaves that line out, for a page that offers the way back in a card of its own (the home page)."""
+# The home page's shelf in its bento, by place among the full texts: the first large, four medium, then wide.
+BENTO = ['book-big', 'book-m', 'book-m', 'book-m', 'book-m']
+
+
+def shelf(site, depth, text_ids, place=True, bento=False):
+    """The texts as covers, one per text, each on its own pigment's deep tone with a drawing made from its
+    own numbers (covers.py). Above it, a line the site script fills with the chapter and verse this reader
+    last read, if there is one; `place` False leaves that line out, for a page that offers the way back in a
+    card of its own (the home page). `bento` lays the covers out as the home page does: the first text large
+    over two rows, then covers of varied widths; otherwise the shelf is a regular grid. The first cover says,
+    in one line, what a mark of its drawing stands for."""
     lib = site.lib
     stats = texts.stats(lib)
     books, slim = [], []
-    # Two or more short selections stand together in one place, each a slim cover half as tall: nine texts
-    # then fill two rows of four, and a selection of a few verses does not claim the room of the Gita.
+    # Two or more short selections stand together in one place as slim covers: a selection of a few verses
+    # does not claim the room of the Gita.
     short = [tid for tid in text_ids if tid in texts.SHORT]
     stack = short if len(short) > 1 else []
+    full = [tid for tid in text_ids if tid not in stack]
     for tid in text_ids:
         t, s = texts.BY_ID[tid], stats[tid]
         name = lib.nodes['t:' + tid]['label']
         count = f'{s["verses"]:,} verses in {texts.parts(tid, len(s["files"]))}'
+        art = f'<div class="book-art">{covers.drawing(lib, tid)}</div>'
         if tid in stack:
-            slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">{icons.text(tid)}'
+            slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">'
                         f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
-                        f'<p class="book-count">{count}</p></div>')
+                        f'<p class="book-count">{count}</p>{art}</div>')
             continue
+        at = full.index(tid)
+        size = (' ' + (BENTO[at] if at < len(BENTO) else 'book-w')) if bento else ''
         long = ' book-sa-long' if len(t['sa'] or '') > 12 else ''   # a long name is set smaller, never broken inside a word
         title = (f'<span class="book-sa{long}" lang="{texts.lang(tid)}">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
+        # The line under the drawing that says what its marks stand for describes a picture a screen reader skips.
+        key = f'<p class="book-key" aria-hidden="true">{covers.key(tid)}</p>' if at == 0 else ''
         first = chapters.files(lib, tid)[0]
         books.append(
-            f'<li class="book" data-pig="{t["pig"]}">{icons.text(tid)}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3><p class="book-blurb">{E(t["blurb"])}</p>'
-            f'<p class="book-count">{count}</p>'
-            f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></li>')
+            f'<li class="book{size}" data-pig="{t["pig"]}">{art}<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", title)}</h3>'
+            f'<p class="book-blurb">{E(t["blurb"])}</p>{key}'
+            f'<div class="book-foot"><p class="book-count">{count}</p>'
+            f'<p class="book-start">{site.link(depth, chapters.path(lib, first), "Start reading")}</p></div></li>')
     if slim:
         books.append(f'<li class="book-stack">{"".join(slim)}</li>')
-    return (f'<p class="continue" data-continue hidden></p>' if place else '') + f'<ul class="shelf">{"".join(books)}</ul>'
+    kind = 'shelf-bento' if bento else 'shelf-grid'
+    return (f'<p class="continue" data-continue hidden></p>' if place else '') + f'<ul class="shelf {kind}">{"".join(books)}</ul>'
 
 
 def most_used(lib, text_id, count=3):
