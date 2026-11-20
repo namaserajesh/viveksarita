@@ -93,6 +93,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a lone period under it; the line is now left out.
 
 ### Changed
+- The whole library's picture runs the full width and a screen's height, with the search, the filters and the
+  path finder in one bar above it and the chosen point's card over its right side; a button fills the screen
+  (Rajesh Namase, 2026-11-20: "Show it full screen and show filters etc at the top").
 - Search drops small words ("fear of failure" is searched as "fear failure") and, when nothing in the library holds
   every word, lists what holds some of them, the closest first, and says so. A search that may be about the
   reader's own state (depression, hopeless and the like) shows the help lines above its results.

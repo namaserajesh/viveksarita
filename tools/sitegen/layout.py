@@ -72,7 +72,7 @@ def bars(lib):
         'niti/': [('niti/', 'Overview'), ('niti/chanakya/', 'Chanakya'), ('niti/vidura/', 'Vidura'), ('niti/krishna/', 'Krishna'),
                   ('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
         'topics/': [('topics/#popular', 'Popular')] + [(f'topics/#{L.lower()}', L) for L in pages_topics_letters(lib)],
-        'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/connections/', 'Connection map'),
+        'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/library/', 'The whole library'), ('wisdom-map/connections/', 'Connection map'),
                         ('wisdom-map/cause-and-effect/', 'Cause and effect'), ('wisdom-map/dialogues/', 'Dialogues')],
     }
 
