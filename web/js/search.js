@@ -136,7 +136,7 @@ async function run(q, go) {
     // A search that finds nothing still leaves a way on: the topics with the most lines, and the question box.
     if (!found.miss && !only) {
       const most = [...d.k].sort((a, b) => b.n - a.n || a.l.localeCompare(b.l)).slice(0, 8);
-      results.append(el('div', { class: 'search-none', 'data-up': 'empty' },
+      results.append(el('div', { class: 'search-none' },
         el('h3', { text: 'The topics with the most lines' }),
         el('ul', {}, ...most.map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), ' ', el('span', { class: 'search-what', lang: 'sa', text: x.sa })))),
         el('p', {}, 'Or say what is on your mind, and get an answer in plain words: ', link(d, '#ask', 'ask a question'), '.')));

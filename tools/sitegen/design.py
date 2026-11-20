@@ -17,19 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # key, the name on the panel, where the block is (a selector the panel scrolls to), a page that has it, what the upgrade is.
 CHOICES = [
-    ('cover', 'Cover verse', '.cover-verse, .cover-main', 'life/mind/fear-and-failure/',
-     'A theme, a topic and an area of life each open with one of their own lines set on the cover.'),
-    ('missing', 'Missing page', '.cover-missing, [data-was="missing"]', '404.html',
-     'The not-found page says it in the library’s voice, quotes the Gita on what is and what is not, and has a search box.'),
-    ('colophon', 'Chapter close', '.colophon, .pager', 'scriptures/gita/18/',
-     'A chapter ends the way a manuscript does: iti, here it ends; a text’s last chapter closes the whole text with its count.'),
-    ('picture', 'Line as a picture', '.leaf-pic, .leaf-actions', 'life/mind/fear-and-failure/',
-     'Every verse can be made into a picture to share: the cover’s ink, the thread, the Sanskrit and its meaning.'),
-    ('empty', 'Empty states', '.kept-start, .search-none, #kept-status', 'life/kept/',
-     'Saved lines with nothing saved offers a first line to keep; a search with no result offers topics to open.'),
-    ('top', 'Back to the top', '.to-top', 'scriptures/gita/2/',
-     'On a long page a knot on a thread waits at the corner and takes the reader back to the top.'),
-]
+]   # none open: the six of the 2026-11-20 pass were all kept (Rajesh Namase, 2026-11-20)
 KEYS = [c[0] for c in CHOICES]
 
 

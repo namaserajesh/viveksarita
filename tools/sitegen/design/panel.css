@@ -2,9 +2,6 @@
    build made with --design. It has its own small palette, so it reads as a tool laid over the site and
    never as part of it. */
 
-/* The cover's line switched to Live: the cover lays out as it did before the line was there. */
-html[data-live~="cover"] .cover-main { display: block; }
-
 .dz {
   --dz-bg: #1d1f24; --dz-raised: #2a2d34; --dz-text: #f1f2f4; --dz-muted: #a9adb6; --dz-line: #3d414a; --dz-on: #f1f2f4; --dz-on-text: #1d1f24;
   position: fixed; right: max(1rem, env(safe-area-inset-right, 0px)); bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)); z-index: 60;

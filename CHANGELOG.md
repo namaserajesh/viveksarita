@@ -6,10 +6,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Added
 - A design pass for a site worth remembering (Rajesh Namase, 2026-11-20: a design people will bookmark, remember
-  and talk about). Six pieces, each still open until he picks, and each shown beside the version the site has
-  today in a build made with `python3 -I -B tools/build_site.py --design`, which adds a "Design control" panel
-  (Live or Upgraded per piece, a name that goes to the block, Desktop or Phone width, Copy choices). An
-  ordinary build writes the upgraded pieces alone and knows nothing of the panel (`tools/sitegen/design.py`).
+  and talk about). Six pieces. Each was judged on the real pages beside the version the site had before, through
+  a panel that switched every piece between the two; he kept all six (Rajesh Namase, 2026-11-20: "All
+  upgraded"), and the earlier versions left the code. The panel stays as a tool for the next open choice
+  (`python3 -I -B tools/build_site.py --design`, `tools/sitegen/design.py`); an ordinary build knows nothing of it.
   - **Cover verse.** A theme, a topic and an area of life each open with one of their own lines set on the
     cover: the Sanskrit in the cover's yellow, its dandas in red, the reference and our meaning under it (93
     covers). The line is the first best line of the page that sets in a few short lines.

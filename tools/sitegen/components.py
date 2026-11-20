@@ -91,18 +91,15 @@ def cover_verse(site, depth, v):
             f'<span class="cover-verse-en">{E(v["en"])}</span></figcaption></figure>')
 
 
-def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig='', verse=None, verse_choice='cover', cls=''):
+def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig='', verse=None, cls=''):
     """The band a hub opens on: where you are, the title in very large type, one or two lines of what
     is here. `display` is Sanskrit set as the cover's image (a text's own name); `term` is a Sanskrit word set
     under an English title as its second line (a topic); `verse` is one of the page's own lines, set beside
     the opening lines as the cover's image; `extra` is anything else the cover holds."""
-    from . import design
     wear = f' data-pig="{pig}"' if pig else ''
     words = f'<p class="cover-lede">{lede}</p>' if lede else ''
     if verse:
-        # While the cover's line is an open choice (design.py), it is a piece that can be switched off.
-        piece = cover_verse(site, depth, verse)
-        words = f'<div class="cover-main">{words}{design.pick(site, verse_choice, "", piece) if verse_choice else piece}</div>'
+        words = f'<div class="cover-main">{words}{cover_verse(site, depth, verse)}</div>'
     return (f'<section class="cover surface-cover{" " + cls if cls else ""}" id="top"{wear}><div class="wrap thread-in cover-in">{crumbs(site, depth, trail)}'
             f'<div class="cover-head">{display}<h1 class="cover-title knot{" cover-title-long" if len(re.sub("<[^>]+>", "", title)) > 22 else ""}">{title}</h1>{term}</div>'
             f'{words}{extra}</div></section>')

@@ -134,15 +134,17 @@ it, as beside every heading (Rajesh Namase, 2026-11-17: the line was mixing with
 - The crisis line (Tele-MANAS 14416, from the Ministry of Health's own posts, checked 2026-11-15) sits
   directly under the question, because the page invites questions about grief, fear and death.
 
-## Open choices (design pass of 2026-11-20)
+## The design pass of 2026-11-20
 
 Rajesh Namase, 2026-11-20: a design people bookmark, remember and talk about. The site was graded first: a
 designed screen with almost none of the generated-design tells, so nothing is redesigned. What it lacked was
 memory at the edges: covers that differ only by their title, with two fifths of their width empty; a missing
 page, empty states and a chapter's end in one gray sentence each; a line that could be shared only as text.
-Six pieces answer that. Each is **open until he picks** and is judged on the real pages in a build made with
-`--design`, where a panel switches every piece between Live and Upgraded (`tools/sitegen/design.py`). A piece
-he keeps moves into the tables above; one he drops leaves the code.
+Six pieces answer that. Each was judged on the real pages beside the version the site had before, through a
+panel that switched every piece between the two. He kept all six (Rajesh Namase, 2026-11-20: "All upgraded");
+the earlier versions left the code. A later open choice is shown the same way, in a build made with
+`--design` (`tools/sitegen/design.py`): both versions on the real pages, switchable, and nothing settled until
+he picks.
 
 | Piece | Rule | Reason |
 |---|---|---|

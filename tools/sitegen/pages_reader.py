@@ -3,7 +3,7 @@ record and its ties. Hard verses are shown, as the text has them, under a cautio
 import collections
 from html import escape as E
 
-from . import caution, chapters, design, texts, urls
+from . import caution, chapters, texts, urls
 from . import components as C
 from .layout import page
 from .model import BuildError
@@ -131,8 +131,8 @@ def chapter(site, file):
     if last and len(order) > 1:
         whole = sum(len(lib.by_file[f]) for f in order)
         ended += f' With it ends the {E(text_name)}: {C.count(whole, "verse")} in {len(order)} {t.get("unit", "parts")}.'
-    colophon = design.pick(site, 'colophon', '', f'<p class="colophon"><span class="colophon-iti" lang="sa">इति</span> '
-                           f'<span class="colophon-words">{ended}</span></p>')
+    colophon = (f'<p class="colophon"><span class="colophon-iti" lang="sa">इति</span> '
+                f'<span class="colophon-words">{ended}</span></p>')
     options = ''.join(f'<option value="{E(a)}">{E(v["ref"])}</option>' for a, v in zip(anchors, verses))
     tools = ('<div class="reader-tools" id="reader-tools">'
              '<fieldset class="show"><legend>Show</legend>'

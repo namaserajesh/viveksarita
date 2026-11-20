@@ -4,7 +4,7 @@ import re
 from html import escape as E
 from urllib.parse import quote
 
-from . import charts, design, icons, texts, urls
+from . import charts, icons, texts, urls
 from . import components as C
 from .layout import page
 
@@ -280,8 +280,8 @@ def kept(site):
                     'The lines you pressed Save on. They are stored in this browser, on this device only: no account, nothing sent anywhere.')
     body = ('<section class="band surface-page" aria-labelledby="kept-title"><div class="wrap thread-in"><h2 class="vh" id="kept-title">Your saved lines</h2>'
             '<p class="kept-status" id="kept-status" role="status">Looking for your saved lines.</p>'
-            + design.pick(site, 'empty', '', f'<div class="kept-start" id="kept-start" hidden><h3 class="sit-sub">A line to keep first</h3>'
-                          f'{C.leaf(site, depth, site.lib.nodes[KEPT_FIRST], small=True)}</div>') +
+            f'<div class="kept-start" id="kept-start" hidden><h3 class="sit-sub">A line to keep first</h3>'
+            f'{C.leaf(site, depth, site.lib.nodes[KEPT_FIRST], small=True)}</div>'
             '<ol class="leaves leaves-small kept" id="kept"></ol>'
             '<p class="kept-clear" id="kept-clear" hidden><button class="btn btn-quiet" type="button" id="kept-clear-ask">Remove all saved lines</button>'
             '<span id="kept-clear-sure" hidden> Remove them all from this device? '

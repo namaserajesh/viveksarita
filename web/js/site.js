@@ -260,7 +260,6 @@ function addPictures() {
     b.type = 'button';
     b.className = copy.className.replace('copy-quote', 'leaf-pic');
     b.textContent = 'Share as a picture';
-    b.dataset.up = 'picture';
     (row.querySelector('.keep-line, .kept-remove') || copy).after(b);
   }
 }
@@ -299,7 +298,6 @@ if (main) {
   up.type = 'button';
   up.className = 'to-top surface-cover';
   up.hidden = true;
-  up.dataset.up = 'top';
   up.setAttribute('aria-label', 'Back to the top of the page');
   up.innerHTML = '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path class="to-top-thread" d="M12 5.5v10.2"/>'
     + '<path d="m5.5 10.5 6.5-6.5 6.5 6.5" fill="none" stroke="currentColor" stroke-width="2"/>'
