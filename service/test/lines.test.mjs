@@ -102,11 +102,17 @@ test('Sanskrit typed in plain letters is dropped; everyday English passes', { sk
   // The ways people type it: "ch" for c, "sh" for s, a doubled letter, a joined word split anew.
   const withC = pick((w) => w.length >= 7 && w.includes('c'))[0].replace(/c/g, 'ch');
   const withS = pick((w) => w.length >= 7 && w.includes('s'))[0].replace(/s/g, 'sh');
-  const joined = pick((w) => w.length >= 16)[0];
-  const halves = [joined.slice(0, Math.floor(joined.length / 2)), joined.slice(Math.floor(joined.length / 2))];
-  for (const line of [`${withC} ${withS} is how it goes.`, `Remember ${halves[0]} ${halves[1]}, always.`, `${withS.replace(/m/, 'mm')} ${withC}`]) {
+  // A joined word split anew, where neither half is itself a whole word of the library.
+  const halve = (w) => [w.slice(0, Math.floor(w.length / 2)), w.slice(Math.floor(w.length / 2))];
+  const halves = halve(pick((w) => w.length >= 16 && halve(w).every((h) => !real.sanskrit.has(foldRoman(h))))[0]);
+  for (const line of [`${withC} ${withS} is how it goes.`, `${withS.replace(/m/, 'mm')} ${withC}`]) {
     drops(line, 'sanskrit', { scr: real });
   }
+  // Pieces of joined words never drop a line alone, but count toward the share once two whole words are there:
+  // two of eight longer words is under three in ten, two plus two pieces is over it.
+  passes(`Remember ${halves[0]} ${halves[1]}, always.`, { scr: real });
+  passes(`${withC} ${withS}, remember always these words.`.replace('these words', 'these plain words today'), { scr: real });
+  drops(`${withC} ${withS} ${halves[0]} ${halves[1]}, remember always these words.`, 'sanskrit', { scr: real });
   assert.equal(foldRoman(withC), withC.replace(/ch/g, 'c'));
   // English answers, karma and dharma included, pass; so do a person's own words said back.
   for (const line of ['Your karma is the work you do, and dharma is doing it well and without complaint.',
@@ -118,4 +124,72 @@ test('Sanskrit typed in plain letters is dropped; everyday English passes', { sk
   // Short English words found only inside long Sanskrit words are no hit, and a word said three times counts once.
   passes('She writes the named string at scale.', { scr: real });
   passes('Devanagari, Devanagari, and more Devanagari letters.', { scr: real });
+  // English that the old piece rule read as Sanskrit, and ordinary advice: all of it must pass.
+  for (const line of ['Your assistant seems distant lately.', 'Stay adamant, never distant.', 'Paternity leave or maternity leave: take it.',
+    'Humanity first, then the mandate.', 'Do not imitate the narrator of your fears.', 'Partake in it; paradise can wait.',
+    'Talk to your manager before the deadline, not after it.', 'Sleep early tonight and decide in the morning.',
+    'Your brother is grieving too; call him first.', 'Write down what you spent this month, every rupee of it.',
+    'Apologize once, plainly, and then let the matter rest.', 'A caravan of small worries is still only small worries.',
+    'Ask your daughter what she sees in him before you judge him.', 'Your savings are a cushion, not a scoreboard.',
+    'Take the promotion only if you want the work that comes with it.', 'Walk for twenty minutes before you answer that message.',
+    'Your mother wants to be heard more than she wants to be right.', 'Forgive the debt or collect it, but stop carrying it.',
+    'Competition at work can sharpen you or sour you; choose which.', 'Patience with a teenager is a long investment.',
+    'Separate what the doctor said from what you fear.', 'Your marriage needs one honest conversation more than a holiday.',
+    'Pay the smallest loan first and enjoy the quiet it brings.', 'Distance from a toxic friend is not cruelty.',
+    'Practise the speech twice aloud, then stop rehearsing.', 'A sabbatical can rest you, but a plan must follow it.',
+    'Gratitude is noticing what is already here, today, at the table.', 'Meditation for ten minutes each morning steadies the day.']) {
+    passes(line, { scr: real });
+  }
+});
+
+test('a KIND line inside an open quotation is never held or dropped', () => {
+  // The crisis arrives while a quote is open, and the quote then closes long: the KIND line was never part of it.
+  const r = run('KIND: answer\nA para.\n"I am fine\nKIND: crisis\nreally fine and nothing is wrong with me at all"');
+  assert.ok(r.shown.includes('KIND: crisis'));
+});
+
+test('a person in the question who shares a voice name keeps honest lines about that person', () => {
+  const question = 'My son Krishna wants to quit his job and my sister Rama says I am too strict';
+  const lines = ['Rama told you that you are too strict with the boy and that he needs more room to choose.',
+    'Krishna says he wants to start a business with his friends next year, and he means every word of it.',
+    'Ask Rama at 4:15 whether she can come over and sit with you both.'];
+  const pack = 'BUILD abcdef123456\n\nLINES: number | reference | meaning\n0 | Krishna Niti 5.70 | Go to them in peace.\n';
+  const scr = makeScreen(readPack(pack), { RULES: 'Rules.', PICKER: '', PACK: pack });
+  for (const line of lines) {
+    passes(line, { scr, question });
+    drops(line, null, { scr, question: 'how do I stop arguing with my family' });   // the same line, with no such person asked about
+  }
+  drops('As the Gita, 2.47, has it, work on.', 'reference', { question: 'what does the Gita say about work' });   // a text's title is never the person's word
+});
+
+test('a passage before or after "the Gita says", and the vowel-less spelling, are caught', () => {
+  drops('Do your work and never look to the fruit of the work at any time, the Gita says.', 'paraphrase');
+  drops('Work hard, says the Gita: do your duty and never look to the fruit of what you do at all.', 'paraphrase');
+  drops('Krsna tells you to do your duty and never to look to the fruit of the work you do.', 'paraphrase');
+  passes('Work hard, says the Gita:');
+  passes('Rest, the Gita says.');
+});
+
+test('single curly quotes are judged, and apostrophes never open one', () => {
+  drops('The old text says ‘do your work and never look to the fruit of the work at all’ and means it.', 'quotation');
+  drops('He said ‘don’t look to the fruit of the work, just do the work in front of you’ and left.', 'quotation');
+  passes('Don’t worry, it’s fine, you’re doing well and they’ll see it soon enough, I promise you that.');
+  passes('Call it ‘a pause’ and you’ll feel the difference in how you’re treated by everyone around you.');
+});
+
+test('a quote that never closes stands line by line; a digit and a double mark is inches', () => {
+  assert.deepEqual(run('READING: You call yourself a "failure\nThen rest.\nMore.\nAnd more.\nLast.').shown,
+    ['READING: You call yourself a "failure', 'Then rest.', 'More.', 'And more.', 'Last.']);
+  passes('Dig a hole 6" deep and plant it there today, then water it well every morning for a month.');
+  // Three lines without a close are let go as they stream, not held to the reply's end.
+  const c = lineChecker({ screen, known, names: null, question: 'x' });
+  assert.deepEqual(c.push('You call it a "failure\nOne.\nTwo.\nThree.\n').flatMap((r) => r.lines), ['You call it a "failure', 'One.', 'Two.', 'Three.']);
+  assert.deepEqual(run('Plant it 6" deep.\nWater it daily.').shown, ['Plant it 6" deep.', 'Water it daily.']);
+});
+
+test('a date passes unless a text is named beside it; a chapter is a reference only when tied to a text', () => {
+  passes('Meet him on 15.08.26 and say it plainly.');
+  passes('Second chapter of your life, and the Gita would call it a fresh start.');
+  drops('Read the Gita with him on 15.08.26.', 'reference');
+  drops('Version 2.4.1 is the one.', 'reference');   // kept: a verse number reads the same, see the README
 });

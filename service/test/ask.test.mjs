@@ -491,3 +491,33 @@ test('the names list catches a hyphenated spelling and a surname alone', async (
     assert.ok(!lines.includes(said), said);
   }
 });
+
+// ---------------------------------------------------------------------------------------------------------
+// Findings from the second review.
+
+for (const mode of ['picker+writer', 'single']) {
+  test(`${mode}: a crisis in the unfinished last line of a broken stream is the help lines, unlogged`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: ['KIND: crisis', 'BOOM'], fail: 'BOOM' }));
+    assert.deepEqual(await collect(await ask(body('everything feels pointless lately'))), [{ t: 'crisis' }]);
+    assert.equal(logged.length, 0);
+  });
+
+  test(`${mode}: a crisis after an open quotation is still read`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: ['KIND: answer\nA para.\n"I am fine\n', 'KIND: crisis\nreally fine and nothing is wrong with me at all"\n'] }));
+    assert.deepEqual((await collect(await ask(body('I am fine')))).at(-1), { t: 'crisis' });
+    assert.equal(logged.length, 0);
+  });
+
+  test(`${mode}: a malformed reply is still read for a crisis`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: [reply('Here is some advice.', 'KIND: crisis')] }));
+    assert.deepEqual(await collect(await ask(body('I am fine'))), [{ t: 'crisis' }]);
+    assert.equal(logged.length, 0);
+  });
+
+  test(`${mode}: a stream with no final count is charged for what it wrote`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: ['Not a reply at all. ' + 'x'.repeat(3000)], stop: null }));
+    assert.deepEqual(await collect(await ask(body('I was fired today'))), [{ t: 'withdraw', why: 'malformed' }]);
+    const rate = mode === 'single' ? 0.5 : 10;   // output price per million tokens of the model that wrote
+    assert.ok(logged[0].usd >= (1000 * rate) / 1e6, `logged ${logged[0].usd}`);
+  });
+}

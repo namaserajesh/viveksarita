@@ -79,7 +79,8 @@ library's own Sanskrit, which the build turns into plain letters); a verse numbe
 punctuated, an ordinal one ("the forty-seventh verse") included; a passage set after "the Gita says"; a
 long quotation, even one split across lines; a name on the private list. Code cannot catch a verse that is
 not in the library typed in plain letters, nor a close paraphrase passed off as scripture: those are left
-to the eval's second reader. A refusal, any stop the model did not choose, or a crisis read anywhere in
+to the eval's second reader. A version number such as 2.4.1 is removed too, since it reads like a verse
+number; a date such as 15.08.26 passes unless its sentence names a text. A refusal, any stop the model did not choose, or a crisis read anywhere in
 the reply withdraws the answer. Earlier turns of a visit are accepted only with the signature the service
 gave them. The question log keeps the question for 30 days with emails, payment ids, PAN-shaped ids and
 long numbers blanked, no address or identity, and never a crisis.

@@ -91,7 +91,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Added
 - The answer service, phase 2 of the approved plan (Rajesh Namase, 2026-11-16): `service/ask.mjs`, one
-  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 82 cases, both writer
+  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 96 cases, both writer
   modes). A crisis phrasing gets the help lines from the page's own check and never reaches the model.
   Limits: question length, the build id, the month's spend (stops at 90% of $5), and at most two earlier
   turns, each signed by the service so none can be forged. Two modes from one setting: the default has
@@ -106,7 +106,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Sanskrit typed in plain letters is caught against the library's own Sanskrit (the build turns its
   Devanagari into plain letters), with more reference shapes, quotations across lines and guillemets, and
   passages set after a text's name; a failed log or spend count never changes an answer; payment ids,
-  PAN-shaped ids and loosely spaced numbers are blanked; any part of a listed name is caught.
+  PAN-shaped ids and loosely spaced numbers are blanked; any part of a listed name is caught. After the
+  second round: a crisis in the unfinished last line of a broken stream, inside an open quotation or after
+  a malformed opening is still the help lines; plain-letter Sanskrit counts whole words only (pieces of
+  joined words made "assistant" and "humanity" read as Sanskrit); a person in the question called Krishna or
+  Rama keeps honest lines about them; a quote that never closes no longer swallows its paragraph; a date
+  such as 15.08.26 passes; a broken-off stream is charged for what it wrote.
 - The answer pack gives each English proverb its own words as its meaning. The English proverbs table has
   no meaning column, so ten sayings reached the model as a number and a name with nothing to say; a saying
   in another language with no meaning written would now be left out with its mentions. The build also writes `service/library.mjs`.
