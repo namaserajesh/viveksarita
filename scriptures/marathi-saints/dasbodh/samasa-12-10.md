@@ -2,7 +2,7 @@
 
 **Context.** The marks of the excellent person: sharing, gentle speech, effort, forgiveness, and walking as one talks. A devotional passage (12.10.31 to 12.10.35) turns to building a following for worship, and the samasa closes on what a community needs: good qualities, and the power to awaken others.
 
-43 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
+43 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once in full from page images on 2026-11-20, with a second, independent read of the Dev print for the disputed words and a spot check (see `README.md`); spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
 
 ## 12.10.1
 आपण येथेष्ट जेवणें । उरलें तें अन्न वाटणें ।  
@@ -174,21 +174,21 @@ Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20
 
 ## 12.10.19
 कीर्ती पाहों जातां सुख नाहीं । सुख पाहातां कीर्ती नाहीं ।  
-विचारेंविण कोठेंचि नाहीं । सामाधान ॥ १२.१०.१९ ॥  
+विचारेंविण कोठेंचि नाहीं । समाधान ॥ १२.१०.१९ ॥  
 
 EN (ours): Seek fame and there is no ease; seek ease and there is no fame; without careful thought there is contentment nowhere.
 
-Status: doubtful  
-Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads समाधान for सामाधान. 1915 print, printed p. 291: reads समाधान for सामाधान. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Status: witness-checked  
+Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read सामाधान, corrected here to the Dev print's समाधान. 1915 print, printed p. 291: agrees on the corrected word.
 
 ## 12.10.20
 परांतरास न लावावा ढका । कदापि पडों नेदावा चुका ।  
-स्मासीळ तयाच्या तुका । हानी नाहीं ॥ १२.१०.२० ॥  
+क्ष्मासीळ तयाच्या तुका । हानी नाहीं ॥ १२.१०.२० ॥  
 
-EN (ours): [reading uncertain: the base has स्मासीळ; both prints read क्षमासीळ or क्षमाशील, followed here] Do not wound another person's heart; never let a mistake happen; the forgiving man's worth suffers no loss.
+EN (ours): Do not wound another person's heart; never let a mistake happen; the forgiving man's worth suffers no loss.
 
-Status: doubtful  
-Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads क्षमासीळ for स्मासीळ. 1915 print, printed p. 291: reads क्षमाशील for स्मासीळ; कोण नाहीं for हानी नाहीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, weight or stature.
+Status: witness-checked  
+Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read स्मासीळ, corrected here to the Dev print's क्ष्मासीळ. 1915 print, printed p. 291: reads क्षमाशील where the base had स्मासीळ (a second read has क्षमाशीळ); कोण नाहीं for हानी नाहीं. Our meaning: second reading, 2026-11-20: confirmed, weight or stature.
 
 ## 12.10.21
 आपलें अथवा परावें । कार्य अवघेंच करावें ।  
@@ -209,22 +209,22 @@ Status: witness-checked
 Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: reads आत्मवत्.
 
 ## 12.10.23
-कठिण शब्दें वाईट वाटतें । तें तों प्रत्ययास येतें ।  
+कठिण शब्दें वाईट वाटतें । हें तों प्रत्ययास येतें ।  
 तरी मग वाईट बोलावें तें । काये निमित्य ॥ १२.१०.२३ ॥  
 
 EN (ours): Harsh words hurt: anyone can find this out for themselves; then why speak ill at all?
 
-Status: doubtful  
-Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads हें for तें (second quarter). 1915 print, printed p. 291: reads हें for तें; निमित्त. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Status: witness-checked  
+Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read तें, corrected here to the Dev print's हें. 1915 print, printed p. 291: agrees on the corrected word; reads निमित्त.
 
 ## 12.10.24
-आपणास चिमोट घेतला । तेणें कासाविस जाला ।  
+आपणास चिमोटा घेतला । तेणें कासाविस जाला ।  
 आपणावरून दुसर्याला । राखत जावें ॥ १२.१०.२४ ॥  
 
 EN (ours): Pinch yourself and you squirm; so go by your own case and keep others from hurt.
 
-Status: doubtful  
-Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads चिमोटा for चिमोट. 1915 print, printed p. 291: reads चिमोटा for चिमोट; राखीत. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Status: witness-checked  
+Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read चिमोट, corrected here to the Dev print's चिमोटा. 1915 print, printed p. 291: agrees on the corrected word; reads राखीत.
 
 ## 12.10.25
 जे दुसर्यास दुःख करी । ते अपवित्र वैखरी ।  
@@ -330,12 +330,12 @@ Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20
 
 ## 12.10.35
 याकारणें समुदाव । जाला पाहिजे मोहोछाव ।  
-हातोहातीं देवाधिदेव । वोळेसा करावा ॥ १२.१०.३५ ॥  
+हातोपातीं देवाधिदेव । वोळेसा करावा ॥ १२.१०.३५ ॥  
 
 EN (ours): That is why a community must form, with great festivity, and the God of gods be made gracious at once.
 
-Status: doubtful  
-Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: reads हातोपातीं for हातोहातीं. 1915 print, printed p. 291 to 292: reads महोत्सव for मोहोछाव; हातोपातीं for हातोहातीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: gracious confirmed; the idiom means at once.
+Status: witness-checked  
+Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20, the disputed word twice independently: the base read हातोहातीं, corrected here to the Dev print's हातोपातीं. 1915 print, printed p. 291 to 292: agrees on the corrected word; reads महोत्सव for मोहोछाव. Our meaning: second reading, 2026-11-20: gracious confirmed; the idiom means at once.
 
 **Do not use in groups:** devotional: keep it for a group that shares the tradition.
 

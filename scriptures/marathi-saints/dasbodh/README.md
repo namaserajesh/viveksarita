@@ -46,8 +46,8 @@ on the base pages have numbering slips; none of the nine chosen has one.
 
 Each ovi is stored on two lines, as on the base page. The closing number mark is rewritten in the library's form
 (॥ १२.१०.३९ ॥ for the page's ॥ ३९ ॥); three marks on the base pages had slips that are number marks, not text
-(12.9.5 closes with a single danda, 12.10.8 and 12.10.14 lack a space), and the rewrite removes them. No word of
-the text is changed.
+(12.9.5 closes with a single danda, 12.10.8 and 12.10.14 lack a space), and the rewrite removes them. The rewrite
+changes no word; the words corrected after the print check are listed under Corrections log.
 
 Marathi ovi has no fixed syllable count, so `tools/check_meter.py` skips this folder by name (its
 `NO_METER` list); the meter check for the Sanskrit texts is unchanged.
@@ -104,7 +104,7 @@ before the line goes into `sayings/misattributed.md`; it is not quoted here.
 | Second witness | *Shri Dasbodh*, Bhat ani Mandali, Pune, October 1915 (a different print line), archive.org `Shri.Dasbodh.of.Shri.Samartha.Ramdas.Marathi`: printed pp. 268 to 269 and 288 to 292 (leaves n302, n303, n322 to n326), page images read once on 2026-11-20 | Public domain mark on archive.org. Read to compare; nothing copied beyond the variants recorded here |
 | Meanings | Our own, written from the Marathi | No English translation of the Dasbodh was opened or consulted (modern translations are in copyright) |
 
-**Spelling conventions not counted as differences.** The base page writes क्श where the prints have क्ष, म्ह where
+**Spelling conventions not counted as differences.** The base page writes म्ह where
 Dev has ह्म, runs चि and च onto the word before, and differs in places on an anusvara, a long or short i or u,
 ब for व (बिघडलें, Dev विघडलें), ल for ळ (दुर्बल, Dev दुर्बळ), द्ध for Dev's ध्य (युद्ध), a zero-width joiner in
 यत्‌न, and word spacing (12.10.9). The 1915 print modernizes throughout: ए for ये, न द्यावा for नेदावा, संबंध for
@@ -114,49 +114,72 @@ Dev has ह्म, runs चि and च onto the word before, and differs in plac
 
 | Samasa | print-checked | witness-checked | single-source | doubtful |
 |---|---|---|---|---|
-| 11.5 | 0 | 22 | 0 | 5 |
-| 12.9 | 0 | 25 | 0 | 5 |
-| 12.10 | 0 | 38 | 0 | 5 |
-| All | 0 | 85 | 0 | 15 |
+| 11.5 | 0 | 25 | 0 | 2 |
+| 12.9 | 0 | 28 | 0 | 2 |
+| 12.10 | 0 | 43 | 0 | 0 |
+| All | 0 | 96 | 0 | 4 |
 
-The rule applied (one worker, 2026-11-20): an ovi that agrees with the Dev print, apart from the spelling
-conventions above, is `witness-checked`, with the 1915 print's variants recorded as readings of another print
-line. An ovi where the base differs from the Dev print in a letter beyond those conventions is `doubtful`,
-whatever the 1915 print reads, because the base claims to follow Dev. No ovi is `print-checked`: each print was
-read once, and a status rises to print-checked only on two independent reads (`../../README.md`, status words).
+How the prints were read (2026-11-20): one worker read every ovi once in full in both prints. A second reader then
+read the Dev page images independently for the 15 ovis where the base differed from Dev, and spot-checked 13
+others; a second read of the remaining 72 is running. Where both reads of Dev agree against the base and the 1915
+print sides with Dev, the base is corrected (13 ovis, 16 words; see Corrections log). In 11.5.5 the base typed the
+wrong sibilant in a conjunct in three words; it occurs in this one ovi only, so it is corrected as a slip, not
+counted as a spelling habit.
+
+The rule applied: an ovi that agrees with the Dev print, apart from the spelling conventions above, is
+`witness-checked`, with the 1915 print's variants recorded as readings of another print line. An ovi where the base
+differs from the Dev print in a letter beyond those conventions is `doubtful`, whatever the 1915 print reads,
+because the base claims to follow Dev. No ovi is `print-checked`: the second reads so far covered the disputed
+words and a spot check, not each whole ovi, and a status rises to print-checked only on two independent reads
+(`../../README.md`, status words).
 
 ## Differences between the base and the Dev print
 
-Every one of the 15 doubtful ovis. In 12 of them the 1915 print sides with Dev against the base, which points to
-a slip in the base; in 11.5.15 and 12.9.27 it sides with the base; in 12.9.1 it has another word. None is corrected yet: a correction needs
-two independent reads of the print, and a separate worker to apply it.
+The four ovis that stay `doubtful` after the second read of the Dev print. In 11.5.15 and 12.9.1 the two prints
+differ from each other. In 12.9.27 the first read's other difference turned out to be a footnote numeral; the one
+left is the second word, and the 1915 print's agreement with the base is not independent, since it uses the shorter
+form throughout. 11.5.17 is a difference the first read missed and the spot check found.
 
 | Ovi | Dev print | 1915 print |
 |---|---|---|
-| 11.5.4 | राजकारण for राजकरण | एक for मुख्य; राजकारण for राजकरण; विषयीं for विषईं |
-| 11.5.11 | कार्ये for कायें | उपाय for उपाये; कार्य for कायें; प्रयत्नें for प्रेत्नें |
-| 11.5.14 | दुःख for दुखः | दुःख for दुखः |
 | 11.5.15 | सान्निध for सन्निध | सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा |
-| 11.5.18 | सोसीना for सोसीन; बहुत for बहुतेक | सोसीना for सोसीन; बहुत for बहुतेक |
+| 11.5.17 | प्राचितीस for प्रचितीस (found by the second reader) | as the base on this vowel |
 | 12.9.1 | वेस्तें for वेस्त; दुर्बळ for दुर्बल | ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त |
-| 12.9.3 | सोयेरे for सोएयेरे | सोयरें, धायरें; ओळख for वोळखी; परदेशी |
-| 12.9.16 | मर्यादा for मर्याद | मर्यादा for मर्याद; क्रिया शुद्ध for क्रियासिद्धि |
-| 12.9.25 | समर्था for समर्थ | समर्था for समर्थ; व्यथा |
-| 12.9.27 | संगीतें for संगीत; काये for काय | agrees with the base (संगीत, काय) |
-| 12.10.19 | समाधान for सामाधान | समाधान for सामाधान |
-| 12.10.20 | क्षमासीळ for स्मासीळ | क्षमाशील for स्मासीळ; कोण नाहीं for हानी नाहीं |
-| 12.10.23 | हें for तें (second quarter) | हें for तें; निमित्त |
-| 12.10.24 | चिमोटा for चिमोट | चिमोटा for चिमोट; राखीत |
-| 12.10.35 | हातोपातीं for हातोहातीं | महोत्सव for मोहोछाव; हातोपातीं for हातोहातीं |
+| 12.9.27 | काये for काय (the first read's other difference was a footnote numeral) | as the base, not independently |
 
 ## Corrections log
 
-None: every stored word is as on the base pages.
+Corrected on 2026-11-20 to the Dev print's reading, after two independent reads of the Dev page images agreed and
+the 1915 print sided with Dev; each Check line says what the base read. The words were applied by script from the
+second reader's report and checked against the first read's record; in 12.10.20 the first read had recorded the
+word with a full first syllable, and the joined form of the second read was taken, as the base itself spells this
+root in 12.10.8.
+
+| Ovi | Base read | Corrected to |
+|---|---|---|
+| 11.5.4 | राजकरण | राजकारण |
+| 11.5.11 | कायें | कार्ये |
+| 11.5.14 | दुखः | दुःख |
+| 11.5.18 | सोसीन | सोसीना |
+| 11.5.18 | बहुतेक | बहुत |
+| 12.9.3 | सोएयेरे | सोयेरे |
+| 12.9.16 | नीतिमर्याद | नीतिमर्यादा |
+| 12.9.25 | समर्थ | समर्था |
+| 12.10.19 | सामाधान | समाधान |
+| 12.10.20 | स्मासीळ | क्ष्मासीळ |
+| 12.10.23 | तें | हें |
+| 12.10.24 | चिमोट | चिमोटा |
+| 12.10.35 | हातोहातीं | हातोपातीं |
+| 11.5.5 | साक्शप | साक्षप |
+| 11.5.5 | आक्शप | आक्षप |
+| 11.5.5 | क्श्मा | क्ष्मा |
 
 ## Not yet done
 
 - A third reading for the eight open ovis (11.5.18, 11.5.21, 11.5.23, 12.9.20, 12.9.24, 12.9.26, 12.10.8,
   12.10.11); a dictionary of old Marathi would likely settle most of the words.
-- A second, independent read of the Dev pages for the 15 differences, then corrections by a separate worker.
+- A second read of the Dev pages for the 72 ovis not yet read twice (running), and a decision on the four doubtful
+  ovis.
+- A fresh look at the meanings of the corrected ovis whose word changed in sense (12.10.35 above all).
 - Stage 4 (indexes, `MAP.md`, topic tags) and stage 5 (fresh-context review).
 - The other six samasas of the selection.

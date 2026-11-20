@@ -2,7 +2,7 @@
 
 **Context.** A destitute man asks what he should do; the answer is effort: rising early, study, clean habits, work and careful speech. Ovis 17 to 27 turn to the conduct of a kirtan leader, who tells God's story to an audience with music; they are kept as the text has them and are not offered as general guidance. Ovis 28 to 30 close on good sense and effort.
 
-30 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
+30 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once in full from page images on 2026-11-20, with a second, independent read of the Dev print for the disputed words and a spot check (see `README.md`); spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
 
 ## 12.9.1
 दुर्बल नाचारी वोडगस्त । आळसी खादाड रिणगस्त ।  
@@ -11,7 +11,7 @@
 EN (ours): Poor, helpless, hard up, lazy, gluttonous, in debt, everything in a mess through his own foolishness: he has nothing at all.
 
 Status: doubtful  
-Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: hard up, short of money; in disarray rather than ruined.
+Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. A second read on 2026-11-20 confirms both prints' readings; they differ from each other, so the base reading is kept. Our meaning: second reading, 2026-11-20: hard up, short of money; in disarray rather than ruined.
 
 **Do not use in groups:** private counsel only: aimed at a person in poverty it calls them lazy, foolish and luckless.
 
@@ -27,13 +27,13 @@ Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20
 **Do not use in groups:** private counsel only: aimed at a person in poverty it calls them luckless.
 
 ## 12.9.3
-सोएयेरे नाहीं धायेरे नाहीं । इष्ट नाहीं मित्र नाहीं ।  
+सोयेरे नाहीं धायेरे नाहीं । इष्ट नाहीं मित्र नाहीं ।  
 पाहातां कोठें वोळखी नाहीं । आश्रयेंविण परदेसी ॥ १२.९.३ ॥  
 
 EN (ours): No relatives, no kinsfolk, no well-wishers, no friends; look anywhere and no one knows him: a stranger with nowhere to turn.
 
-Status: doubtful  
-Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads सोयेरे for सोएयेरे. 1915 print, printed p. 288: reads सोयरें, धायरें; ओळख for वोळखी; परदेशी. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: the pair is a jingle for relatives and kinsfolk, not two kinds of kin.
+Status: witness-checked  
+Check: Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20, the disputed word twice independently: the base read सोएयेरे, corrected here to the Dev print's सोयेरे. 1915 print, printed p. 288: reads सोयरें, धायरें; ओळख for वोळखी; परदेशी. Our meaning: second reading, 2026-11-20: the pair is a jingle for relatives and kinsfolk, not two kinds of kin.
 
 ## 12.9.4
 तेणें कैसें करावें । काये जीवेंसीं धरावें ।  
@@ -150,13 +150,13 @@ Status: witness-checked
 Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees.
 
 ## 12.9.16
-सावधानता असावी । नीतिमर्याद राखावी ।  
+सावधानता असावी । नीतिमर्यादा राखावी ।  
 जनास माने ऐसी करावी । क्रियासिद्धि ॥ १२.९.१६ ॥  
 
 EN (ours): Be alert; keep within the bounds of right conduct; carry out your work so that people approve of it.
 
-Status: doubtful  
-Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: reads मर्यादा for मर्याद. 1915 print, printed p. 289: reads मर्यादा for मर्याद; क्रिया शुद्ध for क्रियासिद्धि. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Status: witness-checked  
+Check: Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20, the disputed word twice independently: the base read नीतिमर्याद, corrected here to the Dev print's नीतिमर्यादा. 1915 print, printed p. 289: agrees on the corrected word; reads क्रिया शुद्ध for क्रियासिद्धि.
 
 ## 12.9.17
 आलियाचें समाधान । हरिकथा निरूपण ।  
@@ -248,12 +248,12 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 
 ## 12.9.25
 ऐसें न करावें सर्वथा । जनास पावऊं नये वेथा ।  
-हृदईं चिंतावें समर्थ । रघुनाथजीसी ॥ १२.९.२५ ॥  
+हृदईं चिंतावें समर्था । रघुनाथजीसी ॥ १२.९.२५ ॥  
 
 EN (ours): Never do that; never cause people pain; in your heart think of the mighty Raghunatha.
 
-Status: doubtful  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: reads समर्था for समर्थ. 1915 print, printed p. 289: reads समर्था for समर्थ; व्यथा. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Status: witness-checked  
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20, the disputed word twice independently: the base read समर्थ, corrected here to the Dev print's समर्था. 1915 print, printed p. 289: agrees on the corrected word; reads व्यथा.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
@@ -275,7 +275,7 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 EN (ours): Where the leadership is complete and the singing is musical, what can be lacking in glory? People gather like the stars in the sky.
 
 Status: doubtful  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: reads संगीतें for संगीत; काये for काय. 1915 print, printed p. 289: agrees with the base (संगीत, काय). The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, leadership complete in all its parts.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20, and by a second reader on 2026-11-20: agrees on संगीत (the mark above its last letter is a footnote numeral, which the first read took for a vowel sign); the one difference is काये for काय. 1915 print, printed p. 289: agrees with the base (संगीत, काय), but it writes काय for the Dev print's काये throughout, so its agreement is not independent. The base reading is kept for now: its one supporting print is not independent, and the base writes the Dev print's form काये in 5 other ovis of these samasas. Our meaning: second reading, 2026-11-20: confirmed, leadership complete in all its parts.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 

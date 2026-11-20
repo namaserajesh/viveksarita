@@ -3829,7 +3829,7 @@
  "scriptures/marathi-saints/dasbodh/samasa-11-5.md": {
   "intro": [
    "**Context.** Ramdas tells his listeners how a leader holds a community together: telling God's story, managing affairs, alertness in everything, and great diligence, with patience and forgiveness toward people. The title word, rajakarana, is the modern word for politics; here it means managing people and affairs, including quiet tactics (11.5.17, 11.5.19, 11.5.20).",
-   "27 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक अकरावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English."
+   "27 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक अकरावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once in full from page images on 2026-11-20, with a second, independent read of the Dev print for the disputed words and a spot check (see `README.md`); spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English."
   ],
   "sections": [],
   "text": "Dasbodh",
@@ -3842,22 +3842,22 @@
     "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: agrees. 1915 print, printed p. 269: reads अभीष्ट; दिगंतरासी for दिगांतराप्रती."
    },
    "124": {
-    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads दुःख for दुखः. 1915 print, printed p. 269: reads दुःख for दुखः. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20, the disputed word twice independently: the base read दुखः, corrected here to the Dev print's दुःख. 1915 print, printed p. 269: agrees on the corrected word."
    },
    "133": {
-    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads सान्निध for सन्निध. 1915 print, printed p. 269: reads सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads सान्निध for सन्निध. 1915 print, printed p. 269: reads सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा. A second read on 2026-11-20 confirms both prints' readings; they differ from each other, so the base reading is kept."
    },
    "142": {
     "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: agrees. 1915 print, printed p. 269: agrees."
    },
    "151": {
-    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: agrees. 1915 print, printed p. 269: reads असला अपाय for असेल अपाये; प्रत्यय for प्रत्यये. Our meaning: second reading, 2026-11-20: confirmed; harm, landed indirectly without one's own hand showing."
+    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads प्राचितीस for प्रचितीस, a long vowel the first read missed and a second reader found on 2026-11-20. 1915 print, printed p. 269: reads असला अपाय for असेल अपाये; प्रत्यय for प्रत्यये; it has no long vowel after the first conjunct of प्रचितीस, as the base. The base reading is kept until the difference is settled. Our meaning: second reading, 2026-11-20: confirmed; harm, landed indirectly without one's own hand showing."
    },
    "16": {
     "check": "Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: agrees, with आह्मांस and विघडलें (व for ब). 1915 print, printed p. 268: agrees, with विघडलेंचि. Our meaning: second reading, 2026-11-20: confirmed; the clause gives the reason for repeating, so what had gone wrong is mended."
    },
    "162": {
-    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads सोसीना for सोसीन; बहुत for बहुतेक. 1915 print, printed p. 269: reads सोसीना for सोसीन; बहुत for बहुतेक. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: a second reading on 2026-11-20 left महत्व unsettled: one's standing (a warning) or one's self-importance (the price of tolerance)."
+    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20, the disputed words twice independently: the base read सोसीन, बहुतेक, corrected here to the Dev print's सोसीना, बहुत. 1915 print, printed p. 269: agrees on the corrected words. Our meaning: a second reading on 2026-11-20 left महत्व unsettled: one's standing (a warning) or one's self-importance (the price of tolerance)."
    },
    "171": {
     "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: agrees. 1915 print, printed p. 269: agrees (न द्यावें for नेदावें)."
@@ -3890,10 +3890,10 @@
     "check": "Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: agrees. 1915 print, printed p. 268: reads जनांस for जनास."
    },
    "34": {
-    "check": "Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: reads राजकारण for राजकरण. 1915 print, printed p. 268: reads एक for मुख्य; राजकारण for राजकरण; विषयीं for विषईं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20, the disputed word twice independently: the base read राजकरण, corrected here to the Dev print's राजकारण. 1915 print, printed p. 268: agrees on the corrected word; reads एक for मुख्य; विषयीं for विषईं."
    },
    "43": {
-    "check": "Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: agrees, with क्ष for क्श (साक्षप, आक्षप, क्ष्मा). 1915 print, printed p. 268: reads साक्षेप, आक्षेप; अन्याय for अन्याये."
+    "check": "Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20, the disputed words twice independently: the base typed the wrong sibilant in the conjunct in साक्शप, आक्शप, क्श्मा (a slip confined to this ovi), corrected here to the Dev print's साक्षप, आक्षप, क्ष्मा. 1915 print, printed p. 268: reads साक्षेप, आक्षेप; अन्याय for अन्याये."
    },
    "52": {
     "check": "Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: agrees. 1915 print, printed p. 268: reads न्यायास for न्यायासि."
@@ -3914,14 +3914,14 @@
     "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: agrees. 1915 print, printed p. 268 to 269: agrees."
    },
    "97": {
-    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads कार्ये for कायें. 1915 print, printed p. 269: reads उपाय for उपाये; कार्य for कायें; प्रयत्नें for प्रेत्नें. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, a stubborn fit, as 11.5.16 shows."
+    "check": "Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20, the disputed word twice independently: the base read कायें, corrected here to the Dev print's कार्ये. 1915 print, printed p. 269: reads उपाय for उपाये; कार्य where the base had कायें; प्रयत्नें for प्रेत्नें. Our meaning: second reading, 2026-11-20: confirmed, a stubborn fit, as 11.5.16 shows."
    }
   }
  },
  "scriptures/marathi-saints/dasbodh/samasa-12-10.md": {
   "intro": [
    "**Context.** The marks of the excellent person: sharing, gentle speech, effort, forgiveness, and walking as one talks. A devotional passage (12.10.31 to 12.10.35) turns to building a following for worship, and the samasa closes on what a community needs: good qualities, and the power to awaken others.",
-   "43 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English."
+   "43 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once in full from page images on 2026-11-20, with a second, independent read of the Dev print for the disputed words and a spot check (see `README.md`); spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English."
   ],
   "sections": [],
   "text": "Dasbodh",
@@ -3952,10 +3952,10 @@
     "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: reads सोशीत; कीर्तीसी."
    },
    "175": {
-    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads समाधान for सामाधान. 1915 print, printed p. 291: reads समाधान for सामाधान. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read सामाधान, corrected here to the Dev print's समाधान. 1915 print, printed p. 291: agrees on the corrected word."
    },
    "184": {
-    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads क्षमासीळ for स्मासीळ. 1915 print, printed p. 291: reads क्षमाशील for स्मासीळ; कोण नाहीं for हानी नाहीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, weight or stature."
+    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read स्मासीळ, corrected here to the Dev print's क्ष्मासीळ. 1915 print, printed p. 291: reads क्षमाशील where the base had स्मासीळ (a second read has क्षमाशीळ); कोण नाहीं for हानी नाहीं. Our meaning: second reading, 2026-11-20: confirmed, weight or stature."
    },
    "193": {
     "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: reads अवघेंचि."
@@ -3964,10 +3964,10 @@
     "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: reads आत्मवत्."
    },
    "211": {
-    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads हें for तें (second quarter). 1915 print, printed p. 291: reads हें for तें; निमित्त. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read तें, corrected here to the Dev print's हें. 1915 print, printed p. 291: agrees on the corrected word; reads निमित्त."
    },
    "220": {
-    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: reads चिमोटा for चिमोट. 1915 print, printed p. 291: reads चिमोटा for चिमोट; राखीत. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read चिमोट, corrected here to the Dev print's चिमोटा. 1915 print, printed p. 291: agrees on the corrected word; reads राखीत."
    },
    "229": {
     "check": "Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: agrees."
@@ -4003,7 +4003,7 @@
     "check": "Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: agrees. 1915 print, printed p. 291: agrees."
    },
    "331": {
-    "check": "Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20: reads हातोपातीं for हातोहातीं. 1915 print, printed p. 291 to 292: reads महोत्सव for मोहोछाव; हातोपातीं for हातोहातीं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: gracious confirmed; the idiom means at once."
+    "check": "Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20, the disputed word twice independently: the base read हातोहातीं, corrected here to the Dev print's हातोपातीं. 1915 print, printed p. 291 to 292: agrees on the corrected word; reads महोत्सव for मोहोछाव. Our meaning: second reading, 2026-11-20: gracious confirmed; the idiom means at once."
    },
    "34": {
     "check": "Dev print, printed p. 450 (leaf n561), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads देवतार्चन for देवार्चन."
@@ -4061,7 +4061,7 @@
  "scriptures/marathi-saints/dasbodh/samasa-12-9.md": {
   "intro": [
    "**Context.** A destitute man asks what he should do; the answer is effort: rising early, study, clean habits, work and careful speech. Ovis 17 to 27 turn to the conduct of a kirtan leader, who tells God's story to an audience with music; they are kept as the text has them and are not offered as general guidance. Ovis 28 to 30 close on good sense and effort.",
-   "30 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English."
+   "30 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक बारावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once in full from page images on 2026-11-20, with a second, independent read of the Dev print for the disputed words and a spot check (see `README.md`); spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English."
   ],
   "sections": [],
   "text": "Dasbodh",
@@ -4083,7 +4083,7 @@
     "check": "Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees."
    },
    "152": {
-    "check": "Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: reads मर्यादा for मर्याद. 1915 print, printed p. 289: reads मर्यादा for मर्याद; क्रिया शुद्ध for क्रियासिद्धि. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20, the disputed word twice independently: the base read नीतिमर्याद, corrected here to the Dev print's नीतिमर्यादा. 1915 print, printed p. 289: agrees on the corrected word; reads क्रिया शुद्ध for क्रियासिद्धि."
    },
    "161": {
     "check": "Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees."
@@ -4113,19 +4113,19 @@
     "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees. Our meaning: a second reading on 2026-11-20 left योग unsettled: a spiritual discipline, or simply an undertaking; skill and method confirmed."
    },
    "249": {
-    "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: reads समर्था for समर्थ. 1915 print, printed p. 289: reads समर्था for समर्थ; व्यथा. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it."
+    "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20, the disputed word twice independently: the base read समर्थ, corrected here to the Dev print's समर्था. 1915 print, printed p. 289: agrees on the corrected word; reads व्यथा."
    },
    "260": {
     "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees. Our meaning: a second reading on 2026-11-20 left मानवे unsettled: people accept the detached one (followed here), or people suit the detached one."
    },
    "271": {
-    "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: reads संगीतें for संगीत; काये for काय. 1915 print, printed p. 289: agrees with the base (संगीत, काय). The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, leadership complete in all its parts."
+    "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20, and by a second reader on 2026-11-20: agrees on संगीत (the mark above its last letter is a footnote numeral, which the first read took for a vowel sign); the one difference is काये for काय. 1915 print, printed p. 289: agrees with the base (संगीत, काय), but it writes काय for the Dev print's काये throughout, so its agreement is not independent. The base reading is kept for now: its one supporting print is not independent, and the base writes the Dev print's form काये in 5 other ovis of these samasas. Our meaning: second reading, 2026-11-20: confirmed, leadership complete in all its parts."
    },
    "282": {
     "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289 to 290: reads अकलबंद; विस्कळित; अकलेविण. Our meaning: second reading, 2026-11-20: both words are built on the root for good sense; the first is good sense, not order."
    },
    "29": {
-    "check": "Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads सोयेरे for सोएयेरे. 1915 print, printed p. 288: reads सोयरें, धायरें; ओळख for वोळखी; परदेशी. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: the pair is a jingle for relatives and kinsfolk, not two kinds of kin."
+    "check": "Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20, the disputed word twice independently: the base read सोएयेरे, corrected here to the Dev print's सोयेरे. 1915 print, printed p. 288: reads सोयरें, धायरें; ओळख for वोळखी; परदेशी. Our meaning: second reading, 2026-11-20: the pair is a jingle for relatives and kinsfolk, not two kinds of kin."
    },
    "291": {
     "check": "Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 290: reads वाड for जाड. Our meaning: second reading, 2026-11-20: acceptable; the first word is rather a feat, a full display of understanding."
@@ -4146,7 +4146,7 @@
     "check": "Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees. 1915 print, printed p. 288: reads येथें for तेथें."
    },
    "7": {
-    "check": "Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: hard up, short of money; in disarray rather than ruined."
+    "check": "Dev print, printed p. 447 (leaf n558), page image read once on 2026-11-20: reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. A second read on 2026-11-20 confirms both prints' readings; they differ from each other, so the base reading is kept. Our meaning: second reading, 2026-11-20: hard up, short of money; in disarray rather than ruined."
    },
    "76": {
     "check": "Dev print, printed p. 448 (leaf n559), page image read once on 2026-11-20: agrees, with ह्मणोन. 1915 print, printed p. 288 to 289: reads म्हणोनि."

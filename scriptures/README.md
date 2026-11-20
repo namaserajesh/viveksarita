@@ -65,7 +65,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vedic selection | 44 | 0 | 0 | 1 (Brihadaranyaka 4.4.5, its 1916 print read twice) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
-| Dasbodh pilot (2026-11-20; Marathi, two prints each read once) | 85 | 0 | 15 (the base differs from Dev's print; see its README) | 0 |
+| Dasbodh pilot (2026-11-20; Marathi, two prints each read once, Dev's print read twice for the disputed words) | 96 | 0 | 4 (the base differs from Dev's print, or the prints differ; see its README) | 0 |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.

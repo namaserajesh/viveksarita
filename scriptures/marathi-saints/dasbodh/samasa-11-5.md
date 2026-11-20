@@ -2,7 +2,7 @@
 
 **Context.** Ramdas tells his listeners how a leader holds a community together: telling God's story, managing affairs, alertness in everything, and great diligence, with patience and forgiveness toward people. The title word, rajakarana, is the modern word for politics; here it means managing people and affairs, including quiet tactics (11.5.17, 11.5.19, 11.5.20).
 
-27 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक अकरावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once from page images on 2026-11-20; spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
+27 ovis, numbered dashaka.samasa.ovi as on the base page. Base: Marathi Wikibooks page दासबोध/दशक अकरावा (revisions in `README.md`). Witnesses: S. S. Dev's print (6th printing, Shaka 1847) and the 1915 Pune print of Bhat ani Mandali, each read once in full from page images on 2026-11-20, with a second, independent read of the Dev print for the disputed words and a spot check (see `README.md`); spelling habits not counted as differences are as described in `README.md`. Ingest, check and meanings done 2026-11-20. English: our own meanings, written from the Marathi without any translation. Quote the Marathi with the reference; give our meaning in plain English.
 
 ## 11.5.1
 कर्म केलेंचि करावें । ध्यान धरिलेंचि धरावें ।  
@@ -32,22 +32,22 @@ Status: witness-checked
 Check: Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: agrees. 1915 print, printed p. 268: reads जनांस for जनास.
 
 ## 11.5.4
-मुख्य हरिकथा निरूपण । दुसरें तें राजकरण ।  
+मुख्य हरिकथा निरूपण । दुसरें तें राजकारण ।  
 तिसरें तें सावधपण । सर्वविषईं ॥ ११.५.४ ॥  
 
 EN (ours): The first thing is telling and explaining God's story; the second is managing affairs; the third is alertness in every matter.
 
-Status: doubtful  
-Check: Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: reads राजकारण for राजकरण. 1915 print, printed p. 268: reads एक for मुख्य; राजकारण for राजकरण; विषयीं for विषईं. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Status: witness-checked  
+Check: Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20, the disputed word twice independently: the base read राजकरण, corrected here to the Dev print's राजकारण. 1915 print, printed p. 268: agrees on the corrected word; reads एक for मुख्य; विषयीं for विषईं.
 
 ## 11.5.5
-चौथा अत्यंत साक्शप । फेडावे नाना आक्शप ।  
-अन्याये थोर अथवा अल्प । क्श्मा करीत जावे ॥ ११.५.५ ॥  
+चौथा अत्यंत साक्षप । फेडावे नाना आक्षप ।  
+अन्याये थोर अथवा अल्प । क्ष्मा करीत जावे ॥ ११.५.५ ॥  
 
 EN (ours): The fourth is great diligence: answer the many objections, and keep forgiving wrongs, large or small.
 
 Status: witness-checked  
-Check: Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20: agrees, with क्ष for क्श (साक्षप, आक्षप, क्ष्मा). 1915 print, printed p. 268: reads साक्षेप, आक्षेप; अन्याय for अन्याये.
+Check: Dev print, printed p. 415 (leaf n526), page image read once on 2026-11-20, the disputed words twice independently: the base typed the wrong sibilant in the conjunct in साक्शप, आक्शप, क्श्मा (a slip confined to this ovi), corrected here to the Dev print's साक्षप, आक्षप, क्ष्मा. 1915 print, printed p. 268: reads साक्षेप, आक्षेप; अन्याय for अन्याये.
 
 ## 11.5.6
 जाणावें पराचें अंतर । उदासीनता निरंतर ।  
@@ -96,12 +96,12 @@ Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20
 
 ## 11.5.11
 तऱ्हे भरोंच नये । सुचावे नाना उपाये ।  
-नव्हे तेंचि करावें कायें । दीर्घ प्रेत्नें ॥ ११.५.११ ॥  
+नव्हे तेंचि करावें कार्ये । दीर्घ प्रेत्नें ॥ ११.५.११ ॥  
 
 EN (ours): Never let obstinacy take hold; think of many ways out; and what seems impossible, get it done by long effort.
 
-Status: doubtful  
-Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads कार्ये for कायें. 1915 print, printed p. 269: reads उपाय for उपाये; कार्य for कायें; प्रयत्नें for प्रेत्नें. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: second reading, 2026-11-20: confirmed, a stubborn fit, as 11.5.16 shows.
+Status: witness-checked  
+Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20, the disputed word twice independently: the base read कायें, corrected here to the Dev print's कार्ये. 1915 print, printed p. 269: reads उपाय for उपाये; कार्य where the base had कायें; प्रयत्नें for प्रेत्नें. Our meaning: second reading, 2026-11-20: confirmed, a stubborn fit, as 11.5.16 shows.
 
 ## 11.5.12
 फड नासोंचि नेदावा । पडिला प्रसंग सांवरावा ।  
@@ -122,13 +122,13 @@ Status: witness-checked
 Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: agrees. 1915 print, printed p. 269: reads अभीष्ट; दिगंतरासी for दिगांतराप्रती.
 
 ## 11.5.14
-दुखः दुसर्याचें जाणावें । ऐकोन तरी वांटून घ्यावें ।  
+दुःख दुसर्याचें जाणावें । ऐकोन तरी वांटून घ्यावें ।  
 बरें वाईट सोसावें । समुदायाचें ॥ ११.५.१४ ॥  
 
 EN (ours): Know another person's sorrow, and at least share it by listening; bear the good and the bad of the community.
 
-Status: doubtful  
-Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads दुःख for दुखः. 1915 print, printed p. 269: reads दुःख for दुखः. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Status: witness-checked  
+Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20, the disputed word twice independently: the base read दुखः, corrected here to the Dev print's दुःख. 1915 print, printed p. 269: agrees on the corrected word.
 
 ## 11.5.15
 अपार असावें पाठांतर । सन्निधचि असावा विचार ।  
@@ -137,7 +137,7 @@ Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20
 EN (ours): Learn a great deal by heart; keep careful thought always close at hand; be ready at all times to help others.
 
 Status: doubtful  
-Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads सान्निध for सन्निध. 1915 print, printed p. 269: reads सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it.
+Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads सान्निध for सन्निध. 1915 print, printed p. 269: reads सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा. A second read on 2026-11-20 confirms both prints' readings; they differ from each other, so the base reading is kept.
 
 ## 11.5.16
 शांती करून करवावी । तऱ्हे सांडून सांडवावी ।  
@@ -154,19 +154,19 @@ Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20
 
 EN (ours): If you mean to do someone harm, do not announce it; let him feel it indirectly, by other hands.
 
-Status: witness-checked  
-Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: agrees. 1915 print, printed p. 269: reads असला अपाय for असेल अपाये; प्रत्यय for प्रत्यये. Our meaning: second reading, 2026-11-20: confirmed; harm, landed indirectly without one's own hand showing.
+Status: doubtful  
+Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads प्राचितीस for प्रचितीस, a long vowel the first read missed and a second reader found on 2026-11-20. 1915 print, printed p. 269: reads असला अपाय for असेल अपाये; प्रत्यय for प्रत्यये; it has no long vowel after the first conjunct of प्रचितीस, as the base. The base reading is kept until the difference is settled. Our meaning: second reading, 2026-11-20: confirmed; harm, landed indirectly without one's own hand showing.
 
 **Do not use in groups:** advice to take a harmful step covertly, through others; read alone it sounds like permission for hidden harm and deceit.
 
 ## 11.5.18
-जो बहुतांचे सोसीन । त्यास बहुतेक लोक मिळेना ।  
+जो बहुतांचे सोसीना । त्यास बहुत लोक मिळेना ।  
 बहुत सोसितां उरेना । महत्व आपुलें ॥ ११.५.१८ ॥  
 
-EN (ours): [reading uncertain: the base has सोसीन and बहुतेक; both prints read सोसीना and बहुत, followed here] One who will not bear with many people will not have many people with him; and when one bears a great deal, one's own importance does not survive.
+EN (ours): One who will not bear with many people will not have many people with him; and when one bears a great deal, one's own importance does not survive.
 
-Status: doubtful  
-Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20: reads सोसीना for सोसीन; बहुत for बहुतेक. 1915 print, printed p. 269: reads सोसीना for सोसीन; बहुत for बहुतेक. The base differs here from the Dev print, which it otherwise follows; the base reading is kept until two independent reads of the print settle it. Our meaning: a second reading on 2026-11-20 left महत्व unsettled: one's standing (a warning) or one's self-importance (the price of tolerance).
+Status: witness-checked  
+Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20, the disputed words twice independently: the base read सोसीन, बहुतेक, corrected here to the Dev print's सोसीना, बहुत. 1915 print, printed p. 269: agrees on the corrected words. Our meaning: a second reading on 2026-11-20 left महत्व unsettled: one's standing (a warning) or one's self-importance (the price of tolerance).
 
 ## 11.5.19
 राजकारण बहुत करावें । परंतु कळोंच नेदावें ।  
