@@ -91,7 +91,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Added
 - The answer service, phase 2 of the approved plan (Rajesh Namase, 2026-11-16): `service/ask.mjs`, one
-  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 48 cases, both writer
+  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 82 cases, both writer
   modes). A crisis phrasing gets the help lines from the page's own check and never reaches the model.
   Limits: question length, the build id, the month's spend (stops at 90% of $5), and at most two earlier
   turns, each signed by the service so none can be forged. Two modes from one setting: the default has
@@ -100,13 +100,22 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   it leaves: unknown marks, Sanskrit in any script or in Roman letters with diacritics, a verse number in
   prose, a long quotation and any name on a list kept outside the repo are removed; a refusal, a cut-off or
   a malformed reply withdraws the answer. The question log keeps 30 days, with emails and long numbers
-  blanked and no address or identity; a crisis is never logged. The build also writes `service/library.mjs`.
+  blanked and no address or identity; a crisis is never logged. After a second reader's review: a crisis
+  the model reads is never logged, even when the reader leaves at once or the spend count fails, and a
+  crisis read later in a reply turns it into the help lines; only a reply the model ended is signed;
+  Sanskrit typed in plain letters is caught against the library's own Sanskrit (the build turns its
+  Devanagari into plain letters), with more reference shapes, quotations across lines and guillemets, and
+  passages set after a text's name; a failed log or spend count never changes an answer; payment ids,
+  PAN-shaped ids and loosely spaced numbers are blanked; any part of a listed name is caught.
+- The answer pack gives each English proverb its own words as its meaning. The English proverbs table has
+  no meaning column, so ten sayings reached the model as a number and a name with nothing to say; a saying
+  in another language with no meaning written would now be left out with its mentions. The build also writes `service/library.mjs`.
   `service/dev.mjs`, `functions/api/ask.js`, `service/package.json` and `wrangler.toml` are written and not
   run: nothing is installed or deployed, and no model has been called.
 - The answer eval: `tools/eval_ask.mjs` and `docs/ask/eval/questions.tsv`, with the 98 questions the repo
   already had as the tuning set (today's engine: 97 right). The held-out and extra crisis sets are left
   empty for an agent that has never seen the repo. The AI arm prints its cost and runs only with
-  `--yes-spend` and the key file. `tools/check_ask.mjs` now proves that the service reads every question as
+  `--yes-spend` and the key file, and writes its results to `eval-results/` (not in git, not served). `tools/check_ask.mjs` now proves that the service reads every question as
   the page does and that no crisis phrasing reaches the model; `tools/check_site.py` that the pack holds
   only lines fit for guidance, numbered as the page numbers them, and that every build writes it alike.
 - Groundwork for answers written for the question itself (plan approved by Rajesh Namase, 2026-11-16: the

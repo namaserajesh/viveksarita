@@ -28,15 +28,38 @@ export const MODELS = { picker: 'claude-haiku-5-5', writer: 'claude-sonnet-5-5',
 export const MODES = ['picker+writer', 'single'];
 
 const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
+// A reply is whole only when the model ended it. Any other stop (a refusal, the token limit, a full context
+// window, a stream that never said why) withdraws the answer.
+const DONE = new Set(['end_turn', 'stop_sequence']);
 const LABEL = /^(KIND|READING|STEP|NEXT|ASK|SAY):\s*(.*)$/;
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
 const MAX_LINE_MARKS = 3, MAX_SAYINGS = 1;      // the rules allow two or three lines and one saying
-const LONG_QUOTE = 8;                            // words inside quotation marks that read as a quoted passage
+const LONG_QUOTE = 8;      // words inside quotation marks that read as a quoted passage
+const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a passage passed off as scripture
+
+// Scripture typed by the model, as far as code can see it. Each pattern is tested on a line's prose with
+// its marks taken out.
 const INDIC = /[\u0900-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF]/;   // Devanagari and the other Indic scripts
-const IAST = /[āīūṛṝḷḹṅṭḍṇśṣṃṁḥĀĪŪṚṜḶḸṄṬḌṆŚṢṂṀḤ]/;           // Sanskrit in Roman letters with its marks
-// A verse number written in prose: "chapter 2", "verse 47", "BG 2.47". Text names come from the pack.
-const NUMBERED = /\b(?:chapters?|verses?|slokas?|shlokas?|cantos?|stanzas?|sutras?|mantras?)\s+\d+/i;
-const SHORT_REF = /\b(?:BG|CN|VN|UG|KN|YV)\s*\d+\s*[.:]\s*\d+/;
+const DIACRITIC = /[āīūṛṝḷḹṅñṭḍṇśṣṃṁḥĀĪŪṚṜḶḸṄÑṬḌṆŚṢṂṀḤ]/;   // Sanskrit in Roman letters with its marks
+const MARK_BELOW = /[\u0304\u0310\u0323\u0325\u0331]/;      // the same marks written apart: macron, candrabindu, dot, ring and line below
+const THREE_PART = /\b\d{1,3}\.\d{1,3}\.\d{1,3}\b/;         // "11.23.30"; a date with a four-digit year is not one
+const SHORT_REF = /\b(?:BG|CN|VN|UG|KN|YV)\s*\d+\s*[.:/]\s*\d+/;
+const VERSE_WORD = '(?:verses?|slokas?|shlokas?|stanzas?|cantos?|adhyayas?|sutras?|mantras?)';
+const NUMBER_WORD = '(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[a-z]+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)';
+const ORDINAL = '(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|[a-z]+teenth|[a-z]+tieth|hundredth'
+  + '|(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)[- ](?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)|\\d+(?:st|nd|rd|th))';
+const NUMBERED = new RegExp(`\\b(?:chapters?|${VERSE_WORD})\\s+(?:no\\.?\\s*)?\\d+`, 'i');            // "chapter 2", "verse 47"
+const NUMBERED_WORD = new RegExp(`\\b(?:verses?|slokas?|shlokas?|adhyayas?)\\s+${NUMBER_WORD}\\b`, 'i');   // "verse forty-seven"
+const ORDINAL_VERSE = new RegExp(`\\b${ORDINAL}\\s+${VERSE_WORD}\\b`, 'i');                          // "the forty-seventh verse"
+// Read only in a sentence that names a text: "the second chapter of your life" is no reference.
+const ORDINAL_CHAPTER = new RegExp(`\\b${ORDINAL}\\s+(?:chapters?|books?|kandas?|parvas?)\\b`, 'i');
+const CHAPTER_WORD = new RegExp(`\\bchapters?\\s+${NUMBER_WORD}\\b`, 'i');
+const BARE_NUMBER = /(?<![$₹£€\d.,])\b\d{1,3}[.:/]\d{1,3}\b(?!\s*(?:am|pm|a\.m|p\.m|%|percent|hours?|hrs?|minutes?|mins?|km|kg|rupees?|dollars?|lakhs?|crores?)\b)/i;
+const SPEECH = '(?:says?|said|teach(?:es)?|taught|tells?|told|declares?|puts? it|states?|reminds?|advises?|instructs?|warns?|writes?|holds?)';
+const SPEAKERS = ['Arjuna', 'Rama', 'Kautilya', 'scripture', 'scriptures'];   // voices besides the texts' own names
+// Text names that are everyday words too: kept out, so "yoga 20 minutes" and "katha" stay plain words.
+const COMMON = new Set(['Yoga', 'Isha', 'Katha']);
+const QUOTES = { '"': '"', '“': '”', '«': '»', '„': '“' };   // an opening mark and the mark that closes it
 
 // The narrowed pack the writer reads opens with this, so it knows why it sees so few lines.
 const NARROWED = 'This pack is narrowed to the lines chosen for this question. Quote only these.';
@@ -59,55 +82,110 @@ export function readPack(text) {
       if (!m) continue;
       lines.set(Number(m[1]), row);
       // "Bhagavad Gita 2.47" gives Bhagavad and Gita; lowercase words such as "selection" are not names.
-      for (const w of m[2].replace(/[\s\d.:,-]+$/, '').split(/\s+/)) if (/^[A-Z][a-z]{3,}$/.test(w)) names.add(w);
+      for (const w of m[2].replace(/[\s\d.:,-]+$/, '').split(/\s+/)) if (/^[A-Z][a-z]{3,}$/.test(w) && !COMMON.has(w)) names.add(w);
     } else if (section === 'sayings') {
       const m = /^s(\d+) \|/.exec(row);
       if (m) sayings.set(Number(m[1]), row);
     }
   }
-  const words = [...names].sort().join('|');
-  // A text name with a dotted number ("Gita 2.47") or a chapter ("Gita chapter 2"); "yoga 20 minutes" is not one.
-  const prose = words ? new RegExp(`\\b(?:${words})\\s+(?:chapter\\s+\\d+|\\d+\\s*[.:]\\s*\\d+)`, 'i') : null;
-  return { build, text: String(text), lines, sayings, prose };
+  return { build, text: String(text), lines, sayings, names: [...names].sort() };
 }
 
 // ---------------------------------------------------------------------------------------------------------
-// The line checks. A line is judged only once it is finished, so a mark split across two pieces of the
-// stream is whole by the time it is read. Returns what may be shown and why anything was dropped.
+// Folding. `fold` takes accents off for comparing words; `foldRoman` gives one spelling to the many ways a
+// Sanskrit word is typed in plain letters. tools/sitegen/indexes.py (fold_roman) folds the library's own
+// Sanskrit the same way, step for step; change both or neither.
 
 const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const words = (s) => fold(s).replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-// `names` is the list given at start (never written in the repo): any line that carries one is dropped.
-export function namesPattern(names) {
-  const list = (names || []).map((n) => fold(n).trim()).filter(Boolean);
-  return list.length ? new RegExp(`(?:^|[^a-z0-9])(?:${list.map(escape).join('|')})(?:$|[^a-z0-9])`) : null;
+export function foldRoman(word) {
+  let w = String(word).toLowerCase().replace(/[^a-z]/g, '');
+  for (const [a, b] of [['chh', 'ch'], ['ch', 'c'], ['sh', 's'], ['ri', 'r'], ['w', 'v'], ['ee', 'i'], ['oo', 'u']]) w = w.split(a).join(b);
+  return w.replace(/(.)\1+/g, '$1');
 }
 
-export function lineChecker({ pack, known, names, question }) {
-  let buf = '';
+// `names` is the list given at start (never written in the repo). Each part of each name is matched on its
+// own, so a surname alone or a hyphenated spelling is caught too; parts under three letters are skipped.
+export function namesPattern(names) {
+  const parts = new Set();
+  for (const n of names || []) for (const p of fold(n).split(/[^a-z0-9]+/)) if (p.length >= 3) parts.add(p);
+  return parts.size ? new RegExp(`(?:^|[^a-z0-9])(?:${[...parts].map(escape).join('|')})(?:$|[^a-z0-9])`) : null;
+}
+
+// What every line is screened against, built once: the patterns that name a text, and the library's own
+// Sanskrit as plain letters, less every word its English uses (karma, dharma and the like stay plain words).
+export function makeScreen(pack, library) {
+  const names = pack.names.map(escape).join('|');
+  const voices = [names, ...SPEAKERS].filter(Boolean).join('|');
+  const english = new Set();
+  for (const w of `${library.RULES} ${library.PICKER || ''} ${library.PACK}`.split(/[^A-Za-z]+/)) if (w.length >= 5) english.add(foldRoman(w));
+  const sanskrit = new Set(String(library.SANSKRIT || '').split(' ').filter(Boolean));
+  const grams = new Set();   // every five-letter run of every word, so a piece of a joined word is found too
+  for (const w of sanskrit) for (let i = 0; i + 5 <= w.length; i++) grams.add(w.slice(i, i + 5));
+  return {
+    // A text's name beside a number: "Gita 2.47", "the Gita, 2.47", "Gita (2.47)", "Gita's 11.7.37", "Gita II.47", "Gita 2/47".
+    named: names ? new RegExp(`\\b(?:${names})(?:['’]s)?[\\s,;:(\\[]*(?:(?:chapter|ch\\.?|verse|v\\.?|sloka|shloka)\\s*)?(?:\\d+\\s*[.:/]\\s*\\d+|[ivxlc]+\\s*[.:/]\\s*\\d+)`, 'i') : null,
+    voice: voices ? new RegExp(`\\b(?:${voices})\\b`, 'i') : null,
+    speech: voices ? new RegExp(`\\b(?:${voices})\\b[^.!?]{0,40}?\\b${SPEECH}\\b(.*)$`, 'i') : null,
+    according: voices ? new RegExp(`\\baccording to (?:the )?(?:${voices})\\b(.*)$`, 'i') : null,
+    english, sanskrit, grams,
+  };
+}
+
+// A whole word of the library's Sanskrit, or, for a word of seven letters or more, a piece of a joined word
+// (sandhi joins words, and people split them anew when typing). Shorter English words such as "scale"
+// would otherwise turn up inside some long Sanskrit word.
+function inSanskrit(screen, f) {
+  if (screen.sanskrit.has(f)) return true;
+  if (f.length < 7) return false;
+  for (let i = 0; i + 5 <= f.length; i++) if (!screen.grams.has(f.slice(i, i + 5))) return false;
+  return true;
+}
+
+// ---------------------------------------------------------------------------------------------------------
+// The line checks. A line is judged only once it is finished, so a mark split across two pieces of the
+// stream is whole by the time it is read. A quotation is judged across lines: a line that opens a quote is
+// held until the quote closes or its paragraph ends, and if the quote is long every line in it is dropped.
+
+export function lineChecker({ screen, known, names, question }) {
+  let buf = '', span = null;   // span: an open quotation { closer, text, held: [results] }
   const lineMarks = new Set(), sayingMarks = new Set();
   const asked = ' ' + words(question) + ' ';
+  const askedWords = new Set(String(question).split(/[^A-Za-z]+/).map(foldRoman));
+
+  const tooLong = (text) => {
+    const said = words(text);
+    return said.split(' ').filter(Boolean).length >= LONG_QUOTE && !asked.includes(' ' + said + ' ');
+  };
 
   // The prose of a line, marks taken out: what code can catch of scripture typed by the model.
   function fault(prose) {
     if (INDIC.test(prose)) return 'script';
-    if (IAST.test(prose.normalize('NFC'))) return 'diacritics';
-    if ((pack.prose && pack.prose.test(prose)) || NUMBERED.test(prose) || SHORT_REF.test(prose)) return 'reference';
-    for (const m of prose.matchAll(/"([^"]+)"|“([^”]+)”|‘([^’]+)’/g)) {
-      const said = words(m[1] || m[2] || m[3]);
-      // Saying back the person's own words is how an answer shows it heard them; anything else this long is a quote.
-      if (said.split(' ').length >= LONG_QUOTE && !asked.includes(' ' + said + ' ')) return 'quotation';
+    if (DIACRITIC.test(prose.normalize('NFC')) || MARK_BELOW.test(prose.normalize('NFD'))) return 'diacritics';
+    if (THREE_PART.test(prose) || SHORT_REF.test(prose) || NUMBERED.test(prose) || NUMBERED_WORD.test(prose) || ORDINAL_VERSE.test(prose)
+      || (screen.named && screen.named.test(prose))) return 'reference';
+    for (const sentence of prose.split(/(?<=[.!?])\s+/)) {
+      if (!screen.voice || !screen.voice.test(sentence)) continue;
+      if (ORDINAL_CHAPTER.test(sentence) || CHAPTER_WORD.test(sentence) || BARE_NUMBER.test(sentence)) return 'reference';
+      // "The Gita says that ..." carrying a long passage. A lead-in that ends on a colon points at a mark.
+      const said = screen.speech.exec(sentence) || screen.according.exec(sentence);
+      if (said && !/:\s*$/.test(sentence) && words(said[1]).split(' ').filter(Boolean).length >= LONG_PASSAGE) return 'paraphrase';
     }
+    // A verse typed in plain letters: several words of the library's Sanskrit in one line.
+    // Distinct words are counted, so one word said twice is one.
+    const seen = new Set(prose.split(/[^A-Za-z]+/).filter((w) => w.length >= 5).map(foldRoman).filter((f) => f.length >= 5));
+    let hits = 0;
+    for (const f of seen) if (!screen.english.has(f) && !askedWords.has(f) && inSanskrit(screen, f)) hits++;
+    if (hits >= 2 && hits * 10 >= seen.size * 3) return 'sanskrit';
     if (names && names.test(fold(prose))) return 'name';
     return '';
   }
 
   function check(raw) {
     const line = raw.replace(/\r$/, '').trim();
-    if (!line || line.startsWith('```')) return { lines: [''] };
-    if (/^KIND:/.test(line)) return { lines: [line] };
+    if (!line || line.startsWith('```')) return { lines: [''], kept: [], prose: '' };
     const kept = [];
     let unknown = false;
     const prose = line.replace(MARK, (all, s, n) => {
@@ -119,9 +197,49 @@ export function lineChecker({ pack, known, names, question }) {
     }).replace(/\s+/g, ' ').trim();
     // A broken mark ("[[Gita 2.47]]", "[[412") is never shown, nor is the sentence around it.
     const why = /\[\[|\]\]/.test(prose) ? 'mark' : fault(prose);
-    if (why) return { lines: kept, dropped: why };
+    if (why) return { lines: kept, kept, prose, dropped: why };
     // A mark belongs on its own line; one written inside a sentence is given its own line after it.
-    return { lines: prose ? [prose, ...kept] : kept, dropped: unknown ? 'mark' : undefined };
+    return { lines: prose ? [prose, ...kept] : kept, kept, prose, dropped: unknown ? 'mark' : undefined };
+  }
+
+  const quoted = (r) => ({ ...r, lines: r.kept, dropped: 'quotation' });
+
+  // Closes an open quotation (at its closing mark, a paragraph's end or the reply's end) and returns its lines.
+  function settle(long) {
+    const held = span ? span.held.map((r) => (long ? quoted(r) : r)) : [];
+    span = null;
+    return held;
+  }
+
+  function judge(raw) {
+    const r = check(raw);
+    if (!r.prose) {
+      if (!span) return [r];
+      if (r.lines.length === 1 && r.lines[0] === '') return [...settle(tooLong(span.text)), r];   // a paragraph ends the quote
+      span.held.push(r);
+      return [];
+    }
+    let long = false, out = [], start = 0;
+    const p = r.prose;
+    for (let i = 0; i < p.length; i++) {
+      const ch = p[i];
+      if (span) {
+        if (ch === span.closer || (ch === '"' && span.closer !== '"')) {
+          const isLong = tooLong(span.text);
+          long ||= isLong;
+          out.push(...settle(isLong));
+          start = i + 1;
+        } else span.text += ch;
+      } else if (QUOTES[ch]) {
+        span = { closer: QUOTES[ch], text: '', held: [] };
+      } else if (ch === '”' || ch === '»') {   // a closing mark with no opener: the line's start opened it
+        long ||= tooLong(p.slice(start, i));
+        start = i + 1;
+      }
+    }
+    const mine = long ? quoted(r) : r;
+    if (span) { span.text += ' '; span.held.push(mine); return out; }
+    return [...out, mine];
   }
 
   return {
@@ -129,14 +247,51 @@ export function lineChecker({ pack, known, names, question }) {
       buf += text;
       const parts = buf.split('\n');
       buf = parts.pop();
-      return parts.map(check);
+      return parts.flatMap(judge);
     },
     end() {
       const last = buf;
       buf = '';
-      return last.trim() ? [check(last)] : [];
+      const out = last.trim() ? judge(last) : [];
+      return [...out, ...settle(span ? tooLong(span.text) : false)];
     },
   };
+}
+
+// ---------------------------------------------------------------------------------------------------------
+// The reply's shape, for every reply shown (the writer's, or the picker's short kinds): KIND first and
+// nothing before it, one spelling of it, and a KIND line later on is no kind at all, except that a later
+// crisis turns the whole reply into the help lines. `record.crisis` is set the moment a crisis is read,
+// before anything is yielded, so no path can log it.
+
+function shaper(record) {
+  const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, crisis: false, halt: false };
+  s.take = (results) => {
+    const out = [];
+    for (const r of results) {
+      if (r.dropped) record.dropped++;
+      for (let text of r.lines) {
+        if (s.halt) return out;
+        const k = /^KIND:\s*(.*)$/.exec(text);
+        const said = k ? k[1].trim().toLowerCase() : '';
+        if (k && /\bcrisis\b/.test(said)) { s.crisis = record.crisis = true; s.halt = true; record.kind = 'crisis'; return out; }
+        if (!s.kind) {
+          if (!text) continue;
+          s.kind = k && KINDS.has(said) ? said : 'malformed';
+          record.kind = s.kind;
+          if (s.kind === 'malformed') { s.halt = true; return out; }
+          text = `KIND: ${s.kind}`;   // the page reads one spelling
+        } else if (k) { record.dropped++; continue; }   // a second KIND line has no place in the shape
+        if (/^\[\[s?\d+\]\]$/.test(text)) s.marks++;
+        else if (/^(ASK|SAY):\s*\S/.test(text)) s.asks++;
+        else if (text && !LABEL.test(text)) s.paragraphs++;
+        s.shown.push(text);
+        out.push({ t: 'line', text });
+      }
+    }
+    return out;
+  };
+  return s;
 }
 
 // ---------------------------------------------------------------------------------------------------------
@@ -154,13 +309,16 @@ async function hmacKey(secret) {
 const turnBytes = (build, q, a) => enc.encode(JSON.stringify([build, q, a]));
 
 // ---------------------------------------------------------------------------------------------------------
-// The question log: thirty days, no address, no identity. Emails and long digit runs (phone, account and
-// card numbers) are blanked before anything is stored.
+// The question log: thirty days, no address, no identity. Anything with an @ in it (an email, a payment id
+// such as name@bank), PAN-shaped ids and digit runs of six or more (phone, account, card and Aadhaar
+// numbers, however they are spaced) are blanked before anything is stored. A date or a year range written
+// in digits is blanked too: the log is for reading questions, and losing a date costs nothing.
 
 export function redact(text) {
   return String(text)
-    .replace(/[^\s@]+@[^\s@]+\.[^\s@]+/g, '[email]')
-    .replace(/\+?\d(?:[\s\-.()]?\d){5,}/g, '[number]');
+    .replace(/[^\s@]+@[^\s@]+/g, '[email]')
+    .replace(/\b[A-Za-z]{5}\d{4}[A-Za-z]\b/g, '[id]')
+    .replace(/\+?\d(?:[\s\-.()/]{0,3}\d){5,}/g, '[number]');
 }
 
 export function cost(model, usage) {
@@ -179,19 +337,24 @@ export function cost(model, usage) {
 // ask resolves to { status, error } when nothing will be written, or { status: 200, events }, where
 // `events` is an async iterable of:
 //   { t: 'line', text }       a checked line of the reply, in the reply's own shape (KIND first)
-//   { t: 'crisis' }           help lines only; nothing else follows
-//   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, empty, error...)
+//   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows
+//   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
+//                             malformed, error)
 //   { t: 'end', turn }        the answer is whole; `turn` signs it for a follow-up question. The page sends
-//                             it back as { q, a, sig }: q the question as sent, a the 'line' texts joined
-//                             by newlines and trimmed, sig the `turn` value
+//                             it back as { q, a, sig }: q the question (the service signs and checks it
+//                             trimmed, so surrounding spaces do not matter), a the 'line' texts joined by
+//                             newlines and trimmed, sig the `turn` value
 //
 // config:
-//   library  { BUILD, RULES, PACK, ASK_LEX }  as tools/build_site.py writes service/library.mjs
+//   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT }  as tools/build_site.py writes service/library.mjs
 //   client   the model client (the official SDK client, or a stand-in in tests); null switches the service off
 //   mode     'picker+writer' (default) or 'single'
 //   names    names no line may carry, given at start from outside the repo
-//   budget   { spent(): Promise<usd>, add(usd) }: this month's spend; capUsd, stopShare: stop at 90% of $5
-//   log      { put(entry) }: the thirty-day question log (the store sets the expiry)
+//   budget   { spent(): Promise<usd>, add(usd) }: this month's spend; capUsd, stopShare: stop at 90% of $5.
+//            A budget.add that throws never changes an answer: the spend is lost from the count, and the
+//            Console spend limit still holds
+//   log      { put(entry) }: the thirty-day question log (the store sets the expiry). A put that throws
+//            never changes what the reader got
 //   turnKey  the secret that signs earlier turns
 //   effort   'low' by default; tuned in phase 3. maxTokens: { picker, writer }
 
@@ -207,6 +370,7 @@ export function makeAsk(config) {
   }
   if (!config.turnKey) throw new Error('a turn key is needed to sign earlier turns');
   const engine = indexAsk(lib.ASK_LEX);
+  const screen = makeScreen(pack, lib);
   const names = namesPattern(config.names);
   const capUsd = config.capUsd ?? 5, stopShare = config.stopShare ?? 0.9;
   const effort = config.effort || 'low';
@@ -214,6 +378,7 @@ export function makeAsk(config) {
   const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()) };
   const keyP = hmacKey(config.turnKey);
   const now = config.now || (() => new Date());
+  const sign = async (q, reply) => b64url(await crypto.subtle.sign('HMAC', await keyP, turnBytes(lib.BUILD, q, reply)));
 
   // The cached prefix: the same bytes for every question, so a second question within five minutes reads
   // the pack from the cache. Nothing that varies (the question, the turns, a date) is ever placed in it.
@@ -224,14 +389,17 @@ export function makeAsk(config) {
     if (turns === undefined) return [];
     if (!Array.isArray(turns) || turns.length > MAX_TURNS) return null;
     const key = await keyP;
+    const out = [];
     for (const t of turns) {
       if (!t || typeof t.q !== 'string' || typeof t.a !== 'string' || typeof t.sig !== 'string') return null;
-      if (!t.q.trim() || t.q.length > MAX_QUESTION || t.a.length > MAX_REPLY || !/^[A-Za-z0-9_-]{20,100}$/.test(t.sig)) return null;
+      const q = t.q.trim();
+      if (!q || q.length > MAX_QUESTION || t.a.length > MAX_REPLY || !/^[A-Za-z0-9_-]{20,100}$/.test(t.sig)) return null;
       let sig;
       try { sig = unb64url(t.sig); } catch { return null; }
-      if (!(await crypto.subtle.verify('HMAC', key, sig, turnBytes(lib.BUILD, t.q, t.a)))) return null;
+      if (!(await crypto.subtle.verify('HMAC', key, sig, turnBytes(lib.BUILD, q, t.a)))) return null;
+      out.push({ q, a: t.a });
     }
-    return turns;
+    return out;
   }
 
   return async function ask(body) {
@@ -258,16 +426,15 @@ export function makeAsk(config) {
 
   async function* answer(q, messages) {
     const record = { day: now().toISOString().slice(0, 10), q: redact(q), mode, follow: messages.length > 1, kind: '', dropped: 0, usd: 0 };
-    let crisis = false;
+    // Never throws: a store that fails to count is the Console spend limit's to catch, not the reader's.
     const spend = async (model, usage) => {
       const usd = cost(model, usage);
       record.usd += usd;
-      await config.budget.add(usd);
+      try { await config.budget.add(usd); } catch { /* the count misses this spend */ }
     };
     try {
       if (mode === 'single') {
-        const r = yield* write(models.single, [libraryBlock], messages, all, q, spend, record);
-        crisis = r === 'crisis';
+        yield* write(models.single, [libraryBlock], messages, all, q, spend, record);
         return;
       }
       // The picker reads the whole pack and names the lines that fit; the writer sees only those.
@@ -283,118 +450,108 @@ export function makeAsk(config) {
         return;
       }
       if (picked.usage) await spend(models.picker, picked.usage);
-      // Check the stop reason before reading the content: a refusal may leave it empty or partial.
-      if (picked.stop_reason === 'refusal') { record.kind = 'refusal'; yield { t: 'withdraw', why: 'refusal' }; return; }
       const text = (picked.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
       const choice = readPick(text, all);
+      // A crisis outranks everything, even a reply that stopped early; then only a finished reply is read.
+      if (choice.kind === 'crisis') { record.crisis = true; record.kind = 'crisis'; yield { t: 'crisis' }; return; }
+      if (!DONE.has(picked.stop_reason)) {
+        record.kind = stopWhy(picked.stop_reason);
+        yield { t: 'withdraw', why: record.kind };
+        return;
+      }
       record.kind = choice.kind || 'malformed';
-      if (choice.kind === 'crisis') { crisis = true; yield { t: 'crisis' }; return; }
       if (choice.kind === 'unclear' || choice.kind === 'off-topic') {
-        // A short kind needs no writer: the picker's own line is checked and passed on.
-        yield* pass(text, all, q, record);
+        // A short kind needs no writer: the picker's own lines are checked and passed on.
+        yield* pass(text, q, record);
         return;
       }
       if (choice.kind !== 'answer' || !choice.lines.length) { yield { t: 'withdraw', why: choice.kind ? 'empty' : 'malformed' }; return; }
       const narrowed = [`BUILD ${lib.BUILD}`, NARROWED, '', 'LINES: number | reference | meaning', ...choice.lines.map((n) => pack.lines.get(n)), '',
         ...(choice.sayings.length ? ['SAYINGS FROM OTHER TRADITIONS: number | who | meaning', ...choice.sayings.map((n) => pack.sayings.get(n)), ''] : [])].join('\n');
       const known = { lines: new Set(choice.lines), sayings: new Set(choice.sayings) };
-      const r = yield* write(models.writer, [rulesBlock, { type: 'text', text: narrowed }], messages, known, q, spend, record);
-      crisis = r === 'crisis';
+      yield* write(models.writer, [rulesBlock, { type: 'text', text: narrowed }], messages, known, q, spend, record);
     } finally {
-      // A crisis is never logged, whichever net caught it.
-      if (!crisis && config.log) await config.log.put({ ...record, build: lib.BUILD, usd: Math.round(record.usd * 1e6) / 1e6 });
+      // A crisis is never logged, whichever net caught it, and however the reader left. A log that fails
+      // changes nothing the reader got.
+      if (!record.crisis && config.log) {
+        try { await config.log.put({ ...record, build: lib.BUILD, usd: Math.round(record.usd * 1e6) / 1e6 }); } catch { /* not logged */ }
+      }
     }
   }
 
-  // Streams one written reply through the line checks. Returns 'crisis' when the reply's kind was crisis.
+  // Streams one written reply through the line checks and the shape.
   async function* write(model, system, messages, known, q, spend, record) {
-    const check = lineChecker({ pack, known, names, question: q });
+    const check = lineChecker({ screen, known, names, question: q });
+    const shape = shaper(record);
     const usage = {};
-    let stop = '', kind = '', shown = [], paragraphs = 0, marks = 0, asks = 0;
-    let stream;
-    // Each checked line is held to the reply's shape: KIND first, and nothing shown before it.
-    const take = function* (results) {
-      for (const r of results) {
-        if (r.dropped) record.dropped++;
-        for (let text of r.lines) {
-          if (!kind) {
-            if (!text) continue;
-            const k = /^KIND:\s*(.*)$/.exec(text);
-            kind = k && KINDS.has(k[1].trim().toLowerCase()) ? k[1].trim().toLowerCase() : 'malformed';
-            record.kind = kind;
-            if (kind === 'crisis' || kind === 'malformed') return;
-            text = `KIND: ${kind}`;   // the page reads one spelling
-          } else if (/^KIND:/.test(text)) continue;   // a second KIND line changes nothing
-          if (/^\[\[s?\d+\]\]$/.test(text)) marks++;
-          else if (/^(ASK|SAY):\s*\S/.test(text)) asks++;
-          else if (text && !LABEL.test(text)) paragraphs++;
-          shown.push(text);
-          yield { t: 'line', text };
-        }
-      }
-    };
+    let stop = '', chars = 0;
     try {
-      stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort }, system, messages });
+      const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort }, system, messages });
       for await (const ev of stream) {
         if (ev.type === 'message_start' && ev.message?.usage) Object.assign(usage, ev.message.usage);
         else if (ev.type === 'message_delta') {
           if (ev.delta?.stop_reason) stop = ev.delta.stop_reason;
           if (ev.usage?.output_tokens !== undefined) usage.output_tokens = ev.usage.output_tokens;
         } else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') {
-          yield* take(check.push(ev.delta.text));
-          if (kind === 'crisis' || kind === 'malformed') break;   // stop reading: nothing more will be shown
+          chars += ev.delta.text.length;
+          for (const e of shape.take(check.push(ev.delta.text))) yield e;
+          if (shape.halt) break;   // a crisis or a malformed reply: stop reading, nothing more will be shown
         }
       }
-      if (kind !== 'crisis' && kind !== 'malformed') yield* take(check.end());
+      if (!shape.halt) for (const e of shape.take(check.end())) yield e;
     } catch {
-      record.kind = 'error';
-      yield { t: 'withdraw', why: 'error' };
-      return '';
+      if (!shape.crisis) {
+        record.kind = 'error';
+        yield { t: 'withdraw', why: 'error' };
+        return;
+      }
     } finally {
+      // Spend is counted from the API's usage fields. A stream broken off early (a crisis, an error) never
+      // sends its final count: the output streamed so far is then counted at three characters a token, and
+      // whatever the model went on to write before the break reached it is not counted.
+      if (usage.output_tokens === undefined && chars) usage.output_tokens = Math.ceil(chars / 3);
       if (usage.input_tokens !== undefined || usage.output_tokens !== undefined) await spend(model, usage);
     }
-    if (kind === 'crisis') { yield { t: 'crisis' }; return 'crisis'; }
+    if (shape.crisis) { yield { t: 'crisis' }; return; }
     let why = '';
-    if (stop === 'refusal') why = 'refusal';
-    else if (stop === 'max_tokens') why = 'cut';
-    else if (kind === 'malformed' || !kind) why = 'malformed';
-    else if (kind === 'answer' ? !paragraphs || !marks : !asks) why = 'empty';
-    if (why) { record.kind = why === 'malformed' ? 'malformed' : record.kind; record.withdrawn = why; yield { t: 'withdraw', why }; return ''; }
-    const reply = shown.join('\n').trim();
-    const sig = await crypto.subtle.sign('HMAC', await keyP, turnBytes(lib.BUILD, q, reply));
-    yield { t: 'end', turn: b64url(sig) };
-    return '';
+    if (shape.kind === 'malformed' || !shape.kind) why = 'malformed';
+    else if (!DONE.has(stop)) why = stopWhy(stop);
+    else if (shape.kind === 'answer' ? !shape.paragraphs || !shape.marks : !shape.asks) why = 'empty';
+    if (why) { record.withdrawn = why; yield { t: 'withdraw', why }; return; }
+    yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
   }
 
-  // The picker's short reply (unclear, off-topic) shown as it is, through the same checks.
-  async function* pass(text, known, q, record) {
-    const check = lineChecker({ pack, known, names, question: q });
-    const shown = [];
-    let asks = 0;
-    for (const r of [...check.push(text + '\n')]) {
-      if (r.dropped) record.dropped++;
-      for (const line of r.lines) {
-        if (!/^(KIND|ASK|SAY):/.test(line)) continue;   // the short kinds carry nothing else
-        if (/^(ASK|SAY):\s*\S/.test(line)) asks++;
-        shown.push(line);
-      }
-    }
-    if (!asks) { yield { t: 'withdraw', why: 'empty' }; return; }
-    for (const line of shown) yield { t: 'line', text: line };
-    const reply = shown.join('\n');
-    yield { t: 'end', turn: b64url(await crypto.subtle.sign('HMAC', await keyP, turnBytes(lib.BUILD, q, reply))) };
+  // The picker's short reply (unclear, off-topic): the same checks and the same shape, and nothing but its
+  // KIND, ASK and SAY lines.
+  async function* pass(text, q, record) {
+    const check = lineChecker({ screen, known: all, names, question: q });
+    const shape = shaper(record);
+    const results = [...check.push(text + '\n'), ...check.end()]
+      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || /^(KIND|ASK|SAY):/.test(l)) }));
+    const events = shape.take(results);
+    if (shape.crisis) { yield { t: 'crisis' }; return; }
+    if (!['unclear', 'off-topic'].includes(shape.kind) || !shape.asks) { record.withdrawn = 'empty'; yield { t: 'withdraw', why: 'empty' }; return; }
+    yield* events;
+    yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
   }
 }
 
+const stopWhy = (stop) => (stop === 'refusal' ? 'refusal' : stop === 'max_tokens' ? 'cut' : 'stop');
+
 // The picker's reply: KIND, then LINES and SAYING for an answer. Only marks the pack holds survive, at
-// most three lines and one saying, each once.
+// most three lines and one saying, each once. A KIND line that says crisis anywhere makes it a crisis.
 export function readPick(text, known) {
   const out = { kind: '', lines: [], sayings: [] };
   for (const raw of String(text).split('\n')) {
     const line = raw.trim();
     const m = /^(KIND|LINES|SAYING):\s*(.*)$/.exec(line);
     if (!m) continue;
-    if (m[1] === 'KIND') { if (!out.kind) out.kind = KINDS.has(m[2].trim().toLowerCase()) ? m[2].trim().toLowerCase() : ''; continue; }
+    if (m[1] === 'KIND') {
+      const said = m[2].trim().toLowerCase();
+      if (/\bcrisis\b/.test(said)) out.kind = 'crisis';
+      else if (!out.kind) out.kind = KINDS.has(said) ? said : '';
+      continue;
+    }
     for (const tok of m[2].split(/[,\s]+/)) {
       const t = /^(?:\[\[)?(s?)(\d{1,5})(?:\]\])?$/.exec(tok);
       if (!t) continue;

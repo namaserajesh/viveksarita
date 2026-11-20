@@ -26,8 +26,12 @@ function build(env) {
     mode: env.ASK_MODE || 'picker+writer',
     names: String(env.VOICE_NAMES || '').split('\n').map((n) => n.trim()).filter(Boolean),
     turnKey: env.TURN_KEY,
-    // Not atomic: two answers at once can both read the same total. The counter switches answers off near
-    // the cap; the Console spend limit is what cannot be passed.
+    // Not atomic: two answers at once can both read the same total, and KV takes about one write a second
+    // to the same key, so a put under concurrent answers may throw. The handler catches any error from
+    // add(): that spend is missed by the count, and the answer, the crisis handling and the log go on as
+    // if nothing happened. The count also misses output a broken-off stream wrote after the break (see
+    // write() in service/ask.mjs). It switches answers off near the cap; the Console spend limit is what
+    // cannot be passed.
     budget: {
       spent: async () => Number(await env.ASK_KV.get(month())) || 0,
       add: async (usd) => {

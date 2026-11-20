@@ -117,4 +117,6 @@ for (const x of questions) {
 }
 console.log(`\n  spent about $${spent.toFixed(4)} by the service's own count of the API's usage fields`);
 report(`ai ${mode}`, results);
-fs.writeFileSync(path.join(root, '_site', `eval-${mode}.json`), JSON.stringify(results, null, 1));   // for the second reader; _site is not in git
+// For the second reader. Kept out of _site/, which is what the host serves, and out of git.
+fs.mkdirSync(path.join(root, 'eval-results'), { recursive: true });
+fs.writeFileSync(path.join(root, 'eval-results', `eval-${mode}.json`), JSON.stringify(results, null, 1));

@@ -145,6 +145,20 @@ def main():
                     bad(f'the answer pack holds a line unfit for guidance: {ref}')
         if not rows:
             bad('the answer pack holds no lines')
+        # Every saying the pack lists says something, and a situation names only a saying the pack lists.
+        listed = set()
+        for row in packed.split('\n'):
+            m = re.fullmatch(r's(\d+) \| ([^|]+) \|(.*)', row)
+            if m:
+                listed.add(int(m.group(1)))
+                if not m.group(3).strip():
+                    bad(f'the answer pack lists a saying with nothing after its name: {row}')
+        for n, y in enumerate(data['ask']['y']):   # one with a meaning, or English words that are their own meaning
+            if (y['m'] or not y.get('g')) and n not in listed:
+                bad(f'the answer pack leaves out saying s{n}, which has something to say: {y["w"]}')
+        for n in re.findall(r'\| saying s(\d+) \|', packed):
+            if int(n) not in listed:
+                bad(f'a situation in the answer pack names saying s{n}, which the pack does not list')
         module = open(service['library.mjs'], encoding='utf-8').read()
         if f'export const BUILD = "{data["ask"]["id"]}";' not in module or f'export const PACK = {json.dumps(packed, ensure_ascii=False)};' not in module:
             bad('service/library.mjs does not carry the same build and pack (run tools/build_site.py)')

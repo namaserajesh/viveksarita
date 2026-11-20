@@ -73,11 +73,16 @@ checked lines (plan approved by Rajesh Namase, 2026-11-16). Phase 2 of 5 is buil
 eval, with no page and no key. `service/ask.mjs` is the one handler. It sends the help lines, and nothing
 to the model, for a crisis phrasing (the page's own check, imported unchanged); checks the question's
 length, the build id and the month's spend; asks the model with the rules and the library pack as a cached
-prefix; and checks every finished line before it leaves: a line mark the pack does not hold, Sanskrit in
-any script, a verse number in prose, a long quotation or a name on the private list is removed. A refusal
-withdraws the answer and the page answers on the device. Earlier turns of a visit are accepted only with
-the signature the service gave them. The question log keeps the question for 30 days with emails and long
-numbers blanked, and no address or identity.
+prefix; and checks every finished line before it leaves. Removed: a line mark the pack does not hold;
+Sanskrit in any script or with its diacritics; Sanskrit typed in plain letters (matched against the
+library's own Sanskrit, which the build turns into plain letters); a verse number in prose however it is
+punctuated, an ordinal one ("the forty-seventh verse") included; a passage set after "the Gita says"; a
+long quotation, even one split across lines; a name on the private list. Code cannot catch a verse that is
+not in the library typed in plain letters, nor a close paraphrase passed off as scripture: those are left
+to the eval's second reader. A refusal, any stop the model did not choose, or a crisis read anywhere in
+the reply withdraws the answer. Earlier turns of a visit are accepted only with the signature the service
+gave them. The question log keeps the question for 30 days with emails, payment ids, PAN-shaped ids and
+long numbers blanked, no address or identity, and never a crisis.
 
 ```
 node --test "service/test/*.test.mjs"   # the handler on canned replies: no network, no key, no package

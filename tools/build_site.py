@@ -141,7 +141,8 @@ def main():
     read = lambda rel: open(os.path.join(ROOT, rel), encoding='utf-8').read()
     try:
         pack = indexes.pack(data['assets/data/ask.json'])
-        module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'))
+        module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
+                                        indexes.sanskrit_words(lib))
     except ValueError as e:
         sys.exit(f'build_site: {e}')
     write(ROOT, 'service/pack.txt', pack)

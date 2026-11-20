@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { makeAsk, redact, MAX_QUESTION } from '../ask.mjs';
+import { makeAsk, redact, handleRequest, MAX_QUESTION, MAX_REPLY } from '../ask.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const graphText = fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8');
@@ -60,7 +60,7 @@ function fakeClient({ pick = PICK, chunks = [], stop = 'end_turn', pickStop = 'e
             if (fail === text) throw new Error('connection dropped');
             yield { type: 'content_block_delta', index: 1, delta: { type: 'text_delta', text } };
           }
-          yield { type: 'message_delta', delta: { stop_reason: stop }, usage: { output_tokens: 300 } };
+          if (stop !== null) yield { type: 'message_delta', delta: { stop_reason: stop }, usage: { output_tokens: 300 } };   // null: the stream never says why it stopped
           yield { type: 'message_stop' };
         })();
       },
@@ -330,6 +330,10 @@ test('the log blanks emails and long numbers and holds no identity', async () =>
   assert.deepEqual(Object.keys(e).sort(), ['build', 'day', 'dropped', 'follow', 'kind', 'mode', 'q', 'usd']);
   assert.equal(e.day, '2026-11-20');
   assert.equal(redact('call 12345 on the 3rd'), 'call 12345 on the 3rd');
+  // Payment ids with no dot after the @, loosely spaced phone numbers, PAN-shaped ids.
+  assert.equal(redact('pay me at rajan.k@oksbi now'), 'pay me at [email] now');
+  assert.equal(redact('ring +91 98765 - 43210 today'), 'ring [number] today');
+  assert.equal(redact('my PAN is ABCDE1234F'), 'my PAN is [id]');   // invented placeholder shape. pii-allow
 });
 
 test('over HTTP: one JSON object a line, and refusals as JSON with their status', async () => {
@@ -359,4 +363,131 @@ test('the handler refuses to start on a mismatched library or an unpriced model'
   assert.throws(() => makeAsk({ library: { ...library, BUILD: 'other0000000' }, turnKey: 'k' }), /pack is build/);
   assert.throws(() => makeAsk({ library, turnKey: 'k', models: { writer: 'claude-unknown' } }), /no price/);
   assert.throws(() => makeAsk({ library }), /turn key/);
+});
+
+// ---------------------------------------------------------------------------------------------------------
+// Findings from the first review, each with the case that showed it.
+
+const IAST_LINE = `KIND: As Gita 2.47 says, ${IAST_WORD}`;
+const signTurn = async (build, q, a) => {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode('test-turn-key'), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(JSON.stringify([build, q, a])));
+  return btoa(String.fromCharCode(...new Uint8Array(sig))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+};
+
+for (const mode of ['picker+writer', 'single']) {
+  test(`${mode}: a crisis the model catches is never logged, even when the reader leaves at once`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: ['KIND: crisis\n', 'more\n'] }));
+    const r = await ask(body('he hits me when he is drunk and I do not know what to do'));
+    for await (const e of r.events) if (e.t === 'crisis') break;   // what the page does once the help lines are up
+    assert.equal(logged.length, 0);
+  });
+
+  test(`${mode}: a crisis is never logged when the spend count throws`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: ['KIND: crisis\n'] }), { budget: { spent: async () => 0, add: async () => { throw new Error('KV write limit'); } } });
+    assert.deepEqual(await collect(await ask(body('he hits me when he is drunk'))), [{ t: 'crisis' }]);
+    assert.equal(logged.length, 0);
+  });
+
+  test(`${mode}: a spend count that throws never breaks an answer`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: [GOOD] }), { budget: { spent: async () => 0, add: async () => { throw new Error('KV write limit'); } } });
+    assert.equal((await collect(await ask(body('I was fired today')))).at(-1).t, 'end');
+    assert.equal(logged.length, 1);
+  });
+
+  test(`${mode}: a crisis later in an answer turns it into the help lines, unlogged`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: [reply('KIND: answer', 'A first paragraph.', '[[0]]', 'KIND: crisis', 'More.')] }));
+    const ev = await collect(await ask(body('I was fired today')));
+    assert.deepEqual(ev.at(-1), { t: 'crisis' });
+    assert.ok(!ev.some((e) => e.t === 'end' || e.text === 'More.'));
+    assert.equal(logged.length, 0);
+  });
+
+  test(`${mode}: a second KIND line that is no crisis is never shown`, async () => {
+    const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer', 'One.', '[[0]]', 'KIND: off-topic', 'Two.')] }));
+    const lines = linesOf(await collect(await ask(body('I was fired today'))));
+    assert.deepEqual(lines, ['KIND: answer', 'One.', '[[0]]', 'Two.']);
+  });
+
+  test(`${mode}: an answer ends signed only when the model ended it`, async () => {
+    for (const [stop, why] of [[null, 'stop'], ['model_context_window_exceeded', 'stop'], ['pause_turn', 'stop'], ['tool_use', 'stop']]) {
+      const { ask } = setup(mode, fakeClient({ chunks: [GOOD], stop }));
+      assert.deepEqual((await collect(await ask(body('I was fired today')))).at(-1), { t: 'withdraw', why }, String(stop));
+    }
+    const { ask } = setup(mode, fakeClient({ chunks: [GOOD], stop: 'stop_sequence' }));
+    assert.equal((await collect(await ask(body('I was fired today')))).at(-1).t, 'end');
+  });
+
+  test(`${mode}: a log that fails after a good answer changes nothing the reader got`, async () => {
+    const { ask } = setup(mode, fakeClient({ chunks: [GOOD] }), { log: { put: async () => { throw new Error('KV down'); } } });
+    const ev = await collect(await ask(body('I was fired today')));
+    assert.equal(ev.at(-1).t, 'end');
+    assert.ok(!ev.some((e) => e.t === 'withdraw'));
+    const res = await handleRequest(ask, new Request('http://x/api/ask', { method: 'POST', body: JSON.stringify(body('I was fired today')) }));
+    const wire = (await res.text()).trim().split('\n').map((l) => JSON.parse(l));
+    assert.equal(wire.at(-1).t, 'end');
+  });
+
+  test(`${mode}: more than two earlier turns are refused even when every one is signed`, async () => {
+    const client = fakeClient({ chunks: [GOOD] });
+    const { ask } = setup(mode, client);
+    const a = 'KIND: answer\nOne.\n[[0]]';
+    const turns = await Promise.all(['first', 'second', 'third'].map(async (q) => ({ q, a, sig: await signTurn(BUILD, q, a) })));
+    assert.equal((await collect(await ask(body('and now?', { turns: turns.slice(0, 2) })))).at(-1).t, 'end');
+    assert.deepEqual(await ask(body('and now?', { turns })), { status: 400, error: 'turns' });
+  });
+
+  test(`${mode}: a signed earlier turn that is too long is refused`, async () => {
+    const { ask } = setup(mode, fakeClient({ chunks: [GOOD] }));
+    const longA = 'KIND: answer\n' + 'word '.repeat(MAX_REPLY / 5 + 1);
+    const longQ = 'why '.repeat(MAX_QUESTION / 4 + 1);
+    assert.deepEqual(await ask(body('and now?', { turns: [{ q: 'first', a: longA, sig: await signTurn(BUILD, 'first', longA) }] })), { status: 400, error: 'turns' });
+    assert.deepEqual(await ask(body('and now?', { turns: [{ q: longQ, a: 'x', sig: await signTurn(BUILD, longQ.trim(), 'x') }] })), { status: 400, error: 'turns' });
+  });
+
+  test(`${mode}: the question is signed trimmed, so its surrounding spaces do not matter`, async () => {
+    const client = fakeClient({ chunks: [GOOD] });
+    const { ask } = setup(mode, client);
+    const first = await collect(await ask(body('   I was fired today  ')));
+    const a = linesOf(first).join('\n').trim();
+    const turn = { q: 'I was fired today\n', a, sig: first.at(-1).turn };
+    assert.equal((await collect(await ask(body('and now?', { turns: [turn] })))).at(-1).t, 'end');
+    assert.equal(client.calls.at(-1).params.messages[0].content, 'I was fired today');
+  });
+}
+
+test('picker+writer: a picker cut off at its token limit withdraws, and never picks a shortened line', async () => {
+  const client = fakeClient({ pick: 'KIND: answer\nLINES: 1', pickStop: 'max_tokens' });
+  const { ask } = setup('picker+writer', client);
+  assert.deepEqual(await collect(await ask(body('I was fired today'))), [{ t: 'withdraw', why: 'cut' }]);
+  assert.equal(client.calls.length, 1, 'the writer is never called');
+  for (const pickStop of [null, 'model_context_window_exceeded']) {
+    const c = fakeClient({ pick: PICK, pickStop });
+    assert.deepEqual(await collect(await setup('picker+writer', c).ask(body('I was fired today'))), [{ t: 'withdraw', why: 'stop' }]);
+  }
+});
+
+test('picker+writer: a crisis anywhere in the picker reply is a crisis', async () => {
+  const client = fakeClient({ pick: 'KIND: answer\nLINES: 0\nKIND: crisis' });
+  const { ask, logged } = setup('picker+writer', client);
+  assert.deepEqual(await collect(await ask(body('I was fired today'))), [{ t: 'crisis' }]);
+  assert.equal(client.calls.length, 1);
+  assert.equal(logged.length, 0);
+});
+
+test('picker+writer: the picker short kind shows only its checked lines, one KIND spelling, and signs just those', async () => {
+  const client = fakeClient({ pick: `KIND: Unclear\nASK: Who will not speak to you?\n${IAST_LINE}\nASK: As Gita 2.47 says, who?` });
+  const { ask } = setup('picker+writer', client);
+  const ev = await collect(await ask(body('they will not speak')));
+  assert.deepEqual(linesOf(ev), ['KIND: unclear', 'ASK: Who will not speak to you?']);
+  const a = linesOf(ev).join('\n');
+  assert.equal((await collect(await ask(body('my brother', { turns: [{ q: 'they will not speak', a, sig: ev.at(-1).turn }] })))).at(-1).t, 'end');
+});
+
+test('the names list catches a hyphenated spelling and a surname alone', async () => {
+  for (const said of ['As Quillon-Varde would say, breathe.', 'Varde would say, breathe.', 'quillon says breathe.']) {
+    const { ask } = setup('single', fakeClient({ chunks: [reply('KIND: answer', said, 'Breathe.', '[[0]]')] }));
+    const lines = linesOf(await collect(await ask(body('I was fired today'))));
+    assert.ok(!lines.includes(said), said);
+  }
 });
