@@ -144,7 +144,16 @@ def main():
     write(args.out, 'assets/mark.svg', MARK_FILE)
     # The answer service's copy of the library. It sits outside the site folder: nothing in it is secret, but the
     # site serves only what a page loads.
-    write(ROOT, 'service/pack.txt', indexes.pack(data['assets/data/ask.json']))
+    # library.mjs is the same pack with the rules and the crisis check's lexicon, as the service imports it.
+    read = lambda rel: open(os.path.join(ROOT, rel), encoding='utf-8').read()
+    try:
+        pack = indexes.pack(data['assets/data/ask.json'])
+        module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
+                                        indexes.sanskrit_words(lib))
+    except ValueError as e:
+        sys.exit(f'build_site: {e}')
+    write(ROOT, 'service/pack.txt', pack)
+    write(ROOT, 'service/library.mjs', module)
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
 
 

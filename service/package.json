@@ -1,0 +1,14 @@
+{
+  "name": "wisdom-library-service",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "description": "The answer service for the Wisdom Library's question box: one handler, run locally (dev.mjs) or as the site's Cloudflare Pages Function.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.0.0"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "dev": "node dev.mjs"
+  }
+}

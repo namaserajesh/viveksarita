@@ -129,6 +129,48 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Added
+- The answer service, phase 2 of the approved plan (Rajesh Namase, 2026-11-16): `service/ask.mjs`, one
+  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 112 cases, both writer
+  modes). A crisis phrasing gets the help lines from the page's own check and never reaches the model.
+  Limits: question length, the build id, the month's spend (stops at 90% of $5), and at most two earlier
+  turns, each signed by the service so none can be forged. Two modes from one setting: the default has
+  Haiku 5.5 read the whole pack and pick the lines, then Sonnet 5.5 write from those lines alone
+  (`docs/ask/picker-rules.md`); `single` has Haiku 5.5 read and write. Every finished line is checked before
+  it leaves: unknown marks, Sanskrit in any script or in Roman letters with diacritics, a verse number in
+  prose, a long quotation and any name on a list kept outside the repo are removed; a refusal, a cut-off or
+  a malformed reply withdraws the answer. The question log keeps 30 days, with emails and long numbers
+  blanked and no address or identity; a crisis is never logged. After a second reader's review: a crisis
+  the model reads is never logged, even when the reader leaves at once or the spend count fails, and a
+  crisis read later in a reply turns it into the help lines; only a reply the model ended is signed;
+  Sanskrit typed in plain letters is caught against the library's own Sanskrit (the build turns its
+  Devanagari into plain letters), with more reference shapes, quotations across lines and guillemets, and
+  passages set after a text's name; a failed log or spend count never changes an answer; payment ids,
+  PAN-shaped ids and loosely spaced numbers are blanked; any part of a listed name is caught. After the
+  second round: a crisis in the unfinished last line of a broken stream, inside an open quotation or after
+  a malformed opening is still the help lines; plain-letter Sanskrit counts whole words only (pieces of
+  joined words made "assistant" and "humanity" read as Sanskrit); a person in the question called Krishna or
+  Rama keeps honest lines about them; a quote that never closes no longer swallows its paragraph; a date
+  such as 15.08.26 passes; a broken-off stream is charged for what it wrote. After the third round: a KIND
+  line is read however it is dressed, and a reply whose first line says crisis is a crisis; a name the
+  visitor asks about as the figure ("What does Krishna say") stays a voice everywhere, and a private person
+  ("my son Krishna") leaves only the passage rules; a quotation opened beside a text's name or the word
+  "text" is judged whole however many lines it runs or if it never closes; a three-part number is a date
+  only after a date word and never when the pack cites it; a passage around "as the Gita says" and one in
+  straight single quotes are caught.
+- The answer pack gives each English proverb its own words as its meaning. The English proverbs table has
+  no meaning column, so ten sayings reached the model as a number and a name with nothing to say; a saying
+  in another language with no meaning written would now be left out with its mentions. The build also writes `service/library.mjs`.
+  `service/dev.mjs`, `functions/api/ask.js`, `service/package.json` and `wrangler.toml` are written and not
+  run: nothing is installed or deployed, and no model has been called.
+- The answer eval: `tools/eval_ask.mjs` and `docs/ask/eval/questions.tsv`, with the 98 questions the repo
+  already had as the tuning set (today's engine: 97 right), plus the 157 further questions of 2026-11-16, labeled
+  by a separate agent from the names of the places alone (255 tuning questions; today's engine leads 214, 84%).
+  The held-out set (60 questions) and the extra crisis set (20: indirect English, Hindi and Marathi in both
+  scripts) were written on 2026-11-20 by an agent that never saw the repo. Today's on-device engine, measured:
+  16 of the 60 held-out questions right (27%), and 1 of the 20 crisis phrasings caught (5%). The AI arm prints its cost and runs only with
+  `--yes-spend` and the key file, and writes its results to `eval-results/` (not in git, not served). `tools/check_ask.mjs` now proves that the service reads every question as
+  the page does and that no crisis phrasing reaches the model; `tools/check_site.py` that the pack holds
+  only lines fit for guidance, numbered as the page numbers them, and that every build writes it alike.
 - Groundwork for answers written for the question itself (plan approved by Rajesh Namase, 2026-11-16: the
   word-matching engine is not strong enough; a guide that understands the question, quoting only checked
   lines). `docs/ask/guide-rules.md` holds the rules the guide answers under: its bounds (danger, health, law,
