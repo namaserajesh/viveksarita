@@ -269,16 +269,25 @@ document.addEventListener('leaves', addPictures);
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('.leaf-pic');
   if (!b) return;
+  if (b.getAttribute('aria-busy') === 'true') return;   // one picture at a time, however fast the presses
+  const status = b.parentElement.querySelector('.copy-status');
+  const say = (text) => { for (const st of document.querySelectorAll('.copy-status')) st.textContent = ''; if (status) status.textContent = text; };
+  b.setAttribute('aria-busy', 'true');
+  const slow = setTimeout(() => say('Making the picture…'), 300);   // said only if it takes long enough to wonder
   try {
-    const { show } = await import('./picture.js');
-    await show(b);
+    // Never an open-ended wait: a picture that has not come in ten seconds is not coming.
+    const late = new Promise((done, fail) => { setTimeout(() => fail(new Error('the picture took too long')), 10000); });
+    const { show } = await Promise.race([import('./picture.js'), late]);
+    await Promise.race([show(b), late]);
+    say('');
   } catch (err) {
     console.error('Wisdom Library: the picture could not be made', err);
-    const status = b.parentElement.querySelector('.copy-status');
-    for (const st of document.querySelectorAll('.copy-status')) st.textContent = '';
     const said = 'The picture could not be made here. Copy the line as a quote instead.';
-    if (status) status.textContent = said;
+    say(said);
     announce(said);
+  } finally {
+    clearTimeout(slow);
+    b.removeAttribute('aria-busy');
   }
 });
 

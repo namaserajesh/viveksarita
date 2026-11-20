@@ -59,11 +59,15 @@ function wrap(ctx, text, width) {
 async function draw(v) {
   const { colors, fonts } = palette();
   const face = (weight, size, family) => `${weight} ${size}px ${family}`;
-  // The web fonts are asked for by name before anything is measured; if they cannot be had, the stack's next face draws.
-  try {
-    await Promise.all([document.fonts.load(face(400, 60, fonts.read), v.lines.join(' ')), document.fonts.load(face(400, 40, fonts.read), v.en),
-      document.fonts.load(face(600, 30, fonts.ui), v.ref)]);
-  } catch (err) { /* the fallback faces draw */ }
+  // The two web fonts are asked for by their own names before anything is measured (the page has them already,
+  // unless it is still loading). Only the first name of each stack is asked for: the stand-in faces after it are
+  // fonts on the device, which some browsers refuse to load on request. The wait is short and never open-ended;
+  // if a font cannot be had, the stack's next face draws.
+  const first = (stack) => stack.split(',')[0].trim();
+  await Promise.race([
+    Promise.allSettled([document.fonts.load(face(400, 60, first(fonts.read)), v.lines.join(' ')), document.fonts.load(face(400, 40, first(fonts.read)), v.en),
+      document.fonts.load(face(600, 30, first(fonts.ui)), v.ref)]),
+    new Promise((done) => { setTimeout(done, 1500); })]);
   const canvas = el('canvas', { width: SIZE, height: SIZE });
   const ctx = canvas.getContext('2d');
   ctx.textBaseline = 'alphabetic';
