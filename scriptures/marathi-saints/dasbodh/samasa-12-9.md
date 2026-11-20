@@ -239,7 +239,7 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 युक्तिवीण साजिरा योग । तो दुराशेचा रोग ।  
 संगतीच्या लोकांचा भोग । उभा ठेला ॥ १२.९.२४ ॥  
 
-EN (ours): A fine-looking practice without sound method is a sickness of false hope; it is the people around him who end up suffering for it.
+EN (ours): A fine-looking practice without sound method is a sickness of false hope; it is the people around the one who follows it who end up suffering for it.
 
 Status: witness-checked  
 Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20: agrees. 1915 print, printed p. 289: agrees. Our meaning: a second reading on 2026-11-20 left योग unsettled: a spiritual discipline, or simply an undertaking; skill and method confirmed.
@@ -253,7 +253,7 @@ Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20
 EN (ours): Never do that; never cause people pain; in your heart think of the mighty Raghunatha.
 
 Status: witness-checked  
-Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20, the disputed word twice independently: the base read समर्थ, corrected here to the Dev print's समर्था. 1915 print, printed p. 289: agrees on the corrected word; reads व्यथा.
+Check: Dev print, printed p. 449 (leaf n560), page image read once on 2026-11-20, the disputed word twice independently: the base read समर्थ, corrected here to the Dev print's समर्था. 1915 print, printed p. 289: agrees on the corrected word; reads व्यथा. Our meaning: a re-read on 2026-11-20 found the corrected form leaves the meaning as it is.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 

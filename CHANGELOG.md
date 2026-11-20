@@ -24,6 +24,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   wrong sibilant typed in one ovi, so the README no longer counts it as a spelling habit of the base. The second
   read also found a missed difference in 11.5.17 and showed that the first read's other difference in 12.9.27 was a
   footnote numeral. Statuses now: 96 `witness-checked`, 4 `doubtful`.
+- After the print corrections the meanings reader re-read the corrected ovis (2026-11-20): 12.10.35's corrected word
+  leaves its sense unsettled, so it is marked "[meaning unsettled]" and kept out of guidance; 12.10.20, 11.5.21 and
+  12.9.24 get plainer English; 12.9.25 stands. Nine ovis are now open for a third reading.
 - The site marks the Dasbodh's verses and titles `lang="mr"` (a `lang` field in `tools/sitegen/texts.py`, carried
   into the search, saved-lines, connections and answer data); its reader offers "Marathi" where others offer
   "Sanskrit". Copy that called every text Sanskrit now names both languages. `tools/check_meter.py` skips the

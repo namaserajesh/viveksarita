@@ -192,7 +192,7 @@ Check: Dev print, printed p. 416 (leaf n527), page image read once on 2026-11-20
 हिरवटासी दुरी धरावें । कचरटासी न बोलावें ।  
 समंध पडता सोडून जावें । येकीकडे ॥ ११.५.२१ ॥  
 
-EN (ours): Keep away from the raw; do not talk with the petty; if you get entangled with them, step aside and go.
+EN (ours): Keep away from the immature; do not talk with the petty; if you get entangled with them, step aside and go.
 
 Status: witness-checked  
 Check: Dev print, printed p. 417 (leaf n528), page image read once on 2026-11-20: agrees. 1915 print, printed p. 269: reads सांडूनि for सोडून. Our meaning: a second reading on 2026-11-20 left हिरवटासी unsettled (immature, or lewd) and found no support for "quarrelsome" in कचरटासी (petty, or faint-hearted).

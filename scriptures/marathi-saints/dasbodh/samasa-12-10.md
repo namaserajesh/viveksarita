@@ -185,7 +185,7 @@ Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20
 परांतरास न लावावा ढका । कदापि पडों नेदावा चुका ।  
 क्ष्मासीळ तयाच्या तुका । हानी नाहीं ॥ १२.१०.२० ॥  
 
-EN (ours): Do not wound another person's heart; never let a mistake happen; the forgiving man's worth suffers no loss.
+EN (ours): Do not wound another person's heart; never let a mistake happen; a forgiving person's worth suffers no loss.
 
 Status: witness-checked  
 Check: Dev print, printed p. 451 (leaf n562), page image read once on 2026-11-20, the disputed word twice independently: the base read स्मासीळ, corrected here to the Dev print's क्ष्मासीळ. 1915 print, printed p. 291: reads क्षमाशील where the base had स्मासीळ (a second read has क्षमाशीळ); कोण नाहीं for हानी नाहीं. Our meaning: second reading, 2026-11-20: confirmed, weight or stature.
@@ -332,12 +332,12 @@ Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20
 याकारणें समुदाव । जाला पाहिजे मोहोछाव ।  
 हातोपातीं देवाधिदेव । वोळेसा करावा ॥ १२.१०.३५ ॥  
 
-EN (ours): That is why a community must form, with great festivity, and the God of gods be made gracious at once.
+EN (ours): [meaning unsettled] That is why a community must form, with great festivity, and the God of gods be made gracious by its own hands (or: at once).
 
 Status: witness-checked  
-Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20, the disputed word twice independently: the base read हातोहातीं, corrected here to the Dev print's हातोपातीं. 1915 print, printed p. 291 to 292: agrees on the corrected word; reads महोत्सव for मोहोछाव. Our meaning: second reading, 2026-11-20: gracious confirmed; the idiom means at once.
+Check: Dev print, printed p. 452 (leaf n563), page image read once on 2026-11-20, the disputed word twice independently: the base read हातोहातीं, corrected here to the Dev print's हातोपातीं. 1915 print, printed p. 291 to 292: agrees on the corrected word; reads महोत्सव for मोहोछाव. Our meaning: a re-read on 2026-11-20, after the print correction, left हातोपातीं unsettled: promptly, then and there (a variant of the old idiom); by its own hands, through direct personal service; or with hand and foot, with all one's effort.
 
-**Do not use in groups:** devotional: keep it for a group that shares the tradition.
+**Do not use in groups:** Its meaning is unsettled after a re-read (2026-11-20), so it is not offered as guidance until it is settled; devotional in any case.
 
 ## 12.10.36
 आता समुदायाकारणें । पाहिजेती दोनी लक्षणें ।  

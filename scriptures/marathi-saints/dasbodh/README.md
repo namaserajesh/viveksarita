@@ -18,10 +18,11 @@ The devotional and metaphysical dashakas are left out on purpose: the site is a 
 samasas are the book's plainest counsel on effort, conduct and living with people.
 
 **Build status.** Stages 1 to 3 (ingest, check against two prints, meanings) were done on 2026-11-20 by one
-worker. The meanings were read a second time on 2026-11-20 by a separate reader, from the Marathi alone: 76 sound,
-16 reworded, 1 unsettled between the two readers (11.5.23), and 7 with a word left unsettled (11.5.18, 11.5.21,
-12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11). Those eight are the open ovis; each Check line, after "Our
-meaning:", gives the second reading's answer or names the two senses still open. Stage 4 is not done on purpose:
+worker. The meanings were read a second time on 2026-11-20 by a separate reader, from the Marathi alone, and the
+corrected ovis were re-read after the print corrections. Counted from the files: 27 of the 100 English
+lines differ from the first draft and 73 stand as first written; two are marked "[meaning
+unsettled]" (11.5.23, 12.10.35), and seven keep a word unsettled (11.5.18, 11.5.21, 12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11). Those nine are the open
+ovis; each Check line, after "Our meaning:", gives the reading's answer or names the senses still open. Stage 4 is not done on purpose:
 no ovi is in an index, in `MAP.md`, in a curated list or in the topic tags. Stage 5, the fresh-context review, is
 still to come.
 
@@ -72,6 +73,7 @@ None yet (stage 4).
 |---|---|
 | 11.5.17 | Advice to do someone harm covertly, by other hands. Not offered as guidance |
 | 11.5.23 | Its meaning is unsettled between two readers (help for the fighter, or pushing away the one who wants to fight). Not offered as guidance until a third reading settles it |
+| 12.10.35 | The sense of its corrected word is unsettled after a re-read (by its own hands, at once, or with all one's effort). Not offered as guidance until settled; devotional in any case |
 | 11.5.20 | Testing people, dropping some and humbling their pride: hard counsel for a leader, no license to use people. Private counsel only |
 | 11.5.21 | Read at someone, it labels them; its two words are not yet settled. Private counsel only |
 | 12.9.1, 12.9.6 | Said to a person in poverty, 12.9.1 calls him lazy, gluttonous and foolish, and 12.9.6 calls him a wretch. Private counsel only; never in reply to someone who is poor |
@@ -176,10 +178,9 @@ root in 12.10.8.
 
 ## Not yet done
 
-- A third reading for the eight open ovis (11.5.18, 11.5.21, 11.5.23, 12.9.20, 12.9.24, 12.9.26, 12.10.8,
-  12.10.11); a dictionary of old Marathi would likely settle most of the words.
+- A third reading for the nine open ovis (11.5.18, 11.5.21, 11.5.23, 12.9.20, 12.9.24, 12.9.26, 12.10.8, 12.10.11, 12.10.35); a dictionary of old Marathi would likely settle most
+  of the words.
 - A second read of the Dev pages for the 72 ovis not yet read twice (running), and a decision on the four doubtful
   ovis.
-- A fresh look at the meanings of the corrected ovis whose word changed in sense (12.10.35 above all).
 - Stage 4 (indexes, `MAP.md`, topic tags) and stage 5 (fresh-context review).
 - The other six samasas of the selection.
