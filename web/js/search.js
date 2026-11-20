@@ -37,7 +37,7 @@ function load() {
 // (12.82.30 as "abcd" and "ef") is found by its number and opens at its first half.
 // The number may be typed with dots, colons or spaces ("2.47", "2:47", "2 47"). Returns the verses to
 // offer, and `miss` when the words were a reference to a text we hold but no verse has that number.
-const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti', Arthashastra: 'the Arthashastra selection', 'Yoga Vasistha': 'the Yoga Vasistha selection' };
+const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti', Arthashastra: 'the Arthashastra selection', 'Yoga Vasistha': 'the Yoga Vasistha selection', Dasbodh: 'the Dasbodh selection' };
 const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.').replace(/\.+$/, '');
 const NUMBER = /^\d+(\.\d+)*[a-z+\d]*$/;   // what a verse number looks like once typed forms are folded
 function jumps(d, q) {
@@ -79,7 +79,7 @@ function group(title, items, total) {
 function verseItem(d, v) {
   return el('li', { class: 'search-verse' },
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.x], 'aria-hidden': 'true' }), link(d, v.u, v.r)),
-    el('p', { class: 'search-sa', lang: 'sa', text: v.s.split('\n').join(' ') }),
+    el('p', { class: 'search-sa', lang: v.l || 'sa', text: v.s.split('\n').join(' ') }),
     el('p', { class: 'search-en', text: v.e }),
     v.c ? el('p', { class: 'search-care', text: 'A hard verse: read with care. It is shown in its chapter under a caution label.' }) : null);
 }

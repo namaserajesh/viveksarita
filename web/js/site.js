@@ -149,7 +149,7 @@ document.addEventListener('click', async (e) => {
   let said;
   try {
     await navigator.clipboard.writeText(b.dataset.quote);
-    said = 'Copied: the Sanskrit, the reference and the meaning.';
+    said = 'Copied: the verse, the reference and the meaning.';
   } catch (err) {
     said = 'Copying is blocked in this browser. Select the verse and copy it by hand.';
   }

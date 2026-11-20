@@ -70,7 +70,7 @@ function show(d, id) {
   const total = v.k.length + v.a.length + v.o.length + v.c.length;
   note.textContent = `${total} ${total === 1 ? 'tie' : 'ties'}. The picture and the list show the same thing.`;
   const verse = el('div', { class: 'conn-verse' },
-    el('p', { class: 'sa', lang: 'sa' }, ...v.s.split('\n').map((line) => el('span', { class: 'sa-line', text: line }))),
+    el('p', { class: 'sa', lang: v.l || 'sa' }, ...v.s.split('\n').map((line) => el('span', { class: 'sa-line', text: line }))),
     el('p', { class: 'leaf-en', text: v.e }));
   const here = address(d, v.u);
   verse.append(el('p', { class: 'conn-open' }, el('a', { href: here.href, 'data-soon': here.soon, text: 'Read it in its chapter' })));

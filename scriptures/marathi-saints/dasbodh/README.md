@@ -1,0 +1,146 @@
+# Dasbodh: a selection
+
+The *Dasbodh* (दासबोध) of Samarth Ramdas (died 1681 or early 1682), a 17th-century Marathi work in ovi verse:
+twenty dashakas of ten samasas each, cast as a teacher's instruction to his disciple (every samasa closes
+"in the dialogue of teacher and disciple"). It is the library's first text in Marathi; every other text is Sanskrit.
+
+Stored: three whole samasas, 100 ovis, one file each. This is the pilot of a selection of nine samasas (273 ovis)
+chosen on 2026-11-20 for practical conduct (Rajesh Namase, 2026-11-20: "go-ahead for a selection first"):
+
+| File | Samasa | Title in the text | Subject | Ovis |
+|---|---|---|---|---|
+| [`samasa-11-5.md`](samasa-11-5.md) | 11.5 | राजकारणनिरूपण | Leading a community | 27 |
+| [`samasa-12-9.md`](samasa-12-9.md) | 12.9 | यत्‌नशिकवण | Teaching on effort | 30 |
+| [`samasa-12-10.md`](samasa-12-10.md) | 12.10 | उत्तमपुरुषनिरूपण | The good person | 43 |
+
+The other six of the nine (2.2, 11.3, 12.1, 18.7, 19.3, 19.4) follow once this pilot has had its second reader.
+The devotional and metaphysical dashakas are left out on purpose: the site is a life guide, and these three
+samasas are the book's plainest counsel on effort, conduct and living with people.
+
+**Build status.** Stages 1 to 3 (ingest, check against two prints, meanings) were done on 2026-11-20 by one
+worker. Stage 4 is not done on purpose: no ovi is in an index, in `MAP.md`, in a curated list or in the topic tags,
+and none will be until a second reader has gone through the meanings (the open questions are on each Check line,
+after "Our meaning:"). Stage 5, the fresh-context review, is still to come.
+
+## Who speaks
+
+Ramdas speaks throughout, as the teacher, to his listeners, whom he addresses directly (11.5.27, 12.9.5,
+12.10.36); the disciple's questions are reported, not dramatized. In 12.9 a destitute man's question (ovis 1 to 4) is put by "someone" and answered by
+"someone" (ovi 5).
+
+**12.9, ovis 17 to 27, are a kirtan leader's conduct**: how one who tells God's story to an audience should
+sing, keep rhythm, hold the audience and live as he speaks. They are flagged in the file, kept as the text has
+them, and not offered as general guidance, even where a line (12.9.23, "walk as you talk") reads well on its own.
+
+## Numbering
+
+Cited as dashaka.samasa.ovi: **12.10.39** is dashaka 12, samasa 10, ovi 39. The numbers are the base page's; for
+these three samasas they agree with both prints, ovi for ovi (27, 30 and 43 ovis). About 55 of the 200 samasas
+on the base pages have numbering slips; none of the nine chosen has one.
+
+Each ovi is stored on two lines, as on the base page. The closing number mark is rewritten in the library's form
+(॥ १२.१०.३९ ॥ for the page's ॥ ३९ ॥); three marks on the base pages had slips that are number marks, not text
+(12.9.5 closes with a single danda, 12.10.8 and 12.10.14 lack a space), and the rewrite removes them. No word of
+the text is changed.
+
+Marathi ovi has no fixed syllable count, so `tools/check_meter.py` skips this folder by name (its
+`NO_METER` list); the meter check for the Sanskrit texts is unchanged.
+
+## How to use a line
+
+Not yet. No line is offered for quoting or as guidance until stage 4, after the second reader. When it comes:
+quote the Marathi exactly from the file with its number, and give our meaning in the same message; in a
+mixed-faith group, use only lines that do not name God.
+
+## Index A: for groups
+
+None yet (stage 4).
+
+## Index B: personal counsel
+
+None yet (stage 4).
+
+## Do not use in groups
+
+| Ovis | Why |
+|---|---|
+| 11.5.17 | Advice to take a harmful step covertly, through others. Not offered as guidance |
+| 12.9.1, 12.9.2, 12.9.6 | Said to a person in poverty, they call him lazy, foolish and luckless. Private counsel only; never in reply to someone who is poor |
+| 12.9.17 to 12.9.27 | A kirtan leader's conduct, not general guidance. Not offered as guidance |
+| 12.10.30 | "Learning without action is a dog's vomit": aimed at a person, an insult. Private counsel only |
+| 12.9.9, 12.9.12, 12.10.4, 12.10.13, 12.10.15, 12.10.31 to 12.10.35 | Devotional (worship, prayer, God's name): only where the audience shares the tradition |
+
+No ovi in these three samasas ranks people by caste or birth, speaks of women, or belittles another faith.
+Two of the six still to come carry such lines (2.2.3 and 2.2.39; 19.3.2 blames poverty on sin), and are marked
+do-not-use in the selection decision.
+
+## Not in the Dasbodh
+
+A well-known line on effort that is often credited to this book is, according to the introduction of the 1915
+print, from Ramdas's separate short poems and not from the *Dasbodh*. That is to be confirmed on a second page
+before the line goes into `sayings/misattributed.md`; it is not quoted here.
+
+## Sources and rights
+
+| Part | Source | Rights and use |
+|---|---|---|
+| Base text | Marathi Wikibooks, fetched 2026-11-20: दासबोध/दशक अकरावा (rev. 36658) and दासबोध/दशक बारावा (rev. 36664). Marathi Wikisource moved the text to Wikibooks on 2026-08-20; its readings follow S. S. Dev's edition, made from Kalyanswami's manuscript (verified on sample lines, inferred for the whole) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution. Copied by script, line for line |
+| Print check | S. S. Dev's edition, 6th printing, Shaka 1847 (1925/26), archive.org `ksu.k1776.shrimatdasbodhap0000unse`: printed pp. 415 to 417 and 447 to 453 (leaves n526 to n528, n558 to n564), page images read once on 2026-11-20 | The verse text is public domain. Read to compare the verse text only; the editor's footnotes on those pages were not copied or used for our meanings |
+| Second witness | *Shri Dasbodh*, Bhat ani Mandali, Pune, October 1915 (a different print line), archive.org `Shri.Dasbodh.of.Shri.Samartha.Ramdas.Marathi`: printed pp. 268 to 269 and 288 to 292 (leaves n302, n303, n322 to n326), page images read once on 2026-11-20 | Public domain mark on archive.org. Read to compare; nothing copied beyond the variants recorded here |
+| Meanings | Our own, written from the Marathi | No English translation of the Dasbodh was opened or consulted (modern translations are in copyright) |
+
+**Spelling conventions not counted as differences.** The base page writes क्श where the prints have क्ष, म्ह where
+Dev has ह्म, runs चि and च onto the word before, and differs in places on an anusvara, a long or short i or u,
+ब for व (बिघडलें, Dev विघडलें), ल for ळ (दुर्बल, Dev दुर्बळ), द्ध for Dev's ध्य (युद्ध), a zero-width joiner in
+यत्‌न, and word spacing (12.10.9). The 1915 print modernizes throughout: ए for ये, न द्यावा for नेदावा, संबंध for
+संमंध, क्षमा for क्ष्मा, यत्न for येत्न. Its word-level variants are recorded on each Check line.
+
+## Verification
+
+| Samasa | print-checked | witness-checked | single-source | doubtful |
+|---|---|---|---|---|
+| 11.5 | 0 | 22 | 0 | 5 |
+| 12.9 | 0 | 25 | 0 | 5 |
+| 12.10 | 0 | 38 | 0 | 5 |
+| All | 0 | 85 | 0 | 15 |
+
+The rule applied (one worker, 2026-11-20): an ovi that agrees with the Dev print, apart from the spelling
+conventions above, is `witness-checked`, with the 1915 print's variants recorded as readings of another print
+line. An ovi where the base differs from the Dev print in a letter beyond those conventions is `doubtful`,
+whatever the 1915 print reads, because the base claims to follow Dev. No ovi is `print-checked`: each print was
+read once, and a status rises to print-checked only on two independent reads (`../../README.md`, status words).
+
+## Differences between the base and the Dev print
+
+Every one of the 15 doubtful ovis. In 12 of them the 1915 print sides with Dev against the base, which points to
+a slip in the base; in 11.5.15 and 12.9.27 it sides with the base; in 12.9.1 it has another word. None is corrected yet: a correction needs
+two independent reads of the print, and a separate worker to apply it.
+
+| Ovi | Dev print | 1915 print |
+|---|---|---|
+| 11.5.4 | राजकारण for राजकरण | एक for मुख्य; राजकारण for राजकरण; विषयीं for विषईं |
+| 11.5.11 | कार्ये for कायें | उपाय for उपाये; कार्य for कायें; प्रयत्नें for प्रेत्नें |
+| 11.5.14 | दुःख for दुखः | दुःख for दुखः |
+| 11.5.15 | सान्निध for सन्निध | सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा |
+| 11.5.18 | सोसीना for सोसीन; बहुत for बहुतेक | सोसीना for सोसीन; बहुत for बहुतेक |
+| 12.9.1 | वेस्तें for वेस्त; दुर्बळ for दुर्बल | ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त |
+| 12.9.3 | सोयेरे for सोएयेरे | सोयरें, धायरें; ओळख for वोळखी; परदेशी |
+| 12.9.16 | मर्यादा for मर्याद | मर्यादा for मर्याद; क्रिया शुद्ध for क्रियासिद्धि |
+| 12.9.25 | समर्था for समर्थ | समर्था for समर्थ; व्यथा |
+| 12.9.27 | संगीतें for संगीत; काये for काय | agrees with the base (संगीत, काय) |
+| 12.10.19 | समाधान for सामाधान | समाधान for सामाधान |
+| 12.10.20 | क्षमासीळ for स्मासीळ | क्षमाशील for स्मासीळ; कोण नाहीं for हानी नाहीं |
+| 12.10.23 | हें for तें (second quarter) | हें for तें; निमित्त |
+| 12.10.24 | चिमोटा for चिमोट | चिमोटा for चिमोट; राखीत |
+| 12.10.35 | हातोपातीं for हातोहातीं | महोत्सव for मोहोछाव; हातोपातीं for हातोहातीं |
+
+## Corrections log
+
+None: every stored word is as on the base pages.
+
+## Not yet done
+
+- A second reader for the meanings (each doubt is on its Check line after "Our meaning:").
+- A second, independent read of the Dev pages for the 15 differences, then corrections by a separate worker.
+- Stage 4 (indexes, `MAP.md`, topic tags) and stage 5 (fresh-context review).
+- The other six samasas of the selection.

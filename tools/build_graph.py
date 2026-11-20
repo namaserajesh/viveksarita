@@ -27,6 +27,7 @@ TEXT_NAMES = {  # display names; Vedic verses all belong to one node
     'Gita': 'Bhagavad Gita', 'Uddhava': 'Uddhava Gita', 'Chanakya': 'Chanakya Niti',
     'Vidura': 'Vidura Niti', 'Krishna Niti': 'Krishna Niti', 'Ramayana': 'Ramayana selection',
     'Arthashastra': 'Arthashastra selection', 'Yoga Vasistha': 'Yoga Vasistha selection',
+    'Dasbodh': 'Dasbodh selection',
     'Vedic': 'Vedic selection',
 }
 SAYING_LINE = ('Reference', 'Proverb', 'कहावत', 'म्हण', 'Line', 'His line (as published)')

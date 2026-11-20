@@ -34,6 +34,8 @@ def ask(site):
             index[vid] = len(verses)
             verses.append({'r': C.reference(lib, v), 's': v['sa'], 'e': v['en'], 'c': int(v['status'] in ('print-checked', 'witness-checked')),
                            't': v['status'], 'g': int(bool(v.get('group_ok'))), 'u': urls.verse(v), 'p': v['text']})
+            if texts.lang(v['text']) != 'sa':   # the verse's language tag, written only when it is not Sanskrit
+                verses[-1]['l'] = texts.lang(v['text'])
             if v['gloss']:   # the names and Sanskrit words its meaning keeps, as places in `gl`
                 verses[-1]['n'] = [gl.setdefault(i, len(gl)) for i in v['gloss'][:3]]
         return index[vid]
@@ -141,7 +143,8 @@ def search(site):
     from . import pages_life
     from .pages_reader import hard
     lib = site.lib
-    verses = [{'r': C.reference(lib, v), 'n': v['ref'], 'x': v['text'], 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'c': int(hard(v))}
+    verses = [{'r': C.reference(lib, v), 'n': v['ref'], 'x': v['text'], 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'c': int(hard(v)),
+               **({'l': texts.lang(v['text'])} if texts.lang(v['text']) != 'sa' else {})}   # a language tag only when it is not Sanskrit
               for v in lib.verses]
     situations = [{'l': s['label'], 'u': urls.situation(lib, s), 'a': lib.area_by_id[lib.theme_area[s['theme']]]['name']}
                   for s in lib.of_type('situation')]
@@ -153,7 +156,7 @@ def search(site):
     names = {'Gita': ['bhagavad gita', 'bhagavadgita', 'gita', 'bg'], 'Uddhava': ['uddhava gita', 'uddhava', 'bhagavatam', 'bhagavata', 'ug'],
              'Ramayana': ['ramayana', 'ram'], 'Chanakya': ['chanakya niti', 'chanakya', 'cn'], 'Vidura': ['vidura niti', 'vidura', 'vn'],
              'Krishna Niti': ['krishna niti', 'krishna', 'kn'], 'Arthashastra': ['arthashastra', 'kautilya'],
-             'Yoga Vasistha': ['yoga vasistha', 'yogavasistha', 'vasistha', 'yv']}
+             'Yoga Vasistha': ['yoga vasistha', 'yogavasistha', 'vasistha', 'yv'], 'Dasbodh': ['dasbodh', 'dasbodha', 'dasabodh']}
     alias = sorted(((name, text) for text, group in names.items() for name in group), key=lambda x: (-len(x[0]), x[0]))
     data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
             'pig': {t['id']: t['pig'] for t in texts.TEXTS}}

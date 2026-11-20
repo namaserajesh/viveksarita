@@ -5,6 +5,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The Dasbodh of Samarth Ramdas, the library's first Marathi text: a pilot of three whole samasas, 11.5, 12.9 and
+  12.10 (100 ovis), in `scriptures/marathi-saints/dasbodh/`, from a selection of nine (Rajesh Namase, 2026-11-20:
+  "go-ahead for a selection first"). The Marathi is copied by script from Marathi Wikibooks (CC BY-SA 4.0); every
+  ovi was compared once with page images of S. S. Dev's print and the 1915 Pune print: 85 `witness-checked`, 15
+  `doubtful` where the base differs from Dev. Our meanings were written without any translation and wait for a
+  second reader, so no ovi is in an index, `MAP.md` or the topic tags yet. 12.9.17 to 12.9.27 (a kirtan leader's
+  conduct) and 11.5.17 are not offered as guidance.
+- The site marks the Dasbodh's verses and titles `lang="mr"` (a `lang` field in `tools/sitegen/texts.py`, carried
+  into the search, saved-lines, connections and answer data); its reader offers "Marathi" where others offer
+  "Sanskrit". Copy that called every text Sanskrit now names both languages. `tools/check_meter.py` skips the
+  Marathi folder by name (`NO_METER`); the Sanskrit texts are checked as before.
 - A design pass for a site worth remembering (Rajesh Namase, 2026-11-20: a design people will bookmark, remember
   and talk about). Six pieces. Each was judged on the real pages beside the version the site had before, through
   a panel that switched every piece between the two; he kept all six (Rajesh Namase, 2026-11-20: "All
@@ -42,6 +53,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   footer; it now ends with the chapter.
 
 ### Changed
+- The About page's note on the parallels control reads its counts from the graph instead of saying it found none:
+  with the new lines, the fixed random draw now picks one true repeat (Ramayana 6.18.5 and 6.18.22).
 - The theme is chosen from three options side by side (System, Light, Dark) with the chosen one filled; the
   list that had to be opened is gone (Rajesh Namase, 2026-11-20: "this is not proper").
 - Ask reaches more everyday questions (Rajesh Namase, 2026-11-17: check deeply, and test different questions).

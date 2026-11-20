@@ -259,4 +259,4 @@
 [data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); }
 [data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); }
 [data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); }
-[data-pig="arthashastra"], [data-pig="vasistha"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); }
+[data-pig="arthashastra"], [data-pig="vasistha"], [data-pig="dasbodh"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); }

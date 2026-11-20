@@ -77,13 +77,13 @@ def verse_block(site, depth, v, extra):
         check = f'<details class="rv-check"{open_}><summary>{status}</summary><p>{C.inline(extra["check"][0].upper() + extra["check"][1:])}</p></details>'
     else:
         check = f'<p class="rv-check">{status}</p>'
-    speaker = f'<p class="rv-speaker" lang="sa">{E(extra["speaker"])}</p>' if extra.get('speaker') else ''
+    speaker = f'<p class="rv-speaker" lang="{texts.lang(v["text"])}">{E(extra["speaker"])}</p>' if extra.get('speaker') else ''
     actions = (f'<div class="rv-actions">{C.copy_button(lib, v, "btn btn-text")}</div>') if v['guide_ok'] else ''
     cls = 'rv' + (' rv-care' if hard(v) else '')
     # The number is a permanent link for a pointer and the landing place of "Go to verse". It is not a tab
     # stop: in a chapter of 130 verses that is 130 fewer stops between a keyboard reader and the next action.
     return (f'<article class="{cls}" id="{E(anchor)}"><h3 class="rv-num"><a href="#{E(anchor)}" tabindex="-1">{E(v["ref"])}</a></h3>'
-            f'<div class="rv-sa">{speaker}{C.sanskrit(v["sa"])}</div>'
+            f'<div class="rv-sa">{speaker}{C.verse_text(v)}</div>'
             f'<div class="rv-en"><p class="rv-meaning">{E(v["en"])}</p>{caution_note(v, extra)}{links}{check}{actions}</div></article>')
 
 
@@ -93,6 +93,7 @@ def chapter(site, file):
     verses = lib.by_file[file]
     text_id = verses[0]['text']
     t = texts.BY_ID[text_id]
+    lang, language = texts.lang(text_id), texts.language(text_id)   # the verses' own language: Sanskrit, or Marathi for the Dasbodh
     path = chapters.path(lib, file)
     depth = path.count('/')
     anchors = [urls.anchor(v) for v in verses]
@@ -118,7 +119,7 @@ def chapter(site, file):
     by_leaf_tool = '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>'
     extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
-                    E(ti['name']), lede, display=f'<p class="cover-sa" lang="sa">{E(ti["sa"])}</p>' if ti['sa'] else '', extra=extra, pig=t['pig'])
+                    E(ti['name']), lede, display=f'<p class="cover-sa" lang="{lang}">{E(ti["sa"])}</p>' if ti['sa'] else '', extra=extra, pig=t['pig'])
 
     order = chapters.files(lib, text_id)
     here = order.index(file)
@@ -142,7 +143,7 @@ def chapter(site, file):
     tools = ('<div class="reader-tools" id="reader-tools">'
              '<fieldset class="show"><legend>Show</legend>'
              '<label><input type="radio" name="show" value="both" checked> Both</label>'
-             '<label><input type="radio" name="show" value="sa"> Sanskrit</label>'
+             f'<label><input type="radio" name="show" value="sa"> {language}</label>'
              '<label><input type="radio" name="show" value="en"> English</label></fieldset>'
              '<fieldset class="show size"><legend>Text size</legend>'
              '<label><input type="radio" name="size" value="1" checked> Regular</label>'
@@ -198,8 +199,8 @@ def chapter(site, file):
     # A place that carries brackets of its own follows a comma: brackets inside brackets read badly.
     where = '' if not ti['place'] else f', {ti["place"]}' if '(' in ti['place'] else f' ({ti["place"]})'
     title = ti['name'] if ti['name'].startswith(text_name.replace(' selection', '')) else f'{ti["name"]}, {text_name}'
-    told = f'{C.count(len(verses), "verse")} in Sanskrit with a plain English meaning'
-    return page(site, path=path, title=[f'{title}: Sanskrit and plain English', title, ti['name'], f'{ti["short"]}, {text_name}'],
+    told = f'{C.count(len(verses), "verse")} in {language} with a plain English meaning'
+    return page(site, path=path, title=[f'{title}: {language} and plain English', title, ti['name'], f'{ti["short"]}, {text_name}'],
                 description=[f'{ti["name"]}{where}: {told}, the topics each teaches and how each line was checked.',
                              f'{ti["name"]}: {told}, the topics each teaches and how each line was checked.',
                              f'{ti["name"]}: {told}.', f'{ti["short"]}, {text_name}: {told}.'],

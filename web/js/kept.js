@@ -58,7 +58,7 @@ async function show() {
   if (!found.length) { empty(); return; }
   list.replaceChildren(...found.map((v) => el('li', {}, el('article', { class: 'leaf leaf-small' },
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.x], 'aria-hidden': 'true' }), link(d, v.u, v.r)),
-    el('p', { class: 'sa', lang: 'sa' }, ...v.s.split('\n').map((line) => el('span', { class: 'sa-line', text: line }))),
+    el('p', { class: 'sa', lang: v.l || 'sa' }, ...v.s.split('\n').map((line) => el('span', { class: 'sa-line', text: line }))),
     el('p', { class: 'leaf-en', text: v.e }),
     el('div', { class: 'leaf-actions' },
       el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')', text: 'Copy as a quote' }),

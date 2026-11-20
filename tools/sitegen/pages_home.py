@@ -80,7 +80,7 @@ def verse_feature(site, v):
     # The verse says which text it is from in its attribute too: a picture made of it wears that text's pigment.
     return (f'<article class="verse verse-feature" data-pig="{texts.BY_ID[v["text"]]["pig"]}"><div class="verse-main">'
             f'<p class="verse-ref">{site.link(0, urls.verse(v), E(C.reference(lib, v)))}</p>'
-            f'<p class="verse-en">{E(v["en"])}</p>{C.gloss(lib, v)}{C.sanskrit(v["sa"])}'
+            f'<p class="verse-en">{E(v["en"])}</p>{C.gloss(lib, v)}{C.verse_text(v)}'
             f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter", cls="btn btn-quiet")}'
             f'{C.copy_button(lib, v)}</div>'
             f'</div><div class="verse-side">{side}</div>'
@@ -125,7 +125,7 @@ def build(site):
         '<h1><label for="ask-q">What weighs on you today?</label></h1>'
         # What the site is, for someone who has never seen it: said once, in plain words, before the box.
         f'<p class="ask-lede" id="ask-lede">Plain advice for your situation, from the Bhagavad Gita, Chanakya, Vidura '
-        f'and {texts.word(len(texts.TEXTS) - 3)} more Sanskrit texts.</p>'
+        f'and {texts.word(len(texts.in_sanskrit()) - 3)} more Sanskrit texts.</p>'
         '<div class="askline"><span class="thread-node" aria-hidden="true"></span>'
         '<textarea id="ask-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
         'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" '   # a writing-helper extension would send the words to its own servers: it is asked to stay out

@@ -39,7 +39,7 @@ def title(lib, file):
     head, sep, tail = full.rpartition(': ')
     sa = place = ''
     if sep and DEVA.match(tail):
-        sa = re.match(r'[ऀ-ॿ\s]+', tail).group(0).strip()
+        sa = re.match(r'[ऀ-ॿ\u200c\u200d\s]+', tail).group(0).strip()   # joiners belong to the word
         place = tail[len(sa):].strip().strip('()')
     elif sep:
         place = tail

@@ -27,10 +27,10 @@ def about(site):
     path, depth = 'about/', 1
     n = lib.meta['nodes']
     cover = C.cover(site, depth, [(path, 'About')], 'About',
-                    f'Wisdom Library is a life guide built from {n["verse"]:,} verses in {n["text"]} Sanskrit texts. '
+                    f'Wisdom Library is a life guide built from {n["verse"]:,} verses in {n["text"]} texts in {texts.languages()}. '
                     'You say what weighs on you; it brings back lines that have answered that for a very long time.')
     what = C.band('What it is', prose(
-        f'Every verse here is given in Sanskrit as its source has it, with one plain English sentence of our own. {n["situation"]} situations people '
+        f'Every verse here is given in its own language ({texts.languages()}) as its source has it, with one plain English sentence of our own. {n["situation"]} situations people '
         f'actually face are mapped to the lines that answer them, and {n["concept"]} topics tie the texts to each other.',
         'An answer opens with a few sentences of advice and one step to take. That advice is our own short reading of the verses shown under it, '
         'said to you in plain words. It names no one, because the verse it comes from stands right below with its reference; where the two seem to differ, trust the verse.',
@@ -47,8 +47,8 @@ def about(site):
         'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
         ident='limits', cls='band-raised')
     made = C.band('How it is made', prose(
-        f'The Sanskrit texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource '
-        f'under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
+        f'The texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource, '
+        f'and the Dasbodh’s Marathi from Marathi Wikibooks, under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.',
         'This site names no author. Like the Vedas, which tradition holds to have none, it is the work of thousands of years: of Krishna, Chanakya, '
         'Vidura and the other voices in these texts, and of the many people who remembered the lines, copied them and kept the record. We have only arranged it.',
@@ -58,7 +58,7 @@ def about(site):
         ('about/sources/', 'Sources', 'The editions behind each text'),
         ('about/privacy/', 'Privacy', 'What this site keeps, and where')])
     return page(site, path=path, title='About the Wisdom Library | Wisdom Library',
-                description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} Sanskrit texts, how it is made, and what it is not.',
+                description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} texts in {texts.languages()}, how it is made, and what it is not.',
                 body=cover + what + limits + made + nxt, styles=('cover', 'shelf'))
 
 
@@ -68,7 +68,7 @@ def checked(site):
     used = {v['status'] for v in lib.verses}
     items = ''.join(f'<div><dt>{E(C.STATUS[key])}</dt><dd>{E(text)}</dd></div>' for key, text in MEANS if key in used)
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'How lines are checked')], 'How lines are checked',
-                    'Every verse carries one status that says how far its Sanskrit was checked. It is shown wherever the verse appears.')
+                    'Every verse carries one status that says how far its text was checked. It is shown wherever the verse appears.')
     what = C.band('What each status means', f'<dl class="marks">{items}</dl>' + prose(
         'Where two statuses could apply, a verse takes the lower one. A line marked fine to forward must be checked against a second source.'), ident='means')
     bars = C.band('The count, text by text', charts.status_bars(site, depth, [t['id'] for t in texts.TEXTS]), ident='count', cls='band-raised')
@@ -82,10 +82,14 @@ def checked(site):
         raise ValueError(f'the graph has a kind of connection this page does not explain: {sorted(basis)}')
     known = C.band('How a connection is known', '<dl class="marks">' + ''.join(
         f'<div><dt>{E(name)}</dt><dd>{E(what)} {C.count(basis[key], "connection")}.</dd></div>' for key, name, what in KNOWN) + '</dl>', ident='known')
+    ctrl = lib.meta['parallels']['control']   # measured by tools/build_graph.py on every build
     rest = C.band('The rest of the record', prose(
-        'The English meanings are our own, one plain sentence per verse, written from the Sanskrit and read against public-domain translations.',
+        'The English meanings are our own, one plain sentence per verse, written from the original. For the Sanskrit texts they were read against '
+        'public-domain translations; for the Dasbodh no translation was used.',
         'A topic is attached to a verse only after a review in which one pass proposes it, a second argues against it and a third decides. Only accepted tags appear.',
-        'Two verses are shown as the same line when their Sanskrit matches letter group by letter group above a fixed threshold; a control run on shuffled pairs found none at that level.',
+        'Two verses are shown as the same line when their text matches letter group by letter group above a fixed threshold. '
+        f'A control run on {ctrl["random_line_pairs"]:,} random pairs of lines passed {ctrl["random_passed"]:,} at that level, '
+        'and a pair that passes by chance can be a line the text itself repeats.',
         f'Each verse’s own check note is in its chapter, under the status. The editions are listed under {site.link(depth, "about/sources/", "Sources")}.'), ident='rest')
     nxt = C.where_next(site, depth, [
         ('about/sources/', 'Sources', 'The editions behind each text'),
@@ -100,7 +104,7 @@ def sources(site):
     lib = site.lib
     path, depth = 'about/sources/', 2
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'Sources')], 'Sources',
-                    'Where each text’s Sanskrit comes from, what it was compared with, and how its verses are numbered. '
+                    'Where each text comes from, what it was compared with, and how its verses are numbered. '
                     'These are the notes each text’s first file carries; every chapter has its own.')
     bands = []
     for i, t in enumerate(texts.TEXTS):
@@ -110,15 +114,16 @@ def sources(site):
         body = prose(E(t['numbering']), *[C.source_note(site, depth, p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
         bands.append(C.band(E(name), body, ident=f'src-{t["pig"]}', cls='band-raised' if i % 2 else ''))
     licence = C.band('License', prose(
-        f'The Sanskrit texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s editions are listed above. Most Sanskrit base texts '
-        'come from Sanskrit Wikisource under the same license, and the Bhagavad Gita’s from the gita/gita dataset (Unlicense).',
+        f'The texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s editions are listed above. Most Sanskrit base texts '
+        'come from Sanskrit Wikisource under the same license, the Dasbodh’s Marathi from Marathi Wikibooks under the same license, '
+        'and the Bhagavad Gita’s from the gita/gita dataset (Unlicense).',
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.'), ident='license')
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('scriptures/', 'Scriptures', f'The {texts.count_word()} texts'),
         ('about/', 'About', 'What this guide is')])
     return page(site, path=path, title='Sources and editions | Wisdom Library',
-                description='The editions behind each text of the Wisdom Library: where the Sanskrit comes from, what it was checked against, and how verses are numbered.',
+                description='The editions behind each text of the Wisdom Library: where its text comes from, what it was checked against, and how verses are numbered.',
                 body=cover + ''.join(bands) + licence + nxt, styles=('cover', 'shelf', 'charts'))
 
 
@@ -131,7 +136,7 @@ def privacy(site):
         '<div><dt>Your question</dt><dd>It is matched to verses inside your browser. It is kept in the part of the address after the # sign, '
         'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
-        '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, and whether it shows Sanskrit, English or both, are remembered on this device only.</dd></div>'
+        '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, and whether it shows the original, English or both, are remembered on this device only.</dd></div>'
         '<div><dt>Saved lines</dt><dd>When you press Save under a verse, its address is stored in this browser so the Saved lines page can list it. '
         'It stays on this device; remove one line or all of them on that page.</dd></div>'
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
