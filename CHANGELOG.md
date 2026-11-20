@@ -5,6 +5,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Ask reaches more everyday questions (Rajesh Namase, 2026-11-17: check deeply, and test different questions).
+  Seven situations are new, each with its lines, advice and a longer explanation: a child who will not listen,
+  trouble with a husband or wife, a love or a marriage that has ended, what karma is, whether there is a God,
+  what a person is beyond the body, and a temper lost too easily. A situation can now keep a short label for
+  matching and show a plainer name to the reader (`docs/situation-names.tsv`), so a label word such as "child"
+  or "body" no longer pulls an unrelated question toward it. A question about threats at home, or about not
+  feeling safe there, gets the help lines alone. "I am broke" is read as money and "I broke my leg" is not.
+  Measured on 115 test questions: 13 found nothing before and none do now. On 60 fresh questions the word
+  lists had never seen, about 36 led from the right place, which is why the next step is an answer written
+  for the question itself (plan approved by Rajesh Namase, 2026-11-16) and no further tuning of word lists.
 - Plainer names (Rajesh Namase, 2026-11-17: change as recommended). In the menu: "Life areas", "Practical
   wisdom (Niti)", "How ideas connect" (was Wisdom Map; its pages and breadcrumbs too), and "All books" for the
   shelf. Under a verse: "Text checked" (was "Checked against a second source"), "Save" and "Saved lines" (was
