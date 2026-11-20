@@ -280,6 +280,16 @@ own (a card on a pigment, the notice, a book) read the `--color-*` roles directl
 set; the drawn marks for each text in `icons.py` are kept though no page uses them now; the About link stays
 in the menu and the footer.
 
+## The whole library, full screen
+
+Rajesh Namase, 2026-11-20: "Show it full screen and show filters etc at the top". On a wide screen the
+picture of the whole library runs the full width of the window and a screen's height. Above it is one bar:
+the search for a point, then "What is drawn" (the filters for points and ties, and the color choice) and
+"Find a path", each a menu that opens as a card under its button, one at a time, closed by Escape or a press
+outside. The chosen point's card stands over the picture's right side and scrolls inside itself. A round
+button fills the screen through the browser's own full-screen mode where it has one. On a narrow screen the
+same parts stack: the search and the two folds, the picture, then the chosen point's card.
+
 ## Recorded exceptions to our own checklists
 
 | Item | Why it stays |

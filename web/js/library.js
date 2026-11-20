@@ -599,3 +599,27 @@ async function start() {
   draw();
 }
 start();
+
+// The menus above the picture (what is drawn, the path finder) close on Escape and on a press outside them,
+// and only one is open at a time. On a narrow screen they are plain folds and stay as the reader left them.
+const menus = [...document.querySelectorAll('.lib-menu')];
+const wide = matchMedia('(min-width: 62rem)');
+for (const m of menus) m.addEventListener('toggle', () => { if (m.open && wide.matches) menus.forEach((o) => { if (o !== m) o.open = false; }); });
+document.addEventListener('pointerdown', (e) => { if (wide.matches && !e.target.closest('.lib-menu')) menus.forEach((m) => { m.open = false; }); });
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || !wide.matches) return;
+  const open = menus.find((m) => m.open);
+  if (open) { open.open = false; open.querySelector('summary').focus(); }
+});
+
+// Fill the screen: the picture with its bar, by the browser's own full-screen mode, where it has one.
+const full = document.getElementById('lib-full'), app = document.getElementById('lib-app');
+if (full && app.requestFullscreen && document.fullscreenEnabled) {
+  full.hidden = false;
+  full.addEventListener('click', () => { if (document.fullscreenElement) document.exitFullscreen(); else app.requestFullscreen().catch(() => {}); });
+  document.addEventListener('fullscreenchange', () => {
+    const on = document.fullscreenElement === app;
+    full.setAttribute('aria-pressed', String(on));
+    full.setAttribute('aria-label', on ? 'Leave full screen' : 'Fill the screen');
+  });
+}

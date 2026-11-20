@@ -42,7 +42,6 @@ html:not(.js) .lib-app { display: none; }
 }
 
 /* The cards beside the picture. */
-.lib-side { display: grid; gap: var(--space-4); min-width: 0; }
 .lib-card { min-width: 0; padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
 .lib-card-title { font: var(--weight-display) var(--text-xl)/1.2 var(--font-ui); letter-spacing: -0.02em; text-wrap: balance; }
 .lib-card-title:focus { outline: none; }
@@ -141,11 +140,42 @@ html:not(.js) .lib-app { display: none; }
 .lib-areas li { display: flex; align-items: center; gap: var(--space-2); }
 .lib-area-dot { flex: none; width: 0.75rem; height: 0.75rem; border-radius: 50%; outline: 3px solid var(--color-dial); outline-offset: 0; margin: 3px; }
 
-/* Wide screens: the picture on eight columns and in view while the cards scroll beside it. */
+/* The bar above the picture: the search, then the filters and the path finder, each a fold. */
+.lib-bar { display: grid; gap: var(--space-3); min-width: 0; }
+.lib-menu > summary {
+  display: inline-flex; align-items: center; min-height: var(--target); padding: 0 var(--space-4); font: 500 var(--text-md)/1.2 var(--font-ui);
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill);
+}
+.lib-menu > .lib-pop { margin-top: var(--space-3); }
+.lib-app:fullscreen { display: grid; padding: var(--space-3); background: var(--color-bg); }
+.lib-app:fullscreen .lib-stage { height: 100%; }
+
+/* Wide screens (Rajesh Namase, 2026-11-20: full screen, filters at the top): the picture runs the full width
+   and a screen's height; the bar is one row above it, its two menus open as cards under their buttons, and the
+   chosen point's card stands over the picture's right side. */
 @media (min-width: 62rem) {
-  .lib-stage { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .lib-disc { grid-column: span 8; aspect-ratio: auto; height: min(52rem, calc(100svh - 6rem)); position: sticky; top: 1.5rem; }
-  .lib-side { grid-column: span 4; }
+  .lib > .wrap { max-width: none; padding-inline: var(--space-4); }
+  .lib > .thread-in::before { display: none; }
+  .lib-stage { grid-template-rows: auto minmax(0, 1fr); gap: var(--space-3); height: calc(100svh - var(--space-5)); min-height: 34rem; }
+  .lib-bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+  .lib-find { flex: 1 1 24rem; max-width: 36rem; padding: 0; background: none; border: 0; border-radius: 0; }
+  .lib-find .lib-card-title, .lib-find label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lib-find .lib-form { position: relative; margin: 0; }
+  .lib-find .lib-field { flex-wrap: nowrap; }
+  .lib-find .lib-field input { flex: 1 1 auto; min-width: 0; }
+  .lib-find .lib-say { position: absolute; left: 0; top: calc(100% + var(--space-1)); z-index: var(--z-sticky); padding: var(--space-1) var(--space-3); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-control); }
+  .lib-menu { position: relative; }
+  .lib-menu > .lib-pop {
+    position: absolute; z-index: var(--z-sticky); top: calc(100% + var(--space-2)); left: 0; width: min(27rem, 80vw); max-height: min(70svh, 44rem); margin: 0; overflow: auto;
+    overscroll-behavior: contain; box-shadow: var(--shadow-float);
+  }
+  .lib-disc { grid-area: 2 / 1; aspect-ratio: auto; height: auto; min-height: 0; }
+  .lib-focus {
+    grid-area: 2 / 1; justify-self: end; align-self: start; z-index: 1; width: min(25rem, 36%);
+    /* the picture's own height (the screen, less the bar and the gaps), less the card's margins */
+    max-height: calc(100svh - var(--space-5) - var(--target) - var(--space-3) - 2 * var(--space-4));
+    margin: var(--space-4) 4.75rem var(--space-4) 0; overflow: auto; overscroll-behavior: contain; box-shadow: var(--shadow-float);
+  }
 }
 @media (hover: hover) {
   .lib-check:hover .lib-check-name { text-decoration: underline; text-decoration-color: var(--s-border-control); }

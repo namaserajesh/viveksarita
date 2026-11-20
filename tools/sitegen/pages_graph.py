@@ -265,22 +265,24 @@ def library(site):
                 f'The same library is laid out in tables on the {site.link(depth, "wisdom-map/", "Wisdom Map")}: which text teaches what, '
                 f'the topics wheel with its table, and the lines two texts share. Every topic and its lines are in {site.link(depth, "topics/", "Topics A to Z")}, '
                 f'and every starting point in {site.link(depth, "life/", "Life areas")}.</p></div></noscript>')
-    side = (
-        '<div class="lib-side">'
-        # Find a point
-        '<section class="lib-card" aria-labelledby="lib-find-title"><h3 class="lib-card-title" id="lib-find-title">Find a point</h3>'
+    # What stands above the picture: the search, then what is drawn (the filters) and the path finder as menus
+    # that open under their buttons (Rajesh Namase, 2026-11-20: full screen, filters at the top).
+    find = (
+        '<section class="lib-card lib-find" aria-labelledby="lib-find-title"><h3 class="lib-card-title" id="lib-find-title">Find a point</h3>'
         '<form class="lib-form" id="lib-find" novalidate><label for="lib-q">A verse, topic, situation or starting point</label>'
         '<span class="lib-field"><input id="lib-q" type="text" list="lib-names" autocomplete="off" spellcheck="false" placeholder="Gita 2.47, Effort, Afraid of failing" enterkeyhint="go">'
-        '<button class="btn btn-quiet" type="submit">Show</button></span><p class="lib-say" id="lib-find-say"></p></form></section>'
-        # The focus panel
+        '<button class="btn btn-quiet" type="submit">Show</button></span><p class="lib-say" id="lib-find-say"></p></form></section>')
+    # The chosen point's card: over the picture's right side on a wide screen, under the picture on a narrow one.
+    focus = (
         '<section class="lib-card lib-focus" id="lib-focus" aria-labelledby="lib-focus-title" hidden>'
         '<p class="lib-kind" id="lib-focus-kind"></p><h3 class="lib-card-title" id="lib-focus-title" tabindex="-1"></h3>'
         '<div id="lib-focus-words"></div><div id="lib-focus-ties"></div>'
         f'<p class="lib-focus-actions"><a class="btn btn-quiet" id="lib-focus-cards"{site.attrs(depth, "wisdom-map/connections/")}>Open its ties as cards</a>'
         f'<a class="btn-text lib-open" id="lib-focus-page"{site.attrs(depth, "wisdom-map/library/")}>Open its page</a>'
-        '<button class="btn-text" type="button" id="lib-focus-clear">Clear</button></p></section>'
-        # Find a path
-        '<section class="lib-card" aria-labelledby="lib-path-title"><h3 class="lib-card-title" id="lib-path-title">Find a path</h3>'
+        '<button class="btn-text" type="button" id="lib-focus-clear">Clear</button></p></section>')
+    path_menu = (
+        '<details class="lib-menu" id="lib-menu-path"><summary>Find a path</summary>'
+        '<section class="lib-card lib-pop" aria-labelledby="lib-path-title"><h3 class="lib-card-title" id="lib-path-title">Find a path</h3>'
         '<p class="lib-card-note">The shortest way between two points over the ties that are switched on. Ties from the map count cheapest, '
         'topic tags next, ties found in the Sanskrit dearer, the text’s order dearest.</p>'
         '<form class="lib-form" id="lib-path" novalidate>'
@@ -288,9 +290,10 @@ def library(site):
         '<label for="lib-to">To</label><input id="lib-to" type="text" list="lib-names" autocomplete="off" spellcheck="false" placeholder="Equanimity">'
         '<button class="btn" type="submit">Find the path</button></form>'
         f'<p class="lib-card-note lib-presets-title" id="lib-presets-title">Or try one of these</p><ul class="lib-presets" aria-labelledby="lib-presets-title">{presets}</ul>'
-        '<div class="lib-route" id="lib-route"></div></section>'
-        # Legend
-        '<section class="lib-card" aria-labelledby="lib-legend-title"><h3 class="lib-card-title" id="lib-legend-title">What is drawn</h3>'
+        '<div class="lib-route" id="lib-route"></div></section></details>')
+    drawn_menu = (
+        '<details class="lib-menu" id="lib-menu-drawn"><summary>What is drawn</summary>'
+        '<section class="lib-card lib-pop" aria-labelledby="lib-legend-title"><h3 class="lib-card-title" id="lib-legend-title">What is drawn</h3>'
         f'<fieldset class="lib-set"><legend>Points</legend>{_kind_rows(lib)}</fieldset>'
         f'<fieldset class="lib-set"><legend>Ties</legend>{_group_rows(lib)}</fieldset>'
         '<fieldset class="seg lib-color" id="lib-color"><legend>Color by</legend><div class="seg-in">'
@@ -304,10 +307,11 @@ def library(site):
         + '</ul><p>Verses take their text’s color; the other points stay as they are.</p></div>'
         f'<div class="lib-key" id="lib-key-area" hidden><ul class="lib-key-list lib-areas">{areas}</ul>'
         '<p>A verse takes the area of the first topic it teaches; a text, a saying and a ladder have no area and stay gray.</p></div>'
-        '</section></div>')
+        '</section></details>')
+    bar = f'<div class="lib-bar">{find}{drawn_menu}{path_menu}</div>'
     stage = (
         f'{noscript}<div class="lib-app" id="lib-app">'
-        '<div class="lib-stage">'
+        f'<div class="lib-stage">{bar}'
         '<div class="lib-disc surface-cover" id="lib-disc">'
         '<canvas class="lib-canvas" id="lib-canvas" aria-hidden="true"></canvas>'
         '<p class="lib-status" id="lib-status" role="status">Loading the library.</p>'
@@ -318,10 +322,11 @@ def library(site):
         '<button class="icon-btn" type="button" id="lib-zoom-in" aria-label="Zoom in">' + C.ui('<path d="M12 6v12M6 12h12"/>') + '</button>'
         '<button class="icon-btn" type="button" id="lib-zoom-out" aria-label="Zoom out">' + C.ui('<path d="M6 12h12"/>') + '</button>'
         '<button class="icon-btn" type="button" id="lib-reset" aria-label="Show the whole library">' + C.ui('<path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/>') + '</button>'
+        '<button class="icon-btn" type="button" id="lib-full" aria-pressed="false" aria-label="Fill the screen" hidden>' + C.ui('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>') + '</button>'
         '</div>'
         '<p class="lib-hint" id="lib-hint" aria-hidden="true">Drag to turn. Pinch, or hold Ctrl and scroll, to zoom. Click a point to see its ties.</p>'
         '</div>'
-        f'{side}</div><datalist id="lib-names"></datalist></div>')
+        f'{focus}</div><datalist id="lib-names"></datalist></div>')
     body = (cover + '<section class="band surface-page lib" aria-labelledby="lib-title"><div class="wrap thread-in">'
             '<h2 class="band-title knot vh" id="lib-title">The graph</h2>' + stage + '</div></section>')
     nxt = C.where_next(site, depth, [
