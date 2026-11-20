@@ -4,7 +4,46 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- A design pass for a site worth remembering (Rajesh Namase, 2026-11-20: a design people will bookmark, remember
+  and talk about). Six pieces. Each was judged on the real pages beside the version the site had before, through
+  a panel that switched every piece between the two; he kept all six (Rajesh Namase, 2026-11-20: "All
+  upgraded"), and the earlier versions left the code. The panel stays as a tool for the next open choice
+  (`python3 -I -B tools/build_site.py --design`, `tools/sitegen/design.py`); an ordinary build knows nothing of it.
+  - **Cover verse.** A theme, a topic and an area of life each open with one of their own lines set on the
+    cover: the Sanskrit in the cover's yellow, its dandas in red, the reference and our meaning under it (93
+    covers). The line is the first best line of the page that sets in a few short lines.
+  - **Missing page.** "This leaf is missing" now says why in the library's own terms, carries Gita 2.16 (the
+    unreal never comes into being, and the real never ceases to be), wears an open ring where its knot would
+    be, and has a search box.
+  - **Chapter close.** A chapter ends as a manuscript does: *iti*, "here ends" the chapter, on a knot that is
+    filled, where the thread is tied off. A text's last chapter closes the whole text with its count.
+  - **A line as a picture.** Every verse that can be copied as a quote can be made into a square picture to
+    share: the cover's ink, the text's pigment along the top, the thread and its knot, the Sanskrit as
+    stored, our meaning, the library's name. It is drawn in the browser from the page's own tokens
+    (`web/js/picture.js`); nothing is sent anywhere.
+  - **Empty states.** Saved lines with nothing saved offers a first line to keep (Gita 2.47); a search that
+    finds nothing lists the topics with the most lines and the way to the question box.
+  - **Back to the top.** On a long page the site's mark, turned upright, waits at the corner and takes the
+    reader back to the top; focus goes to the start of the content.
+- A page prints as a clean leaf: the header, menus, footer and controls stay behind.
+- A second round on the core screens (Rajesh Namase, 2026-11-20: still not at the level where people bookmark
+  it or talk about its design). Two pieces, judged beside the earlier version and both kept:
+  - **Leaf by leaf.** A chapter can be read one verse at a time on a full screen, the way a manuscript is
+    read: the text's pigment along the top, the thread with a knot at the verse's number, the Sanskrit large,
+    our meaning under it. The arrow keys, a swipe, two buttons or the thread along the foot turn the leaves;
+    the place is kept, and the last leaf closes the chapter and offers the next (`web/js/byleaf.js`).
+  - **Today's leaf.** Today's verse is set on the deep pigment of its own text, so the home page changes
+    color with the day's text; the advice for it lies on a paper card; the past week waits on a short thread
+    of seven knots, each opening the line that day had.
+
+### Fixed
+- The verse rail beside a chapter ended 72% of a screen too late and ran over the "Where next" band and the
+  footer; it now ends with the chapter.
+
 ### Changed
+- The theme is chosen from three options side by side (System, Light, Dark) with the chosen one filled; the
+  list that had to be opened is gone (Rajesh Namase, 2026-11-20: "this is not proper").
 - Ask reaches more everyday questions (Rajesh Namase, 2026-11-17: check deeply, and test different questions).
   Seven situations are new, each with its lines, advice and a longer explanation: a child who will not listen,
   trouble with a husband or wife, a love or a marriage that has ended, what karma is, whether there is a God,

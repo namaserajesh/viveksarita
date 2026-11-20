@@ -77,7 +77,8 @@ def verse_feature(site, v):
         ('Check', site.link(0, 'about/how-lines-are-checked/', E(C.STATUS[v['status']])))]
     more = ''.join(f'<div><dt>{k}</dt><dd>{val}</dd></div>' for k, val in rows)
     side = use or (f'<div class="verse-links"><h3>Helps with</h3><ul>{"".join(answers)}</ul></div>' if answers else '')
-    return (f'<article class="verse verse-feature"><div class="verse-main">'
+    # The verse says which text it is from in its attribute too: a picture made of it wears that text's pigment.
+    return (f'<article class="verse verse-feature" data-pig="{texts.BY_ID[v["text"]]["pig"]}"><div class="verse-main">'
             f'<p class="verse-ref">{site.link(0, urls.verse(v), E(C.reference(lib, v)))}</p>'
             f'<p class="verse-en">{E(v["en"])}</p>{C.gloss(lib, v)}{C.sanskrit(v["sa"])}'
             f'<div class="verse-actions">{site.link(0, urls.verse(v), "Read it in its chapter", cls="btn btn-quiet")}'
@@ -147,6 +148,7 @@ def build(site):
         'open an area of life above, or today’s verse below.</p></noscript>'
         f'<section class="today surface-page" aria-labelledby="today-title" data-days="{len(daily(lib))}"><div class="wrap today-in">'
         '<div class="today-head"><div><h2 id="today-title" tabindex="-1">A verse to begin with</h2><p class="today-date" id="today-date" hidden></p></div>'
+        '<div class="today-week" id="today-week" hidden></div>'
         '<button class="btn btn-quiet" id="today-next" type="button" hidden>Another verse</button></div>'
         f'{verse_feature(site, lib.nodes[TODAY])}</div></section>'
         + C.band('The texts', pages_text.shelf(site, 0, [t['id'] for t in texts.TEXTS]), ident='texts',

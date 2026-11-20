@@ -205,7 +205,32 @@ if (round) {
   const date = document.getElementById('today-date');
   const next = document.getElementById('today-next');
   let turn = 0, shown = 0;
-  const show = (n, moveFocus, mine = ++shown) => fetch(`${root}assets/data/today/${(day + n) % round}.html`)
+  // The past week on a thread: seven knots, the last one today. A knot shows the line that day had.
+  const week = document.getElementById('today-week');
+  const knots = [];
+  if (week) {
+    const list = document.createElement('ol');
+    list.setAttribute('aria-label', 'The verses of the past week');
+    for (let back = 6; back >= 0; back--) {
+      const then = new Date(now.getFullYear(), now.getMonth(), now.getDate() - back);
+      const knot = document.createElement('button');
+      knot.type = 'button';
+      knot.className = 'week-knot';
+      knot.dataset.back = String(back);
+      knot.setAttribute('aria-pressed', String(back === 0));
+      knot.setAttribute('aria-label', back ? 'The verse of ' + then.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' }) : 'Today’s verse');
+      knot.textContent = back ? then.toLocaleDateString(undefined, { weekday: 'short' }) : 'Today';
+      knot.addEventListener('click', () => { turn = 0; show(-back, true); });
+      knots.push(knot);
+      const item = document.createElement('li');
+      item.append(knot);
+      list.append(item);
+    }
+    week.append(list);
+    week.hidden = false;
+  }
+  // `n` is 0 for today, a day back for a knot of the week (-1 is yesterday), a step on for "Another verse".
+  const show = (n, moveFocus, mine = ++shown) => fetch(`${root}assets/data/today/${(((day + n) % round) + round) % round}.html`)
     .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
     .then((html) => {
       if (mine !== shown) return;   // a later press has already asked for another line
@@ -213,15 +238,17 @@ if (round) {
       leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in line
       today.querySelector('.verse-feature').replaceWith(leaf.content);
       document.dispatchEvent(new Event('leaves'));
-      title.textContent = n ? 'Another verse' : 'Today’s verse';
-      date.textContent = now.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
-      date.hidden = Boolean(n);
+      const then = new Date(now.getFullYear(), now.getMonth(), now.getDate() + Math.min(n, 0));
+      title.textContent = n > 0 ? 'Another verse' : n < 0 ? then.toLocaleDateString(undefined, { weekday: 'long' }) + '’s verse' : 'Today’s verse';
+      date.textContent = then.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
+      date.hidden = n > 0;
+      for (const knot of knots) knot.setAttribute('aria-pressed', String(n <= 0 && Number(knot.dataset.back) === -n));
       next.hidden = false;
       if (moveFocus) title.focus();   // the heading is read out, and the new verse follows it
     })
     .catch((err) => {
       console.error('Wisdom Library: the verse for today did not load', err);
-      if (moveFocus && mine === shown) { turn = (turn + round - 1) % round; note('The next verse did not load. Check your connection, then try again.'); }   // only when the reader asked for it
+      if (moveFocus && mine === shown) { if (n > 0) turn = (turn + round - 1) % round; note('That verse did not load. Check your connection, then try again.'); }   // only when the reader asked for it
     });
   show(0, false);
   next.addEventListener('click', () => { turn = (turn + 1) % round; show(turn, true); });

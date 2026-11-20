@@ -3,6 +3,7 @@ import re
 from html import escape as E
 
 from . import components as C
+from . import design
 from . import icons
 
 FONTS = ('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700'
@@ -21,8 +22,9 @@ THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=lo
 class Site:
     """What the build knows while it writes pages: the library, and which addresses exist yet."""
 
-    def __init__(self, lib, paths, explicit=False, base=''):
+    def __init__(self, lib, paths, explicit=False, base='', design=False):
         self.lib = lib
+        self.design = design       # a build for judging open design choices: both versions of each, and the panel (design.py)
         self.paths = set(paths)
         self.explicit = explicit   # write folder links as folder/index.html, for hosts that do not serve an index
         self.base = base           # the site's public address with a closing slash, or '' while it has none
@@ -142,8 +144,10 @@ def _footer(site, depth):
             f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
             f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
-            f'<p class="foot-theme"><label for="theme">Theme</label> <select id="theme"><option value="system">System</option>'
-            f'<option value="light">Light</option><option value="dark">Dark</option></select></p></div>'
+            f'<fieldset class="foot-theme" id="theme"><legend>Theme</legend>'
+            f'<label><input type="radio" name="theme" value="system" checked><span>System</span></label>'
+            f'<label><input type="radio" name="theme" value="light"><span>Light</span></label>'
+            f'<label><input type="radio" name="theme" value="dark"><span>Dark</span></label></fieldset></div>'
             f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 
@@ -202,12 +206,14 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
         meta += '<link rel="expect" href="#top" blocking="render">'
     css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css">' for name in ('tokens', 'base', 'chrome', *styles))
     js = ''.join(f'<script type="module" src="{up}assets/js/{name}.js"></script>' for name in ('site', *scripts))
+    if site.design:
+        js += design.foot(up)
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(title)}</title>'
             f'<meta name="description" content="{E(description)}">{meta}<meta name="color-scheme" content="light dark">'
             f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml">'
             f'<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-            f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}</head>'
+            f'<link rel="stylesheet" href="{FONTS}">{css}{THEME_BOOT}{design.head(up) if site.design else ""}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
             f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search)}'
             f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'

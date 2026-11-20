@@ -131,7 +131,17 @@ async function run(q, go) {
     group('Verses', verses.slice(0, LIMIT).map((v) => verseItem(d, v)), verses.length),
     group('Sayings', sayings.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ` ${x.m}. ${x.t}` }))), sayings.length),
   ].filter(Boolean));
-  if (!total) results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Nothing matches those words in that text. Set Text back to All texts, or try fewer words.' : 'Nothing matches those words. Try fewer words, another spelling, or a topic from Topics A to Z.') }));
+  if (!total) {
+    results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Nothing matches those words in that text. Set Text back to All texts, or try fewer words.' : 'Nothing matches those words. Try fewer words, another spelling, or a topic from Topics A to Z.') }));
+    // A search that finds nothing still leaves a way on: the topics with the most lines, and the question box.
+    if (!found.miss && !only) {
+      const most = [...d.k].sort((a, b) => b.n - a.n || a.l.localeCompare(b.l)).slice(0, 8);
+      results.append(el('div', { class: 'search-none' },
+        el('h3', { text: 'The topics with the most lines' }),
+        el('ul', {}, ...most.map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), ' ', el('span', { class: 'search-what', lang: 'sa', text: x.sa })))),
+        el('p', {}, 'Or say what is on your mind, and get an answer in plain words: ', link(d, '#ask', 'ask a question'), '.')));
+    }
+  }
   status.textContent = total ? `${total.toLocaleString('en-US')} ${total === 1 ? 'result' : 'results'} for “${q}”.` : `No results for “${q}”.`;
   return jump;
 }

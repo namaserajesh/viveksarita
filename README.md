@@ -58,6 +58,7 @@ verse jump, and the Wisdom Map of graphs. It needs only Python 3 and no packages
 ```
 python3 -I -B tools/serve.py          # builds _site/ and serves it at http://127.0.0.1:8770/
 python3 -I -B tools/build_site.py     # builds _site/ only
+python3 -I -B tools/build_site.py --design   # the same, with open design choices switchable on a panel (docs/DESIGN.md)
 python3 -I -B tools/check_site.py --strict && node tools/check_ask.mjs
 ```
 

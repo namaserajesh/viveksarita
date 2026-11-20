@@ -83,3 +83,7 @@ html:not(.js) .wall-tools { display: none; }
 
 /* A button with a sentence on it may take two lines on a very narrow screen; it never runs off it. */
 .wall-more .btn, .wall-none .btn, .kept-clear .btn { max-width: 100%; white-space: normal; padding-block: var(--space-2); line-height: 1.3; text-align: center; }
+
+/* Saved lines with nothing saved: one line offered to keep first. */
+.kept-start { max-width: 44rem; margin-top: var(--space-6); }
+.kept-start .sit-sub { margin-top: 0; margin-bottom: var(--space-3); }

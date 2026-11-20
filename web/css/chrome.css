@@ -79,12 +79,26 @@ html:not(.js) .menu-toggle, html:not(.js) .menu-open { display: none; }
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-6);
   margin-top: var(--space-8); font-size: var(--text-sm); color: var(--s-muted);
 }
-.foot-theme { display: flex; align-items: center; gap: var(--space-3); }
-.foot-theme select {
-  height: var(--target); padding: 0 var(--space-3); color: var(--s-text); background: var(--s-bg);
-  border: 1px solid var(--s-border-control); border-radius: var(--radius-control);
+/* The theme: three options side by side in one frame, the chosen one filled. Each is a radio button, so the
+   arrow keys move between them and a screen reader says "1 of 3". */
+.foot-theme { display: flex; align-items: center; gap: var(--space-3); min-width: 0; margin: 0; padding: 0; border: 0; }
+.foot-theme legend { float: left; margin-right: var(--space-3); padding: 0; line-height: var(--target); }
+.foot-theme label { position: relative; display: block; cursor: pointer; }
+.foot-theme label + label { margin-left: calc(-1 * var(--space-3) - 1px); }   /* the three share their inner borders */
+.foot-theme input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.foot-theme span {
+  display: grid; place-items: center; min-width: 4.5rem; min-height: var(--target); padding: 0 var(--space-4);
+  font: 500 var(--text-sm)/1 var(--font-ui); color: var(--s-muted); border: 1px solid var(--s-border-control);
+  transition: background-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
 }
+.foot-theme label:first-of-type span { border-radius: var(--radius-control) 0 0 var(--radius-control); }
+.foot-theme label:last-of-type span { border-radius: 0 var(--radius-control) var(--radius-control) 0; }
+.foot-theme input:checked + span { position: relative; font-weight: 600; color: var(--s-action-text); background: var(--s-action-bg); border-color: var(--s-action-bg); }
+.foot-theme input:focus-visible + span { position: relative; outline: 2px solid var(--s-focus); outline-offset: 2px; }
+@media (hover: hover) { .foot-theme input:not(:checked):hover + span { color: var(--s-text); border-color: var(--s-text); position: relative; } }
 html:not(.js) .foot-theme { display: none; }
+/* A chapter closes with its own iti; the footer does not say it a second time one screen lower. */
+body:has(.colophon) .foot-iti { display: none; }
 
 /* ---------------------------------------------------------------- the notice: stays until it is dismissed */
 .notice {
@@ -191,3 +205,25 @@ html:not(.js) .foot-theme { display: none; }
   /* A short number inside a sentence ("112"): the room to tap grows sideways without opening a gap in the line. */
   .crisis a { padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); }
 }
+
+/* ---------------------------------------------------------------- back to the top
+   The site's mark turned upright: the ring, the red thread, and the way up. It waits at the corner of a
+   long page once the reader is well down it. It wears the cover's ink on every page, so it shows on paper
+   and, by its border, on the ink of the footer. */
+.to-top {
+  position: fixed; right: max(var(--space-4), env(safe-area-inset-right, 0px)); bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
+  z-index: var(--z-sticky); display: grid; place-items: center; width: var(--target); height: var(--target); padding: 0;
+  color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-control); cursor: pointer;
+}
+.to-top-thread { fill: none; stroke: var(--s-thread-line); stroke-width: 2; }
+.to-top:active { transform: translateY(1px); }
+/* On a phone the reader keeps its own link at this corner; the knot stands above it. */
+@media (max-width: 43.99rem) { body:has(.to-tools:not([hidden])) .to-top { bottom: calc(var(--space-4) + 3.5rem + env(safe-area-inset-bottom, 0px)); } }
+@media (hover: hover) { .to-top:hover { border-color: var(--s-text); } }
+@media (prefers-reduced-motion: no-preference) {
+  .to-top { transition: opacity var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out), display var(--duration-fast) allow-discrete; }
+  .to-top[hidden] { opacity: 0; translate: 0 6px; }
+  @starting-style { .to-top:not([hidden]) { opacity: 0; translate: 0 6px; } }
+}
+@media (prefers-reduced-motion: reduce) { .to-top:active { transform: none; } }
+@media print { .to-top { display: none; } }

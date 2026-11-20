@@ -112,6 +112,11 @@ def chapter(site, file):
         lede += f' {care} {"is a hard verse" if care == 1 else "are hard verses"}, shown as the text has {"it" if care == 1 else "them"} under a caution label.'
     if record:
         lede += f' {record} more {"is" if record == 1 else "are"} kept for the record or for private reading, and marked.'
+    # Leaf by leaf: the chapter one verse at a time (web/js/byleaf.js). The script shows the two ways in when it is ready.
+    by_leaf = ('<p class="cover-actions" data-byleaf-row hidden><button class="btn" type="button" data-byleaf>Read leaf by leaf</button>'
+               '<span class="cover-actions-note">One verse at a time, like the leaves of a manuscript.</span></p>')
+    by_leaf_tool = '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>'
+    extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
                     E(ti['name']), lede, display=f'<p class="cover-sa" lang="sa">{E(ti["sa"])}</p>' if ti['sa'] else '', extra=extra, pig=t['pig'])
 
@@ -124,6 +129,15 @@ def chapter(site, file):
             other = chapters.title(lib, order[i])['name']
             pager.append(site.link(depth, chapters.path(lib, order[i]), f'<span class="pager-word">{word}</span><span class="pager-name">{E(other)}</span>',
                                    cls=f'pager-{word.lower()}'))
+    # A chapter closes the way a manuscript does: iti, "here it ends", and the count of what was read. The
+    # last chapter closes the whole text.
+    last = here == len(order) - 1
+    ended = f'Here ends {E(ti["name"])}.'
+    if last and len(order) > 1:
+        whole = sum(len(lib.by_file[f]) for f in order)
+        ended += f' With it ends the {E(text_name)}: {C.count(whole, "verse")} in {len(order)} {t.get("unit", "parts")}.'
+    colophon = (f'<p class="colophon"><span class="colophon-iti" lang="sa">इति</span> '
+                f'<span class="colophon-words">{ended}</span></p>')
     options = ''.join(f'<option value="{E(a)}">{E(v["ref"])}</option>' for a, v in zip(anchors, verses))
     tools = ('<div class="reader-tools" id="reader-tools">'
              '<fieldset class="show"><legend>Show</legend>'
@@ -136,6 +150,7 @@ def chapter(site, file):
              '<label><input type="radio" name="size" value="3"> Largest</label></fieldset>'
              f'<p class="jump"><label for="jump">Go to verse</label> <select id="jump">{options}</select>'
              '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p>'
+             + by_leaf_tool
              # the way on without scrolling a long chapter to its end
              + (f'<p class="tools-next">{site.link(depth, chapters.path(lib, order[here + 1]), "Next: " + E(chapters.title(lib, order[here + 1])["short"]))}</p>'
                 if here + 1 < len(order) else '') + '</div>')
@@ -173,7 +188,7 @@ def chapter(site, file):
               f'data-path="{E(path)}" data-name="{E(place)}" aria-labelledby="text-title">'
               f'<div class="rail" aria-hidden="true"><span class="rail-label">Verses</span>{rail}</div><div class="wrap thread-in">'
               f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}{words}<div class="rvs">{"".join(blocks)}</div>'
-              f'<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div>'
+              f'{colophon}<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div>'
               # On a phone the tools scroll away with the top of the chapter; this brings them back in one tap.
               '<a class="to-tools" href="#reader-tools" hidden>Verse list and text size</a></section>')
     nxt = C.where_next(site, depth, [
@@ -188,4 +203,4 @@ def chapter(site, file):
                 description=[f'{ti["name"]}{where}: {told}, the topics each teaches and how each line was checked.',
                              f'{ti["name"]}: {told}, the topics each teaches and how each line was checked.',
                              f'{ti["name"]}: {told}.', f'{ti["short"]}, {text_name}: {told}.'],
-                body=cover + reader + nxt, styles=('cover', 'verse', 'reader'), scripts=('reader',), section=section)
+                body=cover + reader + nxt, styles=('cover', 'verse', 'reader', 'byleaf'), scripts=('reader', 'byleaf'), section=section)

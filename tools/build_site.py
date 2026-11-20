@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import caution, chapters, indexes, pages_about, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import caution, chapters, design, indexes, pages_about, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -50,6 +50,9 @@ def main():
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
                     help='for a private preview host: folder links name index.html, and the home page is written without its document wrapper')
+    ap.add_argument('--design', action='store_true',
+                    help='for judging open design choices: each page carries the live and the upgraded version of every open choice, '
+                         'and a panel that switches between them (tools/sitegen/design.py). Never for publishing')
     ap.add_argument('--site-url', default='',
                     help='the public address of the site, such as https://example.org/ or https://example.org/library/; '
                          'adds canonical links, breadcrumb data, sitemap.xml and robots.txt, and tells the not-found page where the top is')
@@ -109,7 +112,7 @@ def main():
                 pages[f'wisdom-map/{node["id"][2:]}/'] = lambda s, n=node['id']: pages_map.passage(s, n)
         if args.preview:
             pages_home.DAYS = 14   # the preview host takes a limited number of files: two weeks of daily lines is enough to try the page
-        site = Site(lib, pages, explicit=args.preview, base=base)
+        site = Site(lib, pages, explicit=args.preview, base=base, design=args.design)
         rendered = {path: build(site) for path, build in sorted(pages.items())}
         # A miss can be at any depth, so the not-found page names every address from the top of the site.
         # The preview host has one level only, and there the page keeps relative addresses.
@@ -119,6 +122,10 @@ def main():
         data = {'assets/data/ask.json': indexes.ask(site), 'assets/data/search.json': indexes.search(site),
                 'assets/data/conn.json': pages_map.connection_data(site), '404.html': pages_about.missing(lost)}
         data.update(pages_home.days(site))
+        if args.design:
+            if base:
+                sys.exit('build_site: --design is for looking at open choices and cannot be combined with --site-url')
+            data.update(design.files(lib.meta['library_version']))
         if base:
             listed = [p for p in sorted(pages) if p not in ('search/', 'life/kept/')]   # nothing to index: one waits for a word, the other shows the reader's own lines
             data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
