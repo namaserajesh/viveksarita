@@ -594,6 +594,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- The `dama` tag on Brihadaranyaka 5.2.3 quoted the word the verse read before it was re-based on the 1916 print
+  (दम्यत); its evidence word is now दाम्यत, as the stored text reads. A new `concept_review.py repair` step mends one
+  accepted tag's evidence word without a new audit: only that word may change, the file must be the one the last
+  passed audit recorded, the old word must be gone from the verse and the new one present. The repair is logged in
+  `docs/concepts/review.json` with the new SHA-256, so every tag keeps shipping (Rajesh Namase, 2026-11-21: yes to
+  the repair pass).
 - Three router-mode faults found in the measured run of 2026-11-21 (fixes approved by Rajesh Namase, 2026-11-21).
   A KIND line that carried a note after the kind ("KIND: answer (a past hurt, not danger now)") withdrew a whole
   answer as malformed; the kind word is now read and the note dropped, a crisis anywhere on the line still wins,
