@@ -1,0 +1,101 @@
+// The page's side of a guide answer: web/js/guide.js reads the reply the service streams, and
+// web/js/answer.js draws it. Run on a small stand-in for the document, so no browser and no package.
+//   node --test "service/test/*.test.mjs"
+// The verse data is invented in the shape of assets/data/ask.json (`r` reference, `u` chapter address).
+
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+
+// Just enough of the DOM for web/js/dom.js: elements with attributes, children and text.
+class Node {
+  constructor(tag) { this.tagName = tag.toUpperCase(); this.attributes = {}; this.children = []; this.dataset = {}; }
+  setAttribute(k, v) { this.attributes[k] = String(v); }
+  getAttribute(k) { return k in this.attributes ? this.attributes[k] : null; }
+  hasAttribute(k) { return k in this.attributes; }
+  append(...kids) { for (const k of kids) this.children.push(typeof k === 'string' ? { text: k } : k); }
+  replaceChildren(...kids) { this.children = []; this.append(...kids); }
+  get firstChild() { return this.children[0]; }
+  set textContent(v) { this.children = [{ text: String(v) }]; }
+  get textContent() { return this.children.map((c) => (c instanceof Node ? c.textContent : c.text)).join(''); }
+}
+globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
+const { parseGuide } = await import('../../web/js/guide.js');
+const { writeGuide } = await import('../../web/js/answer.js');
+
+const all = (node, pick, out = []) => {
+  if (!(node instanceof Node)) return out;
+  if (pick(node)) out.push(node);
+  for (const c of node.children) all(c, pick, out);
+  return out;
+};
+const byClass = (node, cls) => all(node, (n) => (n.attributes.class || '').split(' ').includes(cls));
+const byTag = (node, tag) => all(node, (n) => n.tagName === tag.toUpperCase());
+
+const D = {
+  v: [
+    { r: 'Bhagavad Gita 2.47', u: 'texts/gita/2/#v47', s: 'line one', e: 'Your part is the work.', p: 'gita', t: 'print-checked' },
+    { r: 'Vidura Niti 5.33', u: 'texts/vidura/5/#v33', s: 'line two', e: 'A steady person does not boast.', p: 'vidura', t: 'print-checked' },
+  ],
+  y: [], gl: [], pig: { gita: 'g', vidura: 'v' }, status: { 'print-checked': 'Checked' }, about: { checked: 'about/' },
+  built: ['texts/gita/2/', 'texts/vidura/5/', 'about/'],
+};
+const EVERY = ['KIND: answer', 'READING: You lost your job today.', '', 'Start with what is in front of you.', '', '[[0]]', '', 'Then rest.',
+  'DO: Update your CV today | Call two old colleagues | Walk each evening', 'HELP: If the low mood lasts, see a counselor.',
+  'READ: [[0]] | [[1]] | [[9]]', 'NEXT: How do I tell my family? | What if I fail again?'].join('\n');
+const draw = (text, d = D) => { const body = new Node('div'); const title = writeGuide({ d }, body, 'I was fired today', parseGuide(text)); return { body, title }; };
+
+test('parseGuide reads every label of the answer shape', () => {
+  const g = parseGuide(EVERY);
+  assert.equal(g.kind, 'answer');
+  assert.equal(g.reading, 'You lost your job today.');
+  assert.deepEqual(g.do, ['Update your CV today', 'Call two old colleagues', 'Walk each evening']);
+  assert.equal(g.help, 'If the low mood lasts, see a counselor.');
+  assert.deepEqual(g.read, [0, 1, 9]);
+  assert.deepEqual(g.next, ['How do I tell my family?', 'What if I fail again?']);
+  assert.deepEqual(g.parts, [{ p: 'Start with what is in front of you.' }, { v: 0 }, { p: 'Then rest.' }], 'READ marks are no quotes');
+});
+
+test('parseGuide: labels in any order, READING missing, a legacy STEP as one DO item', () => {
+  const g = parseGuide('KIND: answer\nNEXT: And then?\nREAD: [[1]] | [[1]] | [[s0]]\nSTEP: Rest.\nBegin.\n[[0]]');
+  assert.equal(g.reading, '');
+  assert.deepEqual(g.do, ['Rest.']);
+  assert.deepEqual(g.read, [1], 'each line once; a saying mark is not a place to read on');
+  assert.deepEqual(g.parts, [{ p: 'Begin.' }, { v: 0 }]);
+  assert.deepEqual(parseGuide('KIND: answer\nDO: Walk\nSTEP: Rest.').do, ['Walk'], 'a DO line wins over a STEP line');
+});
+
+test('writeGuide draws DO as one course, HELP as a quiet line, READ as links without a second quote', () => {
+  const { body, title } = draw(EVERY);
+  assert.equal(title, 'For “I was fired today”');
+  assert.equal(byClass(body, 'quote').length, 1, 'only the body mark draws a quote card');
+  assert.equal(byClass(body, 'answer-reading')[0].textContent, 'You lost your job today.');
+  const course = byClass(body, 'answer-course')[0];
+  assert.equal(byClass(course, 'course-title')[0].textContent, 'What to do');
+  assert.deepEqual(byClass(course, 'course-when').map((n) => n.textContent), ['Today', 'This week', 'This week']);
+  assert.deepEqual(byClass(course, 'course-do').map((n) => n.textContent), ['Update your CV today', 'Call two old colleagues', 'Walk each evening']);
+  const help = byClass(body, 'answer-help')[0];
+  assert.equal(help.textContent, 'Who can help If the low mood lasts, see a counselor.');
+  const readOn = byClass(body, 'answer-read-on')[0];
+  assert.equal(byTag(readOn, 'h3')[0].textContent, 'Read on');
+  assert.deepEqual(byTag(readOn, 'a').map((a) => [a.textContent, a.attributes.href]),
+    [['Bhagavad Gita 2.47', 'texts/gita/2/#v47'], ['Vidura Niti 5.33', 'texts/vidura/5/#v33']], 'a number the data lacks draws nothing');
+  const order = body.children.map((n) => n.attributes.class);
+  assert.deepEqual(order, ['answer-lines', 'answer-more answer-read-on', 'answer-more answer-next', 'answer-again']);
+});
+
+test('writeGuide: without READING, DO, HELP or READ the answer still draws, with none of their blocks', () => {
+  const { body, title } = draw('KIND: answer\nBegin.\n[[0]]');
+  assert.ok(title);
+  for (const cls of ['answer-reading', 'answer-course', 'answer-help', 'answer-read-on', 'answer-next']) assert.equal(byClass(body, cls).length, 0, cls);
+  assert.equal(byClass(body, 'quote').length, 1);
+});
+
+test('the crisis reply shows the helplines alone until approved comforting lines are in the data', () => {
+  const plain = draw('KIND: crisis\nHELP: See a counselor.');
+  assert.equal(plain.title, 'Please talk to someone now');
+  assert.equal(byClass(plain.body, 'answer-calm').length, 0);
+  assert.equal(byClass(plain.body, 'answer-help').length, 0, 'HELP never shows in a crisis');
+  const calm = draw('KIND: crisis', { ...D, cl: ['First approved line.', 'Second approved line.'] });
+  assert.deepEqual(byClass(calm.body, 'answer-calm').map((n) => n.textContent), ['First approved line.', 'Second approved line.']);
+  assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines still lead');
+});

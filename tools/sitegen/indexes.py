@@ -11,12 +11,42 @@ numbers.
 """
 import hashlib
 import json
+import os
 import re
 
 from . import components as C
 from . import texts, urls
+from .model import BuildError
 
 NO_MATCH = 'v:Gita 4.34'   # "learn it by asking": shown when nothing matches the question
+
+
+CRISIS_LINES = os.path.join('docs', 'ask', 'crisis-lines.tsv')
+
+
+def crisis_lines(root):
+    """The fixed comforting lines a crisis reply shows under the helplines: only rows the owner approved
+    (`approved` = yes), at most three, in the file's order. None approved gives [], and the page shows the
+    helplines alone. A placeholder marked approved fails the build, so unwritten text can never ship."""
+    path = os.path.join(root, CRISIS_LINES)
+    if not os.path.exists(path):
+        return []
+    rows = [r for r in open(path, encoding='utf-8').read().split('\n') if r.strip() and not r.startswith('#')]
+    if not rows or rows[0].split('\t') != ['approved', 'line', 'status']:
+        raise BuildError(f'{CRISIS_LINES}: the header must be approved, line, status')
+    out = []
+    for n, row in enumerate(rows[1:], 2):
+        cells = row.split('\t')
+        if len(cells) != 3 or cells[0] not in ('yes', 'no'):
+            raise BuildError(f'{CRISIS_LINES}: row {n} needs three columns and approved yes or no')
+        if cells[0] == 'yes':
+            line = ' '.join(cells[1].split())
+            if not line or line.upper().startswith('PLACEHOLDER'):
+                raise BuildError(f'{CRISIS_LINES}: row {n} is marked approved but holds no written line')
+            out.append(line)
+    if len(out) > 3:
+        raise BuildError(f'{CRISIS_LINES}: {len(out)} lines are approved; a crisis reply shows at most three')
+    return out
 
 
 def ask(site):
@@ -71,6 +101,9 @@ def ask(site):
             'y': says,
             'gl': [[lib.glossary[i]['word'], lib.glossary[i]['gloss']] for i in sorted(gl, key=gl.get)],
             'built': sorted(site.paths), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
+    calm = crisis_lines(lib.root)
+    if calm:   # written only once the owner has approved lines, so the data is unchanged until then
+        data['cl'] = calm
     data['id'] = build_id(data)
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 

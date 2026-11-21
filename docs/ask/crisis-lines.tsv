@@ -1,0 +1,8 @@
+# The fixed comforting lines a crisis reply shows under the helplines (owner decision, Rajesh Namase, 2026-11-21).
+# Two or three lines, written and approved by the owner and reviewed once by a qualified counselor. Never a verse,
+# never model-written. The build sends a row to the page only when its approved column says yes; until then the
+# crisis reply shows the helplines alone. A row still starting PLACEHOLDER fails the build if marked yes.
+approved	line	status
+no	PLACEHOLDER: first comforting line, to be written by the owner	pending owner approval
+no	PLACEHOLDER: second comforting line, to be written by the owner	pending owner approval
+no	PLACEHOLDER: third comforting line, optional	pending owner approval
