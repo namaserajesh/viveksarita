@@ -316,6 +316,7 @@ def lines(site):
     used_topics = sorted({k for vid in ids for k in lib.verse_topics(vid)}, key=lambda k: lib.nodes[k]['label'])
     used_texts = [t for t in texts.TEXTS if any(lib.nodes[vid]['text'] == t['id'] for vid in ids)]
     shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
+    library_share = sum(1 for v in lib.verses if v.get('group_ok'))   # the quoting page counts the whole library
     tools = ('<div class="wall-tools"><p><label for="wall-area">Area</label> <select id="wall-area"><option value="">All areas</option>'
              + ''.join(opt(a['id'], a['name']) for a in lib.areas) + '</select></p>'
              '<p><label for="wall-topic">Topic</label> <select id="wall-topic"><option value="">All topics</option>'
@@ -348,7 +349,8 @@ def lines(site):
         'English, written from the original.',
         'To use them, read slowly until one line meets what you are facing. Keep that one: save it, or copy it with its reference. '
         'Say it to yourself each morning and live with it for a week, noticing the moments it fits. '
-        f'{shareable} lines are marked fine to forward in a mixed group; before you quote any line to someone else, read the {quoting}.')),
+        f'{shareable} of these lines, out of {library_share} in the whole library, are marked fine to forward to a group that shares their '
+        f'tradition; for a group of mixed faiths, a saying from another tradition fits better. Before you quote any line to someone else, read the {quoting}.')),
         ident='chosen', cls='band-raised')
     wall = (f'<section class="band surface-page" aria-labelledby="wall-title"><div class="wrap thread-in"><h2 class="vh" id="wall-title">The lines</h2>'
             f'{tools}<ol class="wall" id="wall">{"".join(items)}</ol>'
@@ -438,7 +440,8 @@ def sayings(site):
     # The traditions in words a reader can take in at once; the build stops when the files hold a tradition this list
     # does not name, so the sentence never drifts from the data.
     if set(groups) != set(TRADITIONS_SAID):
-        raise ValueError(f'the sayings page names traditions {sorted(TRADITIONS_SAID)} but the files hold {sorted(groups)}')
+        from .model import BuildError
+        raise BuildError(f'the sayings page names traditions {sorted(TRADITIONS_SAID)} but the files hold {sorted(groups)}')
     names = TRADITIONS_SAID_TEXT
     where = C.band('Where these sayings come from', ''.join(f'<p class="answer-explain">{x}</p>' for x in (
         f'The sayings come from {texts.word(len(groups))} traditions: {names}. Some are proverbs that belong to a language and have no single author; '
@@ -507,6 +510,7 @@ def quoting(site):
                   note='Whether to post at all is a separate judgment. These help decide whether a quoted line will help or hurt.')
     hard, _ = caution.census(lib)
     share = sum(1 for v in lib.verses if v.get('group_ok'))
+    on_wall = sum(1 for vid in wall_order(lib) if lib.nodes[vid].get('group_ok'))   # the same count Lines to live by shows
     rows = []
     for t in texts.TEXTS:
         vs = [v for v in lib.verses if v['text'] == t['id']]
@@ -520,8 +524,9 @@ def quoting(site):
     known = [label for label, _ in caution.LABELS] + [caution.FALLBACK]
     labels = ''.join(f'<li>{E(label)} <span class="label-count">{C.count(hard[label], "verse")}</span></li>' for label in known if hard[label])
     marks = C.band('How the guide marks a line', (
-        f'<dl class="marks"><div><dt>Fine to forward</dt><dd>{share} lines chosen as safe in a mixed group: checked against a second source, '
-        'naming no faith, caste, gender or person. Everything else is for your own reading.</dd></div>'
+        f'<dl class="marks"><div><dt>Fine to forward</dt><dd>{share} verses across the library, {on_wall} of them on Lines to live by, chosen as '
+        'fit to quote to a group that shares their tradition, each checked against a second source. For a group of mixed faiths, a saying '
+        'from another tradition fits better. Everything else is for your own reading.</dd></div>'
         '<div><dt>For your own reading</dt><dd>Fine as counsel to yourself, wrong for a mixed audience: it speaks from within one faith, or it is private counsel.</dd></div>'
         '<div><dt>Read with care</dt><dd>A hard verse: kept in its chapter as the text has it, under a label that says why, and never offered as an answer.</dd></div></dl>'
         f'{table}<h3 class="sit-sub">The labels a hard verse may wear</h3><ul class="labels">{labels}</ul>'), ident='marks', cls='band-raised')

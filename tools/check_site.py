@@ -167,6 +167,7 @@ def opening_gates():
         ('a label with an exclamation mark', head + title + row(label='The Gita!'), False),
         ('a label naming a person', head + title + row(label='What Krishna says'), False),
         ('book rows with no title', head + row(), False),
+        ('a sixth column', head + title + row().rstrip('\n') + '\tmore words\n', False),
     ]
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, 'area-openings.tsv')
@@ -237,6 +238,12 @@ def guide_gates():
         ('a question on three verses', head + ask(refs='Gita 2.62; Gita 2.63; Gita 6.35'), False),
         ('a question naming a person', head + ask(heading='What does Arjuna ask about anger?'), False),
         ('an answer with no full stop', head + ask(text=answer.rstrip('.')), False),
+        ('a person from the wider list', head + row(text=about.replace('The Bhagavad Gita grants', 'Nachiketa grants')), False),
+        ('a person no list holds, as the speaker', head + row(text=about.replace('The Bhagavad Gita grants', 'Gargi grants')), False),
+        ('a sixth column', head + row().rstrip('\n') + '\tmore words\n', False),
+        ('a line fit for guidance but not checked', head + row(refs='Gita 8.7'), False),
+        ('a question asked twice in another case', head + ask() + ask(heading='why  CAN\'T i control my anger?'), False),
+        ('a figure dash', head + row(text=about.replace('. The books', '\u2012 the books')), False),
     ]
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, 'area-guide.tsv')

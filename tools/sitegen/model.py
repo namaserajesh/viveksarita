@@ -11,7 +11,7 @@ import re
 
 
 # A dash used as punctuation, in any of its forms, including a spaced hyphen; the site's prose uses none.
-DASH = re.compile(r'[\u2014\u2013\u2015]|--| - ')
+DASH = re.compile(r'[\u2010\u2011\u2012\u2013\u2014\u2015\u2212]|--| - ')   # hyphen, non-breaking and figure dashes and the minus sign too
 
 
 class BuildError(Exception):
@@ -394,8 +394,19 @@ class Library:
 # A person's name in a heading the site writes itself (an opening's label): the owner, never named on the site, and
 # the speakers and authors of the texts. A registry name that holds one (Chanakya Niti, Vidura Niti) is a book's title
 # and stays allowed.
-PERSON = re.compile(r'\b(rajesh|namase|krishna|arjuna|vidura|chanakya|uddhava|vasistha|valmiki|vyasa|narada|'
-                    r'sanatkumara|rama|sita|ramdas|samarth|kautilya)\b', re.I)
+PERSON = re.compile(r'\b(rajesh|namase|krishna|arjuna|vidura|chanakya|uddhava|vasistha|vasishtha|valmiki|vyasa|narada|'
+                    r'sanatkumara|rama|sita|ramdas|samarth|kautilya|yama|nachiketas?|yajnavalkya|dhritarashtra|bhishma|hanuman|'
+                    r'buddha|confucius|seneca|epictetus|marcus|aurelius|socrates|plato|aristotle|laozi|mencius|heraclitus|diogenes|'
+                    r'tukaram|dnyaneshwar|kabir|rahim|tiruvalluvar|duryodhana|yudhishthira|bhima|bhimasena|karna|drona|kunti|'
+                    r'draupadi|partha|dhananjaya|sanjaya|shakuni|vibhishana|ravana|lakshmana|sugriva|angada|jambavan|maricha|'
+                    r'raghava|akrura|janaka|prahlada|brihaspati|pingala|indra|shiva|vishnu)\b', re.I)
+# A rule beside the list: our words make a book speak, never a person. A capitalized word right before a speech verb must be
+# a book's word or a plain subject, so a name the list does not hold ("Yama grants") is refused too.
+SPEAKER = re.compile(r'\b([A-Z][a-z]+)\s+(?:says|said|asks|asked|tells|told|grants|granted|holds|teaches|taught|replies|'
+                     r'answers|warns|praises|counsels|calls|adds)\b')
+SPEAKER_OK = frozenset({'Gita', 'Niti', 'Upanishad', 'Upanishads', 'Ramayana', 'Brahmana', 'Atharvaveda', 'Rigveda', 'Yajurveda',
+                        'Veda', 'Vedas', 'Vasistha', 'Arthashastra', 'Dasbodh', 'Selection', 'It', 'He', 'She', 'They', 'This',
+                        'That', 'One', 'Another', 'Each', 'Neither', 'Both', 'Verse', 'Line', 'Book', 'Hymn', 'Prayer', 'Passage'})
 
 
 def read_area_openings(path, area_by_id, nodes, records):
@@ -419,8 +430,10 @@ def read_area_openings(path, area_by_id, nodes, records):
         if DASH.search(text) or '!' in text:
             raise BuildError(f'area-openings.tsv: {where}: plain speech, with no dash and no exclamation mark')
 
-    for cells in rows[1:]:
-        area, book, label, ref, text = (c.strip() for c in (cells + [''] * 5)[:5])
+    for n, cells in enumerate(rows[1:], 2):
+        if len(cells) != 5:   # a tab inside a text would cut it short without a word
+            raise BuildError(f'area-openings.tsv: data row {n} has {len(cells)} columns; it needs exactly 5, tab-separated')
+        area, book, label, ref, text = (c.strip() for c in cells)
         if area not in area_by_id:
             raise BuildError(f'area-openings.tsv: unknown area {area!r}')
         o = out.setdefault(area, {'title': '', 'books': []})
@@ -497,9 +510,14 @@ def read_area_guide(path, area_by_id, nodes, records, topic_area, teaches):
         hit = PERSON.search(bare)
         if hit:
             raise BuildError(f'area-guide.tsv: {where}: names a person ({hit.group(0)}); say "the book" or name the book')
+        spoke = next((m.group(1) for m in SPEAKER.finditer(text) if m.group(1) not in SPEAKER_OK), None)
+        if spoke:
+            raise BuildError(f'area-guide.tsv: {where}: "{spoke}" speaks; our words make a book speak, never a person')
 
-    for cells in rows[1:]:
-        area, kind, heading, refs, text = (c.strip() for c in (cells + [''] * 5)[:5])
+    for n, cells in enumerate(rows[1:], 2):
+        if len(cells) != 5:   # a tab inside a text would cut it short without a word
+            raise BuildError(f'area-guide.tsv: data row {n} has {len(cells)} columns; it needs exactly 5, tab-separated')
+        area, kind, heading, refs, text = (c.strip() for c in cells)
         if area not in area_by_id:
             raise BuildError(f'area-guide.tsv: unknown area {area!r}')
         if kind not in GUIDE_KINDS:
@@ -519,7 +537,8 @@ def read_area_guide(path, area_by_id, nodes, records, topic_area, teaches):
         else:
             if not 10 <= len(heading) <= 90 or not heading.endswith('?'):
                 raise BuildError(f'area-guide.tsv: {where}: a question of 10 to 90 characters, ending in a question mark')
-            if any(q['question'] == heading for q in g['questions']):
+            same = lambda q: ' '.join(q.lower().split()) == ' '.join(heading.lower().split())
+            if any(same(q['question']) for q in g['questions']):
                 raise BuildError(f'area-guide.tsv: {where}: that question is asked twice')
             plain(where, heading)
         low, high, few, many, least, most = GUIDE_SIZES[kind]

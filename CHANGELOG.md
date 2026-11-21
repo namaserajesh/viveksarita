@@ -488,6 +488,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   live by have more than one. It now says the meanings are "in plain English, written from the original".
 - The Sayings page's new opening rendered in the small interface type with no space between paragraphs, because the
   page did not load the stylesheet that sets reading paragraphs; it now loads `verse.css`, as Lines to live by does.
+- Code review of the hub pages (2026-11-21). The area loaders now refuse a row with more or fewer than five columns
+  (a tab inside a text used to cut it short), a wider list of names (Yama, Nachiketa, Yajnavalkya, Bhishma, the Buddha,
+  Confucius and others) and, by rule, any capitalized word that speaks ("Gargi grants") unless it is a book's word,
+  four more dash forms (U+2010, U+2011, U+2012 and the minus sign) everywhere the site checks for dashes, a question
+  repeated in another case or spacing, and, now proven by a gate, a line fit for guidance that is only single-source or
+  doubtful. `check_site.py` proves 32 refusals on the guide and 17 on the openings. The sayings-page guard raises a
+  `BuildError`. Lines to live by and Quoting a line to others both state their scope: 146 of the wall's lines out of
+  190 in the library are fine to forward, to a group that shares their tradition; neither page calls them safe for a
+  mixed group any more, since Index A is not.
 
 ## [1.2.0] - 2026-11-16
 
