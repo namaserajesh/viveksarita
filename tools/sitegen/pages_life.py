@@ -323,12 +323,12 @@ def lines(site):
              + ''.join(opt(k[2:], lib.nodes[k]['label']) for k in used_topics) + '</select></p>'
              '<p><label for="wall-text">Text</label> <select id="wall-text"><option value="">All texts</option>'
              + ''.join(opt(t['pig'], lib.nodes['t:' + t['id']]['label']) for t in used_texts) + '</select></p>'
-             '<p class="wall-share"><label><input type="checkbox" id="wall-share" aria-describedby="wall-share-why"> Fine to forward in a group</label> '
-             '<span class="wall-share-why" id="wall-share-why" hidden>None of these lines is marked for forwarding.</span></p>'
+             '<p class="wall-share"><label><input type="checkbox" id="wall-share" aria-describedby="wall-share-why"> Fine to forward</label> '
+             '<span class="wall-share-why" id="wall-share-why" hidden>None of these lines is marked fine to forward.</span></p>'
              f'<p class="wall-count" id="wall-count" role="status">All {len(ids)} lines</p></div>')
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Lines to live by')], 'Lines to live by',
-                    f'The {len(ids)} lines the map gives as answers, from across the library. {shareable} are marked good to share in a group; '
-                    'the rest are for your own reading.')
+                    f'The {len(ids)} lines the map gives as answers, from across the library. {shareable} are marked fine to forward to a group '
+                    'that shares their tradition; the rest are for your own reading.')
     # How the lines were chosen and checked, and how to use one, said from the site's own records (Rajesh Namase,
     # 2026-11-21: the hub pages should teach). Every count is measured on this build.
     checked = sum(1 for vid in ids if lib.nodes[vid]['status'] in ('witness-checked', 'print-checked'))
@@ -422,6 +422,14 @@ TRADITIONS_SAID_TEXT = ('Marathi, Hindi and English proverbs; Sanskrit one-liner
                         'Western writers; the Stoics; and modern essayists')
 
 
+
+def traditions_said(groups):
+    """The sayings page's sentence names every tradition the files hold, and no other; check_site.py proves the refusal."""
+    if set(groups) != set(TRADITIONS_SAID):
+        from .model import BuildError
+        raise BuildError(f'the sayings page names traditions {sorted(TRADITIONS_SAID)} but the files hold {sorted(groups)}')
+
+
 def sayings(site):
     lib = site.lib
     path, depth = 'life/sayings/', 2
@@ -439,9 +447,7 @@ def sayings(site):
     # Where the sayings come from, how they were checked and how they are used, from the sayings files' own rules.
     # The traditions in words a reader can take in at once; the build stops when the files hold a tradition this list
     # does not name, so the sentence never drifts from the data.
-    if set(groups) != set(TRADITIONS_SAID):
-        from .model import BuildError
-        raise BuildError(f'the sayings page names traditions {sorted(TRADITIONS_SAID)} but the files hold {sorted(groups)}')
+    traditions_said(groups)
     names = TRADITIONS_SAID_TEXT
     where = C.band('Where these sayings come from', ''.join(f'<p class="answer-explain">{x}</p>' for x in (
         f'The sayings come from {texts.word(len(groups))} traditions: {names}. Some are proverbs that belong to a language and have no single author; '
@@ -527,14 +533,15 @@ def quoting(site):
         f'<dl class="marks"><div><dt>Fine to forward</dt><dd>{share} verses across the library, {on_wall} of them on Lines to live by, chosen as '
         'fit to quote to a group that shares their tradition, each checked against a second source. For a group of mixed faiths, a saying '
         'from another tradition fits better. Everything else is for your own reading.</dd></div>'
-        '<div><dt>For your own reading</dt><dd>Fine as counsel to yourself, wrong for a mixed audience: it speaks from within one faith, or it is private counsel.</dd></div>'
+        '<div><dt>For your own reading</dt><dd>Fine as counsel to yourself, and not marked for forwarding: it speaks from inside one faith\'s worship '
+        'and practice, or it is private counsel that reads as harsh when aimed at someone else.</dd></div>'
         '<div><dt>Read with care</dt><dd>A hard verse: kept in its chapter as the text has it, under a label that says why, and never offered as an answer.</dd></div></dl>'
         f'{table}<h3 class="sit-sub">The labels a hard verse may wear</h3><ul class="labels">{labels}</ul>'), ident='marks', cls='band-raised')
     nxt = C.where_next(site, depth, [
-        ('life/lines/', 'Lines to live by', 'Turn on “Fine to forward in a group” to see only those'),
+        ('life/lines/', 'Lines to live by', 'Turn on “Fine to forward” to see only the lines for a group that shares their tradition'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('life/sayings/', 'Sayings', 'Lines from other traditions, for a mixed audience')])
     return page(site, path=path, title='Quoting a line to others: five checks first | Wisdom Library',
-                description='Five checks before you quote a verse to someone else, and how lines are marked: good to share, '
+                description='Five checks before you quote a verse to someone else, and how lines are marked: fine to forward, '
                             'for your own reading, or never offered as guidance.',
                 body=cover + five + marks + nxt, styles=('cover', 'life', 'charts'), section='life/')

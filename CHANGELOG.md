@@ -497,6 +497,22 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   `BuildError`. Lines to live by and Quoting a line to others both state their scope: 146 of the wall's lines out of
   190 in the library are fine to forward, to a group that shares their tradition; neither page calls them safe for a
   mixed group any more, since Index A is not.
+- Second code review of the hub pages (2026-11-21). The name rule is now a closed list: any capitalized word in an
+  area's guide or opening (paragraphs, questions, titles and labels) must be a word of a book's title, one of a few
+  fixed words, or, at the start of a sentence, a word the library already uses in lower case. A name no list holds is
+  refused wherever it stands ("as Gargi learns"), and "What", "Who", "Anger", "Experience" or "Nobody" opening a
+  sentence pass; the old guess at speech verbs is gone. A book title is read as "the book" first, so "Krishna Niti"
+  passes and "Krishna" alone does not. One plain-speech check now serves counsel, explanations, next steps and both
+  area files: the Unicode hyphens get their own message ("use an ASCII hyphen"), and the small, full-width, two-em and
+  three-em dashes are caught too. A question repeated with a curly apostrophe or a space before its mark is caught.
+  Errors in both area files name their line in the file. `check_site.py` now checks the reason for each refusal, not
+  only that one happened, with a case for the status rule built from a verse picked at run time and a gate for the
+  sayings page's list of traditions; every mutation tried (a name off the list, a status clause removed, the name rule
+  off, the hyphen message off, raw question matching, line numbers off) fails a gate. One older gate case had passed
+  for the wrong reason (its text lost its full stop) and is fixed. Lines to live by and Quoting a line to others use
+  one term, "fine to forward", with one scope, a group that shares their tradition, and "For your own reading" now
+  says what the mark covers: a line of one faith's worship and practice, or private counsel that reads as harsh
+  when aimed at someone else.
 
 ## [1.2.0] - 2026-11-16
 
