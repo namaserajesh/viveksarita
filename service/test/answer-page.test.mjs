@@ -263,6 +263,42 @@ test('an answer the service gave in this visit is drawn again without sending th
   assert.equal(await h.asker.ask('I want to die'), 'crisis');
 });
 
+test('a second question asked while the first streams closes the first and opens its own answer', async () => {
+  let n = 0;
+  const closed = [];
+  const fetchFn = (url, init) => {
+    const me = ++n;
+    init.signal.addEventListener('abort', () => closed.push(me));
+    return (me === 1 ? fakeFetch({ chunks: [nd(...lineEvents(ANSWER.slice(0, 2)))], hang: true })
+      : fakeFetch({ chunks: [nd(...lineEvents(ANSWER), { t: 'end', turn: 'z'.repeat(30) })] }))(url, init);
+  };
+  const h = harness({ fetchFn });
+  const first = h.asker.ask('first');
+  await new Promise((r) => setTimeout(r, 10));
+  assert.equal(await h.asker.ask('second'), 'ai');   // typed while the first streams: no cancel in between
+  assert.equal(await first, 'stale');
+  assert.ok(closed.includes(1), 'the first stream was closed');
+  assert.deepEqual(h.firsts.filter(([q]) => q === 'second')[0], ['second', 'lines', true], 'the second opens its answer');
+  assert.ok(!h.firsts.some(([q, kind]) => q === 'first' && kind === 'end'), 'the first never ends on the page');
+});
+
+test('a question from the address (Back, Forward, reload, a saved link) is never sent: a kept answer, else the device with an offer', async () => {
+  let n = 0;
+  const fetchFn = (url, init) => { n++; return fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'line', text: 'Answer.' }, { t: 'end', turn: 'w'.repeat(30) })] })(url, init); };
+  const h = harness({ fetchFn });
+  assert.equal(await h.asker.ask('arrived', { fromAddress: true }), 'offer', 'a reload or a saved link: nothing kept yet');
+  assert.equal(n, 0);
+  assert.deepEqual(h.calls.at(-1), ['device', 'offer']);
+  assert.equal(await h.asker.ask('arrived'), 'ai', 'the press on "Ask the AI guide" sends it');
+  assert.equal(n, 1);
+  assert.equal(await h.asker.ask('arrived', { fromAddress: true }), 'again', 'Back to it: the kept answer');
+  assert.equal(n, 1);
+  assert.equal(await h.asker.ask('I want to die', { fromAddress: true }), 'crisis');
+  const device = harness({ choice: 'device' });
+  assert.equal(await device.asker.ask('arrived', { fromAddress: true }), 'device', 'on this device there is nothing to offer');
+  assert.deepEqual(device.calls.at(-1), ['device', false]);
+});
+
 test('the choice is kept in storage; with storage off it lasts the visit only', () => {
   const storage = memoryStorage();
   const a = choiceStore(() => storage);

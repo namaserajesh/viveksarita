@@ -129,7 +129,7 @@ const deviceSwitch = document.getElementById('ask-device');
 const privateLine = document.getElementById('ask-private');
 const privateText = document.getElementById('ask-private-text');
 const answerStatus = document.getElementById('answer-status');
-const PRIVATE = { device: privateText.textContent, ai: 'AI answers: your question goes to Anthropic’s Claude, and is kept 30 days with no account or address.' };
+const PRIVATE = { device: privateText.textContent, ai: 'AI answers: your question is sent to Anthropic’s Claude to write the answer.' };
 
 // The switch under the box shows once a choice exists, and the line above it says where a question goes.
 function syncMode() {
@@ -181,7 +181,8 @@ function drawGuide(A, question, lines, opts, first, whole) {
   // and every later answer, carries the small mark.
   answerBody.prepend(full && g.kind === 'answer'
     ? quiet('answer-ai', 'Written for you by an AI guide, from the library’s checked lines. ', privacyLink('How AI answers work'))
-    : quiet('answer-ai answer-ai-mark', 'Written by the AI guide'));
+    : !store.told() ? quiet('answer-ai', 'Written by an AI guide. ', privacyLink('How AI answers work'))
+      : quiet('answer-ai answer-ai-mark', 'Written by the AI guide'));
   if (first) present(() => title, { live: true, moveFocus: opts.moveFocus });
   else answerTitle.textContent = title;
   if (mark) {
@@ -213,7 +214,10 @@ const asker = makeAsker({
     },
     device(A, question, result, note, opts) {
       show(A, question, result, opts.moveFocus);
-      if (note && !result.crisis) answerBody.prepend(quiet('answer-note', 'Answered on this device: the AI guide could not answer just now.'));
+      if (result.crisis) return;
+      // A question from the address is never sent again on its own: one press asks the AI guide.
+      if (note === 'offer') answerBody.prepend(quiet('answer-note', 'Answered on this device. ', make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Ask the AI guide' })));
+      else if (note) answerBody.prepend(quiet('answer-note', 'Answered on this device: the AI guide could not answer just now.'));
     },
     lines: (A, question, lines, opts, first) => drawGuide(A, question, lines, opts, first, false),
     end(A, question, lines, opts, first) {
@@ -232,21 +236,23 @@ const ask = (question, opts = {}) => asker.ask(question, { moveFocus: true, ...o
 let pending = null;
 function choiceCard() {
   return make('div', { class: 'answer-choice' },
-    quiet('choice-what', 'With AI, your question is sent to Anthropic’s Claude to write an answer from the library’s checked lines, and kept 30 days '
-      + 'with no account or address; on this device, it never leaves your browser. ', privacyLink('What is sent, and why')),
+    quiet('choice-what', 'With AI, your question is sent to Anthropic’s Claude to write an answer from the library’s checked lines; our own log is to '
+      + 'keep it no more than 30 days, with nothing attached that identifies you. On this device, it never leaves your browser. ', privacyLink('What is sent, and what is kept')),
     make('div', { class: 'choice-actions' },
       make('button', { class: 'btn', type: 'button', 'data-choose': 'ai', text: 'Answer with AI' }),
       make('button', { class: 'btn btn-quiet', type: 'button', 'data-choose': 'device', text: 'Answer on this device' })),
     quiet('choice-later', 'You can change this at any time with “Answer on this device” under the question box.'));
 }
 answer.addEventListener('click', (e) => {
+  const ai = e.target.closest('.ask-ai[data-q]');
+  if (ai) { ask(ai.dataset.q); return; }   // asked by a press, so it may be sent
   const b = e.target.closest('[data-choose]');
   if (!b || !pending) return;
   store.choose(b.dataset.choose);
   syncMode();
   const { question, opts } = pending;
   pending = null;
-  ask(question, opts);
+  ask(question, { ...opts, fromAddress: false });   // the press is the ask, also for a question that came from the address
 });
 
 // Writes into the answer area: `draw` fills the body and returns the heading. The heading and the starting points step
@@ -508,7 +514,7 @@ function fromAddress() {
   box.value = question;
   grow();
   read();
-  ask(question);
+  ask(question, { fromAddress: true });
 }
 addEventListener('hashchange', fromAddress);
 addEventListener('popstate', fromAddress);

@@ -16,8 +16,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   build id and, for a follow-up picked under an answer, up to two earlier signed turns, then draws the reply as each
   line streams in (parseGuide and writeGuide on the lines so far; a control that had focus gets it back) and says
   once, through a status line, when it is whole. Its follow-ups appear only then, since a follow-up carries the signed
-  answer the end brings. An answer the service gave in this visit is drawn again, without sending the question again,
-  when Back, Forward or a starting point asks the same question. The first AI answer on a device says in one quiet line that an AI guide wrote it from the library's checked
+  answer the end brings. A question that comes from the address (Back, Forward, a reload, a saved link, a starting
+  point on another page) is never sent on its own: an answer the service gave in this visit is drawn again, or the
+  device answers with an "Ask the AI guide" button that sends it on a press. The first AI answer on a device says in one quiet line that an AI guide wrote it from the library's checked
   lines; later answers, and replies that are not answers, carry a small mark. A withdraw, any status but 200, a reply that is not the stream, a
   network failure, no first event within 15 seconds or no end within 60 seconds discards what was shown and draws
   the device answer with one line saying so; after a 404, 405 or a service with no key the page leaves the service
@@ -25,8 +26,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   draws one) flips the choice. The new `web/js/ask-service.js` holds the order, the stream reader and the stored
   choice, with no page code in it, so `service/test/answer-page.test.mjs` runs every path against a stand-in fetch
   and, once, against the real handler with a stand-in model client. About and Privacy now say what is sent (the
-  question, up to two earlier turns, the library version), to whom, why, for how long, what the 30-day log blanks
-  and what it does not, how crisis questions are kept from it, and how to switch to answers on the device.
+  question, up to two earlier turns, the library version), to whom (Anthropic, under its own API terms), why, that our
+  log is to keep a question no more than 30 days with nothing attached that identifies the reader, what it blanks and
+  what it does not (names and places stay), that crisis phrasings the device recognizes are never sent, and how to
+  switch to answers on the device. The 30-day limit is the plan for the log store, which does not exist yet (the dev
+  server keeps its log in memory until it stops).
 - The crisis reply's comforting lines and the abuse reply's 112 line are reviewed and now
   ship (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The review checked the
   wording against published guidance: WHO with IASP, "Preventing suicide: a resource for media professionals"

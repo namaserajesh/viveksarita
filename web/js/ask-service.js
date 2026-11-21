@@ -110,13 +110,16 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 //   ui.choose(question, opts)        the one-time choice; when made, home.js calls ask(question, opts) again
 //   ui.busy(state)                   the "Asking…" state of the box: true, 'writing' (the service is asked), or false
 //   ui.failed(err)                   the library's data did not load
-//   ui.device(A, question, result, note)   the device answer; `note` true when AI answers were chosen and it stands in
+//   ui.device(A, question, result, note)   the device answer; `note` true when AI answers were chosen and it stands in,
+//                                    'offer' when it answers a question from the address (see below)
 //   ui.lines(A, question, lines, opts, first)   the reply so far; returns true when something is drawn. `first` is true
 //                                    until this question's reply has drawn once, so the page knows to open the answer
 //   ui.end(A, question, lines, opts, first)     the whole reply; returns false when it holds no answer to show (the
 //                                    device answers)
 // The answers the service gave in this visit are kept by question (the last ANSWERS), so Back, Forward and a starting
-// point asked again draw the same answer again without sending the question a second time.
+// point asked again draw the same answer again without sending the question a second time. A question that comes from
+// the address (`opts.fromAddress`: Back, Forward, a reload, a saved link) is never sent: with no kept answer the device
+// answers it, and the page offers to ask the AI guide by a click.
 // `opts` is passed through untouched (home.js keeps `moveFocus` there), apart from `follow`: true for a follow-up,
 // which carries the earlier turns. `load()` returns the Ask data ({ d, ... } as loadAsk gives it); the build id sent is its `d.id`.
 const ANSWERS = 8;
@@ -140,10 +143,11 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     if (!live()) return 'stale';
     const sent = opts.follow ? turns : [];
     turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
-    const device = (note) => { ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note ? 'fallback' : 'device'; };
+    const device = (note) => { ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note === 'offer' ? 'offer' : note ? 'fallback' : 'device'; };
     if (choice !== 'ai') return device(false);
     const again = answered.get(question);
     if (again && ui.end(A, question, again.lines, opts, true)) { ui.busy(false); keep(question, again); turns = chain(question, again); return 'again'; }
+    if (opts.fromAddress) return device('offer');
     if (skipped) return device(true);
     ui.busy('writing');
     ctl = new AbortController();

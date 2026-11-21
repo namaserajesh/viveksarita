@@ -355,6 +355,7 @@ on-device switch, the guide disclosed as an AI once). The order is in `web/js/as
 | A streamed answer is drawn again at every line, with the box busy ("The guide is writing your answer.") until it is whole; its parts tie on once, not at every line, a control that had focus gets it back, its follow-ups appear only once it is whole, and a status line says once that it is complete | The person sees the answer arrive without a screen reader reading every line, and the thread does not flicker |
 | The first AI answer on a device opens with one quiet line ("Written for you by an AI guide, from the library's checked lines", linking to how AI answers work); later answers carry a small outlined mark | Said once in full, then marked, so it is never hidden and never nags |
 | When the AI guide cannot answer, the device answer stands in under one quiet line that says so | The reader always gets an answer, and is told which kind |
+| A question from the address (Back, Forward, a reload, a saved link) is never sent on its own: a kept answer from this visit, else the device answer under a quiet line with an "Ask the AI guide" button | Moving through history must not spend money or send words again without a press |
 
 ## Recorded exceptions to our own checklists
 
