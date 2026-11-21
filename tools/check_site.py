@@ -32,6 +32,7 @@ from sitegen import components as C  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
+from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
 from sitegen.model import BuildError, Library, read_area_guide, read_area_openings  # noqa: E402
@@ -418,6 +419,51 @@ def leaks(out, held):
     return found
 
 
+def ring_leaks(out, held):
+    """A text's own graph (`.tg`, textgraph.py) in a build never holds a held text: not its key on a point or a
+    thread, not its name in the ring or in the list of connections beside it."""
+    found = []
+    for tid in held:
+        r = next(x for x in texts.RECORDS if x['id'] == tid)
+        marks = [f'"t:{tid}"', f'#id=t:{tid.replace(" ", "%20")}"'] + [f'>{n}<' for n in {r['name'], r['short']}]
+        for folder, _, names in os.walk(out):
+            if 'index.html' not in names:
+                continue
+            html = open(os.path.join(folder, 'index.html'), encoding='utf-8').read()
+            start = html.find('aria-labelledby="connects"')
+            if start < 0:
+                continue
+            band = html[start:html.find('</section>', html.find('class="tg-words"', start))]
+            for m in marks:
+                if m in band:
+                    found.append(f'{os.path.relpath(folder, out)}/: the text\'s own graph carries {m} of {tid}')
+    return found
+
+
+def rings_hold_back(lib):
+    """The build can hold back only the texts no advice or ladder rests on, and none of those stands on another text's
+    ring, so the held build above cannot show the graph's own filter at work. This does: for every text on some ring,
+    each ring it stands on is laid out again with that text taken out of the shown set, and must not carry it."""
+    tried = 0
+    for t in texts.TEXTS:
+        g = textgraph.points(lib, t['id'])
+        if g is None:
+            continue
+        on_ring = [p['key'][2:] for _, _, pts in g['groups'] for p in pts if p['kind'] == 'text']
+        for x in on_ring:
+            g2 = textgraph.points(lib, t['id'], shown=texts.shown() - {x})
+            if g2 is None:
+                continue
+            tried += 1
+            name = lib.nodes['t:' + x]['label']
+            keys = {p['key'] for _, _, pts in g2['groups'] for p in pts} | {k for a, b, _, _ in g2['threads'] for k in (a, b)}
+            if 't:' + x in keys or any(p['name'] == name for _, _, pts in g2['groups'] for p in pts):
+                bad(f'text graph: {t["id"]}\'s ring still shows {x} with {x} held back')
+    if not tried:
+        bad('text graph: no text stands on another text\'s ring, so the hold-back test of the rings tested nothing')
+    return tried
+
+
 def release_flag(tmp):
     """A text the registry marks unreleased never reaches the public build, and a preview build brings it in. No
     real text is unreleased today, so the test holds two back (build_site.py --hold): the smallest released text
@@ -452,6 +498,8 @@ def release_flag(tmp):
     print(f'release flag: held back {" and ".join(f"{t} ({len(by_text[t])} verses)" for t in held)}', file=sys.stderr)
     for problem in leaks(out, held):
         bad(f'release flag: {problem}, which is unreleased')
+    for problem in ring_leaks(out, held):
+        bad(f'release flag: {problem}, which is unreleased')
     data = os.path.join(out, 'assets', 'data')
     search = json.load(open(os.path.join(data, 'search.json'), encoding='utf-8'))
     ask = json.load(open(os.path.join(data, 'ask.json'), encoding='utf-8'))
@@ -478,6 +526,7 @@ def main():
     strict = '--strict' in sys.argv
     lib = Library(ROOT)
     caution.load(lib)
+    print(f'text graph: {rings_hold_back(lib)} rings laid out again with a text held back, none shows it', file=sys.stderr)
     pages = {}
     for folder, _, files in os.walk(SITE):
         if 'index.html' in files:
