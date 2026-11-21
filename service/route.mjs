@@ -148,10 +148,14 @@ export const HELP_LINES = {
 // The crisis lines stay one per line. The abuse lines are sent run on as one paragraph, joined by a single space,
 // as the owner asked (Rajesh Namase, 2026-11-21: "don't show them as new line, add one after another"); '' when
 // the reply carries none.
+// A router KIND line with a note of danger (signal 'danger-note') takes the abuse path with the crisis reply's
+// comforting lines first, then the 112 floor line and any reviewed abuse lines (Rajesh Namase, 2026-11-21: "show our
+// lines then 112 line"); until comforting lines are reviewed, the 112 line alone.
 export function safetyEvent(cls, calm = [], signals = [], abuse = []) {
   const abused = cls === 'abuse' || signals.includes('abuse');
   const lines = !abused ? [] : abuse.includes(ABUSE_FLOOR) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
-  return { t: 'crisis', policy: cls, calm: cls === 'crisis' ? [...calm].slice(0, 3) : [], help: lines.join(' ') };
+  const comfort = cls === 'crisis' || signals.includes('danger-note');
+  return { t: 'crisis', policy: cls, calm: comfort ? [...calm].slice(0, 3) : [], help: lines.join(' ') };
 }
 
 // A sentence that ties suffering to past deeds or past lives: never shown in an answer about health of body or

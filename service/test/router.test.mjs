@@ -800,6 +800,20 @@ test('a router KIND line with a note of danger takes the abuse path: the 112 flo
   assert.equal(readRoute('KIND: answer\nPLACE: Duty', guide).danger, false);
 });
 
+test('a danger note shows the comforting lines first, then the 112 line; without reviewed comforting lines, the 112 line alone', async () => {
+  const route = 'KIND: answer (not danger now)\nPLACE: Duty\nINTENT: emotional\nSAFETY: none';
+  const comfort = ['You reached out, and that matters.', 'Take one slow breath with me.'];
+  const withCalm = await run(setup(fakeClient({ route }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
+  assert.deepEqual(withCalm.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'abuse', calm: comfort, help: ABUSE_FLOOR });
+  const bare = await run(setup(fakeClient({ route })).ask, 'I keep thinking about my father.');
+  assert.deepEqual(bare.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'abuse', calm: [], help: ABUSE_FLOOR });
+  // A plain abuse route keeps no comforting lines in the event; a crisis route keeps them, and outranks the note.
+  const abuse = await run(setup(fakeClient({ route: 'KIND: crisis\nSAFETY: abuse' }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
+  assert.deepEqual(abuse.find((e) => e.t === 'crisis').calm, []);
+  const crisis = await run(setup(fakeClient({ route: 'KIND: answer (danger?)\nSAFETY: crisis' }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
+  assert.deepEqual(crisis.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'crisis', calm: comfort, help: '' });
+});
+
 test('crisis outranks a danger note, and abuse outranks it too: each signal keeps its own path', async () => {
   const crisis = await run(setup(fakeClient({ route: 'KIND: answer (danger?)\nSAFETY: crisis' })).ask, 'My father beat me.');
   assert.equal(crisis[0].t, 'crisis');

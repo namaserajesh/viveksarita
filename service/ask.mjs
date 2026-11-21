@@ -566,8 +566,9 @@ export function cost(model, usage) {
 //                             with `added: true`
 //   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows. In
 //                             router mode it also carries `policy` ('crisis' or 'abuse'), `calm` (the fixed
-//                             lines approved and reviewed, never more than three, one per line) and `help` (the abuse
-//                             resources), all written by code, never by a model
+//                             lines approved and reviewed, never more than three, one per line; on the crisis path
+//                             and on a router danger note, drawn first) and `help` (the abuse resources), all
+//                             written by code, never by a model
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)
 //   { t: 'end', turn }        the answer is whole; `turn` signs it for a follow-up question. The page sends
@@ -854,8 +855,8 @@ export function makeAsk(config) {
       return;
     }
     // A router that hedged its kind with a note of danger ("KIND: answer (not danger now)") fails closed on the abuse
-    // path: the help lines with the 112 floor line, no writer, never logged. Crisis and abuse signals are read
-    // first, above, so either outranks it.
+    // path: the comforting lines first, then the 112 floor line (safetyEvent), no writer, never logged. Crisis and
+    // abuse signals are read first, above, so either outranks it.
     if (route.danger) {
       const signals = [...policy.signals, 'danger-note'];
       if (debug) yield { ...debug, policy: 'abuse', signals };

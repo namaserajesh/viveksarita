@@ -473,11 +473,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   A KIND line that carried a note after the kind ("KIND: answer (a past hurt, not danger now)") withdrew a whole
   answer as malformed; the kind word is now read and the note dropped, a crisis anywhere on the line still wins,
   a note that speaks of danger, harm, violence, threat, assault, rape, murder, suicide, beating or abuse names no
-  kind (fail closed: a writer's reply is withdrawn, the measured one included; a router's takes the abuse path,
-  the help lines with the 112 floor line, without asking the writer and never logged; a crisis or abuse signal
-  still outranks it; Rajesh Namase, 2026-11-21: "show our lines then 112 line", so the approved comfort lines come
-  first once reviewed), and the rules ask for the kind
-  alone. A SAY line ending "what a particular scripture says" was dropped as a passage set beside a voice. The
+  kind (fail closed: a writer's reply is withdrawn, the measured one included; a router's takes the abuse path
+  without asking the writer and never logged: the crisis reply's approved comforting lines first, then the 112
+  floor line and any reviewed abuse lines, and the 112 line alone until comforting lines are reviewed (Rajesh
+  Namase, 2026-11-21: "show our lines then 112 line"); a crisis or abuse signal still outranks it), and the rules
+  ask for the kind alone. A SAY line ending "what a particular scripture says" was dropped as a passage set beside a voice. The
   off-topic SAY line is now written by code, never by a model: the router, the picker and the writer give only a
   one-word reason on an OFF line (health, legal, money or other), and code shows a fixed sentence for it
   (`OFF_TOPIC_LINES` in `service/route.mjs`: a doctor for health, a lawyer for legal, a registered investment
