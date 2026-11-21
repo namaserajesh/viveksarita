@@ -183,8 +183,9 @@ function drawGuide(A, question, lines, opts, first, whole) {
     ? quiet('answer-ai', 'Written for you by an AI guide, from the library’s checked lines. ', privacyLink('How AI answers work'))
     : !store.told() ? quiet('answer-ai', 'Written by an AI guide. ', privacyLink('How AI answers work'))
       : quiet('answer-ai answer-ai-mark', 'Written by the AI guide'));
-  if (first) present(() => title, { live: true, moveFocus: opts.moveFocus });
-  else answerTitle.textContent = title;
+  if (first) { present(() => title, { live: true, moveFocus: opts.moveFocus }); return true; }   // focus is on the new heading
+  answerTitle.textContent = title;
+  document.dispatchEvent(new Event('leaves'));   // the site script marks the lines already kept, before focus goes back
   if (mark) {
     const back = controls().filter((n) => alike(n, mark.el))[mark.at];   // the same control, by its place among its like
     if (back) back.focus({ preventScroll: true });

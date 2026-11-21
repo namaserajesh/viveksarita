@@ -125,8 +125,13 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 const ANSWERS = 8;
 export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS }) {
   let asked = 0, skipped = false, turns = [], ctl = null;
-  const answered = new Map();   // question -> { lines, turn, sent }: what the service answered in this visit
-  const keep = (question, entry) => { answered.delete(question); answered.set(question, entry); if (answered.size > ANSWERS) answered.delete(answered.keys().next().value); };
+  // What the service answered in this visit, by the question and the earlier questions it was sent with, so a
+  // follow-up never gets an answer written for another context. A question from the address takes the latest answer
+  // to that question, whatever its context, since history returns to a page, not to a conversation.
+  const answered = new Map();   // key -> { question, lines, turn, sent }
+  const keyOf = (question, sent) => JSON.stringify([question, ...sent.map((t) => t.q)]);
+  const keep = (key, entry) => { answered.delete(key); answered.set(key, entry); if (answered.size > ANSWERS) answered.delete(answered.keys().next().value); };
+  const kept = (question, sent, any) => (any ? [...answered.values()].reverse().find((e) => e.question === question) : answered.get(keyOf(question, sent)));
   const chain = (question, { lines, turn, sent }) => (turn ? addTurn(sent, { q: question, a: lines.join('\n').trim(), sig: turn }) : []);
   const cancel = () => { asked++; if (ctl) ctl.abort(); ctl = null; };
 
@@ -145,8 +150,8 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
     const device = (note) => { ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note === 'offer' ? 'offer' : note ? 'fallback' : 'device'; };
     if (choice !== 'ai') return device(false);
-    const again = answered.get(question);
-    if (again && ui.end(A, question, again.lines, opts, true)) { ui.busy(false); keep(question, again); turns = chain(question, again); return 'again'; }
+    const again = kept(question, sent, opts.fromAddress);
+    if (again && ui.end(A, question, again.lines, opts, true)) { ui.busy(false); keep(keyOf(question, again.sent), again); turns = chain(question, again); return 'again'; }
     if (opts.fromAddress) return device('offer');
     if (skipped) return device(true);
     ui.busy('writing');
@@ -160,8 +165,8 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     if (out.t === 'crisis') { ui.busy(false); ui.crisis(question, out, early, opts); return 'crisis'; }
     if (out.t === 'end' && ui.end(A, question, out.lines, opts, !drawn)) {
       ui.busy(false);
-      const entry = { lines: out.lines, turn: out.turn, sent };
-      keep(question, entry);
+      const entry = { question, lines: out.lines, turn: out.turn, sent };
+      keep(keyOf(question, sent), entry);
       turns = chain(question, entry);
       return 'ai';
     }

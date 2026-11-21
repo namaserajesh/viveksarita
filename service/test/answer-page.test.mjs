@@ -256,7 +256,7 @@ test('an answer the service gave in this visit is drawn again without sending th
   assert.equal(bodies.length, 2, 'not sent again');
   assert.deepEqual(h.firsts.at(-1), ['first', 'end', true], 'drawn whole, as a new answer');
   assert.deepEqual(h.asker.turns().map((t) => t.q), ['first'], 'the turn chain is the one that answer had');
-  assert.equal(await h.asker.ask('second'), 'again');
+  assert.equal(await h.asker.ask('second', { fromAddress: true }), 'again', 'Forward to the follow-up');
   assert.deepEqual(h.asker.turns().map((t) => t.q), ['first', 'second']);
   assert.equal(bodies.length, 2);
   // A crisis phrase is still checked first, and a device choice never reads the kept answers.
@@ -297,6 +297,22 @@ test('a question from the address (Back, Forward, reload, a saved link) is never
   const device = harness({ choice: 'device' });
   assert.equal(await device.asker.ask('arrived', { fromAddress: true }), 'device', 'on this device there is nothing to offer');
   assert.deepEqual(device.calls.at(-1), ['device', false]);
+});
+
+test('a kept answer is reused only in its own context; from the address, the latest answer to the question', async () => {
+  let n = 0;
+  const bodies = [];
+  const fetchFn = (url, init) => { bodies.push(JSON.parse(init.body)); n++;
+    return fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'line', text: `Answer ${n}.` }, { t: 'end', turn: `sig${n}`.padEnd(24, 'x') })] })(url, init); };
+  const h = harness({ fetchFn });
+  await h.asker.ask('a');
+  await h.asker.ask('b', { follow: true });       // b in the context of a
+  assert.equal(await h.asker.ask('b'), 'ai', 'typed afresh, b is a new question: sent');
+  assert.equal(bodies.length, 3);
+  assert.deepEqual(bodies[2].turns, []);
+  assert.equal(await h.asker.ask('b', { fromAddress: true }), 'again', 'Back to b: the latest answer to b');
+  assert.deepEqual(h.asker.turns().map((t) => t.q), ['b'], 'with the turn chain that answer had');
+  assert.equal(bodies.length, 3);
 });
 
 test('the choice is kept in storage; with storage off it lasts the visit only', () => {
