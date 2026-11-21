@@ -1,7 +1,7 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
 from html import escape as E
 
-from . import chapters, charts, covers, texts, urls
+from . import chapters, charts, covers, textgraph, texts, urls
 from . import components as C
 from .layout import page
 
@@ -110,6 +110,8 @@ def home(site, text_id):
     unit = t['unit'][0].upper() + t['unit'][1:]
     parts = C.band(unit, f'<ol class="chapters">{"".join(rows)}</ol>', ident='chapters',
                    note=f'The line beside each one shows its length; a tick marks a verse the map gives as an answer to a situation ({used} in this text).')
+    # The text's own graph, after its chapters (textgraph.py); a text with too few ties has none, and loads nothing for it.
+    graph = textgraph.band(site, depth, text_id)
     numbering = C.band('How its verses are numbered', f'<p class="prose">{E(t["numbering"])}</p>', ident='numbering', cls='band-raised')
     lines = most_used(lib, text_id)
     used_band = C.band('Lines people lean on', f'<div class="leaves">{"".join(C.leaf(site, depth, v) for v in lines)}</div>', ident='lines') if lines else ''
@@ -123,7 +125,9 @@ def home(site, text_id):
     return page(site, path=path, title=[f'{name}: every verse in {language} and plain English', f'{name}: {language} and plain English'],
                 description=f'{name} in the Wisdom Library: {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each in {language} with a plain English meaning, '
                             'its topics and how it was checked.',
-                body=cover + parts + numbering + used_band + checked + nxt, styles=('cover', 'verse', 'shelf', 'charts'), section=section)
+                body=cover + parts + graph + numbering + used_band + checked + nxt,
+                styles=('cover', 'verse', 'shelf', 'charts') + (('wheel', 'textgraph') if graph else ()),
+                scripts=('textgraph',) if graph else (), section=section)
 
 
 def scriptures(site):

@@ -1,6 +1,6 @@
 // The topics wheel: pointing at a topic shows what it is tied to, the arrow keys move around the ring,
 // and a page may light the topics a question touches. Used on the home page (as the dial, where each lit
-// topic is also tied to the hub) and on the Wisdom Map.
+// topic is also tied to the hub), on the Wisdom Map, and as a text's own graph on its home page (textgraph.js).
 
 export function initWheel(wheel) {
   const box = wheel.parentElement;
@@ -43,8 +43,10 @@ export function initWheel(wheel) {
     if (pointed) {
       const a = topics.get(pointed);
       readout.sa.textContent = a.dataset.sa;
+      readout.sa.lang = a.dataset.lang || 'sa';
       readout.name.textContent = a.dataset.name;
-      readout.count.textContent = a.dataset.lines + ' lines';
+      // A text's own graph gives each point its own fact (data-count); a topic on the library's wheel counts its lines.
+      readout.count.textContent = a.dataset.count || a.dataset.lines + ' lines';
     } else if (lit.size) {
       readout.sa.textContent = '';
       readout.name.textContent = lit.size === 1 ? topics.get([...lit][0]).dataset.name : lit.size + ' topics';

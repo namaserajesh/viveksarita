@@ -1,0 +1,59 @@
+/* A text's own graph, on its home page (tools/sitegen/textgraph.py). It is the topics wheel drawn for one text, so it
+   wears wheel.css and adds only what the wheel has no mark for: a chapter's bar, a situation's light dot, another text's
+   ring, the threads in the whole library's tie looks, and the list of connections beside it. */
+
+.tg-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6) var(--grid-gap); align-items: center; margin-top: var(--space-5); }
+/* The object: the wheel's night disc. Inside it the text pigments take their light marks, which keep 3:1 on night. */
+.tg-disc {
+  --pig-gita: var(--p-gita-dk); --pig-uddhava: var(--p-uddhava-dk); --pig-ramayana: var(--p-ramayana-dk); --pig-vedic: var(--p-vedic-dk);
+  --pig-chanakya: var(--p-chanakya-dk); --pig-vidura: var(--p-vidura-dk); --pig-krishna: var(--p-krishna-dk); --pig-slate: var(--p-slate-dk);
+  width: 100%; max-width: 46rem; justify-self: center;
+}
+@media (min-width: 72rem) {
+  .tg-row { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .tg-disc { grid-column: span 8; }
+  .tg-words { grid-column: span 4; }
+}
+
+/* Threads in the looks the whole library's graph gives each group: a topic tag yellow, a tie from the map light,
+   the same line found in the Sanskrit dotted. */
+.tg .wheel-threads path.tg-tie-tagged { stroke: var(--s-sanskrit); }
+.tg .wheel-threads path.tg-tie-map { stroke: var(--s-text); }
+.tg .wheel-threads path.tg-tie-derived { stroke: var(--s-text); stroke-dasharray: 2 4; stroke-linecap: round; }
+.tg .wheel-hub.tg-hub { stroke: var(--pig); stroke-width: 2.5; }
+
+/* The marks. Each point also has a larger invisible circle, so the pointer finds a small mark. */
+.tg .wheel-topic .tg-hit { fill: transparent; stroke: none; }
+.tg .wheel-topic .tg-mark { stroke: var(--s-bg); stroke-width: 1.5; transition: opacity var(--duration-fast) var(--ease-out); }
+.tg .tg-chapter .tg-mark { fill: none; stroke: var(--s-text); stroke-width: 4; stroke-linecap: round; }
+.tg .tg-topic .tg-mark { fill: var(--s-sanskrit); }
+.tg .tg-situation .tg-mark { fill: var(--s-text); }
+.tg .tg-text .tg-mark { fill: var(--s-bg); stroke: var(--pig); stroke-width: 2.5; }
+.tg .tg-text .tg-core { fill: var(--pig); stroke: none; }
+/* Keyboard focus: a ring in the focus color around the mark (the name turns yellow and underlined, as on the wheel). */
+.tg .wheel-topic:focus-visible .tg-hit { stroke: var(--s-focus); stroke-width: 2; }
+.tg.is-picking .wheel-topic:not(.is-near):not(.is-pointed):not(:focus-visible) .tg-mark,
+.tg.is-picking .wheel-topic:not(.is-near):not(.is-pointed):not(:focus-visible) .tg-core { opacity: 0.45; }
+
+/* Beside the picture: the main connections as links, the key, and the way to the whole library. */
+.tg-words { display: grid; gap: var(--space-5); align-content: start; }
+.tg-group-title { font: 600 var(--text-sm)/1.3 var(--font-ui); letter-spacing: 0.02em; color: var(--s-muted); }
+.tg-list { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: var(--space-2); }
+.tg-list li { font: 400 var(--text-md)/1.4 var(--font-ui); }
+.tg-list a { font-weight: 600; }
+.tg-fact { color: var(--s-faint); font-size: var(--text-sm); }
+.tg-key { max-width: 34rem; font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
+.tg-go { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 600; }
+.tg-go .ui-ic { width: 1.1em; height: 1.1em; }
+@media (min-width: 44rem) and (max-width: 71.99rem) {
+  .tg-words { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .tg-key, .tg-more { grid-column: 1 / -1; }
+}
+/* On a phone the picture has no names and takes no input (wheel.js), so the note's way to use it goes too. */
+@media (max-width: 43.99rem) { .tg-how { display: none; } }
+@media (pointer: coarse) {
+  .tg-list a, .tg-go { display: inline-flex; align-items: center; min-height: var(--target); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tg .wheel-topic .tg-mark { transition: none; }
+}
