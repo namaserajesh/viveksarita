@@ -5,6 +5,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The crisis reply's comforting lines and the abuse reply's two lines (112, findahelpline.com) are reviewed and now
+  ship (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The review checked the
+  wording against published guidance: WHO with IASP, "Preventing suicide: a resource for media professionals"
+  (2023 update); Samaritans, "Communicating sensitively with users in distress" (2020); the Action Alliance for
+  Suicide Prevention's Framework for Successful Messaging; and the WHO clinical handbook WHO/RHR/14.26 (2014),
+  first-line support (LIVES). The three crisis lines are rewritten to it: they name help and the people at the
+  numbers, say feelings can change and to stay safe an hour at a time, and say plainly that the page cannot talk
+  with the person or check on them later. Each row's status says the review was not by a counselor; a counselor's
+  read is still due before public launch, and the table headers now say what `reviewed` means. Abuse lines rows 2
+  and 3 stay left out.
 - The abuse reply's fixed lines move into `docs/ask/abuse-lines.tsv`, in the crisis lines' own format and under the
   same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). The four rows
   began unapproved, with wording proposed for the owner and numbers checked against official sources (112, the
