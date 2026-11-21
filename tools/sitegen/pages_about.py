@@ -46,9 +46,13 @@ def about(site):
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>. In India: <a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.',
         'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
         ident='limits', cls='band-raised')
+    eds = texts.registry.editions()
+    others = [f'the {texts.BY_ID[t["id"]]["short"]}’s {texts.language(t["id"])} from {eds[texts.EDITIONS[t["id"]][0]]["host"]}'
+              for t in texts.TEXTS if texts.lang(t['id']) != 'sa']   # the texts this build shows, from the registry
     made = C.band('How it is made', prose(
-        f'The texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource, '
-        f'and the Dasbodh’s Marathi from Marathi Wikibooks, under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
+        f'The texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource'
+        + (f', and {E(texts.joined(others))}' if others else '')
+        + f', under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.',
         'This site names no author. Like the Vedas, which tradition holds to have none, it is the work of thousands of years: of Krishna, Chanakya, '
         'Vidura and the other voices in these texts, and of the many people who remembered the lines, copied them and kept the record. We have only arranged it.',
@@ -83,9 +87,10 @@ def checked(site):
     known = C.band('How a connection is known', '<dl class="marks">' + ''.join(
         f'<div><dt>{E(name)}</dt><dd>{E(what)} {C.count(basis[key], "connection")}.</dd></div>' for key, name, what in KNOWN) + '</dl>', ident='known')
     ctrl = lib.meta['parallels']['control']   # measured by tools/build_graph.py on every build
+    untranslated = [t['id'] for t in texts.TEXTS if texts.lang(t['id']) != 'sa']   # meanings written with no translation beside them
     rest = C.band('The rest of the record', prose(
         'The English meanings are our own, one plain sentence per verse, written from the original. For the Sanskrit texts they were read against '
-        'public-domain translations; for the Dasbodh no translation was used.',
+        'public-domain translations' + (f'; for {E(texts.joined("the " + texts.BY_ID[t]["short"] for t in untranslated))} no translation was used.' if untranslated else '.'),
         'A topic is attached to a verse only after a review in which one pass proposes it, a second argues against it and a third decides. Only accepted tags appear.',
         'Two verses are shown as the same line when their text matches letter group by letter group above a fixed threshold. '
         f'A control run on {ctrl["random_line_pairs"]:,} random pairs of lines passed {ctrl["random_passed"]:,} at that level, '
@@ -100,23 +105,54 @@ def checked(site):
                 body=cover + what + bars + known + rest + nxt, styles=('cover', 'life', 'shelf', 'charts'))
 
 
+def license_link(ed):
+    """An edition's license, linked to its text when it has one (the public domain has none)."""
+    return f'<a href="{E(ed["license_url"])}">{E(ed["license"])}</a>' if ed['license_url'] else E(ed['license'])
+
+
+def edition_notes(ed):
+    """What the Sources page says of one base edition, from docs/editions.json: the credit its license asks for,
+    the license, the changes we made, the witnesses it was checked against, and the page revisions copied."""
+    credit = E(ed['attribution']).replace(E(ed['license']), license_link(ed), 1) if ed['license_url'] else E(ed['attribution'])
+    changes = E(ed['changes']).replace('Check line', 'check note')
+    out = [f'<b>Base text.</b> {credit}', f'<b>Changes made.</b> {changes}']
+    if ed.get('note'):
+        out.append(E(ed['note']))
+    if ed['witnesses']:
+        out.append('<b>Checked against.</b> ' + '; '.join(E(w) for w in ed['witnesses']) + '.')
+    if ed['revisions']:
+        links = ', '.join(f'<a href="{E(ed["permalink"].format(rev=r))}">{r}</a>' for r in ed['revisions'])
+        out.append(f'<b>Pages copied.</b> {C.count(len(ed["revisions"]), "page revision")} of {E(ed["host"])}, retrieved {E(ed["retrieved"])}: {links}.')
+    return out
+
+
 def sources(site):
     lib = site.lib
     path, depth = 'about/sources/', 2
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'Sources')], 'Sources',
                     'Where each text comes from, what it was compared with, and how its verses are numbered. '
                     'These are the notes each text’s first file carries; every chapter has its own.')
-    bands = []
+    eds = texts.registry.editions()
+    bands, used = [], []
     for i, t in enumerate(texts.TEXTS):
         first = chapters.files(lib, t['id'])[0]
         notes = [p for p in chapters.data(lib)[first]['intro'] if not p.startswith('**Context.**')]
         name = lib.nodes['t:' + t['id']]['label']
-        body = prose(E(t['numbering']), *[C.source_note(site, depth, p) for p in notes]) + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>'
+        mine = [eds[e] for e in texts.EDITIONS[t['id']]]
+        used += [(ed, name) for ed in mine]
+        body = (prose(E(t['numbering']), *[C.source_note(site, depth, p) for p in notes], *[n for ed in mine for n in edition_notes(ed)])
+                + f'<p class="chart-foot">{site.link(depth, urls.TEXT_HOME[t["id"]] + "/", "Open " + E(name))}</p>')
         bands.append(C.band(E(name), body, ident=f'src-{t["pig"]}', cls='band-raised' if i % 2 else ''))
+    by_license = {}
+    for ed, name in used:
+        by_license.setdefault(ed['license'], (ed, []))[1].append(name)
+    held = '; '.join(f'{license_link(ed)}: {E(", ".join(names))}' for ed, names in by_license.values())
     licence = C.band('License', prose(
-        f'The texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s editions are listed above. Most Sanskrit base texts '
-        'come from Sanskrit Wikisource under the same license, the Dasbodh’s Marathi from Marathi Wikibooks under the same license, '
-        'and the Bhagavad Gita’s from the gita/gita dataset (Unlicense).',
+        f'The texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s base edition and the credit it asks for are listed above. '
+        f'The base texts’ own terms: {held}.',
+        'Changes were made. Where we copied a text, we corrected misprints against other editions and prints, normalized punctuation and verse '
+        'numbers, and in places renumbered verses to a standard count. Each text’s changes are summarized above, and each correction is noted under '
+        'the verse it touches; the page revisions linked above are the texts as we found them.',
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.'), ident='license')
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),

@@ -10288,25 +10288,25 @@
    "146": {
     "check": "base *The Brihadaranyaka Upanishad*, Panini Office, Allahabad, 1916 (archive.org `in.ernet.dli.2015.284174`), printed p. 533 (leaf n162), page image read twice independently on 2026-11-16 with matching results, letter for letter; the paragraph's opening sentence is on p. 532. Second print: *Works of Sri Sankaracharya* vol. 9, Vani Vilas Press, Srirangam, 1910 (archive.org `wg1064`), printed p. 611, page image read by the same two readers: agrees word for word; after पापेन it sets a single danda, written here, where the 1916 print sets a double one (the library's tools read a double danda as the end of a verse). Both prints read कर्मणा भवति पापः; Shankara's commentary also quotes the sentence with भवति. The earlier base, Wikisource बृहदारण्यक उपनिषद् 4p (rev. 324841), and GRETIL's Kanva text are one input (a copy of the GRETIL e-text, which drops भवति) and are no longer used. Recorded variants of the other recension: Shatapatha Brahmana 14.7.2.6 to 7 (Madhyandina, Wikisource rev. 82092) reads पापः पापेनेति and तथाक्रतुर्भवति यथाक्रतुर्भवति; the Kanva reading is kept. Excerpt: the paragraph opens with the list of what the self is made of (स वा अयमात्मा ब्रह्म विज्ञानमयो मनोमयः ... सर्वमयः) and the sentence तद्यदेतदिदंमयोऽदोमय इति; left out here. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 4.4.5."
    },
-   "156": {
+   "157": {
     "check": "GRETIL Brihadaranyaka (Kanva): agrees apart from word division; recorded variant: Shankara's commentary on GRETIL, the Wikisource second copy and Shatapatha Brahmana 14.8.2.4 (Madhyandina) read दाम्यत, the regular form, which this passage itself uses in 5.2.1 (दाम्यतेति); the Kanva reading दम्यत of both base copies is kept, and the meaning is the same. Meaning compared with Max Müller, SBE 15, Brihadaranyaka 5.2. Excerpt: 5.2.1 to 5.2.3 tell how Prajapati gave the one syllable \"da\" to gods, humans and demons; only the closing lines are kept."
    },
    "16": {
     "check": "GRETIL Isha (Kanva): agrees apart from spelling; Wikisource second copy: agrees apart from spelling; Yajurveda 40.2 (Madhyandina): same words. Meaning compared with Max Müller, SBE 1, Isha 2."
    },
-   "164": {
+   "165": {
     "check": "GRETIL Chandogya (with Shankara's commentary): agrees apart from spelling and word division. Meaning compared with Max Müller, SBE 1, Chandogya 1.1.10, which reads it of a rite performed with knowledge; the words themselves are general. Excerpt: the paragraph opens with \"both perform it, the one who knows this and the one who does not\" and ends by calling this the explanation of the syllable Om; left out here."
    },
-   "172": {
+   "173": {
     "check": "whole paragraph. GRETIL Chandogya (with Shankara's commentary): agrees apart from spelling (ं for ँ); Wikisource 108 Upanishads page: agrees apart from spelling (यजुर्वेद्ँ, पित्र्य्ँ). Shankara's commentary (GRETIL) glosses नक्षत्रविद्यां as ज्यौतिषम्. Meaning compared with Max Müller, SBE 1, Chandogya 7.1.2. The sciences are named as Shankara explains them (Wikisource छान्दोग्योपनिषद्भाष्यम्); he and Müller differ at निधि (Shankara: निधिशास्त्र, the lore of treasures; Müller: \"the science of time\")."
    },
-   "180": {
+   "181": {
     "check": "whole paragraph. GRETIL Chandogya: agrees apart from spelling (ं for ँ, किंचैतद्) and its dandas between sentences; Wikisource 108 Upanishads page: agrees apart from spelling and its typo शोचामिठ. Meaning compared with Max Müller, SBE 1, Chandogya 7.1.3. \"Only name\" is the first rung of a ladder: Sanatkumara next tells Narada to revere name (7.1.4), then leads him step by step to what is greater than name (7.2 on); the sciences are not called worthless."
    },
-   "188": {
+   "189": {
     "check": "whole paragraph. GRETIL Chandogya: agrees apart from sandhi and dandas (नामैवैतत् । नामोपास्स्वेति); Wikisource 108 Upanishads page: agrees. Meaning compared with Max Müller, SBE 1, Chandogya 7.1.4. उपास्स्व means \"revere\" or \"meditate on\"; 7.1.5 goes on to the one who reveres name as Brahman."
    },
-   "196": {
+   "197": {
     "check": "GRETIL Chandogya: agrees apart from word division; Wikisource second copy: agrees. Meaning compared with Max Müller, SBE 1, Chandogya 7.23.1 (\"The Infinite is bliss. There is no bliss in anything finite\"). \"The vast\" (भूमा) means the boundless, the whole; read as \"more possessions\" the line is misused."
    },
    "25": {

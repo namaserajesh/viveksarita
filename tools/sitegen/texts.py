@@ -1,54 +1,85 @@
 """The texts of the library, in one fixed order. A text keeps its place and its pigment everywhere:
-on covers, tags and charts. Adding a text is one row here plus its files.
+on covers, tags and charts. The texts, their order and every fact about them come from the registry,
+docs/texts.json (tools/registry.py explains each field); adding a text is one record there plus its files.
 
 `sa` is the text's own title in Devanagari, copied from where the repo attests it (never typed from
 memory); a text without an attested title shows its English name alone.
 
 `lang` is the language its verses and title are written in, as an HTML language tag: 'sa' (Sanskrit) unless the
-row says otherwise. The Dasbodh is Marathi ('mr'), added 2026-11-20; the site marks its text lang="mr".
+record says otherwise. The Dasbodh is Marathi ('mr'), added 2026-11-20; the site marks its text lang="mr".
+
+A text the registry marks `released: false` is built only by build_site.py --preview (plan v2, 2026-11-21:
+production never links to or exposes it). `TEXTS` lists the texts this build shows, `ALL` every text.
 """
 import collections
+import importlib.util
 import os
 
-TEXTS = [
-    {'numbering': 'Verse numbers follow the Gita Press, Gorakhpur count: 2.47 is chapter 2, verse 47.',
-     'id': 'Gita', 'pig': 'gita', 'short': 'Gita', 'sa': None, 'attested': None,
-     'blurb': 'Krishna and Arjuna on the battlefield: action, duty and a steady mind.', 'unit': 'chapters'},
-    {'numbering': 'Cited as the Bhagavata Purana: 11.23.42 is book 11, chapter 23, verse 42. Numbers follow the Sanskrit Wikisource chapter pages.',
-     'id': 'Uddhava', 'pig': 'uddhava', 'short': 'Uddhava Gita', 'sa': 'उद्धवगीता', 'attested': 'scriptures/gita/uddhava-gita/README.md',
-     'blurb': 'Krishna’s last teaching, to his friend Uddhava: Bhagavata Purana, book 11, chapters 6 to 29.', 'unit': 'chapters'},
-    {'numbering': 'Numbers are the vulgate’s book, canto and verse, as on Sanskrit Wikisource; the Baroda critical edition’s numbers are given beside them.',
-     'id': 'Ramayana', 'pig': 'ramayana', 'short': 'Ramayana', 'sa': None, 'attested': None,
-     'blurb': 'Episodes of counsel from Valmiki’s Ramayana.', 'unit': 'episodes'},
-    {'numbering': 'Each line is cited by its own text and its standard number.',
-     'id': 'Vedic', 'pig': 'vedic', 'short': 'Vedic', 'sa': None, 'attested': None,
-     'blurb': 'Lines from the Vedas, a Brahmana and the Upanishads.', 'unit': 'collections'},
-    {'numbering': 'Verse numbers follow the Sanskrit Wikisource page of the Chanakya Niti Darpana. Printed editions differ in their count, so quote the Sanskrit line with its number.',
-     'id': 'Chanakya', 'pig': 'chanakya', 'short': 'Chanakya', 'sa': 'चाणक्यनीतिदर्पणः', 'attested': 'scriptures/niti/chanakya-niti/README.md',
-     'blurb': 'Hard-nosed maxims on conduct, learning, money and rule.', 'unit': 'chapters'},
-    {'numbering': 'Cited by the Pune critical edition of the Mahabharata: 5.33.1 is book 5, chapter 33, verse 1. A number such as 5.33.15+2 is the second extra verse the vulgate text has after 5.33.15.',
-     'id': 'Vidura', 'pig': 'vidura', 'short': 'Vidura', 'sa': 'विदुरनीतिः', 'attested': 'scriptures/niti/vidura-niti/README.md',
-     'blurb': 'Vidura’s night-long counsel to the blind King Dhritarashtra on the eve of the war: Mahabharata 5.33 to 5.40.',
-     'unit': 'chapters'},
-    {'numbering': 'Cited by the Pune critical edition of the Mahabharata: book, chapter and verse. The Sanskrit is the vulgate text from Sanskrit Wikisource.',
-     'id': 'Krishna Niti', 'pig': 'krishna', 'short': 'Krishna', 'sa': None, 'attested': None,
-     'blurb': 'Krishna’s practical counsel outside the Gita, across five books of the Mahabharata.', 'unit': 'episodes'},
-    {'numbering': 'Cited by R. P. Kangle’s critical edition as book, chapter and paragraph: 9.4.25 is book 9, chapter 4, paragraph 25.',
-     'id': 'Arthashastra', 'pig': 'arthashastra', 'short': 'Arthashastra', 'sa': None, 'attested': None,
-     'blurb': 'Kautilya’s treatise on statecraft: a short selection.', 'unit': 'passages'},
-    {'numbering': 'Cited by the vulgate text as book, sarga and verse: 2.8.18 is book 2, sarga 8, verse 18.',
-     'id': 'Yoga Vasistha', 'pig': 'vasistha', 'short': 'Yoga Vasistha', 'sa': None, 'attested': None,
-     'blurb': 'Vasistha’s teaching to Rama on effort and destiny: a short selection.', 'unit': 'passages'},
-    {'numbering': 'Cited by dashaka, samasa and ovi, as on the Marathi Wikibooks pages: 12.10.39 is dashaka 12, samasa 10, ovi 39.',
-     'id': 'Dasbodh', 'pig': 'dasbodh', 'short': 'Dasbodh', 'sa': 'दासबोध', 'attested': 'scriptures/marathi-saints/dasbodh/README.md', 'lang': 'mr',
-     'blurb': 'Samarth Ramdas’s Marathi teaching on effort, conduct and leading people: a selection of three samasas.', 'unit': 'samasas'},
-]
-BY_ID = {t['id']: t for t in TEXTS}
-NITI = ['Chanakya', 'Vidura', 'Krishna Niti']
-SCRIPTURES = ['Gita', 'Uddhava', 'Ramayana', 'Vedic']
+_spec = importlib.util.spec_from_file_location('registry', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'registry.py'))
+registry = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(registry)
+
+RECORDS = registry.load()
+
+
+def _row(r):
+    """A registry record in the shape the pages read (`pig` for the pigment, `lang` only when not Sanskrit)."""
+    row = {'id': r['id'], 'pig': r['pigment'], 'short': r['short'], 'sa': r['sa'], 'attested': r['attested'],
+           'blurb': r['blurb'], 'unit': r['unit'], 'numbering': r['numbering']}
+    if r['lang'] != 'sa':
+        row['lang'] = r['lang']
+    return row
+
+
+ALL = [_row(r) for r in RECORDS]          # every text, released or not, in shelf order
+BY_ID = {t['id']: t for t in ALL}
+RELEASED = [r['id'] for r in RECORDS if r['released']]
+TEXTS = [t for t in ALL if t['id'] in RELEASED]   # the texts this build shows; select() changes it in place
+SHELF = {r['id']: r['shelf'] for r in RECORDS}
+# The texts this build shows on each shelf; select() changes them in place with TEXTS.
+NITI = [tid for tid in RELEASED if SHELF[tid] == 'niti']
+SCRIPTURES = [tid for tid in RELEASED if SHELF[tid] == 'scriptures']
 # Short selections: a few passages each. They sit on the shelf after the others and share one quiet
 # pigment (slate) until one grows into a text of its own.
-SHORT = ['Arthashastra', 'Yoga Vasistha', 'Dasbodh']
+SHORT = [tid for tid in RELEASED if SHELF[tid] == 'short']
+IN_SENTENCE = {r['id']: r['in_sentence'] for r in RECORDS}
+OWN_CHAPTERS = {r['id']: r['own_chapters'] for r in RECORDS if r.get('own_chapters')}
+HEADED = {r['id'] for r in RECORDS if r.get('parts')}       # verses keyed by their full heading ('Rigveda 10.191.2')
+PLUS_NUMBERS = {r['id'] for r in RECORDS if r.get('plus_numbers')}
+HOME = {r['id']: r['url'] for r in RECORDS}     # each text's section and folder name on the site
+NAV = [(r['id'], r['nav']) for r in RECORDS if r['nav']]
+ICON = {r['id']: r['icon'] for r in RECORDS}
+ALIASES = {r['id']: r['aliases'] for r in RECORDS}
+EDITIONS = {r['id']: r['editions'] for r in RECORDS}   # each text's source editions, ids into docs/editions.json
+
+
+def select(preview=False, hold=()):
+    """Which texts this build shows: the released ones, or every text in a preview build. `hold` treats the named
+    texts as unreleased (tools/check_site.py's test of the release flag builds once without them and once in
+    preview with them). Call it before the library is loaded: model.Library leaves out the verses of every text
+    not shown."""
+    TEXTS[:] = [t for t in ALL if preview or (t['id'] in RELEASED and t['id'] not in hold)]
+    for shelf, ids in (('niti', NITI), ('scriptures', SCRIPTURES), ('short', SHORT)):
+        ids[:] = [t['id'] for t in TEXTS if SHELF[t['id']] == shelf]
+
+
+def joined(words):
+    """Words joined for a sentence: 'A', 'A and B', 'A, B and C'."""
+    words = list(words)
+    return words[0] if len(words) == 1 else ', '.join(words[:-1]) + ' and ' + words[-1]
+
+
+def shown():
+    """The ids of the texts this build shows."""
+    return {t['id'] for t in TEXTS}
+
+
+def shows_release():
+    """True when this build shows exactly the texts the registry releases: a public build. A preview build, or
+    a test that holds a text back, shows another set (and lays out its own graph picture)."""
+    return [t['id'] for t in TEXTS] == RELEASED
+
+
 _WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
 
 
@@ -78,8 +109,7 @@ def language(text_id):
 
 def languages():
     """The library's languages in shelf order, joined for a sentence: 'Sanskrit and Marathi'."""
-    names = list(dict.fromkeys(language(t['id']) for t in TEXTS))
-    return names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+    return joined(dict.fromkeys(language(t['id']) for t in TEXTS))
 
 
 def in_sanskrit():
@@ -108,8 +138,6 @@ def check(lib):
     for word, where in ATTESTED:
         if word not in open(os.path.join(lib.root, where), encoding='utf-8').read():
             raise BuildError(f'texts.py: {word} is not in {where}')
-    if sorted(SCRIPTURES + NITI + SHORT) != sorted(BY_ID):
-        raise BuildError('texts.py: every text belongs to exactly one of SCRIPTURES, NITI and SHORT')
     for t in TEXTS:
         if t.get('lang', 'sa') not in LANGUAGES:
             raise BuildError(f"texts.py: {t['id']} has a language the site cannot name: {t['lang']}")
@@ -117,6 +145,13 @@ def check(lib):
             raise BuildError(f"texts.py: {t['sa']} is not in {t['attested']}")
         if f"t:{t['id']}" not in lib.nodes:
             raise BuildError(f"texts.py: unknown text {t['id']}")
+    missing = registry.unsourced(RECORDS, registry.editions())
+    if missing:
+        raise BuildError(f'docs/texts.json: {", ".join(missing)} name no source edition, or one docs/editions.json does not list')
+    from .icons import TEXT_MARKS
+    for tid, name in ICON.items():
+        if name and name not in TEXT_MARKS:
+            raise BuildError(f'docs/texts.json: {tid} wears the mark {name!r}, which tools/sitegen/icons.py does not draw')
 
 
 def section(text_id):
