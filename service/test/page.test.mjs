@@ -125,11 +125,18 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
     assert.equal(abuse.length, 1, 'one paragraph, not one per line');
     assert.equal(abuse[0].textContent, joined);
     assert.equal(byClass(body, 'answer-calm').length, 2, 'the crisis lines stay one each');
-    assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'helpline', 'india', 'abuse']);
+    assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'abuse', 'helpline', 'india'], 'the 112 line straight after the comforting lines');
   }
   const bare = new Node('div');
   writeCrisis({ d: D }, bare, joined);
-  assert.deepEqual(crisisOrder(bare), ['opener', 'helpline', 'india', 'abuse'], 'without comforting lines, the order is unchanged');
+  assert.deepEqual(crisisOrder(bare), ['opener', 'abuse', 'helpline', 'india'], 'without comforting lines, the 112 line straight after the opener');
+  // Crisis replies with no abuse paragraph: the lead, then the helplines.
+  const calmOnly = new Node('div');
+  writeCrisis(ctx, calmOnly, '');
+  assert.deepEqual(crisisOrder(calmOnly), ['calm', 'calm', 'helpline', 'india']);
+  const openerOnly = new Node('div');
+  writeCrisis({ d: D }, openerOnly, '');
+  assert.deepEqual(crisisOrder(openerOnly), ['opener', 'helpline', 'india']);
   const none = new Node('div');
   writeCrisis(ctx, none, '');
   assert.equal(byClass(none, 'answer-abuse').length, 0, 'no abuse lines, no paragraph');

@@ -313,10 +313,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Changed
 - The crisis reply puts the approved comforting lines first, when the data carries them, and leaves out its opening
-  sentence, which the first comforting line repeats; the helplines follow in the same block with nothing between,
-  then the abuse paragraph (Rajesh Namase, 2026-11-21: "Show this after our lines because this is bit robotic and
-  person in distress needs to be relaxed first"). Without comforting lines the reply is unchanged: the opening
-  sentence, the helplines, the abuse paragraph.
+  sentence, which the first comforting line repeats (Rajesh Namase, 2026-11-21: "Show this after our lines because
+  this is bit robotic and person in distress needs to be relaxed first"). The abuse paragraph, with its 112 line,
+  comes straight after the comforting lines, or after the opening sentence when there are none, and the two general
+  helpline paragraphs follow, all in one block (Rajesh Namase, 2026-11-21: "show our lines then 112 line"). A reply
+  with no abuse paragraph is the comforting lines or the opening sentence, then the helplines.
 - Abuse lines: rows 1 (the emergency number 112) and 4 (findahelpline.com) of `docs/ask/abuse-lines.tsv` are approved
   by Rajesh Namase, 2026-11-21, and wait for a counselor's review; rows 2 and 3 (the Women Helpline 181, the Child
   Helpline 1098) are left out by Rajesh Namase, 2026-11-21, and stay unapproved and unreviewed. No row is reviewed, so the service still sends only its

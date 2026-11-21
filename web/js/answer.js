@@ -139,10 +139,11 @@ const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 // The crisis reply: for a crisis phrase read on the device, and for one the guide reads. When the fixed comforting
 // lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
 // they come first, one paragraph each, so a person in distress is met calmly before any number; the opening
-// sentence is left out then, since the first comforting line says the same. The owner asked for this order on
-// 2026-11-21. The helplines follow in the same block, with nothing between, then the abuse paragraph. Without
-// comforting lines, or before the data has loaded, the reply is the opening sentence, the helplines, the abuse
-// paragraph. Never a verse, never written by the model. `help` is the abuse reply's fixed lines as the answer service
+// sentence is left out then, since the first comforting line says the same. Without comforting lines, or before
+// the data has loaded, the opening sentence leads instead. The abuse paragraph, when there is one, comes straight
+// after that lead (the comforting lines or the opening sentence), then the two general helpline paragraphs, all in
+// one block with nothing between; with no abuse paragraph the helplines follow the lead. The owner asked for this
+// order on 2026-11-21. Never a verse, never written by the model. `help` is the abuse reply's fixed lines as the answer service
 // sends them: one run-on paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array of strings
 // is joined the same way; anything else (an object, a number), and any comforting line that is not text, draws
 // nothing rather than its stringified form.
@@ -154,11 +155,11 @@ function crisis(body, d, help) {
   body.replaceChildren(el('div', { class: 'answer-crisis' },
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
       : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
+    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
     el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
     el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
-      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.'),
-    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : [])));
+      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
   return 'Please talk to someone now';
 }
 
