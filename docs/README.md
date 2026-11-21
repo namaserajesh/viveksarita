@@ -12,19 +12,19 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 3,687 |
 | `derived` | a fixed rule anyone can rerun | 95 |
-| `editorial` | our curated choices in MAP.md and the indexes | 961 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,179 |
+| `editorial` | our curated choices in MAP.md and the indexes | 1,025 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
 | Node type | Count |
 |---|---|
 | arc | 4 |
 | chain | 8 |
-| concept | 56 |
+| concept | 62 |
 | feeling | 32 |
 | saying | 147 |
-| situation | 203 |
+| situation | 221 |
 | text | 10 |
-| theme | 29 |
+| theme | 34 |
 | verse | 3,687 |
 
 **Repeated lines (derived):** 72 verse pairs share an identical half-line and 23 share a
@@ -302,6 +302,15 @@ flowchart LR
   F --> S2["What keeps me bound"]
   S2 --> V2["Chanakya 13.12: Attachment to sense objects leads to bondage and a…"]
   class V2 private
+  F --> S3["What is moksha and how do I start?"]
+  S3 --> V3["Chanakya 9.1: Child, if you want liberation, shun the pleasures of…"]
+  class V3 private
+  F --> S4["Can a householder seek liberation?"]
+  S4 --> V4["Uddhava 11.17.54: Reflecting in this way, free, living at home like…"]
+  class V4 private
+  F --> S5["I am old and want to prepare spiritually"]
+  S5 --> V5["Gita 2.72: Partha, this is the state of Brahman; one who reaches it…"]
+  class V5 private
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
 ```
@@ -786,6 +795,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Fate and effort | दैव | 21 |
 | Fear | भय | 7 |
 | Forgiveness and forbearance | क्षमा | 42 |
+| Free while living | स्थितप्रज्ञ | 20 |
 | Friendship | मित्र | 35 |
 | Giving | दान | 49 |
 | Gratitude | कृतज्ञता | 12 |
@@ -794,16 +804,20 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Impermanence | अनित्य | 58 |
 | Leadership | नेतृत्व | 44 |
 | Learning | विद्या | 81 |
+| Liberation | मोक्ष | 46 |
 | Lifting oneself | आत्मोद्धार | 20 |
 | Making peace | सन्धि | 32 |
+| Meditation | ध्यान | 27 |
 | Non-harm | अहिंसा | 28 |
 | One's own path | स्वधर्म | 8 |
 | Patience and steadiness | धैर्य | 26 |
 | Pride and arrogance | मद | 42 |
 | Quarrel and division | कलह | 32 |
+| Renunciation | त्याग | 32 |
 | Respect for elders | वृद्ध | 45 |
 | Right conduct | धर्म | 70 |
 | Self-control | दम | 133 |
+| Self-knowledge | आत्मज्ञान | 38 |
 | Silence | मौन | 14 |
 | Speech | वाक् | 69 |
 | The company one keeps | सङ्ग | 44 |
@@ -811,6 +825,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | The good person | साधु | 27 |
 | The restless mind | मनस् | 51 |
 | The right time | काल | 25 |
+| The teacher | गुरु | 16 |
 | The wicked | दुर्जन | 24 |
 | The wise person | पण्डित | 38 |
 | Trust | विश्वास | 14 |

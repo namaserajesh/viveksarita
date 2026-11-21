@@ -31,6 +31,11 @@ earlier audit results forward as recorded in review.json and passes only if (a) 
 file appended to is the one they audited, (c) the existing rows are still byte for byte the same, and
 (d) the new pass's own sample passes. So every shipped tag stays covered by a passed audit.
 
+Idea passes (2026-11-21, Rajesh Namase: Moksha in depth, six new ideas). An append pass may instead bring
+new ideas to verses that already carry tags: IDEA_PASSES names the ideas it may use. Its base is every row
+of an idea outside the pass (all existing rows, since the ideas are new), its proposals may name only the
+pass's ideas, and its decoys draw on the same ideas. The append rule and the audit chain are unchanged.
+
 Usage: concept_review.py prepare <workdir>
        concept_review.py prepare-pass <workdir> <pass> <file of verse ids, one per line>
        concept_review.py attack <workdir> [chunk ...]
@@ -51,9 +56,11 @@ CHUNKS = [  # (name, text, first ref, last ref) by file order; None means the wh
     ('krishna', 'Krishna Niti', None, None), ('ramayana', 'Ramayana', None, None),
     ('supplement', None, None, None),  # cross-text pass for ideas added later; its verses are listed in in/supplement.tsv
     ('astrology', None, None, None),   # append pass, 2026-11-16: verses on astrology, prediction, fate and effort
+    ('moksha', None, None, None),      # idea pass, 2026-11-21: six new ideas for the Moksha area on existing verses
 ]
-APPEND_PASSES = ('astrology',)  # passes judged with adjudicate --append; their verses are listed in in/<pass>.tsv
-HARD_DECOYS = ('supplement', 'astrology')  # chunks whose decoys reuse a proposer's real evidence word (the 2026-11-15 main run used a random word)
+APPEND_PASSES = ('astrology', 'moksha')  # passes judged with adjudicate --append; their verses are listed in in/<pass>.tsv
+IDEA_PASSES = {'moksha': ('atmajnana', 'dhyana', 'tyaga', 'guru', 'sthitaprajna', 'moksha')}  # new ideas on tagged verses
+HARD_DECOYS = ('supplement', 'astrology', 'moksha')  # chunks whose decoys reuse a proposer's real evidence word (the 2026-11-15 main run used a random word)
 SUPPLEMENT_IDEAS = ('bhaya', 'shoka', 'manas', 'svadharma')  # added 2026-11-15 for life guidance
 SUPPLEMENT_HINT = re.compile(r'fear|afraid|dread|terr|grie|sorrow|mourn|lament|weep|tears|mind|thought|restless|own duty|own path|own nature|one.s own', re.I)
 
@@ -165,7 +172,8 @@ def attack(work, only=()):
         while sum(1 for r in rows if r[0] == 'd') < want and tries < want * 50:
             tries += 1
             vid = ids_all[next(R) % len(ids_all)]
-            pool = sorted(SUPPLEMENT_IDEAS) if name == 'supplement' else sorted(V)  # decoys use the same ideas as the real rows
+            pool = (sorted(SUPPLEMENT_IDEAS) if name == 'supplement' else sorted(IDEA_PASSES[name]) if name in IDEA_PASSES
+                    else sorted(V))  # decoys use the same ideas as the real rows
             cid = pool[next(R) % len(pool)]
             body = norm(text[vid]['sa'])
             # a decoy is an idea nobody proposed for the verse whose keywords are absent from it
@@ -277,14 +285,17 @@ def _pass_ids(work, name):
 
 
 def _split_base(name, work):
-    """tags.tsv without the pass's own rows: the file the pass appends to, rebuilt exactly."""
+    """tags.tsv without the pass's own rows: the file the pass appends to, rebuilt exactly. A verse pass's own
+    rows are those on its verses; an idea pass's are those on its verses with one of its ideas."""
     lines = open(TAGS, encoding='utf-8').read().splitlines(keepends=True)
     if not lines or lines[0] != HEADER:
         sys.exit('tags.tsv header changed; refusing to append')
     ids = _pass_ids(work, name)
     if not ids:
         sys.exit(f'no in/{name}.tsv in the work directory; run prepare-pass first')
-    base = [l for l in lines[1:] if l.split('\t', 1)[0] not in ids]
+    ideas = IDEA_PASSES.get(name)
+    own = (lambda f: f[0] in ids and f[1] in ideas) if ideas else (lambda f: f[0] in ids)
+    base = [l for l in lines[1:] if not own(l.split('\t', 2))]
     return base, HEADER + ''.join(base)
 
 
@@ -302,10 +313,17 @@ def adjudicate(work, append=None):
         if rec and rec.get('base_tags_sha256') != base_sha:
             sys.exit('the rows this pass appends to changed since its first run; refusing to append')
         prior = rec.get('prior_audit') or report.get('audit', {})
+        ideas = IDEA_PASSES.get(append)
         if not rec:
-            tagged = sorted(ids & {l.split('\t', 1)[0] for l in open(TAGS, encoding='utf-8').readlines()[1:]})
-            if tagged:
-                sys.exit(f'append passes take new verses only; already tagged: {", ".join(tagged[:5])}')
+            rows_now = [l.split('\t', 2) for l in open(TAGS, encoding='utf-8').readlines()[1:]]
+            if ideas:   # an idea pass brings new ideas: no row may carry them yet
+                tagged = sorted({f[1] for f in rows_now if f[1] in ideas})
+                if tagged:
+                    sys.exit(f'idea passes take new ideas only; already in tags.tsv: {", ".join(tagged)}')
+            else:
+                tagged = sorted(ids & {f[0] for f in rows_now})
+                if tagged:
+                    sys.exit(f'append passes take new verses only; already tagged: {", ".join(tagged[:5])}')
             if prior.get('passed') is not True or prior.get('tags_sha256') != base_sha:
                 sys.exit('tags.tsv is not a file whose last audit passed; append only onto an audited file')
         judged = _judge(work, append, V, text, refuse)
@@ -315,6 +333,9 @@ def adjudicate(work, append=None):
         stray = sorted({r[0] for r in rows} - ids)  # written rows outside the pass would be read as base later
         if stray:
             sys.exit(f'proposals name verses outside in/{append}.tsv; fix proposed/{append}.tsv: {", ".join(stray[:5])}')
+        foreign = sorted({r[1] for r in rows} - set(ideas)) if ideas else []
+        if foreign:
+            sys.exit(f'proposals name ideas outside the pass ({", ".join(ideas)}); fix proposed/{append}.tsv: {", ".join(foreign)}')
         clash = {(r[0], r[1]) for r in rows} & {tuple(l.split('\t', 2)[:2]) for l in base_lines}
         if clash:
             sys.exit(f'{len(clash)} new rows repeat an existing (verse, idea) pair: {sorted(clash)[:3]}')

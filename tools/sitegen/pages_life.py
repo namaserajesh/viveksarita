@@ -56,6 +56,15 @@ def area(site, area_id):
                     # the cover's line: the best line of the area's first situation that has one
                     verse=C.emblem([v for t in a['themes'] for s in lib.out(t, 'has') for v in lib.guidance(s, 'best')]))
 
+    # What the area's aim means in each book (docs/area-openings.tsv): our own paragraph, then the line it rests on,
+    # quoted the way an answer quotes a line. Only an area with rows has the band.
+    opening = ''
+    if a['opening']['books']:
+        books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["name"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
+                        + C.quote(site, depth, lib.nodes[b['verse']]) for b in a['opening']['books'])
+        opening = C.band(E(a['opening']['title']), books, ident='opening',
+                         note='In our own words, book by book, each with the line it rests on.')
+
     # The themes as tiles, the way the home page sets the areas: the name, the situations it holds, one tick per
     # situation on one scale for the area's themes, and the counts in words.
     rows = []
@@ -63,7 +72,8 @@ def area(site, area_id):
     for t in a['themes']:
         sits = [lib.nodes[s] for s in lib.out(t, 'has')]
         names = [s['label'] for s in sits]
-        held = f'{E("; ".join(names[:3]))}{"; and " + str(len(names) - 3) + " more" if len(names) > 3 else ""}.'
+        held = f'{E("; ".join(names[:3]))}{"; and " + str(len(names) - 3) + " more" if len(names) > 3 else ""}'
+        held += '' if held.endswith('?') else '.'   # a list that ends on a question keeps its question mark alone
         lines = len({v for s in sits for v in lib.out(s['id'], 'best') + lib.out(s['id'], 'also') if lib.nodes[v].get('guide_ok')})
         rows.append(C.tile(site, depth, urls.theme(lib, t), E(lib.theme_name[t]), held, strip=C.ticks(len(sits), most),
                            counts=[f'<b>{len(sits)}</b> {"situation" if len(sits) == 1 else "situations"}', C.count(lines, 'line')]))
@@ -99,7 +109,7 @@ def area(site, area_id):
     return page(site, path=path, title=[f'{a["name"]}: {a["blurb"].lower()}', f'{a["name"]}: themes, topics and lines to live by'],
                 description=f'{a["name"]}: {a["blurb"].lower()}. {C.count(len(a["themes"]), "theme")} and {C.count(situations, "situation")}, '
                             'each answered in plain words, then with the verse behind it.',
-                body=cover + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
+                body=cover + opening + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}

@@ -5,6 +5,44 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Six ideas for the Moksha area (Rajesh Namase, 2026-11-21: the final aim of life had the thinnest page): Liberation
+  (`moksha`), Self-knowledge (`atmajnana`), Meditation (`dhyana`), Renunciation (`tyaga`), The teacher (`guru`) and
+  Free while living (`sthitaprajna`), 62 ideas in all. They were tagged with the propose, attack and
+  adjudicate review in a new kind of append pass, an idea pass (`IDEA_PASSES` in `tools/concept_review.py`), which
+  brings new ideas to verses that already carry tags and leaves every existing row of `tags.tsv` unchanged: 863
+  verses read, 219 tags proposed, 26 hard decoys all rejected, 183 tags accepted after an audit of every accepted tag
+  (183 of 187 correct, 16 of 16 decoys caught), 179 in the graph. The Moksha area lists the six with its three
+  earlier topics; the topic wheel shows Free while living as "Living free". Details:
+  `docs/concepts/README.md`.
+- Five Moksha themes in `MAP.md` and the Moksha area (Rajesh Namase, 2026-11-21): L16 The four aims of life,
+  L17 Knowing the self, L18 The paths: knowledge, devotion, action and meditation, L19 Living free in the world and
+  L20 Preparing in old age, 18 situations in all. Every line is fit for guidance and carries no caution, and every
+  Sanskrit quote was copied from the stored verse; three situations open from "Asking what life is finally for"
+  under What are you facing.
+- An opening for an area page, from data (`docs/area-openings.tsv`, read by `tools/sitegen/model.py`): a title, then
+  one paragraph per book in our own plain English, each followed by the line it rests on, quoted from the verse's
+  own data with the components an answer uses. The Moksha page opens with what moksha means in the Bhagavad Gita,
+  the Uddhava Gita, the Upanishads, Chanakya Niti and Vidura Niti. The build refuses an unknown verse, a line that
+  is not checked and fit for guidance or that carries a caution label, and a paragraph with a dash. Its `book` column
+  is a text id from `docs/texts.json`, whose registry name the page shows, and the build also stops on a verse of
+  another book, two rows for one book in an area, a row with a book or a verse but not both, a title outside 10 to
+  80 characters or with a dash, and a file with no header row. A spaced hyphen counts as a dash here and in
+  `docs/counsel.tsv`. An optional `label` column sets the heading over a paragraph (3 to 40 characters, no dash, no
+  person's name outside a book's own title); empty, the registry name is used, so the Upanishads paragraph reads
+  "Upanishads". The loader is `model.read_area_openings`, and `check_site.py` proves its 16 refusals and 3
+  acceptances on temporary copies, never touching the real file.
+- Counsel for the 18 new Moksha situations and the six new topics in `docs/counsel.tsv`, in the existing voice (to
+  the reader, 40 to 55 words, the last sentence one step to take, no text or speaker named). Among them are four
+  asked for (Rajesh Namase, 2026-11-21): what moksha is and how to start, whether a householder can seek
+  liberation, preparing spiritually in old age, and finding a teacher one can trust. The answer pack stays under its
+  ceiling: 239,696 of 240,000 characters, of which the situations and the lines they cite take 147,421 and topic lines
+  fill the rest.
+- A fresh-context second reader read all the new Moksha English against its verses (2026-11-21): 25 findings, 5 of
+  them must-fix, all applied. The counsel for the worn out, the grieving and the old is gentler (the step for
+  someone who wants to walk away is now to tell a trusted person how heavy things feel); beliefs are stated as the
+  books' views; three bracketed MAP meanings now match their quotes; the theme intro no longer carries a decision
+  citation in its prose; "The free one while living" is now "Free while living"; and "Who am I, beyond body and
+  mind?", which repeated an existing situation, became "What in me stays the same?", resting on Uddhava 11.28.24.
 - Each text's home page shows the text's own graph (asked by Rajesh Namase, 2026-11-21), in a band after its
   chapters, "How this text connects". It is the topics wheel drawn for one text (`tools/sitegen/textgraph.py`):
   the text is the hub, and on one ring stand its chapters (or passages) in reading order, the 10 topics its
@@ -363,6 +401,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- A cover verse never comes from a line under a caution label (an older bug): `components.emblem` checked only that a line was fit for guidance, so The wicked (`durjana`) topic page used the flagged Chanakya 7.7 on its cover. It now shows Gita 18.28; a build before and after differs on that one page alone, and the answer pack is unchanged.
+- An area page's theme tile no longer ends a list of situations on "?." when the last name is a question.
 - The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"
   the writer never sees, the order of the labels is recommended rather than required, HELP never replaces
   `KIND: crisis`, and the Health and Law bounds put the doctor, counselor or lawyer on the HELP line.

@@ -2,7 +2,7 @@
 
 The one place to start (Rajesh Namase, 2026-11-15). The map is first a guide for your own life: a decision you cannot make, fear of failing, grief, a mind that will not settle, work, purpose, family and friends, money, aging and death, a mistake to own. It is second a way to find a line to quote in a group (Rajesh Namase, 2026-11-15: life guidance is the library's main aim; replying in groups is one feature).
 
-1. **For your own life**, start from [what you are facing](#what-are-you-facing) or a life theme (L1 to L14). Each row gives the best line, one or two more from other texts, and a saying from another tradition. Lines marked **Private** (Index B, or verse files outside any index) are counsel for your own decisions, which is exactly what a reader wants here; the group rules below do not apply to them until you quote them to someone else.
+1. **For your own life**, start from [what you are facing](#what-are-you-facing) or a life theme (L1 to L20). Each row gives the best line, one or two more from other texts, and a saying from another tradition. Lines marked **Private** (Index B, or verse files outside any index) are counsel for your own decisions, which is exactly what a reader wants here; the group rules below do not apply to them until you quote them to someone else.
 2. **To quote in a group**, start from [how you feel](#how-do-you-feel) or a group theme (1 to 14) under [Replying in a group](#replying-in-a-group). In a mixed-faith group, use a row marked **Yes** only where the audience shares the tradition; otherwise use the **For a mixed group** saying (Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir, an English, Hindi or Marathi proverb). **Private** lines are never for quoting at a person.
 3. **Quote one line**: the Sanskrit as given, its reference, and our meaning in plain English in the same message. Editions number differently, so the Sanskrit travels with the number.
 4. **Before relying on a line**, open the text's README for the full verse, its Check line and its do-not-use list; before posting, also read the [checklist](#checklists-before-posting) at the end.
@@ -32,7 +32,7 @@ Start from what you face, then open the rows named. The idea of starting from wh
 | Worried about money | [Money](#l10-money): "Worried about money", "Spending more than I earn", "Fortune up and down" |
 | Lonely, or let down by family | [Family and friends](#l9-family-and-friends): "Lonely", "Let down by family", "A rift with a brother or sister" |
 | Proud after a success | [Success and humility](#l14-success-and-humility): "Proud after a success", "Success going to my head" |
-| Asking what life is finally for | [Moksha: freedom, the final aim](#l15-moksha-freedom-the-final-aim): "What is life finally for?", "Free while still living", "What keeps me bound" |
+| Asking what life is finally for | [Moksha: freedom, the final aim](#l15-moksha-freedom-the-final-aim): "What is life finally for?", "Free while still living", "What keeps me bound"; [The four aims of life](#l16-the-four-aims-of-life): "What is moksha and how do I start?"; [Living free in the world](#l19-living-free-in-the-world): "Can a householder seek liberation?"; [Preparing in old age](#l20-preparing-in-old-age): "I am old and want to prepare spiritually" |
 | Putting things off | [Discipline and habits](#l12-discipline-and-habits): "Putting things off", "Lying low"; [Work and effort](#l5-work-and-effort): "Wishing instead of working" |
 
 ## Themes
@@ -54,6 +54,11 @@ Start from what you face, then open the rows named. The idea of starting from wh
 - L13. [Mistakes and starting again](#l13-mistakes-and-starting-again)
 - L14. [Success and humility](#l14-success-and-humility)
 - L15. [Moksha: freedom, the final aim](#l15-moksha-freedom-the-final-aim)
+- L16. [The four aims of life](#l16-the-four-aims-of-life)
+- L17. [Knowing the self](#l17-knowing-the-self)
+- L18. [The paths: knowledge, devotion, action and meditation](#l18-the-paths-knowledge-devotion-action-and-meditation)
+- L19. [Living free in the world](#l19-living-free-in-the-world)
+- L20. [Preparing in old age](#l20-preparing-in-old-age)
 
 **[Replying in a group](#replying-in-a-group)** (start from [how you feel](#how-do-you-feel))
 
@@ -232,6 +237,59 @@ The fourth aim of life after right conduct, wealth and pleasure (Rajesh Namase, 
 | The wish for it fades when life gets busy | Chanakya 14.6 (file): "सा सर्वदैव तिष्ठेच्चेत्को न मुच्येत बन्धनात्॥" (if that frame of mind stayed always, who would not be freed from bondage? The first line names when it comes: at a discourse, at a cremation ground, in illness) | Gita 6.23 (file): "स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा॥" (it is to be practiced with resolve, with a mind that does not lose heart) | n/a | Private |
 | Belief and unbelief | Gita 18.61 (file): "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति।" (the Lord dwells in the heart of all beings) | Gita 10.20 (file): "अहमात्मा गुडाकेश सर्वभूताशयस्थितः।" (I am the Self dwelling in the heart of every creature); Gita 4.11 (file): "ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्।" (in whatever way people come to me, in that same way I receive them); Gita 17.3 (file): "श्रद्धामयोऽयं पुरुषो यो यच्छ्रद्धः स एव सः॥" (a person is made of faith: as his faith is, so is he) | n/a | Private |
 | Atman | Gita 2.20 (file): "न हन्यते हन्यमाने शरीरे॥" (it does not die when the body is slain) | Gita 2.13 (file): "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा।" (the one who dwells in this body passes through boyhood, youth and old age); Gita 2.22 (file): "वासांसि जीर्णानि यथा विहाय" (as a man discards worn-out clothes: the first line of the image of the self taking a new body) | n/a | Private |
+
+## L16. The four aims of life
+
+In these texts, right conduct, wealth and pleasure are the first three aims of life, and liberation is the fourth. These lines hold the first three good when sought rightly, and call a human life the chance for the fourth. They are counsel for one's own life; a row marked Yes may be quoted to a group that shares the tradition.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| What is moksha and how do I start? | Chanakya 9.1 (file): "मुक्तिमिच्छसि चेत्तात विषयान्विषवत्त्यज । / क्षमार्जवदयाशौचं सत्यं पीयूषवत्पिब॥" (if you want liberation, shun the pleasures of the senses like poison, and drink forbearance, honesty, compassion, purity and truth like nectar) | Katha Upanishad 1.3.14 (A): "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।" (arise, awake; go to the worthy and learn from them); Uddhava 11.20.14 (file): "एतद्विद्वान्पुरा मृत्योरभवाय घटेत सः ।" (knowing this, strive for freedom from rebirth before death comes) | n/a | Private |
+| Is it wrong to want wealth and pleasure? | Krishna Niti 5.122.35 (A): "कामार्थौ लिप्समानस्तु धर्ममेवादितश्चरेत् । / न हि धर्मादपैत्यर्थः कामो वाऽपि कदाचन॥" (one who seeks pleasure and wealth should practice right from the start; wealth and pleasure never part from right) | Krishna Niti 5.122.32 (file): "त्रिवर्गयुक्तः प्राज्ञानामारम्भो भरतर्षभ ।" (the undertakings of the wise aim at all three goals: right, wealth and pleasure) | n/a | Yes |
+| Comfortable, yet something is missing | Uddhava 11.9.29 (file): "तूर्णं यतेत न पतेदनुमृत्यु यावन् / निःश्रेयसाय विषयः खलु सर्वतः स्यात्॥" (strive at once for the highest good before death comes; sense pleasures are available in any birth. The first lines: this rare human birth can bring the goal, though it does not last) | Chandogya Upanishad 7.23.1 (B): "यो वै भूमा तत्सुखं नाल्पे सुखमस्ति" (the vast is happiness; there is no happiness in the small) | n/a | Private |
+
+## L17. Knowing the self
+
+What the texts call the self, and how they say it is known. Each line states the view of the book that holds it; all are counsel for one's own life, and a row marked Yes may be quoted to a group that shares the tradition.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| What in me stays the same? | Uddhava 11.7.48 (file): "विसर्गाद्याः श्मशानान्ता भावा देहस्य नात्मनः । / कलानामिव चन्द्रस्य कालेनाव्यक्तवर्त्मना॥" (the states from birth to cremation belong to the body, not to the self, like the phases of the moon) | Uddhava 11.28.24 (file): "नात्मा वपुः पार्थिवमिन्द्रियाणि / देवा ह्यसुर्वायुर्जलं हुताशः ।" (the self is not the earthly body, nor the senses, nor breath, air, water or fire) | n/a | Private |
+| Well read, yet I do not know myself | Chanakya 15.12 (file): "पठन्ति चतुरो वेदान्धर्मशास्त्राण्यनेकशः । / आत्मानं नैव जानन्ति दर्वी पाकरसं यथा॥" (they read the four Vedas and many books of dharma yet do not know the self, as a ladle does not know the taste of the food it stirs) | Chandogya Upanishad 7.1.3 (B): "सोऽहं भगवो मन्त्रविदेवास्मि नाऽऽत्मविच्छ्रुतँ ह्येव मे भगवद्दृशेभ्यस्तरति शोकमात्मविदिति" (I know only the sacred texts, not the self; I have heard that one who knows the self crosses over sorrow) | n/a | Private |
+| How do I begin to know the self? | Chanakya 7.21 (file): "पुष्पे गन्धं तिले तैलं काष्ठेऽग्निं पयसि घृतम् । / इक्षौ गुडं तथा देहे पश्यात्मानं विवेकतः॥" (as fragrance lies in a flower, oil in sesame and fire in wood, so see the self within the body through discernment) | Uddhava 11.10.11 (file): "तस्माज्जिज्ञासयात्मानमात्मस्थं केवलं परम् ।" (so, through inquiry, come to know the self within, pure and supreme) | n/a | Private |
+| Seeing myself in others | Isha Upanishad 6 (A): "यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति । / सर्वभूतेषु चात्मानं ततो न विजुगुप्सते॥" (one who sees all beings in himself and himself in all beings shrinks from no one after that) | Gita 6.29 (file): "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि।" (he sees the self in every being and every being in the self) | n/a | Yes |
+
+## L18. The paths: knowledge, devotion, action and meditation
+
+The texts name more than one road to the same goal. These lines are counsel for one's own life; a row marked Yes may be quoted to a group that shares the tradition.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Many paths, one goal | Gita 13.24 (file): "ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना। / अन्ये सांख्येन योगेन कर्मयोगेन चापरे॥" (some see the self within through meditation, others through the yoga of knowledge, and others through the yoga of action) | Gita 5.2 (file): "संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ।" (renunciation and the yoga of action both lead to the highest good) | n/a | Private |
+| Learning to meditate | Gita 6.12 (file): "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः। / उपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये॥" (seated there, making the mind one-pointed and holding thought and senses in check, practice yoga to purify the self) | Uddhava 11.13.13 (file): "अप्रमत्तोऽनुयुञ्जीत मनो मय्यर्पयञ्छनैः । / अनिर्विण्णो यथाकालं जितश्वासो जितासनः॥" (alert and never discouraged, with breath and posture mastered, keep training the mind at the proper times, slowly fixing it on me); Gita 6.19 (file): "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता।" (a lamp sheltered from the wind does not flicker: that is the comparison given; the second line: for the yogi of controlled mind who practices yoga) | n/a | Private |
+| Finding a teacher I can trust | Gita 4.34 (A): "तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया। / उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः॥" (learn it by bowing down, by asking questions and by serving; the wise who have seen the truth will teach you) | Uddhava 11.9.31 (A): "न ह्येकस्माद्गुरोर्ज्ञानं सुस्थिरं स्यात्सुपुष्कलम् ।" (knowledge from a single teacher is neither firm nor full); Uddhava 11.10.12 (file): "आचार्योऽरणिराद्यः स्यादन्तेवास्युत्तरारणिः । / तत्सन्धानं प्रवचनं विद्यासन्धिः सुखावहः॥" (the teacher is the lower fire-stick and the student the upper; the teaching is the churning between them, and knowledge, the fire born of it, brings happiness) | n/a | Yes |
+| Devotion as a way to freedom | Gita 14.26 (file): "मां च योऽव्यभिचारेण भक्तियोगेन सेवते। / स गुणान्समतीत्यैतान् ब्रह्मभूयाय कल्पते॥" (whoever serves me with unwavering devotion rises above the three qualities and becomes fit to be one with Brahman) | Uddhava 11.7.15 (file): "त्यागोऽयं दुष्करो भूमन्कामानां विषयात्मभिः । / सुतरां त्वयि सर्वात्मन्नभक्तैरिति मे मतिः॥" (this giving up of desires is hard for those whose minds run after sense objects, and harder still for those without devotion) | n/a | Private |
+
+## L19. Living free in the world
+
+Freedom while still at home and at work, without walking away from duties. These lines are counsel for one's own life.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Can a householder seek liberation? | Uddhava 11.17.54 (B): "इत्थं परिमृशन्मुक्तो गृहेष्वतिथिवद्वसन् । / न गृहैरनुबध्येत निर्ममो निरहङ्कृतः॥" (reflecting in this way, free, living at home like a guest, with no "mine" and no ego, one is not bound by home) | Gita 5.3 (file): "ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति। / निर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते॥" (know him as a constant renouncer who neither hates nor craves; one beyond the pairs of opposites is freed from bondage with ease); Gita 18.11 (file): "न हि देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः। / यस्तु कर्मफलत्यागी स त्यागीत्यभिधीयते॥" (an embodied being cannot give up actions entirely; whoever gives up the fruits of action is called a relinquisher) | n/a | Private |
+| Should I give up everything and leave? | Gita 18.7 (file): "नियतस्य तु संन्यासः कर्मणो नोपपद्यते। / मोहात्तस्य परित्यागस्तामसः परिकीर्तितः॥" (renouncing a duty one ought to do is improper; giving it up out of delusion is called dark) | Gita 18.8 (file): "दुःखमित्येव यत्कर्म कायक्लेशभयात्त्यजेत्। / स कृत्वा राजसं त्यागं नैव त्यागफलं लभेत्॥" (whoever gives up an action because it is painful, out of fear of bodily hardship, gains no fruit from giving it up); Gita 6.1 (file): "अनाश्रितः कर्मफलं कार्यं कर्म करोति यः।" (one who does the work he ought to do without depending on its fruit; the second line: he is a renouncer and a yogi) | n/a | Private |
+| What does a free person look like? | Gita 2.55 (file): "प्रजहाति यदा कामान् सर्वान् पार्थ मनोगतान्। / आत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते॥" (when a person gives up every desire that enters the mind and is content in the self, he is called one of steady wisdom) | Gita 5.20 (file): "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम्। / स्थिरबुद्धिरसम्मूढो ब्रह्मविद्ब्रह्मणि स्थितः॥" (he does not rejoice on getting what he likes or shrink on getting what he dislikes; steady in understanding and free of delusion, the knower of Brahman abides in Brahman); Gita 2.56 (A): "वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥" (one from whom passion, fear and anger have gone is called a sage of steady mind) | n/a | Private |
+| Free inside while busy outside | Uddhava 11.11.14 (file): "यस्य स्युर्वीतसङ्कल्पाः प्राणेन्द्रियमनोधियाम् । / वृत्तयः स विनिर्मुक्तो देहस्थोऽपि हि तद्गुणैः॥" (one whose breath, senses, mind and intellect work without selfish intent is free of the body's qualities even while living in the body) | Uddhava 11.7.29 (file): "जनेषु दह्यमानेषु कामलोभदवाग्निना । / न तप्यसेऽग्निना मुक्तो गङ्गाम्भःस्थ इव द्विपः॥" (while people burn in the forest fire of desire and greed, the free one is not scorched, like an elephant standing in the water of the Ganga) | n/a | Private |
+
+## L20. Preparing in old age
+
+Turning to the inner life in the later years, at one's own pace. These lines are counsel for one's own life; never press them on someone who is ill or grieving.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| I am old and want to prepare spiritually | Gita 2.72 (file): "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति। / स्थित्वाऽस्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति॥" (this is the state of Brahman; one who reaches it is never deluded again, and abiding in it even at the hour of death, one attains the peace of Brahman) | Gita 6.25 (file): "शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया।" (come to rest little by little, with understanding held firm by steadiness); Uddhava 11.20.14 (file): "अप्रमत्त इदं ज्ञात्वा मर्त्यमप्यर्थसिद्धिदम्॥" (alert, knowing that this body, though mortal, can bring the goal) | n/a | Private |
+| Loosening my hold on home and family | Vidura 5.36.14 (file): "यतो यतो निवर्तते ततस्ततो विमुच्यते । / निवर्तनाद्धि सर्वतो न वेत्ति दुःखमण्वपि॥" (from whatever one turns away, from that one is freed; by turning away from everything one knows not even the least sorrow) | Isha Upanishad 1 (A): "तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥" (enjoy it by letting go; do not covet anyone's wealth) | n/a | Private |
+| Wanting a peaceful mind at the end | Gita 8.5 (file): "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्। / यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः॥" (whoever leaves the body at the hour of death remembering me alone comes to my state of being; of this there is no doubt. The book's belief) | Gita 14.20 (file): "गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान्। / जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते॥" (passing beyond the three qualities, the embodied one is released from the sorrows of birth, death and old age and gains immortality) | n/a | Private |
 
 ## Replying in a group
 

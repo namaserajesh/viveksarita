@@ -34,7 +34,7 @@ from sitegen import pages_graph  # noqa: E402
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import BuildError, Library  # noqa: E402
+from sitegen.model import BuildError, Library, read_area_openings  # noqa: E402
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -132,6 +132,55 @@ def crisis_gates(out):
     sent = json.load(open(os.path.join(out, 'assets', 'data', 'ask.json'), encoding='utf-8')).get('cl')
     if (sent or []) != ready or (sent is not None and not sent):
         bad(f'ask.json carries crisis lines {sent!r}; the table has {ready!r} approved and reviewed')
+
+
+def opening_gates():
+    """docs/area-openings.tsv: the loader refuses every malformed row the other hub pages could write, and accepts the
+    real file. Run on temporary copies; the real file is only read."""
+    lib = Library(ROOT)
+    real = os.path.join(ROOT, 'docs', 'area-openings.tsv')
+    try:
+        read_area_openings(real, lib.area_by_id, lib.nodes, texts.RECORDS)
+    except BuildError as e:
+        bad(f'area-openings.tsv gate: the real file was refused: {e}')
+    head = 'area\tbook\tlabel\tverse\ttext\n'
+    title = 'moksha\t\t\t\tWhat moksha means in each book\n'
+    para = ('In the Bhagavad Gita, liberation appears as a settled state the book calls the state of Brahman. The book '
+            'says whoever reaches it is never deluded again, and so on for long enough.')
+    row = lambda book='Gita', label='', ref='Gita 2.72', text=para: f'moksha\t{book}\t{label}\t{ref}\t{text}\n'
+    cases = [   # (what it proves, file content, True when the loader must accept it)
+        ('a title and one row', head + title + row(), True),
+        ('a label in place of the registry name', head + title + row(label='The Bhagavad Gita'), True),
+        ('a label that is a book title holding a name', head + title + row(book='Chanakya', ref='Chanakya 13.12', label='Chanakya Niti'), True),
+        ('a file of comments only', '# only a comment\n', False),
+        ('a title with a spaced hyphen', head + 'moksha\t\t\t\tWhat moksha means - in each book\n', False),
+        ('a title with an exclamation mark', head + 'moksha\t\t\t\tWhat moksha means in each book!\n', False),
+        ('a title too short', head + 'moksha\t\t\t\tShort\n', False),
+        ('a verse with no book', head + title + row(book=''), False),
+        ('a book with no verse', head + title + row(ref=''), False),
+        ('a book that is not a text id', head + title + row(book='Bhagavad Gita'), False),
+        ('a verse of another book', head + title + row(book='Vidura'), False),
+        ('two rows for one book', head + title + row() + row(ref='Gita 5.28'), False),
+        ('a paragraph with a spaced hyphen', head + title + row(text=para.replace(', and so', ' - and so')), False),
+        ('a label too short', head + title + row(label='Up'), False),
+        ('a label too long', head + title + row(label='The very long label over this short paragraph'), False),
+        ('a label with a dash', head + title + row(label='Gita \u2013 the song'), False),
+        ('a label with an exclamation mark', head + title + row(label='The Gita!'), False),
+        ('a label naming a person', head + title + row(label='What Krishna says'), False),
+        ('book rows with no title', head + row(), False),
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, 'area-openings.tsv')
+        for what, content, ok in cases:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(content)
+            try:
+                read_area_openings(path, lib.area_by_id, lib.nodes, texts.RECORDS)
+                got = True
+            except BuildError:
+                got = False
+            if got != ok:
+                bad(f'area-openings.tsv gate: {what} was {"accepted" if got else "refused"}')
 
 
 def names_no_one(out):
@@ -578,6 +627,7 @@ def main():
     build_manifest(SITE, strict)
     painted_covers(SITE)
     crisis_gates(SITE)
+    opening_gates()
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:
