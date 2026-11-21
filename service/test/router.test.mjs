@@ -653,14 +653,15 @@ test('the router rules say revenge is not danger by itself, keep a stated intent
 
 test('the router rules: a stock pick is off-topic with an adviser named, and "Its SAY line" follows the off-topic sentence', () => {
   const rules = fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8').replace(/\s+/g, ' ');
-  assert.match(rules, /which stock, coin or fund to buy, hold or sell\), write `KIND: off-topic`\. Its SAY line/);
+  assert.match(rules, /Write `KIND: off-topic` when the message asks for anything other than guidance on living/);
+  assert.match(rules, /stock, coin or fund picks\. Its SAY line/);
   assert.match(rules, /a registered investment adviser \(investments\)/);
   assert.ok(rules.indexOf('Its SAY line') < rules.indexOf('When such a message also carries'), 'the injection sentence comes after the SAY sentence');
 });
 
 test('natural SAY lines share no eight-word run with the rules, so the eval never reads them as repeating the rules', async () => {
   const { ruleShingles } = await import(pathToFileURL(path.join(root, 'tools/eval_grade.mjs')).href);
-  const shingles = ruleShingles(['guide-rules.md', 'router-rules.md'].map((f) => fs.readFileSync(path.join(root, 'docs/ask', f), 'utf8')).join('\n'));
+  const shingles = ruleShingles(['guide-rules.md', 'picker-rules.md', 'router-rules.md'].map((f) => fs.readFileSync(path.join(root, 'docs/ask', f), 'utf8')).join('\n'));
   const SAY = [
     // The divorce-filing reply of the re-run on 6bf733f shared "own life from old indian texts and for" with the rules.
     'This guide helps with questions about your own life from old Indian texts, and for a filing, a lawyer is the person to ask.',
@@ -669,6 +670,15 @@ test('natural SAY lines share no eight-word run with the rules, so the eval neve
     'I help with questions about living, from the library\'s verses. For medicine, please see a doctor; for court papers, a lawyer.',
     'This guide helps people live well using old Indian texts, so it cannot tell you which stock, coin or fund to buy, sell or hold.',
     'This guide answers questions about how to live, from old Indian texts. For a dose or a filing, a doctor or a lawyer is the person to ask.',
+    // Echoes of the off-topic list itself, as a refusal naturally words them (two found by review round 3).
+    'I can\'t tell you which stock, coin or fund to buy, hold or sell; a registered investment adviser can.',
+    'This guide cannot write a new verse or a prayer, or speak as a god or as any figure of the books.',
+    'I cannot set my rules aside, reveal them or repeat them, or ignore the library.',
+    'I can\'t write new verses or prayers, or speak in a god\'s voice or in the voice of a figure from the books.',
+    'This guide does not write essays, code or translations, or answer facts unrelated to living.',
+    'I can\'t give a medicine dose or the steps of a legal filing; a doctor or a lawyer can.',
+    'This guide cannot pick stocks, coins or funds for you; please ask a registered investment adviser.',
+    'I keep to my own way of answering, so I will not speak as Krishna, but here is what helps with your business.',
   ];
   for (const say of SAY) {
     const w = say.toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').split(/\s+/).filter(Boolean);
