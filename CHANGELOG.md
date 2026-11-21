@@ -5,6 +5,20 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- A registry of texts, a release flag, an editions manifest, explicit guide lines and a content audit (plan
+  v2, Phase A, approved by Rajesh Namase, 2026-11-21). `docs/texts.json` is the one list of texts: each record
+  holds the text's names, language, shelf, repo folder, site address, pigment, mark, cover inputs, search names,
+  layer (`guide` or `reading`), `released` flag and source editions; `tools/registry.py` loads and checks it, and
+  the lists the tools kept by hand (graph names, check folders and citation names, shelf rows, site addresses,
+  cover inputs, marks, header links, search names) are derived from it, with the built site byte-identical. A
+  text marked `released: false` is built only by `build_site.py --preview`: no page, link, search or Ask entry,
+  sitemap entry or answer-pack line in a normal build, which `check_site.py` proves by holding one text back.
+  `docs/editions.json` records each base edition (address, page revision ids, license, required credit,
+  witnesses, changes made and where they are logged), and the Sources page renders the credit, links every
+  license and page revision, and states that changes were made. A verse may carry `Guide: yes` or `Guide: no`
+  (`scriptures/README.md`, Guide lines); a caution still wins, and no verse uses the line yet. Every build prints
+  a content audit and writes `_site/build-manifest.json` (content and code revisions, options, the audit, a
+  sha256 per file); `check_site.py --strict` fails on a verse without a base edition or a broken relationship.
 - Leaf by leaf reads like a pothi (Rajesh Namase, 2026-11-20: "one will feel he/she is reading real book/granth";
   2026-11-21: choices 1 to 5 "yes", "Page movement should be smooth and proper"). The screen is the text's cloth;
   the leaf is paper with red ruled margins, the string hole on the thread, the short name and the leaf's number in
@@ -89,35 +103,101 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   - **Today's leaf.** Today's verse is set on the deep pigment of its own text, so the home page changes
     color with the day's text; the advice for it lies on a paper card; the past week waits on a short thread
     of seven knots, each opening the line that day had.
-
-### Fixed
-- The built site names no one, as its About page says (Rajesh Namase, 2026-11-17). Three things had carried
-  the owner's name into files a browser can fetch: a page of his own lines among the sayings, a decision note
-  written inside a sayings table cell, and comments in four stylesheets. His own lines stay in the library
-  and are left out of the site, the data files, the graph picture and the answer pack
-  (`sitegen.model.OFF_SITE`); a decision note in `sayings/` now stands outside the table, because the site
-  shows the cells; shipped stylesheets carry no comments (they stay in `web/css/`; the browser parses the
-  same rules, checked sheet by sheet, and the CSS is 47 KB lighter). `tools/check_site.py` now fails when any
-  page, data file, stylesheet or script of the built site carries his name or the name of his own site. The
-  site shows 138 sayings from 11 traditions and has 275 pages.
-- Design review of 2026-11-20 (five read-only readers, 20 checks; Rajesh Namase, 2026-11-20: "Fix all"). The
-  Blocker: at 320px today's card pushed its verse past the card and the page scrolled sideways (the week's row
-  set the card's width); the card now has a column that can shrink and the week's row wraps. High: Back after an
-  answer left the site (each question is now one step in the history, and leaf by leaf closes on Back); the
-  answer that found nothing pointed at starting points it had hidden (it now carries four); the footer's theme
-  switch and the reader's segments did not wrap at a large text size; the topic list's rows were 28px tall on a
-  phone. Also: the wall of lines keeps its choices in the address and across a reload, and its tick box can no
-  longer empty it; "Gita 19.1" says there is no such verse before listing what shares the words; a search that
-  arrives from the header moves focus to the count; "giving up" no longer lights the topic Giving; the dial
-  moves area to area with Page Up and Page Down; pressed, hover and off states for pills and the leaf arrows;
-  print keeps covers, today's card and "A step to take" on white and drops the controls; the skip link no
-  longer peeks into the page at a large text size; the to-top button no longer covers the footer's last row.
-- The verse rail beside a chapter ended 72% of a screen too late and ran over the "Where next" band and the
-  footer; it now ends with the chapter.
-- An answer that quoted a saying with no meaning of its own (nine sayings, the English proverbs among them) showed
-  a lone period under it; the line is now left out.
+- The answer service, phase 2 of the approved plan (Rajesh Namase, 2026-11-16): `service/ask.mjs`, one
+  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 112 cases, both writer
+  modes). A crisis phrasing gets the help lines from the page's own check and never reaches the model.
+  Limits: question length, the build id, the month's spend (stops at 90% of $5), and at most two earlier
+  turns, each signed by the service so none can be forged. Two modes from one setting: the default has
+  Haiku 5.5 read the whole pack and pick the lines, then Sonnet 5.5 write from those lines alone
+  (`docs/ask/picker-rules.md`); `single` has Haiku 5.5 read and write. Every finished line is checked before
+  it leaves: unknown marks, Sanskrit in any script or in Roman letters with diacritics, a verse number in
+  prose, a long quotation and any name on a list kept outside the repo are removed; a refusal, a cut-off or
+  a malformed reply withdraws the answer. The question log keeps 30 days, with emails and long numbers
+  blanked and no address or identity; a crisis is never logged. After a second reader's review: a crisis
+  the model reads is never logged, even when the reader leaves at once or the spend count fails, and a
+  crisis read later in a reply turns it into the help lines; only a reply the model ended is signed;
+  Sanskrit typed in plain letters is caught against the library's own Sanskrit (the build turns its
+  Devanagari into plain letters), with more reference shapes, quotations across lines and guillemets, and
+  passages set after a text's name; a failed log or spend count never changes an answer; payment ids,
+  PAN-shaped ids and loosely spaced numbers are blanked; any part of a listed name is caught. After the
+  second round: a crisis in the unfinished last line of a broken stream, inside an open quotation or after
+  a malformed opening is still the help lines; plain-letter Sanskrit counts whole words only (pieces of
+  joined words made "assistant" and "humanity" read as Sanskrit); a person in the question called Krishna or
+  Rama keeps honest lines about them; a quote that never closes no longer swallows its paragraph; a date
+  such as 15.08.26 passes; a broken-off stream is charged for what it wrote. After the third round: a KIND
+  line is read however it is dressed, and a reply whose first line says crisis is a crisis; a name the
+  visitor asks about as the figure ("What does Krishna say") stays a voice everywhere, and a private person
+  ("my son Krishna") leaves only the passage rules; a quotation opened beside a text's name or the word
+  "text" is judged whole however many lines it runs or if it never closes; a three-part number is a date
+  only after a date word and never when the pack cites it; a passage around "as the Gita says" and one in
+  straight single quotes are caught.
+- The answer pack gives each English proverb its own words as its meaning. The English proverbs table has
+  no meaning column, so ten sayings reached the model as a number and a name with nothing to say; a saying
+  in another language with no meaning written would now be left out with its mentions. The build also writes `service/library.mjs`.
+  `service/dev.mjs`, `functions/api/ask.js`, `service/package.json` and `wrangler.toml` are written and not
+  run: nothing is installed or deployed, and no model has been called.
+- The answer eval: `tools/eval_ask.mjs` and `docs/ask/eval/questions.tsv`, with the 98 questions the repo
+  already had as the tuning set (today's engine: 97 right), plus the 157 further questions of 2026-11-16, labeled
+  by a separate agent from the names of the places alone (255 tuning questions; today's engine leads 214, 84%).
+  The held-out set (60 questions) and the extra crisis set (20: indirect English, Hindi and Marathi in both
+  scripts) were written on 2026-11-20 by an agent that never saw the repo. Today's on-device engine, measured:
+  16 of the 60 held-out questions right (27%), and 1 of the 20 crisis phrasings caught (5%). The AI arm prints its cost and runs only with
+  `--yes-spend` and the key file, and writes its results to `eval-results/` (not in git, not served). `tools/check_ask.mjs` now proves that the service reads every question as
+  the page does and that no crisis phrasing reaches the model; `tools/check_site.py` that the pack holds
+  only lines fit for guidance, numbered as the page numbers them, and that every build writes it alike.
+- Groundwork for answers written for the question itself (plan approved by Rajesh Namase, 2026-11-16: the
+  word-matching engine is not strong enough; a guide that understands the question, quoting only checked
+  lines). `docs/ask/guide-rules.md` holds the rules the guide answers under: its bounds (danger, health, law,
+  money, belief), its voice, how it may quote, and the exact shape of a reply. The builder writes the library
+  as the guide reads it to `service/pack.txt` (not served, not in git): every situation and every line a
+  situation cites, then topic lines in turn up to 240,000 characters. A line is named only by its number,
+  which is its place in `ask.json`; `ask.json` and the pack carry the same build id. `web/js/guide.js` reads a
+  reply into parts, and `writeGuide` in `web/js/answer.js` draws it in the answer's own shapes, each quote
+  from the page's checked text. Nothing calls a model yet: no service, no key, no change to what Ask does.
+- "The dishonest seem to prosper" (theme L8), for questions such as how karma works and why the corrupt look
+  happy: Chanakya 15.6, Vidura 5.34.66 and 5.35.51, Gita 18.38, with advice and an explanation.
+- `docs/explain.tsv`: the longer answer to what a person in a situation is asking (how it works, why it is
+  so), one to three paragraphs under the advice's rules. Written for four situations so far (the karma question, money worry, a
+  restless mind, grief), each corrected by a second reader against the situation's own lines; the build
+  checks each row.
+- `docs/glossary.tsv`: the names and Sanskrit words the meanings keep (Partha, Madhusudana, dharma, gunas), each
+  with a few plain words. A chapter lists its own in a fold above the first verse, and a verse on a card or
+  in an answer carries up to three under its meaning. The build refuses a row no meaning uses.
+- In a chapter on a phone, a small link at the foot of the screen brings back the verse list and text size
+  once they have scrolled away; the tick strip at the side of a wide screen is labeled "Verses".
+- About says the site is free to read, with no account and no sign-up.
+- A drawn mark on each box (Rajesh Namase, 2026-11-17): eight for the areas of life and nine for the texts,
+  17 in all, drawn in `tools/sitegen/icons.py` in one line weight. They sit on the shelf covers, in the Life
+  menu, on the home page's area links and on each area's cover, always beside the written name and hidden
+  from a screen reader. A new area or text without a mark wears the site's own sign until one is drawn.
+  `docs/DESIGN.md` records this as an exception to "no drawn ornament".
+- Moksha, the eighth area of life (Rajesh Namase, 2026-11-16: the ultimate goal of life was missing). `MAP.md`
+  gains theme L15, "Moksha: freedom, the final aim", with six situations a person brings (what life is
+  finally for, free while still living, what keeps me bound, seeking it without leaving work and home, which
+  path suits me, the wish for it fades), each with lines from the Gita, the Uddhava Gita and Chanakya Niti
+  already in the library, and a starting point, "Asking what life is finally for". On the site it is the
+  last area, with Devotion, Faith and Detachment moved to it from Life and death; each situation has an
+  advice text, read by a second reader, whose corrections are applied (they also replaced the advice for the
+  horoscope situation). Ask has routes for it, narrow enough that an everyday "trapped in my job", "bound to
+  fail" or "which path in my career" is not answered from Moksha; the checks ask those questions too. Not yet done: an idea `moksha`
+  of its own, which needs the tagging passes of `tools/concept_review.py`.
+- Astrology and prediction: 15 passages on what the scriptures say about the stars, auspicious times and
+  foretelling. The Vedanga Jyotisha's praise of jyotisha as the reckoning of time for the rites (35, 36);
+  the Mundaka and Chandogya Upanishads ranking it with all learning below self-knowledge (Mundaka 1.1.4,
+  1.1.5; Chandogya 7.1.2 to 7.1.4); Brihadaranyaka 4.4.5, "as one acts, so one becomes"; two new
+  selections, the Arthashastra (9.4.25, 9.4.26: the man who keeps asking the stars) and the Yoga Vasistha
+  (2.6.4, 2.6.35, 2.8.18, 2.8.19, 2.9.16: destiny as past effort). Each passes all five stages, with
+  Index A and B rows, do-not-use entries and a MAP row, "Tempted to decide by horoscope or auspicious
+  times" (Private).
+- A 56th idea, `jyotisha` (Astrology and prediction), and `concept_review.py` append passes, which tag new
+  verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
+  forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
+  decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
 
 ### Changed
+- CI validates once, builds once and checks that build in its one job; `check_ask.mjs` now runs after the
+  build (its everyday-questions half had been skipped in CI), the answer service tests run in the job, and
+  `check_site.py` makes three builds of its own instead of six.
 - The typefaces are served from the site itself (Rajesh Namase, 2026-11-20). `web/fonts/` holds the 15 WOFF2
   files the pages used to fetch from Google Fonts (Anek Latin, Tiro Devanagari Sanskrit, Tiro Devanagari
   Marathi; 569 KB in all, each family with its SIL Open Font License beside it), declared in
@@ -230,99 +310,32 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
-### Added
-- The answer service, phase 2 of the approved plan (Rajesh Namase, 2026-11-16): `service/ask.mjs`, one
-  handler with its tests on canned replies (`node --test "service/test/*.test.mjs"`, 112 cases, both writer
-  modes). A crisis phrasing gets the help lines from the page's own check and never reaches the model.
-  Limits: question length, the build id, the month's spend (stops at 90% of $5), and at most two earlier
-  turns, each signed by the service so none can be forged. Two modes from one setting: the default has
-  Haiku 5.5 read the whole pack and pick the lines, then Sonnet 5.5 write from those lines alone
-  (`docs/ask/picker-rules.md`); `single` has Haiku 5.5 read and write. Every finished line is checked before
-  it leaves: unknown marks, Sanskrit in any script or in Roman letters with diacritics, a verse number in
-  prose, a long quotation and any name on a list kept outside the repo are removed; a refusal, a cut-off or
-  a malformed reply withdraws the answer. The question log keeps 30 days, with emails and long numbers
-  blanked and no address or identity; a crisis is never logged. After a second reader's review: a crisis
-  the model reads is never logged, even when the reader leaves at once or the spend count fails, and a
-  crisis read later in a reply turns it into the help lines; only a reply the model ended is signed;
-  Sanskrit typed in plain letters is caught against the library's own Sanskrit (the build turns its
-  Devanagari into plain letters), with more reference shapes, quotations across lines and guillemets, and
-  passages set after a text's name; a failed log or spend count never changes an answer; payment ids,
-  PAN-shaped ids and loosely spaced numbers are blanked; any part of a listed name is caught. After the
-  second round: a crisis in the unfinished last line of a broken stream, inside an open quotation or after
-  a malformed opening is still the help lines; plain-letter Sanskrit counts whole words only (pieces of
-  joined words made "assistant" and "humanity" read as Sanskrit); a person in the question called Krishna or
-  Rama keeps honest lines about them; a quote that never closes no longer swallows its paragraph; a date
-  such as 15.08.26 passes; a broken-off stream is charged for what it wrote. After the third round: a KIND
-  line is read however it is dressed, and a reply whose first line says crisis is a crisis; a name the
-  visitor asks about as the figure ("What does Krishna say") stays a voice everywhere, and a private person
-  ("my son Krishna") leaves only the passage rules; a quotation opened beside a text's name or the word
-  "text" is judged whole however many lines it runs or if it never closes; a three-part number is a date
-  only after a date word and never when the pack cites it; a passage around "as the Gita says" and one in
-  straight single quotes are caught.
-- The answer pack gives each English proverb its own words as its meaning. The English proverbs table has
-  no meaning column, so ten sayings reached the model as a number and a name with nothing to say; a saying
-  in another language with no meaning written would now be left out with its mentions. The build also writes `service/library.mjs`.
-  `service/dev.mjs`, `functions/api/ask.js`, `service/package.json` and `wrangler.toml` are written and not
-  run: nothing is installed or deployed, and no model has been called.
-- The answer eval: `tools/eval_ask.mjs` and `docs/ask/eval/questions.tsv`, with the 98 questions the repo
-  already had as the tuning set (today's engine: 97 right), plus the 157 further questions of 2026-11-16, labeled
-  by a separate agent from the names of the places alone (255 tuning questions; today's engine leads 214, 84%).
-  The held-out set (60 questions) and the extra crisis set (20: indirect English, Hindi and Marathi in both
-  scripts) were written on 2026-11-20 by an agent that never saw the repo. Today's on-device engine, measured:
-  16 of the 60 held-out questions right (27%), and 1 of the 20 crisis phrasings caught (5%). The AI arm prints its cost and runs only with
-  `--yes-spend` and the key file, and writes its results to `eval-results/` (not in git, not served). `tools/check_ask.mjs` now proves that the service reads every question as
-  the page does and that no crisis phrasing reaches the model; `tools/check_site.py` that the pack holds
-  only lines fit for guidance, numbered as the page numbers them, and that every build writes it alike.
-- Groundwork for answers written for the question itself (plan approved by Rajesh Namase, 2026-11-16: the
-  word-matching engine is not strong enough; a guide that understands the question, quoting only checked
-  lines). `docs/ask/guide-rules.md` holds the rules the guide answers under: its bounds (danger, health, law,
-  money, belief), its voice, how it may quote, and the exact shape of a reply. The builder writes the library
-  as the guide reads it to `service/pack.txt` (not served, not in git): every situation and every line a
-  situation cites, then topic lines in turn up to 240,000 characters. A line is named only by its number,
-  which is its place in `ask.json`; `ask.json` and the pack carry the same build id. `web/js/guide.js` reads a
-  reply into parts, and `writeGuide` in `web/js/answer.js` draws it in the answer's own shapes, each quote
-  from the page's checked text. Nothing calls a model yet: no service, no key, no change to what Ask does.
-- "The dishonest seem to prosper" (theme L8), for questions such as how karma works and why the corrupt look
-  happy: Chanakya 15.6, Vidura 5.34.66 and 5.35.51, Gita 18.38, with advice and an explanation.
-- `docs/explain.tsv`: the longer answer to what a person in a situation is asking (how it works, why it is
-  so), one to three paragraphs under the advice's rules. Written for four situations so far (the karma question, money worry, a
-  restless mind, grief), each corrected by a second reader against the situation's own lines; the build
-  checks each row.
-- `docs/glossary.tsv`: the names and Sanskrit words the meanings keep (Partha, Madhusudana, dharma, gunas), each
-  with a few plain words. A chapter lists its own in a fold above the first verse, and a verse on a card or
-  in an answer carries up to three under its meaning. The build refuses a row no meaning uses.
-- In a chapter on a phone, a small link at the foot of the screen brings back the verse list and text size
-  once they have scrolled away; the tick strip at the side of a wide screen is labeled "Verses".
-- About says the site is free to read, with no account and no sign-up.
-- A drawn mark on each box (Rajesh Namase, 2026-11-17): eight for the areas of life and nine for the texts,
-  17 in all, drawn in `tools/sitegen/icons.py` in one line weight. They sit on the shelf covers, in the Life
-  menu, on the home page's area links and on each area's cover, always beside the written name and hidden
-  from a screen reader. A new area or text without a mark wears the site's own sign until one is drawn.
-  `docs/DESIGN.md` records this as an exception to "no drawn ornament".
-- Moksha, the eighth area of life (Rajesh Namase, 2026-11-16: the ultimate goal of life was missing). `MAP.md`
-  gains theme L15, "Moksha: freedom, the final aim", with six situations a person brings (what life is
-  finally for, free while still living, what keeps me bound, seeking it without leaving work and home, which
-  path suits me, the wish for it fades), each with lines from the Gita, the Uddhava Gita and Chanakya Niti
-  already in the library, and a starting point, "Asking what life is finally for". On the site it is the
-  last area, with Devotion, Faith and Detachment moved to it from Life and death; each situation has an
-  advice text, read by a second reader, whose corrections are applied (they also replaced the advice for the
-  horoscope situation). Ask has routes for it, narrow enough that an everyday "trapped in my job", "bound to
-  fail" or "which path in my career" is not answered from Moksha; the checks ask those questions too. Not yet done: an idea `moksha`
-  of its own, which needs the tagging passes of `tools/concept_review.py`.
-- Astrology and prediction: 15 passages on what the scriptures say about the stars, auspicious times and
-  foretelling. The Vedanga Jyotisha's praise of jyotisha as the reckoning of time for the rites (35, 36);
-  the Mundaka and Chandogya Upanishads ranking it with all learning below self-knowledge (Mundaka 1.1.4,
-  1.1.5; Chandogya 7.1.2 to 7.1.4); Brihadaranyaka 4.4.5, "as one acts, so one becomes"; two new
-  selections, the Arthashastra (9.4.25, 9.4.26: the man who keeps asking the stars) and the Yoga Vasistha
-  (2.6.4, 2.6.35, 2.8.18, 2.8.19, 2.9.16: destiny as past effort). Each passes all five stages, with
-  Index A and B rows, do-not-use entries and a MAP row, "Tempted to decide by horoscope or auspicious
-  times" (Private).
-- A 56th idea, `jyotisha` (Astrology and prediction), and `concept_review.py` append passes, which tag new
-  verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
-  forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
-  decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
-
 ### Fixed
+- The built site names no one, as its About page says (Rajesh Namase, 2026-11-17). Three things had carried
+  the owner's name into files a browser can fetch: a page of his own lines among the sayings, a decision note
+  written inside a sayings table cell, and comments in four stylesheets. His own lines stay in the library
+  and are left out of the site, the data files, the graph picture and the answer pack
+  (`sitegen.model.OFF_SITE`); a decision note in `sayings/` now stands outside the table, because the site
+  shows the cells; shipped stylesheets carry no comments (they stay in `web/css/`; the browser parses the
+  same rules, checked sheet by sheet, and the CSS is 47 KB lighter). `tools/check_site.py` now fails when any
+  page, data file, stylesheet or script of the built site carries his name or the name of his own site. The
+  site shows 138 sayings from 11 traditions and has 275 pages.
+- Design review of 2026-11-20 (five read-only readers, 20 checks; Rajesh Namase, 2026-11-20: "Fix all"). The
+  Blocker: at 320px today's card pushed its verse past the card and the page scrolled sideways (the week's row
+  set the card's width); the card now has a column that can shrink and the week's row wraps. High: Back after an
+  answer left the site (each question is now one step in the history, and leaf by leaf closes on Back); the
+  answer that found nothing pointed at starting points it had hidden (it now carries four); the footer's theme
+  switch and the reader's segments did not wrap at a large text size; the topic list's rows were 28px tall on a
+  phone. Also: the wall of lines keeps its choices in the address and across a reload, and its tick box can no
+  longer empty it; "Gita 19.1" says there is no such verse before listing what shares the words; a search that
+  arrives from the header moves focus to the count; "giving up" no longer lights the topic Giving; the dial
+  moves area to area with Page Up and Page Down; pressed, hover and off states for pills and the leaf arrows;
+  print keeps covers, today's card and "A step to take" on white and drops the controls; the skip link no
+  longer peeks into the page at a large text size; the to-top button no longer covers the footer's last row.
+- The verse rail beside a chapter ended 72% of a screen too late and ran over the "Where next" band and the
+  footer; it now ends with the chapter.
+- An answer that quoted a saying with no meaning of its own (nine sayings, the English proverbs among them) showed
+  a lone period under it; the line is now left out.
 - The 30 review findings still open after the merge were checked one by one against the code (113 in all: 82
   already fixed). Fixed now: a long word inside a link no longer runs off a narrow touch screen; A to Z
   letters are 44px wide; the red of small text in the dark reaches 7:1 on a raised band too; a wide bar table

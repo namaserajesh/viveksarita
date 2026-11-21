@@ -53,7 +53,7 @@ tools/              check_index.py, check_meter.py, build_graph.py; build_site.p
 
 ## The site
 
-The library is also a life-guide website of 271 pages, written by `tools/build_site.py` from the graph: a
+The library is also a life-guide website of 275 pages, written by `tools/build_site.py` from the graph: a
 question box that answers with up to three verses, eight areas of life (Mind, Relationships, Career, Money,
 Leadership, Karma, Life and death, Moksha), a reader for every chapter, a Niti section, Topics A to Z, search with
 verse jump, and the Wisdom Map of graphs. It needs only Python 3 and no packages.
@@ -147,6 +147,13 @@ point is that no step can quietly bend another step's output to fit its own.
 Stages 1 and 2 may run as one job, since both touch only the Sanskrit and neither writes meanings (Rajesh
 Namase, 2026-11-15, for the Krishna and Ramayana builds); stages 3 to 5 stay separate. Each stage ends with
 both checkers at 0 problems. AI output at any stage is a lead until a witness shows it.
+
+**Registering a text.** A new text is one record in [`docs/texts.json`](docs/texts.json) (its names, repo
+folder, site address, pigment, layer, and `released: false` until its release batch) plus its base edition in
+[`docs/editions.json`](docs/editions.json); `tools/registry.py` explains every field, and no other tool keeps
+a list of texts. An unreleased text is built only by `python3 -I -B tools/build_site.py --preview`. Every
+build prints a content audit (verses by status, guide-eligible counts, verses without a base edition, broken
+relationships) and writes `_site/build-manifest.json`.
 
 ## Contributing
 
