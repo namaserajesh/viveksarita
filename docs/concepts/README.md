@@ -16,7 +16,10 @@ adjudicate courtroom (Rajesh Namase, 2026-11-15), run with `tools/concept_review
 passed audit of that exact file. When a verse's stored text changes after the audit (a re-based reading),
 `concept_review.py repair <verse id> <concept> <new evidence> <reason>` mends that one tag's evidence word: nothing
 else may change, the new word must occur in the verse, and the repair and the file's new SHA-256 are recorded under
-`audit.repairs` in `review.json`. A flagged verse gets an idea only when its flag is purely about who may
+`audit.repairs` in `review.json`. The new word must be one Devanagari word one sign (a letter or vowel mark) away from the old, and the
+graph must be current. A rerun of an earlier append pass undoes the logged repairs before it compares its base. A
+full rerun of `adjudicate` reads the work directory's proposals, which still quote the old word, so it would refuse
+the repaired tag: repeat the repair after any full rerun. A flagged verse gets an idea only when its flag is purely about who may
 hear it (religion-specific, private counsel, devotional); every verse flagged for what it says (caste,
 gender, birth, threats, insults, accusations) is left out, so such lines are never offered as guidance.
 

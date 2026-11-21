@@ -300,6 +300,35 @@ def _split_base(name, work):
     return base, HEADER + ''.join(base)
 
 
+def _unrepaired(text, repairs):
+    """tags.tsv text as it stood before the logged repairs: each repaired row's evidence put back, newest first."""
+    lines = text.splitlines(keepends=True)
+    for r in reversed(repairs):
+        for i, line in enumerate(lines):
+            f = line.rstrip('\n').split('\t')
+            if f[:2] == [r['verse'], r['concept']] and len(f) > 2 and f[2] == r['new_evidence']:
+                f[2] = r['old_evidence']
+                lines[i] = '\t'.join(f) + '\n'
+    return ''.join(lines)
+
+
+def _base_matches(base_text, recorded, report):
+    """A pass's base is unchanged if it hashes to what the pass recorded, or does once the logged repairs (which
+    change one evidence word each, never a verdict) are undone."""
+    repairs = report.get('audit', {}).get('repairs', [])
+    return _sha(base_text) == recorded or bool(repairs) and _sha(_unrepaired(base_text, repairs)) == recorded
+
+
+def _distance(a, b):
+    """Levenshtein distance between two short words."""
+    row = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        prev, row[0] = row[0], i
+        for j, cb in enumerate(b, 1):
+            prev, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, prev + (ca != cb))
+    return row[-1]
+
+
 def adjudicate(work, append=None):
     V = vocab(); text = {v['id']: v for v in verses()}
     refuse = audit_refusals(work)
@@ -311,7 +340,7 @@ def adjudicate(work, append=None):
         rec = report.setdefault('append', {}).get(append, {})
         base_sha = _sha(base_text)
         ids = _pass_ids(work, append)
-        if rec and rec.get('base_tags_sha256') != base_sha:
+        if rec and not _base_matches(base_text, rec.get('base_tags_sha256'), report):
             sys.exit('the rows this pass appends to changed since its first run; refusing to append')
         prior = rec.get('prior_audit') or report.get('audit', {})
         ideas = IDEA_PASSES.get(append)
@@ -413,7 +442,7 @@ def audit(work, append=None):
         new = _score(work, name, live)
         checks = {'prior_audit_passed': prior.get('passed') is True,
                   'appended_to_audited_file': prior.get('tags_sha256') == rec['base_tags_sha256'],
-                  'existing_rows_unchanged': _sha(base_text) == rec['base_tags_sha256']}
+                  'existing_rows_unchanged': _base_matches(base_text, rec['base_tags_sha256'], report)}
         superseded = dict(prior.get('superseded', {}))
         for k, v in report.get('audit', {}).get('superseded', {}).items():  # failed append audits recorded earlier
             superseded.setdefault(k, v)
@@ -426,12 +455,14 @@ def audit(work, append=None):
                            'samples': dict(prior.get('samples', {}), **{name: new}),
                            'superseded': superseded,
                            'carried_forward': sorted(prior.get('samples', {})), 'append_checks': checks,
+                           'repairs': report.get('audit', {}).get('repairs', []),
                            'passed': all(checks.values()) and new['passed']}
     else:
         samples = {name: _score(work, name, live) for name in AUDITS + tuple(SUPERSEDED)}
         report['audit'] = {'tags_sha256': _sha(open(TAGS, 'rb').read()), 'threshold': AUDIT_MIN,
                            'samples': {k: v for k, v in samples.items() if k in AUDITS},
                            'superseded': {k: dict(samples[k], action=SUPERSEDED[k]) for k in SUPERSEDED},
+                           'repairs': report.get('audit', {}).get('repairs', []),   # history; this audit covers the file as it is
                            'passed': all(samples[k]['passed'] for k in AUDITS)}
     json.dump(report, open(REVIEW, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
     print(json.dumps(report['audit'], indent=1))
@@ -444,6 +475,10 @@ def repair(verse_id, concept, evidence, reason):
     the old word no longer occurs in the verse, and the new word (3 or more letters) does. The new SHA-256 is
     written to the audit with the repair on record, so build_graph.py keeps shipping tags. A rerun of an earlier
     append pass's audit would now see a changed base row; the record names the repair for that reader."""
+    import subprocess
+    if subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_graph.py'), '--check'],
+                      capture_output=True).returncode != 0:   # the verse text is read from the built graph
+        sys.exit('docs/graph.json is not current; run tools/build_graph.py first')
     report = json.load(open(REVIEW, encoding='utf-8'))
     audit_rec = report.get('audit', {})
     before = open(TAGS, 'rb').read()
@@ -461,13 +496,21 @@ def repair(verse_id, concept, evidence, reason):
     if f[3] != 'accepted':
         sys.exit(f'line {i + 1} is {f[3]!r}, not an accepted tag')
     old, new = f[2], evidence.strip()
+    if new != clean(new) or not re.fullmatch(r'[\u0900-\u097f]+', new):   # no tab, newline, space or other script
+        sys.exit('the new evidence must be one Devanagari word, as written in the verse')
+    if _distance(norm(old), norm(new)) > 1:   # a repair follows a changed reading (one sign); it does not pick a new word
+        sys.exit(f'{new!r} is not a small change from {old!r}; retag the verse instead')
     if len(norm(new)) < 3 or norm(new) not in norm(text):
         sys.exit(f'{new!r} does not occur in the stored text of {verse_id}')
     if norm(old) in norm(text):
         sys.exit(f'the audited word {old!r} still occurs in the verse; nothing to repair')
+    kept = f[:2] + f[3:]
     f[2] = new
     lines[i] = '\t'.join(f) + '\n'
     after = ''.join(lines).encode('utf-8')
+    g = lines[i].rstrip('\n').split('\t')
+    if len(g) != len(f) or g[:2] + g[3:] != kept or after.count(b'\n') != before.count(b'\n'):
+        sys.exit('the repair would change more than one evidence word; nothing written')
     open(TAGS, 'wb').write(after)
     audit_rec.setdefault('repairs', []).append({
         'line': i + 1, 'verse': verse_id, 'concept': concept, 'old_evidence': old, 'new_evidence': new,
