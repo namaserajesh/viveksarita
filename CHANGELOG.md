@@ -446,6 +446,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- A stray tab in a data file no longer cuts a text short without a word: every TSV the builders read row by row refuses a row whose number of columns differs from its header and names the file and its line, where the loaders used to pad and cut the cells (an area-openings title cut at a tab still passed its length check). That covers the site's `areas.tsv`, `area-openings.tsv`, `area-guide.tsv`, `situation-names.tsv`, `glossary.tsv`, `counsel.tsv`, `explain.tsv` and `next.tsv`, the graph's `docs/concepts/vocabulary.tsv` and the layout's read of `areas.tsv`, all through one reader (`tools/sitegen/tsv.py`); the concept tags and the Ask lexicon keep their own parsing for now. No column is optional, so a row with an empty last column keeps its trailing tab (two rows gained theirs), and a tab turned into a space can no longer merge a caution note into a situation's name. `check_site.py` proves each refusal on temporary copies, and the site, the graph and the layout build the same byte for byte.
 - Uddhava Gita 11.10.8: the meaning now reads "The self, the self-luminous witness, is distinct…". The old "The
   witness of the self" read the verse's three nominatives as a compound and made the witness something other than
   the self, which breaks the fire-and-wood simile. A second reader confirmed the reading.

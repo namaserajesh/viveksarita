@@ -8,6 +8,8 @@ title of its own and a description; no line unfit for guidance is on a leaf, in 
 stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text; the crisis
 reply's comforting lines reach the page only approved and reviewed, and the build refuses a bad table;
+every TSV the site, graph and layout builders read row by row (all but the concept tags and the Ask lexicon) refuses
+a row with the wrong number of columns;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
 build's links resolve; a text marked unreleased reaches only the preview build; and the build manifest lists
@@ -16,6 +18,7 @@ does not run the scripts. Standard library only.
 """
 import collections
 import filecmp
+import importlib.util
 import json
 import os
 import posixpath
@@ -332,6 +335,115 @@ def sayings_gate():
         pass
     finally:
         pages_life.TRADITIONS_SAID = kept
+
+
+# The TSV files sitegen/model.py loads, each read by sitegen.tsv.tsv_rows with exactly its header's columns.
+LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'area-guide.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv',
+               'next.tsv')
+
+
+def _column_cases(lines):
+    """The first data row with every column, and three changes to it that a loader must refuse for their columns: a tab
+    put into its longest cell (before the first space past the middle, or after the first character when the cell has
+    no such space, as the topic lists of areas.tsv do not), a column too many, and a column too few."""
+    rows = [i for i, l in enumerate(lines) if l.strip() and not l.startswith('#')]
+    width = len(lines[rows[0]].split('\t'))
+    full = [j for j in rows[1:] if len(lines[j].split('\t')) == width]
+    if not full:
+        return None, []
+    i = full[0]
+    cells = lines[i].split('\t')
+    c = max(range(len(cells)), key=lambda k: len(cells[k]))
+    cut = max(cells[c].find(' ', len(cells[c]) // 2), 1)
+    inside = cells[:c] + [cells[c][:cut] + '\t' + cells[c][cut:]] + cells[c + 1:]
+    return i, [('a tab inside a text', '\t'.join(inside)), ('a column too many', lines[i] + '\tmore words'),
+               ('a column too few', '\t'.join(cells[:-1]))]
+
+
+def _column_verdict(label, i, what, run):
+    """Runs one changed file through its loader (`run` returns the error text, or None when it accepted the file) and
+    reports a case that was accepted, refused for another reason, or crashed."""
+    try:
+        err = run()
+    except Exception as e:   # a loader reverted to padding and cutting may crash on the changed row instead
+        bad(f'column gate: {label}, {what} on line {i + 1}, crashed: {type(e).__name__}: {e}')
+        return
+    name = os.path.basename(label)   # the graph names the file with its folder in front (docs/concepts/vocabulary.tsv)
+    if err is None or not re.match(rf'(?:[\w./-]*/)?{re.escape(name)} line {i + 1}: ', err) or 'columns' not in err:
+        bad(f'column gate: {label}, {what} on line {i + 1}, was {"accepted" if err is None else "refused as " + repr(err)}'
+            f'; it must be refused for its columns, naming the line')
+
+
+def column_gates():
+    """Every TSV loader refuses a row whose number of columns is wrong, naming the file and the row's line in it. A
+    loader that padded and cut its cells instead would read a text with a stray tab in it as the words before the tab,
+    and that shorter text can still pass its other checks. Each case runs the loader on a temporary root whose docs/
+    links to the real files but for the one under test, which is the real file with one row changed: the library's
+    files through Library, and docs/concepts/vocabulary.tsv through build_graph.build_concepts."""
+    with open(os.path.join(ROOT, 'tools', 'sitegen', 'model.py'), encoding='utf-8') as f:
+        loaded = set(re.findall(r"""['"]([\w-]+\.tsv)['"]""", f.read()))   # any quoted file name, however the path is joined
+    if loaded != set(LIBRARY_TSV):
+        bad(f'column gate: sitegen/model.py names {sorted(loaded)}, the gate tests {sorted(LIBRARY_TSV)}')
+    for tool in ('build_graph.py', 'build_layout.py'):   # their reads are proved below (vocabulary) or through Library (areas)
+        with open(os.path.join(ROOT, 'tools', tool), encoding='utf-8') as f:
+            if 'tsv_rows(' not in f.read():
+                bad(f'column gate: tools/{tool} no longer reads its TSV through tsv_rows')
+
+    def mirror(tmp, real, keep_out):
+        """tmp gets a link to each entry of the folder `real` but `keep_out`."""
+        os.makedirs(tmp, exist_ok=True)
+        for entry in os.listdir(real):
+            link = os.path.join(tmp, entry)
+            if os.path.lexists(link):
+                os.remove(link)
+            if entry != keep_out:
+                os.symlink(os.path.join(real, entry), link)
+
+    def library_error(tmp):
+        try:
+            Library(tmp)
+        except BuildError as e:
+            return str(e)
+        return None
+
+    docs = os.path.join(ROOT, 'docs')
+    with tempfile.TemporaryDirectory() as tmp:
+        for name in LIBRARY_TSV:
+            mirror(os.path.join(tmp, 'docs'), docs, name)
+            lines = open(os.path.join(docs, name), encoding='utf-8').read().split('\n')
+            i, cases = _column_cases(lines)
+            if not cases:
+                bad(f'column gate: {name} has no full data row to change')
+            for what, row in cases:
+                with open(os.path.join(tmp, 'docs', name), 'w', encoding='utf-8') as f:
+                    f.write('\n'.join(lines[:i] + [row] + lines[i + 1:]))
+                _column_verdict(name, i, what, lambda: library_error(tmp))
+
+    spec = importlib.util.spec_from_file_location('build_graph_gate', os.path.join(ROOT, 'tools', 'build_graph.py'))
+    graph = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(graph)
+    real = os.path.join(docs, 'concepts')
+    lines = open(os.path.join(real, 'vocabulary.tsv'), encoding='utf-8').read().split('\n')
+    i, cases = _column_cases(lines)
+    if not cases:
+        bad('column gate: concepts/vocabulary.tsv has no full data row to change')
+    with tempfile.TemporaryDirectory() as tmp:
+        concepts = os.path.join(tmp, 'docs', 'concepts')
+        mirror(concepts, real, 'vocabulary.tsv')
+        for keep_out in ('tags.tsv', 'review.json'):   # only the vocabulary is read: no tag reaches the empty graph
+            if os.path.lexists(os.path.join(concepts, keep_out)):
+                os.remove(os.path.join(concepts, keep_out))
+        graph.ROOT = tmp
+
+        def graph_error():
+            graph.ERRORS.clear()
+            graph.build_concepts({}, [], {})
+            return graph.ERRORS[0] if graph.ERRORS else None
+
+        for what, row in cases:
+            with open(os.path.join(concepts, 'vocabulary.tsv'), 'w', encoding='utf-8') as f:
+                f.write('\n'.join(lines[:i] + [row] + lines[i + 1:]))
+            _column_verdict('concepts/vocabulary.tsv', i, what, graph_error)
 
 
 def names_no_one(out):
@@ -779,6 +891,7 @@ def main():
     painted_covers(SITE)
     crisis_gates(SITE)
     opening_gates()
+    column_gates()
     guide_gates()
     sayings_gate()
     names_no_one(SITE)
