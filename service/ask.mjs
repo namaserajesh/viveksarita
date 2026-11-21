@@ -71,6 +71,10 @@ export function readKind(line) {
   const m = /^[\s*_#>`-]*kind[\s*_`]*:[\s*_`]*(.*?)[\s*_#`.]*$/i.exec(String(line));
   return m ? m[1].trim().toLowerCase() : null;
 }
+// The OFF and SAY labels dressed the same ways: "off: legal", "**OFF:** legal", "OFF : legal". Returns the value, or null.
+const dressed = (name) => new RegExp(`^[\\s*_#>\`-]*${name}[\\s*_\`]*:[\\s*_\`]*(.*?)[\\s*_#\`.]*$`, 'i');
+const OFF_LABEL = dressed('off'), SAY_LABEL = dressed('say');
+export const readOff = (line) => { const m = OFF_LABEL.exec(String(line)); return m ? m[1].trim() : null; };
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
 // The picker names up to three candidate lines and a READ line names up to three; an answer quotes at most
 // two of them (one by default, as the rules say) and one saying.
@@ -455,11 +459,13 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
 // crisis turns the whole reply into the help lines. `record.crisis` is set the moment a crisis is read,
 // before anything is yielded, so no path can log it.
 
-// An off-topic reply's SAY line is written by code (offTopicLine), never by a model: the model gives only a reason on
-// its OFF line, and any SAY text it writes is dropped. `finish` adds the `other` line when no OFF line came.
+// A SAY line is written by code (offTopicLine), never by a model: in an off-topic reply the model gives only a reason
+// on its OFF line, and a SAY line a model writes in any kind is dropped. `finish` adds the `other` line when no OFF
+// line came. Only ASK lines count as `asks`, so a writer's unclear reply with no ASK line left is withdrawn as empty.
+// The code's SAY line comes marked `added`, like the HELP line code adds.
 function shaper(record) {
   const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false, said: false };
-  const say = (reason) => { const text = offTopicLine(reason); s.said = true; s.asks++; s.shown.push(text); return { t: 'line', text }; };
+  const say = (reason) => { const text = offTopicLine(reason); s.said = true; s.asks++; s.shown.push(text); return { t: 'line', text, added: true }; };
   s.finish = () => (s.kind === 'off-topic' && !s.said && !s.halt && !s.dead ? [say('other')] : []);
   s.take = (results) => {
     const out = [];
@@ -480,15 +486,15 @@ function shaper(record) {
           if (s.kind === 'malformed') { s.dead = true; continue; }
           text = `KIND: ${s.kind}`;   // the page reads one spelling
         } else if (said !== null) { record.dropped++; continue; }   // a second KIND line has no place in the shape
-        const off = /^OFF:\s*(.*)$/.exec(text);
+        const off = readOff(text);
         if (s.kind === 'off-topic' && said === null) {
-          if (off && !s.said) out.push(say(off[1]));
+          if (off !== null && !s.said) out.push(say(off));
           else if (text) record.dropped++;
           continue;
         }
-        if (off) { record.dropped++; continue; }   // a reason has no place outside an off-topic reply
+        if (off !== null || SAY_LABEL.test(text)) { record.dropped++; continue; }   // a reason or a model's SAY: never shown
         if (/^\[\[s?\d+\]\]$/.test(text)) s.marks++;
-        else if (/^(ASK|SAY):\s*\S/.test(text)) s.asks++;
+        else if (/^ASK:\s*\S/.test(text)) s.asks++;
         else if (/^HELP:\s*\S/.test(text)) s.help++;
         else if (text && !LABEL.test(text)) s.paragraphs++;
         s.shown.push(text);
@@ -563,12 +569,12 @@ export function cost(model, usage) {
 //                             items, no marks; a STEP line comes as a DO line of one item. HELP passes as
 //                             written once checked. READING, DO, HELP, READ and NEXT are all optional. In router
 //                             mode a HELP line code added (a health or legal answer that ended without one) comes
-//                             with `added: true`
+//                             with `added: true`, and so does the SAY line code writes for an off-topic reply
 //   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows. In
 //                             router mode it also carries `policy` ('crisis' or 'abuse'), `calm` (the fixed
-//                             lines approved and reviewed, never more than three, one per line; on the crisis path
-//                             and on a router danger note, drawn first) and `help` (the abuse resources), all
-//                             written by code, never by a model
+//                             lines approved and reviewed, never more than three, one per line, [] until reviewed;
+//                             on every crisis, abuse and danger-note event, and the page draws them first) and `help`
+//                             (the abuse resources), all written by code, never by a model
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)
 //   { t: 'end', turn }        the answer is whole; `turn` signs it for a follow-up question. The page sends
@@ -816,7 +822,7 @@ export function makeAsk(config) {
     const check = lineChecker({ screen, known: all, names, question: q });
     const shape = shaper(record);
     const results = [...check.push(text + '\n'), ...check.end()]
-      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || readKind(l) !== null || /^(ASK|OFF):/.test(l)) }));
+      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || readKind(l) !== null || /^ASK:/.test(l) || readOff(l) !== null) }));
     const events = [...shape.take(results), ...shape.finish()];
     if (shape.crisis) { yield { t: 'crisis' }; return; }
     if (!['unclear', 'off-topic'].includes(shape.kind) || !shape.asks) { record.withdrawn = 'empty'; yield { t: 'withdraw', why: 'empty' }; return; }

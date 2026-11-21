@@ -20,7 +20,7 @@ class Node {
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 const { parseGuide } = await import('../../web/js/guide.js');
-const { writeGuide, writeCrisis } = await import('../../web/js/answer.js');
+const { writeGuide, writeCrisis, writeAnswer } = await import('../../web/js/answer.js');
 
 const all = (node, pick, out = []) => {
   if (!(node instanceof Node)) return out;
@@ -116,41 +116,54 @@ test('the crisis reply shows the helplines alone until approved comforting lines
 });
 
 test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis lines stay one per paragraph', () => {
-  const ctx = { d: { ...D, cl: ['First approved line.', 'Second approved line.'] } };
+  // The data's own comforting lines are deliberately different: a service event draws only its own `calm`.
+  const ctx = { d: { ...D, cl: ['Data line, never drawn for an event.'] } };
+  const calm = ['First approved line.', 'Second approved line.'];
   const joined = 'If you or someone with you is in danger right now, call 112. Outside India, find a free helpline in your country at findahelpline.com.';
   for (const help of [joined, joined.split(/(?<=\.) /)]) {   // as the service sends it, and as a list joined the same way
     const body = new Node('div');
-    assert.equal(writeCrisis(ctx, body, help), 'Please talk to someone now');
+    assert.equal(writeCrisis(ctx, body, help, calm), 'Please talk to someone now');
     const abuse = byClass(body, 'answer-abuse');
     assert.equal(abuse.length, 1, 'one paragraph, not one per line');
     assert.equal(abuse[0].textContent, joined);
-    assert.equal(byClass(body, 'answer-calm').length, 2, 'the crisis lines stay one each');
+    assert.deepEqual(byClass(body, 'answer-calm').map((n) => n.textContent), calm, 'the event\'s comforting lines, one each');
     assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'abuse', 'helpline', 'india'], 'the 112 line straight after the comforting lines');
   }
+  // An event with calm [] (none reviewed yet) draws the opener, even when the data holds comforting lines.
   const bare = new Node('div');
-  writeCrisis({ d: D }, bare, joined);
+  writeCrisis(ctx, bare, joined, []);
   assert.deepEqual(crisisOrder(bare), ['opener', 'abuse', 'helpline', 'india'], 'without comforting lines, the 112 line straight after the opener');
+  for (const odd of [undefined, null, 'A line.', { 0: 'x' }]) {
+    const box = new Node('div');
+    writeCrisis(ctx, box, joined, odd);
+    assert.deepEqual(crisisOrder(box), ['opener', 'abuse', 'helpline', 'india'], `calm ${JSON.stringify(odd)} counts as none`);
+  }
   // Crisis replies with no abuse paragraph: the lead, then the helplines.
   const calmOnly = new Node('div');
-  writeCrisis(ctx, calmOnly, '');
+  writeCrisis(ctx, calmOnly, '', calm);
   assert.deepEqual(crisisOrder(calmOnly), ['calm', 'calm', 'helpline', 'india']);
   const openerOnly = new Node('div');
-  writeCrisis({ d: D }, openerOnly, '');
+  writeCrisis(ctx, openerOnly, '', []);
   assert.deepEqual(crisisOrder(openerOnly), ['opener', 'helpline', 'india']);
   const none = new Node('div');
-  writeCrisis(ctx, none, '');
+  writeCrisis(ctx, none, '', calm);
   assert.equal(byClass(none, 'answer-abuse').length, 0, 'no abuse lines, no paragraph');
   // A comfort line that is not text is skipped, never drawn as "[object Object]".
   const mixed = new Node('div');
-  writeCrisis({ ...ctx, d: { ...ctx.d, cl: [{ x: 1 }, 'Breathe slowly.', 7, '  '] } }, mixed, '');
+  writeCrisis(ctx, mixed, '', [{ x: 1 }, 'Breathe slowly.', 7, '  ']);
   assert.deepEqual(byClass(mixed, 'answer-calm').map((n) => n.textContent), ['Breathe slowly.']);
   // Help of any other shape draws nothing, never "[object Object]" or a number.
   for (const odd of [{ line: 'Call 112.' }, 42, true, ['Call 112.', { x: 1 }], null, undefined]) {
     const box = new Node('div');
-    assert.equal(writeCrisis(ctx, box, odd), 'Please talk to someone now');
+    assert.equal(writeCrisis(ctx, box, odd, calm), 'Please talk to someone now');
     assert.equal(byClass(box, 'answer-abuse').length, 0, JSON.stringify(odd));
     assert.ok(!/\[object |\b42\b/.test(box.textContent), JSON.stringify(odd));
   }
+  // The device's own crisis check, with no event, still reads the data's comforting lines.
+  const device = new Node('div');
+  writeAnswer({ d: { ...D, cl: ['Device line.'] } }, device, 'I want to end it', { crisis: true });
+  assert.deepEqual(crisisOrder(device), ['calm', 'helpline', 'india']);
+  assert.equal(byClass(device, 'answer-calm')[0].textContent, 'Device line.');
   // A model's crisis reply with a HELP line of its own never fills that paragraph.
   assert.equal(byClass(draw('KIND: crisis\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
 });

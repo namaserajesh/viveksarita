@@ -146,12 +146,13 @@ const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 // order on 2026-11-21. Never a verse, never written by the model. `help` is the abuse reply's fixed lines as the answer service
 // sends them: one run-on paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array of strings
 // is joined the same way; anything else (an object, a number), and any comforting line that is not text, draws
-// nothing rather than its stringified form.
-function crisis(body, d, help) {
+// nothing rather than its stringified form. `lines` is the comforting lines to draw: the answer service's event
+// carries its own (`calm`); the device's own crisis check, with no event, reads them from the data (`d.cl`).
+function crisis(body, d, help, lines = d && d.cl) {
   const text = typeof help === 'string' ? help
     : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
   const abuse = text.replace(/\s+/g, ' ').trim();
-  const calm = d && Array.isArray(d.cl) ? d.cl.filter((line) => typeof line === 'string' && line.trim()).slice(0, 3) : [];
+  const calm = Array.isArray(lines) ? lines.filter((line) => typeof line === 'string' && line.trim()).slice(0, 3) : [];
   body.replaceChildren(el('div', { class: 'answer-crisis' },
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
       : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
@@ -163,10 +164,11 @@ function crisis(body, d, help) {
   return 'Please talk to someone now';
 }
 
-// The help lines for the answer service's crisis event ({ t: 'crisis', help }), where `help` is the abuse reply's
-// fixed lines, written by code from docs/ask/abuse-lines.tsv and never by a model. Returns the heading's text.
-export function writeCrisis(ctx, body, help) {
-  return crisis(body, ctx.d, help);
+// The help lines for the answer service's crisis event ({ t: 'crisis', calm, help }): `calm` is the event's comforting
+// lines ([] until reviewed, and anything not an array counts as []), drawn first; `help` is the abuse reply's fixed
+// lines. Both are written by code, never by a model; the data's own `cl` is not read here. Returns the heading's text.
+export function writeCrisis(ctx, body, help, calm) {
+  return crisis(body, ctx.d, help, Array.isArray(calm) ? calm : []);
 }
 
 const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }));

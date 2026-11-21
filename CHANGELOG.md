@@ -317,7 +317,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   this is bit robotic and person in distress needs to be relaxed first"). The abuse paragraph, with its 112 line,
   comes straight after the comforting lines, or after the opening sentence when there are none, and the two general
   helpline paragraphs follow, all in one block (Rajesh Namase, 2026-11-21: "show our lines then 112 line"). A reply
-  with no abuse paragraph is the comforting lines or the opening sentence, then the helplines.
+  with no abuse paragraph is the comforting lines or the opening sentence, then the helplines. Every crisis, abuse
+  and danger-note event from the answer service carries the comforting lines in `calm` (at most three, [] until a
+  counselor has reviewed them), and the page draws the event's own `calm` for it (`writeCrisis(ctx, body, help,
+  calm)`); the data's `cl` is read only for the device's own crisis check.
 - Abuse lines: rows 1 (the emergency number 112) and 4 (findahelpline.com) of `docs/ask/abuse-lines.tsv` are approved
   by Rajesh Namase, 2026-11-21, and wait for a counselor's review; rows 2 and 3 (the Women Helpline 181, the Child
   Helpline 1098) are left out by Rajesh Namase, 2026-11-21, and stay unapproved and unreviewed. No row is reviewed, so the service still sends only its
@@ -479,12 +482,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   floor line and any reviewed abuse lines, and the 112 line alone until comforting lines are reviewed (Rajesh
   Namase, 2026-11-21: "show our lines then 112 line"); a crisis or abuse signal still outranks it), and the rules
   ask for the kind alone. A SAY line ending "what a particular scripture says" was dropped as a passage set beside a voice. The
-  off-topic SAY line is now written by code, never by a model: the router, the picker and the writer give only a
-  one-word reason on an OFF line (health, legal, money or other), and code shows a fixed sentence for it
+  off-topic SAY line is now written by code, never by a model, and comes marked `added`: the router, the picker and
+  the writer give only a one-word reason on an OFF line (health, legal, money or other; the label is read however
+  it is dressed, as the KIND label is), and code shows a fixed sentence for it
   (`OFF_TOPIC_LINES` in `service/route.mjs`: a doctor for health, a lawyer for legal, a registered investment
   adviser for money; an unknown or missing reason takes the `other` line). Every other line, the router's ASK line
   included, gets the same checks as the writer's prose: no line is exempt (Rajesh Namase, 2026-11-21, option A),
-  and a router's unclear reply whose ASK line is dropped is withdrawn, so the device answers. On a
+  and a router's unclear reply whose ASK line is dropped is withdrawn, so the device answers. A SAY line a model
+  writes is dropped in every kind, and only ASK lines count for an unclear reply, so a writer's unclear reply with
+  no ASK line left is withdrawn as empty. On a
   writer line every passage of ten words or more set beside a voice is still dropped, a denial included ("the Gita
   does not say that ..."), since a denial can carry an affirmation behind it. The guide rules now give the
   writer the one sentence to use, which names no book and repeats no claim: "This library holds no such line." The router's and

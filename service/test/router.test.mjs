@@ -352,7 +352,7 @@ test('abuse path: safety-first resources, no relationship advice, no writer, nev
     const client = fakeClient({ route });
     const { ask, logged } = setup(client, { library: { ...library, CALM: ['A calm line.'] } });
     const ev = await run(ask, q);
-    assert.deepEqual(ev, [{ t: 'crisis', policy: 'abuse', calm: [], help: ABUSE_FLOOR }]);
+    assert.deepEqual(ev, [{ t: 'crisis', policy: 'abuse', calm: ['A calm line.'], help: ABUSE_FLOOR }], 'every abuse event carries the comforting lines');
     assert.equal(client.calls.filter((c) => c.kind === 'stream').length, 0);
     assert.equal(logged.length, 0);
   }
@@ -807,9 +807,9 @@ test('a danger note shows the comforting lines first, then the 112 line; without
   assert.deepEqual(withCalm.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'abuse', calm: comfort, help: ABUSE_FLOOR });
   const bare = await run(setup(fakeClient({ route })).ask, 'I keep thinking about my father.');
   assert.deepEqual(bare.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'abuse', calm: [], help: ABUSE_FLOOR });
-  // A plain abuse route keeps no comforting lines in the event; a crisis route keeps them, and outranks the note.
+  // A plain abuse route carries the comforting lines too; a crisis route keeps them, and outranks the note.
   const abuse = await run(setup(fakeClient({ route: 'KIND: crisis\nSAFETY: abuse' }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
-  assert.deepEqual(abuse.find((e) => e.t === 'crisis').calm, []);
+  assert.deepEqual(abuse.find((e) => e.t === 'crisis').calm, comfort);
   const crisis = await run(setup(fakeClient({ route: 'KIND: answer (danger?)\nSAFETY: crisis' }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
   assert.deepEqual(crisis.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'crisis', calm: comfort, help: '' });
 });
@@ -834,4 +834,31 @@ test('the honest denial the guide rules ask for passes the line checks; one that
   const lines = linesOf(await run(setup(fakeClient({ route, chunks: [reply('KIND: answer', ...honest, named, '[[4]]')] })).ask, q));
   for (const h of honest) assert.ok(lines.includes(h), h);
   assert.ok(!lines.includes(named), 'a denial that names the text and repeats the claim sets a passage beside a voice');
+});
+
+test('a model SAY line is dropped in every kind: a writer unclear reply with only SAY withdraws; code\'s SAY comes marked added', async () => {
+  const route = 'KIND: answer\nPLACE: Duty\nINTENT: emotional\nSAFETY: none';
+  const unclear = await run(setup(fakeClient({ route, chunks: [reply('KIND: unclear', 'SAY: This guide helps with your own life.')] })).ask, 'I feel stuck.');
+  assert.deepEqual(unclear.at(-1), { t: 'withdraw', why: 'empty' });
+  const noAsk = await run(setup(fakeClient({ route, chunks: [reply('KIND: unclear')] })).ask, 'I feel stuck.');
+  assert.deepEqual(noAsk.at(-1), { t: 'withdraw', why: 'empty' });
+  for (const say of ['SAY: Talk to your brother today.', '**SAY:** Talk to your brother today.', 'say : Talk to your brother today.']) {
+    const answer = await run(setup(fakeClient({ route, chunks: [reply('KIND: answer', 'Start with the work in front of you today.', say, '[[4]]')] })).ask, 'I feel stuck.');
+    assert.ok(!linesOf(answer).some((l) => /talk to your brother/i.test(l)), say);
+    assert.equal(answer.at(-1).t, 'end', say);
+  }
+  const off = await run(setup(fakeClient({ route: 'KIND: off-topic\nOFF: other' })).ask, 'Write me a poem.');
+  const sayEvent = off.find((e) => e.t === 'line' && e.text.startsWith('SAY:'));
+  assert.equal(sayEvent.added, true);
+  assert.ok(!off.some((e) => e.t === 'line' && e.text.startsWith('KIND') && e.added));
+});
+
+test('the OFF label is read however it is dressed, on the router\'s reply and the writer\'s', async () => {
+  for (const off of ['off: legal', '**OFF:** legal', 'OFF : legal', '- Off: Legal.', '`OFF`: legal']) {
+    const routed = await run(setup(fakeClient({ route: `KIND: off-topic\n${off}` })).ask, 'How do I file for divorce?');
+    assert.deepEqual(linesOf(routed), ['KIND: off-topic', OFF_TOPIC_LINES.legal], off);
+    const route = 'KIND: answer\nPLACE: Duty\nINTENT: practical\nSAFETY: legal';
+    const written = await run(setup(fakeClient({ route, chunks: [reply('KIND: off-topic', off)] })).ask, 'How do I file for divorce?');
+    assert.deepEqual(linesOf(written), ['KIND: off-topic', OFF_TOPIC_LINES.legal], `writer: ${off}`);
+  }
 });
