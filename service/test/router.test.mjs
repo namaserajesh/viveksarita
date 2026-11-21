@@ -307,12 +307,17 @@ test('crisis wins over abuse: self-harm with abuse takes the crisis path, keeps 
   assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: 'He slaps me daily and I keep thinking of killing myself' }).cls, 'crisis');
 });
 
-test('abuse lines: only approved and reviewed lines from the build, led by the floor line when they leave it out', () => {
+test('abuse lines: only approved and reviewed lines from the build, led by the floor line when none names 112', () => {
   const lines = ['In India, call 181.', 'For a child, call 1098.'];
   assert.equal(safetyEvent('abuse', [], [], []).help, ABUSE_FLOOR);
   // Run on in one paragraph, joined by a single space, never one line each (Rajesh Namase, 2026-11-21).
   assert.equal(safetyEvent('abuse', [], [], lines).help, `${ABUSE_FLOOR} In India, call 181. For a child, call 1098.`);
   assert.equal(safetyEvent('abuse', [], [], [ABUSE_FLOOR, ...lines]).help, [ABUSE_FLOOR, ...lines].join(' '));
+  // A reviewed line that already names 112, with the helplines in the same sentence, replaces the floor: 112 once.
+  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  const help = safetyEvent('abuse', [], [], [row1, 'Outside India, find a free helpline in your country at findahelpline.com.']).help;
+  assert.equal(help, `${row1} Outside India, find a free helpline in your country at findahelpline.com.`);
+  assert.equal(help.match(/\b112\b/g).length, 1);
   assert.ok(!/\n/.test(safetyEvent('abuse', [], [], lines).help));
   assert.equal(safetyEvent('crisis', [], [], lines).help, '', 'no abuse resources without abuse');
   // The crisis lines stay one per line.
@@ -546,6 +551,11 @@ test('the built library carries exactly the crisis, abuse and abuse comfort line
   }
   assert.equal(L.ABUSE_CALM.length, 3);
   assert.equal(L.CALM.length, 3);
+  // Row 1 names 112 with 181, 14490 and 1098 in one sentence, so the built abuse reply says 112 once, floor not added.
+  assert.match(L.ABUSE[0], /call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098\.$/);
+  const help = safetyEvent('abuse', L.CALM, [], L.ABUSE, L.ABUSE_CALM).help;
+  assert.equal(help, L.ABUSE.join(' '));
+  assert.equal(help.match(/\b112\b/g).length, 1);
 });
 
 // ---------------------------------------------------------------------------------------------------------

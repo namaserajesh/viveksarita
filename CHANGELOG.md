@@ -13,8 +13,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   first-line support (LIVES). The three crisis lines are rewritten to it: they name help and the people at the
   numbers, say feelings can change and to stay safe an hour at a time, and say plainly that the page cannot talk
   with the person or check on them later. Each row's status says the review was not by a counselor; a counselor's
-  read is still due before public launch, and the table headers now say what `reviewed` means. Abuse lines rows 2
-  and 3 stay left out.
+  read is still due before public launch, and the table headers now say what `reviewed` means. Abuse lines row 1
+  now names the helplines in the same sentence as 112 (Rajesh Namase, 2026-11-21: "Okay add in the same sentence"):
+  "If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at
+  any time, and for a child, 1098." Rows 2 and 3, the earlier separate 181 and 1098 wording, are folded into it.
+  Numbers: 181 from PIB 1910101 (22 Mar 2023) and PIB 2203027 (12 Dec 2025: in 35 States and UTs except West
+  Bengal, integrated with 112); 14490, the National Commission for Women's 24x7 helpline for violence against
+  women, from ncw.gov.in; 1098 from PIB 2238258 (11 Mar 2026: 24x7x365, integrated with 112). The 112 floor line,
+  shown before any row is reviewed, stays the short 112-only sentence, and is added only when no ready line names
+  112, so a reply says 112 once.
 - The abuse reply has comforting lines of its own, `docs/ask/abuse-comfort-lines.tsv`, under the same gates (approved,
   reviewed, at most three) and from the same guideline review (Rajesh Namase, 2026-11-21): it is not the person's
   fault and no one deserves to be hurt; they are not alone and can decide what to do next in their own time;

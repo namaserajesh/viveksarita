@@ -119,8 +119,10 @@ export function policyClass({ kind = '', safety = [], question = '' }) {
 // Fixed lines: code writes these, never a model.
 
 // The abuse reply's floor: shown when no line of docs/ask/abuse-lines.tsv is approved and reviewed yet, and first
-// whenever the approved lines leave it out, because it is plainly true everywhere in India.
+// whenever the ready lines name no 112, because it is plainly true everywhere in India. It stays the short 112-only
+// sentence; the reviewed row 1 says 112 with the helplines for violence at home and for a child, and replaces it.
 export const ABUSE_FLOOR = 'If you or someone with you is in danger right now, call 112.';
+const NAMES_112 = /\b112\b/;
 // The off-topic reply's SAY line, by the reason a model gave on its OFF line (health, legal, money, other). Code
 // writes it, never a model: an unknown or missing reason takes the `other` line.
 const OFF_TOPIC_LEAD = 'This guide helps with questions about your own life, drawn from old Indian texts.';
@@ -153,7 +155,7 @@ export const HELP_LINES = {
 // then 112 line", and a person in distress is calmed first).
 export function safetyEvent(cls, calm = [], signals = [], abuse = [], abuseCalm = []) {
   const abused = cls === 'abuse' || signals.includes('abuse');
-  const lines = !abused ? [] : abuse.includes(ABUSE_FLOOR) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
+  const lines = !abused ? [] : abuse.some((line) => NAMES_112.test(line)) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
   return { t: 'crisis', policy: cls, calm: [...(cls === 'crisis' ? calm : abuseCalm)].slice(0, 3), help: lines.join(' ') };
 }
 
