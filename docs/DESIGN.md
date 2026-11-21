@@ -154,7 +154,7 @@ back), hidden from a screen reader; a phone shows only Enter.
 - The dial is an object: a disc of night with a rim line and the float shadow, the area names inside the rim, the
   dots in the cover's yellow, the threads in the thread's red, the hub with its counts ("N topics touch your
   question" when lit). On the dark page it takes the raised tone that cards have (7.3 L above the page), so it
-  reads as an object and is never darker than the page. It is one stop in the tab order; arrow keys move around the ring and the focused topic
+  reads as an object and is never darker than the page. It is one stop in the tab order, a layout grid to a screen reader (a row per area, a cell per topic, added by the script); arrow keys move around the ring and the focused topic
   takes the cover's yellow. Beside an answer on a wide screen it stays in view (sticky), sized to the window, while
   the cards scroll, and stops at the end of the hero; on phones nothing is sticky. On phones it is a picture without
   names (56 dots are too small to tap). Under it: one note on how to read it (the arrow keys are named only where a

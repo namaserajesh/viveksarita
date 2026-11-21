@@ -230,6 +230,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
 
 ### Changed
+- The topics wheel (the home page's dial, the Wisdom Map, and each text's own graph) is a layout grid for a screen
+  reader: one row per area or group, one cell per point holding its link, added by `web/js/wheel.js` with the arrow
+  keys, so a page without the script keeps plain links. The spatial-navigation guide asks for a composite role
+  wherever one tab stop moves with the arrow keys. A long Sanskrit name in the hub is set smaller until it fits, and
+  an area name underlines on hover only where it is a link.
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
   says the person's own word back (moksha, karma) instead of a stiffer English one, and names a book inside a
   natural sentence, never "the texts". It answers at once without restating the question, puts practical help
