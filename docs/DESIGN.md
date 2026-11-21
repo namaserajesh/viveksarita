@@ -321,6 +321,26 @@ bowed. The plate shows the picture at 1.2 times, about its subject's height, so 
 and a one-pixel light line draws the plate's edge. A shelf cover keeps the whole width: there the shading runs
 into the cover's own ground.
 
+## The Mind page review of 2026-11-21
+
+Rajesh Namase, 2026-11-21, asking how the Mind page could be more useful to someone new to the site and its ideas, then
+"fix all" on the issue list. Five read-only auditors found that a newcomer met twelve Sanskrit topic pills before
+anything they could use, that the page never said what the books were, and that it ran to 29 phone screens with the
+newcomer's parts deepest. What it settled for every area page:
+
+| Decision | Why |
+|---|---|
+| The opening band leads with starting points in the reader's words, four shown, then "Or say it in your own words" | A choice of more than four slows a newcomer; the question box stays one step away |
+| Bands in the order a newcomer needs them: questions, themes, key ideas, the books, the ladders, lines, where to read | The plain parts first, the reading last |
+| "On this page" links under the opening band | A long page needs a contents |
+| Each book of the opening folds, with the registry's line on what the book is under its name | A reader who has never heard of Vidura Niti learns what it is before reading it, and the long essays stay out of the way until opened |
+| Where to read is a ranked list with a bar per text and one sentence on where to start | The table asked the reader to compare numbers; the list answers "where do I start" |
+| Mind and Life and death carry the quiet help line | Fear, a mind that will not settle, grief and illness are where a crisis can hide |
+| Q1: the cover card is quieter on an area page (`.cover-card-quiet`) | Inferred from "fix all": the navy card outweighed the starting points |
+| Q2: on a guidance surface our meaning comes first and the Sanskrit after it, smaller | Inferred from "fix all": a newcomer reads the meaning; the reader keeps the Sanskrit first |
+| Q3: a quote inside the opening folds its actions under "Copy, save or share" | Inferred from "fix all": a row of pills under every paragraph read as noise |
+| Q4: the topic pills leave the cover for Key ideas | Inferred from "fix all": the Sanskrit terms were the first thing a newcomer met |
+
 ## Recorded exceptions to our own checklists
 
 | Item | Why it stays |

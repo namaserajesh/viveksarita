@@ -71,7 +71,7 @@ def leader_names(lib, tied):
     return ' and '.join(lib.nodes[k]['label'].lower() for k in tied)
 
 
-ORDER = [('witness-checked', 'Text checked'), ('single-source', 'One source only'), ('doubtful', 'Reading in doubt')]
+ORDER = [('witness-checked', 'Checked against a second source'), ('single-source', 'One source only'), ('doubtful', 'Reading in doubt')]
 
 
 def status_bars(site, depth, text_ids):
@@ -227,6 +227,37 @@ def area_bars(site, depth, area_ids):
             '<caption>Lines the map gives for each area of life, by the text they come from</caption>'
             f'<thead><tr><th scope="col">Area</th><th scope="col" aria-hidden="true"></th>{heads}<th scope="col">All</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>')
+
+
+# How a text is named inside a sentence, where its label alone reads oddly.
+PROSE_NAME = {'Gita': 'the Bhagavad Gita', 'Uddhava': 'the Uddhava Gita', 'Ramayana': 'the Ramayana', 'Vedic': 'the Vedas and Upanishads'}
+
+
+def prose_name(lib, text_id):
+    return PROSE_NAME.get(text_id) or lib.nodes['t:' + text_id]['label'].removesuffix(' selection')
+
+
+def and_list(names):
+    return ' and '.join(names) if len(names) < 3 else ', '.join(names[:-1]) + ' and ' + names[-1]
+
+
+def area_texts(site, depth, area_id):
+    """Where to read for one area of life (its hub): the texts its lines come from, most first, each named and
+    linked, with a thin bar in the text's pigment on one scale and the count written beside it. A text with no
+    line here is left out. One sentence leads with where to start."""
+    lib = site.lib
+    n = area_lines(lib)
+    order = sorted((t for t in texts.TEXTS if n[(area_id, t['id'])]), key=lambda t: (-n[(area_id, t['id'])], texts.TEXTS.index(t)))
+    if not order:
+        return ''
+    top = n[(area_id, order[0]['id'])]
+    name = lambda t: lib.nodes['t:' + t['id']]['label'].removesuffix(' selection')
+    rows = ''.join(f'<li><span class="rank-name">{site.link(depth, texts.HOME[t["id"]] + "/", E(name(t)))}</span>'
+                   f'<span class="rank-bar" aria-hidden="true"><span data-pig="{t["pig"]}" style="width:{100 * n[(area_id, t["id"])] / top:.1f}%"></span></span>'
+                   f'<span class="rank-n">{C.count(n[(area_id, t["id"])], "line")}</span></li>' for t in order)
+    lead = [prose_name(lib, t['id']) for t in order[:3]]
+    return (f'<p class="rank-lead">Most of the lines for this area come from {E(and_list(lead))}. Start with {E(lead[0])}.</p>'
+            f'<ol class="rank" role="list">{rows}</ol>')
 
 
 def topic_homes(site, depth, topic_id):

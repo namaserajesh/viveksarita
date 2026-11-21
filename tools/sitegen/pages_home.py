@@ -271,7 +271,7 @@ def build(site):
              f'{site.link(0, "life/", "All life areas" + ARROW, cls="card-link")}</div>'
              f'{pages_life.area_tiles(site, 0)}</div></section>')
 
-    note = (f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} situations people bring to them, '
+    note = (f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} everyday situations, '
             f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
     shelf = ('<section class="home-band surface-cover home-texts" aria-labelledby="texts"><div class="wrap">'
              f'<div class="band-head"><h2 class="band-title" id="texts">The texts</h2><p class="band-note">{note}</p></div>'

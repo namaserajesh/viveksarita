@@ -60,6 +60,9 @@ html:not(.js) .site-search-key { display: none; }
 }
 .btn-ask { min-height: var(--target); }
 .only-narrow { display: none; }
+/* Without the script the header search cannot run: the link to the search page stands in for it. */
+html:not(.js) .site-search { display: none; }
+html:not(.js) .only-narrow:not(.menu-open) { display: inline-flex; }
 /* The theme button shows the look the page has now: the sun on a light page, the moon on a dark one. Its name
    says what a press will do. Without the site script it does nothing, so it is not shown. */
 .theme-toggle .ic-moon { display: none; }
@@ -184,8 +187,8 @@ body:has(.colophon) .foot-iti { display: none; }
 }
 @media (max-width: 22rem) {
   .foot-cols { grid-template-columns: minmax(0, 1fr); }
-  /* No room for the name beside three controls: the mark stands for it (the link keeps its name for a screen reader). */
-  .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  /* Little room beside three controls: the name stays, a size smaller. */
+  .brand span { font-size: var(--text-md); }   /* the name stays, smaller: a first-time visitor on a small phone still sees where they are */
 }
 
 /* ---------------------------------------------------------------- the section bar: a section's own pages */
@@ -221,7 +224,7 @@ body:has(.colophon) .foot-iti { display: none; }
 @media (pointer: coarse) {
   .section-bar-az ul { gap: 0; }
   .section-bar-az a { min-width: var(--target); justify-content: center; }
-  .site-search input { height: var(--target); }   /* a tablet held sideways shows the header search */
+  .site-search input { height: var(--target); font-size: max(1rem, 16px); }   /* a tablet held sideways shows the header search; under 16px it zooms the page */
   .foot-col a { min-width: var(--target); }
   /* A short number inside a sentence ("112"): the room to tap grows sideways without opening a gap in the line. */
   .crisis a { padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); }
@@ -255,3 +258,5 @@ body:has(.colophon) .foot-iti { display: none; }
   .site-menu { border: 1px solid CanvasText; }
   .notice { border: 1px solid CanvasText; }
 }
+/* The area you are in, in the menu: the thread's red under its name, as the section bar marks it. */
+.menu-areas a[aria-current="page"] .menu-area-name { text-decoration: underline; text-decoration-color: var(--s-thread); text-decoration-thickness: 2px; text-underline-offset: 4px; }

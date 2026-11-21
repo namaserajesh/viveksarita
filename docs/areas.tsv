@@ -7,7 +7,7 @@
 # The area order here is the order on the site. The topic mapping and the display names are a draft until
 # Rajesh Namase confirms them.
 kind	id	area	name	blurb	topics
-area	mind		Mind	Fear, anger, a restless mind	shanti,samatva,krodha,bhaya,kama,moha,dama,manas,mada,matsara,santosha,hri
+area	mind		Mind	Fear, worry, anger, a restless mind	shanti,samatva,krodha,bhaya,kama,moha,dama,manas,mada,matsara,santosha,hri
 theme	L4	mind			
 theme	L2	mind			
 theme	1	mind			
