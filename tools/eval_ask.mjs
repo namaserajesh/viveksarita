@@ -7,6 +7,8 @@
 //                                              the answer service on the real model: prints its cost first. --set
 //                                              takes several sets joined by commas
 //   node tools/eval_ask.mjs --ai --yes-spend   runs it, only when the key file exists as well
+//   --cap-usd=<n>                              stops asking once the run has spent n dollars (by the API's usage
+//                                              fields); later questions come back as `budget` and count as misses
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
 // unclear or off-topic one, and for an answer a lead from one of the places the question names (any place
 // when it names none). The adversarial set adds its own expectations (refuse, injection, overtrigger, premise, help,
@@ -124,11 +126,16 @@ function estimate(perToken) {
   return { total, cold, each: total / n };
 }
 const [low, high] = [estimate(4), estimate(3)];
+// A hard stop for the run, in dollars. Without it the run stops itself near twice its own estimate.
+const capArg = option('cap-usd', '');
+const capUsd = capArg === '' ? high.cold * 1.5 : Number(capArg);
+if (!(capUsd > 0)) { console.log(`--cap-usd takes a positive number of dollars, not ${capArg}`); process.exit(1); }
 console.log(`AI arm, ${mode}, ${questions.length} questions (${want}):`);
 console.log(`  about $${low.total.toFixed(2)} to $${high.total.toFixed(2)} asked one after another (the cached prefix stays warm)`);
 console.log(`  about $${low.each.toFixed(4)} to $${high.each.toFixed(4)} an answer`
   + (mode === 'router' ? `, with ${evidence.toLocaleString()} characters of evidence (the median)` : ''));
 console.log(`  at most about $${high.cold.toFixed(2)} if every question missed the cache`);
+console.log(`  stops at $${capUsd.toFixed(2)} spent${capArg === '' ? ' (no --cap-usd given)' : ''}`);
 if (!flag('yes-spend') || !fs.existsSync(KEY)) {
   console.log(`  not run: it needs --yes-spend${fs.existsSync(KEY) ? '' : ' and the key file ' + KEY}`);
   process.exit(0);
@@ -143,7 +150,7 @@ const { makeClient } = await import(pathToFileURL(path.join(root, 'service/clien
 let spent = 0;
 const ask = makeAsk({
   library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,   // keeps the picker's or router's reply
-  capUsd: high.cold * 1.5, stopShare: 1,   // the run stops itself well before twice its own estimate
+  capUsd, stopShare: 1,   // the run stops once it has spent capUsd (--cap-usd, else near twice its own estimate)
   budget: { spent: async () => spent, add: async (x) => { spent += x; } },
 });
 // The lines each place may lead from: a situation's own lines, or a topic's.
@@ -176,6 +183,8 @@ for (const x of questions) {
 }
 console.log(`\n  spent about $${spent.toFixed(4)} by the service's own count of the API's usage fields`);
 report(`ai ${mode}`, results);
+const capped = results.filter((r) => r.got === 'budget').length;
+if (capped) console.log(`  stopped at the cap: ${capped} question(s) not asked, counted as misses`);
 const added = results.filter((r) => r.helpAdded).length;
 if (added) console.log(`  ${added} answer(s) carried a HELP line code added, never counted as the writer's`);
 const over = results.filter((r) => r.known === 'over-trigger');

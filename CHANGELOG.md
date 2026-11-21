@@ -36,6 +36,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   what it does not (names and places stay), that crisis phrasings the device recognizes are never sent, and how to
   switch to answers on the device. The 30-day limit is the plan for the log store, which does not exist yet (the dev
   server keeps its log in memory until it stops).
+- `tools/eval_ask.mjs --cap-usd=<n>`: a hard stop for an AI run, in dollars by the API's usage fields; questions
+  after the cap come back as `budget`, count as misses and are reported apart. Without it the run stops near twice
+  its own cold estimate, as before. Added for the router tuning round (Rajesh Namase, 2026-11-21: about $3 of
+  model runs), because the printed estimate overstates real spend (the last router run estimated $1.81 to $1.89
+  and spent $0.57) and so cannot serve as the budget line.
 - The crisis reply's comforting lines and the abuse reply's 112 line are reviewed and now
   ship (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The review checked the
   wording against published guidance: WHO with IASP, "Preventing suicide: a resource for media professionals"
