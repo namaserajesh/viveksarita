@@ -98,12 +98,13 @@ READABLE = ('.html', '.css', '.js', '.mjs', '.json', '.xml', '.txt', '.svg', '.w
 
 
 def crisis_gates(out):
-    """The safety replies' fixed lines (the crisis reply's comforting lines, the abuse reply's helplines) reach the
-    page and the service only approved and reviewed, and the build refuses a placeholder marked yes, a malformed row
-    and more approved rows than the reply shows. Run on temporary copies of each table; the real ones are only read.
-    The built ask.json carries exactly the crisis rows that are ready, and service/library.mjs exactly both sets."""
+    """The safety replies' fixed lines (the crisis reply's comforting lines, the abuse reply's helplines and its
+    comforting lines) reach the page and the service only approved and reviewed, and the build refuses a placeholder
+    marked yes, a malformed row and more approved rows than the reply shows. Run on temporary copies of each table;
+    the real ones are only read. The built ask.json and service/library.mjs carry exactly the rows that are ready."""
     head = 'approved\treviewed\tline\tstatus\n'
-    for rel, load, most in ((indexes.CRISIS_LINES, indexes.crisis_lines, 3), (indexes.ABUSE_LINES, indexes.abuse_lines, 4)):
+    for rel, load, most in ((indexes.CRISIS_LINES, indexes.crisis_lines, 3), (indexes.ABUSE_LINES, indexes.abuse_lines, 4),
+                            (indexes.ABUSE_CALM_LINES, indexes.abuse_comfort_lines, 3)):
         name = os.path.basename(rel)
         cases = [   # (rows under the header, the lines expected, or None when the build must refuse)
             ('no\tno\tPLACEHOLDER: one\tpending owner approval\n', []),
@@ -138,13 +139,16 @@ def crisis_gates(out):
             except BuildError:
                 pass
     ready = indexes.crisis_lines(ROOT)
-    sent = json.load(open(os.path.join(out, 'assets', 'data', 'ask.json'), encoding='utf-8')).get('cl')
-    if (sent or []) != ready or (sent is not None and not sent):
-        bad(f'ask.json carries crisis lines {sent!r}; the table has {ready!r} approved and reviewed')
+    data = json.load(open(os.path.join(out, 'assets', 'data', 'ask.json'), encoding='utf-8'))
+    for key, want, what in (('cl', ready, 'crisis lines'), ('acl', indexes.abuse_comfort_lines(ROOT), 'abuse comfort lines'),
+                            ('al', indexes.abuse_lines(ROOT), 'abuse lines')):
+        sent = data.get(key)
+        if (sent or []) != want or (sent is not None and not sent):
+            bad(f'ask.json carries {what} {sent!r}; the table has {want!r} approved and reviewed')
     module = os.path.join(ROOT, 'service', 'library.mjs')
     if os.path.exists(module):
         text = open(module, encoding='utf-8').read()
-        for const, want in (('CALM', ready), ('ABUSE', indexes.abuse_lines(ROOT))):
+        for const, want in (('CALM', ready), ('ABUSE', indexes.abuse_lines(ROOT)), ('ABUSE_CALM', indexes.abuse_comfort_lines(ROOT))):
             m = re.search(rf'^export const {const} = (.*);$', text, re.M)
             if not m or json.loads(m.group(1)) != want:
                 bad(f'service/library.mjs carries {const} {m.group(1) if m else "nothing"}; the table has {want!r} approved and reviewed')

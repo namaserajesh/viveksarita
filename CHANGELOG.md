@@ -15,6 +15,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   with the person or check on them later. Each row's status says the review was not by a counselor; a counselor's
   read is still due before public launch, and the table headers now say what `reviewed` means. Abuse lines rows 2
   and 3 stay left out.
+- The abuse reply has comforting lines of its own, `docs/ask/abuse-comfort-lines.tsv`, under the same gates (approved,
+  reviewed, at most three) and from the same guideline review (Rajesh Namase, 2026-11-21): it is not the person's
+  fault and no one deserves to be hurt; they are not alone and can decide what to do next in their own time;
+  telling someone is brave and the people at the numbers can help them think about staying safe. The build writes
+  them to `service/library.mjs` as `ABUSE_CALM` and to the page data as `acl` (with the abuse lines as `al`), only
+  rows marked approved and reviewed; the site check holds both to the table. An abuse event and a router danger
+  note now carry these lines as `calm`, and a crisis event keeps the crisis reply's; a crisis outranks abuse.
 - The abuse reply's fixed lines move into `docs/ask/abuse-lines.tsv`, in the crisis lines' own format and under the
   same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). The four rows
   began unapproved, with wording proposed for the owner and numbers checked against official sources (112, the

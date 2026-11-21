@@ -27,6 +27,10 @@ CRISIS_LINES = os.path.join('docs', 'ask', 'crisis-lines.tsv')
 # Namase, 2026-11-21: the router's abuse path shows only lines the owner approved and a qualified counselor
 # reviewed). Until one is ready, the service shows its one hard-coded floor, the emergency number.
 ABUSE_LINES = os.path.join('docs', 'ask', 'abuse-lines.tsv')
+# The abuse reply's comforting lines, drawn first (before the 112 line), under the same gates (Rajesh Namase,
+# 2026-11-21): the answer service's abuse and danger-note events carry them, and the page draws them for an abuse
+# phrasing its own crisis check finds.
+ABUSE_CALM_LINES = os.path.join('docs', 'ask', 'abuse-comfort-lines.tsv')
 
 
 def fixed_lines(root, rel, most, what):
@@ -66,6 +70,12 @@ def abuse_lines(root):
     """The fixed helplines the router's abuse reply shows (at most four); none ready gives [], and the service shows
     its floor line alone."""
     return fixed_lines(root, ABUSE_LINES, 4, 'an abuse reply')
+
+
+def abuse_comfort_lines(root):
+    """The fixed comforting lines an abuse reply shows first (at most three); none ready gives [], and the reply
+    opens with its opening sentence instead."""
+    return fixed_lines(root, ABUSE_CALM_LINES, 3, 'an abuse reply\'s comfort')
 
 
 def ask(site):
@@ -123,6 +133,11 @@ def ask(site):
     calm = crisis_lines(lib.root)
     if calm:   # written only once the owner has approved lines, so the data is unchanged until then
         data['cl'] = calm
+    # The device's own crisis check, on an abuse phrasing, draws the abuse reply's comforting lines and its fixed
+    # lines (the 112 line first), each only once approved and reviewed.
+    for key, ready in (('acl', abuse_comfort_lines(lib.root)), ('al', abuse_lines(lib.root))):
+        if ready:
+            data[key] = ready
     data['id'] = build_id(data)
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
@@ -369,15 +384,15 @@ def sanskrit_words(lib):
     return sorted({f for v in lib.verses for w in plain_roman(v['sa']).split() if len(f := fold_roman(w)) >= 5})
 
 
-def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=()):
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=()):
     """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
     server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
     very lexicon and situation names the page's engine reads, so both read a question alike.
 
     `pack_text` is None when the library has outgrown the pack's ceiling: the module then carries a pack of its
     build line alone, the service refuses the two modes that read the pack, and router mode, which reads INDEX and
-    GUIDE instead, is unaffected. CALM is the crisis reply's fixed lines and ABUSE the abuse reply's, each approved
-    and reviewed (`crisis_lines`, `abuse_lines`)."""
+    GUIDE instead, is unaffected. CALM is the crisis reply's comforting lines, ABUSE the abuse reply's fixed lines and
+    ABUSE_CALM its comforting lines, each approved and reviewed (`crisis_lines`, `abuse_lines`, `abuse_comfort_lines`)."""
     d = json.loads(ask_json)
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
@@ -398,7 +413,8 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
             f'export const GUIDE = {js(guide_data(ask_json))};\n'
             f'export const POLICY = {js(policy_notes(policy_tsv) if policy_tsv else {})};\n'
             f'export const CALM = {js(list(calm))};\n'
-            f'export const ABUSE = {js(list(abuse))};\n')
+            f'export const ABUSE = {js(list(abuse))};\n'
+            f'export const ABUSE_CALM = {js(list(abuse_calm))};\n')
 
 
 def search(site):

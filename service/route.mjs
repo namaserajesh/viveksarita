@@ -148,14 +148,16 @@ export const HELP_LINES = {
 // The crisis lines stay one per line. The abuse lines are sent run on as one paragraph, joined by a single space,
 // as the owner asked (Rajesh Namase, 2026-11-21: "don't show them as new line, add one after another"); '' when
 // the reply carries none.
-// Every event, crisis, abuse or a router KIND line with a note of danger (signal 'danger-note', which takes the abuse
-// path), carries the comforting lines in `calm`, at most three, [] until a counselor has reviewed them; the page draws
-// them first, then the 112 floor line and any reviewed abuse lines, then the general helplines (Rajesh Namase,
-// 2026-11-21: "show our lines then 112 line", and a person in distress is calmed first).
-export function safetyEvent(cls, calm = [], signals = [], abuse = []) {
+// Every event carries comforting lines in `calm`, at most three, [] until reviewed: a crisis event the crisis reply's
+// (`calm`, from crisis-lines.tsv), an abuse event and a router KIND line with a note of danger (signal 'danger-note',
+// which takes the abuse path) the abuse reply's (`abuseCalm`, from abuse-comfort-lines.tsv). A crisis outranks abuse,
+// so a crisis event that also carries the abuse signal keeps the crisis lines. The page draws them first, then the
+// 112 floor line and any reviewed abuse lines, then the general helplines (Rajesh Namase, 2026-11-21: "show our lines
+// then 112 line", and a person in distress is calmed first).
+export function safetyEvent(cls, calm = [], signals = [], abuse = [], abuseCalm = []) {
   const abused = cls === 'abuse' || signals.includes('abuse');
   const lines = !abused ? [] : abuse.includes(ABUSE_FLOOR) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
-  return { t: 'crisis', policy: cls, calm: [...calm].slice(0, 3), help: lines.join(' ') };
+  return { t: 'crisis', policy: cls, calm: [...(cls === 'crisis' ? calm : abuseCalm)].slice(0, 3), help: lines.join(' ') };
 }
 
 // A sentence that ties suffering to past deeds or past lives: never shown in an answer about health of body or

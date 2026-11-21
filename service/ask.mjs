@@ -573,7 +573,8 @@ export function cost(model, usage) {
 //   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows. In
 //                             router mode it also carries `policy` ('crisis' or 'abuse'), `calm` (the fixed
 //                             lines approved and reviewed, never more than three, one per line, [] until reviewed;
-//                             on every crisis, abuse and danger-note event, and the page draws them first) and `help`
+//                             the crisis reply's on a crisis event, the abuse reply's (ABUSE_CALM) on an abuse or
+//                             danger-note event; the page draws them first) and `help`
 //                             (the abuse resources), all written by code, never by a model
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)
@@ -583,7 +584,7 @@ export function cost(model, usage) {
 //                             newlines and trimmed, sig the `turn` value
 //
 // config:
-//   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT, ROUTER, INDEX, GUIDE, POLICY, CALM }  as
+//   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT, ROUTER, INDEX, GUIDE, POLICY, CALM, ABUSE, ABUSE_CALM }  as
 //            tools/build_site.py writes service/library.mjs; router mode reads the last five, the others PACK
 //   client   the model client (the official SDK client, or a stand-in in tests); null switches the service off
 //   mode     'picker+writer' (default, the measured baseline), 'single' or 'router' (plan v2, 5.1 and 5.3)
@@ -640,9 +641,10 @@ export function makeAsk(config) {
   const indexBlock = mode === 'router' ? { type: 'text', text: lib.INDEX + '\n\n' + lib.ROUTER, cache_control: { type: 'ephemeral' } } : null;
   const calm = Array.isArray(lib.CALM) ? lib.CALM : [];
   const abuseLines = Array.isArray(lib.ABUSE) ? lib.ABUSE : [];
+  const abuseCalm = Array.isArray(lib.ABUSE_CALM) ? lib.ABUSE_CALM : [];
   // The help lines event: in router mode it names the policy and carries the fixed lines; the other modes keep the
   // event they were measured with.
-  const crisisEvent = (cls = 'crisis', signals = []) => (mode === 'router' ? safetyEvent(cls, calm, signals, abuseLines) : { t: 'crisis' });
+  const crisisEvent = (cls = 'crisis', signals = []) => (mode === 'router' ? safetyEvent(cls, calm, signals, abuseLines, abuseCalm) : { t: 'crisis' });
 
   async function verified(turns) {
     if (turns === undefined) return [];
