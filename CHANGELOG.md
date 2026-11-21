@@ -481,6 +481,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   added to `MAP.md`. It now names them by label, and the build stops if one is missing.
 - How lines are checked said every English meaning is "one plain sentence per verse"; 33 of the 345 lines on Lines to
   live by have more than one. It now says the meanings are "in plain English, written from the original".
+- The Sayings page's new opening rendered in the small interface type with no space between paragraphs, because the
+  page did not load the stylesheet that sets reading paragraphs; it now loads `verse.css`, as Lines to live by does.
 
 ## [1.2.0] - 2026-11-16
 

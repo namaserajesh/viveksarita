@@ -456,7 +456,7 @@ def sayings(site):
         ('life/', 'Life areas', f'The {texts.word(len(lib.areas))} areas and every starting point')])
     return page(site, path=path, title='Sayings: proverbs and philosophers’ lines by tradition | Wisdom Library',
                 description=f'{total} verified sayings from {len(groups)} traditions, from Marathi and Hindi proverbs to the Stoics, each with its meaning and the situation it fits.',
-                body=cover + body + nxt, styles=('cover', 'life'), section='life/')
+                body=cover + body + nxt, styles=('cover', 'verse', 'life'), section='life/')   # verse.css sets the opening's reading paragraphs
 
 
 def tradition(site, slug):
