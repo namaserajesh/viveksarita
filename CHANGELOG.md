@@ -31,7 +31,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - A safety layer in router mode. After the on-device crisis check, which stays first and unchanged, the router's
   safety signal and code's own word checks on the question pick a policy class: crisis, abuse, health, legal,
   money or ordinary. Crisis gets the help lines with the approved and reviewed fixed lines; abuse gets safety-first
-  resources (112, the Women Helpline 181, Childline 1098, findahelpline.com) and no relationship advice; neither
+  resources (the emergency number 112 and findahelpline.com, from `docs/ask/abuse-lines.tsv`) and no
+  relationship advice; neither
   reaches the writer nor the question log. Health and legal answers carry a HELP line, added by code when the
   writer left it out. In an answer about health of body or mind, a sentence that makes suffering the fruit of past
   deeds or past lives is dropped; a sentence denying that link stays. `tools/check_ask.mjs` now also holds every
@@ -312,7 +313,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Changed
 - Abuse lines: rows 1 (the emergency number 112) and 4 (findahelpline.com) of `docs/ask/abuse-lines.tsv` are approved
   by Rajesh Namase, 2026-11-21, and wait for a counselor's review; rows 2 and 3 (the Women Helpline 181, the Child
-  Helpline 1098) stay unapproved while they are confirmed. No row is reviewed, so the service still sends only its
+  Helpline 1098) are left out by Rajesh Namase, 2026-11-21, and stay unapproved and unreviewed. No row is reviewed, so the service still sends only its
   floor line. The abuse reply's fixed lines now run on in one paragraph, joined by a single space, never one line
   each (Rajesh Namase, 2026-11-21: "don't show them as new line, add one after another"): the service's crisis event
   carries `help` as one string, and the page's new `writeCrisis` draws it as one paragraph under the helplines. The
