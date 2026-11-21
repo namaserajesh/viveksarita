@@ -24,6 +24,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   own data with the components an answer uses. The Moksha page opens with what moksha means in the Bhagavad Gita,
   the Uddhava Gita, the Upanishads, Chanakya Niti and Vidura Niti. The build refuses an unknown verse, a line that
   is not checked and fit for guidance or that carries a caution label, and a paragraph with a dash.
+- Counsel for the 18 new Moksha situations and the six new topics in `docs/counsel.tsv`, in the existing voice (to
+  the reader, 40 to 55 words, the last sentence one step to take, no text or speaker named). Among them are four
+  asked for (Rajesh Namase, 2026-11-21): what moksha is and how to start, whether a householder can seek
+  liberation, preparing spiritually in old age, and finding a teacher one can trust. The answer pack stays under its
+  ceiling: 239,696 of 240,000 characters, of which the situations and the lines they cite take 147,421 and topic lines
+  fill the rest.
 - The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
   one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
   lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in
