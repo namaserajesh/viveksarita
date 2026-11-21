@@ -5,6 +5,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Each text's home page shows the text's own graph (asked by Rajesh Namase, 2026-11-21), in a band after its
+  chapters, "How this text connects". It is the topics wheel drawn for one text (`tools/sitegen/textgraph.py`):
+  the text is the hub, and on one ring stand its chapters (or passages) in reading order, the 10 topics its
+  guidance lines teach most, the 8 situations its lines answer most (a best line counts twice) and up to 6 other
+  texts it meets (a shared line found in the Sanskrit first, then shared situations, then shared topics). Threads
+  inside the ring wear the whole library's tie looks: a topic tag yellow, a tie from the map light, a shared line
+  dotted; a topic ties to its 3 strongest chapters, a situation to its 2, another text to at most 3 points. The
+  wheel's own script and styles drive it (pointing or the arrow keys light a point's threads and name it in the
+  hub; one tab stop, Page Up and Page Down between groups; a picture only on a phone or a touch screen, where its
+  points sit closer than a finger), and beside it every point of the ring as a link (the first five topics and
+  situations open, the rest and the chapters in folds), with the key and a link that opens the text in the whole
+  library's graph. Without the script every point is a plain link in the tab order. Laid out at build time from the texts this build shows, so a held-back text never stands on
+  another's ring; a text with fewer than 3 points besides its chapters (the Arthashastra passage, the Dasbodh
+  pilot), or more parts than the ring holds (30), has no band and loads nothing for it, so a large text added later
+  never stops the build. `check_site.py` lays every ring out again with each text on it held back and requires it
+  gone (48 rings today), and scans a held build's graphs for a held text's key and name. It adds 12 to 43 KB of HTML to a text's page (2 to 6 KB gzipped),
+  and the page loads `wheel.css`, `textgraph.css`, `wheel.js` and `textgraph.js` (4.4 KB gzipped together).
 - The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
   one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
   lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in
@@ -216,6 +233,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
 
 ### Changed
+- The topics wheel (the home page's dial, the Wisdom Map, and each text's own graph) is a layout grid for a screen
+  reader: one row per area or group, one cell per point holding its link, added by `web/js/wheel.js` with the arrow
+  keys, so a page without the script keeps plain links. The spatial-navigation guide asks for a composite role
+  wherever one tab stop moves with the arrow keys. A long Sanskrit name in the hub is set smaller until it fits, and
+  an area name underlines on hover only where it is a link.
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
   says the person's own word back (moksha, karma) instead of a stiffer English one, and names a book inside a
   natural sentence, never "the texts". It answers at once without restating the question, puts practical help

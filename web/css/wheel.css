@@ -54,7 +54,7 @@
 .wheel-readout-count { font: 400 var(--text-2xs)/1.2 var(--font-ui); color: var(--s-muted); }
 
 @media (hover: hover) {
-  .wheel-area:hover text { text-decoration: underline; }
+  a.wheel-area:hover text { text-decoration: underline; }   /* a link; a text's own graph names its groups with plain text */
 }
 /* Phones: no room for 56 names, so they go and the ring grows into their space. The wheel is a picture there. */
 @media (max-width: 43.99rem) {
