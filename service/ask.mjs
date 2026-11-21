@@ -557,7 +557,7 @@ export function cost(model, usage) {
 //                             with `added: true`
 //   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows. In
 //                             router mode it also carries `policy` ('crisis' or 'abuse'), `calm` (the fixed
-//                             lines approved and reviewed, never more than three) and `help` (the abuse
+//                             lines approved and reviewed, never more than three, one per line) and `help` (the abuse
 //                             resources), all written by code, never by a model
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)

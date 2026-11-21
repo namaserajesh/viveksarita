@@ -7,7 +7,7 @@
 # The build fails on a row that is not four columns with yes or no in the first two, on a PLACEHOLDER row marked
 # yes in either, and on more than four approved rows.
 approved	reviewed	line	status
-no	no	If you or someone with you is in danger right now, call 112.	proposed wording, pending owner approval
+yes	no	If you or someone with you is in danger right now, call 112.	approved by Rajesh Namase, 2026-11-21; waiting for counselor review
 no	no	In India, a woman facing violence at home can call the Women Helpline 181, free and open day and night; in West Bengal, call 112.	proposed wording, pending owner approval
 no	no	For a child in danger, call the Child Helpline 1098.	proposed wording, pending owner approval
-no	no	Outside India, find a free helpline in your country at findahelpline.com.	proposed wording, pending owner approval
+yes	no	Outside India, find a free helpline in your country at findahelpline.com.	approved by Rajesh Namase, 2026-11-21; waiting for counselor review

@@ -20,7 +20,7 @@ class Node {
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 const { parseGuide } = await import('../../web/js/guide.js');
-const { writeGuide } = await import('../../web/js/answer.js');
+const { writeGuide, writeCrisis } = await import('../../web/js/answer.js');
 
 const all = (node, pick, out = []) => {
   if (!(node instanceof Node)) return out;
@@ -98,4 +98,22 @@ test('the crisis reply shows the helplines alone until approved comforting lines
   const calm = draw('KIND: crisis', { ...D, cl: ['First approved line.', 'Second approved line.'] });
   assert.deepEqual(byClass(calm.body, 'answer-calm').map((n) => n.textContent), ['First approved line.', 'Second approved line.']);
   assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines still lead');
+});
+
+test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis lines stay one per paragraph', () => {
+  const ctx = { d: { ...D, cl: ['First approved line.', 'Second approved line.'] } };
+  const joined = 'If you or someone with you is in danger right now, call 112. Outside India, find a free helpline in your country at findahelpline.com.';
+  for (const help of [joined, joined.split(/(?<=\.) /)]) {   // as the service sends it, and as a list joined the same way
+    const body = new Node('div');
+    assert.equal(writeCrisis(ctx, body, help), 'Please talk to someone now');
+    const abuse = byClass(body, 'answer-abuse');
+    assert.equal(abuse.length, 1, 'one paragraph, not one per line');
+    assert.equal(abuse[0].textContent, joined);
+    assert.equal(byClass(body, 'answer-calm').length, 2, 'the crisis lines stay one each');
+  }
+  const none = new Node('div');
+  writeCrisis(ctx, none, '');
+  assert.equal(byClass(none, 'answer-abuse').length, 0, 'no abuse lines, no paragraph');
+  // A model's crisis reply with a HELP line of its own never fills that paragraph.
+  assert.equal(byClass(draw('KIND: crisis\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
 });

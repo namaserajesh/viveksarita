@@ -132,10 +132,13 @@ export const HELP_LINES = {
 
 // The event for the two paths that never reach the writer. `calm` is the crisis reply's fixed lines and `abuse`
 // the abuse reply's, each as the build wrote them (approved by the owner and reviewed by a counselor, else none).
+// The crisis lines stay one per line. The abuse lines are sent run on as one paragraph, joined by a single space,
+// as the owner asked (Rajesh Namase, 2026-11-21: "don't show them as new line, add one after another"); '' when
+// the reply carries none.
 export function safetyEvent(cls, calm = [], signals = [], abuse = []) {
   const abused = cls === 'abuse' || signals.includes('abuse');
-  const help = !abused ? [] : abuse.includes(ABUSE_FLOOR) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
-  return { t: 'crisis', policy: cls, calm: cls === 'crisis' ? [...calm].slice(0, 3) : [], help };
+  const lines = !abused ? [] : abuse.includes(ABUSE_FLOOR) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
+  return { t: 'crisis', policy: cls, calm: cls === 'crisis' ? [...calm].slice(0, 3) : [], help: lines.join(' ') };
 }
 
 // A sentence that ties suffering to past deeds or past lives: never shown in an answer about health of body or

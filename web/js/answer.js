@@ -137,17 +137,27 @@ function advice(ctx, xs, first) {
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
 // The help lines, alone: for a crisis phrase read on the device, and for one the guide reads. Under them, the
-// fixed comforting lines (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor);
-// never a verse, never written by the model. Without them, or before the data has loaded, the help lines stand alone.
-function crisis(body, d) {
+// fixed comforting lines (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
+// one paragraph each; never a verse, never written by the model. Without them, or before the data has loaded, the
+// help lines stand alone. `help` is the abuse reply's fixed lines as the answer service sends them: one run-on
+// paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array is joined the same way.
+function crisis(body, d, help) {
+  const abuse = (Array.isArray(help) ? help.join(' ') : String(help || '')).replace(/\s+/g, ' ').trim();
   body.replaceChildren(el('div', { class: 'answer-crisis' },
     el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
     el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
     el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
       el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.'),
+    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
     ...(d && Array.isArray(d.cl) ? d.cl.slice(0, 3).map((text) => el('p', { class: 'answer-calm', text })) : [])));
   return 'Please talk to someone now';
+}
+
+// The help lines for the answer service's crisis event ({ t: 'crisis', help }), where `help` is the abuse reply's
+// fixed lines, written by code from docs/ask/abuse-lines.tsv and never by a model. Returns the heading's text.
+export function writeCrisis(ctx, body, help) {
+  return crisis(body, ctx.d, help);
 }
 
 const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }));
@@ -159,7 +169,7 @@ const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'bt
 // answer worked out on the device should stand in.
 export function writeGuide(ctx, body, question, g) {
   const d = ctx.d;
-  if (g.kind === 'crisis') return crisis(body, d);
+  if (g.kind === 'crisis') return crisis(body, d);   // a model's reply never carries the fixed abuse lines
   if (g.kind === 'unclear' && g.ask) { body.replaceChildren(el('p', { class: 'answer-none', text: g.ask }), again()); return 'One question first'; }
   if (g.kind === 'off-topic' && g.say) { body.replaceChildren(el('p', { class: 'answer-none', text: g.say }), again()); return 'This guide answers questions about living'; }
   const parts = [];
