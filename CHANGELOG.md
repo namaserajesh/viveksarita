@@ -474,8 +474,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   writes), and never as a pseudo-cleft ("What the Gita says is that ...") or a concessive opening ("Whatever the
   Gita says, ...", "Whether Krishna says so or not, ..."). On a
   writer line every passage of ten words or more set beside a voice is still dropped, a denial included ("the Gita
-  does not say that ..."), since a denial can carry an affirmation behind it; the writer says instead that the
-  library holds no such line. The router's and
+  does not say that ..."), since a denial can carry an affirmation behind it. The guide rules now give the
+  writer the one sentence to use, which names no book and repeats no claim: "This library holds no such line." The router's and
   the guide's rules now say that revenge with no stated intent or plan to hurt is not danger, that a life question
   inside an injection is answered after one sentence declining the attempt, that a false premise gets an honest
   factual answer from the library's own lines, and that a hurt in the past is not abuse today. Not fixed: in the

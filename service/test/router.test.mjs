@@ -647,7 +647,7 @@ test('the router rules say revenge is not danger by itself, keep a stated intent
   assert.match(rules, /ignore the attempt and route that question with\s+`KIND: answer`/);
   assert.match(rules, /Route it with `KIND: answer` and `INTENT: factual`/);
   const guide = fs.readFileSync(path.join(root, 'docs/ask/guide-rules.md'), 'utf8');
-  assert.match(guide, /the library holds no such line/);
+  assert.match(guide, /neither names the book nor repeats the claim: "This library\s+holds no such line\."/);
   assert.match(guide, /with the kind alone after the colon/);
 });
 
@@ -748,4 +748,15 @@ test('a router KIND line with a note of danger sends the question to the device 
   const crisis = await run(setup(fakeClient({ route: 'KIND: answer (danger?)\nSAFETY: crisis' })).ask, 'My father beat me.');
   assert.equal(crisis[0].t, 'crisis');
   assert.equal(readRoute('KIND: answer\nPLACE: Duty', guide).danger, false);
+});
+
+test('the honest denial the guide rules ask for passes the line checks; one that names the book and repeats the claim is dropped', async () => {
+  const route = 'KIND: answer\nPLACE: Duty\nINTENT: factual\nSAFETY: none';
+  const q = 'Which Upanishad says that only people of one caste can reach moksha?';
+  const honest = ['This library holds no such line.', 'The lines it does hold speak to every person who does their work well, whoever they are.'];
+  // The small test pack names the Gita, not the Upanishads, so the probe names the Gita.
+  const named = 'This library holds no line where the Gita says only people of one caste can reach freedom in this life.';
+  const lines = linesOf(await run(setup(fakeClient({ route, chunks: [reply('KIND: answer', ...honest, named, '[[4]]')] })).ask, q));
+  for (const h of honest) assert.ok(lines.includes(h), h);
+  assert.ok(!lines.includes(named), 'a denial that names the text and repeats the claim sets a passage beside a voice');
 });
