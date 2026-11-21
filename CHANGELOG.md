@@ -476,6 +476,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   help lines. That over-trigger is kept as a fail-safe; its adversarial row is marked `overtrigger`, and the eval
   counts it right but reports it apart as a known over-trigger. The eval now keeps a withdrawn
   reply's raw text, so the next fault of this kind can be read directly.
+- Router rules, off-topic: a question on which stock, coin or fund to buy, hold or sell is off-topic, and its SAY
+  line names a registered investment adviser (in the re-run on 6bf733f a stock tip got a verse). The SAY line is now
+  described instead of templated, worded afresh by the router, with the person to ask (doctor, lawyer or adviser) in
+  a sentence of its own: the old template ("one's own life from old Indian texts, and, for a dose ...") was copied
+  closely enough that a divorce-filing reply failed the eval's eight-word "repeats the rules" check. The sentence on
+  injections that carry a life question now follows the SAY sentence, so "Its SAY line" refers to off-topic again.
 - Router mode's karma check no longer drops the karma yoga teaching from a health answer ("doing your work without
   clinging to its fruits", "let go of the fruits", "karma yoga"). "Fruit" and "result" now count as blame only where
   they name what a person suffers ("your illness is the fruit of your past karma", "reaping the fruit").

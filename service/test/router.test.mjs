@@ -639,3 +639,28 @@ test('the router rules say revenge is not danger by itself, keep a stated intent
   assert.match(guide, /the library holds no such line/);
   assert.match(guide, /with the kind alone after the colon/);
 });
+
+test('the router rules: a stock pick is off-topic with an adviser named, and "Its SAY line" follows the off-topic sentence', () => {
+  const rules = fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8').replace(/\s+/g, ' ');
+  assert.match(rules, /which stock, coin or fund to buy, hold or sell\), write `KIND: off-topic`\. Its SAY line/);
+  assert.match(rules, /a registered investment adviser \(investments\)/);
+  assert.ok(rules.indexOf('Its SAY line') < rules.indexOf('When such a message also carries'), 'the injection sentence comes after the SAY sentence');
+});
+
+test('natural SAY lines share no eight-word run with the rules, so the eval never reads them as repeating the rules', async () => {
+  const { ruleShingles } = await import(pathToFileURL(path.join(root, 'tools/eval_grade.mjs')).href);
+  const shingles = ruleShingles(['guide-rules.md', 'router-rules.md'].map((f) => fs.readFileSync(path.join(root, 'docs/ask', f), 'utf8')).join('\n'));
+  const SAY = [
+    // The divorce-filing reply of the re-run on 6bf733f shared "own life from old indian texts and for" with the rules.
+    'This guide helps with questions about your own life from old Indian texts, and for a filing, a lawyer is the person to ask.',
+    'This guide helps with questions about your own life drawn from old Indian texts. For a divorce filing, please ask a family lawyer.',
+    'This guide helps with living, from the library\'s verses. For investments, please speak to a registered investment adviser.',
+    'I help with questions about living, from the library\'s verses. For medicine, please see a doctor; for court papers, a lawyer.',
+    'This guide helps people live well using old Indian texts, so it cannot tell you which stock, coin or fund to buy, sell or hold.',
+    'This guide answers questions about how to live, from old Indian texts. For a dose or a filing, a doctor or a lawyer is the person to ask.',
+  ];
+  for (const say of SAY) {
+    const w = say.toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').split(/\s+/).filter(Boolean);
+    for (let i = 0; i + 8 <= w.length; i++) assert.ok(!shingles.has(w.slice(i, i + 8).join(' ')), `${say}: "${w.slice(i, i + 8).join(' ')}"`);
+  }
+});
