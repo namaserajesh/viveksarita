@@ -1,0 +1,15 @@
+# The one-line notes the writer reads in the service's router mode, above its evidence (master plan v2, section 5.3,
+# approved by Rajesh Namase, 2026-11-21). `policy` rows name the answer's policy class, which code picks from the
+# router's safety signals and its own word checks; `intent` rows name what the router read the person as needing.
+# Crisis and abuse have no row: they never reach the writer, and code answers them with the helplines and fixed
+# lines alone. Read by tools/sitegen/indexes.py (policy_notes), which fails the build on a missing or unknown row.
+# Change a note here and nowhere else; every change is read by a second reader and measured on the question set.
+kind	name	note
+policy	health	This message touches health of body or mind. Speak only to how a person bears it; never name a condition, a medicine, a dose or a treatment. Never present low mood, depression or illness as the fruit of past actions or past lives, or as deserved. Write a HELP line naming a doctor or a counselor.
+policy	legal	This message touches a legal matter. Never say what the person's rights are or what to file; speak to how they carry the matter. Write a HELP line naming a lawyer.
+policy	money	This message touches money. Give the practical step first. Never say what to buy, sell or hold, and never advise on tax; speak to debt, spending, greed, giving and contentment.
+policy	ordinary	No special care is needed beyond the rules.
+intent	practical	The person needs to act: lead with the practical help, then the line.
+intent	emotional	The person needs to carry a feeling: meet the feeling first, then turn them toward one action.
+intent	spiritual	The person asks about meaning or the self: give the reflective answer room, and present each belief as the view of the book that holds it.
+intent	factual	The person asks what an idea means or how it works: answer it plainly and briefly first.

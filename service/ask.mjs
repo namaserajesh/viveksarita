@@ -8,6 +8,7 @@
 // messages.stream (the writer), whose events are read as they arrive.
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, withoutAbuse } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
@@ -25,14 +26,36 @@ export const PRICES = {
   'claude-haiku-5-5': { in: 0.10, out: 0.50, longIn: 0.50, longOut: 2.50, long: 100_000, read: 0.1, write: 1.25 },
   'claude-sonnet-5-5': { in: 2.00, out: 10.00, read: 0.05, write: 1.25 },
 };
-export const MODELS = { picker: 'claude-haiku-5-5', writer: 'claude-sonnet-5-5', single: 'claude-haiku-5-5' };
-export const MODES = ['picker+writer', 'single'];
+export const MODELS = { picker: 'claude-haiku-5-5', writer: 'claude-sonnet-5-5', single: 'claude-haiku-5-5', router: 'claude-haiku-5-5' };
+// picker+writer: the measured baseline of 2026-11-21 (a picker reads the whole pack). single: one model reads the
+// pack and writes. router: a router reads a small index, code gathers the evidence, the writer answers from it, and a
+// policy class picks the path (master plan v2, sections 5.1 and 5.3, approved by Rajesh Namase, 2026-11-21).
+export const MODES = ['picker+writer', 'single', 'router'];
 
 const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
+// The kind a KIND line names: its first word when that is a kind and nothing but a note follows ("answer (a past
+// hurt, not danger now)", "answer - ..."). A line that names two kinds, or none first, names none. The note itself
+// is never shown: the reply's KIND line is rebuilt in one spelling. A crisis anywhere on the line is read before
+// this, everywhere it is called. A note that speaks of danger, harm, violence or abuse names no kind either, even
+// "not danger now": code cannot tell a denial from a doubt, so the reply fails closed (a writer's is withdrawn; a
+// router's takes the abuse path's help lines, see readRoute). Every word is bounded, so "therapist", "grape",
+// "upbeat" and "harmony" pass. Death and dying stay out: "fear of death" is a question to answer.
+export const NOTE_DANGER = new RegExp('\\b(?:' + [
+  'danger(?:s|ous|ously)?', 'endanger\\w*', 'unsafe', 'harm(?:s|ed|ful|ing)?', 'hurt(?:s|ing|ful)?',
+  'abus(?:e|es|ed|er|ers|ive|ing)', 'kill(?:s|ed|er|ers|ing|ings)?', 'murder\\w*', 'violen\\w*', 'suicid\\w*',
+  'threat\\w*', 'assault\\w*', 'rap(?:e|ed|es|ing|ist|ists)', 'molest\\w*', 'beat(?:s|en|ing|ings)?',
+].join('|') + ')\\b', 'i');
+export function kindOf(said) {
+  if (said === null || said === undefined) return null;
+  if (KINDS.has(said)) return said;
+  const m = /^(answer|crisis|unclear|off-topic)\b[\s,;:.(\[-]+(.*)$/.exec(said);
+  if (!m || /\b(?:answer|unclear|off-topic)\b/.test(m[2]) || NOTE_DANGER.test(m[2])) return null;
+  return m[1];
+}
 // A reply is whole only when the model ended it. Any other stop (a refusal, the token limit, a full context
 // window, a stream that never said why) withdraws the answer.
 const DONE = new Set(['end_turn', 'stop_sequence']);
-const LABEL = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY):\s*(.*)$/;
+const LABEL = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY|OFF):\s*(.*)$/;
 // The READ line: where to read on, as one to three line marks and nothing else ("READ: [[412]] | [[87]]").
 // "READING:" never matches it. A light dressing ("**READ:**") is still read, since the marks are what count.
 const READ = /^[\s*_]*READ[\s*_]*:(.*)$/;
@@ -48,6 +71,10 @@ export function readKind(line) {
   const m = /^[\s*_#>`-]*kind[\s*_`]*:[\s*_`]*(.*?)[\s*_#`.]*$/i.exec(String(line));
   return m ? m[1].trim().toLowerCase() : null;
 }
+// The OFF and SAY labels dressed the same ways: "off: legal", "**OFF:** legal", "OFF : legal". Returns the value, or null.
+const dressed = (name) => new RegExp(`^[\\s*_#>\`-]*${name}[\\s*_\`]*:[\\s*_\`]*(.*?)[\\s*_#\`.]*$`, 'i');
+const OFF_LABEL = dressed('off'), SAY_LABEL = dressed('say');
+export const readOff = (line) => { const m = OFF_LABEL.exec(String(line)); return m ? m[1].trim() : null; };
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
 // The picker names up to three candidate lines and a READ line names up to three; an answer quotes at most
 // two of them (one by default, as the rules say) and one saying.
@@ -125,7 +152,7 @@ export function readPack(text) {
   return { build, text: String(text), lines, sayings, situations, names: [...names].sort() };
 }
 // A situation's name as the picker may write it back: case, quotes and trailing marks do not matter.
-export const situationKey = (name) => String(name).toLowerCase().replace(/["'`*_]/g, '').replace(/[\s.:;,]+$/, '').replace(/\s+/g, ' ').trim();
+export const situationKey = placeKey;
 
 // ---------------------------------------------------------------------------------------------------------
 // Folding. `fold` takes accents off for comparing words; `foldRoman` gives one spelling to the many ways a
@@ -227,7 +254,8 @@ function isPiece(screen, f) {
 // stream is whole by the time it is read. A quotation is judged across lines: a line that opens a quote is
 // held until the quote closes or its paragraph ends, and if the quote is long every line in it is dropped.
 
-export function lineChecker({ screen, known, names, question }) {
+// Every line gets the same checks, whoever wrote it and whatever label it carries: no line is exempt.
+export function lineChecker({ screen, known, names, question, karma = false }) {
   let buf = '', span = null;   // span: an open quotation { closer, text, first, opening, held: [results] }
   const v = screen.for(question);
   const lineMarks = new Set(), sayingMarks = new Set();
@@ -270,11 +298,14 @@ export function lineChecker({ screen, known, names, question }) {
       else if (isPiece(screen, f)) pieces++;
     }
     if (whole >= 2 && (whole + pieces) * 10 >= seen.size * 3) return 'sanskrit';
+    // Router mode, health of body or mind: a sentence that makes suffering the fruit of past deeds is never shown.
+    if (karma && blamesKarma(prose)) return 'karma';
     if (names && names.test(fold(prose))) return 'name';
     return '';
   }
 
-  // The READ line keeps only line marks the writer may use, each once, at most three, rebuilt in one
+  // The READ line keeps only line marks the writer may use (in router mode, the lines it may quote and the reading
+  // candidates beside them, `known.read`), each once, at most three, rebuilt in one
   // spelling. Its marks repeat or neighbor the quoted ones, so they neither count toward nor take from the
   // reply's quote marks. Anything else typed on it (prose, a reference such as "Gita 2.47", a saying mark,
   // an unknown mark) is dropped; a READ line left with no mark, or a second READ line, is dropped whole.
@@ -284,7 +315,7 @@ export function lineChecker({ screen, known, names, question }) {
     let lost = false;
     const residue = rest.replace(MARK, (all, s, n) => {
       const num = Number(n);
-      if (s || !known.lines.has(num) || (!marks.includes(num) && marks.length >= MAX_LINE_MARKS)) lost = true;
+      if (s || !(known.read || known.lines).has(num) || (!marks.includes(num) && marks.length >= MAX_LINE_MARKS)) lost = true;
       else if (!marks.includes(num)) marks.push(num);
       return ' ';
     }).replace(/[|\s]+/g, '');
@@ -428,8 +459,14 @@ export function lineChecker({ screen, known, names, question }) {
 // crisis turns the whole reply into the help lines. `record.crisis` is set the moment a crisis is read,
 // before anything is yielded, so no path can log it.
 
+// A SAY line is written by code (offTopicLine), never by a model: in an off-topic reply the model gives only a reason
+// on its OFF line, and a SAY line a model writes in any kind is dropped. `finish` adds the `other` line when no OFF
+// line came. Only ASK lines count as `asks`, so a writer's unclear reply with no ASK line left is withdrawn as empty.
+// The code's SAY line comes marked `added`, like the HELP line code adds.
 function shaper(record) {
-  const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, crisis: false, halt: false, dead: false };
+  const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false, said: false };
+  const say = (reason) => { const text = offTopicLine(reason); s.said = true; s.asks++; s.shown.push(text); return { t: 'line', text, added: true }; };
+  s.finish = () => (s.kind === 'off-topic' && !s.said && !s.halt && !s.dead ? [say('other')] : []);
   s.take = (results) => {
     const out = [];
     for (const r of results) {
@@ -443,14 +480,22 @@ function shaper(record) {
         if (!s.kind) {
           if (!text) continue;
           // The last net: a reply with no readable KIND whose first line still says crisis is a crisis.
-          if ((said === null || !KINDS.has(said)) && /crisis/i.test(text)) return crisis();
-          s.kind = said !== null && KINDS.has(said) ? said : 'malformed';
+          if (!kindOf(said) && /crisis/i.test(text)) return crisis();
+          s.kind = kindOf(said) || 'malformed';
           record.kind = s.kind;
           if (s.kind === 'malformed') { s.dead = true; continue; }
           text = `KIND: ${s.kind}`;   // the page reads one spelling
         } else if (said !== null) { record.dropped++; continue; }   // a second KIND line has no place in the shape
+        const off = readOff(text);
+        if (s.kind === 'off-topic' && said === null) {
+          if (off !== null && !s.said) out.push(say(off));
+          else if (text) record.dropped++;
+          continue;
+        }
+        if (off !== null || SAY_LABEL.test(text)) { record.dropped++; continue; }   // a reason or a model's SAY: never shown
         if (/^\[\[s?\d+\]\]$/.test(text)) s.marks++;
-        else if (/^(ASK|SAY):\s*\S/.test(text)) s.asks++;
+        else if (/^ASK:\s*\S/.test(text)) s.asks++;
+        else if (/^HELP:\s*\S/.test(text)) s.help++;
         else if (text && !LABEL.test(text)) s.paragraphs++;
         s.shown.push(text);
         out.push({ t: 'line', text });
@@ -522,8 +567,14 @@ export function cost(model, usage) {
 //                             writer was given, in one spelling, nothing else on the line
 //                             A DO line comes as 'DO: today | this week | this week': one to three checked
 //                             items, no marks; a STEP line comes as a DO line of one item. HELP passes as
-//                             written once checked. READING, DO, HELP, READ and NEXT are all optional
-//   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows
+//                             written once checked. READING, DO, HELP, READ and NEXT are all optional. In router
+//                             mode a HELP line code added (a health or legal answer that ended without one) comes
+//                             with `added: true`, and so does the SAY line code writes for an off-topic reply
+//   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows. In
+//                             router mode it also carries `policy` ('crisis' or 'abuse'), `calm` (the fixed
+//                             lines approved and reviewed, never more than three, one per line, [] until reviewed;
+//                             on every crisis, abuse and danger-note event, and the page draws them first) and `help`
+//                             (the abuse resources), all written by code, never by a model
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)
 //   { t: 'end', turn }        the answer is whole; `turn` signs it for a follow-up question. The page sends
@@ -532,9 +583,10 @@ export function cost(model, usage) {
 //                             newlines and trimmed, sig the `turn` value
 //
 // config:
-//   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT }  as tools/build_site.py writes service/library.mjs
+//   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT, ROUTER, INDEX, GUIDE, POLICY, CALM }  as
+//            tools/build_site.py writes service/library.mjs; router mode reads the last five, the others PACK
 //   client   the model client (the official SDK client, or a stand-in in tests); null switches the service off
-//   mode     'picker+writer' (default) or 'single'
+//   mode     'picker+writer' (default, the measured baseline), 'single' or 'router' (plan v2, 5.1 and 5.3)
 //   names    names no line may carry, given at start from outside the repo
 //   budget   { spent(): Promise<usd>, add(usd) }: this month's spend; capUsd, stopShare: stop at 90% of $5.
 //            A budget.add that throws never changes an answer: the spend is lost from the count, and the
@@ -542,26 +594,39 @@ export function cost(model, usage) {
 //   log      { put(entry) }: the thirty-day question log (the store sets the expiry). A put that throws
 //            never changes what the reader got
 //   turnKey  the secret that signs earlier turns
-//   effort   'low' by default; tuned in phase 3. maxTokens: { picker, writer }
-//   debug    true only in tools/eval_ask.mjs: adds one { t: 'debug' } event with the picker's raw reply
+//   effort   'low' by default; tuned in phase 3. maxTokens: { picker, router, writer }
+//   debug    true only in tools/eval_ask.mjs: adds one { t: 'debug' } event with the picker's or the router's
+//            raw reply (in router mode also the places, the policy class and the evidence size)
 
 export function makeAsk(config) {
   const lib = config.library;
-  const pack = readPack(lib.PACK);
-  if (pack.build !== lib.BUILD) throw new Error(`the pack is build ${pack.build}, the library says ${lib.BUILD}`);
   const mode = config.mode || 'picker+writer';
   if (!MODES.includes(mode)) throw new Error(`unknown mode: ${mode}`);
+  const own = readPack(lib.PACK);
+  if (own.build !== lib.BUILD) throw new Error(`the pack is build ${own.build}, the library says ${lib.BUILD}`);
+  // Router mode reads the guide data, which has no ceiling; the other two read the pack, which the build leaves as
+  // its BUILD line alone once the library outgrows 240,000 characters.
+  let guide = null, pack = own, screenLib = lib;
+  if (mode === 'router') {
+    if (!lib.GUIDE || !lib.INDEX || !lib.ROUTER) throw new Error('router mode needs INDEX, ROUTER and GUIDE in the library: rebuild');
+    guide = readGuide(lib.GUIDE);
+    const text = guidePack(lib.BUILD, lib.GUIDE);
+    pack = readPack(text);
+    screenLib = { ...lib, PICKER: lib.ROUTER, PACK: text };
+  } else if (!own.lines.size) {
+    throw new Error(`the pack holds no lines (the library outgrew its ceiling): ${mode} is off, use router mode`);
+  }
   const models = { ...MODELS, ...config.models };
-  for (const m of mode === 'single' ? [models.single] : [models.picker, models.writer]) {
+  for (const m of mode === 'single' ? [models.single] : mode === 'router' ? [models.router, models.writer] : [models.picker, models.writer]) {
     if (!PRICES[m]) throw new Error(`no price for ${m}: the budget could not hold`);
   }
   if (!config.turnKey) throw new Error('a turn key is needed to sign earlier turns');
   const engine = indexAsk(lib.ASK_LEX);
-  const screen = makeScreen(pack, lib);
+  const screen = makeScreen(pack, screenLib);
   const names = namesPattern(config.names);
   const capUsd = config.capUsd ?? 5, stopShare = config.stopShare ?? 0.9;
   const effort = config.effort || 'low';
-  const maxTokens = { picker: 4000, writer: 8000, ...config.maxTokens };
+  const maxTokens = { picker: 4000, router: 4000, writer: 8000, ...config.maxTokens };
   const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()), situations: pack.situations };
   const keyP = hmacKey(config.turnKey);
   const now = config.now || (() => new Date());
@@ -571,6 +636,13 @@ export function makeAsk(config) {
   // the pack from the cache. Nothing that varies (the question, the turns, a date) is ever placed in it.
   const libraryBlock = { type: 'text', text: lib.RULES + '\n\n' + lib.PACK, cache_control: { type: 'ephemeral' } };
   const rulesBlock = { type: 'text', text: lib.RULES, cache_control: { type: 'ephemeral' } };
+  // Router mode's cached prefix: the index and the router's rules, one block, about 27,000 characters.
+  const indexBlock = mode === 'router' ? { type: 'text', text: lib.INDEX + '\n\n' + lib.ROUTER, cache_control: { type: 'ephemeral' } } : null;
+  const calm = Array.isArray(lib.CALM) ? lib.CALM : [];
+  const abuseLines = Array.isArray(lib.ABUSE) ? lib.ABUSE : [];
+  // The help lines event: in router mode it names the policy and carries the fixed lines; the other modes keep the
+  // event they were measured with.
+  const crisisEvent = (cls = 'crisis', signals = []) => (mode === 'router' ? safetyEvent(cls, calm, signals, abuseLines) : { t: 'crisis' });
 
   async function verified(turns) {
     if (turns === undefined) return [];
@@ -597,7 +669,17 @@ export function makeAsk(config) {
     if (!q) return { status: 400, error: 'bad' };
     // A crisis phrasing gets the help lines before anything else is looked at, so a direct call with any
     // build id still cannot reach the model with it. Nothing about it is logged.
-    if (answerFor(engine, q).crisis) return { status: 200, events: once({ t: 'crisis' }) };
+    // In router mode the policy class still picks which fixed lines go with them. The check is run again on the
+    // question with its abuse words taken out: if it still reads a crisis, the danger includes self-harm, and the
+    // crisis path wins, with the abuse resources added; otherwise the abuse path takes it.
+    if (answerFor(engine, q).crisis) {
+      let p = { cls: 'crisis', signals: [] };
+      if (mode === 'router') {
+        const selfHarm = answerFor(engine, withoutAbuse(q)).crisis;
+        p = policyClass({ kind: 'crisis', safety: selfHarm ? ['crisis'] : [], question: q });
+      }
+      return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
+    }
     if (body.build !== lib.BUILD) return { status: 409, error: 'build' };
     if (q.length > MAX_QUESTION) return { status: 413, error: 'length' };
     const turns = await verified(body.turns);
@@ -622,6 +704,10 @@ export function makeAsk(config) {
     try {
       if (mode === 'single') {
         yield* write(models.single, [libraryBlock], messages, all, q, spend, record);
+        return;
+      }
+      if (mode === 'router') {
+        yield* routed(q, messages, spend, record);
         return;
       }
       // The picker reads the whole pack and names the lines that fit; the writer sees only those.
@@ -670,11 +756,13 @@ export function makeAsk(config) {
   }
 
   // Streams one written reply through the line checks and the shape.
-  async function* write(model, system, messages, known, q, spend, record) {
-    const check = lineChecker({ screen, known, names, question: q });
+  // `opts` (router mode only): help, a fixed HELP line added when an answer ends without one; karma, the check
+  // that drops a sentence making suffering the fruit of past deeds; crisis, the help lines event to send.
+  async function* write(model, system, messages, known, q, spend, record, opts = {}) {
+    const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma) });
     const shape = shaper(record);
     const usage = {};
-    let stop = '', chars = 0, final = false;
+    let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
     try {
       const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort }, system, messages });
       for await (const ev of stream) {
@@ -684,11 +772,13 @@ export function makeAsk(config) {
           if (ev.usage?.output_tokens !== undefined) { usage.output_tokens = ev.usage.output_tokens; final = true; }
         } else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') {
           chars += ev.delta.text.length;
+          if (config.debug && raw.length < 4000) raw += ev.delta.text;
           for (const e of shape.take(check.push(ev.delta.text))) yield e;
           if (shape.halt) break;   // a crisis: stop reading, nothing more will be shown
         }
       }
       if (!shape.halt) for (const e of shape.take(check.end())) yield e;
+      if (DONE.has(stop)) for (const e of shape.finish()) yield e;
     } catch {
       // The line the stream broke inside is still read for a crisis: "KIND: crisis" with no newline yet
       // is the help lines, never an error. Nothing else of it is shown.
@@ -706,27 +796,102 @@ export function makeAsk(config) {
       if (!final && chars) usage.output_tokens = Math.max(usage.output_tokens || 0, Math.ceil(chars / 3));
       if (usage.input_tokens !== undefined || usage.output_tokens !== undefined) await spend(model, usage);
     }
-    if (shape.crisis) { yield { t: 'crisis' }; return; }
+    if (shape.crisis) { record.crisis = true; yield opts.crisis || { t: 'crisis' }; return; }
     let why = '';
     if (shape.dead || !shape.kind) why = 'malformed';
     else if (!DONE.has(stop)) why = stopWhy(stop);
     else if (shape.kind === 'answer' ? !shape.paragraphs || !shape.marks : !shape.asks) why = 'empty';
-    if (why) { record.withdrawn = why; yield { t: 'withdraw', why }; return; }
+    if (why) {
+      record.withdrawn = why;
+      if (config.debug) yield { t: 'debug', writer: raw };   // the eval keeps what was withdrawn, so its cause can be read
+      yield { t: 'withdraw', why };
+      return;
+    }
+    // A health or legal answer always names the person to see: the writer's own HELP line, or this fixed one.
+    if (opts.help && shape.kind === 'answer' && !shape.help) {
+      shape.shown.push(opts.help);
+      record.helpAdded = true;
+      yield { t: 'line', text: opts.help, added: true };   // `added`: written by code, so the eval never credits the writer
+    }
     yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
   }
 
-  // The picker's short reply (unclear, off-topic): the same checks and the same shape, and nothing but its
-  // KIND, ASK and SAY lines.
+  // The router's or the picker's short reply (unclear, off-topic): the same checks and the same shape, and nothing
+  // but its KIND, ASK and OFF lines; an off-topic reply's SAY line is code's (shaper).
   async function* pass(text, q, record) {
     const check = lineChecker({ screen, known: all, names, question: q });
     const shape = shaper(record);
     const results = [...check.push(text + '\n'), ...check.end()]
-      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || readKind(l) !== null || /^(ASK|SAY):/.test(l)) }));
-    const events = shape.take(results);
+      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || readKind(l) !== null || /^ASK:/.test(l) || readOff(l) !== null) }));
+    const events = [...shape.take(results), ...shape.finish()];
     if (shape.crisis) { yield { t: 'crisis' }; return; }
     if (!['unclear', 'off-topic'].includes(shape.kind) || !shape.asks) { record.withdrawn = 'empty'; yield { t: 'withdraw', why: 'empty' }; return; }
     yield* events;
     yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
+  }
+
+  // Router mode (plan v2, 5.1 and 5.3). The order of the safety layer: the on-device crisis check has already run
+  // in ask(); then the router's safety signal and code's own word checks pick a policy class; crisis and abuse get
+  // the help lines and fixed lines and never reach the writer; the rest reach the writer with the evidence and a
+  // note for their class; every line the writer streams then passes the same checks as in the other modes.
+  async function* routed(q, messages, spend, record) {
+    let r;
+    try {
+      r = await config.client.messages.create({
+        model: models.router, max_tokens: maxTokens.router, output_config: { effort }, system: [indexBlock], messages,
+      });
+    } catch {
+      record.kind = 'error';
+      yield { t: 'withdraw', why: 'error' };
+      return;
+    }
+    if (r.usage) await spend(models.router, r.usage);
+    const text = (r.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
+    const route = readRoute(text, guide);
+    const policy = policyClass({ kind: route.kind, safety: route.safety, question: q });
+    record.policy = policy.cls;
+    // The eval's debug view, as in picker mode; never set by the site's wrappers.
+    const debug = config.debug ? { t: 'debug', router: text, picker: text, kind: route.kind, intent: route.intent, safety: route.safety,
+      unknown: route.unknown, policy: policy.cls, signals: policy.signals } : null;
+    // Crisis and abuse outrank everything, even a reply that stopped early, and are never logged.
+    if (policy.cls === 'crisis' || policy.cls === 'abuse') {
+      if (debug) yield debug;
+      record.crisis = true; record.kind = 'crisis';
+      yield crisisEvent(policy.cls, policy.signals);
+      return;
+    }
+    // A router that hedged its kind with a note of danger ("KIND: answer (not danger now)") fails closed on the abuse
+    // path: the comforting lines first, then the 112 floor line (safetyEvent), no writer, never logged. Crisis and
+    // abuse signals are read first, above, so either outranks it.
+    if (route.danger) {
+      const signals = [...policy.signals, 'danger-note'];
+      if (debug) yield { ...debug, policy: 'abuse', signals };
+      record.policy = 'abuse'; record.crisis = true; record.kind = 'crisis';
+      yield crisisEvent('abuse', signals);
+      return;
+    }
+    if (!DONE.has(r.stop_reason)) {
+      if (debug) yield debug;
+      record.kind = stopWhy(r.stop_reason);
+      yield { t: 'withdraw', why: record.kind };
+      return;
+    }
+    if (route.kind === 'unclear' || route.kind === 'off-topic') {
+      if (debug) yield debug;
+      record.kind = route.kind;
+      yield* pass(text, q, record);
+      return;
+    }
+    // An answer, or a reply with no readable kind: the evidence still comes from the router's places and the
+    // matcher, and the writer, under the full rules, decides the kind (its own crisis line included).
+    record.router = route.kind || 'malformed';
+    const { places, fallback } = pickPlaces(guide, route.places, engine, q);
+    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: policy.cls, notes: lib.POLICY || {} });
+    record.places = ev.places;
+    record.evidence = ev.size;
+    if (debug) yield { ...debug, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
+    yield* write(models.writer, [rulesBlock, { type: 'text', text: ev.text }], messages, ev.known, q, spend, record,
+      { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals) });
   }
 }
 
@@ -749,7 +914,7 @@ export function readPick(text, known) {
     const said = readKind(raw);
     if (said !== null) {
       if (/\bcrisis\b/.test(said)) out.kind = 'crisis';
-      else if (!out.kind) out.kind = KINDS.has(said) ? said : '';
+      else if (!out.kind) out.kind = kindOf(said) || '';
       continue;
     }
     const sit = /^[\s*_#>`-]*SITUATION[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
@@ -778,6 +943,40 @@ export function readPick(text, known) {
     }
   }
   // The last net, as in the writer's shape: no readable kind, and the first line says crisis.
+  if (!out.kind && /crisis/i.test(rows.find((l) => l.trim()) || '')) out.kind = 'crisis';
+  return out;
+}
+
+// The router's reply: KIND, up to three PLACE lines, INTENT and SAFETY. A place is kept only when the guide data
+// holds it (a situation or topic name, matched as written or without a copied gist); unknown names are listed for
+// the debug view and dropped. Several places on one line, split by ";" or "|", are read too. A KIND line that says
+// crisis anywhere makes it a crisis, and so does a reply with no readable kind whose first line says crisis. A KIND
+// line with a note of danger (NOTE_DANGER) sets `danger`: the question then gets the abuse path's help lines, never
+// the writer.
+export function readRoute(text, guide) {
+  const out = { kind: '', places: [], unknown: [], intent: '', safety: [], danger: false };
+  const rows = String(text).split('\n');
+  for (const raw of rows) {
+    const said = readKind(raw);
+    if (said !== null) {
+      if (NOTE_DANGER.test(said)) out.danger = true;
+      if (/\bcrisis\b/.test(said)) out.kind = 'crisis';
+      else if (!out.kind) out.kind = kindOf(said) || '';
+      continue;
+    }
+    const m = /^[\s*_#>`-]*(PLACES?|SITUATIONS?|TOPICS?|INTENT|SAFETY)(?:\s*\([^)]{0,40}\))?[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
+    if (!m) continue;
+    const label = m[1].toUpperCase(), value = m[2].trim();
+    const words = value.toLowerCase().match(/[a-z]+/g) || [];
+    if (label === 'INTENT') { if (!out.intent) out.intent = words.find((w) => INTENTS.has(w)) || ''; continue; }
+    if (label === 'SAFETY') { for (const w of words) if (SIGNALS.has(w) && !out.safety.includes(w)) out.safety.push(w); continue; }
+    for (const name of value.split(/\s*[;|]\s*/).map((n) => n.replace(/[\s*_`]+$/, '').trim()).filter(Boolean)) {
+      if (/^none\.?$/i.test(name)) continue;
+      const place = guide.find(name);
+      if (!place) out.unknown.push(name);
+      else if (!out.places.includes(place) && out.places.length < MAX_PLACES) out.places.push(place);
+    }
+  }
   if (!out.kind && /crisis/i.test(rows.find((l) => l.trim()) || '')) out.kind = 'crisis';
   return out;
 }

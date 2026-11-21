@@ -1,0 +1,15 @@
+# The fixed lines the answer service's abuse reply shows (router mode, master plan v2, section 5.3, approved by Rajesh
+# Namase, 2026-11-21). Written by code, never by a model. A row reaches the service only when the owner approved it
+# (approved) and a qualified counselor reviewed it once (reviewed). Until then the abuse reply shows one hard-coded
+# floor line, the emergency number 112, because it is plainly true. Rows 2 and 3 (the Women Helpline 181 and the
+# Child Helpline 1098) are left out by Rajesh Namase, 2026-11-21, and are never part of the reply; they stay here
+# as the record. The numbers were checked against official sources on 2026-11-21: Mission Shakti and PIB list 181
+# as live in every state and union territory except West Bengal, 1098 as live and joined to the emergency number,
+# and 112 in all 36.
+# The build fails on a row that is not four columns with yes or no in the first two, on a PLACEHOLDER row marked
+# yes in either, and on more than four approved rows.
+approved	reviewed	line	status
+yes	no	If you or someone with you is in danger right now, call 112.	approved by Rajesh Namase, 2026-11-21; waiting for counselor review
+no	no	In India, a woman facing violence at home can call the Women Helpline 181, free and open day and night; in West Bengal, call 112.	left out by Rajesh Namase, 2026-11-21
+no	no	For a child in danger, call the Child Helpline 1098.	left out by Rajesh Namase, 2026-11-21
+yes	no	Outside India, find a free helpline in your country at findahelpline.com.	approved by Rajesh Namase, 2026-11-21; waiting for counselor review

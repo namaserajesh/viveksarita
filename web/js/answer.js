@@ -136,18 +136,39 @@ function advice(ctx, xs, first) {
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
-// The help lines, alone: for a crisis phrase read on the device, and for one the guide reads. Under them, the
-// fixed comforting lines (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor);
-// never a verse, never written by the model. Without them, or before the data has loaded, the help lines stand alone.
-function crisis(body, d) {
+// The crisis reply: for a crisis phrase read on the device, and for one the guide reads. When the fixed comforting
+// lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
+// they come first, one paragraph each, so a person in distress is met calmly before any number; the opening
+// sentence is left out then, since the first comforting line says the same. Without comforting lines, or before
+// the data has loaded, the opening sentence leads instead. The abuse paragraph, when there is one, comes straight
+// after that lead (the comforting lines or the opening sentence), then the two general helpline paragraphs, all in
+// one block with nothing between; with no abuse paragraph the helplines follow the lead. The owner asked for this
+// order on 2026-11-21. Never a verse, never written by the model. `help` is the abuse reply's fixed lines as the answer service
+// sends them: one run-on paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array of strings
+// is joined the same way; anything else (an object, a number), and any comforting line that is not text, draws
+// nothing rather than its stringified form. `lines` is the comforting lines to draw: the answer service's event
+// carries its own (`calm`); the device's own crisis check, with no event, reads them from the data (`d.cl`).
+function crisis(body, d, help, lines = d && d.cl) {
+  const text = typeof help === 'string' ? help
+    : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
+  const abuse = text.replace(/\s+/g, ' ').trim();
+  const calm = Array.isArray(lines) ? lines.filter((line) => typeof line === 'string' && line.trim()).slice(0, 3) : [];
   body.replaceChildren(el('div', { class: 'answer-crisis' },
-    el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
+    ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
+      : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
+    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
     el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
     el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
-      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.'),
-    ...(d && Array.isArray(d.cl) ? d.cl.slice(0, 3).map((text) => el('p', { class: 'answer-calm', text })) : [])));
+      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
   return 'Please talk to someone now';
+}
+
+// The help lines for the answer service's crisis event ({ t: 'crisis', calm, help }): `calm` is the event's comforting
+// lines ([] until reviewed, and anything not an array counts as []), drawn first; `help` is the abuse reply's fixed
+// lines. Both are written by code, never by a model; the data's own `cl` is not read here. Returns the heading's text.
+export function writeCrisis(ctx, body, help, calm) {
+  return crisis(body, ctx.d, help, Array.isArray(calm) ? calm : []);
 }
 
 const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }));
@@ -159,7 +180,7 @@ const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'bt
 // answer worked out on the device should stand in.
 export function writeGuide(ctx, body, question, g) {
   const d = ctx.d;
-  if (g.kind === 'crisis') return crisis(body, d);
+  if (g.kind === 'crisis') return crisis(body, d);   // a model's reply never carries the fixed abuse lines
   if (g.kind === 'unclear' && g.ask) { body.replaceChildren(el('p', { class: 'answer-none', text: g.ask }), again()); return 'One question first'; }
   if (g.kind === 'off-topic' && g.say) { body.replaceChildren(el('p', { class: 'answer-none', text: g.say }), again()); return 'This guide answers questions about living'; }
   const parts = [];

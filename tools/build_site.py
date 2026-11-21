@@ -32,6 +32,19 @@ MARK_FILE = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect 
              '<path d="M2 16h28" stroke="#e24a2e" stroke-width="2.5"/><circle cx="16" cy="16" r="6.5" fill="#151210" stroke="#efe9dc" stroke-width="2.5"/></svg>')
 
 
+ENDPOINT = os.path.join(ROOT, 'functions', 'api', 'ask.js')
+
+
+def endpoint_mode():
+    """The answer endpoint's default mode, read from functions/api/ask.js (`env.ASK_MODE || '<mode>'`). Unreadable
+    gives picker+writer, the stricter reading: the pack must then fit."""
+    try:
+        m = re.search(r"env\.ASK_MODE\s*\|\|\s*'([^']+)'", open(ENDPOINT, encoding='utf-8').read())
+    except OSError:
+        m = None
+    return m.group(1) if m else 'picker+writer'
+
+
 def write(out, path, text):
     full = os.path.join(out, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -208,12 +221,27 @@ def main():
     # site serves only what a page loads.
     # library.mjs is the same pack with the rules and the crisis check's lexicon, as the service imports it.
     read = lambda rel: open(os.path.join(ROOT, rel), encoding='utf-8').read()
+    # The pack's ceiling limits only the two modes that read the whole pack (picker+writer, single). While the
+    # endpoint's default mode is one of them (functions/api/ask.js), a pack past the ceiling fails the build, so the
+    # live default can never start without its pack. Once the default is router mode, the build goes on with a pack
+    # of its build line alone, those two modes refuse to start, and router mode, which reads the router index and the
+    # guide data instead, serves every question (plan v2 section 5.1).
+    default = endpoint_mode()
     try:
         pack = indexes.pack(data['assets/data/ask.json'])
-        module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
-                                        indexes.sanskrit_words(lib))
     except ValueError as e:
+        if 'ceiling' not in str(e) or default != 'router':
+            sys.exit(f'build_site: {e}' + (f' (the endpoint\'s default mode is {default}, which reads the pack)' if 'ceiling' in str(e) else ''))
+        print(f'build_site: {e}; picker+writer and single are off until it fits, router mode is unaffected')
+        pack = None
+    try:
+        module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
+                                        indexes.sanskrit_words(lib), read('docs/ask/router-rules.md'), read(indexes.POLICY_NOTES),
+                                        indexes.crisis_lines(ROOT), indexes.abuse_lines(ROOT))
+    except (ValueError, BuildError) as e:
         sys.exit(f'build_site: {e}')
+    if pack is None:
+        pack = f"BUILD {json.loads(data['assets/data/ask.json'])['id']}\n"
     write(args.service_out, 'pack.txt', pack)
     write(args.service_out, 'library.mjs', module)
     # The audit and the manifest come last, so the manifest can name every file the build wrote.

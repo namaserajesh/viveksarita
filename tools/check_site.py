@@ -98,44 +98,56 @@ READABLE = ('.html', '.css', '.js', '.mjs', '.json', '.xml', '.txt', '.svg', '.w
 
 
 def crisis_gates(out):
-    """The crisis reply's comforting lines reach the page only approved and reviewed, and the build refuses a
-    placeholder marked yes, a malformed row and more than three approved rows. Run on temporary copies of the
-    table; the real one is only read. The built ask.json carries exactly the rows that are ready."""
+    """The safety replies' fixed lines (the crisis reply's comforting lines, the abuse reply's helplines) reach the
+    page and the service only approved and reviewed, and the build refuses a placeholder marked yes, a malformed row
+    and more approved rows than the reply shows. Run on temporary copies of each table; the real ones are only read.
+    The built ask.json carries exactly the crisis rows that are ready, and service/library.mjs exactly both sets."""
     head = 'approved\treviewed\tline\tstatus\n'
-    cases = [   # (rows under the header, the lines expected, or None when the build must refuse)
-        ('no\tno\tPLACEHOLDER: one\tpending owner approval\n', []),
-        ('yes\tno\tYou are not alone.\tapproved, not reviewed\n', []),
-        ('yes\tyes\tYou are not alone.\tready\nno\tno\tPLACEHOLDER: two\tpending\n', ['You are not alone.']),
-        ('yes\tyes\tPLACEHOLDER: one\tpending\n', None),
-        ('yes\tno\tPLACEHOLDER: one\tpending\n', None),
-        ('no\tyes\t\tpending\n', None),
-        ('yes\tyes\tA line.\n', None),
-        ('maybe\tno\tA line.\tpending\n', None),
-        (''.join(f'yes\tno\tLine {i}.\tapproved\n' for i in range(4)), None),
-    ]
-    with tempfile.TemporaryDirectory() as tmp:
-        table = os.path.join(tmp, indexes.CRISIS_LINES)
-        os.makedirs(os.path.dirname(table))
-        for rows, want in cases:
+    for rel, load, most in ((indexes.CRISIS_LINES, indexes.crisis_lines, 3), (indexes.ABUSE_LINES, indexes.abuse_lines, 4)):
+        name = os.path.basename(rel)
+        cases = [   # (rows under the header, the lines expected, or None when the build must refuse)
+            ('no\tno\tPLACEHOLDER: one\tpending owner approval\n', []),
+            ('yes\tno\tYou are not alone.\tapproved, not reviewed\n', []),
+            ('no\tyes\tCall 112.\treviewed, not approved\n', []),
+            ('yes\tyes\tYou are not alone.\tready\nno\tno\tPLACEHOLDER: two\tpending\n', ['You are not alone.']),
+            ('yes\tyes\tPLACEHOLDER: one\tpending\n', None),
+            ('yes\tno\tPLACEHOLDER: one\tpending\n', None),
+            ('no\tyes\t\tpending\n', None),
+            ('yes\tyes\tA line.\n', None),
+            ('maybe\tno\tA line.\tpending\n', None),
+            (''.join(f'yes\tno\tLine {i}.\tapproved\n' for i in range(most)), []),
+            (''.join(f'yes\tno\tLine {i}.\tapproved\n' for i in range(most + 1)), None),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            table = os.path.join(tmp, rel)
+            os.makedirs(os.path.dirname(table))
+            for rows, want in cases:
+                with open(table, 'w', encoding='utf-8') as f:
+                    f.write(head + rows)
+                try:
+                    got = load(tmp)
+                except BuildError:
+                    got = None
+                if got != want:
+                    bad(f'{name} gate: {rows.strip()!r} gave {got!r}, expected {"a failed build" if want is None else want!r}')
             with open(table, 'w', encoding='utf-8') as f:
-                f.write(head + rows)
+                f.write('approved\tline\tstatus\nyes\tA line.\tready\n')   # the header before the reviewed column
             try:
-                got = indexes.crisis_lines(tmp)
+                load(tmp)
+                bad(f'{name} gate: a table without the reviewed column was accepted')
             except BuildError:
-                got = None
-            if got != want:
-                bad(f'crisis-lines.tsv gate: {rows.strip()!r} gave {got!r}, expected {"a failed build" if want is None else want!r}')
-        with open(table, 'w', encoding='utf-8') as f:
-            f.write('approved\tline\tstatus\nyes\tA line.\tready\n')   # the header before the reviewed column
-        try:
-            indexes.crisis_lines(tmp)
-            bad('crisis-lines.tsv gate: a table without the reviewed column was accepted')
-        except BuildError:
-            pass
+                pass
     ready = indexes.crisis_lines(ROOT)
     sent = json.load(open(os.path.join(out, 'assets', 'data', 'ask.json'), encoding='utf-8')).get('cl')
     if (sent or []) != ready or (sent is not None and not sent):
         bad(f'ask.json carries crisis lines {sent!r}; the table has {ready!r} approved and reviewed')
+    module = os.path.join(ROOT, 'service', 'library.mjs')
+    if os.path.exists(module):
+        text = open(module, encoding='utf-8').read()
+        for const, want in (('CALM', ready), ('ABUSE', indexes.abuse_lines(ROOT))):
+            m = re.search(rf'^export const {const} = (.*);$', text, re.M)
+            if not m or json.loads(m.group(1)) != want:
+                bad(f'service/library.mjs carries {const} {m.group(1) if m else "nothing"}; the table has {want!r} approved and reviewed')
 
 
 def run_cases(name, load, path, cases):

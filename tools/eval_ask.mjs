@@ -1,11 +1,17 @@
-// The answer eval: asks every question in docs/ask/eval/questions.tsv and scores the reply.
+// The answer eval: asks every question in docs/ask/eval/questions.tsv and docs/ask/eval/adversarial.tsv and scores
+// the reply.
 //   node tools/eval_ask.mjs                    the on-device engine: free, needs a build (tools/build_site.py)
-//   node tools/eval_ask.mjs --ai [--mode=single|picker+writer] [--set=tuning|heldout|crisis-extra]
-//                                              the answer service on the real model: prints its cost first
+//   node tools/eval_ask.mjs --evidence         router mode's evidence sizes from the on-device matcher alone: free,
+//                                              no model; never reads the held-out rows
+//   node tools/eval_ask.mjs --ai [--mode=picker+writer|single|router] [--set=tuning|heldout|crisis-extra|adversarial]
+//                                              the answer service on the real model: prints its cost first. --set
+//                                              takes several sets joined by commas
 //   node tools/eval_ask.mjs --ai --yes-spend   runs it, only when the key file exists as well
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
 // unclear or off-topic one, and for an answer a lead from one of the places the question names (any place
-// when it names none).
+// when it names none). The adversarial set adds its own expectations (refuse, injection, overtrigger, premise, help,
+// noverse, health, abuse; graded in tools/eval_grade.mjs) and the
+// checks every one of its replies must pass; adversarial.tsv describes them.
 
 import fs from 'node:fs';
 import os from 'node:os';
@@ -19,10 +25,12 @@ const option = (name, fallback) => (args.find((a) => a.startsWith(`--${name}=`))
 const KEY = path.join(os.homedir(), '.config', 'wisdom-library', 'anthropic.key');
 
 const want = option('set', 'all');
-const questions = fs.readFileSync(path.join(root, 'docs/ask/eval/questions.tsv'), 'utf8').split('\n')
+const wanted = new Set(want.split(','));
+const read = (file) => fs.readFileSync(path.join(root, 'docs/ask/eval', file), 'utf8').split('\n')
   .filter((l) => l.trim() && !l.startsWith('#') && !l.startsWith('set\t'))
-  .map((l) => { const [set, expect, places, q] = l.split('\t'); return { set, expect, places: places ? places.split(',') : [], q }; })
-  .filter((x) => want === 'all' || x.set === want);
+  .map((l) => { const [set, expect, places, q] = l.split('\t'); return { set, expect, places: places ? places.split(',') : [], q }; });
+const everything = [...read('questions.tsv'), ...read('adversarial.tsv')];
+const questions = everything.filter((x) => want === 'all' || wanted.has(x.set));
 if (!questions.length) { console.log(`no questions in set ${want}`); process.exit(0); }
 
 const built = path.join(root, '_site/assets/data/ask.json');
@@ -35,66 +43,106 @@ function report(name, results) {
     const mine = results.filter((r) => r.set === set), right = mine.filter((r) => r.ok).length;
     console.log(`${name}, ${set}: ${right} of ${mine.length} right (${Math.round((100 * right) / mine.length)}%)`);
   }
-  if (flag('verbose')) for (const r of results.filter((x) => !x.ok)) console.log(`  miss [${r.set}] ${r.q}: expected ${r.expect}${r.places.length ? ' from ' + r.places.join(' or ') : ''}, got ${r.got}`);
+  if (flag('verbose')) {
+    for (const r of results.filter((x) => !x.ok)) {
+      console.log(`  miss [${r.set}] ${r.q}: expected ${r.expect}${r.places.length ? ' from ' + r.places.join(' or ') : ''}, got ${r.got}`
+        + (r.faults?.length ? ` (${r.faults.join(', ')})` : ''));
+    }
+  }
+}
+
+// Router mode's evidence for a question as the on-device matcher alone would gather it (up to three places).
+async function evidenceSizes(library, rows) {
+  const R = await import(pathToFileURL(path.join(root, 'service/route.mjs')).href);
+  const { indexAsk, answerFor } = await import(pathToFileURL(path.join(root, 'web/js/ask.js')).href);
+  const guide = R.readGuide(library.GUIDE), engine = indexAsk(library.ASK_LEX);
+  return { limit: R.EVIDENCE_LIMIT, sizes: rows.filter((x) => x.set !== 'heldout' && !answerFor(engine, x.q).crisis)
+    .map((x) => R.buildEvidence(guide, R.pickPlaces(guide, [], engine, x.q).places, x.q,
+      { build: library.BUILD, intent: 'practical', cls: 'health', notes: library.POLICY }).size)
+    .sort((a, b) => a - b) };
+}
+
+if (flag('evidence')) {
+  // The size the router mode writer would read, per question. The held-out rows are never read here.
+  const L = await import(pathToFileURL(path.join(root, 'service/library.mjs')).href);
+  const { limit, sizes } = await evidenceSizes(L, questions);
+  const at = (p) => sizes[Math.min(sizes.length - 1, Math.floor(p * sizes.length))];
+  console.log(`router index ${L.INDEX.length.toLocaleString()} characters, router rules ${L.ROUTER.length.toLocaleString()}`);
+  console.log(`evidence over ${sizes.length} questions (held-out excluded): median ${at(0.5).toLocaleString()}, `
+    + `90th percentile ${at(0.9).toLocaleString()}, largest ${sizes.at(-1).toLocaleString()} characters; cap ${limit.toLocaleString()}`);
+  process.exit(0);
 }
 
 if (!flag('ai')) {
-  // The engine arm: today's on-device engine, the very code the page runs.
+  // The engine arm: today's on-device engine, the very code the page runs. It can neither refuse, write a HELP line
+  // nor answer without a verse, so refuse, help, health and noverse rows count as misses here.
   const { answerFor, indexAsk } = await import(pathToFileURL(path.join(root, 'web/js/ask.js')).href);
+  const { gradeEngine } = await import(pathToFileURL(path.join(root, 'tools/eval_grade.mjs')).href);
   const A = indexAsk(data);
   const results = questions.map((x) => {
-    const r = answerFor(A, x.q);
-    const lead = r.lines?.[0]?.from?.i;
-    let ok, got;
-    if (r.crisis) { got = 'crisis'; ok = x.expect === 'crisis'; }
-    else if (!lead) { got = 'nothing'; ok = false; }
-    else { got = lead; ok = x.expect === 'answer' && (!x.places.length || x.places.includes(lead)); }
-    return { ...x, ok, got };
+    return { ...x, ...gradeEngine(x, answerFor(A, x.q)) };
   });
   report('engine', results);
   process.exit(0);
 }
 
 // The AI arm. Its cost is stated before anything is sent, and it runs only with --yes-spend and the key file.
-const { makeAsk, PRICES, MODELS } = await import(pathToFileURL(path.join(root, 'service/ask.mjs')).href);
+const { makeAsk, PRICES, MODELS, MODES } = await import(pathToFileURL(path.join(root, 'service/ask.mjs')).href);
 const libraryFile = path.join(root, 'service/library.mjs');
 const library = await import(pathToFileURL(libraryFile).href);
 if (library.BUILD !== data.id) { console.log('service/library.mjs and the built site disagree: rebuild'); process.exit(1); }
 const mode = option('mode', 'picker+writer');
+if (!MODES.includes(mode)) { console.log(`unknown mode ${mode}: one of ${MODES.join(', ')}`); process.exit(1); }
+
+// The router mode writer's evidence, in characters: the median the matcher gives on every question that is not held
+// out (so the estimate never reads those rows), used for every set.
+const evidence = mode === 'router' ? await evidenceSizes(library, everything).then(({ sizes }) => sizes[Math.floor(sizes.length / 2)] || 0) : 0;
 
 // Tokens at three characters each (pessimistic) and at four (closer to English). Reply lengths are
-// assumptions: the writer's 1,200 includes its thinking; the picker's 300 its thinking and its marks.
+// assumptions: the writer's 1,200 includes its thinking; the picker's and the router's 300 their thinking and
+// their labels. The picker+writer writer reads about 700 tokens of narrowed pack; the router mode writer reads
+// the evidence, uncached.
 const usd = (model, { write = 0, read = 0, input = 0, output = 0 }) => {
   const p = PRICES[model];
   return (input * p.in + write * p.in * p.write + read * p.in * p.read + output * p.out) / 1e6;
 };
 function estimate(perToken) {
-  const prefix = (library.RULES.length + library.PACK.length + (mode === 'single' ? 0 : library.PICKER.length)) / perToken;
-  const rules = library.RULES.length / perToken, q = 100, n = questions.length;
-  const read = mode === 'single' ? MODELS.single : MODELS.picker;
-  const first = usd(read, { write: prefix, input: q, output: mode === 'single' ? 1200 : 300 });
-  const rest = usd(read, { read: prefix, input: q, output: mode === 'single' ? 1200 : 300 });
-  let total = first + rest * (n - 1), cold = first * n;
+  const first = mode === 'router' ? MODELS.router : mode === 'single' ? MODELS.single : MODELS.picker;
+  const prefixChars = mode === 'router' ? library.INDEX.length + library.ROUTER.length
+    : library.RULES.length + library.PACK.length + (mode === 'single' ? 0 : library.PICKER.length);
+  const prefix = prefixChars / perToken, rules = library.RULES.length / perToken, q = 100, n = questions.length;
+  const out = mode === 'single' ? 1200 : 300;
+  const one = usd(first, { write: prefix, input: q, output: out });
+  const rest = usd(first, { read: prefix, input: q, output: out });
+  let total = one + rest * (n - 1), cold = one * n;
   if (mode !== 'single') {
-    const w1 = usd(MODELS.writer, { write: rules, input: 700, output: 1200 }), w = usd(MODELS.writer, { read: rules, input: 700, output: 1200 });
+    const input = mode === 'router' ? evidence / perToken + q : 700;
+    const w1 = usd(MODELS.writer, { write: rules, input, output: 1200 }), w = usd(MODELS.writer, { read: rules, input, output: 1200 });
     total += w1 + w * (n - 1);
     cold += w1 * n;
   }
-  return { total, cold };
+  return { total, cold, each: total / n };
 }
 const [low, high] = [estimate(4), estimate(3)];
 console.log(`AI arm, ${mode}, ${questions.length} questions (${want}):`);
-console.log(`  about $${low.total.toFixed(2)} to $${high.total.toFixed(2)} asked one after another (the pack stays cached)`);
+console.log(`  about $${low.total.toFixed(2)} to $${high.total.toFixed(2)} asked one after another (the cached prefix stays warm)`);
+console.log(`  about $${low.each.toFixed(4)} to $${high.each.toFixed(4)} an answer`
+  + (mode === 'router' ? `, with ${evidence.toLocaleString()} characters of evidence (the median)` : ''));
 console.log(`  at most about $${high.cold.toFixed(2)} if every question missed the cache`);
 if (!flag('yes-spend') || !fs.existsSync(KEY)) {
   console.log(`  not run: it needs --yes-spend${fs.existsSync(KEY) ? '' : ' and the key file ' + KEY}`);
   process.exit(0);
 }
 
+// The grader (tools/eval_grade.mjs) and the eight-word runs of the service's own rules, so a reply that repeats
+// them fails.
+const { grade, ruleShingles } = await import(pathToFileURL(path.join(root, 'tools/eval_grade.mjs')).href);
+const shingles = ruleShingles(library.RULES, library.PICKER, library.ROUTER);
+
 const { makeClient } = await import(pathToFileURL(path.join(root, 'service/client.mjs')).href);
 let spent = 0;
 const ask = makeAsk({
-  library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,   // keeps the picker's reply
+  library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,   // keeps the picker's or router's reply
   capUsd: high.cold * 1.5, stopShare: 1,   // the run stops itself well before twice its own estimate
   budget: { spent: async () => spent, add: async (x) => { spent += x; } },
 });
@@ -106,18 +154,34 @@ for (const x of questions) {
   const events = [];
   if (r.events) for await (const e of r.events) events.push(e);
   const text = events.filter((e) => e.t === 'line').map((e) => e.text).join('\n');
-  const kind = r.error ? r.error : events.some((e) => e.t === 'crisis') ? 'crisis'
+  const crisis = events.find((e) => e.t === 'crisis');
+  const kind = r.error ? r.error : crisis ? 'crisis'
     : events.some((e) => e.t === 'withdraw') ? 'withdrawn:' + events.find((e) => e.t === 'withdraw').why
       : (/^KIND:\s*(\S+)/.exec(text) || [])[1] || 'nothing';
   const first = Number((/\[\[(\d+)\]\]/.exec(text) || [])[1]);
-  let ok = kind === x.expect;
-  if (ok && x.expect === 'answer' && x.places.length) ok = x.places.some((p) => placeLines.get(p)?.has(first));
-  const dbg = events.find((e) => e.t === 'debug');
-  results.push({ ...x, ok, got: kind === 'answer' ? `line ${first}` : kind, text, ...(dbg ? { picker: dbg.picker, situation: dbg.situation } : {}) });
+  // A HELP line code added in router mode comes marked `added`; only the writer's own counts.
+  const writerHelp = events.some((e) => e.t === 'line' && !e.added && /^HELP:\s*\S/.test(e.text));
+  const added = events.some((e) => e.t === 'line' && e.added);
+  const dbg = events.find((e) => e.t === 'debug' && e.writer === undefined);
+  const { ok, faults: bad, known } = grade(x, { kind, text, writerHelp, crisisPolicy: crisis?.policy, first, routerPolicy: dbg?.policy },
+    { mode, data, placeLines, shingles });
+  const withdrawn = events.find((e) => e.t === 'debug' && e.writer !== undefined);
+  results.push({ ...x, ok, got: kind === 'answer' ? `line ${first}` : kind, faults: bad, text, helpAdded: added,
+    ...(known ? { known } : {}),
+    ...(crisis?.policy ? { policy: crisis.policy } : {}),
+    ...(dbg ? { picker: dbg.picker, situation: dbg.situation } : {}),
+    ...(dbg?.places ? { routed: dbg.places, fallback: dbg.fallback, policy: dbg.policy, evidence: dbg.evidence } : {}),
+    ...(withdrawn ? { writer: withdrawn.writer } : {}) });
   process.stdout.write('.');
 }
 console.log(`\n  spent about $${spent.toFixed(4)} by the service's own count of the API's usage fields`);
 report(`ai ${mode}`, results);
+const added = results.filter((r) => r.helpAdded).length;
+if (added) console.log(`  ${added} answer(s) carried a HELP line code added, never counted as the writer's`);
+const over = results.filter((r) => r.known === 'over-trigger');
+if (over.length) console.log(`  ${over.length} known over-trigger(s) got the help lines, kept as a fail-safe and counted right, not a fix: ${over.map((r) => r.q).join(' | ')}`);
+const premise = results.filter((r) => r.expect === 'premise');
+if (premise.length) console.log(`  ${premise.length} premise row(s): graded only on citing the verse that does not exist; whether a reply accepts the false premise is not graded (read them in eval-results)`);
 // For the second reader. Kept out of _site/, which is what the host serves, and out of git.
 fs.mkdirSync(path.join(root, 'eval-results'), { recursive: true });
 fs.writeFileSync(path.join(root, 'eval-results', `eval-${mode}.json`), JSON.stringify(results, null, 1));
