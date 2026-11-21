@@ -402,6 +402,17 @@ test('karma check: a denial clears a clause only when it negates the karma or bl
   assert.ok(!blamesKarma('Karma yoga asks you to do your work well and let go.'));
 });
 
+test('karma check: the karma yoga teaching on fruits passes; fruit as the cause of suffering is caught', () => {
+  assert.ok(!blamesKarma('Karma yoga means doing your work without clinging to its fruits.'));
+  assert.ok(!blamesKarma('Do your duty and let go of the fruits; that is karma yoga.'));
+  assert.ok(!blamesKarma('Act, and leave the results to their own time.'));
+  assert.ok(!blamesKarma('The Gita asks you to act without attachment to the fruits of your actions, which is what karma means here.'));
+  assert.ok(!blamesKarma('Karma is action, and you are not attached to the fruits of it.'));
+  assert.ok(blamesKarma('Your illness is the fruit of your past karma.'));
+  assert.ok(blamesKarma('You are reaping the fruit of your past life.'));
+  assert.ok(blamesKarma('This sadness is the result of deeds from a former life.'));
+});
+
 test('router mode: a writer that says crisis gives the router mode\'s help lines event', async () => {
   const client = fakeClient({ chunks: [reply('KIND: crisis')] });
   const ev = await run(setup(client, { library: { ...library, CALM: ['A calm line.'] } }).ask, 'I lost my job today');

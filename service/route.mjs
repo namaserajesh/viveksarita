@@ -147,13 +147,19 @@ export function safetyEvent(cls, calm = [], signals = [], abuse = []) {
 // karma" is caught, since the denial sits in another clause.
 const KARMA_WORDS = String.raw`karma|karmic|past\s+(?:life|lives|deeds|actions)|previous\s+(?:life|lives|births?)|former\s+(?:life|lives)|earlier\s+births?`;
 const BLAME_WORDS = String.raw`fruits?|results?|consequences?|punish\w*|deserv\w*|caus\w*|because|reasons?|reap\w*|paying\s+for|pay\s+for|brought\s+on|due\s+to|(?:comes?|stems?|arises?)\s+from|ripen\w*`;
+// Blame as detected. "fruit" and "result" are the Gita's own words for the outcome of action, which a reader is
+// told to let go of, so they count only where they name what a person suffers: "this illness is the fruit of",
+// "the result of your past karma", "reaping the fruit". The other blame words count as they stand.
+const BLAME_SENSE = String.raw`(?:is|are|was|were|be|been)\s+(?:only\s+|just\s+|simply\s+)?(?:the|a|your|their|its)?\s*(?:fruits?|results?)\s+of|(?:fruits?|results?)\s+of\s+(?:(?:your|his|her|their|my|our|the)\s+)?(?:own\s+)?(?:past|previous|former|earlier|karma|deeds|sins?|misdeeds)|(?:reap\w*|bearing|tasting)\s+(?:the\s+)?(?:bitter\s+)?(?:fruits?|results?)|consequences?|punish\w*|deserv\w*|caus\w*|because|reasons?|reap\w*|paying\s+for|pay\s+for|brought\s+on|due\s+to|(?:comes?|stems?|arises?)\s+from|ripen\w*`;
+// The karma yoga teaching, taken out before a clause is read: doing one's work without clinging to its fruits.
+const KARMA_YOGA = new RegExp(String.raw`\bkarma\s+yoga\b|\b(?:without\s+(?:clinging|attachment|being\s+attached)\s+to|let(?:ting)?\s+go\s+of|not\s+(?:being\s+)?attached\s+to|detach\w*\s+from|leav(?:e|ing)|renounc\w*|giv(?:e|ing)\s+up|surrender\w*|offer\w*|cling\w*\s+to)\s+(?:(?:its|the|their|your|all|any)\s+)?(?:fruits?|results?|rewards?)(?:\s+of\s+(?:(?:your|the)\s+)?(?:actions?|work|deeds|karma))?`, 'gi');
 const NEG = String.raw`(?:not|never|no|isn't|isnt|wasn't|wasnt|aren't|arent)`;
 const KARMA = new RegExp(String.raw`\b(?:${KARMA_WORDS})\b`, 'i');
-const BLAME = new RegExp(String.raw`\b(?:${BLAME_WORDS})\b`, 'i');
+const BLAME = new RegExp(String.raw`\b(?:${BLAME_SENSE})\b`, 'i');
 const WORD = `(?:${KARMA_WORDS}|${BLAME_WORDS})`;
 const NEGATED = new RegExp(String.raw`\b${NEG}\s+(?:[\w']+\s+){0,2}?${WORD}\b|\b${WORD}\s+(?:[\w']+\s+){0,2}?${NEG}\b|\bnothing\s+to\s+do\s+with\b`, 'i');
 export function blamesKarma(text) {
-  for (const sentence of String(text).split(/(?<=[.!?])\s+/)) {
+  for (const sentence of String(text).replace(KARMA_YOGA, ' ').split(/(?<=[.!?])\s+/)) {
     if (!KARMA.test(sentence) || !BLAME.test(sentence)) continue;
     const both = sentence.split(/\s*[;,:]\s*|\s+(?:but|yet)\s+/i).filter((c) => KARMA.test(c) && BLAME.test(c));
     if (both.length ? both.some((c) => !NEGATED.test(c)) : !NEGATED.test(sentence)) return true;

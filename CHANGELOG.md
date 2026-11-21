@@ -394,6 +394,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- Router mode's karma check no longer drops the karma yoga teaching from a health answer ("doing your work without
+  clinging to its fruits", "let go of the fruits", "karma yoga"). "Fruit" and "result" now count as blame only where
+  they name what a person suffers ("your illness is the fruit of your past karma", "reaping the fruit").
 - Router mode's karma check no longer lets a sentence through because it holds a "not" somewhere: it reads clause by
   clause (split at ; , : and "but"), and a denial clears a clause only when it negates the karma or blame word
   directly. "This is not your fault; it is the fruit of your past karma" is now dropped from a health answer; "your
