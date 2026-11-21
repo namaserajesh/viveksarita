@@ -89,6 +89,7 @@ class Library:
             self.by_file[v['file']].append(v)
         self._load_areas()
         self._load_area_openings()
+        self._load_area_guide()
         self._name_situations()
         self._load_counsel()
         self._load_explain()
@@ -165,6 +166,17 @@ class Library:
                                    texts.RECORDS)
         for a in self.areas:
             a['opening'] = found.get(a['id'], {'title': '', 'books': []})
+
+    def _load_area_guide(self):
+        """docs/area-guide.tsv, read by read_area_guide (below the class), which check_site.py also runs on temporary
+        copies to prove each refusal. An area's explanation sits in its opening band, so it needs the opening's title."""
+        from . import texts
+        found = read_area_guide(os.path.join(self.root, 'docs', 'area-guide.tsv'), self.area_by_id, self.nodes, texts.RECORDS,
+                                self.topic_area, lambda vid: self.out(vid, 'teaches'))
+        for a in self.areas:
+            a['guide'] = found.get(a['id'], {'about': None, 'ideas': [], 'questions': []})
+            if a['guide']['about'] and not a['opening']['title']:
+                raise BuildError(f'area-guide.tsv: {a["id"]} has an explanation but no title row in area-openings.tsv to head it')
 
     def _name_situations(self):
         """docs/situation-names.tsv gives some situations a plainer name for the site. The node's `label`
@@ -451,4 +463,94 @@ def read_area_openings(path, area_by_id, nodes, records):
     for area, o in out.items():
         if o['books'] and not o['title']:
             raise BuildError(f'area-openings.tsv: {area} has book rows but no title row')
+    return out
+
+
+GUIDE_KINDS = ('about', 'idea', 'question')
+# Lengths, in characters and sentences, per kind: (shortest, longest, fewest sentences, most sentences, fewest verses, most verses).
+GUIDE_SIZES = {'about': (300, 900, 3, 7, 1, 3), 'idea': (120, 480, 2, 3, 1, 1), 'question': (120, 600, 2, 4, 1, 2)}
+
+
+def read_area_guide(path, area_by_id, nodes, records, topic_area, teaches):
+    """docs/area-guide.tsv: what an area is about, what each of its topics means in the books, and the questions people
+    ask about it, in our own plain words, each resting on stored verses the page renders from their own data. Returns
+    {area id: {'about', 'ideas', 'questions'}}; an area with no rows is left out and its page is as before. Columns:
+    area (an id from docs/areas.tsv), kind (about, idea or question), heading (empty for about; a topic id of the area
+    for idea; the question, ending in a question mark, for question), verses (references as the site writes them,
+    joined by "; "), text. `teaches(verse id)` gives the topics a verse is tagged with. Raises BuildError on any bad row."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+    if not rows:
+        raise BuildError('area-guide.tsv: no header row (the file holds only comments)')
+    if rows[0] != ['area', 'kind', 'heading', 'verses', 'text']:
+        raise BuildError(f'area-guide.tsv: unexpected header {rows[0]}')
+    titles = sorted({n for r in records for n in (r['name'], r['name'].removesuffix(' selection'))}, key=len, reverse=True)
+
+    def plain(where, text):
+        if DASH.search(text) or '!' in text:
+            raise BuildError(f'area-guide.tsv: {where}: plain speech, with no dash and no exclamation mark')
+        bare = text
+        for t in titles:   # a book's own title may hold a name (Vidura Niti); nothing else may
+            bare = bare.replace(t, '')
+        hit = PERSON.search(bare)
+        if hit:
+            raise BuildError(f'area-guide.tsv: {where}: names a person ({hit.group(0)}); say "the book" or name the book')
+
+    for cells in rows[1:]:
+        area, kind, heading, refs, text = (c.strip() for c in (cells + [''] * 5)[:5])
+        if area not in area_by_id:
+            raise BuildError(f'area-guide.tsv: unknown area {area!r}')
+        if kind not in GUIDE_KINDS:
+            raise BuildError(f'area-guide.tsv: {area}: unknown kind {kind!r}; use one of {", ".join(GUIDE_KINDS)}')
+        g = out.setdefault(area, {'about': None, 'ideas': [], 'questions': []})
+        where = f'{area}, {kind} {heading!r}' if heading else f'{area}, {kind}'
+        if kind == 'about':
+            if heading:
+                raise BuildError(f'area-guide.tsv: {where}: an explanation has no heading (the opening\'s title row heads it)')
+            if g['about']:
+                raise BuildError(f'area-guide.tsv: {area} has two explanations')
+        elif kind == 'idea':
+            if topic_area.get(f'k:{heading}') != area:
+                raise BuildError(f'area-guide.tsv: {where}: the heading must be a topic id of {area} (docs/areas.tsv)')
+            if any(i['topic'] == f'k:{heading}' for i in g['ideas']):
+                raise BuildError(f'area-guide.tsv: {where}: that topic has two rows')
+        else:
+            if not 10 <= len(heading) <= 90 or not heading.endswith('?'):
+                raise BuildError(f'area-guide.tsv: {where}: a question of 10 to 90 characters, ending in a question mark')
+            if any(q['question'] == heading for q in g['questions']):
+                raise BuildError(f'area-guide.tsv: {where}: that question is asked twice')
+            plain(where, heading)
+        low, high, few, many, least, most = GUIDE_SIZES[kind]
+        verses = []
+        for ref in filter(None, (r.strip() for r in refs.split(';'))):
+            v = nodes.get(f'v:{ref}')
+            if v is None or v['type'] != 'verse':
+                raise BuildError(f'area-guide.tsv: {where}: unknown verse {ref!r}')
+            # What the books teach rests only on a line fit for guidance that carries no caution label.
+            if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
+                raise BuildError(f'area-guide.tsv: {where}: {ref} is not a checked line fit for guidance')
+            if v['id'] in verses:
+                raise BuildError(f'area-guide.tsv: {where}: {ref} is listed twice')
+            verses.append(v['id'])
+        if not least <= len(verses) <= most:
+            raise BuildError(f'area-guide.tsv: {where}: {least} to {most} verses, joined by "; " (found {len(verses)})')
+        if kind == 'idea' and f'k:{heading}' not in teaches(verses[0]):
+            raise BuildError(f'area-guide.tsv: {where}: {verses[0][2:]} is not tagged with the topic {heading}, so it cannot be its core line')
+        sentences = re.split(r'(?<=[.?])\s+', text)
+        if not low <= len(text) <= high or not text.endswith('.') or not few <= len(sentences) <= many:
+            raise BuildError(f'area-guide.tsv: {where}: {few} to {many} full sentences of {low} to {high} characters, ending in a full stop '
+                             f'(found {len(sentences)} sentences, {len(text)} characters)')
+        plain(where, text)
+        if kind == 'about':
+            g['about'] = {'verses': verses, 'text': text}
+        elif kind == 'idea':
+            g['ideas'].append({'topic': f'k:{heading}', 'verse': verses[0], 'text': text})
+        else:
+            g['questions'].append({'question': heading, 'verses': verses, 'text': text})
+    for area, g in out.items():   # an area that explains its topics explains every one of them
+        missing = [k[2:] for k in sorted(k for k, a in topic_area.items() if a == area) if g['ideas'] and k not in {i['topic'] for i in g['ideas']}]
+        if missing:
+            raise BuildError(f'area-guide.tsv: {area} explains some of its topics but not {", ".join(missing)}')
     return out

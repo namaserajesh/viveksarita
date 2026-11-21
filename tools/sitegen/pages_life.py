@@ -39,6 +39,23 @@ def area_feelings(lib, area):
             if any(lib.nodes[s]['theme'] in themes for s in lib.out(f['id'], 'opens'))]
 
 
+def rests_on(site, depth, verse_ids, lead):
+    """The lines a paragraph of ours rests on, each named and linked to its place in its chapter."""
+    from .components import reference
+    lib = site.lib
+    refs = [site.link(depth, urls.verse(lib.nodes[v]), E(reference(lib, lib.nodes[v]))) for v in verse_ids]
+    joined = refs[0] if len(refs) == 1 else ', '.join(refs[:-1]) + ' and ' + refs[-1]
+    return f'{lead} {joined}.'
+
+
+def core_line(site, depth, v):
+    """A topic's core line under its explanation: the text's mark, the reference, and our meaning of the line."""
+    from .components import reference
+    t = texts.BY_ID[v['text']]
+    return (f'The line: <span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
+            f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)))}: “{E(v["en"])}”')
+
+
 def area(site, area_id):
     lib = site.lib
     a = lib.area_by_id[area_id]
@@ -58,12 +75,33 @@ def area(site, area_id):
 
     # What the area's aim means in each book (docs/area-openings.tsv): our own paragraph, then the line it rests on,
     # quoted the way an answer quotes a line. Only an area with rows has the band.
+    # docs/area-guide.tsv adds what the area is about at the head of that band, then two bands of its own: what each
+    # topic means in the books, and the questions people ask. Every line they rest on is named and linked.
+    guide = a['guide']
     opening = ''
-    if a['opening']['books']:
+    if a['opening']['books'] or guide['about']:
+        about = ''
+        if guide['about']:
+            about = (f'<p class="answer-lead">{E(guide["about"]["text"])}</p>'
+                     f'<p class="advice-from">{rests_on(site, depth, guide["about"]["verses"], "Drawn from")}</p>')
         books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["name"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
                         + C.quote(site, depth, lib.nodes[b['verse']]) for b in a['opening']['books'])
-        opening = C.band(E(a['opening']['title']), books, ident='opening',
+        opening = C.band(E(a['opening']['title']), about + books, ident='opening',
                          note='In our own words, book by book, each with the line it rests on.')
+    ideas = ''
+    if guide['ideas']:
+        rows = ''.join(f'<div class="answer-longer"><h3 class="longer-title">'
+                       + site.link(depth, urls.topic(lib, i['topic']), f'{E(lib.nodes[i["topic"]]["label"])}') + '</h3>'
+                       f'<p class="answer-explain">{E(i["text"])}</p><p class="advice-from">{core_line(site, depth, lib.nodes[i["verse"]])}</p></div>'
+                       for i in guide['ideas'])
+        ideas = C.band('Key ideas', rows, ident='ideas', cls='band-raised',
+                       note='What each topic of this area means in these books, with the line that holds it.')
+    questions = ''
+    if guide['questions']:
+        rows = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(q["question"])}</h3><p class="answer-explain">{E(q["text"])}</p>'
+                       f'<p class="advice-from">{rests_on(site, depth, q["verses"], "From")}</p></div>' for q in guide['questions'])
+        questions = C.band('Questions people ask', rows, ident='questions',
+                           note='Short answers in our own words, each with the lines it comes from.')
 
     # The themes as tiles, the way the home page sets the areas: the name, the situations it holds, one tick per
     # situation on one scale for the area's themes, and the counts in words.
@@ -109,7 +147,7 @@ def area(site, area_id):
     return page(site, path=path, title=[f'{a["name"]}: {a["blurb"].lower()}', f'{a["name"]}: themes, topics and lines to live by'],
                 description=f'{a["name"]}: {a["blurb"].lower()}. {C.count(len(a["themes"]), "theme")} and {C.count(situations, "situation")}, '
                             'each answered in plain words, then with the verse behind it.',
-                body=cover + opening + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
+                body=cover + opening + ideas + themes + ladders + questions + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}

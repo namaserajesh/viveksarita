@@ -33,7 +33,7 @@ from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import BuildError, Library, read_area_openings  # noqa: E402
+from sitegen.model import BuildError, Library, read_area_guide, read_area_openings  # noqa: E402
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -180,6 +180,76 @@ def opening_gates():
                 got = False
             if got != ok:
                 bad(f'area-openings.tsv gate: {what} was {"accepted" if got else "refused"}')
+
+
+def guide_gates():
+    """docs/area-guide.tsv: the loader refuses every malformed row a hub page could write, and accepts the real file.
+    Run on temporary copies; the real file is only read."""
+    lib = Library(ROOT)
+    load = lambda path: read_area_guide(path, lib.area_by_id, lib.nodes, texts.RECORDS, lib.topic_area, lambda v: lib.out(v, 'teaches'))
+    try:
+        load(os.path.join(ROOT, 'docs', 'area-guide.tsv'))
+    except BuildError as e:
+        bad(f'area-guide.tsv gate: the real file was refused: {e}')
+    head = 'area\tkind\theading\tverses\ttext\n'
+    about = ('This area is about the inner weather that decides how a day goes. The books treat it as something that can be '
+             'trained. The Bhagavad Gita grants that the mind is restless and hard to hold, and says practice brings it under '
+             'control. Those three sentences and this one give enough words for a test of the length rule here.')
+    idea = ('Anger, in these books, is a fire that clouds judgment. The Bhagavad Gita traces its course from delusion to the '
+            'ruin of understanding.')
+    answer = ('The Bhagavad Gita says anger is the last link in a chain that starts with dwelling on what you want. By the '
+              'time anger comes, the earlier links have done their work.')
+    row = lambda kind='about', heading='', refs='Gita 6.35', text=about, area='mind': f'{area}\t{kind}\t{heading}\t{refs}\t{text}\n'
+    one_idea = lambda **k: row(kind='idea', heading=k.get('heading', 'krodha'), refs=k.get('refs', 'Gita 2.63'), text=k.get('text', idea))
+    ask = lambda **k: row(kind='question', heading=k.get('heading', 'Why can\'t I control my anger?'), refs=k.get('refs', 'Gita 2.62'),
+                          text=k.get('text', answer))
+    # every topic of a small area, so a file that explains topics can pass the "every topic" rule
+    money = ''.join(row(area='money', kind='idea', heading=t, refs=r, text=idea.replace('Anger', 'This'))
+                    for t, r in (('artha', 'Chanakya 5.9'), ('lobha', 'Uddhava 11.23.16'), ('dana', 'Gita 17.20')))
+    cases = [   # (what it proves, file content, True when the loader must accept it)
+        ('an explanation', head + row(), True),
+        ('an explanation on three verses', head + row(refs='Gita 6.35; Gita 2.62; Uddhava 11.23.42'), True),
+        ('a question', head + ask(), True),
+        ('ideas for every topic of an area', head + money, True),
+        ('a file of comments only', '# only a comment\n', False),
+        ('a wrong header', 'area\tkind\tverses\ttext\n' + row(), False),
+        ('an unknown area', head + row(area='nowhere'), False),
+        ('an unknown kind', head + row(kind='essay'), False),
+        ('two explanations', head + row() + row(), False),
+        ('an explanation with a heading', head + row(heading='The mind'), False),
+        ('an explanation on four verses', head + row(refs='Gita 6.35; Gita 2.62; Gita 2.63; Gita 6.26'), False),
+        ('an explanation too short', head + row(text='The mind matters. It can be trained. Practice helps.'), False),
+        ('an unknown verse', head + row(refs='Gita 99.1'), False),
+        ('a verse listed twice', head + row(refs='Gita 6.35; Gita 6.35'), False),
+        ('a verse under a caution label', head + row(refs='Chanakya 7.7'), False),
+        ('a spaced hyphen', head + row(text=about.replace('. The books', ' - the books')), False),
+        ('an exclamation mark', head + row(text=about.replace('here.', 'here!')), False),
+        ('a person named', head + row(text=about.replace('The Bhagavad Gita grants', 'Krishna grants')), False),
+        ('an idea for a topic of another area', head + one_idea(heading='artha', refs='Chanakya 5.9'), False),
+        ('an idea for an unknown topic', head + one_idea(heading='anger'), False),
+        ('an idea on a verse not tagged with its topic', head + one_idea(refs='Gita 6.35'), False),
+        ('an idea on two verses', head + one_idea(refs='Gita 2.63; Gita 2.62'), False),
+        ('an idea in four sentences', head + one_idea(text=idea + ' It burns. It passes.'), False),
+        ('two ideas for one topic', head + money + money.splitlines(True)[0], False),
+        ('an area that explains some topics but not all', head + money.splitlines(True)[0], False),
+        ('a question with no question mark', head + ask(heading='Why I cannot control my anger'), False),
+        ('a question asked twice', head + ask() + ask(), False),
+        ('a question on three verses', head + ask(refs='Gita 2.62; Gita 2.63; Gita 6.35'), False),
+        ('a question naming a person', head + ask(heading='What does Arjuna ask about anger?'), False),
+        ('an answer with no full stop', head + ask(text=answer.rstrip('.')), False),
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, 'area-guide.tsv')
+        for what, content, ok in cases:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(content)
+            try:
+                load(path)
+                got = True
+            except BuildError:
+                got = False
+            if got != ok:
+                bad(f'area-guide.tsv gate: {what} was {"accepted" if got else "refused"}')
 
 
 def names_no_one(out):
@@ -579,6 +649,7 @@ def main():
     painted_covers(SITE)
     crisis_gates(SITE)
     opening_gates()
+    guide_gates()
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:

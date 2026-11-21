@@ -252,6 +252,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
   forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
+- Seven more area pages open with what the area is about, then what each book teaches about it (Rajesh Namase,
+  2026-11-21: the hub pages "should help the reader to know more about the topic"). Mind, Relationships, Career,
+  Money, Leadership, Karma and Life and death each gain a title and four to six book paragraphs in
+  `docs/area-openings.tsv` (41 paragraphs), and a plain explanation of the area in a new file, `docs/area-guide.tsv`,
+  shown at the head of the opening band with the lines it rests on linked. The new file has three kinds of row
+  (`about`, `idea`, `question`), read by `model.read_area_guide`; this change fills the first. The build stops on an
+  unknown area, kind, topic or verse, a line not checked and fit for guidance or under a caution label, a core line not
+  tagged with its topic, a duplicate, a text or verse count outside its limits, a person's name outside a book's own
+  title, and a dash or an exclamation mark; `check_site.py` proves 26 refusals and 4 acceptances on temporary copies.
 
 ### Changed
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
