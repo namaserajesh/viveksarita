@@ -8,7 +8,7 @@ title of its own and a description; no line unfit for guidance is on a leaf, in 
 stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
-by its place in ask.json; two builds give the same bytes, in _site/ and in service/; the preview
+by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
 build's links resolve; a text marked unreleased reaches only the preview build; and the build manifest lists
 every file with its sha256 while its audit finds no verse without a base edition and no broken relationship. It reads the built files and
 does not run the scripts. Standard library only.
@@ -156,12 +156,11 @@ def release_flag(tmp):
     plain = {r['id'] for r in texts.RECORDS if r['released'] and not r.get('parts')}
     held = min((t for t in plain if not stepped & set(by_text[t])), key=lambda t: (len(by_text[t]), t), default=None)
     if held is None:
-        bad('release flag: no released text is free of ladders and dialogues to test with')
-        return
+        sys.exit('check_site: no released text is free of ladders and dialogues to hold back for the release-flag test')
     home = texts.HOME[held] + '/'
     build = os.path.join(ROOT, 'tools', 'build_site.py')
     out, svc, prev = (os.path.join(tmp, name) for name in ('held', 'held-service', 'held-preview'))
-    subprocess.run([sys.executable, '-I', '-B', build, '--hold', held, '--site-url', 'https://example.org/', '--out', out, '--service-out', svc],
+    subprocess.run([sys.executable, '-I', '-B', build, '--hold', held, '--site-url', 'https://example.org/library', '--out', out, '--service-out', svc],
                    check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, '-I', '-B', build, '--hold', held, '--preview', '--out', prev, '--service-out', svc + '-p'],
                    check=True, stdout=subprocess.DEVNULL)
@@ -186,6 +185,7 @@ def release_flag(tmp):
     pack = open(os.path.join(svc, 'pack.txt'), encoding='utf-8').read()
     if any(row.split(' | ')[1].startswith(held + ' ') for row in pack.split('\n') if re.match(r'\d+ \| ', row)):
         bad(f'release flag: the answer pack holds a line of {held}, which is unreleased')
+    return out, prev
 
 
 def main():
@@ -402,28 +402,29 @@ def main():
     def service_bytes():
         return {name: open(p, 'rb').read() if os.path.exists(p) else None for name, p in service.items()}
     service_now = service_bytes()
+    build = os.path.join(ROOT, 'tools', 'build_site.py')
     with tempfile.TemporaryDirectory() as tmp:
-        for name in ('a', 'b'):
-            subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--out', os.path.join(tmp, name)],
-                           check=True, stdout=subprocess.DEVNULL)
-            if service_bytes() != service_now:
-                bad(f'build {name} wrote other bytes to service/ than are there now (run tools/build_site.py, then check again)')
+        # Determinism: a second build, made now, equals _site byte for byte (the first build: CI's, or the one you
+        # just ran). A difference means the build is not deterministic, or _site is stale.
+        second = os.path.join(tmp, 'second')
+        subprocess.run([sys.executable, '-I', '-B', build, '--out', second], check=True, stdout=subprocess.DEVNULL)
+        if service_bytes() != service_now:
+            bad('the second build wrote other bytes to service/ than are there now (run tools/build_site.py, then check again)')
 
         def differ(cmp):
             return cmp.diff_files + cmp.left_only + cmp.right_only + [f for sub in cmp.subdirs.values() for f in differ(sub)]
-        changed = differ(filecmp.dircmp(os.path.join(tmp, 'a'), os.path.join(tmp, 'b')))
+        changed = differ(filecmp.dircmp(second, SITE))
         if changed:
-            bad(f'two builds differ: {changed[:5]}')
-        fresh = differ(filecmp.dircmp(os.path.join(tmp, 'a'), SITE))
-        if fresh:
-            bad(f'_site is not a fresh build (run tools/build_site.py): {fresh[:5]}')
+            bad(f'a second build differs from _site: the build is not deterministic, or _site is stale (run tools/build_site.py): {changed[:5]}')
+        # The two builds of the release-flag test, with one text held back, serve the other checks too: the public
+        # one is built with the public address, the other is the preview build.
+        named, preview = release_flag(tmp)
         # With the public address given: a canonical link and breadcrumb data on the pages, a sitemap of
         # every page but the search page and the reader's own kept lines, and a not-found page whose addresses start at the site's own folder.
-        named = os.path.join(tmp, 'n')
-        subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--site-url', 'https://example.org/library',
-                        '--out', named], check=True, stdout=subprocess.DEVNULL)
+        built = sorted(os.path.relpath(f, named).replace(os.sep, '/') + '/' for f, _, names in os.walk(named) if 'index.html' in names)
+        built = ['' if p == './' else p for p in built]
         locs = re.findall(r'<loc>([^<]+)</loc>', open(os.path.join(named, 'sitemap.xml'), encoding='utf-8').read())
-        if sorted(locs) != sorted('https://example.org/library/' + p for p in pages if p not in ('search/', 'life/kept/')):
+        if sorted(locs) != sorted('https://example.org/library/' + p for p in built if p not in ('search/', 'life/kept/')):
             bad('sitemap.xml does not list every page but the search page and the kept lines page, once each')
         sample = open(os.path.join(named, 'life', 'mind', 'index.html'), encoding='utf-8').read()
         if '<link rel="canonical" href="https://example.org/library/life/mind/">' not in sample or '"@type":"BreadcrumbList"' not in sample:
@@ -431,9 +432,6 @@ def main():
         if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
             bad('with --site-url, the not-found page does not start its addresses at the site folder')
         # The preview build names index.html in every folder link: each must be a file that exists.
-        preview = os.path.join(tmp, 'p')
-        subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_site.py'), '--preview', '--out', preview],
-                       check=True, stdout=subprocess.DEVNULL)
         for folder, _, files in os.walk(preview):
             if 'index.html' not in files:
                 continue
@@ -441,8 +439,6 @@ def main():
             for href in re.findall(r'<a\b[^>]*?\shref="([^"#]+)', html):
                 if not re.match(r'[a-z][a-z0-9+.-]*:', href) and not os.path.isfile(os.path.normpath(os.path.join(folder, href))):
                     bad(f'preview build, {os.path.relpath(folder, preview)}: link to a missing file: {href}')
-
-        release_flag(tmp)
 
     build_manifest(SITE, strict)
     painted_covers(SITE)
