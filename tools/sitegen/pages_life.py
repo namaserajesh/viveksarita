@@ -56,6 +56,15 @@ def area(site, area_id):
                     # the cover's line: the best line of the area's first situation that has one
                     verse=C.emblem([v for t in a['themes'] for s in lib.out(t, 'has') for v in lib.guidance(s, 'best')]))
 
+    # What the area's aim means in each book (docs/area-openings.tsv): our own paragraph, then the line it rests on,
+    # quoted the way an answer quotes a line. Only an area with rows has the band.
+    opening = ''
+    if a['opening']['books']:
+        books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["book"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
+                        + C.quote(site, depth, lib.nodes[b['verse']]) for b in a['opening']['books'])
+        opening = C.band(E(a['opening']['title']), books, ident='opening',
+                         note='In our own words, book by book, each with the line it rests on.')
+
     # The themes as tiles, the way the home page sets the areas: the name, the situations it holds, one tick per
     # situation on one scale for the area's themes, and the counts in words.
     rows = []
@@ -99,7 +108,7 @@ def area(site, area_id):
     return page(site, path=path, title=[f'{a["name"]}: {a["blurb"].lower()}', f'{a["name"]}: themes, topics and lines to live by'],
                 description=f'{a["name"]}: {a["blurb"].lower()}. {C.count(len(a["themes"]), "theme")} and {C.count(situations, "situation")}, '
                             'each answered in plain words, then with the verse behind it.',
-                body=cover + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
+                body=cover + opening + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}

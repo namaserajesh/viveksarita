@@ -19,6 +19,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   L20 Preparing in old age, 18 situations in all. Every line is fit for guidance and carries no caution, and every
   Sanskrit quote was copied from the stored verse; three situations open from "Asking what life is finally for"
   under What are you facing.
+- An opening for an area page, from data (`docs/area-openings.tsv`, read by `tools/sitegen/model.py`): a title, then
+  one paragraph per book in our own plain English, each followed by the line it rests on, quoted from the verse's
+  own data with the components an answer uses. The Moksha page opens with what moksha means in the Bhagavad Gita,
+  the Uddhava Gita, the Upanishads, Chanakya Niti and Vidura Niti. The build refuses an unknown verse, a line that
+  is not checked and fit for guidance or that carries a caution label, and a paragraph with a dash.
 - The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
   one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
   lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in
