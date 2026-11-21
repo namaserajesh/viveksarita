@@ -39,6 +39,7 @@ SHORT = {
     'Counsel and secrecy': 'Counsel', 'Pride and arrogance': 'Pride', 'Desire and craving': 'Desire',
     'Respect for elders': 'Elders', 'The restless mind': 'Restless mind', 'The wise person': 'The wise',
     'The good person': 'The good', 'A sense of shame': 'Shame', 'Astrology and prediction': 'Astrology',
+    'The free one while living': 'Living free',
 }
 
 

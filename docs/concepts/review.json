@@ -56,6 +56,86 @@
     "tags_sha256": "b46774b44247046aa0b8100fa51dac6c7f387efc6f61d33d41eda2a0547775e7",
     "threshold": 0.9
    }
+  },
+  "moksha": {
+   "base_rows": 2794,
+   "base_tags_sha256": "6117b1177c81b4cdf07be22dcb94bdbffa6242b01a84ea6d7dbb83164d75e86d",
+   "new_rows": 219,
+   "prior_audit": {
+    "append_checks": {
+     "appended_to_audited_file": true,
+     "existing_rows_unchanged": true,
+     "prior_audit_passed": true
+    },
+    "carried_forward": [
+     "audit",
+     "audit-supplement-2"
+    ],
+    "passed": true,
+    "samples": {
+     "audit": {
+      "ci95": [
+       0.926,
+       0.984
+      ],
+      "hard_decoys": 25,
+      "hard_decoys_caught": 25,
+      "passed": true,
+      "precision": 0.955,
+      "sample_correct": 191,
+      "sample_size": 200,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-astrology": {
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "hard_decoys": 6,
+      "hard_decoys_caught": 6,
+      "passed": true,
+      "precision": 1.0,
+      "sample_correct": 17,
+      "sample_size": 17,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-supplement-2": {
+      "ci95": [
+       0.882,
+       1.018
+      ],
+      "hard_decoys": 8,
+      "hard_decoys_caught": 8,
+      "passed": true,
+      "precision": 0.95,
+      "sample_correct": 38,
+      "sample_size": 40,
+      "stale": 0,
+      "unjudged": 0
+     }
+    },
+    "superseded": {
+     "audit-supplement": {
+      "action": "below the threshold (fear tags were often an aside); the supplement was re-attacked under a stricter brief, the rows judged wrong were refused, and a fresh sample was audited",
+      "ci95": [
+       0.818,
+       0.957
+      ],
+      "hard_decoys": 10,
+      "hard_decoys_caught": 10,
+      "passed": false,
+      "precision": 0.887,
+      "sample_correct": 71,
+      "sample_size": 80,
+      "stale": 24,
+      "unjudged": 0
+     }
+    },
+    "tags_sha256": "6117b1177c81b4cdf07be22dcb94bdbffa6242b01a84ea6d7dbb83164d75e86d",
+    "threshold": 0.9
+   }
   }
  },
  "audit": {
@@ -66,6 +146,7 @@
   },
   "carried_forward": [
    "audit",
+   "audit-astrology",
    "audit-supplement-2"
   ],
   "passed": true,
@@ -95,6 +176,20 @@
     "precision": 1.0,
     "sample_correct": 17,
     "sample_size": 17,
+    "stale": 0,
+    "unjudged": 0
+   },
+   "audit-moksha": {
+    "ci95": [
+     0.958,
+     0.999
+    ],
+    "hard_decoys": 16,
+    "hard_decoys_caught": 16,
+    "passed": true,
+    "precision": 0.979,
+    "sample_correct": 183,
+    "sample_size": 187,
     "stale": 0,
     "unjudged": 0
    },
@@ -130,14 +225,14 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "6117b1177c81b4cdf07be22dcb94bdbffa6242b01a84ea6d7dbb83164d75e86d",
+  "tags_sha256": "ecf12e802c28d4b15e5f0e54414c02133520d4b49685c017d6975982d7896690",
   "threshold": 0.9
  },
  "baseline": {
-  "accepted_also_in_baseline": 1263,
-  "accepted_not_in_baseline": 1383,
-  "accepted_tags": 2646,
-  "baseline_tags": 5692
+  "accepted_also_in_baseline": 1313,
+  "accepted_not_in_baseline": 1516,
+  "accepted_tags": 2829,
+  "baseline_tags": 5989
  },
  "chunks": {
   "astrology": {
@@ -203,6 +298,24 @@
    "passed": true,
    "proposals": 323,
    "refused": 11,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "moksha": {
+   "accepted": 183,
+   "decoy_rate": 0.0,
+   "decoys": 26,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 219,
+   "refused": 36,
    "rounds": {
     "first": {
      "decoys_accepted": 0,

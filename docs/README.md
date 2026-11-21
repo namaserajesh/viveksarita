@@ -13,13 +13,13 @@ Every edge says how we know it:
 | `text` | the files' own structure | 3,687 |
 | `derived` | a fixed rule anyone can rerun | 95 |
 | `editorial` | our curated choices in MAP.md and the indexes | 961 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,179 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
 | Node type | Count |
 |---|---|
 | arc | 4 |
 | chain | 8 |
-| concept | 56 |
+| concept | 62 |
 | feeling | 32 |
 | saying | 147 |
 | situation | 203 |
@@ -794,23 +794,29 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Impermanence | अनित्य | 58 |
 | Leadership | नेतृत्व | 44 |
 | Learning | विद्या | 81 |
+| Liberation | मोक्ष | 46 |
 | Lifting oneself | आत्मोद्धार | 20 |
 | Making peace | सन्धि | 32 |
+| Meditation | ध्यान | 27 |
 | Non-harm | अहिंसा | 28 |
 | One's own path | स्वधर्म | 8 |
 | Patience and steadiness | धैर्य | 26 |
 | Pride and arrogance | मद | 42 |
 | Quarrel and division | कलह | 32 |
+| Renunciation | त्याग | 32 |
 | Respect for elders | वृद्ध | 45 |
 | Right conduct | धर्म | 70 |
 | Self-control | दम | 133 |
+| Self-knowledge | आत्मज्ञान | 38 |
 | Silence | मौन | 14 |
 | Speech | वाक् | 69 |
 | The company one keeps | सङ्ग | 44 |
 | The fool | मूर्ख | 28 |
+| The free one while living | स्थितप्रज्ञ | 20 |
 | The good person | साधु | 27 |
 | The restless mind | मनस् | 51 |
 | The right time | काल | 25 |
+| The teacher | गुरु | 16 |
 | The wicked | दुर्जन | 24 |
 | The wise person | पण्डित | 38 |
 | Trust | विश्वास | 14 |

@@ -1,6 +1,6 @@
 # Ideas: how verses get their idea tags
 
-The graph links verses to 56 Sanskrit ideas (`vocabulary.tsv`: anger, forgiveness, greed, right conduct,
+The graph links verses to 62 Sanskrit ideas (`vocabulary.tsv`: anger, forgiveness, greed, right conduct,
 self-control, the right time, detachment and so on). The vocabulary is curated by hand and can be edited
 like any other file. The tags come from a review modeled on the VedAnvaya write-up's propose, attack and
 adjudicate courtroom (Rajesh Namase, 2026-11-15), run with `tools/concept_review.py`:
@@ -66,6 +66,16 @@ sampled, so the interval formula collapses to a point. The figure is a full coun
 claims no certainty. The attacker's recorded reason on Vedanga Jyotisha 36 calls the verse's sense of the idea
 "auspicious-time"; "ritual calendar" is more exact, since the verse is about fixing the times of rites. The reason
 is left as recorded because `tags.tsv` is locked by the audit's SHA-256.
+| Liberation (`moksha`) | 49 | 46 |
+| Self-knowledge (`atmajnana`) | 38 | 38 |
+| Renunciation (`tyaga`) | 32 | 32 |
+| Meditation (`dhyana`) | 28 | 27 |
+| The free one while living (`sthitaprajna`) | 20 | 20 |
+| The teacher (`guru`) | 16 | 16 |
+
+As in the astrology pass, `review.json` gives the audit a full count rather than a sample: every accepted tag was
+judged, so the figure is one auditor's judgment of all of them. The audit carries the three earlier audits forward
+and confirms by SHA-256 that the 2,794 rows it appended to are the file they passed, byte for byte.
 
 Every row of `tags.tsv` keeps its verdict and the reason given, refused ones included. To challenge a tag,
 open a "Report a reading" issue with the verse and the reason.

@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Six ideas for the Moksha area (Rajesh Namase, 2026-11-21: the final aim of life had the thinnest page): Liberation
+  (`moksha`), Self-knowledge (`atmajnana`), Meditation (`dhyana`), Renunciation (`tyaga`), The teacher (`guru`) and
+  The free one while living (`sthitaprajna`), 62 ideas in all. They were tagged with the propose, attack and
+  adjudicate review in a new kind of append pass, an idea pass (`IDEA_PASSES` in `tools/concept_review.py`), which
+  brings new ideas to verses that already carry tags and leaves every existing row of `tags.tsv` unchanged: 863
+  verses read, 219 tags proposed, 26 hard decoys all rejected, 183 tags accepted after an audit of every accepted tag
+  (183 of 187 correct, 16 of 16 decoys caught), 179 in the graph. The Moksha area lists the six with its three
+  earlier topics; the topic wheel shows the free one while living as "Living free". Details:
+  `docs/concepts/README.md`.
 - The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
   one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
   lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in
