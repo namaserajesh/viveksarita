@@ -8,7 +8,7 @@ no node). tools/check_site.py --strict fails when either is not 0.
 
 The manifest says what the build was made from and what it made: the git trees of the content (scriptures/,
 docs/, sayings/, MAP.md) and of the code (tools/, web/), whether either had uncommitted changes, the build's
-options, the audit, and a sha256 for every file written. Nothing in it reads the clock, so two builds of the same
+options, the audit, and a sha256 for every file written, the answer service's pack.txt and library.mjs included. Nothing in it reads the clock, so two builds of the same
 inputs give the same bytes.
 """
 import collections
@@ -24,6 +24,7 @@ CODE = ('tools', 'web')
 PENDING = ('doubtful', 'single-source')    # statuses that wait on review
 STATUS_ORDER = ('print-checked', 'witness-checked', 'single-source', 'doubtful')
 NAME = 'build-manifest.json'
+SERVICE = ('library.mjs', 'pack.txt')   # written beside the site, for the answer service
 
 
 def _git(root, *args):
@@ -123,8 +124,18 @@ def files(out):
     return dict(sorted(found.items()))
 
 
-def manifest(root, out, options, a):
-    """The manifest; `a` is the public audit."""
+def service_files(folder):
+    """{name: sha256} of the answer service's copy of the library that a build writes (pack.txt, library.mjs)."""
+    found = {}
+    for name in SERVICE:
+        with open(os.path.join(folder, name), 'rb') as f:
+            found[name] = hashlib.sha256(f.read()).hexdigest()
+    return found
+
+
+def manifest(root, out, options, a, service):
+    """The manifest; `a` is the public audit, `service` the folder the build wrote the service's files to."""
     return json.dumps({'built_by': 'tools/build_site.py', 'content': revision(root, CONTENT), 'code': revision(root, CODE),
-                       'options': options, 'shown': [t['id'] for t in texts.TEXTS], 'audit': a, 'files': files(out)},
+                       'options': options, 'shown': [t['id'] for t in texts.TEXTS], 'audit': a, 'files': files(out),
+                       'service': service_files(service)},
                       ensure_ascii=False, indent=1, sort_keys=True) + '\n'

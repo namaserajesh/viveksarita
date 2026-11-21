@@ -219,7 +219,7 @@ def main():
     # held text is only counted); the full audit, unreleased texts included, is printed for whoever runs the build.
     report = audit.audit(ROOT)
     options = {'preview': args.preview, 'design': args.design, 'site_url': base, 'held': len(args.hold)}
-    write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, audit.public(report, texts.shown())))
+    write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, audit.public(report, texts.shown()), args.service_out))
     print(audit.report(report))
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
 

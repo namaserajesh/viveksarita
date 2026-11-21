@@ -129,7 +129,7 @@ def loads_nothing_from_outside(out):
 
 
 def build_manifest(out, strict):
-    """The build's manifest names every file it wrote with the file's sha256, and its audit finds no verse without a
+    """The build's manifest names every file it wrote with the file's sha256 (the answer service's two files too), and its audit finds no verse without a
     base edition and no broken relationship (both must be 0; with --strict a non-zero count fails the check)."""
     path = os.path.join(out, audit.NAME)
     if not os.path.isfile(path):
@@ -138,6 +138,8 @@ def build_manifest(out, strict):
     m = json.load(open(path, encoding='utf-8'))
     if m.get('files') != audit.files(out):
         bad(f'{audit.NAME} does not list every built file with its sha256 (run tools/build_site.py)')
+    if m.get('service') != audit.service_files(os.path.join(ROOT, 'service')):
+        bad(f'{audit.NAME} does not match service/pack.txt and service/library.mjs (run tools/build_site.py)')
     for key, n in m['audit']['must_be_zero'].items():
         if n and strict:
             bad(f'audit: {key.replace("_", " ")} is {n}, and must be 0 (tools/build_site.py prints which)')
