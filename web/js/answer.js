@@ -153,7 +153,8 @@ function crisis(body, d, help) {
     el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
       el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.'),
     ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
-    ...(d && Array.isArray(d.cl) ? d.cl.slice(0, 3).map((text) => el('p', { class: 'answer-calm', text })) : [])));
+    ...(d && Array.isArray(d.cl) ? d.cl.filter((text) => typeof text === 'string' && text.trim()).slice(0, 3)
+      .map((text) => el('p', { class: 'answer-calm', text })) : [])));
   return 'Please talk to someone now';
 }
 
