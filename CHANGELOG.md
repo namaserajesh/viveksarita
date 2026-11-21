@@ -376,6 +376,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- A cover verse never comes from a line under a caution label (an older bug): `components.emblem` checked only that a line was fit for guidance, so The wicked (`durjana`) topic page used the flagged Chanakya 7.7 on its cover. It now shows Gita 18.28; a build before and after differs on that one page alone, and the answer pack is unchanged.
 - An area page's theme tile no longer ends a list of situations on "?." when the last name is a question.
 - The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"
   the writer never sees, the order of the labels is recommended rather than required, HELP never replaces

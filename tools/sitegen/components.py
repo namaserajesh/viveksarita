@@ -87,8 +87,10 @@ def crumbs(site, depth, trail):
 
 def emblem(candidates):
     """The line a cover carries, from the lines its page already gives, in their order: the first that
-    is fit for guidance and sets in a few short lines; failing that, the first that is fit at all."""
-    fit = [v for v in candidates if v.get('guide_ok')]
+    is fit for guidance and sets in a few short lines; failing that, the first that is fit at all. A line under a
+    caution label is never a cover, even where its caution keeps it fit for guidance (a devotional or private
+    line): the cover sets a line apart from its context, which a caution asks the reader to keep."""
+    fit = [v for v in candidates if v.get('guide_ok') and not v.get('flag')]
     short = [v for v in fit if v['sa'].count('\n') < 4 and len(v['sa']) <= 130 and len(v['en']) <= 180]
     return (short or fit or [None])[0]
 
