@@ -82,7 +82,7 @@ def verses(folder):
             if line.startswith('## '):
                 if ref: out[ref] = ''.join(buf)
                 ref, buf = key(line[3:]), []
-            elif ref and not line.startswith(('EN', 'Check', 'Status', '**')):
+            elif ref and not line.startswith(('EN', 'Check', 'Status', 'Guide:', '**')):
                 buf.append(line)
         if ref: out[ref] = ''.join(buf)
     return out

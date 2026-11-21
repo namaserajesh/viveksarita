@@ -32,7 +32,13 @@ so every change needs evidence a reader can check. The rules below keep that pro
 5. **Lines unfit for a group.** Each text's README lists verses never to quote in a group: caste, gender
    roles, insults to a community, threats, sectarian lines. Add to these lists freely; never move such a
    verse into Index A.
-6. **One stage per change.** A pull request that changes Sanskrit should not also rewrite meanings, and
+6. **Guidance is a separate, explicit choice.** Whether a verse may be offered as guidance (in answers, on
+   life pages, as today's verse) follows from its caution by default: a "Do not use in groups" reason about who
+   may hear it (devotional, religion-specific, private counsel) keeps it eligible; any other reason keeps it out.
+   A verse may carry one line `Guide: no` (keep a line out of guidance although nothing flags it) or `Guide: yes`
+   (offer a line from a text in the reading layer). `Guide: yes` never overrides a caution: the build stops.
+   See [`scriptures/README.md`](scriptures/README.md#guide-lines).
+7. **One stage per change.** A pull request that changes Sanskrit should not also rewrite meanings, and
    the other way round. See "Building a new text" in the [README](README.md).
 
 ## Before you open a pull request

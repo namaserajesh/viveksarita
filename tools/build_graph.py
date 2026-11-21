@@ -43,6 +43,26 @@ KEEP_TAGS = re.compile(r'religion-specific\.|devotional[^;]*|private counsel onl
                        r'|\s*\((?:aimed at|in a dispute)[^;)]*\)\.?)', re.I)
 
 
+# A verse's explicit guide line (added 2026-11-21, plan v2: curated promotion kept apart from status and caution).
+GUIDE_WORDS = {'yes': True, 'no': False}
+LAYER = {t['id']: t['layer'] for t in CI.RECORDS}
+
+
+def guide_eligible(v):
+    """May this verse be offered as guidance? A caution decides first: a verse whose flag is not one of the
+    KEEP_TAGS reasons (caste, gender, birth, threats, insults, accusations, a Check line barring Index A) is never
+    guidance, and a "Guide: yes" on it is an error. Otherwise an explicit "Guide: no" or "Guide: yes" line wins;
+    without one, a text in the guide layer offers the verse and a text in the reading layer does not."""
+    cautioned = v['flag'] and not KEEP_TAGS.fullmatch(v.get('why', '').strip())
+    if cautioned:
+        if v.get('guide_set') is True:
+            fail(f"{v['file']}:{v['line']}: \"Guide: yes\" on {v['label']}, whose caution keeps it out of guidance; settle the caution first")
+        return False
+    if 'guide_set' in v:
+        return v['guide_set']
+    return LAYER[v['text']] == 'guide'
+
+
 def rel(p):
     return os.path.relpath(p, ROOT)
 
@@ -86,13 +106,18 @@ def verse_blocks():
                         yield cur
                     head = line[3:].strip()
                     cur = {'group': group, 'key': CI.key(head), 'head': head, 'file': rel(p), 'line': n,
-                           'sa': [], 'en': '', 'status': None, 'flag': False, 'why': ''}
+                           'sa': [], 'en': '', 'status': None, 'flag': False, 'why': '', 'guide': None}
                 elif cur is None or line.startswith('#'):
                     continue
                 elif line.startswith('EN'):
                     cur['en'] = line.split(':', 1)[1].strip() if ':' in line else line
                 elif line.startswith('Status:'):
                     cur['status'] = line[len('Status:'):].strip()
+                elif line.startswith('Guide:'):
+                    word = line[len('Guide:'):].strip()
+                    if word not in GUIDE_WORDS or cur['guide'] is not None:
+                        fail(f'{rel(p)}:{n}: a verse takes at most one guide line, "Guide: yes" or "Guide: no"')
+                    cur['guide'] = GUIDE_WORDS.get(word)
                 elif line.startswith('**Do not use in groups') or (
                         line.startswith('Check:') and re.search(r'never (use )?(for|in) Index A', line)):
                     cur['flag'] = True
@@ -169,7 +194,8 @@ def build_verses(nodes):
         label = b['key'] if b['group'] in HEADED else f"{b['group']} {b['key']}"
         nodes[vid] = {'id': vid, 'type': 'verse', 'label': label, 'text': b['group'], 'ref': b['key'],
                       'file': b['file'], 'line': b['line'], 'sa': '\n'.join(re.sub(r'\s*॥[^॥]*॥\s*$', '॥', s) for s in b['sa']),
-                      'en': b['en'], 'status': b['status'], 'flag': b['flag'], **({'why': b['why']} if b['why'] else {})}
+                      'en': b['en'], 'status': b['status'], 'flag': b['flag'], **({'why': b['why']} if b['why'] else {}),
+                      **({'guide_set': b['guide']} if b['guide'] is not None else {})}
         by_text.setdefault(b['group'], {})[b['key']] = vid
     return by_text
 
@@ -577,7 +603,7 @@ def build():
             edges.append({'s': v['id'], 't': f"t:{v['text']}", 'type': 'in_text', 'basis': 'text'})
     for v in nodes.values():  # may this line be offered as guidance? (the same rule gates idea tags)
         if v['type'] == 'verse':
-            v['guide_ok'] = not v['flag'] or bool(KEEP_TAGS.fullmatch(v.get('why', '').strip()))
+            v['guide_ok'] = guide_eligible(v)
     sayings = build_sayings(nodes)
     build_map(nodes, edges, by_text, sayings)
     parallels = build_parallels(nodes, edges)
