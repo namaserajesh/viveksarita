@@ -269,6 +269,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   forgive someone who keeps hurting me?", "Does karma mean everything is fated?"), each answered in two to four
   sentences of our own from one or two named lines, after the themes (`question` rows in `docs/area-guide.tsv`). Plain
   headings and paragraphs, with no FAQ markup: the plan forbids structured data that exists only for rich results.
+- Seven themes for the three thinnest areas in `MAP.md` and `docs/areas.tsv` (Rajesh Namase, 2026-11-21): Money gains
+  L21 Earning the right way, L22 Keeping something in reserve and L23 Giving to the right hands; Karma gains L24 Fate
+  and effort and L25 Truth in hard places; Life and death gains L26 Hard times and L27 Making the most of the time I
+  have. 15 situations in all, two or three per theme. Every line is fit for guidance, carries no caution and is
+  witness-checked or print-checked, and every Sanskrit quote was copied from the stored verse by script;
+  `check_index.py` verifies all 550 MAP citations. The new situations carry no advice yet, so their theme pages show
+  the lines alone. The answer pack holds them under its ceiling: 239,869 of 240,000 characters (239,802 before), with
+  827 lines held (832 before): the 15 situations push five topic-only lines out.
 
 ### Changed
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
