@@ -24,6 +24,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "gita-gita-dataset"
+   ],
    "cover": {
     "master": "gita2",
     "base": 0.68,
@@ -59,6 +62,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "sa-wikisource-bhagavata-11"
+   ],
    "cover": {
     "master": "uddhava",
     "base": 0.7,
@@ -91,6 +97,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "sa-wikisource-ramayana"
+   ],
    "cover": {
     "master": "ramayana",
     "base": 0.665,
@@ -133,6 +142,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "sa-wikisource-vedic"
+   ],
    "cover": {
     "master": "vedic",
     "base": 0.665,
@@ -166,6 +178,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "sa-wikisource-chanakya"
+   ],
    "cover": {
     "master": "chanakya",
     "base": 0.725,
@@ -199,6 +214,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "sa-wikisource-vidura"
+   ],
    "cover": {
     "master": "vidura",
     "base": 0.64,
@@ -232,6 +250,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "sa-wikisource-mahabharata"
+   ],
    "cover": {
     "master": "krishna",
     "base": 0.6,
@@ -264,6 +285,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "shama-sastri-1919"
+   ],
    "cover": {
     "master": "artha",
     "base": 0.68,
@@ -303,6 +327,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "sa-wikisource-yoga-vasistha"
+   ],
    "cover": {
     "master": "vasistha",
     "base": 0.68,
@@ -341,6 +368,9 @@
    ],
    "layer": "guide",
    "released": true,
+   "editions": [
+    "mr-wikibooks-dasbodh"
+   ],
    "cover": {
     "master": "dasbodh",
     "base": 0.68,

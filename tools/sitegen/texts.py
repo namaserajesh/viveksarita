@@ -44,6 +44,7 @@ HOME = {r['id']: r['url'] for r in RECORDS}     # each text's section and folder
 NAV = [(r['id'], r['nav']) for r in RECORDS if r['nav']]
 ICON = {r['id']: r['icon'] for r in RECORDS}
 ALIASES = {r['id']: r['aliases'] for r in RECORDS}
+EDITIONS = {r['id']: r['editions'] for r in RECORDS}   # each text's source editions, ids into docs/editions.json
 
 
 def select(preview=False, hold=()):
@@ -126,6 +127,9 @@ def check(lib):
             raise BuildError(f"texts.py: {t['sa']} is not in {t['attested']}")
         if f"t:{t['id']}" not in lib.nodes:
             raise BuildError(f"texts.py: unknown text {t['id']}")
+    missing = registry.unsourced(RECORDS, registry.editions())
+    if missing:
+        raise BuildError(f'docs/texts.json: {", ".join(missing)} name no source edition, or one docs/editions.json does not list')
     from .icons import TEXT_MARKS
     for tid, name in ICON.items():
         if name and name not in TEXT_MARKS:

@@ -2,6 +2,11 @@
 know which texts exist (check_index.py, build_graph.py, build_layout.py, make_covers.py and the site
 builder). Adding a text is one record there plus its files; nothing else keeps a list of texts.
 
+docs/editions.json lists each source edition a text was copied from (`editions()` below): its title, host
+and address, the revision ids of the pages fetched, the license and the attribution it requires, the
+witnesses it was checked against, the changes we made and where they are logged. The Sources page renders
+it, and the build's audit counts any text without a base edition.
+
 A record's fields:
 
   id         the text's id everywhere: graph node `t:<id>`, verse ids, chart and cover keys
@@ -25,6 +30,7 @@ A record's fields:
   layer      'guide' (its lines may be offered as guidance unless a caution or a `Guide: no` line says
              otherwise) or 'reading' (readable only: a line is offered as guidance only with `Guide: yes`)
   released   true to build it into the public site; false to build it only with build_site.py --preview
+  editions   the ids of its source editions in docs/editions.json (at least one: the base text it was copied from)
   cover      the painted cover's inputs for make_covers.py: master file, ground line, framing, focus, alt
              text, and for a short selection its square close-up
 
@@ -39,7 +45,10 @@ SHELVES = ('scriptures', 'niti', 'short')
 LAYERS = ('guide', 'reading')
 LANGS = ('sa', 'mr')
 REQUIRED = ('id', 'name', 'short', 'nav', 'sa', 'attested', 'lang', 'shelf', 'folder', 'url', 'pigment', 'icon',
-            'unit', 'numbering', 'blurb', 'aliases', 'layer', 'released', 'cover')
+            'unit', 'numbering', 'blurb', 'aliases', 'layer', 'released', 'editions', 'cover')
+EDITIONS = os.path.join(ROOT, 'docs', 'editions.json')
+EDITION_FIELDS = ('id', 'title', 'host', 'url', 'permalink', 'revisions', 'retrieved', 'license', 'license_url', 'attribution',
+                  'witnesses', 'changes', 'log')
 
 
 class RegistryError(ValueError):
@@ -67,6 +76,8 @@ def load(path=PATH):
             raise RegistryError(f'{where}: lang must be one of {LANGS}')
         if not isinstance(t['released'], bool):
             raise RegistryError(f'{where}: released must be true or false')
+        if not isinstance(t['editions'], list):
+            raise RegistryError(f'{where}: editions must be a list of edition ids')
         if bool(t['sa']) != bool(t['attested']):
             raise RegistryError(f'{where}: sa and attested go together')
         for key in seen:
@@ -85,3 +96,34 @@ def citation_names(texts):
                 raise RegistryError(f'docs/texts.json: the citation name {name!r} belongs to two texts')
             out[name] = t['id']
     return out
+
+
+def editions(path=EDITIONS):
+    """The source editions, {id: record}, checked for shape: a page revision needs an address to reach it, a
+    license other than the public domain needs its link, and the log it names must exist."""
+    with open(path, encoding='utf-8') as f:
+        data = json.load(f)
+    rows = data.get('editions') if isinstance(data, dict) else None
+    if not isinstance(rows, list) or not rows:
+        raise RegistryError(f'{os.path.relpath(path, ROOT)}: expected {{"editions": [...]}} with at least one record')
+    out = {}
+    for e in rows:
+        where = f"{os.path.relpath(path, ROOT)}: {e.get('id', '?')}"
+        missing = [k for k in EDITION_FIELDS if k not in e]
+        if missing:
+            raise RegistryError(f'{where}: missing {", ".join(missing)}')
+        if e['id'] in out:
+            raise RegistryError(f'{where}: listed twice')
+        if e['revisions'] and '{rev}' not in (e['permalink'] or ''):
+            raise RegistryError(f'{where}: revisions need a permalink with {{rev}} in it')
+        if not e['license_url'] and e['license'] != 'Public domain':
+            raise RegistryError(f'{where}: the license {e["license"]!r} needs its link')
+        if not os.path.isfile(os.path.join(ROOT, e['log'].partition('#')[0])):
+            raise RegistryError(f'{where}: the log {e["log"]} is not a file in the repo')
+        out[e['id']] = e
+    return out
+
+
+def unsourced(texts, eds):
+    """The ids of texts that name no edition, or an edition the manifest does not list: must be none."""
+    return sorted(t['id'] for t in texts if not t['editions'] or any(i not in eds for i in t['editions']))
