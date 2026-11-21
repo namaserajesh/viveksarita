@@ -20,7 +20,8 @@ const KIND = { t: 'text', v: 'verse', k: 'concept', s: 'situation', f: 'feeling'
 
 function decode(d) {
   // A verse's id is its text and reference; the file lists only the other points' ids.
-  d.ids = d.ids.concat(d.vt.map((t, k) => 'v:' + (d.texts[t].id === 'Vedic' ? '' : d.texts[t].id + ' ') + d.l[d.ids.length + k]));
+  // A text marked `headed` (the Vedic selection) keys each verse by its full heading, so its id has no text name.
+  d.ids = d.ids.concat(d.vt.map((t, k) => 'v:' + (d.texts[t].headed ? '' : d.texts[t].id + ' ') + d.l[d.ids.length + k]));
   const n = d.ids.length;
   const g = {
     d, n, ids: d.ids, kind: d.k, label: d.l, path: d.u, area: d.ar, extent: d.extent,
@@ -58,7 +59,7 @@ export const cautionOf = (g, i) => { const c = g.d.caution[i]; return c ? [g.d.c
 export function nameOf(g, i, short = false) {
   if (!isVerse(g, i)) return g.label[i];
   const t = textOf(g, i);
-  if (t.id === 'Vedic') return g.label[i];
+  if (t.headed) return g.label[i];
   return (short ? t.short : t.name) + ' ' + g.label[i];
 }
 // A shorter name for the picture: a saying by its source alone.

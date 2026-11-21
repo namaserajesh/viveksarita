@@ -159,7 +159,7 @@ def chapter(site, file):
     extra_ref = next((v['ref'] for v in verses if '+' in v['ref']), None)
     plus = ''
     if extra_ref:
-        if text_id not in ('Vidura', 'Krishna Niti'):
+        if text_id not in texts.PLUS_NUMBERS:   # docs/texts.json, plus_numbers
             raise BuildError(f'{file}: a verse number with a plus sign in a text whose numbering note does not explain it')
         after, _, nth = extra_ref.partition('+')
         plus = (f'<p class="reader-note">A number such as {E(extra_ref)} marks an extra verse: number {E(nth)} of the verses the vulgate text has '

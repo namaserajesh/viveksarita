@@ -212,6 +212,7 @@
    "icon": "lamp",
    "unit": "chapters",
    "numbering": "Cited by the Pune critical edition of the Mahabharata: 5.33.1 is book 5, chapter 33, verse 1. A number such as 5.33.15+2 is the second extra verse the vulgate text has after 5.33.15.",
+   "plus_numbers": true,
    "blurb": "Vidura’s night-long counsel to the blind King Dhritarashtra on the eve of the war: Mahabharata 5.33 to 5.40.",
    "aliases": [
     "vidura niti",
@@ -254,6 +255,7 @@
    "icon": "peacock-feather",
    "unit": "episodes",
    "numbering": "Cited by the Pune critical edition of the Mahabharata: book, chapter and verse. The Sanskrit is the vulgate text from Sanskrit Wikisource.",
+   "plus_numbers": true,
    "blurb": "Krishna’s practical counsel outside the Gita, across five books of the Mahabharata.",
    "aliases": [
     "krishna niti",

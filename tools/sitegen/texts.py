@@ -44,6 +44,8 @@ SCRIPTURES = [tid for tid in RELEASED if SHELF[tid] == 'scriptures']
 SHORT = [tid for tid in RELEASED if SHELF[tid] == 'short']
 IN_SENTENCE = {r['id']: r['in_sentence'] for r in RECORDS}
 OWN_CHAPTERS = {r['id']: r['own_chapters'] for r in RECORDS if r.get('own_chapters')}
+HEADED = {r['id'] for r in RECORDS if r.get('parts')}       # verses keyed by their full heading ('Rigveda 10.191.2')
+PLUS_NUMBERS = {r['id'] for r in RECORDS if r.get('plus_numbers')}
 HOME = {r['id']: r['url'] for r in RECORDS}     # each text's section and folder name on the site
 NAV = [(r['id'], r['nav']) for r in RECORDS if r['nav']]
 ICON = {r['id']: r['icon'] for r in RECORDS}

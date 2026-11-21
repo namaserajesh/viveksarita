@@ -178,7 +178,7 @@ def data(site):
     # A verse's id is its text and reference ('v:Gita 2.47'; a Vedic line by its reference alone), so only the
     # other points list theirs; the page rebuilds the rest. The builder stops if that rule ever fails.
     for v in reading(lib):
-        if v['id'] != 'v:' + (v['ref'] if v['text'] == 'Vedic' else v['text'] + ' ' + v['ref']):
+        if v['id'] != 'v:' + (v['ref'] if v['text'] in texts.HEADED else v['text'] + ' ' + v['ref']):
             raise BuildError(f'{v["id"]}: a verse id is no longer its text and reference; pages_graph.data and graph.js must change together')
     out = {
         'ids': order[:first_verse],
@@ -197,7 +197,7 @@ def data(site):
         'alias': {a: t['id'].lower() for t in texts.TEXTS for a in texts.ALIASES[t['id']] if ' ' not in a},
         'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()},
         'texts': [{'id': t['id'], 'name': lib.nodes['t:' + t['id']]['label'], 'short': t['short'], 'pig': t['pig'],
-                   'lang': texts.lang(t['id'])} for t in texts.TEXTS],
+                   'lang': texts.lang(t['id']), **({'headed': 1} if t['id'] in texts.HEADED else {})} for t in texts.TEXTS],
         'areas': [a['name'] for a in lib.areas],
         'areap': [urls.area(a) for a in lib.areas],
         'x': extra,

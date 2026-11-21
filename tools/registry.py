@@ -24,6 +24,8 @@ A record's fields:
   icon       the name of its drawn mark (tools/sitegen/icons.py), or null for the site's plain sign
   unit       what its parts are called on the site ('chapters', 'episodes', 'samasas')
   numbering  how its verse numbers are read, for its Sources entry
+  plus_numbers  optional, true when some verses are numbered after a critical-edition verse with a plus (5.33.15+2):
+             the reader explains such a number where it is met, and stops the build for a text without this flag
   blurb      one sentence on the shelf
   aliases    names a reader may type before a verse number in search ('bg', 'gita')
   own_chapters  optional: a text that is a run of chapters inside a larger work, numbered there, and also cited by
