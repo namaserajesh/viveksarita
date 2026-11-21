@@ -95,22 +95,19 @@ def emblem(candidates):
     return (short or fit or [None])[0]
 
 
-def cover_verse(site, depth, v, quiet=False):
+def cover_verse(site, depth, v):
     """One line set in a hub's opening band as a card on the deep pigment of its own text, in the manner of
     today's card on the home page, smaller: the reference as a chip, our meaning as the headline, the Sanskrit
     in the cover's yellow. Never called for a line unfit for guidance."""
     from . import texts, urls
     if not v.get('guide_ok'):
         raise ValueError(f'{v["id"]} is not fit for guidance and cannot be set on a cover')
-    # `quiet`: on an area hub the card is paper, not the deep pigment, so the starting points beside it lead
-    # (Rajesh Namase, 2026-11-21, design review Q1); the text's pigment stays as the chip's dot.
-    surface = 'cover-card cover-card-quiet' if quiet else 'cover-card surface-pig'
-    return (f'<figure class="{surface}" data-pig="{texts.BY_ID[v["text"]]["pig"]}">'
+    return (f'<figure class="cover-card surface-pig" data-pig="{texts.BY_ID[v["text"]]["pig"]}">'
             f'<p class="verse-ref">{site.link(depth, urls.verse(v), E(reference(site.lib, v)))}</p>'
             f'<blockquote class="cover-card-en">{E(v["en"])}</blockquote>{verse_text(v)}</figure>')
 
 
-def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig='', verse=None, verse_quiet=False, cls='', art=''):
+def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', pig='', verse=None, cls='', art=''):
     """The band a page opens on: where you are, the title in very large type, one or two lines of what is
     here. A hub's band is paper, like the home page's hero (Rajesh Namase, 2026-11-20). A text's own pages
     (`pig` given) open on the deep pigment of that text instead, the one binding left on an inner page:
@@ -130,7 +127,7 @@ def cover(site, depth, trail, title, lede='', *, display='', term='', extra='', 
     else:
         surface, wear = 'surface-page', ''
         if verse:
-            main = f'{head}<div class="cover-main"><div class="cover-words">{words}{extra}</div>{cover_verse(site, depth, verse, verse_quiet)}</div>'
+            main = f'{head}<div class="cover-main"><div class="cover-words">{words}{extra}</div>{cover_verse(site, depth, verse)}</div>'
         else:
             main = f'{head}{words}{extra}'
     return (f'<section class="cover {surface}{" " + cls if cls else ""}" id="top"{wear}><div class="wrap thread-in cover-in">'

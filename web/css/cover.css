@@ -52,11 +52,6 @@
 .cover-card .sa { margin: 0; font: 400 var(--text-sa-sm)/1.6 var(--font-read); color: var(--s-sanskrit); overflow-wrap: anywhere; }
 .cover-card .sa-line { display: block; padding-left: 1em; text-indent: -1em; }
 .cover-card .danda { color: var(--s-thread); }
-/* On an area hub the card is paper (design review Q1): the starting points beside it lead; the pigment stays as the chip's dot. */
-.cover-card-quiet { background: var(--s-raised); border: 1px solid var(--s-border); box-shadow: none; }
-.cover-card-quiet .verse-ref a { background: var(--s-wash); }
-.cover-card-quiet .verse-ref a::before { background: var(--pig, var(--s-thread)); }
-.cover-card-quiet .cover-card-en { font-size: clamp(1.125rem, 1rem + 0.4vw, 1.3125rem); }
 @media (min-width: 64rem) {
   .cover-main { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .cover-main > .cover-words { grid-column: 1 / span 7; }

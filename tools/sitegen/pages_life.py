@@ -103,7 +103,8 @@ def area(site, area_id):
               f'<p class="cover-hint">{hint}</p>'
               f'<ul>{"".join(pill(f) for f in feelings[:STARTS_SHOWN])}</ul>'
               + (f'<details class="more-starts"><summary>{C.count(len(more), "more starting point")}</summary><ul>{"".join(pill(f) for f in more)}</ul></details>' if more else '')
-              + f'<p class="cover-own">{site.link(depth, "#ask", "Or say it in your own words" + C.ARROW)}</p></nav>')
+              + f'<p class="cover-own">{site.link(depth, "#ask", "Or say it in your own words" + C.ARROW)}</p></nav>') if feelings else (
+              f'<p class="cover-own">{site.link(depth, "#ask", "Ask in your own words" + C.ARROW)}</p>')   # an area with no starting point yet
     crisis = f'<p class="crisis crisis-hub">{CRISIS}</p>' if area_id in CRISIS_AREAS else ''
 
     # The bands, in the order a newcomer needs them: plain questions and the themes first, then the topics, then
@@ -197,8 +198,9 @@ def area(site, area_id):
         if len(picks) == 3:
             break
     lines = C.band('Lines to start with', f'<div class="leaves leaves-three">{"".join(picks)}</div>', ident='lines') if picks else ''
-    where = C.band('Where to read for this', charts.area_texts(site, depth, area_id), ident='where', cls='band-raised',
-                   note='The texts this area’s lines come from, most first.')
+    ranked = charts.area_texts(site, depth, area_id)
+    where = C.band('Where to read for this', ranked, ident='where', cls='band-raised',
+                   note='The texts this area’s lines come from, most first.') if ranked else ''
 
     # On this page: the bands as pills under the starting points, as a theme page has its situations.
     marks = [(ident, label) for ident, label, band in (
@@ -209,8 +211,8 @@ def area(site, area_id):
               + ''.join(f'<li><a class="pill" href="#{ident}">{E(label)}</a></li>' for ident, label in marks) + '</ul></nav>')
 
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
-                    f'{E(prose_blurb(a["blurb"]))}: answers from {E(books)}, in plain words, each with the verse it comes from.',
-                    extra=starts + crisis + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero, verse_quiet=True)
+                    f'{E(prose_blurb(a["blurb"]))}: answers {"from " + E(books) + ", " if books else ""}in plain words, each with the verse it comes from.',
+                    extra=starts + crisis + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero)
 
     # Where next: the theme with the most situations first (the likeliest fit for someone who just arrived).
     first = max(a['themes'], key=lambda t: (len(lib.out(t, 'has')), -a['themes'].index(t)))

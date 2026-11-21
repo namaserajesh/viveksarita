@@ -324,13 +324,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   every later feeling id by one (`docs/situation-names.tsv` and the connection map's presets follow).
 - The record labels read "Checked against a printed edition" and "Checked against a second source"; a quote's
   actions on the opening fold under "Copy, save or share"; a reference link is set in the thread's red at 600;
-  the cover card is quieter on an area page; the Sanskrit sizes come from two tokens.
+  the Sanskrit sizes come from two tokens.
 - Smaller fixes from the same review: a copy, save or picture failure is marked as an error, not success; Copy and
   Save and the search box are hidden without JavaScript, and the menu button shows; visited starting points and
   pills are muted; the phone search box is 16px so iOS does not zoom; the site name shrinks at 320 wide instead of
-  hiding; long pills break between words at 200%; the tile arrow shows on touch screens; Copy and Save buttons meet
+  hiding, and hides below 21rem so the header stays one row at 320 wide; long pills break between words at 200%; the tile arrow shows on touch screens; Copy and Save buttons meet
   the touch size on phones; the current area is marked in the menu (`aria-current`); a quote's closing word and
-  mark stay together; icons carry their size; the site serves `/favicon.ico`.
+  mark stay together; icons carry their size; the site serves `/favicon.ico`; a folded book in the opening prints
+  whole; a jump within the page never looks visited; where to read names every text tied for third and says when
+  the first two tie.
 - The topics wheel (the home page's dial, the Wisdom Map, and each text's own graph) is a layout grid for a screen
   reader: one row per area or group, one cell per point holding its link, added by `web/js/wheel.js` with the arrow
   keys, so a page without the script keeps plain links. The spatial-navigation guide asks for a composite role

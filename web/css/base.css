@@ -166,7 +166,8 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .start { border-color: var(--s-border-control); }   /* a starting point asks a question: its edge is the control edge on every page */
 .start, .pill { max-width: 100%; overflow-wrap: break-word; }   /* a long word breaks only when it cannot fit whole */
 /* Opened before: a quieter edge and text, so a reader working through the pills sees where they have been. */
-.start:visited, .pill:visited { color: var(--s-muted); border-color: var(--s-border); }
+:is(.start, .pill):not([href^="#"]):visited { color: var(--s-muted); }   /* a jump within the page never looks spent */
+.pill:not([href^="#"]):visited { border-color: var(--s-border); }   /* a starting point keeps its control edge */
 /* Without the site script, copying and saving cannot work, so their buttons are not shown. */
 html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 /* A status line that reports a failure reads as one: a mark and bold text, as the Ask error does. */

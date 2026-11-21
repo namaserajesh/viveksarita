@@ -120,14 +120,14 @@ def _menu(site, depth, path=''):
 
 def _header(site, depth, section, ask, search=True, path=''):
     nav = []
-    for path, label in SECTIONS:
-        current = ' aria-current="true"' if section == path else ''
-        if path == 'life/':
-            nav.append('<li class="has-menu">' + site.link(depth, path, E(label), extra=current) +
+    for href, label in SECTIONS:   # not `path`: that is the page's own, which the menu marks as current
+        current = ' aria-current="true"' if section == href else ''
+        if href == 'life/':
+            nav.append('<li class="has-menu">' + site.link(depth, href, E(label), extra=current) +
                        f'<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" '
                        f'aria-label="Show the areas of life">{C.CHEVRON}</button></li>')
         else:
-            nav.append('<li>' + site.link(depth, path, E(label), extra=current) + '</li>')
+            nav.append('<li>' + site.link(depth, href, E(label), extra=current) + '</li>')
     home = E(site.href(depth, ''))
     # The key hint is written for any keyboard; the site script turns it into the Mac's sign on a Mac. It is a hint
     # for the eye only: a screen reader has its own ways to the search box.

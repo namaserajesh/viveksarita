@@ -357,3 +357,12 @@ if (main) {
     main.focus({ preventScroll: true });
   });
 }
+
+// A folded book in an area's opening prints whole: on paper a fold would leave only its name. Folds opened for the
+// print close again afterwards, so the page is as the reader left it.
+addEventListener('beforeprint', () => {
+  for (const d of document.querySelectorAll('details.book-fold:not([open])')) { d.open = true; d.dataset.printOpened = ''; }
+});
+addEventListener('afterprint', () => {
+  for (const d of document.querySelectorAll('details[data-print-opened]')) { d.open = false; delete d.dataset.printOpened; }
+});

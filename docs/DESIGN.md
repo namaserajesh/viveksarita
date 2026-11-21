@@ -336,7 +336,7 @@ newcomer's parts deepest. What it settled for every area page:
 | Each book of the opening folds, with the registry's line on what the book is under its name | A reader who has never heard of Vidura Niti learns what it is before reading it, and the long essays stay out of the way until opened |
 | Where to read is a ranked list with a bar per text and one sentence on where to start | The table asked the reader to compare numbers; the list answers "where do I start" |
 | Mind and Life and death carry the quiet help line | Fear, a mind that will not settle, grief and illness are where a crisis can hide |
-| Q1: the cover card is quieter on an area page (`.cover-card-quiet`) | Inferred from "fix all": the navy card outweighed the starting points |
+| Q1: the cover verse stays on its text's deep pigment, as on every hub | Rajesh Namase, 2026-11-21, on the navy card: "This color is good" (a paper card was tried under "fix all" and dropped) |
 | Q2: on a guidance surface our meaning comes first and the Sanskrit after it, smaller | Inferred from "fix all": a newcomer reads the meaning; the reader keeps the Sanskrit first |
 | Q3: a quote inside the opening folds its actions under "Copy, save or share" | Inferred from "fix all": a row of pills under every paragraph read as noise |
 | Q4: the topic pills leave the cover for Key ideas | Inferred from "fix all": the Sanskrit terms were the first thing a newcomer met |

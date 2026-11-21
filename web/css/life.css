@@ -164,7 +164,7 @@ html:not(.js) .wall-tools { display: none; }
 }
 @media (forced-colors: active) {
   .rank-bar > span { background: CanvasText; }
-  .crisis-hub, .cover-card-quiet { border: 1px solid CanvasText; }
+  .crisis-hub { border: 1px solid CanvasText; }
 }
 @media print {
   .cover-starts, .cover-onpage, .quote-more { display: none; }

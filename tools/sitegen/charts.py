@@ -251,13 +251,23 @@ def area_texts(site, depth, area_id):
     if not order:
         return ''
     top = n[(area_id, order[0]['id'])]
-    name = lambda t: lib.nodes['t:' + t['id']]['label'].removesuffix(' selection')
+    name = lambda t: prose_name(lib, t['id']).removeprefix('the ')   # a row's name; the sentence keeps "the"
     rows = ''.join(f'<li><span class="rank-name">{site.link(depth, texts.HOME[t["id"]] + "/", E(name(t)))}</span>'
                    f'<span class="rank-bar" aria-hidden="true"><span data-pig="{t["pig"]}" style="width:{100 * n[(area_id, t["id"])] / top:.1f}%"></span></span>'
                    f'<span class="rank-n">{C.count(n[(area_id, t["id"])], "line")}</span></li>' for t in order)
-    lead = [prose_name(lib, t['id']) for t in order[:3]]
-    return (f'<p class="rank-lead">Most of the lines for this area come from {E(and_list(lead))}. Start with {E(lead[0])}.</p>'
-            f'<ol class="rank" role="list">{rows}</ol>')
+    count = [n[(area_id, t['id'])] for t in order]
+    # The lead names the top three and any text tied with the third; "most" only when they hold more than half.
+    k = min(3, len(order))
+    while k < len(order) and count[k] == count[k - 1]:
+        k += 1
+    lead = [prose_name(lib, t['id']) for t in order[:k]]
+    if len(order) == 1:
+        sentence = f'All the lines for this area come from {lead[0]}.'
+    else:
+        share = 'Most' if 2 * sum(count[:k]) > sum(count) else 'Many'
+        start = f'Start with {lead[0]} or {lead[1]}, which have the most.' if count[0] == count[1] else f'Start with {lead[0]}.'
+        sentence = f'{share} of the lines for this area come from {and_list(lead)}. {start}'
+    return f'<p class="rank-lead">{E(sentence)}</p><ol class="rank" role="list">{rows}</ol>'
 
 
 def topic_homes(site, depth, topic_id):
