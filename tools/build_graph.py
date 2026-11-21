@@ -46,6 +46,10 @@ KEEP_TAGS = re.compile(r'religion-specific\.|devotional[^;]*|private counsel onl
 # A verse's explicit guide line (added 2026-11-21, plan v2: curated promotion kept apart from status and caution).
 GUIDE_WORDS = {'yes': True, 'no': False}
 LAYER = {t['id']: t['layer'] for t in CI.RECORDS}
+# A verse's source edition (added 2026-11-21): its own "Edition: <id>" line, else its text's first edition. An id must
+# be in docs/editions.json and in its text's list, so the Sources page names every edition a verse rests on.
+EDITIONS = CI.REGISTRY.editions()
+TEXT_EDITIONS = {t['id']: [e for e in t['editions'] if e in EDITIONS] for t in CI.RECORDS}
 
 
 def guide_eligible(v):
@@ -106,13 +110,17 @@ def verse_blocks():
                         yield cur
                     head = line[3:].strip()
                     cur = {'group': group, 'key': CI.key(head), 'head': head, 'file': rel(p), 'line': n,
-                           'sa': [], 'en': '', 'status': None, 'flag': False, 'why': '', 'guide': None}
+                           'sa': [], 'en': '', 'status': None, 'flag': False, 'why': '', 'guide': None, 'edition': None}
                 elif cur is None or line.startswith('#'):
                     continue
                 elif line.startswith('EN'):
                     cur['en'] = line.split(':', 1)[1].strip() if ':' in line else line
                 elif line.startswith('Status:'):
                     cur['status'] = line[len('Status:'):].strip()
+                elif line.startswith('Edition:'):
+                    if cur['edition'] is not None:
+                        fail(f'{rel(p)}:{n}: a verse takes at most one "Edition:" line')
+                    cur['edition'] = line[len('Edition:'):].strip()
                 elif line.startswith('Guide:'):
                     word = line[len('Guide:'):].strip()
                     if word not in GUIDE_WORDS or cur['guide'] is not None:
@@ -195,7 +203,11 @@ def build_verses(nodes):
         nodes[vid] = {'id': vid, 'type': 'verse', 'label': label, 'text': b['group'], 'ref': b['key'],
                       'file': b['file'], 'line': b['line'], 'sa': '\n'.join(re.sub(r'\s*॥[^॥]*॥\s*$', '॥', s) for s in b['sa']),
                       'en': b['en'], 'status': b['status'], 'flag': b['flag'], **({'why': b['why']} if b['why'] else {}),
-                      **({'guide_set': b['guide']} if b['guide'] is not None else {})}
+                      **({'guide_set': b['guide']} if b['guide'] is not None else {}),
+                      **({'edition': b['edition']} if b['edition'] is not None else {})}
+        if b['edition'] is not None and b['edition'] not in TEXT_EDITIONS[b['group']]:
+            fail(f"{b['file']}:{b['line']}: Edition: {b['edition']} is not one of {b['group']}'s editions in docs/texts.json "
+                 f"({', '.join(TEXT_EDITIONS[b['group']])}); add the edition to docs/editions.json and to the text's record")
         by_text.setdefault(b['group'], {})[b['key']] = vid
     return by_text
 

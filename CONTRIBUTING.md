@@ -38,7 +38,11 @@ so every change needs evidence a reader can check. The rules below keep that pro
    A verse may carry one line `Guide: no` (keep a line out of guidance although nothing flags it) or `Guide: yes`
    (offer a line from a text in the reading layer). `Guide: yes` never overrides a caution: the build stops.
    See [`scriptures/README.md`](scriptures/README.md#guide-lines).
-7. **One stage per change.** A pull request that changes Sanskrit should not also rewrite meanings, and
+7. **Every verse names its source edition.** A verse rests on its text's first edition in `docs/texts.json`
+   unless its block carries one line `Edition: <edition-id>` (a verse re-based on a print, for example). The id
+   must be in `docs/editions.json` and in the text's `editions` list, or the build stops; the audit counts verses
+   whose edition is missing and must find none. See [`scriptures/README.md`](scriptures/README.md#edition-lines).
+8. **One stage per change.** A pull request that changes Sanskrit should not also rewrite meanings, and
    the other way round. See "Building a new text" in the [README](README.md).
 
 ## Before you open a pull request

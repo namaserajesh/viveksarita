@@ -1,8 +1,9 @@
 """The content audit and the build manifest every build writes (_site/build-manifest.json).
 
 The audit counts what the library holds, from docs/graph.json and the registry: verses by text and status, how
-many are fit for guidance, how many wait on review, which texts are released, and two counts that must be 0:
-verses whose text names no source edition, and broken relationships (an edge or a ladder step that points at
+many are fit for guidance, how many wait on review, which texts are released, verses by source edition, and two
+counts that must be 0: verses whose source edition (their own Edition line, else their text's first edition) is
+not in docs/editions.json, and broken relationships (an edge or a ladder step that points at
 no node). tools/check_site.py --strict fails when either is not 0.
 
 The manifest says what the build was made from and what it made: the git trees of the content (scriptures/,
@@ -47,7 +48,11 @@ def audit(root):
     ids = {n['id'] for n in graph['nodes']}
     verses = [n for n in graph['nodes'] if n['type'] == 'verse']
     eds = texts.registry.editions()
-    unsourced = set(texts.registry.unsourced(texts.RECORDS, eds))
+    first = {r['id']: (r['editions'] or [None])[0] for r in texts.RECORDS}
+
+    def resolved(v):
+        """A verse's source edition: its own Edition line, else its text's first edition (None for an unknown text)."""
+        return v.get('edition') or first.get(v['text'])
     by_text = {}
     for r in texts.RECORDS:
         mine = [v for v in verses if v['text'] == r['id']]
@@ -56,6 +61,7 @@ def audit(root):
                             'status': {s: status[s] for s in STATUS_ORDER if status[s]},
                             'guide_eligible': sum(1 for v in mine if v['guide_ok']),
                             'guide_set': sum(1 for v in mine if 'guide_set' in v),
+                            'by_edition': dict(sorted(collections.Counter(resolved(v) for v in mine).items())),
                             'pending_review': sum(status[s] for s in PENDING)}
     broken = [f"edge {e['s']} -> {e['t']} ({e['type']})" for e in graph['edges'] if e['s'] not in ids or e['t'] not in ids]
     broken += [f"{n['id']} step {st['v']}" for n in graph['nodes'] for st in n.get('steps', []) if st['v'] not in ids]
@@ -67,7 +73,7 @@ def audit(root):
                        'status': {s: total[s] for s in STATUS_ORDER if total[s]},
                        'guide_eligible': sum(1 for v in verses if v['guide_ok']),
                        'pending_review': sum(total[s] for s in PENDING)},
-            'must_be_zero': {'missing_base_edition': sum(1 for v in verses if v['text'] in unsourced or v['text'] not in by_text),
+            'must_be_zero': {'missing_base_edition': sum(1 for v in verses if resolved(v) not in eds),
                              'broken_relationships': len(broken)},
             'broken': broken[:20]}
 

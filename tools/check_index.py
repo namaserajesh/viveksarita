@@ -82,7 +82,7 @@ def verses(folder):
             if line.startswith('## '):
                 if ref: out[ref] = ''.join(buf)
                 ref, buf = key(line[3:]), []
-            elif ref and not line.startswith(('EN', 'Check', 'Status', 'Guide:', '**')):
+            elif ref and not line.startswith(('EN', 'Check', 'Status', 'Guide:', 'Edition:', '**')):
                 buf.append(line)
         if ref: out[ref] = ''.join(buf)
     return out
@@ -137,7 +137,7 @@ def check_shape(folder):
             line = line.rstrip('\n')
             if line.startswith('## '):
                 inblock = True; continue
-            if not inblock or not line.strip() or line.startswith(('#', 'EN', 'Status:', 'Check:', '*')):
+            if not inblock or not line.strip() or line.startswith(('#', 'EN', 'Status:', 'Check:', 'Guide:', 'Edition:', '*')):
                 continue
             body = re.sub(r'॥[^॥]*॥', '', line)
             if re.search(r'[ऀ-ॿ]', body) and not re.search(r'[A-Za-z]{3,}', body):

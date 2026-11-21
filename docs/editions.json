@@ -282,6 +282,39 @@
    ],
    "changes": "Copied by script, line for line; differences from the Dev print and the corrections made are listed in the text's notes. Each correction is also noted in the Check line of the verse it touches.",
    "log": "scriptures/marathi-saints/dasbodh/README.md#corrections-log"
+  },
+  {
+   "id": "panini-office-brihadaranyaka-1916",
+   "title": "The Brihadaranyaka Upanishad, Panini Office, Allahabad, 1916, printed p. 533",
+   "host": "a scan on the Internet Archive (item in.ernet.dli.2015.284174), read from the page image",
+   "url": "https://archive.org/details/in.ernet.dli.2015.284174",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-16",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Brihadaranyaka Upanishad (Panini Office, Allahabad, 1916); public domain, credited by choice.",
+   "witnesses": [
+    "Works of Sri Sankaracharya, vol. 9, Vani Vilas Press, Srirangam, 1910 (archive.org wg1064), printed p. 611",
+    "Shankara's commentary as GRETIL and Sanskrit Wikisource (revision 119169) give it"
+   ],
+   "changes": "Brihadaranyaka 4.4.5 re-based on this print on 2026-11-16, its page image read twice independently with matching results; the paragraph is set on one line, words unchanged. Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log"
+  },
+  {
+   "id": "basu-upanishads-1911",
+   "title": "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911",
+   "host": "a scan on the Internet Archive (item isakenakathapran00basu)",
+   "url": "https://archive.org/details/isakenakathapran00basu",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-16",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu (Panini Office, Allahabad, 1911); public domain, credited by choice.",
+   "witnesses": [],
+   "changes": "None yet: no verse is based on this print. It is read today as a witness for the Isha, Katha and Mundaka lines, and is the planned base for their re-base.",
+   "log": "scriptures/vedic/README.md#sources-and-rights"
   }
  ]
 }

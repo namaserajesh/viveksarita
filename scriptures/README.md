@@ -71,6 +71,18 @@ decides it in this order:
 
 No verse carries a guide line yet; the default rule gives the same result as before the line existed.
 
+## Edition lines
+
+Each verse rests on one source edition, listed in `docs/editions.json` (title, address, revisions, license, credit,
+changes made). By default that is the first edition its text names in `docs/texts.json`. A verse copied from
+another edition, such as a line re-based on a print, carries one line beside its `Status:` line:
+
+    Edition: panini-office-brihadaranyaka-1916
+
+The id must be in `docs/editions.json` and in the text's `editions` list (so the Sources page names it), or
+`tools/build_graph.py` stops. Every build's audit counts verses whose edition is missing; it must be 0. Today one
+verse carries the line: Brihadaranyaka 4.4.5, re-based on the 1916 Panini Office print (2026-11-16).
+
 Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages:
 
 | Text | witness-checked | single-source | doubtful | print-checked |

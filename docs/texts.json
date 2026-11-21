@@ -147,7 +147,8 @@
    "layer": "guide",
    "released": true,
    "editions": [
-    "sa-wikisource-vedic"
+    "sa-wikisource-vedic",
+    "panini-office-brihadaranyaka-1916"
    ],
    "cover": {
     "master": "vedic",
