@@ -20,8 +20,9 @@ import math
 
 from . import chapters, texts
 
-RADIAL = {'Gita', 'Uddhava', 'Ramayana', 'Vedic'}
-ROWS = set(texts.NITI)
+def _style(text_id):
+    """A cover's drawing by shelf (docs/texts.json): the scriptures radial, the Niti texts in rows, the short ones a thread."""
+    return {'scriptures': 'radial', 'niti': 'rows'}.get(texts.SHELF[text_id], 'thread')
 
 
 def _n(x):
@@ -109,9 +110,9 @@ def thread(ch):
 
 def drawing(lib, text_id):
     ch = counts(lib, text_id)
-    if text_id in RADIAL:
+    if _style(text_id) == 'radial':
         return radial(ch)
-    if text_id in ROWS:
+    if _style(text_id) == 'rows':
         return rows(ch)
     return thread(ch)
 
@@ -126,7 +127,7 @@ KEY = {
 
 def key(text_id):
     unit = texts.BY_ID[text_id]['unit']
-    kind = 'radial' if text_id in RADIAL else 'rows' if text_id in ROWS else 'thread'
+    kind = _style(text_id)
     return KEY[kind].format(unit=unit, one=unit[:-1])
 
 

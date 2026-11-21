@@ -35,11 +35,15 @@ ALL = [_row(r) for r in RECORDS]          # every text, released or not, in shel
 BY_ID = {t['id']: t for t in ALL}
 RELEASED = [r['id'] for r in RECORDS if r['released']]
 TEXTS = [t for t in ALL if t['id'] in RELEASED]   # the texts this build shows; select() changes it in place
-NITI = [r['id'] for r in RECORDS if r['shelf'] == 'niti']
-SCRIPTURES = [r['id'] for r in RECORDS if r['shelf'] == 'scriptures']
+SHELF = {r['id']: r['shelf'] for r in RECORDS}
+# The texts this build shows on each shelf; select() changes them in place with TEXTS.
+NITI = [tid for tid in RELEASED if SHELF[tid] == 'niti']
+SCRIPTURES = [tid for tid in RELEASED if SHELF[tid] == 'scriptures']
 # Short selections: a few passages each. They sit on the shelf after the others and share one quiet
 # pigment (slate) until one grows into a text of its own.
-SHORT = [r['id'] for r in RECORDS if r['shelf'] == 'short']
+SHORT = [tid for tid in RELEASED if SHELF[tid] == 'short']
+IN_SENTENCE = {r['id']: r['in_sentence'] for r in RECORDS}
+OWN_CHAPTERS = {r['id']: r['own_chapters'] for r in RECORDS if r.get('own_chapters')}
 HOME = {r['id']: r['url'] for r in RECORDS}     # each text's section and folder name on the site
 NAV = [(r['id'], r['nav']) for r in RECORDS if r['nav']]
 ICON = {r['id']: r['icon'] for r in RECORDS}
@@ -53,6 +57,19 @@ def select(preview=False, hold=()):
     preview with them). Call it before the library is loaded: model.Library leaves out the verses of every text
     not shown."""
     TEXTS[:] = [t for t in ALL if preview or (t['id'] in RELEASED and t['id'] not in hold)]
+    for shelf, ids in (('niti', NITI), ('scriptures', SCRIPTURES), ('short', SHORT)):
+        ids[:] = [t['id'] for t in TEXTS if SHELF[t['id']] == shelf]
+
+
+def joined(words):
+    """Words joined for a sentence: 'A', 'A and B', 'A, B and C'."""
+    words = list(words)
+    return words[0] if len(words) == 1 else ', '.join(words[:-1]) + ' and ' + words[-1]
+
+
+def shown():
+    """The ids of the texts this build shows."""
+    return {t['id'] for t in TEXTS}
 
 
 def shows_release():
@@ -90,8 +107,7 @@ def language(text_id):
 
 def languages():
     """The library's languages in shelf order, joined for a sentence: 'Sanskrit and Marathi'."""
-    names = list(dict.fromkeys(language(t['id']) for t in TEXTS))
-    return names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+    return joined(dict.fromkeys(language(t['id']) for t in TEXTS))
 
 
 def in_sanskrit():

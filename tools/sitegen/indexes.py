@@ -249,5 +249,7 @@ def search(site):
     names = {t['id']: texts.ALIASES[t['id']] for t in texts.TEXTS}   # from the registry (docs/texts.json)
     alias = sorted(((name, text) for text, group in names.items() for name in group), key=lambda x: (-len(x[0]), x[0]))
     data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
-            'pig': {t['id']: t['pig'] for t in texts.TEXTS}}
+            'pig': {t['id']: t['pig'] for t in texts.TEXTS},
+            'label': {t['id']: texts.IN_SENTENCE[t['id']] for t in texts.TEXTS},   # how a sentence names each text
+            'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()}}   # Vidura 1.5 is Mahabharata 5.33.5
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)

@@ -46,9 +46,13 @@ def about(site):
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>. In India: <a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.',
         'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
         ident='limits', cls='band-raised')
+    eds = texts.registry.editions()
+    others = [f'the {texts.BY_ID[t["id"]]["short"]}’s {texts.language(t["id"])} from {eds[texts.EDITIONS[t["id"]][0]]["host"]}'
+              for t in texts.TEXTS if texts.lang(t['id']) != 'sa']   # the texts this build shows, from the registry
     made = C.band('How it is made', prose(
-        f'The texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource, '
-        f'and the Dasbodh’s Marathi from Marathi Wikibooks, under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
+        f'The texts and our English meanings are under <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Most Sanskrit base texts come from Sanskrit Wikisource'
+        + (f', and {E(texts.joined(others))}' if others else '')
+        + f', under the same license. {site.link(depth, "about/sources/", "Sources")} lists each text’s editions.',
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.',
         'This site names no author. Like the Vedas, which tradition holds to have none, it is the work of thousands of years: of Krishna, Chanakya, '
         'Vidura and the other voices in these texts, and of the many people who remembered the lines, copied them and kept the record. We have only arranged it.',
@@ -83,9 +87,10 @@ def checked(site):
     known = C.band('How a connection is known', '<dl class="marks">' + ''.join(
         f'<div><dt>{E(name)}</dt><dd>{E(what)} {C.count(basis[key], "connection")}.</dd></div>' for key, name, what in KNOWN) + '</dl>', ident='known')
     ctrl = lib.meta['parallels']['control']   # measured by tools/build_graph.py on every build
+    untranslated = [t['id'] for t in texts.TEXTS if texts.lang(t['id']) != 'sa']   # meanings written with no translation beside them
     rest = C.band('The rest of the record', prose(
         'The English meanings are our own, one plain sentence per verse, written from the original. For the Sanskrit texts they were read against '
-        'public-domain translations; for the Dasbodh no translation was used.',
+        'public-domain translations' + (f'; for {E(texts.joined("the " + texts.BY_ID[t]["short"] for t in untranslated))} no translation was used.' if untranslated else '.'),
         'A topic is attached to a verse only after a review in which one pass proposes it, a second argues against it and a third decides. Only accepted tags appear.',
         'Two verses are shown as the same line when their text matches letter group by letter group above a fixed threshold. '
         f'A control run on {ctrl["random_line_pairs"]:,} random pairs of lines passed {ctrl["random_passed"]:,} at that level, '

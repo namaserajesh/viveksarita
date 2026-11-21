@@ -192,6 +192,10 @@ def data(site):
         'g': ''.join(guide),                                            # 1: fit for guidance, so it may be a center or an answer
         'caution': caution_of, 'cs': sentences,
         'chap': [[chapters.title(lib, f)['name'], chapters.path(lib, f)] for f in chap_files],
+        # Short names a reader may type before a number in "Show another point" (one word each, from the registry's
+        # search names), and the texts cited by their own chapter count: graph.js keeps no list of texts.
+        'alias': {a: t['id'].lower() for t in texts.TEXTS for a in texts.ALIASES[t['id']] if ' ' not in a},
+        'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()},
         'texts': [{'id': t['id'], 'name': lib.nodes['t:' + t['id']]['label'], 'short': t['short'], 'pig': t['pig'],
                    'lang': texts.lang(t['id'])} for t in texts.TEXTS],
         'areas': [a['name'] for a in lib.areas],

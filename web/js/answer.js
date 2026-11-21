@@ -5,7 +5,7 @@
 
 import { el, link } from './dom.js';
 
-// `lang` is the verse's language tag: Sanskrit unless the data says otherwise (the Marathi Dasbodh carries 'mr').
+// `lang` is the verse's language tag: Sanskrit unless the data says otherwise (a Marathi text carries 'mr').
 function sanskrit(text, lang) {
   const p = el('p', { class: 'sa', lang: lang || 'sa' });
   for (const line of text.split('\n')) {

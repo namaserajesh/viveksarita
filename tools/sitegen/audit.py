@@ -72,6 +72,21 @@ def audit(root):
             'broken': broken[:20]}
 
 
+def public(a, shown):
+    """The audit as the manifest carries it: the texts this build shows and totals over them, so a public build names
+    no unreleased text; the must-be-0 counts cover the whole library (counts only, no names)."""
+    rows = {tid: row for tid, row in a['texts'].items() if tid in shown}
+    status = collections.Counter()
+    for row in rows.values():
+        status.update(row['status'])
+    return {'texts': rows,
+            'totals': {'texts': len(rows), 'verses': sum(r['verses'] for r in rows.values()),
+                       'status': {s: status[s] for s in STATUS_ORDER if status[s]},
+                       'guide_eligible': sum(r['guide_eligible'] for r in rows.values()),
+                       'pending_review': sum(r['pending_review'] for r in rows.values())},
+            'must_be_zero': a['must_be_zero']}
+
+
 def report(a):
     """The audit as the build prints it."""
     rows = [f"{'Text':<16}{'verses':>7}{'guide':>7}{'review':>8}  status", '-' * 72]
@@ -103,6 +118,7 @@ def files(out):
 
 
 def manifest(root, out, options, a):
+    """The manifest; `a` is the public audit."""
     return json.dumps({'built_by': 'tools/build_site.py', 'content': revision(root, CONTENT), 'code': revision(root, CODE),
                        'options': options, 'shown': [t['id'] for t in texts.TEXTS], 'audit': a, 'files': files(out)},
                       ensure_ascii=False, indent=1, sort_keys=True) + '\n'

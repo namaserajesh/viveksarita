@@ -68,6 +68,8 @@ def painted_covers(out):
     if set(covers) != registered:
         bad(f'docs/covers.json and docs/texts.json name different texts: {sorted(set(covers) ^ registered)} (run tools/make_covers.py)')
     for text_id, p in covers.items():
+        if text_id not in texts.shown():
+            continue   # an unreleased text's cover is not built
         if not p.get('alt'):
             bad(f'painted cover {text_id}: no words for the picture (alt)')
         for kind, part in (('painting', p), ('square', p.get('square'))):
@@ -138,53 +140,92 @@ def build_manifest(out, strict):
         bad(f'{audit.NAME} does not list every built file with its sha256 (run tools/build_site.py)')
     for key, n in m['audit']['must_be_zero'].items():
         if n and strict:
-            bad(f'audit: {key.replace("_", " ")} is {n}, and must be 0: {m["audit"]["broken"][:3]}')
+            bad(f'audit: {key.replace("_", " ")} is {n}, and must be 0 (tools/build_site.py prints which)')
+
+
+TEXT_FILES = ('.html', '.json', '.xml', '.txt', '.js', '.mjs', '.css', '.svg', '.webmanifest')
+
+
+def leaks(out, held):
+    """Every trace of the held texts in a build: a file named after one of their covers, and in every text file their
+    address, a cover file name, or any of their names (id, display name, short name, header label, the name a
+    sentence uses), matched as whole words."""
+    covers = json.load(open(os.path.join(ROOT, 'docs', 'covers.json'), encoding='utf-8'))
+    found = []
+    for tid in held:
+        r = next(x for x in texts.RECORDS if x['id'] == tid)
+        files = {x['file'] for x in covers.get(tid, {}).get('files', []) + covers.get(tid, {}).get('square', {}).get('files', [])}
+        names = sorted({tid, r['name'], r['short'], r['in_sentence']} | ({r['nav']} if r['nav'] else set()), key=len, reverse=True)
+        words = re.compile(r'(?<![A-Za-z])(?:' + '|'.join(re.escape(n) for n in names) + r')(?![A-Za-z])')
+        marks = [texts.HOME[tid] + '/'] + sorted(files)
+        for folder, _, names_here in os.walk(out):
+            for name in sorted(names_here):
+                rel = os.path.relpath(os.path.join(folder, name), out)
+                if name in files:
+                    found.append(f'{rel} is a cover picture of {tid}')
+                if not name.endswith(TEXT_FILES):
+                    continue
+                with open(os.path.join(folder, name), encoding='utf-8') as f:
+                    body = f.read()
+                hit = next((m for m in marks if m in body), None) or (words.search(body) or [None])[0]
+                if hit:
+                    found.append(f'{rel} carries "{hit}" of {tid}')
+    return found
 
 
 def release_flag(tmp):
     """A text the registry marks unreleased never reaches the public build, and a preview build brings it in. No
-    real text is unreleased today, so the test holds one back (build_site.py --hold): the smallest released text
-    that no ladder or dialogue steps into, keyed by its reference rather than its heading. The public build must
-    then have no page for it, no address of it in any page, data file or the sitemap, no verse of it in the search,
-    Ask or graph data, and no line of it in the answer pack; the preview build must have its home page."""
+    real text is unreleased today, so the test holds two back (build_site.py --hold): the smallest released text
+    that no ladder or dialogue steps into, and the largest one the library can do without (a text whose lines alone
+    stand behind some advice, or that a ladder steps into, cannot be held: the build stops, which is its own guard).
+    The public build must then carry no trace of either (leaks() above: pages, addresses, data, scripts, stylesheets,
+    pictures and names), no verse of them in the search, Ask or graph data, and no line of them in the answer pack;
+    the preview build must have their home pages and cover pictures."""
     graph = json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))
     stepped = {st['v'] for n in graph['nodes'] for st in n.get('steps', [])}
     by_text = collections.defaultdict(list)
     for n in graph['nodes']:
         if n['type'] == 'verse':
             by_text[n['text']].append(n['id'])
-    plain = {r['id'] for r in texts.RECORDS if r['released'] and not r.get('parts')}
-    held = min((t for t in plain if not stepped & set(by_text[t])), key=lambda t: (len(by_text[t]), t), default=None)
-    if held is None:
-        sys.exit('check_site: no released text is free of ladders and dialogues to hold back for the release-flag test')
-    home = texts.HOME[held] + '/'
+    plain = sorted((r['id'] for r in texts.RECORDS if r['released'] and not r.get('parts') and not stepped & set(by_text[r['id']])),
+                   key=lambda t: (len(by_text[t]), t))
+    if len(plain) < 2:
+        sys.exit('check_site: fewer than two released texts are free of ladders and dialogues to hold back for the release-flag test')
     build = os.path.join(ROOT, 'tools', 'build_site.py')
     out, svc, prev = (os.path.join(tmp, name) for name in ('held', 'held-service', 'held-preview'))
-    subprocess.run([sys.executable, '-I', '-B', build, '--hold', held, '--site-url', 'https://example.org/library', '--out', out, '--service-out', svc],
+    held = None
+    for big in reversed(plain[1:]):   # the largest the build accepts
+        run = subprocess.run([sys.executable, '-I', '-B', build, '--hold', plain[0], '--hold', big, '--site-url', 'https://example.org/library',
+                              '--out', out, '--service-out', svc], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if run.returncode == 0:
+            held = [plain[0], big]
+            break
+    if held is None:
+        sys.exit(f'check_site: the build refused to hold back {plain[0]} with any other text')
+    subprocess.run([sys.executable, '-I', '-B', build, *[a for t in held for a in ('--hold', t)], '--preview', '--out', prev, '--service-out', svc + '-p'],
                    check=True, stdout=subprocess.DEVNULL)
-    subprocess.run([sys.executable, '-I', '-B', build, '--hold', held, '--preview', '--out', prev, '--service-out', svc + '-p'],
-                   check=True, stdout=subprocess.DEVNULL)
-    if os.path.exists(os.path.join(out, *home.split('/'))):
-        bad(f'release flag: the public build has pages for {held}, which is held back as unreleased')
-    if not os.path.isfile(os.path.join(prev, *home.split('/'), 'index.html')):
-        bad(f'release flag: the preview build has no home page for {held}')
-    for folder, _, files in os.walk(out):
-        for name in sorted(files):
-            if name.endswith(('.html', '.json', '.xml', '.txt')):
-                with open(os.path.join(folder, name), encoding='utf-8') as f:
-                    if home in f.read():
-                        bad(f'release flag: {os.path.relpath(os.path.join(folder, name), out)} carries an address of {held}, which is unreleased')
+    print(f'release flag: held back {" and ".join(f"{t} ({len(by_text[t])} verses)" for t in held)}', file=sys.stderr)
+    for problem in leaks(out, held):
+        bad(f'release flag: {problem}, which is unreleased')
     data = os.path.join(out, 'assets', 'data')
     search = json.load(open(os.path.join(data, 'search.json'), encoding='utf-8'))
     ask = json.load(open(os.path.join(data, 'ask.json'), encoding='utf-8'))
     library = json.load(open(os.path.join(data, 'library.json'), encoding='utf-8'))
-    if any(v['x'] == held for v in search['v']) or any(t == held for _, t in search['alias']) or held in search['pig'] or held in ask['pig']:
-        bad(f'release flag: the search or Ask data names {held}, which is unreleased')
-    if f't:{held}' in library['ids']:
-        bad(f'release flag: the graph data lists {held}, which is unreleased')
     pack = open(os.path.join(svc, 'pack.txt'), encoding='utf-8').read()
-    if any(row.split(' | ')[1].startswith(held + ' ') for row in pack.split('\n') if re.match(r'\d+ \| ', row)):
-        bad(f'release flag: the answer pack holds a line of {held}, which is unreleased')
+    covers = json.load(open(os.path.join(ROOT, 'docs', 'covers.json'), encoding='utf-8'))
+    for tid in held:
+        home = texts.HOME[tid] + '/'
+        if any(v['x'] == tid for v in search['v']) or any(t == tid for _, t in search['alias']) or tid in search['pig'] or tid in ask['pig']:
+            bad(f'release flag: the search or Ask data names {tid}, which is unreleased')
+        if f't:{tid}' in library['ids']:
+            bad(f'release flag: the graph data lists {tid}, which is unreleased')
+        if any(row.split(' | ')[1].startswith(tid + ' ') for row in pack.split('\n') if re.match(r'\d+ \| ', row)):
+            bad(f'release flag: the answer pack holds a line of {tid}, which is unreleased')
+        if not os.path.isfile(os.path.join(prev, *home.split('/'), 'index.html')):
+            bad(f'release flag: the preview build has no home page for {tid}')
+        for x in covers.get(tid, {}).get('files', []):
+            if not os.path.isfile(os.path.join(prev, 'assets', 'img', 'covers', x['file'])):
+                bad(f'release flag: the preview build lacks the cover picture {x["file"]}')
     return out, prev
 
 

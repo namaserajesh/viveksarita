@@ -178,8 +178,14 @@ def main():
         write(args.out, os.path.join(path, 'index.html'), fragment(text) if args.preview and not path else text)
     for path, text in data.items():
         write(args.out, path, text)
+    # Painted covers ship only for the texts this build shows: an unreleased text's pictures stay out of a public build.
+    with open(os.path.join(ROOT, 'docs', 'covers.json'), encoding='utf-8') as f:
+        painted = json.load(f)
+    hidden = {x['file'] for tid, p in painted.items() if tid not in texts.shown()
+              for x in p['files'] + p.get('square', {}).get('files', [])}
     for folder in ('css', 'js', 'img', 'fonts'):
-        shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
+        shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder),
+                        ignore=lambda where, names: [n for n in names if os.path.basename(where) == 'covers' and n in hidden])
     # A stylesheet's comments are notes for whoever edits it (the reason for a rule, who decided it and when).
     # They stay in web/css/ and never ship: the site names no one, and a reader's browser has no use for them.
     for name in sorted(os.listdir(os.path.join(args.out, 'assets', 'css'))):
@@ -209,9 +215,11 @@ def main():
     write(args.service_out, 'pack.txt', pack)
     write(args.service_out, 'library.mjs', module)
     # The audit and the manifest come last, so the manifest can name every file the build wrote.
+    # The manifest carries the audit of the texts this build shows (a public build names no unreleased text, and a
+    # held text is only counted); the full audit, unreleased texts included, is printed for whoever runs the build.
     report = audit.audit(ROOT)
-    options = {'preview': args.preview, 'design': args.design, 'site_url': base, 'hold': sorted(args.hold)}
-    write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, report))
+    options = {'preview': args.preview, 'design': args.design, 'site_url': base, 'held': len(args.hold)}
+    write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, audit.public(report, texts.shown())))
     print(audit.report(report))
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
 

@@ -13,6 +13,7 @@ A record's fields:
   name       its display name in the graph ('Bhagavad Gita', 'Ramayana selection')
   short      the short name on tags and covers ('Gita')
   nav        its label in the header's second row of links, or null to leave it out of that row
+  in_sentence how a sentence names it ('the Bhagavad Gita', 'Chanakya Niti'), as search's "no such verse" note does
   sa         its own title in Devanagari, copied from `attested` (never typed from memory), or null
   attested   the repo file that holds `sa`, or null
   lang       the HTML language tag of its verses: 'sa' (Sanskrit) or 'mr' (Marathi)
@@ -25,6 +26,8 @@ A record's fields:
   numbering  how its verse numbers are read, for its Sources entry
   blurb      one sentence on the shelf
   aliases    names a reader may type before a verse number in search ('bg', 'gita')
+  own_chapters  optional: a text that is a run of chapters inside a larger work, numbered there, and also cited by
+             its own chapter count ({"book": 5, "first": 33, "count": 8}: Vidura 1.5 is Mahabharata 5.33.5)
   parts      for a text whose verses are keyed by their full heading (the Vedic selection), the names a
              citation may begin with ('Rigveda', 'Isha Upanishad'); absent for the others
   layer      'guide' (its lines may be offered as guidance unless a caution or a `Guide: no` line says
@@ -44,7 +47,7 @@ PATH = os.path.join(ROOT, 'docs', 'texts.json')
 SHELVES = ('scriptures', 'niti', 'short')
 LAYERS = ('guide', 'reading')
 LANGS = ('sa', 'mr')
-REQUIRED = ('id', 'name', 'short', 'nav', 'sa', 'attested', 'lang', 'shelf', 'folder', 'url', 'pigment', 'icon',
+REQUIRED = ('id', 'name', 'short', 'nav', 'in_sentence', 'sa', 'attested', 'lang', 'shelf', 'folder', 'url', 'pigment', 'icon',
             'unit', 'numbering', 'blurb', 'aliases', 'layer', 'released', 'editions', 'cover')
 EDITIONS = os.path.join(ROOT, 'docs', 'editions.json')
 EDITION_FIELDS = ('id', 'title', 'host', 'url', 'permalink', 'revisions', 'retrieved', 'license', 'license_url', 'attribution',

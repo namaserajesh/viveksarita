@@ -147,11 +147,13 @@ def scriptures(site):
                      note='Only lines fit for guidance are counted. Shading compares within a text, so a short text is not always pale. '
                           'The short selections are left out: a few passages are too few to compare.')
     checked = C.band('How the texts were checked', charts.status_bars(site, depth, order), ident='checked', cls='band-raised')
-    nxt = C.where_next(site, depth, [
-        (urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here'),
-        ('niti/', 'Niti', 'Chanakya, Vidura and Krishna on living among people'),
+    from .pages_niti import who
+    gita = [(urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here')] if 'Gita' in texts.SCRIPTURES else []
+    nxt = C.where_next(site, depth, gita + [
+        ('niti/', 'Niti', f'{who()} on living among people'),
         ('wisdom-map/', 'How ideas connect', 'How the texts and topics connect')])
+    lead = texts.joined([texts.IN_SENTENCE[t] for t in texts.SCRIPTURES] + [f'{texts.word(len(texts.NITI))} Niti texts', 'more'])
     return page(site, path=path, title=[f'Scriptures: {texts.count_word()} texts with plain English meanings', f'Scriptures: {texts.count_word()} texts in plain English'],
-                description=f'The Bhagavad Gita, the Uddhava Gita, the Ramayana, the Vedas, three Niti texts and more: {total:,} verses, '
+                description=f'{lead[0].upper()}{lead[1:]}: {total:,} verses, '
                             'each in its own language with a plain English meaning.',
                 body=cover + books + by_text + checked + nxt, styles=('cover', 'shelf', 'charts'), section='scriptures/')
