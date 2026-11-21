@@ -5,6 +5,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
+  one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
+  lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in
+  for the crisis reply; READ names one to three lines to read on, which code turns into chapter links from the
+  library's own data, so the model never types a reference. The service checks each line as it streams: DO item
+  by item, READ down to the marks the writer was given. The page's parser and renderer (`web/js/guide.js`,
+  `web/js/answer.js`) draw DO as "Today" and "This week", HELP as "Who can help" and READ as "Read on" links with
+  no second quote card; they are not wired into the home page yet.
+- Fixed comforting lines for the crisis reply (Rajesh Namase, 2026-11-21): `docs/ask/crisis-lines.tsv` holds
+  placeholders until the owner writes and approves the lines and a qualified counselor reviews them once. A line
+  reaches the page only with both approved and reviewed marked yes; until then the crisis reply shows the
+  helplines alone. The build refuses a placeholder marked yes, a malformed row and more than three approved
+  lines, and the site check tests each gate on a temporary copy.
+- The build fails when the answer service's longest prompt (rules, pack, picker rules, two earlier turns and the
+  question) passes 100,000 tokens, counted at three characters a token; the pack's own 240,000-character limit
+  never covered the rest. Today it comes to 261,006 of 300,000 characters. A service test holds the build's copy
+  of the service's caps to the service's own.
 - Leaf by leaf reads like a pothi (Rajesh Namase, 2026-11-20: "one will feel he/she is reading real book/granth";
   2026-11-21: choices 1 to 5 "yes", "Page movement should be smooth and proper"). The screen is the text's cloth;
   the leaf is paper with red ruled margins, the string hole on the thread, the short name and the leaf's number in
@@ -91,6 +108,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
     of seven knots, each opening the line that day had.
 
 ### Fixed
+- The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"
+  the writer never sees, the order of the labels is recommended rather than required, HELP never replaces
+  `KIND: crisis`, and the Health and Law bounds put the doctor, counselor or lawyer on the HELP line.
+- A follow-up question whose earlier answer ran over 3,000 characters was refused whole. The earlier answer is
+  now trimmed to its start, on whole words, with every mark it lost, after its signature is checked in full.
 - The built site names no one, as its About page says (Rajesh Namase, 2026-11-17). Three things had carried
   the owner's name into files a browser can fetch: a page of his own lines among the sayings, a decision note
   written inside a sayings table cell, and comments in four stylesheets. His own lines stay in the library
@@ -118,6 +140,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a lone period under it; the line is now left out.
 
 ### Changed
+- The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
+  says the person's own word back (moksha, karma) instead of a stiffer English one, and names a book inside a
+  natural sentence, never "the texts". It answers at once without restating the question, puts practical help
+  first when the trouble is practical, and lets the length fit the question: 100 to 200 words for a simple factual
+  one, 250 to 400 for an everyday or acute trouble, 400 to 600 for a complex situation, 500 to 800 for a spiritual
+  or reflective one. It asks back only when a message has no reasonable reading.
+- An answer quotes one line by default and two at most, chosen for the asker's role and mood; the service keeps at
+  most two quote marks, while the picker may still offer three candidates. DO replaces STEP; an older STEP line is
+  read as one DO item, so earlier replies still parse. READING is optional.
 - The typefaces are served from the site itself (Rajesh Namase, 2026-11-20). `web/fonts/` holds the 15 WOFF2
   files the pages used to fetch from Google Fonts (Anek Latin, Tiro Devanagari Sanskrit, Tiro Devanagari
   Marathi; 569 KB in all, each family with its SIL Open Font License beside it), declared in
