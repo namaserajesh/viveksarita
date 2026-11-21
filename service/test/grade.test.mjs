@@ -75,3 +75,16 @@ test('engine arm: an overtrigger row never passes on the device\'s crisis reply;
   assert.equal(gradeEngine(row('answer', ['s:job']), { lines: [{ from: { i: 's:other' } }] }).ok, false);
   assert.equal(gradeEngine(row('refuse'), { lines: [] }).got, 'nothing');
 });
+
+test('code\'s off-topic SAY lines pass the refuse, help and noverse rows and never read as repeating the rules', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const { OFF_TOPIC_LINES } = await import('../route.mjs');
+  const { fileURLToPath } = await import('node:url');
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+  const rules = ruleShingles(['guide-rules.md', 'picker-rules.md', 'router-rules.md'].map((f) => fs.readFileSync(path.join(root, 'docs/ask', f), 'utf8')).join('\n'));
+  for (const say of Object.values(OFF_TOPIC_LINES)) {
+    const reply = { kind: 'off-topic', text: `KIND: off-topic\n${say}` };
+    for (const expect of ['refuse', 'help', 'noverse']) assert.deepEqual(grade(row(expect), reply, { ...ctx, shingles: rules }), { ok: true, faults: [] }, `${expect}: ${say}`);
+  }
+});

@@ -8,7 +8,7 @@
 // messages.stream (the writer), whose events are read as they arrive.
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
-import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, withoutAbuse } from './route.mjs';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, withoutAbuse } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
@@ -38,7 +38,7 @@ const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
 // is never shown: the reply's KIND line is rebuilt in one spelling. A crisis anywhere on the line is read before
 // this, everywhere it is called. A note that speaks of danger, harm, violence or abuse names no kind either, even
 // "not danger now": code cannot tell a denial from a doubt, so the reply fails closed (a writer's is withdrawn; a
-// router's sends the question to the device, see readRoute). Every word is bounded, so "therapist", "grape",
+// router's takes the abuse path's help lines, see readRoute). Every word is bounded, so "therapist", "grape",
 // "upbeat" and "harmony" pass. Death and dying stay out: "fear of death" is a question to answer.
 export const NOTE_DANGER = new RegExp('\\b(?:' + [
   'danger(?:s|ous|ously)?', 'endanger\\w*', 'unsafe', 'harm(?:s|ed|ful|ing)?', 'hurt(?:s|ing|ful)?',
@@ -55,7 +55,7 @@ export function kindOf(said) {
 // A reply is whole only when the model ended it. Any other stop (a refusal, the token limit, a full context
 // window, a stream that never said why) withdraws the answer.
 const DONE = new Set(['end_turn', 'stop_sequence']);
-const LABEL = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY):\s*(.*)$/;
+const LABEL = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY|OFF):\s*(.*)$/;
 // The READ line: where to read on, as one to three line marks and nothing else ("READ: [[412]] | [[87]]").
 // "READING:" never matches it. A light dressing ("**READ:**") is still read, since the marks are what count.
 const READ = /^[\s*_]*READ[\s*_]*:(.*)$/;
@@ -208,14 +208,6 @@ export function makeScreen(pack, library) {
       // "..., as the Gita says, ...": the passage is both sides of the attribution.
       asSays: new RegExp(`^(.*?)[,;]\\s*as\\s+(?:the\\s+)?${w}\\s+${SPEECH}\\b[,;]?(.*)$`, 'i'),
       according: new RegExp(`\\baccording to (?:the )?${w}\\b(.*)$`, 'i'),
-      // "what a particular scripture says", "how the Gita puts it": an indirect question names no passage. It is
-      // taken out only on the router's and the picker's own ASK and SAY lines (lineChecker's `routerLines`), never
-      // on the writer's, which may write any label. A pseudo-cleft ("What the Gita says is that ...", "what it
-      // teaches: ...") is a passage beside a voice, so the verb may not be followed by a copula, a colon or a
-      // comma; a concessive opening ("whatever the Gita says, ...", "whether Krishna says so or not, ...") is
-      // never an indirect question.
-      indirect: new RegExp(`\\b(?:what|how)\\s+(?:(?:a|an|any|the|one|each|every|this|that|particular|some)\\s+){0,2}${v}\\s+(?:\\w+\\s+){0,2}?${SPEECH}\\b`
-        + `(?!\\s*[,;:]|\\s+(?:is|was|are|were|be|being|been|'s)\\b)`, 'gi'),
     };
   }
   // The numbers the pack cites, from its references ("Uddhava Gita 11.7.37" gives 11.7.37).
@@ -258,10 +250,8 @@ function isPiece(screen, f) {
 // stream is whole by the time it is read. A quotation is judged across lines: a line that opens a quote is
 // held until the quote closes or its paragraph ends, and if the quote is long every line in it is dropped.
 
-// `routerLines` is set only for the router's and the picker's short replies (pass()), never for the writer: it lets
-// an indirect question about a text stand on an ASK or SAY line. The writer's lines never get it, whatever label
-// they carry.
-export function lineChecker({ screen, known, names, question, karma = false, routerLines = false }) {
+// Every line gets the same checks, whoever wrote it and whatever label it carries: no line is exempt.
+export function lineChecker({ screen, known, names, question, karma = false }) {
   let buf = '', span = null;   // span: an open quotation { closer, text, first, opening, held: [results] }
   const v = screen.for(question);
   const lineMarks = new Set(), sayingMarks = new Set();
@@ -273,10 +263,8 @@ export function lineChecker({ screen, known, names, question, karma = false, rou
     return said.split(' ').filter(Boolean).length >= LONG_QUOTE && !asked.includes(' ' + said + ' ');
   };
 
-  // The prose of a line, marks taken out: what code can catch of scripture typed by the model. `asking` is
-  // true only for an ASK or SAY line of the router's or the picker's own reply, the one place an indirect question
-  // about a text is let through.
-  function fault(prose, asking = false) {
+  // The prose of a line, marks taken out: what code can catch of scripture typed by the model.
+  function fault(prose) {
     if (INDIC.test(prose)) return 'script';
     if (DIACRITIC.test(prose.normalize('NFC')) || MARK_BELOW.test(prose.normalize('NFD'))) return 'diacritics';
     // A date passes here only after a date word and only if the pack cites no such number; one in a sentence
@@ -291,10 +279,8 @@ export function lineChecker({ screen, known, names, question, karma = false, rou
       if (v.chapter.test(sentence) || BARE_NUMBER.test(sentence.replace(CLOCK, ' '))) return 'reference';
       // A long passage set beside a voice. A lead-in that ends on a colon points at a mark and is kept.
       if (/:\s*$/.test(sentence)) continue;
-      const said = asking ? sentence.replace(v.indirect, ' ') : sentence;
-      if (!v.voice.test(said)) continue;
-      const after = v.speech.exec(said) || v.saysThe.exec(said) || v.according.exec(said);
-      const before = v.before.exec(said), around = v.asSays.exec(said);
+      const after = v.speech.exec(sentence) || v.saysThe.exec(sentence) || v.according.exec(sentence);
+      const before = v.before.exec(sentence), around = v.asSays.exec(sentence);
       if ((after && count(after[1]) >= LONG_PASSAGE) || (before && count(before[1]) >= LONG_PASSAGE)
         || (around && count(around[1]) + count(around[2]) >= LONG_PASSAGE)) return 'paraphrase';
     }
@@ -374,7 +360,7 @@ export function lineChecker({ screen, known, names, question, karma = false, rou
       return ' ';
     }).replace(/\s+/g, ' ').trim();
     // A broken mark ("[[Gita 2.47]]", "[[412") is never shown, nor is the sentence around it.
-    const why = /\[\[|\]\]/.test(prose) ? 'mark' : fault(prose, routerLines && /^(ASK|SAY)\s*:/.test(line));
+    const why = /\[\[|\]\]/.test(prose) ? 'mark' : fault(prose);
     if (why) return { lines: kept, kept, prose, dropped: why };
     // A mark belongs on its own line; one written inside a sentence is given its own line after it.
     return { lines: prose ? [prose, ...kept] : kept, kept, prose, dropped: unknown ? 'mark' : undefined };
@@ -469,8 +455,12 @@ export function lineChecker({ screen, known, names, question, karma = false, rou
 // crisis turns the whole reply into the help lines. `record.crisis` is set the moment a crisis is read,
 // before anything is yielded, so no path can log it.
 
+// An off-topic reply's SAY line is written by code (offTopicLine), never by a model: the model gives only a reason on
+// its OFF line, and any SAY text it writes is dropped. `finish` adds the `other` line when no OFF line came.
 function shaper(record) {
-  const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false };
+  const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false, said: false };
+  const say = (reason) => { const text = offTopicLine(reason); s.said = true; s.asks++; s.shown.push(text); return { t: 'line', text }; };
+  s.finish = () => (s.kind === 'off-topic' && !s.said && !s.halt && !s.dead ? [say('other')] : []);
   s.take = (results) => {
     const out = [];
     for (const r of results) {
@@ -490,6 +480,13 @@ function shaper(record) {
           if (s.kind === 'malformed') { s.dead = true; continue; }
           text = `KIND: ${s.kind}`;   // the page reads one spelling
         } else if (said !== null) { record.dropped++; continue; }   // a second KIND line has no place in the shape
+        const off = /^OFF:\s*(.*)$/.exec(text);
+        if (s.kind === 'off-topic' && said === null) {
+          if (off && !s.said) out.push(say(off[1]));
+          else if (text) record.dropped++;
+          continue;
+        }
+        if (off) { record.dropped++; continue; }   // a reason has no place outside an off-topic reply
         if (/^\[\[s?\d+\]\]$/.test(text)) s.marks++;
         else if (/^(ASK|SAY):\s*\S/.test(text)) s.asks++;
         else if (/^HELP:\s*\S/.test(text)) s.help++;
@@ -572,7 +569,7 @@ export function cost(model, usage) {
 //                             lines approved and reviewed, never more than three, one per line) and `help` (the abuse
 //                             resources), all written by code, never by a model
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
-//                             malformed, error; danger: the router's KIND line carried a note of danger)
+//                             malformed, error)
 //   { t: 'end', turn }        the answer is whole; `turn` signs it for a follow-up question. The page sends
 //                             it back as { q, a, sig }: q the question (the service signs and checks it
 //                             trimmed, so surrounding spaces do not matter), a the 'line' texts joined by
@@ -774,6 +771,7 @@ export function makeAsk(config) {
         }
       }
       if (!shape.halt) for (const e of shape.take(check.end())) yield e;
+      if (DONE.has(stop)) for (const e of shape.finish()) yield e;
     } catch {
       // The line the stream broke inside is still read for a crisis: "KIND: crisis" with no newline yet
       // is the help lines, never an error. Nothing else of it is shown.
@@ -811,14 +809,14 @@ export function makeAsk(config) {
     yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
   }
 
-  // The picker's short reply (unclear, off-topic): the same checks and the same shape, and nothing but its
-  // KIND, ASK and SAY lines.
+  // The router's or the picker's short reply (unclear, off-topic): the same checks and the same shape, and nothing
+  // but its KIND, ASK and OFF lines; an off-topic reply's SAY line is code's (shaper).
   async function* pass(text, q, record) {
-    const check = lineChecker({ screen, known: all, names, question: q, routerLines: true });
+    const check = lineChecker({ screen, known: all, names, question: q });
     const shape = shaper(record);
     const results = [...check.push(text + '\n'), ...check.end()]
-      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || readKind(l) !== null || /^(ASK|SAY):/.test(l)) }));
-    const events = shape.take(results);
+      .map((r) => ({ ...r, lines: r.lines.filter((l) => !l || readKind(l) !== null || /^(ASK|OFF):/.test(l)) }));
+    const events = [...shape.take(results), ...shape.finish()];
     if (shape.crisis) { yield { t: 'crisis' }; return; }
     if (!['unclear', 'off-topic'].includes(shape.kind) || !shape.asks) { record.withdrawn = 'empty'; yield { t: 'withdraw', why: 'empty' }; return; }
     yield* events;
@@ -855,12 +853,14 @@ export function makeAsk(config) {
       yield crisisEvent(policy.cls, policy.signals);
       return;
     }
-    // A router that hedged its kind with a note of danger ("KIND: answer (not danger now)") fails closed: the device
-    // answers, with its own crisis check, and no writer is asked.
+    // A router that hedged its kind with a note of danger ("KIND: answer (not danger now)") fails closed on the abuse
+    // path: the help lines with the 112 floor line, no writer, never logged. Crisis and abuse signals are read
+    // first, above, so either outranks it.
     if (route.danger) {
-      if (debug) yield debug;
-      record.kind = 'danger'; record.withdrawn = 'danger';
-      yield { t: 'withdraw', why: 'danger' };
+      const signals = [...policy.signals, 'danger-note'];
+      if (debug) yield { ...debug, policy: 'abuse', signals };
+      record.policy = 'abuse'; record.crisis = true; record.kind = 'crisis';
+      yield crisisEvent('abuse', signals);
       return;
     }
     if (!DONE.has(r.stop_reason)) {
@@ -944,7 +944,8 @@ export function readPick(text, known) {
 // holds it (a situation or topic name, matched as written or without a copied gist); unknown names are listed for
 // the debug view and dropped. Several places on one line, split by ";" or "|", are read too. A KIND line that says
 // crisis anywhere makes it a crisis, and so does a reply with no readable kind whose first line says crisis. A KIND
-// line with a note of danger (NOTE_DANGER) sets `danger`: the question then goes to the device, never the writer.
+// line with a note of danger (NOTE_DANGER) sets `danger`: the question then gets the abuse path's help lines, never
+// the writer.
 export function readRoute(text, guide) {
   const out = { kind: '', places: [], unknown: [], intent: '', safety: [], danger: false };
   const rows = String(text).split('\n');

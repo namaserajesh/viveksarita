@@ -21,7 +21,7 @@ SAYING: one saying number such as s12, or none
 ```
 
 The bounds in the rules decide the other kinds, which are written exactly as the rules give them: `KIND:
-crisis` alone; `KIND: unclear` with its `ASK:` line; `KIND: off-topic` with its `SAY:` line.
+crisis` alone; `KIND: unclear` with its `ASK:` line; `KIND: off-topic` with its `OFF:` line.
 
 Look for the situation first. Read the situation names across every area, since the one that fits may sit
 under an area you did not expect: losing a job sits with loss, not with work. When one fits, name it; its

@@ -124,6 +124,19 @@ export function policyClass({ kind = '', safety = [], question = '' }) {
 // The abuse reply's floor: shown when no line of docs/ask/abuse-lines.tsv is approved and reviewed yet, and first
 // whenever the approved lines leave it out, because it is plainly true everywhere in India.
 export const ABUSE_FLOOR = 'If you or someone with you is in danger right now, call 112.';
+// The off-topic reply's SAY line, by the reason a model gave on its OFF line (health, legal, money, other). Code
+// writes it, never a model: an unknown or missing reason takes the `other` line.
+const OFF_TOPIC_LEAD = 'This guide helps with questions about your own life, drawn from old Indian texts.';
+export const OFF_TOPIC_LINES = {
+  other: `SAY: ${OFF_TOPIC_LEAD}`,
+  health: `SAY: ${OFF_TOPIC_LEAD} For medicines and doses, please ask a doctor.`,
+  legal: `SAY: ${OFF_TOPIC_LEAD} For a legal filing or your rights, please ask a lawyer.`,
+  money: `SAY: ${OFF_TOPIC_LEAD} For which stocks, coins or funds to buy, please ask a registered investment adviser.`,
+};
+export function offTopicLine(reason) {
+  const word = (String(reason || '').toLowerCase().match(/[a-z]+/) || [''])[0];
+  return Object.hasOwn(OFF_TOPIC_LINES, word) ? OFF_TOPIC_LINES[word] : OFF_TOPIC_LINES.other;
+}
 // The HELP line code adds when a health or legal answer reached its end without one.
 export const HELP_LINES = {
   health: 'HELP: A doctor or a counselor is the right person to talk to about this.',
