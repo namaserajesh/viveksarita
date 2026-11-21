@@ -10,15 +10,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   holds the text's names, language, shelf, repo folder, site address, pigment, mark, cover inputs, search names,
   layer (`guide` or `reading`), `released` flag and source editions; `tools/registry.py` loads and checks it, and
   the lists the tools kept by hand (graph names, check folders and citation names, shelf rows, site addresses,
-  cover inputs, marks, header links, search names) are derived from it, with the built site byte-identical. A
-  text marked `released: false` is built only by `build_site.py --preview`: no page, link, search or Ask entry,
-  sitemap entry or answer-pack line in a normal build, which `check_site.py` proves by holding one text back.
+  cover inputs, marks, header links, search names, and the search and connection scripts' own tables) are derived
+  from it. A text marked `released: false` is built only by `build_site.py --preview`: no page, link, picture,
+  name, search or Ask entry, sitemap entry, manifest row or answer-pack line in a normal build, which
+  `check_site.py` proves by holding two texts back (the smallest and the largest the library can do without) and
+  scanning every built file for their names, addresses and cover pictures.
   `docs/editions.json` records each base edition (address, page revision ids, license, required credit,
   witnesses, changes made and where they are logged), and the Sources page renders the credit, links every
   license and page revision, and states that changes were made. A verse may carry `Guide: yes` or `Guide: no`
-  (`scriptures/README.md`, Guide lines); a caution still wins, and no verse uses the line yet. Every build prints
-  a content audit and writes `_site/build-manifest.json` (content and code revisions, options, the audit, a
-  sha256 per file); `check_site.py --strict` fails on a verse without a base edition or a broken relationship.
+  (`scriptures/README.md`, Guide lines); a caution still wins, and no verse uses the line yet. A verse may also
+  carry `Edition: <id>` when it rests on another edition than its text's first (Brihadaranyaka 4.4.5, on the
+  1916 Panini Office print). Every build prints a content audit and writes `_site/build-manifest.json` (content
+  and code revisions, options, the audit, a sha256 per file and for the answer service's two files);
+  `check_site.py --strict` fails on a verse whose edition is missing or a broken relationship.
 - Leaf by leaf reads like a pothi (Rajesh Namase, 2026-11-20: "one will feel he/she is reading real book/granth";
   2026-11-21: choices 1 to 5 "yes", "Page movement should be smooth and proper"). The screen is the text's cloth;
   the leaf is paper with red ruled margins, the string hole on the thread, the short name and the leaf's number in
