@@ -261,11 +261,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   unknown area, kind, topic or verse, a line not checked and fit for guidance or under a caution label, a core line not
   tagged with its topic, a duplicate, a text or verse count outside its limits, a person's name outside a book's own
   title, and a dash or an exclamation mark; `check_site.py` proves 26 refusals and 4 acceptances on temporary copies.
-
 - Key ideas on the same seven area pages: every topic of the area explained in two or three sentences of our own,
   each with its core line (a verse tagged with that topic) named with its meaning and linked, 53 in all (`idea` rows
   in `docs/area-guide.tsv`). The build stops when an area explains some of its topics and not all, or when a core line
   is not tagged with its topic. The band sits between the opening and the themes.
+- Questions people ask on the same seven area pages: 41 real questions ("Why can't I control my anger?", "Should I
+  forgive someone who keeps hurting me?", "Does karma mean everything is fated?"), each answered in two to four
+  sentences of our own from one or two named lines, after the themes (`question` rows in `docs/area-guide.tsv`). Plain
+  headings and paragraphs, with no FAQ markup: the plan forbids structured data that exists only for rich results.
+
 ### Changed
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
   says the person's own word back (moksha, karma) instead of a stiffer English one, and names a book inside a
