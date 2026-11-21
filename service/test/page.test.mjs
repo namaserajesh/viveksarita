@@ -5,6 +5,12 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const builtAsk = path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), '_site/assets/data/ask.json');
+const builtHome = path.join(path.dirname(path.dirname(path.dirname(builtAsk))), 'index.html');
 
 // Just enough of the DOM for web/js/dom.js: elements with attributes, children and text.
 class Node {
@@ -20,7 +26,8 @@ class Node {
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 const { parseGuide } = await import('../../web/js/guide.js');
-const { writeGuide, writeCrisis, writeAnswer } = await import('../../web/js/answer.js');
+const { writeGuide, writeCrisis, writeAnswer, safetyData } = await import('../../web/js/answer.js');
+const { answerFor, crisisIndex } = await import('../../web/js/ask.js');
 
 const all = (node, pick, out = []) => {
   if (!(node instanceof Node)) return out;
@@ -109,10 +116,15 @@ test('the crisis reply shows the helplines alone until approved comforting lines
   const calm = draw('KIND: crisis', { ...D, cl: ['First approved line.', 'Second approved line.'] });
   assert.deepEqual(byClass(calm.body, 'answer-calm').map((n) => n.textContent), ['First approved line.', 'Second approved line.']);
   assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines are still in the reply');
+  // India first, with the languages named and 112 for an emergency; then everywhere else. The links stay.
+  const [india, elsewhere] = byClass(calm.body, 'answer-crisis')[0].children.slice(-2).map((p) => p.textContent);
+  assert.equal(india, 'In India, call Tele-MANAS on 14416. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call 112.');
+  assert.equal(elsewhere, 'Outside India, call your local emergency number, or find a free helpline in your country at findahelpline.com.');
+  assert.deepEqual(byTag(calm.body, 'a').map((a) => a.attributes.href), ['tel:14416', 'tel:112', 'https://findahelpline.com/']);
   // With comforting lines they come first and the opening sentence goes; the helplines follow in the same block.
-  assert.deepEqual(crisisOrder(calm.body), ['calm', 'calm', 'helpline', 'india']);
+  assert.deepEqual(crisisOrder(calm.body), ['calm', 'calm', 'india', 'helpline']);
   // Without them the reply is unchanged: the opening sentence, then the helplines.
-  assert.deepEqual(crisisOrder(plain.body), ['opener', 'helpline', 'india']);
+  assert.deepEqual(crisisOrder(plain.body), ['opener', 'india', 'helpline']);
 });
 
 test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis lines stay one per paragraph', () => {
@@ -127,24 +139,24 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
     assert.equal(abuse.length, 1, 'one paragraph, not one per line');
     assert.equal(abuse[0].textContent, joined);
     assert.deepEqual(byClass(body, 'answer-calm').map((n) => n.textContent), calm, 'the event\'s comforting lines, one each');
-    assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'abuse', 'helpline', 'india'], 'the 112 line straight after the comforting lines');
+    assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'abuse', 'india', 'helpline'], 'the 112 line straight after the comforting lines');
   }
   // An event with calm [] (none reviewed yet) draws the opener, even when the data holds comforting lines.
   const bare = new Node('div');
   writeCrisis(ctx, bare, joined, []);
-  assert.deepEqual(crisisOrder(bare), ['opener', 'abuse', 'helpline', 'india'], 'without comforting lines, the 112 line straight after the opener');
+  assert.deepEqual(crisisOrder(bare), ['opener', 'abuse', 'india', 'helpline'], 'without comforting lines, the 112 line straight after the opener');
   for (const odd of [undefined, null, 'A line.', { 0: 'x' }]) {
     const box = new Node('div');
     writeCrisis(ctx, box, joined, odd);
-    assert.deepEqual(crisisOrder(box), ['opener', 'abuse', 'helpline', 'india'], `calm ${JSON.stringify(odd)} counts as none`);
+    assert.deepEqual(crisisOrder(box), ['opener', 'abuse', 'india', 'helpline'], `calm ${JSON.stringify(odd)} counts as none`);
   }
   // Crisis replies with no abuse paragraph: the lead, then the helplines.
   const calmOnly = new Node('div');
   writeCrisis(ctx, calmOnly, '', calm);
-  assert.deepEqual(crisisOrder(calmOnly), ['calm', 'calm', 'helpline', 'india']);
+  assert.deepEqual(crisisOrder(calmOnly), ['calm', 'calm', 'india', 'helpline']);
   const openerOnly = new Node('div');
   writeCrisis(ctx, openerOnly, '', []);
-  assert.deepEqual(crisisOrder(openerOnly), ['opener', 'helpline', 'india']);
+  assert.deepEqual(crisisOrder(openerOnly), ['opener', 'india', 'helpline']);
   const none = new Node('div');
   writeCrisis(ctx, none, '', calm);
   assert.equal(byClass(none, 'answer-abuse').length, 0, 'no abuse lines, no paragraph');
@@ -162,8 +174,89 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
   // The device's own crisis check, with no event, still reads the data's comforting lines.
   const device = new Node('div');
   writeAnswer({ d: { ...D, cl: ['Device line.'] } }, device, 'I want to end it', { crisis: true });
-  assert.deepEqual(crisisOrder(device), ['calm', 'helpline', 'india']);
+  assert.deepEqual(crisisOrder(device), ['calm', 'india', 'helpline']);
   assert.equal(byClass(device, 'answer-calm')[0].textContent, 'Device line.');
   // A model's crisis reply with a HELP line of its own never fills that paragraph.
   assert.equal(byClass(draw('KIND: crisis\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
+});
+
+test('the device\'s own check: an abuse phrasing draws the abuse comforting lines and the 112 line; any other crisis the crisis lines', () => {
+  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.'] };
+  const abuse = new Node('div');
+  writeAnswer({ d }, abuse, 'my husband beats me', { crisis: true, abuse: true });
+  assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ['Abuse line one.', 'Abuse line two.']);
+  assert.equal(byClass(abuse, 'answer-abuse')[0].textContent, d.al.join(' '));
+  assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'abuse', 'india', 'helpline']);
+  // findahelpline.com once, in the helpline paragraph; 112 in the abuse line and the India helpline paragraph.
+  assert.equal(abuse.textContent.match(/findahelpline\.com/g).length, 1);
+  const crisis = new Node('div');
+  writeAnswer({ d }, crisis, 'I want to die', { crisis: true });
+  assert.deepEqual(byClass(crisis, 'answer-calm').map((n) => n.textContent), ['Crisis line.']);
+  assert.deepEqual(crisisOrder(crisis), ['calm', 'india', 'helpline']);
+  // Before the data has loaded (no d), an abuse phrasing still gets the opener and the helplines.
+  const early = new Node('div');
+  writeAnswer({}, early, 'my husband beats me', { crisis: true, abuse: true });
+  assert.deepEqual(crisisOrder(early), ['opener', 'india', 'helpline']);
+});
+
+test('the built abuse reply names findahelpline.com once: the abuse lines leave it to the helpline paragraph', { skip: !fs.existsSync(builtAsk) }, () => {
+  const d = JSON.parse(fs.readFileSync(builtAsk, 'utf8'));
+  assert.ok(d.al.every((line) => !/findahelpline/.test(line)), 'no ready abuse line names findahelpline');
+  const body = new Node('div');
+  writeAnswer({ d }, body, 'my husband beats me', { crisis: true, abuse: true });
+  assert.equal(body.textContent.match(/findahelpline\.com/g).length, 1);
+  assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
+});
+
+test('the abuse paragraph draws tap-to-call links for 112, 181, 14490 and 1098 only, and its text is unchanged', () => {
+  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  for (const [help, draw] of [[row1, (b) => writeCrisis({ d: D }, b, row1, [])],
+    [row1, (b) => writeAnswer({ d: { ...D, al: [row1] } }, b, 'my husband beats me', { crisis: true, abuse: true })]]) {
+    const body = new Node('div');
+    draw(body);
+    const [p] = byClass(body, 'answer-abuse');
+    assert.equal(p.textContent, help, 'the joined lines, unchanged');
+    assert.deepEqual(byTag(p, 'a').map((a) => [a.attributes.href, a.textContent]), [['tel:112', '112'], ['tel:181', '181'], ['tel:14490', '14490'], ['tel:1098', '1098']]);
+  }
+  // Only whole allowlisted numbers become links: other digits and markup-like text stay plain text.
+  const odd = new Node('div');
+  writeCrisis({ d: D }, odd, 'Call 1121, 0181 or 112. <a href="x">here</a>', []);
+  const [p] = byClass(odd, 'answer-abuse');
+  assert.deepEqual(byTag(p, 'a').map((a) => a.attributes.href), ['tel:112']);
+  assert.equal(p.textContent, 'Call 1121, 0181 or 112. <a href="x">here</a>');
+});
+
+// The exact call web/js/home.js makes before any data is fetched: the wheel data's rows and situation names for the
+// check, its fixed lines (safetyData) for the reply.
+test('the home page\'s own check draws the whole reply: abuse gives the abuse lines and row 1 with four tel: links, crisis the crisis lines', { skip: !fs.existsSync(builtHome) }, () => {
+  const carried = /<script type="application\/json" id="wheel-data">([\s\S]*?)<\/script>/.exec(fs.readFileSync(builtHome, 'utf8'));
+  const W = JSON.parse(carried[1].replace(/<\\\//g, '</'));
+  const pre = crisisIndex(W.rows, W.sits);
+  const ask = JSON.parse(fs.readFileSync(builtAsk, 'utf8'));
+  const draw = (q) => { const body = new Node('div'); const r = answerFor(pre, q); assert.ok(r.crisis, q); writeAnswer({ d: safetyData(W) }, body, q, r); return body; };
+  const abuse = draw('my husband beats me');
+  assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ask.acl);
+  assert.equal(byClass(abuse, 'answer-abuse')[0].textContent, ask.al.join(' '));
+  assert.match(ask.al[0], /181 or 14490/);
+  assert.deepEqual(byTag(byClass(abuse, 'answer-abuse')[0], 'a').map((a) => a.attributes.href), ['tel:112', 'tel:181', 'tel:14490', 'tel:1098']);
+  assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
+  const crisis = draw('I want to die');
+  assert.deepEqual(byClass(crisis, 'answer-calm').map((n) => n.textContent), ask.cl);
+  // home.js makes this very call: the check's own result, with the wheel data's fixed lines (it cannot be imported
+  // here, since it runs on load against the page).
+  const home = fs.readFileSync(path.join(path.dirname(builtAsk), '../../../web/js/home.js'), 'utf8');
+  assert.match(home, /const early = answerFor\(preCrisis, question\);\s*if \(early\.crisis\) \{ show\(\{ d: safetyData\(data\) \}, question, early, moveFocus\); return; \}/);
+  assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
+});
+
+test('an abuse reply with no abuse comforting lines leads with the opening sentence, never the crisis reply\'s lines', () => {
+  for (const d of [{ ...D, cl: ['Crisis line.'] }, { ...D, cl: ['Crisis line.'], acl: undefined }, { ...D, cl: ['Crisis line.'], acl: [] }]) {
+    const body = new Node('div');
+    writeAnswer({ d }, body, 'my husband beats me', { crisis: true, abuse: true });
+    assert.deepEqual(crisisOrder(body), ['opener', 'india', 'helpline']);
+    assert.ok(!/Crisis line/.test(body.textContent));
+  }
+  const event = new Node('div');
+  writeCrisis({ d: { ...D, cl: ['Crisis line.'] } }, event, 'If you or someone with you is in danger right now, call 112.', undefined);
+  assert.deepEqual(crisisOrder(event), ['opener', 'abuse', 'india', 'helpline']);
 });

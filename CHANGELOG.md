@@ -5,6 +5,57 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The crisis reply's comforting lines and the abuse reply's 112 line are reviewed and now
+  ship (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The review checked the
+  wording against published guidance: WHO with IASP, "Preventing suicide: a resource for media professionals"
+  (2023 update); Samaritans, "Communicating sensitively with users in distress" (2020); the Action Alliance for
+  Suicide Prevention's Framework for Successful Messaging; and the WHO clinical handbook WHO/RHR/14.26 (2014),
+  first-line support (LIVES). The three crisis lines are rewritten to it: they name help and the people at the
+  numbers, say feelings can change and to stay safe an hour at a time, and say plainly that the page cannot talk
+  with the person or check on them later. Each row's status says the review was not by a counselor; a counselor's
+  read is still due before public launch, and the table headers now say what `reviewed` means. Abuse lines row 1
+  now names the helplines in the same sentence as 112 (Rajesh Namase, 2026-11-21: "Okay add in the same sentence"):
+  "If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at
+  any time, and for a child, 1098." Rows 2 and 3, the earlier separate 181 and 1098 wording, are folded into it.
+  Numbers: 181 from PIB 1910101 (22 Mar 2023) and PIB 2203027 (12 Dec 2025: in 35 States and UTs except West
+  Bengal, integrated with 112); 14490, the National Commission for Women's 24x7 helpline for violence against
+  women, from ncw.gov.in; 1098 from PIB 2238258 (11 Mar 2026: 24x7x365, integrated with 112). The 112 floor line,
+  shown before any row is reviewed, stays the short 112-only sentence, and is added only when no ready line names
+  112, so a reply says 112 once. Row 4 (findahelpline.com) is approved but not reviewed, so it never ships: the
+  reply's helpline paragraph already names findahelpline.com, and WHO 2023 advises mentioning a limited number of
+  services (a decision under Rajesh Namase's 2026-11-21 delegation). An abuse reply names findahelpline.com once.
+  The page draws the abuse paragraph with tap-to-call links on 112, 181, 14490 and 1098, a fixed list matched as
+  whole numbers; the rest of the line stays plain text. The home page carries the same fixed lines (`cl`, `acl`,
+  `al`, from the same loaders and gates as `ask.json`) for the crisis check it runs before any data is fetched, and
+  passes that check's own result, so the reply a reader sees there is the whole one: the comforting lines, the 112
+  line with its links, the helplines. Before, that reply had no data and showed the opening sentence and the
+  helplines alone. An abuse reply without its own comforting lines leads with the opening sentence, never the crisis
+  reply's lines. `tools/check_ask.mjs` holds the home page's fixed lines to `ask.json`'s.
+- The abuse reply has comforting lines of its own, `docs/ask/abuse-comfort-lines.tsv`, under the same gates (approved,
+  reviewed, at most three) and from the same guideline review (Rajesh Namase, 2026-11-21): it is not the person's
+  fault and no one deserves to be hurt; they are not alone and can decide what to do next in their own time;
+  telling someone is brave and the people at the numbers can help them think about staying safe. The build writes
+  them to `service/library.mjs` as `ABUSE_CALM` and to the page data as `acl` (with the abuse lines as `al`), only
+  rows marked approved and reviewed; the site check holds both to the table. An abuse event and a router danger
+  note now carry these lines as `calm`, and a crisis event keeps the crisis reply's; a crisis outranks abuse.
+- The device's own crisis check tells an abuse phrasing from a self-harm one. The lexicon's crisis row is split: the
+  `crisis` row keeps the self-harm cues and a new `abuse` row holds the cues for being hurt or threatened at home.
+  The engine still answers both with the helplines alone, and marks a match on abuse cues alone `abuse: true`; a
+  self-harm cue, alone or beside abuse words, is a crisis without it. On the page an abuse phrasing draws the abuse
+  comforting lines and the 112 line (`acl`, `al` in the page data), and the home page reads the same before the data
+  loads. The answer service's first check uses the same mark, so "my husband is abusive", which the service's own
+  abuse words missed, now takes the abuse path; the rerun with abuse words taken out is gone. The eight abuse
+  phrasings in `docs/ask/crisis-phrases.tsv` are marked `abuse`, and `tools/check_ask.mjs` holds the engine, the
+  service and the home page to that mark and router mode to each path's comforting lines.
+- The helplines put India first, name the languages and keep 112 for emergencies, everywhere they are drawn. In a
+  crisis or abuse reply: "In India, call Tele-MANAS on 14416. It is free, open 24 hours, and you can talk in many
+  Indian languages. In an emergency, call 112.", then "Outside India, call your local emergency number, or find a
+  free helpline in your country at findahelpline.com." The line on the home page, under answers, and on the Mind and
+  Life and death pages: "Thinking of harming yourself, or not safe at home? In India, call Tele-MANAS 14416 (free, 24
+  hours), or 112 in an emergency. Elsewhere, find a free helpline at findahelpline.com." The search page's help line
+  and the About page say the same. Sources: PIB releases 2118790 (4 Apr 2025) and 2224522 (6 Feb 2026) for
+  Tele-MANAS 14416 (toll-free, 24x7, 20 languages as opted by States) and the MHA ERSS page for 112. A reply keeps its
+  order: comforting lines, then the 112 abuse line for abuse, then the helplines.
 - The abuse reply's fixed lines move into `docs/ask/abuse-lines.tsv`, in the crisis lines' own format and under the
   same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). The four rows
   began unapproved, with wording proposed for the owner and numbers checked against official sources (112, the
@@ -32,7 +83,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - A safety layer in router mode. After the on-device crisis check, which stays first and unchanged, the router's
   safety signal and code's own word checks on the question pick a policy class: crisis, abuse, health, legal,
   money or ordinary. Crisis gets the help lines with the approved and reviewed fixed lines; abuse gets safety-first
-  resources (the emergency number 112 and findahelpline.com, from `docs/ask/abuse-lines.tsv`) and no
+  resources (the emergency number 112 with the helplines for violence at home and for a child, from `docs/ask/abuse-lines.tsv`) and no
   relationship advice; neither
   reaches the writer nor the question log. Health and legal answers carry a HELP line, added by code when the
   writer left it out. In an answer about health of body or mind, a sentence that makes suffering the fruit of past

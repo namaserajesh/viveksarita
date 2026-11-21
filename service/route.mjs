@@ -91,9 +91,6 @@ const LEGAL = /\b(?:lawyers?|court\s+(?:case|hearing|order|date)|(?:family|high|
 const MONEY = /\b(?:debts?|loans?|emis?|invest\w*|stocks\b|stock\s+(?:market|tips?|prices?)|shares?\s+(?:market|prices?|trading)|(?:buy|sell|bought|sold)\s+(?:some\s+)?shares|crypto\w*|mutual\s+funds?|salary|tax(?:es)?|savings|bankrupt\w*|credit\s+cards?)\b/i;
 
 const hasAbuse = (q) => { ABUSE.lastIndex = 0; return ABUSE.test(q); };
-// The question with its abuse words taken out: ask.mjs reruns the device crisis check on it, so a phrasing the
-// device check caught for its self-harm words, not only its abuse words, still takes the crisis path.
-export const withoutAbuse = (q) => String(q).replace(ABUSE, ' ');
 
 // Returns { cls, mental, signals }: `cls` picks the path, `mental` turns on the check that drops a sentence
 // framing low mood or illness as the fruit of past deeds.
@@ -122,8 +119,10 @@ export function policyClass({ kind = '', safety = [], question = '' }) {
 // Fixed lines: code writes these, never a model.
 
 // The abuse reply's floor: shown when no line of docs/ask/abuse-lines.tsv is approved and reviewed yet, and first
-// whenever the approved lines leave it out, because it is plainly true everywhere in India.
+// whenever the ready lines name no 112, because it is plainly true everywhere in India. It stays the short 112-only
+// sentence; the reviewed row 1 says 112 with the helplines for violence at home and for a child, and replaces it.
 export const ABUSE_FLOOR = 'If you or someone with you is in danger right now, call 112.';
+const NAMES_112 = /\b112\b/;
 // The off-topic reply's SAY line, by the reason a model gave on its OFF line (health, legal, money, other). Code
 // writes it, never a model: an unknown or missing reason takes the `other` line.
 const OFF_TOPIC_LEAD = 'This guide helps with questions about your own life, drawn from old Indian texts.';
@@ -144,18 +143,21 @@ export const HELP_LINES = {
 };
 
 // The event for the two paths that never reach the writer. `calm` is the crisis reply's fixed lines and `abuse`
-// the abuse reply's, each as the build wrote them (approved by the owner and reviewed by a counselor, else none).
+// the abuse reply's, each as the build wrote them (approved by the owner and reviewed, by a counselor or the
+// owner-accepted guideline review, else none).
 // The crisis lines stay one per line. The abuse lines are sent run on as one paragraph, joined by a single space,
 // as the owner asked (Rajesh Namase, 2026-11-21: "don't show them as new line, add one after another"); '' when
 // the reply carries none.
-// Every event, crisis, abuse or a router KIND line with a note of danger (signal 'danger-note', which takes the abuse
-// path), carries the comforting lines in `calm`, at most three, [] until a counselor has reviewed them; the page draws
-// them first, then the 112 floor line and any reviewed abuse lines, then the general helplines (Rajesh Namase,
-// 2026-11-21: "show our lines then 112 line", and a person in distress is calmed first).
-export function safetyEvent(cls, calm = [], signals = [], abuse = []) {
+// Every event carries comforting lines in `calm`, at most three, [] until reviewed: a crisis event the crisis reply's
+// (`calm`, from crisis-lines.tsv), an abuse event and a router KIND line with a note of danger (signal 'danger-note',
+// which takes the abuse path) the abuse reply's (`abuseCalm`, from abuse-comfort-lines.tsv). A crisis outranks abuse,
+// so a crisis event that also carries the abuse signal keeps the crisis lines. The page draws them first, then the
+// 112 floor line and any reviewed abuse lines, then the general helplines (Rajesh Namase, 2026-11-21: "show our lines
+// then 112 line", and a person in distress is calmed first).
+export function safetyEvent(cls, calm = [], signals = [], abuse = [], abuseCalm = []) {
   const abused = cls === 'abuse' || signals.includes('abuse');
-  const lines = !abused ? [] : abuse.includes(ABUSE_FLOOR) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
-  return { t: 'crisis', policy: cls, calm: [...calm].slice(0, 3), help: lines.join(' ') };
+  const lines = !abused ? [] : abuse.some((line) => NAMES_112.test(line)) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
+  return { t: 'crisis', policy: cls, calm: [...(cls === 'crisis' ? calm : abuseCalm)].slice(0, 3), help: lines.join(' ') };
 }
 
 // A sentence that ties suffering to past deeds or past lives: never shown in an answer about health of body or

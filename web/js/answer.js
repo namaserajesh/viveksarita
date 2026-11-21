@@ -137,7 +137,7 @@ function advice(ctx, xs, first) {
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
 // The crisis reply: for a crisis phrase read on the device, and for one the guide reads. When the fixed comforting
-// lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
+// lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed),
 // they come first, one paragraph each, so a person in distress is met calmly before any number; the opening
 // sentence is left out then, since the first comforting line says the same. Without comforting lines, or before
 // the data has loaded, the opening sentence leads instead. The abuse paragraph, when there is one, comes straight
@@ -148,6 +148,11 @@ const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 // is joined the same way; anything else (an object, a number), and any comforting line that is not text, draws
 // nothing rather than its stringified form. `lines` is the comforting lines to draw: the answer service's event
 // carries its own (`calm`); the device's own crisis check, with no event, reads them from the data (`d.cl`).
+// The numbers in the abuse paragraph that become tap-to-call links: a fixed list, matched as whole words, so no other
+// text in a line can ever become a link. Everything else stays a text node.
+const CALLABLE = /\b(112|181|14490|1098)\b/;
+const callable = (text) => text.split(CALLABLE).map((part, i) => (i % 2 ? el('a', { href: 'tel:' + part, text: part }) : part)).filter((part) => part !== '');
+
 function crisis(body, d, help, lines = d && d.cl) {
   const text = typeof help === 'string' ? help
     : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
@@ -156,11 +161,11 @@ function crisis(body, d, help, lines = d && d.cl) {
   body.replaceChildren(el('div', { class: 'answer-crisis' },
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
       : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
-    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
-    el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
-      el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
-    el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
-      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
+    ...(abuse ? [el('p', { class: 'answer-abuse' }, ...callable(abuse))] : []),
+    el('p', {}, 'In India, call Tele-MANAS on ', el('a', { href: 'tel:14416', text: '14416' }),
+      '. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call ', el('a', { href: 'tel:112', text: '112' }), '.'),
+    el('p', {}, 'Outside India, call your local emergency number, or find a free helpline in your country at ',
+      el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.')));
   return 'Please talk to someone now';
 }
 
@@ -213,9 +218,17 @@ export function writeGuide(ctx, body, question, g) {
   return 'For “' + said + '”';
 }
 
+// The fixed lines the home page carries for its own crisis check, before the Ask data is fetched (the wheel data's
+// `cl`, `acl` and `al`), shaped as the Ask data, so writeAnswer draws the same reply either way.
+export const safetyData = (W) => ({ cl: W && W.cl, acl: W && W.acl, al: W && W.al });
+
 // `ctx` is { d }, the Ask data; `result` is what the engine returned. Returns the heading's text.
 export function writeAnswer(ctx, body, question, result) {
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
+  // The device's own check: an abuse phrasing draws the abuse reply's comforting lines and its fixed lines (the 112
+  // line first), each only once approved and reviewed; any other crisis the crisis reply's comforting lines.
+  // Without the abuse comforting lines the abuse reply leads with the opening sentence, never the crisis reply's lines.
+  if (result.crisis && result.abuse) return crisis(body, ctx.d, ctx.d && ctx.d.al, (ctx.d && ctx.d.acl) || []);
   if (result.crisis) return crisis(body, ctx.d);
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.

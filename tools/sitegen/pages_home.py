@@ -18,9 +18,11 @@ DAYS = 366              # at most one line for each day of a year before the rou
 # The site is read anywhere, so the line names what works anywhere first: the local emergency number and a
 # directory of free helplines by country. The Indian numbers follow.
 HELPLINES = 'https://findahelpline.com/'
-CRISIS = ('In crisis, or thinking of harming yourself? Call your local emergency number, or find a free helpline in your '
-          f'country at <a href="{HELPLINES}" rel="noopener">findahelpline.com</a>. In India: '
-          '<a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.')
+# India first, as most readers are there: Tele-MANAS 14416 (free, 24x7; PIB, 4 Apr 2025 and 6 Feb 2026) and 112
+# for an emergency (MHA ERSS), then a free helpline anywhere else.
+CRISIS = ('Thinking of harming yourself, or not safe at home? In India, call <a href="tel:14416">Tele-MANAS 14416</a> '
+          '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
+          f'<a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
 
 
@@ -52,13 +54,22 @@ def wheel_data(lib):
         elif target.startswith('s:'):
             lit = topics_of(lines(target))
         else:
-            lit = []   # a crisis phrase lights nothing
-        rows.append({'cues': row['cues'], 'topics': lit, **({'crisis': 1} if target == 'crisis' else {})})
+            lit = []   # a crisis or abuse phrase lights nothing
+        mark = {'crisis': 1} if target == 'crisis' else {'crisis': 1, 'abuse': 1} if target == 'abuse' else {}
+        rows.append({'cues': row['cues'], 'topics': lit, **mark})
     words = {t['id'][2:]: f"{t['label']} {t['gloss']}" for t in lib.topics}
     # The situations' map labels, which the Ask engine also learns its words from: with them and the cues the
     # page reads a question for a crisis exactly as the engine does, before any data is fetched.
     sits = [s['map_label'] for s in (n for n in lib.nodes.values() if n['type'] == 'situation')]
-    return {'rows': rows, 'words': words, 'sits': sits}
+    out = {'rows': rows, 'words': words, 'sits': sits}
+    # The fixed lines a crisis or abuse reply shows, so the reply the page draws from this check, before any data is
+    # fetched, is the whole reply: the crisis reply's comforting lines (cl), the abuse reply's (acl) and its fixed
+    # lines (al), from the same loaders and gates as ask.json, and each only once a row is approved and reviewed.
+    from . import indexes
+    for key, ready in (('cl', indexes.crisis_lines(lib.root)), ('acl', indexes.abuse_comfort_lines(lib.root)), ('al', indexes.abuse_lines(lib.root))):
+        if ready:
+            out[key] = ready
+    return out
 
 
 def verse_feature(site, v):

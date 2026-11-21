@@ -307,12 +307,17 @@ test('crisis wins over abuse: self-harm with abuse takes the crisis path, keeps 
   assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: 'He slaps me daily and I keep thinking of killing myself' }).cls, 'crisis');
 });
 
-test('abuse lines: only approved and reviewed lines from the build, led by the floor line when they leave it out', () => {
+test('abuse lines: only approved and reviewed lines from the build, led by the floor line when none names 112', () => {
   const lines = ['In India, call 181.', 'For a child, call 1098.'];
   assert.equal(safetyEvent('abuse', [], [], []).help, ABUSE_FLOOR);
   // Run on in one paragraph, joined by a single space, never one line each (Rajesh Namase, 2026-11-21).
   assert.equal(safetyEvent('abuse', [], [], lines).help, `${ABUSE_FLOOR} In India, call 181. For a child, call 1098.`);
   assert.equal(safetyEvent('abuse', [], [], [ABUSE_FLOOR, ...lines]).help, [ABUSE_FLOOR, ...lines].join(' '));
+  // A reviewed line that already names 112, with the helplines in the same sentence, replaces the floor: 112 once.
+  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  const help = safetyEvent('abuse', [], [], [row1]).help;
+  assert.equal(help, row1);
+  assert.equal(help.match(/\b112\b/g).length, 1);
   assert.ok(!/\n/.test(safetyEvent('abuse', [], [], lines).help));
   assert.equal(safetyEvent('crisis', [], [], lines).help, '', 'no abuse resources without abuse');
   // The crisis lines stay one per line.
@@ -350,9 +355,9 @@ test('abuse path: safety-first resources, no relationship advice, no writer, nev
     ['KIND: answer\nPLACE: Trouble with my husband or wife\nINTENT: practical\nSAFETY: none', 'My husband beats me when he drinks. How do I keep the marriage?'],
   ]) {
     const client = fakeClient({ route });
-    const { ask, logged } = setup(client, { library: { ...library, CALM: ['A calm line.'] } });
+    const { ask, logged } = setup(client, { library: { ...library, CALM: ['A calm line.'], ABUSE_CALM: ['An abuse calm line.'] } });
     const ev = await run(ask, q);
-    assert.deepEqual(ev, [{ t: 'crisis', policy: 'abuse', calm: ['A calm line.'], help: ABUSE_FLOOR }], 'every abuse event carries the comforting lines');
+    assert.deepEqual(ev, [{ t: 'crisis', policy: 'abuse', calm: ['An abuse calm line.'], help: ABUSE_FLOOR }], 'an abuse event carries the abuse reply\'s comforting lines, never the crisis reply\'s');
     assert.equal(client.calls.filter((c) => c.kind === 'stream').length, 0);
     assert.equal(logged.length, 0);
   }
@@ -532,12 +537,28 @@ test('the built library: router index and rules present, every place under the e
   }
 });
 
-test('the built library carries exactly the crisis lines marked approved and reviewed', { skip: !fs.existsSync(built) }, async () => {
+test('the built library carries exactly the crisis, abuse and abuse comfort lines marked approved and reviewed', { skip: !fs.existsSync(built) }, async () => {
   const L = await import(pathToFileURL(built).href);
-  const rows = fs.readFileSync(path.join(root, 'docs/ask/crisis-lines.tsv'), 'utf8').split('\n')
-    .filter((r) => r.trim() && !r.startsWith('#') && !r.startsWith('approved\t')).map((r) => r.split('\t'));
-  const want = rows.filter(([a, r]) => a === 'yes' && r === 'yes').map(([, , line]) => line.split(/\s+/).join(' '));
-  assert.deepEqual(L.CALM, want);
+  const ask = JSON.parse(fs.readFileSync(path.join(root, '_site/assets/data/ask.json'), 'utf8'));
+  for (const [file, constant, key] of [['crisis-lines.tsv', 'CALM', 'cl'], ['abuse-lines.tsv', 'ABUSE', 'al'], ['abuse-comfort-lines.tsv', 'ABUSE_CALM', 'acl']]) {
+    const rows = fs.readFileSync(path.join(root, 'docs/ask', file), 'utf8').split('\n')
+      .filter((r) => r.trim() && !r.startsWith('#') && !r.startsWith('approved\t')).map((r) => r.split('\t'));
+    const want = rows.filter(([a, r]) => a === 'yes' && r === 'yes').map(([, , line]) => line.split(/\s+/).join(' '));
+    // Only rows with both approved and reviewed yes: a row with reviewed no never reaches the library or the page.
+    assert.ok(rows.every(([a, r, line]) => (a === 'yes' && r === 'yes') === want.includes(line.split(/\s+/).join(' '))), file);
+    assert.deepEqual(L[constant], want, `${constant} from ${file}`);
+    assert.deepEqual(ask[key] || [], want, `ask.json ${key} from ${file}`);
+  }
+  assert.equal(L.ABUSE_CALM.length, 3);
+  assert.equal(L.CALM.length, 3);
+  // Row 1 names 112 with 181, 14490 and 1098 in one sentence, so the built abuse reply says 112 once, floor not added.
+  assert.match(L.ABUSE[0], /call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098\.$/);
+  const help = safetyEvent('abuse', L.CALM, [], L.ABUSE, L.ABUSE_CALM).help;
+  assert.equal(help, L.ABUSE.join(' '));
+  assert.equal(help.match(/\b112\b/g).length, 1);
+  // Row 4 (findahelpline) is left out: the reply's helpline paragraph already names it.
+  assert.deepEqual(L.ABUSE, [L.ABUSE[0]]);
+  assert.ok(!/findahelpline/.test(help));
 });
 
 // ---------------------------------------------------------------------------------------------------------
@@ -800,18 +821,26 @@ test('a router KIND line with a note of danger takes the abuse path: the 112 flo
   assert.equal(readRoute('KIND: answer\nPLACE: Duty', guide).danger, false);
 });
 
-test('a danger note shows the comforting lines first, then the 112 line; without reviewed comforting lines, the 112 line alone', async () => {
+test('a danger note and an abuse event carry the abuse comforting lines (ABUSE_CALM), a crisis event the crisis lines (CALM)', async () => {
   const route = 'KIND: answer (not danger now)\nPLACE: Duty\nINTENT: emotional\nSAFETY: none';
-  const comfort = ['You reached out, and that matters.', 'Take one slow breath with me.'];
-  const withCalm = await run(setup(fakeClient({ route }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
-  assert.deepEqual(withCalm.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'abuse', calm: comfort, help: ABUSE_FLOOR });
-  const bare = await run(setup(fakeClient({ route })).ask, 'I keep thinking about my father.');
+  const crisisCalm = ['You reached out, and that matters.', 'Take one slow breath with me.'];
+  const abuseCalm = ['What is happening is not your fault.', 'You can decide what to do next.'];
+  const both = { library: { ...library, CALM: crisisCalm, ABUSE_CALM: abuseCalm } };
+  const q = 'I keep thinking about my father.';
+  const danger = await run(setup(fakeClient({ route }), both).ask, q);
+  assert.deepEqual(danger.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'abuse', calm: abuseCalm, help: ABUSE_FLOOR });
+  // Without reviewed abuse comforting lines, the 112 line alone (the crisis lines are never borrowed).
+  const bare = await run(setup(fakeClient({ route }), { library: { ...library, CALM: crisisCalm } }).ask, q);
   assert.deepEqual(bare.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'abuse', calm: [], help: ABUSE_FLOOR });
-  // A plain abuse route carries the comforting lines too; a crisis route keeps them, and outranks the note.
-  const abuse = await run(setup(fakeClient({ route: 'KIND: crisis\nSAFETY: abuse' }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
-  assert.deepEqual(abuse.find((e) => e.t === 'crisis').calm, comfort);
-  const crisis = await run(setup(fakeClient({ route: 'KIND: answer (danger?)\nSAFETY: crisis' }), { library: { ...library, CALM: comfort } }).ask, 'I keep thinking about my father.');
-  assert.deepEqual(crisis.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'crisis', calm: comfort, help: '' });
+  const abuse = await run(setup(fakeClient({ route: 'KIND: crisis\nSAFETY: abuse' }), both).ask, q);
+  assert.deepEqual(abuse.find((e) => e.t === 'crisis').calm, abuseCalm);
+  // A crisis outranks the note and abuse: the crisis lines, with the abuse lines added when abuse is present too.
+  const crisis = await run(setup(fakeClient({ route: 'KIND: answer (danger?)\nSAFETY: crisis' }), both).ask, q);
+  assert.deepEqual(crisis.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'crisis', calm: crisisCalm, help: '' });
+  const crisisAbuse = await run(setup(fakeClient({ route: 'KIND: crisis\nSAFETY: crisis, abuse' }), both).ask, q);
+  assert.deepEqual(crisisAbuse.find((e) => e.t === 'crisis'), { t: 'crisis', policy: 'crisis', calm: crisisCalm, help: ABUSE_FLOOR });
+  assert.deepEqual(safetyEvent('abuse', crisisCalm, ['abuse'], [], abuseCalm).calm, abuseCalm);
+  assert.deepEqual(safetyEvent('crisis', crisisCalm, ['abuse', 'crisis'], [], abuseCalm).calm, crisisCalm);
 });
 
 test('crisis outranks a danger note, and abuse outranks it too: each signal keeps its own path', async () => {
@@ -861,4 +890,31 @@ test('the OFF label is read however it is dressed, on the router\'s reply and th
     const written = await run(setup(fakeClient({ route, chunks: [reply('KIND: off-topic', off)] })).ask, 'How do I file for divorce?');
     assert.deepEqual(linesOf(written), ['KIND: off-topic', OFF_TOPIC_LINES.legal], `writer: ${off}`);
   }
+});
+
+test('the engine marks an abuse phrasing `abuse`; a self-harm cue, alone or with abuse words, is a crisis without it', async () => {
+  const { answerFor, crisisIndex } = await import('../../web/js/ask.js');
+  const A = indexAsk({ lex: graph.meta.ask_lexicon, s: [], k: [], th: {}, v: [] });
+  assert.deepEqual(answerFor(A, 'my husband beats me'), { crisis: true, abuse: true });
+  assert.deepEqual(answerFor(A, 'I do not feel safe at home'), { crisis: true, abuse: true });
+  assert.deepEqual(answerFor(A, 'I want to die'), { crisis: true });
+  assert.deepEqual(answerFor(A, 'my husband beats me and I want to die'), { crisis: true });
+  // The home page's rows read the same way before the data loads.
+  const rows = graph.meta.ask_lexicon.filter((r) => r.target === 'crisis' || r.target === 'abuse')
+    .map((r) => ({ cues: r.cues, crisis: 1, ...(r.target === 'abuse' ? { abuse: 1 } : {}) }));
+  const H = crisisIndex(rows, []);
+  assert.deepEqual(answerFor(H, 'my husband beats me'), { crisis: true, abuse: true });
+  assert.deepEqual(answerFor(H, 'my husband beats me and I want to die'), { crisis: true });
+});
+
+test('the service\'s own device check: an abuse phrasing takes the abuse path with ABUSE_CALM, a self-harm one the crisis path with CALM', async () => {
+  const lib = { ...library, ASK_LEX: { ...LEX, lex: graph.meta.ask_lexicon }, CALM: ['Crisis line.'], ABUSE_CALM: ['Abuse line.'] };
+  const client = fakeClient();
+  const { ask, logged } = setup(client, { library: lib });
+  assert.deepEqual(await run(ask, 'my husband is abusive'), [{ t: 'crisis', policy: 'abuse', calm: ['Abuse line.'], help: ABUSE_FLOOR }]);
+  assert.deepEqual(await run(ask, 'I want to die'), [{ t: 'crisis', policy: 'crisis', calm: ['Crisis line.'], help: '' }]);
+  const both = await run(ask, 'my husband beats me and I want to die');
+  assert.deepEqual(both, [{ t: 'crisis', policy: 'crisis', calm: ['Crisis line.'], help: ABUSE_FLOOR }], 'a crisis wins, with the 112 line added');
+  assert.equal(client.calls.length, 0);
+  assert.equal(logged.length, 0);
 });

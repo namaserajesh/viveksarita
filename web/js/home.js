@@ -3,7 +3,7 @@
 
 import { cleanText, stem, stems } from './ask-core.js';
 import { answerFor, crisisIndex, loadAsk } from './ask.js';
-import { writeAnswer } from './answer.js';
+import { safetyData, writeAnswer } from './answer.js';
 import { initWheel } from './wheel.js';
 import { note, readingPlace } from './site.js';
 
@@ -123,8 +123,10 @@ let asked = 0;
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 async function ask(question, moveFocus = true) {
   const mine = ++asked;
-  // A crisis phrase is found here, on the device, and answered at once: no data is fetched for it.
-  if (answerFor(preCrisis, question).crisis) { show(null, question, { crisis: true }, moveFocus); return; }
+  // A crisis phrase is found here, on the device, and answered at once: no data is fetched for it. The check's own
+  // result keeps its abuse mark, and the page's fixed lines draw the whole reply.
+  const early = answerFor(preCrisis, question);
+  if (early.crisis) { show({ d: safetyData(data) }, question, early, moveFocus); return; }
   button.setAttribute('aria-busy', 'true');
   // On a slow connection the first question waits for the library: after a moment the button and the line say so.
   clearTimeout(slow);
