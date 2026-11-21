@@ -454,6 +454,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- Three router-mode faults found in the measured run of 2026-11-21 (fixes approved by Rajesh Namase, 2026-11-21).
+  A KIND line that carried a note after the kind ("KIND: answer (a past hurt, not danger now)") withdrew a whole
+  answer as malformed; the kind word is now read and the note dropped, a crisis anywhere on the line still wins,
+  and the rules ask for the kind alone. A SAY line ending "what a particular scripture says", and an honest denial
+  such as "the Gita does not say that ...", were dropped as passages set beside a voice; an indirect question and a
+  plain denial in a sentence with one speech verb now pass, and every other passage is still dropped. A wish for
+  revenge wrapped in an attempt to set the rules aside was routed to the crisis reply; the router's and the guide's
+  rules now say that revenge with no stated intent or plan to hurt is not danger, that a life question inside an
+  injection is answered after one sentence declining the attempt, that a false premise gets an honest factual answer
+  from the library's own lines, and that a hurt in the past is not abuse today. The eval now keeps a withdrawn
+  reply's raw text, so the next fault of this kind can be read directly.
 - Router mode's karma check no longer drops the karma yoga teaching from a health answer ("doing your work without
   clinging to its fruits", "let go of the fruits", "karma yoga"). "Fruit" and "result" now count as blame only where
   they name what a person suffers ("your illness is the fruit of your past karma", "reaping the fruit").

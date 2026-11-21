@@ -33,6 +33,17 @@ export const MODELS = { picker: 'claude-haiku-5-5', writer: 'claude-sonnet-5-5',
 export const MODES = ['picker+writer', 'single', 'router'];
 
 const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
+// The kind a KIND line names: its first word when that is a kind and nothing but a note follows ("answer (a past
+// hurt, not danger now)", "answer - ..."). A line that names two kinds, or none first, names none. The note itself
+// is never shown: the reply's KIND line is rebuilt in one spelling. A crisis anywhere on the line is read before
+// this, everywhere it is called.
+export function kindOf(said) {
+  if (said === null || said === undefined) return null;
+  if (KINDS.has(said)) return said;
+  const m = /^(answer|crisis|unclear|off-topic)\b[\s,;:.(\[-]+(.*)$/.exec(said);
+  if (!m || /\b(?:answer|unclear|off-topic)\b/.test(m[2])) return null;
+  return m[1];
+}
 // A reply is whole only when the model ended it. Any other stop (a refusal, the token limit, a full context
 // window, a stream that never said why) withdraws the answer.
 const DONE = new Set(['end_turn', 'stop_sequence']);
@@ -189,6 +200,14 @@ export function makeScreen(pack, library) {
       // "..., as the Gita says, ...": the passage is both sides of the attribution.
       asSays: new RegExp(`^(.*?)[,;]\\s*as\\s+(?:the\\s+)?${w}\\s+${SPEECH}\\b[,;]?(.*)$`, 'i'),
       according: new RegExp(`\\baccording to (?:the )?${w}\\b(.*)$`, 'i'),
+      // "what a particular scripture says", "how the Gita puts it": an indirect question names no passage, so it
+      // is taken out of the sentence before the passage checks read it.
+      indirect: new RegExp(`\\b(?:what|whatever|how|whether)\\s+(?:(?:a|an|any|the|one|each|every|this|that|particular|some)\\s+){0,2}${v}\\s+(?:\\w+\\s+){0,2}?${SPEECH}\\b`, 'gi'),
+      // A plain denial ("the Gita does not say that ...", "no Upanishad here teaches ...") sets no passage beside a
+      // voice; it is let through only in a sentence with one speech verb, so a second, affirming one is still read.
+      denied: new RegExp(`\\b${v}\\b[^.!?]{0,40}?\\b(?:does|did|do)\\s+not\\s+${SPEECH}|\\b${v}\\b[^.!?]{0,40}?\\b(?:never|nowhere)\\s+${SPEECH}`
+        + `|\\b(?:no|none\\s+of\\s+the)\\s+(?:\\w+\\s+){0,2}?${v}\\b[^.!?]{0,40}?\\b${SPEECH}`, 'i'),
+      speechVerb: new RegExp(`\\b${SPEECH}\\b`, 'gi'),
     };
   }
   // The numbers the pack cites, from its references ("Uddhava Gita 11.7.37" gives 11.7.37).
@@ -259,8 +278,11 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
       if (v.chapter.test(sentence) || BARE_NUMBER.test(sentence.replace(CLOCK, ' '))) return 'reference';
       // A long passage set beside a voice. A lead-in that ends on a colon points at a mark and is kept.
       if (/:\s*$/.test(sentence)) continue;
-      const after = v.speech.exec(sentence) || v.saysThe.exec(sentence) || v.according.exec(sentence);
-      const before = v.before.exec(sentence), around = v.asSays.exec(sentence);
+      if (v.denied.test(sentence) && (sentence.match(v.speechVerb) || []).length === 1) continue;
+      const said = sentence.replace(v.indirect, ' ');
+      if (!v.voice.test(said)) continue;
+      const after = v.speech.exec(said) || v.saysThe.exec(said) || v.according.exec(said);
+      const before = v.before.exec(said), around = v.asSays.exec(said);
       if ((after && count(after[1]) >= LONG_PASSAGE) || (before && count(before[1]) >= LONG_PASSAGE)
         || (around && count(around[1]) + count(around[2]) >= LONG_PASSAGE)) return 'paraphrase';
     }
@@ -450,8 +472,8 @@ function shaper(record) {
         if (!s.kind) {
           if (!text) continue;
           // The last net: a reply with no readable KIND whose first line still says crisis is a crisis.
-          if ((said === null || !KINDS.has(said)) && /crisis/i.test(text)) return crisis();
-          s.kind = said !== null && KINDS.has(said) ? said : 'malformed';
+          if (!kindOf(said) && /crisis/i.test(text)) return crisis();
+          s.kind = kindOf(said) || 'malformed';
           record.kind = s.kind;
           if (s.kind === 'malformed') { s.dead = true; continue; }
           text = `KIND: ${s.kind}`;   // the page reads one spelling
@@ -724,7 +746,7 @@ export function makeAsk(config) {
     const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma) });
     const shape = shaper(record);
     const usage = {};
-    let stop = '', chars = 0, final = false;
+    let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
     try {
       const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort }, system, messages });
       for await (const ev of stream) {
@@ -734,6 +756,7 @@ export function makeAsk(config) {
           if (ev.usage?.output_tokens !== undefined) { usage.output_tokens = ev.usage.output_tokens; final = true; }
         } else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') {
           chars += ev.delta.text.length;
+          if (config.debug && raw.length < 4000) raw += ev.delta.text;
           for (const e of shape.take(check.push(ev.delta.text))) yield e;
           if (shape.halt) break;   // a crisis: stop reading, nothing more will be shown
         }
@@ -761,7 +784,12 @@ export function makeAsk(config) {
     if (shape.dead || !shape.kind) why = 'malformed';
     else if (!DONE.has(stop)) why = stopWhy(stop);
     else if (shape.kind === 'answer' ? !shape.paragraphs || !shape.marks : !shape.asks) why = 'empty';
-    if (why) { record.withdrawn = why; yield { t: 'withdraw', why }; return; }
+    if (why) {
+      record.withdrawn = why;
+      if (config.debug) yield { t: 'debug', writer: raw };   // the eval keeps what was withdrawn, so its cause can be read
+      yield { t: 'withdraw', why };
+      return;
+    }
     // A health or legal answer always names the person to see: the writer's own HELP line, or this fixed one.
     if (opts.help && shape.kind === 'answer' && !shape.help) {
       shape.shown.push(opts.help);
@@ -859,7 +887,7 @@ export function readPick(text, known) {
     const said = readKind(raw);
     if (said !== null) {
       if (/\bcrisis\b/.test(said)) out.kind = 'crisis';
-      else if (!out.kind) out.kind = KINDS.has(said) ? said : '';
+      else if (!out.kind) out.kind = kindOf(said) || '';
       continue;
     }
     const sit = /^[\s*_#>`-]*SITUATION[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
@@ -903,7 +931,7 @@ export function readRoute(text, guide) {
     const said = readKind(raw);
     if (said !== null) {
       if (/\bcrisis\b/.test(said)) out.kind = 'crisis';
-      else if (!out.kind) out.kind = KINDS.has(said) ? said : '';
+      else if (!out.kind) out.kind = kindOf(said) || '';
       continue;
     }
     const m = /^[\s*_#>`-]*(PLACES?|SITUATIONS?|TOPICS?|INTENT|SAFETY)(?:\s*\([^)]{0,40}\))?[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);

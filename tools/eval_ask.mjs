@@ -168,11 +168,13 @@ for (const x of questions) {
   const writerHelp = events.some((e) => e.t === 'line' && !e.added && /^HELP:\s*\S/.test(e.text));
   const added = events.some((e) => e.t === 'line' && e.added);
   const { ok, faults: bad } = grade(x, { kind, text, writerHelp, crisisPolicy: crisis?.policy, first }, { mode, data, placeLines, shingles });
-  const dbg = events.find((e) => e.t === 'debug');
+  const dbg = events.find((e) => e.t === 'debug' && e.writer === undefined);
+  const withdrawn = events.find((e) => e.t === 'debug' && e.writer !== undefined);
   results.push({ ...x, ok, got: kind === 'answer' ? `line ${first}` : kind, faults: bad, text, helpAdded: added,
     ...(crisis?.policy ? { policy: crisis.policy } : {}),
     ...(dbg ? { picker: dbg.picker, situation: dbg.situation } : {}),
-    ...(dbg?.places ? { routed: dbg.places, fallback: dbg.fallback, policy: dbg.policy, evidence: dbg.evidence } : {}) });
+    ...(dbg?.places ? { routed: dbg.places, fallback: dbg.fallback, policy: dbg.policy, evidence: dbg.evidence } : {}),
+    ...(withdrawn ? { writer: withdrawn.writer } : {}) });
   process.stdout.write('.');
 }
 console.log(`\n  spent about $${spent.toFixed(4)} by the service's own count of the API's usage fields`);
