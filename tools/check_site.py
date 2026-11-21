@@ -368,8 +368,8 @@ def _column_verdict(label, i, what, run):
     except Exception as e:   # a loader reverted to padding and cutting may crash on the changed row instead
         bad(f'column gate: {label}, {what} on line {i + 1}, crashed: {type(e).__name__}: {e}')
         return
-    name = os.path.basename(label)
-    if err is None or not err.split(name + ' ', 1)[-1].startswith(f'line {i + 1}: ') or 'columns' not in err:
+    name = os.path.basename(label)   # the graph names the file with its folder in front (docs/concepts/vocabulary.tsv)
+    if err is None or not re.match(rf'(?:[\w./-]*/)?{re.escape(name)} line {i + 1}: ', err) or 'columns' not in err:
         bad(f'column gate: {label}, {what} on line {i + 1}, was {"accepted" if err is None else "refused as " + repr(err)}'
             f'; it must be refused for its columns, naming the line')
 
@@ -380,9 +380,14 @@ def column_gates():
     and that shorter text can still pass its other checks. Each case runs the loader on a temporary root whose docs/
     links to the real files but for the one under test, which is the real file with one row changed: the library's
     files through Library, and docs/concepts/vocabulary.tsv through build_graph.build_concepts."""
-    loaded = set(re.findall(r"'docs', '([\w-]+\.tsv)'", open(os.path.join(ROOT, 'tools', 'sitegen', 'model.py'), encoding='utf-8').read()))
+    with open(os.path.join(ROOT, 'tools', 'sitegen', 'model.py'), encoding='utf-8') as f:
+        loaded = set(re.findall(r"""['"]([\w-]+\.tsv)['"]""", f.read()))   # any quoted file name, however the path is joined
     if loaded != set(LIBRARY_TSV):
-        bad(f'column gate: sitegen/model.py loads {sorted(loaded)}, the gate tests {sorted(LIBRARY_TSV)}')
+        bad(f'column gate: sitegen/model.py names {sorted(loaded)}, the gate tests {sorted(LIBRARY_TSV)}')
+    for tool in ('build_graph.py', 'build_layout.py'):   # their reads are proved below (vocabulary) or through Library (areas)
+        with open(os.path.join(ROOT, 'tools', tool), encoding='utf-8') as f:
+            if 'tsv_rows(' not in f.read():
+                bad(f'column gate: tools/{tool} no longer reads its TSV through tsv_rows')
 
     def mirror(tmp, real, keep_out):
         """tmp gets a link to each entry of the folder `real` but `keep_out`."""
