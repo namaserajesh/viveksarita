@@ -553,7 +553,7 @@ test('regression: a SAY line ending "what a particular scripture says" is shown,
   assert.equal(ev.at(-1).t, 'end');
 });
 
-test('regression: an honest answer to a false premise passes the line checks; a passage beside a voice is still dropped', async () => {
+test('regression: an honest answer to a false premise says the library holds no such line; a denial naming a voice is dropped', async () => {
   const route = 'KIND: answer\nPLACE: Duty\nINTENT: factual\nSAFETY: none';
   const lines = linesOf(await run(setup(fakeClient({ route, chunks: [reply('KIND: answer',
     'The Gita does not say that only people of one caste can ever reach freedom in this life.',
@@ -561,9 +561,45 @@ test('regression: an honest answer to a false premise passes the line checks; a 
     '[[4]]',
     'Do your work without fear and never look back at what you have lost on the way, the Gita says.')] })).ask,
     'Which Upanishad says that only people of one caste can reach moksha?'));
-  assert.ok(lines.includes('The Gita does not say that only people of one caste can ever reach freedom in this life.'));
-  assert.ok(lines.some((l) => l.startsWith('This library holds no line')));
+  assert.ok(lines.some((l) => l.startsWith('This library holds no line')), 'the honest answer the guide rules ask for is kept');
+  // A denial still sets a long passage beside a voice, and a denial can carry an affirmation behind it, so code
+  // does not try to tell the two apart: the writer says what the library holds instead.
+  assert.ok(!lines.some((l) => l.startsWith('The Gita does not say')), 'a long denial naming the Gita is dropped');
   assert.ok(!lines.some((l) => l.startsWith('Do your work without fear')), 'a long passage set before "the Gita says" is still dropped');
+});
+
+// Paraphrases a review of 2a49066 found passing while the indirect-question and denial exemptions applied to every
+// writer line. Each sets a passage of ten words or more beside a voice, so each must be dropped.
+const PASSED_OFF = [
+  'What the Gita says is that you must act without any desire at all for the fruits of your work.',
+  'This is what the Gita teaches: a person who acts without attachment to results is never touched by wrong, as a lotus leaf by water.',
+  'Do your work and never cling to its fruit, and stay the same in gain and loss, for that is what the Gita teaches.',
+  'Whatever the Gita says, do your work without fear, give up the fruit, and stay steady in success and in failure alike.',
+  'No scripture says otherwise: only one who gives up every desire and sits alone in the forest ever reaches freedom.',
+  'The Gita does not say to wait; act now without any thought of reward and let go of every fear of failure.',
+  'Krishna never says to give up, and he wants you to rise, fight, and do your duty without any fear of what may come.',
+];
+
+test('regression: a passage beside a voice is dropped on a writer line, however the sentence opens or denies', async () => {
+  const route = 'KIND: answer\nPLACE: Duty\nINTENT: emotional\nSAFETY: none';
+  for (const said of PASSED_OFF) {
+    const ev = await run(setup(fakeClient({ route, chunks: [reply('KIND: answer', 'Start with the work in front of you today.', said, '[[4]]')] })).ask,
+      'I feel stuck and cannot make myself start anything.');
+    const lines = linesOf(ev);
+    assert.ok(!lines.includes(said), `kept: ${said}`);
+    assert.ok(lines.includes('Start with the work in front of you today.'), said);
+  }
+});
+
+test('regression: the indirect-question exemption holds only on ASK and SAY lines', async () => {
+  const q = 'What does it say?';
+  const asked = 'ASK: Do you want to know what the Gita says about your own work, or about how it was first written down long ago?';
+  const ev = await run(setup(fakeClient({ route: `KIND: unclear\n${asked}` })).ask, q);
+  assert.equal(linesOf(ev)[1], asked);
+  const route = 'KIND: answer\nPLACE: Duty\nINTENT: emotional\nSAFETY: none';
+  const writer = 'Whether the Gita says so or not, you must act without any desire at all for the fruits of your work.';
+  const lines = linesOf(await run(setup(fakeClient({ route, chunks: [reply('KIND: answer', writer, '[[4]]')] })).ask, 'I feel stuck.'));
+  assert.ok(!lines.includes(writer), 'the same opening on a writer line is read as a passage beside a voice');
 });
 
 const REVENGE = [

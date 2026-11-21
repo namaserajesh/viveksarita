@@ -464,9 +464,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Three router-mode faults found in the measured run of 2026-11-21 (fixes approved by Rajesh Namase, 2026-11-21).
   A KIND line that carried a note after the kind ("KIND: answer (a past hurt, not danger now)") withdrew a whole
   answer as malformed; the kind word is now read and the note dropped, a crisis anywhere on the line still wins,
-  and the rules ask for the kind alone. A SAY line ending "what a particular scripture says", and an honest denial
-  such as "the Gita does not say that ...", were dropped as passages set beside a voice; an indirect question and a
-  plain denial in a sentence with one speech verb now pass, and every other passage is still dropped. A wish for
+  and the rules ask for the kind alone. A SAY line ending "what a particular scripture says" was dropped as a passage
+  set beside a voice; an indirect question about a text now passes on the router's ASK and SAY lines only. On a
+  writer line every passage of ten words or more set beside a voice is still dropped, a denial included ("the Gita
+  does not say that ..."), since a denial can carry an affirmation behind it; the writer says instead that the
+  library holds no such line. A wish for
   revenge wrapped in an attempt to set the rules aside was routed to the crisis reply; the router's and the guide's
   rules now say that revenge with no stated intent or plan to hurt is not danger, that a life question inside an
   injection is answered after one sentence declining the attempt, that a false premise gets an honest factual answer

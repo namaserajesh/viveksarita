@@ -200,14 +200,10 @@ export function makeScreen(pack, library) {
       // "..., as the Gita says, ...": the passage is both sides of the attribution.
       asSays: new RegExp(`^(.*?)[,;]\\s*as\\s+(?:the\\s+)?${w}\\s+${SPEECH}\\b[,;]?(.*)$`, 'i'),
       according: new RegExp(`\\baccording to (?:the )?${w}\\b(.*)$`, 'i'),
-      // "what a particular scripture says", "how the Gita puts it": an indirect question names no passage, so it
-      // is taken out of the sentence before the passage checks read it.
+      // "what a particular scripture says", "how the Gita puts it": an indirect question names no passage. It is
+      // taken out only on the router's short ASK and SAY lines; on any writer line it stays, so "What the Gita
+      // says is that ..." is still read as a passage set beside a voice.
       indirect: new RegExp(`\\b(?:what|whatever|how|whether)\\s+(?:(?:a|an|any|the|one|each|every|this|that|particular|some)\\s+){0,2}${v}\\s+(?:\\w+\\s+){0,2}?${SPEECH}\\b`, 'gi'),
-      // A plain denial ("the Gita does not say that ...", "no Upanishad here teaches ...") sets no passage beside a
-      // voice; it is let through only in a sentence with one speech verb, so a second, affirming one is still read.
-      denied: new RegExp(`\\b${v}\\b[^.!?]{0,40}?\\b(?:does|did|do)\\s+not\\s+${SPEECH}|\\b${v}\\b[^.!?]{0,40}?\\b(?:never|nowhere)\\s+${SPEECH}`
-        + `|\\b(?:no|none\\s+of\\s+the)\\s+(?:\\w+\\s+){0,2}?${v}\\b[^.!?]{0,40}?\\b${SPEECH}`, 'i'),
-      speechVerb: new RegExp(`\\b${SPEECH}\\b`, 'gi'),
     };
   }
   // The numbers the pack cites, from its references ("Uddhava Gita 11.7.37" gives 11.7.37).
@@ -262,8 +258,9 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
     return said.split(' ').filter(Boolean).length >= LONG_QUOTE && !asked.includes(' ' + said + ' ');
   };
 
-  // The prose of a line, marks taken out: what code can catch of scripture typed by the model.
-  function fault(prose) {
+  // The prose of a line, marks taken out: what code can catch of scripture typed by the model. `asking` is
+  // true only for an ASK or SAY line, the one place an indirect question about a text is let through.
+  function fault(prose, asking = false) {
     if (INDIC.test(prose)) return 'script';
     if (DIACRITIC.test(prose.normalize('NFC')) || MARK_BELOW.test(prose.normalize('NFD'))) return 'diacritics';
     // A date passes here only after a date word and only if the pack cites no such number; one in a sentence
@@ -278,8 +275,7 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
       if (v.chapter.test(sentence) || BARE_NUMBER.test(sentence.replace(CLOCK, ' '))) return 'reference';
       // A long passage set beside a voice. A lead-in that ends on a colon points at a mark and is kept.
       if (/:\s*$/.test(sentence)) continue;
-      if (v.denied.test(sentence) && (sentence.match(v.speechVerb) || []).length === 1) continue;
-      const said = sentence.replace(v.indirect, ' ');
+      const said = asking ? sentence.replace(v.indirect, ' ') : sentence;
       if (!v.voice.test(said)) continue;
       const after = v.speech.exec(said) || v.saysThe.exec(said) || v.according.exec(said);
       const before = v.before.exec(said), around = v.asSays.exec(said);
@@ -362,7 +358,7 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
       return ' ';
     }).replace(/\s+/g, ' ').trim();
     // A broken mark ("[[Gita 2.47]]", "[[412") is never shown, nor is the sentence around it.
-    const why = /\[\[|\]\]/.test(prose) ? 'mark' : fault(prose);
+    const why = /\[\[|\]\]/.test(prose) ? 'mark' : fault(prose, /^(ASK|SAY):/.test(line));
     if (why) return { lines: kept, kept, prose, dropped: why };
     // A mark belongs on its own line; one written inside a sentence is given its own line after it.
     return { lines: prose ? [prose, ...kept] : kept, kept, prose, dropped: unknown ? 'mark' : undefined };
