@@ -210,6 +210,91 @@ def pack(ask_json):
     return text
 
 
+# The router's index, in characters: the areas, every situation's name with a one-line gist, and the topic names.
+# The router model reads it whole for every question (cached), so it must stay small; it grows with the number of
+# situations, never with the number of lines. Past this the build fails: the index then needs another layer
+# (area first, then situation) before the library grows further.
+INDEX_LIMIT = 30_000
+GIST_MAX = 110   # characters of a situation's gist: the first sentence of its advice, cut on a word
+
+
+def _gist(counsel):
+    """The first sentence of a situation's advice, which says in "you" words what the person is living through."""
+    text = ' '.join(str(counsel[0]).split()) if counsel else ''
+    m = re.match(r'(.+?[.!?])(?:\s|$)', text)
+    first = m.group(1) if m else text
+    if len(first) > GIST_MAX:
+        first = first[:GIST_MAX].rsplit(' ', 1)[0].rstrip(',;:') + '...'
+    return first
+
+
+def router_index(ask_json):
+    """The index the router model reads (plan v2 section 5.1): the eight areas, then every situation under its area
+    and theme as `- name: gist`, then the topic names. Names are copied from the same data the page loads, so a
+    name the router writes back is matched against the guide data by code. Raises ValueError past INDEX_LIMIT."""
+    d = json.loads(ask_json)
+    one = lambda text: ' '.join(str(text).split())
+    areas = list(dict.fromkeys(s['a'] for s in d['s']))
+    rows = [f"BUILD {d['id']}", '', 'AREAS: ' + ', '.join(areas), '',
+            'SITUATIONS, under their area and theme, as name: what the person is living through']
+    head = None
+    for s in d['s']:
+        here = f"{s['a']} > {d['th'][s['th']]['l']}"
+        if here != head:
+            rows.append(f'## {here}')
+            head = here
+        gist = _gist(s.get('c'))
+        rows.append(f"- {one(s['d'])}" + (f': {gist}' if gist else ''))
+    rows += ['', 'TOPICS: ' + '; '.join(one(k['l']) for k in d['k']), '']
+    text = '\n'.join(rows)
+    if len(text) > INDEX_LIMIT:
+        raise ValueError(f'the router index came to {len(text):,} characters, over its ceiling of {INDEX_LIMIT:,}: '
+                         'give the router a second layer (area first) before adding more situations')
+    return text
+
+
+def guide_data(ask_json):
+    """Everything the answer service's evidence step reads, with no ceiling on size: every situation (name, area,
+    theme, lines best first, saying, advice), every topic (name, all its lines, advice), every line fit for guidance
+    (reference, meaning, and a caution word when its text rests on one source or its reading is doubtful) and every
+    saying with a meaning. Line numbers are places in ask.json, as in the pack, so a mark means the same line in
+    both. No Sanskrit: the model is to see none it could copy."""
+    d = json.loads(ask_json)
+    one = lambda text: ' '.join(str(text).split())
+    caution = {'single-source': 'one source only', 'doubtful': 'reading doubtful'}
+    said = [one(y['m'] or ('' if y.get('g') else y['q'])) for y in d['y']]
+    lines = [{'r': v['r'], 'e': one(v['e']), **({'w': caution[v['t']]} if v['t'] in caution else {})} for v in d['v']]
+    situations = [{'i': s['i'], 'n': one(s['d']), 'a': s['a'], 't': d['th'][s['th']]['l'], 'l': s['b'] + s['o'],
+                   **({'y': s['y']} if 'y' in s and said[s['y']] else {}), **({'c': one(' '.join(s['c']))} if 'c' in s else {})}
+                  for s in d['s']]
+    topics = [{'i': k['i'], 'n': one(k['l']), 'l': k['v'], **({'c': one(' '.join(k['c']))} if 'c' in k else {})} for k in d['k']]
+    sayings = [{'w': one(y['w']), 'm': said[n]} if said[n] else None for n, y in enumerate(d['y'])]
+    return {'s': situations, 'k': topics, 'v': lines, 'y': sayings, 'none': d['none']}
+
+
+POLICY_NOTES = os.path.join('docs', 'ask', 'policy-notes.tsv')
+POLICY_KEYS = {'policy': ('health', 'legal', 'money', 'ordinary'), 'intent': ('practical', 'emotional', 'spiritual', 'factual')}
+
+
+def policy_notes(text):
+    """docs/ask/policy-notes.tsv as {kind: {name: note}}: the one-line notes the writer reads in router mode for
+    the answer's policy class and the router's intent. Every class and intent the service can send must have its
+    row, so a missing one fails the build instead of reaching the writer as nothing."""
+    rows = [r for r in text.split('\n') if r.strip() and not r.startswith('#')]
+    if not rows or rows[0].split('\t') != ['kind', 'name', 'note']:
+        raise ValueError(f'{POLICY_NOTES}: the header must be kind, name, note')
+    out = {k: {} for k in POLICY_KEYS}
+    for n, row in enumerate(rows[1:], 1):
+        cells = row.split('\t')
+        if len(cells) != 3 or cells[0] not in POLICY_KEYS or cells[1] not in POLICY_KEYS[cells[0]] or not cells[2].strip():
+            raise ValueError(f'{POLICY_NOTES}: line {n} under the header needs kind (policy or intent), a known name and a note')
+        out[cells[0]][cells[1]] = ' '.join(cells[2].split())
+    missing = [f'{k} {n}' for k, names in POLICY_KEYS.items() for n in names if n not in out[k]]
+    if missing:
+        raise ValueError(f'{POLICY_NOTES}: no note for ' + ', '.join(missing))
+    return out
+
+
 def model_text(doc):
     """What a rules file gives the model: everything below its first `---` line, as written."""
     head, sep, body = doc.partition('\n---\n')
@@ -267,22 +352,34 @@ def sanskrit_words(lib):
     return sorted({f for v in lib.verses for w in plain_roman(v['sa']).split() if len(f := fold_roman(w)) >= 5})
 
 
-def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit):
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=()):
     """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
     server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
-    very lexicon and situation names the page's engine reads, so both read a question alike."""
+    very lexicon and situation names the page's engine reads, so both read a question alike.
+
+    `pack_text` is None when the library has outgrown the pack's ceiling: the module then carries a pack of its
+    build line alone, the service refuses the two modes that read the pack, and router mode, which reads INDEX and
+    GUIDE instead, is unaffected. CALM is the crisis reply's fixed lines, approved and reviewed (`crisis_lines`)."""
     d = json.loads(ask_json)
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
     js = lambda value: json.dumps(value, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
-    check_prompt(model_text(rules_doc), model_text(picker_doc), pack_text)
+    if pack_text is not None:
+        check_prompt(model_text(rules_doc), model_text(picker_doc), pack_text)
+    else:
+        pack_text = f"BUILD {d['id']}\n"
     return ('// Written by tools/build_site.py from the same data as assets/data/ask.json. Do not edit; rebuild.\n'
             f'export const BUILD = {js(d["id"])};\n'
             f'export const RULES = {js(model_text(rules_doc))};\n'
             f'export const PICKER = {js(model_text(picker_doc))};\n'
             f'export const PACK = {js(pack_text)};\n'
             f'export const ASK_LEX = {js(lex)};\n'
-            f'export const SANSKRIT = {js(' '.join(sanskrit))};\n')
+            f'export const SANSKRIT = {js(' '.join(sanskrit))};\n'
+            f'export const ROUTER = {js(model_text(router_doc) if router_doc else "")};\n'
+            f'export const INDEX = {js(router_index(ask_json))};\n'
+            f'export const GUIDE = {js(guide_data(ask_json))};\n'
+            f'export const POLICY = {js(policy_notes(policy_tsv) if policy_tsv else {})};\n'
+            f'export const CALM = {js(list(calm))};\n')
 
 
 def search(site):

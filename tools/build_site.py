@@ -206,12 +206,24 @@ def main():
     # site serves only what a page loads.
     # library.mjs is the same pack with the rules and the crisis check's lexicon, as the service imports it.
     read = lambda rel: open(os.path.join(ROOT, rel), encoding='utf-8').read()
+    # The pack's ceiling limits only the two modes that read the whole pack (picker+writer, single). Past it the
+    # build goes on with a pack of its build line alone, those two modes refuse to start, and router mode, which
+    # reads the router index and the guide data instead, serves every question (plan v2 section 5.1).
     try:
         pack = indexes.pack(data['assets/data/ask.json'])
-        module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
-                                        indexes.sanskrit_words(lib))
     except ValueError as e:
+        if 'ceiling' not in str(e):
+            sys.exit(f'build_site: {e}')
+        print(f'build_site: {e}; picker+writer and single are off until it fits, router mode is unaffected')
+        pack = None
+    try:
+        module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
+                                        indexes.sanskrit_words(lib), read('docs/ask/router-rules.md'), read(indexes.POLICY_NOTES),
+                                        indexes.crisis_lines(ROOT))
+    except (ValueError, BuildError) as e:
         sys.exit(f'build_site: {e}')
+    if pack is None:
+        pack = f"BUILD {json.loads(data['assets/data/ask.json'])['id']}\n"
     write(args.service_out, 'pack.txt', pack)
     write(args.service_out, 'library.mjs', module)
     # The audit and the manifest come last, so the manifest can name every file the build wrote.

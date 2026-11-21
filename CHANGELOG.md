@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The build writes what the answer service's router mode reads (master plan v2, section 5.1, approved by Rajesh
+  Namase, 2026-11-21), into `service/library.mjs`: INDEX, the router's index (the eight areas, every situation's
+  name with a one-line gist from the first sentence of its advice, the topic names; 22,746 characters today, and
+  the build fails past 30,000); GUIDE, every situation, topic, line fit for guidance and saying, with no ceiling
+  on size and a caution word on lines resting on one source or a doubtful reading; ROUTER, the router's rules
+  (`docs/ask/router-rules.md`); POLICY, the writer's one-line notes per policy class and intent
+  (`docs/ask/policy-notes.tsv`, where a missing or unknown row fails the build); and CALM, the crisis reply's
+  fixed lines that are both approved and reviewed.
 - The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
   one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
   lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in
@@ -216,6 +224,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
 
 ### Changed
+- The answer pack's 240,000-character ceiling no longer stops the build. Past it the build prints why, writes
+  a pack of its build line alone, and the two modes that read the whole pack (picker+writer, single) refuse to
+  start; router mode reads the router index and the guide data instead and serves every question.
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
   says the person's own word back (moksha, karma) instead of a stiffer English one, and names a book inside a
   natural sentence, never "the texts". It answers at once without restating the question, puts practical help
