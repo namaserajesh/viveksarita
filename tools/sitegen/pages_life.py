@@ -82,7 +82,7 @@ def area(site, area_id):
     if a['opening']['books'] or guide['about']:
         about = ''
         if guide['about']:
-            about = (f'<p class="answer-lead">{E(guide["about"]["text"])}</p>'
+            about = (f'<p class="answer-explain">{E(guide["about"]["text"])}</p>'
                      f'<p class="advice-from">{rests_on(site, depth, guide["about"]["verses"], "Drawn from")}</p>')
         books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["name"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
                         + C.quote(site, depth, lib.nodes[b['verse']]) for b in a['opening']['books'])
@@ -331,18 +331,21 @@ def lines(site):
     # How the lines were chosen and checked, and how to use one, said from the site's own records (Rajesh Namase,
     # 2026-11-21: the hub pages should teach). Every count is measured on this build.
     checked = sum(1 for vid in ids if lib.nodes[vid]['status'] in ('witness-checked', 'print-checked'))
+    own = sum(1 for vid in ids if lib.nodes[vid].get('flag'))   # fit for guidance, marked for one's own reading (CONTRIBUTING rule 6)
     checked_said = (f'Every one of the {len(ids)} lines here is print-checked or witness-checked' if checked == len(ids)
                     else f'{checked} of the {len(ids)} lines here are print-checked or witness-checked')
     how = site.link(depth, 'about/how-lines-are-checked/', 'How lines are checked')
     quoting = site.link(depth, 'life/quoting-a-line/', 'five checks')
-    chosen = C.band('How these lines were chosen', ''.join(f'<p class="prose">{x}</p>' for x in (
+    chosen = C.band('How these lines were chosen', ''.join(f'<p class="answer-explain">{x}</p>' for x in (
         f'Each line here answers at least one situation on the map. For every situation people bring, from a hard decision to grief, '
-        f'the map names the line that answers it best and one or two more, often from another text. The lines come from '
+        f'the map names the line that answers it best and usually one or two more, often from another text. The lines come from '
         f'{texts.word(len(used_texts))} texts: the {E(texts.joined(lib.nodes["t:" + t["id"]]["label"] for t in used_texts))}. '
-        'A verse that carries a caution label for what it says, such as caste, gender or a threat, stays in its chapter and is never offered here.',
+        'A verse under a caution label for what it says, such as caste, gender or a threat, stays in its chapter and is never offered here. '
+        + (f'{texts.word(own).capitalize()} {"line" if own == 1 else "lines"} here {"is" if own == 1 else "are"} marked in {"its chapter" if own == 1 else "their chapters"} '
+           'for your own reading only, such as counsel to keep private or a line for those who share its faith.' if own else ''),
         f'Every verse carries one status word saying how far its Sanskrit was checked against independent sources, and the word is printed '
-        f'under each line. {checked_said}, and {how} explains each word. The English under each line is our own meaning, one plain '
-        'sentence written from the original.',
+        f'under each line. {checked_said}, and {how} explains each word. The English under each line is our own meaning, in plain '
+        'English, written from the original.',
         'To use them, read slowly until one line meets what you are facing. Keep that one: save it, or copy it with its reference. '
         'Say it to yourself each morning and live with it for a week, noticing the moments it fits. '
         f'{shareable} lines are marked fine to forward in a mixed group; before you quote any line to someone else, read the {quoting}.')),
@@ -413,7 +416,7 @@ def traditions(lib):
 TRADITIONS_SAID = ('marathi-proverbs', 'hindi-proverbs', 'english-proverbs', 'sanskrit-one-liners', 'marathi-saints',
                    'india-across-communities', 'buddhist', 'chinese', 'greek-and-western', 'stoics', 'modern-essayists')
 TRADITIONS_SAID_TEXT = ('Marathi, Hindi and English proverbs; Sanskrit one-liners; the Marathi saints; lines revered across India’s '
-                        'communities, such as the Thirukkural, Rahim and Kabir; the Buddhist canon; Chinese teachers; Greek and other '
+                        'communities, such as the Thirukkural and the couplets of the Hindi saint poets; the Buddhist canon; Chinese teachers; Greek and other '
                         'Western writers; the Stoics; and modern essayists')
 
 
@@ -437,7 +440,7 @@ def sayings(site):
     if set(groups) != set(TRADITIONS_SAID):
         raise ValueError(f'the sayings page names traditions {sorted(TRADITIONS_SAID)} but the files hold {sorted(groups)}')
     names = TRADITIONS_SAID_TEXT
-    where = C.band('Where these sayings come from', ''.join(f'<p class="prose">{x}</p>' for x in (
+    where = C.band('Where these sayings come from', ''.join(f'<p class="answer-explain">{x}</p>' for x in (
         f'The sayings come from {texts.word(len(groups))} traditions: {names}. Some are proverbs that belong to a language and have no single author; '
         'others come from a book or a teacher, and their source is named with them.',
         'Each one was checked against a written source, and only the ones confirmed there are shown. Where a popular version differs from the '

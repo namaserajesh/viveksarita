@@ -409,6 +409,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
   to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
+- A fresh-context second reader read all the new hub English against its verses (2026-11-21): 38 findings, 19 of them
+  must-fix, all applied. Ten key ideas leaned on a line they did not cite and now keep to their one core line; greed's
+  core line moved to Krishna Niti 5.122.34; grief and old-age paragraphs were softened ("If a loss is new, that counsel
+  can wait"); the aging-parents answer now rests on Krishna Niti 8.49.35; popularity claims ("best known") went. In the
+  new themes, the overwhelmed reader's best line is Vidura 5.39.44 with Vidura 5.36.41 (ask friends for help), three
+  ill-fitting lines left their situations, and "Taking my health for granted" leads with Chanakya 5.20. The area pages
+  set the explanation in body text. Lines to live by now says "usually one or two" lines per situation, and says that
+  three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
 - A cover verse never comes from a line under a caution label (an older bug): `components.emblem` checked only that a line was fit for guidance, so The wicked (`durjana`) topic page used the flagged Chanakya 7.7 on its cover. It now shows Gita 18.28; a build before and after differs on that one page alone, and the answer pack is unchanged.
@@ -471,6 +479,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   reads first, and the three rows are restored.
 - The home page named its starting points by their place in the map's list, which moves when a row is
   added to `MAP.md`. It now names them by label, and the build stops if one is missing.
+- How lines are checked said every English meaning is "one plain sentence per verse"; 33 of the 345 lines on Lines to
+  live by have more than one. It now says the meanings are "in plain English, written from the original".
 
 ## [1.2.0] - 2026-11-16
 
