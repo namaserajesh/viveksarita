@@ -31,9 +31,10 @@ from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
+from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import BuildError, Library  # noqa: E402
+from sitegen.model import BuildError, Library, read_area_openings  # noqa: E402
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -145,6 +146,55 @@ def crisis_gates(out):
                 bad(f'service/library.mjs carries {const} {m.group(1) if m else "nothing"}; the table has {want!r} approved and reviewed')
 
 
+def opening_gates():
+    """docs/area-openings.tsv: the loader refuses every malformed row the other hub pages could write, and accepts the
+    real file. Run on temporary copies; the real file is only read."""
+    lib = Library(ROOT)
+    real = os.path.join(ROOT, 'docs', 'area-openings.tsv')
+    try:
+        read_area_openings(real, lib.area_by_id, lib.nodes, texts.RECORDS)
+    except BuildError as e:
+        bad(f'area-openings.tsv gate: the real file was refused: {e}')
+    head = 'area\tbook\tlabel\tverse\ttext\n'
+    title = 'moksha\t\t\t\tWhat moksha means in each book\n'
+    para = ('In the Bhagavad Gita, liberation appears as a settled state the book calls the state of Brahman. The book '
+            'says whoever reaches it is never deluded again, and so on for long enough.')
+    row = lambda book='Gita', label='', ref='Gita 2.72', text=para: f'moksha\t{book}\t{label}\t{ref}\t{text}\n'
+    cases = [   # (what it proves, file content, True when the loader must accept it)
+        ('a title and one row', head + title + row(), True),
+        ('a label in place of the registry name', head + title + row(label='The Bhagavad Gita'), True),
+        ('a label that is a book title holding a name', head + title + row(book='Chanakya', ref='Chanakya 13.12', label='Chanakya Niti'), True),
+        ('a file of comments only', '# only a comment\n', False),
+        ('a title with a spaced hyphen', head + 'moksha\t\t\t\tWhat moksha means - in each book\n', False),
+        ('a title with an exclamation mark', head + 'moksha\t\t\t\tWhat moksha means in each book!\n', False),
+        ('a title too short', head + 'moksha\t\t\t\tShort\n', False),
+        ('a verse with no book', head + title + row(book=''), False),
+        ('a book with no verse', head + title + row(ref=''), False),
+        ('a book that is not a text id', head + title + row(book='Bhagavad Gita'), False),
+        ('a verse of another book', head + title + row(book='Vidura'), False),
+        ('two rows for one book', head + title + row() + row(ref='Gita 5.28'), False),
+        ('a paragraph with a spaced hyphen', head + title + row(text=para.replace(', and so', ' - and so')), False),
+        ('a label too short', head + title + row(label='Up'), False),
+        ('a label too long', head + title + row(label='The very long label over this short paragraph'), False),
+        ('a label with a dash', head + title + row(label='Gita \u2013 the song'), False),
+        ('a label with an exclamation mark', head + title + row(label='The Gita!'), False),
+        ('a label naming a person', head + title + row(label='What Krishna says'), False),
+        ('book rows with no title', head + row(), False),
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, 'area-openings.tsv')
+        for what, content, ok in cases:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(content)
+            try:
+                read_area_openings(path, lib.area_by_id, lib.nodes, texts.RECORDS)
+                got = True
+            except BuildError:
+                got = False
+            if got != ok:
+                bad(f'area-openings.tsv gate: {what} was {"accepted" if got else "refused"}')
+
+
 def names_no_one(out):
     for folder, _, files in os.walk(out):
         for name in sorted(files):
@@ -230,6 +280,51 @@ def leaks(out, held):
     return found
 
 
+def ring_leaks(out, held):
+    """A text's own graph (`.tg`, textgraph.py) in a build never holds a held text: not its key on a point or a
+    thread, not its name in the ring or in the list of connections beside it."""
+    found = []
+    for tid in held:
+        r = next(x for x in texts.RECORDS if x['id'] == tid)
+        marks = [f'"t:{tid}"', f'#id=t:{tid.replace(" ", "%20")}"'] + [f'>{n}<' for n in {r['name'], r['short']}]
+        for folder, _, names in os.walk(out):
+            if 'index.html' not in names:
+                continue
+            html = open(os.path.join(folder, 'index.html'), encoding='utf-8').read()
+            start = html.find('aria-labelledby="connects"')
+            if start < 0:
+                continue
+            band = html[start:html.find('</section>', html.find('class="tg-words"', start))]
+            for m in marks:
+                if m in band:
+                    found.append(f'{os.path.relpath(folder, out)}/: the text\'s own graph carries {m} of {tid}')
+    return found
+
+
+def rings_hold_back(lib):
+    """The build can hold back only the texts no advice or ladder rests on, and none of those stands on another text's
+    ring, so the held build above cannot show the graph's own filter at work. This does: for every text on some ring,
+    each ring it stands on is laid out again with that text taken out of the shown set, and must not carry it."""
+    tried = 0
+    for t in texts.TEXTS:
+        g = textgraph.points(lib, t['id'])
+        if g is None:
+            continue
+        on_ring = [p['key'][2:] for _, _, pts in g['groups'] for p in pts if p['kind'] == 'text']
+        for x in on_ring:
+            g2 = textgraph.points(lib, t['id'], shown=texts.shown() - {x})
+            if g2 is None:
+                continue
+            tried += 1
+            name = lib.nodes['t:' + x]['label']
+            keys = {p['key'] for _, _, pts in g2['groups'] for p in pts} | {k for a, b, _, _ in g2['threads'] for k in (a, b)}
+            if 't:' + x in keys or any(p['name'] == name for _, _, pts in g2['groups'] for p in pts):
+                bad(f'text graph: {t["id"]}\'s ring still shows {x} with {x} held back')
+    if not tried:
+        bad('text graph: no text stands on another text\'s ring, so the hold-back test of the rings tested nothing')
+    return tried
+
+
 def release_flag(tmp):
     """A text the registry marks unreleased never reaches the public build, and a preview build brings it in. No
     real text is unreleased today, so the test holds two back (build_site.py --hold): the smallest released text
@@ -264,6 +359,8 @@ def release_flag(tmp):
     print(f'release flag: held back {" and ".join(f"{t} ({len(by_text[t])} verses)" for t in held)}', file=sys.stderr)
     for problem in leaks(out, held):
         bad(f'release flag: {problem}, which is unreleased')
+    for problem in ring_leaks(out, held):
+        bad(f'release flag: {problem}, which is unreleased')
     data = os.path.join(out, 'assets', 'data')
     search = json.load(open(os.path.join(data, 'search.json'), encoding='utf-8'))
     ask = json.load(open(os.path.join(data, 'ask.json'), encoding='utf-8'))
@@ -290,6 +387,7 @@ def main():
     strict = '--strict' in sys.argv
     lib = Library(ROOT)
     caution.load(lib)
+    print(f'text graph: {rings_hold_back(lib)} rings laid out again with a text held back, none shows it', file=sys.stderr)
     pages = {}
     for folder, _, files in os.walk(SITE):
         if 'index.html' in files:
@@ -541,6 +639,7 @@ def main():
     build_manifest(SITE, strict)
     painted_covers(SITE)
     crisis_gates(SITE)
+    opening_gates()
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:

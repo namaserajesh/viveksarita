@@ -1,0 +1,28 @@
+# Area openings: what an area's aim means in each book, said in our own plain English (Rajesh Namase, 2026-11-21:
+# the Moksha page was short for the ultimate aim of life; the same opening is planned for every hub page). The area
+# page builder (tools/sitegen/pages_life.py) shows an area's rows at the top of its page, in this order: the title row
+# first, then one paragraph per book, each followed by the line it rests on, rendered from that verse's own data. Any
+# area gets an opening as soon as it has rows here.
+#
+# Columns:
+#   area   an id from docs/areas.tsv
+#   book   a text id from docs/texts.json. Empty on the title row.
+#   label  optional: the heading over the paragraph (3 to 40 characters, no person's name); empty uses the
+#          text's registry name. Empty on the title row.
+#   verse  a reference as the site writes it (Gita 2.72); it must belong to the book. Empty on the title row.
+#   text   the title (10 to 80 characters) or our paragraph (150 to 600 characters, ending in a full stop)
+#
+# A paragraph says only what its verse and our stored meaning of it support, and presents a belief as the view of the
+# book that holds it. The build stops on an unknown area, book or verse; a verse of another book; a verse that is not
+# a checked line fit for guidance with no caution label; two rows for one book in an area; a row with a book or a verse
+# but not both; a missing or second title row; a text or label outside its length; a label naming a person; and a dash
+# (a spaced hyphen included) or an exclamation mark. check_site.py proves each refusal on temporary copies.
+# The Moksha rows were read against their verses by a fresh-context second reader on 2026-11-21; its three findings
+# on them were applied. A draft until Rajesh Namase confirms the wording.
+area	book	label	verse	text
+moksha				What moksha means in each book
+moksha	Gita		Gita 2.72	In the Bhagavad Gita, liberation appears as a settled state the book calls the state of Brahman. The book says whoever reaches it is never deluded again, and whoever abides in it even at the hour of death attains the peace it names brahma-nirvana.
+moksha	Uddhava		Uddhava 11.10.10	In the Uddhava Gita, worldly life is bondage to the body, which is made of the three qualities, and knowledge of the self is what cuts that bondage. Freedom, in this book, comes from seeing clearly what one is.
+moksha	Vedic	Upanishads	Brihadaranyaka Upanishad 1.3.28	In the Upanishads, a well-known prayer asks to be led from the unreal to the real, from darkness to light, and from death to the deathless. The prayer pictures the seeker's way as a passage that ends in what does not die.
+moksha	Chanakya		Chanakya 13.12	Chanakya Niti is a book of practical counsel, and it too speaks of bondage and freedom. It places both in the mind: clinging to the objects of the senses binds a person, and a mind free of them is free.
+moksha	Vidura		Vidura 5.36.14	Vidura Niti speaks of freedom in the plainest terms. It says that from whatever a person turns away, from that they are freed, and that one who turns away from everything knows not even the least sorrow. In this book, freedom grows out of letting go.
