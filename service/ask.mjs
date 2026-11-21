@@ -11,9 +11,10 @@ import { answerFor, indexAsk } from '../web/js/ask.js';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
-// above which the reading model's price rises fivefold.
+// above which the reading model's price rises fivefold. tools/sitegen/indexes.py (check_prompt) fails the
+// build when they would not; it copies these caps, so change both or neither.
 export const MAX_QUESTION = 600;
-export const MAX_REPLY = 3000;   // one earlier answer as the page received it
+export const MAX_REPLY = 3000;   // one earlier answer as the model is given it again (a longer one is trimmed)
 export const MAX_TURNS = 2;      // earlier turns remembered for one visit
 export const MAX_BODY = 16_000;  // bytes of request body
 
@@ -31,7 +32,16 @@ const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
 // A reply is whole only when the model ended it. Any other stop (a refusal, the token limit, a full context
 // window, a stream that never said why) withdraws the answer.
 const DONE = new Set(['end_turn', 'stop_sequence']);
-const LABEL = /^(KIND|READING|STEP|NEXT|ASK|SAY):\s*(.*)$/;
+const LABEL = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY):\s*(.*)$/;
+// The READ line: where to read on, as one to three line marks and nothing else ("READ: [[412]] | [[87]]").
+// "READING:" never matches it. A light dressing ("**READ:**") is still read, since the marks are what count.
+const READ = /^[\s*_]*READ[\s*_]*:(.*)$/;
+// The DO line: one thing to do today, then up to two for this week, as plain words split by "|". Each item
+// is checked on its own, so one item that types a reference costs only that item. A STEP line, the shape
+// before DO, is read as a DO line of one item, so older replies still parse.
+const DO = /^[\s*_]*DO[\s*_]*:(.*)$/;
+const STEP = /^[\s*_]*STEP[\s*_]*:(.*)$/;
+const MAX_DO = 3;
 // The KIND line however a model may dress it: "Kind: crisis", "KIND : crisis", "**KIND:** crisis",
 // "**KIND: crisis**", "- KIND: crisis", "# KIND: crisis". Returns the kind as written, case-folded, or null.
 export function readKind(line) {
@@ -262,9 +272,55 @@ export function lineChecker({ screen, known, names, question }) {
     return '';
   }
 
+  // The READ line keeps only line marks the writer may use, each once, at most three, rebuilt in one
+  // spelling. Its marks repeat or neighbor the quoted ones, so they neither count toward nor take from the
+  // reply's quote marks. Anything else typed on it (prose, a reference such as "Gita 2.47", a saying mark,
+  // an unknown mark) is dropped; a READ line left with no mark, or a second READ line, is dropped whole.
+  let readShown = false;
+  function readLine(rest) {
+    const marks = [];
+    let lost = false;
+    const residue = rest.replace(MARK, (all, s, n) => {
+      const num = Number(n);
+      if (s || !known.lines.has(num) || (!marks.includes(num) && marks.length >= MAX_LINE_MARKS)) lost = true;
+      else if (!marks.includes(num)) marks.push(num);
+      return ' ';
+    }).replace(/[|\s]+/g, '');
+    if (readShown || !marks.length) return { lines: [], kept: [], prose: '', dropped: 'read' };
+    readShown = true;
+    const text = 'READ: ' + marks.map((n) => `[[${n}]]`).join(' | ');
+    return { lines: [text], kept: [text], prose: '', dropped: lost || residue ? 'read' : undefined };
+  }
+
+  // The DO line keeps the items that pass the same checks as any other line, at most three, rebuilt as
+  // "DO: a | b | c". A mark has no place on it and is taken out, never moved to a line of its own. Its prose
+  // goes back to judge(), so a long quotation on it drops the line whole, as on any other line. One DO line
+  // per reply: a second, or a STEP line after a DO line, is dropped.
+  let doShown = false;
+  function doLine(parts) {
+    const items = [];
+    let lost = false;
+    for (const part of parts) {
+      const item = part.replace(MARK, () => { lost = true; return ' '; }).replace(/\s+/g, ' ').trim();
+      if (!item) continue;
+      if (/\[\[|\]\]/.test(item) || fault(item) || items.length >= MAX_DO) { lost = true; continue; }
+      items.push(item);
+    }
+    if (doShown || !items.length) return { lines: [], kept: [], prose: '', dropped: 'do' };
+    doShown = true;
+    const text = 'DO: ' + items.join(' | ');
+    return { lines: [text], kept: [], prose: text, dropped: lost ? 'do' : undefined };
+  }
+
   function check(raw) {
     const line = raw.replace(/\r$/, '').trim();
     if (!line || line.startsWith('```')) return { lines: [''], kept: [], prose: '' };
+    const read = READ.exec(line);
+    if (read) return readLine(read[1]);
+    const act = DO.exec(line);
+    if (act) return doLine(act[1].split('|'));
+    const step = STEP.exec(line);
+    if (step) return doLine([step[1]]);   // the older shape: one item, read whole
     const kept = [];
     let unknown = false;
     const prose = line.replace(MARK, (all, s, n) => {
@@ -430,6 +486,20 @@ export function redact(text) {
     .replace(/\+?\d(?:[\s\-.()/]{0,3}\d){5,}/g, '[number]');
 }
 
+// An earlier answer longer than MAX_REPLY, cut to fit: its start, ending on a whole word, then every mark it
+// carried that the start lost, each once, so the model still knows which lines it quoted. Never longer than
+// `max`. The signature is checked on the whole answer first; only the copy the model reads is trimmed.
+export function trimReply(a, max = MAX_REPLY) {
+  const text = String(a);
+  if (text.length <= max) return text;
+  const marks = [...new Set([...text.matchAll(MARK)].map(([, s, n]) => `[[${s}${Number(n)}]]`))];
+  const room = Math.max(0, max - marks.reduce((n, m) => n + m.length + 1, 0));
+  let head = text.slice(0, room);
+  if (/\S/.test(text[room] || ' ')) head = head.replace(/\S*$/, '');   // never end inside a word or a mark
+  head = head.trimEnd();
+  return [head, ...marks.filter((m) => !head.includes(m))].filter(Boolean).join('\n');
+}
+
 export function cost(model, usage) {
   const p = PRICES[model];
   const input = usage.input_tokens || 0, write = usage.cache_creation_input_tokens || 0;
@@ -446,6 +516,11 @@ export function cost(model, usage) {
 // ask resolves to { status, error } when nothing will be written, or { status: 200, events }, where
 // `events` is an async iterable of:
 //   { t: 'line', text }       a checked line of the reply, in the reply's own shape (KIND first)
+//                             A READ line comes as 'READ: [[412]] | [[87]]': one to three line marks the
+//                             writer was given, in one spelling, nothing else on the line
+//                             A DO line comes as 'DO: today | this week | this week': one to three checked
+//                             items, no marks; a STEP line comes as a DO line of one item. HELP passes as
+//                             written once checked. READING, DO, HELP, READ and NEXT are all optional
 //   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)
@@ -503,11 +578,11 @@ export function makeAsk(config) {
     for (const t of turns) {
       if (!t || typeof t.q !== 'string' || typeof t.a !== 'string' || typeof t.sig !== 'string') return null;
       const q = t.q.trim();
-      if (!q || q.length > MAX_QUESTION || t.a.length > MAX_REPLY || !/^[A-Za-z0-9_-]{20,100}$/.test(t.sig)) return null;
+      if (!q || q.length > MAX_QUESTION || !/^[A-Za-z0-9_-]{20,100}$/.test(t.sig)) return null;
       let sig;
       try { sig = unb64url(t.sig); } catch { return null; }
       if (!(await crypto.subtle.verify('HMAC', key, sig, turnBytes(lib.BUILD, q, t.a)))) return null;
-      out.push({ q, a: t.a });
+      out.push({ q, a: trimReply(t.a) });   // signed whole, then trimmed: a long answer is shortened, never refused
     }
     return out;
   }

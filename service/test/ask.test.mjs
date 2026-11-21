@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { makeAsk, redact, handleRequest, MAX_QUESTION, MAX_REPLY } from '../ask.mjs';
+import { makeAsk, redact, handleRequest, trimReply, MAX_QUESTION, MAX_REPLY } from '../ask.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const graphText = fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8');
@@ -88,7 +88,9 @@ const linesOf = (events) => events.filter((e) => e.t === 'line').map((e) => e.te
 const body = (q, extra = {}) => ({ q, build: BUILD, ...extra });
 const reply = (...parts) => parts.join('\n') + '\n';
 const GOOD = reply('KIND: answer', 'READING: You lost your job today.', '', 'Start with what is in front of you.', '', '[[0]]', '',
-  'Then rest.', '', '[[12]]', '', 'STEP: Write down one task for tomorrow.', 'NEXT: How do I tell my family? | What if I fail again?');
+  'Then rest.', '', '[[12]]', '', 'DO: Write down one task today | Call one old colleague this week', 'NEXT: How do I tell my family? | What if I fail again?');
+
+const withReadTop = (read) => reply('KIND: answer', 'Start with what is in front of you.', '', '[[0]]', '', 'Then rest.', '', '[[12]]', '', read, 'DO: Rest today');
 
 for (const mode of ['picker+writer', 'single']) {
   test(`${mode}: a clean answer streams through whole and ends signed`, async () => {
@@ -275,7 +277,162 @@ for (const mode of ['picker+writer', 'single']) {
     assert.equal(first[0].params.output_config.effort, 'low');
     assert.equal(first[0].params.thinking, undefined);
   });
+
+  // The READ line: where to read on. Only line marks the writer may use survive, in one spelling.
+  const withRead = (read) => reply('KIND: answer', 'READING: You lost your job today.', '', 'Start with what is in front of you.', '', '[[0]]', '',
+    'Then rest.', '', '[[12]]', '', read, 'DO: Write down one task today');
+  const readOf = async (read) => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: [withRead(read)] }));
+    const ev = await collect(await ask(body('I was fired today')));
+    return { ev, lines: linesOf(ev), logged };
+  };
+
+  test(`${mode}: a READ line with good marks passes whole, and the quote marks stay`, async () => {
+    const { ev, lines, logged } = await readOf('READ: [[12]] | [[0]]');
+    assert.ok(lines.includes('READ: [[12]] | [[0]]'));
+    assert.ok(lines.includes('[[0]]') && lines.includes('[[12]]'), 'repeating a quoted mark takes nothing from the body');
+    assert.ok(lines.indexOf('READ: [[12]] | [[0]]') < lines.findIndex((l) => l.startsWith('DO:')));
+    assert.equal(logged[0].dropped, 0);
+    assert.equal(ev.at(-1).t, 'end');
+  });
+
+  test(`${mode}: a READ line keeps one spelling, each mark once, at most three`, async () => {
+    const { lines } = await readOf('**READ:** [[ 12 ]] |[[0]]| [[12]] | [[3]]');
+    assert.ok(lines.includes('READ: [[12]] | [[0]] | [[3]]'));
+  });
+
+  test(`${mode}: an unknown mark or a saying mark on a READ line is dropped, the rest stays`, async () => {
+    const { lines, logged } = await readOf('READ: [[999]] | [[0]] | [[s0]] | [[Gita 2.47]]');
+    assert.deepEqual(lines.filter((l) => l.startsWith('READ:')), ['READ: [[0]]']);
+    assert.ok(!lines.some((l) => /999|s0|2\.47/.test(l)));
+    assert.equal(logged[0].dropped, 1);
+  });
+
+  test(`${mode}: prose typed on a READ line is removed`, async () => {
+    const kept = await readOf('READ: Open the second chapter, it helps. [[0]]');
+    assert.deepEqual(kept.lines.filter((l) => l.startsWith('READ:')), ['READ: [[0]]']);
+    assert.ok(!kept.lines.some((l) => /chapter|helps/.test(l)));
+    const gone = await readOf('READ: the chapter on duty, from the start');
+    assert.ok(!gone.lines.some((l) => /^READ:|chapter|duty/.test(l)), 'a READ line left with no mark is dropped');
+    assert.equal(gone.ev.at(-1).t, 'end');
+  });
+
+  test(`${mode}: a verse number typed on a READ line is removed`, async () => {
+    const kept = await readOf('READ: Gita 2.47 | [[12]] | BG 2.48');
+    assert.deepEqual(kept.lines.filter((l) => l.startsWith('READ:')), ['READ: [[12]]']);
+    assert.ok(!kept.lines.some((l) => /2\.4[78]|Gita|BG/.test(l)));
+    const gone = await readOf('READ: Gita 2.47');
+    assert.ok(!gone.lines.some((l) => /^READ:|2\.47/.test(l)));
+  });
+
+  test(`${mode}: a second READ line is dropped, and READ marks alone never make an answer`, async () => {
+    const twice = await readOf('READ: [[0]]\nREAD: [[12]]');
+    assert.deepEqual(twice.lines.filter((l) => l.startsWith('READ:')), ['READ: [[0]]']);
+    const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer', 'Rest now.', '', 'READ: [[0]] | [[12]]', 'DO: Sleep early tonight')] }));
+    const ev = await collect(await ask(body('I was fired today')));
+    assert.deepEqual(ev.at(-1), { t: 'withdraw', why: 'empty' });
+  });
+
+  // The shape after the reader studies: READING, DO, HELP, READ and NEXT optional, labels in any order.
+  const run = async (...parts) => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: [reply(...parts)] }));
+    const ev = await collect(await ask(body('I was fired today')));
+    return { ev, lines: linesOf(ev), logged };
+  };
+
+  test(`${mode}: an answer with no READING line passes and streams whole`, async () => {
+    const { ev, lines, logged } = await run('KIND: answer', 'Start with what is in front of you.', '', '[[0]]', '', 'DO: Rest today');
+    assert.deepEqual(lines.filter(Boolean), ['KIND: answer', 'Start with what is in front of you.', '[[0]]', 'DO: Rest today']);
+    assert.equal(logged[0].dropped, 0);
+    assert.equal(ev.at(-1).t, 'end');
+  });
+
+  test(`${mode}: a DO line passes as its items, today first, in one spelling`, async () => {
+    const { ev, lines, logged } = await run('KIND: answer', 'Begin.', '[[0]]', 'DO:  Update your CV today |Call two old colleagues|  Walk each evening ');
+    assert.ok(lines.includes('DO: Update your CV today | Call two old colleagues | Walk each evening'));
+    assert.equal(logged[0].dropped, 0);
+    assert.equal(ev.at(-1).t, 'end');
+  });
+
+  test(`${mode}: a legacy STEP line is read as a DO line of one item`, async () => {
+    const { ev, lines } = await run('KIND: answer', 'Begin.', '[[0]]', 'STEP: Write down one task | and keep it short.');
+    assert.deepEqual(lines.filter((l) => /^(DO|STEP):/.test(l)), ['DO: Write down one task | and keep it short.']);
+    assert.equal(ev.at(-1).t, 'end');
+    const both = await run('KIND: answer', 'Begin.', '[[0]]', 'DO: Rest today', 'STEP: Sleep.', 'DO: Walk');
+    assert.deepEqual(both.lines.filter((l) => /^(DO|STEP):/.test(l)), ['DO: Rest today'], 'one DO line per reply');
+  });
+
+  test(`${mode}: a verse number typed on a DO line removes only that item`, async () => {
+    const { lines, logged } = await run('KIND: answer', 'Begin.', '[[0]]', 'DO: Update your CV | Read Gita 2.47 each morning | Walk each evening');
+    assert.deepEqual(lines.filter((l) => l.startsWith('DO:')), ['DO: Update your CV | Walk each evening']);
+    assert.ok(!lines.some((l) => /2\.47/.test(l)));
+    assert.equal(logged[0].dropped, 1);
+  });
+
+  test(`${mode}: a DO line keeps no marks, no Devanagari, at most three items, and is dropped when nothing is left`, async () => {
+    const { lines } = await run('KIND: answer', 'Begin.', '[[0]]', `DO: Rest [[12]] | ${DEVANAGARI} | Plan | Walk | Call a friend`);
+    assert.deepEqual(lines.filter((l) => l.startsWith('DO:')), ['DO: Rest | Plan | Walk']);
+    assert.ok(!lines.includes('[[12]]'), 'a mark on a DO line is taken out, not moved to a line of its own');
+    const gone = await run('KIND: answer', 'Begin.', '[[0]]', 'DO: Gita 2.47 | BG 2.48');
+    assert.ok(!gone.lines.some((l) => /^DO:|2\.4/.test(l)));
+    assert.equal(gone.ev.at(-1).t, 'end');
+  });
+
+  test(`${mode}: a HELP line passes as written, and a reference typed on it drops it`, async () => {
+    const ok = await run('KIND: answer', 'Begin.', '[[0]]', 'DO: Rest today', 'HELP: If the low mood lasts past two weeks, see a doctor or a counselor.');
+    assert.ok(ok.lines.includes('HELP: If the low mood lasts past two weeks, see a doctor or a counselor.'));
+    assert.equal(ok.logged[0].dropped, 0);
+    const bad = await run('KIND: answer', 'Begin.', '[[0]]', 'HELP: As Gita 2.47 says, see a counselor.');
+    assert.ok(!bad.lines.some((l) => /^HELP:/.test(l)));
+  });
+
+  test(`${mode}: HELP never stands in for the crisis reply`, async () => {
+    // The writer opens with crisis and adds a HELP line: only the help lines are shown, nothing is logged.
+    const first = await run('KIND: crisis', 'HELP: Please call a helpline now.');
+    assert.deepEqual(first.ev, [{ t: 'crisis' }]);
+    assert.equal(first.logged.length, 0);
+    // An answer with a HELP line that turns to crisis later is still the crisis reply, and never ends signed.
+    const later = await run('KIND: answer', 'Begin.', '[[0]]', 'HELP: Are you safe at home tonight?', 'KIND: crisis');
+    assert.equal(later.ev.at(-1).t, 'crisis');
+    assert.ok(!later.ev.some((e) => e.t === 'end'));
+    assert.equal(later.logged.length, 0);
+    // A crisis question never reaches the model, whatever the model would have written.
+    const client = fakeClient({ chunks: [reply('KIND: answer', 'Begin.', '[[0]]', 'HELP: See a counselor.')] });
+    const ev = await collect(await setup(mode, client).ask(body(CRISIS[0])));
+    assert.deepEqual(ev, [{ t: 'crisis' }]);
+    assert.equal(client.calls.length, 0);
+  });
+
+  test(`${mode}: the optional labels in any order still parse, and none counts as a paragraph`, async () => {
+    const { ev, lines } = await run('KIND: answer', 'NEXT: What then? | And after?', 'READ: [[0]]', 'HELP: See a counselor.', 'DO: Rest today | Walk',
+      'READING: You lost your job.', '', 'Begin.', '', '[[0]]');
+    assert.deepEqual(lines.filter(Boolean), ['KIND: answer', 'NEXT: What then? | And after?', 'READ: [[0]]', 'HELP: See a counselor.',
+      'DO: Rest today | Walk', 'READING: You lost your job.', 'Begin.', '[[0]]']);
+    assert.equal(ev.at(-1).t, 'end');
+    const labelsOnly = await run('KIND: answer', 'DO: Plan | Walk', 'HELP: See a counselor.', 'READ: [[0]]', '[[0]]');
+    assert.deepEqual(labelsOnly.ev.at(-1), { t: 'withdraw', why: 'empty' }, 'labels alone are no paragraph');
+  });
 }
+
+test('picker+writer: a READ mark outside the narrowed lines is dropped', async () => {
+  const { ask } = setup('picker+writer', fakeClient({ chunks: [withReadTop('READ: [[2]] | [[12]] | [[1]]')] }));
+  const lines = linesOf(await collect(await ask(body('I was fired today'))));
+  assert.deepEqual(lines.filter((l) => l.startsWith('READ:')), ['READ: [[12]]']);
+});
+
+test('single: a READ mark may name any line in the pack', async () => {
+  const { ask } = setup('single', fakeClient({ chunks: [withReadTop('READ: [[2]] | [[12]] | [[1]]')] }));
+  const lines = linesOf(await collect(await ask(body('I was fired today'))));
+  assert.deepEqual(lines.filter((l) => l.startsWith('READ:')), ['READ: [[2]] | [[12]] | [[1]]']);
+});
+
+test('trimReply: a short answer is untouched; a long one keeps its start and its marks within the limit', () => {
+  assert.equal(trimReply('KIND: answer\nOne.\n[[0]]'), 'KIND: answer\nOne.\n[[0]]');
+  const marks = trimReply('KIND: answer\n' + 'x'.repeat(200) + '\n[[ 3 ]]\n[[s1]]\n[[3]]', 60);
+  assert.ok(marks.length <= 60 && marks.startsWith('KIND: answer'));
+  assert.deepEqual(marks.split('\n').slice(-2), ['[[3]]', '[[s1]]'], 'each lost mark once, in one spelling');
+  assert.ok(!marks.includes('xxx'), 'a word that does not fit whole is left out');
+});
 
 test('picker+writer: the writer sees only the chosen lines, and may quote only them', async () => {
   const client = fakeClient({ pick: 'KIND: answer\nLINES: 12, 999, 0, 0\nSAYING: s1', chunks: [reply('KIND: answer', 'One.', '[[12]]', '[[2]]', '[[s1]]', '[[s0]]', 'Two.')] });
@@ -462,11 +619,24 @@ for (const mode of ['picker+writer', 'single']) {
     assert.deepEqual(await ask(body('and now?', { turns })), { status: 400, error: 'turns' });
   });
 
-  test(`${mode}: a signed earlier turn that is too long is refused`, async () => {
+  test(`${mode}: a signed earlier answer that is too long is trimmed, never refused`, async () => {
+    const client = fakeClient({ chunks: [GOOD] });
+    const { ask } = setup(mode, client);
+    const longA = 'KIND: answer\nStart here.\n[[12]]\n' + 'word '.repeat(MAX_REPLY / 5 + 1) + '\n[[0]]\nREAD: [[0]]';
+    const ev = await collect(await ask(body('and now?', { turns: [{ q: 'first', a: longA, sig: await signTurn(BUILD, 'first', longA) }] })));
+    assert.equal(ev.at(-1).t, 'end');
+    const given = client.calls.at(-1).params.messages[1].content;
+    assert.ok(given.length <= MAX_REPLY, `trimmed to ${given.length}`);
+    assert.ok(given.startsWith('KIND: answer\nStart here.\n[[12]]\nword word'), 'the start is kept');
+    assert.ok(given.endsWith('\n[[0]]') && !/wor$|\[\[\d*$/.test(given.split('\n').at(-2)), 'the lost mark is kept, no word is cut');
+    assert.equal(given.match(/\[\[12\]\]/g).length, 1, 'a mark the start kept is not repeated');
+    // A forged long answer is still refused: the signature is checked on the whole answer before trimming.
+    assert.deepEqual(await ask(body('and now?', { turns: [{ q: 'first', a: longA + ' ', sig: await signTurn(BUILD, 'first', longA) }] })), { status: 400, error: 'turns' });
+  });
+
+  test(`${mode}: a signed earlier question that is too long is refused`, async () => {
     const { ask } = setup(mode, fakeClient({ chunks: [GOOD] }));
-    const longA = 'KIND: answer\n' + 'word '.repeat(MAX_REPLY / 5 + 1);
     const longQ = 'why '.repeat(MAX_QUESTION / 4 + 1);
-    assert.deepEqual(await ask(body('and now?', { turns: [{ q: 'first', a: longA, sig: await signTurn(BUILD, 'first', longA) }] })), { status: 400, error: 'turns' });
     assert.deepEqual(await ask(body('and now?', { turns: [{ q: longQ, a: 'x', sig: await signTurn(BUILD, longQ.trim(), 'x') }] })), { status: 400, error: 'turns' });
   });
 
