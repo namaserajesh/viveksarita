@@ -22,6 +22,8 @@ import difflib, glob, hashlib, json, os, random, re, sys, importlib.util
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _spec = importlib.util.spec_from_file_location('check_index', os.path.join(ROOT, 'tools', 'check_index.py'))
 CI = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(CI)
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from sitegen.tsv import BuildError, tsv_rows  # noqa: E402
 
 TEXT_NAMES = {t['id']: t['name'] for t in CI.RECORDS}  # display names, from docs/texts.json; Vedic verses all belong to one node
 HEADED = {t['id'] for t in CI.RECORDS if t.get('parts')}  # texts whose verses are keyed by their full heading
@@ -572,10 +574,12 @@ def build_concepts(nodes, edges, by_text):
     tags = os.path.join(ROOT, 'docs', 'concepts', 'tags.tsv')
     if not os.path.exists(vocab):
         return {'concepts': 0, 'accepted_tags': 0}
-    for n, line in enumerate(open(vocab, encoding='utf-8'), 1):
-        if n == 1 or not line.strip():
-            continue
-        cid, sa, en, gloss = (line.rstrip('\n').split('\t') + ['', '', ''])[:4]
+    try:   # baseline_stems is the tagging pass's own column; the graph does not read it
+        rows = tsv_rows(vocab, ['id', 'sanskrit', 'english', 'gloss', 'baseline_stems'])
+    except BuildError as e:
+        fail(f'docs/concepts/{e}')
+        return {'concepts': 0, 'accepted_tags': 0}
+    for n, (cid, sa, en, gloss, _) in rows:
         nodes[f'k:{cid}'] = {'id': f'k:{cid}', 'type': 'concept', 'label': en, 'sa': sa, 'gloss': gloss,
                              'src': f'docs/concepts/vocabulary.tsv:{n}'}
     accepted = skipped = 0

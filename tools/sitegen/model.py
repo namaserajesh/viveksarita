@@ -9,35 +9,15 @@ import json
 import os
 import re
 
+from .tsv import BuildError, tsv_rows  # noqa: F401  (the other tools import BuildError from here)
+
 
 # A dash used as punctuation, in any of its forms, including a spaced hyphen; the site's prose uses none.
 DASH = re.compile(r'[\u2014\u2013\u2015]|--| - ')
 
 
-class BuildError(Exception):
-    """A problem in the inputs that must stop the build."""
-
-
-def tsv_rows(path, header, fewest=None):
-    """The header-checked data rows of one of our tab-separated files, as (the row's 1-based line number in the file,
-    its cells). Comment lines (#) and blank lines are skipped. A row must have exactly as many columns as the header:
-    a stray tab inside a text would otherwise cut the text short, or move the next words into a column the loader
-    never reads, and the cut text could still pass the loader's later checks. `fewest` allows a shorter row only where
-    a file's last columns are optional (an editor drops a trailing tab); such a row is padded to the header's width."""
-    name = os.path.basename(path)
-    rows = [(n, line.rstrip('\n').split('\t')) for n, line in enumerate(open(path, encoding='utf-8'), 1)
-            if line.strip() and not line.startswith('#')]
-    if not rows:
-        raise BuildError(f'{name}: no header row (the file holds only comments)')
-    if rows[0][1] != header:
-        raise BuildError(f'{name}: unexpected header {rows[0][1]}')
-    width, fewest = len(header), fewest or len(header)
-    for n, cells in rows[1:]:
-        if not fewest <= len(cells) <= width:
-            need = f'exactly {width}' if fewest == width else f'{fewest} to {width}'
-            raise BuildError(f'{name} line {n}: {len(cells)} columns; a row needs {need}, tab-separated')
-        cells += [''] * (width - len(cells))
-    return rows[1:]
+# The columns of docs/areas.tsv; build_layout.py reads the same file.
+AREAS_COLUMNS = ['kind', 'id', 'area', 'name', 'blurb', 'topics']
 
 
 # Our own words (the advice, the longer answer, the next steps) speak in the site's voice and name no text and
@@ -134,8 +114,7 @@ class Library:
 
     def _load_areas(self):
         path = os.path.join(self.root, 'docs', 'areas.tsv')
-        # A theme row lists no topics, so its last column (topics) may be left off.
-        rows = tsv_rows(path, ['kind', 'id', 'area', 'name', 'blurb', 'topics'], fewest=5)
+        rows = tsv_rows(path, AREAS_COLUMNS)
         self.areas, self.theme_area, self.topic_area, self.theme_name = [], {}, {}, {}
         by_id = {}
         for n, cells in rows:
@@ -189,7 +168,7 @@ class Library:
         becomes that name; `map_label` keeps MAP.md's own words, which the Ask engine still matches on,
         and `note` is the caution the label carried in brackets."""
         path = os.path.join(self.root, 'docs', 'situation-names.tsv')
-        rows = tsv_rows(path, ['id', 'map_label', 'name', 'note'], fewest=3)   # the note is optional, so it may be left off
+        rows = tsv_rows(path, ['id', 'map_label', 'name', 'note'])
         for n in self.nodes.values():
             if n['type'] in ('situation', 'feeling'):
                 n['map_label'], n['note'] = n['label'], ''
