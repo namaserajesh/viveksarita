@@ -35,6 +35,12 @@
 .tg.is-picking .wheel-topic:not(.is-near):not(.is-pointed):not(:focus-visible) .tg-mark,
 .tg.is-picking .wheel-topic:not(.is-near):not(.is-pointed):not(:focus-visible) .tg-core { opacity: 0.45; }
 
+/* The hub holds the readout. A long Sanskrit name is set smaller until it fits (wheel.js); the name and the fact wrap
+   inside the hub, which is wider here than on the wheel. */
+.tg-disc .wheel-readout { width: 20%; }
+.tg-disc .wheel-readout-sa { max-width: 100%; overflow: hidden; }
+.tg-disc .wheel-readout-count { text-wrap: balance; }
+
 /* Beside the picture: the main connections as links, the key, and the way to the whole library. */
 .tg-words { display: grid; gap: var(--space-5); align-content: start; }
 .tg-group-title { font: 600 var(--text-sm)/1.3 var(--font-ui); letter-spacing: 0.02em; color: var(--s-muted); }
@@ -43,16 +49,19 @@
 .tg-list a { font-weight: 600; }
 .tg-fact { color: var(--s-faint); font-size: var(--text-sm); }
 .tg-key { max-width: 34rem; font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
+.tg-fold { margin-top: var(--space-2); }
+.tg-fold summary { font: 600 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
+.tg-fold .tg-list { margin-top: var(--space-2); }
 .tg-go { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 600; }
 .tg-go .ui-ic { width: 1.1em; height: 1.1em; }
 @media (min-width: 44rem) and (max-width: 71.99rem) {
   .tg-words { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gap); }
   .tg-key, .tg-more { grid-column: 1 / -1; }
 }
-/* On a phone the picture has no names and takes no input (wheel.js), so the note's way to use it goes too. */
-@media (max-width: 43.99rem) { .tg-how { display: none; } }
+/* On a phone or a touch screen the picture takes no input (textgraph.js), so the note's way to use it goes too. */
+@media (max-width: 43.99rem), (pointer: coarse) { .tg-how { display: none; } }
 @media (pointer: coarse) {
-  .tg-list a, .tg-go { display: inline-flex; align-items: center; min-height: var(--target); }
+  .tg-list a, .tg-go, .tg-fold summary { display: inline-flex; align-items: center; min-height: var(--target); }
 }
 @media (prefers-reduced-motion: reduce) {
   .tg .wheel-topic .tg-mark { transition: none; }

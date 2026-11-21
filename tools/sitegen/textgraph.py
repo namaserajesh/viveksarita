@@ -10,7 +10,11 @@ the hub, by the wheel's own script (web/js/wheel.js).
 Everything is laid out here, at build time, from the library this build shows: a text the registry holds back is
 not in `lib`, so it can never stand on another text's ring. Every list is sorted with a tie break, so the drawing
 is the same bytes on every build. A text with fewer than MIN_POINTS points besides its chapters (a pilot whose
-meanings wait for a reader, a two-verse selection) gets no band: a ring of chapters alone is not a graph.
+meanings wait for a reader, a two-verse selection) gets no band: a ring of chapters alone is not a graph. A text the
+ring cannot hold (more than MOST_CHAPTERS parts, or names that will not fit) gets no band either, so a large text added
+later never stops the build.
+
+Each point is keyed on the page by its graph id (`k:...`, `s:...`, `t:...`), a chapter by its place (`c1`).
 
 Sizes are in the drawing's units, as in wheel.py: a name is set 12 units high.
 """
@@ -25,7 +29,7 @@ from .wheel import _arc_path, _f, _off, _xy, short as topic_short
 RING = 150        # radius of the ring the points sit on
 LABEL_GAP = 10    # ring to the start of a point's name
 ARC = 322         # radius of the thin arc that brackets a group: past the longest name
-HUB = 64          # radius of the hub, the text itself, which holds the readout
+HUB = 74          # radius of the hub, the text itself, which holds the readout
 BOX = 350         # half the viewBox
 NAME_HIGH = 13.5  # room one name needs across, at its inner end
 LONGEST = 24      # characters of a name that fit between the ring and the group arc
@@ -36,7 +40,7 @@ TOPICS, SITUATIONS, OTHERS = 10, 8, 6     # how many of each the ring holds, the
 MOST_CHAPTERS = 30                        # a text with more parts than this needs another drawing
 TOPIC_TIES, SITUATION_TIES, OTHER_TIES = 3, 2, 3
 MIN_POINTS = 3
-LISTED = 5        # how many topics and situations the list under the picture names
+LISTED = 5        # how many topics and situations the list beside the picture shows open; the rest are in a fold
 
 
 def fit(name):
@@ -57,12 +61,14 @@ def _guidance(lib, text_id):
     return [v for v in lib.verses if v['text'] == text_id and v.get('guide_ok')]
 
 
-def points(lib, text_id):
-    """The text's graph: groups of points, and threads as (a, b, weight, group). Points are dicts with a key
-    (`key`, unique on the page), a ring name, a full name, a Sanskrit name, a fact, a page and a kind."""
+def points(lib, text_id, shown=None):
+    """The text's graph: groups of points, and threads as (a, b, weight, group), or None when the text has too few
+    points or more parts than the ring holds. Points are dicts with a key (`key`, unique on the page), a ring name,
+    a full name, a Sanskrit name, a fact (and a shorter one for the hub), a page and a kind. `shown` narrows the texts
+    that may stand on the ring (check_site.py tests the release flag with it); by default, the texts this build shows."""
     files = chapters.files(lib, text_id)
     if len(files) > MOST_CHAPTERS:
-        raise ValueError(f'textgraph.py: {text_id} has {len(files)} parts, more than the ring holds ({MOST_CHAPTERS})')
+        return None
     mine = _guidance(lib, text_id)
     chap_of = {v['id']: v['file'] for v in lib.verses if v['text'] == text_id}
     ckey = {f: f'c{i + 1}' for i, f in enumerate(files)}
@@ -111,7 +117,7 @@ def points(lib, text_id):
     others = []
     for t in texts.TEXTS:
         tx = t['id']
-        if tx == text_id:
+        if tx == text_id or (shown is not None and tx not in shown):
             continue
         shared_k = [k for k in topics if theirs[(k, tx)]]
         shared_s = [s for s in sits if answers[(s, tx)]]
@@ -139,23 +145,25 @@ def points(lib, text_id):
     groups.append(('chapters', unit[0].upper() + unit[1:] if len(files) > 1 else unit[0].upper() + unit[1:-1], chap_points))
     if topics:
         groups.append(('topics', 'Topics', [
-            {'key': 'k-' + k[2:], 'kind': 'topic', 'ring': topic_short(lib.nodes[k]['label']), 'name': lib.nodes[k]['label'],
+            {'key': k, 'kind': 'topic', 'ring': topic_short(lib.nodes[k]['label']), 'name': lib.nodes[k]['label'],
              'sa': lib.nodes[k]['sa'], 'lang': 'sa', 'fact': f'taught by {per_topic[k]} of its lines', 'path': urls.topic(lib, k),
              'size': per_topic[k]} for k in topics]))
     if sits:
         groups.append(('situations', 'Situations', [
-            {'key': 's-' + s.split(':', 2)[2], 'kind': 'situation', 'ring': fit(lib.nodes[s]['label']), 'name': lib.nodes[s]['label'],
+            {'key': s, 'kind': 'situation', 'ring': fit(lib.nodes[s]['label']), 'name': lib.nodes[s]['label'],
              'sa': '', 'lang': 'sa', 'fact': f'answered by {sit_lines[s]} of its lines', 'path': urls.situation(lib, lib.nodes[s]),
              'size': per_sit[s]} for s in sits]))
     if others:
         pts = []
         for tx, shared_k, shared_s, _ in others:
-            bits = ([C.count(parallel[tx], 'shared line')] if parallel[tx] else []) \
-                + ([C.count(len(shared_s), 'shared situation')] if shared_s else []) \
-                + ([C.count(len(shared_k), 'shared topic')] if shared_k else [])
+            bits = ([C.count(parallel[tx], 'line')] if parallel[tx] else []) \
+                + ([C.count(len(shared_s), 'situation')] if shared_s else []) \
+                + ([C.count(len(shared_k), 'topic')] if shared_k else [])
             label = lib.nodes['t:' + tx]['label']
-            pts.append({'key': 't-' + texts.BY_ID[tx]['pig'], 'kind': 'text', 'ring': fit(label), 'name': label, 'sa': texts.BY_ID[tx]['sa'] or '',
-                        'lang': texts.lang(tx), 'fact': texts.joined(bits), 'path': urls.TEXT_HOME[tx] + '/', 'pig': texts.BY_ID[tx]['pig'],
+            # The list and the link's label say it in full; the hub, which is narrow, says it short.
+            pts.append({'key': 't:' + tx, 'kind': 'text', 'ring': fit(label), 'name': label, 'sa': texts.BY_ID[tx]['sa'] or '',
+                        'lang': texts.lang(tx), 'fact': texts.joined(b.replace(' ', ' shared ', 1) for b in bits),
+                        'short': 'shares ' + ', '.join(bits), 'path': urls.TEXT_HOME[tx] + '/', 'pig': texts.BY_ID[tx]['pig'],
                         'size': 0})
         groups.append(('texts', 'Other texts', pts))
 
@@ -168,7 +176,7 @@ def points(lib, text_id):
     for k in topics:
         best = sorted(files, key=lambda f: (-per_topic_chap[(k, f)], files.index(f)))
         for f in [f for f in best if per_topic_chap[(k, f)]][:TOPIC_TIES]:
-            tie(ckey[f], 'k-' + k[2:], per_topic_chap[(k, f)], 'tagged')
+            tie(ckey[f], k, per_topic_chap[(k, f)], 'tagged')
     # No chapter is left without a thread when one of its lines teaches a topic on the ring.
     tied = {a for a, _ in threads}
     for f in files:
@@ -176,25 +184,25 @@ def points(lib, text_id):
             continue
         ks = sorted((k for k in topics if per_topic_chap[(k, f)]), key=lambda k: (-per_topic_chap[(k, f)], k))
         if ks:
-            tie(ckey[f], 'k-' + ks[0][2:], per_topic_chap[(ks[0], f)], 'tagged')
+            tie(ckey[f], ks[0], per_topic_chap[(ks[0], f)], 'tagged')
     for s in sits:
         best = sorted(files, key=lambda f: (-sit_chap[(s, f)], files.index(f)))
         for f in [f for f in best if sit_chap[(s, f)]][:SITUATION_TIES]:
-            tie(ckey[f], 's-' + s.split(':', 2)[2], sit_chap[(s, f)], 'map')
+            tie(ckey[f], s, sit_chap[(s, f)], 'map')
     for tx, shared_k, shared_s, _ in others:
-        key, ties_left = 't-' + texts.BY_ID[tx]['pig'], OTHER_TIES
+        key, ties_left = 't:' + tx, OTHER_TIES
         for f in sorted(files, key=lambda f: (-parallel_chap[(tx, f)], files.index(f))):
             if parallel_chap[(tx, f)] and ties_left > 1:
                 tie(ckey[f], key, parallel_chap[(tx, f)], 'derived')
                 ties_left -= 1
         for s in sorted(shared_s, key=lambda s: (-answers[(s, tx)], s))[:1]:
             if ties_left:
-                tie('s-' + s.split(':', 2)[2], key, answers[(s, tx)], 'map')
+                tie(s, key, answers[(s, tx)], 'map')
                 ties_left -= 1
         for k in sorted(shared_k, key=lambda k: (-min(per_topic[k], theirs[(k, tx)]), k)):
             if not ties_left:
                 break
-            tie('k-' + k[2:], key, min(per_topic[k], theirs[(k, tx)]), 'tagged')
+            tie(k, key, min(per_topic[k], theirs[(k, tx)]), 'tagged')
             ties_left -= 1
     return {'groups': groups, 'threads': sorted((a, b, w, g) for (a, b), (w, g) in threads.items()),
             'topics': len(topics), 'situations': len(sits), 'others': len(others)}
@@ -207,8 +215,9 @@ def _name_half(name, kind, mid):
 
 
 def layout(groups):
-    """Each point's angle and each group's arc. One slot per point and one empty slot after each group; a group whose
-    name is wider than its points gets more slots, padded on both sides, until every name fits."""
+    """Each point's angle and each group's arc, or None when the ring cannot hold them. One slot per point and one empty
+    slot after each group; a group whose name is wider than its points gets more slots, padded on both sides, until
+    every name fits."""
     units = [len(pts) for _, _, pts in groups]
     for _ in range(200):
         slot = 360 / (sum(units) + len(groups))
@@ -222,9 +231,9 @@ def layout(groups):
             break
         units[grow] += 1
     else:
-        raise ValueError('textgraph.py: the group names do not fit on the ring')
+        return None   # the group names do not fit on the ring
     if (RING + LABEL_GAP) * math.radians(slot) < NAME_HIGH:
-        raise ValueError(f'textgraph.py: {slot:.2f} degree slots crowd the names; lower a cap')
+        return None   # the slots would crowd the names
     angle, places, arcs = slot / 2, {}, []
     for i, (gid, name, pts) in enumerate(groups):
         begin = angle
@@ -253,13 +262,30 @@ def _shape(p, x, y, angle, biggest):
     return hit + f'<circle class="tg-mark" cx="{_f(x)}" cy="{_f(y)}" r="7"/><circle class="tg-core" cx="{_f(x)}" cy="{_f(y)}" r="2.4"/>'
 
 
-def svg(site, depth, text_id, g):
-    places, arcs = layout(g['groups'])
+def summary(lib, text_id, g):
+    """What the ring holds, in the order the list beside it gives: "the 10 topics its lines teach most, the 8 situations
+    its lines answer, the 6 other texts it meets and its 18 chapters". The svg's label and the list say the same."""
+    by = {gid: pts for gid, _, pts in g['groups']}
+    out = []
+    if by.get('topics'):
+        n = len(by['topics'])
+        out.append(f'the {n} topics its lines teach most' if n > 1 else 'the topic its lines teach')
+    if by.get('situations'):
+        n = len(by['situations'])
+        out.append(f'the {n} situations its lines answer' if n > 1 else 'the situation its lines answer')
+    if by.get('texts'):
+        n = len(by['texts'])
+        out.append(f'the {n} other texts it meets' if n > 1 else 'the other text it meets')
+    n, unit = len(by['chapters']), texts.BY_ID[text_id]['unit']
+    out.append(f'its {n} {unit}' if n > 1 else f'its {unit[:-1]}')
+    return texts.joined(out)
+
+
+def svg(site, depth, text_id, g, places, arcs):
     name = site.lib.nodes['t:' + text_id]['label']
-    unit = texts.BY_ID[text_id]['unit']
     most = max(w for _, _, w, _ in g['threads']) if g['threads'] else 1
     out = [f'<svg class="wheel tg" viewBox="{-BOX} {-BOX} {BOX * 2} {BOX * 2}" width="{BOX * 2}" height="{BOX * 2}" role="group" '
-           f'aria-label="How {E(name)} connects: its {E(unit)}, the topics its lines teach, the situations they answer and the other texts it meets. '
+           f'aria-label="How {E(name)} connects: {E(summary(site.lib, text_id, g))}. '
            'Use the arrow keys to move from point to point, and Page Up or Page Down to move from group to group.">'
            '<g class="wheel-threads" aria-hidden="true">']
     for a, b, w, group in g['threads']:
@@ -284,7 +310,6 @@ def svg(site, depth, text_id, g):
                    f'<text class="wheel-area-compact"><textPath href="#tg-compact-{i}" startOffset="50%" text-anchor="middle">{E(arc["name"])}</textPath></text></g>')
     pig = texts.BY_ID[text_id]['pig']
     out.append(f'</g><circle class="wheel-hub tg-hub" data-pig="{pig}" r="{HUB}"/><g class="wheel-topics">')
-    first = True
     for gid, _, pts in g['groups']:
         biggest = max(p['size'] for p in pts) or 1
         for p in pts:
@@ -294,15 +319,14 @@ def svg(site, depth, text_id, g):
             turn = angle - 90 if right else angle + 90
             lx = (RING + LABEL_GAP) if right else -(RING + LABEL_GAP)
             sa = f' ({E(p["sa"])})' if p['sa'] else ''
-            # One stop in the tab order (the first point); the script moves the stop with the arrow keys.
+            # Every point is a link; with the script on, wheel.js makes the ring one stop in the tab order.
             out.append(
-                f'<a class="wheel-topic tg-{p["kind"]}"{site.attrs(depth, p["path"])}{"" if first else " tabindex=" + chr(34) + "-1" + chr(34)} '
+                f'<a class="wheel-topic tg-{p["kind"]}"{site.attrs(depth, p["path"])} '
                 f'data-topic="{p["key"]}" data-area="{gid}" data-sa="{E(p["sa"])}"' + (f' data-lang="{p["lang"]}"' if p['lang'] != 'sa' else '') + f' data-name="{E(p["name"])}" '
-                f'data-count="{E(p["fact"])}"' + (f' data-pig="{p["pig"]}"' if p.get('pig') else '')
+                f'data-count="{E(p.get("short", p["fact"]))}"' + (f' data-pig="{p["pig"]}"' if p.get('pig') else '')
                 + f' aria-label="{E(p["name"])}{sa}: {E(p["fact"])}">{_shape(p, x, y, angle, biggest)}'
                 f'<text aria-hidden="true" transform="rotate({_f(turn)})" x="{_f(lx)}" y="0" dy="0.34em" text-anchor="{"start" if right else "end"}">'
                 f'{E(p["ring"])}</text></a>')
-            first = False
     out.append('</g></svg>')
     return ''.join(out)
 
@@ -313,31 +337,41 @@ def band(site, depth, text_id):
     and the way to the whole library's graph. '' when the text has too few points for a graph."""
     lib = site.lib
     g = points(lib, text_id)
-    if g is None:
+    placed = layout(g['groups']) if g else None
+    if placed is None:
         return ''
     t = texts.BY_ID[text_id]
     name = lib.nodes['t:' + text_id]['label']
     by = {gid: pts for gid, _, pts in g['groups']}
     s = texts.stats(lib)[text_id]
-    picture = (f'<div class="tg-disc wheel-disc surface-cover"><div class="wheel-box">{svg(site, depth, text_id, g)}'
+    picture = (f'<div class="tg-disc wheel-disc surface-cover"><div class="wheel-box">{svg(site, depth, text_id, g, *placed)}'
                f'<p class="wheel-readout" aria-hidden="true"><span class="wheel-readout-sa" lang="sa"></span>'
                f'<span class="wheel-readout-name">{E(t["short"])}</span>'
                f'<span class="wheel-readout-count">{s["verses"]:,} verses</span></p></div></div>')
 
-    def items(pts, limit):
-        return ''.join(f'<li>{site.link(depth, p["path"], E(p["name"]))} <span class="tg-fact">{E(p["fact"])}</span></li>' for p in pts[:limit])
+    def item(p):
+        return f'<li>{site.link(depth, p["path"], E(p["name"]))} <span class="tg-fact">{E(p["fact"])}</span></li>'
 
-    lists = []
-    if by.get('topics'):
-        lists.append(('tg-topics', 'Topics it teaches most', items(by['topics'], LISTED)))
-    if by.get('situations'):
-        lists.append(('tg-sits', 'Situations it answers', items(by['situations'], LISTED)))
-    if by.get('texts'):
-        lists.append(('tg-texts', 'Other texts it meets', items(by['texts'], OTHERS)))
-    words = ''.join(f'<section class="tg-group" aria-labelledby="{i}"><h3 class="tg-group-title" id="{i}">{h}</h3><ul class="tg-list">{body}</ul></section>'
-                    for i, h, body in lists)
-    parts = (f'each of its {E(t["unit"])} as a short bar as long as its share of the verses' if len(by['chapters']) > 1
-             else f'its {E(t["unit"][:-1])} as a short bar')
+    def group(ident, title, pts, shown, words):
+        """Every point of a group: the first `shown` open, the rest in a fold, so the list carries the whole ring."""
+        head = ''.join(item(p) for p in pts[:shown])
+        rest = pts[shown:]
+        word = words[0] if len(rest) > 1 else words[1]
+        fold = (f'<details class="tg-fold"><summary>{"All " + str(len(rest)) if not shown else str(len(rest)) + " more"} {word}</summary>'
+                f'<ul class="tg-list">{"".join(item(p) for p in rest)}</ul></details>') if rest else ''
+        return (f'<section class="tg-group" aria-labelledby="{ident}"><h3 class="tg-group-title" id="{ident}">{title}</h3>'
+                + (f'<ul class="tg-list">{head}</ul>' if head else '') + fold + '</section>')
+
+    unit, many = t['unit'], len(by['chapters']) > 1
+    words = ''
+    for gid, ident, (title, one), shown, plural in (
+            ('topics', 'tg-topics', ('Topics it teaches most', 'The topic it teaches'), LISTED, ('topics', 'topic')),
+            ('situations', 'tg-sits', ('Situations it answers', 'The situation it answers'), LISTED, ('situations', 'situation')),
+            ('texts', 'tg-texts', ('Other texts it meets', 'The other text it meets'), OTHERS, ('other texts', 'other text'))):
+        if by.get(gid):
+            words += group(ident, title if len(by[gid]) > 1 else one, by[gid], shown, plural)
+    words += group('tg-parts', f'Its {E(unit if many else unit[:-1])}', by['chapters'], 0 if many else 1, (E(unit), E(unit[:-1])))
+    parts = (f'each of its {E(unit)} as a short bar as long as its share of the verses' if many else f'its {E(unit[:-1])} as a short bar')
     key = ('<p class="tg-key">Around the ring: ' + parts + ', '
            'a topic as a yellow dot, a situation as a light dot, another text as a ring. A yellow thread is a topic tag, a light one comes from '
            'the map, a dotted one is the same line found in the Sanskrit.</p>')
@@ -345,9 +379,11 @@ def band(site, depth, text_id):
     body = (f'<div class="tg-row">{picture}<div class="tg-words">{words}{key}{more}</div></div>')
     # What stands on the ring, in the order it is drawn: "Its chapters stand around the ring, with the topics its lines
     # teach most, the situations they answer and the other texts it meets."
-    unit = t['unit'] if len(by['chapters']) > 1 else t['unit'][:-1]
-    rest = [w for k, w in (('topics', 'the topics its lines teach most'), ('situations', 'the situations they answer'),
-                           ('texts', 'the other texts it meets')) if by.get(k)]
-    note = (f'Its {E(unit)} {"stand around" if len(by["chapters"]) > 1 else "stands on"} the ring, with {texts.joined(rest)}, the strongest first.'
+    unit = t['unit'] if many else t['unit'][:-1]
+    one = {k: len(by.get(k, ())) == 1 for k in ('topics', 'situations', 'texts')}
+    rest = [w for k, w in (('topics', 'the topic its lines teach' if one['topics'] else 'the topics its lines teach most'),
+                           ('situations', 'the situation they answer' if one['situations'] else 'the situations they answer'),
+                           ('texts', 'the other text it meets' if one['texts'] else 'the other texts it meets')) if by.get(k)]
+    note = (f'Its {E(unit)} {"stand around" if many else "stands on"} the ring, with {texts.joined(rest)}, the strongest first.'
             '<span class="tg-how"> Point at one, or move to it with the arrow keys, to light its threads.</span>')
     return C.band('How this text connects', body, ident='connects', note=note)
