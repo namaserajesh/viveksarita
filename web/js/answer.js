@@ -136,25 +136,29 @@ function advice(ctx, xs, first) {
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
-// The help lines, alone: for a crisis phrase read on the device, and for one the guide reads. Under them, the
-// fixed comforting lines (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
-// one paragraph each; never a verse, never written by the model. Without them, or before the data has loaded, the
-// help lines stand alone. `help` is the abuse reply's fixed lines as the answer service sends them: one run-on
-// paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array of strings is joined the same
-// way; anything else (an object, a number) draws no paragraph rather than its stringified form.
+// The crisis reply: for a crisis phrase read on the device, and for one the guide reads. When the fixed comforting
+// lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
+// they come first, one paragraph each, so a person in distress is met calmly before any number; the opening
+// sentence is left out then, since the first comforting line says the same. The owner asked for this order on
+// 2026-11-21. The helplines follow in the same block, with nothing between, then the abuse paragraph. Without
+// comforting lines, or before the data has loaded, the reply is the opening sentence, the helplines, the abuse
+// paragraph. Never a verse, never written by the model. `help` is the abuse reply's fixed lines as the answer service
+// sends them: one run-on paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array of strings
+// is joined the same way; anything else (an object, a number), and any comforting line that is not text, draws
+// nothing rather than its stringified form.
 function crisis(body, d, help) {
   const text = typeof help === 'string' ? help
     : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
   const abuse = text.replace(/\s+/g, ' ').trim();
+  const calm = d && Array.isArray(d.cl) ? d.cl.filter((line) => typeof line === 'string' && line.trim()).slice(0, 3) : [];
   body.replaceChildren(el('div', { class: 'answer-crisis' },
-    el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
+    ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
+      : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
     el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
     el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
       el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.'),
-    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
-    ...(d && Array.isArray(d.cl) ? d.cl.filter((text) => typeof text === 'string' && text.trim()).slice(0, 3)
-      .map((text) => el('p', { class: 'answer-calm', text })) : [])));
+    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : [])));
   return 'Please talk to someone now';
 }
 

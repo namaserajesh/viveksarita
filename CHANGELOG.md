@@ -6,9 +6,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Added
 - The abuse reply's fixed lines move into `docs/ask/abuse-lines.tsv`, in the crisis lines' own format and under the
-  same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). All four rows
-  start unapproved, with wording proposed for the owner and numbers checked against official sources (112, the
-  Women Helpline 181 with West Bengal's exception, the Child Helpline 1098). Until one is ready the abuse reply shows
+  same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). The four rows
+  began unapproved, with wording proposed for the owner and numbers checked against official sources (112, the
+  Women Helpline 181 with West Bengal's exception, the Child Helpline 1098); rows 1 and 4 are now approved and rows
+  2 and 3 left out (see Changed). Until one is ready the abuse reply shows
   one floor line, "If you or someone with you is in danger right now, call 112." The site check tests each gate of
   both tables on temporary copies and holds `service/library.mjs` CALM and ABUSE to the tables.
 - An adversarial eval set, `docs/ask/eval/adversarial.tsv` (master plan v2, section 5.4, approved by Rajesh Namase,

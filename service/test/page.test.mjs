@@ -90,6 +90,17 @@ test('writeGuide: without READING, DO, HELP or READ the answer still draws, with
   assert.equal(byClass(body, 'quote').length, 1);
 });
 
+// Each paragraph of the crisis block in order, named by what it is.
+const crisisOrder = (body) => byClass(body, 'answer-crisis')[0].children.map((p) => {
+  const cls = p.attributes.class || '';
+  if (cls.includes('answer-calm')) return 'calm';
+  if (cls.includes('answer-abuse')) return 'abuse';
+  if (/findahelpline/.test(p.textContent)) return 'helpline';
+  if (/Tele-MANAS/.test(p.textContent)) return 'india';
+  if (/carry this alone/.test(p.textContent)) return 'opener';
+  return 'other';
+});
+
 test('the crisis reply shows the helplines alone until approved comforting lines are in the data', () => {
   const plain = draw('KIND: crisis\nHELP: See a counselor.');
   assert.equal(plain.title, 'Please talk to someone now');
@@ -97,7 +108,11 @@ test('the crisis reply shows the helplines alone until approved comforting lines
   assert.equal(byClass(plain.body, 'answer-help').length, 0, 'HELP never shows in a crisis');
   const calm = draw('KIND: crisis', { ...D, cl: ['First approved line.', 'Second approved line.'] });
   assert.deepEqual(byClass(calm.body, 'answer-calm').map((n) => n.textContent), ['First approved line.', 'Second approved line.']);
-  assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines still lead');
+  assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines are still in the reply');
+  // With comforting lines they come first and the opening sentence goes; the helplines follow in the same block.
+  assert.deepEqual(crisisOrder(calm.body), ['calm', 'calm', 'helpline', 'india']);
+  // Without them the reply is unchanged: the opening sentence, then the helplines.
+  assert.deepEqual(crisisOrder(plain.body), ['opener', 'helpline', 'india']);
 });
 
 test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis lines stay one per paragraph', () => {
@@ -110,7 +125,11 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
     assert.equal(abuse.length, 1, 'one paragraph, not one per line');
     assert.equal(abuse[0].textContent, joined);
     assert.equal(byClass(body, 'answer-calm').length, 2, 'the crisis lines stay one each');
+    assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'helpline', 'india', 'abuse']);
   }
+  const bare = new Node('div');
+  writeCrisis({ d: D }, bare, joined);
+  assert.deepEqual(crisisOrder(bare), ['opener', 'helpline', 'india', 'abuse'], 'without comforting lines, the order is unchanged');
   const none = new Node('div');
   writeCrisis(ctx, none, '');
   assert.equal(byClass(none, 'answer-abuse').length, 0, 'no abuse lines, no paragraph');
