@@ -49,7 +49,9 @@ export function readKind(line) {
   return m ? m[1].trim().toLowerCase() : null;
 }
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
-const MAX_LINE_MARKS = 3, MAX_SAYINGS = 1;      // the rules allow two or three lines and one saying
+// The picker names up to three candidate lines and a READ line names up to three; an answer quotes at most
+// two of them (one by default, as the rules say) and one saying.
+const MAX_LINE_MARKS = 3, MAX_QUOTES = 2, MAX_SAYINGS = 1;
 const LONG_QUOTE = 8;      // words inside quotation marks that read as a quoted passage
 const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a passage passed off as scripture
 
@@ -324,7 +326,7 @@ export function lineChecker({ screen, known, names, question }) {
     const kept = [];
     let unknown = false;
     const prose = line.replace(MARK, (all, s, n) => {
-      const num = Number(n), set = s ? sayingMarks : lineMarks, cap = s ? MAX_SAYINGS : MAX_LINE_MARKS;
+      const num = Number(n), set = s ? sayingMarks : lineMarks, cap = s ? MAX_SAYINGS : MAX_QUOTES;
       const ok = (s ? known.sayings : known.lines).has(num);
       if (!ok) unknown = true;
       else if (!set.has(num) && set.size < cap) { set.add(num); kept.push(`[[${s}${num}]]`); }

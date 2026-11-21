@@ -498,9 +498,17 @@ test('picker+writer: a dressed LINES label is still read', async () => {
   }
 });
 
-test('single: an answer may quote any line in the pack, at most three and one saying', async () => {
+test('single: an answer may quote any line in the pack, at most two and one saying', async () => {
   const { ask } = setup('single', fakeClient({ chunks: [reply('KIND: answer', 'One.', '[[2]]', '[[3]]', '[[0]]', '[[1]]', '[[s0]]', '[[s1]]', '[[2]]')] }));
-  assert.deepEqual(linesOf(await collect(await ask(body('I was fired today')))), ['KIND: answer', 'One.', '[[2]]', '[[3]]', '[[0]]', '[[s0]]']);
+  assert.deepEqual(linesOf(await collect(await ask(body('I was fired today')))), ['KIND: answer', 'One.', '[[2]]', '[[3]]', '[[s0]]']);
+});
+
+test('picker+writer: the picker may offer three lines, the writer quotes at most two, and READ may name all three', async () => {
+  const client = fakeClient({ pick: 'KIND: answer\nLINES: 0, 12, 3', chunks: [reply('KIND: answer', 'One.', '[[0]]', 'Two.', '[[12]]', 'Three.', '[[3]]', 'READ: [[0]] | [[12]] | [[3]]')] });
+  const ev = await collect(await setup('picker+writer', client).ask(body('I was fired today')));
+  assert.ok(client.calls[1].params.system[1].text.includes('3 | Uddhava Gita'), 'all three candidates reach the writer');
+  assert.deepEqual(linesOf(ev), ['KIND: answer', 'One.', '[[0]]', 'Two.', '[[12]]', 'Three.', 'READ: [[0]] | [[12]] | [[3]]']);
+  assert.equal(ev.at(-1).t, 'end');
 });
 
 test('the log blanks emails and long numbers and holds no identity', async () => {
