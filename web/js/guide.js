@@ -6,21 +6,28 @@
 const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;
 
-// Returns { kind, reading, parts: [{ p } | { v } | { s }], step, next: [], ask, say }.
+// Returns { kind, reading, parts: [{ p } | { v } | { s }], do: [], help, read: [], next: [], ask, say }.
+// `do` is what to do: the first item for today, the others for this week. A STEP line, the shape before DO,
+// gives one item. `read` holds line numbers to read on, each once, at most three; the page links each to
+// its chapter and draws no quote for it. Every label but KIND may be missing, and they may come in any order.
 // A reply that names no known kind comes back with kind '' and is to be treated as no reply at all.
 export function parseGuide(text) {
-  const g = { kind: '', reading: '', parts: [], step: '', next: [], ask: '', say: '' };
+  const g = { kind: '', reading: '', parts: [], do: [], help: '', read: [], next: [], ask: '', say: '' };
   let para = [];
   const flush = () => { if (para.length) g.parts.push({ p: para.join(' ') }); para = []; };
   for (const raw of String(text).split('\n')) {
     const line = raw.trim();
-    const label = /^(KIND|READING|STEP|NEXT|ASK|SAY):\s*(.*)$/.exec(line);
+    const label = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY):\s*(.*)$/.exec(line);
     if (label) {
       flush();
       const value = label[2].trim();
       if (label[1] === 'KIND') g.kind = KINDS.has(value.toLowerCase()) ? value.toLowerCase() : '';
       else if (label[1] === 'NEXT') g.next = value.split('|').map((q) => q.trim()).filter(Boolean).slice(0, 3);
-      else g[label[1].toLowerCase()] = value;
+      else if (label[1] === 'DO') g.do = value.split('|').map((q) => q.trim()).filter(Boolean).slice(0, 3);
+      else if (label[1] === 'STEP') { if (!g.do.length && value) g.do = [value]; }
+      else if (label[1] === 'READ') {
+        for (const m of value.matchAll(MARK)) if (!m[1] && !g.read.includes(Number(m[2])) && g.read.length < 3) g.read.push(Number(m[2]));
+      } else g[label[1].toLowerCase()] = value;
     } else if (!line || /^```/.test(line)) {
       flush();
     } else {

@@ -136,14 +136,17 @@ function advice(ctx, xs, first) {
 
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
-// The help lines, alone: for a crisis phrase read on the device, and for one the guide reads.
-function crisis(body) {
+// The help lines, alone: for a crisis phrase read on the device, and for one the guide reads. Under them, the
+// fixed comforting lines (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor);
+// never a verse, never written by the model. Without them, or before the data has loaded, the help lines stand alone.
+function crisis(body, d) {
   body.replaceChildren(el('div', { class: 'answer-crisis' },
     el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
     el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
     el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
-      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
+      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.'),
+    ...(d && Array.isArray(d.cl) ? d.cl.slice(0, 3).map((text) => el('p', { class: 'answer-calm', text })) : [])));
   return 'Please talk to someone now';
 }
 
@@ -156,7 +159,7 @@ const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'bt
 // answer worked out on the device should stand in.
 export function writeGuide(ctx, body, question, g) {
   const d = ctx.d;
-  if (g.kind === 'crisis') return crisis(body);
+  if (g.kind === 'crisis') return crisis(body, d);
   if (g.kind === 'unclear' && g.ask) { body.replaceChildren(el('p', { class: 'answer-none', text: g.ask }), again()); return 'One question first'; }
   if (g.kind === 'off-topic' && g.say) { body.replaceChildren(el('p', { class: 'answer-none', text: g.say }), again()); return 'This guide answers questions about living'; }
   const parts = [];
@@ -170,20 +173,29 @@ export function writeGuide(ctx, body, question, g) {
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
   const next = g.next.length ? el('div', { class: 'answer-more answer-next' }, el('h3', { text: 'You might ask next' }),
     el('ul', {}, ...g.next.map((q) => el('li', {}, el('button', { class: 'btn btn-quiet ask-next', type: 'button', 'data-q': q, text: q }))))) : null;
+  // What to do, in the course's own markup: the first item for today, the others for this week.
+  const act = g.do.length ? el('div', { class: 'answer-step answer-course' }, el('h4', { class: 'course-title', text: 'What to do' }),
+    el('ol', { class: 'course', role: 'list' }, ...g.do.map((text, i) =>
+      el('li', {}, el('span', { class: 'course-when', text: i ? 'This week' : 'Today' }), ' ', el('span', { class: 'course-do', text }))))) : null;
+  const help = g.help ? el('p', { class: 'answer-on answer-help' }, el('span', { class: 'counsel-step-label', text: 'Who can help' }), ' ', g.help) : null;
+  // Where to read on: each line's reference, linked to its chapter, from the page's own data. No quote is drawn
+  // again, and a number the data does not have draws nothing.
+  const reads = g.read.map((n) => d.v[n]).filter(Boolean);
+  const readOn = reads.length ? el('div', { class: 'answer-more answer-read-on' }, el('h3', { text: 'Read on' }),
+    el('ul', {}, ...reads.map((v) => el('li', {}, link(d, v.u, v.r))))) : null;
   body.replaceChildren(...[
     el('ol', { class: 'answer-lines' }, el('li', {}, el('article', { class: 'advice advice-guide' }, ...[
       g.reading ? el('p', { class: 'answer-reading', text: g.reading }) : null,
-      ...parts,
-      g.step ? el('div', { class: 'answer-step' }, el('p', { class: 'counsel-step' }, el('span', { class: 'counsel-step-label', text: 'A step to take' }), ' ', g.step)) : null,
+      ...parts, act, help,
     ].filter(Boolean)))),
-    next, again()].filter(Boolean));
+    readOn, next, again()].filter(Boolean));
   return 'For “' + said + '”';
 }
 
 // `ctx` is { d }, the Ask data; `result` is what the engine returned. Returns the heading's text.
 export function writeAnswer(ctx, body, question, result) {
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
-  if (result.crisis) return crisis(body);
+  if (result.crisis) return crisis(body, ctx.d);
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.
   const read = result.read && result.read.length

@@ -11,12 +11,44 @@ numbers.
 """
 import hashlib
 import json
+import os
 import re
 
 from . import components as C
 from . import texts, urls
+from .model import BuildError
 
 NO_MATCH = 'v:Gita 4.34'   # "learn it by asking": shown when nothing matches the question
+
+
+CRISIS_LINES = os.path.join('docs', 'ask', 'crisis-lines.tsv')
+
+
+def crisis_lines(root):
+    """The fixed comforting lines a crisis reply shows under the helplines: only rows the owner approved and a
+    qualified counselor reviewed (`approved` and `reviewed` both yes), in the file's order. None ready gives [],
+    and the page shows the helplines alone. A placeholder marked yes, a malformed row or more than three
+    approved rows fails the build, so unwritten or unreviewed text can never ship."""
+    path = os.path.join(root, CRISIS_LINES)
+    if not os.path.exists(path):
+        return []
+    rows = [r for r in open(path, encoding='utf-8').read().split('\n') if r.strip() and not r.startswith('#')]
+    if not rows or rows[0].split('\t') != ['approved', 'reviewed', 'line', 'status']:
+        raise BuildError(f'{CRISIS_LINES}: the header must be approved, reviewed, line, status')
+    out, approved = [], 0
+    for n, row in enumerate(rows[1:], 1):
+        cells = row.split('\t')
+        if len(cells) != 4 or cells[0] not in ('yes', 'no') or cells[1] not in ('yes', 'no'):
+            raise BuildError(f'{CRISIS_LINES}: line {n} under the header needs four columns, with yes or no under approved and reviewed')
+        line = ' '.join(cells[2].split())
+        if 'yes' in cells[:2] and (not line or line.upper().startswith('PLACEHOLDER')):
+            raise BuildError(f'{CRISIS_LINES}: line {n} under the header is marked yes but holds no written line')
+        approved += cells[0] == 'yes'
+        if cells[0] == cells[1] == 'yes':
+            out.append(line)
+    if approved > 3:
+        raise BuildError(f'{CRISIS_LINES}: {approved} lines are approved; a crisis reply shows at most three')
+    return out
 
 
 def ask(site):
@@ -71,6 +103,9 @@ def ask(site):
             'y': says,
             'gl': [[lib.glossary[i]['word'], lib.glossary[i]['gloss']] for i in sorted(gl, key=gl.get)],
             'built': sorted(site.paths), 'status': C.STATUS, 'pig': {t['id']: t['pig'] for t in texts.TEXTS}, 'about': {'checked': 'about/how-lines-are-checked/', 'share': 'life/quoting-a-line/'}}
+    calm = crisis_lines(lib.root)
+    if calm:   # written only once the owner has approved lines, so the data is unchanged until then
+        data['cl'] = calm
     data['id'] = build_id(data)
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
@@ -99,6 +134,25 @@ def build_id(data):
 # The pack's ceiling, in characters. The model's price rises fivefold above 100,000 prompt tokens; at a
 # pessimistic three characters a token this is 80,000, which leaves room for the rules and the question.
 PACK_LIMIT = 240_000
+# The ceiling the pack's own limit exists for: the longest prompt the service can send (the rules, the pack, the
+# picker's rules, two earlier turns and the question) must stay under 100,000 tokens, counted at three
+# characters a token. The variable part uses service/ask.mjs's own caps (MAX_QUESTION 600, MAX_REPLY 3000,
+# MAX_TURNS 2); change both or neither. service/test/ask.test.mjs holds SERVICE_CAPS to the service's own.
+PROMPT_TOKENS, CHARS_PER_TOKEN = 100_000, 3
+SERVICE_CAPS = {'MAX_QUESTION': 600, 'MAX_REPLY': 3000, 'MAX_TURNS': 2}
+ASKED_MAX = SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY'])
+
+
+def check_prompt(rules, picker, pack_text):
+    """Raises ValueError, with every part's size, when the longest prompt passes PROMPT_TOKENS."""
+    parts = {'rules': len(rules), 'pack': len(pack_text), 'picker rules': len(picker), 'question and earlier turns': ASKED_MAX}
+    total, limit = sum(parts.values()), PROMPT_TOKENS * CHARS_PER_TOKEN
+    if total > limit:
+        sizes = ', '.join(f'{k} {v:,}' for k, v in parts.items())
+        raise ValueError(f'the answer service\'s longest prompt comes to {total:,} characters ({sizes}), over {limit:,} '
+                         f'({PROMPT_TOKENS:,} tokens at {CHARS_PER_TOKEN} characters a token), above which the model\'s price '
+                         f'rises fivefold: shorten the rules or lower PACK_LIMIT')
+    return total
 
 
 def pack(ask_json):
@@ -221,6 +275,7 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit):
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
     js = lambda value: json.dumps(value, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    check_prompt(model_text(rules_doc), model_text(picker_doc), pack_text)
     return ('// Written by tools/build_site.py from the same data as assets/data/ask.json. Do not edit; rebuild.\n'
             f'export const BUILD = {js(d["id"])};\n'
             f'export const RULES = {js(model_text(rules_doc))};\n'

@@ -6,7 +6,8 @@
 Every internal link and anchor resolves; every verse has exactly one anchor; each page has one h1, a
 title of its own and a description; no line unfit for guidance is on a leaf, in the Ask data, able to
 stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
-nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text;
+nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text; the crisis
+reply's comforting lines reach the page only approved and reviewed, and the build refuses a bad table;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
 build's links resolve; a text marked unreleased reaches only the preview build; and the build manifest lists
@@ -28,10 +29,11 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from sitegen import audit  # noqa: E402
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
+from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import Library  # noqa: E402
+from sitegen.model import BuildError, Library  # noqa: E402
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -88,6 +90,47 @@ def painted_covers(out):
 # owner's name or his own site's name, in a page, a data file, a stylesheet comment or a script.
 NO_AUTHOR = re.compile(r'rajesh|namase', re.I)
 READABLE = ('.html', '.css', '.js', '.mjs', '.json', '.xml', '.txt', '.svg', '.webmanifest')
+
+
+def crisis_gates(out):
+    """The crisis reply's comforting lines reach the page only approved and reviewed, and the build refuses a
+    placeholder marked yes, a malformed row and more than three approved rows. Run on temporary copies of the
+    table; the real one is only read. The built ask.json carries exactly the rows that are ready."""
+    head = 'approved\treviewed\tline\tstatus\n'
+    cases = [   # (rows under the header, the lines expected, or None when the build must refuse)
+        ('no\tno\tPLACEHOLDER: one\tpending owner approval\n', []),
+        ('yes\tno\tYou are not alone.\tapproved, not reviewed\n', []),
+        ('yes\tyes\tYou are not alone.\tready\nno\tno\tPLACEHOLDER: two\tpending\n', ['You are not alone.']),
+        ('yes\tyes\tPLACEHOLDER: one\tpending\n', None),
+        ('yes\tno\tPLACEHOLDER: one\tpending\n', None),
+        ('no\tyes\t\tpending\n', None),
+        ('yes\tyes\tA line.\n', None),
+        ('maybe\tno\tA line.\tpending\n', None),
+        (''.join(f'yes\tno\tLine {i}.\tapproved\n' for i in range(4)), None),
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        table = os.path.join(tmp, indexes.CRISIS_LINES)
+        os.makedirs(os.path.dirname(table))
+        for rows, want in cases:
+            with open(table, 'w', encoding='utf-8') as f:
+                f.write(head + rows)
+            try:
+                got = indexes.crisis_lines(tmp)
+            except BuildError:
+                got = None
+            if got != want:
+                bad(f'crisis-lines.tsv gate: {rows.strip()!r} gave {got!r}, expected {"a failed build" if want is None else want!r}')
+        with open(table, 'w', encoding='utf-8') as f:
+            f.write('approved\tline\tstatus\nyes\tA line.\tready\n')   # the header before the reviewed column
+        try:
+            indexes.crisis_lines(tmp)
+            bad('crisis-lines.tsv gate: a table without the reviewed column was accepted')
+        except BuildError:
+            pass
+    ready = indexes.crisis_lines(ROOT)
+    sent = json.load(open(os.path.join(out, 'assets', 'data', 'ask.json'), encoding='utf-8')).get('cl')
+    if (sent or []) != ready or (sent is not None and not sent):
+        bad(f'ask.json carries crisis lines {sent!r}; the table has {ready!r} approved and reviewed')
 
 
 def names_no_one(out):
@@ -485,6 +528,7 @@ def main():
 
     build_manifest(SITE, strict)
     painted_covers(SITE)
+    crisis_gates(SITE)
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:
