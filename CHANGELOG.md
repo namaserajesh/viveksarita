@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Leaf by leaf reads like a pothi (Rajesh Namase, 2026-11-20: "one will feel he/she is reading real book/granth";
+  2026-11-21: choices 1 to 5 "yes", "Page movement should be smooth and proper"). The screen is the text's cloth;
+  the leaf is paper with red ruled margins, the string hole on the thread, the short name and the leaf's number in
+  the margin, and the edges of the leaves still to read under it. A turn lifts the leaf over its top edge; back
+  brings the earlier leaf down over the one it covers; a longer or shorter verse grows or shrinks the book with the
+  turn. Copy, Save and Share move off the leaf to a row under the book, and type no longer shrinks below 16px
+  English and 20px Sanskrit on a long verse. Focus no longer drops to the page when the last or first leaf turns a
+  button off, so the arrow keys keep working there.
 - Painted covers (Rajesh Namase, 2026-11-20: painted, after seeing both on the real shelf): each of the ten texts
   has a painted scene in one style of our own, on its cover on the home page, the Scriptures and Niti shelves,
   and as a plate in the text's own opening band; the three short selections carry a square close-up. The picture
