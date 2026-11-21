@@ -20,8 +20,9 @@ const STOP = new Set('a about am an and are as at be but by can could do does fo
 const HELP = /(?:^| )(?:depress\w*|suicid\w*|hopeless\w*|self harm|kill myself|end my life|want to die)(?: |$)/;
 function helpLine() {
   const a = (href, text) => el('a', { href, rel: 'noopener', text });
-  return el('p', { class: 'search-help' }, 'If this is about how you feel right now, please talk to someone: call your local emergency number, or find a free helpline in your country at ',
-    a('https://findahelpline.com/', 'findahelpline.com'), '. In India: ', a('tel:14416', 'Tele-MANAS 14416'), ' or ', a('tel:112', '112'), '.');
+  return el('p', { class: 'search-help' }, 'If this is about how you feel right now, please talk to someone. In India, call ',
+    a('tel:14416', 'Tele-MANAS 14416'), ' (free, 24 hours), or ', a('tel:112', '112'), ' in an emergency. Elsewhere, find a free helpline at ',
+    a('https://findahelpline.com/', 'findahelpline.com'), '.');
 }
 
 let loading = null;

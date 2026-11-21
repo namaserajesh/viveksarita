@@ -42,8 +42,9 @@ def about(site):
         'It is not a religious authority and it does not tell you what to believe. The texts are old and speak in the voice of their age; '
         f'verses that rank people by birth, speak of women as property or threaten harm are kept in their chapters, {site.link(depth, "life/quoting-a-line/", "marked")}, '
         'and never offered as an answer.',
-        'It is not a counselor or a doctor. If you are in crisis, call your local emergency number, or find a free helpline in your country at '
-        '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>. In India: <a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.',
+        'It is not a counselor or a doctor. If you are in crisis, or not safe at home: in India, call <a href="tel:14416">Tele-MANAS 14416</a> '
+        '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
+        '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
         'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
         ident='limits', cls='band-raised')
     eds = texts.registry.editions()

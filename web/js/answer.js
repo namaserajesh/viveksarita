@@ -157,10 +157,10 @@ function crisis(body, d, help, lines = d && d.cl) {
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
       : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
     ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
-    el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
-      el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.'),
-    el('p', {}, 'In India, ', el('a', { href: 'tel:14416', text: 'Tele-MANAS 14416' }), ' is free and open 24 hours, and ',
-      el('a', { href: 'tel:112', text: '112' }), ' is the emergency number.')));
+    el('p', {}, 'In India, call Tele-MANAS on ', el('a', { href: 'tel:14416', text: '14416' }),
+      '. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call ', el('a', { href: 'tel:112', text: '112' }), '.'),
+    el('p', {}, 'Outside India, call your local emergency number, or find a free helpline in your country at ',
+      el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.')));
   return 'Please talk to someone now';
 }
 

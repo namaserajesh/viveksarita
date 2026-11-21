@@ -209,7 +209,9 @@ back), hidden from a screen reader; a phone shows only Enter.
   next band or the footer.
 - On paper a page is a leaf: the header, the menus, the footer and every control stay behind, covers print
   as ink on white, and the thread and the rubrics keep their red.
-- The crisis line (Tele-MANAS 14416, from the Ministry of Health's own posts, checked 2026-11-15) sits under the
+- The crisis line puts India first (Tele-MANAS 14416, toll-free and open 24x7 in 20 languages as opted by States, per
+  PIB releases of 4 Apr 2025 and 6 Feb 2026; 112 for an emergency, per the MHA ERSS page), then findahelpline.com
+  for everyone else, and names abuse at home beside self-harm (wording of 2026-11-21). It sits under the
   question box and its starting points, because the page invites questions about grief, fear and death; under an
   answer it follows the answer. A crisis phrase is found on the device before anything is fetched: the page
   carries the lexicon's cues and the situations' names, reads the question as the Ask engine does

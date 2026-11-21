@@ -18,9 +18,11 @@ DAYS = 366              # at most one line for each day of a year before the rou
 # The site is read anywhere, so the line names what works anywhere first: the local emergency number and a
 # directory of free helplines by country. The Indian numbers follow.
 HELPLINES = 'https://findahelpline.com/'
-CRISIS = ('In crisis, or thinking of harming yourself? Call your local emergency number, or find a free helpline in your '
-          f'country at <a href="{HELPLINES}" rel="noopener">findahelpline.com</a>. In India: '
-          '<a href="tel:14416">Tele-MANAS 14416</a> or <a href="tel:112">112</a>.')
+# India first, as most readers are there: Tele-MANAS 14416 (free, 24x7; PIB, 4 Apr 2025 and 6 Feb 2026) and 112
+# for an emergency (MHA ERSS), then a free helpline anywhere else.
+CRISIS = ('Thinking of harming yourself, or not safe at home? In India, call <a href="tel:14416">Tele-MANAS 14416</a> '
+          '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
+          f'<a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
 
 

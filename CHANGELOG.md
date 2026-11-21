@@ -31,6 +31,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   abuse words missed, now takes the abuse path; the rerun with abuse words taken out is gone. The eight abuse
   phrasings in `docs/ask/crisis-phrases.tsv` are marked `abuse`, and `tools/check_ask.mjs` holds the engine, the
   service and the home page to that mark and router mode to each path's comforting lines.
+- The helplines put India first, name the languages and keep 112 for emergencies, everywhere they are drawn. In a
+  crisis or abuse reply: "In India, call Tele-MANAS on 14416. It is free, open 24 hours, and you can talk in many
+  Indian languages. In an emergency, call 112.", then "Outside India, call your local emergency number, or find a
+  free helpline in your country at findahelpline.com." The line on the home page, under answers, and on the Mind and
+  Life and death pages: "Thinking of harming yourself, or not safe at home? In India, call Tele-MANAS 14416 (free, 24
+  hours), or 112 in an emergency. Elsewhere, find a free helpline at findahelpline.com." The search page's help line
+  and the About page say the same. Sources: PIB releases 2118790 (4 Apr 2025) and 2224522 (6 Feb 2026) for
+  Tele-MANAS 14416 (toll-free, 24x7, 20 languages as opted by States) and the MHA ERSS page for 112. A reply keeps its
+  order: comforting lines, then the 112 abuse line for abuse, then the helplines.
 - The abuse reply's fixed lines move into `docs/ask/abuse-lines.tsv`, in the crisis lines' own format and under the
   same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). The four rows
   began unapproved, with wording proposed for the owner and numbers checked against official sources (112, the
