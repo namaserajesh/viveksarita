@@ -513,6 +513,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   one term, "fine to forward", with one scope, a group that shares their tradition, and "For your own reading" now
   says what the mark covers: a line of one faith's worship and practice, or private counsel that reads as harsh
   when aimed at someone else.
+- Third code review of the hub pages (2026-11-21). Our own words now use plain English letters only: a name written
+  with marks or in another script ("Śiva", a Devanagari name) read past the name rule, which reads ASCII letters, so
+  every loader of our prose refuses any other letter ("only plain English letters in our words"), and the soft hyphen
+  too. The book words the name rule allows now come from the texts' registry names and the Upanishads the library
+  holds, plus a short fixed list that adds Katha, Mandukya, Rigveda, Veda and Vedas, so "The Katha Upanishad grants"
+  and a title naming the Vedas pass. "Brahma" is on the list of names, while "brahma-nirvana" still passes, and a
+  repeated question is caught with a left quote mark or a modifier apostrophe as well. The design notes call the Lines
+  to live by filter "Fine to forward", as the page does.
 
 ## [1.2.0] - 2026-11-16
 

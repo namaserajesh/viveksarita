@@ -19,9 +19,15 @@ DASH = re.compile(r'[\u2010\u2011\u2012\u2013\u2014\u2015\u2212\uFE58\uFE63\uFF0
 
 
 def plain_problem(text):
-    """What keeps our own words from being plain speech, or ''. Every loader of our prose uses this one rule."""
+    """What keeps our own words from being plain speech, or ''. Every loader of our prose uses this one rule. Our
+    words use plain English letters only: a name in another script or with marks (Śiva, कृष्ण) would slip past the
+    name rule below, which reads ASCII letters, and none of our prose needs one (the Sanskrit is in the verses)."""
     if UNICODE_HYPHEN.search(text):
         return 'a Unicode hyphen; use an ASCII hyphen'
+    if '\u00ad' in text:
+        return 'a soft hyphen (U+00AD); remove it'
+    if any(c.isalpha() and not c.isascii() for c in text):
+        return 'only plain English letters in our words'
     if DASH.search(text) or '!' in text:
         return 'plain speech, with no dash and no exclamation mark'
     return ''
@@ -414,14 +420,32 @@ PERSON = re.compile(r'\b(rajesh|namase|krishna|arjuna|vidura|chanakya|uddhava|va
                     r'buddha|confucius|seneca|epictetus|marcus|aurelius|socrates|plato|aristotle|laozi|mencius|heraclitus|diogenes|'
                     r'tukaram|dnyaneshwar|kabir|rahim|tiruvalluvar|duryodhana|yudhishthira|bhima|bhimasena|karna|drona|kunti|'
                     r'draupadi|partha|dhananjaya|sanjaya|shakuni|vibhishana|ravana|lakshmana|sugriva|angada|jambavan|maricha|'
-                    r'raghava|akrura|janaka|prahlada|brihaspati|pingala|indra|shiva|vishnu)\b', re.I)
+                    r'raghava|akrura|janaka|prahlada|brihaspati|pingala|indra|shiva|vishnu|brahma(?!-))\b', re.I)   # brahma-nirvana, a state, passes
 # Beside the list, a closed rule: any other capitalized word in our hub prose must be a word of a book's title or one
 # of a few fixed words, or, at the start of a sentence, a word the library already uses in lower case. So a name no
-# list holds ("Gargi", "Indra") is refused wherever it stands, as a speaker or not.
-BOOK_WORDS = frozenset({'Aitareya', 'Atharvaveda', 'Bhagavad', 'Bhagavata', 'Brahmana', 'Brihadaranyaka', 'Chandogya', 'Gita',
-                        'Gitas', 'Isha', 'Kanda', 'Mahabharata', 'Mundaka', 'Niti', 'Parva', 'Purana', 'Ramayana', 'Taittiriya',
-                        'Upanishad', 'Upanishads', 'Yoga',
-                        'Brahman', 'Lord', 'I'})   # the absolute and the Lord as the books name them, and the pronoun
+# list holds ("Gargi") is refused wherever it stands, as a speaker or not. book_words() adds the words of the texts'
+# registry names and of the Upanishads the library holds; these are the ones no registry name carries.
+FIXED_BOOK_WORDS = frozenset({'Aitareya', 'Atharvaveda', 'Bhagavata', 'Brahmana', 'Gitas', 'Kanda', 'Katha', 'Mahabharata',
+                              'Mandukya', 'Parva', 'Purana', 'Rigveda', 'Samaveda', 'Upanishad', 'Upanishads', 'Veda', 'Vedas',
+                              'Yajurveda',
+                              'Brahman', 'Lord', 'I'})   # the absolute and the Lord as the books name them, and the pronoun
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def book_words(records):
+    """FIXED_BOOK_WORDS, the capitalized words of each text's registry names, and the name of every Upanishad a text's
+    folder holds (its "## <Name> Upanishad" headings), less any word on the PERSON list (Vidura, Krishna)."""
+    words = set(FIXED_BOOK_WORDS)
+    for r in records:
+        for key in ('name', 'short', 'nav', 'in_sentence'):
+            words.update(re.findall(r'[A-Z][a-z]+', r.get(key) or ''))
+        folder = os.path.join(REPO, r.get('folder') or '')
+        if r.get('folder') and os.path.isdir(folder):
+            for name in sorted(os.listdir(folder)):
+                if name.endswith('.md'):
+                    with open(os.path.join(folder, name), encoding='utf-8') as f:
+                        words.update(re.findall(r'^## ([A-Z][a-z]+) Upanishad\b', f.read(), re.M))
+    return frozenset(w for w in words if not PERSON.fullmatch(w))
 SENTENCE_START = re.compile(r'(?:^|[.?!:]["\u201d\u2019)]?\s+)["\u201c\u2018(]?$')
 
 
@@ -442,11 +466,11 @@ def library_words(nodes, *own):
     return words
 
 
-def name_problem(text, titles, words):
+def name_problem(text, titles, words, books):
     """Why `text` may name a person, or ''. A book's title (Vidura Niti, Krishna Niti) is read as "the book" first, so
     the title passes and the same name alone does not. Then: a name on the list anywhere (any case) is refused; a
-    capitalized word mid-sentence must be one of BOOK_WORDS; one that starts a sentence must be one of BOOK_WORDS or
-    a word of `words` (library_words)."""
+    capitalized word mid-sentence must be one of `books` (book_words); one that starts a sentence must be one of those
+    or a word of `words` (library_words)."""
     bare = text
     for t in titles:
         bare = bare.replace(t, 'the book')
@@ -455,7 +479,7 @@ def name_problem(text, titles, words):
         return f'names a person ({hit.group(0)}); say "the book" or name the book'
     for m in re.finditer(r"[A-Za-z]+(?:'[A-Za-z]+)?", bare):
         word = re.sub(r"'s$", '', m.group(0))
-        if not word[:1].isupper() or word in BOOK_WORDS:
+        if not word[:1].isupper() or word in books:
             continue
         if SENTENCE_START.search(bare[:m.start()]) and _known(word.lower(), words):
             continue
@@ -500,11 +524,11 @@ def read_area_openings(path, area_by_id, nodes, records):
     if rows[0][1] != ['area', 'book', 'label', 'verse', 'text']:
         raise BuildError(f'area-openings.tsv: unexpected header {rows[0][1]}')
     names = {r['id']: r['name'] for r in records}
-    titles = _titles(records)
+    titles, books = _titles(records), book_words(records)
     words = library_words(nodes, *(c for _, cells in rows[1:] for c in cells[2:]))
 
     def plain(where, text):
-        problem = plain_problem(text) or name_problem(text, titles, words)
+        problem = plain_problem(text) or name_problem(text, titles, words, books)
         if problem:
             raise BuildError(f'{where}: {problem}')
 
@@ -576,16 +600,16 @@ def read_area_guide(path, area_by_id, nodes, records, topic_area, teaches):
     rows = _rows(path, 'area-guide.tsv')
     if rows[0][1] != ['area', 'kind', 'heading', 'verses', 'text']:
         raise BuildError(f'area-guide.tsv: unexpected header {rows[0][1]}')
-    titles = _titles(records)
+    titles, books = _titles(records), book_words(records)
     words = library_words(nodes, *(c for _, cells in rows[1:] for c in cells[4:]))
 
     def plain(where, text):
-        problem = plain_problem(text) or name_problem(text, titles, words)
+        problem = plain_problem(text) or name_problem(text, titles, words, books)
         if problem:
             raise BuildError(f'{where}: {problem}')
 
     def same(q):   # one question however it is typed: case, spacing, the curly apostrophe, a space before the mark
-        q = ' '.join(q.lower().replace('\u2019', "'").split())
+        q = ' '.join(re.sub('[\u2018\u2019\u02bc]', "'", q.lower()).split())
         return re.sub(r'\s+([?.,;:])', r'\1', q)
 
     def one(cells):
