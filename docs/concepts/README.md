@@ -106,5 +106,10 @@ As in the astrology pass, `review.json` gives the audit a full count rather than
 judged, so the figure is one auditor's judgment of all of them. The audit carries the three earlier audits forward
 and confirms by SHA-256 that the 2,794 rows it appended to are the file they passed, byte for byte.
 
+Known limit (an older pattern, shared with verse passes): when it rebuilds the base, `concept_review.py` counts every
+row that pairs a pass idea with a pass verse as the pass's own, so a row of that shape added to `tags.tsv` between
+`adjudicate` and `audit` would sit outside the base hash, and only the audit sample, not the hash, would catch it; once
+the audit passes, its SHA-256 of the whole file stops the graph from reading any later edit.
+
 Every row of `tags.tsv` keeps its verdict and the reason given, refused ones included. To challenge a tag,
 open a "Report a reading" issue with the verse and the reason.

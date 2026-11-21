@@ -10,6 +10,10 @@ import os
 import re
 
 
+# A dash used as punctuation, in any of its forms, including a spaced hyphen; the site's prose uses none.
+DASH = re.compile(r'[\u2014\u2013\u2015]|--| - ')
+
+
 class BuildError(Exception):
     """A problem in the inputs that must stop the build."""
 
@@ -155,15 +159,23 @@ class Library:
 
     def _load_area_openings(self):
         """docs/area-openings.tsv: what an area's aim means in each book, in our own plain words, each paragraph
-        resting on one verse that the page renders from its own data. An area with no rows opens as before."""
+        resting on one verse that the page renders from its own data. An area with no rows opens as before.
+        Columns: area (an id from docs/areas.tsv), book (a text id from docs/texts.json, whose registry name the page
+        shows), verse (a reference as the site writes it), text. One title row per area has an empty book and verse."""
+        from . import texts
         path = os.path.join(self.root, 'docs', 'area-openings.tsv')
         for a in self.areas:
             a['opening'] = {'title': '', 'books': []}
         if not os.path.exists(path):
             return
         rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+        if not rows:
+            raise BuildError('area-openings.tsv: no header row (the file holds only comments)')
         if rows[0] != ['area', 'book', 'verse', 'text']:
             raise BuildError(f'area-openings.tsv: unexpected header {rows[0]}')
+        names = {r['id']: r['name'] for r in texts.RECORDS}
+        plain = lambda where, text: (DASH.search(text) or '!' in text) and BuildError(
+            f'area-openings.tsv: {where}: plain speech, with no dash and no exclamation mark')
         for cells in rows[1:]:
             area, book, ref, text = (c.strip() for c in (cells + [''] * 4)[:4])
             a = self.area_by_id.get(area)
@@ -172,19 +184,33 @@ class Library:
             if not book and not ref:   # the area's title row
                 if a['opening']['title']:
                     raise BuildError(f'area-openings.tsv: {area} has two title rows')
+                if not 10 <= len(text) <= 80:
+                    raise BuildError(f'area-openings.tsv: {area}: a title of 10 to 80 characters')
+                bad = plain(f'{area} title', text)
+                if bad:
+                    raise bad
                 a['opening']['title'] = text
                 continue
+            if not book or not ref:
+                raise BuildError(f'area-openings.tsv: {area}: a book row needs both a book and a verse ({book!r}, {ref!r})')
+            if book not in names:
+                raise BuildError(f'area-openings.tsv: {area}: unknown book {book!r}; use a text id from docs/texts.json')
+            if any(b['book'] == book for b in a['opening']['books']):
+                raise BuildError(f'area-openings.tsv: {area}: {book} has two rows')
             v = self.nodes.get(f'v:{ref}')
             if v is None or v['type'] != 'verse':
                 raise BuildError(f'area-openings.tsv: {area}, {book}: unknown verse {ref!r}')
+            if v['text'] != book:
+                raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is a verse of {v["text"]}, not of {book}')
             # A paragraph on what a book teaches rests only on a line fit for guidance that carries no caution label.
             if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
                 raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is not a checked line fit for guidance')
             if not 150 <= len(text) <= 600 or not text.endswith('.'):
                 raise BuildError(f'area-openings.tsv: {area}, {book}: a paragraph of two to four full sentences (150 to 600 characters)')
-            if any(mark in text for mark in ('—', '–', '―', '--', '!')):
-                raise BuildError(f'area-openings.tsv: {area}, {book}: plain speech, with no dash and no exclamation mark')
-            a['opening']['books'].append({'book': book, 'verse': v['id'], 'text': text})
+            bad = plain(f'{area}, {book}', text)
+            if bad:
+                raise bad
+            a['opening']['books'].append({'book': book, 'name': names[book], 'verse': v['id'], 'text': text})
         for a in self.areas:
             if a['opening']['books'] and not a['opening']['title']:
                 raise BuildError(f'area-openings.tsv: {a["id"]} has book rows but no title row')
@@ -270,7 +296,7 @@ class Library:
                 raise BuildError(f'counsel.tsv: {sid} listed twice')
             if not 100 <= len(text) <= 450 or not text.endswith(('.', '?')):
                 raise BuildError(f'counsel.tsv: {sid}: counsel is two to four full sentences (100 to 450 characters)')
-            if any(mark in text for mark in ('—', '–', '―', '--', '!')):
+            if DASH.search(text) or '!' in text:
                 raise BuildError(f'counsel.tsv: {sid}: counsel is plain speech, with no dash and no exclamation mark')
             # The advice speaks to the reader in the site's own voice; the verse under it carries the name.
             named = re.search(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)', text)

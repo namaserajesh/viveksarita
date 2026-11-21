@@ -23,7 +23,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   one paragraph per book in our own plain English, each followed by the line it rests on, quoted from the verse's
   own data with the components an answer uses. The Moksha page opens with what moksha means in the Bhagavad Gita,
   the Uddhava Gita, the Upanishads, Chanakya Niti and Vidura Niti. The build refuses an unknown verse, a line that
-  is not checked and fit for guidance or that carries a caution label, and a paragraph with a dash.
+  is not checked and fit for guidance or that carries a caution label, and a paragraph with a dash. Its `book` column
+  is a text id from `docs/texts.json`, whose registry name the page shows, and the build also stops on a verse of
+  another book, two rows for one book in an area, a row with a book or a verse but not both, a title outside 10 to
+  80 characters or with a dash, and a file with no header row. A spaced hyphen counts as a dash here and in
+  `docs/counsel.tsv`.
 - Counsel for the 18 new Moksha situations and the six new topics in `docs/counsel.tsv`, in the existing voice (to
   the reader, 40 to 55 words, the last sentence one step to take, no text or speaker named). Among them are four
   asked for (Rajesh Namase, 2026-11-21): what moksha is and how to start, whether a householder can seek

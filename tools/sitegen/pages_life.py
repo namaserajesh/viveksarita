@@ -60,7 +60,7 @@ def area(site, area_id):
     # quoted the way an answer quotes a line. Only an area with rows has the band.
     opening = ''
     if a['opening']['books']:
-        books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["book"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
+        books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["name"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
                         + C.quote(site, depth, lib.nodes[b['verse']]) for b in a['opening']['books'])
         opening = C.band(E(a['opening']['title']), books, ident='opening',
                          note='In our own words, book by book, each with the line it rests on.')
