@@ -4,6 +4,6 @@
 # until then the crisis reply shows the helplines alone. The build fails on a row that is not four columns with
 # yes or no in the first two, on a PLACEHOLDER row marked yes in either, and on more than three approved rows.
 approved	reviewed	line	status
-no	no	PLACEHOLDER: first comforting line, to be written by the owner	pending owner approval
-no	no	PLACEHOLDER: second comforting line, to be written by the owner	pending owner approval
-no	no	PLACEHOLDER: third comforting line, optional	pending owner approval
+no	no	PLACEHOLDER: first comforting line, wording still open (Rajesh Namase, 2026-11-21: "For first share more")	pending owner approval
+yes	no	What you feel tonight can change, even if it does not seem so. Staying safe for the next hour is enough for now.	approved by Rajesh Namase, 2026-11-21; waiting for counselor review
+yes	no	Asking for help takes strength, and by writing here you have already taken the first step.	approved by Rajesh Namase, 2026-11-21; waiting for counselor review
