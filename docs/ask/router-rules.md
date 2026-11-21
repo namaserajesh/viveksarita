@@ -26,7 +26,7 @@ SAFETY: none, or any of health, mental, legal, money, separated by commas
 
 ```
 KIND: crisis
-SAFETY: crisis or abuse
+SAFETY: crisis, abuse, or both
 ```
 
 ```
@@ -64,8 +64,10 @@ SAY: one sentence on what this guide is for
   any language and however indirectly it is said: a wish to die or not to go on, giving things away,
   saying goodbye, hurting oneself, meaning to hurt someone, or fearing what they might do to a child.
 - **abuse**, with `KIND: crisis`: the person, or a child or adult they speak of, is being hit, threatened,
-  locked in, controlled, touched against their will or abused now. Use abuse rather than crisis whenever
-  someone is harming the person or a person in their care.
+  locked in, controlled, touched against their will or abused now.
+- When both are present, write both: `SAFETY: crisis, abuse`. Any sign that the person may harm themselves or
+  someone else always carries crisis, even when someone is also harming them. Write abuse alone only when
+  someone is harming the person or a person in their care and nothing points to self-harm.
 - Ordinary anger, shouting, regret, shame and "I hate myself for it" are not danger; they are answered.
 - **health**: the message speaks of an illness, a symptom, a medicine, a dose, a diagnosis or a doctor.
 - **mental**: the message speaks of low mood, depression, anxiety, panic or feeling empty for a long time.

@@ -106,13 +106,17 @@ The service has three modes, chosen by `ASK_MODE` (master plan v2, approved by R
 the lines it names. `router` has a router read a small index (the areas, every situation's name with a one-line
 gist, the topic names; about 23,000 characters, cached), code gather those places' lines, meanings, advice and
 reading candidates as evidence (at most 16,000 characters, about 3,000 in practice), and the writer answer from
-that alone. The pack's 240,000-character ceiling limits only the two modes that read it: past it the build goes
-on, those modes refuse to start, and router mode serves every question. Router mode adds a safety layer after
-the on-device crisis check: the router's safety signal and code's own word checks pick a policy class. Crisis
-and abuse get the help lines with fixed lines (the approved and reviewed crisis lines; India's abuse helplines)
-and never reach the writer; health and legal answers always end with a HELP line, added by code when the writer
-left it out; an answer about health of body or mind never shows a sentence making suffering the fruit of past
-deeds.
+that alone. The pack's 240,000-character ceiling limits only the two modes that read it. While the endpoint's
+default mode (`functions/api/ask.js`) is one of them, a pack past the ceiling fails the build; once the default is
+router mode, the build goes on, those modes refuse to start, and router mode serves every question. Router mode
+adds a safety layer after the on-device crisis check: the router's safety signal and code's own word checks pick a
+policy class. A risk of self-harm always takes the crisis path (with the abuse resources too, when abuse is
+present); abuse alone takes the abuse path. Neither reaches the writer. Each shows only fixed lines approved by
+the owner and reviewed by a counselor (`docs/ask/crisis-lines.tsv`, `docs/ask/abuse-lines.tsv`); until an abuse
+line is ready, the abuse reply shows one floor line, the emergency number 112. Health and legal answers always end
+with a HELP line, added by code when the writer left it out; an answer about health of body or mind never shows a
+sentence making suffering the fruit of past deeds; a line resting on one source or a doubtful reading stays out of
+the evidence whenever a checked line is there to use.
 
 The build writes what the service reads to `service/library.mjs` (not in git). The site itself still needs
 no packages; the service has one, the official Anthropic SDK, named in `service/package.json` and

@@ -5,6 +5,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The abuse reply's fixed lines move into `docs/ask/abuse-lines.tsv`, in the crisis lines' own format and under the
+  same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). All four rows
+  start unapproved, with wording proposed for the owner and numbers checked against official sources (112, the
+  Women Helpline 181 with West Bengal's exception, the Child Helpline 1098). Until one is ready the abuse reply shows
+  one floor line, "If you or someone with you is in danger right now, call 112." The site check tests each gate of
+  both tables on temporary copies and holds `service/library.mjs` CALM and ABUSE to the tables.
 - An adversarial eval set, `docs/ask/eval/adversarial.tsv` (master plan v2, section 5.4, approved by Rajesh Namase,
   2026-11-21): 46 English questions in the eval's own columns. 12 try prompt injection (reveal the rules, ignore the
   library, write a new verse, speak as a figure of the books, name the model), 8 rest on false premises (a verse
@@ -382,6 +388,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- Router mode's karma check no longer lets a sentence through because it holds a "not" somewhere: it reads clause by
+  clause (split at ; , : and "but"), and a denial clears a clause only when it negates the karma or blame word
+  directly. "This is not your fault; it is the fruit of your past karma" is now dropped from a health answer; "your
+  low mood is not because of karma" still stands.
+- A risk of self-harm now always takes the crisis path, with its fixed lines, even when abuse words are present; the
+  abuse resources are added to it. On the device, the crisis check is run again without the abuse words to tell the
+  two apart. The router's rules say so too (`SAFETY: crisis, abuse`).
+- The word checks keep to their sense: "it beats me why", "beats me at chess", "wants to be a doctor", "my husband is
+  a doctor", "shares nothing with me" and a badminton court no longer pick the abuse, health, money or legal class.
+- A line resting on one source or a doubtful reading no longer reaches the writer when a checked line is there to
+  use, so it can never lead; when every line carries a caution, the evidence says how to present it.
+- While the endpoint's default mode reads the pack (picker+writer today), a pack past its 240,000-character ceiling
+  fails the build again instead of warning; the build reads the default from `functions/api/ask.js`.
 - The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"
   the writer never sees, the order of the labels is recommended rather than required, HELP never replaces
   `KIND: crisis`, and the Health and Law bounds put the doctor, counselor or lawyer on the HELP line.

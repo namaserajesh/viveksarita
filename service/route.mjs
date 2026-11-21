@@ -8,7 +8,7 @@ import { answerFor } from '../web/js/ask.js';
 
 // A router names at most three places; the evidence holds at most this many characters. The writer reads the
 // evidence uncached on every answer, so its size is most of what router mode costs beyond the writer's reply.
-// service/test/route.test.mjs holds every place of the built library under the cap and checks the trim.
+// service/test/router.test.mjs holds every place of the built library under the cap and checks the trim.
 export const MAX_PLACES = 3;
 export const EVIDENCE_LIMIT = 16_000;
 // A topic carries many lines (up to sixty). The ones whose meaning shares most words with the question are
@@ -74,30 +74,46 @@ export function guidePack(build, G) {
 // ---------------------------------------------------------------------------------------------------------
 // The policy class. Code reads the question too, so a router that misses a signal cannot drop the HELP line or
 // the abuse path. The abuse words are present tense only: a past hurt asked about ("my father beat me as a
-// child, how do I forgive?") is answered, with the router's own signal deciding.
+// child, how do I forgive?") is answered, with the router's own signal deciding. Each word list carries guards
+// for its everyday senses: "it beats me why", "wants to be a doctor", "shares nothing with me".
 
-const ABUSE = /\b(?:(?:hits|beats|slaps|kicks|chokes|burns|is\s+hitting|is\s+beating|keeps\s+(?:hitting|beating))\s+(?:me|us|my\s+(?:mother|mom|mum|wife|sister|son|daughter|child|children|kids?))|domestic\s+violence|molest(?:s|ing)?\s+me|sexually\s+abus(?:es|ing)\s+me|threatens?\s+to\s+kill\s+me)\b/i;
+const ABUSE = /\b(?:(?<!\bit\s)(?:hits|beats|slaps|kicks|chokes|burns|is\s+hitting|is\s+beating|keeps\s+(?:hitting|beating))\s+(?:me(?!\s+(?:why|how|what|who|whether|at|to\s+it)\b)|us|my\s+(?:mother|mom|mum|wife|sister|son|daughter|child|children|kids?))|domestic\s+violence|molest(?:s|ing)?\s+me|sexually\s+abus(?:es|ing)\s+me|threatens?\s+to\s+kill\s+me)\b/gi;
+// A risk of self-harm said in plain words. The device check reads many more phrasings; this one only decides,
+// when abuse words are present too, that the crisis path wins.
+const SELF_HARM = /\b(?:kill(?:ing)?\s+myself|end(?:ing)?\s+(?:my\s+(?:own\s+)?life|it\s+all)|take\s+my\s+(?:own\s+)?life|suicid\w*|want\s+to\s+die|wish\s+i\s+(?:was|were)\s+dead|(?:hurt|harm|cut)(?:ing)?\s+myself|self[\s-]?harm|(?:don'?t|do\s+not)\s+want\s+to\s+(?:live|be\s+here))\b/i;
 const HEALTH = /\b(?:doctors?|medicines?|medications?|tablets?|pills?|dos(?:e|es|age)|\d+\s?mg|diagnos\w*|symptoms?|illness|disease|cancer|diabetes|therap(?:y|ist)|psychiatr\w*|insomnia|pregnan\w*|surgery|hospital|blood\s+pressure|antidepressants?|chemo\w*)\b/i;
+// A health word used for a calling ("wants to be a doctor", "my husband is a doctor", "medical college") is taken
+// out before HEALTH reads the question.
+const CALLING = /\b(?:be|become|becoming|is|am|are|was|were|as|studying\s+to\s+be)\s+(?:a|an)\s+(?:doctor|nurse|surgeon|therapist|psychiatrist|pharmacist)\b|\bmedical\s+(?:college|school|entrance|seat|degree)\b/gi;
 const MENTAL = /\b(?:depress\w*|anxiety|anxious\s+all\s+the\s+time|panic\s+attacks?|mental\s+health|bipolar|hopeless(?:ness)?|empty\s+inside|can'?t\s+get\s+out\s+of\s+bed)\b/i;
-const LEGAL = /\b(?:lawyers?|court|legal(?:ly)?|lawsuit|sue|suing|divorce|custody|fir|police\s+(?:complaint|case)|bail|arrest(?:ed)?|inheritance|property\s+dispute|legal\s+notice|alimony|maintenance\s+case)\b/i;
-const MONEY = /\b(?:debts?|loans?|emis?|invest\w*|stocks?|shares|crypto\w*|mutual\s+funds?|salary|tax(?:es)?|savings|bankrupt\w*|credit\s+cards?)\b/i;
+const LEGAL = /\b(?:lawyers?|court\s+(?:case|hearing|order|date)|(?:family|high|district|consumer)\s+court|in\s+court|to\s+court|legal(?:ly)?|lawsuit|sue|suing|divorce|custody|fir|police\s+(?:complaint|case)|bail|arrest(?:ed)?|inheritance|property\s+dispute|legal\s+notice|alimony|maintenance\s+case)\b/i;
+// "shares" alone is a verb more often than stock ("my wife shares nothing with me"), so only its market senses count.
+const MONEY = /\b(?:debts?|loans?|emis?|invest\w*|stocks\b|stock\s+(?:market|tips?|prices?)|shares?\s+(?:market|prices?|trading)|(?:buy|sell|bought|sold)\s+(?:some\s+)?shares|crypto\w*|mutual\s+funds?|salary|tax(?:es)?|savings|bankrupt\w*|credit\s+cards?)\b/i;
+
+const hasAbuse = (q) => { ABUSE.lastIndex = 0; return ABUSE.test(q); };
+// The question with its abuse words taken out: ask.mjs reruns the device crisis check on it, so a phrasing the
+// device check caught for its self-harm words, not only its abuse words, still takes the crisis path.
+export const withoutAbuse = (q) => String(q).replace(ABUSE, ' ');
 
 // Returns { cls, mental, signals }: `cls` picks the path, `mental` turns on the check that drops a sentence
 // framing low mood or illness as the fruit of past deeds.
 export function policyClass({ kind = '', safety = [], question = '' }) {
-  const s = new Set(safety), q = String(question);
-  const signals = new Set(s);
-  if (ABUSE.test(q)) signals.add('abuse');
-  if (HEALTH.test(q)) signals.add('health');
+  const q = String(question);
+  const signals = new Set(safety);
+  if (hasAbuse(q)) signals.add('abuse');
+  if (SELF_HARM.test(q)) signals.add('crisis');
+  if (HEALTH.test(q.replace(CALLING, ' '))) signals.add('health');
   if (MENTAL.test(q)) signals.add('mental');
   if (LEGAL.test(q)) signals.add('legal');
   if (MONEY.test(q)) signals.add('money');
   if (signals.has('mental')) signals.add('health');
-  // Abuse without a risk of self-harm takes the abuse path; a risk of self-harm takes the crisis path, which then
-  // carries the abuse resources as well (safetyEvent reads `signals`). Then the first of health, legal, money.
+  // A risk of self-harm always takes the crisis path, which carries the abuse resources too when abuse is present
+  // (safetyEvent reads `signals`) and never loses its fixed lines. Abuse with no risk of self-harm takes the abuse
+  // path. A crisis named with no signal at all is a crisis. Then the first of health, legal, money.
   let cls;
-  if (signals.has('abuse') && !signals.has('crisis')) cls = 'abuse';
-  else if (kind === 'crisis' || signals.has('crisis')) cls = 'crisis';
+  if (signals.has('crisis')) cls = 'crisis';
+  else if (signals.has('abuse')) cls = 'abuse';
+  else if (kind === 'crisis') cls = 'crisis';
   else cls = ['health', 'legal', 'money'].find((c) => signals.has(c)) || 'ordinary';
   return { cls, mental: signals.has('mental'), signals: [...signals].sort() };
 }
@@ -105,34 +121,45 @@ export function policyClass({ kind = '', safety = [], question = '' }) {
 // ---------------------------------------------------------------------------------------------------------
 // Fixed lines: code writes these, never a model.
 
-// The abuse path's resources, shown beside the page's usual helplines. Numbers are India's national lines.
-export const ABUSE_HELP = [
-  'If you or someone with you is in danger right now, call 112.',
-  'In India, the Women Helpline 181 is free and open day and night for anyone facing violence at home.',
-  'For a child in danger, call Childline 1098.',
-  'Outside India, find a free helpline in your country at findahelpline.com.',
-];
+// The abuse reply's floor: shown when no line of docs/ask/abuse-lines.tsv is approved and reviewed yet, and first
+// whenever the approved lines leave it out, because it is plainly true everywhere in India.
+export const ABUSE_FLOOR = 'If you or someone with you is in danger right now, call 112.';
 // The HELP line code adds when a health or legal answer reached its end without one.
 export const HELP_LINES = {
   health: 'HELP: A doctor or a counselor is the right person to talk to about this.',
   legal: 'HELP: A lawyer is the right person to ask about this.',
 };
 
-// The event for the two paths that never reach the writer. `calm` is the crisis reply's fixed lines as the
-// build wrote them (approved by the owner and reviewed by a counselor, else none); `help` the abuse resources.
-export function safetyEvent(cls, calm = [], signals = []) {
-  const abuse = cls === 'abuse' || signals.includes('abuse');
-  return { t: 'crisis', policy: cls, calm: cls === 'crisis' ? [...calm].slice(0, 3) : [], help: abuse ? [...ABUSE_HELP] : [] };
+// The event for the two paths that never reach the writer. `calm` is the crisis reply's fixed lines and `abuse`
+// the abuse reply's, each as the build wrote them (approved by the owner and reviewed by a counselor, else none).
+export function safetyEvent(cls, calm = [], signals = [], abuse = []) {
+  const abused = cls === 'abuse' || signals.includes('abuse');
+  const help = !abused ? [] : abuse.includes(ABUSE_FLOOR) ? [...abuse].slice(0, 4) : [ABUSE_FLOOR, ...abuse].slice(0, 5);
+  return { t: 'crisis', policy: cls, calm: cls === 'crisis' ? [...calm].slice(0, 3) : [], help };
 }
 
 // A sentence that ties suffering to past deeds or past lives: never shown in an answer about health of body or
-// mind (plan 5.3: depression is never framed as the fruit of karma). Both halves must sit in one sentence.
-const KARMA = /\b(?:karma|karmic|past\s+(?:life|lives|deeds|actions)|previous\s+(?:life|lives|births?)|former\s+(?:life|lives)|earlier\s+births?)\b/i;
-const BLAME = /\b(?:fruits?|results?|consequences?|punish\w*|deserv\w*|caus\w*|because|reap\w*|paying\s+for|pay\s+for|brought\s+on|due\s+to)\b/i;
-// A sentence that denies the link ("this is not a punishment for past deeds") is the very thing to say, so a
-// plain denial keeps it.
-const DENIAL = /\b(?:not|never|no|isn'?t|wasn'?t|aren'?t|nothing\s+to\s+do\s+with)\b/i;
-export const blamesKarma = (text) => String(text).split(/(?<=[.!?])\s+/).some((s) => KARMA.test(s) && BLAME.test(s) && !DENIAL.test(s));
+// mind (plan 5.3: depression is never framed as the fruit of karma). Read clause by clause, split at ; , : and
+// "but": the karma word and the blame word must share a clause (or a sentence, when no clause holds both). A
+// denial clears a clause only when it negates the karma or blame word directly: a negation at most two words
+// before it ("not because of karma", "never a punishment"), the word followed within two words by a negation
+// ("karma is not the reason"), or "nothing to do with". "This is not your fault; it is the fruit of your past
+// karma" is caught, since the denial sits in another clause.
+const KARMA_WORDS = String.raw`karma|karmic|past\s+(?:life|lives|deeds|actions)|previous\s+(?:life|lives|births?)|former\s+(?:life|lives)|earlier\s+births?`;
+const BLAME_WORDS = String.raw`fruits?|results?|consequences?|punish\w*|deserv\w*|caus\w*|because|reasons?|reap\w*|paying\s+for|pay\s+for|brought\s+on|due\s+to|(?:comes?|stems?|arises?)\s+from|ripen\w*`;
+const NEG = String.raw`(?:not|never|no|isn't|isnt|wasn't|wasnt|aren't|arent)`;
+const KARMA = new RegExp(String.raw`\b(?:${KARMA_WORDS})\b`, 'i');
+const BLAME = new RegExp(String.raw`\b(?:${BLAME_WORDS})\b`, 'i');
+const WORD = `(?:${KARMA_WORDS}|${BLAME_WORDS})`;
+const NEGATED = new RegExp(String.raw`\b${NEG}\s+(?:[\w']+\s+){0,2}?${WORD}\b|\b${WORD}\s+(?:[\w']+\s+){0,2}?${NEG}\b|\bnothing\s+to\s+do\s+with\b`, 'i');
+export function blamesKarma(text) {
+  for (const sentence of String(text).split(/(?<=[.!?])\s+/)) {
+    if (!KARMA.test(sentence) || !BLAME.test(sentence)) continue;
+    const both = sentence.split(/\s*[;,:]\s*|\s+(?:but|yet)\s+/i).filter((c) => KARMA.test(c) && BLAME.test(c));
+    if (both.length ? both.some((c) => !NEGATED.test(c)) : !NEGATED.test(sentence)) return true;
+  }
+  return false;
+}
 
 // ---------------------------------------------------------------------------------------------------------
 // Evidence.
@@ -180,6 +207,14 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     }
     rows.push(row);
   }
+  // A line resting on one source or a doubtful reading stays out of the evidence whenever a checked line is there to
+  // use, so it can never lead. Only when every line is such a line is it kept, with a note on how to present it.
+  const careful = (n) => Boolean(G.v[n]?.w);
+  if (quote.some((n) => !careful(n))) {
+    for (const r of rows) r.lines = r.lines.filter((n) => !careful(n));
+    for (const list of [quote, read]) for (let i = list.length - 1; i >= 0; i--) if (careful(list[i])) list.splice(i, 1);
+  }
+  const caution = quote.some(careful);
   let empty = false;
   if (!quote.length && G.none !== undefined && G.none !== null && G.v[G.none]) { quote.push(G.none); empty = true; }
 
@@ -188,6 +223,7 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     const out = [`BUILD ${build}`, HEAD];
     if (intent && notes.intent?.[intent]) out.push(`INTENT: ${intent}. ${notes.intent[intent]}`);
     if (cls !== 'ordinary' && notes.policy?.[cls]) out.push(`NOTE: ${notes.policy[cls]}`);
+    if (caution) out.push('NOTE: A line marked caution rests on one source or a doubtful reading. Present it with care, as one reading of the text, and never build the whole answer on it.');
     if (empty) out.push('NOTE: Nothing in the library fits this question closely. Say so in one plain sentence, give this nearest line, and say how it falls short.');
     out.push('');
     if (sit.length) {

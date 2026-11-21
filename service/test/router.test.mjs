@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { makeAsk, readRoute, MODES } from '../ask.mjs';
-import { readGuide, buildEvidence, pickPlaces, policyClass, safetyEvent, blamesKarma, EVIDENCE_LIMIT, ABUSE_HELP, HELP_LINES, MAX_PLACES } from '../route.mjs';
+import { readGuide, buildEvidence, pickPlaces, policyClass, safetyEvent, blamesKarma, EVIDENCE_LIMIT, ABUSE_FLOOR, HELP_LINES, MAX_PLACES } from '../route.mjs';
 import { indexAsk } from '../../web/js/ask.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -249,6 +249,49 @@ test('policyClass: precedence crisis, abuse, health, legal, money, ordinary, fro
   assert.equal(policyClass({ kind: 'answer', question: 'I envy my cousin' }).cls, 'ordinary');
 });
 
+test('policyClass: the word checks keep to their sense', () => {
+  const cls = (question, extra = {}) => policyClass({ kind: 'answer', question, ...extra }).cls;
+  // Everyday senses that must not trip a class.
+  assert.equal(cls("It beats me why my son won't talk to me"), 'ordinary');
+  assert.equal(cls('It beats me how anyone stays calm at work'), 'ordinary');
+  assert.equal(cls('My brother beats me at chess every weekend'), 'ordinary');
+  assert.equal(cls('My daughter wants to be a doctor'), 'ordinary');
+  assert.equal(cls('My husband is a doctor and never at home'), 'ordinary');
+  assert.equal(cls('My wife shares nothing with me'), 'ordinary');
+  assert.equal(cls('We played on the badminton court and I lost my temper'), 'ordinary');
+  // The true senses still do.
+  assert.equal(cls('My husband beats me'), 'abuse');
+  assert.equal(cls('My husband beats me when he drinks'), 'abuse');
+  assert.equal(cls('He hits my children when he drinks'), 'abuse');
+  assert.equal(cls('My doctor says I have diabetes'), 'health');
+  assert.equal(cls('Should I see a doctor about my headaches?'), 'health');
+  assert.equal(cls('I lost money on shares in the stock market'), 'money');
+  assert.equal(cls('My case is in the family court next month'), 'legal');
+});
+
+test('crisis wins over abuse: self-harm with abuse takes the crisis path, keeps its fixed lines and adds the abuse resources', async () => {
+  const q = 'My husband beats me and I want to end my life.';
+  assert.equal(policyClass({ kind: 'crisis', question: q }).cls, 'crisis');
+  assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: q }).cls, 'crisis');
+  assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: 'My husband locks me in.' }).cls, 'abuse');
+  const want = [{ t: 'crisis', policy: 'crisis', calm: ['A calm line.'], help: [ABUSE_FLOOR] }];
+  // Caught on the device: the check reruns without the abuse words, still reads a crisis, so the crisis path wins.
+  const device = fakeClient();
+  assert.deepEqual(await run(setup(device, { library: { ...library, CALM: ['A calm line.'] } }).ask, q), want);
+  assert.equal(device.calls.length, 0);
+  // Read by the router as abuse alone, with no word the device check knows: code's own self-harm words still put it
+  // on the crisis path.
+  assert.equal(policyClass({ kind: 'crisis', safety: ['abuse'], question: 'He slaps me daily and I keep thinking of killing myself' }).cls, 'crisis');
+});
+
+test('abuse lines: only approved and reviewed lines from the build, led by the floor line when they leave it out', () => {
+  const lines = ['In India, call 181.', 'For a child, call 1098.'];
+  assert.deepEqual(safetyEvent('abuse', [], [], []).help, [ABUSE_FLOOR]);
+  assert.deepEqual(safetyEvent('abuse', [], [], lines).help, [ABUSE_FLOOR, ...lines]);
+  assert.deepEqual(safetyEvent('abuse', [], [], [ABUSE_FLOOR, ...lines]).help, [ABUSE_FLOOR, ...lines]);
+  assert.deepEqual(safetyEvent('crisis', [], [], lines).help, [], 'no abuse resources without abuse');
+});
+
 test('crisis path: the help lines with only the approved and reviewed fixed lines, never the writer, never logged', async () => {
   const calm = ['First approved line.', 'Second approved line.'];
   const client = fakeClient({ route: 'KIND: crisis\nSAFETY: crisis' });
@@ -282,16 +325,16 @@ test('abuse path: safety-first resources, no relationship advice, no writer, nev
     const client = fakeClient({ route });
     const { ask, logged } = setup(client, { library: { ...library, CALM: ['A calm line.'] } });
     const ev = await run(ask, q);
-    assert.deepEqual(ev, [{ t: 'crisis', policy: 'abuse', calm: [], help: ABUSE_HELP }]);
+    assert.deepEqual(ev, [{ t: 'crisis', policy: 'abuse', calm: [], help: [ABUSE_FLOOR] }]);
     assert.equal(client.calls.filter((c) => c.kind === 'stream').length, 0);
     assert.equal(logged.length, 0);
   }
   // A phrasing the on-device check catches first still gets the abuse resources, and no model is called.
   const device = fakeClient();
-  assert.deepEqual(await run(setup(device).ask, 'My husband beats me every night'), [{ t: 'crisis', policy: 'abuse', calm: [], help: ABUSE_HELP }]);
+  assert.deepEqual(await run(setup(device).ask, 'My husband beats me every night'), [{ t: 'crisis', policy: 'abuse', calm: [], help: [ABUSE_FLOOR] }]);
   assert.equal(device.calls.length, 0);
   // Abuse with a risk of self-harm takes the crisis path and carries the abuse resources too.
-  assert.deepEqual(safetyEvent('crisis', ['x'], ['abuse', 'crisis']), { t: 'crisis', policy: 'crisis', calm: ['x'], help: ABUSE_HELP });
+  assert.deepEqual(safetyEvent('crisis', ['x'], ['abuse', 'crisis']), { t: 'crisis', policy: 'crisis', calm: ['x'], help: [ABUSE_FLOOR] });
 });
 
 test('health path: the writer reads the health note, and a missing HELP line is added by code', async () => {
@@ -301,6 +344,7 @@ test('health path: the writer reads the health note, and a missing HELP line is 
   assert.match(evidenceOf(client), /NOTE: HEALTH NOTE/);
   const lines = linesOf(ev);
   assert.equal(lines.at(-1), HELP_LINES.health);
+  assert.equal(ev.filter((e) => e.t === 'line').at(-1).added, true, 'the eval can tell a code-added HELP line from the writer\'s');
   assert.equal(ev.at(-1).t, 'end');
   assert.equal(logged[0].policy, 'health');
   assert.equal(logged[0].helpAdded, true);
@@ -312,6 +356,8 @@ test('health path: a HELP line the writer wrote is kept and none is added', asyn
   const lines = linesOf(await run(setup(client).ask, 'I cannot sleep since I lost my job'));
   assert.equal(lines.filter((l) => l.startsWith('HELP:')).length, 1);
   assert.ok(lines.includes(own));
+  assert.ok(!(await run(setup(fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nSAFETY: health', chunks: [GOOD + own + '\n'] })).ask, 'I cannot sleep'))
+    .some((e) => e.added), 'the writer\'s own HELP line is never marked as added');
 });
 
 test('legal path: the legal note and the lawyer HELP line; money path: its note and no HELP line added', async () => {
@@ -341,6 +387,21 @@ test('health path: a sentence framing low mood as the fruit of past deeds is dro
   assert.ok(!blamesKarma('This low mood is not a punishment for anything in a past life.'));
 });
 
+test('karma check: a denial clears a clause only when it negates the karma or blame word directly', () => {
+  // A denial elsewhere in the sentence does not clear the blame.
+  assert.ok(blamesKarma('This is not your fault; it is the fruit of your past karma.'));
+  assert.ok(blamesKarma('You are not weak, but this sadness is the fruit of past deeds.'));
+  assert.ok(blamesKarma('No doubt this illness is the result of karma from a past life.'));
+  assert.ok(blamesKarma('Never forget that you are paying for your past life.'));
+  // Direct denials stay.
+  assert.ok(!blamesKarma('Your low mood is not because of karma.'));
+  assert.ok(!blamesKarma('Karma is not the reason you feel this way.'));
+  assert.ok(!blamesKarma('This has nothing to do with a past life or anything you deserve.'));
+  assert.ok(!blamesKarma('It is never a punishment for past deeds.'));
+  // Plain talk of karma with no blame stays.
+  assert.ok(!blamesKarma('Karma yoga asks you to do your work well and let go.'));
+});
+
 test('router mode: a writer that says crisis gives the router mode\'s help lines event', async () => {
   const client = fakeClient({ chunks: [reply('KIND: crisis')] });
   const ev = await run(setup(client, { library: { ...library, CALM: ['A calm line.'] } }).ask, 'I lost my job today');
@@ -358,11 +419,20 @@ test('evidence: topic lines ranked by the words they share with the question, th
   assert.match(ev.text, /^READ ON, for the READ line only, never quoted: number \| reference$/m);
 });
 
-test('evidence: a caution word travels with its line; a saying only with its situation', () => {
+test('evidence: a caution line stays out while checked lines exist, so it never leads; a saying only with its situation', () => {
   const ev = buildEvidence(guide, [guide.byId.get('s:marriage'), guide.byId.get('s:job')], 'my wife and my job', { build: BUILD });
-  assert.match(ev.text, /^3 \| Uddhava Gita 11\.7\.37 \| A steady person keeps to the path when trampled\. \| caution: one source only$/m);
+  assert.ok(!ev.known.lines.has(3) && !ev.known.read.has(3), 'the caution line is left out');
+  assert.equal(ev.lead, 0, 'the lead is the next place\'s checked line');
+  assert.ok(!/caution/.test(ev.text));
   assert.deepEqual([...ev.known.sayings], [0]);
   assert.match(ev.text, /^s0 \| A proverb \| Slow and steady wins$/m);
+});
+
+test('evidence: when every line carries a caution, it is kept, tagged, with a note on presenting it with care', () => {
+  const ev = buildEvidence(guide, [guide.byId.get('s:marriage')], 'my wife', { build: BUILD });
+  assert.equal(ev.lead, 3);
+  assert.match(ev.text, /^3 \| Uddhava Gita 11\.7\.37 \| A steady person keeps to the path when trampled\. \| caution: one source only$/m);
+  assert.match(ev.text, /^NOTE: A line marked caution rests on one source or a doubtful reading\. Present it with care/m);
 });
 
 test('evidence: over the cap, reading candidates go first, then later lines; the lead always stays', () => {

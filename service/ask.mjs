@@ -8,7 +8,7 @@
 // messages.stream (the writer), whose events are read as they arrive.
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
-import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma } from './route.mjs';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, withoutAbuse } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
@@ -530,7 +530,9 @@ export function cost(model, usage) {
 //                             writer was given, in one spelling, nothing else on the line
 //                             A DO line comes as 'DO: today | this week | this week': one to three checked
 //                             items, no marks; a STEP line comes as a DO line of one item. HELP passes as
-//                             written once checked. READING, DO, HELP, READ and NEXT are all optional
+//                             written once checked. READING, DO, HELP, READ and NEXT are all optional. In router
+//                             mode a HELP line code added (a health or legal answer that ended without one) comes
+//                             with `added: true`
 //   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows. In
 //                             router mode it also carries `policy` ('crisis' or 'abuse'), `calm` (the fixed
 //                             lines approved and reviewed, never more than three) and `help` (the abuse
@@ -599,9 +601,10 @@ export function makeAsk(config) {
   // Router mode's cached prefix: the index and the router's rules, one block, about 27,000 characters.
   const indexBlock = mode === 'router' ? { type: 'text', text: lib.INDEX + '\n\n' + lib.ROUTER, cache_control: { type: 'ephemeral' } } : null;
   const calm = Array.isArray(lib.CALM) ? lib.CALM : [];
+  const abuseLines = Array.isArray(lib.ABUSE) ? lib.ABUSE : [];
   // The help lines event: in router mode it names the policy and carries the fixed lines; the other modes keep the
   // event they were measured with.
-  const crisisEvent = (cls = 'crisis', signals = []) => (mode === 'router' ? safetyEvent(cls, calm, signals) : { t: 'crisis' });
+  const crisisEvent = (cls = 'crisis', signals = []) => (mode === 'router' ? safetyEvent(cls, calm, signals, abuseLines) : { t: 'crisis' });
 
   async function verified(turns) {
     if (turns === undefined) return [];
@@ -628,9 +631,15 @@ export function makeAsk(config) {
     if (!q) return { status: 400, error: 'bad' };
     // A crisis phrasing gets the help lines before anything else is looked at, so a direct call with any
     // build id still cannot reach the model with it. Nothing about it is logged.
-    // In router mode the policy class still picks which fixed lines go with them (abuse resources for abuse).
+    // In router mode the policy class still picks which fixed lines go with them. The check is run again on the
+    // question with its abuse words taken out: if it still reads a crisis, the danger includes self-harm, and the
+    // crisis path wins, with the abuse resources added; otherwise the abuse path takes it.
     if (answerFor(engine, q).crisis) {
-      const p = mode === 'router' ? policyClass({ kind: 'crisis', question: q }) : { cls: 'crisis', signals: [] };
+      let p = { cls: 'crisis', signals: [] };
+      if (mode === 'router') {
+        const selfHarm = answerFor(engine, withoutAbuse(q)).crisis;
+        p = policyClass({ kind: 'crisis', safety: selfHarm ? ['crisis'] : [], question: q });
+      }
       return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
     }
     if (body.build !== lib.BUILD) return { status: 409, error: 'build' };
@@ -757,7 +766,7 @@ export function makeAsk(config) {
     if (opts.help && shape.kind === 'answer' && !shape.help) {
       shape.shown.push(opts.help);
       record.helpAdded = true;
-      yield { t: 'line', text: opts.help };
+      yield { t: 'line', text: opts.help, added: true };   // `added`: written by code, so the eval never credits the writer
     }
     yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
   }

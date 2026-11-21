@@ -22,33 +22,49 @@ NO_MATCH = 'v:Gita 4.34'   # "learn it by asking": shown when nothing matches th
 
 
 CRISIS_LINES = os.path.join('docs', 'ask', 'crisis-lines.tsv')
+# The abuse reply's fixed lines (helplines for violence at home and for a child), in the same format and under the
+# same gates (Rajesh Namase, 2026-11-21: the router's abuse path shows only lines the owner approved and a qualified
+# counselor reviewed). Until one is ready, the service shows its one hard-coded floor, the emergency number.
+ABUSE_LINES = os.path.join('docs', 'ask', 'abuse-lines.tsv')
 
 
-def crisis_lines(root):
-    """The fixed comforting lines a crisis reply shows under the helplines: only rows the owner approved and a
-    qualified counselor reviewed (`approved` and `reviewed` both yes), in the file's order. None ready gives [],
-    and the page shows the helplines alone. A placeholder marked yes, a malformed row or more than three
-    approved rows fails the build, so unwritten or unreviewed text can never ship."""
-    path = os.path.join(root, CRISIS_LINES)
+def fixed_lines(root, rel, most, what):
+    """The fixed lines a safety reply shows, from a table of approved, reviewed, line, status: only rows the owner
+    approved and a qualified counselor reviewed (`approved` and `reviewed` both yes), in the file's order. None
+    ready gives []. A placeholder marked yes, a malformed row or more than `most` approved rows fails the build, so
+    unwritten or unreviewed text can never ship."""
+    path = os.path.join(root, rel)
     if not os.path.exists(path):
         return []
     rows = [r for r in open(path, encoding='utf-8').read().split('\n') if r.strip() and not r.startswith('#')]
     if not rows or rows[0].split('\t') != ['approved', 'reviewed', 'line', 'status']:
-        raise BuildError(f'{CRISIS_LINES}: the header must be approved, reviewed, line, status')
+        raise BuildError(f'{rel}: the header must be approved, reviewed, line, status')
     out, approved = [], 0
     for n, row in enumerate(rows[1:], 1):
         cells = row.split('\t')
         if len(cells) != 4 or cells[0] not in ('yes', 'no') or cells[1] not in ('yes', 'no'):
-            raise BuildError(f'{CRISIS_LINES}: line {n} under the header needs four columns, with yes or no under approved and reviewed')
+            raise BuildError(f'{rel}: line {n} under the header needs four columns, with yes or no under approved and reviewed')
         line = ' '.join(cells[2].split())
         if 'yes' in cells[:2] and (not line or line.upper().startswith('PLACEHOLDER')):
-            raise BuildError(f'{CRISIS_LINES}: line {n} under the header is marked yes but holds no written line')
+            raise BuildError(f'{rel}: line {n} under the header is marked yes but holds no written line')
         approved += cells[0] == 'yes'
         if cells[0] == cells[1] == 'yes':
             out.append(line)
-    if approved > 3:
-        raise BuildError(f'{CRISIS_LINES}: {approved} lines are approved; a crisis reply shows at most three')
+    if approved > most:
+        raise BuildError(f'{rel}: {approved} lines are approved; {what} shows at most {most}')
     return out
+
+
+def crisis_lines(root):
+    """The fixed comforting lines a crisis reply shows under the helplines (at most three); none ready gives [], and
+    the page shows the helplines alone."""
+    return fixed_lines(root, CRISIS_LINES, 3, 'a crisis reply')
+
+
+def abuse_lines(root):
+    """The fixed helplines the router's abuse reply shows (at most four); none ready gives [], and the service shows
+    its floor line alone."""
+    return fixed_lines(root, ABUSE_LINES, 4, 'an abuse reply')
 
 
 def ask(site):
@@ -352,14 +368,15 @@ def sanskrit_words(lib):
     return sorted({f for v in lib.verses for w in plain_roman(v['sa']).split() if len(f := fold_roman(w)) >= 5})
 
 
-def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=()):
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=()):
     """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
     server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
     very lexicon and situation names the page's engine reads, so both read a question alike.
 
     `pack_text` is None when the library has outgrown the pack's ceiling: the module then carries a pack of its
     build line alone, the service refuses the two modes that read the pack, and router mode, which reads INDEX and
-    GUIDE instead, is unaffected. CALM is the crisis reply's fixed lines, approved and reviewed (`crisis_lines`)."""
+    GUIDE instead, is unaffected. CALM is the crisis reply's fixed lines and ABUSE the abuse reply's, each approved
+    and reviewed (`crisis_lines`, `abuse_lines`)."""
     d = json.loads(ask_json)
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
@@ -379,7 +396,8 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
             f'export const INDEX = {js(router_index(ask_json))};\n'
             f'export const GUIDE = {js(guide_data(ask_json))};\n'
             f'export const POLICY = {js(policy_notes(policy_tsv) if policy_tsv else {})};\n'
-            f'export const CALM = {js(list(calm))};\n')
+            f'export const CALM = {js(list(calm))};\n'
+            f'export const ABUSE = {js(list(abuse))};\n')
 
 
 def search(site):
