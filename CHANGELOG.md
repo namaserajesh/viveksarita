@@ -284,6 +284,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   checks before quoting it. Sayings names its eleven traditions, says each saying was checked against a written source
   and which kinds of proverb were left out, and how a saying serves a group of mixed faiths. The build stops if the
   sayings files hold a tradition the sentence does not name.
+- Counsel for the 15 situations of the new themes L21 to L27 in `docs/counsel.tsv` (Rajesh Namase, 2026-11-21: the hub
+  pages should teach), in the existing voice: to the reader, 44 to 55 words, the last sentence one step, no text or speaker
+  named. A fresh-context second reader read each against its lines: 8 findings, 1 must-fix ("Where you are safe" now
+  guards the truth-telling step), all applied. The answer pack stays under its ceiling: 239,752 of 240,000 characters
+  (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
