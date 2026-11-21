@@ -8,6 +8,7 @@ title of its own and a description; no line unfit for guidance is on a leaf, in 
 stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text; the crisis
 reply's comforting lines reach the page only approved and reviewed, and the build refuses a bad table;
+every TSV the library loads refuses a row with the wrong number of columns;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
 build's links resolve; a text marked unreleased reaches only the preview build; and the build manifest lists
@@ -181,6 +182,71 @@ def opening_gates():
                 got = False
             if got != ok:
                 bad(f'area-openings.tsv gate: {what} was {"accepted" if got else "refused"}')
+
+
+# The loaders' TSV files, each with the number of last columns a row may leave off (sitegen.model.tsv_rows).
+TSV_OPTIONAL = {'areas.tsv': 1, 'area-openings.tsv': 0, 'situation-names.tsv': 1, 'glossary.tsv': 0,
+                'counsel.tsv': 0, 'explain.tsv': 0, 'next.tsv': 0}
+
+
+def column_gates():
+    """Every TSV loader refuses a row whose number of columns is wrong, naming the file and the row's line in it. A
+    loader that padded and cut its cells instead would read a text with a stray tab in it as the words before the tab,
+    and that shorter text can still pass its other checks. Each case builds the library on a temporary root whose
+    docs/ links to the real files but for the one under test, which is the real file with one row changed."""
+    loaded = set(re.findall(r"'docs', '([\w-]+\.tsv)'", open(os.path.join(ROOT, 'tools', 'sitegen', 'model.py'), encoding='utf-8').read()))
+    if loaded != set(TSV_OPTIONAL):
+        bad(f'column gate: sitegen/model.py loads {sorted(loaded)}, the gate tests {sorted(TSV_OPTIONAL)}')
+    docs = os.path.join(ROOT, 'docs')
+    with tempfile.TemporaryDirectory() as tmp:
+        os.mkdir(os.path.join(tmp, 'docs'))
+        for name, optional in sorted(TSV_OPTIONAL.items()):
+            for entry in os.listdir(docs):
+                link = os.path.join(tmp, 'docs', entry)
+                if os.path.lexists(link):
+                    os.remove(link)
+                if entry != name:
+                    os.symlink(os.path.join(docs, entry), link)
+            lines = open(os.path.join(docs, name), encoding='utf-8').read().split('\n')
+            rows = [i for i, l in enumerate(lines) if l.strip() and not l.startswith('#')]
+            header = lines[rows[0]].split('\t')
+            data = [j for j in rows[1:] if len(lines[j].split('\t')) == len(header)]   # rows with every column
+            if not data:
+                bad(f'column gate: {name} has no full data row to change')
+                continue
+            i = data[0]
+            cells = lines[i].split('\t')
+            long_cell = max(range(len(cells)), key=lambda c: len(cells[c]))   # a tab before a space in its longest text
+            text = cells[long_cell]
+            cut = max(text.find(' ', len(text) // 2), 1)
+            inside = cells[:long_cell] + [text[:cut] + '\t' + text[cut:]] + cells[long_cell + 1:]
+            short = cells[:len(header) - optional - 1]
+            cases = [   # (what it proves, the changed row, True when the loader must accept it)
+                ('a tab inside a text', '\t'.join(inside), False),
+                ('a column too many', lines[i] + '\tmore words', False),
+                ('a column too few', '\t'.join(short), False),
+            ]
+            if optional:
+                full = next((j for j in data if lines[j].endswith('\t')), None)
+                if full is None:
+                    bad(f'column gate: {name} has no full row with an empty last column to shorten')
+                else:
+                    cases.append(('a row that leaves off its optional last column', lines[full][:lines[full].rfind('\t')], True))
+            for what, row, ok in cases:
+                changed = list(lines)
+                changed[full if ok else i] = row
+                with open(os.path.join(tmp, 'docs', name), 'w', encoding='utf-8') as f:
+                    f.write('\n'.join(changed))
+                try:
+                    Library(tmp)
+                    err = None
+                except BuildError as e:
+                    err = str(e)
+                if ok and err is not None:
+                    bad(f'column gate: {name}, {what}, was refused: {err}')
+                elif not ok and (err is None or not err.startswith(f'{name} line {i + 1}: ') or 'columns' not in err):
+                    bad(f'column gate: {name}, {what} on line {i + 1}, was {"accepted" if err is None else "refused as " + repr(err)}'
+                        f'; it must be refused for its columns, naming the line')
 
 
 def names_no_one(out):
@@ -628,6 +694,7 @@ def main():
     painted_covers(SITE)
     crisis_gates(SITE)
     opening_gates()
+    column_gates()
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:

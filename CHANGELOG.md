@@ -401,6 +401,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- A stray tab in a data file no longer cuts a text short without a word: every TSV the library loads (`areas.tsv`, `area-openings.tsv`, `situation-names.tsv`, `glossary.tsv`, `counsel.tsv`, `explain.tsv`, `next.tsv`) refuses a row with the wrong number of columns and names the file and its line, where the loaders used to pad and cut the cells (an area-openings title cut at a tab still passed its length check). `areas.tsv` and `situation-names.tsv` may leave off their optional last column. `check_site.py` proves the refusal for each file on temporary copies, and a build before and after is the same byte for byte.
 - A cover verse never comes from a line under a caution label (an older bug): `components.emblem` checked only that a line was fit for guidance, so The wicked (`durjana`) topic page used the flagged Chanakya 7.7 on its cover. It now shows Gita 18.28; a build before and after differs on that one page alone, and the answer pack is unchanged.
 - An area page's theme tile no longer ends a list of situations on "?." when the last name is a question.
 - The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"

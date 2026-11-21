@@ -18,6 +18,28 @@ class BuildError(Exception):
     """A problem in the inputs that must stop the build."""
 
 
+def tsv_rows(path, header, fewest=None):
+    """The header-checked data rows of one of our tab-separated files, as (the row's 1-based line number in the file,
+    its cells). Comment lines (#) and blank lines are skipped. A row must have exactly as many columns as the header:
+    a stray tab inside a text would otherwise cut the text short, or move the next words into a column the loader
+    never reads, and the cut text could still pass the loader's later checks. `fewest` allows a shorter row only where
+    a file's last columns are optional (an editor drops a trailing tab); such a row is padded to the header's width."""
+    name = os.path.basename(path)
+    rows = [(n, line.rstrip('\n').split('\t')) for n, line in enumerate(open(path, encoding='utf-8'), 1)
+            if line.strip() and not line.startswith('#')]
+    if not rows:
+        raise BuildError(f'{name}: no header row (the file holds only comments)')
+    if rows[0][1] != header:
+        raise BuildError(f'{name}: unexpected header {rows[0][1]}')
+    width, fewest = len(header), fewest or len(header)
+    for n, cells in rows[1:]:
+        if not fewest <= len(cells) <= width:
+            need = f'exactly {width}' if fewest == width else f'{fewest} to {width}'
+            raise BuildError(f'{name} line {n}: {len(cells)} columns; a row needs {need}, tab-separated')
+        cells += [''] * (width - len(cells))
+    return rows[1:]
+
+
 # Our own words (the advice, the longer answer, the next steps) speak in the site's voice and name no text and
 # no speaker: the lines quoted beside them carry the names.
 NAMED = re.compile(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)')
@@ -112,16 +134,12 @@ class Library:
 
     def _load_areas(self):
         path = os.path.join(self.root, 'docs', 'areas.tsv')
-        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8')
-                if line.strip() and not line.startswith('#')]
-        header, rows = rows[0], rows[1:]
-        if header != ['kind', 'id', 'area', 'name', 'blurb', 'topics']:
-            raise BuildError(f'areas.tsv: unexpected header {header}')
+        # A theme row lists no topics, so its last column (topics) may be left off.
+        rows = tsv_rows(path, ['kind', 'id', 'area', 'name', 'blurb', 'topics'], fewest=5)
         self.areas, self.theme_area, self.topic_area, self.theme_name = [], {}, {}, {}
         by_id = {}
-        for n, cells in enumerate(rows, 1):
-            cells += [''] * (6 - len(cells))
-            kind, rid, area, name, blurb, topics = (c.strip() for c in cells[:6])
+        for n, cells in rows:
+            kind, rid, area, name, blurb, topics = (c.strip() for c in cells)
             if kind == 'area':
                 if rid in by_id:
                     raise BuildError(f'areas.tsv: area {rid} listed twice')
@@ -148,7 +166,7 @@ class Library:
                 self.theme_name[tid] = name or self.themes[tid]['label']
                 by_id[area]['themes'].append(tid)
             else:
-                raise BuildError(f'areas.tsv row {n}: unknown kind {kind!r}')
+                raise BuildError(f'areas.tsv line {n}: unknown kind {kind!r}')
         missing = sorted(set(self.themes) - set(self.theme_area))
         if missing:
             raise BuildError(f'areas.tsv: themes under no area: {missing}')
@@ -171,15 +189,13 @@ class Library:
         becomes that name; `map_label` keeps MAP.md's own words, which the Ask engine still matches on,
         and `note` is the caution the label carried in brackets."""
         path = os.path.join(self.root, 'docs', 'situation-names.tsv')
-        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
-        if rows[0] != ['id', 'map_label', 'name', 'note']:
-            raise BuildError(f'situation-names.tsv: unexpected header {rows[0]}')
+        rows = tsv_rows(path, ['id', 'map_label', 'name', 'note'], fewest=3)   # the note is optional, so it may be left off
         for n in self.nodes.values():
             if n['type'] in ('situation', 'feeling'):
                 n['map_label'], n['note'] = n['label'], ''
         seen = set()
-        for cells in rows[1:]:
-            sid, map_label, name, note = (c.strip() for c in (cells + [''] * 4)[:4])
+        for _, cells in rows:
+            sid, map_label, name, note = (c.strip() for c in cells)
             node = self.nodes.get(sid)
             if node is None or node['type'] not in ('situation', 'feeling'):
                 raise BuildError(f'situation-names.tsv: unknown situation or starting point {sid}')
@@ -196,24 +212,22 @@ class Library:
         """docs/glossary.tsv: the names and Sanskrit words the English meanings keep (Partha, dharma), each
         with a few plain words. `gloss(v)` gives the ones a verse's meaning uses, names first, in file order."""
         path = os.path.join(self.root, 'docs', 'glossary.tsv')
-        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
-        if rows[0] != ['kind', 'words', 'texts', 'gloss']:
-            raise BuildError(f'glossary.tsv: unexpected header {rows[0]}')
+        rows = tsv_rows(path, ['kind', 'words', 'texts', 'gloss'])
         text_ids = {v['text'] for v in self.verses}
         known = text_ids | self.all_texts   # a row may name a text this build does not show
         self.glossary, seen = [], set()
-        for n, cells in enumerate(rows[1:], 2):
-            kind, words, scope, gloss = (c.strip() for c in (cells + [''] * 4)[:4])
+        for n, cells in rows:
+            kind, words, scope, gloss = (c.strip() for c in cells)
             words = [w for w in words.split('|') if w]
             scope = frozenset(t for t in scope.split('|') if t)
             if kind not in ('name', 'word') or not words or not gloss:
-                raise BuildError(f'glossary.tsv row {n}: needs a kind (name or word), a word and a gloss')
+                raise BuildError(f'glossary.tsv line {n}: needs a kind (name or word), a word and a gloss')
             if scope - known:
-                raise BuildError(f'glossary.tsv row {n}: unknown text {sorted(scope - known)}')
+                raise BuildError(f'glossary.tsv line {n}: unknown text {sorted(scope - known)}')
             if len(gloss) > 90 or gloss.endswith('.'):
-                raise BuildError(f'glossary.tsv row {n}: a gloss is a few words (90 characters at most) with no full stop')
+                raise BuildError(f'glossary.tsv line {n}: a gloss is a few words (90 characters at most) with no full stop')
             if (words[0], scope) in seen:
-                raise BuildError(f'glossary.tsv row {n}: {words[0]} listed twice for the same texts')
+                raise BuildError(f'glossary.tsv line {n}: {words[0]} listed twice for the same texts')
             seen.add((words[0], scope))
             self.glossary.append({'kind': kind, 'word': words[0], 'texts': scope, 'gloss': gloss,
                                   're': re.compile(r'\b(?:' + '|'.join(re.escape(w) for w in words) + r')s?\b')})
@@ -232,14 +246,12 @@ class Library:
         """docs/counsel.tsv: what the lines of a situation or a topic advise, in plain words. One that has
         a row opens with it wherever it answers someone; one without a row shows its lines as before."""
         path = os.path.join(self.root, 'docs', 'counsel.tsv')
-        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
-        if rows[0] != ['id', 'counsel']:
-            raise BuildError(f'counsel.tsv: unexpected header {rows[0]}')
+        rows = tsv_rows(path, ['id', 'counsel'])
         for n in self.nodes.values():
             if n['type'] in ('situation', 'concept'):
                 n['counsel'] = ''
-        for cells in rows[1:]:
-            sid, text = (c.strip() for c in (cells + [''] * 2)[:2])
+        for _, cells in rows:
+            sid, text = (c.strip() for c in cells)
             node = self.nodes.get(sid)
             if node is None or node['type'] not in ('situation', 'concept'):
                 raise BuildError(f'counsel.tsv: unknown situation or topic {sid}')
@@ -271,14 +283,12 @@ class Library:
         work, why is it so), in a paragraph or two. An answer sets it between the first line quoted and the
         rest. It keeps the advice's rules: it speaks to the reader and names no text and no speaker."""
         path = os.path.join(self.root, 'docs', 'explain.tsv')
-        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
-        if rows[0] != ['id', 'explain']:
-            raise BuildError(f'explain.tsv: unexpected header {rows[0]}')
+        rows = tsv_rows(path, ['id', 'explain'])
         for n in self.nodes.values():
             if n['type'] in ('situation', 'concept'):
                 n['explain'] = []
-        for cells in rows[1:]:
-            sid, text = (c.strip() for c in (cells + [''] * 2)[:2])
+        for _, cells in rows:
+            sid, text = (c.strip() for c in cells)
             node = self.nodes.get(sid)
             if node is None or node['type'] not in ('situation', 'concept'):
                 raise BuildError(f'explain.tsv: unknown situation or topic {sid}')
@@ -304,15 +314,12 @@ class Library:
         course of three: today, this week, and if it keeps coming back. Each is one sentence a person can act on,
         in the advice's voice. An item without a row keeps its one step."""
         path = os.path.join(self.root, 'docs', 'next.tsv')
-        rows = [(n, line.rstrip('\n').split('\t')) for n, line in enumerate(open(path, encoding='utf-8'), 1)
-                if line.strip() and not line.startswith('#')]   # with the file's own line numbers, for the errors
-        if rows[0][1] != ['id', 'next']:
-            raise BuildError(f'next.tsv: unexpected header {rows[0][1]}')
+        rows = tsv_rows(path, ['id', 'next'])   # with the file's own line numbers, for the errors
         for n in self.nodes.values():
             if n['type'] in ('situation', 'concept'):
                 n['next'] = []
-        for line, cells in rows[1:]:
-            sid, text = (c.strip() for c in (cells + [''] * 2)[:2])
+        for line, cells in rows:
+            sid, text = (c.strip() for c in cells)
             where = f'next.tsv line {line} ({sid or "no id"})'
             node = self.nodes.get(sid)
             if node is None or node['type'] not in ('situation', 'concept'):
@@ -395,11 +402,7 @@ def read_area_openings(path, area_by_id, nodes, records):
     out = {}
     if not os.path.exists(path):
         return out
-    rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
-    if not rows:
-        raise BuildError('area-openings.tsv: no header row (the file holds only comments)')
-    if rows[0] != ['area', 'book', 'label', 'verse', 'text']:
-        raise BuildError(f'area-openings.tsv: unexpected header {rows[0]}')
+    rows = tsv_rows(path, ['area', 'book', 'label', 'verse', 'text'])
     names = {r['id']: r['name'] for r in records}
     titles = sorted({n for r in records for n in (r['name'], r['name'].removesuffix(' selection'))}, key=len, reverse=True)
 
@@ -407,8 +410,8 @@ def read_area_openings(path, area_by_id, nodes, records):
         if DASH.search(text) or '!' in text:
             raise BuildError(f'area-openings.tsv: {where}: plain speech, with no dash and no exclamation mark')
 
-    for cells in rows[1:]:
-        area, book, label, ref, text = (c.strip() for c in (cells + [''] * 5)[:5])
+    for _, cells in rows:
+        area, book, label, ref, text = (c.strip() for c in cells)
         if area not in area_by_id:
             raise BuildError(f'area-openings.tsv: unknown area {area!r}')
         o = out.setdefault(area, {'title': '', 'books': []})
