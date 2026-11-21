@@ -158,62 +158,13 @@ class Library:
         self.area_by_id = by_id
 
     def _load_area_openings(self):
-        """docs/area-openings.tsv: what an area's aim means in each book, in our own plain words, each paragraph
-        resting on one verse that the page renders from its own data. An area with no rows opens as before.
-        Columns: area (an id from docs/areas.tsv), book (a text id from docs/texts.json, whose registry name the page
-        shows), verse (a reference as the site writes it), text. One title row per area has an empty book and verse."""
+        """docs/area-openings.tsv, read by read_area_openings (below the class), which check_site.py also runs on
+        temporary copies to prove each refusal."""
         from . import texts
-        path = os.path.join(self.root, 'docs', 'area-openings.tsv')
+        found = read_area_openings(os.path.join(self.root, 'docs', 'area-openings.tsv'), self.area_by_id, self.nodes,
+                                   texts.RECORDS)
         for a in self.areas:
-            a['opening'] = {'title': '', 'books': []}
-        if not os.path.exists(path):
-            return
-        rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
-        if not rows:
-            raise BuildError('area-openings.tsv: no header row (the file holds only comments)')
-        if rows[0] != ['area', 'book', 'verse', 'text']:
-            raise BuildError(f'area-openings.tsv: unexpected header {rows[0]}')
-        names = {r['id']: r['name'] for r in texts.RECORDS}
-        plain = lambda where, text: (DASH.search(text) or '!' in text) and BuildError(
-            f'area-openings.tsv: {where}: plain speech, with no dash and no exclamation mark')
-        for cells in rows[1:]:
-            area, book, ref, text = (c.strip() for c in (cells + [''] * 4)[:4])
-            a = self.area_by_id.get(area)
-            if a is None:
-                raise BuildError(f'area-openings.tsv: unknown area {area!r}')
-            if not book and not ref:   # the area's title row
-                if a['opening']['title']:
-                    raise BuildError(f'area-openings.tsv: {area} has two title rows')
-                if not 10 <= len(text) <= 80:
-                    raise BuildError(f'area-openings.tsv: {area}: a title of 10 to 80 characters')
-                bad = plain(f'{area} title', text)
-                if bad:
-                    raise bad
-                a['opening']['title'] = text
-                continue
-            if not book or not ref:
-                raise BuildError(f'area-openings.tsv: {area}: a book row needs both a book and a verse ({book!r}, {ref!r})')
-            if book not in names:
-                raise BuildError(f'area-openings.tsv: {area}: unknown book {book!r}; use a text id from docs/texts.json')
-            if any(b['book'] == book for b in a['opening']['books']):
-                raise BuildError(f'area-openings.tsv: {area}: {book} has two rows')
-            v = self.nodes.get(f'v:{ref}')
-            if v is None or v['type'] != 'verse':
-                raise BuildError(f'area-openings.tsv: {area}, {book}: unknown verse {ref!r}')
-            if v['text'] != book:
-                raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is a verse of {v["text"]}, not of {book}')
-            # A paragraph on what a book teaches rests only on a line fit for guidance that carries no caution label.
-            if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
-                raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is not a checked line fit for guidance')
-            if not 150 <= len(text) <= 600 or not text.endswith('.'):
-                raise BuildError(f'area-openings.tsv: {area}, {book}: a paragraph of two to four full sentences (150 to 600 characters)')
-            bad = plain(f'{area}, {book}', text)
-            if bad:
-                raise bad
-            a['opening']['books'].append({'book': book, 'name': names[book], 'verse': v['id'], 'text': text})
-        for a in self.areas:
-            if a['opening']['books'] and not a['opening']['title']:
-                raise BuildError(f'area-openings.tsv: {a["id"]} has book rows but no title row')
+            a['opening'] = found.get(a['id'], {'title': '', 'books': []})
 
     def _name_situations(self):
         """docs/situation-names.tsv gives some situations a plainer name for the site. The node's `label`
@@ -426,3 +377,78 @@ class Library:
         best = sorted(self.into(verse_id, 'best'))
         also = sorted(s for s in self.into(verse_id, 'also') if s not in best)
         return best + also
+
+
+# A person's name in a heading the site writes itself (an opening's label): the owner, never named on the site, and
+# the speakers and authors of the texts. A registry name that holds one (Chanakya Niti, Vidura Niti) is a book's title
+# and stays allowed.
+PERSON = re.compile(r'\b(rajesh|namase|krishna|arjuna|vidura|chanakya|uddhava|vasistha|valmiki|vyasa|narada|'
+                    r'sanatkumara|rama|sita|ramdas|samarth|kautilya)\b', re.I)
+
+
+def read_area_openings(path, area_by_id, nodes, records):
+    """docs/area-openings.tsv: what an area's aim means in each book, in our own plain words, each paragraph resting
+    on one verse that the page renders from its own data. Returns {area id: {'title', 'books'}}; an area with no rows
+    is left out and opens as before. Columns: area (an id from docs/areas.tsv), book (a text id from docs/texts.json),
+    label (optional; the heading over the paragraph, else the text's registry name), verse (a reference as the site
+    writes it), text. One title row per area has an empty book, label and verse. Raises BuildError on any bad row."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    rows = [line.rstrip('\n').split('\t') for line in open(path, encoding='utf-8') if line.strip() and not line.startswith('#')]
+    if not rows:
+        raise BuildError('area-openings.tsv: no header row (the file holds only comments)')
+    if rows[0] != ['area', 'book', 'label', 'verse', 'text']:
+        raise BuildError(f'area-openings.tsv: unexpected header {rows[0]}')
+    names = {r['id']: r['name'] for r in records}
+    titles = sorted({n for r in records for n in (r['name'], r['name'].removesuffix(' selection'))}, key=len, reverse=True)
+
+    def plain(where, text):
+        if DASH.search(text) or '!' in text:
+            raise BuildError(f'area-openings.tsv: {where}: plain speech, with no dash and no exclamation mark')
+
+    for cells in rows[1:]:
+        area, book, label, ref, text = (c.strip() for c in (cells + [''] * 5)[:5])
+        if area not in area_by_id:
+            raise BuildError(f'area-openings.tsv: unknown area {area!r}')
+        o = out.setdefault(area, {'title': '', 'books': []})
+        if not book and not ref and not label:   # the area's title row
+            if o['title']:
+                raise BuildError(f'area-openings.tsv: {area} has two title rows')
+            if not 10 <= len(text) <= 80:
+                raise BuildError(f'area-openings.tsv: {area}: a title of 10 to 80 characters')
+            plain(f'{area} title', text)
+            o['title'] = text
+            continue
+        if not book or not ref:
+            raise BuildError(f'area-openings.tsv: {area}: a book row needs both a book and a verse ({book!r}, {ref!r})')
+        if book not in names:
+            raise BuildError(f'area-openings.tsv: {area}: unknown book {book!r}; use a text id from docs/texts.json')
+        if any(b['book'] == book for b in o['books']):
+            raise BuildError(f'area-openings.tsv: {area}: {book} has two rows')
+        if label:
+            if not 3 <= len(label) <= 40:
+                raise BuildError(f'area-openings.tsv: {area}, {book}: a label of 3 to 40 characters')
+            plain(f'{area}, {book} label', label)
+            bare = label
+            for t in titles:
+                bare = bare.replace(t, '')
+            hit = PERSON.search(bare)
+            if hit:
+                raise BuildError(f'area-openings.tsv: {area}, {book}: the label names a person ({hit.group(0)})')
+        v = nodes.get(f'v:{ref}')
+        if v is None or v['type'] != 'verse':
+            raise BuildError(f'area-openings.tsv: {area}, {book}: unknown verse {ref!r}')
+        if v['text'] != book:
+            raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is a verse of {v["text"]}, not of {book}')
+        # A paragraph on what a book teaches rests only on a line fit for guidance that carries no caution label.
+        if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
+            raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is not a checked line fit for guidance')
+        if not 150 <= len(text) <= 600 or not text.endswith('.'):
+            raise BuildError(f'area-openings.tsv: {area}, {book}: a paragraph of two to four full sentences (150 to 600 characters)')
+        plain(f'{area}, {book}', text)
+        o['books'].append({'book': book, 'name': label or names[book], 'verse': v['id'], 'text': text})
+    for area, o in out.items():
+        if o['books'] and not o['title']:
+            raise BuildError(f'area-openings.tsv: {area} has book rows but no title row')
+    return out

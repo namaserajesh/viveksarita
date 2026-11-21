@@ -27,7 +27,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   is a text id from `docs/texts.json`, whose registry name the page shows, and the build also stops on a verse of
   another book, two rows for one book in an area, a row with a book or a verse but not both, a title outside 10 to
   80 characters or with a dash, and a file with no header row. A spaced hyphen counts as a dash here and in
-  `docs/counsel.tsv`.
+  `docs/counsel.tsv`. An optional `label` column sets the heading over a paragraph (3 to 40 characters, no dash, no
+  person's name outside a book's own title); empty, the registry name is used, so the Upanishads paragraph reads
+  "Upanishads". The loader is `model.read_area_openings`, and `check_site.py` proves its 16 refusals and 3
+  acceptances on temporary copies, never touching the real file.
 - Counsel for the 18 new Moksha situations and the six new topics in `docs/counsel.tsv`, in the existing voice (to
   the reader, 40 to 55 words, the last sentence one step to take, no text or speaker named). Among them are four
   asked for (Rajesh Namase, 2026-11-21): what moksha is and how to start, whether a householder can seek
