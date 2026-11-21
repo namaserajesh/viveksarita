@@ -53,7 +53,7 @@ Rules:
 - **AI output is a lead, never a fact.** A model's reading, meaning or index suggestion counts only once a
   witness shows it.
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages and 2026-11-21 for the Upanishad re-base:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Chanakya Niti | 253 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 50 (the second copy differs and the 1905 print is not yet checked, or the reading is uncertain) | 0 |
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |
 | Krishna Niti (570 blocks, two builds) | 505 | 51 (blocks with a line outside the critical text) | 14 (reading uncertain, Karna 8.49.70 from the meter check, and 2.17.5 and 12.54.37 after review) | 0 |
-| Vedic selection | 44 | 0 | 0 | 1 (Brihadaranyaka 4.4.5, its 1916 print read twice) |
+| Vedic selection | 37 | 0 | 0 | 8 (Brihadaranyaka 4.4.5, its 1916 print read twice; Isha 1, 2, 6, Katha 1.3.14 and Mundaka 1.1.4, 1.1.5, 3.1.6, the 1911 print read twice, 2026-11-21) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
