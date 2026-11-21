@@ -315,8 +315,8 @@ test('abuse lines: only approved and reviewed lines from the build, led by the f
   assert.equal(safetyEvent('abuse', [], [], [ABUSE_FLOOR, ...lines]).help, [ABUSE_FLOOR, ...lines].join(' '));
   // A reviewed line that already names 112, with the helplines in the same sentence, replaces the floor: 112 once.
   const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
-  const help = safetyEvent('abuse', [], [], [row1, 'Outside India, find a free helpline in your country at findahelpline.com.']).help;
-  assert.equal(help, `${row1} Outside India, find a free helpline in your country at findahelpline.com.`);
+  const help = safetyEvent('abuse', [], [], [row1]).help;
+  assert.equal(help, row1);
   assert.equal(help.match(/\b112\b/g).length, 1);
   assert.ok(!/\n/.test(safetyEvent('abuse', [], [], lines).help));
   assert.equal(safetyEvent('crisis', [], [], lines).help, '', 'no abuse resources without abuse');
@@ -556,6 +556,9 @@ test('the built library carries exactly the crisis, abuse and abuse comfort line
   const help = safetyEvent('abuse', L.CALM, [], L.ABUSE, L.ABUSE_CALM).help;
   assert.equal(help, L.ABUSE.join(' '));
   assert.equal(help.match(/\b112\b/g).length, 1);
+  // Row 4 (findahelpline) is left out: the reply's helpline paragraph already names it.
+  assert.deepEqual(L.ABUSE, [L.ABUSE[0]]);
+  assert.ok(!/findahelpline/.test(help));
 });
 
 // ---------------------------------------------------------------------------------------------------------

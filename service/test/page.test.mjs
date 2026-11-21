@@ -5,6 +5,11 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const builtAsk = path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), '_site/assets/data/ask.json');
 
 // Just enough of the DOM for web/js/dom.js: elements with attributes, children and text.
 class Node {
@@ -174,12 +179,14 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
 });
 
 test('the device\'s own check: an abuse phrasing draws the abuse comforting lines and the 112 line; any other crisis the crisis lines', () => {
-  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone with you is in danger right now, call 112.', 'Outside India, find a free helpline in your country at findahelpline.com.'] };
+  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.'] };
   const abuse = new Node('div');
   writeAnswer({ d }, abuse, 'my husband beats me', { crisis: true, abuse: true });
   assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ['Abuse line one.', 'Abuse line two.']);
   assert.equal(byClass(abuse, 'answer-abuse')[0].textContent, d.al.join(' '));
   assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'abuse', 'india', 'helpline']);
+  // findahelpline.com once, in the helpline paragraph; 112 in the abuse line and the India helpline paragraph.
+  assert.equal(abuse.textContent.match(/findahelpline\.com/g).length, 1);
   const crisis = new Node('div');
   writeAnswer({ d }, crisis, 'I want to die', { crisis: true });
   assert.deepEqual(byClass(crisis, 'answer-calm').map((n) => n.textContent), ['Crisis line.']);
@@ -188,4 +195,13 @@ test('the device\'s own check: an abuse phrasing draws the abuse comforting line
   const early = new Node('div');
   writeAnswer({}, early, 'my husband beats me', { crisis: true, abuse: true });
   assert.deepEqual(crisisOrder(early), ['opener', 'india', 'helpline']);
+});
+
+test('the built abuse reply names findahelpline.com once: the abuse lines leave it to the helpline paragraph', { skip: !fs.existsSync(builtAsk) }, () => {
+  const d = JSON.parse(fs.readFileSync(builtAsk, 'utf8'));
+  assert.ok(d.al.every((line) => !/findahelpline/.test(line)), 'no ready abuse line names findahelpline');
+  const body = new Node('div');
+  writeAnswer({ d }, body, 'my husband beats me', { crisis: true, abuse: true });
+  assert.equal(body.textContent.match(/findahelpline\.com/g).length, 1);
+  assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
 });

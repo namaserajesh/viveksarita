@@ -5,7 +5,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
-- The crisis reply's comforting lines and the abuse reply's two lines (112, findahelpline.com) are reviewed and now
+- The crisis reply's comforting lines and the abuse reply's 112 line are reviewed and now
   ship (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The review checked the
   wording against published guidance: WHO with IASP, "Preventing suicide: a resource for media professionals"
   (2023 update); Samaritans, "Communicating sensitively with users in distress" (2020); the Action Alliance for
@@ -21,7 +21,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Bengal, integrated with 112); 14490, the National Commission for Women's 24x7 helpline for violence against
   women, from ncw.gov.in; 1098 from PIB 2238258 (11 Mar 2026: 24x7x365, integrated with 112). The 112 floor line,
   shown before any row is reviewed, stays the short 112-only sentence, and is added only when no ready line names
-  112, so a reply says 112 once.
+  112, so a reply says 112 once. Row 4 (findahelpline.com) is approved but not reviewed, so it never ships: the
+  reply's helpline paragraph already names findahelpline.com, and WHO 2023 advises mentioning a limited number of
+  services (a decision under Rajesh Namase's 2026-11-21 delegation). An abuse reply names findahelpline.com once.
 - The abuse reply has comforting lines of its own, `docs/ask/abuse-comfort-lines.tsv`, under the same gates (approved,
   reviewed, at most three) and from the same guideline review (Rajesh Namase, 2026-11-21): it is not the person's
   fault and no one deserves to be hurt; they are not alone and can decide what to do next in their own time;
@@ -74,7 +76,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - A safety layer in router mode. After the on-device crisis check, which stays first and unchanged, the router's
   safety signal and code's own word checks on the question pick a policy class: crisis, abuse, health, legal,
   money or ordinary. Crisis gets the help lines with the approved and reviewed fixed lines; abuse gets safety-first
-  resources (the emergency number 112 and findahelpline.com, from `docs/ask/abuse-lines.tsv`) and no
+  resources (the emergency number 112 with the helplines for violence at home and for a child, from `docs/ask/abuse-lines.tsv`) and no
   relationship advice; neither
   reaches the writer nor the question log. Health and legal answers carry a HELP line, added by code when the
   writer left it out. In an answer about health of body or mind, a sentence that makes suffering the fruit of past

@@ -22,10 +22,12 @@ NO_MATCH = 'v:Gita 4.34'   # "learn it by asking": shown when nothing matches th
 
 
 CRISIS_LINES = os.path.join('docs', 'ask', 'crisis-lines.tsv')
-# The abuse reply's fixed lines (the emergency number 112 and findahelpline.com; the Women Helpline 181 and Child
-# Helpline 1098 rows are left out, Rajesh Namase, 2026-11-21), in the same format and under the same gates (Rajesh
-# Namase, 2026-11-21: the router's abuse path shows only lines the owner approved and a qualified counselor
-# reviewed). Until one is ready, the service shows its one hard-coded floor, the emergency number.
+# The abuse reply's fixed lines (row 1: the emergency number 112 with 181, 14490 and 1098 in the same sentence; the
+# separate 181 and 1098 rows are folded into it and findahelpline.com is left to the reply's helpline paragraph,
+# Rajesh Namase, 2026-11-21), in the same format and under the same gates (Rajesh
+# Namase, 2026-11-21: the router's abuse path shows only lines the owner approved and that were reviewed, by a
+# counselor or the owner-accepted guideline review). Until one is ready, the service shows its one hard-coded floor,
+# the emergency number.
 ABUSE_LINES = os.path.join('docs', 'ask', 'abuse-lines.tsv')
 # The abuse reply's comforting lines, drawn first (before the 112 line), under the same gates (Rajesh Namase,
 # 2026-11-21): the answer service's abuse and danger-note events carry them, and the page draws them for an abuse
