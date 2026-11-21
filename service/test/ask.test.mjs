@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { makeAsk, redact, handleRequest, trimReply, MAX_QUESTION, MAX_REPLY } from '../ask.mjs';
+import { makeAsk, redact, handleRequest, trimReply, MAX_QUESTION, MAX_REPLY, MAX_TURNS } from '../ask.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const graphText = fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8');
@@ -424,6 +424,16 @@ test('single: a READ mark may name any line in the pack', async () => {
   const { ask } = setup('single', fakeClient({ chunks: [withReadTop('READ: [[2]] | [[12]] | [[1]]')] }));
   const lines = linesOf(await collect(await ask(body('I was fired today'))));
   assert.deepEqual(lines.filter((l) => l.startsWith('READ:')), ['READ: [[2]] | [[12]] | [[1]]']);
+});
+
+test('the build counts the prompt with the caps of the service itself (tools/sitegen/indexes.py SERVICE_CAPS)', () => {
+  const py = fs.readFileSync(path.join(root, 'tools/sitegen/indexes.py'), 'utf8');
+  const caps = /^SERVICE_CAPS = \{([^}]*)\}$/m.exec(py);
+  assert.ok(caps, 'indexes.py has one SERVICE_CAPS line');
+  const got = Object.fromEntries([...caps[1].matchAll(/'(\w+)':\s*(\d+)/g)].map(([, k, v]) => [k, Number(v)]));
+  assert.deepEqual(got, { MAX_QUESTION, MAX_REPLY, MAX_TURNS });
+  assert.match(py, /^ASKED_MAX = SERVICE_CAPS\['MAX_QUESTION'\] \+ SERVICE_CAPS\['MAX_TURNS'\] \* \(SERVICE_CAPS\['MAX_QUESTION'\] \+ SERVICE_CAPS\['MAX_REPLY'\]\)$/m,
+    'ASKED_MAX is built from SERVICE_CAPS, never typed as a number');
 });
 
 test('trimReply: a short answer is untouched; a long one keeps its start and its marks within the limit', () => {

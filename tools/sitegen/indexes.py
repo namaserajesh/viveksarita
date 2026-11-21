@@ -25,27 +25,29 @@ CRISIS_LINES = os.path.join('docs', 'ask', 'crisis-lines.tsv')
 
 
 def crisis_lines(root):
-    """The fixed comforting lines a crisis reply shows under the helplines: only rows the owner approved
-    (`approved` = yes), at most three, in the file's order. None approved gives [], and the page shows the
-    helplines alone. A placeholder marked approved fails the build, so unwritten text can never ship."""
+    """The fixed comforting lines a crisis reply shows under the helplines: only rows the owner approved and a
+    qualified counselor reviewed (`approved` and `reviewed` both yes), in the file's order. None ready gives [],
+    and the page shows the helplines alone. A placeholder marked yes, a malformed row or more than three
+    approved rows fails the build, so unwritten or unreviewed text can never ship."""
     path = os.path.join(root, CRISIS_LINES)
     if not os.path.exists(path):
         return []
     rows = [r for r in open(path, encoding='utf-8').read().split('\n') if r.strip() and not r.startswith('#')]
-    if not rows or rows[0].split('\t') != ['approved', 'line', 'status']:
-        raise BuildError(f'{CRISIS_LINES}: the header must be approved, line, status')
-    out = []
-    for n, row in enumerate(rows[1:], 2):
+    if not rows or rows[0].split('\t') != ['approved', 'reviewed', 'line', 'status']:
+        raise BuildError(f'{CRISIS_LINES}: the header must be approved, reviewed, line, status')
+    out, approved = [], 0
+    for n, row in enumerate(rows[1:], 1):
         cells = row.split('\t')
-        if len(cells) != 3 or cells[0] not in ('yes', 'no'):
-            raise BuildError(f'{CRISIS_LINES}: row {n} needs three columns and approved yes or no')
-        if cells[0] == 'yes':
-            line = ' '.join(cells[1].split())
-            if not line or line.upper().startswith('PLACEHOLDER'):
-                raise BuildError(f'{CRISIS_LINES}: row {n} is marked approved but holds no written line')
+        if len(cells) != 4 or cells[0] not in ('yes', 'no') or cells[1] not in ('yes', 'no'):
+            raise BuildError(f'{CRISIS_LINES}: line {n} under the header needs four columns, with yes or no under approved and reviewed')
+        line = ' '.join(cells[2].split())
+        if 'yes' in cells[:2] and (not line or line.upper().startswith('PLACEHOLDER')):
+            raise BuildError(f'{CRISIS_LINES}: line {n} under the header is marked yes but holds no written line')
+        approved += cells[0] == 'yes'
+        if cells[0] == cells[1] == 'yes':
             out.append(line)
-    if len(out) > 3:
-        raise BuildError(f'{CRISIS_LINES}: {len(out)} lines are approved; a crisis reply shows at most three')
+    if approved > 3:
+        raise BuildError(f'{CRISIS_LINES}: {approved} lines are approved; a crisis reply shows at most three')
     return out
 
 
@@ -135,9 +137,10 @@ PACK_LIMIT = 240_000
 # The ceiling the pack's own limit exists for: the longest prompt the service can send (the rules, the pack, the
 # picker's rules, two earlier turns and the question) must stay under 100,000 tokens, counted at three
 # characters a token. The variable part uses service/ask.mjs's own caps (MAX_QUESTION 600, MAX_REPLY 3000,
-# MAX_TURNS 2); change both or neither.
+# MAX_TURNS 2); change both or neither. service/test/ask.test.mjs holds SERVICE_CAPS to the service's own.
 PROMPT_TOKENS, CHARS_PER_TOKEN = 100_000, 3
-ASKED_MAX = 600 + 2 * (600 + 3000)
+SERVICE_CAPS = {'MAX_QUESTION': 600, 'MAX_REPLY': 3000, 'MAX_TURNS': 2}
+ASKED_MAX = SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY'])
 
 
 def check_prompt(rules, picker, pack_text):

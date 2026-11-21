@@ -137,7 +137,7 @@ function advice(ctx, xs, first) {
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
 // The help lines, alone: for a crisis phrase read on the device, and for one the guide reads. Under them, the
-// fixed comforting lines the owner approved (docs/ask/crisis-lines.tsv, sent as `cl` only once approved);
+// fixed comforting lines (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor);
 // never a verse, never written by the model. Without them, or before the data has loaded, the help lines stand alone.
 function crisis(body, d) {
   body.replaceChildren(el('div', { class: 'answer-crisis' },
