@@ -37,7 +37,7 @@ METER = {
     ('Mundaka Upanishad 3.1.6', 10): 'the first quarter is irregular in every witness',
     ('Taittiriya Upanishad 1.11.1', 50): _PROSE,
     ('Taittiriya Upanishad 1.11.1', 47): _PROSE,
-    ('Taittiriya Upanishad 1.11.2', 47): _PROSE,
+    ('Taittiriya Upanishad 1.11.2', 60): _PROSE,
     ('Taittiriya Upanishad 2 (peace chant)', 36): _PROSE,
     ('Brihadaranyaka Upanishad 5.2.3 (excerpt)', 48): _PROSE,
     ('Chandogya Upanishad 1.1.10 (excerpt)', 37): _PROSE,
