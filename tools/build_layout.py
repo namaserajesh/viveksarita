@@ -9,7 +9,7 @@ Worked out here, once, so the browser never runs a simulation and the picture is
 Standard library only, a fixed seed, every number rounded to a whole unit: two runs give the same bytes.
 
 The shape. The plane of the picture is x and z; y is up.
-  - The ten texts stand on a ring, in the library's fixed text order (tools/sitegen/texts.py), the first at
+  - The texts stand on a ring, in the library's fixed text order (docs/texts.json), the first at
     twelve o'clock, going clockwise.
   - Each text's verses open outward from it as a petal: a sunflower spiral in reading order, chapter after
     chapter, with a little gap between two chapters, so a chapter reads as a band of the petal. The petal's
@@ -41,7 +41,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
 from sitegen import chapters, texts  # noqa: E402
-from sitegen.model import OFF_SITE  # noqa: E402
+from sitegen.model import on_site  # noqa: E402
 
 OUT = os.path.join(ROOT, 'docs', 'layout.json')
 SEED = 20261120
@@ -59,8 +59,11 @@ FREE = ('concept', 'situation', 'theme', 'feeling', 'saying', 'chain', 'arc')
 
 def load():
     graph = json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))
-    # The picture is of the site's graph, so it leaves out what the site leaves out (sitegen.model.OFF_SITE).
-    graph['nodes'] = [n for n in graph['nodes'] if n.get('file') not in OFF_SITE]
+    # The picture is of the site's graph, so it leaves out what the site leaves out (sitegen.model.on_site): the
+    # off-site files, and the texts this build does not show. The file holds the public build's picture; a
+    # build that shows another set of texts lays its picture out afresh (sitegen.pages_graph.layout).
+    shown = {t['id'] for t in texts.TEXTS}
+    graph['nodes'] = [n for n in graph['nodes'] if on_site(n, shown)]
     kept = {n['id'] for n in graph['nodes']}
     graph['edges'] = [e for e in graph['edges'] if e['s'] in kept and e['t'] in kept]
     areas = []

@@ -225,9 +225,10 @@ function fromAddress(moveFocus) {
 }
 
 // "Show another point": a name from the list, or a reference typed the way the search box takes it. The
-// text's name may be short ("gita", "bg", "vidura") and the number may use dots, colons or spaces.
-const SHORT = { bg: 'gita', bhagavadgita: 'gita', ug: 'uddhava', cn: 'chanakya', vn: 'vidura', kn: 'krishna', ram: 'ramayana' };
+// text's name may be short ("gita", "bg") and the number may use dots, colons or spaces. The short names and the
+// texts cited by their own chapter count come in the library data (g.d.alias, g.d.own), from the registry.
 function byReference(typed) {
+  const SHORT = g.d.alias || {};
   const m = /^(\D+?)\s+(\d[\d.: ]*[a-z+\d]*)$/.exec(typed.toLowerCase().replace(/[^\p{L}\p{N}.:+ ]+/gu, ' ').replace(/\s+/g, ' ').trim());
   if (!m) return -1;
   const words = m[1].split(' ').map((w) => SHORT[w] || w);
@@ -240,9 +241,10 @@ function byReference(typed) {
   };
   const n = m[2].trim().replace(/\s*[: ]\s*/g, '.').replace(/\.+$/, '');
   let i = find(n);
-  // Vidura's counsel is chapters 33 to 40 of the Mahabharata's fifth book; "Vidura 1.16" means its first chapter, verse 16.
-  const own = i < 0 && words.includes('vidura') && /^([1-8])\.(\d+)$/.exec(n);
-  if (own) i = find(`5.${32 + Number(own[1])}.${own[2]}`);
+  // A text that is a run of chapters in a larger work may be cited by its own count ("Vidura 1.16" is its first chapter, verse 16).
+  const span = i < 0 ? Object.entries(g.d.own || {}).find(([id]) => words.includes(id.toLowerCase())) : null;
+  const own = span && /^(\d+)\.(\d+)$/.exec(n);
+  if (own && Number(own[1]) >= 1 && Number(own[1]) <= span[1].count) i = find(`${span[1].book}.${span[1].first - 1 + Number(own[1])}.${own[2]}`);
   return i;
 }
 

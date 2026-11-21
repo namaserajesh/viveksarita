@@ -1,0 +1,320 @@
+{
+ "editions": [
+  {
+   "id": "gita-gita-dataset",
+   "title": "Bhagavad Gita, Sanskrit text (data/verse.json)",
+   "host": "the gita/gita open dataset on GitHub",
+   "url": "https://github.com/gita/gita",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-09",
+   "license": "Unlicense",
+   "license_url": "https://unlicense.org/",
+   "attribution": "Bhagavad Gita, Sanskrit text from the gita/gita open dataset (Unlicense); credited by choice, as the Unlicense asks for no attribution.",
+   "witnesses": [
+    "GRETIL sa_bhagavadgItA-comm and sa_bhagavadgItA-4comm (CC BY-NC-SA 4.0; compared, never stored)"
+   ],
+   "changes": "Broken conjuncts, a wrong vowel sign and a misspelled cluster fixed where they recur; 23 spot errors fixed, each confirmed by both GRETIL files; speaker lines separated from the verse in chapters 12 to 18; Arjuna's opening question in chapter 13 numbered 13.0, so the count is the standard 700.",
+   "log": "scriptures/gita/bhagavad-gita/README.md#sources-and-verification"
+  },
+  {
+   "id": "sa-wikisource-bhagavata-11",
+   "title": "Bhagavata Purana, book 11, chapters 6 to 29",
+   "host": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
+   "revisions": [
+    334434,
+    334433,
+    334484,
+    108428,
+    108555,
+    333763,
+    333764,
+    109128,
+    109129,
+    333765,
+    333447,
+    304437,
+    111085,
+    333766,
+    111214,
+    336134,
+    333875,
+    333874,
+    96553,
+    333873,
+    111397,
+    113579,
+    96557,
+    96558
+   ],
+   "retrieved": "2026-11-15",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Bhagavata Purana, book 11, chapters 6 to 29, from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "GRETIL bhp_11u.htm (reference only; compared, never stored)",
+    "Sanskrit Wikisource padaccheda pages of the Uddhava Gita, revisions 46963, 46966, 46969, 46973, 46976 (a reading aid, never stored)"
+   ],
+   "changes": "Twelve chapters printed with unjoined word endings were rejoined where GRETIL supports the joined form; 67 corrections in 64 verses (misprints, slips shared with GRETIL corrected from the padaccheda pages, meter labels and section headings removed from the verse lines); numbers moved into the verse marks. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/gita/uddhava-gita/README.md#sources-and-verification"
+  },
+  {
+   "id": "sa-wikisource-ramayana",
+   "title": "Valmiki Ramayana, vulgate, eleven sargas of the Ayodhya, Aranya and Yuddha Kandas",
+   "host": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
+   "revisions": [
+    314142,
+    351668,
+    351669,
+    351670,
+    356900,
+    356903,
+    357065,
+    357067,
+    357068,
+    357069,
+    357078
+   ],
+   "retrieved": "2026-11-15",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Valmiki Ramayana, vulgate, eleven sargas of the Ayodhya, Aranya and Yuddha Kandas, from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "GRETIL sa_rAmAyaNa.txt, the Baroda critical edition (CC BY-NC-SA 4.0; numbering and readings only, never stored)",
+    "A print with the Tilaka commentary, 1873 (archive.org india.history.resource.78196 and 78207; the catalog gives Nirnaya Sagar, Bombay; public domain by age)",
+    "Gopal Narayan and Co. print, Yuddha Kanda, Bombay, 1886 (archive.org; public domain by age)"
+   ],
+   "changes": "Copied exactly apart from the logged corrections and presentation changes. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/ramayana/README.md#corrections"
+  },
+  {
+   "id": "sa-wikisource-vedic",
+   "title": "Vedic, Brahmana and Upanishad passages (Rigveda, Atharvaveda, Shukla Yajurveda, Aitareya Brahmana, seven Upanishads, Vedanga Jyotisha)",
+   "host": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
+   "revisions": [
+    292662,
+    402071,
+    196869,
+    206574,
+    333626,
+    219288,
+    208444,
+    226775,
+    224201,
+    310472,
+    400069,
+    37761,
+    403120,
+    403128,
+    403129,
+    415828,
+    415078,
+    417713,
+    404064,
+    308886,
+    324627,
+    409248,
+    223782,
+    203727,
+    204701
+   ],
+   "retrieved": "2026-11-15 and 2026-11-16",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Vedic, Brahmana and Upanishad passages (Rigveda, Atharvaveda, Shukla Yajurveda, Aitareya Brahmana, seven Upanishads, Vedanga Jyotisha), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "GRETIL e-texts of the Rigveda (Aufrecht), Isha, Katha, Taittiriya, Brihadaranyaka and Chandogya Upanishads (CC BY-NC-SA 4.0; compared, never stored)",
+    "GRETIL Vedanga Jyotisha, Atharvaveda and Shatapatha Brahmana files (reference only; compared, never stored)",
+    "Public-domain prints on archive.org: Atharvaveda (Ajmer, 1879), Aitareya Brahmana (Aufrecht, 1879), the Upanishads ed. B. D. Basu (1911), and others named in the text's notes"
+   ],
+   "changes": "Copied by script; corrections are listed with their reasons in the corrections log. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "The two Brihadaranyaka pages (revisions 308886 and 324627) are copies of GRETIL's Kanva e-text, which is CC BY-NC-SA; re-basing them on a public-domain print is pending (listed in the text's notes as not yet done)."
+  },
+  {
+   "id": "sa-wikisource-chanakya",
+   "title": "Chanakya Niti Darpana",
+   "host": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
+   "revisions": [
+    330162
+   ],
+   "retrieved": "2026-11-15",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Chanakya Niti Darpana, from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "Sanskrit Wikisource, a second transcription of the Chanakya Niti, revision 414528 (chapters 1 to 15)",
+    "Chanakyanitidarpana, ed. Mehar Chand Sharma, Khemraj Shrikrishnadas, Bombay, 1905 (archive.org; public domain)"
+   ],
+   "changes": "A final virama restored in 63 lines; spot typos and readings corrected where the 1905 print and the second copy agree against the base. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/niti/chanakya-niti/README.md#sources-and-verification"
+  },
+  {
+   "id": "sa-wikisource-vidura",
+   "title": "Vidura Niti (Mahabharata 5.33 to 5.40, vulgate)",
+   "host": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
+   "revisions": [
+    37534
+   ],
+   "retrieved": "2026-11-15",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Vidura Niti (Mahabharata 5.33 to 5.40, vulgate), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "GRETIL e-text of the BORI critical edition, Udyoga Parva (reference only; numbering and readings, never stored)",
+    "Sanskrit Wikisource Mahabharata chapter pages 5.33 to 5.40, eight revisions (vulgate)",
+    "K. M. Ganguli, The Mahabharata (1883 to 1896; public domain), for the meanings"
+   ],
+   "changes": "90 corrections in 81 verses and 3 word or line division fixes; verses renumbered to the critical edition. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/niti/vidura-niti/README.md#sources-and-verification"
+  },
+  {
+   "id": "sa-wikisource-mahabharata",
+   "title": "Mahabharata, vulgate: Krishna's counsel in the Sabha, Udyoga, Karna, Stri and Santi Parvans",
+   "host": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
+   "revisions": [
+    55223,
+    53495,
+    120652,
+    20835,
+    20093,
+    20854,
+    20878,
+    20882,
+    50291,
+    327970,
+    50309,
+    50327,
+    50341,
+    98875,
+    20894,
+    20896,
+    120641,
+    55013,
+    55014,
+    402175,
+    55151,
+    55153,
+    316005
+   ],
+   "retrieved": "2026-11-15",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Mahabharata, vulgate: Krishna's counsel in the Sabha, Udyoga, Karna, Stri and Santi Parvans, from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "GRETIL e-texts of the BORI critical edition (reference only; numbering, alignment and readings, never stored)",
+    "K. M. Ganguli, The Mahabharata (1883 to 1896; public domain), Project Gutenberg ebooks 15474 to 15476, for the meanings"
+   ],
+   "changes": "Plain misprints corrected only where a witness supports the fix, all listed; danda marks normalized and the base's line-break marks removed. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/niti/krishna-niti/README.md#corrections"
+  },
+  {
+   "id": "shama-sastri-1919",
+   "title": "Kautaliyam Arthasastram, ed. R. Shama Sastri, University of Mysore, 1919, printed p. 351",
+   "host": "a scan on Wikimedia Commons, read from the page image",
+   "url": null,
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-16",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Kautaliyam Arthasastram, ed. R. Shama Sastri (University of Mysore, 1919); public domain, credited by choice.",
+   "witnesses": [
+    "Shama Sastri's 1909 edition (archive.org; CC0)",
+    "R. P. Kangle's critical edition (in copyright; single-word variants recorded only)",
+    "R. Shamasastry, Kautilya's Arthasastra (1915; public domain), for the meanings"
+   ],
+   "changes": "Re-based on 2026-11-16 from a Wikisource page that copies a CC BY-NC-SA e-text; the letters are the print's own. Corrections are listed in the corrections log.",
+   "log": "scriptures/niti/arthashastra/README.md#sources-and-rights"
+  },
+  {
+   "id": "sa-wikisource-yoga-vasistha",
+   "title": "Yoga Vasistha, book 2, sargas 6, 8 and 9 (vulgate)",
+   "host": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
+   "revisions": [
+    108349,
+    108351,
+    114402
+   ],
+   "retrieved": "2026-11-16",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Yoga Vasistha, book 2, sargas 6, 8 and 9 (vulgate), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "The Yoga-Vasistha of Valmiki, Part I, Nirnaya Sagar Press, ed. W. L. S. Pansikar (archive.org; public domain)",
+    "GRETIL sa_mokSopAya (CC BY-NC-SA 4.0; compared and for its numbers, never stored)",
+    "V. L. Mitra, The Yoga-Vasishtha Maharamayana (1891; public domain), for the meanings"
+   ],
+   "changes": "Every stored word compared with the Nirnaya Sagar print, since the base pages came from unproofread scan text; corrections are listed in the corrections log. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/vedanta/yoga-vasistha/README.md#corrections-log"
+  },
+  {
+   "id": "mr-wikibooks-dasbodh",
+   "title": "Dasbodh, dashakas 11 and 12",
+   "host": "Marathi Wikibooks",
+   "url": "https://mr.wikibooks.org/",
+   "permalink": "https://mr.wikibooks.org/w/index.php?oldid={rev}",
+   "revisions": [
+    36658,
+    36664
+   ],
+   "retrieved": "2026-11-20",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Dasbodh, dashakas 11 and 12, from Marathi Wikibooks, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "witnesses": [
+    "S. S. Dev's edition, 6th printing, Shaka 1847 (archive.org; the verse text is public domain), read twice from the page images",
+    "Shri Dasbodh, Bhat ani Mandali, Pune, 1915 (archive.org; public domain mark)"
+   ],
+   "changes": "Copied by script, line for line; differences from the Dev print and the corrections made are listed in the text's notes. Each correction is also noted in the Check line of the verse it touches.",
+   "log": "scriptures/marathi-saints/dasbodh/README.md#corrections-log"
+  },
+  {
+   "id": "panini-office-brihadaranyaka-1916",
+   "title": "The Brihadaranyaka Upanishad, Panini Office, Allahabad, 1916, printed p. 533",
+   "host": "a scan on the Internet Archive (item in.ernet.dli.2015.284174), read from the page image",
+   "url": "https://archive.org/details/in.ernet.dli.2015.284174",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-16",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "The Brihadaranyaka Upanishad (Panini Office, Allahabad, 1916); public domain, credited by choice.",
+   "witnesses": [
+    "Works of Sri Sankaracharya, vol. 9, Vani Vilas Press, Srirangam, 1910 (archive.org wg1064), printed p. 611",
+    "Shankara's commentary as GRETIL and Sanskrit Wikisource (revision 119169) give it"
+   ],
+   "changes": "Brihadaranyaka 4.4.5 re-based on this print on 2026-11-16, its page image read twice independently with matching results; the paragraph is set on one line, words unchanged. Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log"
+  },
+  {
+   "id": "basu-upanishads-1911",
+   "title": "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911",
+   "host": "a scan on the Internet Archive (item isakenakathapran00basu)",
+   "url": "https://archive.org/details/isakenakathapran00basu",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-16",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu (Panini Office, Allahabad, 1911); public domain, credited by choice.",
+   "witnesses": [],
+   "changes": "None yet: no verse is based on this print. It is read today as a witness for the Isha, Katha and Mundaka lines, and is the planned base for their re-base.",
+   "log": "scriptures/vedic/README.md#sources-and-rights"
+  }
+ ]
+}

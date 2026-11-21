@@ -11,9 +11,10 @@ import { answerFor, indexAsk } from '../web/js/ask.js';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
-// above which the reading model's price rises fivefold.
+// above which the reading model's price rises fivefold. tools/sitegen/indexes.py (check_prompt) fails the
+// build when they would not; it copies these caps, so change both or neither.
 export const MAX_QUESTION = 600;
-export const MAX_REPLY = 3000;   // one earlier answer as the page received it
+export const MAX_REPLY = 3000;   // one earlier answer as the model is given it again (a longer one is trimmed)
 export const MAX_TURNS = 2;      // earlier turns remembered for one visit
 export const MAX_BODY = 16_000;  // bytes of request body
 
@@ -31,7 +32,16 @@ const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
 // A reply is whole only when the model ended it. Any other stop (a refusal, the token limit, a full context
 // window, a stream that never said why) withdraws the answer.
 const DONE = new Set(['end_turn', 'stop_sequence']);
-const LABEL = /^(KIND|READING|STEP|NEXT|ASK|SAY):\s*(.*)$/;
+const LABEL = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY):\s*(.*)$/;
+// The READ line: where to read on, as one to three line marks and nothing else ("READ: [[412]] | [[87]]").
+// "READING:" never matches it. A light dressing ("**READ:**") is still read, since the marks are what count.
+const READ = /^[\s*_]*READ[\s*_]*:(.*)$/;
+// The DO line: one thing to do today, then up to two for this week, as plain words split by "|". Each item
+// is checked on its own, so one item that types a reference costs only that item. A STEP line, the shape
+// before DO, is read as a DO line of one item, so older replies still parse.
+const DO = /^[\s*_]*DO[\s*_]*:(.*)$/;
+const STEP = /^[\s*_]*STEP[\s*_]*:(.*)$/;
+const MAX_DO = 3;
 // The KIND line however a model may dress it: "Kind: crisis", "KIND : crisis", "**KIND:** crisis",
 // "**KIND: crisis**", "- KIND: crisis", "# KIND: crisis". Returns the kind as written, case-folded, or null.
 export function readKind(line) {
@@ -39,7 +49,9 @@ export function readKind(line) {
   return m ? m[1].trim().toLowerCase() : null;
 }
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
-const MAX_LINE_MARKS = 3, MAX_SAYINGS = 1;      // the rules allow two or three lines and one saying
+// The picker names up to three candidate lines and a READ line names up to three; an answer quotes at most
+// two of them (one by default, as the rules say) and one saying.
+const MAX_LINE_MARKS = 3, MAX_QUOTES = 2, MAX_SAYINGS = 1;
 const LONG_QUOTE = 8;      // words inside quotation marks that read as a quoted passage
 const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a passage passed off as scripture
 
@@ -77,7 +89,9 @@ const TEXT_WORD = /\b(?:texts?|verses?|scriptures?|slokas?|shlokas?|sutras?)\b/i
 const QUOTES = { '"': '"', '“': '”', '«': '»', '„': '“' };   // an opening mark and the mark that closes it
 
 // The narrowed pack the writer reads opens with this, so it knows why it sees so few lines.
-const NARROWED = 'This pack is narrowed to the lines chosen for this question. Quote only these.';
+// The lines follow in the picker's order, best first; the writer is told so, since the first line it quotes
+// is the one the answer leads from.
+const NARROWED = 'This pack is narrowed to the lines chosen for this question, the best fit first. Quote only these, and bring in the first one first.';
 
 // ---------------------------------------------------------------------------------------------------------
 // The pack, read once: its build id, its lines and sayings by number, and the names of the texts it quotes.
@@ -86,13 +100,18 @@ export function readPack(text) {
   const rows = String(text).split('\n');
   const build = /^BUILD (\S+)$/.exec(rows[0] || '')?.[1];
   if (!build) throw new Error('the pack does not start with its BUILD line');
-  const lines = new Map(), sayings = new Map(), names = new Set();
+  const lines = new Map(), sayings = new Map(), situations = new Map(), names = new Set();
   let section = '';
   for (const row of rows) {
+    if (row.startsWith('SITUATIONS:')) { section = 'situations'; continue; }
     if (row.startsWith('LINES:')) { section = 'lines'; continue; }
     if (row.startsWith('SAYINGS FROM OTHER TRADITIONS:')) { section = 'sayings'; continue; }
     if (!row.trim()) { section = ''; continue; }
-    if (section === 'lines') {
+    if (section === 'situations') {
+      // name | area > theme | lines 12, 40 | ...: the lines the library chose for this situation, best first.
+      const m = /^[-*\s]*([^|]+?) \| [^|]* \| lines ([\d, ]+)/.exec(row);   // each row is a list item: "- name | ..."
+      if (m) situations.set(situationKey(m[1]), m[2].split(/[, ]+/).filter(Boolean).map(Number));
+    } else if (section === 'lines') {
       const m = /^(\d+) \| ([^|]+) \|/.exec(row);
       if (!m) continue;
       lines.set(Number(m[1]), row);
@@ -103,8 +122,10 @@ export function readPack(text) {
       if (m) sayings.set(Number(m[1]), row);
     }
   }
-  return { build, text: String(text), lines, sayings, names: [...names].sort() };
+  return { build, text: String(text), lines, sayings, situations, names: [...names].sort() };
 }
+// A situation's name as the picker may write it back: case, quotes and trailing marks do not matter.
+export const situationKey = (name) => String(name).toLowerCase().replace(/["'`*_]/g, '').replace(/[\s.:;,]+$/, '').replace(/\s+/g, ' ').trim();
 
 // ---------------------------------------------------------------------------------------------------------
 // Folding. `fold` takes accents off for comparing words; `foldRoman` gives one spelling to the many ways a
@@ -253,13 +274,59 @@ export function lineChecker({ screen, known, names, question }) {
     return '';
   }
 
+  // The READ line keeps only line marks the writer may use, each once, at most three, rebuilt in one
+  // spelling. Its marks repeat or neighbor the quoted ones, so they neither count toward nor take from the
+  // reply's quote marks. Anything else typed on it (prose, a reference such as "Gita 2.47", a saying mark,
+  // an unknown mark) is dropped; a READ line left with no mark, or a second READ line, is dropped whole.
+  let readShown = false;
+  function readLine(rest) {
+    const marks = [];
+    let lost = false;
+    const residue = rest.replace(MARK, (all, s, n) => {
+      const num = Number(n);
+      if (s || !known.lines.has(num) || (!marks.includes(num) && marks.length >= MAX_LINE_MARKS)) lost = true;
+      else if (!marks.includes(num)) marks.push(num);
+      return ' ';
+    }).replace(/[|\s]+/g, '');
+    if (readShown || !marks.length) return { lines: [], kept: [], prose: '', dropped: 'read' };
+    readShown = true;
+    const text = 'READ: ' + marks.map((n) => `[[${n}]]`).join(' | ');
+    return { lines: [text], kept: [text], prose: '', dropped: lost || residue ? 'read' : undefined };
+  }
+
+  // The DO line keeps the items that pass the same checks as any other line, at most three, rebuilt as
+  // "DO: a | b | c". A mark has no place on it and is taken out, never moved to a line of its own. Its prose
+  // goes back to judge(), so a long quotation on it drops the line whole, as on any other line. One DO line
+  // per reply: a second, or a STEP line after a DO line, is dropped.
+  let doShown = false;
+  function doLine(parts) {
+    const items = [];
+    let lost = false;
+    for (const part of parts) {
+      const item = part.replace(MARK, () => { lost = true; return ' '; }).replace(/\s+/g, ' ').trim();
+      if (!item) continue;
+      if (/\[\[|\]\]/.test(item) || fault(item) || items.length >= MAX_DO) { lost = true; continue; }
+      items.push(item);
+    }
+    if (doShown || !items.length) return { lines: [], kept: [], prose: '', dropped: 'do' };
+    doShown = true;
+    const text = 'DO: ' + items.join(' | ');
+    return { lines: [text], kept: [], prose: text, dropped: lost ? 'do' : undefined };
+  }
+
   function check(raw) {
     const line = raw.replace(/\r$/, '').trim();
     if (!line || line.startsWith('```')) return { lines: [''], kept: [], prose: '' };
+    const read = READ.exec(line);
+    if (read) return readLine(read[1]);
+    const act = DO.exec(line);
+    if (act) return doLine(act[1].split('|'));
+    const step = STEP.exec(line);
+    if (step) return doLine([step[1]]);   // the older shape: one item, read whole
     const kept = [];
     let unknown = false;
     const prose = line.replace(MARK, (all, s, n) => {
-      const num = Number(n), set = s ? sayingMarks : lineMarks, cap = s ? MAX_SAYINGS : MAX_LINE_MARKS;
+      const num = Number(n), set = s ? sayingMarks : lineMarks, cap = s ? MAX_SAYINGS : MAX_QUOTES;
       const ok = (s ? known.sayings : known.lines).has(num);
       if (!ok) unknown = true;
       else if (!set.has(num) && set.size < cap) { set.add(num); kept.push(`[[${s}${num}]]`); }
@@ -421,6 +488,20 @@ export function redact(text) {
     .replace(/\+?\d(?:[\s\-.()/]{0,3}\d){5,}/g, '[number]');
 }
 
+// An earlier answer longer than MAX_REPLY, cut to fit: its start, ending on a whole word, then every mark it
+// carried that the start lost, each once, so the model still knows which lines it quoted. Never longer than
+// `max`. The signature is checked on the whole answer first; only the copy the model reads is trimmed.
+export function trimReply(a, max = MAX_REPLY) {
+  const text = String(a);
+  if (text.length <= max) return text;
+  const marks = [...new Set([...text.matchAll(MARK)].map(([, s, n]) => `[[${s}${Number(n)}]]`))];
+  const room = Math.max(0, max - marks.reduce((n, m) => n + m.length + 1, 0));
+  let head = text.slice(0, room);
+  if (/\S/.test(text[room] || ' ')) head = head.replace(/\S*$/, '');   // never end inside a word or a mark
+  head = head.trimEnd();
+  return [head, ...marks.filter((m) => !head.includes(m))].filter(Boolean).join('\n');
+}
+
 export function cost(model, usage) {
   const p = PRICES[model];
   const input = usage.input_tokens || 0, write = usage.cache_creation_input_tokens || 0;
@@ -437,6 +518,11 @@ export function cost(model, usage) {
 // ask resolves to { status, error } when nothing will be written, or { status: 200, events }, where
 // `events` is an async iterable of:
 //   { t: 'line', text }       a checked line of the reply, in the reply's own shape (KIND first)
+//                             A READ line comes as 'READ: [[412]] | [[87]]': one to three line marks the
+//                             writer was given, in one spelling, nothing else on the line
+//                             A DO line comes as 'DO: today | this week | this week': one to three checked
+//                             items, no marks; a STEP line comes as a DO line of one item. HELP passes as
+//                             written once checked. READING, DO, HELP, READ and NEXT are all optional
 //   { t: 'crisis' }           the help lines only: anything shown before it is discarded; nothing follows
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)
@@ -457,6 +543,7 @@ export function cost(model, usage) {
 //            never changes what the reader got
 //   turnKey  the secret that signs earlier turns
 //   effort   'low' by default; tuned in phase 3. maxTokens: { picker, writer }
+//   debug    true only in tools/eval_ask.mjs: adds one { t: 'debug' } event with the picker's raw reply
 
 export function makeAsk(config) {
   const lib = config.library;
@@ -475,7 +562,7 @@ export function makeAsk(config) {
   const capUsd = config.capUsd ?? 5, stopShare = config.stopShare ?? 0.9;
   const effort = config.effort || 'low';
   const maxTokens = { picker: 4000, writer: 8000, ...config.maxTokens };
-  const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()) };
+  const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()), situations: pack.situations };
   const keyP = hmacKey(config.turnKey);
   const now = config.now || (() => new Date());
   const sign = async (q, reply) => b64url(await crypto.subtle.sign('HMAC', await keyP, turnBytes(lib.BUILD, q, reply)));
@@ -493,11 +580,11 @@ export function makeAsk(config) {
     for (const t of turns) {
       if (!t || typeof t.q !== 'string' || typeof t.a !== 'string' || typeof t.sig !== 'string') return null;
       const q = t.q.trim();
-      if (!q || q.length > MAX_QUESTION || t.a.length > MAX_REPLY || !/^[A-Za-z0-9_-]{20,100}$/.test(t.sig)) return null;
+      if (!q || q.length > MAX_QUESTION || !/^[A-Za-z0-9_-]{20,100}$/.test(t.sig)) return null;
       let sig;
       try { sig = unb64url(t.sig); } catch { return null; }
       if (!(await crypto.subtle.verify('HMAC', key, sig, turnBytes(lib.BUILD, q, t.a)))) return null;
-      out.push({ q, a: t.a });
+      out.push({ q, a: trimReply(t.a) });   // signed whole, then trimmed: a long answer is shortened, never refused
     }
     return out;
   }
@@ -552,6 +639,9 @@ export function makeAsk(config) {
       if (picked.usage) await spend(models.picker, picked.usage);
       const text = (picked.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
       const choice = readPick(text, all);
+      // The eval's debug view: the picker's own reply, so a miss can be traced to its cause. Never set by the
+      // site's wrappers, so a reader never receives it.
+      if (config.debug) yield { t: 'debug', picker: text, situation: choice.situation, lines: choice.lines };
       // A crisis outranks everything, even a reply that stopped early; then only a finished reply is read.
       if (choice.kind === 'crisis') { record.crisis = true; record.kind = 'crisis'; yield { t: 'crisis' }; return; }
       if (!DONE.has(picked.stop_reason)) {
@@ -644,9 +734,17 @@ const stopWhy = (stop) => (stop === 'refusal' ? 'refusal' : stop === 'max_tokens
 
 // The picker's reply: KIND, then LINES and SAYING for an answer. Only marks the pack holds survive, at
 // most three lines and one saying, each once. A KIND line that says crisis anywhere makes it a crisis.
+// The label may be dressed ("LINE:", "LINES (best first):", "#179", "179;"). A picker that wrote the whole
+// answer instead, in the rules' own shape, picked by its marks: with no LINES or SAYING row at all, its
+// [[n]] and [[sN]] marks are the pick, in the order written (the first measured run lost 25 answers there).
 export function readPick(text, known) {
-  const out = { kind: '', lines: [], sayings: [] };
+  const out = { kind: '', lines: [], sayings: [], situation: '' };
   const rows = String(text).split('\n');
+  let labeled = false;
+  const take = (isSaying, n) => {
+    if (!isSaying && known.lines.has(n) && !out.lines.includes(n) && out.lines.length < MAX_LINE_MARKS) out.lines.push(n);
+    if (isSaying && known.sayings.has(n) && !out.sayings.includes(n) && out.sayings.length < MAX_SAYINGS) out.sayings.push(n);
+  };
   for (const raw of rows) {
     const said = readKind(raw);
     if (said !== null) {
@@ -654,15 +752,29 @@ export function readPick(text, known) {
       else if (!out.kind) out.kind = KINDS.has(said) ? said : '';
       continue;
     }
-    const m = /^[\s*_#>`-]*(LINES|SAYING)[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
+    const sit = /^[\s*_#>`-]*SITUATION[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
+    if (sit) {
+      const key = situationKey(sit[1]);
+      if (known.situations?.has(key)) out.situation = key;
+      continue;
+    }
+    const m = /^[\s*_#>`-]*(LINES?|SAYINGS?)(?:\s*\([^)]{0,40}\))?[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
     if (!m) continue;
-    const label = m[1].toUpperCase();
-    for (const tok of m[2].split(/[,\s*_`]+/)) {
-      const t = /^(?:\[\[)?(s?)(\d{1,5})(?:\]\])?$/.exec(tok);
-      if (!t) continue;
-      const n = Number(t[2]);
-      if (label === 'LINES' && !t[1] && known.lines.has(n) && !out.lines.includes(n) && out.lines.length < MAX_LINE_MARKS) out.lines.push(n);
-      if (label === 'SAYING' && t[1] && known.sayings.has(n) && !out.sayings.includes(n) && out.sayings.length < MAX_SAYINGS) out.sayings.push(n);
+    labeled = true;
+    const isSaying = m[1].toUpperCase().startsWith('SAYING');
+    for (const tok of m[2].split(/[,;\s*_`]+/)) {
+      const t = /^(?:\[\[)?#?(s?)(\d{1,5})(?:\]\])?[.:)]*$/.exec(tok);
+      if (t && Boolean(t[1]) === isSaying) take(isSaying, Number(t[2]));
+    }
+  }
+  if (out.kind === 'answer' && !labeled) for (const [, s, n] of String(text).matchAll(MARK)) take(Boolean(s), Number(n));
+  // A named situation decides the lead: its first line, the one the library chose for exactly this case, goes
+  // first, and the picker's other lines follow. With no lines of its own, the situation's lines are the pick.
+  if (out.kind === 'answer' && out.situation) {
+    const own = known.situations.get(out.situation).filter((n) => known.lines.has(n));
+    if (own.length) {
+      const rest = out.lines.filter((n) => n !== own[0]);
+      out.lines = [own[0], ...(rest.length ? rest : own.slice(1))].slice(0, MAX_LINE_MARKS);
     }
   }
   // The last net, as in the writer's shape: no readable kind, and the first line says crisis.

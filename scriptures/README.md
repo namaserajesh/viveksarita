@@ -53,6 +53,36 @@ Rules:
 - **AI output is a lead, never a fact.** A model's reading, meaning or index suggestion counts only once a
   witness shows it.
 
+## Guide lines
+
+Whether a verse may be offered as guidance (an answer on the Ask page, a life page, today's verse, the answer
+service's library) is kept apart from its status and its caution (plan v2, 2026-11-21). `tools/build_graph.py`
+decides it in this order:
+
+1. **A caution decides first.** A verse with a "Do not use in groups" reason other than devotional,
+   religion-specific or private counsel (caste, gender, birth, threats, insults, accusations), or a Check line
+   barring Index A, is never guidance.
+2. **An explicit line wins next.** A verse block may carry one line, beside its `Status:` line:
+   - `Guide: no` keeps a line out of guidance although nothing flags it (a line that reads badly alone).
+   - `Guide: yes` offers a line from a text whose registry record (`docs/texts.json`) is in the `reading` layer.
+   A `Guide: yes` on a verse that a caution keeps out stops the build: settle the caution first.
+3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text today) offers each verse
+   that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
+
+No verse carries a guide line yet; the default rule gives the same result as before the line existed.
+
+## Edition lines
+
+Each verse rests on one source edition, listed in `docs/editions.json` (title, address, revisions, license, credit,
+changes made). By default that is the first edition its text names in `docs/texts.json`. A verse copied from
+another edition, such as a line re-based on a print, carries one line beside its `Status:` line:
+
+    Edition: panini-office-brihadaranyaka-1916
+
+The id must be in `docs/editions.json` and in the text's `editions` list (so the Sources page names it), or
+`tools/build_graph.py` stops. Every build's audit counts verses whose edition is missing; it must be 0. Today one
+verse carries the line: Brihadaranyaka 4.4.5, re-based on the 1916 Panini Office print (2026-11-16).
+
 Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages and 2026-11-21 for the Upanishad re-base:
 
 | Text | witness-checked | single-source | doubtful | print-checked |

@@ -30,6 +30,11 @@ def layout(lib):
     path = os.path.join(lib.root, 'docs', 'layout.json')
     if not os.path.exists(path):
         raise BuildError('docs/layout.json is missing: run python3 -I -B tools/build_layout.py')
+    if not hasattr(lib, '_layout') and not texts.shows_release():
+        # docs/layout.json pictures the public build. A build that shows another set of texts (a preview build
+        # with an unreleased text, or check_site's hold test) lays its own picture out here, in memory, by the
+        # same tool and rules (under a second).
+        lib._layout = json.loads(build_layout.build())
     if not hasattr(lib, '_layout'):
         data = json.load(open(path, encoding='utf-8'))
         graph, areas = build_layout.load()
@@ -173,7 +178,7 @@ def data(site):
     # A verse's id is its text and reference ('v:Gita 2.47'; a Vedic line by its reference alone), so only the
     # other points list theirs; the page rebuilds the rest. The builder stops if that rule ever fails.
     for v in reading(lib):
-        if v['id'] != 'v:' + (v['ref'] if v['text'] == 'Vedic' else v['text'] + ' ' + v['ref']):
+        if v['id'] != 'v:' + (v['ref'] if v['text'] in texts.HEADED else v['text'] + ' ' + v['ref']):
             raise BuildError(f'{v["id"]}: a verse id is no longer its text and reference; pages_graph.data and graph.js must change together')
     out = {
         'ids': order[:first_verse],
@@ -187,8 +192,12 @@ def data(site):
         'g': ''.join(guide),                                            # 1: fit for guidance, so it may be a center or an answer
         'caution': caution_of, 'cs': sentences,
         'chap': [[chapters.title(lib, f)['name'], chapters.path(lib, f)] for f in chap_files],
+        # Short names a reader may type before a number in "Show another point" (one word each, from the registry's
+        # search names), and the texts cited by their own chapter count: graph.js keeps no list of texts.
+        'alias': {a: t['id'].lower() for t in texts.TEXTS for a in texts.ALIASES[t['id']] if ' ' not in a},
+        'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()},
         'texts': [{'id': t['id'], 'name': lib.nodes['t:' + t['id']]['label'], 'short': t['short'], 'pig': t['pig'],
-                   'lang': texts.lang(t['id'])} for t in texts.TEXTS],
+                   'lang': texts.lang(t['id']), **({'headed': 1} if t['id'] in texts.HEADED else {})} for t in texts.TEXTS],
         'areas': [a['name'] for a in lib.areas],
         'areap': [urls.area(a) for a in lib.areas],
         'x': extra,

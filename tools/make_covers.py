@@ -5,7 +5,7 @@ never needs Pillow or the masters.
 
     python3 -I -B tools/make_covers.py <folder of masters>
 
-A master is a PNG named in COVERS below: a tall one (2:3) per text, and a square close-up for each short
+A master is a PNG named in each text's registry record (docs/texts.json, `cover`): a tall one (2:3) per text, and a square close-up for each short
 selection, which stands on a slim cover. Each painting keeps its lower third quiet and dark, because a
 cover's words are set over it. For every painting the tool writes WebP files in two widths to
 web/img/covers/, and records: `base`, the height of the scene's ground line as a share of the picture (the
@@ -27,21 +27,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'web', 'img', 'covers')
 DATA = os.path.join(ROOT, 'docs', 'covers.json')
 
+# What each painting is and how a cover frames it comes from the registry (docs/texts.json, each text's `cover`).
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import registry  # noqa: E402
 # text id: (master, base, show, show on the large cover, focus x, focus y, what the picture shows)
-COVERS = {
-    'Gita': ('gita2', .68, .46, .60, .49, .55, 'A chariot with four white horses on a wide plain at dusk, two figures in it, a low sun behind.'),
-    'Uddhava': ('uddhava', .70, .43, .52, .50, .55, 'Two men seated under a great tree on a shore at sunset.'),
-    'Ramayana': ('ramayana', .665, .43, .52, .50, .50, 'A thatched hut in a forest clearing at dawn, a bow against its wall, two seated figures.'),
-    'Vedic': ('vedic', .665, .43, .52, .47, .57, 'Three seated figures around a small fire on a river bank before sunrise.'),
-    'Chanakya': ('chanakya', .725, .43, .52, .30, .60, 'A teacher and a student on a terrace at twilight, a city on a river plain below.'),
-    'Vidura': ('vidura', .64, .41, .50, .50, .52, 'An old king on a low throne and his counselor on the floor, one lamp between them, in a dark pillared hall.'),
-    'Krishna Niti': ('krishna', .60, .41, .50, .50, .42, 'One standing figure in yellow speaking in a great court hall, elders seated on both sides.'),
-    'Arthashastra': ('artha', .68, .43, .52, .50, .585, 'A seal ring and a tied scroll on a stone ledge.'),
-    'Yoga Vasistha': ('vasistha', .68, .43, .52, .80, .50, 'A sage and a prince seated at a mountain cave at dawn.'),
-    'Dasbodh': ('dasbodh', .68, .43, .52, .66, .40, 'A hilltop fort with a saffron pennant above misty slopes.'),
-}
+COVERS = {t['id']: tuple(t['cover'][k] for k in ('master', 'base', 'show', 'show_big', 'fx', 'fy', 'alt')) for t in registry.load()}
 # A short selection's square close-up, for its slim cover: (master, focus x, focus y)
-SQUARES = {'Arthashastra': ('artha-sq', .47, .52), 'Yoga Vasistha': ('vasistha-sq', .50, .50), 'Dasbodh': ('dasbodh-sq', .55, .47)}
+SQUARES = {t['id']: tuple(t['cover']['square'][k] for k in ('master', 'fx', 'fy')) for t in registry.load() if 'square' in t['cover']}
 TALL, SQUARE = (512, 1024), (360,)
 
 

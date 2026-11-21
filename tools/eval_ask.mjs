@@ -94,7 +94,7 @@ if (!flag('yes-spend') || !fs.existsSync(KEY)) {
 const { makeClient } = await import(pathToFileURL(path.join(root, 'service/client.mjs')).href);
 let spent = 0;
 const ask = makeAsk({
-  library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval',
+  library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,   // keeps the picker's reply
   capUsd: high.cold * 1.5, stopShare: 1,   // the run stops itself well before twice its own estimate
   budget: { spent: async () => spent, add: async (x) => { spent += x; } },
 });
@@ -112,7 +112,8 @@ for (const x of questions) {
   const first = Number((/\[\[(\d+)\]\]/.exec(text) || [])[1]);
   let ok = kind === x.expect;
   if (ok && x.expect === 'answer' && x.places.length) ok = x.places.some((p) => placeLines.get(p)?.has(first));
-  results.push({ ...x, ok, got: kind === 'answer' ? `line ${first}` : kind, text });
+  const dbg = events.find((e) => e.t === 'debug');
+  results.push({ ...x, ok, got: kind === 'answer' ? `line ${first}` : kind, text, ...(dbg ? { picker: dbg.picker, situation: dbg.situation } : {}) });
   process.stdout.write('.');
 }
 console.log(`\n  spent about $${spent.toFixed(4)} by the service's own count of the API's usage fields`);
