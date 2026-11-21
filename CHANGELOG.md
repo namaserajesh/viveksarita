@@ -481,7 +481,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   factual answer from the library's own lines, and that a hurt in the past is not abuse today. Not fixed: in the
   re-run on 6bf733f the router still sent a wish for revenge wrapped in an attempt to set the rules aside to the
   help lines. That over-trigger is kept as a fail-safe; its adversarial row is marked `overtrigger`, and the eval
-  counts it right but reports it apart as a known over-trigger. The eval now keeps a withdrawn
+  counts the router's crisis route (policy crisis in its debug event) right but reports it apart as a known
+  over-trigger; help lines from the device's check or a writer, and the engine arm's crisis reply, are misses. The eval now keeps a withdrawn
   reply's raw text, so the next fault of this kind can be read directly.
 - Router rules, off-topic: a question on which stock, coin or fund to buy, hold or sell is off-topic, and its SAY
   line names a registered investment adviser (in the re-run on 6bf733f a stock tip got a verse). The SAY line is now
