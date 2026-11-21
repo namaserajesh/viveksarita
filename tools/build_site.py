@@ -2,12 +2,13 @@
 
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
-    python3 -I -B tools/build_site.py --preview       the same site for a private preview host (see --help)
+    python3 -I -B tools/build_site.py --preview       the same site for a private preview host, unreleased texts included (see --help)
     python3 -I -B tools/build_site.py --site-url https://example.org/   with the public address: canonical links,
                                                       breadcrumb data, sitemap.xml and robots.txt
 
 Standard library only. The same inputs always give the same bytes: nothing here reads the clock, and
-every list is sorted before it is written.
+every list is sorted before it is written. Every build ends by printing the content audit and writing
+_site/build-manifest.json (tools/sitegen/audit.py): what it was built from, the audit, and a sha256 per file.
 """
 import argparse
 import copy
@@ -23,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import caution, chapters, design, indexes, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import audit, caution, chapters, design, indexes, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -74,19 +75,29 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
-                    help='for a private preview host: folder links name index.html, and the home page is written without its document wrapper')
+                    help='for a private preview host: folder links name index.html, the home page is written without its document wrapper, '
+                         'and texts the registry (docs/texts.json) marks unreleased are built too. Never for publishing')
     ap.add_argument('--design', action='store_true',
                     help='for judging open design choices: each page carries the live and the upgraded version of every open choice, '
                          'and a panel that switches between them (tools/sitegen/design.py). Never for publishing')
     ap.add_argument('--site-url', default='',
                     help='the public address of the site, such as https://example.org/ or https://example.org/library/; '
                          'adds canonical links, breadcrumb data, sitemap.xml and robots.txt, and tells the not-found page where the top is')
+    ap.add_argument('--hold', action='append', default=[], metavar='TEXT_ID',
+                    help='build as if this text were unreleased (repeatable); for tools/check_site.py\'s test of the release flag')
+    ap.add_argument('--service-out', default=os.path.join(ROOT, 'service'),
+                    help='where the answer service\'s pack.txt and library.mjs go (default: service/)')
     ap.add_argument('--propose-labels', action='store_true',
                     help='add a drafted row to docs/caution-labels.tsv for each stored reason that has none, then stop; review the new rows by hand')
     args = ap.parse_args()
     base = args.site_url.rstrip('/') + '/' if args.site_url else ''
     if base and not (urlsplit(base).scheme in ('http', 'https') and urlsplit(base).netloc):
         sys.exit('build_site: --site-url must be a full address, such as https://example.org/')
+    unknown = sorted(set(args.hold) - set(texts.BY_ID))
+    if unknown:
+        sys.exit(f'build_site: --hold names a text the registry does not list: {unknown}')
+    # Which texts this build shows: the released ones; a preview build shows every text (docs/texts.json, `released`).
+    texts.select(preview=args.preview, hold=args.hold)
     try:
         lib = Library(ROOT)
         texts.check(lib)
@@ -167,8 +178,14 @@ def main():
         write(args.out, os.path.join(path, 'index.html'), fragment(text) if args.preview and not path else text)
     for path, text in data.items():
         write(args.out, path, text)
+    # Painted covers ship only for the texts this build shows: an unreleased text's pictures stay out of a public build.
+    with open(os.path.join(ROOT, 'docs', 'covers.json'), encoding='utf-8') as f:
+        painted = json.load(f)
+    hidden = {x['file'] for tid, p in painted.items() if tid not in texts.shown()
+              for x in p['files'] + p.get('square', {}).get('files', [])}
     for folder in ('css', 'js', 'img', 'fonts'):
-        shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder))
+        shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder),
+                        ignore=lambda where, names: [n for n in names if os.path.basename(where) == 'covers' and n in hidden])
     # A stylesheet's comments are notes for whoever edits it (the reason for a rule, who decided it and when).
     # They stay in web/css/ and never ship: the site names no one, and a reader's browser has no use for them.
     for name in sorted(os.listdir(os.path.join(args.out, 'assets', 'css'))):
@@ -195,8 +212,15 @@ def main():
                                         indexes.sanskrit_words(lib))
     except ValueError as e:
         sys.exit(f'build_site: {e}')
-    write(ROOT, 'service/pack.txt', pack)
-    write(ROOT, 'service/library.mjs', module)
+    write(args.service_out, 'pack.txt', pack)
+    write(args.service_out, 'library.mjs', module)
+    # The audit and the manifest come last, so the manifest can name every file the build wrote.
+    # The manifest carries the audit of the texts this build shows (a public build names no unreleased text, and a
+    # held text is only counted); the full audit, unreleased texts included, is printed for whoever runs the build.
+    report = audit.audit(ROOT)
+    options = {'preview': args.preview, 'design': args.design, 'site_url': base, 'held': len(args.hold)}
+    write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, audit.public(report, texts.shown()), args.service_out))
+    print(audit.report(report))
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
 
 

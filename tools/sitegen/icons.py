@@ -36,31 +36,32 @@ AREAS = {
                '<circle class="ic-dot" cx="24" cy="29.5" r="1.1"/><circle class="ic-dot" cx="24" cy="24.5" r="1.1"/><circle class="ic-dot" cx="24" cy="19.5" r="1.1"/>') + _node(24, 9),
 }
 
-TEXTS = {
+# A text's mark, by name; the registry (docs/texts.json) says which mark each text wears.
+TEXT_MARKS = {
     # The chariot wheel: the teaching is given from a chariot.
-    'Gita': ('<circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="3.5"/>'
+    'chariot-wheel': ('<circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="3.5"/>'
              '<path d="M24 8v12.500M24 27.500V40M8 24h12.500M27.5 24H40M12.7 12.700l8.8 8.800M26.5 26.500l8.8 8.800M35.3 12.700l-8.8 8.800M21.5 26.500l-8.8 8.8"/>'),
     # The flute: Krishna's last teaching to his friend.
-    'Uddhava': ('<g transform="rotate(-35 24 24)"><rect x="3" y="20.5" width="42" height="7" rx="3.5"/>'
+    'flute': ('<g transform="rotate(-35 24 24)"><rect x="3" y="20.5" width="42" height="7" rx="3.5"/>'
                 '<circle class="ic-dot" cx="12" cy="24" r="1.4"/><circle class="ic-dot" cx="23" cy="24" r="1.4"/><circle class="ic-dot" cx="29" cy="24" r="1.4"/><circle class="ic-dot" cx="35" cy="24" r="1.4"/></g>'),
     # The bow and the arrow.
-    'Ramayana': '<path d="M15 6c17 5 17 31 0 36M15 6v36M5 24h36M35 18.500l6 5.5-6 5.5"/>',
+    'bow': '<path d="M15 6c17 5 17 31 0 36M15 6v36M5 24h36M35 18.500l6 5.5-6 5.5"/>',
     # The fire on the altar.
-    'Vedic': ('<path d="M24 5c0 7 11 11.5 11 21a11 11 0 0 1-22 0c0-4.5 2.7-6.5 4-10 2 2 2.5 4 2.5 6C22 17 24 12 24 5Z"/>'
+    'altar-fire': ('<path d="M24 5c0 7 11 11.5 11 21a11 11 0 0 1-22 0c0-4.5 2.7-6.5 4-10 2 2 2.5 4 2.5 6C22 17 24 12 24 5Z"/>'
               '<path d="M9 42h30"/>'),
     # A palm leaf of a manuscript, with its two string holes: a book of maxims.
-    'Chanakya': ('<rect x="4" y="16" width="40" height="16" rx="2.5"/><circle cx="13.5" cy="24" r="1.9"/><circle cx="34.5" cy="24" r="1.9"/>'
+    'palm-leaf': ('<rect x="4" y="16" width="40" height="16" rx="2.5"/><circle cx="13.5" cy="24" r="1.9"/><circle cx="34.5" cy="24" r="1.9"/>'
                  '<path d="M19 21.500h10M19 26.500h10"/>'),
     # The lamp that burns through the night of counsel.
-    'Vidura': ('<path d="M7 27h34c0 8-7.5 13-17 13S7 35 7 27Z"/>'
+    'lamp': ('<path d="M7 27h34c0 8-7.5 13-17 13S7 35 7 27Z"/>'
                '<path d="M24 7c0 4.5 5.5 6.5 5.5 11.500a5.5 5.5 0 0 1-11 0C18.5 13.5 24 11.5 24 7Z"/>'),
     # The peacock feather Krishna wears.
-    'Krishna Niti': ('<path d="M24 4c11 6 13 19 0 28C11 23 13 10 24 4Z"/><ellipse cx="24" cy="18" rx="4.5" ry="6"/>'
+    'peacock-feather': ('<path d="M24 4c11 6 13 19 0 28C11 23 13 10 24 4Z"/><ellipse cx="24" cy="18" rx="4.5" ry="6"/>'
                 '<circle class="ic-dot" cx="24" cy="19" r="1.6"/><path d="M24 32v12"/>'),
     # The fort and its gate: a treatise on rule.
-    'Arthashastra': '<path d="M7 41V16h6.500v5H20v-5h8v5h6.500v-5H41v25ZM19.5 41v-8a4.5 4.5 0 0 1 9 0v8"/>',
+    'fort': '<path d="M7 41V16h6.500v5H20v-5h8v5h6.500v-5H41v25ZM19.5 41v-8a4.5 4.5 0 0 1 9 0v8"/>',
     # The sage seated in stillness.
-    'Yoga Vasistha': ('<circle cx="24" cy="11" r="4.5"/><path d="M24 18c-5.5 0-8.5 5.5-9.5 13M24 18c5.5 0 8.5 5.5 9.5 13"/>'
+    'seated-sage': ('<circle cx="24" cy="11" r="4.5"/><path d="M24 18c-5.5 0-8.5 5.5-9.5 13M24 18c5.5 0 8.5 5.5 9.5 13"/>'
                      '<path d="M6 36c6-6 30-6 36 0-6 6-30 6-36 0Z"/>'),
 }
 
@@ -77,4 +78,6 @@ def area(area_id, cls='ic-area'):
 
 
 def text(text_id, cls='ic-text'):
-    return _svg(TEXTS.get(text_id, PLAIN), cls)
+    from . import texts
+    name = texts.ICON.get(text_id)
+    return _svg(TEXT_MARKS[name] if name else PLAIN, cls)

@@ -2,14 +2,11 @@
 import os
 import re
 
+from . import texts
 from .model import BuildError, slug
 
-# Each text's section and folder name on the site.
-TEXT_HOME = {
-    'Gita': 'scriptures/gita', 'Uddhava': 'scriptures/uddhava-gita', 'Ramayana': 'scriptures/ramayana',
-    'Vedic': 'scriptures/vedic', 'Chanakya': 'niti/chanakya', 'Vidura': 'niti/vidura', 'Krishna Niti': 'niti/krishna',
-    'Arthashastra': 'scriptures/arthashastra', 'Yoga Vasistha': 'scriptures/yoga-vasistha', 'Dasbodh': 'scriptures/dasbodh',
-}
+# Each text's section and folder name on the site, from the registry (docs/texts.json).
+TEXT_HOME = texts.HOME
 
 
 def chapter(verse):

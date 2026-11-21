@@ -34,6 +34,20 @@ def slug(text):
 OFF_SITE = frozenset({'sayings/rajesh-own-lines.md'})
 
 
+def on_site(node, shown):
+    """Whether a graph node reaches this build: not from an off-site file, and, for a verse or a text, from a
+    text this build shows (`shown`, the ids in texts.TEXTS). A text the registry marks unreleased is left out
+    here, before any page, data file, sitemap entry or the answer pack is made, so the public build never
+    links to it; build_site.py --preview brings it in."""
+    if node.get('file') in OFF_SITE:
+        return False
+    if node['type'] == 'verse':
+        return node['text'] in shown
+    if node['type'] == 'text':
+        return node['id'][2:] in shown
+    return True
+
+
 class Library:
     def __init__(self, root):
         self.root = root
@@ -41,8 +55,22 @@ class Library:
         self.meta = graph['meta']
         # The site names no author, so the owner's own lines never reach it: their nodes and every edge that
         # touches one are left out here, before any page, data file or the answer pack is made.
-        self.nodes = {n['id']: n for n in graph['nodes'] if n.get('file') not in OFF_SITE}
+        # A text this build does not show (unreleased, outside a preview build) goes the same way, verses and all.
+        from . import texts
+        self.shown = {t['id'] for t in texts.TEXTS}
+        self.all_texts = {t['id'] for t in texts.ALL}
+        self.nodes = {n['id']: n for n in graph['nodes'] if on_site(n, self.shown)}
+        # The counts the pages print (verses, texts) leave out a text this build does not show. Off-site sayings stay
+        # in the graph's own count, as before.
+        held = collections.Counter(n['type'] for n in graph['nodes']
+                                   if n['type'] in ('verse', 'text') and n.get('file') not in OFF_SITE and n['id'] not in self.nodes)
+        if held:
+            self.meta = {**self.meta, 'nodes': {k: v - held.get(k, 0) for k, v in self.meta['nodes'].items()}}
         self.edges = [e for e in graph['edges'] if e['s'] in self.nodes and e['t'] in self.nodes]
+        for n in self.nodes.values():   # a ladder or a dialogue is curated whole: it cannot lose a step
+            lost = [st['v'] for st in n.get('steps', []) if st['v'] not in self.nodes]
+            if lost:
+                raise BuildError(f'{n["id"]} steps into a text this build does not show ({lost[0]}): release that text first')
         self._out = collections.defaultdict(list)
         self._in = collections.defaultdict(list)
         for e in self.edges:
@@ -158,6 +186,7 @@ class Library:
         if rows[0] != ['kind', 'words', 'texts', 'gloss']:
             raise BuildError(f'glossary.tsv: unexpected header {rows[0]}')
         text_ids = {v['text'] for v in self.verses}
+        known = text_ids | self.all_texts   # a row may name a text this build does not show
         self.glossary, seen = [], set()
         for n, cells in enumerate(rows[1:], 2):
             kind, words, scope, gloss = (c.strip() for c in (cells + [''] * 4)[:4])
@@ -165,8 +194,8 @@ class Library:
             scope = frozenset(t for t in scope.split('|') if t)
             if kind not in ('name', 'word') or not words or not gloss:
                 raise BuildError(f'glossary.tsv row {n}: needs a kind (name or word), a word and a gloss')
-            if scope - text_ids:
-                raise BuildError(f'glossary.tsv row {n}: unknown text {sorted(scope - text_ids)}')
+            if scope - known:
+                raise BuildError(f'glossary.tsv row {n}: unknown text {sorted(scope - known)}')
             if len(gloss) > 90 or gloss.endswith('.'):
                 raise BuildError(f'glossary.tsv row {n}: a gloss is a few words (90 characters at most) with no full stop')
             if (words[0], scope) in seen:
@@ -181,7 +210,7 @@ class Library:
             scoped = {self.glossary[i]['word'] for i in hits if self.glossary[i]['texts']}   # a scoped row beats the general one
             v['gloss'] = [i for i in hits if self.glossary[i]['texts'] or self.glossary[i]['word'] not in scoped]
             used.update(v['gloss'])
-        idle = [g['word'] for i, g in enumerate(self.glossary) if i not in used]
+        idle = [g['word'] for i, g in enumerate(self.glossary) if i not in used and not (g['texts'] and g['texts'] <= set(known) - text_ids)]
         if idle:
             raise BuildError(f'glossary.tsv: no meaning uses {idle}; remove the row or fix its spelling')
 

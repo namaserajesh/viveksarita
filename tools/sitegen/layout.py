@@ -64,14 +64,19 @@ def pages_topics_letters(lib):
     return pages_topics.letters(lib)
 
 
+def texts_in(section):
+    """The texts this build shows in a header section, with their labels from the registry (docs/texts.json)."""
+    from . import texts
+    shown = {t['id'] for t in texts.TEXTS}
+    return [(texts.HOME[tid] + '/', label) for tid, label in texts.NAV if tid in shown and texts.HOME[tid].startswith(section)]
+
+
 def bars(lib):
     """The second row of navigation: each header section's own pages."""
     return {
         'life/': [(f'life/{a["slug"]}/', a['name']) for a in lib.areas] + MORE[:2],
-        'scriptures/': [('scriptures/', 'All books'), ('scriptures/gita/', 'Bhagavad Gita'), ('scriptures/uddhava-gita/', 'Uddhava Gita'),
-                        ('scriptures/ramayana/', 'Ramayana'), ('scriptures/vedic/', 'Vedic')],
-        'niti/': [('niti/', 'Overview'), ('niti/chanakya/', 'Chanakya'), ('niti/vidura/', 'Vidura'), ('niti/krishna/', 'Krishna'),
-                  ('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
+        'scriptures/': [('scriptures/', 'All books')] + texts_in('scriptures/'),
+        'niti/': [('niti/', 'Overview')] + texts_in('niti/') + [('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
         'topics/': [('topics/#popular', 'Popular')] + [(f'topics/#{L.lower()}', L) for L in pages_topics_letters(lib)],
         'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/library/', 'The whole library'), ('wisdom-map/connections/', 'Connection map'),
                         ('wisdom-map/cause-and-effect/', 'Cause and effect'), ('wisdom-map/dialogues/', 'Dialogues')],

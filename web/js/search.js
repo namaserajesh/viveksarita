@@ -47,7 +47,8 @@ function load() {
 // (12.82.30 as "abcd" and "ef") is found by its number and opens at its first half.
 // The number may be typed with dots, colons or spaces ("2.47", "2:47", "2 47"). Returns the verses to
 // offer, and `miss` when the words were a reference to a text we hold but no verse has that number.
-const LABEL = { Gita: 'the Bhagavad Gita', Uddhava: 'the Uddhava Gita', Ramayana: 'the Ramayana selection', Chanakya: 'Chanakya Niti', Vidura: 'Vidura Niti', 'Krishna Niti': 'Krishna Niti', Arthashastra: 'the Arthashastra selection', 'Yoga Vasistha': 'the Yoga Vasistha selection', Dasbodh: 'the Dasbodh selection' };
+// How a sentence names each text (d.label) and the texts cited by their own chapter count (d.own) come with the
+// search data, from the registry (docs/texts.json), so this file keeps no list of texts.
 const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.').replace(/\.+$/, '');
 const NUMBER = /^\d+(\.\d+)*[a-z+\d]*$/;   // what a verse number looks like once typed forms are folded
 function jumps(d, q) {
@@ -63,11 +64,12 @@ function jumps(d, q) {
       return hit.length ? hit : mine.filter((v) => v.n.startsWith(num) && /^[a-z+]/.test(v.n.slice(num.length))).slice(0, 5);
     };
     let hits = find(n);
-    // Vidura's counsel is chapters 33 to 40 of the Mahabharata's fifth book; "Vidura 1.5" means its first chapter, verse 5.
-    const own = text === 'Vidura' && /^([1-8])\.(\d+)$/.exec(n);
-    if (!hits.length && own) hits = find(`5.${32 + Number(own[1])}.${own[2]}`);
+    // A text that is a run of chapters in a larger work may be cited by its own count: Vidura's counsel is chapters 33
+    // to 40 of the Mahabharata's fifth book, so "Vidura 1.5" means its first chapter, verse 5.
+    const span = d.own && d.own[text], own = span && /^(\d+)\.(\d+)$/.exec(n);
+    if (!hits.length && own && Number(own[1]) >= 1 && Number(own[1]) <= span.count) hits = find(`${span.book}.${span.first - 1 + Number(own[1])}.${own[2]}`);
     if (hits.length) return { hits };
-    return NUMBER.test(n) ? { hits: [], miss: `There is no verse ${n} in ${LABEL[text] || text}. Check the number, or open the text and pick the chapter.` } : { hits: [] };
+    return NUMBER.test(n) ? { hits: [], miss: `There is no verse ${n} in ${(d.label && d.label[text]) || text}. Check the number, or open the text and pick the chapter.` } : { hits: [] };
   }
   // A name we keep no short form for ("katha 1.3.14" for Katha Upanishad 1.3.14): the words before the number must all be in the reference.
   // Only a number with a dot counts here, and every word must be a real word, so "verse 3" or "a 1.1" stay ordinary searches.
