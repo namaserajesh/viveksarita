@@ -9,7 +9,8 @@ stand at the center of a connection map or on a ladder among answers; the addres
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; two builds give the same bytes, in _site/ and in service/; the preview
-build's links resolve; and a text marked unreleased reaches only the preview build. It reads the built files and
+build's links resolve; a text marked unreleased reaches only the preview build; and the build manifest lists
+every file with its sha256 while its audit finds no verse without a base edition and no broken relationship. It reads the built files and
 does not run the scripts. Standard library only.
 """
 import collections
@@ -24,6 +25,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from sitegen import audit  # noqa: E402
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
@@ -122,6 +124,21 @@ def loads_nothing_from_outside(out):
                 for ref in re.findall(r'url\("(\.\./fonts/[^"]+)"\)', css):
                     if not os.path.isfile(os.path.normpath(os.path.join(folder, ref))):
                         bad(f'{rel}: names a font file that was not built: {ref}')
+
+
+def build_manifest(out, strict):
+    """The build's manifest names every file it wrote with the file's sha256, and its audit finds no verse without a
+    base edition and no broken relationship (both must be 0; with --strict a non-zero count fails the check)."""
+    path = os.path.join(out, audit.NAME)
+    if not os.path.isfile(path):
+        bad(f'{audit.NAME} is missing (run tools/build_site.py)')
+        return
+    m = json.load(open(path, encoding='utf-8'))
+    if m.get('files') != audit.files(out):
+        bad(f'{audit.NAME} does not list every built file with its sha256 (run tools/build_site.py)')
+    for key, n in m['audit']['must_be_zero'].items():
+        if n and strict:
+            bad(f'audit: {key.replace("_", " ")} is {n}, and must be 0: {m["audit"]["broken"][:3]}')
 
 
 def release_flag(tmp):
@@ -427,6 +444,7 @@ def main():
 
         release_flag(tmp)
 
+    build_manifest(SITE, strict)
     painted_covers(SITE)
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)

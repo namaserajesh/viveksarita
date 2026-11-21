@@ -7,7 +7,8 @@
                                                       breadcrumb data, sitemap.xml and robots.txt
 
 Standard library only. The same inputs always give the same bytes: nothing here reads the clock, and
-every list is sorted before it is written.
+every list is sorted before it is written. Every build ends by printing the content audit and writing
+_site/build-manifest.json (tools/sitegen/audit.py): what it was built from, the audit, and a sha256 per file.
 """
 import argparse
 import copy
@@ -23,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import caution, chapters, design, indexes, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import audit, caution, chapters, design, indexes, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -207,6 +208,11 @@ def main():
         sys.exit(f'build_site: {e}')
     write(args.service_out, 'pack.txt', pack)
     write(args.service_out, 'library.mjs', module)
+    # The audit and the manifest come last, so the manifest can name every file the build wrote.
+    report = audit.audit(ROOT)
+    options = {'preview': args.preview, 'design': args.design, 'site_url': base, 'hold': sorted(args.hold)}
+    write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, report))
+    print(audit.report(report))
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
 
 
