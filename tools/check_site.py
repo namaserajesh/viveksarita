@@ -8,8 +8,8 @@ title of its own and a description; no line unfit for guidance is on a leaf, in 
 stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
-by its place in ask.json; two builds give the same bytes, in _site/ and in service/; and the preview
-build's links resolve. It reads the built files and
+by its place in ask.json; two builds give the same bytes, in _site/ and in service/; the preview
+build's links resolve; and a text marked unreleased reaches only the preview build. It reads the built files and
 does not run the scripts. Standard library only.
 """
 import collections
@@ -122,6 +122,53 @@ def loads_nothing_from_outside(out):
                 for ref in re.findall(r'url\("(\.\./fonts/[^"]+)"\)', css):
                     if not os.path.isfile(os.path.normpath(os.path.join(folder, ref))):
                         bad(f'{rel}: names a font file that was not built: {ref}')
+
+
+def release_flag(tmp):
+    """A text the registry marks unreleased never reaches the public build, and a preview build brings it in. No
+    real text is unreleased today, so the test holds one back (build_site.py --hold): the smallest released text
+    that no ladder or dialogue steps into, keyed by its reference rather than its heading. The public build must
+    then have no page for it, no address of it in any page, data file or the sitemap, no verse of it in the search,
+    Ask or graph data, and no line of it in the answer pack; the preview build must have its home page."""
+    graph = json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))
+    stepped = {st['v'] for n in graph['nodes'] for st in n.get('steps', [])}
+    by_text = collections.defaultdict(list)
+    for n in graph['nodes']:
+        if n['type'] == 'verse':
+            by_text[n['text']].append(n['id'])
+    plain = {r['id'] for r in texts.RECORDS if r['released'] and not r.get('parts')}
+    held = min((t for t in plain if not stepped & set(by_text[t])), key=lambda t: (len(by_text[t]), t), default=None)
+    if held is None:
+        bad('release flag: no released text is free of ladders and dialogues to test with')
+        return
+    home = texts.HOME[held] + '/'
+    build = os.path.join(ROOT, 'tools', 'build_site.py')
+    out, svc, prev = (os.path.join(tmp, name) for name in ('held', 'held-service', 'held-preview'))
+    subprocess.run([sys.executable, '-I', '-B', build, '--hold', held, '--site-url', 'https://example.org/', '--out', out, '--service-out', svc],
+                   check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, '-I', '-B', build, '--hold', held, '--preview', '--out', prev, '--service-out', svc + '-p'],
+                   check=True, stdout=subprocess.DEVNULL)
+    if os.path.exists(os.path.join(out, *home.split('/'))):
+        bad(f'release flag: the public build has pages for {held}, which is held back as unreleased')
+    if not os.path.isfile(os.path.join(prev, *home.split('/'), 'index.html')):
+        bad(f'release flag: the preview build has no home page for {held}')
+    for folder, _, files in os.walk(out):
+        for name in sorted(files):
+            if name.endswith(('.html', '.json', '.xml', '.txt')):
+                with open(os.path.join(folder, name), encoding='utf-8') as f:
+                    if home in f.read():
+                        bad(f'release flag: {os.path.relpath(os.path.join(folder, name), out)} carries an address of {held}, which is unreleased')
+    data = os.path.join(out, 'assets', 'data')
+    search = json.load(open(os.path.join(data, 'search.json'), encoding='utf-8'))
+    ask = json.load(open(os.path.join(data, 'ask.json'), encoding='utf-8'))
+    library = json.load(open(os.path.join(data, 'library.json'), encoding='utf-8'))
+    if any(v['x'] == held for v in search['v']) or any(t == held for _, t in search['alias']) or held in search['pig'] or held in ask['pig']:
+        bad(f'release flag: the search or Ask data names {held}, which is unreleased')
+    if f't:{held}' in library['ids']:
+        bad(f'release flag: the graph data lists {held}, which is unreleased')
+    pack = open(os.path.join(svc, 'pack.txt'), encoding='utf-8').read()
+    if any(row.split(' | ')[1].startswith(held + ' ') for row in pack.split('\n') if re.match(r'\d+ \| ', row)):
+        bad(f'release flag: the answer pack holds a line of {held}, which is unreleased')
 
 
 def main():
@@ -377,6 +424,8 @@ def main():
             for href in re.findall(r'<a\b[^>]*?\shref="([^"#]+)', html):
                 if not re.match(r'[a-z][a-z0-9+.-]*:', href) and not os.path.isfile(os.path.normpath(os.path.join(folder, href))):
                     bad(f'preview build, {os.path.relpath(folder, preview)}: link to a missing file: {href}')
+
+        release_flag(tmp)
 
     painted_covers(SITE)
     names_no_one(SITE)

@@ -7,6 +7,9 @@ memory); a text without an attested title shows its English name alone.
 
 `lang` is the language its verses and title are written in, as an HTML language tag: 'sa' (Sanskrit) unless the
 record says otherwise. The Dasbodh is Marathi ('mr'), added 2026-11-20; the site marks its text lang="mr".
+
+A text the registry marks `released: false` is built only by build_site.py --preview (plan v2, 2026-11-21:
+production never links to or exposes it). `TEXTS` lists the texts this build shows, `ALL` every text.
 """
 import collections
 import importlib.util
@@ -31,7 +34,7 @@ def _row(r):
 ALL = [_row(r) for r in RECORDS]          # every text, released or not, in shelf order
 BY_ID = {t['id']: t for t in ALL}
 RELEASED = [r['id'] for r in RECORDS if r['released']]
-TEXTS = [t for t in ALL if t['id'] in RELEASED]   # the texts this build shows
+TEXTS = [t for t in ALL if t['id'] in RELEASED]   # the texts this build shows; select() changes it in place
 NITI = [r['id'] for r in RECORDS if r['shelf'] == 'niti']
 SCRIPTURES = [r['id'] for r in RECORDS if r['shelf'] == 'scriptures']
 # Short selections: a few passages each. They sit on the shelf after the others and share one quiet
@@ -41,6 +44,20 @@ HOME = {r['id']: r['url'] for r in RECORDS}     # each text's section and folder
 NAV = [(r['id'], r['nav']) for r in RECORDS if r['nav']]
 ICON = {r['id']: r['icon'] for r in RECORDS}
 ALIASES = {r['id']: r['aliases'] for r in RECORDS}
+
+
+def select(preview=False, hold=()):
+    """Which texts this build shows: the released ones, or every text in a preview build. `hold` treats the named
+    texts as unreleased (tools/check_site.py's test of the release flag builds once without them and once in
+    preview with them). Call it before the library is loaded: model.Library leaves out the verses of every text
+    not shown."""
+    TEXTS[:] = [t for t in ALL if preview or (t['id'] in RELEASED and t['id'] not in hold)]
+
+
+def shows_release():
+    """True when this build shows exactly the texts the registry releases: a public build. A preview build, or
+    a test that holds a text back, shows another set (and lays out its own graph picture)."""
+    return [t['id'] for t in TEXTS] == RELEASED
 
 
 _WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']

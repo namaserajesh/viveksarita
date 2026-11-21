@@ -2,7 +2,7 @@
 
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
-    python3 -I -B tools/build_site.py --preview       the same site for a private preview host (see --help)
+    python3 -I -B tools/build_site.py --preview       the same site for a private preview host, unreleased texts included (see --help)
     python3 -I -B tools/build_site.py --site-url https://example.org/   with the public address: canonical links,
                                                       breadcrumb data, sitemap.xml and robots.txt
 
@@ -74,19 +74,29 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
-                    help='for a private preview host: folder links name index.html, and the home page is written without its document wrapper')
+                    help='for a private preview host: folder links name index.html, the home page is written without its document wrapper, '
+                         'and texts the registry (docs/texts.json) marks unreleased are built too. Never for publishing')
     ap.add_argument('--design', action='store_true',
                     help='for judging open design choices: each page carries the live and the upgraded version of every open choice, '
                          'and a panel that switches between them (tools/sitegen/design.py). Never for publishing')
     ap.add_argument('--site-url', default='',
                     help='the public address of the site, such as https://example.org/ or https://example.org/library/; '
                          'adds canonical links, breadcrumb data, sitemap.xml and robots.txt, and tells the not-found page where the top is')
+    ap.add_argument('--hold', action='append', default=[], metavar='TEXT_ID',
+                    help='build as if this text were unreleased (repeatable); for tools/check_site.py\'s test of the release flag')
+    ap.add_argument('--service-out', default=os.path.join(ROOT, 'service'),
+                    help='where the answer service\'s pack.txt and library.mjs go (default: service/)')
     ap.add_argument('--propose-labels', action='store_true',
                     help='add a drafted row to docs/caution-labels.tsv for each stored reason that has none, then stop; review the new rows by hand')
     args = ap.parse_args()
     base = args.site_url.rstrip('/') + '/' if args.site_url else ''
     if base and not (urlsplit(base).scheme in ('http', 'https') and urlsplit(base).netloc):
         sys.exit('build_site: --site-url must be a full address, such as https://example.org/')
+    unknown = sorted(set(args.hold) - set(texts.BY_ID))
+    if unknown:
+        sys.exit(f'build_site: --hold names a text the registry does not list: {unknown}')
+    # Which texts this build shows: the released ones; a preview build shows every text (docs/texts.json, `released`).
+    texts.select(preview=args.preview, hold=args.hold)
     try:
         lib = Library(ROOT)
         texts.check(lib)
@@ -195,8 +205,8 @@ def main():
                                         indexes.sanskrit_words(lib))
     except ValueError as e:
         sys.exit(f'build_site: {e}')
-    write(ROOT, 'service/pack.txt', pack)
-    write(ROOT, 'service/library.mjs', module)
+    write(args.service_out, 'pack.txt', pack)
+    write(args.service_out, 'library.mjs', module)
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')
 
 

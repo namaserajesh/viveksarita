@@ -30,6 +30,11 @@ def layout(lib):
     path = os.path.join(lib.root, 'docs', 'layout.json')
     if not os.path.exists(path):
         raise BuildError('docs/layout.json is missing: run python3 -I -B tools/build_layout.py')
+    if not hasattr(lib, '_layout') and not texts.shows_release():
+        # docs/layout.json pictures the public build. A build that shows another set of texts (a preview build
+        # with an unreleased text, or check_site's hold test) lays its own picture out here, in memory, by the
+        # same tool and rules (under a second).
+        lib._layout = json.loads(build_layout.build())
     if not hasattr(lib, '_layout'):
         data = json.load(open(path, encoding='utf-8'))
         graph, areas = build_layout.load()
