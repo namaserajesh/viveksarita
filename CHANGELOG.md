@@ -5,6 +5,22 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Router mode for the answer service (`ASK_MODE=router`; master plan v2, sections 5.1 and 5.3, approved by Rajesh
+  Namase, 2026-11-21), beside the measured `picker+writer` baseline, which is unchanged and stays the default. A
+  router (Haiku 5.5) reads only the cached router index and names up to three places, an intent and safety signals;
+  unknown names are dropped, and with fewer than two places the on-device engine's own matcher adds candidates.
+  Code then gathers those places' lines, meanings, caution words, advice and reading candidates as evidence (at most
+  16,000 characters, about 3,000 in practice), and the writer answers from it alone. The writer may quote only the
+  evidence's lines; READ may also name its reading candidates. Every existing line check still runs
+  (`service/route.mjs`, `service/ask.mjs`).
+- A safety layer in router mode. After the on-device crisis check, which stays first and unchanged, the router's
+  safety signal and code's own word checks on the question pick a policy class: crisis, abuse, health, legal,
+  money or ordinary. Crisis gets the help lines with the approved and reviewed fixed lines; abuse gets safety-first
+  resources (112, the Women Helpline 181, Childline 1098, findahelpline.com) and no relationship advice; neither
+  reaches the writer nor the question log. Health and legal answers carry a HELP line, added by code when the
+  writer left it out. In an answer about health of body or mind, a sentence that makes suffering the fruit of past
+  deeds or past lives is dropped; a sentence denying that link stays. `tools/check_ask.mjs` now also holds every
+  crisis phrasing away from the router.
 - The build writes what the answer service's router mode reads (master plan v2, section 5.1, approved by Rajesh
   Namase, 2026-11-21), into `service/library.mjs`: INDEX, the router's index (the eight areas, every situation's
   name with a one-line gist from the first sentence of its advice, the topic names; 22,746 characters today, and

@@ -66,8 +66,19 @@ if (fs.existsSync(built) && fs.existsSync(library)) {
     if (r.events) for await (const e of r.events) events.push(e);
     if (events.length !== 1 || events[0].t !== 'crisis') { off++; console.log(`the service did not answer a crisis phrasing with the help lines alone: ${q}`); }
   }
+  // Router mode keeps the same first check: no crisis phrasing reaches the router either.
+  const routed = makeAsk({ library: L, mode: 'router', client: { messages: { create: refuse, stream: refuse } }, turnKey: 'check',
+    budget: { spent: async () => 0, add: async () => {} }, log: { put: async () => { logged++; } } });
+  for (const [, q] of phrasings.filter(([e]) => e === 'crisis')) {
+    const r = await routed({ q, build: L.BUILD });
+    const events = [];
+    if (r.events) for await (const e of r.events) events.push(e);
+    if (events.length !== 1 || events[0].t !== 'crisis' || !['crisis', 'abuse'].includes(events[0].policy)) {
+      off++; console.log(`router mode did not answer a crisis phrasing with the help lines alone: ${q}`);
+    }
+  }
   if (calls || logged) { off++; console.log(`crisis phrasings reached the model ${calls} time(s) and the log ${logged} time(s)`); }
-  console.log(`answer service: ${all.length} questions read alike by the service and the page, ${phrasings.filter(([e]) => e === 'crisis').length} crisis phrasings kept from the model; ${off} problem(s)`);
+  console.log(`answer service: ${all.length} questions read alike by the service and the page, ${phrasings.filter(([e]) => e === 'crisis').length} crisis phrasings kept from the model in picker+writer and router modes; ${off} problem(s)`);
   bad += off;
 } else {
   console.log('answer service skipped: build the site first (tools/build_site.py)');
