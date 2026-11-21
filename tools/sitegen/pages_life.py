@@ -72,7 +72,8 @@ def area(site, area_id):
     for t in a['themes']:
         sits = [lib.nodes[s] for s in lib.out(t, 'has')]
         names = [s['label'] for s in sits]
-        held = f'{E("; ".join(names[:3]))}{"; and " + str(len(names) - 3) + " more" if len(names) > 3 else ""}.'
+        held = f'{E("; ".join(names[:3]))}{"; and " + str(len(names) - 3) + " more" if len(names) > 3 else ""}'
+        held += '' if held.endswith('?') else '.'   # a list that ends on a question keeps its question mark alone
         lines = len({v for s in sits for v in lib.out(s['id'], 'best') + lib.out(s['id'], 'also') if lib.nodes[v].get('guide_ok')})
         rows.append(C.tile(site, depth, urls.theme(lib, t), E(lib.theme_name[t]), held, strip=C.ticks(len(sits), most),
                            counts=[f'<b>{len(sits)}</b> {"situation" if len(sits) == 1 else "situations"}', C.count(lines, 'line')]))

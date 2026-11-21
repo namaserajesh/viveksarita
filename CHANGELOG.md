@@ -7,12 +7,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Added
 - Six ideas for the Moksha area (Rajesh Namase, 2026-11-21: the final aim of life had the thinnest page): Liberation
   (`moksha`), Self-knowledge (`atmajnana`), Meditation (`dhyana`), Renunciation (`tyaga`), The teacher (`guru`) and
-  The free one while living (`sthitaprajna`), 62 ideas in all. They were tagged with the propose, attack and
+  Free while living (`sthitaprajna`), 62 ideas in all. They were tagged with the propose, attack and
   adjudicate review in a new kind of append pass, an idea pass (`IDEA_PASSES` in `tools/concept_review.py`), which
   brings new ideas to verses that already carry tags and leaves every existing row of `tags.tsv` unchanged: 863
   verses read, 219 tags proposed, 26 hard decoys all rejected, 183 tags accepted after an audit of every accepted tag
   (183 of 187 correct, 16 of 16 decoys caught), 179 in the graph. The Moksha area lists the six with its three
-  earlier topics; the topic wheel shows the free one while living as "Living free". Details:
+  earlier topics; the topic wheel shows Free while living as "Living free". Details:
   `docs/concepts/README.md`.
 - Five Moksha themes in `MAP.md` and the Moksha area (Rajesh Namase, 2026-11-21): L16 The four aims of life,
   L17 Knowing the self, L18 The paths: knowledge, devotion, action and meditation, L19 Living free in the world and
@@ -30,6 +30,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   liberation, preparing spiritually in old age, and finding a teacher one can trust. The answer pack stays under its
   ceiling: 239,696 of 240,000 characters, of which the situations and the lines they cite take 147,421 and topic lines
   fill the rest.
+- A fresh-context second reader read all the new Moksha English against its verses (2026-11-21): 25 findings, 5 of
+  them must-fix, all applied. The counsel for the worn out, the grieving and the old is gentler (the step for
+  someone who wants to walk away is now to tell a trusted person how heavy things feel); beliefs are stated as the
+  books' views; three bracketed MAP meanings now match their quotes; the theme intro no longer carries a decision
+  citation in its prose; "The free one while living" is now "Free while living"; and "Who am I, beyond body and
+  mind?", which repeated an existing situation, became "What in me stays the same?", resting on Uddhava 11.28.24.
 - The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
   one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
   lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in
@@ -366,6 +372,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- An area page's theme tile no longer ends a list of situations on "?." when the last name is a question.
 - The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"
   the writer never sees, the order of the labels is recommended rather than required, HELP never replaces
   `KIND: crisis`, and the Health and Law bounds put the doctor, counselor or lawyer on the HELP line.

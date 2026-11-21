@@ -795,6 +795,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Fate and effort | दैव | 21 |
 | Fear | भय | 7 |
 | Forgiveness and forbearance | क्षमा | 42 |
+| Free while living | स्थितप्रज्ञ | 20 |
 | Friendship | मित्र | 35 |
 | Giving | दान | 49 |
 | Gratitude | कृतज्ञता | 12 |
@@ -821,7 +822,6 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Speech | वाक् | 69 |
 | The company one keeps | सङ्ग | 44 |
 | The fool | मूर्ख | 28 |
-| The free one while living | स्थितप्रज्ञ | 20 |
 | The good person | साधु | 27 |
 | The restless mind | मनस् | 51 |
 | The right time | काल | 25 |

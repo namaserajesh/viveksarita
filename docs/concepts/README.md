@@ -66,11 +66,40 @@ sampled, so the interval formula collapses to a point. The figure is a full coun
 claims no certainty. The attacker's recorded reason on Vedanga Jyotisha 36 calls the verse's sense of the idea
 "auspicious-time"; "ritual calendar" is more exact, since the verse is about fixing the times of rites. The reason
 is left as recorded because `tags.tsv` is locked by the audit's SHA-256.
+
+## The 2026-11-21 idea pass: six ideas for the Moksha area
+
+The Moksha area had three ideas (detachment, devotion, faith) and none for liberation itself (Rajesh Namase,
+2026-11-21: "It's the ultimate aim/target of one's life and the page is short with little data"). Six ideas were
+added: `moksha` (Liberation), `atmajnana` (Self-knowledge), `dhyana` (Meditation), `tyaga` (Renunciation), `guru`
+(The teacher) and `sthitaprajna` (Free while living, which names jivanmukti in its gloss). `tyaga` is kept apart from
+`vairagya` (an inner state of not clinging) and `karma` (work without clinging to its fruit): it is the act or the
+question of giving something up. `guru` is the teacher of the inner path; learning in general stays with `vidya` and
+respect for elders with `vriddha`. Every Sanskrit headword and baseline stem was copied from a stored verse and occurs
+in at least one.
+
+These ideas are new, but most of the verses that teach them already carried tags, which a verse append pass refuses.
+So `concept_review.py` gained idea passes (`IDEA_PASSES`): an append pass that may name only its own new ideas, on
+verses that may already be tagged. Its base is every row of an idea outside the pass, which here is every existing
+row; its decoys draw on the same six ideas; the rule, the audit and the SHA-256 chain are those of any append pass.
+
+| Measure | Result |
+|---|---|
+| Verses read | 863: those whose meaning or Sanskrit speaks of liberation, the self, meditation, renunciation, a teacher or steady wisdom, plus every Vedic and Yoga Vasistha verse; three proposers read a third each |
+| Tags proposed | 219 |
+| Hard decoys planted / accepted by the attacker | 26 / 0 |
+| Tags accepted by the attacker | 187 (32 rejected: asides, list items, narrative, or an evidence word that carries another idea) |
+| Audit | every accepted tag judged: 183 of 187 correct (97.9%); hard decoys from far ideas caught 16 of 16 |
+| Tags accepted | 183; the 4 the audit judged wrong are refused (renunciation on Gita 6.4, inner non-clinging only; and three evidence words clipped or naming the place instead of the practice: Gita 2.15, 6.10, Uddhava 11.29.34) |
+| Tags in the graph | 179 (4 sit on verses flagged for what they say) |
+
+| Idea | Accepted | In the graph |
+|---|---|---|
 | Liberation (`moksha`) | 49 | 46 |
 | Self-knowledge (`atmajnana`) | 38 | 38 |
 | Renunciation (`tyaga`) | 32 | 32 |
 | Meditation (`dhyana`) | 28 | 27 |
-| The free one while living (`sthitaprajna`) | 20 | 20 |
+| Free while living (`sthitaprajna`) | 20 | 20 |
 | The teacher (`guru`) | 16 | 16 |
 
 As in the astrology pass, `review.json` gives the audit a full count rather than a sample: every accepted tag was
