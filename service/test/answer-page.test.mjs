@@ -1,0 +1,296 @@
+// The home page's side of the answer service (web/js/ask-service.js): the stream reader, every way it falls back to
+// the device, the order a question goes through (crisis check, choice, service), follow-up turns and the stored
+// choice. A stand-in fetch streams canned NDJSON; one test pipes the real handler (service/ask.mjs) with a stand-in
+// model client, so the page reads exactly what the service writes. No network, no key, no package.
+//   node --test "service/test/*.test.mjs"
+
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { streamAnswer, makeAsker, choiceStore, addTurn, MAX_TURNS } from '../../web/js/ask-service.js';
+import { crisisIndex, indexAsk } from '../../web/js/ask.js';
+import { makeAsk, handleRequest, MAX_TURNS as SERVICE_TURNS } from '../ask.mjs';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const enc = new TextEncoder();
+const nd = (...events) => events.map((e) => JSON.stringify(e) + '\n').join('');
+
+// A stand-in for fetch. `chunks` are written to the body one by one (split anywhere, even inside a line); `hang`
+// leaves the body open, `stall` never answers at all. Like the real fetch, an abort rejects a pending fetch and
+// errors the body. Every call is recorded with its parsed body.
+function fakeFetch({ status = 200, chunks = [], type = 'application/x-ndjson; charset=utf-8', json, hang = false, stall = false, fail = false } = {}) {
+  const calls = [];
+  const fn = (url, init) => {
+    calls.push({ url, init, body: JSON.parse(init.body) });
+    const aborted = () => new DOMException('aborted', 'AbortError');
+    if (fail) return Promise.reject(new TypeError('Failed to fetch'));
+    if (stall) return new Promise((_, reject) => init.signal.addEventListener('abort', () => reject(aborted())));
+    if (status !== 200) return Promise.resolve(new Response(JSON.stringify(json || { error: 'x' }), { status, headers: { 'content-type': 'application/json' } }));
+    const body = new ReadableStream({
+      start(c) {
+        init.signal.addEventListener('abort', () => { try { c.error(aborted()); } catch (e) { /* already closed */ } });
+        for (const ch of chunks) c.enqueue(enc.encode(ch));
+        if (!hang) c.close();
+      },
+    });
+    return Promise.resolve(new Response(body, { status: 200, headers: { 'content-type': type } }));
+  };
+  fn.calls = calls;
+  return fn;
+}
+
+const ANSWER = ['KIND: answer', 'Start with what is in front of you.', '[[0]]', 'NEXT: How do I tell my family?'];
+const lineEvents = (lines) => lines.map((text) => ({ t: 'line', text }));
+const read = (opts) => streamAnswer({ url: 'api/ask', body: { q: 'I was fired', build: 'b1', turns: [] }, ...opts });
+
+test('the stream reader draws each line as it comes, across chunk edges, and ends with the signed turn', async () => {
+  const text = nd(...lineEvents(ANSWER), { t: 'debug', router: 'not for the page' }, { t: 'end', turn: 'sig123' });
+  const cut = [text.slice(0, 7), text.slice(7, 40), text.slice(40, 41), text.slice(41)];   // an edge inside a line, and one inside a word
+  const fetchFn = fakeFetch({ chunks: cut });
+  const seen = [];
+  const out = await read({ fetchFn, onLine: (lines) => seen.push(lines.length) });
+  assert.deepEqual(out, { t: 'end', lines: ANSWER, turn: 'sig123' });
+  assert.deepEqual(seen, [1, 2, 3, 4], 'drawn again at every line, with every line so far');
+  const { init, body } = fetchFn.calls[0];
+  assert.equal(init.method, 'POST');
+  assert.equal(init.credentials, 'omit', 'no cookie goes with a question');
+  assert.equal(init.referrerPolicy, 'no-referrer');
+  assert.deepEqual(body, { q: 'I was fired', build: 'b1', turns: [] });
+});
+
+test('a crisis event mid-stream replaces the lines with its help lines and calm lines', async () => {
+  const fetchFn = fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'crisis', policy: 'abuse', calm: ['You matter.'], help: 'Call 112.' }, { t: 'line', text: 'after' })] });
+  assert.deepEqual(await read({ fetchFn }), { t: 'crisis', help: 'Call 112.', calm: ['You matter.'] });
+});
+
+test('every way the service cannot answer falls back to the device; only a missing service is skipped for the visit', async () => {
+  const cases = [
+    [{ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'refusal' })] }, 'withdraw', false],
+    [{ status: 409, json: { error: 'build' } }, 'status 409', false],
+    [{ status: 503, json: { error: 'budget' } }, 'budget', false],
+    [{ status: 503, json: { error: 'off' } }, 'off', true],
+    [{ status: 404 }, 'status 404', true],
+    [{ status: 405 }, 'status 405', true],
+    [{ status: 400, json: { error: 'turns' } }, 'status 400', false],
+    [{ fail: true }, 'network', false],
+    [{ chunks: ['<!doctype html>'], type: 'text/html' }, 'not-stream', true],
+    [{ chunks: ['{"t":"line","text":"KIND: answer"}\n', 'not json\n'] }, 'malformed', false],
+    [{ chunks: [nd({ t: 'line', text: 7 })] }, 'malformed', false],
+    [{ chunks: [nd({ t: 'line', text: 'KIND: answer' })] }, 'cut', false],
+  ];
+  for (const [opts, why, skip] of cases) assert.deepEqual(await read({ fetchFn: fakeFetch(opts) }), { t: 'fallback', why, skip }, why);
+});
+
+test('no first event within the first wait, or no end within the whole wait, falls back', async () => {
+  assert.deepEqual(await read({ fetchFn: fakeFetch({ stall: true }), firstMs: 30, endMs: 1000 }), { t: 'fallback', why: 'first-timeout', skip: false });
+  assert.deepEqual(await read({ fetchFn: fakeFetch({ hang: true }), firstMs: 30, endMs: 1000 }), { t: 'fallback', why: 'first-timeout', skip: false });
+  const started = fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' })], hang: true });
+  assert.deepEqual(await read({ fetchFn: started, firstMs: 1000, endMs: 40 }), { t: 'fallback', why: 'end-timeout', skip: false });
+});
+
+test('the page waits as the brief set: 15 s for a first event, 60 s for the end, two earlier turns as the service keeps', async () => {
+  const src = fs.readFileSync(path.join(root, 'web/js/ask-service.js'), 'utf8');
+  assert.match(src, /FIRST_MS = 15000/);
+  assert.match(src, /END_MS = 60000/);
+  assert.equal(MAX_TURNS, SERVICE_TURNS);
+  assert.deepEqual(addTurn([1, 2], 3), [2, 3], 'the oldest turn is dropped');
+});
+
+// ------------------------------------------------------------------ the order a question goes through
+
+const D = { id: 'build-1', v: [], s: [], k: [], th: {}, lex: [] };
+const PRE = crisisIndex([{ cues: ['want to die'], crisis: 1 }, { cues: ['beats me'], crisis: 1, abuse: 1 }], []);
+function memoryStorage() { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)) }; }
+
+// A stand-in for home.js's drawing: records each call. `endAccepts` decides what ui.end accepts (the real page accepts
+// a reply that writeGuide can draw).
+function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firstMs, endMs } = {}) {
+  const storage = memoryStorage();
+  const s = choiceStore(() => storage);
+  if (choice) s.choose(choice);
+  const calls = [];
+  let loads = 0;
+  const ui = {
+    busy: (on) => calls.push(['busy', on]),
+    failed: () => calls.push(['failed']),
+    crisis: (q, ev, early) => calls.push(['crisis', ev, Boolean(early.abuse)]),
+    choose: (q) => calls.push(['choose', q]),
+    device: (A, q, result, note) => calls.push(['device', note]),
+    lines: (A, q, lines) => { calls.push(['lines', lines.length]); return true; },
+    end: (A, q, lines) => { calls.push(['end', lines.length]); return endAccepts; },
+  };
+  const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(D); }, ui, firstMs, endMs });
+  return { asker, calls, fetchFn, loads: () => loads };
+}
+const kinds = (calls) => calls.filter((c) => c[0] !== 'busy').map((c) => c[0]);
+
+test('a crisis phrase is answered on the device and never sent, whatever the choice', async () => {
+  for (const choice of ['ai', 'device', null]) {
+    const h = harness({ choice });
+    assert.equal(await h.asker.ask('I want to die'), 'crisis');
+    assert.equal(await h.asker.ask('my husband beats me'), 'crisis');
+    assert.equal(h.fetchFn.calls.length, 0, `nothing sent (choice ${choice})`);
+    assert.equal(h.loads(), 0, 'not even the data is fetched');
+    assert.deepEqual(h.calls.map((c) => c.slice(0, 3)), [['crisis', null, false], ['crisis', null, true]], 'the abuse mark reaches the page');
+  }
+  // A follow-up the guide offered goes through the same check.
+  const h = harness();
+  assert.equal(await h.asker.ask('I want to die', { follow: true }), 'crisis');
+  assert.equal(h.fetchFn.calls.length, 0);
+});
+
+test('before a choice nothing is sent: the choice is shown, and the question waits for it', async () => {
+  const h = harness({ choice: null });
+  assert.equal(await h.asker.ask('I was fired today'), 'choose');
+  assert.deepEqual(h.calls, [['choose', 'I was fired today']]);
+  assert.equal(h.fetchFn.calls.length, 0);
+  assert.equal(h.loads(), 0);
+});
+
+test('on this device the engine answers and nothing is sent', async () => {
+  const h = harness({ choice: 'device' });
+  assert.equal(await h.asker.ask('I was fired today'), 'device');
+  assert.deepEqual(kinds(h.calls), ['device']);
+  assert.equal(h.calls.find((c) => c[0] === 'device')[1], false, 'no "answered on this device" line: it was the choice');
+  assert.equal(h.fetchFn.calls.length, 0);
+});
+
+test('AI answers: the question is sent with the build, drawn line by line, and the box stays busy until the end', async () => {
+  const fetchFn = fakeFetch({ chunks: [nd(...lineEvents(ANSWER), { t: 'end', turn: 's'.repeat(43) })] });
+  const h = harness({ fetchFn });
+  assert.equal(await h.asker.ask('I was fired today'), 'ai');
+  assert.deepEqual(fetchFn.calls[0].body, { q: 'I was fired today', build: 'build-1', turns: [] });
+  assert.deepEqual(h.calls, [['busy', true], ['busy', 'writing'], ['lines', 1], ['lines', 2], ['lines', 3], ['lines', 4], ['end', 4], ['busy', false]]);
+});
+
+test('every fallback discards what was drawn and draws the device answer with its line', async () => {
+  const cases = [
+    { chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'stop' })] },
+    { status: 409, json: { error: 'build' } }, { status: 503, json: { error: 'budget' } }, { status: 503, json: { error: 'off' } },
+    { status: 404 }, { fail: true }, { stall: true }, { chunks: [nd({ t: 'line', text: 'KIND: answer' })], hang: true },
+  ];
+  for (const opts of cases) {
+    const h = harness({ fetchFn: fakeFetch(opts), firstMs: 30, endMs: 60 });
+    assert.equal(await h.asker.ask('I was fired today'), 'fallback', JSON.stringify(opts));
+    assert.deepEqual(h.calls.at(-1), ['device', true], 'the device answer says it stood in');
+  }
+  // An answer that ends but holds nothing to show (ui.end refuses it) is answered on the device too.
+  const empty = harness({ fetchFn: fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'end', turn: 'x'.repeat(30) })] }), endAccepts: false });
+  assert.equal(await empty.asker.ask('I was fired today'), 'fallback');
+  assert.deepEqual(empty.asker.turns(), [], 'no turn is kept for an answer not shown');
+});
+
+test('after a 404, 405 or a service with no key, the service is left alone for the visit; a spent budget is not', async () => {
+  for (const [opts, skip] of [[{ status: 404 }, true], [{ status: 405 }, true], [{ status: 503, json: { error: 'off' } }, true], [{ status: 503, json: { error: 'budget' } }, false]]) {
+    const h = harness({ fetchFn: fakeFetch(opts) });
+    await h.asker.ask('I was fired today');
+    await h.asker.ask('I lost my temper');
+    assert.equal(h.fetchFn.calls.length, skip ? 1 : 2, JSON.stringify(opts));
+    assert.equal(h.asker.skipped(), skip);
+    assert.deepEqual(h.calls.at(-1), ['device', true]);
+  }
+});
+
+test('a crisis event from the service draws the help lines; no turn is kept', async () => {
+  const h = harness({ fetchFn: fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'crisis', calm: ['C'], help: 'H' })] }) });
+  assert.equal(await h.asker.ask('it all feels pointless'), 'crisis');
+  assert.deepEqual(kinds(h.calls), ['lines', 'crisis']);
+  assert.deepEqual(h.calls.find((c) => c[0] === 'crisis')[1], { t: 'crisis', help: 'H', calm: ['C'] });
+  assert.deepEqual(h.asker.turns(), []);
+});
+
+test('follow-ups carry the earlier turns, two at most, oldest dropped; a typed question starts afresh', async () => {
+  let n = 0;
+  const bodies = [];
+  const fetchFn = (url, init) => {
+    bodies.push(JSON.parse(init.body));
+    n++;
+    return fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'line', text: `Answer ${n}.  ` }, { t: 'end', turn: `sig${n}`.padEnd(24, 'x') })] })(url, init);
+  };
+  const h = harness({ fetchFn });
+  await h.asker.ask('first');
+  await h.asker.ask('second', { follow: true });
+  await h.asker.ask('third', { follow: true });
+  await h.asker.ask('fourth', { follow: true });
+  await h.asker.ask('typed afresh');
+  assert.deepEqual(bodies.map((b) => b.turns.map((t) => t.q)), [[], ['first'], ['first', 'second'], ['second', 'third'], []]);
+  assert.deepEqual(bodies[1].turns[0], { q: 'first', a: 'KIND: answer\nAnswer 1.', sig: 'sig1'.padEnd(24, 'x') }, 'a is the line texts joined and trimmed');
+});
+
+test('a newer question drops the older one: its stream is closed and it draws nothing', async () => {
+  const slow = fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' })], hang: true });
+  const h = harness({ fetchFn: slow });
+  const first = h.asker.ask('first');
+  await new Promise((r) => setTimeout(r, 10));
+  h.asker.cancel();   // "Ask another question"
+  assert.equal(await first, 'stale');
+  assert.ok(!h.calls.some((c) => c[0] === 'device'), 'nothing drawn for the dropped question');
+});
+
+test('the choice is kept in storage; with storage off it lasts the visit only', () => {
+  const storage = memoryStorage();
+  const a = choiceStore(() => storage);
+  assert.equal(a.choice(), null);
+  a.choose('ai');
+  assert.equal(choiceStore(() => storage).choice(), 'ai', 'a later visit finds it');
+  storage.setItem('answer-mode', 'something else');
+  assert.equal(choiceStore(() => storage).choice(), null, 'an unknown value is no choice');
+  const off = () => { throw new DOMException('denied', 'SecurityError'); };
+  const visit = choiceStore(off);
+  visit.choose('device');
+  assert.equal(visit.choice(), 'device', 'remembered for this visit');
+  assert.equal(choiceStore(off).choice(), null, 'asked again on the next visit');
+  assert.equal(visit.told(), false);
+  visit.tell();
+  assert.equal(visit.told(), true);
+});
+
+// ------------------------------------------------------------------ the page against the real handler
+
+const BUILD = 'abcdef123456';
+const PACK = [`BUILD ${BUILD}`, '', 'SITUATIONS: name | area > theme | its lines, best first | a saying, if one fits | the advice we wrote for it',
+  '- Losing a job | Career > Work | lines 0 | saying s0 | our advice: Keep to the next small task.', '', 'TOPICS: name | its lines', '- Duty | lines 0', '',
+  'LINES: number | reference | meaning', '0 | Bhagavad Gita 2.47 | Your part is the work, never its fruit.', '',
+  'SAYINGS FROM OTHER TRADITIONS: number | who | meaning', 's0 | A proverb | Slow and steady wins', ''].join('\n');
+const graph = JSON.parse(fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8'));
+const LEX = { lex: graph.meta.ask_lexicon, s: [], k: [], th: {}, v: [] };
+const REPLY = 'KIND: answer\nStart with what is in front of you.\n\n[[0]]\n\nNEXT: How do I tell my family?\n';
+const standIn = {
+  messages: {
+    stream: () => (async function* () {
+      yield { type: 'message_start', message: { usage: { input_tokens: 5, output_tokens: 1 } } };
+      yield { type: 'content_block_start', index: 0, content_block: { type: 'text', text: '' } };
+      for (const part of REPLY.match(/[\s\S]{1,9}/g)) yield { type: 'content_block_delta', index: 0, delta: { type: 'text_delta', text: part } };
+      yield { type: 'message_delta', delta: { stop_reason: 'end_turn' }, usage: { output_tokens: 30 } };
+      yield { type: 'message_stop' };
+    })(),
+  },
+};
+const service = (client) => {
+  const ask = makeAsk({ library: { BUILD, RULES: 'R\n', PICKER: 'P\n', PACK, ASK_LEX: LEX }, client, mode: 'single', names: [], turnKey: 'k',
+    budget: { spent: async () => 0, add: async () => {} }, log: { put: async () => {} } });
+  return (url, init) => handleRequest(ask, new Request('http://localhost/' + url, { method: init.method, headers: init.headers, body: init.body, signal: init.signal }));
+};
+
+test('against the real handler: a streamed answer reads whole, and its turn is accepted on the follow-up', async () => {
+  const D2 = indexAsk({ ...D, id: BUILD });
+  const drawn = [];
+  const s = choiceStore(() => memoryStorage());
+  s.choose('ai');
+  const asker = makeAsker({ fetchFn: service(standIn), store: s, preCrisis: PRE, load: async () => D2,
+    ui: { busy() {}, lines: (A, q, lines) => (drawn.push(lines.at(-1)), true), end: () => true, device: () => drawn.push('DEVICE'), crisis: () => drawn.push('CRISIS') } });
+  assert.equal(await asker.ask('I was fired today'), 'ai');
+  assert.equal(drawn[0], 'KIND: answer');
+  assert.ok(drawn.includes('NEXT: How do I tell my family?'));
+  assert.equal(asker.turns().length, 1);
+  assert.equal(await asker.ask('How do I tell my family?', { follow: true }), 'ai', 'the signed turn passes the service check');
+  assert.equal(asker.turns().length, 2);
+  // A crisis phrase typed straight at the service still gets only the help lines; the page never sends one.
+  const off = makeAsker({ fetchFn: service(null), store: s, preCrisis: PRE, load: async () => D2,
+    ui: { busy() {}, lines: () => true, end: () => true, device: (A, q, r, note) => drawn.push(note ? 'DEVICE-NOTE' : 'DEVICE'), crisis: () => {} } });
+  assert.equal(await off.ask('I was fired today'), 'fallback', 'a service with no key (503 off)');
+  assert.equal(off.skipped(), true);
+  assert.equal(drawn.at(-1), 'DEVICE-NOTE');
+});

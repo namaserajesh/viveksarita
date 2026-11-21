@@ -1,0 +1,156 @@
+// The home page's side of the answer service (service/ask.mjs, POST /api/ask): the reader's one-time choice between
+// AI answers and answers worked out on this device, the stream reader, the earlier turns a follow-up carries, and the
+// order a question goes through. Nothing here touches the page: home.js hands in what draws (`ui`), so the order can be
+// tested in Node with a stand-in fetch.
+//
+// The order, for every question, typed, a starting point, a follow-up or one carried in the address:
+//   1. the crisis check on the device answers at once, and such a question is never sent;
+//   2. with no choice made yet, the choice is shown and nothing is sent;
+//   3. on this device (chosen, or the service skipped for this visit): the engine as before;
+//   4. AI answers: { q, build, turns } is sent and the reply drawn as it streams. A withdraw, any status but 200, a
+//      reply that is not the stream, a network failure, no first event within 15 s or no end within 60 s: what was
+//      shown is discarded and the device answer drawn, with a quiet line that says so.
+
+import { answerFor } from './ask.js';
+
+export const FIRST_MS = 15000;   // no first event by then: the device answers
+export const END_MS = 60000;     // no end by then: the device answers
+export const MAX_TURNS = 2;      // earlier turns a follow-up carries, as service/ask.mjs accepts
+
+const CHOICE = 'answer-mode';    // 'ai' or 'device'
+const TOLD = 'answer-ai-told';   // set once the first AI answer on this device has said it was written by an AI guide
+
+// The choice and the disclosure flag, kept in localStorage. With storage off (a private window, blocked site data) they
+// live for this visit only, so the choice is asked once per visit. `get` returns the storage, or throws.
+export function choiceStore(get = () => globalThis.localStorage) {
+  const mem = new Map();
+  const read = (k) => { try { const v = get().getItem(k); if (v !== null) return v; } catch (e) { /* storage is off */ } return mem.has(k) ? mem.get(k) : null; };
+  const write = (k, v) => { mem.set(k, v); try { get().setItem(k, v); } catch (e) { /* kept for this visit only */ } };
+  return {
+    choice: () => { const v = read(CHOICE); return v === 'ai' || v === 'device' ? v : null; },
+    choose: (v) => write(CHOICE, v === 'ai' ? 'ai' : 'device'),
+    told: () => read(TOLD) === '1',
+    tell: () => write(TOLD, '1'),
+  };
+}
+
+// The last answer as a turn the service signed, added to the earlier ones; the oldest is dropped past MAX_TURNS.
+export const addTurn = (turns, turn) => [...turns, turn].slice(-MAX_TURNS);
+
+// Reads the service's answer to one question. `onLine(lines)` is called with every 'line' text so far, each time one
+// arrives. Resolves to one of:
+//   { t: 'end', lines, turn }          the answer is whole; `turn` signs it for a follow-up
+//   { t: 'crisis', help, calm }        the help lines replace anything shown
+//   { t: 'fallback', why, skip }       answer on the device; `skip`: leave the service alone for the rest of the visit
+// Never rejects. `signal` aborts it (a newer question); it then resolves as a fallback the caller ignores.
+export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, signal, firstMs = FIRST_MS, endMs = END_MS }) {
+  const ctl = new AbortController();
+  const stop = () => ctl.abort();
+  if (signal) { if (signal.aborted) ctl.abort(); else signal.addEventListener('abort', stop, { once: true }); }
+  let late = '';
+  const first = setTimeout(() => { late = 'first-timeout'; ctl.abort(); }, firstMs);
+  const whole = setTimeout(() => { late = 'end-timeout'; ctl.abort(); }, endMs);
+  const fallback = (why, skip = false) => ({ t: 'fallback', why, skip });
+  const lines = [];
+  try {
+    let res;
+    try {
+      res = await fetchFn(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body),
+        signal: ctl.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
+    } catch (e) { return fallback(late || (signal && signal.aborted ? 'cancel' : 'network')); }
+    if (res.status !== 200) {
+      let error = '';
+      try { error = String((await res.json()).error || ''); } catch (e) { /* not the service's JSON */ }
+      // A static server with no /api (404, 405), or a service with no key: nothing will answer this visit. A spent
+      // budget, a build the service does not hold, a refused body: this question only.
+      const skip = res.status === 404 || res.status === 405 || res.status === 501 || (res.status === 503 && error === 'off');
+      return fallback(res.status === 503 && error ? error : 'status ' + res.status, skip);
+    }
+    // A host that answers every address with a page (200, text/html) has no service either.
+    if (!/ndjson/i.test(res.headers.get('content-type') || '') || !res.body) return fallback('not-stream', true);
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = '';
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      for (let nl = buf.indexOf('\n'); nl >= 0; nl = buf.indexOf('\n')) {
+        const raw = buf.slice(0, nl).trim();
+        buf = buf.slice(nl + 1);
+        if (!raw) continue;
+        let ev;
+        try { ev = JSON.parse(raw); } catch (e) { return fallback('malformed'); }
+        if (!ev || typeof ev !== 'object') return fallback('malformed');
+        clearTimeout(first);
+        if (ev.t === 'line') {
+          if (typeof ev.text !== 'string') return fallback('malformed');
+          lines.push(ev.text);
+          onLine(lines.slice());
+        } else if (ev.t === 'crisis') return { t: 'crisis', help: ev.help, calm: ev.calm };
+        else if (ev.t === 'withdraw') return fallback('withdraw');
+        else if (ev.t === 'end') return { t: 'end', lines, turn: typeof ev.turn === 'string' ? ev.turn : '' };
+        // any other event (the eval's debug view) is not for the page
+      }
+    }
+    return fallback('cut');   // the stream closed with no end
+  } catch (e) {
+    return fallback(late || (signal && signal.aborted ? 'cancel' : 'network'));
+  } finally {
+    clearTimeout(first);
+    clearTimeout(whole);
+    if (signal) signal.removeEventListener('abort', stop);
+    ctl.abort();   // a stream still open is closed
+  }
+}
+
+// The question flow. `ui` draws; each call is made only while its question is still the newest:
+//   ui.crisis(question, ev, early, opts)   help lines: ev is null for the device's own check (its result in `early`), or
+//                                    the service's crisis event { help, calm }
+//   ui.choose(question, opts)        the one-time choice; when made, home.js calls ask(question, opts) again
+//   ui.busy(state)                   the "Asking…" state of the box: true, 'writing' (the service is asked), or false
+//   ui.failed(err)                   the library's data did not load
+//   ui.device(A, question, result, note)   the device answer; `note` true when AI answers were chosen and it stands in
+//   ui.lines(A, question, lines)     the reply so far; returns true when something is drawn
+//   ui.end(A, question, lines)       the whole reply; returns false when it holds no answer to show (the device answers)
+// `opts` is passed through untouched (home.js keeps `moveFocus` there), apart from `follow`: true for a follow-up,
+// which carries the earlier turns. `load()` returns the Ask data ({ d, ... } as loadAsk gives it); the build id sent is its `d.id`.
+export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS }) {
+  let asked = 0, skipped = false, turns = [], ctl = null;
+  const cancel = () => { asked++; if (ctl) ctl.abort(); ctl = null; };
+
+  async function ask(question, opts = {}) {
+    cancel();
+    const mine = asked, live = () => mine === asked;
+    const early = answerFor(preCrisis, question);
+    if (early.crisis) { turns = []; ui.crisis(question, null, early, opts); return 'crisis'; }
+    const choice = store.choice();
+    if (!choice) { ui.choose(question, opts); return 'choose'; }
+    ui.busy(true);
+    let A;
+    try { A = await load(); } catch (err) { if (live()) { ui.busy(false); ui.failed(err); } return 'failed'; }
+    if (!live()) return 'stale';
+    const sent = opts.follow ? turns : [];
+    turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
+    const device = (note) => { ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note ? 'fallback' : 'device'; };
+    if (choice !== 'ai') return device(false);
+    if (skipped) return device(true);
+    ui.busy('writing');
+    ctl = new AbortController();
+    // The box stays busy until the reply is whole: the guide is still writing while its first lines show.
+    const out = await streamAnswer({ fetchFn, url, body: { q: question, build: A.d.id, turns: sent }, signal: ctl.signal, firstMs, endMs,
+      onLine: (lines) => { if (live()) ui.lines(A, question, lines, opts); } });
+    if (!live()) return 'stale';
+    ctl = null;
+    if (out.t === 'crisis') { ui.busy(false); ui.crisis(question, out, early, opts); return 'crisis'; }
+    if (out.t === 'end' && ui.end(A, question, out.lines, opts)) {
+      ui.busy(false);
+      if (out.turn) turns = addTurn(sent, { q: question, a: out.lines.join('\n').trim(), sig: out.turn });
+      return 'ai';
+    }
+    if (out.t === 'fallback' && out.skip) skipped = true;
+    return device(true);
+  }
+
+  return { ask, cancel, turns: () => turns, skipped: () => skipped };
+}

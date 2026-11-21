@@ -343,6 +343,19 @@ newcomer's parts deepest. What it settled for every area page:
 | Q3: a quote inside the opening folds its actions under "Copy, save or share" | Inferred from "fix all": a row of pills under every paragraph read as noise |
 | Q4: the topic pills leave the cover for Key ideas | Inferred from "fix all": the Sanskrit terms were the first thing a newcomer met |
 
+## AI answers on the home page
+
+Plan v2 Phase C, slice 1 (Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers after a one-time choice, an
+on-device switch, the guide disclosed as an AI once). The order is in `web/js/ask-service.js`; `home.js` draws.
+
+| Rule | Why |
+|---|---|
+| The choice is a card inside the answer area, shown the first time a question is asked (a question carried in the address counts as one), never on page load. Its heading asks "Answer with AI, or on this device?"; one sentence says what is sent and to whom, with a link to Privacy; "Answer with AI" is the solid button, "Answer on this device" the quiet one beside it; a small line says where to change it later | A banner on arrival asks before the reader knows what the site does; in the answer area the choice comes at the moment it matters, next to the question it decides |
+| Once chosen, a tick box under the box, "Answer on this device" (with the `switch` attribute, so a browser that knows it draws a switch and the others the site's tick box), flips the choice for the next question; the line above it says where a question goes, and its lock steps away with AI answers | One real form control, read by every screen reader as on or off, and the same tick box as the rest of the site |
+| A streamed answer is drawn again at every line, with the box busy ("The guide is writing your answer.") until it is whole; its parts tie on once, not at every line, and a status line says once that it is complete | The person sees the answer arrive without a screen reader reading every line, and the thread does not flicker |
+| The first AI answer on a device opens with one quiet line ("Written for you by an AI guide, from the library's checked lines", linking to how AI answers work); later answers carry a small outlined mark | Said once in full, then marked, so it is never hidden and never nags |
+| When the AI guide cannot answer, the device answer stands in under one quiet line that says so | The reader always gets an answer, and is told which kind |
+
 ## Recorded exceptions to our own checklists
 
 | Item | Why it stays |

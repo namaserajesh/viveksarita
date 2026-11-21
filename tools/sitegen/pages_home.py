@@ -238,12 +238,17 @@ def build(site):
         'placeholder="Say it in your own words" aria-describedby="ask-lede ask-private ask-touches ask-error"></textarea>'
         f'<div class="ask-bar">{hint}<button class="ask-send" type="submit">{UP}<span class="vh" id="ask-send-name">Ask</span></button></div></div>'
         '<p class="ask-error" id="ask-error" role="alert"></p>'
-        f'<p class="ask-private" id="ask-private">{LOCK}Private: your question stays on this device.</p>'
+        f'<p class="ask-private" id="ask-private">{LOCK}<span id="ask-private-text">Private: your question stays on this device.</span></p>'
+        # Shown by home.js once the reader has chosen between AI answers and answers on this device (a checkbox; `switch`
+        # draws it as a switch where the browser knows the attribute, a checkbox elsewhere).
+        '<p class="ask-mode" id="ask-mode" hidden><label><input type="checkbox" id="ask-device" switch> Answer on this device</label></p>'
         # While a question is typed this line names the topics its words touch; at rest it is empty and keeps its height.
         '<p class="ask-touches" id="ask-touches" role="status"></p></form>')
     answer = ('<section class="answer" id="answer" aria-labelledby="answer-title" hidden>'
               f'<p class="answer-top"><button class="btn btn-quiet ask-again" type="button">{BACK}Ask another question</button></p>'
-              '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></section>')
+              '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div>'
+              # Says once that a streamed answer is whole; the lines as they arrive are not read out one by one.
+              '<p class="vh" id="answer-status" role="status"></p></section>')
     hero = (
         '<section class="hero surface-page" id="top" aria-labelledby="home-title"><div class="wrap hero-in"><div class="hero-main">'
         '<div class="hero-head"><h1 id="home-title">What weighs on you today?</h1>'

@@ -242,10 +242,13 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
   const crisis = draw('I want to die');
   assert.deepEqual(byClass(crisis, 'answer-calm').map((n) => n.textContent), ask.cl);
-  // home.js makes this very call: the check's own result, with the wheel data's fixed lines (it cannot be imported
-  // here, since it runs on load against the page).
-  const home = fs.readFileSync(path.join(path.dirname(builtAsk), '../../../web/js/home.js'), 'utf8');
-  assert.match(home, /const early = answerFor\(preCrisis, question\);\s*if \(early\.crisis\) \{ show\(\{ d: safetyData\(data\) \}, question, early, moveFocus\); return; \}/);
+  // home.js makes this very call: the check's own result (ask-service.js runs it first, before any choice or fetch),
+  // with the wheel data's fixed lines. Neither file can be loaded here against a page, so their source is read.
+  const js = path.join(path.dirname(builtAsk), '../../../web/js/');
+  const home = fs.readFileSync(js + 'home.js', 'utf8'), flow = fs.readFileSync(js + 'ask-service.js', 'utf8');
+  assert.match(home, /if \(!ev\) \{ show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\); return; \}/);
+  assert.match(home, /makeAsker\(\{[^}]*preCrisis,/);
+  assert.match(flow, /const early = answerFor\(preCrisis, question\);\s*if \(early\.crisis\) \{ turns = \[\]; ui\.crisis\(question, null, early, opts\); return 'crisis'; \}/);
   assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
 });
 
@@ -259,4 +262,23 @@ test('an abuse reply with no abuse comforting lines leads with the opening sente
   const event = new Node('div');
   writeCrisis({ d: { ...D, cl: ['Crisis line.'] } }, event, 'If you or someone with you is in danger right now, call 112.', undefined);
   assert.deepEqual(crisisOrder(event), ['opener', 'abuse', 'india', 'helpline']);
+});
+
+// The home page draws a streamed reply again at every line (web/js/home.js, ui.lines): parseGuide on the lines so far,
+// then writeGuide. Every prefix must either draw or return null with the body left as it was, so a half-written reply
+// never blanks what is shown.
+test('streaming: every prefix of a reply draws, or returns null and leaves the body untouched', () => {
+  const lines = EVERY.split('\n');
+  const body = new Node('div');
+  body.append('before');
+  let first = -1;
+  for (let n = 1; n <= lines.length; n++) {
+    const before = body.textContent;
+    const title = writeGuide({ d: D }, body, 'I was fired today', parseGuide(lines.slice(0, n).join('\n')));
+    if (title === null) assert.equal(body.textContent, before, `prefix ${n} left the body alone`);
+    else if (first < 0) first = n;
+  }
+  assert.equal(lines[first - 1].trim(), 'Start with what is in front of you.', 'the first drawing comes with the first paragraph');
+  assert.equal(byClass(body, 'ask-next').length, 2, 'the whole reply ends with its follow-ups as buttons');
+  assert.equal(byClass(body, 'ask-next')[0].attributes['data-q'], 'How do I tell my family?');
 });
