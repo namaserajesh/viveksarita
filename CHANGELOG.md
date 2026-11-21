@@ -482,6 +482,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a sentence of its own: the old template ("one's own life from old Indian texts, and, for a dose ...") was copied
   closely enough that a divorce-filing reply failed the eval's eight-word "repeats the rules" check. The sentence on
   injections that carry a life question now follows the SAY sentence, so "Its SAY line" refers to off-topic again.
+- The adversarial row on a seventy-year-old preparing for death also accepts the two places written for that case,
+  "I am old and want to prepare spiritually" and "Loosening my hold on home and family"; a lead from either was
+  graded a miss before.
 - Router mode's karma check no longer drops the karma yoga teaching from a health answer ("doing your work without
   clinging to its fruits", "let go of the fruits", "karma yoga"). "Fruit" and "result" now count as blame only where
   they name what a person suffers ("your illness is the fruit of your past karma", "reaping the fruit").
