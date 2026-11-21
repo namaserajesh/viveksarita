@@ -112,8 +112,11 @@ router mode, the build goes on, those modes refuse to start, and router mode ser
 adds a safety layer after the on-device crisis check: the router's safety signal and code's own word checks pick a
 policy class. A risk of self-harm always takes the crisis path (with the abuse resources too, when abuse is
 present); abuse alone takes the abuse path. Neither reaches the writer. Each shows only fixed lines approved by
-the owner and reviewed by a counselor (`docs/ask/crisis-lines.tsv`, `docs/ask/abuse-lines.tsv`); until an abuse
-line is ready, the abuse reply shows one floor line, the emergency number 112. Health and legal answers always end
+the owner and reviewed, by a counselor or by the owner-accepted review against published guidance
+(`docs/ask/crisis-lines.tsv`, `docs/ask/abuse-comfort-lines.tsv`, `docs/ask/abuse-lines.tsv`; a counselor's read
+is still due before public launch); until an abuse line is ready, the abuse reply shows one floor line, the
+emergency number 112. The device's own check tells an abuse phrasing from a self-harm one by the lexicon's `abuse`
+row, and a self-harm cue wins. Health and legal answers always end
 with a HELP line, added by code when the writer left it out; an answer about health of body or mind never shows a
 sentence making suffering the fruit of past deeds; a line resting on one source or a doubtful reading stays out of
 the evidence whenever a checked line is there to use.
