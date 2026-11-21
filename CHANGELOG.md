@@ -466,9 +466,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Three router-mode faults found in the measured run of 2026-11-21 (fixes approved by Rajesh Namase, 2026-11-21).
   A KIND line that carried a note after the kind ("KIND: answer (a past hurt, not danger now)") withdrew a whole
   answer as malformed; the kind word is now read and the note dropped, a crisis anywhere on the line still wins,
-  a note that speaks of danger, harm, hurt, abuse or killing names no kind (fail closed: a writer's reply is
-  withdrawn, the measured one included), and the rules ask for the kind alone. A SAY line ending "what a particular scripture says" was dropped as a passage
-  set beside a voice; an indirect question about a text now passes on the router's ASK and SAY lines only. On a
+  a note that speaks of danger, harm, violence, threat, assault, rape, murder, suicide, beating or abuse names no
+  kind (fail closed: a writer's reply is withdrawn, the measured one included; a router's sends the question to the
+  device, without asking the writer, as withdraw reason `danger`), and the rules ask for the kind alone. A SAY line ending "what a particular scripture says" was dropped as a passage
+  set beside a voice; an indirect question about a text now passes only on the ASK and SAY lines of
+  the router's or the picker's own short reply, set by the caller (the writer never gets it, whatever label it
+  writes), and never as a pseudo-cleft ("What the Gita says is that ...") or a concessive opening ("Whatever the
+  Gita says, ...", "Whether Krishna says so or not, ..."). On a
   writer line every passage of ten words or more set beside a voice is still dropped, a denial included ("the Gita
   does not say that ..."), since a denial can carry an affirmation behind it; the writer says instead that the
   library holds no such line. The router's and

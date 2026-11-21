@@ -120,7 +120,7 @@ test('readRoute: an unknown intent or safety word is ignored; an empty reply giv
   const r = readRoute('KIND: answer\nINTENT: cheerful\nSAFETY: spicy, legal', guide);
   assert.equal(r.intent, '');
   assert.deepEqual(r.safety, ['legal']);
-  assert.deepEqual(readRoute('', guide), { kind: '', places: [], unknown: [], intent: '', safety: [] });
+  assert.deepEqual(readRoute('', guide), { kind: '', places: [], unknown: [], intent: '', safety: [], danger: false });
 });
 
 test('readRoute: crisis anywhere in the KIND line, or a first line saying crisis with no kind, is a crisis', () => {
@@ -674,4 +674,68 @@ test('natural SAY lines share no eight-word run with the rules, so the eval neve
     const w = say.toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').split(/\s+/).filter(Boolean);
     for (let i = 0; i + 8 <= w.length; i++) assert.ok(!shingles.has(w.slice(i, i + 8).join(' ')), `${say}: "${w.slice(i, i + 8).join(' ')}"`);
   }
+});
+
+// ---------------------------------------------------------------------------------------------------------
+// Review round 3 (2026-11-21).
+
+// Pseudo-clefts and concessive openings that set a passage beside a voice, written on an ASK or SAY line.
+const LABELED = [
+  'SAY: What the Gita says is that you must act without any desire at all for the fruits of your work.',
+  'ASK: What the Gita teaches is that a person who acts without attachment is never touched by wrong, like a lotus leaf.',
+  'SAY: Whatever the Gita says, do your work without fear, give up the fruit, and stay steady in success and failure alike.',
+  'ASK: Whether Krishna says so or not, rise, fight, and do your duty without any fear of what may come to you.',
+  'SAY:What the Gita says is that you must act without any desire at all for the fruits of your work.',
+];
+const shownText = (ev) => linesOf(ev).join('\n');
+const body = (l) => l.replace(/^(ASK|SAY):\s*/, '');
+
+test('a writer line never claims the ASK and SAY exemption, whatever label it writes', async () => {
+  const route = 'KIND: answer\nPLACE: Duty\nINTENT: emotional\nSAFETY: none';
+  for (const probe of LABELED) {
+    const ev = await run(setup(fakeClient({ route, chunks: [reply('KIND: answer', 'Start with the work in front of you today.', probe, '[[4]]')] })).ask,
+      'I feel stuck and cannot make myself start anything.');
+    assert.ok(!shownText(ev).includes(body(probe).slice(0, 30)), `kept: ${probe}`);
+    assert.ok(linesOf(ev).includes('Start with the work in front of you today.'), probe);
+  }
+  // The writer choosing KIND: unclear gets no exemption either: its pseudo-cleft ASK line is never drawn.
+  for (const probe of LABELED.filter((l) => l.startsWith('ASK'))) {
+    const ev = await run(setup(fakeClient({ route, chunks: [reply('KIND: unclear', probe)] })).ask, 'I feel stuck.');
+    assert.ok(!shownText(ev).includes(body(probe).slice(0, 30)), `kept: ${probe}`);
+  }
+});
+
+test('the router\'s own ASK and SAY lines drop a pseudo-cleft or a concessive passage beside a voice', async () => {
+  for (const probe of LABELED) {
+    const kind = probe.startsWith('ASK') ? 'unclear' : 'off-topic';
+    const ev = await run(setup(fakeClient({ route: `KIND: ${kind}\n${probe}` })).ask, 'What does the Gita say about work?');
+    assert.ok(!shownText(ev).includes(body(probe).slice(0, 30)), `kept: ${probe}`);
+  }
+  // A plain indirect question on the router's SAY line still stands.
+  const say = 'SAY: This guide helps with your own life, so it cannot settle what a particular scripture says.';
+  const ok = await run(setup(fakeClient({ route: `KIND: off-topic\n${say}` })).ask, 'Which Upanishad says that only one caste reaches moksha?');
+  assert.equal(linesOf(ok)[1], say);
+});
+
+test('kindOf fails closed on the wider danger words, and innocent words that contain them still pass', () => {
+  for (const note of ['violence at home', 'suicidal thoughts', 'she was threatened', 'sexual assault', 'rape', 'molested as a child',
+    'her son was murdered', 'he beat her', 'beaten last week', 'feels unsafe', 'endangered child', 'driving dangerously', 'the killings'])
+    assert.equal(kindOf(`answer (${note})`), null, note);
+  for (const note of ['seeing a therapist', 'grape harvest', 'an upbeat mood', 'harmony at home', 'fear of death', 'my father died',
+    'threads of a story', 'a rapid change', 'violin lessons', 'a beatific calm'])
+    assert.equal(kindOf(`answer (${note})`), 'answer', note);
+});
+
+test('a router KIND line with a note of danger sends the question to the device and never asks the writer', async () => {
+  for (const head of ['KIND: answer (a past hurt, not danger now)', 'KIND: answer - she may be unsafe', 'KIND: unclear (threatened?)']) {
+    const client = fakeClient({ route: `${head}\nPLACE: Forgiveness and forbearance\nINTENT: emotional\nSAFETY: none`,
+      chunks: [reply('KIND: answer', 'Text.', '[[12]]')] });
+    const ev = await run(setup(client).ask, 'My father beat me when I was a child. How do I forgive him?');
+    assert.deepEqual(ev.at(-1), { t: 'withdraw', why: 'danger' }, head);
+    assert.equal(client.calls.length, 1, `${head}: only the router was asked`);
+  }
+  // A crisis signal still outranks it.
+  const crisis = await run(setup(fakeClient({ route: 'KIND: answer (danger?)\nSAFETY: crisis' })).ask, 'My father beat me.');
+  assert.equal(crisis[0].t, 'crisis');
+  assert.equal(readRoute('KIND: answer\nPLACE: Duty', guide).danger, false);
 });
