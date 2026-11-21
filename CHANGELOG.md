@@ -14,6 +14,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (183 of 187 correct, 16 of 16 decoys caught), 179 in the graph. The Moksha area lists the six with its three
   earlier topics; the topic wheel shows the free one while living as "Living free". Details:
   `docs/concepts/README.md`.
+- Five Moksha themes in `MAP.md` and the Moksha area (Rajesh Namase, 2026-11-21): L16 The four aims of life,
+  L17 Knowing the self, L18 The paths: knowledge, devotion, action and meditation, L19 Living free in the world and
+  L20 Preparing in old age, 18 situations in all. Every line is fit for guidance and carries no caution, and every
+  Sanskrit quote was copied from the stored verse; three situations open from "Asking what life is finally for"
+  under What are you facing.
 - The guide's answers gain three optional lines (master plan v2, approved by Rajesh Namase, 2026-11-21). DO gives
   one thing to do today and up to two for this week; HELP names the right person to see (a doctor, a counselor, a
   lawyer) or, where fights at home are described, asks in one line whether the person is safe, and never stands in

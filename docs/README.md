@@ -12,7 +12,7 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 3,687 |
 | `derived` | a fixed rule anyone can rerun | 95 |
-| `editorial` | our curated choices in MAP.md and the indexes | 961 |
+| `editorial` | our curated choices in MAP.md and the indexes | 1,025 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
 | Node type | Count |
@@ -22,9 +22,9 @@ Every edge says how we know it:
 | concept | 62 |
 | feeling | 32 |
 | saying | 147 |
-| situation | 203 |
+| situation | 221 |
 | text | 10 |
-| theme | 29 |
+| theme | 34 |
 | verse | 3,687 |
 
 **Repeated lines (derived):** 72 verse pairs share an identical half-line and 23 share a
@@ -302,6 +302,15 @@ flowchart LR
   F --> S2["What keeps me bound"]
   S2 --> V2["Chanakya 13.12: Attachment to sense objects leads to bondage and a…"]
   class V2 private
+  F --> S3["What is moksha and how do I start?"]
+  S3 --> V3["Chanakya 9.1: Child, if you want liberation, shun the pleasures of…"]
+  class V3 private
+  F --> S4["Can a householder seek liberation?"]
+  S4 --> V4["Uddhava 11.17.54: Reflecting in this way, free, living at home like…"]
+  class V4 private
+  F --> S5["I am old and want to prepare spiritually"]
+  S5 --> V5["Gita 2.72: Partha, this is the state of Brahman; one who reaches it…"]
+  class V5 private
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
 ```
