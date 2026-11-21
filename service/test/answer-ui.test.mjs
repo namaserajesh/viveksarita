@@ -154,8 +154,11 @@ test('the choice card asks the waiting question the way chosen, and sends one th
   let synced = 0;
   const flow = choiceFlow({ store, sync: () => synced++, ask: (q, opts) => asked.push([q, opts]) });
   assert.equal(flow.press('ai'), false, 'nothing waits: a stray press does nothing');
+  assert.equal(flow.waiting(), null);
   flow.wait('I was fired today', { moveFocus: true, fromAddress: true });
+  assert.equal(flow.waiting(), 'I was fired today', 'the page shows the writing state for this question before the press asks it');
   assert.equal(flow.press('ai'), true);
+  assert.equal(flow.waiting(), null, 'a second press finds nothing waiting');
   assert.equal(store.choice(), 'ai');
   assert.equal(synced, 1);
   assert.deepEqual(asked, [['I was fired today', { moveFocus: true, fromAddress: false }]], 'the press is the ask');

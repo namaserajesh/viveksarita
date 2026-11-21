@@ -26,7 +26,7 @@ class Node {
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 const { parseGuide } = await import('../../web/js/guide.js');
-const { writeGuide, writeCrisis, writeAnswer, safetyData } = await import('../../web/js/answer.js');
+const { writeGuide, writeCrisis, writeAnswer, safetyData, unlabeled } = await import('../../web/js/answer.js');
 const { answerFor, crisisIndex } = await import('../../web/js/ask.js');
 
 const all = (node, pick, out = []) => {
@@ -281,4 +281,16 @@ test('streaming: every prefix of a reply draws, or returns null and leaves the b
   assert.equal(lines[first - 1].trim(), 'Start with what is in front of you.', 'the first drawing comes with the first paragraph');
   assert.equal(byClass(body, 'ask-next').length, 2, 'the whole reply ends with its follow-ups as buttons');
   assert.equal(byClass(body, 'ask-next')[0].attributes['data-q'], 'How do I tell my family?');
+});
+
+test('a DO item that opens with its own label loses it under the Today and This week labels', () => {
+  assert.equal(unlabeled('Today, call or visit one friend.'), 'Call or visit one friend.');
+  assert.equal(unlabeled('this week: set one small goal'), 'Set one small goal');
+  assert.equal(unlabeled('This  Week , walk each evening'), 'Walk each evening');
+  assert.equal(unlabeled('Todays plan is rest'), 'Todays plan is rest', 'only the label followed by a comma or colon');
+  assert.equal(unlabeled('Call today, not tomorrow'), 'Call today, not tomorrow', 'only at the start');
+  assert.equal(unlabeled('Today:'), 'Today:', 'a bare label is kept rather than drawn empty');
+  const { body } = draw('KIND: answer\nBegin.\nDO: Today, call or visit one friend. | This week: set one small goal');
+  assert.deepEqual(byClass(body, 'course-do').map((n) => n.textContent), ['Call or visit one friend.', 'Set one small goal']);
+  assert.deepEqual(byClass(body, 'course-when').map((n) => n.textContent), ['Today', 'This week']);
 });

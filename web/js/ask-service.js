@@ -123,7 +123,8 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 // `opts` is passed through untouched (home.js keeps `moveFocus` there), apart from `follow`: true for a follow-up,
 // which carries the earlier turns. `load()` returns the Ask data ({ d, ... } as loadAsk gives it); the build id sent is its `d.id`.
 const ANSWERS = 8;
-export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS }) {
+// `log(why)` hears once why a question the service was asked was answered on the device (home.js passes console.info).
+export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS, log = () => {} }) {
   let asked = 0, skipped = false, turns = [], ctl = null;
   // What the service answered in this visit, by the question and the earlier questions it was sent with, so a
   // follow-up never gets an answer written for another context. A question from the address takes the latest answer
@@ -153,7 +154,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     const again = kept(question, sent, opts.fromAddress);
     if (again && ui.end(A, question, again.lines, opts, true)) { ui.busy(false); keep(keyOf(question, again.sent), again); turns = chain(question, again); return 'again'; }
     if (opts.fromAddress) return device('offer');
-    if (skipped) return device(true);
+    if (skipped) { log('skipped for this visit'); return device(true); }
     ui.busy('writing');
     ctl = new AbortController();
     // The box stays busy until the reply is whole: the guide is still writing while its first lines show.
@@ -171,6 +172,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       return 'ai';
     }
     if (out.t === 'fallback' && out.skip) skipped = true;
+    log(out.t === 'fallback' ? out.why : 'nothing to show');   // an end whose reply held no answer to draw
     return device(true);
   }
 

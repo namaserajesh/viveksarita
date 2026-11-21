@@ -160,6 +160,7 @@ const drawGuide = guideDrawer({ body: answerBody, title: answerTitle, store, pre
 
 const asker = makeAsker({
   fetchFn: (url, init) => fetch(url, init), store, preCrisis, load: () => loadAsk(root), url: root + 'api/ask',
+  log: (why) => console.info('Wisdom Library: answered on this device:', why),
   ui: {
     busy,
     failed(err) {
@@ -213,8 +214,18 @@ answer.addEventListener('click', (e) => {
   const ai = e.target.closest('.ask-ai[data-q]');
   if (ai) { ask(ai.dataset.q); return; }   // asked by a press, so it may be sent
   const b = e.target.closest('[data-choose]');
-  if (b) choice.press(b.dataset.choose);
+  if (!b) return;
+  // AI chosen: the card gives way at once to the writing state, so it cannot be pressed twice while the guide begins.
+  const waiting = choice.waiting();
+  if (b.dataset.choose === 'ai' && waiting) writing(waiting);
+  choice.press(b.dataset.choose);
 });
+function writing(question) {
+  const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
+  answerTitle.textContent = 'For “' + said + '”';
+  answerBody.replaceChildren(quiet('answer-note', WRITING));
+  answerTitle.focus({ preventScroll: true });   // the pressed button is gone: focus stays in the answer
+}
 
 // Writes into the answer area: `draw` fills the body and returns the heading. The heading and the starting points step
 // away and the box becomes one line holding the question; the thread is drawn from the box down the answer's parts.

@@ -178,6 +178,13 @@ export function writeCrisis(ctx, body, help, calm) {
 
 const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }));
 
+// A DO item without a leading "Today," or "This week:" (any case), its first letter then capitalized. An item that is
+// only the label keeps it, so nothing is drawn empty.
+export function unlabeled(text) {
+  const rest = String(text).replace(/^\s*(?:today|this\s+week)\s*[,:]\s*/i, '');
+  return rest ? rest[0].toUpperCase() + rest.slice(1) : String(text);
+}
+
 // An answer the guide wrote for this very question. `g` is its reply as web/js/guide.js read it: what the
 // person is living through, paragraphs of guidance, and between them marks that name a line or a saying
 // by its place in the Ask data. Every quote is drawn here from that data, so a mark the data does not
@@ -199,10 +206,11 @@ export function writeGuide(ctx, body, question, g) {
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
   const next = g.next.length ? el('div', { class: 'answer-more answer-next' }, el('h3', { text: 'You might ask next' }),
     el('ul', {}, ...g.next.map((q) => el('li', {}, el('button', { class: 'btn btn-quiet ask-next', type: 'button', 'data-q': q, text: q }))))) : null;
-  // What to do, in the course's own markup: the first item for today, the others for this week.
+  // What to do, in the course's own markup: the first item for today, the others for this week. The label is drawn
+  // here, so an item that opens with it ("Today, call...") loses it.
   const act = g.do.length ? el('div', { class: 'answer-step answer-course' }, el('h4', { class: 'course-title', text: 'What to do' }),
     el('ol', { class: 'course', role: 'list' }, ...g.do.map((text, i) =>
-      el('li', {}, el('span', { class: 'course-when', text: i ? 'This week' : 'Today' }), ' ', el('span', { class: 'course-do', text }))))) : null;
+      el('li', {}, el('span', { class: 'course-when', text: i ? 'This week' : 'Today' }), ' ', el('span', { class: 'course-do', text: unlabeled(text) }))))) : null;
   const help = g.help ? el('p', { class: 'answer-on answer-help' }, el('span', { class: 'counsel-step-label', text: 'Who can help' }), ' ', g.help) : null;
   // Where to read on: each line's reference, linked to its chapter, from the page's own data. No quote is drawn
   // again, and a number the data does not have draws nothing.

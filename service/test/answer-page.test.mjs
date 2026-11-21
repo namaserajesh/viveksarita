@@ -106,7 +106,7 @@ function memoryStorage() { const m = new Map(); return { getItem: (k) => (m.has(
 
 // A stand-in for home.js's drawing: records each call. `endAccepts` decides what ui.end accepts (the real page accepts
 // a reply that writeGuide can draw).
-function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firstMs, endMs } = {}) {
+function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firstMs, endMs, log } = {}) {
   const storage = memoryStorage();
   const s = choiceStore(() => storage);
   if (choice) s.choose(choice);
@@ -121,7 +121,7 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
     lines: (A, q, lines, opts, first) => { calls.push(['lines', lines.length]); firsts.push([q, 'lines', first]); return true; },
     end: (A, q, lines, opts, first) => { calls.push(['end', lines.length]); firsts.push([q, 'end', first]); return endAccepts; },
   };
-  const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(D); }, ui, firstMs, endMs });
+  const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(D); }, ui, firstMs, endMs, log });
   return { asker, calls, firsts, fetchFn, loads: () => loads };
 }
 const kinds = (calls) => calls.filter((c) => c[0] !== 'busy').map((c) => c[0]);
@@ -313,6 +313,30 @@ test('a kept answer is reused only in its own context; from the address, the lat
   assert.equal(await h.asker.ask('b', { fromAddress: true }), 'again', 'Back to b: the latest answer to b');
   assert.deepEqual(h.asker.turns().map((t) => t.q), ['b'], 'with the turn chain that answer had');
   assert.equal(bodies.length, 3);
+});
+
+test('each answer on the device in place of the service logs its reason once, for diagnosis', async () => {
+  const cases = [
+    [{ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'refusal' })] }, 'withdraw'],
+    [{ status: 409, json: { error: 'build' } }, 'status 409'],
+    [{ fail: true }, 'network'],
+  ];
+  for (const [opts, why] of cases) {
+    const said = [];
+    const h = harness({ fetchFn: fakeFetch(opts), log: (w) => said.push(w) });
+    await h.asker.ask('I was fired today');
+    assert.deepEqual(said, [why]);
+  }
+  const said = [];
+  const off = harness({ fetchFn: fakeFetch({ status: 503, json: { error: 'off' } }), log: (w) => said.push(w) });
+  await off.asker.ask('one');
+  await off.asker.ask('two');
+  assert.deepEqual(said, ['off', 'skipped for this visit']);
+  const quiet = [];
+  const fine = harness({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), { t: 'end', turn: 'q'.repeat(30) })] }), log: (w) => quiet.push(w) });
+  await fine.asker.ask('I was fired today');
+  await fine.asker.ask('arrived', { fromAddress: true });
+  assert.deepEqual(quiet, [], 'an answer, or a question from the address, logs nothing');
 });
 
 test('the choice is kept in storage; with storage off it lasts the visit only', () => {

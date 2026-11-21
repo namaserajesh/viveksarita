@@ -73,6 +73,7 @@ export function choiceFlow({ store, sync, ask }) {
   let pending = null;
   return {
     wait(question, opts) { pending = { question, opts }; },
+    waiting: () => (pending ? pending.question : null),
     drop() { pending = null; },
     press(value) {
       if (!pending || (value !== 'ai' && value !== 'device')) return false;
