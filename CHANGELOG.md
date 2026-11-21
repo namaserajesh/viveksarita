@@ -401,6 +401,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
 
 ### Fixed
+- Uddhava Gita 11.10.8: the meaning now reads "The self, the self-luminous witness, is distinct…". The old "The
+  witness of the self" read the verse's three nominatives as a compound and made the witness something other than
+  the self, which breaks the fire-and-wood simile. A second reader confirmed the reading.
 - A cover verse never comes from a line under a caution label (an older bug): `components.emblem` checked only that a line was fit for guidance, so The wicked (`durjana`) topic page used the flagged Chanakya 7.7 on its cover. It now shows Gita 18.28; a build before and after differs on that one page alone, and the answer pack is unchanged.
 - An area page's theme tile no longer ends a list of situations on "?." when the last name is a question.
 - The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"
