@@ -3,10 +3,11 @@
 
 import { cleanText, stem, stems } from './ask-core.js';
 import { answerFor, crisisIndex, loadAsk } from './ask.js';
-import { safetyData, writeAnswer, writeCrisis, writeGuide } from './answer.js';
+import { safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
-import { parseGuide } from './guide.js';
 import { el as make } from './dom.js';
+import { choiceFlow, guideDrawer, modeSwitch } from './ask-page.js';
+import { takeIntent } from './intent.js';
 import { initWheel } from './wheel.js';
 import { note, readingPlace } from './site.js';
 
@@ -131,17 +132,8 @@ const privateText = document.getElementById('ask-private-text');
 const answerStatus = document.getElementById('answer-status');
 const PRIVATE = { device: privateText.textContent, ai: 'AI answers: your question is sent to Anthropic’s Claude to write the answer.' };
 
-// The switch under the box shows once a choice exists, and the line above it says where a question goes.
-function syncMode() {
-  const choice = store.choice();
-  modeLine.hidden = !choice;
-  deviceSwitch.checked = choice !== 'ai';
-  privateText.textContent = choice === 'ai' ? PRIVATE.ai : PRIVATE.device;
-  privateLine.classList.toggle('is-ai', choice === 'ai');
-}
-deviceSwitch.addEventListener('change', () => { store.choose(deviceSwitch.checked ? 'device' : 'ai'); syncMode(); });
-addEventListener('storage', () => syncMode());   // another tab changed the choice
-syncMode();
+// The switch under the box shows once a choice exists, and the line above it says where a question goes (ask-page.js).
+const syncMode = modeSwitch({ store, line: modeLine, box: deviceSwitch, text: privateText, privateLine, words: PRIVATE, win: window });
 
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 const FINDING = 'Finding lines for your question.', WRITING = 'The guide is writing your answer.';
@@ -162,36 +154,9 @@ function busy(state) {
 
 const quiet = (cls, ...kids) => make('p', { class: cls }, ...kids);
 const privacyLink = (text) => make('a', { href: root + 'about/privacy/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#ai', text });
-let full = false;   // this reply is the first AI answer on this device: it says in a line what wrote it
-
-// Draws the guide's reply so far. `first`: this question's reply has not drawn yet, so the answer opens (and focus moves
-// to its heading). `whole`: the reply has ended; only then are its follow-ups offered, since a follow-up carries the
-// signed answer, which the end brings. The body is drawn again at every line: a control that had focus gets it back.
-function drawGuide(A, question, lines, opts, first, whole) {
-  const g = parseGuide(lines.join('\n'));
-  if (!whole) g.next = [];
-  const had = answerBody.contains(document.activeElement) ? document.activeElement : null;
-  const alike = (n, m) => n.className === m.className && n.textContent === m.textContent;
-  const controls = () => [...answerBody.querySelectorAll('a, button, summary')];
-  const mark = had && { el: had, at: controls().filter((n) => alike(n, had)).indexOf(had) };
-  const title = writeGuide({ d: A.d }, answerBody, question, g);
-  if (!title) return false;   // nothing to show yet (only the KIND line, or a lead still to come): the body is untouched
-  if (first) full = g.kind === 'answer' && !store.told();
-  // The full line names the library's checked lines, so it goes only on an answer that quotes them; any other reply,
-  // and every later answer, carries the small mark.
-  answerBody.prepend(full && g.kind === 'answer'
-    ? quiet('answer-ai', 'Written for you by an AI guide, from the library’s checked lines. ', privacyLink('How AI answers work'))
-    : !store.told() ? quiet('answer-ai', 'Written by an AI guide. ', privacyLink('How AI answers work'))
-      : quiet('answer-ai answer-ai-mark', 'Written by the AI guide'));
-  if (first) { present(() => title, { live: true, moveFocus: opts.moveFocus }); return true; }   // focus is on the new heading
-  answerTitle.textContent = title;
-  document.dispatchEvent(new Event('leaves'));   // the site script marks the lines already kept, before focus goes back
-  if (mark) {
-    const back = controls().filter((n) => alike(n, mark.el))[mark.at];   // the same control, by its place among its like
-    if (back) back.focus({ preventScroll: true });
-  }
-  return true;
-}
+// The guide's reply so far, drawn again at every line (ask-page.js).
+const drawGuide = guideDrawer({ body: answerBody, title: answerTitle, store, present, privacy: privacyLink,
+  leaves: () => document.dispatchEvent(new Event('leaves')), active: () => document.activeElement });
 
 const asker = makeAsker({
   fetchFn: (url, init) => fetch(url, init), store, preCrisis, load: () => loadAsk(root), url: root + 'api/ask',
@@ -210,7 +175,7 @@ const asker = makeAsker({
       present(() => writeCrisis({ d: safetyData(data) }, answerBody, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
     },
     choose(question, opts) {
-      pending = { question, opts };
+      choice.wait(question, opts);
       present(() => { answerBody.replaceChildren(choiceCard()); return 'Answer with AI, or on this device?'; }, { moveFocus: opts.moveFocus });
     },
     device(A, question, result, note, opts) {
@@ -223,7 +188,7 @@ const asker = makeAsker({
     lines: (A, question, lines, opts, first) => drawGuide(A, question, lines, opts, first, false),
     end(A, question, lines, opts, first) {
       if (!drawGuide(A, question, lines, opts, first, true)) return false;
-      if (full) store.tell();
+      drawGuide.told();
       document.dispatchEvent(new Event('leaves'));   // the quotes are whole: the site script marks the ones already kept
       answerStatus.textContent = 'The answer is complete.';
       return true;
@@ -233,8 +198,8 @@ const asker = makeAsker({
 const ask = (question, opts = {}) => asker.ask(question, { moveFocus: true, ...opts });
 
 // The one-time choice, inside the answer area: two buttons and what each means. Until one is pressed nothing is sent;
-// the question waits in `pending` and is asked the way chosen.
-let pending = null;
+// the question waits in the choice flow and is asked the way chosen (ask-page.js).
+const choice = choiceFlow({ store, sync: syncMode, ask });
 function choiceCard() {
   return make('div', { class: 'answer-choice' },
     quiet('choice-what', 'With AI, your question is sent to Anthropic’s Claude to write an answer from the library’s checked lines; our own log is to '
@@ -248,12 +213,7 @@ answer.addEventListener('click', (e) => {
   const ai = e.target.closest('.ask-ai[data-q]');
   if (ai) { ask(ai.dataset.q); return; }   // asked by a press, so it may be sent
   const b = e.target.closest('[data-choose]');
-  if (!b || !pending) return;
-  store.choose(b.dataset.choose);
-  syncMode();
-  const { question, opts } = pending;
-  pending = null;
-  ask(question, { ...opts, fromAddress: false });   // the press is the ask, also for a question that came from the address
+  if (b) choice.press(b.dataset.choose);
 });
 
 // Writes into the answer area: `draw` fills the body and returns the heading. The heading and the starting points step
@@ -363,7 +323,7 @@ answer.addEventListener('click', (e) => {
 });
 function rest() {
   asker.cancel();   // an answer still on its way is dropped (a stream is closed), and the button goes back to rest
-  pending = null;
+  choice.drop();
   clearTimeout(slow);
   button.removeAttribute('aria-busy');
   buttonName.textContent = 'Ask';
@@ -515,7 +475,9 @@ function fromAddress() {
   box.value = question;
   grow();
   read();
-  ask(question, { fromAddress: true });
+  // A starting point followed from another page marked its question (intent.js): that one is a deliberate ask. Any other
+  // question in the address (a reload, Back, Forward, a typed or shared link) is never sent on its own.
+  ask(question, { fromAddress: !takeIntent(question, () => sessionStorage) });
 }
 addEventListener('hashchange', fromAddress);
 addEventListener('popstate', fromAddress);

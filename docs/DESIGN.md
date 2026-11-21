@@ -356,6 +356,7 @@ on-device switch, the guide disclosed as an AI once). The order is in `web/js/as
 | The first AI answer on a device opens with one quiet line ("Written for you by an AI guide, from the library's checked lines", linking to how AI answers work); later answers carry a small outlined mark | Said once in full, then marked, so it is never hidden and never nags |
 | When the AI guide cannot answer, the device answer stands in under one quiet line that says so | The reader always gets an answer, and is told which kind |
 | A question from the address (Back, Forward, a reload, a saved link) is never sent on its own: a kept answer from this visit, else the device answer under a quiet line with an "Ask the AI guide" button | Moving through history must not spend money or send words again without a press |
+| A starting point followed from another page asks the AI guide at once: following the link leaves a one-shot marker with its question in sessionStorage, and the home page counts the address question as an ask only when it matches, then removes the marker | A press on a starting point is an ask; a marker in the address would travel with a shared link and send again |
 
 ## Recorded exceptions to our own checklists
 

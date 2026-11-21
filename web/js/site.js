@@ -1,6 +1,8 @@
 // Site chrome: the menu of life areas, the notice, the theme choice, the header search, copying a
 // verse, and links to pages a partial build has not written yet.
 
+import { markIntent } from './intent.js';
+
 const menu = document.getElementById('site-menu');
 const toggles = [...document.querySelectorAll('.menu-toggle, .menu-open')];
 // Below this width the menu is a full screen sheet (modal); above it, a panel under the header.
@@ -93,6 +95,15 @@ notice?.querySelector('.notice-close').addEventListener('click', dismiss);
 document.addEventListener('keydown', (e) => {
   if (e.key !== 'Escape') return;
   if (menu && menu.open) { e.preventDefault(); closeMenu(); } else dismiss();
+});
+
+// A starting point on another page is a link to the home page with the question after #q=: following it is a
+// deliberate ask, so the question is marked for home.js, once (intent.js). Nothing is marked for a link opened in a new
+// tab or window, which the reader then asks with a press.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href*="#q="]');
+  if (!a || a.hasAttribute('data-soon') || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (a.target && a.target !== '_self')) return;
+  markIntent(a.href, new URL((document.getElementById('main')?.dataset.root || '') || './', location.href).href, () => sessionStorage);
 });
 
 // A link to a page this build does not include yet says so, instead of opening a missing page.
