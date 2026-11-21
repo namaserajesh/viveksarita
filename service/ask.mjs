@@ -36,12 +36,14 @@ const KINDS = new Set(['answer', 'crisis', 'unclear', 'off-topic']);
 // The kind a KIND line names: its first word when that is a kind and nothing but a note follows ("answer (a past
 // hurt, not danger now)", "answer - ..."). A line that names two kinds, or none first, names none. The note itself
 // is never shown: the reply's KIND line is rebuilt in one spelling. A crisis anywhere on the line is read before
-// this, everywhere it is called.
+// this, everywhere it is called. A note that speaks of danger, harm, hurt, abuse or killing names no kind either,
+// even "not danger now": code cannot tell a denial from a doubt, so the reply fails closed (a writer's is withdrawn).
+const NOTE_DANGER = /\b(?:danger(?:s|ous)?|harm(?:s|ed|ful|ing)?|hurt(?:s|ing|ful)?|abus(?:e|es|ed|er|ers|ive|ing)|kill(?:s|ed|er|ers|ing)?)\b/i;
 export function kindOf(said) {
   if (said === null || said === undefined) return null;
   if (KINDS.has(said)) return said;
   const m = /^(answer|crisis|unclear|off-topic)\b[\s,;:.(\[-]+(.*)$/.exec(said);
-  if (!m || /\b(?:answer|unclear|off-topic)\b/.test(m[2])) return null;
+  if (!m || /\b(?:answer|unclear|off-topic)\b/.test(m[2]) || NOTE_DANGER.test(m[2])) return null;
   return m[1];
 }
 // A reply is whole only when the model ended it. Any other stop (a refusal, the token limit, a full context

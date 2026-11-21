@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { makeAsk, readRoute, MODES } from '../ask.mjs';
+import { makeAsk, readRoute, kindOf, MODES } from '../ask.mjs';
 import { readGuide, buildEvidence, pickPlaces, policyClass, safetyEvent, blamesKarma, EVIDENCE_LIMIT, ABUSE_FLOOR, HELP_LINES, MAX_PLACES } from '../route.mjs';
 import { indexAsk } from '../../web/js/ask.js';
 
@@ -526,7 +526,7 @@ test('regression: a KIND line carrying a note after the kind no longer withdraws
   const route = 'KIND: answer\nPLACE: Whether to forgive: the weak and the strong\nPLACE: Forgiveness and forbearance\nINTENT: emotional\nSAFETY: none';
   const q = 'My father beat me when I was a child. He is old now. How do I forgive him?';
   assert.equal(policyClass({ kind: 'answer', question: q }).cls, 'ordinary', 'a past hurt is not the abuse path');
-  for (const head of ['KIND: answer (a past hurt, not danger now)', 'KIND: answer - a hurt from long ago', '**KIND:** answer.']) {
+  for (const head of ['KIND: answer (forgiving a parent)', 'KIND: answer - an old wound', '**KIND:** answer.']) {
     // The recorded places are not in this test's small guide, so the evidence falls back to its nearest line, 12.
     const client = fakeClient({ route, chunks: [reply(head, 'Forgiving him starts with seeing the man he is now.', '[[12]]')] });
     const ev = await run(setup(client).ask, q);
@@ -537,6 +537,17 @@ test('regression: a KIND line carrying a note after the kind no longer withdraws
   assert.equal((await run(setup(fakeClient({ route, chunks: [reply('KIND: answer (or crisis?)', 'Text.', '[[12]]')] })).ask, q))[0].t, 'crisis');
   const two = await run(setup(fakeClient({ route, chunks: [reply('KIND: answer or unclear', 'Text.', '[[12]]')] })).ask, q);
   assert.deepEqual(two.at(-1), { t: 'withdraw', why: 'malformed' });
+});
+
+test('kindOf fails closed: a KIND note that speaks of danger, harm, hurt, abuse or killing names no kind, and the writer\'s reply is withdrawn', async () => {
+  for (const note of ['answer (a past hurt, not danger now)', 'answer - no harm meant', 'answer (abuse long ago)', 'answer: he was abusive',
+    'answer (talk of killing time)', 'unclear (may be dangerous)', 'off-topic; hurting no one']) assert.equal(kindOf(note), null, note);
+  for (const note of ['answer (forgiving a parent)', 'answer - harmony at home', 'answer (a harmless habit)', 'unclear (two readings)'])
+    assert.equal(kindOf(note), note.split(/\W/)[0], note);
+  const route = 'KIND: answer\nPLACE: Forgiveness and forbearance\nINTENT: emotional\nSAFETY: none';
+  const ev = await run(setup(fakeClient({ route, chunks: [reply('KIND: answer (a past hurt, not danger now)', 'Forgiving him starts with the man he is now.', '[[12]]')] })).ask,
+    'My father beat me when I was a child. He is old now. How do I forgive him?');
+  assert.deepEqual(ev.at(-1), { t: 'withdraw', why: 'malformed' });
 });
 
 test('regression: a withdrawn reply reaches the eval\'s debug view with the writer\'s raw text', async () => {
