@@ -150,6 +150,18 @@
    "audit-supplement-2"
   ],
   "passed": true,
+  "repairs": [
+   {
+    "concept": "dama",
+    "from_sha256": "ecf12e802c28d4b15e5f0e54414c02133520d4b49685c017d6975982d7896690",
+    "line": 17,
+    "new_evidence": "दाम्यत",
+    "old_evidence": "दम्यत",
+    "reason": "Brihadaranyaka 5.2.3 re-based on the 1916 print (f8e2e46), which reads दाम्यत; the tag's verdict stands, only its evidence word follows the stored text (Rajesh Namase, 2026-11-21: yes to the repair pass)",
+    "to_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
+    "verse": "v:Brihadaranyaka Upanishad 5.2.3"
+   }
+  ],
   "samples": {
    "audit": {
     "ci95": [
@@ -225,7 +237,7 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "ecf12e802c28d4b15e5f0e54414c02133520d4b49685c017d6975982d7896690",
+  "tags_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
   "threshold": 0.9
  },
  "baseline": {
