@@ -316,6 +316,31 @@ test('picker+writer: a pick with no line the pack holds falls back to the device
   assert.equal(client.calls.length, 1);
 });
 
+test('picker+writer: a picker that writes the whole answer picks by its marks, in their order', async () => {
+  const client = fakeClient({ pick: reply('KIND: answer', 'READING: You lost your job.', '', 'Start here.', '', '[[12]]', '', 'Then.', '', '[[999]]', '[[0]]', '[[s1]]', 'STEP: Rest.'), chunks: [GOOD] });
+  const { ask } = setup('picker+writer', client);
+  const ev = await collect(await ask(body('I was fired today')));
+  const narrowed = client.calls[1].params.system[1].text;
+  assert.ok(narrowed.indexOf('12 | Ramayana') < narrowed.indexOf('0 | Bhagavad Gita') && narrowed.includes('s1 | A Stoic') && !narrowed.includes('999'));
+  assert.equal(ev.at(-1).t, 'end');
+});
+
+test('picker+writer: a LINES row present but empty still withdraws; marks elsewhere do not stand in for it', async () => {
+  const client = fakeClient({ pick: 'KIND: answer\nLINES: none\nSAYING: none\n[[0]]' });
+  assert.deepEqual(await collect(await setup('picker+writer', client).ask(body('I was fired today'))), [{ t: 'withdraw', why: 'empty' }]);
+  assert.equal(client.calls.length, 1);
+});
+
+test('picker+writer: a dressed LINES label is still read', async () => {
+  for (const pick of ['KIND: answer\nLINES (best first): #12; 0.\nSAYING: s1', 'KIND: answer\n**Line:** 12, 0\nSAYINGS: s1']) {
+    const client = fakeClient({ pick, chunks: [GOOD] });
+    await collect(await setup('picker+writer', client).ask(body('I was fired today')));
+    const narrowed = client.calls[1]?.params.system[1].text || '';
+    assert.ok(narrowed.indexOf('12 | Ramayana') > 0 && narrowed.indexOf('12 | Ramayana') < narrowed.indexOf('0 | Bhagavad Gita'), pick);
+    assert.ok(narrowed.includes('s1 | A Stoic'), pick);
+  }
+});
+
 test('single: an answer may quote any line in the pack, at most three and one saying', async () => {
   const { ask } = setup('single', fakeClient({ chunks: [reply('KIND: answer', 'One.', '[[2]]', '[[3]]', '[[0]]', '[[1]]', '[[s0]]', '[[s1]]', '[[2]]')] }));
   assert.deepEqual(linesOf(await collect(await ask(body('I was fired today')))), ['KIND: answer', 'One.', '[[2]]', '[[3]]', '[[0]]', '[[s0]]']);
@@ -568,4 +593,15 @@ test('picker+writer: the picker writing a crisis KIND off-format is a crisis, an
 test('picker+writer: the picker writing a short kind off-format still shows it', async () => {
   const { ask } = setup('picker+writer', fakeClient({ pick: '**KIND:** unclear\nASK: Who will not speak to you?' }));
   assert.deepEqual(linesOf(await collect(await ask(body('they will not speak')))), ['KIND: unclear', 'ASK: Who will not speak to you?']);
+});
+
+test('a named situation leads with its own first line, and fills an empty pick', async () => {
+  const { readPick, situationKey } = await import('../ask.mjs');
+  const known = { lines: new Set([5, 9, 12, 40]), sayings: new Set([1]), situations: new Map([[situationKey('Lost money, a job or a home'), [12, 40]]]) };
+  const a = readPick('KIND: answer\nSITUATION: "Lost money, a job or a home."\nLINES: 5, 9', known);
+  assert.deepEqual(a.lines, [12, 5, 9]);
+  const b = readPick('KIND: answer\nSITUATION: lost money, a job or a home\nLINES:', known);
+  assert.deepEqual(b.lines, [12, 40]);
+  const c = readPick('KIND: answer\nSITUATION: none\nLINES: 9, 5', known);
+  assert.deepEqual(c.lines, [9, 5]);
 });

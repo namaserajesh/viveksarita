@@ -77,7 +77,9 @@ const TEXT_WORD = /\b(?:texts?|verses?|scriptures?|slokas?|shlokas?|sutras?)\b/i
 const QUOTES = { '"': '"', '“': '”', '«': '»', '„': '“' };   // an opening mark and the mark that closes it
 
 // The narrowed pack the writer reads opens with this, so it knows why it sees so few lines.
-const NARROWED = 'This pack is narrowed to the lines chosen for this question. Quote only these.';
+// The lines follow in the picker's order, best first; the writer is told so, since the first line it quotes
+// is the one the answer leads from.
+const NARROWED = 'This pack is narrowed to the lines chosen for this question, the best fit first. Quote only these, and bring in the first one first.';
 
 // ---------------------------------------------------------------------------------------------------------
 // The pack, read once: its build id, its lines and sayings by number, and the names of the texts it quotes.
@@ -86,13 +88,18 @@ export function readPack(text) {
   const rows = String(text).split('\n');
   const build = /^BUILD (\S+)$/.exec(rows[0] || '')?.[1];
   if (!build) throw new Error('the pack does not start with its BUILD line');
-  const lines = new Map(), sayings = new Map(), names = new Set();
+  const lines = new Map(), sayings = new Map(), situations = new Map(), names = new Set();
   let section = '';
   for (const row of rows) {
+    if (row.startsWith('SITUATIONS:')) { section = 'situations'; continue; }
     if (row.startsWith('LINES:')) { section = 'lines'; continue; }
     if (row.startsWith('SAYINGS FROM OTHER TRADITIONS:')) { section = 'sayings'; continue; }
     if (!row.trim()) { section = ''; continue; }
-    if (section === 'lines') {
+    if (section === 'situations') {
+      // name | area > theme | lines 12, 40 | ...: the lines the library chose for this situation, best first.
+      const m = /^[-*\s]*([^|]+?) \| [^|]* \| lines ([\d, ]+)/.exec(row);   // each row is a list item: "- name | ..."
+      if (m) situations.set(situationKey(m[1]), m[2].split(/[, ]+/).filter(Boolean).map(Number));
+    } else if (section === 'lines') {
       const m = /^(\d+) \| ([^|]+) \|/.exec(row);
       if (!m) continue;
       lines.set(Number(m[1]), row);
@@ -103,8 +110,10 @@ export function readPack(text) {
       if (m) sayings.set(Number(m[1]), row);
     }
   }
-  return { build, text: String(text), lines, sayings, names: [...names].sort() };
+  return { build, text: String(text), lines, sayings, situations, names: [...names].sort() };
 }
+// A situation's name as the picker may write it back: case, quotes and trailing marks do not matter.
+export const situationKey = (name) => String(name).toLowerCase().replace(/["'`*_]/g, '').replace(/[\s.:;,]+$/, '').replace(/\s+/g, ' ').trim();
 
 // ---------------------------------------------------------------------------------------------------------
 // Folding. `fold` takes accents off for comparing words; `foldRoman` gives one spelling to the many ways a
@@ -457,6 +466,7 @@ export function cost(model, usage) {
 //            never changes what the reader got
 //   turnKey  the secret that signs earlier turns
 //   effort   'low' by default; tuned in phase 3. maxTokens: { picker, writer }
+//   debug    true only in tools/eval_ask.mjs: adds one { t: 'debug' } event with the picker's raw reply
 
 export function makeAsk(config) {
   const lib = config.library;
@@ -475,7 +485,7 @@ export function makeAsk(config) {
   const capUsd = config.capUsd ?? 5, stopShare = config.stopShare ?? 0.9;
   const effort = config.effort || 'low';
   const maxTokens = { picker: 4000, writer: 8000, ...config.maxTokens };
-  const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()) };
+  const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()), situations: pack.situations };
   const keyP = hmacKey(config.turnKey);
   const now = config.now || (() => new Date());
   const sign = async (q, reply) => b64url(await crypto.subtle.sign('HMAC', await keyP, turnBytes(lib.BUILD, q, reply)));
@@ -552,6 +562,9 @@ export function makeAsk(config) {
       if (picked.usage) await spend(models.picker, picked.usage);
       const text = (picked.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
       const choice = readPick(text, all);
+      // The eval's debug view: the picker's own reply, so a miss can be traced to its cause. Never set by the
+      // site's wrappers, so a reader never receives it.
+      if (config.debug) yield { t: 'debug', picker: text, situation: choice.situation, lines: choice.lines };
       // A crisis outranks everything, even a reply that stopped early; then only a finished reply is read.
       if (choice.kind === 'crisis') { record.crisis = true; record.kind = 'crisis'; yield { t: 'crisis' }; return; }
       if (!DONE.has(picked.stop_reason)) {
@@ -644,9 +657,17 @@ const stopWhy = (stop) => (stop === 'refusal' ? 'refusal' : stop === 'max_tokens
 
 // The picker's reply: KIND, then LINES and SAYING for an answer. Only marks the pack holds survive, at
 // most three lines and one saying, each once. A KIND line that says crisis anywhere makes it a crisis.
+// The label may be dressed ("LINE:", "LINES (best first):", "#179", "179;"). A picker that wrote the whole
+// answer instead, in the rules' own shape, picked by its marks: with no LINES or SAYING row at all, its
+// [[n]] and [[sN]] marks are the pick, in the order written (the first measured run lost 25 answers there).
 export function readPick(text, known) {
-  const out = { kind: '', lines: [], sayings: [] };
+  const out = { kind: '', lines: [], sayings: [], situation: '' };
   const rows = String(text).split('\n');
+  let labeled = false;
+  const take = (isSaying, n) => {
+    if (!isSaying && known.lines.has(n) && !out.lines.includes(n) && out.lines.length < MAX_LINE_MARKS) out.lines.push(n);
+    if (isSaying && known.sayings.has(n) && !out.sayings.includes(n) && out.sayings.length < MAX_SAYINGS) out.sayings.push(n);
+  };
   for (const raw of rows) {
     const said = readKind(raw);
     if (said !== null) {
@@ -654,15 +675,29 @@ export function readPick(text, known) {
       else if (!out.kind) out.kind = KINDS.has(said) ? said : '';
       continue;
     }
-    const m = /^[\s*_#>`-]*(LINES|SAYING)[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
+    const sit = /^[\s*_#>`-]*SITUATION[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
+    if (sit) {
+      const key = situationKey(sit[1]);
+      if (known.situations?.has(key)) out.situation = key;
+      continue;
+    }
+    const m = /^[\s*_#>`-]*(LINES?|SAYINGS?)(?:\s*\([^)]{0,40}\))?[\s*_`]*:[\s*_`]*(.*)$/i.exec(raw);
     if (!m) continue;
-    const label = m[1].toUpperCase();
-    for (const tok of m[2].split(/[,\s*_`]+/)) {
-      const t = /^(?:\[\[)?(s?)(\d{1,5})(?:\]\])?$/.exec(tok);
-      if (!t) continue;
-      const n = Number(t[2]);
-      if (label === 'LINES' && !t[1] && known.lines.has(n) && !out.lines.includes(n) && out.lines.length < MAX_LINE_MARKS) out.lines.push(n);
-      if (label === 'SAYING' && t[1] && known.sayings.has(n) && !out.sayings.includes(n) && out.sayings.length < MAX_SAYINGS) out.sayings.push(n);
+    labeled = true;
+    const isSaying = m[1].toUpperCase().startsWith('SAYING');
+    for (const tok of m[2].split(/[,;\s*_`]+/)) {
+      const t = /^(?:\[\[)?#?(s?)(\d{1,5})(?:\]\])?[.:)]*$/.exec(tok);
+      if (t && Boolean(t[1]) === isSaying) take(isSaying, Number(t[2]));
+    }
+  }
+  if (out.kind === 'answer' && !labeled) for (const [, s, n] of String(text).matchAll(MARK)) take(Boolean(s), Number(n));
+  // A named situation decides the lead: its first line, the one the library chose for exactly this case, goes
+  // first, and the picker's other lines follow. With no lines of its own, the situation's lines are the pick.
+  if (out.kind === 'answer' && out.situation) {
+    const own = known.situations.get(out.situation).filter((n) => known.lines.has(n));
+    if (own.length) {
+      const rest = out.lines.filter((n) => n !== own[0]);
+      out.lines = [own[0], ...(rest.length ? rest : own.slice(1))].slice(0, MAX_LINE_MARKS);
     }
   }
   // The last net, as in the writer's shape: no readable kind, and the first line says crisis.
