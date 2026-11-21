@@ -60,6 +60,12 @@ class Library:
         self.shown = {t['id'] for t in texts.TEXTS}
         self.all_texts = {t['id'] for t in texts.ALL}
         self.nodes = {n['id']: n for n in graph['nodes'] if on_site(n, self.shown)}
+        # The counts the pages print (verses, texts) leave out a text this build does not show. Off-site sayings stay
+        # in the graph's own count, as before.
+        held = collections.Counter(n['type'] for n in graph['nodes']
+                                   if n['type'] in ('verse', 'text') and n.get('file') not in OFF_SITE and n['id'] not in self.nodes)
+        if held:
+            self.meta = {**self.meta, 'nodes': {k: v - held.get(k, 0) for k, v in self.meta['nodes'].items()}}
         self.edges = [e for e in graph['edges'] if e['s'] in self.nodes and e['t'] in self.nodes]
         for n in self.nodes.values():   # a ladder or a dialogue is curated whole: it cannot lose a step
             lost = [st['v'] for st in n.get('steps', []) if st['v'] not in self.nodes]
