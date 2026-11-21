@@ -1,7 +1,8 @@
-// Leaf by leaf: a chapter read one verse at a time, the way a manuscript is read, one leaf and then the
-// next. The whole screen is a cover: the text's pigment along the top, the thread at the left with a knot
-// at the verse's number, the Sanskrit large, our meaning under it. The arrow keys, a swipe, the two
-// buttons or the thread along the foot turn the leaves; the last leaf closes the chapter and offers the
+// Leaf by leaf: a chapter read one verse at a time, the way a pothi is read, one leaf and then the next.
+// The screen is the text's cloth wrap; on it lies the leaf, paper with ruled margins, the string hole on
+// the thread at the left and the leaf's number at the right, and under it the edges of the leaves still
+// to read. The arrow keys, a swipe, the two buttons or the thread along the foot turn the leaves: the
+// leaf lifts over its top edge, as a pothi leaf does. The last leaf closes the chapter and offers the
 // next one. Every word shown is taken from the chapter page itself: nothing is fetched, nothing is changed.
 
 import { el } from './dom.js';
@@ -22,35 +23,53 @@ if (verses.length && rows.length) {
   const close = el('button', { class: 'icon-btn byleaf-close', type: 'button', 'aria-label': 'Close and go back to the chapter' });
   close.innerHTML = ARROW('M6 6l12 12M18 6L6 18');
   const stage = el('div', { class: 'byleaf-stage', 'aria-live': 'polite' });
+  // The book: the leaves still to read lie under the open leaf, so their edges show how much is left.
+  const pile = el('div', { class: 'byleaf-pile', 'aria-hidden': 'true' });
+  const book = el('div', { class: 'byleaf-book' }, pile);
+  stage.append(book);
+  const short = (reader.dataset.name || '').split(',')[0];
   const prev = el('button', { class: 'byleaf-turn byleaf-prev', type: 'button', 'aria-label': 'The verse before' });
   prev.innerHTML = ARROW('M14.5 5l-7 7 7 7');
   const next = el('button', { class: 'byleaf-turn byleaf-next', type: 'button', 'aria-label': 'The next verse', autofocus: true });
   next.innerHTML = ARROW('M9.5 5l7 7-7 7');
   const thread = el('input', { class: 'byleaf-thread', type: 'range', min: '0', max: String(last), step: '1', value: '0', 'aria-label': 'Place in the chapter' });
   const hint = el('p', { class: 'byleaf-hint', text: 'Arrow keys or a swipe turn the leaf' });
-  const dialog = el('dialog', { class: 'byleaf surface-cover', 'aria-labelledby': 'byleaf-title', 'data-pig': reader.dataset.pig || false },
+  // What can be done with the open verse (copy, save, share) sits on the cloth under the book, never on the
+  // leaf itself: a manuscript leaf carries only its words, its margins and its number.
+  const tools = el('div', { class: 'byleaf-tools' });
+  const dialog = el('dialog', { class: 'byleaf surface-pig', 'aria-labelledby': 'byleaf-title', 'data-pig': reader.dataset.pig || false },
     el('div', { class: 'byleaf-in' },
       el('header', { class: 'byleaf-top' }, where, count, close),
       stage,
-      el('footer', { class: 'byleaf-foot' }, prev, el('div', { class: 'byleaf-rail' }, thread, hint), next)));
+      el('footer', { class: 'byleaf-foot' }, tools, prev, el('div', { class: 'byleaf-rail' }, thread, hint), next)));
   document.body.append(dialog);
 
   const ref = (v) => v.querySelector('.rv-num a')?.textContent || '';
 
+  // A leaf of the book: the string hole on the thread in the left margin, the words between the two ruled
+  // margins, and in the right margin the book's short name and the leaf's number, as a manuscript carries them.
+  function sheet(cls, folio, ...words) {
+    return el('article', { class: 'byleaf-leaf surface-leaf' + cls },
+      el('span', { class: 'byleaf-hole', 'aria-hidden': 'true' }),
+      el('div', { class: 'byleaf-body' }, ...words),
+      el('div', { class: 'byleaf-margin', 'aria-hidden': 'true' },
+        el('span', { class: 'byleaf-short', text: short }), folio ? el('span', { class: 'byleaf-folio', text: folio }) : null));
+  }
+
   // One verse as a leaf, built from its block on the page.
-  function leafOf(v) {
-    const leaf = el('article', { class: 'byleaf-leaf' + (v.classList.contains('rv-care') ? ' byleaf-care' : '') });
+  function leafOf(v, i) {
+    const words = [];
     const heading = v.previousElementSibling;
-    if (heading?.classList.contains('rv-section')) leaf.append(el('p', { class: 'byleaf-section', text: heading.textContent }));
-    leaf.append(el('p', { class: 'byleaf-ref', text: ref(v) }));
-    for (const part of v.querySelectorAll('.rv-sa > *')) leaf.append(part.cloneNode(true));
+    if (heading?.classList.contains('rv-section')) words.push(el('p', { class: 'byleaf-section', text: heading.textContent }));
+    words.push(el('p', { class: 'byleaf-ref', text: ref(v) }));
+    for (const part of v.querySelectorAll('.rv-sa > *')) words.push(part.cloneNode(true));
     for (const part of v.querySelectorAll('.rv-en > *')) {
-      if (part.matches('.rv-ties, .rv-check')) continue;   // the ties and the check stay on the chapter page, one step away
+      if (part.matches('.rv-ties, .rv-check, .rv-actions')) continue;   // the ties and the check stay on the chapter page; the actions go under the book
       const copy = part.cloneNode(true);
       if (part.matches('.rv-meaning')) copy.className = 'byleaf-en';
-      leaf.append(copy);
+      words.push(copy);
     }
-    return leaf;
+    return sheet(v.classList.contains('rv-care') ? ' byleaf-care' : '', String(i + 1), ...words);
   }
 
   // The leaf after the last verse: the chapter's own closing words, and the way on.
@@ -59,7 +78,7 @@ if (verses.length && rows.length) {
     const on = reader.querySelector('.pager-next');
     const again = el('button', { class: 'btn btn-quiet', type: 'button', text: 'Read it again' });
     again.addEventListener('click', () => show(0, -1));
-    return el('article', { class: 'byleaf-leaf byleaf-end' },
+    return sheet(' byleaf-end', '',
       iti ? el('p', { class: 'byleaf-iti', lang: 'sa', text: iti.textContent }) : null,
       el('p', { class: 'byleaf-en', text: words ? words.textContent : 'Here the chapter ends.' }),
       el('p', { class: 'byleaf-on' },
@@ -67,12 +86,35 @@ if (verses.length && rows.length) {
         again));
   }
 
+  // The edges under the open leaf: one for every few leaves still to read, at most six, none on the last.
+  function stack() {
+    const left = last - at, edges = left ? Math.max(1, Math.round((6 * left) / last)) : 0;
+    pile.replaceChildren(...Array.from({ length: edges }, (_, k) => el('span', { style: `--k:${k + 1}` })));
+  }
+
+  // A turn is one leaf rotating about its top edge, as a pothi leaf is lifted and laid over. Past edge-on the
+  // leaf's back is hidden, so it leaves the eye at the moment it would in the hand.
+  const UP = 'perspective(2600px) rotateX(96deg)', TURN_MS = 480;
+  const shade = (el, from, to, easing) => el.animate([{ opacity: from }, { opacity: to }], { duration: TURN_MS, easing, pseudoElement: '::after' });
+  let grow = null;
   function show(i, direction) {
     at = Math.max(0, Math.min(last, i));
-    const leaf = at === last ? endLeaf() : leafOf(verses[at]);
-    stage.replaceChildren(leaf);
+    const leaf = at === last ? endLeaf() : leafOf(verses[at], at);
+    const fromH = book.getBoundingClientRect().height;
+    grow?.cancel();
+    for (const gone of book.querySelectorAll('.byleaf-gone')) gone.remove();   // a turn still running ends at once
+    const old = book.querySelector('.byleaf-leaf');
+    if (old) {
+      for (const a of old.getAnimations({ subtree: true })) a.cancel();
+      old.classList.remove('byleaf-over');
+      old.replaceWith(leaf);
+    } else book.append(leaf);
+    const src = at < last ? verses[at].querySelector('.rv-actions') : null;
+    tools.replaceChildren(...(src ? [...src.cloneNode(true).childNodes] : []));
+    stack();
     stage.scrollTop = 0;
-    // A long verse steps its type down until the leaf fits the screen; past the last step the leaf scrolls.
+    // A long verse steps its type down until the leaf fits the screen; the type never goes below a reading
+    // size, so past that the leaf scrolls.
     for (const scale of [1, 0.86, 0.74, 0.64]) {
       leaf.style.setProperty('--leaf-scale', scale);
       if (stage.scrollHeight <= stage.clientHeight + 1) break;
@@ -81,12 +123,49 @@ if (verses.length && rows.length) {
     thread.value = String(at);
     thread.setAttribute('aria-valuetext', at === last ? 'The end of the chapter' : `Verse ${ref(verses[at])}`);
     thread.style.setProperty('--at', last ? at / last : 0);
+    // A button that turns off while it has focus would drop focus to the page, and the keys with it: hand focus
+    // first to the closing leaf's way on, or to the other button.
+    const off = (at === last && document.activeElement === next) ? (leaf.querySelector('.byleaf-on a, .byleaf-on button') || prev)
+      : (at === 0 && document.activeElement === prev) ? next : null;
     prev.disabled = at === 0;
     next.disabled = at === last;
-    if (direction && !still()) {
-      leaf.animate([{ opacity: 0, transform: `translateX(${direction * 28}px)` }, { opacity: 1, transform: 'none' }],
-        { duration: 180, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)' });
+    off?.focus({ preventScroll: true });
+    if (!direction || !old) return after();
+    if (still() || Math.abs(direction) !== 1) {   // a jump along the thread, or reduced motion: a short fade
+      leaf.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, easing: 'ease-out' });
+      return after();
     }
+    // The old leaf stays in the book for the length of the turn, pinned at its own height.
+    const oldH = fromH;
+    old.classList.add('byleaf-gone');
+    if (direction < 0) old.classList.add('byleaf-under');
+    old.style.height = `${oldH}px`;
+    old.setAttribute('aria-hidden', 'true');
+    old.inert = true;
+    book.prepend(old);
+    const done = () => old.remove();
+    if (direction > 0) {
+      // Forward: the leaf lifts, slow at first and quicker as it rises; the leaf under it comes out of its shadow.
+      old.animate([{ transform: 'none' }, { transform: UP }], { duration: TURN_MS, easing: 'cubic-bezier(0.3, 0.05, 0.62, 0.6)' }).finished.then(done, done);
+      shade(old, 0, 0.3, 'ease-in');
+      shade(leaf, 0.22, 0, 'ease-out');
+    } else {
+      // Back: the leaf before comes down over the top edge and settles; the one it covers goes into its shadow.
+      leaf.classList.add('byleaf-over');
+      const land = leaf.animate([{ transform: UP }, { transform: 'none' }], { duration: TURN_MS, easing: 'cubic-bezier(0.28, 0.5, 0.58, 1)' });
+      land.finished.then(() => { leaf.classList.remove('byleaf-over'); done(); }, () => {});
+      shade(leaf, 0.3, 0, 'ease-out');
+      shade(old, 0, 0.22, 'ease-in');
+    }
+    // A taller or shorter verse: the book grows or shrinks with the turn instead of jumping.
+    const toH = book.getBoundingClientRect().height;
+    if (Math.abs(toH - fromH) > 1) {
+      grow = book.animate([{ height: `${fromH}px` }, { height: `${toH}px` }], { duration: TURN_MS * 0.8, easing: 'cubic-bezier(0.3, 0.1, 0.25, 1)' });
+      grow.finished.then(() => { grow = null; }, () => {});
+    }
+    after();
+  }
+  function after() {
     document.dispatchEvent(new Event('leaves'));   // the site script marks a saved line and adds the picture button
     if (at < last) {
       // The place is noted on this device, as the chapter page notes it, so "Continue reading" comes back here.
@@ -100,7 +179,7 @@ if (verses.length && rows.length) {
   prev.addEventListener('click', () => turn(-1));
   next.addEventListener('click', () => turn(1));
   close.addEventListener('click', () => dialog.close());
-  thread.addEventListener('input', () => { const to = Number(thread.value); show(to, Math.sign(to - at)); });
+  thread.addEventListener('input', () => { const to = Number(thread.value); show(to, to - at); });
   dialog.addEventListener('keydown', (e) => {
     if (e.target === thread || e.altKey || e.ctrlKey || e.metaKey) return;   // the thread moves by its own keys
     const busy = e.target.closest('button, a, input');
@@ -147,7 +226,8 @@ if (verses.length && rows.length) {
   }
   // Closing lands on the verse that was being read, with its address, so the place can be shared.
   function land() {
-    stage.replaceChildren();
+    for (const leaf of book.querySelectorAll('.byleaf-leaf')) leaf.remove();
+    pile.replaceChildren();
     document.dispatchEvent(new Event('leaves'));
     if (at === opened) { opener?.focus(); return; }
     const verse = verses[Math.min(at, last - 1)];
