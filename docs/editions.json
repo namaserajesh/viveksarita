@@ -93,7 +93,7 @@
   },
   {
    "id": "sa-wikisource-vedic",
-   "title": "Vedic, Brahmana and Upanishad passages (Rigveda, Atharvaveda, Shukla Yajurveda, Aitareya Brahmana, seven Upanishads, Vedanga Jyotisha)",
+   "title": "Vedic and Brahmana passages (Rigveda, Atharvaveda, Shukla Yajurveda, Aitareya Brahmana, Vedanga Jyotisha)",
    "host": "Sanskrit Wikisource",
    "url": "https://sa.wikisource.org/",
    "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
@@ -109,25 +109,13 @@
     224201,
     310472,
     400069,
-    37761,
-    403120,
-    403128,
-    403129,
-    415828,
-    415078,
-    417713,
-    404064,
-    308886,
-    324627,
-    409248,
-    223782,
     203727,
     204701
    ],
    "retrieved": "2026-11-15 and 2026-11-16",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "attribution": "Vedic, Brahmana and Upanishad passages (Rigveda, Atharvaveda, Shukla Yajurveda, Aitareya Brahmana, seven Upanishads, Vedanga Jyotisha), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "attribution": "Vedic and Brahmana passages (Rigveda, Atharvaveda, Shukla Yajurveda, Aitareya Brahmana, Vedanga Jyotisha), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
    "witnesses": [
     "GRETIL e-texts of the Rigveda (Aufrecht), Isha, Katha, Taittiriya, Brihadaranyaka and Chandogya Upanishads (CC BY-NC-SA 4.0; compared, never stored)",
     "GRETIL Vedanga Jyotisha, Atharvaveda and Shatapatha Brahmana files (reference only; compared, never stored)",
@@ -135,7 +123,7 @@
    ],
    "changes": "Copied by script; corrections are listed with their reasons in the corrections log. Each correction is also noted in the Check line of the verse it touches.",
    "log": "scriptures/vedic/README.md#corrections-log",
-   "note": "The two Brihadaranyaka pages (revisions 308886 and 324627) are copies of GRETIL's Kanva e-text, which is CC BY-NC-SA; re-basing them on a public-domain print is pending (listed in the text's notes as not yet done)."
+   "note": "Until 2026-11-21 the Upanishad passages also came from Sanskrit Wikisource; those pages turned out to copy restricted e-texts, so every Upanishad line now rests on a public-domain print (the editions below) and the pages are compared only, never stored."
   },
   {
    "id": "sa-wikisource-chanakya",
@@ -285,36 +273,114 @@
   },
   {
    "id": "panini-office-brihadaranyaka-1916",
-   "title": "The Brihadaranyaka Upanishad, Panini Office, Allahabad, 1916, printed p. 533",
+   "title": "The Brihadaranyaka Upanishad, Panini Office, Allahabad, 1916 (second volume, Books 3 to 6)",
    "host": "a scan on the Internet Archive (item in.ernet.dli.2015.284174), read from the page image",
    "url": "https://archive.org/details/in.ernet.dli.2015.284174",
    "permalink": null,
    "revisions": [],
-   "retrieved": "2026-11-16",
+   "retrieved": "2026-11-16 and 2026-11-21",
    "license": "Public domain",
    "license_url": null,
    "attribution": "The Brihadaranyaka Upanishad (Panini Office, Allahabad, 1916); public domain, credited by choice.",
    "witnesses": [
-    "Works of Sri Sankaracharya, vol. 9, Vani Vilas Press, Srirangam, 1910 (archive.org wg1064), printed p. 611",
+    "Works of Sri Sankaracharya, vols. 9 and 10, Vani Vilas Press, Srirangam, 1910 (archive.org wg1064, wg1065), printed pp. 611 and 698",
     "Shankara's commentary as GRETIL and Sanskrit Wikisource (revision 119169) give it"
    ],
-   "changes": "Brihadaranyaka 4.4.5 re-based on this print on 2026-11-16, its page image read twice independently with matching results; the paragraph is set on one line, words unchanged. Listed in the corrections log.",
-   "log": "scriptures/vedic/README.md#corrections-log"
+   "changes": "Brihadaranyaka 4.4.5 re-based on this print on 2026-11-16 (printed p. 533) and 5.2.3 on 2026-11-21 (printed p. 601), each page image read twice independently with matching results; each paragraph set on one line, the dandas the e-text layout added dropped; 4.4.5 gains भवति and 5.2.3 reads दाम्यत, as the print does. Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "Printed in 1916; public domain as a work published before 1930."
   },
   {
    "id": "basu-upanishads-1911",
    "title": "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911",
-   "host": "a scan on the Internet Archive (item isakenakathapran00basu)",
+   "host": "a scan on the Internet Archive (item isakenakathapran00basu), read from the page images",
    "url": "https://archive.org/details/isakenakathapran00basu",
    "permalink": null,
    "revisions": [],
-   "retrieved": "2026-11-16",
+   "retrieved": "2026-11-21",
    "license": "Public domain",
    "license_url": null,
    "attribution": "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu (Panini Office, Allahabad, 1911); public domain, credited by choice.",
-   "witnesses": [],
-   "changes": "None yet: no verse is based on this print. It is read today as a witness for the Isha, Katha and Mundaka lines, and is the planned base for their re-base.",
-   "log": "scriptures/vedic/README.md#sources-and-rights"
+   "witnesses": [
+    "Works of Sri Sankaracharya, vols. 4 and 5, Vani Vilas Press, Srirangam, 1910 (archive.org wg1059, wg1060)",
+    "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131)"
+   ],
+   "changes": "Isha 1, 2 and 6, Katha 1.1.27 and 1.3.14, Mundaka 1.1.4, 1.1.5 and 3.1.6 re-based on this print on 2026-11-21, each page image read twice independently with matching results; accents dropped; one spelling change (Mundaka 3.1.6, the e-text's double avagraha dropped as the print sets it); the print's misprint जीविस्यामो in Katha 1.1.27 not followed. Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "Printed in 1911; public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-4-1910",
+   "title": "Works of Sri Sankaracharya, vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item wg1059), read from the page images",
+   "url": "https://archive.org/details/wg1059",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-21",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 4 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131), printed pp. 93 to 94",
+    "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911, printed p. 75 (its variant recorded)"
+   ],
+   "changes": "Katha 1.2.2 re-based on this print on 2026-11-21 (printed p. 153), its page image read in the re-base and again in a deeper check; the first line now joins मनुष्यमेत- / स्तौ across the line break as the print does. The 1911 print's योगक्षेमान् is recorded as a variant. Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "Printed in 1910; public domain as a work published before 1930."
+  },
+  {
+   "id": "anandashram-taittiriya-1889",
+   "title": "Taittiriyopanishat with Shankara's commentary and Anandagiri's gloss, ed. Vamanashastri Islampurkar, Anandashrama Sanskrit Series 12, Poona, 1889",
+   "host": "a scan on the Internet Archive (item Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series, file ASS_012), read from the page images",
+   "url": "https://archive.org/details/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-21",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Taittiriyopanishat, Anandashrama Sanskrit Series 12 (Poona, 1889); public domain, credited by choice.",
+   "witnesses": [
+    "Works of Sri Sankaracharya, vol. 6, Vani Vilas Press, Srirangam, 1910 (archive.org wg1061)"
+   ],
+   "changes": "Taittiriya 1.11.1 to 1.11.3, 3.10.1 and the peace chant re-based on this print on 2026-11-21 (printed pp. 26 to 28, 37, 91), each page image read twice independently with matching results; avagraha follows the print (वेदमनूच्याऽऽचार्यो); the 1.11.1 and 1.11.2 blocks end where the print's paragraphs end. Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "Printed in 1889; public domain as a work published before 1930."
+  },
+  {
+   "id": "anandashram-chandogya-1910",
+   "title": "Chandogyopanishat with Rangaramanuja's Prakashika, ed. Ganeshashastri Gokhale, Anandashrama Sanskrit Series 63, Poona, 1910",
+   "host": "a scan on the Internet Archive (item Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series, file ASS_063), read from the page images",
+   "url": "https://archive.org/details/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-21",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Chandogyopanishat, Anandashrama Sanskrit Series 63 (Poona, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Works of Sri Sankaracharya, vols. 6 and 7, Vani Vilas Press, Srirangam, 1910 (archive.org wg1061, wg1062)"
+   ],
+   "changes": "Chandogya 1.1.10, 7.1.2 to 7.1.4 and 7.23.1 re-based on this print on 2026-11-21 (printed pp. 257, 526, 527, 552), each page image read twice independently with matching results; avagraha follows the print (नाऽऽत्मविच्छ्रुतँ). Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "Printed in 1910; public domain as a work published before 1930."
+  },
+  {
+   "id": "anandashram-brihadaranyaka-1891",
+   "title": "Brihadaranyakopanishat with Shankara's commentary, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 15, Poona, 1891",
+   "host": "a scan on the Internet Archive (item Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series, file ASS_015), read from the page images",
+   "url": "https://archive.org/details/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-21",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Brihadaranyakopanishat, Anandashrama Sanskrit Series 15 (Poona, 1891); public domain, credited by choice.",
+   "witnesses": [
+    "Works of Sri Sankaracharya, vol. 8, Vani Vilas Press, Srirangam, 1910 (archive.org wg1063), printed p. 72"
+   ],
+   "changes": "Brihadaranyaka 1.3.28 re-based on this print on 2026-11-21 (printed p. 85), its page image read twice independently with matching results; avagraha follows the print (मृत्योर्माऽमृतं). Listed in the corrections log.",
+   "log": "scriptures/vedic/README.md#corrections-log",
+   "note": "Printed in 1891; public domain as a work published before 1930."
   }
  ]
 }
