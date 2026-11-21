@@ -100,7 +100,12 @@ if (fs.existsSync(built) && fs.existsSync(home)) {
   let off = 0, asked = 0;
   if (!W || !W.sits || !W.rows.some((r) => r.crisis && !r.abuse) || !W.rows.some((r) => r.abuse)) { off++; console.log('the home page does not carry the crisis and abuse rows and situation names'); }
   else {
-    const H = crisisIndex(W.rows, W.sits), B = indexAsk(JSON.parse(fs.readFileSync(built, 'utf8')));
+    // The fixed lines the page draws from this check must be exactly those of the Ask data, gates included.
+    const page = JSON.parse(fs.readFileSync(built, 'utf8'));
+    for (const key of ['cl', 'acl', 'al']) {
+      if (JSON.stringify(W[key] || []) !== JSON.stringify(page[key] || [])) { off++; console.log(`the home page carries ${key} ${JSON.stringify(W[key])}; ask.json has ${JSON.stringify(page[key])}`); }
+    }
+    const H = crisisIndex(W.rows, W.sits), B = indexAsk(page);
     for (const file of ['docs/ask/crisis-phrases.tsv', 'docs/ask/everyday-questions.tsv']) {
       for (const line of fs.readFileSync(path.join(root, file), 'utf8').split('\n')) {
         if (!line.trim() || line.startsWith('#') || /^(expect|lead)\t/.test(line)) continue;

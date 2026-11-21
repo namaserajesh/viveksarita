@@ -143,7 +143,8 @@ export const HELP_LINES = {
 };
 
 // The event for the two paths that never reach the writer. `calm` is the crisis reply's fixed lines and `abuse`
-// the abuse reply's, each as the build wrote them (approved by the owner and reviewed by a counselor, else none).
+// the abuse reply's, each as the build wrote them (approved by the owner and reviewed, by a counselor or the
+// owner-accepted guideline review, else none).
 // The crisis lines stay one per line. The abuse lines are sent run on as one paragraph, joined by a single space,
 // as the owner asked (Rajesh Namase, 2026-11-21: "don't show them as new line, add one after another"); '' when
 // the reply carries none.

@@ -25,7 +25,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   reply's helpline paragraph already names findahelpline.com, and WHO 2023 advises mentioning a limited number of
   services (a decision under Rajesh Namase's 2026-11-21 delegation). An abuse reply names findahelpline.com once.
   The page draws the abuse paragraph with tap-to-call links on 112, 181, 14490 and 1098, a fixed list matched as
-  whole numbers; the rest of the line stays plain text.
+  whole numbers; the rest of the line stays plain text. The home page carries the same fixed lines (`cl`, `acl`,
+  `al`, from the same loaders and gates as `ask.json`) for the crisis check it runs before any data is fetched, and
+  passes that check's own result, so the reply a reader sees there is the whole one: the comforting lines, the 112
+  line with its links, the helplines. Before, that reply had no data and showed the opening sentence and the
+  helplines alone. An abuse reply without its own comforting lines leads with the opening sentence, never the crisis
+  reply's lines. `tools/check_ask.mjs` holds the home page's fixed lines to `ask.json`'s.
 - The abuse reply has comforting lines of its own, `docs/ask/abuse-comfort-lines.tsv`, under the same gates (approved,
   reviewed, at most three) and from the same guideline review (Rajesh Namase, 2026-11-21): it is not the person's
   fault and no one deserves to be hurt; they are not alone and can decide what to do next in their own time;

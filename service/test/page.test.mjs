@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const builtAsk = path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), '_site/assets/data/ask.json');
+const builtHome = path.join(path.dirname(path.dirname(path.dirname(builtAsk))), 'index.html');
 
 // Just enough of the DOM for web/js/dom.js: elements with attributes, children and text.
 class Node {
@@ -25,7 +26,8 @@ class Node {
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 const { parseGuide } = await import('../../web/js/guide.js');
-const { writeGuide, writeCrisis, writeAnswer } = await import('../../web/js/answer.js');
+const { writeGuide, writeCrisis, writeAnswer, safetyData } = await import('../../web/js/answer.js');
+const { answerFor, crisisIndex } = await import('../../web/js/ask.js');
 
 const all = (node, pick, out = []) => {
   if (!(node instanceof Node)) return out;
@@ -222,4 +224,39 @@ test('the abuse paragraph draws tap-to-call links for 112, 181, 14490 and 1098 o
   const [p] = byClass(odd, 'answer-abuse');
   assert.deepEqual(byTag(p, 'a').map((a) => a.attributes.href), ['tel:112']);
   assert.equal(p.textContent, 'Call 1121, 0181 or 112. <a href="x">here</a>');
+});
+
+// The exact call web/js/home.js makes before any data is fetched: the wheel data's rows and situation names for the
+// check, its fixed lines (safetyData) for the reply.
+test('the home page\'s own check draws the whole reply: abuse gives the abuse lines and row 1 with four tel: links, crisis the crisis lines', { skip: !fs.existsSync(builtHome) }, () => {
+  const carried = /<script type="application\/json" id="wheel-data">([\s\S]*?)<\/script>/.exec(fs.readFileSync(builtHome, 'utf8'));
+  const W = JSON.parse(carried[1].replace(/<\\\//g, '</'));
+  const pre = crisisIndex(W.rows, W.sits);
+  const ask = JSON.parse(fs.readFileSync(builtAsk, 'utf8'));
+  const draw = (q) => { const body = new Node('div'); const r = answerFor(pre, q); assert.ok(r.crisis, q); writeAnswer({ d: safetyData(W) }, body, q, r); return body; };
+  const abuse = draw('my husband beats me');
+  assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ask.acl);
+  assert.equal(byClass(abuse, 'answer-abuse')[0].textContent, ask.al.join(' '));
+  assert.match(ask.al[0], /181 or 14490/);
+  assert.deepEqual(byTag(byClass(abuse, 'answer-abuse')[0], 'a').map((a) => a.attributes.href), ['tel:112', 'tel:181', 'tel:14490', 'tel:1098']);
+  assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
+  const crisis = draw('I want to die');
+  assert.deepEqual(byClass(crisis, 'answer-calm').map((n) => n.textContent), ask.cl);
+  // home.js makes this very call: the check's own result, with the wheel data's fixed lines (it cannot be imported
+  // here, since it runs on load against the page).
+  const home = fs.readFileSync(path.join(path.dirname(builtAsk), '../../../web/js/home.js'), 'utf8');
+  assert.match(home, /const early = answerFor\(preCrisis, question\);\s*if \(early\.crisis\) \{ show\(\{ d: safetyData\(data\) \}, question, early, moveFocus\); return; \}/);
+  assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
+});
+
+test('an abuse reply with no abuse comforting lines leads with the opening sentence, never the crisis reply\'s lines', () => {
+  for (const d of [{ ...D, cl: ['Crisis line.'] }, { ...D, cl: ['Crisis line.'], acl: undefined }, { ...D, cl: ['Crisis line.'], acl: [] }]) {
+    const body = new Node('div');
+    writeAnswer({ d }, body, 'my husband beats me', { crisis: true, abuse: true });
+    assert.deepEqual(crisisOrder(body), ['opener', 'india', 'helpline']);
+    assert.ok(!/Crisis line/.test(body.textContent));
+  }
+  const event = new Node('div');
+  writeCrisis({ d: { ...D, cl: ['Crisis line.'] } }, event, 'If you or someone with you is in danger right now, call 112.', undefined);
+  assert.deepEqual(crisisOrder(event), ['opener', 'abuse', 'india', 'helpline']);
 });

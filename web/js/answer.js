@@ -137,7 +137,7 @@ function advice(ctx, xs, first) {
 const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 
 // The crisis reply: for a crisis phrase read on the device, and for one the guide reads. When the fixed comforting
-// lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
+// lines are in the data (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed),
 // they come first, one paragraph each, so a person in distress is met calmly before any number; the opening
 // sentence is left out then, since the first comforting line says the same. Without comforting lines, or before
 // the data has loaded, the opening sentence leads instead. The abuse paragraph, when there is one, comes straight
@@ -218,12 +218,17 @@ export function writeGuide(ctx, body, question, g) {
   return 'For “' + said + '”';
 }
 
+// The fixed lines the home page carries for its own crisis check, before the Ask data is fetched (the wheel data's
+// `cl`, `acl` and `al`), shaped as the Ask data, so writeAnswer draws the same reply either way.
+export const safetyData = (W) => ({ cl: W && W.cl, acl: W && W.acl, al: W && W.al });
+
 // `ctx` is { d }, the Ask data; `result` is what the engine returned. Returns the heading's text.
 export function writeAnswer(ctx, body, question, result) {
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
   // The device's own check: an abuse phrasing draws the abuse reply's comforting lines and its fixed lines (the 112
   // line first), each only once approved and reviewed; any other crisis the crisis reply's comforting lines.
-  if (result.crisis && result.abuse) return crisis(body, ctx.d, ctx.d && ctx.d.al, ctx.d && ctx.d.acl);
+  // Without the abuse comforting lines the abuse reply leads with the opening sentence, never the crisis reply's lines.
+  if (result.crisis && result.abuse) return crisis(body, ctx.d, ctx.d && ctx.d.al, (ctx.d && ctx.d.acl) || []);
   if (result.crisis) return crisis(body, ctx.d);
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.

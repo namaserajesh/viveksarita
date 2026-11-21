@@ -61,7 +61,15 @@ def wheel_data(lib):
     # The situations' map labels, which the Ask engine also learns its words from: with them and the cues the
     # page reads a question for a crisis exactly as the engine does, before any data is fetched.
     sits = [s['map_label'] for s in (n for n in lib.nodes.values() if n['type'] == 'situation')]
-    return {'rows': rows, 'words': words, 'sits': sits}
+    out = {'rows': rows, 'words': words, 'sits': sits}
+    # The fixed lines a crisis or abuse reply shows, so the reply the page draws from this check, before any data is
+    # fetched, is the whole reply: the crisis reply's comforting lines (cl), the abuse reply's (acl) and its fixed
+    # lines (al), from the same loaders and gates as ask.json, and each only once a row is approved and reviewed.
+    from . import indexes
+    for key, ready in (('cl', indexes.crisis_lines(lib.root)), ('acl', indexes.abuse_comfort_lines(lib.root)), ('al', indexes.abuse_lines(lib.root))):
+        if ready:
+            out[key] = ready
+    return out
 
 
 def verse_feature(site, v):
