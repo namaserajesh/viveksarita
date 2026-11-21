@@ -47,7 +47,7 @@ def about(site):
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
         'The first time you ask, you choose how questions are answered. With AI answers, an AI guide writes an answer for your situation from the '
         'library’s checked lines. On this device, a question is matched in your browser to lines and advice prepared in advance, and nothing is sent. '
-        'A question about harming yourself or being hurt is always answered on your device with the help lines above, and never sent. '
+        'A question about harming yourself or being hurt is answered on your device with the help lines above, and not sent. '
         f'{site.link(depth, "about/privacy/#ai", "Privacy")} says exactly what is sent, and the switch under the question box changes your choice.'),
         ident='limits', cls='band-raised')
     eds = texts.registry.editions()
@@ -175,11 +175,13 @@ def privacy(site):
         '<dl class="marks">'
         '<div id="ai"><dt>AI answers</dt><dd>The first time you ask, you choose: “Answer with AI” or “Answer on this device”. With AI answers, your question '
         'is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines. A follow-up you pick under an answer also sends up to two '
-        'earlier questions with the answers they got, so the guide knows what came before. Nothing else is sent: no name, account or cookie, and the answer '
-        'service is given the question alone, never your address. We keep the question for 30 days, with email addresses and long numbers (phone, account '
-        'and id numbers) blanked out and nothing that identifies you, to see where answers go wrong; then it is deleted. A question about harming yourself '
-        'or being hurt is answered on your device with help lines and is never sent. To stop sending questions, tick “Answer on this device” under the '
-        'question box; the choice is remembered on this device. If the AI guide cannot answer, your device answers instead, and says so.</dd></div>'
+        'earlier questions with the answers they got, so the guide knows what came before. With them goes only the version of the library your page holds: '
+        'no name, account or cookie, and the answer service is given the question alone, never your address. We keep the question for 30 days to see where '
+        'answers go wrong, with email addresses and long numbers (phone, account and id numbers) blanked out; anything else you type, such as a name, stays '
+        'in it, so leave out what you would not want kept. Anthropic receives the question to write the answer, under its own terms. A question about harming '
+        'yourself or being hurt is answered on your device with help lines and not sent; if your device misses one, the service answers it with the same help '
+        'lines and does not keep it. To stop sending questions, tick “Answer on this device” under the question box; the choice is remembered on this '
+        'device. If the AI guide cannot answer, your device answers instead, and says so.</dd></div>'
         '<div><dt>Your question</dt><dd>On this device, it is matched to verses inside your browser. Either way, it is kept in the part of the address after the # sign, '
         'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'

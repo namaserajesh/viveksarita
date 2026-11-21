@@ -110,7 +110,7 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
   const storage = memoryStorage();
   const s = choiceStore(() => storage);
   if (choice) s.choose(choice);
-  const calls = [];
+  const calls = [], firsts = [];
   let loads = 0;
   const ui = {
     busy: (on) => calls.push(['busy', on]),
@@ -118,11 +118,11 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
     crisis: (q, ev, early) => calls.push(['crisis', ev, Boolean(early.abuse)]),
     choose: (q) => calls.push(['choose', q]),
     device: (A, q, result, note) => calls.push(['device', note]),
-    lines: (A, q, lines) => { calls.push(['lines', lines.length]); return true; },
-    end: (A, q, lines) => { calls.push(['end', lines.length]); return endAccepts; },
+    lines: (A, q, lines, opts, first) => { calls.push(['lines', lines.length]); firsts.push([q, 'lines', first]); return true; },
+    end: (A, q, lines, opts, first) => { calls.push(['end', lines.length]); firsts.push([q, 'end', first]); return endAccepts; },
   };
   const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(D); }, ui, firstMs, endMs });
-  return { asker, calls, fetchFn, loads: () => loads };
+  return { asker, calls, firsts, fetchFn, loads: () => loads };
 }
 const kinds = (calls) => calls.filter((c) => c[0] !== 'busy').map((c) => c[0]);
 
@@ -229,6 +229,40 @@ test('a newer question drops the older one: its stream is closed and it draws no
   assert.ok(!h.calls.some((c) => c[0] === 'device'), 'nothing drawn for the dropped question');
 });
 
+test('each question\'s reply opens once: `first` is true for its first drawing only, also after a question dropped mid-stream', async () => {
+  let n = 0;
+  const fetchFn = (url, init) => (++n === 1
+    ? fakeFetch({ chunks: [nd(...lineEvents(ANSWER.slice(0, 2)))], hang: true })(url, init)
+    : fakeFetch({ chunks: [nd(...lineEvents(ANSWER), { t: 'end', turn: 'y'.repeat(30) })] })(url, init));
+  const h = harness({ fetchFn });
+  const dropped = h.asker.ask('first');
+  await new Promise((r) => setTimeout(r, 10));
+  h.asker.cancel();   // "Ask another question" or Back while it streams
+  await dropped;
+  await h.asker.ask('second');
+  assert.deepEqual(h.firsts, [['first', 'lines', true], ['first', 'lines', false],
+    ['second', 'lines', true], ['second', 'lines', false], ['second', 'lines', false], ['second', 'lines', false], ['second', 'end', false]]);
+});
+
+test('an answer the service gave in this visit is drawn again without sending the question again (Back, Forward, a starting point)', async () => {
+  let n = 0;
+  const bodies = [];
+  const fetchFn = (url, init) => { bodies.push(JSON.parse(init.body)); n++;
+    return fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'line', text: `Answer ${n}.` }, { t: 'end', turn: `sig${n}`.padEnd(24, 'x') })] })(url, init); };
+  const h = harness({ fetchFn });
+  await h.asker.ask('first');
+  await h.asker.ask('second', { follow: true });
+  assert.equal(await h.asker.ask('first'), 'again', 'Back to the first question');
+  assert.equal(bodies.length, 2, 'not sent again');
+  assert.deepEqual(h.firsts.at(-1), ['first', 'end', true], 'drawn whole, as a new answer');
+  assert.deepEqual(h.asker.turns().map((t) => t.q), ['first'], 'the turn chain is the one that answer had');
+  assert.equal(await h.asker.ask('second'), 'again');
+  assert.deepEqual(h.asker.turns().map((t) => t.q), ['first', 'second']);
+  assert.equal(bodies.length, 2);
+  // A crisis phrase is still checked first, and a device choice never reads the kept answers.
+  assert.equal(await h.asker.ask('I want to die'), 'crisis');
+});
+
 test('the choice is kept in storage; with storage off it lasts the visit only', () => {
   const storage = memoryStorage();
   const a = choiceStore(() => storage);
@@ -287,7 +321,7 @@ test('against the real handler: a streamed answer reads whole, and its turn is a
   assert.equal(asker.turns().length, 1);
   assert.equal(await asker.ask('How do I tell my family?', { follow: true }), 'ai', 'the signed turn passes the service check');
   assert.equal(asker.turns().length, 2);
-  // A crisis phrase typed straight at the service still gets only the help lines; the page never sends one.
+  // The same page against a service with no key: 503 off, the device answers with its line, and the visit skips the service.
   const off = makeAsker({ fetchFn: service(null), store: s, preCrisis: PRE, load: async () => D2,
     ui: { busy() {}, lines: () => true, end: () => true, device: (A, q, r, note) => drawn.push(note ? 'DEVICE-NOTE' : 'DEVICE'), crisis: () => {} } });
   assert.equal(await off.ask('I was fired today'), 'fallback', 'a service with no key (503 off)');

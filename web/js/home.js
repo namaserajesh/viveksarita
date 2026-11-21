@@ -129,7 +129,7 @@ const deviceSwitch = document.getElementById('ask-device');
 const privateLine = document.getElementById('ask-private');
 const privateText = document.getElementById('ask-private-text');
 const answerStatus = document.getElementById('answer-status');
-const PRIVATE = { device: privateText.textContent, ai: 'AI answers: your question goes to Anthropic’s Claude, kept 30 days with nothing that identifies you.' };
+const PRIVATE = { device: privateText.textContent, ai: 'AI answers: your question goes to Anthropic’s Claude, and is kept 30 days with no account or address.' };
 
 // The switch under the box shows once a choice exists, and the line above it says where a question goes.
 function syncMode() {
@@ -140,6 +140,7 @@ function syncMode() {
   privateLine.classList.toggle('is-ai', choice === 'ai');
 }
 deviceSwitch.addEventListener('change', () => { store.choose(deviceSwitch.checked ? 'device' : 'ai'); syncMode(); });
+addEventListener('storage', () => syncMode());   // another tab changed the choice
 syncMode();
 
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
@@ -161,8 +162,34 @@ function busy(state) {
 
 const quiet = (cls, ...kids) => make('p', { class: cls }, ...kids);
 const privacyLink = (text) => make('a', { href: root + 'about/privacy/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#ai', text });
-let fresh = true;   // the next streamed line starts a new reply
 let full = false;   // this reply is the first AI answer on this device: it says in a line what wrote it
+
+// Draws the guide's reply so far. `first`: this question's reply has not drawn yet, so the answer opens (and focus moves
+// to its heading). `whole`: the reply has ended; only then are its follow-ups offered, since a follow-up carries the
+// signed answer, which the end brings. The body is drawn again at every line: a control that had focus gets it back.
+function drawGuide(A, question, lines, opts, first, whole) {
+  const g = parseGuide(lines.join('\n'));
+  if (!whole) g.next = [];
+  const had = answerBody.contains(document.activeElement) ? document.activeElement : null;
+  const alike = (n, m) => n.className === m.className && n.textContent === m.textContent;
+  const controls = () => [...answerBody.querySelectorAll('a, button, summary')];
+  const mark = had && { el: had, at: controls().filter((n) => alike(n, had)).indexOf(had) };
+  const title = writeGuide({ d: A.d }, answerBody, question, g);
+  if (!title) return false;   // nothing to show yet (only the KIND line, or a lead still to come): the body is untouched
+  if (first) full = g.kind === 'answer' && !store.told();
+  // The full line names the library's checked lines, so it goes only on an answer that quotes them; any other reply,
+  // and every later answer, carries the small mark.
+  answerBody.prepend(full && g.kind === 'answer'
+    ? quiet('answer-ai', 'Written for you by an AI guide, from the library’s checked lines. ', privacyLink('How AI answers work'))
+    : quiet('answer-ai answer-ai-mark', 'Written by the AI guide'));
+  if (first) present(() => title, { live: true, moveFocus: opts.moveFocus });
+  else answerTitle.textContent = title;
+  if (mark) {
+    const back = controls().filter((n) => alike(n, mark.el))[mark.at];   // the same control, by its place among its like
+    if (back) back.focus({ preventScroll: true });
+  }
+  return true;
+}
 
 const asker = makeAsker({
   fetchFn: (url, init) => fetch(url, init), store, preCrisis, load: () => loadAsk(root), url: root + 'api/ask',
@@ -176,34 +203,21 @@ const asker = makeAsker({
     // The device's own check draws with the page's fixed lines; the service's event carries its own. A question the
     // service read as a crisis leaves the address, as the device's own crisis questions never enter it.
     crisis(question, ev, early, opts) {
-      fresh = true;
       if (!ev) { show({ d: safetyData(data) }, question, early, opts.moveFocus); return; }
       if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
       present(() => writeCrisis({ d: safetyData(data) }, answerBody, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
     },
     choose(question, opts) {
-      fresh = true;
       pending = { question, opts };
       present(() => { answerBody.replaceChildren(choiceCard()); return 'Answer with AI, or on this device?'; }, { moveFocus: opts.moveFocus });
     },
     device(A, question, result, note, opts) {
-      fresh = true;
       show(A, question, result, opts.moveFocus);
       if (note && !result.crisis) answerBody.prepend(quiet('answer-note', 'Answered on this device: the AI guide could not answer just now.'));
     },
-    lines(A, question, lines, opts) {
-      const title = writeGuide({ d: A.d }, answerBody, question, parseGuide(lines.join('\n')));
-      if (!title) return false;   // nothing to show yet (only the KIND line, or a lead still to come): the body is untouched
-      if (fresh) full = !store.told();
-      answerBody.prepend(full ? quiet('answer-ai', 'Written for you by an AI guide, from the library’s checked lines. ', privacyLink('How AI answers work'))
-        : quiet('answer-ai answer-ai-mark', 'Written by the AI guide'));
-      if (fresh) { fresh = false; present(() => title, { live: true, moveFocus: opts.moveFocus }); } else answerTitle.textContent = title;
-      return true;
-    },
-    end(A, question, lines, opts) {
-      const drew = this.lines(A, question, lines, opts);
-      fresh = true;
-      if (!drew) return false;
+    lines: (A, question, lines, opts, first) => drawGuide(A, question, lines, opts, first, false),
+    end(A, question, lines, opts, first) {
+      if (!drawGuide(A, question, lines, opts, first, true)) return false;
       if (full) store.tell();
       document.dispatchEvent(new Event('leaves'));   // the quotes are whole: the site script marks the ones already kept
       answerStatus.textContent = 'The answer is complete.';
@@ -219,7 +233,7 @@ let pending = null;
 function choiceCard() {
   return make('div', { class: 'answer-choice' },
     quiet('choice-what', 'With AI, your question is sent to Anthropic’s Claude to write an answer from the library’s checked lines, and kept 30 days '
-      + 'with nothing that identifies you; on this device, it never leaves your browser. ', privacyLink('What is sent, and why')),
+      + 'with no account or address; on this device, it never leaves your browser. ', privacyLink('What is sent, and why')),
     make('div', { class: 'choice-actions' },
       make('button', { class: 'btn', type: 'button', 'data-choose': 'ai', text: 'Answer with AI' }),
       make('button', { class: 'btn btn-quiet', type: 'button', 'data-choose': 'device', text: 'Answer on this device' })),

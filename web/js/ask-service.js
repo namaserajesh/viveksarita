@@ -111,12 +111,20 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 //   ui.busy(state)                   the "Asking…" state of the box: true, 'writing' (the service is asked), or false
 //   ui.failed(err)                   the library's data did not load
 //   ui.device(A, question, result, note)   the device answer; `note` true when AI answers were chosen and it stands in
-//   ui.lines(A, question, lines)     the reply so far; returns true when something is drawn
-//   ui.end(A, question, lines)       the whole reply; returns false when it holds no answer to show (the device answers)
+//   ui.lines(A, question, lines, opts, first)   the reply so far; returns true when something is drawn. `first` is true
+//                                    until this question's reply has drawn once, so the page knows to open the answer
+//   ui.end(A, question, lines, opts, first)     the whole reply; returns false when it holds no answer to show (the
+//                                    device answers)
+// The answers the service gave in this visit are kept by question (the last ANSWERS), so Back, Forward and a starting
+// point asked again draw the same answer again without sending the question a second time.
 // `opts` is passed through untouched (home.js keeps `moveFocus` there), apart from `follow`: true for a follow-up,
 // which carries the earlier turns. `load()` returns the Ask data ({ d, ... } as loadAsk gives it); the build id sent is its `d.id`.
+const ANSWERS = 8;
 export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS }) {
   let asked = 0, skipped = false, turns = [], ctl = null;
+  const answered = new Map();   // question -> { lines, turn, sent }: what the service answered in this visit
+  const keep = (question, entry) => { answered.delete(question); answered.set(question, entry); if (answered.size > ANSWERS) answered.delete(answered.keys().next().value); };
+  const chain = (question, { lines, turn, sent }) => (turn ? addTurn(sent, { q: question, a: lines.join('\n').trim(), sig: turn }) : []);
   const cancel = () => { asked++; if (ctl) ctl.abort(); ctl = null; };
 
   async function ask(question, opts = {}) {
@@ -134,18 +142,23 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
     const device = (note) => { ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note ? 'fallback' : 'device'; };
     if (choice !== 'ai') return device(false);
+    const again = answered.get(question);
+    if (again && ui.end(A, question, again.lines, opts, true)) { ui.busy(false); keep(question, again); turns = chain(question, again); return 'again'; }
     if (skipped) return device(true);
     ui.busy('writing');
     ctl = new AbortController();
     // The box stays busy until the reply is whole: the guide is still writing while its first lines show.
+    let drawn = false;
     const out = await streamAnswer({ fetchFn, url, body: { q: question, build: A.d.id, turns: sent }, signal: ctl.signal, firstMs, endMs,
-      onLine: (lines) => { if (live()) ui.lines(A, question, lines, opts); } });
+      onLine: (lines) => { if (live() && ui.lines(A, question, lines, opts, !drawn)) drawn = true; } });
     if (!live()) return 'stale';
     ctl = null;
     if (out.t === 'crisis') { ui.busy(false); ui.crisis(question, out, early, opts); return 'crisis'; }
-    if (out.t === 'end' && ui.end(A, question, out.lines, opts)) {
+    if (out.t === 'end' && ui.end(A, question, out.lines, opts, !drawn)) {
       ui.busy(false);
-      if (out.turn) turns = addTurn(sent, { q: question, a: out.lines.join('\n').trim(), sig: out.turn });
+      const entry = { lines: out.lines, turn: out.turn, sent };
+      keep(question, entry);
+      turns = chain(question, entry);
       return 'ai';
     }
     if (out.t === 'fallback' && out.skip) skipped = true;
