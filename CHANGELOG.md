@@ -5,6 +5,37 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
+  slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
+  an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without
+  identity). The first question shows the choice inside the answer area, never on page load: "Answer with AI" first,
+  "Answer on this device" second, one sentence on what is sent and to whom, and a link to the privacy text. Nothing
+  is sent until a button is pressed, and the choice is kept on the device (asked once per visit when storage is off).
+  The crisis and abuse check on the device still runs first and answers at once; such a question is not sent, and
+  one the device misses but the service reads as a crisis gets the same help lines and leaves the address. With AI answers the page posts the question, the
+  build id and, for a follow-up picked under an answer, up to two earlier signed turns, then draws the reply as each
+  line streams in (parseGuide and writeGuide on the lines so far; a control that had focus gets it back) and says
+  once, through a status line, when it is whole. Its follow-ups appear only then, since a follow-up carries the signed
+  answer the end brings. A question that comes from the address (Back, Forward, a reload, a typed or shared link) is
+  never sent on its own: an answer the service gave in this visit for the same question and earlier questions is drawn
+  again, or the device answers with an "Ask the AI guide" button that sends it on a press. A starting point followed
+  from another page is a deliberate ask: site.js keeps its question in sessionStorage as the link is followed
+  (`web/js/intent.js`, never a flag in the address, which would travel with a shared link), and the home page asks it
+  only when the address holds that question, removing the marker at once. The first AI answer on a device says in one quiet line that an AI guide wrote it from the library's checked
+  lines; later answers, and replies that are not answers, carry a small mark. A withdraw, any status but 200, a reply that is not the stream, a
+  network failure, no first event within 15 seconds or no end within 60 seconds discards what was shown and draws
+  the device answer with one line saying so; after a 404, 405 or a service with no key the page leaves the service
+  alone for the rest of the visit. Under the box, a tick box "Answer on this device" (a switch where the browser
+  draws one) flips the choice. The new `web/js/ask-service.js` holds the order, the stream reader and the stored
+  choice, with no page code in it, so `service/test/answer-page.test.mjs` runs every path against a stand-in fetch
+  and, once, against the real handler with a stand-in model client. `web/js/ask-page.js` holds the drawing of the
+  streamed reply, the switch and the choice flow, taking the elements it works on, so `service/test/answer-ui.test.mjs`
+  checks them on a stand-in document. About and Privacy now say what is sent (the
+  question, up to two earlier turns, the library version), to whom (Anthropic, under its own API terms), why, that our
+  log is to keep a question no more than 30 days with nothing attached that identifies the reader, what it blanks and
+  what it does not (names and places stay), that crisis phrasings the device recognizes are never sent, and how to
+  switch to answers on the device. The 30-day limit is the plan for the log store, which does not exist yet (the dev
+  server keeps its log in memory until it stops).
 - The crisis reply's comforting lines and the abuse reply's 112 line are reviewed and now
   ship (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The review checked the
   wording against published guidance: WHO with IASP, "Preventing suicide: a resource for media professionals"

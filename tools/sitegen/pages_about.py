@@ -45,7 +45,10 @@ def about(site):
         'It is not a counselor or a doctor. If you are in crisis, or not safe at home: in India, call <a href="tel:14416">Tele-MANAS 14416</a> '
         '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
-        'No AI runs when you ask. A question is matched in your browser to lines and advice prepared in advance.'),
+        'The first time you ask, you choose how questions are answered. With AI answers, an AI guide writes an answer for your situation from the '
+        'library’s checked lines. On this device, a question is matched in your browser to lines and advice prepared in advance, and nothing is sent. '
+        'A question about harming yourself or being hurt that your device recognizes is answered there with the help lines above, and never sent. '
+        f'{site.link(depth, "about/privacy/#ai", "Privacy")} says exactly what is sent, and the switch under the question box changes your choice.'),
         ident='limits', cls='band-raised')
     eds = texts.registry.editions()
     others = [f'the {texts.BY_ID[t["id"]]["short"]}’s {texts.language(t["id"])} from {eds[texts.EDITIONS[t["id"]][0]]["host"]}'
@@ -167,13 +170,24 @@ def sources(site):
 def privacy(site):
     path, depth = 'about/privacy/', 2
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'Privacy')], 'Privacy',
-                    'What you type here stays in your browser. This page lists everything the site keeps, and where.')
+                    'What you type stays in your browser, unless you choose AI answers. This page lists everything the site keeps, and where.')
     body = C.band('What the site keeps', (
         '<dl class="marks">'
-        '<div><dt>Your question</dt><dd>It is matched to verses inside your browser. It is kept in the part of the address after the # sign, '
+        '<div id="ai"><dt>AI answers</dt><dd>The first time you ask, you choose: “Answer with AI” or “Answer on this device”. With AI answers, your question '
+        'is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines; Anthropic handles it under its own terms for its API. '
+        'A follow-up you pick under an answer also sends up to two earlier questions with the answers they got, so the guide knows what came before. With them '
+        'goes only the version of the library your page holds: no name, account or cookie, and the answer service is given the question alone, never your '
+        'address. Our own log of questions, to see where answers go wrong, is to keep each one for no more than 30 days, with nothing attached that identifies '
+        'you; email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name '
+        'or a place, stays in it, so leave out what you would not want kept. A question about harming yourself or being hurt that your device recognizes is '
+        'answered there with help lines and never sent; one it misses is answered by the service with the same help lines and not kept. Going Back or Forward, '
+        'or opening a saved link, never sends a question again: an answer already given in this visit is shown again, or your device answers and offers to ask '
+        'the AI guide. To stop sending questions, tick “Answer on this device” under the question box; the choice is remembered on this device. If the AI guide '
+        'cannot answer, your device answers instead, and says so.</dd></div>'
+        '<div><dt>Your question</dt><dd>On this device, it is matched to verses inside your browser. Either way, it is kept in the part of the address after the # sign, '
         'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
-        '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, and whether it shows the original, English or both, are remembered on this device only.</dd></div>'
+        '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, whether it shows the original, English or both, and how your questions are answered, are remembered on this device only.</dd></div>'
         '<div><dt>Saved lines</dt><dd>When you press Save under a verse, its address is stored in this browser so the Saved lines page can list it. '
         'It stays on this device; remove one line or all of them on that page.</dd></div>'
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
@@ -186,7 +200,7 @@ def privacy(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
     return page(site, path=path, title='Privacy | Wisdom Library',
-                description='What the Wisdom Library keeps: your question and search stay in your browser, there are no accounts, cookies or analytics.',
+                description='What the Wisdom Library keeps: your search stays in your browser, a question goes to the AI guide only if you choose AI answers, and there are no accounts, cookies or analytics.',
                 body=cover + body + nxt, styles=('cover', 'life'))
 
 

@@ -54,6 +54,19 @@
 .answer-reading { font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
 .advice-guide .answer-lead { font-size: var(--text-xl); line-height: 1.5; }
 .answer-next ul { gap: var(--space-2); margin-top: var(--space-2); }
+/* An AI answer says what wrote it: one line the first time on a device, then a small mark. The device answer that stands
+   in for an AI answer says so in the same quiet line. */
+.answer-ai, .answer-note { margin-top: var(--space-3); font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
+.answer-ai a { color: var(--s-text); }
+.answer-ai-mark { display: inline-block; padding: 0 var(--space-2); border: 1px solid var(--s-border); border-radius: var(--radius-pill); }
+/* A streamed answer is drawn again as each line comes: its parts do not each tie on again at every line. */
+.ask-flow.is-live .answer-lines > li { animation: none; }
+/* The one-time choice between AI answers and answers on this device, in the answer area. */
+.answer-choice { margin-top: var(--space-4); max-width: 46rem; }
+.choice-what { font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
+.choice-what a { white-space: nowrap; }
+.choice-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-5); }
+.choice-later { margin-top: var(--space-4); font-size: var(--text-sm); color: var(--s-muted); }
 /* The help lines: plain words in a bordered card, the numbers in the interface face's real bold. */
 .answer-crisis, .answer-none { margin-top: var(--space-4); font: 400 var(--text-xl)/1.5 var(--font-read); }
 .answer-crisis { padding: var(--space-5); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-lg); }
