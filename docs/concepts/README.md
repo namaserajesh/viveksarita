@@ -13,7 +13,10 @@ adjudicate courtroom (Rajesh Namase, 2026-11-15), run with `tools/concept_review
 | 4. Audit | A fresh agent judging a random sample of accepted tags plus hard decoys (a real word of the verse paired with a far idea), one sample per tagging pass | Ship tags when any sample's precision is below 90%, a hard decoy got through, or `tags.tsv` changed after the audit (its SHA-256 is recorded) |
 
 `tools/build_graph.py` reads only `accepted` rows of `tags.tsv`, and only when `review.json` records a
-passed audit of that exact file. A flagged verse gets an idea only when its flag is purely about who may
+passed audit of that exact file. When a verse's stored text changes after the audit (a re-based reading),
+`concept_review.py repair <verse id> <concept> <new evidence> <reason>` mends that one tag's evidence word: nothing
+else may change, the new word must occur in the verse, and the repair and the file's new SHA-256 are recorded under
+`audit.repairs` in `review.json`. A flagged verse gets an idea only when its flag is purely about who may
 hear it (religion-specific, private counsel, devotional); every verse flagged for what it says (caste,
 gender, birth, threats, insults, accusations) is left out, so such lines are never offered as guidance.
 

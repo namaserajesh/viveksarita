@@ -41,6 +41,7 @@ Usage: concept_review.py prepare <workdir>
        concept_review.py attack <workdir> [chunk ...]
        concept_review.py adjudicate <workdir> [--append <pass>]
        concept_review.py audit <workdir> [--append <pass>]   score the independent audit and record it
+       concept_review.py repair <verse id> <concept> <new evidence> <reason>   mend one tag's evidence word after a re-based reading
 """
 import csv, glob, hashlib, json, os, re, sys
 
@@ -436,7 +437,53 @@ def audit(work, append=None):
     print(json.dumps(report['audit'], indent=1))
 
 
+def repair(verse_id, concept, evidence, reason):
+    """Mend one accepted tag after its verse's stored text changed (a re-based reading), without a new audit.
+    Only the evidence word may change: the same verse, the same idea, the same verdict and every other byte of
+    tags.tsv stay as audited. Allowed only when the file is the one the last passed audit (or repair) recorded,
+    the old word no longer occurs in the verse, and the new word (3 or more letters) does. The new SHA-256 is
+    written to the audit with the repair on record, so build_graph.py keeps shipping tags. A rerun of an earlier
+    append pass's audit would now see a changed base row; the record names the repair for that reader."""
+    report = json.load(open(REVIEW, encoding='utf-8'))
+    audit_rec = report.get('audit', {})
+    before = open(TAGS, 'rb').read()
+    if audit_rec.get('passed') is not True or audit_rec.get('tags_sha256') != _sha(before):
+        sys.exit('tags.tsv is not the file the last passed audit recorded; a repair cannot start from it')
+    text = {n['id']: n.get('sa', '') for n in verses()}.get(verse_id)
+    if text is None:
+        sys.exit(f'unknown verse {verse_id!r}')
+    lines = before.decode('utf-8').splitlines(keepends=True)
+    hits = [i for i, l in enumerate(lines[1:], 1) if l.split('\t')[:2] == [verse_id, concept]]
+    if len(hits) != 1:
+        sys.exit(f'{len(hits)} rows for {verse_id} / {concept}; a repair mends exactly one')
+    i = hits[0]
+    f = lines[i].rstrip('\n').split('\t')
+    if f[3] != 'accepted':
+        sys.exit(f'line {i + 1} is {f[3]!r}, not an accepted tag')
+    old, new = f[2], evidence.strip()
+    if len(norm(new)) < 3 or norm(new) not in norm(text):
+        sys.exit(f'{new!r} does not occur in the stored text of {verse_id}')
+    if norm(old) in norm(text):
+        sys.exit(f'the audited word {old!r} still occurs in the verse; nothing to repair')
+    f[2] = new
+    lines[i] = '\t'.join(f) + '\n'
+    after = ''.join(lines).encode('utf-8')
+    open(TAGS, 'wb').write(after)
+    audit_rec.setdefault('repairs', []).append({
+        'line': i + 1, 'verse': verse_id, 'concept': concept, 'old_evidence': old, 'new_evidence': new,
+        'from_sha256': _sha(before), 'to_sha256': _sha(after), 'reason': reason})
+    audit_rec['tags_sha256'] = _sha(after)
+    report['audit'] = audit_rec
+    json.dump(report, open(REVIEW, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+    print(f'line {i + 1}: {old} -> {new}; audit now records {_sha(after)[:12]}')
+
+
 if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'repair':   # needs no work directory: it reads the repo's own files
+        if len(sys.argv) != 6:
+            sys.exit('usage: concept_review.py repair <verse id> <concept> <new evidence> <reason>')
+        repair(*sys.argv[2:6])
+        sys.exit(0)
     cmd, work = sys.argv[1], os.path.realpath(sys.argv[2])
     if work == ROOT or work.startswith(ROOT + os.sep):
         sys.exit('the work directory holds the decoy key: keep it outside the repository')
