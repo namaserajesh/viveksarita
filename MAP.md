@@ -2,7 +2,7 @@
 
 The one place to start (Rajesh Namase, 2026-11-15). The map is first a guide for your own life: a decision you cannot make, fear of failing, grief, a mind that will not settle, work, purpose, family and friends, money, aging and death, a mistake to own. It is second a way to find a line to quote in a group (Rajesh Namase, 2026-11-15: life guidance is the library's main aim; replying in groups is one feature).
 
-1. **For your own life**, start from [what you are facing](#what-are-you-facing) or a life theme (L1 to L20). Each row gives the best line, one or two more from other texts, and a saying from another tradition. Lines marked **Private** (Index B, or verse files outside any index) are counsel for your own decisions, which is exactly what a reader wants here; the group rules below do not apply to them until you quote them to someone else.
+1. **For your own life**, start from [what you are facing](#what-are-you-facing) or a life theme (L1 to L27). Each row gives the best line, one or two more from other texts, and a saying from another tradition. Lines marked **Private** (Index B, or verse files outside any index) are counsel for your own decisions, which is exactly what a reader wants here; the group rules below do not apply to them until you quote them to someone else.
 2. **To quote in a group**, start from [how you feel](#how-do-you-feel) or a group theme (1 to 14) under [Replying in a group](#replying-in-a-group). In a mixed-faith group, use a row marked **Yes** only where the audience shares the tradition; otherwise use the **For a mixed group** saying (Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir, an English, Hindi or Marathi proverb). **Private** lines are never for quoting at a person.
 3. **Quote one line**: the Sanskrit as given, its reference, and our meaning in plain English in the same message. Editions number differently, so the Sanskrit travels with the number.
 4. **Before relying on a line**, open the text's README for the full verse, its Check line and its do-not-use list; before posting, also read the [checklist](#checklists-before-posting) at the end.
@@ -59,6 +59,13 @@ Start from what you face, then open the rows named. The idea of starting from wh
 - L18. [The paths: knowledge, devotion, action and meditation](#l18-the-paths-knowledge-devotion-action-and-meditation)
 - L19. [Living free in the world](#l19-living-free-in-the-world)
 - L20. [Preparing in old age](#l20-preparing-in-old-age)
+- L21. [Earning the right way](#l21-earning-the-right-way)
+- L22. [Keeping something in reserve](#l22-keeping-something-in-reserve)
+- L23. [Giving to the right hands](#l23-giving-to-the-right-hands)
+- L24. [Fate and effort](#l24-fate-and-effort)
+- L25. [Truth in hard places](#l25-truth-in-hard-places)
+- L26. [Hard times](#l26-hard-times)
+- L27. [Making the most of the time I have](#l27-making-the-most-of-the-time-i-have)
 
 **[Replying in a group](#replying-in-a-group)** (start from [how you feel](#how-do-you-feel))
 
@@ -290,6 +297,70 @@ Turning to the inner life in the later years, at one's own pace. These lines are
 | I am old and want to prepare spiritually | Gita 2.72 (file): "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति। / स्थित्वाऽस्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति॥" (this is the state of Brahman; one who reaches it is never deluded again, and abiding in it even at the hour of death, one attains the peace of Brahman) | Gita 6.25 (file): "शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया।" (come to rest little by little, with understanding held firm by steadiness); Uddhava 11.20.14 (file): "अप्रमत्त इदं ज्ञात्वा मर्त्यमप्यर्थसिद्धिदम्॥" (alert, knowing that this body, though mortal, can bring the goal) | n/a | Private |
 | Loosening my hold on home and family | Vidura 5.36.14 (file): "यतो यतो निवर्तते ततस्ततो विमुच्यते । / निवर्तनाद्धि सर्वतो न वेत्ति दुःखमण्वपि॥" (from whatever one turns away, from that one is freed; by turning away from everything one knows not even the least sorrow) | Isha Upanishad 1 (A): "तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥" (enjoy it by letting go; do not covet anyone's wealth) | n/a | Private |
 | Wanting a peaceful mind at the end | Gita 8.5 (file): "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्। / यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः॥" (whoever leaves the body at the hour of death remembering me alone comes to my state of being; of this there is no doubt. The book's belief) | Gita 14.20 (file): "गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान्। / जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते॥" (passing beyond the three qualities, the embodied one is released from the sorrows of birth, death and old age and gains immortality) | n/a | Private |
+
+## L21. Earning the right way
+
+These books care about how money comes in as well as how much. The lines here speak of effort, and of keeping duty and gain in balance. They are counsel for one's own life.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Wanting money without working for it | Vidura 5.33.30 (file): "अश्रुतश्च समुन्नद्धो दरिद्रश्च महामनाः । / अर्थांश्चाकर्मणा प्रेप्सुर्मूढ इत्युच्यते बुधैः॥" (unlearned yet puffed up, poor yet proud, and wanting wealth without working for it: such a man the wise call a fool) | Chanakya 6.18 (file): "प्रत्युत्थानं च युद्धं च संविभागं च बन्धुषु । / स्वयमाक्रम्य भुक्तं च शिक्षेच्चत्वारि कुक्कुटात्॥" (rising early, readiness to fight, sharing with kin, and taking food by one's own effort: learn these four from the rooster) | n/a | Private |
+| Torn between duty and earning | Ramayana 2.100.63 (B): "कच्चिदर्थेन वा धर्ममर्थं धर्मेण वा पुनः । / उभौ वा प्रीतिलोभेन कामेन च न बाधसे॥" (I hope you do not harm duty for the sake of gain, or gain for the sake of duty, or both through love of pleasure and desire?) | Vidura 5.33.20 (file): "यस्य संसारिणी प्रज्ञा धर्मार्थावनुवर्तते । / कामादर्थं वृणीते यः स वै पण्डित उच्यते॥" (one whose understanding, engaged in the world, follows duty and gain, and who chooses gain over pleasure, is called wise); Vidura 5.34.64 (file): "समवेक्ष्येह धर्मार्थौ सम्भारान्योऽधिगच्छति । / स वै सम्भृत सम्भारः सततं सुखमेधते॥" (one who weighs duty and gain here and gathers his resources is well provided and always grows in happiness) | n/a | Private |
+
+## L22. Keeping something in reserve
+
+These books praise the person who prepares for hard times before they come. The lines here speak of a store set aside and of planning for what has not yet come; they are counsel, never financial advice.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Nothing set aside for a bad day | Vidura 5.39.53 (file): "कान्तार वनदुर्गेषु कृच्छ्रास्वापत्सु सम्भ्रमे । / उद्यतेषु च शस्त्रेषु नास्ति शेषवतां भयम्॥" (in wilderness, forest and fortress, in hard times, dangers and panic, and when weapons are raised, those who keep something in reserve feel no fear) | Chanakya 12.22 (A): "जलबिन्दुनिपातेन क्रमशः पूर्यते घटः । / स हेतुः सर्वविद्यानां धर्मस्य च धनस्य च॥" (a pot fills drop by drop as water falls into it; that is the secret of all learning, of dharma, and of wealth) | n/a | Private |
+| Leaving tomorrow to chance | Vidura 5.35.57 (A): "दिवसेनैव तत्कुर्याद्येन रात्रौ सुखं वसेत् । / अष्ट मासेन तत्कुर्याद्येन वर्षाः सुखं वसेत्॥" (do by day what lets you live happily at night; do in the eight dry months what lets you live happily through the rains) | Chanakya 4.18 (A): "कः कालः कानि मित्राणि को देशः कौ व्ययागमौ । / कश्चाहं का च मे शक्तिरिति चिन्त्यं मुहुर्मुहुः॥" (reflect again and again: what are the times, who are my friends, what is this place, what are my income and expenses, who am I, and what is my strength?) | n/a | Yes |
+
+## L23. Giving to the right hands
+
+These books weigh a gift by where it goes and the spirit it is given in. The lines here help with whom to give to and with sharing at home.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Unsure whom to give to | Vidura 5.33.54 (file): "न्यायागतस्य द्रव्यस्य बोद्धव्यौ द्वावतिक्रमौ । / अपात्रे प्रतिपत्तिश्च पात्रे चाप्रतिपादनम्॥" (of wealth honestly earned, two misuses must be recognized: giving to the unworthy and failing to give to the worthy) | Chanakya 8.4 (file): "वित्तं देहि गुणान्वितेषु मतिमन्नान्यत्र देहि क्वचित् / प्राप्तं वारिनिधेर्जलं घनमुखे माधुर्ययुक्तं सदा । / जीवान्स्थावरजङ्गमांश्च सकलान्संजीव्य भूमण्डलं / भूयः पश्य तदेव कोटिगुणितं गच्छन्तमम्भोनिधिम्॥" (wise one, give your wealth to the virtuous and never anywhere else: water taken from the ocean turns sweet in the mouth of the cloud, revives every moving and unmoving creature on earth, and then returns to the ocean multiplied ten million times); Chanakya 14.5 (file): "जले तैलं खले गुह्यं पात्रे दानं मनागपि । / प्राज्ञे शास्त्रं स्वयं याति विस्तारं वस्तुशक्तितः॥" (oil on water, a secret told to a wicked man, a gift to a worthy recipient and learning given to a wise man spread on their own, however small, by the nature of the thing) | n/a | Private |
+| Providing for those who depend on me | Vidura 5.33.99 (file): "मितं भुङ्क्ते संविभज्याश्रितेभ्यो / मितं स्वपित्यमितं कर्मकृत्वा । / ददात्यमित्रेष्वपि याचितः सं- / स्तमात्मवन्तं प्रजहत्यनर्थाः॥" (one who eats moderately after sharing with his dependents, sleeps little after much work, and gives even to enemies when asked: misfortunes keep away from such a self-possessed man) | Vidura 5.33.40 (file): "एकः सम्पन्नमश्नाति वस्ते वासश्च शोभनम् । / योऽसंविभज्य भृत्येभ्यः को नृशंसतरस्ततः॥" (who is crueler than the man who alone eats rich food and wears fine clothes without sharing with his dependents?); Krishna Niti 8.49.35 (file): "वृद्धौ च मातापितरौ बिभर्त्यन्यांश्च संश्रितान् । / स्वधर्मनिरतो नित्यं संविभज्यानसूयकः॥" (he supported his aged mother and father and others who depended on him; always devoted to his own duty, he shared what he had and bore no malice) | n/a | Private |
+
+## L24. Fate and effort
+
+These books weigh fate against human effort and keep both in view. The lines here help when it feels as if everything is already decided; each states the view of the book that holds it.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Is everything already decided? | Yoga Vasistha 2.6.4 (A): "प्राक्स्वकर्मेतराकारं दैवं नाम न विद्यते । / बालः प्रबलपुंसेव तज्जेतुमिह शक्यते॥" (there is no such thing as destiny apart from one's own past deeds. Here it can be overcome, as a strong man overcomes a boy) | Gita 18.14 (file): "अधिष्ठानं तथा कर्ता करणं च पृथग्विधम्। / विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम्॥" (the body, the doer, the instruments, the many kinds of effort, and the divine factor as the fifth); Yoga Vasistha 2.9.16 (B): "यदेव तीव्रसंवेगाद्दृढं कर्म कृतं पुरा । / तदेव दैवशब्देन पर्यायेणेह कथ्यते॥" (whatever deed was done firmly in the past, with intense drive, that alone is what is called here by another word, destiny) | n/a | Yes |
+| Accepting what effort cannot change | Chanakya 13.14 (file): "ईप्सितं मनसः सर्वं कस्य संपद्यते सुखम् । / दैवायत्तं यतः सर्वं तस्मात्संतोषमाश्रयेत्॥" (who ever obtains every happiness the mind desires? Everything depends on fate, so one should take refuge in contentment) | Gita 2.48 (file): "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। / सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥" (steady in yoga, do your work, Dhananjaya, giving up attachment and staying even in success and failure; this evenness is called yoga) | n/a | Private |
+
+## L25. Truth in hard places
+
+Telling the truth is easy until it costs something. These lines help when a lie looks easier or a promise is hard to keep.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Tempted to lie my way out | Mundaka Upanishad 3.1.6 (A): "सत्यमेव जयते नानृतं / सत्येन पन्था विततो देवयानः । / येनाक्रमन्त्यृषयो ह्याप्तकामा / यत्र तत् सत्यस्य परमं निधानम्॥" (truth alone wins, not falsehood. By truth the road of the gods is laid out, on which the sages, their wishes fulfilled, travel to where truth has its highest home) | Vidura 5.34.6 (file): "मिथ्योपेतानि कर्माणि सिध्येयुर्यानि भारत । / अनुपाय प्रयुक्तानि मा स्म तेषु मनः कृथाः॥" (do not set your heart, Bharata, on deeds that might succeed through falsehood when carried out by wrong means) | n/a | Yes |
+| Keeping my word | Vidura 5.38.33 (A): "अविसंवादनं दानं समयस्याव्यतिक्रमः । / आवर्तयन्ति भूतानि सम्यक्प्रणिहिता च वाक्॥" (not breaking one's word, giving, keeping to what was agreed, and well-directed speech win over all beings) | Vidura 5.38.34 (file): "अविसंवादको दक्षः कृतज्ञो मतिमानृजुः । / अपि सङ्क्षीण कोशोऽपि लभते परिवारणम्॥" (one who keeps his word, is able, grateful, intelligent and straight wins a following even when his treasury is drained) | n/a | Yes |
+
+## L26. Hard times
+
+Misfortune, a lost livelihood, danger and pressure come to every life sooner or later. These lines are about keeping a clear head, carrying on and standing by others when they do; they replace no doctor, counselor or the people around you.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Everything is going wrong at once | Vidura 5.33.88 (file): "प्राप्यापदं न व्यथते कदा चिद् / उद्योगमन्विच्छति चाप्रमत्तः । / दुःखं च काले सहते जितात्मा / धुरन्धरस्तस्य जिताः सपत्नाः॥" (one who never despairs when misfortune comes, keeps working without slackening, and bears pain in its season with self-control: that bearer of burdens has already beaten his rivals) | Vidura 5.37.47 (file): "संनियच्छति यो वेगमुत्थितं क्रोधहर्षयोः । / स श्रियो भाजनं राजन्यश्चापत्सु न मुह्यति॥" (one who reins in the surge of anger and elation when it rises, and does not lose his head in hardship, is a vessel of fortune, king) | n/a | Private |
+| The load feels too heavy to carry | Vidura 5.39.44 (A): "अनिर्वेदः श्रियो मूलं दुःखनाशे सुखस्य च । / महान्भवत्यनिर्विण्णः सुखं चात्यन्तमश्नुते॥" (not losing heart is the root of fortune, of happiness and of the end of sorrow; one who does not lose heart becomes great and enjoys lasting happiness) | Vidura 5.36.41 (B): "अर्थयेदेव मित्राणि सति वासति वा धने । / नानर्थयन्विजानाति मित्राणां सारफल्गुताम्॥" (ask friends for help, whether you have wealth or not; without asking, one cannot know whether a friend is solid or hollow) | n/a | Yes |
+| Standing by someone who is ill or in trouble | Chanakya 1.12 (B): "आतुरे व्यसने प्राप्ते दुर्भिक्षे शत्रुसङ्कटे । / राजद्वारे श्मशाने च यस्तिष्ठति स बान्धवः॥" (one who stands by you in illness, in misfortune, in famine, in danger from enemies, at the king's court, and at the cremation ground is a true kinsman) | Vidura 5.39.15 (file): "यो ज्ञातिमनुगृह्णाति दरिद्रं दीनमातुरम् । / सपुत्रपशुभिर्वृद्धिं यशश्चाव्ययमश्नुते॥" (one who helps a poor, wretched or sick kinsman gains growth in sons and cattle and undying fame) | n/a | Private |
+
+## L27. Making the most of the time I have
+
+Bodies, wealth and fortune do not last, and these books turn that fact into a reason to act now. These lines are for the good you keep meaning to do.
+
+| Situation | Best line | Also | For a mixed group | Group-safe? |
+|---|---|---|---|---|
+| Waiting for a better time to do good | Chanakya 12.12 (file): "अनित्यानि शरीराणि विभवो नैव शाश्वतः । / नित्यं संनिहितो मृत्युः कर्तव्यो धर्मसंग्रहः॥" (bodies do not last, wealth is not permanent, and death is always close at hand; so one should store up dharma) | Vidura 5.39.27 (file): "येन खट्वां समारूढः परितप्येत कर्मणा । / आदावेव न तत्कुर्यादध्रुवे जीविते सति॥" (do not do at the start the deed you would regret when laid on your deathbed, for life is uncertain) | n/a | Private |
+| Taking my health for granted | Chanakya 5.20 (file): "चला लक्ष्मीश्चलाः प्राणाश्चले जीवितमन्दिरे । / चलाचले च संसारे धर्म एको हि निश्चलः॥" (fortune is fleeting, breath is fleeting, life in its bodily dwelling is fleeting; in this ever-changing world righteousness alone stays fixed) | Vidura 5.35.58 (file): "पूर्वे वयसि तत्कुर्याद्येन वृद्धसुखं वसेत् । / यावज्जीवेन तत्कुर्याद्येन प्रेत्य सुखं वसेत्॥" (do in youth what lets you live happily when old; do throughout life what lets you live happily after death) | n/a | Private |
 
 ## Replying in a group
 

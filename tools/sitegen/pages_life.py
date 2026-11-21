@@ -39,6 +39,23 @@ def area_feelings(lib, area):
             if any(lib.nodes[s]['theme'] in themes for s in lib.out(f['id'], 'opens'))]
 
 
+def rests_on(site, depth, verse_ids, lead):
+    """The lines a paragraph of ours rests on, each named and linked to its place in its chapter."""
+    from .components import reference
+    lib = site.lib
+    refs = [site.link(depth, urls.verse(lib.nodes[v]), E(reference(lib, lib.nodes[v]))) for v in verse_ids]
+    joined = refs[0] if len(refs) == 1 else ', '.join(refs[:-1]) + ' and ' + refs[-1]
+    return f'{lead} {joined}.'
+
+
+def core_line(site, depth, v):
+    """A topic's core line under its explanation: the text's mark, the reference, and our meaning of the line."""
+    from .components import reference
+    t = texts.BY_ID[v['text']]
+    return (f'The line: <span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
+            f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)))}: “{E(v["en"])}”')
+
+
 def area(site, area_id):
     lib = site.lib
     a = lib.area_by_id[area_id]
@@ -58,12 +75,33 @@ def area(site, area_id):
 
     # What the area's aim means in each book (docs/area-openings.tsv): our own paragraph, then the line it rests on,
     # quoted the way an answer quotes a line. Only an area with rows has the band.
+    # docs/area-guide.tsv adds what the area is about at the head of that band, then two bands of its own: what each
+    # topic means in the books, and the questions people ask. Every line they rest on is named and linked.
+    guide = a['guide']
     opening = ''
-    if a['opening']['books']:
+    if a['opening']['books'] or guide['about']:
+        about = ''
+        if guide['about']:
+            about = (f'<p class="answer-explain">{E(guide["about"]["text"])}</p>'
+                     f'<p class="advice-from">{rests_on(site, depth, guide["about"]["verses"], "Drawn from")}</p>')
         books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["name"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
                         + C.quote(site, depth, lib.nodes[b['verse']]) for b in a['opening']['books'])
-        opening = C.band(E(a['opening']['title']), books, ident='opening',
+        opening = C.band(E(a['opening']['title']), about + books, ident='opening',
                          note='In our own words, book by book, each with the line it rests on.')
+    ideas = ''
+    if guide['ideas']:
+        rows = ''.join(f'<div class="answer-longer"><h3 class="longer-title">'
+                       + site.link(depth, urls.topic(lib, i['topic']), f'{E(lib.nodes[i["topic"]]["label"])}') + '</h3>'
+                       f'<p class="answer-explain">{E(i["text"])}</p><p class="advice-from">{core_line(site, depth, lib.nodes[i["verse"]])}</p></div>'
+                       for i in guide['ideas'])
+        ideas = C.band('Key ideas', rows, ident='ideas', cls='band-raised',
+                       note='What each topic of this area means in these books, with the line that holds it.')
+    questions = ''
+    if guide['questions']:
+        rows = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(q["question"])}</h3><p class="answer-explain">{E(q["text"])}</p>'
+                       f'<p class="advice-from">{rests_on(site, depth, q["verses"], "From")}</p></div>' for q in guide['questions'])
+        questions = C.band('Questions people ask', rows, ident='questions',
+                           note='Short answers in our own words, each with the lines it comes from.')
 
     # The themes as tiles, the way the home page sets the areas: the name, the situations it holds, one tick per
     # situation on one scale for the area's themes, and the counts in words.
@@ -109,7 +147,7 @@ def area(site, area_id):
     return page(site, path=path, title=[f'{a["name"]}: {a["blurb"].lower()}', f'{a["name"]}: themes, topics and lines to live by'],
                 description=f'{a["name"]}: {a["blurb"].lower()}. {C.count(len(a["themes"]), "theme")} and {C.count(situations, "situation")}, '
                             'each answered in plain words, then with the verse behind it.',
-                body=cover + opening + themes + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
+                body=cover + opening + ideas + themes + ladders + questions + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}
@@ -277,19 +315,43 @@ def lines(site):
     opt = lambda value, label: f'<option value="{E(value)}">{E(label)}</option>'
     used_topics = sorted({k for vid in ids for k in lib.verse_topics(vid)}, key=lambda k: lib.nodes[k]['label'])
     used_texts = [t for t in texts.TEXTS if any(lib.nodes[vid]['text'] == t['id'] for vid in ids)]
+    shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
+    library_share = sum(1 for v in lib.verses if v.get('group_ok'))   # the quoting page counts the whole library
     tools = ('<div class="wall-tools"><p><label for="wall-area">Area</label> <select id="wall-area"><option value="">All areas</option>'
              + ''.join(opt(a['id'], a['name']) for a in lib.areas) + '</select></p>'
              '<p><label for="wall-topic">Topic</label> <select id="wall-topic"><option value="">All topics</option>'
              + ''.join(opt(k[2:], lib.nodes[k]['label']) for k in used_topics) + '</select></p>'
              '<p><label for="wall-text">Text</label> <select id="wall-text"><option value="">All texts</option>'
              + ''.join(opt(t['pig'], lib.nodes['t:' + t['id']]['label']) for t in used_texts) + '</select></p>'
-             '<p class="wall-share"><label><input type="checkbox" id="wall-share" aria-describedby="wall-share-why"> Fine to forward in a group</label> '
-             '<span class="wall-share-why" id="wall-share-why" hidden>None of these lines is marked for forwarding.</span></p>'
+             '<p class="wall-share"><label><input type="checkbox" id="wall-share" aria-describedby="wall-share-why"> Fine to forward</label> '
+             '<span class="wall-share-why" id="wall-share-why" hidden>None of these lines is marked fine to forward.</span></p>'
              f'<p class="wall-count" id="wall-count" role="status">All {len(ids)} lines</p></div>')
-    shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Lines to live by')], 'Lines to live by',
-                    f'The {len(ids)} lines the map gives as answers, from across the library. {shareable} are marked good to share in a group; '
-                    'the rest are for your own reading.')
+                    f'The {len(ids)} lines the map gives as answers, from across the library. {shareable} are marked fine to forward to a group '
+                    'that shares their tradition; the rest are for your own reading.')
+    # How the lines were chosen and checked, and how to use one, said from the site's own records (Rajesh Namase,
+    # 2026-11-21: the hub pages should teach). Every count is measured on this build.
+    checked = sum(1 for vid in ids if lib.nodes[vid]['status'] in ('witness-checked', 'print-checked'))
+    own = sum(1 for vid in ids if lib.nodes[vid].get('flag'))   # fit for guidance, marked for one's own reading (CONTRIBUTING rule 6)
+    checked_said = (f'Every one of the {len(ids)} lines here is print-checked or witness-checked' if checked == len(ids)
+                    else f'{checked} of the {len(ids)} lines here are print-checked or witness-checked')
+    how = site.link(depth, 'about/how-lines-are-checked/', 'How lines are checked')
+    quoting = site.link(depth, 'life/quoting-a-line/', 'five checks')
+    chosen = C.band('How these lines were chosen', ''.join(f'<p class="answer-explain">{x}</p>' for x in (
+        f'Each line here answers at least one situation on the map. For every situation people bring, from a hard decision to grief, '
+        f'the map names the line that answers it best and usually one or two more, often from another text. The lines come from '
+        f'{texts.word(len(used_texts))} texts: the {E(texts.joined(lib.nodes["t:" + t["id"]]["label"] for t in used_texts))}. '
+        'A verse under a caution label for what it says, such as caste, gender or a threat, stays in its chapter and is never offered here. '
+        + (f'{texts.word(own).capitalize()} {"line" if own == 1 else "lines"} here {"is" if own == 1 else "are"} marked in {"its chapter" if own == 1 else "their chapters"} '
+           'for your own reading only, such as counsel to keep private or a line for those who share its faith.' if own else ''),
+        f'Every verse carries one status word saying how far its Sanskrit was checked against independent sources, and the word is printed '
+        f'under each line. {checked_said}, and {how} explains each word. The English under each line is our own meaning, in plain '
+        'English, written from the original.',
+        'To use them, read slowly until one line meets what you are facing. Keep that one: save it, or copy it with its reference. '
+        'Say it to yourself each morning and live with it for a week, noticing the moments it fits. '
+        f'{shareable} of these lines, out of {library_share} in the whole library, are marked fine to forward to a group that shares their '
+        f'tradition; for a group of mixed faiths, a saying from another tradition fits better. Before you quote any line to someone else, read the {quoting}.')),
+        ident='chosen', cls='band-raised')
     wall = (f'<section class="band surface-page" aria-labelledby="wall-title"><div class="wrap thread-in"><h2 class="vh" id="wall-title">The lines</h2>'
             f'{tools}<ol class="wall" id="wall">{"".join(items)}</ol>'
             '<p class="wall-more"><button class="btn btn-quiet" id="wall-more" type="button" hidden>Show more lines</button></p>'
@@ -302,7 +364,7 @@ def lines(site):
     return page(site, path=path, title='Lines to live by: the verses the guide leans on | Wisdom Library',
                 description=f'{len(ids)} verses that answer real situations, from the Gita, the Niti texts, the Ramayana and the Upanishads, '
                             'with Sanskrit and plain English.',
-                body=cover + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
+                body=cover + chosen + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
 
 
 # The line offered on the Saved lines page while nothing is saved. Named here; the build stops if it is ever unfit for guidance.
@@ -352,6 +414,22 @@ def traditions(lib):
     return groups
 
 
+# The sayings traditions as the sayings page names them in its opening, in one sentence.
+TRADITIONS_SAID = ('marathi-proverbs', 'hindi-proverbs', 'english-proverbs', 'sanskrit-one-liners', 'marathi-saints',
+                   'india-across-communities', 'buddhist', 'chinese', 'greek-and-western', 'stoics', 'modern-essayists')
+TRADITIONS_SAID_TEXT = ('Marathi, Hindi and English proverbs; Sanskrit one-liners; the Marathi saints; lines revered across India’s '
+                        'communities, such as the Thirukkural and the couplets of the Hindi saint poets; the Buddhist canon; Chinese teachers; Greek and other '
+                        'Western writers; the Stoics; and modern essayists')
+
+
+
+def traditions_said(groups):
+    """The sayings page's sentence names every tradition the files hold, and no other; check_site.py proves the refusal."""
+    if set(groups) != set(TRADITIONS_SAID):
+        from .model import BuildError
+        raise BuildError(f'the sayings page names traditions {sorted(TRADITIONS_SAID)} but the files hold {sorted(groups)}')
+
+
 def sayings(site):
     lib = site.lib
     path, depth = 'life/sayings/', 2
@@ -366,14 +444,28 @@ def sayings(site):
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Sayings')], 'Sayings',
                     f'{total} proverbs and philosophers’ lines from {len(groups)} traditions, each checked against a source, with what it means '
                     'and the situation it fits. They sit beside the verses on the theme pages.')
-    body = C.band('By tradition', f'<ul class="tiles">{rows}</ul>', ident='traditions')
+    # Where the sayings come from, how they were checked and how they are used, from the sayings files' own rules.
+    # The traditions in words a reader can take in at once; the build stops when the files hold a tradition this list
+    # does not name, so the sentence never drifts from the data.
+    traditions_said(groups)
+    names = TRADITIONS_SAID_TEXT
+    where = C.band('Where these sayings come from', ''.join(f'<p class="answer-explain">{x}</p>' for x in (
+        f'The sayings come from {texts.word(len(groups))} traditions: {names}. Some are proverbs that belong to a language and have no single author; '
+        'others come from a book or a teacher, and their source is named with them.',
+        'Each one was checked against a written source, and only the ones confirmed there are shown. Where a popular version differs from the '
+        'source, the source’s wording is used. Proverbs that rest on caste, gender, skin color or disability were left out on purpose, and so '
+        'was any that calls a person a donkey, a dog or a snake.',
+        'On the theme pages a saying sits beside the verses for the same situation. In a group of mixed faiths, a proverb or a philosopher’s line '
+        'can carry the same point without speaking from within one tradition.')),
+        ident='where-from', cls='band-raised')
+    body = where + C.band('By tradition', f'<ul class="tiles">{rows}</ul>', ident='traditions')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'The verses the map uses as answers'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
         ('life/', 'Life areas', f'The {texts.word(len(lib.areas))} areas and every starting point')])
     return page(site, path=path, title='Sayings: proverbs and philosophers’ lines by tradition | Wisdom Library',
                 description=f'{total} verified sayings from {len(groups)} traditions, from Marathi and Hindi proverbs to the Stoics, each with its meaning and the situation it fits.',
-                body=cover + body + nxt, styles=('cover', 'life'), section='life/')
+                body=cover + body + nxt, styles=('cover', 'verse', 'life'), section='life/')   # verse.css sets the opening's reading paragraphs
 
 
 def tradition(site, slug):
@@ -424,6 +516,7 @@ def quoting(site):
                   note='Whether to post at all is a separate judgment. These help decide whether a quoted line will help or hurt.')
     hard, _ = caution.census(lib)
     share = sum(1 for v in lib.verses if v.get('group_ok'))
+    on_wall = sum(1 for vid in wall_order(lib) if lib.nodes[vid].get('group_ok'))   # the same count Lines to live by shows
     rows = []
     for t in texts.TEXTS:
         vs = [v for v in lib.verses if v['text'] == t['id']]
@@ -437,16 +530,18 @@ def quoting(site):
     known = [label for label, _ in caution.LABELS] + [caution.FALLBACK]
     labels = ''.join(f'<li>{E(label)} <span class="label-count">{C.count(hard[label], "verse")}</span></li>' for label in known if hard[label])
     marks = C.band('How the guide marks a line', (
-        f'<dl class="marks"><div><dt>Fine to forward</dt><dd>{share} lines chosen as safe in a mixed group: checked against a second source, '
-        'naming no faith, caste, gender or person. Everything else is for your own reading.</dd></div>'
-        '<div><dt>For your own reading</dt><dd>Fine as counsel to yourself, wrong for a mixed audience: it speaks from within one faith, or it is private counsel.</dd></div>'
+        f'<dl class="marks"><div><dt>Fine to forward</dt><dd>{share} verses across the library, {on_wall} of them on Lines to live by, chosen as '
+        'fit to quote to a group that shares their tradition, each checked against a second source. For a group of mixed faiths, a saying '
+        'from another tradition fits better. Everything else is for your own reading.</dd></div>'
+        '<div><dt>For your own reading</dt><dd>Fine as counsel to yourself, and not marked for forwarding: it speaks from inside one faith\'s worship '
+        'and practice, or it is private counsel that reads as harsh when aimed at someone else.</dd></div>'
         '<div><dt>Read with care</dt><dd>A hard verse: kept in its chapter as the text has it, under a label that says why, and never offered as an answer.</dd></div></dl>'
         f'{table}<h3 class="sit-sub">The labels a hard verse may wear</h3><ul class="labels">{labels}</ul>'), ident='marks', cls='band-raised')
     nxt = C.where_next(site, depth, [
-        ('life/lines/', 'Lines to live by', 'Turn on “Fine to forward in a group” to see only those'),
+        ('life/lines/', 'Lines to live by', 'Turn on “Fine to forward” to see only the lines for a group that shares their tradition'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('life/sayings/', 'Sayings', 'Lines from other traditions, for a mixed audience')])
     return page(site, path=path, title='Quoting a line to others: five checks first | Wisdom Library',
-                description='Five checks before you quote a verse to someone else, and how lines are marked: good to share, '
+                description='Five checks before you quote a verse to someone else, and how lines are marked: fine to forward, '
                             'for your own reading, or never offered as guidance.',
                 body=cover + five + marks + nxt, styles=('cover', 'life', 'charts'), section='life/')

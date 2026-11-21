@@ -12,7 +12,7 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 3,687 |
 | `derived` | a fixed rule anyone can rerun | 95 |
-| `editorial` | our curated choices in MAP.md and the indexes | 1,025 |
+| `editorial` | our curated choices in MAP.md and the indexes | 1,074 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
 | Node type | Count |
@@ -22,9 +22,9 @@ Every edge says how we know it:
 | concept | 62 |
 | feeling | 32 |
 | saying | 147 |
-| situation | 221 |
+| situation | 236 |
 | text | 10 |
-| theme | 34 |
+| theme | 41 |
 | verse | 3,687 |
 
 **Repeated lines (derived):** 72 verse pairs share an identical half-line and 23 share a

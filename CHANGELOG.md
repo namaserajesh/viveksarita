@@ -269,6 +269,43 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
   forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
+- Seven more area pages open with what the area is about, then what each book teaches about it (Rajesh Namase,
+  2026-11-21: the hub pages "should help the reader to know more about the topic"). Mind, Relationships, Career,
+  Money, Leadership, Karma and Life and death each gain a title and four to six book paragraphs in
+  `docs/area-openings.tsv` (41 paragraphs), and a plain explanation of the area in a new file, `docs/area-guide.tsv`,
+  shown at the head of the opening band with the lines it rests on linked. The new file has three kinds of row
+  (`about`, `idea`, `question`), read by `model.read_area_guide`; this change fills the first. The build stops on an
+  unknown area, kind, topic or verse, a line not checked and fit for guidance or under a caution label, a core line not
+  tagged with its topic, a duplicate, a text or verse count outside its limits, a person's name outside a book's own
+  title, and a dash or an exclamation mark; `check_site.py` proves 26 refusals and 4 acceptances on temporary copies.
+- Key ideas on the same seven area pages: every topic of the area explained in two or three sentences of our own,
+  each with its core line (a verse tagged with that topic) named with its meaning and linked, 53 in all (`idea` rows
+  in `docs/area-guide.tsv`). The build stops when an area explains some of its topics and not all, or when a core line
+  is not tagged with its topic. The band sits between the opening and the themes.
+- Questions people ask on the same seven area pages: 41 real questions ("Why can't I control my anger?", "Should I
+  forgive someone who keeps hurting me?", "Does karma mean everything is fated?"), each answered in two to four
+  sentences of our own from one or two named lines, after the themes (`question` rows in `docs/area-guide.tsv`). Plain
+  headings and paragraphs, with no FAQ markup: the plan forbids structured data that exists only for rich results.
+- Seven themes for the three thinnest areas in `MAP.md` and `docs/areas.tsv` (Rajesh Namase, 2026-11-21): Money gains
+  L21 Earning the right way, L22 Keeping something in reserve and L23 Giving to the right hands; Karma gains L24 Fate
+  and effort and L25 Truth in hard places; Life and death gains L26 Hard times and L27 Making the most of the time I
+  have. 15 situations in all, two or three per theme. Every line is fit for guidance, carries no caution and is
+  witness-checked or print-checked, and every Sanskrit quote was copied from the stored verse by script;
+  `check_index.py` verifies all 550 MAP citations. The new situations carry no advice yet, so their theme pages show
+  the lines alone. The answer pack holds them under its ceiling: 239,869 of 240,000 characters (239,802 before), with
+  827 lines held (832 before): the 15 situations push five topic-only lines out.
+- Lines to live by and Sayings open with how their lines were chosen and checked (Rajesh Namase, 2026-11-21). Lines to
+  live by says each line answers a situation on the map, which texts they come from, that a verse under a caution label
+  is never offered there, how many are print-checked or witness-checked (measured on each build, with a link to How
+  lines are checked), and how to use one: keep it, say it each morning and live with it for a week, and read the five
+  checks before quoting it. Sayings names its eleven traditions, says each saying was checked against a written source
+  and which kinds of proverb were left out, and how a saying serves a group of mixed faiths. The build stops if the
+  sayings files hold a tradition the sentence does not name.
+- Counsel for the 15 situations of the new themes L21 to L27 in `docs/counsel.tsv` (Rajesh Namase, 2026-11-21: the hub
+  pages should teach), in the existing voice: to the reader, 44 to 55 words, the last sentence one step, no text or speaker
+  named. A fresh-context second reader read each against its lines: 8 findings, 1 must-fix ("Where you are safe" now
+  guards the truth-telling step), all applied. The answer pack stays under its ceiling: 239,752 of 240,000 characters
+  (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
 - The topics wheel (the home page's dial, the Wisdom Map, and each text's own graph) is a layout grid for a screen
@@ -399,6 +436,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
   to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
+- A fresh-context second reader read all the new hub English against its verses (2026-11-21): 38 findings, 19 of them
+  must-fix, all applied. Ten key ideas leaned on a line they did not cite and now keep to their one core line; greed's
+  core line moved to Krishna Niti 5.122.34; grief and old-age paragraphs were softened ("If a loss is new, that counsel
+  can wait"); the aging-parents answer now rests on Krishna Niti 8.49.35; popularity claims ("best known") went. In the
+  new themes, the overwhelmed reader's best line is Vidura 5.39.44 with Vidura 5.36.41 (ask friends for help), three
+  ill-fitting lines left their situations, and "Taking my health for granted" leads with Chanakya 5.20. The area pages
+  set the explanation in body text. Lines to live by now says "usually one or two" lines per situation, and says that
+  three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
 - Uddhava Gita 11.10.8: the meaning now reads "The self, the self-luminous witness, is distinct…". The old "The
@@ -464,6 +509,43 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   reads first, and the three rows are restored.
 - The home page named its starting points by their place in the map's list, which moves when a row is
   added to `MAP.md`. It now names them by label, and the build stops if one is missing.
+- How lines are checked said every English meaning is "one plain sentence per verse"; 33 of the 345 lines on Lines to
+  live by have more than one. It now says the meanings are "in plain English, written from the original".
+- The Sayings page's new opening rendered in the small interface type with no space between paragraphs, because the
+  page did not load the stylesheet that sets reading paragraphs; it now loads `verse.css`, as Lines to live by does.
+- Code review of the hub pages (2026-11-21). The area loaders now refuse a row with more or fewer than five columns
+  (a tab inside a text used to cut it short), a wider list of names (Yama, Nachiketa, Yajnavalkya, Bhishma, the Buddha,
+  Confucius and others) and, by rule, any capitalized word that speaks ("Gargi grants") unless it is a book's word,
+  four more dash forms (U+2010, U+2011, U+2012 and the minus sign) everywhere the site checks for dashes, a question
+  repeated in another case or spacing, and, now proven by a gate, a line fit for guidance that is only single-source or
+  doubtful. `check_site.py` proves 32 refusals on the guide and 17 on the openings. The sayings-page guard raises a
+  `BuildError`. Lines to live by and Quoting a line to others both state their scope: 146 of the wall's lines out of
+  190 in the library are fine to forward, to a group that shares their tradition; neither page calls them safe for a
+  mixed group any more, since Index A is not.
+- Second code review of the hub pages (2026-11-21). The name rule is now a closed list: any capitalized word in an
+  area's guide or opening (paragraphs, questions, titles and labels) must be a word of a book's title, one of a few
+  fixed words, or, at the start of a sentence, a word the library already uses in lower case. A name no list holds is
+  refused wherever it stands ("as Gargi learns"), and "What", "Who", "Anger", "Experience" or "Nobody" opening a
+  sentence pass; the old guess at speech verbs is gone. A book title is read as "the book" first, so "Krishna Niti"
+  passes and "Krishna" alone does not. One plain-speech check now serves counsel, explanations, next steps and both
+  area files: the Unicode hyphens get their own message ("use an ASCII hyphen"), and the small, full-width, two-em and
+  three-em dashes are caught too. A question repeated with a curly apostrophe or a space before its mark is caught.
+  Errors in both area files name their line in the file. `check_site.py` now checks the reason for each refusal, not
+  only that one happened, with a case for the status rule built from a verse picked at run time and a gate for the
+  sayings page's list of traditions; every mutation tried (a name off the list, a status clause removed, the name rule
+  off, the hyphen message off, raw question matching, line numbers off) fails a gate. One older gate case had passed
+  for the wrong reason (its text lost its full stop) and is fixed. Lines to live by and Quoting a line to others use
+  one term, "fine to forward", with one scope, a group that shares their tradition, and "For your own reading" now
+  says what the mark covers: a line of one faith's worship and practice, or private counsel that reads as harsh
+  when aimed at someone else.
+- Third code review of the hub pages (2026-11-21). Our own words now use plain English letters only: a name written
+  with marks or in another script ("Śiva", a Devanagari name) read past the name rule, which reads ASCII letters, so
+  every loader of our prose refuses any other letter ("only plain English letters in our words"), and the soft hyphen
+  too. The book words the name rule allows now come from the texts' registry names and the Upanishads the library
+  holds, plus a short fixed list that adds Katha, Mandukya, Rigveda, Veda and Vedas, so "The Katha Upanishad grants"
+  and a title naming the Vedas pass. "Brahma" is on the list of names, while "brahma-nirvana" still passes, and a
+  repeated question is caught with a left quote mark or a modifier apostrophe as well. The design notes call the Lines
+  to live by filter "Fine to forward", as the page does.
 
 ## [1.2.0] - 2026-11-16
 
