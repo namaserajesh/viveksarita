@@ -114,6 +114,13 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
   const none = new Node('div');
   writeCrisis(ctx, none, '');
   assert.equal(byClass(none, 'answer-abuse').length, 0, 'no abuse lines, no paragraph');
+  // Help of any other shape draws nothing, never "[object Object]" or a number.
+  for (const odd of [{ line: 'Call 112.' }, 42, true, ['Call 112.', { x: 1 }], null, undefined]) {
+    const box = new Node('div');
+    assert.equal(writeCrisis(ctx, box, odd), 'Please talk to someone now');
+    assert.equal(byClass(box, 'answer-abuse').length, 0, JSON.stringify(odd));
+    assert.ok(!/\[object |\b42\b/.test(box.textContent), JSON.stringify(odd));
+  }
   // A model's crisis reply with a HELP line of its own never fills that paragraph.
   assert.equal(byClass(draw('KIND: crisis\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
 });

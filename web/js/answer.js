@@ -140,9 +140,12 @@ const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 // fixed comforting lines (docs/ask/crisis-lines.tsv, sent as `cl` only once approved and reviewed by a counselor),
 // one paragraph each; never a verse, never written by the model. Without them, or before the data has loaded, the
 // help lines stand alone. `help` is the abuse reply's fixed lines as the answer service sends them: one run-on
-// paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array is joined the same way.
+// paragraph (docs/ask/abuse-lines.tsv), as the owner asked on 2026-11-21. An array of strings is joined the same
+// way; anything else (an object, a number) draws no paragraph rather than its stringified form.
 function crisis(body, d, help) {
-  const abuse = (Array.isArray(help) ? help.join(' ') : String(help || '')).replace(/\s+/g, ' ').trim();
+  const text = typeof help === 'string' ? help
+    : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
+  const abuse = text.replace(/\s+/g, ' ').trim();
   body.replaceChildren(el('div', { class: 'answer-crisis' },
     el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' }),
     el('p', {}, 'Call your local emergency number, or find a free helpline in your country at ',
