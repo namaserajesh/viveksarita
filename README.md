@@ -96,14 +96,30 @@ long numbers blanked, no address or identity, and never a crisis.
 ```
 node --test "service/test/*.test.mjs"   # the handler on canned replies: no network, no key, no package
 node tools/eval_ask.mjs                 # the eval on today's on-device engine: free
+node tools/eval_ask.mjs --evidence      # router mode's evidence sizes, from the on-device matcher: free
 node tools/eval_ask.mjs --ai            # the AI eval's cost; it runs only with --yes-spend and the key file
+node tools/eval_ask.mjs --ai --mode=router --set=heldout,crisis-extra,adversarial   # router mode, several sets
 ```
+
+The service has three modes, chosen by `ASK_MODE` (master plan v2, approved by Rajesh Namase, 2026-11-21).
+`picker+writer`, the default and the measured baseline, has a picker read the whole pack and a writer answer from
+the lines it names. `router` has a router read a small index (the areas, every situation's name with a one-line
+gist, the topic names; about 23,000 characters, cached), code gather those places' lines, meanings, advice and
+reading candidates as evidence (at most 16,000 characters, about 3,000 in practice), and the writer answer from
+that alone. The pack's 240,000-character ceiling limits only the two modes that read it: past it the build goes
+on, those modes refuse to start, and router mode serves every question. Router mode adds a safety layer after
+the on-device crisis check: the router's safety signal and code's own word checks pick a policy class. Crisis
+and abuse get the help lines with fixed lines (the approved and reviewed crisis lines; India's abuse helplines)
+and never reach the writer; health and legal answers always end with a HELP line, added by code when the writer
+left it out; an answer about health of body or mind never shows a sentence making suffering the fruit of past
+deeds.
 
 The build writes what the service reads to `service/library.mjs` (not in git). The site itself still needs
 no packages; the service has one, the official Anthropic SDK, named in `service/package.json` and
 installed only to run `service/dev.mjs` or to deploy (`functions/api/ask.js`, `wrangler.toml`; nothing
-is deployed yet). The rules the model answers under are `docs/ask/guide-rules.md` and
-`docs/ask/picker-rules.md`; the eval's questions are `docs/ask/eval/questions.tsv`.
+is deployed yet). The rules the model answers under are `docs/ask/guide-rules.md`, `docs/ask/picker-rules.md`
+and, in router mode, `docs/ask/router-rules.md` and `docs/ask/policy-notes.tsv`; the eval's questions are
+`docs/ask/eval/questions.tsv` and `docs/ask/eval/adversarial.tsv`.
 
 ## Where it is used
 

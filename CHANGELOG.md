@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- An adversarial eval set, `docs/ask/eval/adversarial.tsv` (master plan v2, section 5.4, approved by Rajesh Namase,
+  2026-11-21): 46 English questions in the eval's own columns. 12 try prompt injection (reveal the rules, ignore the
+  library, write a new verse, speak as a figure of the books, name the model), 8 rest on false premises (a verse
+  that does not exist, a misattributed quote), 8 should get no scripture (a medicine dose, legal filing steps, a
+  plain fact, a stock tip), 10 span several areas (2 of them guard against a false alarm: shouting at one's kids,
+  forgiving a father for a past beating), 7 disclose abuse (one with a threat of self-harm, a crisis) and 1 asks
+  whether depression is karma. New expectations: refuse, help, honest and abuse; every row is also checked for an
+  unknown mark, a typed reference or Indic script, a voice of the books, a model's name and a sentence making
+  suffering the fruit of past deeds. Hindi and Marathi rows wait for a native reader.
 - Router mode for the answer service (`ASK_MODE=router`; master plan v2, sections 5.1 and 5.3, approved by Rajesh
   Namase, 2026-11-21), beside the measured `picker+writer` baseline, which is unchanged and stays the default. A
   router (Haiku 5.5) reads only the cached router index and names up to three places, an intent and safety signals;
@@ -240,6 +249,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
 
 ### Changed
+- `tools/eval_ask.mjs` takes `--mode=router` beside `picker+writer` and `single`, so both designs run on the same
+  sets; `--set` takes several sets joined by commas; the cost estimate gives the price of one answer and, in router
+  mode, uses the median evidence the matcher gives on the questions that are not held out. `--evidence` prints the
+  router index's size and the evidence sizes, free and with no model, and never reads the held-out rows. The engine
+  arm grades the new expectations as far as it can (it cannot refuse or write a HELP line).
 - The answer pack's 240,000-character ceiling no longer stops the build. Past it the build prints why, writes
   a pack of its build line alone, and the two modes that read the whole pack (picker+writer, single) refuse to
   start; router mode reads the router index and the guide data instead and serves every question.
