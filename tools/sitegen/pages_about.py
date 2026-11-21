@@ -89,7 +89,7 @@ def checked(site):
     ctrl = lib.meta['parallels']['control']   # measured by tools/build_graph.py on every build
     untranslated = [t['id'] for t in texts.TEXTS if texts.lang(t['id']) != 'sa']   # meanings written with no translation beside them
     rest = C.band('The rest of the record', prose(
-        'The English meanings are our own, one plain sentence per verse, written from the original. For the Sanskrit texts they were read against '
+        'The English meanings are our own, in plain English, written from the original. For the Sanskrit texts they were read against '
         'public-domain translations' + (f'; for {E(texts.joined("the " + texts.BY_ID[t]["short"] for t in untranslated))} no translation was used.' if untranslated else '.'),
         'A topic is attached to a verse only after a review in which one pass proposes it, a second argues against it and a third decides. Only accepted tags appear.',
         'Two verses are shown as the same line when their text matches letter group by letter group above a fixed threshold. '

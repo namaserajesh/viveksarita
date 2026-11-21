@@ -76,7 +76,7 @@ Check: GRETIL: agrees.
 विलक्षणः स्थूलसूक्ष्माद्देहादात्मेक्षिता स्वदृक् ।  
 यथाग्निर्दारुणो दाह्याद्दाहकोऽन्यः प्रकाशकः ॥11.10.8॥  
 
-EN (ours): The witness of the self, self-luminous, is distinct from the gross and subtle bodies, as fire, which burns and gives light, is distinct from the wood it burns.
+EN (ours): The self, the self-luminous witness, is distinct from the gross and subtle bodies, as fire, which burns and gives light, is distinct from the wood it burns.
 
 Status: witness-checked  
 Check: GRETIL: agrees.

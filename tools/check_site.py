@@ -34,10 +34,11 @@ from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
+from sitegen import pages_life  # noqa: E402
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import BuildError, Library, read_area_openings  # noqa: E402
+from sitegen.model import BuildError, Library, read_area_guide, read_area_openings  # noqa: E402
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -137,13 +138,40 @@ def crisis_gates(out):
         bad(f'ask.json carries crisis lines {sent!r}; the table has {ready!r} approved and reviewed')
 
 
+def run_cases(name, load, path, cases):
+    """Each case is (what it proves, file content, expected): True when the loader must accept the file, or a piece of
+    the message it must refuse with, so a refusal for the wrong reason (a name taken off the list, a check removed
+    while another happens to catch the row) fails the gate."""
+    for what, content, want in cases:
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(content)
+        try:
+            load(path)
+            got = True
+        except BuildError as e:
+            got = str(e)
+        if want is True and got is not True:
+            bad(f'{name} gate: {what} was refused: {got}')
+        elif want is not True and (got is True or want not in got):
+            bad(f'{name} gate: {what} was {"accepted" if got is True else "refused with " + repr(got)}; expected a refusal naming {want!r}')
+
+
+def unchecked_verse(lib):
+    """A line fit for guidance, with no caution label, whose Sanskrit is not print- or witness-checked: picked from the
+    data at run time, so the case keeps testing the status rule however the verses change."""
+    v = next((v for v in lib.verses if v.get('guide_ok') and not v.get('flag') and v['status'] not in ('witness-checked', 'print-checked')), None)
+    if v is None:
+        bad('area gates: no line fit for guidance is unchecked, so the status rule has no case; add one by hand')
+    return v
+
+
 def opening_gates():
-    """docs/area-openings.tsv: the loader refuses every malformed row the other hub pages could write, and accepts the
-    real file. Run on temporary copies; the real file is only read."""
+    """docs/area-openings.tsv: the loader refuses every malformed row the other hub pages could write, for the right
+    reason, and accepts the real file. Run on temporary copies; the real file is only read."""
     lib = Library(ROOT)
-    real = os.path.join(ROOT, 'docs', 'area-openings.tsv')
+    load = lambda path: read_area_openings(path, lib.area_by_id, lib.nodes, texts.RECORDS)
     try:
-        read_area_openings(real, lib.area_by_id, lib.nodes, texts.RECORDS)
+        load(os.path.join(ROOT, 'docs', 'area-openings.tsv'))
     except BuildError as e:
         bad(f'area-openings.tsv gate: the real file was refused: {e}')
     head = 'area\tbook\tlabel\tverse\ttext\n'
@@ -151,43 +179,166 @@ def opening_gates():
     para = ('In the Bhagavad Gita, liberation appears as a settled state the book calls the state of Brahman. The book '
             'says whoever reaches it is never deluded again, and so on for long enough.')
     row = lambda book='Gita', label='', ref='Gita 2.72', text=para: f'moksha\t{book}\t{label}\t{ref}\t{text}\n'
-    cases = [   # (what it proves, file content, True when the loader must accept it)
+    loose = unchecked_verse(lib)
+    cases = [
         ('a title and one row', head + title + row(), True),
         ('a label in place of the registry name', head + title + row(label='The Bhagavad Gita'), True),
         ('a label that is a book title holding a name', head + title + row(book='Chanakya', ref='Chanakya 13.12', label='Chanakya Niti'), True),
-        ('a file of comments only', '# only a comment\n', False),
-        ('a title with a spaced hyphen', head + 'moksha\t\t\t\tWhat moksha means - in each book\n', False),
-        ('a title with an exclamation mark', head + 'moksha\t\t\t\tWhat moksha means in each book!\n', False),
-        ('a title too short', head + 'moksha\t\t\t\tShort\n', False),
-        ('a verse with no book', head + title + row(book=''), False),
-        ('a book with no verse', head + title + row(ref=''), False),
-        ('a book that is not a text id', head + title + row(book='Bhagavad Gita'), False),
-        ('a verse of another book', head + title + row(book='Vidura'), False),
-        ('two rows for one book', head + title + row() + row(ref='Gita 5.28'), False),
-        ('a paragraph with a spaced hyphen', head + title + row(text=para.replace(', and so', ' - and so')), False),
-        ('a label too short', head + title + row(label='Up'), False),
-        ('a label too long', head + title + row(label='The very long label over this short paragraph'), False),
-        ('a label with a dash', head + title + row(label='Gita \u2013 the song'), False),
-        ('a label with an exclamation mark', head + title + row(label='The Gita!'), False),
-        ('a label naming a person', head + title + row(label='What Krishna says'), False),
-        ('book rows with no title', head + row(), False),
+        ('a title naming the Vedas', head + 'moksha\t\t\t\tRelease in the Gita and the Vedas\n' + row(), True),
+        ('a file of comments only', '# only a comment\n', 'no header row'),
+        ('a title with a spaced hyphen', head + 'moksha\t\t\t\tWhat moksha means - in each book\n', 'plain speech'),
+        ('a title with an exclamation mark', head + 'moksha\t\t\t\tWhat moksha means in each book!\n', 'plain speech'),
+        ('a title too short', head + 'moksha\t\t\t\tShort\n', 'a title of 10 to 80'),
+        ('a title naming a person', head + 'moksha\t\t\t\tWhat Nachiketa learns of moksha\n', 'names a person'),
+        ('a verse with no book', head + title + row(book=''), 'needs both a book and a verse'),
+        ('a book with no verse', head + title + row(ref=''), 'needs both a book and a verse'),
+        ('a book that is not a text id', head + title + row(book='Bhagavad Gita'), 'unknown book'),
+        ('a verse of another book', head + title + row(book='Vidura'), 'is a verse of'),
+        ('two rows for one book', head + title + row() + row(ref='Gita 5.28'), 'has two rows'),
+        ('a paragraph with a spaced hyphen', head + title + row(text=para.replace(', and so', ' - and so')), 'plain speech'),
+        ('a paragraph with a Unicode hyphen', head + title + row(text=para.replace('settled state', 'well\u2010settled state')), 'ASCII hyphen'),
+        ('a paragraph naming a person', head + title + row(text=para.replace('The book says', 'Krishna says')), 'names a person'),
+        ('a paragraph naming someone no list holds', head + title + row(text=para.replace('The book says', 'As Gargi learns,')), 'looks like a name'),
+        ('a label too short', head + title + row(label='Up'), 'a label of 3 to 40'),
+        ('a label too long', head + title + row(label='The very long label over this short paragraph'), 'a label of 3 to 40'),
+        ('a label with a dash', head + title + row(label='Gita \u2013 the song'), 'plain speech'),
+        ('a label with an exclamation mark', head + title + row(label='The Gita!'), 'plain speech'),
+        ('a label naming a person', head + title + row(label='What Krishna says'), 'names a person'),
+        ('a label naming someone no list holds', head + title + row(label='What Gargi asks'), 'looks like a name'),
+        ('a label with a marked letter', head + title + row(label='\u015aiva on release'), 'only plain English letters'),
+        ('a title in Devanagari', head + 'moksha\t\t\t\tWhat \u0915\u0943\u0937\u094d\u0923 says of moksha\n', 'only plain English letters'),
+        ('book rows with no title', head + row(), 'no title row'),
+        ('a sixth column', head + title + row().rstrip('\n') + '\tmore words\n', '6 columns'),
+        ('the error names the file line', head + '# a comment line\n' + title + row(ref='Gita 99.1'), 'area-openings.tsv line 4:'),
     ]
+    if loose:   # a line fit for guidance but not checked: only the status rule refuses it
+        cases.append(('a line fit for guidance but not checked', head + title + row(book=loose['text'], ref=loose['id'][2:]),
+                      'not a checked line'))
     with tempfile.TemporaryDirectory() as tmp:
-        path = os.path.join(tmp, 'area-openings.tsv')
-        for what, content, ok in cases:
-            with open(path, 'w', encoding='utf-8') as f:
-                f.write(content)
-            try:
-                read_area_openings(path, lib.area_by_id, lib.nodes, texts.RECORDS)
-                got = True
-            except BuildError:
-                got = False
-            if got != ok:
-                bad(f'area-openings.tsv gate: {what} was {"accepted" if got else "refused"}')
+        run_cases('area-openings.tsv', load, os.path.join(tmp, 'area-openings.tsv'), cases)
+
+
+def guide_gates():
+    """docs/area-guide.tsv: the loader refuses every malformed row a hub page could write, for the right reason, and
+    accepts the real file and the plain sentences the name rule must let through. Run on temporary copies; the real
+    file is only read."""
+    lib = Library(ROOT)
+    load = lambda path: read_area_guide(path, lib.area_by_id, lib.nodes, texts.RECORDS, lib.topic_area, lambda v: lib.out(v, 'teaches'))
+    try:
+        load(os.path.join(ROOT, 'docs', 'area-guide.tsv'))
+    except BuildError as e:
+        bad(f'area-guide.tsv gate: the real file was refused: {e}')
+    head = 'area\tkind\theading\tverses\ttext\n'
+    about = ('This area is about the inner weather that decides how a day goes. The books treat it as something that can be '
+             'trained. The Bhagavad Gita grants that the mind is restless and hard to hold, and says practice brings it under '
+             'control. Those three sentences and this one give enough words for a test of the length rule here.')
+    idea = ('Anger, in these books, is a fire that clouds judgment. The Bhagavad Gita traces its course from delusion to the '
+            'ruin of understanding.')
+    answer = ('The Bhagavad Gita says anger is the last link in a chain that starts with dwelling on what you want. By the '
+              'time anger comes, the earlier links have done their work.')
+    row = lambda kind='about', heading='', refs='Gita 6.35', text=about, area='mind': f'{area}\t{kind}\t{heading}\t{refs}\t{text}\n'
+    one_idea = lambda **k: row(kind='idea', heading=k.get('heading', 'krodha'), refs=k.get('refs', 'Gita 2.63'), text=k.get('text', idea))
+    ask = lambda **k: row(kind='question', heading=k.get('heading', 'Why can\'t I control my anger?'), refs=k.get('refs', 'Gita 2.62'),
+                          text=k.get('text', answer))
+    says = lambda words: head + row(text=about.replace('The Bhagavad Gita grants', words))
+    # every topic of a small area, so a file that explains topics can pass the "every topic" rule
+    money = ''.join(row(area='money', kind='idea', heading=t, refs=r, text=idea.replace('Anger', 'This'))
+                    for t, r in (('artha', 'Chanakya 5.9'), ('lobha', 'Uddhava 11.23.16'), ('dana', 'Gita 17.20')))
+    loose = unchecked_verse(lib)
+    cases = [
+        ('an explanation', head + row(), True),
+        ('an explanation on three verses', head + row(refs='Gita 6.35; Gita 2.62; Uddhava 11.23.42'), True),
+        ('a question', head + ask(), True),
+        ('ideas for every topic of an area', head + money, True),
+        # plain sentences the name rule must let through: a question word, a feeling, an abstract noun, a book
+        ('a question that opens with What', head + ask(heading='What holds me back\u2026?'), True),
+        ('a question that opens with Who', head + ask(heading='Who asks for help when anger takes over?'), True),
+        ('a feeling as the subject', says('Anger tells you'), True),
+        ('an abstract noun as the subject', says('Experience grants'), True),
+        ('nobody as the subject', says('Nobody says'), True),
+        ('a book as the subject mid-sentence', says('In the end the Mahabharata grants'), True),
+        ('a book title holding a name', says('The Krishna Niti grants'), True),
+        ('an Upanishad no registry name carries', says('The Katha Upanishad grants'), True),
+        ('a Veda', says('The Rigveda grants'), True),
+        ('a state the books name, hyphenated', says('Of brahma-nirvana the book grants'), True),
+        ('a file of comments only', '# only a comment\n', 'no header row'),
+        ('a wrong header', 'area\tkind\tverses\ttext\n' + row(), 'unexpected header'),
+        ('an unknown area', head + row(area='nowhere'), 'unknown area'),
+        ('an unknown kind', head + row(kind='essay'), 'unknown kind'),
+        ('two explanations', head + row() + row(), 'two explanations'),
+        ('an explanation with a heading', head + row(heading='The mind'), 'has no heading'),
+        ('an explanation on four verses', head + row(refs='Gita 6.35; Gita 2.62; Gita 2.63; Gita 6.26'), '1 to 3 verses'),
+        ('an explanation too short', head + row(text='The mind matters. It can be trained. Practice helps.'), 'full sentences of 300'),
+        ('an unknown verse', head + row(refs='Gita 99.1'), 'unknown verse'),
+        ('a verse listed twice', head + row(refs='Gita 6.35; Gita 6.35'), 'listed twice'),
+        ('a verse under a caution label', head + row(refs='Chanakya 7.7'), 'not a checked line'),
+        ('a spaced hyphen', head + row(text=about.replace('. The books', ' - the books')), 'plain speech'),
+        ('a figure dash', head + row(text=about.replace('. The books', '\u2012 the books')), 'plain speech'),
+        ('a full-width hyphen-minus', head + row(text=about.replace('. The books', ' \uff0d the books')), 'plain speech'),
+        ('a two-em dash', head + row(text=about.replace('. The books', '\u2e3a the books')), 'plain speech'),
+        ('a Unicode hyphen', head + row(text=about.replace('inner weather', 'inner\u2011weather')), 'ASCII hyphen'),
+        ('an exclamation mark', head + row(text=about.replace('can be trained.', 'can be trained!')), 'plain speech'),
+        ('a person named', says('Krishna grants'), 'names a person'),
+        ('a person from the wider list', says('Nachiketa grants'), 'names a person'),
+        ('a person named, not speaking', says('As Nachiketa learns, the book grants'), 'names a person'),
+        ('a person named in the possessive', says('In Bhishma\'s counsel, the book grants'), 'names a person'),
+        ('a deity named', says('Indra grants'), 'names a person'),
+        ('a person no list holds, as the speaker', says('Gargi grants'), 'looks like a name'),
+        ('a god named with a marked letter', says('\u015aiva grants'), 'only plain English letters'),
+        ('a god named with a marked letter, not speaking', says('As \u015aiva teaches, the book grants'), 'only plain English letters'),
+        ('a name with a long vowel', says('\u0100nanda grants'), 'only plain English letters'),
+        ('a name in Devanagari', says('\u0915\u0943\u0937\u094d\u0923 grants'), 'only plain English letters'),
+        ('the creator named', says('Brahma, the creator, grants'), 'names a person'),
+        ('a soft hyphen', head + row(text=about.replace('restless', 'rest\u00adless')), 'soft hyphen'),
+        ('a person no list holds, not speaking', says('In the story of Gargi, the book grants'), 'looks like a name'),
+        ('a book title holding a name, cut to the name', says('The Krishna grants'), 'names a person'),
+        ('an idea for a topic of another area', head + one_idea(heading='artha', refs='Chanakya 5.9'), 'must be a topic id of mind'),
+        ('an idea for an unknown topic', head + one_idea(heading='anger'), 'must be a topic id of mind'),
+        ('an idea on a verse not tagged with its topic', head + one_idea(refs='Gita 6.35'), 'is not tagged with the topic'),
+        ('an idea on two verses', head + one_idea(refs='Gita 2.63; Gita 2.62'), '1 to 1 verses'),
+        ('an idea in four sentences', head + one_idea(text=idea + ' It burns. It passes.'), 'found 4 sentences'),
+        ('two ideas for one topic', head + money + money.splitlines(True)[0], 'that topic has two rows'),
+        ('an area that explains some topics but not all', head + money.splitlines(True)[0], 'explains some of its topics'),
+        ('a question with no question mark', head + ask(heading='Why I cannot control my anger'), 'ending in a question mark'),
+        ('a question asked twice', head + ask() + ask(), 'asked twice'),
+        ('a question asked twice in another case', head + ask() + ask(heading='why  CAN\'T i control my anger?'), 'asked twice'),
+        ('a question asked twice with a curly apostrophe', head + ask() + ask(heading='Why can\u2019t I control my anger?'), 'asked twice'),
+        ('a question asked twice with a left quote mark', head + ask() + ask(heading='Why can\u2018t I control my anger?'), 'asked twice'),
+        ('a question asked twice with a modifier apostrophe', head + ask() + ask(heading='Why can\u02bct I control my anger?'), 'asked twice'),
+        ('a question asked twice with a space before the mark', head + ask() + ask(heading='Why can\'t I control my anger ?'), 'asked twice'),
+        ('a question on three verses', head + ask(refs='Gita 2.62; Gita 2.63; Gita 6.35'), '1 to 2 verses'),
+        ('a question naming a person', head + ask(heading='What does Arjuna ask about anger?'), 'names a person'),
+        ('an answer with no full stop', head + ask(text=answer.rstrip('.')), 'ending in a full stop'),
+        ('a sixth column', head + row().rstrip('\n') + '\tmore words\n', '6 columns'),
+        ('the error names the file line', head + '# a comment line\n' + row(refs='Gita 99.1'), 'area-guide.tsv line 3:'),
+    ]
+    if loose:   # a line fit for guidance but not checked: only the status rule refuses it
+        cases.append(('a line fit for guidance but not checked', head + row(refs=loose['id'][2:]), 'not a checked line'))
+    with tempfile.TemporaryDirectory() as tmp:
+        run_cases('area-guide.tsv', load, os.path.join(tmp, 'area-guide.tsv'), cases)
+
+
+def sayings_gate():
+    """The sayings page names its traditions in one sentence; the build stops when the files hold one it does not
+    name. Proved with the list cut short, then restored."""
+    groups = pages_life.traditions(Library(ROOT))
+    try:
+        pages_life.traditions_said(groups)
+    except BuildError as e:
+        bad(f'sayings gate: the real traditions were refused: {e}')
+    kept = pages_life.TRADITIONS_SAID
+    try:
+        pages_life.TRADITIONS_SAID = kept[:-1]
+        pages_life.traditions_said(groups)
+        bad('sayings gate: a tradition the sentence does not name was accepted')
+    except BuildError:
+        pass
+    finally:
+        pages_life.TRADITIONS_SAID = kept
 
 
 # The TSV files sitegen/model.py loads, each read by sitegen.tsv.tsv_rows with exactly its header's columns.
-LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv',
+LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'area-guide.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv',
                'next.tsv')
 
 
@@ -736,6 +887,8 @@ def main():
     crisis_gates(SITE)
     opening_gates()
     column_gates()
+    guide_gates()
+    sayings_gate()
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:

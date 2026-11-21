@@ -1,7 +1,7 @@
 # The areas of life (eight since 2026-11-16, when Moksha was added): how the site groups the themes of MAP.md and the topics of
 # docs/concepts/vocabulary.tsv (Rajesh Namase, 2026-11-15: a life guide, organized by areas of life; Rajesh Namase, 2026-11-16: the ultimate goal of life, moksha, was missing).
 # Two kinds of row. An "area" row names an area, gives its one-line description and lists its topics
-# (concept ids, comma separated). A "theme" row puts one MAP.md theme (L1 to L20 for the life part, 1 to 14
+# (concept ids, comma separated). A "theme" row puts one MAP.md theme (L1 to L27 for the life part, 1 to 14
 # for the group part) under an area; its "name" column is an optional plainer display name, and an empty
 # cell keeps the MAP.md label. Every theme and every topic must appear exactly once (the builder stops otherwise).
 # The area order here is the order on the site. The topic mapping and the display names are a draft until
@@ -31,6 +31,9 @@ theme	10	career
 area	money		Money	Earning, spending, wanting more	artha,lobha,dana
 theme	L10	money	Your own money		
 theme	12	money	Money in a shared pot		
+theme	L21	money			
+theme	L22	money			
+theme	L23	money			
 area	leadership		Leadership	Leading people, fairness, disputes	netritva,mantra,sabha,aikya,kalaha,sandhi,danda
 theme	4	leadership	Leading people		
 theme	5	leadership	Unity and camps		
@@ -39,9 +42,13 @@ theme	7	leadership
 area	karma		Karma	Action, results, finding your path	karma,daiva,dharma,svadharma,atmoddhara,satya,jyotisha
 theme	L6	karma			
 theme	L13	karma			
+theme	L24	karma			
+theme	L25	karma			
 area	life-and-death		Life and death	Grief, aging, illness, death	anitya,shoka,apad
 theme	L3	life-and-death			
 theme	L11	life-and-death			
+theme	L26	life-and-death			
+theme	L27	life-and-death			
 area	moksha		Moksha	Freedom, the final aim	moksha,atmajnana,dhyana,tyaga,guru,sthitaprajna,vairagya,bhakti,shraddha
 theme	L15	moksha	Freedom, the final aim		
 theme	L16	moksha			

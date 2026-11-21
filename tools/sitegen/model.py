@@ -12,8 +12,27 @@ import re
 from .tsv import BuildError, tsv_rows  # noqa: F401  (the other tools import BuildError from here)
 
 
-# A dash used as punctuation, in any of its forms, including a spaced hyphen; the site's prose uses none.
-DASH = re.compile(r'[\u2014\u2013\u2015]|--| - ')
+# A dash used as punctuation, in any of its forms, including a spaced hyphen; the site's prose uses none. The Unicode
+# hyphens (U+2010, U+2011) are caught too: a word joined by one looks right and fails every search, so they get their
+# own message. The rest: figure dash, en and em dash, horizontal bar, minus sign, the small and full-width forms, and
+# the two- and three-em dashes.
+UNICODE_HYPHEN = re.compile(r'[\u2010\u2011]')
+DASH = re.compile(r'[\u2010\u2011\u2012\u2013\u2014\u2015\u2212\uFE58\uFE63\uFF0D\u2E3A\u2E3B]|--| - ')
+
+
+def plain_problem(text):
+    """What keeps our own words from being plain speech, or ''. Every loader of our prose uses this one rule. Our
+    words use plain English letters only: a name in another script or with marks (Śiva, कृष्ण) would slip past the
+    name rule below, which reads ASCII letters, and none of our prose needs one (the Sanskrit is in the verses)."""
+    if UNICODE_HYPHEN.search(text):
+        return 'a Unicode hyphen; use an ASCII hyphen'
+    if '\u00ad' in text:
+        return 'a soft hyphen (U+00AD); remove it'
+    if any(c.isalpha() and not c.isascii() for c in text):
+        return 'only plain English letters in our words'
+    if DASH.search(text) or '!' in text:
+        return 'plain speech, with no dash and no exclamation mark'
+    return ''
 
 
 # The columns of docs/areas.tsv; build_layout.py reads the same file.
@@ -23,7 +42,6 @@ AREAS_COLUMNS = ['kind', 'id', 'area', 'name', 'blurb', 'topics']
 # Our own words (the advice, the longer answer, the next steps) speak in the site's voice and name no text and
 # no speaker: the lines quoted beside them carry the names.
 NAMED = re.compile(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)')
-PLAIN_MARKS = ('—', '–', '―', '--', '!')
 
 
 def slug(text):
@@ -91,6 +109,7 @@ class Library:
             self.by_file[v['file']].append(v)
         self._load_areas()
         self._load_area_openings()
+        self._load_area_guide()
         self._name_situations()
         self._load_counsel()
         self._load_explain()
@@ -162,6 +181,17 @@ class Library:
                                    texts.RECORDS)
         for a in self.areas:
             a['opening'] = found.get(a['id'], {'title': '', 'books': []})
+
+    def _load_area_guide(self):
+        """docs/area-guide.tsv, read by read_area_guide (below the class), which check_site.py also runs on temporary
+        copies to prove each refusal. An area's explanation sits in its opening band, so it needs the opening's title."""
+        from . import texts
+        found = read_area_guide(os.path.join(self.root, 'docs', 'area-guide.tsv'), self.area_by_id, self.nodes, texts.RECORDS,
+                                self.topic_area, lambda vid: self.out(vid, 'teaches'))
+        for a in self.areas:
+            a['guide'] = found.get(a['id'], {'about': None, 'ideas': [], 'questions': []})
+            if a['guide']['about'] and not a['opening']['title']:
+                raise BuildError(f'area-guide.tsv: {a["id"]} has an explanation but no title row in area-openings.tsv to head it')
 
     def _name_situations(self):
         """docs/situation-names.tsv gives some situations a plainer name for the site. The node's `label`
@@ -238,8 +268,9 @@ class Library:
                 raise BuildError(f'counsel.tsv: {sid} listed twice')
             if not 100 <= len(text) <= 450 or not text.endswith(('.', '?')):
                 raise BuildError(f'counsel.tsv: {sid}: counsel is two to four full sentences (100 to 450 characters)')
-            if DASH.search(text) or '!' in text:
-                raise BuildError(f'counsel.tsv: {sid}: counsel is plain speech, with no dash and no exclamation mark')
+            problem = plain_problem(text)
+            if problem:
+                raise BuildError(f'counsel.tsv: {sid}: {problem}')
             # The advice speaks to the reader in the site's own voice; the verse under it carries the name.
             named = re.search(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)', text)
             if named:
@@ -278,8 +309,9 @@ class Library:
             paras = [p.strip() for p in text.split(' ¶ ')]
             if not 300 <= len(text) <= 1100 or len(paras) > 3 or not all(p.endswith(('.', '?')) for p in paras):
                 raise BuildError(f'explain.tsv: {sid}: an explanation is one to three paragraphs of full sentences (300 to 1,100 characters)')
-            if any(mark in text for mark in PLAIN_MARKS):
-                raise BuildError(f'explain.tsv: {sid}: an explanation is plain speech, with no dash and no exclamation mark')
+            problem = plain_problem(text)
+            if problem:
+                raise BuildError(f'explain.tsv: {sid}: {problem}')
             named = NAMED.search(text)
             if named:
                 raise BuildError(f'explain.tsv: {sid}: names {named.group(0)}; the lines quoted beside it carry the names')
@@ -315,8 +347,9 @@ class Library:
                     raise BuildError(f'{where}: the "{label}" step is {len(p)} characters; a step is 20 to {self.NEXT_MAX}')
                 if not p.endswith(('.', '?')) or len(re.split(r'(?<=[.?])\s+', p)) != 1:
                     raise BuildError(f'{where}: the "{label}" step is one full sentence, ending in a full stop')
-                if any(mark in p for mark in PLAIN_MARKS):
-                    raise BuildError(f'{where}: the "{label}" step is plain speech, with no dash and no exclamation mark')
+                problem = plain_problem(p)
+                if problem:
+                    raise BuildError(f'{where}: the "{label}" step: {problem}')
                 named = NAMED.search(p)
                 if named:
                     raise BuildError(f'{where}: the "{label}" step names {named.group(0)}; it names no text and no speaker')
@@ -368,8 +401,90 @@ class Library:
 # A person's name in a heading the site writes itself (an opening's label): the owner, never named on the site, and
 # the speakers and authors of the texts. A registry name that holds one (Chanakya Niti, Vidura Niti) is a book's title
 # and stays allowed.
-PERSON = re.compile(r'\b(rajesh|namase|krishna|arjuna|vidura|chanakya|uddhava|vasistha|valmiki|vyasa|narada|'
-                    r'sanatkumara|rama|sita|ramdas|samarth|kautilya)\b', re.I)
+PERSON = re.compile(r'\b(rajesh|namase|krishna|arjuna|vidura|chanakya|uddhava|vasistha|vasishtha|valmiki|vyasa|narada|'
+                    r'sanatkumara|rama|sita|ramdas|samarth|kautilya|yama|nachiketas?|yajnavalkya|dhritarashtra|bhishma|hanuman|'
+                    r'buddha|confucius|seneca|epictetus|marcus|aurelius|socrates|plato|aristotle|laozi|mencius|heraclitus|diogenes|'
+                    r'tukaram|dnyaneshwar|kabir|rahim|tiruvalluvar|duryodhana|yudhishthira|bhima|bhimasena|karna|drona|kunti|'
+                    r'draupadi|partha|dhananjaya|sanjaya|shakuni|vibhishana|ravana|lakshmana|sugriva|angada|jambavan|maricha|'
+                    r'raghava|akrura|janaka|prahlada|brihaspati|pingala|indra|shiva|vishnu|brahma(?!-))\b', re.I)   # brahma-nirvana, a state, passes
+# Beside the list, a closed rule: any other capitalized word in our hub prose must be a word of a book's title or one
+# of a few fixed words, or, at the start of a sentence, a word the library already uses in lower case. So a name no
+# list holds ("Gargi") is refused wherever it stands, as a speaker or not. book_words() adds the words of the texts'
+# registry names and of the Upanishads the library holds; these are the ones no registry name carries.
+FIXED_BOOK_WORDS = frozenset({'Aitareya', 'Atharvaveda', 'Bhagavata', 'Brahmana', 'Gitas', 'Kanda', 'Katha', 'Mahabharata',
+                              'Mandukya', 'Parva', 'Purana', 'Rigveda', 'Samaveda', 'Upanishad', 'Upanishads', 'Veda', 'Vedas',
+                              'Yajurveda',
+                              'Brahman', 'Lord', 'I'})   # the absolute and the Lord as the books name them, and the pronoun
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def book_words(records):
+    """FIXED_BOOK_WORDS, the capitalized words of each text's registry names, and the name of every Upanishad a text's
+    folder holds (its "## <Name> Upanishad" headings), less any word on the PERSON list (Vidura, Krishna)."""
+    words = set(FIXED_BOOK_WORDS)
+    for r in records:
+        for key in ('name', 'short', 'nav', 'in_sentence'):
+            words.update(re.findall(r'[A-Z][a-z]+', r.get(key) or ''))
+        folder = os.path.join(REPO, r.get('folder') or '')
+        if r.get('folder') and os.path.isdir(folder):
+            for name in sorted(os.listdir(folder)):
+                if name.endswith('.md'):
+                    with open(os.path.join(folder, name), encoding='utf-8') as f:
+                        words.update(re.findall(r'^## ([A-Z][a-z]+) Upanishad\b', f.read(), re.M))
+    return frozenset(w for w in words if not PERSON.fullmatch(w))
+SENTENCE_START = re.compile(r'(?:^|[.?!:]["\u201d\u2019)]?\s+)["\u201c\u2018(]?$')
+
+
+def library_words(nodes, *own):
+    """Words the library uses in lower case: in the verse meanings, the situation labels and the glosses, as written
+    there (a capitalized name stays out), every word of the topic names and ids (the site's own vocabulary), and the
+    lower-case words of the file being read (`own`, its texts)."""
+    words = set()
+    for n in nodes.values():
+        if n['type'] == 'concept':
+            words.update(w.lower() for w in re.findall(r"[A-Za-z]+", n.get('label', '')))
+            words.add(n['id'].split(':', 1)[1])
+        for k in ('en', 'label', 'map_label', 'gloss', 'meaning'):
+            if isinstance(n.get(k), str):
+                words.update(re.findall(r"\b[a-z][a-z]*", n[k]))
+    for text in own:
+        words.update(re.findall(r"\b[a-z][a-z]*", text))
+    return words
+
+
+def name_problem(text, titles, words, books):
+    """Why `text` may name a person, or ''. A book's title (Vidura Niti, Krishna Niti) is read as "the book" first, so
+    the title passes and the same name alone does not. Then: a name on the list anywhere (any case) is refused; a
+    capitalized word mid-sentence must be one of `books` (book_words); one that starts a sentence must be one of those
+    or a word of `words` (library_words)."""
+    bare = text
+    for t in titles:
+        bare = bare.replace(t, 'the book')
+    hit = PERSON.search(bare)
+    if hit:
+        return f'names a person ({hit.group(0)}); say "the book" or name the book'
+    for m in re.finditer(r"[A-Za-z]+(?:'[A-Za-z]+)?", bare):
+        word = re.sub(r"'s$", '', m.group(0))
+        if not word[:1].isupper() or word in books:
+            continue
+        if SENTENCE_START.search(bare[:m.start()]) and _known(word.lower(), words):
+            continue
+        return f"'{word}' looks like a name; guide rows name no person"
+    return ''
+
+
+def _known(word, words):
+    """A word of the library, or a plain inflection of one (preparing from prepare, judged from judge)."""
+    if word in words:
+        return True
+    for end, back in (('ing', ''), ('ing', 'e'), ('ed', ''), ('ed', 'e'), ('es', ''), ('s', ''), ('ly', '')):
+        if word.endswith(end) and len(word) > len(end) + 2 and word[:-len(end)] + back in words:
+            return True
+    return False
+
+
+def _titles(records):
+    return sorted({n for r in records for n in (r['name'], r['name'].removesuffix(' selection'))}, key=len, reverse=True)
 
 
 def read_area_openings(path, area_by_id, nodes, records):
@@ -377,60 +492,156 @@ def read_area_openings(path, area_by_id, nodes, records):
     on one verse that the page renders from its own data. Returns {area id: {'title', 'books'}}; an area with no rows
     is left out and opens as before. Columns: area (an id from docs/areas.tsv), book (a text id from docs/texts.json),
     label (optional; the heading over the paragraph, else the text's registry name), verse (a reference as the site
-    writes it), text. One title row per area has an empty book, label and verse. Raises BuildError on any bad row."""
+    writes it), text. One title row per area has an empty book, label and verse. Raises BuildError on any bad row,
+    naming its line in the file."""
     out = {}
     if not os.path.exists(path):
         return out
     rows = tsv_rows(path, ['area', 'book', 'label', 'verse', 'text'])
     names = {r['id']: r['name'] for r in records}
-    titles = sorted({n for r in records for n in (r['name'], r['name'].removesuffix(' selection'))}, key=len, reverse=True)
+    titles, books = _titles(records), book_words(records)
+    words = library_words(nodes, *(c for _, cells in rows for c in cells[2:]))
 
     def plain(where, text):
-        if DASH.search(text) or '!' in text:
-            raise BuildError(f'area-openings.tsv: {where}: plain speech, with no dash and no exclamation mark')
+        problem = plain_problem(text) or name_problem(text, titles, words, books)
+        if problem:
+            raise BuildError(f'{where}: {problem}')
 
-    for _, cells in rows:
+    def one(cells):
         area, book, label, ref, text = (c.strip() for c in cells)
         if area not in area_by_id:
-            raise BuildError(f'area-openings.tsv: unknown area {area!r}')
+            raise BuildError(f'unknown area {area!r}')
         o = out.setdefault(area, {'title': '', 'books': []})
         if not book and not ref and not label:   # the area's title row
             if o['title']:
-                raise BuildError(f'area-openings.tsv: {area} has two title rows')
+                raise BuildError(f'{area} has two title rows')
             if not 10 <= len(text) <= 80:
-                raise BuildError(f'area-openings.tsv: {area}: a title of 10 to 80 characters')
+                raise BuildError(f'{area}: a title of 10 to 80 characters')
             plain(f'{area} title', text)
             o['title'] = text
-            continue
+            return
         if not book or not ref:
-            raise BuildError(f'area-openings.tsv: {area}: a book row needs both a book and a verse ({book!r}, {ref!r})')
+            raise BuildError(f'{area}: a book row needs both a book and a verse ({book!r}, {ref!r})')
         if book not in names:
-            raise BuildError(f'area-openings.tsv: {area}: unknown book {book!r}; use a text id from docs/texts.json')
+            raise BuildError(f'{area}: unknown book {book!r}; use a text id from docs/texts.json')
         if any(b['book'] == book for b in o['books']):
-            raise BuildError(f'area-openings.tsv: {area}: {book} has two rows')
+            raise BuildError(f'{area}: {book} has two rows')
         if label:
             if not 3 <= len(label) <= 40:
-                raise BuildError(f'area-openings.tsv: {area}, {book}: a label of 3 to 40 characters')
+                raise BuildError(f'{area}, {book}: a label of 3 to 40 characters')
             plain(f'{area}, {book} label', label)
-            bare = label
-            for t in titles:
-                bare = bare.replace(t, '')
-            hit = PERSON.search(bare)
-            if hit:
-                raise BuildError(f'area-openings.tsv: {area}, {book}: the label names a person ({hit.group(0)})')
         v = nodes.get(f'v:{ref}')
         if v is None or v['type'] != 'verse':
-            raise BuildError(f'area-openings.tsv: {area}, {book}: unknown verse {ref!r}')
+            raise BuildError(f'{area}, {book}: unknown verse {ref!r}')
         if v['text'] != book:
-            raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is a verse of {v["text"]}, not of {book}')
+            raise BuildError(f'{area}, {book}: {ref} is a verse of {v["text"]}, not of {book}')
         # A paragraph on what a book teaches rests only on a line fit for guidance that carries no caution label.
         if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
-            raise BuildError(f'area-openings.tsv: {area}, {book}: {ref} is not a checked line fit for guidance')
+            raise BuildError(f'{area}, {book}: {ref} is not a checked line fit for guidance')
         if not 150 <= len(text) <= 600 or not text.endswith('.'):
-            raise BuildError(f'area-openings.tsv: {area}, {book}: a paragraph of two to four full sentences (150 to 600 characters)')
+            raise BuildError(f'{area}, {book}: a paragraph of two to four full sentences (150 to 600 characters)')
         plain(f'{area}, {book}', text)
         o['books'].append({'book': book, 'name': label or names[book], 'verse': v['id'], 'text': text})
+
+    for line, cells in rows:
+        try:
+            one(cells)
+        except BuildError as e:
+            raise BuildError(f'area-openings.tsv line {line}: {e}') from None
     for area, o in out.items():
         if o['books'] and not o['title']:
             raise BuildError(f'area-openings.tsv: {area} has book rows but no title row')
+    return out
+
+
+GUIDE_KINDS = ('about', 'idea', 'question')
+# Lengths, in characters and sentences, per kind: (shortest, longest, fewest sentences, most sentences, fewest verses, most verses).
+GUIDE_SIZES = {'about': (300, 900, 3, 7, 1, 3), 'idea': (120, 480, 2, 3, 1, 1), 'question': (120, 600, 2, 4, 1, 2)}
+
+
+def read_area_guide(path, area_by_id, nodes, records, topic_area, teaches):
+    """docs/area-guide.tsv: what an area is about, what each of its topics means in the books, and the questions people
+    ask about it, in our own plain words, each resting on stored verses the page renders from their own data. Returns
+    {area id: {'about', 'ideas', 'questions'}}; an area with no rows is left out and its page is as before. Columns:
+    area (an id from docs/areas.tsv), kind (about, idea or question), heading (empty for about; a topic id of the area
+    for idea; the question, ending in a question mark, for question), verses (references as the site writes them,
+    joined by "; "), text. `teaches(verse id)` gives the topics a verse is tagged with. Raises BuildError on any bad row,
+    naming its line in the file."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    rows = tsv_rows(path, ['area', 'kind', 'heading', 'verses', 'text'])
+    titles, books = _titles(records), book_words(records)
+    words = library_words(nodes, *(c for _, cells in rows for c in cells[4:]))
+
+    def plain(where, text):
+        problem = plain_problem(text) or name_problem(text, titles, words, books)
+        if problem:
+            raise BuildError(f'{where}: {problem}')
+
+    def same(q):   # one question however it is typed: case, spacing, the curly apostrophe, a space before the mark
+        q = ' '.join(re.sub('[\u2018\u2019\u02bc]', "'", q.lower()).split())
+        return re.sub(r'\s+([?.,;:])', r'\1', q)
+
+    def one(cells):
+        area, kind, heading, refs, text = (c.strip() for c in cells)
+        if area not in area_by_id:
+            raise BuildError(f'unknown area {area!r}')
+        if kind not in GUIDE_KINDS:
+            raise BuildError(f'{area}: unknown kind {kind!r}; use one of {", ".join(GUIDE_KINDS)}')
+        g = out.setdefault(area, {'about': None, 'ideas': [], 'questions': []})
+        where = f'{area}, {kind} {heading!r}' if heading else f'{area}, {kind}'
+        if kind == 'about':
+            if heading:
+                raise BuildError(f'{where}: an explanation has no heading (the opening\'s title row heads it)')
+            if g['about']:
+                raise BuildError(f'{area} has two explanations')
+        elif kind == 'idea':
+            if topic_area.get(f'k:{heading}') != area:
+                raise BuildError(f'{where}: the heading must be a topic id of {area} (docs/areas.tsv)')
+            if any(i['topic'] == f'k:{heading}' for i in g['ideas']):
+                raise BuildError(f'{where}: that topic has two rows')
+        else:
+            if not 10 <= len(heading) <= 90 or not heading.endswith('?'):
+                raise BuildError(f'{where}: a question of 10 to 90 characters, ending in a question mark')
+            if any(same(q['question']) == same(heading) for q in g['questions']):
+                raise BuildError(f'{where}: that question is asked twice')
+            plain(where, heading)
+        low, high, few, many, least, most = GUIDE_SIZES[kind]
+        verses = []
+        for ref in filter(None, (r.strip() for r in refs.split(';'))):
+            v = nodes.get(f'v:{ref}')
+            if v is None or v['type'] != 'verse':
+                raise BuildError(f'{where}: unknown verse {ref!r}')
+            # What the books teach rests only on a line fit for guidance that carries no caution label.
+            if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
+                raise BuildError(f'{where}: {ref} is not a checked line fit for guidance')
+            if v['id'] in verses:
+                raise BuildError(f'{where}: {ref} is listed twice')
+            verses.append(v['id'])
+        if not least <= len(verses) <= most:
+            raise BuildError(f'{where}: {least} to {most} verses, joined by "; " (found {len(verses)})')
+        if kind == 'idea' and f'k:{heading}' not in teaches(verses[0]):
+            raise BuildError(f'{where}: {verses[0][2:]} is not tagged with the topic {heading}, so it cannot be its core line')
+        sentences = re.split(r'(?<=[.?])\s+', text)
+        if not low <= len(text) <= high or not text.endswith('.') or not few <= len(sentences) <= many:
+            raise BuildError(f'{where}: {few} to {many} full sentences of {low} to {high} characters, ending in a full stop '
+                             f'(found {len(sentences)} sentences, {len(text)} characters)')
+        plain(where, text)
+        if kind == 'about':
+            g['about'] = {'verses': verses, 'text': text}
+        elif kind == 'idea':
+            g['ideas'].append({'topic': f'k:{heading}', 'verse': verses[0], 'text': text})
+        else:
+            g['questions'].append({'question': heading, 'verses': verses, 'text': text})
+
+    for line, cells in rows:
+        try:
+            one(cells)
+        except BuildError as e:
+            raise BuildError(f'area-guide.tsv line {line}: {e}') from None
+    for area, g in out.items():   # an area that explains its topics explains every one of them
+        missing = [k[2:] for k in sorted(k for k, a in topic_area.items() if a == area) if g['ideas'] and k not in {i['topic'] for i in g['ideas']}]
+        if missing:
+            raise BuildError(f'area-guide.tsv: {area} explains some of its topics but not {", ".join(missing)}')
     return out
