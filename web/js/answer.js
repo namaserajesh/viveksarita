@@ -148,6 +148,11 @@ const COUNT = ['', 'One line', 'Two lines', 'Three lines'];
 // is joined the same way; anything else (an object, a number), and any comforting line that is not text, draws
 // nothing rather than its stringified form. `lines` is the comforting lines to draw: the answer service's event
 // carries its own (`calm`); the device's own crisis check, with no event, reads them from the data (`d.cl`).
+// The numbers in the abuse paragraph that become tap-to-call links: a fixed list, matched as whole words, so no other
+// text in a line can ever become a link. Everything else stays a text node.
+const CALLABLE = /\b(112|181|14490|1098)\b/;
+const callable = (text) => text.split(CALLABLE).map((part, i) => (i % 2 ? el('a', { href: 'tel:' + part, text: part }) : part)).filter((part) => part !== '');
+
 function crisis(body, d, help, lines = d && d.cl) {
   const text = typeof help === 'string' ? help
     : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
@@ -156,7 +161,7 @@ function crisis(body, d, help, lines = d && d.cl) {
   body.replaceChildren(el('div', { class: 'answer-crisis' },
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
       : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
-    ...(abuse ? [el('p', { class: 'answer-abuse', text: abuse })] : []),
+    ...(abuse ? [el('p', { class: 'answer-abuse' }, ...callable(abuse))] : []),
     el('p', {}, 'In India, call Tele-MANAS on ', el('a', { href: 'tel:14416', text: '14416' }),
       '. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call ', el('a', { href: 'tel:112', text: '112' }), '.'),
     el('p', {}, 'Outside India, call your local emergency number, or find a free helpline in your country at ',

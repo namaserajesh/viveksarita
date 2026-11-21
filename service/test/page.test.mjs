@@ -205,3 +205,21 @@ test('the built abuse reply names findahelpline.com once: the abuse lines leave 
   assert.equal(body.textContent.match(/findahelpline\.com/g).length, 1);
   assert.deepEqual(crisisOrder(body), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
 });
+
+test('the abuse paragraph draws tap-to-call links for 112, 181, 14490 and 1098 only, and its text is unchanged', () => {
+  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  for (const [help, draw] of [[row1, (b) => writeCrisis({ d: D }, b, row1, [])],
+    [row1, (b) => writeAnswer({ d: { ...D, al: [row1] } }, b, 'my husband beats me', { crisis: true, abuse: true })]]) {
+    const body = new Node('div');
+    draw(body);
+    const [p] = byClass(body, 'answer-abuse');
+    assert.equal(p.textContent, help, 'the joined lines, unchanged');
+    assert.deepEqual(byTag(p, 'a').map((a) => [a.attributes.href, a.textContent]), [['tel:112', '112'], ['tel:181', '181'], ['tel:14490', '14490'], ['tel:1098', '1098']]);
+  }
+  // Only whole allowlisted numbers become links: other digits and markup-like text stay plain text.
+  const odd = new Node('div');
+  writeCrisis({ d: D }, odd, 'Call 1121, 0181 or 112. <a href="x">here</a>', []);
+  const [p] = byClass(odd, 'answer-abuse');
+  assert.deepEqual(byTag(p, 'a').map((a) => a.attributes.href), ['tel:112']);
+  assert.equal(p.textContent, 'Call 1121, 0181 or 112. <a href="x">here</a>');
+});

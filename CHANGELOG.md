@@ -24,6 +24,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   112, so a reply says 112 once. Row 4 (findahelpline.com) is approved but not reviewed, so it never ships: the
   reply's helpline paragraph already names findahelpline.com, and WHO 2023 advises mentioning a limited number of
   services (a decision under Rajesh Namase's 2026-11-21 delegation). An abuse reply names findahelpline.com once.
+  The page draws the abuse paragraph with tap-to-call links on 112, 181, 14490 and 1098, a fixed list matched as
+  whole numbers; the rest of the line stays plain text.
 - The abuse reply has comforting lines of its own, `docs/ask/abuse-comfort-lines.tsv`, under the same gates (approved,
   reviewed, at most three) and from the same guideline review (Rajesh Namase, 2026-11-21): it is not the person's
   fault and no one deserves to be hurt; they are not alone and can decide what to do next in their own time;
