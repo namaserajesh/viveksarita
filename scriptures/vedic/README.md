@@ -36,9 +36,8 @@ library already maps (see `../../MAP.md`), checked against a witness, and given 
   is Yajurveda chapter 40); Katha as chapter.section.verse, also cited as valli.verse with the six vallis
   counted straight through (1.1.27 = 1.27, 1.2.2 = 2.2, 1.3.14 = 3.14); Mundaka as mundaka.section.verse;
   Taittiriya as valli.anuvaka.paragraph, where the paragraph breaks differ between editions: the stored blocks
-  keep the former Wikisource base's breaks, while the 1889 base print (Shankara's text, like GRETIL) opens paragraph
-  1.11.2 with देवपितृकार्याभ्यां न प्रमदितव्यम् and 1.11.3 with नो इतराणि, the last sentences of the stored 1.11.1 and
-  1.11.2 blocks; each indexed line falls in the same paragraph in all of them;
+  follow the 1889 base print (Shankara's text, like GRETIL), which opens paragraph 1.11.2 with देवपितृकार्याभ्यां न
+  प्रमदितव्यम् and 1.11.3 with नो इतराणि; the former Wikisource base set both sentences one paragraph earlier;
   Brihadaranyaka (Kanva) and Chandogya as chapter.section.paragraph.
 - **Vedanga Jyotisha:** the Rk recension (Archa Jyotisha), verses 1 to 36, as in Sudhakara Dvivedi's edition and
   in Sastry and Sarma 1985; the Yajus recension numbers separately (Rk 35 = Yajus 4, Rk 36 = Yajus 3). Sudhakara's
@@ -132,7 +131,8 @@ it applies.
 | Rigveda 10.117.6, 10.34.13 | Flagged in the file: one reads as a curse, the other as calling someone a gambler |
 | The second line of Rigveda 10.191.3, the deity names in 1.164.46, the opening words of Yajurveda 36.18 | Ritual or deity matter; quote only the line the index names |
 | Katha 1.2.2, last quarter | प्रेयो मन्दो ... calls the chooser of the pleasant "the fool"; quote only श्रेयो हि धीरोऽभि प्रेयसो वृणीते |
-| Taittiriya 1.11.1 beyond सत्यं वद । धर्मं चर । | The rest is the graduating student's charge: continuing the family line (progeny) and ritual duties to gods and ancestors |
+| Taittiriya 1.11.1 beyond सत्यं वद । धर्मं चर । | The rest is the graduating student's charge: continuing the family line (progeny) |
+| Taittiriya 1.11.2, its first sentence | Ritual duties to gods and ancestors; Index A quotes from अतिथिदेवो भव only |
 | Taittiriya 1.11.3 in full | Its opening sentence is about honoring brahmins; the stored excerpt leaves it out |
 | Not stored: Atharvaveda 3.30.2 | It gives the son obedience and the wife sweet speech: roles by gender |
 | Not stored: the rest of Rigveda 10.34 | The gambler's lament, with lines about his wife and other women |
@@ -329,6 +329,12 @@ Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there bef
   The words of the other lines stand as stored: the prints differ only in spelling (ꣳ, anusvara for a class nasal), word
   division, pausa forms and dandas where the root text is broken up by commentary, and paragraph breaks (see the numbering
   note). All twelve rise to `print-checked`.
+- **Taittiriya 1.11.1 and 1.11.2, paragraph breaks (2026-11-21):** decision "Yes, match the print" (Rajesh Namase,
+  2026-11-21). The blocks now end where the 1889 base print's paragraphs end: देवपितृकार्याभ्यां न प्रमदितव्यम्
+  moved from the end of 1.11.1 to the start of 1.11.2, and the closing नो इतराणि of 1.11.2 dropped from the stored block,
+  since it opens the print's 1.11.3, whose stored excerpt starts later. Words unchanged; the two meanings follow (the
+  duties to gods and ancestors move to 1.11.2, and its "and nothing else" goes with नो इतराणि). The Index A quotes of both
+  blocks are unaffected; the do-not-use rows now name 1.11.2's first sentence. The 1910 Vani Vilas print sets the same breaks.
 
 ## Not yet done
 
@@ -339,5 +345,3 @@ Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there bef
   as evidence. It needs a repair pass in `tools/concept_review.py`; changing `tags.tsv` by hand would void the audit that every
   shipped tag rests on. No build gate checks tag evidence, so the tag still ships until that pass runs; a hand edit to the evidence
   column would change the file's SHA-256, which `build_graph.py` compares with the audit record, and no tag at all would ship.
-- **Taittiriya paragraph breaks:** the stored 1.11.1 and 1.11.2 blocks end with the sentence that opens the next paragraph in
-  the 1889 base print (see the numbering note). Moving those sentences would change the blocks' meanings too, a separate stage.

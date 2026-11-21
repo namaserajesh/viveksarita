@@ -80,8 +80,9 @@ another edition, such as a line re-based on a print, carries one line beside its
     Edition: panini-office-brihadaranyaka-1916
 
 The id must be in `docs/editions.json` and in the text's `editions` list (so the Sources page names it), or
-`tools/build_graph.py` stops. Every build's audit counts verses whose edition is missing; it must be 0. Today one
-verse carries the line: Brihadaranyaka 4.4.5, re-based on the 1916 Panini Office print (2026-11-16).
+`tools/build_graph.py` stops. Every build's audit counts verses whose edition is missing; it must be 0. Today the 22
+Upanishad passages carry the line, each re-based on a public-domain print (Brihadaranyaka 4.4.5 on 2026-11-16, the
+other 21 on 2026-11-21; see `vedic/README.md`).
 
 Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages and 2026-11-21 for the Upanishad re-base:
 
