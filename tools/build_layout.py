@@ -41,7 +41,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
 from sitegen import chapters, texts  # noqa: E402
-from sitegen.model import on_site  # noqa: E402
+from sitegen.model import AREAS_COLUMNS, on_site  # noqa: E402
+from sitegen.tsv import BuildError, tsv_rows  # noqa: E402
 
 OUT = os.path.join(ROOT, 'docs', 'layout.json')
 SEED = 20261120
@@ -67,11 +68,13 @@ def load():
     kept = {n['id'] for n in graph['nodes']}
     graph['edges'] = [e for e in graph['edges'] if e['s'] in kept and e['t'] in kept]
     areas = []
-    for line in open(os.path.join(ROOT, 'docs', 'areas.tsv'), encoding='utf-8'):
-        cells = line.rstrip('\n').split('\t')
-        if line.startswith('#') or not line.strip() or cells[0] != 'area':
+    try:
+        rows = tsv_rows(os.path.join(ROOT, 'docs', 'areas.tsv'), AREAS_COLUMNS)
+    except BuildError as e:
+        sys.exit(f'build_layout: {e}')
+    for _, cells in rows:
+        if cells[0] != 'area':
             continue
-        cells += [''] * (6 - len(cells))
         areas.append((cells[1].strip(), [f'k:{t.strip()}' for t in cells[5].split(',') if t.strip()]))
     return graph, areas
 

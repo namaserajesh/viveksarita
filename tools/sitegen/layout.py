@@ -100,12 +100,14 @@ def _bar(site, depth, section, path):
     return f'<nav class="section-bar surface-page{az}" aria-label="{E(label)}"><div class="wrap"><ul>{links}</ul></div></nav>'
 
 
-def _menu(site, depth):
+def _menu(site, depth, path=''):
     lib = site.lib
     areas = ''.join(
         '<li>' + site.link(depth, f'life/{a["slug"]}/',
                            icons.area(a['id']) + f'<span class="menu-area-words"><span class="menu-area-name">{E(a["name"])}</span>'
-                           f'<span class="menu-area-blurb">{E(a["blurb"])}</span></span>') + '</li>'
+                           f'<span class="menu-area-blurb">{E(a["blurb"])}</span></span>',
+                           # the area you are in is marked, as the section bar marks it
+                           extra=' aria-current="page"' if path == f'life/{a["slug"]}/' else '') + '</li>'
         for a in lib.areas)
     more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE)
     sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in [('#ask', 'Ask a question')] + SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])
@@ -116,16 +118,16 @@ def _menu(site, depth):
             f'<ul class="menu-sections">{sections}</ul></div></dialog>')
 
 
-def _header(site, depth, section, ask, search=True):
+def _header(site, depth, section, ask, search=True, path=''):
     nav = []
-    for path, label in SECTIONS:
-        current = ' aria-current="true"' if section == path else ''
-        if path == 'life/':
-            nav.append('<li class="has-menu">' + site.link(depth, path, E(label), extra=current) +
+    for href, label in SECTIONS:   # not `path`: that is the page's own, which the menu marks as current
+        current = ' aria-current="true"' if section == href else ''
+        if href == 'life/':
+            nav.append('<li class="has-menu">' + site.link(depth, href, E(label), extra=current) +
                        f'<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" '
                        f'aria-label="Show the areas of life">{C.CHEVRON}</button></li>')
         else:
-            nav.append('<li>' + site.link(depth, path, E(label), extra=current) + '</li>')
+            nav.append('<li>' + site.link(depth, href, E(label), extra=current) + '</li>')
     home = E(site.href(depth, ''))
     # The key hint is written for any keyboard; the site script turns it into the Mac's sign on a Mac. It is a hint
     # for the eye only: a screen reader has its own ways to the search box.
@@ -141,7 +143,7 @@ def _header(site, depth, section, ask, search=True):
             # Light or dark at one press. The footer's three-way choice holds the state; this sets Light or Dark there.
             f'<button class="icon-btn theme-toggle" type="button" aria-label="Switch to the dark theme">{C.SUN}{C.MOON}</button>'
             f'<button class="icon-btn only-narrow menu-open" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">{C.MENU}</button>'
-            f'</div></div></header>{_menu(site, depth)}')
+            f'</div></div></header>{_menu(site, depth, path)}')
 
 
 def _footer(site, depth):
@@ -233,6 +235,6 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             f'<link rel="preload" href="{up}assets/fonts/{FIRST_FONT}" as="font" type="font/woff2" crossorigin>'
             f'{css}{THEME_BOOT}{design.head(up) if site.design else ""}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
-            f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search)}'
+            f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search, path)}'
             f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'
             f'{_footer(site, depth)}{js}</body></html>')

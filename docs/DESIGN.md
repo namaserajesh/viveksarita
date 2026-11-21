@@ -40,7 +40,7 @@ library's graph is threads between verses. Every rule below follows from that.
 | A text's home | Scan | Its opening band on its pigment (above); its chapters as rows, each with a strip that shows its length and the verses the map uses; its own graph (below); how its verses are numbered; the lines people lean on as cards; how it was checked |
 | A Niti topic | Compare | What Chanakya, Vidura and Krishna each say, in three columns that stack on a phone |
 | Topics A to Z | Scan, find | The most-used topics as tiles (the everyday word, the Sanskrit term, what it is, its line count), then every topic, theme and area under its letter, as rows |
-| Lines to live by | Scan, filter | Every line the map uses as an answer, thirty at a time, each a card, three across on a wide screen; the filters for area, topic, text and "good to share" stay real form controls, set as rounded fields on a raised bar with the large radius, and narrow the wall and say how many match. A choice that would leave no line is grayed out; the empty state has "Show all lines". The home page's "Read today" band carries a small turner through the first twelve lines of the wall's own order that are fine to forward, with previous and next, a count, and the link to all of them; without JavaScript it shows the first line and the link |
+| Lines to live by | Scan, filter | Every line the map uses as an answer, thirty at a time, each a card, three across on a wide screen; the filters for area, topic, text and "Fine to forward" stay real form controls, set as rounded fields on a raised bar with the large radius, and narrow the wall and say how many match. A choice that would leave no line is grayed out; the empty state has "Show all lines". The home page's "Read today" band carries a small turner through the first twelve lines of the wall's own order that are fine to forward, with previous and next, a count, and the link to all of them; without JavaScript it shows the first line and the link |
 | Kept lines | Read | The verses a reader pressed Keep on, newest first, read from the browser’s own storage and shown whole. Remove has Undo; Remove all asks once, on the page. The page is the same for everyone, so search engines are asked to leave it out |
 | Continue reading | Operate | The reader notes the last chapter and verse on the device; the line above a shelf of texts offers the way back. On the home page it is a card of its own in the "Read today" band (and the shelf there drops its line): the chapter and verse kept, how far into its text that is ("6 of 18 chapters"), and the text's chapters as ticks on a thread with the kept one ringed and the ones before it in red, then Continue; with nothing kept, or storage off, it offers the Gita, its strip ringed at the first chapter. Lines to live by sits under it and sets its line at a reading size in the middle of the card, so the two cards meet today's card at top and bottom |
 | Search | Operate | The box takes the question box's look (a raised card, the largest radius, the 3:1 edge, the float shadow), with no label ring and no thread through it; its label stands above it; the missing page's box is the same. Results stay rows. One box for words, Sanskrit, topics and references; a reference is offered first and the header box goes straight to it. A number may be typed with dots, colons or spaces; Vidura may be cited by its own chapter number; a number no verse has gets a sentence saying so. Nothing typed is sent anywhere |
@@ -320,6 +320,26 @@ painting darkens softly toward its left and right sides; inside a plate that sha
 bowed. The plate shows the picture at 1.2 times, about its subject's height, so the shaded strips fall outside it,
 and a one-pixel light line draws the plate's edge. A shelf cover keeps the whole width: there the shading runs
 into the cover's own ground.
+
+## The Mind page review of 2026-11-21
+
+Rajesh Namase, 2026-11-21, asking how the Mind page could be more useful to someone new to the site and its ideas, then
+"fix all" on the issue list. Five read-only auditors found that a newcomer met twelve Sanskrit topic pills before
+anything they could use, that the page never said what the books were, and that it ran to 29 phone screens with the
+newcomer's parts deepest. What it settled for every area page:
+
+| Decision | Why |
+|---|---|
+| The opening band leads with starting points in the reader's words, four shown, then "Or say it in your own words" | A choice of more than four slows a newcomer; the question box stays one step away |
+| Bands in the order a newcomer needs them: questions, themes, key ideas, the books, the ladders, lines, where to read | The plain parts first, the reading last |
+| "On this page" links under the opening band | A long page needs a contents |
+| Each book of the opening folds, with the registry's line on what the book is under its name | A reader who has never heard of Vidura Niti learns what it is before reading it, and the long essays stay out of the way until opened |
+| Where to read is a ranked list with a bar per text and one sentence on where to start | The table asked the reader to compare numbers; the list answers "where do I start" |
+| Mind and Life and death carry the quiet help line | Fear, a mind that will not settle, grief and illness are where a crisis can hide |
+| Q1: the cover verse stays on its text's deep pigment, as on every hub | Rajesh Namase, 2026-11-21, on the navy card: "This color is good" (a paper card was tried under "fix all" and dropped) |
+| Q2: on a guidance surface our meaning comes first and the Sanskrit after it, smaller | Inferred from "fix all": a newcomer reads the meaning; the reader keeps the Sanskrit first |
+| Q3: a quote inside the opening folds its actions under "Copy, save or share" | Inferred from "fix all": a row of pills under every paragraph read as noise |
+| Q4: the topic pills leave the cover for Key ideas | Inferred from "fix all": the Sanskrit terms were the first thing a newcomer met |
 
 ## Recorded exceptions to our own checklists
 

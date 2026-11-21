@@ -12,7 +12,7 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 3,687 |
 | `derived` | a fixed rule anyone can rerun | 95 |
-| `editorial` | our curated choices in MAP.md and the indexes | 1,025 |
+| `editorial` | our curated choices in MAP.md and the indexes | 1,077 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
 | Node type | Count |
@@ -20,11 +20,11 @@ Every edge says how we know it:
 | arc | 4 |
 | chain | 8 |
 | concept | 62 |
-| feeling | 32 |
+| feeling | 33 |
 | saying | 147 |
-| situation | 221 |
+| situation | 236 |
 | text | 10 |
-| theme | 34 |
+| theme | 41 |
 | verse | 3,687 |
 
 **Repeated lines (derived):** 72 verse pairs share an identical half-line and 23 share a
@@ -119,6 +119,24 @@ flowchart LR
   F --> S2["Thoughts keep wandering off"]
   S2 --> V2["Gita 6.26: Wherever the restless, unsteady mind wanders off, one…"]
   class V2 private
+  classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
+  classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
+```
+
+### Worrying and unable to stop
+
+```mermaid
+flowchart LR
+  F["Worrying and unable to stop"]
+  F --> S0["Brooding: the mind keeps going back to it"]
+  S0 --> V0["Gita 2.62: When a man dwells on sense objects, attachment to them…"]
+  class V0 private
+  F --> S1["My mind will not settle"]
+  S1 --> V1["Gita 6.35: The Lord said: Mighty-armed one, the mind is no doubt…"]
+  class V1 private
+  F --> S2["Working without fretting over results"]
+  S2 --> V2["Gita 2.47: Your right is to the action alone, never to its fruits.…"]
+  class V2 safe
   classDef safe fill:#e3f4e1,stroke:#2f7d32,color:#1f1d1a
   classDef private fill:#eeeeee,stroke:#5c5c5c,color:#1f1d1a
 ```

@@ -310,6 +310,43 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   verses without rebuilding `tags.tsv`: the existing rows stay byte for byte, and the earlier audits carry
   forward by SHA-256. This pass: 17 tags accepted, the audit judged all 17 correct and caught 6 of 6 hard
   decoys; 10 reach the graph, the rest sitting on verses flagged for what they say.
+- Seven more area pages open with what the area is about, then what each book teaches about it (Rajesh Namase,
+  2026-11-21: the hub pages "should help the reader to know more about the topic"). Mind, Relationships, Career,
+  Money, Leadership, Karma and Life and death each gain a title and four to six book paragraphs in
+  `docs/area-openings.tsv` (41 paragraphs), and a plain explanation of the area in a new file, `docs/area-guide.tsv`,
+  shown at the head of the opening band with the lines it rests on linked. The new file has three kinds of row
+  (`about`, `idea`, `question`), read by `model.read_area_guide`; this change fills the first. The build stops on an
+  unknown area, kind, topic or verse, a line not checked and fit for guidance or under a caution label, a core line not
+  tagged with its topic, a duplicate, a text or verse count outside its limits, a person's name outside a book's own
+  title, and a dash or an exclamation mark; `check_site.py` proves 26 refusals and 4 acceptances on temporary copies.
+- Key ideas on the same seven area pages: every topic of the area explained in two or three sentences of our own,
+  each with its core line (a verse tagged with that topic) named with its meaning and linked, 53 in all (`idea` rows
+  in `docs/area-guide.tsv`). The build stops when an area explains some of its topics and not all, or when a core line
+  is not tagged with its topic. The band sits between the opening and the themes.
+- Questions people ask on the same seven area pages: 41 real questions ("Why can't I control my anger?", "Should I
+  forgive someone who keeps hurting me?", "Does karma mean everything is fated?"), each answered in two to four
+  sentences of our own from one or two named lines, after the themes (`question` rows in `docs/area-guide.tsv`). Plain
+  headings and paragraphs, with no FAQ markup: the plan forbids structured data that exists only for rich results.
+- Seven themes for the three thinnest areas in `MAP.md` and `docs/areas.tsv` (Rajesh Namase, 2026-11-21): Money gains
+  L21 Earning the right way, L22 Keeping something in reserve and L23 Giving to the right hands; Karma gains L24 Fate
+  and effort and L25 Truth in hard places; Life and death gains L26 Hard times and L27 Making the most of the time I
+  have. 15 situations in all, two or three per theme. Every line is fit for guidance, carries no caution and is
+  witness-checked or print-checked, and every Sanskrit quote was copied from the stored verse by script;
+  `check_index.py` verifies all 550 MAP citations. The new situations carry no advice yet, so their theme pages show
+  the lines alone. The answer pack holds them under its ceiling: 239,869 of 240,000 characters (239,802 before), with
+  827 lines held (832 before): the 15 situations push five topic-only lines out.
+- Lines to live by and Sayings open with how their lines were chosen and checked (Rajesh Namase, 2026-11-21). Lines to
+  live by says each line answers a situation on the map, which texts they come from, that a verse under a caution label
+  is never offered there, how many are print-checked or witness-checked (measured on each build, with a link to How
+  lines are checked), and how to use one: keep it, say it each morning and live with it for a week, and read the five
+  checks before quoting it. Sayings names its eleven traditions, says each saying was checked against a written source
+  and which kinds of proverb were left out, and how a saying serves a group of mixed faiths. The build stops if the
+  sayings files hold a tradition the sentence does not name.
+- Counsel for the 15 situations of the new themes L21 to L27 in `docs/counsel.tsv` (Rajesh Namase, 2026-11-21: the hub
+  pages should teach), in the existing voice: to the reader, 44 to 55 words, the last sentence one step, no text or speaker
+  named. A fresh-context second reader read each against its lines: 8 findings, 1 must-fix ("Where you are safe" now
+  guards the truth-telling step), all applied. The answer pack stays under its ceiling: 239,752 of 240,000 characters
+  (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
 - The crisis reply puts the approved comforting lines first, when the data carries them, and leaves out its opening
@@ -343,6 +380,31 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - The answer pack's 240,000-character ceiling no longer stops the build. Past it the build prints why, writes
   a pack of its build line alone, and the two modes that read the whole pack (picker+writer, single) refuse to
   start; router mode reads the router index and the guide data instead and serves every question.
+- An area page is built for a newcomer (Rajesh Namase, 2026-11-21: "fix all" on the Mind page's review, five read-only
+  auditors, 8 High, 16 Medium items and nits). The opening band leads with "What is on your mind?": four starting
+  points, the rest in a fold, and "Or say it in your own words" to the question box; the topic pills move off the
+  cover into Key ideas. The lede and the description name the books the area draws on ("Fear, worry, anger and a
+  restless mind: answers from the Bhagavad Gita, Vidura Niti and five other old Indian texts"). An "On this page"
+  row of links opens every hub, and the bands run in the order a newcomer needs them: common questions, themes,
+  key ideas, the opening book by book (each book folded, with what the book is under its name), the
+  cause-and-effect ladders (one link to every chain), a few lines (our meaning first), and where to read, now a
+  ranked list with a thin bar per text and one sentence on where to start, in place of the table. Mind and Life
+  and death carry the home page's quiet help line. Headings in these bands are no longer smaller than the body.
+- Mind: a starting point and a common question for worry ("Worrying and unable to stop", leading to Brooding,
+  My mind will not settle and Working without fretting over results; "Why can't I stop worrying?", resting on
+  Chanakya Niti 13.2 and Gita 2.47), and the blurb "Fear, worry, anger, a restless mind". The feeling row shifts
+  every later feeling id by one (`docs/situation-names.tsv` and the connection map's presets follow).
+- The record labels read "Checked against a printed edition" and "Checked against a second source"; a quote's
+  actions on the opening fold under "Copy, save or share"; a reference link is set in the thread's red at 600;
+  the Sanskrit sizes come from two tokens.
+- Smaller fixes from the same review: a copy, save or picture failure is marked as an error, not success; Copy and
+  Save and the search box are hidden without JavaScript, and the menu button shows; visited starting points and
+  pills are muted; the phone search box is 16px so iOS does not zoom; the site name shrinks at 320 wide instead of
+  hiding, and hides below 21rem so the header stays one row at 320 wide; long pills break between words at 200%; the tile arrow shows on touch screens; Copy and Save buttons meet
+  the touch size on phones; the current area is marked in the menu (`aria-current`); a quote's closing word and
+  mark stay together; icons carry their size; the site serves `/favicon.ico`; a folded book in the opening prints
+  whole; a jump within the page never looks visited; where to read names every text tied for third and says when
+  the first two tie.
 - The topics wheel (the home page's dial, the Wisdom Map, and each text's own graph) is a layout grid for a screen
   reader: one row per area or group, one cell per point holding its link, added by `web/js/wheel.js` with the arrow
   keys, so a page without the script keeps plain links. The spatial-navigation guide asks for a composite role
@@ -471,6 +533,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   it or call the code open: they state CC BY-SA 4.0 for the Sanskrit texts and our meanings, with a link
   to the license, and all rights reserved for the advice, the map, the design and the code. `README.md`
   records which terms cover version 1.0.0 and which cover later work, and closes outside contributions.
+- A fresh-context second reader read all the new hub English against its verses (2026-11-21): 38 findings, 19 of them
+  must-fix, all applied. Ten key ideas leaned on a line they did not cite and now keep to their one core line; greed's
+  core line moved to Krishna Niti 5.122.34; grief and old-age paragraphs were softened ("If a loss is new, that counsel
+  can wait"); the aging-parents answer now rests on Krishna Niti 8.49.35; popularity claims ("best known") went. In the
+  new themes, the overwhelmed reader's best line is Vidura 5.39.44 with Vidura 5.36.41 (ask friends for help), three
+  ill-fitting lines left their situations, and "Taking my health for granted" leads with Chanakya 5.20. The area pages
+  set the explanation in body text. Lines to live by now says "usually one or two" lines per situation, and says that
+  three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
 - Three router-mode faults found in the measured run of 2026-11-21 (fixes approved by Rajesh Namase, 2026-11-21).
@@ -530,6 +600,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   use, so it can never lead; when every line carries a caution, the evidence says how to present it.
 - While the endpoint's default mode reads the pack (picker+writer today), a pack past its 240,000-character ceiling
   fails the build again instead of warning; the build reads the default from `functions/api/ask.js`.
+- A stray tab in a data file no longer cuts a text short without a word: every TSV the builders read row by row refuses a row whose number of columns differs from its header and names the file and its line, where the loaders used to pad and cut the cells (an area-openings title cut at a tab still passed its length check). That covers the site's `areas.tsv`, `area-openings.tsv`, `area-guide.tsv`, `situation-names.tsv`, `glossary.tsv`, `counsel.tsv`, `explain.tsv` and `next.tsv`, the graph's `docs/concepts/vocabulary.tsv` and the layout's read of `areas.tsv`, all through one reader (`tools/sitegen/tsv.py`); the concept tags and the Ask lexicon keep their own parsing for now. No column is optional, so a row with an empty last column keeps its trailing tab (two rows gained theirs), and a tab turned into a space can no longer merge a caution note into a situation's name. `check_site.py` proves each refusal on temporary copies, and the site, the graph and the layout build the same byte for byte.
+- Uddhava Gita 11.10.8: the meaning now reads "The self, the self-luminous witness, is distinct…". The old "The
+  witness of the self" read the verse's three nominatives as a compound and made the witness something other than
+  the self, which breaks the fire-and-wood simile. A second reader confirmed the reading.
 - A cover verse never comes from a line under a caution label (an older bug): `components.emblem` checked only that a line was fit for guidance, so The wicked (`durjana`) topic page used the flagged Chanakya 7.7 on its cover. It now shows Gita 18.28; a build before and after differs on that one page alone, and the answer pack is unchanged.
 - An area page's theme tile no longer ends a list of situations on "?." when the last name is a question.
 - The guide's rules and the service now agree (master plan v2, Phase A): READ no longer offers "a neighbor line"
@@ -590,6 +664,43 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   reads first, and the three rows are restored.
 - The home page named its starting points by their place in the map's list, which moves when a row is
   added to `MAP.md`. It now names them by label, and the build stops if one is missing.
+- How lines are checked said every English meaning is "one plain sentence per verse"; 33 of the 345 lines on Lines to
+  live by have more than one. It now says the meanings are "in plain English, written from the original".
+- The Sayings page's new opening rendered in the small interface type with no space between paragraphs, because the
+  page did not load the stylesheet that sets reading paragraphs; it now loads `verse.css`, as Lines to live by does.
+- Code review of the hub pages (2026-11-21). The area loaders now refuse a row with more or fewer than five columns
+  (a tab inside a text used to cut it short), a wider list of names (Yama, Nachiketa, Yajnavalkya, Bhishma, the Buddha,
+  Confucius and others) and, by rule, any capitalized word that speaks ("Gargi grants") unless it is a book's word,
+  four more dash forms (U+2010, U+2011, U+2012 and the minus sign) everywhere the site checks for dashes, a question
+  repeated in another case or spacing, and, now proven by a gate, a line fit for guidance that is only single-source or
+  doubtful. `check_site.py` proves 32 refusals on the guide and 17 on the openings. The sayings-page guard raises a
+  `BuildError`. Lines to live by and Quoting a line to others both state their scope: 146 of the wall's lines out of
+  190 in the library are fine to forward, to a group that shares their tradition; neither page calls them safe for a
+  mixed group any more, since Index A is not.
+- Second code review of the hub pages (2026-11-21). The name rule is now a closed list: any capitalized word in an
+  area's guide or opening (paragraphs, questions, titles and labels) must be a word of a book's title, one of a few
+  fixed words, or, at the start of a sentence, a word the library already uses in lower case. A name no list holds is
+  refused wherever it stands ("as Gargi learns"), and "What", "Who", "Anger", "Experience" or "Nobody" opening a
+  sentence pass; the old guess at speech verbs is gone. A book title is read as "the book" first, so "Krishna Niti"
+  passes and "Krishna" alone does not. One plain-speech check now serves counsel, explanations, next steps and both
+  area files: the Unicode hyphens get their own message ("use an ASCII hyphen"), and the small, full-width, two-em and
+  three-em dashes are caught too. A question repeated with a curly apostrophe or a space before its mark is caught.
+  Errors in both area files name their line in the file. `check_site.py` now checks the reason for each refusal, not
+  only that one happened, with a case for the status rule built from a verse picked at run time and a gate for the
+  sayings page's list of traditions; every mutation tried (a name off the list, a status clause removed, the name rule
+  off, the hyphen message off, raw question matching, line numbers off) fails a gate. One older gate case had passed
+  for the wrong reason (its text lost its full stop) and is fixed. Lines to live by and Quoting a line to others use
+  one term, "fine to forward", with one scope, a group that shares their tradition, and "For your own reading" now
+  says what the mark covers: a line of one faith's worship and practice, or private counsel that reads as harsh
+  when aimed at someone else.
+- Third code review of the hub pages (2026-11-21). Our own words now use plain English letters only: a name written
+  with marks or in another script ("Śiva", a Devanagari name) read past the name rule, which reads ASCII letters, so
+  every loader of our prose refuses any other letter ("only plain English letters in our words"), and the soft hyphen
+  too. The book words the name rule allows now come from the texts' registry names and the Upanishads the library
+  holds, plus a short fixed list that adds Katha, Mandukya, Rigveda, Veda and Vedas, so "The Katha Upanishad grants"
+  and a title naming the Vedas pass. "Brahma" is on the list of names, while "brahma-nirvana" still passes, and a
+  repeated question is caught with a left quote mark or a modifier apostrophe as well. The design notes call the Lines
+  to live by filter "Fine to forward", as the page does.
 
 ## [1.2.0] - 2026-11-16
 
