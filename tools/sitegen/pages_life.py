@@ -7,6 +7,7 @@ from urllib.parse import quote
 from . import charts, icons, texts, urls
 from . import components as C
 from .layout import page
+from .pages_home import CRISIS
 
 # A cause-and-effect ladder is shown on the area it belongs to.
 AREA_LADDERS = {'mind': ['c:the-anger-ladder', 'c:the-way-back-down'], 'money': ['c:greed-to-enmity'],
@@ -56,51 +57,64 @@ def core_line(site, depth, v):
             f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)))}: “{E(v["en"])}”')
 
 
+# Areas whose situations can hide a crisis (fear, a mind that will not settle, grief, illness and death) carry the
+# home page's quiet help line under their starting points, as the home page and every answer do.
+CRISIS_AREAS = {'mind', 'life-and-death'}
+STARTS_SHOWN = 4   # starting points shown at once; the rest open from "more" (a choice of more than four slows a newcomer)
+
+
+def area_books(site, area_id, shown=2):
+    """The texts an area's lines come from, most first, for the opening line and the description: the first
+    `shown` by their full names, then the count of the rest ("the Bhagavad Gita, Vidura Niti and 4 other old
+    Indian texts")."""
+    lib = site.lib
+    n = charts.area_lines(lib)
+    order = sorted((t['id'] for t in texts.TEXTS if n[(area_id, t['id'])]), key=lambda t: -n[(area_id, t)])
+    names = [charts.prose_name(lib, t) for t in order[:shown]]
+    rest = len(order) - len(names)
+    if rest:
+        return f'{", ".join(names)} and {texts.word(rest)} other old Indian {"text" if rest == 1 else "texts"}'
+    return charts.and_list(names)
+
+
+def prose_blurb(blurb):
+    """An area's blurb as a list inside a sentence: "Fear, worry, anger, a restless mind" becomes "Fear, worry, anger
+    and a restless mind". A blurb with one comma is a name and its gloss ("Freedom, the final aim") and stays."""
+    parts = blurb.split(', ')
+    return blurb if len(parts) < 3 else ', '.join(parts[:-1]) + ' and ' + parts[-1]
+
+
 def area(site, area_id):
     lib = site.lib
     a = lib.area_by_id[area_id]
     path, depth = urls.area(a), 2
     situations = sum(len(lib.out(t, 'has')) for t in a['themes'])
     topics = sorted(a['topics'], key=lambda k: (-lib.topic_lines[k], k))
-    words = ''.join('<li>' + site.link(depth, urls.topic(lib, k), f'<span class="word-en">{E(lib.nodes[k]["label"])}</span>'
-                                       f'<span class="word-sa" lang="sa">{E(lib.nodes[k]["sa"])}</span>', cls='pill') + '</li>' for k in topics)
-    starts = ''.join('<li>' + site.link(depth, ask_path(f), E(f['label']), cls='start') + '</li>' for f in area_feelings(lib, a))
-    extra = (f'<nav class="cover-pills" aria-labelledby="words-title"><h2 id="words-title">The topics of this area</h2><ul>{words}</ul></nav>'
-             f'<nav class="cover-pills" aria-labelledby="starts-title"><h2 id="starts-title">Start from where you are</h2><ul>{starts}</ul></nav>')
-    cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
-                    f'{E(a["blurb"])}. {C.count(len(a["themes"]), "theme")}, {C.count(situations, "situation")} and {C.count(len(topics), "topic")}, each answered from the texts.',
-                    extra=extra, display=icons.area(a['id'], 'ic-area ic-cover'),
-                    # the cover's line: the best line of the area's first situation that has one
-                    verse=C.emblem([v for t in a['themes'] for s in lib.out(t, 'has') for v in lib.guidance(s, 'best')]))
+    books = area_books(site, area_id)
+    ladder_verses = {st['v'] for c in AREA_LADDERS.get(area_id, []) for st in lib.nodes[c]['steps']}
 
-    # What the area's aim means in each book (docs/area-openings.tsv): our own paragraph, then the line it rests on,
-    # quoted the way an answer quotes a line. Only an area with rows has the band.
-    # docs/area-guide.tsv adds what the area is about at the head of that band, then two bands of its own: what each
-    # topic means in the books, and the questions people ask. Every line they rest on is named and linked.
+    # The opening band leads with what a newcomer came for: starting points in their own words, each opening a
+    # short answer, then a way to say it in their own words. The first few show; the rest open from "more".
+    feelings = area_feelings(lib, a)
+    pill = lambda f: '<li>' + site.link(depth, ask_path(f), E(f['label']), cls='start') + '</li>'
+    more = feelings[STARTS_SHOWN:]
+    hint = ('Pick the one closest to how you feel. You get' if len(feelings) > 1 else 'Tap it for') + ' a short answer in plain words, then the lines it comes from.'
+    starts = (f'<nav class="cover-pills cover-starts" aria-labelledby="starts-title"><h2 id="starts-title">What is on your mind?</h2>'
+              f'<p class="cover-hint">{hint}</p>'
+              f'<ul>{"".join(pill(f) for f in feelings[:STARTS_SHOWN])}</ul>'
+              + (f'<details class="more-starts"><summary>{C.count(len(more), "more starting point")}</summary><ul>{"".join(pill(f) for f in more)}</ul></details>' if more else '')
+              + f'<p class="cover-own">{site.link(depth, "#ask", "Or say it in your own words" + C.ARROW)}</p></nav>') if feelings else (
+              f'<p class="cover-own">{site.link(depth, "#ask", "Ask in your own words" + C.ARROW)}</p>')   # an area with no starting point yet
+    crisis = f'<p class="crisis crisis-hub">{CRISIS}</p>' if area_id in CRISIS_AREAS else ''
+
+    # The bands, in the order a newcomer needs them: plain questions and the themes first, then the topics, then
+    # the reading book by book, the ladders, a few lines, and where to read.
     guide = a['guide']
-    opening = ''
-    if a['opening']['books'] or guide['about']:
-        about = ''
-        if guide['about']:
-            about = (f'<p class="answer-explain">{E(guide["about"]["text"])}</p>'
-                     f'<p class="advice-from">{rests_on(site, depth, guide["about"]["verses"], "Drawn from")}</p>')
-        books = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(b["name"])}</h3><p class="answer-explain">{E(b["text"])}</p></div>'
-                        + C.quote(site, depth, lib.nodes[b['verse']]) for b in a['opening']['books'])
-        opening = C.band(E(a['opening']['title']), about + books, ident='opening',
-                         note='In our own words, book by book, each with the line it rests on.')
-    ideas = ''
-    if guide['ideas']:
-        rows = ''.join(f'<div class="answer-longer"><h3 class="longer-title">'
-                       + site.link(depth, urls.topic(lib, i['topic']), f'{E(lib.nodes[i["topic"]]["label"])}') + '</h3>'
-                       f'<p class="answer-explain">{E(i["text"])}</p><p class="advice-from">{core_line(site, depth, lib.nodes[i["verse"]])}</p></div>'
-                       for i in guide['ideas'])
-        ideas = C.band('Key ideas', rows, ident='ideas', cls='band-raised',
-                       note='What each topic of this area means in these books, with the line that holds it.')
     questions = ''
     if guide['questions']:
-        rows = ''.join(f'<div class="answer-longer"><h3 class="longer-title">{E(q["question"])}</h3><p class="answer-explain">{E(q["text"])}</p>'
+        rows = ''.join(f'<div class="answer-longer"><h3 class="hub-h">{E(q["question"])}</h3><p class="answer-explain">{E(q["text"])}</p>'
                        f'<p class="advice-from">{rests_on(site, depth, q["verses"], "From")}</p></div>' for q in guide['questions'])
-        questions = C.band('Questions people ask', rows, ident='questions',
+        questions = C.band('Common questions', rows, ident='questions',
                            note='Short answers in our own words, each with the lines it comes from.')
 
     # The themes as tiles, the way the home page sets the areas: the name, the situations it holds, one tick per
@@ -116,15 +130,61 @@ def area(site, area_id):
         rows.append(C.tile(site, depth, urls.theme(lib, t), E(lib.theme_name[t]), held, strip=C.ticks(len(sits), most),
                            counts=[f'<b>{len(sits)}</b> {"situation" if len(sits) == 1 else "situations"}', C.count(lines, 'line')]))
     themes = C.band('Themes', f'<ul class="tiles">{"".join(rows)}</ul>', ident='themes',
-                    note='Each theme lists the situations people bring to it, with the line that answers each one best.')
+                    note=f'{C.count(len(a["themes"]), "theme")} holding {C.count(situations, "situation")}. Each situation comes with the line that answers it best.')
+
+    # Key ideas: what each topic means in these books. A topic with no idea written yet still has its link, as a
+    # pill under the ideas, so every topic of the area stays one step away.
+    shown = set(ladder_verses)
+    covered = {i['topic'] for i in guide['ideas']}
+    left = [k for k in topics if k not in covered]
+    pills = ''.join('<li>' + site.link(depth, urls.topic(lib, k), E(lib.nodes[k]['label']), cls='pill') + '</li>' for k in left)
+    rows = ''.join(f'<div class="answer-longer"><h3 class="hub-h">'
+                   + site.link(depth, urls.topic(lib, i['topic']), f'{E(lib.nodes[i["topic"]]["label"])}') + '</h3>'
+                   f'<p class="answer-explain">{E(i["text"])}</p><p class="advice-from">{core_line(site, depth, lib.nodes[i["verse"]])}</p></div>'
+                   for i in guide['ideas'])
+    for i in guide['ideas']:
+        shown.add(i['verse'])
+    if rows or pills:
+        body = rows + (f'<nav class="cover-pills" aria-label="{"More topics" if rows else "Topics"} of this area"><ul>{pills}</ul></nav>' if pills else '')
+        ideas = C.band('Key ideas' if rows else 'Topics', body, ident='ideas', cls='band-raised',
+                       note=('What each topic of this area means in these books, with the line that holds it.' if rows
+                             else 'The topics of this area, each with its own page.'))
+    else:
+        ideas = ''
+
+    # What the area's aim means in each book (docs/area-openings.tsv): the overview paragraph stays open; each
+    # book, named with a line on what it is, opens on a tap, so the page stays one that can be scanned.
+    opening = ''
+    if a['opening']['books'] or guide['about']:
+        about = ''
+        if guide['about']:
+            about = (f'<p class="answer-explain">{E(guide["about"]["text"])}</p>'
+                     f'<p class="advice-from">{rests_on(site, depth, guide["about"]["verses"], "Drawn from")}</p>')
+        folds = []
+        for b in a['opening']['books']:
+            v = lib.nodes[b['verse']]
+            shown.add(v['id'])
+            folds.append(f'<details class="book-fold"><summary><h3 class="hub-h">{E(b["name"])}</h3>'
+                         f'<span class="book-what">{E(texts.BY_ID[v["text"]]["blurb"])}</span></summary>'
+                         f'<div class="answer-longer"><p class="answer-explain">{E(b["text"])}</p></div>{C.quote(site, depth, v, quiet=True)}</details>')
+        opening = C.band(E(a['opening']['title']), about + ''.join(folds), ident='opening',
+                         note='In our own words, book by book. Open a book to read what it says and the line it rests on.')
 
     ladders = ''
     if area_id in AREA_LADDERS:
-        body = ''.join(charts.ladder(site, depth, c, link=True, guidance=True) for c in AREA_LADDERS[area_id])
+        # The ladder names stay plain, the same for each (a one-step chain has no page of its own); one link under
+        # them leads to every chain, read step by step.
+        body = ''.join(charts.ladder(site, depth, c, guidance=True) for c in AREA_LADDERS[area_id])
+        body += f'<p class="ladders-more">{site.link(depth, "wisdom-map/cause-and-effect/", "See every chain of cause and effect, step by step" + C.ARROW)}</p>'
         ladders = C.band('How one thing leads to the next', f'<div class="ladders">{body}</div>', ident='ladders', cls='band-raised',
-                         note='A short passage read one step at a time.')
+                         note='A short passage read one step at a time, each step in a few plain words.')
 
-    shown = {st['v'] for c in AREA_LADDERS.get(area_id, []) for st in lib.nodes[c]['steps']}   # already on the page, in a ladder
+    # The cover's line: the best line of the area's first situation that has one, never a line the page already
+    # sets elsewhere (a ladder step, a key idea, a book's line), so no verse is shown twice.
+    hero = C.emblem([v for t in a['themes'] for s in lib.out(t, 'has') for v in lib.guidance(s, 'best') if v['id'] not in shown]) \
+        or C.emblem([v for t in a['themes'] for s in lib.out(t, 'has') for v in lib.guidance(s, 'best')])
+    if hero:
+        shown.add(hero['id'])
     picks = []
     for t in a['themes']:
         for s in lib.out(t, 'has'):
@@ -132,22 +192,41 @@ def area(site, area_id):
             if best:
                 sit = lib.nodes[s]
                 why = f'Answers “{E(sit["label"])}” in {site.link(depth, urls.theme(lib, t), E(lib.theme_name[t]))}.'
-                picks.append(C.leaf(site, depth, best[0], why=why))
+                picks.append(C.leaf(site, depth, best[0], why=why, meaning_first=True))
+                shown.add(best[0]['id'])
                 break
         if len(picks) == 3:
             break
-    lines = C.band('Lines to start with', f'<div class="leaves">{"".join(picks)}</div>', ident='lines')
-    where = C.band('Where to read for this', charts.area_bars(site, depth, [area_id]), ident='where', cls='band-raised',
-                   note='The lines the map gives for this area, by the text they come from.')
+    lines = C.band('Lines to start with', f'<div class="leaves leaves-three">{"".join(picks)}</div>', ident='lines') if picks else ''
+    ranked = charts.area_texts(site, depth, area_id)
+    where = C.band('Where to read for this', ranked, ident='where', cls='band-raised',
+                   note='The texts this area’s lines come from, most first.') if ranked else ''
 
+    # On this page: the bands as pills under the starting points, as a theme page has its situations.
+    marks = [(ident, label) for ident, label, band in (
+        ('questions', 'Common questions', questions), ('themes', 'Themes', themes), ('ideas', 'Key ideas' if guide['ideas'] else 'Topics', ideas),
+        ('opening', a['opening']['title'], opening), ('ladders', 'How one thing leads to the next', ladders),
+        ('lines', 'Lines to start with', lines), ('where', 'Where to read', where)) if band]
+    onpage = (f'<nav class="cover-pills cover-onpage" aria-labelledby="onpage-title"><h2 id="onpage-title">On this page</h2><ul>'
+              + ''.join(f'<li><a class="pill" href="#{ident}">{E(label)}</a></li>' for ident, label in marks) + '</ul></nav>')
+
+    cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
+                    f'{E(prose_blurb(a["blurb"]))}: answers {"from " + E(books) + ", " if books else ""}in plain words, each with the verse it comes from.',
+                    extra=starts + crisis + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero)
+
+    # Where next: the theme with the most situations first (the likeliest fit for someone who just arrived).
+    first = max(a['themes'], key=lambda t: (len(lib.out(t, 'has')), -a['themes'].index(t)))
     nxt = C.where_next(site, depth, [
-        (urls.theme(lib, a['themes'][-1]), lib.theme_name[a['themes'][-1]], 'A theme in this area, situation by situation'),   # an area may hold a single theme
+        (urls.theme(lib, first), lib.theme_name[first], 'The theme in this area with the most situations'),
         ('wisdom-map/', 'How ideas connect', 'See how the topics of this area tie to the rest'),
-        ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title=[f'{a["name"]}: {a["blurb"].lower()}', f'{a["name"]}: themes, topics and lines to live by'],
-                description=f'{a["name"]}: {a["blurb"].lower()}. {C.count(len(a["themes"]), "theme")} and {C.count(situations, "situation")}, '
-                            'each answered in plain words, then with the verse behind it.',
-                body=cover + opening + ideas + themes + ladders + questions + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
+        ('#ask', 'Ask', 'Say what weighs on you in your own words')])
+    blurb = a['blurb'][0].lower() + a['blurb'][1:]
+    listed = prose_blurb(blurb)
+    return page(site, path=path, title=[f'{a["name"]}: {blurb}', f'{a["name"]}: themes, topics and lines to live by'],
+                description=[f'What {books} say about {listed}, in plain words, each answer with its verse.',
+                             f'What {area_books(site, area_id, 1)} say about {listed}, in plain words, each answer with its verse.',
+                             f'{a["name"]}: {blurb}, answered in plain words from old Indian texts, each answer with its verse.'],
+                body=cover + questions + themes + ideas + opening + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}
@@ -264,7 +343,7 @@ def hub(site):
     path, depth = 'life/', 1
     feelings = lib.of_type('feeling')
     cover = C.cover(site, depth, [(path, 'Life areas')], 'Life areas',
-                    f'{texts.word(len(lib.areas)).capitalize()} areas of life, {len(lib.themes)} themes and {lib.meta["nodes"]["situation"]} situations people bring to them, '
+                    f'{texts.word(len(lib.areas)).capitalize()} areas of life, {len(lib.themes)} themes and {lib.meta["nodes"]["situation"]} everyday situations, '
                     'each answered with a verse. Start from how you feel, or open an area.')
     groups = []
     for a in lib.areas:
@@ -338,7 +417,7 @@ def lines(site):
     how = site.link(depth, 'about/how-lines-are-checked/', 'How lines are checked')
     quoting = site.link(depth, 'life/quoting-a-line/', 'five checks')
     chosen = C.band('How these lines were chosen', ''.join(f'<p class="answer-explain">{x}</p>' for x in (
-        f'Each line here answers at least one situation on the map. For every situation people bring, from a hard decision to grief, '
+        f'Each line here answers at least one situation on the map. For every situation, from a hard decision to grief, '
         f'the map names the line that answers it best and usually one or two more, often from another text. The lines come from '
         f'{texts.word(len(used_texts))} texts: the {E(texts.joined(lib.nodes["t:" + t["id"]]["label"] for t in used_texts))}. '
         'A verse under a caution label for what it says, such as caste, gender or a threat, stays in its chapter and is never offered here. '

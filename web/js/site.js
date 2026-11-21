@@ -167,6 +167,12 @@ toggle?.addEventListener('click', () => setTheme(isDark() ? 'light' : 'dark'));
 deviceDark.addEventListener('change', nameToggle);
 
 // Copy a verse in the library's citing format: the reference, the Sanskrit as given, our meaning.
+// Clears every status line beside a line's actions. A failure is marked data-error, so it reads as a failure
+// (an icon and bold text, as the Ask error does) and never looks like "Copied" or "Saved".
+function clearStatus() {
+  for (const s of document.querySelectorAll('.copy-status')) { s.textContent = ''; s.removeAttribute('data-error'); }
+}
+
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('.copy-quote');
   if (!b) return;
@@ -174,15 +180,16 @@ document.addEventListener('click', async (e) => {
   // A screen reader hears it from the page's single status region, not from one region per verse.
   const status = b.parentElement.querySelector('.copy-status');
   const live = document.getElementById('copy-live');
-  let said;
+  let said, failed = false;
   try {
     await navigator.clipboard.writeText(b.dataset.quote);
     said = 'Copied: the verse, the reference and the meaning.';
   } catch (err) {
     said = 'Copying is blocked in this browser. Select the verse and copy it by hand.';
+    failed = true;
   }
-  for (const s of document.querySelectorAll('.copy-status')) s.textContent = '';
-  if (status) status.textContent = said;
+  clearStatus();
+  if (status) { status.textContent = said; status.toggleAttribute('data-error', failed); }
   if (live) { live.textContent = ''; live.textContent = said; }
 });
 
@@ -191,7 +198,7 @@ document.addEventListener('click', async (e) => {
 for (const box of document.querySelectorAll('.chart-scroll')) {
   const hint = document.createElement('p');
   hint.className = 'chart-hint';
-  hint.textContent = 'Slide the table sideways to see the rest.';
+  hint.textContent = 'Scroll the table sideways to see the rest.';
   hint.hidden = true;
   box.after(hint);
   const mark = () => {
@@ -247,9 +254,9 @@ document.addEventListener('click', (e) => {
   const said = ok ? (adding ? 'Saved on this device.' : 'No longer saved.')
     : adding ? 'This browser has storage switched off, so the line cannot be kept. Copy it instead.'
       : 'This browser has storage switched off, so the change could not be saved.';
-  for (const s of document.querySelectorAll('.copy-status')) s.textContent = '';
+  clearStatus();
   const status = b.parentElement.querySelector('.copy-status');
-  if (status) status.textContent = said;
+  if (status) { status.textContent = said; status.toggleAttribute('data-error', !ok); }
   if (!ok) { announce(said); return; }
   markKept();
   // The first time ever, a notice says where kept lines are listed. It is itself announced, so the short line is not said twice.
@@ -306,7 +313,7 @@ document.addEventListener('click', async (e) => {
   if (!b) return;
   if (b.getAttribute('aria-busy') === 'true') return;   // one picture at a time, however fast the presses
   const status = b.parentElement.querySelector('.copy-status');
-  const say = (text) => { for (const st of document.querySelectorAll('.copy-status')) st.textContent = ''; if (status) status.textContent = text; };
+  const say = (text, failed = false) => { clearStatus(); if (status) { status.textContent = text; status.toggleAttribute('data-error', failed); } };
   b.setAttribute('aria-busy', 'true');
   const slow = setTimeout(() => say('Making the picture…'), 300);   // said only if it takes long enough to wonder
   try {
@@ -318,7 +325,7 @@ document.addEventListener('click', async (e) => {
   } catch (err) {
     console.error('Wisdom Library: the picture could not be made', err);
     const said = 'The picture could not be made here. Copy the line as a quote instead.';
-    say(said);
+    say(said, true);
     announce(said);
   } finally {
     clearTimeout(slow);
@@ -350,3 +357,12 @@ if (main) {
     main.focus({ preventScroll: true });
   });
 }
+
+// A folded book in an area's opening prints whole: on paper a fold would leave only its name. Folds opened for the
+// print close again afterwards, so the page is as the reader left it.
+addEventListener('beforeprint', () => {
+  for (const d of document.querySelectorAll('details.book-fold:not([open])')) { d.open = true; d.dataset.printOpened = ''; }
+});
+addEventListener('afterprint', () => {
+  for (const d of document.querySelectorAll('details[data-print-opened]')) { d.open = false; delete d.dataset.printOpened; }
+});

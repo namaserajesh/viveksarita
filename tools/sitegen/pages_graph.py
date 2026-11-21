@@ -21,7 +21,7 @@ ORDER = ['text', 'concept', 'theme', 'situation', 'feeling', 'saying', 'chain', 
 # The routes offered as presets: (from, to). Each was chosen by running the route finder over every
 # starting point and topic (tools/build_site.py stops if one finds no route), for routes of three to five
 # steps that pass through a situation and a verse a reader can open.
-PRESETS = [('f:3', 'k:samatva'), ('f:18', 'k:kshama'), ('f:4', 'k:anitya'), ('f:8', 'k:santosha'), ('f:17', 'k:udyama'), ('f:21', 'k:mitra')]
+PRESETS = [('f:3', 'k:samatva'), ('f:19', 'k:kshama'), ('f:4', 'k:anitya'), ('f:9', 'k:santosha'), ('f:18', 'k:udyama'), ('f:22', 'k:mitra')]
 
 
 def layout(lib):

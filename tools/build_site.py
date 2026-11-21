@@ -196,6 +196,8 @@ def main():
             with open(sheet, 'w', encoding='utf-8') as f:
                 f.write(without_comments(text))
     write(args.out, 'assets/mark.svg', MARK_FILE)
+    # Feed readers, crawlers and bookmark tools still ask the site's root for /favicon.ico: it gets the 32px mark.
+    shutil.copyfile(os.path.join(ROOT, 'web', 'img', 'icon-32.png'), os.path.join(args.out, 'favicon.ico'))
     # What a phone needs to keep the site on its home screen: the name and the mark. Addresses are relative to this file.
     write(args.out, 'assets/site.webmanifest', json.dumps({
         'name': 'Wisdom Library', 'short_name': 'Wisdom', 'start_url': '../', 'scope': '../', 'display': 'browser',

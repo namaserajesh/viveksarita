@@ -4,8 +4,8 @@ import re
 from html import escape as E
 
 STATUS = {
-    'print-checked': 'Text checked in print',
-    'witness-checked': 'Text checked',
+    'print-checked': 'Checked against a printed edition',
+    'witness-checked': 'Checked against a second source',
     'single-source': 'One source only',
     'doubtful': 'Reading in doubt',
 }
@@ -153,7 +153,7 @@ def where_next(site, depth, links):
 def ui(path, cls='ui-ic'):
     """A small interface sign on a 24 grid, in the line weight of the marks. Each sits beside words or inside
     a control that has its own name, so each is hidden from a screen reader."""
-    return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{path}</svg>'
+    return f'<svg class="{cls}" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">{path}</svg>'
 
 
 ARROW = ui('<path d="M5 12h14M13 6l6 6-6 6"/>')
@@ -165,7 +165,7 @@ def ticks(n, most):
     step = 270 / most
     out = ''.join(f'<line class="{"on" if i < n else "off"}" x1="{i * step + 1:.1f}" x2="{i * step + 1:.1f}" '
                   f'y1="{3 if i < n else 6}" y2="{15 if i < n else 12}"/>' for i in range(most))
-    return f'<svg class="ticks" viewBox="0 0 272 18" preserveAspectRatio="none" aria-hidden="true" focusable="false">{out}</svg>'
+    return f'<svg class="ticks" viewBox="0 0 272 18" width="272" height="18" preserveAspectRatio="none" aria-hidden="true" focusable="false">{out}</svg>'
 
 
 def tile(site, depth, path, name, blurb='', *, mark='', strip='', counts=(), sa='', heading='h3'):
@@ -218,7 +218,14 @@ def counsel(node, cls=''):
 SAYS = (' puts it this way:', ' adds:', ':')
 
 
-def quote(site, depth, v, i=0):
+def tail(text):
+    """A meaning closed by its quote mark, the last word and the mark held together, so the mark never wraps
+    alone onto a line of its own (large text on a phone)."""
+    head, _, last = text.rpartition(' ')
+    return (E(head) + ' ' if head else '') + f'<span class="nw">{E(last)}”</span>'
+
+
+def quote(site, depth, v, i=0, quiet=False):
     """A line quoted inside an answer, the same shape the Ask answer builds in the browser: who says it,
     its meaning in plain words, the Sanskrit beside it, and what can be done with it. `i` is its place
     among the quotes, which sets the words that lead it in. Never called for a line unfit for guidance."""
@@ -229,11 +236,18 @@ def quote(site, depth, v, i=0):
     t = texts.BY_ID[v['text']]
     return (f'<figure class="quote"><figcaption class="quote-by">{"And " if i > 1 else ""}<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}</figcaption>'
-            f'<blockquote class="quote-en">“{E(v["en"])}”</blockquote>{gloss(lib, v)}{verse_text(v)}'
+            f'<blockquote class="quote-en">“{tail(v["en"])}</blockquote>{gloss(lib, v)}{verse_text(v)}'
             # the record sits in the row of actions, ahead of the place where "Copied" is announced
-            + '<div class="leaf-actions">' + copy_button(lib, v, 'btn btn-text').replace(
-                '<span class="copy-status">', site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record') + '<span class="copy-status">')
-            + '</div></figure>')
+            + actions(site, depth, v, quiet) + '</figure>')
+
+
+def actions(site, depth, v, quiet=False):
+    """A quoted line's record and its two actions. `quiet` (a reading band that quotes many lines) folds the
+    actions behind one small control, so they do not break the prose at every quote (design review Q3)."""
+    row = ('<div class="leaf-actions">' + copy_button(site.lib, v, 'btn btn-text').replace(
+        '<span class="copy-status">', site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record') + '<span class="copy-status">')
+        + '</div>')
+    return f'<details class="quote-more"><summary>Copy, save or share</summary>{row}</details>' if quiet else row
 
 
 # The course of action an answer closes on (Rajesh Namase, 2026-11-20): the step the advice ends on, then the
@@ -288,7 +302,7 @@ def source(site, depth, v, first=True):
             f'<div class="leaf-actions">{copy_button(lib, v, "btn btn-text")}</div></div>')
 
 
-def leaf(site, depth, v, *, why='', small=False):
+def leaf(site, depth, v, *, why='', small=False, meaning_first=False):
     """A verse as a guidance surface shows it: reference, Sanskrit, our meaning, why it is here, the
     record, and the two things to do with it. Never called for a line unfit for guidance."""
     from . import texts, urls
@@ -299,7 +313,10 @@ def leaf(site, depth, v, *, why='', small=False):
     return (f'<article class="leaf{" leaf-small" if small else ""}">'
             f'<p class="leaf-ref"><span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
-            f'{verse_text(v)}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}'
+            # `meaning_first` (an area hub, read by newcomers): our meaning leads and the original follows in the
+            # quiet box, as an answer quotes a line (design review Q2); elsewhere the original leads, as on a leaf.
+            + (f'<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}{verse_text(v, "sa sa-quiet")}' if meaning_first
+               else f'{verse_text(v)}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}')
             + (f'<p class="leaf-why">{why}</p>' if why else '') +
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">'

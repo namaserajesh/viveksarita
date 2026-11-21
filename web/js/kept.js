@@ -19,7 +19,7 @@ function empty(text) {
   if (start) {
     start.hidden = Boolean(text);   // a message about storage being off is no place for an offer to save
     // The offered line may have been saved and removed since it was last shown: its button and its status start clean.
-    for (const st of start.querySelectorAll('.copy-status')) st.textContent = '';
+    for (const st of start.querySelectorAll('.copy-status')) { st.textContent = ''; st.removeAttribute('data-error'); }
     document.dispatchEvent(new Event('leaves'));
   }
 }

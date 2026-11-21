@@ -164,7 +164,19 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
 .start { border-color: var(--s-border-control); }   /* a starting point asks a question: its edge is the control edge on every page */
-.start, .pill { max-width: 100%; overflow-wrap: anywhere; }
+.start, .pill { max-width: 100%; overflow-wrap: break-word; }   /* a long word breaks only when it cannot fit whole */
+/* Opened before: a quieter edge and text, so a reader working through the pills sees where they have been. */
+:is(.start, .pill):not([href^="#"]):visited { color: var(--s-muted); }   /* a jump within the page never looks spent */
+.pill:not([href^="#"]):visited { border-color: var(--s-border); }   /* a starting point keeps its control edge */
+/* Without the site script, copying and saving cannot work, so their buttons are not shown. */
+html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
+/* A status line that reports a failure reads as one: a mark and bold text, as the Ask error does. */
+.copy-status[data-error] { font-weight: 600; color: var(--s-text); }
+.copy-status[data-error]::before {
+  content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
+  font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
+}
+.btn-text[aria-busy="true"] { cursor: progress; color: var(--s-muted); }
 .start-all { color: var(--s-muted); background: transparent; border-style: dashed; border-color: var(--s-border-control); }
 
 /* The thread: one red line down the left of a page, and a knot where each part begins. */
@@ -301,3 +313,5 @@ body { overflow-wrap: break-word; }
 .tile h3 a > svg, .tile h2 a > svg, .hub-group h3 a > svg { flex: none; }
 .pager { flex-wrap: wrap; max-width: 100%; }
 @media (max-width: 30rem) { .text-tag { white-space: normal; } }
+/* On a narrow screen the theme control's legend takes its own line, so the three choices keep one row at large text. */
+@media (max-width: 30rem) { .seg legend { float: none; margin-bottom: var(--space-1); } }

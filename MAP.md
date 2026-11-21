@@ -22,6 +22,7 @@ Start from what you face, then open the rows named. The idea of starting from wh
 | Afraid of failing | [Fear and failure](#l2-fear-and-failure): "Afraid to start in case I fail", "Failed despite trying my best", "Losing heart after setbacks" |
 | Grieving someone | [Grief and loss](#l3-grief-and-loss): "Grieving someone I lost", "Grief that will not lift", "Everything passes" |
 | Unable to settle my mind | [A restless mind](#l4-a-restless-mind): "My mind will not settle", "Thoughts keep wandering off", "Brooding" |
+| Worrying and unable to stop | [A restless mind](#l4-a-restless-mind): "Brooding", "My mind will not settle"; [Work and effort](#l5-work-and-effort): "Working without fretting over results" |
 | Burnt out | [Work and effort](#l5-work-and-effort): "Burnt out"; [Discipline and habits](#l12-discipline-and-habits): "Too much or too little" |
 | Doubting myself | [Purpose and finding your path](#l6-purpose-and-finding-your-path): "Doubting myself"; [Fear and failure](#l2-fear-and-failure): "Afraid of what people will say" |
 | Envious, or comparing my life with others | [Pride, envy and comparison](#l8-pride-envy-and-comparison): "Envious of someone's success", "Comparing my life with others" |

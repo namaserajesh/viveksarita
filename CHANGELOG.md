@@ -308,6 +308,31 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- An area page is built for a newcomer (Rajesh Namase, 2026-11-21: "fix all" on the Mind page's review, five read-only
+  auditors, 8 High, 16 Medium items and nits). The opening band leads with "What is on your mind?": four starting
+  points, the rest in a fold, and "Or say it in your own words" to the question box; the topic pills move off the
+  cover into Key ideas. The lede and the description name the books the area draws on ("Fear, worry, anger and a
+  restless mind: answers from the Bhagavad Gita, Vidura Niti and five other old Indian texts"). An "On this page"
+  row of links opens every hub, and the bands run in the order a newcomer needs them: common questions, themes,
+  key ideas, the opening book by book (each book folded, with what the book is under its name), the
+  cause-and-effect ladders (one link to every chain), a few lines (our meaning first), and where to read, now a
+  ranked list with a thin bar per text and one sentence on where to start, in place of the table. Mind and Life
+  and death carry the home page's quiet help line. Headings in these bands are no longer smaller than the body.
+- Mind: a starting point and a common question for worry ("Worrying and unable to stop", leading to Brooding,
+  My mind will not settle and Working without fretting over results; "Why can't I stop worrying?", resting on
+  Chanakya Niti 13.2 and Gita 2.47), and the blurb "Fear, worry, anger, a restless mind". The feeling row shifts
+  every later feeling id by one (`docs/situation-names.tsv` and the connection map's presets follow).
+- The record labels read "Checked against a printed edition" and "Checked against a second source"; a quote's
+  actions on the opening fold under "Copy, save or share"; a reference link is set in the thread's red at 600;
+  the Sanskrit sizes come from two tokens.
+- Smaller fixes from the same review: a copy, save or picture failure is marked as an error, not success; Copy and
+  Save and the search box are hidden without JavaScript, and the menu button shows; visited starting points and
+  pills are muted; the phone search box is 16px so iOS does not zoom; the site name shrinks at 320 wide instead of
+  hiding, and hides below 21rem so the header stays one row at 320 wide; long pills break between words at 200%; the tile arrow shows on touch screens; Copy and Save buttons meet
+  the touch size on phones; the current area is marked in the menu (`aria-current`); a quote's closing word and
+  mark stay together; icons carry their size; the site serves `/favicon.ico`; a folded book in the opening prints
+  whole; a jump within the page never looks visited; where to read names every text tied for third and says when
+  the first two tie.
 - The topics wheel (the home page's dial, the Wisdom Map, and each text's own graph) is a layout grid for a screen
   reader: one row per area or group, one cell per point holding its link, added by `web/js/wheel.js` with the arrow
   keys, so a page without the script keeps plain links. The spatial-navigation guide asks for a composite role

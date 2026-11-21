@@ -70,7 +70,7 @@ PLAIN = '<path d="M5 24h15.800M27.2 24H43"/>' + _node(24, 24)
 
 
 def _svg(inner, cls):
-    return f'<svg class="ic {cls}" viewBox="0 0 48 48" aria-hidden="true" focusable="false">{inner}</svg>'
+    return f'<svg class="ic {cls}" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">{inner}</svg>'
 
 
 def area(area_id, cls='ic-area'):
