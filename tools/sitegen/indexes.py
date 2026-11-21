@@ -99,6 +99,24 @@ def build_id(data):
 # The pack's ceiling, in characters. The model's price rises fivefold above 100,000 prompt tokens; at a
 # pessimistic three characters a token this is 80,000, which leaves room for the rules and the question.
 PACK_LIMIT = 240_000
+# The ceiling the pack's own limit exists for: the longest prompt the service can send (the rules, the pack, the
+# picker's rules, two earlier turns and the question) must stay under 100,000 tokens, counted at three
+# characters a token. The variable part uses service/ask.mjs's own caps (MAX_QUESTION 600, MAX_REPLY 3000,
+# MAX_TURNS 2); change both or neither.
+PROMPT_TOKENS, CHARS_PER_TOKEN = 100_000, 3
+ASKED_MAX = 600 + 2 * (600 + 3000)
+
+
+def check_prompt(rules, picker, pack_text):
+    """Raises ValueError, with every part's size, when the longest prompt passes PROMPT_TOKENS."""
+    parts = {'rules': len(rules), 'pack': len(pack_text), 'picker rules': len(picker), 'question and earlier turns': ASKED_MAX}
+    total, limit = sum(parts.values()), PROMPT_TOKENS * CHARS_PER_TOKEN
+    if total > limit:
+        sizes = ', '.join(f'{k} {v:,}' for k, v in parts.items())
+        raise ValueError(f'the answer service\'s longest prompt comes to {total:,} characters ({sizes}), over {limit:,} '
+                         f'({PROMPT_TOKENS:,} tokens at {CHARS_PER_TOKEN} characters a token), above which the model\'s price '
+                         f'rises fivefold: shorten the rules or lower PACK_LIMIT')
+    return total
 
 
 def pack(ask_json):
@@ -221,6 +239,7 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit):
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
     js = lambda value: json.dumps(value, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    check_prompt(model_text(rules_doc), model_text(picker_doc), pack_text)
     return ('// Written by tools/build_site.py from the same data as assets/data/ask.json. Do not edit; rebuild.\n'
             f'export const BUILD = {js(d["id"])};\n'
             f'export const RULES = {js(model_text(rules_doc))};\n'
