@@ -23,13 +23,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _spec = importlib.util.spec_from_file_location('check_index', os.path.join(ROOT, 'tools', 'check_index.py'))
 CI = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(CI)
 
-TEXT_NAMES = {  # display names; Vedic verses all belong to one node
-    'Gita': 'Bhagavad Gita', 'Uddhava': 'Uddhava Gita', 'Chanakya': 'Chanakya Niti',
-    'Vidura': 'Vidura Niti', 'Krishna Niti': 'Krishna Niti', 'Ramayana': 'Ramayana selection',
-    'Arthashastra': 'Arthashastra selection', 'Yoga Vasistha': 'Yoga Vasistha selection',
-    'Dasbodh': 'Dasbodh selection',
-    'Vedic': 'Vedic selection',
-}
+TEXT_NAMES = {t['id']: t['name'] for t in CI.RECORDS}  # display names, from docs/texts.json; Vedic verses all belong to one node
+HEADED = {t['id'] for t in CI.RECORDS if t.get('parts')}  # texts whose verses are keyed by their full heading
 SAYING_LINE = ('Reference', 'Proverb', 'कहावत', 'म्हण', 'Line', 'His line (as published)')
 SAYING_MEANING = ('Meaning', 'Literal meaning')
 SAYING_FITS = ('Fits', 'Situation', 'Use', 'Sarcastic use in the group')
@@ -71,7 +66,7 @@ def is_sep(row):
 # ---------------------------------------------------------------- verses
 
 def group_of(text):
-    return 'Vedic' if text in CI.VEDIC else text
+    return CI.NAMES.get(text, text)
 
 
 def verse_blocks():
@@ -161,7 +156,7 @@ def build_chapters():
 
 
 def verse_id(group, key):
-    return f'v:{key}' if group == 'Vedic' else f'v:{group} {key}'
+    return f'v:{key}' if group in HEADED else f'v:{group} {key}'
 
 
 def build_verses(nodes):
@@ -171,7 +166,7 @@ def build_verses(nodes):
         if b['status'] is None:
             continue  # not a verse block (an episode note)
         vid = verse_id(b['group'], b['key'])
-        label = b['key'] if b['group'] == 'Vedic' else f"{b['group']} {b['key']}"
+        label = b['key'] if b['group'] in HEADED else f"{b['group']} {b['key']}"
         nodes[vid] = {'id': vid, 'type': 'verse', 'label': label, 'text': b['group'], 'ref': b['key'],
                       'file': b['file'], 'line': b['line'], 'sa': '\n'.join(re.sub(r'\s*॥[^॥]*॥\s*$', '॥', s) for s in b['sa']),
                       'en': b['en'], 'status': b['status'], 'flag': b['flag'], **({'why': b['why']} if b['why'] else {})}
@@ -576,8 +571,7 @@ def build():
     apply_indexes(nodes, by_text)
     for g, name in TEXT_NAMES.items():
         tid = f't:{g}'
-        folder = 'scriptures/vedic' if g == 'Vedic' else CI.TEXTS[g]
-        nodes[tid] = {'id': tid, 'type': 'text', 'label': name, 'readme': f'{folder}/README.md'}
+        nodes[tid] = {'id': tid, 'type': 'text', 'label': name, 'readme': f'{CI.FOLDER[g]}/README.md'}
     for v in list(nodes.values()):
         if v['type'] == 'verse':
             edges.append({'s': v['id'], 't': f"t:{v['text']}", 'type': 'in_text', 'basis': 'text'})

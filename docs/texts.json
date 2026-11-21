@@ -1,0 +1,360 @@
+{
+ "texts": [
+  {
+   "id": "Gita",
+   "name": "Bhagavad Gita",
+   "short": "Gita",
+   "nav": "Bhagavad Gita",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/gita/bhagavad-gita",
+   "url": "scriptures/gita",
+   "pigment": "gita",
+   "icon": "chariot-wheel",
+   "unit": "chapters",
+   "numbering": "Verse numbers follow the Gita Press, Gorakhpur count: 2.47 is chapter 2, verse 47.",
+   "blurb": "Krishna and Arjuna on the battlefield: action, duty and a steady mind.",
+   "aliases": [
+    "bhagavad gita",
+    "bhagavadgita",
+    "gita",
+    "bg"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "gita2",
+    "base": 0.68,
+    "show": 0.46,
+    "show_big": 0.6,
+    "fx": 0.49,
+    "fy": 0.55,
+    "alt": "A chariot with four white horses on a wide plain at dusk, two figures in it, a low sun behind."
+   }
+  },
+  {
+   "id": "Uddhava",
+   "name": "Uddhava Gita",
+   "short": "Uddhava Gita",
+   "nav": "Uddhava Gita",
+   "sa": "उद्धवगीता",
+   "attested": "scriptures/gita/uddhava-gita/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/gita/uddhava-gita",
+   "url": "scriptures/uddhava-gita",
+   "pigment": "uddhava",
+   "icon": "flute",
+   "unit": "chapters",
+   "numbering": "Cited as the Bhagavata Purana: 11.23.42 is book 11, chapter 23, verse 42. Numbers follow the Sanskrit Wikisource chapter pages.",
+   "blurb": "Krishna’s last teaching, to his friend Uddhava: Bhagavata Purana, book 11, chapters 6 to 29.",
+   "aliases": [
+    "uddhava gita",
+    "uddhava",
+    "bhagavatam",
+    "bhagavata",
+    "ug"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "uddhava",
+    "base": 0.7,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "Two men seated under a great tree on a shore at sunset."
+   }
+  },
+  {
+   "id": "Ramayana",
+   "name": "Ramayana selection",
+   "short": "Ramayana",
+   "nav": "Ramayana",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/ramayana",
+   "url": "scriptures/ramayana",
+   "pigment": "ramayana",
+   "icon": "bow",
+   "unit": "episodes",
+   "numbering": "Numbers are the vulgate’s book, canto and verse, as on Sanskrit Wikisource; the Baroda critical edition’s numbers are given beside them.",
+   "blurb": "Episodes of counsel from Valmiki’s Ramayana.",
+   "aliases": [
+    "ramayana",
+    "ram"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "ramayana",
+    "base": 0.665,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.5,
+    "alt": "A thatched hut in a forest clearing at dawn, a bow against its wall, two seated figures."
+   }
+  },
+  {
+   "id": "Vedic",
+   "name": "Vedic selection",
+   "short": "Vedic",
+   "nav": "Vedic",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/vedic",
+   "url": "scriptures/vedic",
+   "pigment": "vedic",
+   "icon": "altar-fire",
+   "unit": "collections",
+   "numbering": "Each line is cited by its own text and its standard number.",
+   "blurb": "Lines from the Vedas, a Brahmana and the Upanishads.",
+   "aliases": [],
+   "parts": [
+    "Aitareya Brahmana",
+    "Brihadaranyaka Upanishad",
+    "Chandogya Upanishad",
+    "Isha Upanishad",
+    "Katha Upanishad",
+    "Mundaka Upanishad",
+    "Taittiriya Upanishad",
+    "Vedanga Jyotisha",
+    "Atharvaveda",
+    "Rigveda",
+    "Yajurveda"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "vedic",
+    "base": 0.665,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.47,
+    "fy": 0.57,
+    "alt": "Three seated figures around a small fire on a river bank before sunrise."
+   }
+  },
+  {
+   "id": "Chanakya",
+   "name": "Chanakya Niti",
+   "short": "Chanakya",
+   "nav": "Chanakya",
+   "sa": "चाणक्यनीतिदर्पणः",
+   "attested": "scriptures/niti/chanakya-niti/README.md",
+   "lang": "sa",
+   "shelf": "niti",
+   "folder": "scriptures/niti/chanakya-niti",
+   "url": "niti/chanakya",
+   "pigment": "chanakya",
+   "icon": "palm-leaf",
+   "unit": "chapters",
+   "numbering": "Verse numbers follow the Sanskrit Wikisource page of the Chanakya Niti Darpana. Printed editions differ in their count, so quote the Sanskrit line with its number.",
+   "blurb": "Hard-nosed maxims on conduct, learning, money and rule.",
+   "aliases": [
+    "chanakya niti",
+    "chanakya",
+    "cn"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "chanakya",
+    "base": 0.725,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.3,
+    "fy": 0.6,
+    "alt": "A teacher and a student on a terrace at twilight, a city on a river plain below."
+   }
+  },
+  {
+   "id": "Vidura",
+   "name": "Vidura Niti",
+   "short": "Vidura",
+   "nav": "Vidura",
+   "sa": "विदुरनीतिः",
+   "attested": "scriptures/niti/vidura-niti/README.md",
+   "lang": "sa",
+   "shelf": "niti",
+   "folder": "scriptures/niti/vidura-niti",
+   "url": "niti/vidura",
+   "pigment": "vidura",
+   "icon": "lamp",
+   "unit": "chapters",
+   "numbering": "Cited by the Pune critical edition of the Mahabharata: 5.33.1 is book 5, chapter 33, verse 1. A number such as 5.33.15+2 is the second extra verse the vulgate text has after 5.33.15.",
+   "blurb": "Vidura’s night-long counsel to the blind King Dhritarashtra on the eve of the war: Mahabharata 5.33 to 5.40.",
+   "aliases": [
+    "vidura niti",
+    "vidura",
+    "vn"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "vidura",
+    "base": 0.64,
+    "show": 0.41,
+    "show_big": 0.5,
+    "fx": 0.5,
+    "fy": 0.52,
+    "alt": "An old king on a low throne and his counselor on the floor, one lamp between them, in a dark pillared hall."
+   }
+  },
+  {
+   "id": "Krishna Niti",
+   "name": "Krishna Niti",
+   "short": "Krishna",
+   "nav": "Krishna",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "niti",
+   "folder": "scriptures/niti/krishna-niti",
+   "url": "niti/krishna",
+   "pigment": "krishna",
+   "icon": "peacock-feather",
+   "unit": "episodes",
+   "numbering": "Cited by the Pune critical edition of the Mahabharata: book, chapter and verse. The Sanskrit is the vulgate text from Sanskrit Wikisource.",
+   "blurb": "Krishna’s practical counsel outside the Gita, across five books of the Mahabharata.",
+   "aliases": [
+    "krishna niti",
+    "krishna",
+    "kn"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "krishna",
+    "base": 0.6,
+    "show": 0.41,
+    "show_big": 0.5,
+    "fx": 0.5,
+    "fy": 0.42,
+    "alt": "One standing figure in yellow speaking in a great court hall, elders seated on both sides."
+   }
+  },
+  {
+   "id": "Arthashastra",
+   "name": "Arthashastra selection",
+   "short": "Arthashastra",
+   "nav": null,
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/niti/arthashastra",
+   "url": "scriptures/arthashastra",
+   "pigment": "arthashastra",
+   "icon": "fort",
+   "unit": "passages",
+   "numbering": "Cited by R. P. Kangle’s critical edition as book, chapter and paragraph: 9.4.25 is book 9, chapter 4, paragraph 25.",
+   "blurb": "Kautilya’s treatise on statecraft: a short selection.",
+   "aliases": [
+    "arthashastra",
+    "kautilya"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "artha",
+    "base": 0.68,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.585,
+    "alt": "A seal ring and a tied scroll on a stone ledge.",
+    "square": {
+     "master": "artha-sq",
+     "fx": 0.47,
+     "fy": 0.52
+    }
+   }
+  },
+  {
+   "id": "Yoga Vasistha",
+   "name": "Yoga Vasistha selection",
+   "short": "Yoga Vasistha",
+   "nav": null,
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/vedanta/yoga-vasistha",
+   "url": "scriptures/yoga-vasistha",
+   "pigment": "vasistha",
+   "icon": "seated-sage",
+   "unit": "passages",
+   "numbering": "Cited by the vulgate text as book, sarga and verse: 2.8.18 is book 2, sarga 8, verse 18.",
+   "blurb": "Vasistha’s teaching to Rama on effort and destiny: a short selection.",
+   "aliases": [
+    "yoga vasistha",
+    "yogavasistha",
+    "vasistha",
+    "yv"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "vasistha",
+    "base": 0.68,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.8,
+    "fy": 0.5,
+    "alt": "A sage and a prince seated at a mountain cave at dawn.",
+    "square": {
+     "master": "vasistha-sq",
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   }
+  },
+  {
+   "id": "Dasbodh",
+   "name": "Dasbodh selection",
+   "short": "Dasbodh",
+   "nav": null,
+   "sa": "दासबोध",
+   "attested": "scriptures/marathi-saints/dasbodh/README.md",
+   "lang": "mr",
+   "shelf": "short",
+   "folder": "scriptures/marathi-saints/dasbodh",
+   "url": "scriptures/dasbodh",
+   "pigment": "dasbodh",
+   "icon": null,
+   "unit": "samasas",
+   "numbering": "Cited by dashaka, samasa and ovi, as on the Marathi Wikibooks pages: 12.10.39 is dashaka 12, samasa 10, ovi 39.",
+   "blurb": "Samarth Ramdas’s Marathi teaching on effort, conduct and leading people: a selection of three samasas.",
+   "aliases": [
+    "dasbodh",
+    "dasbodha",
+    "dasabodh"
+   ],
+   "layer": "guide",
+   "released": true,
+   "cover": {
+    "master": "dasbodh",
+    "base": 0.68,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.66,
+    "fy": 0.4,
+    "alt": "A hilltop fort with a saffron pennant above misty slopes.",
+    "square": {
+     "master": "dasbodh-sq",
+     "fx": 0.55,
+     "fy": 0.47
+    }
+   }
+  }
+ ]
+}

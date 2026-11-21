@@ -246,10 +246,7 @@ def search(site):
     sayings = [{'l': y['label'], 'm': y['meaning'], 't': y['tradition'], 'u': f'life/sayings/{slug}/'}
                for slug, group in sorted(pages_life.traditions(lib).items()) for y in group]
     # Names a reader may type before a verse number, longest first so "bhagavad gita" wins over "gita".
-    names = {'Gita': ['bhagavad gita', 'bhagavadgita', 'gita', 'bg'], 'Uddhava': ['uddhava gita', 'uddhava', 'bhagavatam', 'bhagavata', 'ug'],
-             'Ramayana': ['ramayana', 'ram'], 'Chanakya': ['chanakya niti', 'chanakya', 'cn'], 'Vidura': ['vidura niti', 'vidura', 'vn'],
-             'Krishna Niti': ['krishna niti', 'krishna', 'kn'], 'Arthashastra': ['arthashastra', 'kautilya'],
-             'Yoga Vasistha': ['yoga vasistha', 'yogavasistha', 'vasistha', 'yv'], 'Dasbodh': ['dasbodh', 'dasbodha', 'dasabodh']}
+    names = {t['id']: texts.ALIASES[t['id']] for t in texts.TEXTS}   # from the registry (docs/texts.json)
     alias = sorted(((name, text) for text, group in names.items() for name in group), key=lambda x: (-len(x[0]), x[0]))
     data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
             'pig': {t['id']: t['pig'] for t in texts.TEXTS}}

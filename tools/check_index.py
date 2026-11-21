@@ -42,27 +42,20 @@ def report(key, msg):
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-TEXTS = {
-    'Gita': 'scriptures/gita/bhagavad-gita',
-    'Uddhava': 'scriptures/gita/uddhava-gita',
-    'Chanakya': 'scriptures/niti/chanakya-niti',
-    'Vidura': 'scriptures/niti/vidura-niti',
-    'Krishna Niti': 'scriptures/niti/krishna-niti',
-    'Ramayana': 'scriptures/ramayana',
-    'Arthashastra': 'scriptures/niti/arthashastra',
-    'Yoga Vasistha': 'scriptures/vedanta/yoga-vasistha',
-    'Dasbodh': 'scriptures/marathi-saints/dasbodh',   # Marathi, not Sanskrit (added 2026-11-20)
-}
-# The Vedic selection keys each verse by its full heading ("Rigveda 10.191.2"),
-# so a citation's text name is part of the reference (added 2026-11-15).
-VEDIC = ['Aitareya Brahmana', 'Brihadaranyaka Upanishad', 'Chandogya Upanishad', 'Isha Upanishad',
-         'Katha Upanishad', 'Mundaka Upanishad', 'Taittiriya Upanishad', 'Vedanga Jyotisha', 'Atharvaveda', 'Rigveda',
-         'Yajurveda']
-for _v in VEDIC:
-    TEXTS[_v] = 'scriptures/vedic'
+_spec = importlib.util.spec_from_file_location('registry', os.path.join(ROOT, 'tools', 'registry.py'))
+REGISTRY = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(REGISTRY)
+# Which texts exist, and where their files are, comes from the registry (docs/texts.json, added 2026-11-21).
+# A text whose verses are keyed by their full heading (the Vedic selection: "Rigveda 10.191.2") lists the names a
+# citation may begin with as its parts, so a citation's text name is part of the reference (added 2026-11-15).
+RECORDS = REGISTRY.load()
+NAMES = REGISTRY.citation_names(RECORDS)            # citation name -> text id
+FOLDER = {t['id']: t['folder'] for t in RECORDS}
+TEXTS = {name: FOLDER[tid] for name, tid in NAMES.items()}
+VEDIC = [p for t in RECORDS for p in t.get('parts') or []]
 STATUSES = ('doubtful', 'single-source', 'witness-checked', 'print-checked')  # lowest to highest
 GROUP_OK = {'witness-checked', 'print-checked'}
-CITE = re.compile(r'(' + '|'.join(VEDIC) + r'|Krishna Niti|Ramayana|Arthashastra|Yoga Vasistha|Dasbodh|Gita|Uddhava|Chanakya|Vidura) (\d+(?:\.\d+){0,2}(?:, verse \d+)?(?: \(peace chant\))?) \((A|B|file)\): "([^"]+)"')
+# Longest name first, so a name that begins another can never take its place.
+CITE = re.compile(r'(' + '|'.join(re.escape(n) for n in sorted(NAMES, key=lambda n: (-len(n), n))) + r') (\d+(?:\.\d+){0,2}(?:, verse \d+)?(?: \(peace chant\))?) \((A|B|file)\): "([^"]+)"')
 
 def key(head):
     """Verse key from a heading: the number for numbered texts, else the full heading without ' (excerpt)'."""

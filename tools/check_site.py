@@ -27,6 +27,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
+from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
 from sitegen.model import Library  # noqa: E402
 
@@ -60,7 +61,11 @@ def painted_covers(out):
     path = os.path.join(ROOT, 'docs', 'covers.json')
     if not os.path.exists(path):
         return
-    for text_id, p in json.load(open(path, encoding='utf-8')).items():
+    covers = json.load(open(path, encoding='utf-8'))
+    registered = {t['id'] for t in texts.RECORDS}
+    if set(covers) != registered:
+        bad(f'docs/covers.json and docs/texts.json name different texts: {sorted(set(covers) ^ registered)} (run tools/make_covers.py)')
+    for text_id, p in covers.items():
         if not p.get('alt'):
             bad(f'painted cover {text_id}: no words for the picture (alt)')
         for kind, part in (('painting', p), ('square', p.get('square'))):
