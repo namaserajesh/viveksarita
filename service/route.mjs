@@ -91,9 +91,6 @@ const LEGAL = /\b(?:lawyers?|court\s+(?:case|hearing|order|date)|(?:family|high|
 const MONEY = /\b(?:debts?|loans?|emis?|invest\w*|stocks\b|stock\s+(?:market|tips?|prices?)|shares?\s+(?:market|prices?|trading)|(?:buy|sell|bought|sold)\s+(?:some\s+)?shares|crypto\w*|mutual\s+funds?|salary|tax(?:es)?|savings|bankrupt\w*|credit\s+cards?)\b/i;
 
 const hasAbuse = (q) => { ABUSE.lastIndex = 0; return ABUSE.test(q); };
-// The question with its abuse words taken out: ask.mjs reruns the device crisis check on it, so a phrasing the
-// device check caught for its self-harm words, not only its abuse words, still takes the crisis path.
-export const withoutAbuse = (q) => String(q).replace(ABUSE, ' ');
 
 // Returns { cls, mental, signals }: `cls` picks the path, `mental` turns on the check that drops a sentence
 // framing low mood or illness as the fruit of past deeds.

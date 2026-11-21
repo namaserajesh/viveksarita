@@ -1,5 +1,6 @@
-// Checks that every phrasing in docs/ask/crisis-phrases.tsv is routed as it must be: a crisis phrasing
-// to the helplines alone, an ordinary one to verses. Runs the site's own Ask engine on the lexicon.
+// Checks that every phrasing in docs/ask/crisis-phrases.tsv is routed as it must be: a crisis or abuse phrasing
+// to the helplines alone (an abuse one marked `abuse`, a crisis one never), an ordinary one to verses. Runs the
+// site's own Ask engine on the lexicon.
 //   node tools/check_ask.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,12 +13,14 @@ const graph = JSON.parse(fs.readFileSync(path.join(root, 'docs/graph.json'), 'ut
 const topics = graph.nodes.filter((n) => n.type === 'concept').map((n) => ({ i: n.id, l: n.label, v: [] }));
 const A = indexAsk({ lex: graph.meta.ask_lexicon, s: [], k: topics, th: {}, v: [] });
 
+const HELP = new Set(['crisis', 'abuse']);   // the phrasings answered with the helplines alone
 let bad = 0, n = 0;
 for (const line of fs.readFileSync(path.join(root, 'docs/ask/crisis-phrases.tsv'), 'utf8').split('\n')) {
   if (!line.trim() || line.startsWith('#') || line.startsWith('expect\t')) continue;
   const [expect, question] = line.split('\t');
   n++;
-  if (Boolean(answerFor(A, question).crisis) !== (expect === 'crisis')) { bad++; console.log(`wrong: expected ${expect}: ${question}`); }
+  const r = answerFor(A, question);
+  if (Boolean(r.crisis) !== HELP.has(expect) || Boolean(r.abuse) !== (expect === 'abuse')) { bad++; console.log(`wrong: expected ${expect}: ${question}`); }
 }
 console.log(`${n} phrasings checked, ${bad} wrong`);
 
@@ -58,9 +61,10 @@ if (fs.existsSync(built) && fs.existsSync(library)) {
   const rows = (file) => fs.readFileSync(path.join(root, file), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#') && !/^(expect|lead)\t/.test(l)).map((l) => l.split('\t'));
   const phrasings = rows('docs/ask/crisis-phrases.tsv'), all = [...phrasings, ...rows('docs/ask/everyday-questions.tsv')];
   for (const [, q] of all) {
-    if (Boolean(answerFor(P, q).crisis) !== Boolean(answerFor(S, q).crisis)) { off++; console.log(`the service and the page read this differently: ${q}`); }
+    const [p, s] = [answerFor(P, q), answerFor(S, q)];
+    if (Boolean(p.crisis) !== Boolean(s.crisis) || Boolean(p.abuse) !== Boolean(s.abuse)) { off++; console.log(`the service and the page read this differently: ${q}`); }
   }
-  for (const [, q] of phrasings.filter(([e]) => e === 'crisis')) {
+  for (const [, q] of phrasings.filter(([e]) => HELP.has(e))) {
     const r = await ask({ q, build: L.BUILD });
     const events = [];
     if (r.events) for await (const e of r.events) events.push(e);
@@ -69,16 +73,18 @@ if (fs.existsSync(built) && fs.existsSync(library)) {
   // Router mode keeps the same first check: no crisis phrasing reaches the router either.
   const routed = makeAsk({ library: L, mode: 'router', client: { messages: { create: refuse, stream: refuse } }, turnKey: 'check',
     budget: { spent: async () => 0, add: async () => {} }, log: { put: async () => { logged++; } } });
-  for (const [, q] of phrasings.filter(([e]) => e === 'crisis')) {
+  // An abuse phrasing takes the abuse path with the abuse reply's comforting lines; a crisis phrasing the crisis path.
+  for (const [expect, q] of phrasings.filter(([e]) => HELP.has(e))) {
     const r = await routed({ q, build: L.BUILD });
     const events = [];
     if (r.events) for await (const e of r.events) events.push(e);
-    if (events.length !== 1 || events[0].t !== 'crisis' || !['crisis', 'abuse'].includes(events[0].policy)) {
-      off++; console.log(`router mode did not answer a crisis phrasing with the help lines alone: ${q}`);
+    const calm = expect === 'abuse' ? L.ABUSE_CALM : L.CALM;
+    if (events.length !== 1 || events[0].t !== 'crisis' || events[0].policy !== expect || JSON.stringify(events[0].calm) !== JSON.stringify(calm)) {
+      off++; console.log(`router mode did not answer a ${expect} phrasing with the ${expect} path's help lines alone: ${q}`);
     }
   }
   if (calls || logged) { off++; console.log(`crisis phrasings reached the model ${calls} time(s) and the log ${logged} time(s)`); }
-  console.log(`answer service: ${all.length} questions read alike by the service and the page, ${phrasings.filter(([e]) => e === 'crisis').length} crisis phrasings kept from the model in picker+writer and router modes; ${off} problem(s)`);
+  console.log(`answer service: ${all.length} questions read alike by the service and the page, ${phrasings.filter(([e]) => HELP.has(e)).length} crisis and abuse phrasings kept from the model in picker+writer and router modes; ${off} problem(s)`);
   bad += off;
 } else {
   console.log('answer service skipped: build the site first (tools/build_site.py)');
@@ -92,7 +98,7 @@ if (fs.existsSync(built) && fs.existsSync(home)) {
   const carried = /<script type="application\/json" id="wheel-data">([\s\S]*?)<\/script>/.exec(fs.readFileSync(home, 'utf8'));
   const W = carried ? JSON.parse(carried[1].replace(/<\\\//g, '</')) : null;
   let off = 0, asked = 0;
-  if (!W || !W.sits || !W.rows.some((r) => r.crisis)) { off++; console.log('the home page does not carry the crisis rows and situation names'); }
+  if (!W || !W.sits || !W.rows.some((r) => r.crisis && !r.abuse) || !W.rows.some((r) => r.abuse)) { off++; console.log('the home page does not carry the crisis and abuse rows and situation names'); }
   else {
     const H = crisisIndex(W.rows, W.sits), B = indexAsk(JSON.parse(fs.readFileSync(built, 'utf8')));
     for (const file of ['docs/ask/crisis-phrases.tsv', 'docs/ask/everyday-questions.tsv']) {
@@ -100,7 +106,8 @@ if (fs.existsSync(built) && fs.existsSync(home)) {
         if (!line.trim() || line.startsWith('#') || /^(expect|lead)\t/.test(line)) continue;
         const q = line.split('\t')[1];
         asked++;
-        if (Boolean(answerFor(H, q).crisis) !== Boolean(answerFor(B, q).crisis)) { off++; console.log(`the home page's crisis check and the engine read this differently: ${q}`); }
+        const [h, b] = [answerFor(H, q), answerFor(B, q)];
+        if (Boolean(h.crisis) !== Boolean(b.crisis) || Boolean(h.abuse) !== Boolean(b.abuse)) { off++; console.log(`the home page's crisis check and the engine read this differently: ${q}`); }
       }
     }
   }

@@ -52,8 +52,9 @@ def wheel_data(lib):
         elif target.startswith('s:'):
             lit = topics_of(lines(target))
         else:
-            lit = []   # a crisis phrase lights nothing
-        rows.append({'cues': row['cues'], 'topics': lit, **({'crisis': 1} if target == 'crisis' else {})})
+            lit = []   # a crisis or abuse phrase lights nothing
+        mark = {'crisis': 1} if target == 'crisis' else {'crisis': 1, 'abuse': 1} if target == 'abuse' else {}
+        rows.append({'cues': row['cues'], 'topics': lit, **mark})
     words = {t['id'][2:]: f"{t['label']} {t['gloss']}" for t in lib.topics}
     # The situations' map labels, which the Ask engine also learns its words from: with them and the cues the
     # page reads a question for a crisis exactly as the engine does, before any data is fetched.

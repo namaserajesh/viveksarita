@@ -42,15 +42,16 @@ export function loadAsk(root) {
 }
 
 // The crisis rule needs only the lexicon and the words the engine knows. The home page carries both (`rows`,
-// the lexicon's cues with the crisis rows marked; `sits`, the situations' map labels), so a crisis phrase is
-// found on the device before anything is fetched: answerFor(crisisIndex(rows, sits), question).crisis.
+// the lexicon's cues with the crisis and abuse rows marked; `sits`, the situations' map labels), so a crisis phrase
+// is found on the device before anything is fetched: answerFor(crisisIndex(rows, sits), question).crisis.
 export function crisisIndex(rows, sits) {
-  return indexAsk({ lex: rows.map((r) => ({ target: r.crisis ? 'crisis' : '', cues: r.cues })),
+  return indexAsk({ lex: rows.map((r) => ({ target: r.abuse ? 'abuse' : r.crisis ? 'crisis' : '', cues: r.cues })),
     s: sits.map((l) => ({ i: '', l, th: '', b: [], o: [] })), k: [], th: {}, v: [] });
 }
 
 // Returns { crisis } or { lines: [{ v, from, kind }], themes, ideas, situations }, ranked by how well
-// the curated material matches the question. Only lines fit for guidance are in the data at all.
+// the curated material matches the question. A crisis carries `abuse: true` when only abuse cues matched (being
+// hurt or threatened at home, no sign of self-harm); a question with a self-harm cue is a crisis without it. Only lines fit for guidance are in the data at all.
 export function answerFor(A, question) {
   const text = cleanText(question);
   const plain = route(A, text);
@@ -74,7 +75,7 @@ export function answerFor(A, question) {
   return plain.lines.length ? plain : { ...again, read };
 }
 
-// Routes cleaned text: { crisis } or { lines: [{ v, from, kind }], themes, ideas, situations }.
+// Routes cleaned text: { crisis, abuse? } or { lines: [{ v, from, kind }], themes, ideas, situations }.
 function route(A, text) {
   const q = stems(text);
   const lex = new Map();
@@ -83,7 +84,8 @@ function route(A, text) {
     for (const w of r.words) if (q.has(w)) sc += 1;
     if (sc) lex.set(r.target, sc);
   }
-  if (lex.has('crisis')) return { crisis: true };
+  if (lex.has('crisis')) return { crisis: true };   // a risk of self-harm outranks abuse
+  if (lex.has('abuse')) return { crisis: true, abuse: true };
   const score = new Map(), why = new Map();
   const add = (vi, sc, reason) => {
     const v = A.d.v[vi];

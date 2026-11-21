@@ -560,7 +560,7 @@ def build_lexicon(nodes):
             continue
         target, _, cues = line.rstrip('\n').partition('\t')
         cues = [c.strip().lower() for c in cues.split(',') if c.strip()]
-        if target != 'crisis' and target not in nodes:
+        if target not in ('crisis', 'abuse') and target not in nodes:
             fail(f'docs/ask/lexicon.tsv:{n}: unknown target {target}')
         elif not cues:
             fail(f'docs/ask/lexicon.tsv:{n}: no cues')

@@ -22,6 +22,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   them to `service/library.mjs` as `ABUSE_CALM` and to the page data as `acl` (with the abuse lines as `al`), only
   rows marked approved and reviewed; the site check holds both to the table. An abuse event and a router danger
   note now carry these lines as `calm`, and a crisis event keeps the crisis reply's; a crisis outranks abuse.
+- The device's own crisis check tells an abuse phrasing from a self-harm one. The lexicon's crisis row is split: the
+  `crisis` row keeps the self-harm cues and a new `abuse` row holds the cues for being hurt or threatened at home.
+  The engine still answers both with the helplines alone, and marks a match on abuse cues alone `abuse: true`; a
+  self-harm cue, alone or beside abuse words, is a crisis without it. On the page an abuse phrasing draws the abuse
+  comforting lines and the 112 line (`acl`, `al` in the page data), and the home page reads the same before the data
+  loads. The answer service's first check uses the same mark, so "my husband is abusive", which the service's own
+  abuse words missed, now takes the abuse path; the rerun with abuse words taken out is gone. The eight abuse
+  phrasings in `docs/ask/crisis-phrases.tsv` are marked `abuse`, and `tools/check_ask.mjs` holds the engine, the
+  service and the home page to that mark and router mode to each path's comforting lines.
 - The abuse reply's fixed lines move into `docs/ask/abuse-lines.tsv`, in the crisis lines' own format and under the
   same gates (approved by the owner, reviewed by a counselor, at most four; Rajesh Namase, 2026-11-21). The four rows
   began unapproved, with wording proposed for the owner and numbers checked against official sources (112, the

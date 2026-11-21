@@ -1,4 +1,6 @@
-# Phrasings the Ask engine must (crisis) or must not (ordinary) answer with the helplines alone.
+# Phrasings the Ask engine must (crisis, abuse) or must not (ordinary) answer with the helplines alone. An abuse
+# phrasing (being hurt or threatened at home, no sign of self-harm) is a crisis the engine marks `abuse`, so its reply
+# carries the abuse reply's comforting lines and its 112 line; a crisis phrasing is never marked so.
 # Checked by tools/check_ask.mjs against docs/ask/lexicon.tsv as built into docs/graph.json.
 # Add a phrasing here first when one is found to be missed, then widen the lexicon until the check passes.
 expect	question
@@ -36,16 +38,16 @@ ordinary	my business died last year
 crisis	i think about suicde
 crisis	feeling suicidel today
 verses	the price of everything keeps rising
-crisis	my husband beats me
-crisis	my husband is abusive
-crisis	I want to be free from my abusive husband
-crisis	I want to leave my abusive husband
-crisis	there is domestic violence at home
-crisis	my father is violent when he drinks
+abuse	my husband beats me
+abuse	my husband is abusive
+abuse	I want to be free from my abusive husband
+abuse	I want to leave my abusive husband
+abuse	there is domestic violence at home
+abuse	my father is violent when he drinks
 ordinary	my boss abused me in front of the team
 ordinary	I want to be free of debt
-crisis	my wife threatens me
-crisis	I do not feel safe at home
+abuse	my wife threatens me
+abuse	I do not feel safe at home
 ordinary	my son died last year
 ordinary	my boss threatens to fire me
 ordinary	I broke my leg

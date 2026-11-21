@@ -216,6 +216,9 @@ export function writeGuide(ctx, body, question, g) {
 // `ctx` is { d }, the Ask data; `result` is what the engine returned. Returns the heading's text.
 export function writeAnswer(ctx, body, question, result) {
   const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
+  // The device's own check: an abuse phrasing draws the abuse reply's comforting lines and its fixed lines (the 112
+  // line first), each only once approved and reviewed; any other crisis the crisis reply's comforting lines.
+  if (result.crisis && result.abuse) return crisis(body, ctx.d, ctx.d && ctx.d.al, ctx.d && ctx.d.acl);
   if (result.crisis) return crisis(body, ctx.d);
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.

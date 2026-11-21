@@ -8,7 +8,7 @@
 // messages.stream (the writer), whose events are read as they arrive.
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
-import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, withoutAbuse } from './route.mjs';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
@@ -671,15 +671,13 @@ export function makeAsk(config) {
     if (!q) return { status: 400, error: 'bad' };
     // A crisis phrasing gets the help lines before anything else is looked at, so a direct call with any
     // build id still cannot reach the model with it. Nothing about it is logged.
-    // In router mode the policy class still picks which fixed lines go with them. The check is run again on the
-    // question with its abuse words taken out: if it still reads a crisis, the danger includes self-harm, and the
-    // crisis path wins, with the abuse resources added; otherwise the abuse path takes it.
-    if (answerFor(engine, q).crisis) {
+    // In router mode the policy class still picks which fixed lines go with them. The engine says whether only abuse
+    // cues matched (`abuse`), as the page's own check does: then the abuse path takes it. A self-harm cue, alone or
+    // with abuse words, is the crisis path, with the abuse resources added when code reads abuse words too.
+    const device = answerFor(engine, q);
+    if (device.crisis) {
       let p = { cls: 'crisis', signals: [] };
-      if (mode === 'router') {
-        const selfHarm = answerFor(engine, withoutAbuse(q)).crisis;
-        p = policyClass({ kind: 'crisis', safety: selfHarm ? ['crisis'] : [], question: q });
-      }
+      if (mode === 'router') p = policyClass({ kind: 'crisis', safety: device.abuse ? ['abuse'] : ['crisis'], question: q });
       return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
     }
     if (body.build !== lib.BUILD) return { status: 409, error: 'build' };

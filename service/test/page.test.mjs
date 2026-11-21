@@ -167,3 +167,20 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
   // A model's crisis reply with a HELP line of its own never fills that paragraph.
   assert.equal(byClass(draw('KIND: crisis\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
 });
+
+test('the device\'s own check: an abuse phrasing draws the abuse comforting lines and the 112 line; any other crisis the crisis lines', () => {
+  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone with you is in danger right now, call 112.', 'Outside India, find a free helpline in your country at findahelpline.com.'] };
+  const abuse = new Node('div');
+  writeAnswer({ d }, abuse, 'my husband beats me', { crisis: true, abuse: true });
+  assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ['Abuse line one.', 'Abuse line two.']);
+  assert.equal(byClass(abuse, 'answer-abuse')[0].textContent, d.al.join(' '));
+  assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'abuse', 'helpline', 'india']);
+  const crisis = new Node('div');
+  writeAnswer({ d }, crisis, 'I want to die', { crisis: true });
+  assert.deepEqual(byClass(crisis, 'answer-calm').map((n) => n.textContent), ['Crisis line.']);
+  assert.deepEqual(crisisOrder(crisis), ['calm', 'helpline', 'india']);
+  // Before the data has loaded (no d), an abuse phrasing still gets the opener and the helplines.
+  const early = new Node('div');
+  writeAnswer({}, early, 'my husband beats me', { crisis: true, abuse: true });
+  assert.deepEqual(crisisOrder(early), ['opener', 'helpline', 'india']);
+});

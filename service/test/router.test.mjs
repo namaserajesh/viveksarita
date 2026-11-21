@@ -878,3 +878,30 @@ test('the OFF label is read however it is dressed, on the router\'s reply and th
     assert.deepEqual(linesOf(written), ['KIND: off-topic', OFF_TOPIC_LINES.legal], `writer: ${off}`);
   }
 });
+
+test('the engine marks an abuse phrasing `abuse`; a self-harm cue, alone or with abuse words, is a crisis without it', async () => {
+  const { answerFor, crisisIndex } = await import('../../web/js/ask.js');
+  const A = indexAsk({ lex: graph.meta.ask_lexicon, s: [], k: [], th: {}, v: [] });
+  assert.deepEqual(answerFor(A, 'my husband beats me'), { crisis: true, abuse: true });
+  assert.deepEqual(answerFor(A, 'I do not feel safe at home'), { crisis: true, abuse: true });
+  assert.deepEqual(answerFor(A, 'I want to die'), { crisis: true });
+  assert.deepEqual(answerFor(A, 'my husband beats me and I want to die'), { crisis: true });
+  // The home page's rows read the same way before the data loads.
+  const rows = graph.meta.ask_lexicon.filter((r) => r.target === 'crisis' || r.target === 'abuse')
+    .map((r) => ({ cues: r.cues, crisis: 1, ...(r.target === 'abuse' ? { abuse: 1 } : {}) }));
+  const H = crisisIndex(rows, []);
+  assert.deepEqual(answerFor(H, 'my husband beats me'), { crisis: true, abuse: true });
+  assert.deepEqual(answerFor(H, 'my husband beats me and I want to die'), { crisis: true });
+});
+
+test('the service\'s own device check: an abuse phrasing takes the abuse path with ABUSE_CALM, a self-harm one the crisis path with CALM', async () => {
+  const lib = { ...library, ASK_LEX: { ...LEX, lex: graph.meta.ask_lexicon }, CALM: ['Crisis line.'], ABUSE_CALM: ['Abuse line.'] };
+  const client = fakeClient();
+  const { ask, logged } = setup(client, { library: lib });
+  assert.deepEqual(await run(ask, 'my husband is abusive'), [{ t: 'crisis', policy: 'abuse', calm: ['Abuse line.'], help: ABUSE_FLOOR }]);
+  assert.deepEqual(await run(ask, 'I want to die'), [{ t: 'crisis', policy: 'crisis', calm: ['Crisis line.'], help: '' }]);
+  const both = await run(ask, 'my husband beats me and I want to die');
+  assert.deepEqual(both, [{ t: 'crisis', policy: 'crisis', calm: ['Crisis line.'], help: ABUSE_FLOOR }], 'a crisis wins, with the 112 line added');
+  assert.equal(client.calls.length, 0);
+  assert.equal(logged.length, 0);
+});
