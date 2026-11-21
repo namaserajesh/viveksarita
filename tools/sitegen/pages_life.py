@@ -315,6 +315,7 @@ def lines(site):
     opt = lambda value, label: f'<option value="{E(value)}">{E(label)}</option>'
     used_topics = sorted({k for vid in ids for k in lib.verse_topics(vid)}, key=lambda k: lib.nodes[k]['label'])
     used_texts = [t for t in texts.TEXTS if any(lib.nodes[vid]['text'] == t['id'] for vid in ids)]
+    shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
     tools = ('<div class="wall-tools"><p><label for="wall-area">Area</label> <select id="wall-area"><option value="">All areas</option>'
              + ''.join(opt(a['id'], a['name']) for a in lib.areas) + '</select></p>'
              '<p><label for="wall-topic">Topic</label> <select id="wall-topic"><option value="">All topics</option>'
@@ -324,10 +325,28 @@ def lines(site):
              '<p class="wall-share"><label><input type="checkbox" id="wall-share" aria-describedby="wall-share-why"> Fine to forward in a group</label> '
              '<span class="wall-share-why" id="wall-share-why" hidden>None of these lines is marked for forwarding.</span></p>'
              f'<p class="wall-count" id="wall-count" role="status">All {len(ids)} lines</p></div>')
-    shareable = sum(1 for vid in ids if lib.nodes[vid].get('group_ok'))
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Lines to live by')], 'Lines to live by',
                     f'The {len(ids)} lines the map gives as answers, from across the library. {shareable} are marked good to share in a group; '
                     'the rest are for your own reading.')
+    # How the lines were chosen and checked, and how to use one, said from the site's own records (Rajesh Namase,
+    # 2026-11-21: the hub pages should teach). Every count is measured on this build.
+    checked = sum(1 for vid in ids if lib.nodes[vid]['status'] in ('witness-checked', 'print-checked'))
+    checked_said = (f'Every one of the {len(ids)} lines here is print-checked or witness-checked' if checked == len(ids)
+                    else f'{checked} of the {len(ids)} lines here are print-checked or witness-checked')
+    how = site.link(depth, 'about/how-lines-are-checked/', 'How lines are checked')
+    quoting = site.link(depth, 'life/quoting-a-line/', 'five checks')
+    chosen = C.band('How these lines were chosen', ''.join(f'<p class="prose">{x}</p>' for x in (
+        f'Each line here answers at least one situation on the map. For every situation people bring, from a hard decision to grief, '
+        f'the map names the line that answers it best and one or two more, often from another text. The lines come from '
+        f'{texts.word(len(used_texts))} texts: the {E(texts.joined(lib.nodes["t:" + t["id"]]["label"] for t in used_texts))}. '
+        'A verse that carries a caution label for what it says, such as caste, gender or a threat, stays in its chapter and is never offered here.',
+        f'Every verse carries one status word saying how far its Sanskrit was checked against independent sources, and the word is printed '
+        f'under each line. {checked_said}, and {how} explains each word. The English under each line is our own meaning, one plain '
+        'sentence written from the original.',
+        'To use them, read slowly until one line meets what you are facing. Keep that one: save it, or copy it with its reference. '
+        'Say it to yourself each morning and live with it for a week, noticing the moments it fits. '
+        f'{shareable} lines are marked fine to forward in a mixed group; before you quote any line to someone else, read the {quoting}.')),
+        ident='chosen', cls='band-raised')
     wall = (f'<section class="band surface-page" aria-labelledby="wall-title"><div class="wrap thread-in"><h2 class="vh" id="wall-title">The lines</h2>'
             f'{tools}<ol class="wall" id="wall">{"".join(items)}</ol>'
             '<p class="wall-more"><button class="btn btn-quiet" id="wall-more" type="button" hidden>Show more lines</button></p>'
@@ -340,7 +359,7 @@ def lines(site):
     return page(site, path=path, title='Lines to live by: the verses the guide leans on | Wisdom Library',
                 description=f'{len(ids)} verses that answer real situations, from the Gita, the Niti texts, the Ramayana and the Upanishads, '
                             'with Sanskrit and plain English.',
-                body=cover + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
+                body=cover + chosen + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
 
 
 # The line offered on the Saved lines page while nothing is saved. Named here; the build stops if it is ever unfit for guidance.
@@ -390,6 +409,14 @@ def traditions(lib):
     return groups
 
 
+# The sayings traditions as the sayings page names them in its opening, in one sentence.
+TRADITIONS_SAID = ('marathi-proverbs', 'hindi-proverbs', 'english-proverbs', 'sanskrit-one-liners', 'marathi-saints',
+                   'india-across-communities', 'buddhist', 'chinese', 'greek-and-western', 'stoics', 'modern-essayists')
+TRADITIONS_SAID_TEXT = ('Marathi, Hindi and English proverbs; Sanskrit one-liners; the Marathi saints; lines revered across India’s '
+                        'communities, such as the Thirukkural, Rahim and Kabir; the Buddhist canon; Chinese teachers; Greek and other '
+                        'Western writers; the Stoics; and modern essayists')
+
+
 def sayings(site):
     lib = site.lib
     path, depth = 'life/sayings/', 2
@@ -404,7 +431,22 @@ def sayings(site):
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, 'Sayings')], 'Sayings',
                     f'{total} proverbs and philosophers’ lines from {len(groups)} traditions, each checked against a source, with what it means '
                     'and the situation it fits. They sit beside the verses on the theme pages.')
-    body = C.band('By tradition', f'<ul class="tiles">{rows}</ul>', ident='traditions')
+    # Where the sayings come from, how they were checked and how they are used, from the sayings files' own rules.
+    # The traditions in words a reader can take in at once; the build stops when the files hold a tradition this list
+    # does not name, so the sentence never drifts from the data.
+    if set(groups) != set(TRADITIONS_SAID):
+        raise ValueError(f'the sayings page names traditions {sorted(TRADITIONS_SAID)} but the files hold {sorted(groups)}')
+    names = TRADITIONS_SAID_TEXT
+    where = C.band('Where these sayings come from', ''.join(f'<p class="prose">{x}</p>' for x in (
+        f'The sayings come from {texts.word(len(groups))} traditions: {names}. Some are proverbs that belong to a language and have no single author; '
+        'others come from a book or a teacher, and their source is named with them.',
+        'Each one was checked against a written source, and only the ones confirmed there are shown. Where a popular version differs from the '
+        'source, the source’s wording is used. Proverbs that rest on caste, gender, skin color or disability were left out on purpose, and so '
+        'was any that calls a person a donkey, a dog or a snake.',
+        'On the theme pages a saying sits beside the verses for the same situation. In a group of mixed faiths, a proverb or a philosopher’s line '
+        'can carry the same point without speaking from within one tradition.')),
+        ident='where-from', cls='band-raised')
+    body = where + C.band('By tradition', f'<ul class="tiles">{rows}</ul>', ident='traditions')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'The verses the map uses as answers'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),

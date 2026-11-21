@@ -277,6 +277,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   `check_index.py` verifies all 550 MAP citations. The new situations carry no advice yet, so their theme pages show
   the lines alone. The answer pack holds them under its ceiling: 239,869 of 240,000 characters (239,802 before), with
   827 lines held (832 before): the 15 situations push five topic-only lines out.
+- Lines to live by and Sayings open with how their lines were chosen and checked (Rajesh Namase, 2026-11-21). Lines to
+  live by says each line answers a situation on the map, which texts they come from, that a verse under a caution label
+  is never offered there, how many are print-checked or witness-checked (measured on each build, with a link to How
+  lines are checked), and how to use one: keep it, say it each morning and live with it for a week, and read the five
+  checks before quoting it. Sayings names its eleven traditions, says each saying was checked against a written source
+  and which kinds of proverb were left out, and how a saying serves a group of mixed faiths. The build stops if the
+  sayings files hold a tradition the sentence does not name.
 
 ### Changed
 - The guide speaks as a friend beside the person, frank and warm (Rajesh Namase, 2026-11-21: "Like, as a friend"),
