@@ -4,7 +4,7 @@ import re
 from html import escape as E
 from urllib.parse import quote
 
-from . import charts, icons, texts, urls
+from . import charts, guides, icons, texts, urls
 from . import components as C
 from .layout import page
 from .pages_home import CRISIS
@@ -320,8 +320,9 @@ def theme(site, theme_id):
                 body += f'<h3 class="sit-sub">More lines</h3><div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in lines[1:])}</div>'
             if said:
                 body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
+        more = guides.links_line(site, depth, s['id'], 'sit-guide')   # a released guide on this situation, if any
         sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
-                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{body}{note}</div></section>')
+                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{body}{note}{more}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]
     nxt = C.where_next(site, depth, [
         # An area with a single theme has no next theme: its place is taken by the way back to all the areas.
