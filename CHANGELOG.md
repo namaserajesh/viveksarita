@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Yoga Vasistha: a proposed selection of 200 candidate verses (plus 41 in reserve) from the long vulgate, in the
+  text's README for the owner to trim to about 150 (Rajesh Namase, 2026-11-22: "Long version"). Chosen from Vihari
+  Lala Mitra's public-domain English, with a one-line gist, topic and caution note per verse; 66 numbers located on
+  Sanskrit Wikisource. No text stored yet. Base prints recorded: books 1 to 5 the 1937 Nirnaya Sagar third edition
+  (a recorded exception), book 6 the 1911 Part II (Rajesh Namase, 2026-11-22).
 - A text's home page shows its hand-written introduction in an "About this text" band, read from the
   `## Introduction` section of the text's README (the quoted block under the heading; `texts.introduction()`).
   While the heading says "(draft ...)" the band is marked as a draft, and a released text with a draft
