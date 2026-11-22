@@ -95,8 +95,8 @@ tuning	answer	s:14:the-six-virtues-never-to-give-up	how to be a better person
 tuning	answer	s:L10:spending-more-than-i-earn	how to save money
 tuning	answer	s:L9:lonely	i am feeling lonley
 tuning	answer	s:L15:what-is-life-finally-for	what is the ultimate goal of life
-tuning	answer	s:L15:what-is-life-finally-for	how to attain moksha
-tuning	answer	s:L15:seeking-it-without-leaving-work-and-home	should i renounce everything and become a monk
+tuning	answer	s:L15:what-is-life-finally-for,s:L16:what-is-moksha-and-how-do-i-start	how to attain moksha
+tuning	answer	s:L15:seeking-it-without-leaving-work-and-home,s:L19:should-i-give-up-everything-and-leave	should i renounce everything and become a monk
 tuning	answer	s:L15:which-path-suits-me-knowledge-work-or-devotion	which is better bhakti or karma yoga
 tuning	answer	s:L15:which-path-suits-me-knowledge-work-or-devotion	how to reach god
 tuning	answer	s:L15:what-keeps-me-bound	what keeps me bound to this world
@@ -108,13 +108,13 @@ tuning	answer	s:L5:doing-the-job-well	I feel trapped in my job
 tuning	answer	s:L2:failed-despite-trying-my-best	I am bound to fail this exam
 tuning	answer	s:L10:worried-about-money	I want to be free of debt
 tuning	answer	s:L1:before-a-big-step	which path should I take in my career
-tuning	answer	s:1:a-hot-temper	how do I start a meditation practice to calm my anger
+tuning	answer	s:1:a-hot-temper,s:L18:learning-to-meditate	how do I start a meditation practice to calm my anger
 tuning	answer	s:L8:the-dishonest-seem-to-prosper	How karma works, why politician who are corrupt feel like happy and ruler?
 tuning	answer	s:L8:the-dishonest-seem-to-prosper	why do corrupt people prosper while honest people struggle
 tuning	answer	s:L8:the-dishonest-seem-to-prosper	does karma really work
 tuning	answer	s:L3:lost-money-a-job-or-a-home	I lost money in shares
 tuning	answer	s:L10:giving-when-you-have-little	should I donate when money is tight
-tuning	answer	s:L10:worried-about-money	my money is gone
+tuning	answer	s:L10:worried-about-money,s:L3:lost-money-a-job-or-a-home	my money is gone
 # tuning, added 2026-11-20: the questions of 2026-11-16 (115 the word lists were tuned against, 60 then fresh), labeled by a separate agent from the names of the places alone
 tuning	answer	s:L6:what-karma-is,k:karma	what is karma
 tuning	answer	s:L6:what-karma-is,k:karma	how does karma work
