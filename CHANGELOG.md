@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- A text's home page shows its hand-written introduction in an "About this text" band, read from the
+  `## Introduction` section of the text's README (the quoted block under the heading; `texts.introduction()`).
+  While the heading says "(draft ...)" the band is marked as a draft, and a released text with a draft
+  introduction stops the build, so an introduction goes live only once approved (plan v2, 7.2). Draft
+  introductions for the Isha and Kena Upanishads, for the owner's approval.
 - The whole Kena Upanishad (four khandas, 35 verses in 34 blocks) as the second Reading Room text
   (`scriptures/upanishads/kena-upanishad/`), from the page images of the 1911 Panini Office print, each verse read twice
   independently, with the 1910 Vani Vilas print of Shankara's text as witness: 31 blocks print-checked, 3

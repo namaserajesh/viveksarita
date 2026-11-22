@@ -51,6 +51,39 @@ NAV = [(r['id'], r['nav']) for r in RECORDS if r['nav']]
 ICON = {r['id']: r['icon'] for r in RECORDS}
 ALIASES = {r['id']: r['aliases'] for r in RECORDS}
 EDITIONS = {r['id']: r['editions'] for r in RECORDS}   # each text's source editions, ids into docs/editions.json
+FOLDER = {r['id']: r['folder'] for r in RECORDS}       # where each text's files and README live in the repo
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def introduction(text_id):
+    """A text's hand-written introduction, from the `## Introduction` section of its README: (paragraphs, draft).
+    The introduction is the quoted block (`> ` lines) under that heading, paragraphs split at a bare `>`; anything
+    else in the section (a note on when it was written) stays in the README. `draft` is True while the heading still
+    says it awaits approval ("## Introduction (draft ...)"). A text with no such section returns ([], False)."""
+    path = os.path.join(ROOT, FOLDER[text_id], 'README.md')
+    if not os.path.exists(path):
+        return [], False
+    paras, cur, draft, inside = [], [], False, False
+    with open(path, encoding='utf-8') as f:
+        for line in f:
+            line = line.rstrip('\n')
+            if line.startswith('## '):
+                if inside:
+                    break
+                inside = line == '## Introduction' or line.startswith('## Introduction (')
+                draft = inside and '(draft' in line
+                continue
+            if not inside or not line.startswith('>'):
+                continue
+            body = line[1:].strip()
+            if body:
+                cur.append(body)
+            elif cur:
+                paras.append(' '.join(cur))
+                cur = []
+    if cur:
+        paras.append(' '.join(cur))
+    return paras, draft
 
 
 def select(preview=False, hold=()):
