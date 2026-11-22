@@ -5,6 +5,53 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The first guide, unreleased: "When you tried your best and still failed"
+  (`docs/guides/tried-your-best-and-still-failed.md`, 1,220 words). It answers the Fear and failure situations the
+  library covers best (failed despite trying my best, losing heart after setbacks, afraid to start) and two beside them
+  (steady through a win or a loss, working without fretting over results), on six witness-checked lines fit for
+  guidance: Krishna Niti 5.91.6, Bhagavad Gita 2.47, 2.48 and 2.40, Vidura Niti 5.39.44 and Aitareya Brahmana 7.15,
+  verse 5. It waits for a second reader's check against its verses and the owner's reading before `released: true`.
+- Guides, the hand-written article layer of plan v2 section 7.2 (Rajesh Namase, 2026-11-16: "One issue = one blog
+  post with detailed explanation"; one at a time, each checked against its verses by a second reader and read by the
+  owner, never generated in bulk). A guide is `docs/guides/<slug>.md`: a small header (title, description, the
+  situations and topics it answers, the verses it cites, `released`) and a body of headings, paragraphs, lists and
+  `[[reference]]` lines. `tools/sitegen/guides.py` builds each at `guides/<slug>/` with the site's own bands, and sets
+  every cited verse as the card an answer quotes a line in, its original, meaning, names and check record read from the
+  library's data, so nothing of a verse is typed into an article. The builder refuses a guide that cites a line unfit for
+  guidance, under a caution label or not checked against a second source or a print; that types in eight words of a
+  cited meaning; that names a person, uses a dash, a stock phrase or a "not X, but Y" turn; whose links point at
+  anything its header does not list; or whose prose is outside 900 to 1,400 words. A guide marked `released: false` is
+  built only by `--preview`, as an unreleased text is; the section's index, the footer link and the "A longer read" line
+  under a situation or a topic's advice appear only while some guide is shown, so the public build is unchanged until
+  the first release. `--hold-guide SLUG` builds as if a guide were unreleased. `tools/check_site.py` checks, from the
+  files and the graph alone, that every cited verse is guide-eligible and no Devanagari is typed in; that no unreleased
+  or held guide has a page or leaves its address or title in `_site` or in the release-flag test's public build (which
+  now holds back a released guide too, once one exists); that the preview build sets each cited verse's meaning and
+  original; and it proves each of the builder's refusals on altered copies of a guide.
+- Two pages in the About menu and the footer, published as the editors with no personal name and no brand name (the
+  editorial identity's name waits on the domain, Rajesh Namase, 2026-11-21): **Editorial standards**
+  (`about/editorial-standards/`: how texts are chosen from openly licensed or public-domain editions, copied by script
+  or read twice from a print, checked against the four status words and their tests, given our own plain meanings,
+  curated for guidance, and how hard teachings stay in their chapters under a caution label) and **Corrections**
+  (`about/corrections/`: what is corrected, the evidence a change needs, and the three places each correction is
+  recorded). The About page links both. Plan v2 Phase D, 7.1. No Organization data and no contact address yet.
+- `docs/DESIGN.md` records the address and language scheme (plan v2 7.3, items 4 and 6): English addresses stay as
+  they are with no prefix; Hindi and Marathi pages later under `/hi/` and `/mr/`, with `hreflang` only where a real
+  translation exists; no page per verse and none per AI answer; editorial articles at `guides/<slug>/` with a hub at
+  `guides/`; canonical links and the sitemap only with the public address, which waits on the domain.
+- A technical SEO gate in `tools/check_site.py` (plan v2 Phase D, 7.3.5; strict mode fails on any problem). Over the
+  checks it already had (one h1, a title of its own, a description): no two pages share a description; no orphan page
+  (every page reached from the home page by plain `<a href>` links); and on a whole build with a public address, made
+  twice and compared byte for byte, a self-referencing canonical on every indexable page and none on a noindex page, a
+  sitemap of exactly the indexable pages, once each, each with a real `lastmod`, the not-found page marked noindex and
+  out of the sitemap, robots.txt naming the sitemap, structured data of BreadcrumbList only, matching the visible
+  breadcrumbs step by step, and width, height and alt on every image. On the builder before the sitemap fix it flagged
+  292 pages without a lastmod and the search page missing from the sitemap; every other part found nothing.
+- sitemap.xml gives every page a `lastmod`: the date of the newest git commit that touched the files the page is made
+  from (a chapter's source file; a text's files and its folder README; for an About page its module, the registry and
+  the editions; for every other page the library's data), read by the new `tools/sitegen/lastmod.py` (plan v2 Phase D,
+  7.3.5). The build still reads no clock, so one checkout always gives the same bytes; a shallow clone dates every page
+  to its one commit, so a build for publishing is made from a full clone.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without
@@ -446,6 +493,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   of that commentary was found to read य इमं, so the e-text's इदं is a transcription error. The Gita README now says that an
   anusvara for a class nasal counts as a spelling convention in print checks, and corrects its 2026-11-15 note on that
   commentary. Katha Upanishad 1.1.20 rises to print-checked after a third independent read of its 1911 page matched the first.
+- The search page is marked noindex and the sitemap is now every page not marked noindex, worked out from the pages
+  themselves instead of a hand-kept list: the search page holds nothing until a word is typed, and it was indexable
+  yet missing from the sitemap.
+- Warmer words for the books (Rajesh Namase, 2026-11-22, "Perfect all 3 points"): the guide puts the person first and the
+  book second, names the book ("the Gita has a line for this"), and for the books together says "the old teachings" or
+  "this old wisdom", never "the texts", "the books" or "the scriptures". The footer line now names the Gita, Vidura and
+  Chanakya: "Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom".
+- The Disclaimer's "What is sent" section now says what Anthropic keeps, read word for word from its own pages on
+  2026-11-22: its Commercial Terms (effective 2025-06-17) bar training on what is sent, and its commercial retention
+  page (dated 2026-07-01) deletes API inputs and outputs within 30 days, keeping flagged ones up to 2 years and others
+  where the law requires. Both pages are linked; the Privacy page's pointer to it names Anthropic's retention too.
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the
@@ -698,6 +756,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- A question about whether God exists now names Faith first on the line under the home page's question box, and places at Belief and unbelief (seen 2026-11-22: "Does God exist? I am not sure I believe anymore" named Devotion and Fate and effort, and "Is there really a God, or is it all made up?" and "god is there or not" placed nowhere). Cause: a situation lit the three topics its lines teach most, and four of Belief and unbelief's seven lines carry no idea tag, so Devotion (also lit by "God" in its own gloss) and Fate and effort led. The new `docs/ask/wheel-topics.tsv` names a situation's wheel topics outright (Belief and unbelief: Faith), and a topic named there counts as if its own name were typed. The Belief and unbelief cues add doubt, atheism, "faith is shaking" and Indian English phrasings ("god is there or not", "does bhagwan exist"); Devotion adds "love God". The wheel's matching moved from `home.js` to `ask-core.js` (`wheelIndex`, `touchedTopics`) unchanged otherwise, so `tools/check_ask.mjs` now tests the topics it names; crisis cues are untouched ("I wish god would take me" is still a crisis).
 - A writer answer that leaves out its `KIND:` line is no longer thrown away (Rajesh Namase, 2026-11-22: "Fix"; about
   1 reply in 100, seen on "my neighbor harasses me"). In the writer's reply only, a first line that is a plain
   paragraph (not a KIND line, not another label however dressed, not a bare mark) is read as an answer: one
