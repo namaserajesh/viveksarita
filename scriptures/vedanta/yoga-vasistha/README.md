@@ -65,12 +65,13 @@ The *Moksopaya* is the older Kashmiri recension of the same work, edited critica
 | 2.8.18, 2.8.19 as a ruling on astrology | Vasistha argues that effort outweighs destiny; turned on someone's horoscope or astrologer, the lines become an attack on that person's faith |
 | Any of the five said to someone grieving, ill or ruined | "Destiny is one's own past deeds" read at a person in trouble blames them for it |
 
-## Proposed selection (draft for the owner to trim; 2026-11-22)
+## Selection (200 verses kept; 2026-11-22)
 
-The text is to be a curated selection of about 150 verses from the long vulgate (Rajesh Namase, 2026-11-22). This is
-step 1: 200 candidates for the owner to trim. Nothing here is stored text: there is no Sanskrit in this section, and each verse is to be
+The text is a curated selection from the long vulgate (Rajesh Namase, 2026-11-22: "Long version"). All 200 candidates
+below are kept (Rajesh Namase, 2026-11-22: "Keep all"); the print reading decides, and a verse whose number or words do
+not check out against the base print is dropped then. The 41 reserves stay held back. Nothing here is stored text: there is no Sanskrit in this section, and each verse is to be
 read twice from the base prints (see Sources and rights) before it is stored. The five verses already stored
-(2.6.4, 2.6.35, 2.8.18, 2.8.19, 2.9.16) are not repeated here; whether they count toward the 150 is the owner's call.
+(2.6.4, 2.6.35, 2.8.18, 2.8.19, 2.9.16) are not repeated here; they stay as they are.
 
 **How it was chosen.** The candidates were picked by reading Vihari Lala Mitra's public-domain English (vols. 1 to 4,
 1891 to 1899, the archive.org full-text files of `rbanms.1602.yogavasishthamah0000viha`, `dli.bengal.10689.7196`,
@@ -387,5 +388,5 @@ None: every stored word is as on the base pages.
 
 Nothing for these five passages.
 
-The curated selection: the owner trims the 200 candidates above to about 150 (and settles the book 6
-number form); each chosen verse is then read twice from the base prints before it is stored.
+The curated selection: each of the 200 kept verses is read twice from the base prints before it is stored; one that
+does not check out is dropped. Open: the book 6 number form (proposed `6(1).S.V` / `6(2).S.V`, awaiting Rajesh).
