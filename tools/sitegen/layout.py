@@ -14,7 +14,7 @@ SECTIONS = [('life/', 'Life areas'), ('scriptures/', 'Scriptures'), ('niti/', 'P
 MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
         ('life/kept/', 'Saved lines')]
 ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
-         ('about/privacy/', 'Privacy')]
+         ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
 # Sets the theme before the first paint, so a saved choice never flashes the other palette.
 THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');"
               "if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>")
@@ -161,6 +161,10 @@ def _footer(site, depth):
             f'<label><input type="radio" name="theme" value="system" checked><span>System</span></label>'
             f'<label><input type="radio" name="theme" value="light"><span>Light</span></label>'
             f'<label><input type="radio" name="theme" value="dark"><span>Dark</span></label></div></fieldset></div>'
+            # The one line that says answers come from an AI (Anthropic's Usage Policy: disclose it in the product
+            # interface; decided 2026-11-22: at the very bottom, not beside the question box or on an answer).
+            f'<p class="foot-ai">Answers rest on the library’s scriptures: an AI guide finds the verses that fit your question and writes the '
+            f'answer around them. {site.link(depth, "about/disclaimer/", "How answers are written")}</p>'
             f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 

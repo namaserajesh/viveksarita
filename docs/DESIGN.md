@@ -345,17 +345,21 @@ newcomer's parts deepest. What it settled for every area page:
 
 ## AI answers on the home page
 
-Plan v2 Phase C, slice 1 (Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers after a one-time choice, an
-on-device switch, the guide disclosed as an AI once). The order is in `web/js/ask-service.js`; `home.js` draws.
+Plan v2 Phase C, slice 1 (Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default, an on-device
+setting, the guide disclosed as an AI; Rajesh Namase, 2026-11-22: no choice card, "similar to Joost Ask, user will
+hit enter", details on a Disclaimer page rather than at the answer). The order is in `web/js/ask-service.js`;
+`home.js` draws.
 
 | Rule | Why |
 |---|---|
-| The choice is a card inside the answer area, shown the first time a question is asked (a question carried in the address counts as one), never on page load. Its heading asks "Answer with AI, or on this device?"; one sentence says what is sent and to whom, with a link to Privacy; "Answer with AI" is the solid button, "Answer on this device" the quiet one beside it; a small line says where to change it later | A banner on arrival asks before the reader knows what the site does; in the answer area the choice comes at the moment it matters, next to the question it decides |
-| Once chosen, a tick box under the box, "Answer on this device" (with the `switch` attribute, so a browser that knows it draws a switch and the others the site's tick box), flips the choice for the next question; the line above it says where a question goes, and its lock steps away with AI answers | One real form control, read by every screen reader as on or off, and the same tick box as the rest of the site |
+| No choice card: the reader types and presses Enter, and the question goes to the AI guide wherever the service answers behind the page (a bodiless probe; only the service's own 405 counts). Where none answers, the device answers | A person who came to ask wants the answer, not a question about how it will be written; a choice before the first answer was one more step between them and it |
+| Beside the question box, one tick box, "Answer on this device", shown only where the answer service is; the "Private" line shows only when answers stay on this device or no service answers (Rajesh Namase, 2026-11-22: "Earlier there was only one checkbox", "Not along with the input box") | The box stays as it was: a place to ask, with one plain control for the reader who wants nothing sent |
+| The disclosure that answers come from an AI is the last line of every page, in the footer: "Answers rest on the library's scriptures: an AI guide finds the verses that fit your question and writes the answer around them", linking to the Disclaimer page (Rajesh Namase, 2026-11-22: "one line at the very bottom") | Anthropic's Usage Policy asks a consumer chat to say it is AI in the product interface (read 2026-11-22); the footer line does that without a mark on the box or on an answer. It is less prominent than a line by the box, a weaker reading of the policy, chosen knowingly |
+| The Disclaimer page carries the same setting, "Answer every question on this device" (the same stored key), hidden where the browser keeps no site data; the home page follows it at once, across tabs and on Back | The setting can be found from where answers are explained, as well as beside the box |
 | A streamed answer is drawn again at every line, with the box busy ("The guide is writing your answer.") until it is whole; its parts tie on once, not at every line, a control that had focus gets it back, its follow-ups appear only once it is whole, and a status line says once that it is complete | The person sees the answer arrive without a screen reader reading every line, and the thread does not flicker |
-| The first AI answer on a device opens with one quiet line ("Written for you by an AI guide, from the library's checked lines", linking to how AI answers work); later answers carry a small outlined mark | Said once in full, then marked, so it is never hidden and never nags |
+| No line above or under an answer says what wrote it | The footer line already says so; a mark on every answer reads as a disclaimer and pulls the eye from the counsel |
 | When the AI guide cannot answer, the device answer stands in under one quiet line that says so | The reader always gets an answer, and is told which kind |
-| A question from the address (Back, Forward, a reload, a saved link) is never sent on its own: a kept answer from this visit, else the device answer under a quiet line with an "Ask the AI guide" button | Moving through history must not spend money or send words again without a press |
+| A question from the address (Back, Forward, a reload, a saved link) is never sent on its own: a kept answer from this visit, else the device answer under a quiet line with a "Get the full answer" button | Moving through history must not spend money or send words again without a press |
 | A starting point followed from another page asks the AI guide at once: following the link leaves a one-shot marker with its question in sessionStorage, and the home page counts the address question as an ask only when it matches, then removes the marker | A press on a starting point is an ask; a marker in the address would travel with a shared link and send again |
 
 ## Recorded exceptions to our own checklists

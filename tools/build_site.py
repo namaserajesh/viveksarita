@@ -141,6 +141,7 @@ def main():
         pages['about/'] = pages_about.about
         pages['about/how-lines-are-checked/'] = pages_about.checked
         pages['about/sources/'] = pages_about.sources
+        pages['about/disclaimer/'] = pages_about.disclaimer
         pages['about/privacy/'] = pages_about.privacy
         pages['scriptures/'] = pages_text.scriptures
         for t in texts.TEXTS:

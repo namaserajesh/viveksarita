@@ -377,3 +377,20 @@ addEventListener('beforeprint', () => {
 addEventListener('afterprint', () => {
   for (const d of document.querySelectorAll('details[data-print-opened]')) { d.open = false; delete d.dataset.printOpened; }
 });
+
+// The Disclaimer page's "Answer every question on this device" setting: the same stored key the home page reads
+// (ask-service.js choiceStore, 'answer-mode'). Ticked stores 'device'; unticked removes it, so the home page asks the
+// guide again wherever the service runs. With storage off nothing could be kept, so the box stays hidden and a note says
+// the browser cannot keep the setting, rather than a tick that looks saved and is not.
+const deviceBox = document.getElementById('answer-device');
+const canKeep = () => { try { localStorage.setItem('answer-mode-test', '1'); localStorage.removeItem('answer-mode-test'); return true; } catch (e) { return false; } };
+if (deviceBox && !canKeep()) document.getElementById('device-setting-off').hidden = false;
+else if (deviceBox) {
+  const read = () => { try { return localStorage.getItem('answer-mode'); } catch (e) { return null; } };
+  deviceBox.checked = read() === 'device';
+  deviceBox.addEventListener('change', () => {
+    try { if (deviceBox.checked) localStorage.setItem('answer-mode', 'device'); else localStorage.removeItem('answer-mode'); } catch (e) { /* not remembered */ }
+  });
+  addEventListener('storage', () => { deviceBox.checked = read() === 'device'; });
+  document.getElementById('device-setting').hidden = false;
+}

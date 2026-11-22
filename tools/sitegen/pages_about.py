@@ -45,10 +45,10 @@ def about(site):
         'It is not a counselor or a doctor. If you are in crisis, or not safe at home: in India, call <a href="tel:14416">Tele-MANAS 14416</a> '
         '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
-        'The first time you ask, you choose how questions are answered. With AI answers, an AI guide writes an answer for your situation from the '
-        'library’s checked lines. On this device, a question is matched in your browser to lines and advice prepared in advance, and nothing is sent. '
+        'When you ask, an AI guide writes an answer for your situation from the library’s checked lines, unless you keep every answer on this device; '
+        'the verses it shows are the library’s own. '
         'A question about harming yourself or being hurt that your device recognizes is answered there with the help lines above, and never sent. '
-        f'{site.link(depth, "about/privacy/#ai", "Privacy")} says exactly what is sent, and the switch under the question box changes your choice.'),
+        f'The {site.link(depth, "about/disclaimer/", "Disclaimer")} says how answers are written and what is sent, and lets you keep every answer on this device.'),
         ident='limits', cls='band-raised')
     eds = texts.registry.editions()
     others = [f'the {texts.BY_ID[t["id"]]["short"]}’s {texts.language(t["id"])} from {eds[texts.EDITIONS[t["id"]][0]]["host"]}'
@@ -64,6 +64,7 @@ def about(site):
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means, with the counts'),
         ('about/sources/', 'Sources', 'The editions behind each text'),
+        ('about/disclaimer/', 'Disclaimer', 'How answers are written, and what they are not'),
         ('about/privacy/', 'Privacy', 'What this site keeps, and where')])
     return page(site, path=path, title='About the Wisdom Library | Wisdom Library',
                 description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} texts in {texts.languages()}, how it is made, and what it is not.',
@@ -167,23 +168,68 @@ def sources(site):
                 body=cover + ''.join(bands) + licence + nxt, styles=('cover', 'shelf', 'charts'))
 
 
+def disclaimer(site):
+    """How an answer is written, what it is not, what is sent to write it, and the setting that keeps every answer on this
+    device (Rajesh Namase, 2026-11-22: such details go here, not where an answer shows). The interface names the AI guide
+    once, in the last line of the site footer, which links here; the home page keeps one "Answer on this device" tick
+    box beside the question box (Rajesh Namase, 2026-11-22)."""
+    path, depth = 'about/disclaimer/', 2
+    cover = C.cover(site, depth, [('about/', 'About'), (path, 'Disclaimer')], 'Disclaimer',
+                    'How an answer is written, what it is and is not, and what is sent to write it.')
+    written = C.band('How an answer is written', prose(
+        'Every answer stands on verses from the library’s checked texts. The verses are shown as the library holds them, each with its reference '
+        f'and our plain meaning; {site.link(depth, "about/how-lines-are-checked/", "How lines are checked")} says how far each one can be trusted.',
+        'The words around the verses, the counsel written for your situation, are written by an AI guide. It reads only the lines chosen for your '
+        'question and is told never to write a verse itself, so every verse you see comes from the library and not from the guide. It is not a person, '
+        'a teacher or a priest, and it can be wrong. Where its words and a verse seem to differ, trust the verse.',
+        'When the guide cannot answer, or you keep answers on this device (below), a shorter answer is worked out in your browser from advice we wrote '
+        'in advance for each situation, with the same verses.'), ident='written')
+    nots = C.band('What an answer is not', prose(
+        'It is not medical, legal or financial advice. The guide does not name illnesses, medicines or doses, does not say what your rights are or what to '
+        'file, and does not say what to buy or sell; where a question needs a doctor, a counselor or a lawyer, the answer says so.',
+        'It is not a counselor or a helpline. If you are in crisis, or not safe at home: in India, call <a href="tel:14416">Tele-MANAS 14416</a> '
+        '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
+        '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
+        f'It is not a religious authority and does not tell you what to believe. {site.link(depth, "about/", "About")} says what this library is and how it handles hard verses.'),
+        ident='not', cls='band-raised')
+    sent = C.band('What is sent to write an answer', prose(
+        'Your question is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines; Anthropic handles it under its own '
+        'terms for its API. A follow-up you pick under an answer also sends up to two earlier questions with the answers they got, so the guide knows what '
+        'came before. With them goes only the version of the library your page holds: no name, account or cookie, and the answer service is given the '
+        'question alone, never your address.',
+        'Our own log of questions, to see where answers go wrong, is to keep each one for no more than 30 days, with nothing attached that identifies you. '
+        'Email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name or a '
+        'place, stays in it, so leave out what you would not want kept.',
+        'A question about harming yourself or being hurt that your device recognizes is answered there with help lines and never sent; one it misses is '
+        'answered by the service with the same help lines and not kept. Going Back or Forward, or opening a link someone shared, never sends a question by '
+        'itself: an answer already given in this visit is shown again, or your device answers and offers the full answer on a press.'), ident='sent')
+    device = C.band('Answer on this device', prose(
+        'To keep your questions to yourself, keep every answer on this device. Questions are then matched in your browser to the verses and the advice '
+        'written in advance, and never leave it. The setting is remembered in this browser only.')
+        + '<p class="prose device-setting" id="device-setting" hidden><label><input type="checkbox" id="answer-device" switch> '
+          'Answer every question on this device</label></p>'
+        + '<p class="prose" id="device-setting-off" hidden>This browser is not keeping site data (a private window, or site data blocked), '
+          'so the setting cannot be remembered here.</p>'
+        + '<noscript><p class="prose">This setting needs JavaScript. With JavaScript off, the question box cannot ask the guide either, so nothing is sent.</p></noscript>',
+        ident='device', cls='band-raised')
+    nxt = C.where_next(site, depth, [
+        ('', 'Ask', 'Say what weighs on you in your own words'),
+        ('about/privacy/', 'Privacy', 'What this site keeps, and where'),
+        ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
+    return page(site, path=path, title='Disclaimer | Wisdom Library',
+                description='How a Wisdom Library answer is written: verses from the library’s checked texts, with counsel written by an AI guide; what it is not, what is sent, and how to keep answers on this device.',
+                body=cover + written + nots + sent + device + nxt, styles=('cover', 'shelf'))
+
+
 def privacy(site):
     path, depth = 'about/privacy/', 2
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'Privacy')], 'Privacy',
-                    'What you type stays in your browser, unless you choose AI answers. This page lists everything the site keeps, and where.')
+                    'This page lists everything the site keeps, and where. How a question is answered, and what is sent to write it, is on the Disclaimer page.')
     body = C.band('What the site keeps', (
         '<dl class="marks">'
-        '<div id="ai"><dt>AI answers</dt><dd>The first time you ask, you choose: “Answer with AI” or “Answer on this device”. With AI answers, your question '
-        'is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines; Anthropic handles it under its own terms for its API. '
-        'A follow-up you pick under an answer also sends up to two earlier questions with the answers they got, so the guide knows what came before. With them '
-        'goes only the version of the library your page holds: no name, account or cookie, and the answer service is given the question alone, never your '
-        'address. Our own log of questions, to see where answers go wrong, is to keep each one for no more than 30 days, with nothing attached that identifies '
-        'you; email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name '
-        'or a place, stays in it, so leave out what you would not want kept. A question about harming yourself or being hurt that your device recognizes is '
-        'answered there with help lines and never sent; one it misses is answered by the service with the same help lines and not kept. Going Back or Forward, '
-        'or opening a saved link, never sends a question again: an answer already given in this visit is shown again, or your device answers and offers to ask '
-        'the AI guide. To stop sending questions, tick “Answer on this device” under the question box; the choice is remembered on this device. If the AI guide '
-        'cannot answer, your device answers instead, and says so.</dd></div>'
+        f'<div id="ai"><dt>Questions sent to the AI guide</dt><dd>A question you ask goes to the AI guide, which writes the answer; the '
+        f'{site.link(depth, "about/disclaimer/#sent", "Disclaimer")} says exactly what is sent, to whom, what our own log keeps and for how long, and how to keep '
+        'every answer on this device instead.</dd></div>'
         '<div><dt>Your question</dt><dd>On this device, it is matched to verses inside your browser. Either way, it is kept in the part of the address after the # sign, '
         'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
@@ -200,7 +246,7 @@ def privacy(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
     return page(site, path=path, title='Privacy | Wisdom Library',
-                description='What the Wisdom Library keeps: your search stays in your browser, a question goes to the AI guide only if you choose AI answers, and there are no accounts, cookies or analytics.',
+                description='What the Wisdom Library keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts, cookies or analytics.',
                 body=cover + body + nxt, styles=('cover', 'life'))
 
 

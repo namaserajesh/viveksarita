@@ -1,12 +1,13 @@
-// The home page's side of the answer service (service/ask.mjs, POST /api/ask): the reader's one-time choice between
-// AI answers and answers worked out on this device, the stream reader, the earlier turns a follow-up carries, and the
+// The home page's side of the answer service (service/ask.mjs, POST /api/ask): the reader's setting for answers worked
+// out on this device (made on the Disclaimer page), whether the service is behind the page, the stream reader, the earlier turns a follow-up carries, and the
 // order a question goes through. Nothing here touches the page: home.js hands in what draws (`ui`), so the order can be
 // tested in Node with a stand-in fetch.
 //
 // The order, for every question, typed, a starting point, a follow-up or one carried in the address:
 //   1. the crisis check on the device answers at once, and such a question is never sent;
-//   2. with no choice made yet, the choice is shown and nothing is sent, but only where the service is there: a page
-//      served with no /api (a plain static server) answers on this device and never offers the AI guide;
+//   2. with no setting made, the question goes to the AI guide when the service is behind the page (no choice
+//      card: the reader types and presses Enter, decided 2026-11-22); a page served with no /api (a plain
+//      static server) answers on this device. A reader who set "Answer on this device" (the Disclaimer page) is never sent;
 //   3. on this device (chosen, or the service skipped for this visit): the engine as before;
 //   4. AI answers: { q, build, turns } is sent and the reply drawn as it streams. A withdraw, any status but 200, a
 //      reply that is not the stream, a network failure, no first event within 15 s or no end within 60 s: what was
@@ -19,11 +20,11 @@ export const END_MS = 60000;     // no end by then: the device answers
 export const MAX_TURNS = 2;      // earlier turns a follow-up carries, as service/ask.mjs accepts
 export const PROBE_MS = 3000;    // the one GET that asks whether the service is here
 
-const CHOICE = 'answer-mode';    // 'ai' or 'device'
-const TOLD = 'answer-ai-told';   // set once the first AI answer on this device has said it was written by an AI guide
+export const CHOICE = 'answer-mode';   // 'device': never send; 'ai' or no value: the guide answers where the service is.
+// site.js writes the same key from the Disclaimer page.
 
-// The choice and the disclosure flag, kept in localStorage. With storage off (a private window, blocked site data) they
-// live for this visit only, so the choice is asked once per visit. `get` returns the storage, or throws.
+// The setting, kept in localStorage. With storage off (a private window, blocked site data) a choice lives for this
+// visit only. `get` returns the storage, or throws.
 export function choiceStore(get = () => globalThis.localStorage) {
   const mem = new Map();
   const read = (k) => { try { const v = get().getItem(k); if (v !== null) return v; } catch (e) { /* storage is off */ } return mem.has(k) ? mem.get(k) : null; };
@@ -31,8 +32,6 @@ export function choiceStore(get = () => globalThis.localStorage) {
   return {
     choice: () => { const v = read(CHOICE); return v === 'ai' || v === 'device' ? v : null; },
     choose: (v) => write(CHOICE, v === 'ai' ? 'ai' : 'device'),
-    told: () => read(TOLD) === '1',
-    tell: () => write(TOLD, '1'),
   };
 }
 
@@ -109,10 +108,12 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 // The question flow. `ui` draws; each call is made only while its question is still the newest:
 //   ui.crisis(question, ev, early, opts)   help lines: ev is null for the device's own check (its result in `early`), or
 //                                    the service's crisis event { help, calm }
-//   ui.choose(question, opts)        the one-time choice; when made, home.js calls ask(question, opts) again
+//   ui.service(on)                   optional: whether questions now go to the AI guide (the service answered the probe
+//                                    and has not failed for this visit), called before anything is sent, so the line
+//                                    under the box never says otherwise
 //   ui.busy(state)                   the "Asking…" state of the box: true, 'writing' (the service is asked), or false
 //   ui.failed(err)                   the library's data did not load
-//   ui.device(A, question, result, note)   the device answer; `note` true when AI answers were chosen and it stands in,
+//   ui.device(A, question, result, note)   the device answer; `note` true when it stands in for the guide's answer,
 //                                    'offer' when it answers a question from the address (see below)
 //   ui.lines(A, question, lines, opts, first)   the reply so far; returns true when something is drawn. `first` is true
 //                                    until this question's reply has drawn once, so the page knows to open the answer
@@ -121,7 +122,7 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 // The answers the service gave in this visit are kept by question (the last ANSWERS), so Back, Forward and a starting
 // point asked again draw the same answer again without sending the question a second time. A question that comes from
 // the address (`opts.fromAddress`: Back, Forward, a reload, a saved link) is never sent: with no kept answer the device
-// answers it, and the page offers to ask the AI guide by a click.
+// answers it, and the page offers the full answer on a press ("Get the full answer").
 // `opts` is passed through untouched (home.js keeps `moveFocus` there), apart from `follow`: true for a follow-up,
 // which carries the earlier turns. `load()` returns the Ask data ({ d, ... } as loadAsk gives it); the build id sent is its `d.id`.
 const ANSWERS = 8;
@@ -129,11 +130,11 @@ const ANSWERS = 8;
 // Whether the answer service is behind this page, asked once with a GET that carries nothing: the service answers any
 // method but POST with 405 and its own JSON ({ error: 'method' }); a static server answers 404 or 501, and a host that
 // serves a page for every address answers 200 with HTML. A clear answer is kept for the visit; a network failure or no
-// answer within `ms` counts as absent for this question only, so a slow moment does not hide the guide for good.
+// answer within `ms` counts as absent for this question only, so a slow moment does not hide the guide for good. Calls
+// made while one GET is on its way share it.
 export function serviceProbe({ fetchFn, url, ms = PROBE_MS }) {
-  let known = null;
-  return async () => {
-    if (known !== null) return known;
+  let known = null, pending = null;
+  const once = async () => {
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), ms);
     try {
@@ -142,8 +143,9 @@ export function serviceProbe({ fetchFn, url, ms = PROBE_MS }) {
       if (res.status === 405) { try { error = String((await res.json()).error || ''); } catch (e) { /* not the service's JSON */ } }
       known = res.status === 405 && error === 'method';
       return known;
-    } catch (e) { return false; } finally { clearTimeout(timer); }
+    } catch (e) { return false; } finally { clearTimeout(timer); pending = null; }
   };
+  return () => (known !== null ? Promise.resolve(known) : (pending ||= once()));
 }
 
 export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS, log = () => {},
@@ -158,6 +160,9 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
   const kept = (question, sent, any) => (any ? [...answered.values()].reverse().find((e) => e.question === question) : answered.get(keyOf(question, sent)));
   const chain = (question, { lines, turn, sent }) => (turn ? addTurn(sent, { q: question, a: lines.join('\n').trim(), sig: turn }) : []);
   const cancel = () => { asked++; if (ctl) ctl.abort(); ctl = null; };
+  // Tells the page whether questions now go to the guide; said before any question is sent.
+  const report = (here) => { if (ui.service) ui.service(Boolean(here) && !skipped); return here; };
+  const here = () => probe().then(report);
 
   async function ask(question, opts = {}) {
     cancel();
@@ -167,11 +172,10 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     let choice = store.choice();
     ui.busy(true);
     if (!choice) {
-      const here = await probe();
+      const found = await here();
       if (!live()) return 'stale';
-      if (here) { ui.busy(false); ui.choose(question, opts); return 'choose'; }
-      log('no answer service behind this page');
-      choice = 'device';   // for this question only; nothing is stored, so a page with the service still offers the choice
+      if (!found) log('no answer service behind this page');
+      choice = found ? 'ai' : 'device';   // for this question only; nothing is stored
     }
     let A;
     try { A = await load(); } catch (err) { if (live()) { ui.busy(false); ui.failed(err); } return 'failed'; }
@@ -200,10 +204,10 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       turns = chain(question, entry);
       return 'ai';
     }
-    if (out.t === 'fallback' && out.skip) skipped = true;
+    if (out.t === 'fallback' && out.skip) { skipped = true; report(false); }
     log(out.t === 'fallback' ? out.why : 'nothing to show');   // an end whose reply held no answer to draw
     return device(true);
   }
 
-  return { ask, cancel, turns: () => turns, skipped: () => skipped };
+  return { ask, cancel, turns: () => turns, skipped: () => skipped, here };
 }

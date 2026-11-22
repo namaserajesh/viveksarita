@@ -1,6 +1,6 @@
 // The home page's drawing side of AI answers (web/js/ask-page.js and web/js/intent.js), on a small stand-in for the
-// document: the streamed reply (follow-ups only once whole, which line says an AI wrote it, focus kept across redraws),
-// the "Answer on this device" switch and the storage listener, the one-time choice asking the waiting question, and the
+// document: the streamed reply (follow-ups only once whole, no line on an answer about what wrote it, focus kept across
+// redraws), the one tick box under the box (following the setting from another tab and on Back), and the
 // one-shot marker that lets a starting point ask while a reload never sends.
 //   node --test "service/test/*.test.mjs"
 
@@ -41,7 +41,7 @@ class Node {
   fire(type) { for (const fn of this.listeners[type] || []) fn({ type }); }
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }), activeElement: null };
-const { guideDrawer, modeSwitch, choiceFlow } = await import('../../web/js/ask-page.js');
+const { guideDrawer, answerMode } = await import('../../web/js/ask-page.js');
 const { markIntent, takeIntent, INTENT } = await import('../../web/js/intent.js');
 const { choiceStore, makeAsker } = await import('../../web/js/ask-service.js');
 const { crisisIndex, indexAsk } = await import('../../web/js/ask.js');
@@ -61,20 +61,17 @@ const D = {
 const A = { d: D };
 const REPLY = ['KIND: answer', 'Start with what is in front of you.', '[[0]]', 'Then rest.', '[[1]]', 'NEXT: How do I tell my family? | What if I fail again?'];
 
-function drawer(storage = memoryStorage()) {
+function drawer() {
   const body = new Node('div'), title = new Node('h2'), presented = [];
-  const store = choiceStore(() => storage);
   const present = (draw, opts) => { presented.push(opts); title.textContent = draw(); };
-  const privacy = (text) => { const a = new Node('a'); a.textContent = text; return a; };
-  const draw = guideDrawer({ body, title, store, present, privacy, leaves: () => {}, active: () => globalThis.document.activeElement });
-  return { body, title, presented, store, draw };
+  const draw = guideDrawer({ body, title, present, leaves: () => {}, active: () => globalThis.document.activeElement });
+  return { body, title, presented, draw };
 }
 // Draws a reply line by line as the stream would, then whole, as ask-service.js calls it.
 function stream(h, lines, question = 'I was fired today') {
   let drawn = false;
   for (let n = 1; n <= lines.length; n++) if (h.draw(A, question, lines.slice(0, n), { moveFocus: true }, !drawn, false)) drawn = true;
   const ok = h.draw(A, question, lines, { moveFocus: true }, !drawn, true);
-  if (ok) h.draw.told();
   return ok;
 }
 
@@ -91,19 +88,13 @@ test('follow-ups are not drawn while the reply streams, only once it is whole', 
   assert.deepEqual(h.presented[0], { live: true, moveFocus: true });
 });
 
-test('the full disclosure line goes only on a first answer; a first non-answer gets a plain line; later replies a mark', () => {
-  const storage = memoryStorage();
-  const first = drawer(storage);
-  stream(first, ['KIND: unclear', 'ASK: What happened at work?']);
-  assert.equal(byClass(first.body, 'answer-ai')[0].textContent, 'Written by an AI guide. How AI answers work', 'a question back is not an answer');
-  assert.equal(first.store.told(), false, 'a non-answer does not count as being told');
-  const second = drawer(storage);
-  stream(second, REPLY);
-  assert.match(byClass(second.body, 'answer-ai')[0].textContent, /^Written for you by an AI guide, from the library’s checked lines\./);
-  assert.equal(second.store.told(), true);
-  const third = drawer(storage);
-  stream(third, REPLY);
-  assert.equal(byClass(third.body, 'answer-ai').length, 0, 'once told, later answers carry no line about what wrote them');
+test('no line about what wrote the answer, on the first answer or any later one', () => {
+  for (const lines of [['KIND: unclear', 'ASK: What happened at work?'], REPLY, REPLY]) {
+    const h = drawer();
+    stream(h, lines);
+    assert.equal(byClass(h.body, 'answer-ai').length, 0);
+    assert.doesNotMatch(h.body.textContent || '', /AI guide/);
+  }
 });
 
 test('a control that had focus gets it back after a redraw; the first drawing leaves focus on the heading', () => {
@@ -124,47 +115,36 @@ test('a control that had focus gets it back after a redraw; the first drawing le
   assert.equal(globalThis.document.activeElement, elsewhere);
 });
 
-test('the switch shows once a choice exists, flips it, and follows a change made in another tab', () => {
+test('under the box: one tick box where the service is, the Private line only when answers stay on this device', () => {
   const storage = memoryStorage();
   const store = choiceStore(() => storage);
-  const line = Object.assign(new Node('p'), { hidden: true }), box = Object.assign(new Node('input'), { checked: false });
-  const text = new Node('span'), privateLine = new Node('p'), win = new Node('window');
-  const words = { device: 'Private: stays here.', ai: 'AI answers: sent to Anthropic.' };
-  const sync = modeSwitch({ store, line, box, text, privateLine, words, win });
-  assert.equal(line.hidden, true, 'no choice yet: no switch');
-  assert.equal(text.textContent, words.device);
-  store.choose('ai'); sync();
-  assert.equal(line.hidden, false);
+  const line = new Node('p'), box = new Node('input'), privateLine = new Node('p'), win = new Node('window');
+  const sync = answerMode({ store, line, box, privateLine, win });
+  assert.equal(line.hidden, true, 'before the probe answers: no tick box');
+  assert.equal(privateLine.hidden, false);
+  sync(true);
+  assert.equal(line.hidden, false, 'the service is here: the tick box shows');
   assert.equal(box.checked, false);
-  assert.equal(text.textContent, words.ai);
-  assert.ok(privateLine.classList.contains('is-ai'));
+  assert.equal(privateLine.hidden, true, 'nothing else beside the box');
   box.checked = true; box.fire('change');
-  assert.equal(store.choice(), 'device', 'ticking the box means answers on this device');
-  assert.equal(text.textContent, words.device);
-  storage.setItem('answer-mode', 'ai');   // another tab chose AI
+  assert.equal(storage.getItem('answer-mode'), 'device', 'ticked: kept on this device');
+  assert.equal(privateLine.hidden, false);
+  box.checked = false; box.fire('change');
+  assert.equal(store.choice(), 'ai');
+  assert.equal(privateLine.hidden, true);
+  storage.setItem('answer-mode', 'device');   // set on the Disclaimer page, in another tab
+  win.fire('storage');
+  assert.equal(box.checked, true);
+  storage.removeItem('answer-mode');
   win.fire('storage');
   assert.equal(box.checked, false);
-  assert.equal(text.textContent, words.ai);
-});
-
-test('the choice card asks the waiting question the way chosen, and sends one that came with the address', () => {
-  const store = choiceStore(() => memoryStorage());
-  const asked = [];
-  let synced = 0;
-  const flow = choiceFlow({ store, sync: () => synced++, ask: (q, opts) => asked.push([q, opts]) });
-  assert.equal(flow.press('ai'), false, 'nothing waits: a stray press does nothing');
-  assert.equal(flow.waiting(), null);
-  flow.wait('I was fired today', { moveFocus: true, fromAddress: true });
-  assert.equal(flow.waiting(), 'I was fired today', 'the page shows the writing state for this question before the press asks it');
-  assert.equal(flow.press('ai'), true);
-  assert.equal(flow.waiting(), null, 'a second press finds nothing waiting');
-  assert.equal(store.choice(), 'ai');
-  assert.equal(synced, 1);
-  assert.deepEqual(asked, [['I was fired today', { moveFocus: true, fromAddress: false }]], 'the press is the ask');
-  assert.equal(flow.press('device'), false, 'asked once');
-  flow.wait('again', {});
-  flow.drop();   // "Ask another question"
-  assert.equal(flow.press('device'), false);
+  storage.setItem('answer-mode', 'device');   // ticked on the Disclaimer page in this tab, then Back: no storage event
+  win.fire('pageshow');
+  assert.equal(box.checked, true, 'a page restored from the cache reads the setting again');
+  storage.removeItem('answer-mode');
+  sync(false);
+  assert.equal(line.hidden, true, 'no service behind the page: no tick box');
+  assert.equal(privateLine.hidden, false, 'and the Private line');
 });
 
 test('the ask marker: a starting point on another page marks its question once; other links mark nothing', () => {

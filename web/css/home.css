@@ -84,9 +84,7 @@
 }
 .ask-private { display: flex; align-items: center; gap: var(--space-2); margin-top: var(--space-4); font-size: var(--text-sm); color: var(--s-faint); }
 .ask-private .ui-ic { width: 1rem; height: 1rem; }
-/* With AI answers chosen the line says where a question goes, and the lock steps away. */
-.ask-private.is-ai .ui-ic { display: none; }
-/* How questions are answered, once the reader has chosen: one tick box, ticked when answers are worked out here. */
+/* The one tick box under the box, shown where the answer service is: ticked keeps every answer on this device. */
 .ask-mode { margin-top: var(--space-1); font-size: var(--text-sm); color: var(--s-muted); }
 .ask-mode label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target); cursor: pointer; }
 /* What the typed question touches, as it is typed. The line keeps its height, so nothing below moves. */

@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { streamAnswer, makeAsker, choiceStore, addTurn, MAX_TURNS, serviceProbe } from '../../web/js/ask-service.js';
+import { streamAnswer, makeAsker, choiceStore, addTurn, MAX_TURNS, serviceProbe, CHOICE } from '../../web/js/ask-service.js';
 import { crisisIndex, indexAsk } from '../../web/js/ask.js';
 import { makeAsk, handleRequest, MAX_TURNS as SERVICE_TURNS } from '../ask.mjs';
 
@@ -106,24 +106,24 @@ function memoryStorage() { const m = new Map(); return { getItem: (k) => (m.has(
 
 // A stand-in for home.js's drawing: records each call. `endAccepts` decides what ui.end accepts (the real page accepts
 // a reply that writeGuide can draw).
-function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firstMs, endMs, log, here = true } = {}) {
+function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firstMs, endMs, log, here = true, probe = async () => here } = {}) {
   const storage = memoryStorage();
   const s = choiceStore(() => storage);
   if (choice) s.choose(choice);
-  const calls = [], firsts = [];
+  const calls = [], firsts = [], services = [];   // services: [on, requests sent before the line was told]
   let loads = 0;
   const ui = {
     busy: (on) => calls.push(['busy', on]),
     failed: () => calls.push(['failed']),
     crisis: (q, ev, early) => calls.push(['crisis', ev, Boolean(early.abuse)]),
-    choose: (q) => calls.push(['choose', q]),
+    service: (on) => services.push([on, fetchFn.calls.length]),
     device: (A, q, result, note) => calls.push(['device', note]),
     lines: (A, q, lines, opts, first) => { calls.push(['lines', lines.length]); firsts.push([q, 'lines', first]); return true; },
     end: (A, q, lines, opts, first) => { calls.push(['end', lines.length]); firsts.push([q, 'end', first]); return endAccepts; },
   };
   const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(D); }, ui, firstMs, endMs, log,
-    probe: async () => here });
-  return { asker, calls, firsts, fetchFn, loads: () => loads };
+    probe });
+  return { asker, calls, firsts, services, fetchFn, loads: () => loads };
 }
 const kinds = (calls) => calls.filter((c) => c[0] !== 'busy').map((c) => c[0]);
 
@@ -142,12 +142,42 @@ test('a crisis phrase is answered on the device and never sent, whatever the cho
   assert.equal(h.fetchFn.calls.length, 0);
 });
 
-test('before a choice nothing is sent: the choice is shown, and the question waits for it', async () => {
+test('with no setting made, Enter sends the question to the guide where the service is, and the line under the box says so first', async () => {
+  const fetchFn = fakeFetch({ chunks: [nd(...lineEvents(ANSWER), { t: 'end', turn: 's'.repeat(43) })] });
+  const h = harness({ choice: null, fetchFn });
+  assert.equal(await h.asker.ask('I was fired today'), 'ai');
+  assert.deepEqual(fetchFn.calls[0].body, { q: 'I was fired today', build: 'build-1', turns: [] });
+  assert.deepEqual(h.services, [[true, 0]], 'the line names the guide before the question is sent');
+});
+
+test('a probe that timed out at load does not leave the line saying "private" once a question is sent', async () => {
+  let up = false;
+  const fetchFn = fakeFetch({ chunks: [nd(...lineEvents(ANSWER), { t: 'end', turn: 's'.repeat(43) })] });
+  const h = harness({ choice: null, fetchFn, probe: async () => up });
+  assert.equal(await h.asker.here(), false, 'the idle probe at load: no answer in time');
+  up = true;
+  assert.equal(await h.asker.ask('I was fired today'), 'ai');
+  assert.deepEqual(h.services, [[false, 0], [true, 0]], 'told again, before the question went');
+});
+
+test('when the service fails for the visit, the line stops naming the guide', async () => {
+  const h = harness({ choice: null, fetchFn: fakeFetch({ status: 503, json: { error: 'off' } }) });
+  assert.equal(await h.asker.ask('I was fired today'), 'fallback');
+  assert.deepEqual(h.services.map((x) => x[0]), [true, false]);
+  await h.asker.here();
+  assert.deepEqual(h.services.at(-1), [false, 1], 'and a later probe does not bring it back');
+});
+
+test('the Disclaimer page writes the key the home page reads', () => {
+  const site = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '../../web/js/site.js'), 'utf8');
+  assert.ok(site.includes(`localStorage.setItem('${CHOICE}', 'device')`), `site.js sets ${CHOICE}`);
+  assert.ok(site.includes(`localStorage.removeItem('${CHOICE}')`));
+});
+
+test('with no setting made, a question from the address is still never sent by itself: the device answers with an offer', async () => {
   const h = harness({ choice: null });
-  assert.equal(await h.asker.ask('I was fired today'), 'choose');
-  assert.deepEqual(kinds(h.calls), ['choose']);
+  assert.equal(await h.asker.ask('I was fired today', { fromAddress: true }), 'offer');
   assert.equal(h.fetchFn.calls.length, 0);
-  assert.equal(h.loads(), 0);
 });
 
 test('with no answer service behind the page, no choice is offered: the device answers, with no note, and nothing is stored', async () => {
@@ -175,6 +205,14 @@ test('the probe: only the service\'s own 405 counts; a clear answer is kept, a n
   up = true;
   assert.equal(await q(), true, 'a network failure is not kept');
   assert.equal(flaky.n, 2);
+  // The idle probe and a question asked meanwhile share one GET.
+  let open;
+  const slow = counted(() => new Promise((r) => { open = r; }));
+  const w = serviceProbe({ fetchFn: slow, url: 'api/ask' });
+  const both = Promise.all([w(), w()]);
+  open(await reply(405, { error: 'method' })());
+  assert.deepEqual(await both, [true, true]);
+  assert.equal(slow.n, 1, 'one GET for two callers');
 });
 
 test('on this device the engine answers and nothing is sent', async () => {
@@ -379,10 +417,7 @@ test('the choice is kept in storage; with storage off it lasts the visit only', 
   const visit = choiceStore(off);
   visit.choose('device');
   assert.equal(visit.choice(), 'device', 'remembered for this visit');
-  assert.equal(choiceStore(off).choice(), null, 'asked again on the next visit');
-  assert.equal(visit.told(), false);
-  visit.tell();
-  assert.equal(visit.told(), true);
+  assert.equal(choiceStore(off).choice(), null, 'gone on the next visit');
 });
 
 // ------------------------------------------------------------------ the page against the real handler
