@@ -320,6 +320,8 @@ def _unrepaired(text, repairs):
             # Back into its sorted place (tags.tsv is sorted and unique by verse and idea), not by its old line
             # number, which is wrong in a pass's base and after later changes.
             keys = [tuple(l.split('\t', 2)[:2]) for l in lines[1:]]
+            if keys != sorted(keys):
+                sys.exit('tags.tsv is not sorted by verse and idea; a withdrawn row cannot be put back')
             lines.insert(1 + bisect.bisect_left(keys, (r['verse'], r['concept'])), r['row'])
             continue
         for i, line in enumerate(lines):
@@ -395,7 +397,9 @@ def adjudicate(work, append=None):
         merged = sorted(base_lines + new_lines, key=lambda l: tuple(l.split('\t', 2)[:2]))
         open(TAGS, 'w', encoding='utf-8').write(HEADER + ''.join(merged))
         report.setdefault('chunks', {})[append] = entry
-        report['append'][append] = {'base_tags_sha256': base_sha, 'base_rows': len(base_lines),
+        # A rerun keeps the first run's base: the base its audit covered, which _base_matches compares against.
+        report['append'][append] = {'base_tags_sha256': rec.get('base_tags_sha256', base_sha),
+                                    'base_rows': rec.get('base_rows', len(base_lines)),
                                     'new_rows': len(new_lines), 'prior_audit': prior}
         acc = {tuple(l.split('\t', 4)[:2]) for l in merged if l.split('\t', 4)[3] == 'accepted'}
         report['baseline'] = _baseline(V, text, acc)
@@ -412,7 +416,7 @@ def adjudicate(work, append=None):
         out.extend(rows)
         report['chunks'][name] = entry
     report['baseline'] = _baseline(V, text, {(r[0], r[1]) for r in out if r[3] == 'accepted'})
-    out.sort(key=lambda r: (r[0], r[1]))
+    out.sort(key=lambda r: (clean(r[0]), clean(r[1])))   # sorted as written, so the file is sorted by verse and idea
     with open(TAGS, 'w', encoding='utf-8') as f:
         f.write(HEADER)
         for r in out:
@@ -465,7 +469,6 @@ def audit(work, append=None):
         if not rec:
             sys.exit(f'run adjudicate --append {append} first')
         prior = rec['prior_audit']
-        _, base_text = _split_base(append, work)
         name = f'audit-{append}'
         new = _score(work, name, live)
         checks = {'prior_audit_passed': prior.get('passed') is True,

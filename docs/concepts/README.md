@@ -26,7 +26,9 @@ Chanakya print check). A rerun of an earlier append pass undoes the newest logge
 row goes back into its sorted place) on the whole file, splits off its own rows and then compares its base; an audit
 rerun reports a sampled tag that was later withdrawn as withdrawn, not as stale. A
 full rerun of `adjudicate` reads the work directory's proposals, which still quote the old word, so it would refuse
-the repaired tag: repeat the repair after any full rerun. A flagged verse gets an idea only when its flag is purely about who may
+the repaired tag: repeat the repair after any full rerun. A full rerun also rebuilds `review.json` without the repair
+and withdrawal history and refuses each withdrawn tag (its evidence is not in the verse); repeat any withdrawal record
+the same way. A flagged verse gets an idea only when its flag is purely about who may
 hear it (religion-specific, private counsel, devotional); every verse flagged for what it says (caste,
 gender, birth, threats, insults, accusations) is left out, so such lines are never offered as guidance.
 
