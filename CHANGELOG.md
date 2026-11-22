@@ -821,6 +821,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- Known meter warnings in `tools/known.py` are keyed by text as well as heading and syllable count, as
+  (registry id, heading, syllables). Keyed by heading alone, a key written for one text excused any line with the same
+  heading and count in another (Kena 4.3 and a Gita 4.3, say, or the Niti Shataka's bare verse 3). No line was
+  excused that way when checked on 2026-11-22: every one of the 42 keys matched one text, and each now names it.
+  `tools/check_meter.py` finds a file's text from the `docs/texts.json` folders, still reports a key that no longer
+  occurs, and on every full run first proves on two made-up texts that one text's key never excuses another's line.
 - A question about whether God exists now names Faith first on the line under the home page's question box, and places at Belief and unbelief (seen 2026-11-22: "Does God exist? I am not sure I believe anymore" named Devotion and Fate and effort, and "Is there really a God, or is it all made up?" and "god is there or not" placed nowhere). Cause: a situation lit the three topics its lines teach most, and four of Belief and unbelief's seven lines carry no idea tag, so Devotion (also lit by "God" in its own gloss) and Fate and effort led. The new `docs/ask/wheel-topics.tsv` names a situation's wheel topics outright (Belief and unbelief: Faith), and a topic named there counts as if its own name were typed. The Belief and unbelief cues add doubt, atheism, "faith is shaking" and Indian English phrasings ("god is there or not", "does bhagwan exist"); Devotion adds "love God". The wheel's matching moved from `home.js` to `ask-core.js` (`wheelIndex`, `touchedTopics`) unchanged otherwise, so `tools/check_ask.mjs` now tests the topics it names; crisis cues are untouched ("I wish god would take me" is still a crisis).
 - A writer answer that leaves out its `KIND:` line is no longer thrown away (Rajesh Namase, 2026-11-22: "Fix"; about
   1 reply in 100, seen on "my neighbor harasses me"). In the writer's reply only, a first line that is a plain

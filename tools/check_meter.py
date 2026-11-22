@@ -10,11 +10,19 @@ Each Sanskrit line in a chapter file is one half-verse (two padas) or, in long m
 Folders in NO_METER hold verse in another language and are skipped by name (added 2026-11-20): Marathi ovi,
 as in the Dasbodh, has no fixed syllable count. Every Sanskrit text is checked exactly as before.
 Prose passages keyed with a p (`## 1.p3`) are skipped by their heading (added 2026-11-22).
+
+Known warnings in tools/known.py are keyed by text, heading and count, (registry id, heading, syllables), so a key
+written for one text never excuses a line with the same heading in another (Kena 4.3 and a Gita 4.3, say). A file's
+text is the docs/texts.json record whose folder holds it (added 2026-11-22). Every run with no paths first proves
+that rule on two made-up texts (self_check).
 """
 import re, sys, glob, os, importlib.util
 
 _spec = importlib.util.spec_from_file_location('known', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'known.py'))
 KNOWN = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(KNOWN)
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))   # under -I the script's own folder is not on the path
+import registry  # noqa: E402
 
 VOWELS = set('अआइईउऊऋॠऌएऐओऔ')
 MATRAS = set('ािीुूृॄॢेैोौ')
@@ -57,6 +65,40 @@ def verse_lines(path):
         if re.search(r'[ऀ-ॿ]', body) and not re.search(r'[A-Za-z]{3,}', body):
             yield ref, body.strip()
 
+def text_of(path, folders):
+    """The registry id of the text whose folder holds `path` (the longest folder that matches), else the file's own
+    folder, so a file outside every registered text still gets a key of its own."""
+    rel = os.path.relpath(os.path.abspath(path), ROOT).replace(os.sep, '/')
+    for folder, text_id in folders:
+        if rel.startswith(folder + '/'):
+            return text_id
+    return os.path.dirname(rel)
+
+
+def check(lines, known, say=print):
+    """Judge (text, where, heading, body) tuples against `known`, keyed (text, heading, syllables), and `say` each known
+    line. Returns the lines flagged, as (where, heading, count, body), and the known keys that occurred."""
+    flagged, seen = [], set()
+    for text, where, ref, body in lines:
+        # split two-pada lines at the danda-less midpoint is unreliable; judge the whole line
+        n = syllables(body.replace('।', ''))
+        if n and n not in OK:
+            key = (text, ref, n)
+            if key in known:
+                seen.add(key); say(f'known: {text} {ref}  {n} syllables ({known[key]})'); continue
+            flagged.append((where, ref, n, body))
+    return flagged, seen
+
+
+def self_check():
+    """Two made-up texts share heading 3 and an 18-syllable line; a key for one must excuse that text's line only."""
+    line = 'क' * 18
+    flagged, seen = check([('Text A', 'a.md', '3', line), ('Text B', 'b.md', '3', line)], {('Text A', '3', 18): 'test'},
+                          say=lambda _: None)
+    if [f[0] for f in flagged] != ['b.md'] or seen != {('Text A', '3', 18)}:
+        raise SystemExit(f'check_meter self-check failed: a known key for one text must not excuse another ({flagged}, {seen})')
+
+
 def main(paths):
     if not paths:
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -68,17 +110,14 @@ def main(paths):
     paths = [p for p in paths if p not in skipped]
     if skipped:
         print(f'{len(skipped)} file(s) skipped: not Sanskrit meter ({", ".join(NO_METER)})', file=sys.stderr)
-    flagged, seen = 0, set()
-    for p in paths:
-        for ref, body in verse_lines(p):
-            # split two-pada lines at the danda-less midpoint is unreliable; judge the whole line
-            n = syllables(body.replace('।', ''))
-            if n and n not in OK:
-                if (ref, n) in KNOWN.METER:
-                    seen.add((ref, n)); print(f'known: {ref}  {n} syllables ({KNOWN.METER[(ref, n)]})'); continue
-                flagged += 1
-                print(f'{os.path.relpath(p)}  {ref}  {n} syllables  {body}')
+    folders = sorted(((t['folder'], t['id']) for t in registry.load()), key=lambda f: -len(f[0]))
+    lines = ((text_of(p, folders), os.path.relpath(p), ref, body) for p in paths for ref, body in verse_lines(p))
+    found, seen = check(lines, KNOWN.METER)
+    for where, ref, n, body in found:
+        print(f'{where}  {ref}  {n} syllables  {body}')
+    flagged = len(found)
     if not sys.argv[1:]:
+        self_check()
         for key in sorted(set(KNOWN.METER) - seen):
             flagged += 1; print(f'stale known warning (no longer occurs; remove it from tools/known.py): {key}')
     print(f'{flagged} line(s) flagged', file=sys.stderr)
