@@ -58,7 +58,6 @@
    in for an AI answer says so in the same quiet line. */
 .answer-ai, .answer-note { margin-top: var(--space-3); font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); text-wrap: pretty; }
 .answer-ai a { color: var(--s-text); }
-.answer-ai-mark { display: inline-block; padding: 0 var(--space-2); border: 1px solid var(--s-border); border-radius: var(--radius-pill); }
 /* A streamed answer is drawn again as each line comes: its parts do not each tie on again at every line. */
 .ask-flow.is-live .answer-lines > li { animation: none; }
 /* The one-time choice between AI answers and answers on this device, in the answer area. */

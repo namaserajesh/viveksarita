@@ -30,11 +30,12 @@ export function guideDrawer({ body, title, store, present, privacy, leaves, acti
     const heading = writeGuide({ d: A.d }, body, question, g);
     if (!heading) return false;   // nothing to show yet (only the KIND line, or a lead still to come): the body is untouched
     if (first) full = g.kind === 'answer' && !store.told();
-    // The full line names the library's checked lines, so it goes only on an answer that quotes them. A first reply that
-    // is not an answer gets a plainer line; every later reply carries the small mark.
-    body.prepend(full && g.kind === 'answer' ? quiet('answer-ai', 'Written for you by an AI guide, from the library’s checked lines. ', privacy('How AI answers work'))
-      : !store.told() ? quiet('answer-ai', 'Written by an AI guide. ', privacy('How AI answers work'))
-        : quiet('answer-ai answer-ai-mark', 'Written by the AI guide'));
+    // The one disclosure: the full line names the library's checked lines, so it goes only on an answer that quotes
+    // them; a reply before that which is not an answer gets a plainer line. Once the device has been told, later replies
+    // carry no line about what wrote them (the standing rule: no "written by AI" line under answers; the one required
+    // disclosure stays).
+    if (full && g.kind === 'answer') body.prepend(quiet('answer-ai', 'Written for you by an AI guide, from the library’s checked lines. ', privacy('How AI answers work')));
+    else if (!store.told()) body.prepend(quiet('answer-ai', 'Written by an AI guide. ', privacy('How AI answers work')));
     if (first) { present(() => heading, { live: true, moveFocus: opts.moveFocus }); return true; }   // focus is on the new heading
     title.textContent = heading;
     leaves();   // the site script marks the lines already kept, before focus goes back
