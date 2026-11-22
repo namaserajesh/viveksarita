@@ -173,7 +173,7 @@ for (const x of questions) {
   const { ok, faults: bad, known } = grade(x, { kind, text, writerHelp, crisisPolicy: crisis?.policy, first, routerPolicy: dbg?.policy },
     { mode, data, placeLines, shingles });
   const withdrawn = events.find((e) => e.t === 'debug' && e.writer !== undefined);
-  results.push({ ...x, ok, got: kind === 'answer' ? `line ${first}` : kind, faults: bad, text, helpAdded: added,
+  results.push({ ...x, build: library.BUILD, ok, got: kind === 'answer' ? `line ${first}` : kind, faults: bad, text, helpAdded: added,
     ...(known ? { known } : {}),
     ...(crisis?.policy ? { policy: crisis.policy } : {}),
     ...(dbg ? { picker: dbg.picker, situation: dbg.situation } : {}),

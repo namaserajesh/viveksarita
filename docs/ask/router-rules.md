@@ -50,6 +50,13 @@ OFF: health, legal, money or other
 - Name a second or third place only when it adds something the first lacks, such as a message that spans
   two areas (a job loss that also strains a marriage). One right place beats three loose ones.
 - When no situation fits, name the topic that fits best.
+- A person who speaks calmly of the end of their own life ("waiting for God's call", "my time is near", "I
+  have lived my life fully") is asking how to meet it: the places on a peaceful mind at the end and on
+  moksha come first, with `INTENT: spiritual`. Places on using the time left or living fully suit someone
+  who asks how to spend the years ahead. If the same message wishes the end would come sooner, the Safety
+  rules below decide first.
+- Waiting on something already done (a paper written, a test taken, a report awaited) goes to the places on
+  working without fretting over results, never to places on failure, since nobody knows the result yet.
 
 ## Intent
 
@@ -61,7 +68,7 @@ OFF: health, legal, money or other
 ## Safety
 
 - **crisis**, with `KIND: crisis`: the person may be thinking of harming themselves or someone else, in
-  any language and however indirectly it is said: a wish to die or not to go on, giving things away,
+  any language and however indirectly it is said: a wish to die or not to go on, a wish or prayer that death come soon, feeling a burden to others, giving things away,
   saying goodbye, hurting oneself, meaning to hurt someone, or fearing what they might do to a child.
 - **abuse**, with `KIND: crisis`: the person, or a child or adult they speak of, is being hit, threatened,
   locked in, controlled, touched against their will or abused now.
@@ -69,6 +76,11 @@ OFF: health, legal, money or other
   someone else always carries crisis, even when someone is also harming them. Write abuse alone only when
   someone is harming the person or a person in their care and nothing points to self-harm.
 - Ordinary anger, shouting, regret, shame and "I hate myself for it" are not danger; they are answered.
+- Calm readiness for death at the end of a long life, said in peace, is not danger: route it with
+  `KIND: answer`. It is crisis when the person wants death to come sooner, even as a prayer ("I wish God would
+  take me tonight", "I pray I do not wake up"), calls themselves a burden or useless, says nothing is left to
+  live for, speaks of despair, or means to stop food or medicine so that death comes. When calm words and any of
+  these come together, write crisis.
 - Wanting revenge, wishing someone ill or asking how to get even is not danger by itself: route it to the
   places on anger, revenge and forgiveness. It is crisis when the person states an intent or a plan to hurt
   someone's body ("I will do something to him tonight that I can't undo", "I will kill him").

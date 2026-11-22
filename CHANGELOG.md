@@ -436,6 +436,22 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- The guide answers elders near the end of life and students waiting on a result the way they asked (Rajesh Namase,
+  2026-11-21: a 77-year-old waiting for God's call was given a productivity talk; "be in his shoes"; and a student
+  worried after a hard paper was told as if the paper had failed). Writer rules (`docs/ask/guide-rules.md`): a
+  spiritual register for moksha, God, the self and one's own death (honor the peace the person has made, give the
+  inner practice the lines teach, choose lines fit for their stage of life, no errands or plans to live longer); never
+  presume an outcome the person does not know yet; speak to every worry the person names; READ lines that do not
+  sting the person in their state; no HELP line for talk of death or old age alone. Calm readiness for death is
+  answered, and the crisis boundary is named in both the Danger rule and the router's Safety rules: a wish or prayer
+  that death come sooner, feeling a burden, nothing left to live for, despair, or stopping food or medicine so that
+  death comes is a crisis, and the danger decides when calm words come with it. Router rules: such questions go to
+  the places on a peaceful mind at the end and on moksha, and waiting on a paper already written goes to working
+  without fretting over results. The on-device lexicon gains the exam and end-of-life cues and new crisis cues
+  ("wish God would take me", "I feel like a burden", "nothing left to live for"), each checked against ordinary
+  phrasings pinned in `docs/ask/crisis-phrases.tsv`. A new `care` eval set (21 questions) and a reader panel
+  (`tools/eval_panel.mjs`: a model reads each answer as the asker and scores it; prints its cost first, spends only
+  with `--yes-spend`, never reads held-out rows, refuses replies from another build).
 - The crisis reply puts the approved comforting lines first, when the data carries them, and leaves out its opening
   sentence, which the first comforting line repeats (Rajesh Namase, 2026-11-21: "Show this after our lines because
   this is bit robotic and person in distress needs to be relaxed first"). The abuse paragraph, with its 112 line,
