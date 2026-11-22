@@ -18,7 +18,10 @@ Cited as khanda.verse in the numbering of Shankara's text (35 verses: 9, 5, 12 a
 witness and the one most readers will meet. The 1911 base print counts 34: it prints 1.3 and 1.4 as one verse, so its
 khanda 1 has 8 verses and its 4 to 8 are 1.5 to 1.9 here; khandas 2 to 4 number alike in both. The base's single
 verse is stored as one block headed **1.3-4**, its words untouched (the print joins अनुशिष्यादन्यदेव across the two
-verses by sandhi, so splitting it would change a letter); a citation of 1.3 or of 1.4 finds that block. Each Check
+verses by sandhi, so splitting it would change a letter). The build's heading-range rule (`covers()` in
+`tools/check_index.py`) resolves an index or MAP citation of 1.3 or of 1.4 to that block, and site search answers
+"kena 1.3" and "kena 1.4" with it (`web/js/search.js`, 2026-11-22: a block holding a run of verses answers each number
+in the run, which also serves Uddhava 11.11.12-13). Each Check
 line gives the print's own number ("its mantra 4").
 
 | Here | 1911 print | Words |

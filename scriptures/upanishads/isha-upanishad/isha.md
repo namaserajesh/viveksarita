@@ -42,7 +42,7 @@ Check: base: the 1911 Panini Office print, printed p. 4 (PDF p. 18), page image 
 तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।  
 तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५ ॥  
 
-EN (ours): It moves and it does not move; it is far and it is near. It is inside all this, and it is outside all this.
+EN (ours): It moves, and it is still; it is far away, and it is close. It is within everything here, and beyond everything here.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 5 (PDF p. 19), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 12 (PDF p. 32), page image read once: agrees.
@@ -60,7 +60,7 @@ Check: base: the 1911 Panini Office print, printed p. 6 (PDF p. 20), page image 
 यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः ।  
 तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥ ७ ॥  
 
-EN (ours): When, for one who knows, all beings have become his own self, what delusion or grief is left for him who sees that they are one?
+EN (ours): One who knows sees every being as his own self; seeing that oneness, what can confuse him, what can grieve him?
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 7 (PDF p. 21), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 14 (PDF p. 34), page image read once: agrees; two visargas do not show clearly in the scan.
@@ -69,7 +69,7 @@ Check: base: the 1911 Panini Office print, printed p. 7 (PDF p. 21), page image 
 स पर्यगाच्छुक्रमकायमव्रणमस्नाविरँ शुद्धमपापविद्धम् ।  
 कविर्मनीषी परिभूः स्वयंभूर्याथातथ्यतोऽर्थान्व्यदधाच्छाश्वतीभ्यः समाभ्यः ॥ ८ ॥  
 
-EN (ours): He has reached everywhere: bright, bodiless, without wound or sinew, pure, untouched by evil; the seer, the wise, over all and from himself, he has set every thing in its right place for endless years.
+EN (ours): He pervades all: shining, with no body, no wound and no sinews, clean and free of any stain of evil. Seer and sage, encompassing all and born of himself, he has given each thing its true nature for all the years to come.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 8 (PDF p. 22), page image read twice independently on 2026-11-22 with matching results; the print writes अस्नाविरꣳ (written ँ) and runs समाभ्यः onto a third line, joined here to the second. Reader A first took the mark over य in पर्यगात् for a stroke of another kind; a look at 600 dpi showed this font's curled repha, as reader B had read it; the print's own gloss spells पर्य्यगात्. A speck over मनीषी was read by both readers as no letter. Witness: the 1910 Vani Vilas print, printed p. 15 (PDF p. 35), page image read once: agrees, breaking its lines at अव्रण- and याथातथ्यतो-.
@@ -78,7 +78,7 @@ Check: base: the 1911 Panini Office print, printed p. 8 (PDF p. 22), page image 
 अन्धंतमः प्रविशन्ति येऽविद्यामुपासते ।  
 ततो भूय इव ते तमो य उ विद्यायाँ रताः ॥ ९ ॥  
 
-EN (ours): Those who worship ignorance enter blind darkness; those who delight only in knowledge enter a darkness deeper still.
+EN (ours): Those who worship ignorance enter blind darkness; those who delight only in knowledge enter what seems a darkness deeper still.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 9 (PDF p. 23), page image read twice independently on 2026-11-22 with matching results; the print joins अन्धंतमः here (verse 12 divides it) and writes विद्यायाꣳ (written ँ). Witness: the 1910 Vani Vilas print, printed p. 18 (PDF p. 38), page image read once: agrees, writing ये अविद्याम् without the avagraha.
@@ -105,7 +105,7 @@ Check: base: the 1911 Panini Office print, printed p. 10 (PDF p. 24), page image
 अन्धं तमः प्रविशन्ति येऽसंभूतिमुपासते ।  
 ततो भूय इव ते तमो य उ संभूत्याँ रताः ॥ १२ ॥  
 
-EN (ours): Those who worship the unmanifest enter blind darkness; those who delight only in the manifest enter a darkness deeper still.
+EN (ours): Those who worship the unmanifest enter blind darkness; those who delight only in the manifest enter what seems a darkness deeper still.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 11 (PDF p. 25), page image read twice independently on 2026-11-22 with matching results; the print writes संभूत्याꣳ (written ँ); its gloss spells अन्धन्तमः, असम्भूतिम् and सम्भूत्याम्. Witness: the 1910 Vani Vilas print, printed p. 20 (PDF p. 40), page image read once: agrees.
@@ -160,7 +160,7 @@ Check: base: the 1911 Panini Office print, printed pp. 14 and 16 (PDF pp. 28 and
 अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् ।  
 युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नम उक्तिं विधेम ॥ १८ ॥  
 
-EN (ours): Agni, god who knows every way, lead us by the good road to wealth; keep crooked wrongdoing far from us; we offer you our words of homage again and again.
+EN (ours): Agni, god who knows every path, take us by the good road to prosperity; drive from us the sin that leads astray; we bow to you with many words of praise.
 
 Status: witness-checked  
 Check: base: the 1911 Panini Office print, printed p. 16 (PDF p. 30), page image read twice independently on 2026-11-22: the two reads agree except at one anusvara, which reader B read on उक्तिं and reader A did not see; a third look at 600 dpi showed the dot above the ि stroke, the print's gloss spells उक्तिम्, and Roer's 1850 print (archive.org `in.ernet.dli.2015.345131`, printed p. 27, PDF p. 32) reads नमउक्तिं, so उक्तिं is stored. The print sets ! after विद्वान्, written । here. The two reads of the base page do not match, so the line is witness-checked, not print-checked. Witness: the 1910 Vani Vilas print, printed p. 25 (PDF p. 45), page image read once: agrees in its words, joining नमउक्ति; the anusvaras of भूयिष्ठां and उक्तिं do not show in the scan.

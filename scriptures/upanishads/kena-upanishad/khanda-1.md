@@ -25,7 +25,7 @@ Check: base: the 1911 Panini Office print, printed p. 22 (PDF p. 38), its mantra
 यथैतदनुशिष्यादन्यदेव तद्विदितादथो अविदितादधि ॥ इति  
 शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ३-४ ॥  
 
-EN (ours): The eye does not go there, nor speech, nor the mind; we do not know it and cannot see how anyone could teach it. It is other than the known, and beyond the unknown too: so we have heard from those before us who explained it to us.
+EN (ours): No eye reaches it, no speech, no mind; we do not know it, and we cannot see how it could be taught. It lies apart from all that is known, and past the unknown as well: so the earlier teachers who explained it to us have told us.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 23 (PDF p. 39), its mantra 3, page image read twice independently on 2026-11-22 with matching results; the print sets this as one verse in three lines, joining अनुशिष्यादन्यदेव by sandhi, with a comma after अन्यदेव (dropped) and ॥ before इति (kept), and numbers it ॥३॥. Witness: the 1910 Vani Vilas print, printed pp. 42 to 43 (PDF pp. 62 to 63), page images read once: the same words as two verses, 3 ending यथैतदनुशिष्यात् ॥ ३ ॥ and 4 beginning अन्यदेव तद्विदितादथो अविदितादधि । इति शुश्रुम; that is the numbering used here, so this block answers to 1.3 and to 1.4.
@@ -52,7 +52,7 @@ Check: base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra
 यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति ॥  
 तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ७ ॥  
 
-EN (ours): What the eye cannot see, but by which the eyes see: know that alone to be Brahman, not this that people worship here.
+EN (ours): What one cannot see with the eye, but by which one sees the eyes: know that alone to be Brahman, not this that people worship here.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra 6, page image read twice independently on 2026-11-22 with matching results; the print writes चक्षूꣳषि (written ं), and its gloss चक्षूंषि. Witness: the 1910 Vani Vilas print, printed p. 48 (PDF p. 68), page image read once: agrees.

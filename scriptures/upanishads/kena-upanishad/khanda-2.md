@@ -6,7 +6,7 @@ The second khanda of the Kena Upanishad, from the 1911 Panini Office print (*Isa
 यदि मन्यसे सुवेदेति दहरमेवापि नूनं त्वं वेत्थ ब्रह्मणो  
 रूपं यदस्य त्वं यदस्य च देवेष्वथ नु मीमांस्यमेव ते मन्ये विदितम् ॥ १ ॥  
 
-EN (ours): If you think "I know it well", surely you know only a little of Brahman's form, the part of it that is you and the part among the gods; so it still has to be thought through, I think. "I think it is known."
+EN (ours): If you think "I know it well", surely you know only a little of Brahman's form, the part of it that is you and the part among the gods; so it still has to be thought through by you. "I think it is known."
 
 Status: witness-checked  
 Check: base: the 1911 Panini Office print, printed p. 27 (PDF p. 43), its mantra 9 (khanda 2, mantra 1), page image read twice independently on 2026-11-22 with matching results, which run विदितम् onto a third line, joined here to the second. Both readers read देवेस्वथ, with स; it is a misprint (देवेसु is no Sanskrit form): the print's own gloss on the same page spells देवेषु and the witness reads देवेष्वथ, so देवेष्वथ is stored. The base differs at that letter, so the line is witness-checked. Witness: the 1910 Vani Vilas print, printed p. 50 (PDF p. 70), page image read once: agrees apart from two recorded readings of Shankara's text, दभ्रमेवापि for दहरमेवापि (both "a little"; the print's gloss reads "Daharam, little") and यदस्य देवेष्वथ without च; the base readings are kept. The last words, मन्ये विदितम्, are a separate saying in the base print's own English ("I think I know"), and our meaning sets them apart.
@@ -15,7 +15,7 @@ Check: base: the 1911 Panini Office print, printed p. 27 (PDF p. 43), its mantra
 नाहं मन्ये सुवेदेति नो न वेदेति वेद च ।  
 यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ २ ॥  
 
-EN (ours): I do not think "I know it well", nor that I do not know it: I know, and I do not. Whoever among us understands this understands it: not that I do not know, and that I know.
+EN (ours): I do not think that I know it well, and I do not think that I do not know it: I do know it. Whoever among us grasps this grasps it: it is not that I do not know, and yet I know.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 27 (PDF p. 43), its mantra 10 (khanda 2, mantra 2), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 53 (PDF p. 73), page image read once: agrees.
@@ -42,7 +42,7 @@ Check: base: the 1911 Panini Office print, printed p. 29 (PDF p. 45), its mantra
 इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः ॥  
 भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ ५ ॥  
 
-EN (ours): If one knows it here, all is well; if one does not know it here, the loss is great. Seeing it in each and every being, the wise leave this world and become immortal.
+EN (ours): If one knows it here, one has the truth; if one does not know it here, the loss is great. Seeing it in each and every being, the wise leave this world and become immortal.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 30 (PDF p. 46), its mantra 13 (khanda 2, mantra 5), page image read twice independently on 2026-11-22 with matching results; the print closes the khanda with इति द्वितीयः खण्डः ॥२॥, not stored. Witness: the 1910 Vani Vilas print, printed p. 59 (PDF p. 79), page image read once: agrees.

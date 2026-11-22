@@ -45,7 +45,7 @@ Check: base: the 1911 Panini Office print, printed p. 41 (PDF p. 57), its mantra
 ## 4.6
 तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाऽभि हैनं सर्वाणि भूतानि संवाञ्छन्ति ॥ ६ ॥  
 
-EN (ours): Its name is Tadvana, the one held dear; it should be worshipped as Tadvana. Whoever knows it so, all beings hold dear.
+EN (ours): Its name is Tadvana, the one held dear; it should be worshiped as Tadvana. Whoever knows it so, all beings hold dear.
 
 Status: print-checked  
 Check: base: the 1911 Panini Office print, printed p. 41 (PDF p. 57), its mantra 31 (khanda 4, mantra 6), page image read twice independently on 2026-11-22 with matching results; the avagraha in वेदाऽभि follows the print. Witness: the 1910 Vani Vilas print, printed p. 71 (PDF p. 91), page image read once: agrees, writing वेदाभि without the avagraha.

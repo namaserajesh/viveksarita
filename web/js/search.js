@@ -52,6 +52,11 @@ function load() {
 // search data, from the registry (docs/texts.json), so this file keeps no list of texts.
 const number = (t) => t.trim().replace(/\s*[:\s]\s*/g, '.').replace(/\.{2,}/g, '.').replace(/\.+$/, '');
 const NUMBER = /^\d+(\.\d+)*[a-z+\d]*$/;   // what a verse number looks like once typed forms are folded
+// A block holding a run of verses ("1.3-4", "11.11.12-13") answers each number in the run.
+const inRun = (n, num) => {
+  const r = /^(.*\.)?(\d+)-(\d+)$/.exec(n), p = /^(.*\.)?(\d+)$/.exec(num);
+  return !!(r && p) && (r[1] || '') === (p[1] || '') && +p[2] >= +r[2] && +p[2] <= +r[3];
+};
 function jumps(d, q) {
   const exact = d.v.filter((v) => v.ref === q);
   if (exact.length) return { hits: exact };
@@ -62,7 +67,7 @@ function jumps(d, q) {
     const mine = d.v.filter((v) => v.x === text);
     const find = (num) => {
       const hit = mine.filter((v) => v.n === num);
-      return hit.length ? hit : mine.filter((v) => v.n.startsWith(num) && /^[a-z+]/.test(v.n.slice(num.length))).slice(0, 5);
+      return hit.length ? hit : mine.filter((v) => (v.n.startsWith(num) && /^[a-z+]/.test(v.n.slice(num.length))) || inRun(v.n, num)).slice(0, 5);
     };
     let hits = find(n);
     // A text that is a run of chapters in a larger work may be cited by its own count: Vidura's counsel is chapters 33
