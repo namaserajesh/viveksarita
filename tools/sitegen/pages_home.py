@@ -55,6 +55,8 @@ def wheel_topics(lib):
         bad = [t for t in ids if lib.nodes.get(t, {}).get('type') != 'concept']
         if not ids or bad:
             raise BuildError(f'wheel-topics.tsv line {n}: {"unknown topic " + ", ".join(bad) if bad else "no topics"}')
+        if len(set(ids)) != len(ids):
+            raise BuildError(f'wheel-topics.tsv line {n}: a topic is listed twice for {sid}')
         out[sid] = [t[2:] for t in ids]
     return out
 

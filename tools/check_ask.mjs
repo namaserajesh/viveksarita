@@ -130,7 +130,7 @@ const WHEEL = [
   ['shraddha', 'Is there really a God, or is it all made up?', ['daiva']],
   ['shraddha', 'god is there or not', ['daiva']],
   ['shraddha', 'i dont believe in god', ['daiva']],
-  ['shraddha', 'my faith is shaking', ['daiva']],
+  ['shraddha', 'my faith in god is shaking', ['daiva']],
   ['shraddha', 'I doubt God exists', ['daiva']],
   ['shraddha', 'does bhagwan really exist', ['daiva']],
   ['bhakti', 'how do I pray', []],
