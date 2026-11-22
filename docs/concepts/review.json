@@ -160,6 +160,61 @@
     "reason": "Brihadaranyaka 5.2.3 re-based on the 1916 print (f8e2e46), which reads दाम्यत; the tag's verdict stands, only its evidence word follows the stored text (Rajesh Namase, 2026-11-21: yes to the repair pass)",
     "to_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
     "verse": "v:Brihadaranyaka Upanishad 5.2.3"
+   },
+   {
+    "concept": "anitya",
+    "evidence": "कदाचिच्चलते लक्ष्मीः",
+    "from_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
+    "kind": "withdraw",
+    "line": 32,
+    "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+    "row": "v:Chanakya 1.7\tanitya\tकदाचिच्चलते लक्ष्मीः\taccepted\tFortune is fickle.\tFortune is fickle.\n",
+    "to_sha256": "1d07128a17572cfc40c06e13b84297621ddcf0ecd2f6d69c9fa3c99cb9ed4bd0",
+    "verse": "v:Chanakya 1.7"
+   },
+   {
+    "concept": "artha",
+    "evidence": "अर्थो हि लोके मनुषस्य बन्धुः",
+    "from_sha256": "1d07128a17572cfc40c06e13b84297621ddcf0ecd2f6d69c9fa3c99cb9ed4bd0",
+    "kind": "withdraw",
+    "line": 154,
+    "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+    "row": "v:Chanakya 15.5\tartha\tअर्थो हि लोके मनुषस्य बन्धुः\taccepted\tWealth is a man's real kin.\tWealth alone is a man's kin.\n",
+    "to_sha256": "2be1c56679aa4f9200efb23dec804de2398a397909eddfe11a9d9bea2cb1e4de",
+    "verse": "v:Chanakya 15.5"
+   },
+   {
+    "concept": "mitra",
+    "evidence": "दारिद्र्यभावाद्विमुखं च मित्रं",
+    "from_sha256": "2be1c56679aa4f9200efb23dec804de2398a397909eddfe11a9d9bea2cb1e4de",
+    "kind": "withdraw",
+    "line": 202,
+    "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+    "row": "v:Chanakya 2.14\tmitra\tदारिद्र्यभावाद्विमुखं च मित्रं\taccepted\tA friend who turns away in poverty burns.\tFriend who turns away in poverty.\n",
+    "to_sha256": "bdc5ccfb541ed419bc28de7a851c2b7253a9359ae32f02cade7ca6260b7e7ec2",
+    "verse": "v:Chanakya 2.14"
+   },
+   {
+    "concept": "vak",
+    "evidence": "वाक्शल्यं मनसो जरा",
+    "from_sha256": "bdc5ccfb541ed419bc28de7a851c2b7253a9359ae32f02cade7ca6260b7e7ec2",
+    "kind": "withdraw",
+    "line": 243,
+    "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+    "row": "v:Chanakya 4.17\tvak\tवाक्शल्यं मनसो जरा\taccepted\tHarsh words wear down the mind.\tHarsh words age the mind.\n",
+    "to_sha256": "86f83ef713742ff2fbe4d31c9cfa94340703644605690c8f5ed41146eb367b9b",
+    "verse": "v:Chanakya 4.17"
+   },
+   {
+    "concept": "dana",
+    "evidence": "वृथा दानं समर्थस्य",
+    "from_sha256": "86f83ef713742ff2fbe4d31c9cfa94340703644605690c8f5ed41146eb367b9b",
+    "kind": "withdraw",
+    "line": 261,
+    "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+    "row": "v:Chanakya 5.16\tdana\tवृथा दानं समर्थस्य\taccepted\tA gift to the well-off is wasted.\tGift to the well-off is wasted.\n",
+    "to_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+    "verse": "v:Chanakya 5.16"
    }
   ],
   "samples": {
@@ -237,7 +292,7 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
+  "tags_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
   "threshold": 0.9
  },
  "baseline": {

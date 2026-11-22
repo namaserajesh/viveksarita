@@ -571,6 +571,11 @@ def build_lexicon(nodes):
     return out
 
 
+def _evidence_norm(s):
+    """Devanagari letters only, without dandas, avagraha or joiners: how concept_review.py compares evidence with a verse."""
+    return re.sub(r'[^\u0900-\u097f]|[\u0964\u0965\u093d\u200c\u200d]', '', s)
+
+
 def build_concepts(nodes, edges, by_text):
     vocab = os.path.join(ROOT, 'docs', 'concepts', 'vocabulary.tsv')
     tags = os.path.join(ROOT, 'docs', 'concepts', 'tags.tsv')
@@ -599,6 +604,12 @@ def build_concepts(nodes, edges, by_text):
             vid, cid = f[0], f'k:{f[1]}'
             if vid not in nodes or cid not in nodes:
                 fail(f'docs/concepts/tags.tsv:{n}: unknown verse or concept: {f[0]} {f[1]}'); continue
+            # The audited evidence must still be in the verse: a later change of the text (a print check, a re-base)
+            # that drops it leaves a tag nobody has judged against the new words. Mend it with concept_review.py
+            # repair (one changed sign) or withdraw it (concept_review.py withdraw), then retag if it still fits.
+            if len(f) < 3 or _evidence_norm(f[2]) not in _evidence_norm(nodes[vid].get('sa', '')):
+                fail(f'docs/concepts/tags.tsv:{n}: the evidence {f[2]!r} for {f[1]} no longer occurs in {f[0]}; '
+                     'repair or withdraw the tag (tools/concept_review.py)'); continue
             if not nodes[vid]['guide_ok']:
                 skipped += 1; continue  # never offer a line flagged for caste, gender, threats or insult as guidance
             edges.append({'s': vid, 't': cid, 'type': 'teaches', 'basis': 'reviewed', 'src': f'docs/concepts/tags.tsv:{n}'})

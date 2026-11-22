@@ -16,8 +16,13 @@ adjudicate courtroom (Rajesh Namase, 2026-11-15), run with `tools/concept_review
 passed audit of that exact file. When a verse's stored text changes after the audit (a re-based reading),
 `concept_review.py repair <verse id> <concept> <new evidence> <reason>` mends that one tag's evidence word: nothing
 else may change, the new word must occur in the verse, and the repair and the file's new SHA-256 are recorded under
-`audit.repairs` in `review.json`. The new word must be one Devanagari word one sign (a letter or vowel mark) away from the old, and the
-graph must be current. A rerun of an earlier append pass undoes the logged repairs before it compares its base. A
+`audit.repairs` in `review.json`. The new word must be one Devanagari word one sign (a letter or vowel mark) away from the old.
+When the change is bigger (a print check rewrote the line), `concept_review.py withdraw <verse id> <concept> <reason>`
+removes that one tag instead, only if its evidence no longer occurs in the verse; the removed row is logged in the same
+`audit.repairs` history (kind `withdraw`), and a tag that still fits comes back only through a retag pass. Both steps read
+the verse text from the source files through `build_graph.py`, and `build_graph.py` now fails while any accepted tag's
+evidence is missing from its verse, so a text change can no longer leave a stale tag shipping (2026-11-22, after the
+Chanakya print check). A rerun of an earlier append pass undoes the logged repairs and withdrawals before it compares its base. A
 full rerun of `adjudicate` reads the work directory's proposals, which still quote the old word, so it would refuse
 the repaired tag: repeat the repair after any full rerun. A flagged verse gets an idea only when its flag is purely about who may
 hear it (religion-specific, private counsel, devotional); every verse flagged for what it says (caste,
