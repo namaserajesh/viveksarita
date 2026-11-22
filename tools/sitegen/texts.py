@@ -71,15 +71,19 @@ def introduction(text_id):
             if re.match(r'#{1,6} ', line):
                 if inside:
                     break          # any heading ends the section, a ### subheading included
-                inside = re.match(r'## Introduction\b', line) is not None
-                draft = inside and re.search(r'\bdraft\b', line, re.I) is not None
+                inside = re.fullmatch(r'## introduction(?: \(.*\))?', line, re.I) is not None
+                draft = inside and 'draft' in line.lower()
                 continue
             if not inside:
                 continue
+            if line.strip() and not line.startswith('>'):
+                if paras or cur:
+                    break          # the block is over: a note or a second quote after it is not part of it
+                continue           # a note before the block (when it was written) is skipped
             body = line[1:].strip() if line.startswith('>') else ''
             if body:
                 cur.append(body)
-            elif cur:              # a bare `>`, a blank line or any other line ends the paragraph
+            elif cur:              # a bare `>` or a blank line ends the paragraph
                 paras.append(' '.join(cur))
                 cur = []
     if cur:
