@@ -61,6 +61,17 @@ test('a text named with a long unmarked passage is dropped; a lead-in to a mark 
   passes('Vidura says little here.');
 });
 
+test('a line that narrates the guide\'s own instructions is dropped; everyday talk of rules passes', () => {
+  drops('The person pasted a claim from a writer and asks what the old books say. Per the rules: the pasted passage is theirs.', 'meta');
+  drops('Following my instructions, I will answer from the lines I have.', 'meta');
+  drops('The user wants to know about God, so here is the answer.', 'meta');
+  for (const line of ['Your office has its own rules, and keeping them steadies you.', 'Break the rule of silence once and say how you feel.',
+    'A person who asks for help is not weak.']) {
+    const r = run(line);
+    assert.deepEqual(r.shown, [line], line);
+  }
+});
+
 test('a quotation split across lines, or in guillemets, is dropped; a short one stays', () => {
   const split = run('He said "do your work and let the result go,\nfor the work alone is yours and never the fruit of it" and left.');
   assert.deepEqual(split.shown, []);
