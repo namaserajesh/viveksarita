@@ -201,7 +201,10 @@ def check_readme(readme):
             section = 'A' if ('index a' in h or 'debate index' in h) else None
         if not row.startswith('|'):
             continue
-        refs = re.findall(r'\*\*(\d+(?:\.\d+){0,2})\*\*', row) or [c.strip() for c in row.split('|') if c.strip() in V and not c.strip()[:1].isdigit()]
+        # A text numbered by verse alone (the Niti and Vairagya Shatakas: **31**) is cited by a bare bold number; it counts
+        # only where the folder has a verse with that key, so a bold number in another README stays text.
+        refs = (re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', row) or [r for r in re.findall(r'\*\*(\d+)\*\*', row) if r in V]
+                or [c.strip() for c in row.split('|') if c.strip() in V and not c.strip()[:1].isdigit()])
         cells = [c for c in row.split('|') if re.search(r'[ऀ-ॿ]{4,}', c)]
         if not refs or not cells:
             continue
@@ -223,14 +226,16 @@ def check_readme(readme):
 
 def index_refs(readme):
     """References in a README's Index A (or the Gita's debate index) and Index B."""
-    names = {k for k in verses(os.path.dirname(readme)) if not k[:1].isdigit()}
+    V = verses(os.path.dirname(readme))
+    names = {k for k in V if not k[:1].isdigit()}
     out, section = {'A': set(), 'B': set()}, None
     for line in open(readme, encoding='utf-8'):
         if line.startswith('## '):
             h = line.lower()
             section = 'A' if ('index a' in h or 'debate index' in h) else 'B' if 'index b' in h else None
         elif section and line.startswith('|'):
-            out[section].update(re.findall(r'\*\*(\d+(?:\.\d+){0,2})\*\*', line))
+            out[section].update(re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', line))
+            out[section].update(r for r in re.findall(r'\*\*(\d+)\*\*', line) if r in V)
             out[section].update(c.strip() for c in line.split('|') if c.strip() in names)
     return out
 

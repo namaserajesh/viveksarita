@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Bhartrihari's Vairagya Shataka, all 113 verses of K. T. Telang's 1874 print, in the Reading Room and unreleased (preview
+  builds only), with our own meanings and caution lines; two independent reads of the page images (99 verses
+  print-checked, 13 witness-checked, 1 doubtful after review), compared verse by verse with the 1899 Nirnaya Sagar print, and 12
+  proposed guide lines (Rajesh Namase, 2026-11-22). A text may now have no painted cover (`cover: null`), and
+  `check_index.py` reads bare bold verse numbers for a text numbered by verse alone.
 - Bhartrihari's Niti Shataka, 110 verses in 11 sections (`scriptures/niti/niti-shataka/`; Rajesh Namase, 2026-11-22:
   his Mama's sources, the Niti Shataka first). Base: K. T. Telang's 1874 print (Bombay Sanskrit Series 11, archive.org
   `dli.granth.78136_202305`, public domain), transcribed from the page images and read twice independently: 107 verses
