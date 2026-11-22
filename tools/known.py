@@ -11,7 +11,7 @@ INDEX = {
     'Chanakya 5.12 sandhi': 'Index A and MAP quote the popular split form वह्निः; the verse reads '
                             'वह्निर्नास्ति (sandhi). Kept so the line reads as people know it.',
     'Vidura 5.33.17 ambiguous': 'Its second line recurs in 5.33.15+6, a passage outside the critical '
-                                'text (single-source); cite 5.33.17.',
+                                'text (never for Index A); cite 5.33.17.',
     'Brihadaranyaka Upanishad 4.4.5 flagged': 'its flag covers the part from पापकारी पापो भवति on; Index A quotes '
                                               'only the first two sentences, to साधुर्भवति.',
     'Katha Upanishad 1.2.2 flagged': 'its flag covers only the last quarter (मन्दः, "the fool"); Index A quotes '
@@ -28,7 +28,6 @@ INDEX = {
 _PROSE = 'prose, no meter'
 _REFRAIN = 'the refrain चरैवेति added to an 8-syllable line pair (16 + 4)'
 METER = {
-    ('8.49.70 (vulgate 8.72.87)', 10): 'a doubtful reading (Status: doubtful), awaiting a print check',
     ('Aitareya Brahmana 7.15, verse 3', 20): _REFRAIN,
     ('Aitareya Brahmana 7.15, verse 4', 20): _REFRAIN,
     ('Aitareya Brahmana 7.15, verse 5', 20): _REFRAIN,

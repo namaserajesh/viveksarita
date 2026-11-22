@@ -147,12 +147,12 @@ Check: agrees with the critical edition.
 
 ## 12.46.22 (vulgate 12.45.22)
 चातुर्विद्यं चातुर्होत्रं चातुराश्रम्यमेव च ।  
-राजधर्मांश्चि निखिलान्पृच्छैनं पृथिवीपते ॥12.46.22॥  
+राजधर्मांश्च निखिलान्पृच्छैनं पृथिवीपते ॥12.46.22॥  
 
-EN (ours): Ask him, lord of the earth, about the four kinds of learning, the four priestly offices and the four stages of life, and the duties of kings in full [reading uncertain: राजधर्मांश्चि is not a word; read as राजधर्मांश्च, "and the duties of kings"].
+EN (ours): Ask him, lord of the earth, about the four kinds of learning, the four priestly offices and the four stages of life, and the duties of kings in full.
 
-Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; line 2: राजधर्मांश्चि is not a word (probably राजधर्मांश्च, "and the duties of kings"); the critical edition has a different line here, so no witness settles it; reading uncertain.
+Status: print-checked  
+Check: the base wording differs from the critical edition in at least one line; base reading kept; line 2: corrected राजधर्मांश्चि -> राजधर्मांश्च from the Kumbakonam print (Shanti 45.22, read twice independently), which the block now matches; the critical edition has a different line here.
 
 ## 12.46.23 (vulgate 12.45.23)
 तस्मिन्नस्तमिते भीष्मे कौरवाणां धुरंधरे ।  
@@ -298,12 +298,12 @@ Check: small differences from the critical edition (spelling, one word or an end
 
 ## 12.54.37 (vulgate 12.53.37)
 तस्माद्वक्तव्यमेवेदं त्वयाऽवश्यमशेषतः ।  
-धर्मं शुश्रूषमाणेभ्यः पृष्टेन न सता पुनः ॥12.54.37॥  
+धर्मं शुश्रूषमाणेभ्यः पृष्टेन च सता पुनः ॥12.54.37॥  
 
-EN (ours): So, now that you are asked, you must surely tell all of this, in full, to those who wish to hear dharma, as a good man would [reading uncertain: the critical edition reads च, "and when asked"].
+EN (ours): So, being good and being asked, you must surely tell all of this, in full, to those who wish to hear dharma.
 
-Status: doubtful  
-Check: line 2 ends पृष्टेन न सता पुनः where the critical edition reads pṛṣṭena ca satā punaḥ; the base's न makes no clear sense, and no Sanskrit witness for the vulgate settles it; base reading kept; reading uncertain.
+Status: print-checked  
+Check: line 2: corrected पृष्टेन न सता पुनः -> पृष्टेन च सता पुनः from the Kumbakonam print (Shanti 53.37, read twice independently), which the block now matches and which agrees with the critical edition (pṛṣṭena ca satā punaḥ).
 
 ## 12.54.38 (vulgate 12.53.38)
 वक्तव्यं विदुषा चेति धर्ममाहुर्मनीषिणः ।  

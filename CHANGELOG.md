@@ -436,6 +436,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Vidura Niti and Krishna Niti: the 22 `doubtful` verses checked against page images of two public-domain prints, the
+  Kumbakonam edition (1906 to 1907) and the Bombay 1901 edition with Nilakantha's commentary, each page read twice
+  independently and both reads logged in the two READMEs. Seven Krishna Niti blocks corrected from the Kumbakonam
+  print, which the base pages follow (8.49.2 शंस, 8.49.70 ह्ययं and स्त्वत्तो, 2.14.17 line 3, the doublet after
+  2.16.4 क्षयः, 12.46.22, 12.54.37 च, 12.82.30ef यादवाः, 12.223.17 कामार्थे); 2.14.17ab now heads as 2.14.17. Twelve
+  verses became `print-checked` (three Vidura, nine Krishna) and 5.29.24d `witness-checked`; nine stay `doubtful`,
+  each Check line saying what remains open. Vidura 5.38.41 has a new meaning from Nilakantha's gloss. The stale meter
+  exception for 8.49.70 is removed.
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the

@@ -84,15 +84,15 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn and Katha 1.1.20 and 1.1.21:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, and the Mahabharata print check:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
 | Bhagavad Gita (701 blocks, with the unnumbered 13.0) | 686 | 5 (18.36, 18.37, 18.51 to 18.53: grouped in GRETIL, not compared one to one) | 10 (the alternate readings in its README, 18.68 first) | 0 |
 | Uddhava Gita | 1,040 | 0 | 0 | 0 |
 | Chanakya Niti | 253 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 50 (the second copy differs and the 1905 print is not yet checked, or the reading is uncertain) | 0 |
-| Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |
-| Krishna Niti (570 blocks, two builds) | 505 | 51 (blocks with a line outside the critical text) | 14 (reading uncertain, Karna 8.49.70 from the meter check, and 2.17.5 and 12.54.37 after review) | 0 |
+| Vidura Niti | 525 | 25 (passages outside the critical text) | 5 (meaning uncertain; four are vulgate variants in both prints, see its README) | 3 (5.33.15+2, 5.33.15+6, 5.38.41: Kumbakonam and Bombay 1901 prints, read twice, 2026-11-22) |
+| Krishna Niti (570 blocks, two builds) | 506 | 51 (blocks with a line outside the critical text) | 4 (8.49.27, 8.49.46cdef and 8.49.53ab, whose words the print shares; 2.14.12cd+13ab, one conjunct read two ways) | 9 (the Kumbakonam print, read twice, 2026-11-22; seven blocks corrected from it) |
 | Vedic selection | 33 | 0 | 0 | 21 (every Upanishad line but Katha 1.1.20, 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |

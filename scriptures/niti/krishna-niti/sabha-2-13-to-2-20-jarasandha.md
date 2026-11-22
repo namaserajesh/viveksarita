@@ -476,7 +476,7 @@ Check: the other lines show small differences from the critical edition (spellin
 EN (ours): Know that Jarasandha, son of Brihadratha, is such a man, bull of the Bharatas; a hundred and one royal houses do not stand against him [reading uncertain: the verb is not a known form; it seems to mean "fight back"].
 
 Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; line 2: प्रत्यत्युद्ध्यन्त is not a known form and no witness gives the word (the critical edition reads anurudhyante, "obey"); reading uncertain.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; line 2: प्रत्यत्युद्ध्यन्त is not a known form and no witness gives the word (the critical edition reads anurudhyante, "obey"); reading uncertain. Print check 2026-11-22: the Kumbakonam print (Sabha 15.19) has no त् after प्रत्य, so the base's extra syllable is a slip and the print's verb is the imperfect of prati-yudh, "fought back"; but the two independent reads differ on the next conjunct (first read प्रत्ययुद्ध्यन्त, second read प्रत्ययुध्यन्त) and on line 1 (तद्विद्धि or ताद्विद्धि), so the word is not corrected and the block stays doubtful until a clearer scan or a second print settles the conjunct.
 
 ## 2.14.13cd (vulgate 2.15.20)
 तस्मादिह बलादेव साम्राज्यं कुरुते हि सः ॥2.14.13cd॥  
@@ -515,15 +515,15 @@ EN (ours): So Jarasandha has brought them all under his sway, nearly a hundred; 
 Status: witness-checked  
 Check: agrees with the critical edition.
 
-## 2.14.17ab (vulgate 2.15.24)
+## 2.14.17 (vulgate 2.15.24)
 तण्डुलप्रस्थके राजा कपर्दिनमुपासते ।  
 प्रोक्षितानां प्रमृष्टानां राज्ञां पशुपतेर्गृहे ।  
-पशूनामिव प्रमृष्टानां राज्ञां पशुपतेर्गृहे ॥2.14.17ab॥  
+पशूनामिव का प्रीतिर्जीविते भरतर्षभ ॥2.14.17॥  
 
-EN (ours): The king worships Kapardin (Shiva) at Tandulaprasthaka [reading uncertain]; the kings are sprinkled and wiped clean in the house of Pashupati, like beasts for sacrifice [the third line repeats the second; the critical edition's line instead asks what joy is left to them, like beasts].
+EN (ours): The king worships Kapardin (Shiva) at Tandulaprasthaka; for the kings sprinkled and wiped clean in the house of Pashupati, like beasts for sacrifice, what joy is there in life, bull of the Bharatas?
 
-Status: doubtful  
-Check: the other lines differ from the critical edition in wording; base reading kept; line 1 of this block is not in the critical edition (in the CE apparatus); the base marks line 1 with quote marks as an added passage; line 3 repeats the second half of line 2 after पशूनामिव and is a syllable over the meter; the critical edition has instead 2.14.17cd (paśūnām iva kā prītir, "what joy in life, as for beasts"); reading uncertain.
+Status: print-checked  
+Check: the other lines differ from the critical edition in wording; base reading kept; line 1 of this block is not in the critical edition (in the CE apparatus); the base, like the Kumbakonam print, marks line 1 with quote marks as an added passage; line 3 corrected from पशूनामिव प्रमृष्टानां राज्ञां पशुपतेर्गृहे (a garbled repeat of line 2, a syllable over the meter) to पशूनामिव का प्रीतिर्जीविते भरतर्षभ from the Kumbakonam print (Sabha 15.24, read twice independently), which the block now matches; it opens as the critical edition's 2.14.17cd does (paśūnām iva kā prītir), so the heading now names the whole of 2.14.17.
 
 **Do not use in groups:** religion-specific (Shiva, Pashupati) and kings readied like sacrificial beasts.
 
@@ -594,13 +594,13 @@ Status: witness-checked
 Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1 has संयोगे (in the encounter) where the critical edition reads saṃyuge (in battle), and line 2 reads सङ्गत्या जायतेऽसाम्यं (meeting produces inequality) where it reads saṃśayo jāyate sāmye (when they are equal, the outcome is in doubt).
 
 ## Not in the critical edition (after 2.16.4; vulgate 2.17.5)
-अनयस्यानुपायस्य संयुगे परमः क्षयटः ।  
+अनयस्यानुपायस्य संयुगे परमः क्षयः ।  
 संशयो जायते साम्याज्जयश्च न भवेद्द्वयोः ॥  
 
-EN (ours): Bad policy without the right means, in battle, ends in ruin [reading uncertain: क्षयटः is not a word; read as क्षयः, "ruin"]; when the sides are equal the outcome is in doubt, and both cannot win.
+EN (ours): Bad policy without the right means, in battle, ends in utter ruin; when the sides are equal the outcome is in doubt, and both cannot win.
 
-Status: doubtful  
-Check: a doublet of 2.16.4, which the critical edition has only once (the block above); never use in Index A; line 1: क्षयटः is not a word and is a syllable over the meter; the likely reading is क्षयः (ruin), which Ganguli's "ends in defeat or destruction" supports, but no Sanskrit witness gives the line, so the base reading is kept (it was corrected on Ganguli alone until the stage 5 review); reading uncertain.
+Status: print-checked  
+Check: a doublet of 2.16.4, which the critical edition has only once (the block above); never use in Index A; line 1: corrected क्षयटः -> क्षयः (ruin; the stray syllable put the line one over the meter) from the Kumbakonam print (Sabha 17.5, read twice independently), which the block now matches; Ganguli's "ends in defeat or destruction" agrees (the stage 5 review had withdrawn a correction made on Ganguli alone; the print is the Sanskrit witness it lacked).
 
 ## 2.16.5 (vulgate 2.17.6)
 ते वयं नयमास्थाय शत्रुदेशसमीपगाः ।  
