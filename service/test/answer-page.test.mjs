@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { streamAnswer, makeAsker, choiceStore, addTurn, MAX_TURNS } from '../../web/js/ask-service.js';
+import { streamAnswer, makeAsker, choiceStore, addTurn, MAX_TURNS, serviceProbe } from '../../web/js/ask-service.js';
 import { crisisIndex, indexAsk } from '../../web/js/ask.js';
 import { makeAsk, handleRequest, MAX_TURNS as SERVICE_TURNS } from '../ask.mjs';
 
@@ -106,7 +106,7 @@ function memoryStorage() { const m = new Map(); return { getItem: (k) => (m.has(
 
 // A stand-in for home.js's drawing: records each call. `endAccepts` decides what ui.end accepts (the real page accepts
 // a reply that writeGuide can draw).
-function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firstMs, endMs, log } = {}) {
+function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firstMs, endMs, log, here = true } = {}) {
   const storage = memoryStorage();
   const s = choiceStore(() => storage);
   if (choice) s.choose(choice);
@@ -121,7 +121,8 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
     lines: (A, q, lines, opts, first) => { calls.push(['lines', lines.length]); firsts.push([q, 'lines', first]); return true; },
     end: (A, q, lines, opts, first) => { calls.push(['end', lines.length]); firsts.push([q, 'end', first]); return endAccepts; },
   };
-  const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(D); }, ui, firstMs, endMs, log });
+  const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(D); }, ui, firstMs, endMs, log,
+    probe: async () => here });
   return { asker, calls, firsts, fetchFn, loads: () => loads };
 }
 const kinds = (calls) => calls.filter((c) => c[0] !== 'busy').map((c) => c[0]);
@@ -144,9 +145,36 @@ test('a crisis phrase is answered on the device and never sent, whatever the cho
 test('before a choice nothing is sent: the choice is shown, and the question waits for it', async () => {
   const h = harness({ choice: null });
   assert.equal(await h.asker.ask('I was fired today'), 'choose');
-  assert.deepEqual(h.calls, [['choose', 'I was fired today']]);
+  assert.deepEqual(kinds(h.calls), ['choose']);
   assert.equal(h.fetchFn.calls.length, 0);
   assert.equal(h.loads(), 0);
+});
+
+test('with no answer service behind the page, no choice is offered: the device answers, with no note, and nothing is stored', async () => {
+  const h = harness({ choice: null, here: false });
+  assert.equal(await h.asker.ask('I was fired today'), 'device');
+  assert.deepEqual(h.calls.filter((c) => c[0] !== 'busy'), [['device', false]]);
+  assert.equal(h.fetchFn.calls.length, 0);
+});
+
+test('the probe: only the service\'s own 405 counts; a clear answer is kept, a network failure is not', async () => {
+  const reply = (status, body, type = 'application/json') => async () => ({ status, headers: { get: () => type }, json: async () => body });
+  const counted = (fn) => { const f = async (...a) => { f.n++; return fn(...a); }; f.n = 0; return f; };
+  const service = counted(reply(405, { error: 'method' }));
+  const p = serviceProbe({ fetchFn: service, url: 'api/ask' });
+  assert.equal(await p(), true);
+  assert.equal(await p(), true);
+  assert.equal(service.n, 1, 'asked once a visit');
+  for (const [status, body, type] of [[404, null, 'text/html'], [501, null, 'text/html'], [200, null, 'text/html'], [405, { error: 'other' }]]) {
+    assert.equal(await serviceProbe({ fetchFn: reply(status, body, type), url: 'api/ask' })(), false, `status ${status}`);
+  }
+  let up = false;
+  const flaky = counted(async () => { if (!up) throw new TypeError('network'); return reply(405, { error: 'method' })(); });
+  const q = serviceProbe({ fetchFn: flaky, url: 'api/ask' });
+  assert.equal(await q(), false);
+  up = true;
+  assert.equal(await q(), true, 'a network failure is not kept');
+  assert.equal(flaky.n, 2);
 });
 
 test('on this device the engine answers and nothing is sent', async () => {

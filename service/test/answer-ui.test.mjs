@@ -103,8 +103,7 @@ test('the full disclosure line goes only on a first answer; a first non-answer g
   assert.equal(second.store.told(), true);
   const third = drawer(storage);
   stream(third, REPLY);
-  assert.equal(byClass(third.body, 'answer-ai-mark')[0].textContent, 'Written by the AI guide');
-  assert.equal(byClass(third.body, 'answer-ai').length, 1, 'one line, never two');
+  assert.equal(byClass(third.body, 'answer-ai').length, 0, 'once told, later answers carry no line about what wrote them');
 });
 
 test('a control that had focus gets it back after a redraw; the first drawing leaves focus on the heading', () => {

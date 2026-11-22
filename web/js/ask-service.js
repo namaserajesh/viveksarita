@@ -5,7 +5,8 @@
 //
 // The order, for every question, typed, a starting point, a follow-up or one carried in the address:
 //   1. the crisis check on the device answers at once, and such a question is never sent;
-//   2. with no choice made yet, the choice is shown and nothing is sent;
+//   2. with no choice made yet, the choice is shown and nothing is sent, but only where the service is there: a page
+//      served with no /api (a plain static server) answers on this device and never offers the AI guide;
 //   3. on this device (chosen, or the service skipped for this visit): the engine as before;
 //   4. AI answers: { q, build, turns } is sent and the reply drawn as it streams. A withdraw, any status but 200, a
 //      reply that is not the stream, a network failure, no first event within 15 s or no end within 60 s: what was
@@ -16,6 +17,7 @@ import { answerFor } from './ask.js';
 export const FIRST_MS = 15000;   // no first event by then: the device answers
 export const END_MS = 60000;     // no end by then: the device answers
 export const MAX_TURNS = 2;      // earlier turns a follow-up carries, as service/ask.mjs accepts
+export const PROBE_MS = 3000;    // the one GET that asks whether the service is here
 
 const CHOICE = 'answer-mode';    // 'ai' or 'device'
 const TOLD = 'answer-ai-told';   // set once the first AI answer on this device has said it was written by an AI guide
@@ -124,7 +126,28 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 // which carries the earlier turns. `load()` returns the Ask data ({ d, ... } as loadAsk gives it); the build id sent is its `d.id`.
 const ANSWERS = 8;
 // `log(why)` hears once why a question the service was asked was answered on the device (home.js passes console.info).
-export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS, log = () => {} }) {
+// Whether the answer service is behind this page, asked once with a GET that carries nothing: the service answers any
+// method but POST with 405 and its own JSON ({ error: 'method' }); a static server answers 404 or 501, and a host that
+// serves a page for every address answers 200 with HTML. A clear answer is kept for the visit; a network failure or no
+// answer within `ms` counts as absent for this question only, so a slow moment does not hide the guide for good.
+export function serviceProbe({ fetchFn, url, ms = PROBE_MS }) {
+  let known = null;
+  return async () => {
+    if (known !== null) return known;
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), ms);
+    try {
+      const res = await fetchFn(url, { method: 'GET', signal: ctl.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
+      let error = '';
+      if (res.status === 405) { try { error = String((await res.json()).error || ''); } catch (e) { /* not the service's JSON */ } }
+      known = res.status === 405 && error === 'method';
+      return known;
+    } catch (e) { return false; } finally { clearTimeout(timer); }
+  };
+}
+
+export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask', firstMs = FIRST_MS, endMs = END_MS, log = () => {},
+  probe = serviceProbe({ fetchFn, url }) }) {
   let asked = 0, skipped = false, turns = [], ctl = null;
   // What the service answered in this visit, by the question and the earlier questions it was sent with, so a
   // follow-up never gets an answer written for another context. A question from the address takes the latest answer
@@ -141,9 +164,15 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     const mine = asked, live = () => mine === asked;
     const early = answerFor(preCrisis, question);
     if (early.crisis) { turns = []; ui.crisis(question, null, early, opts); return 'crisis'; }
-    const choice = store.choice();
-    if (!choice) { ui.choose(question, opts); return 'choose'; }
+    let choice = store.choice();
     ui.busy(true);
+    if (!choice) {
+      const here = await probe();
+      if (!live()) return 'stale';
+      if (here) { ui.busy(false); ui.choose(question, opts); return 'choose'; }
+      log('no answer service behind this page');
+      choice = 'device';   // for this question only; nothing is stored, so a page with the service still offers the choice
+    }
     let A;
     try { A = await load(); } catch (err) { if (live()) { ui.busy(false); ui.failed(err); } return 'failed'; }
     if (!live()) return 'stale';

@@ -22,7 +22,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   from another page is a deliberate ask: site.js keeps its question in sessionStorage as the link is followed
   (`web/js/intent.js`, never a flag in the address, which would travel with a shared link), and the home page asks it
   only when the address holds that question, removing the marker at once. The first AI answer on a device says in one quiet line that an AI guide wrote it from the library's checked
-  lines; later answers, and replies that are not answers, carry a small mark. A withdraw, any status but 200, a reply that is not the stream, a
+  lines; a reply before that which is not an answer carries a plainer line, and later answers carry no line about what wrote them. A withdraw, any status but 200, a reply that is not the stream, a
   network failure, no first event within 15 seconds or no end within 60 seconds discards what was shown and draws
   the device answer with one line saying so; after a 404, 405 or a service with no key the page leaves the service
   alone for the rest of the visit. Under the box, a tick box "Answer on this device" (a switch where the browser
@@ -625,6 +625,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- Later AI answers no longer carry a small "Written by the AI guide" mark. It broke a standing rule (Rajesh Namase:
+  no "written by AI" line under answers; the one required disclosure stays). The one disclosure stays: the first AI
+  answer on a device says once that an AI guide wrote it from the library's checked lines.
+- A page served with no answer service behind it (a plain static server, such as the localhost preview) no longer
+  offers "Answer with AI" and then falls back with "the AI guide could not answer". Before showing the one-time
+  choice, the page asks once with a GET that carries nothing whether the service is there (the service answers any
+  method but POST with 405 and its own JSON); with no service the device answers, no note is shown and nothing is
+  stored, so the same device still gets the choice where the service runs. A clear answer is kept for the visit; a
+  network failure or no answer in 3 seconds counts for that question only (`serviceProbe` in `web/js/ask-service.js`).
 - The `dama` tag on Brihadaranyaka 5.2.3 quoted the word the verse read before it was re-based on the 1916 print
   (दम्यत); its evidence word is now दाम्यत, as the stored text reads. A new `concept_review.py repair` step mends one
   accepted tag's evidence word without a new audit: only that word may change, the file must be the one the last
