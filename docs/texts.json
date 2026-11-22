@@ -469,6 +469,36 @@
      "fy": 0.47
     }
    }
+  },
+  {
+   "id": "Sarvadarshanasangraha",
+   "name": "Sarvadarshanasangraha selection",
+   "short": "Sarvadarshanasangraha",
+   "nav": null,
+   "in_sentence": "the Sarvadarshanasangraha selection",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/darshana/sarvadarshanasangraha",
+   "url": "scriptures/sarvadarshanasangraha",
+   "pigment": "sarvadarshana",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by chapter and number in the 1858 Calcutta print, which numbers nothing: the verses of chapter 1 are counted in the order they appear (1.7 is its seventh verse; 1.12cd the second half of verse 12), and its prose passages are counted separately with a p (1.p3 is the third prose passage).",
+   "blurb": "The materialist view, as Madhava reports it in the 14th century before refuting it: the whole first chapter of his survey of the schools.",
+   "aliases": [
+    "sarvadarshanasangraha",
+    "sarvadarsanasangraha",
+    "sarva darshana sangraha",
+    "sds"
+   ],
+   "layer": "reading",
+   "released": true,
+   "editions": [
+    "bibliotheca-indica-sarvadarshana-1858"
+   ],
+   "cover": null
   }
  ]
 }

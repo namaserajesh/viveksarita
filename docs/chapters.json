@@ -1,4 +1,114 @@
 {
+ "scriptures/darshana/sarvadarshanasangraha/carvaka-darshana.md": {
+  "intro": [
+   "**Context.** Madhava's *Sarvadarshanasangraha* (14th century) surveys the schools of Indian thought, each answered by the next. Its first chapter, चार्वाकदर्शनम्, sets out the materialist (Charvaka or Lokayata) view so that the book can refute it. The school's own works are lost; these passages survive only in summaries by its opponents, and here they are Madhava's report of the view, not the school's own words. Madhava's own voice is the opening question (1.p1) and the closing line (1.p15); everything between states the materialist view as he presents it.",
+   "The whole of chapter 1 (printed pp. 1 to 7 of the 1858 print): 17 verses, numbered by their order of appearance, and 15 prose passages, numbered p1 to p15 in order (see `README.md`). Base: the 1858 Calcutta print (Bibliotheca Indica), transcribed from the page images. Witnesses: Jivananda Vidyasagara's print of 1889 and Abhyankar's edition of 1924. Ingest, check and meanings done 2026-11-22. English: our own meanings. Readable text: only 1.6 is offered as guidance. Quote the Sanskrit with the reference; give our meaning in plain English, as the view Madhava reports."
+  ],
+  "sections": [],
+  "text": "Sarvadarshanasangraha",
+  "title": "Sarvadarshanasangraha 1: the materialist view, as Madhava reports it (chapter 1, whole)",
+  "verses": {
+   "103": {
+    "check": "Page image of the 1858 print, printed p. 3 (leaf n13), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 4): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "113": {
+    "check": "Page image of the 1858 print, printed pp. 3 to 4 (leaves n13, n14), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 4): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "122": {
+    "check": "Page image of the 1858 print, printed p. 4 (leaf n14), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 4): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "130": {
+    "check": "Page image of the 1858 print, printed p. 4 (leaf n14), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. The 1889 print reads स्यादेव मनोरथो for स्यादेष मनोरथो; which is right is not settled, so the passage is `doubtful` and the base reading is kept. Jivananda Vidyasagara's 1889 print (p. 4): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "139": {
+    "check": "Page image of the 1858 print, printed p. 4 (leaf n14), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Reader B read a dot over वि in विजृम्भणम् as an anusvara; a third look takes it for a stray mark, and the 1889 print reads विजृम्भणम्. Jivananda Vidyasagara's 1889 print (p. 4): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "155": {
+    "check": "Page image of the 1858 print, printed pp. 4 to 5 (leaves n14, n15), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Reader B read अनुपदिष्ट; a third look finds no u-sign under न, so the 1858 print reads अनपदिष्ट, stored. The 1889 print reads अनुपदिष्ट; which is right is not settled, so the passage is `doubtful`. The 1858 page ends the line दर्शने- and the next page begins नार्थान्तर. Jivananda Vidyasagara's 1889 print (pp. 4 to 5): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "165": {
+    "check": "Page image of the 1858 print, printed p. 5 (leaf n15), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). The reads differed at two places, both settled for reader B's reading by a third look and by the 1889 print: सकर्तृकत्वं and आचार्य्यैश्चेति. The 1889 print adds च before व्यावर्त्तयितुम्, a word the 1858 print lacks; which is right is not settled, so the passage is `doubtful`. The 1858 print marks a footnote, (१), after आचार्य्यैश्चेति, and gives the verse the teachers' words begin with at the foot of the page (समासमाविनाभावावेकत्र स्तो यदा तदा ...); the mark and the footnote are the editor's and are not stored. Jivananda Vidyasagara's 1889 print (p. 5): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "177": {
+    "check": "Page image of the 1858 print, printed p. 5 (leaf n15), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (pp. 5 to 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "18": {
+    "check": "Page image of the 1858 print, printed p. 2 (leaf n12), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). The 1858 print leaves a gap after देहातिरि, a letter group dropped from the type (both reads saw the gap); देहातिरिक्त is stored as the 1889 print prints it (see the corrections log). The 1889 print reads वितष्टेषु for विनष्टेषु, its own misprint. The words तदिह ... संज्ञास्तीति quote the Brihadaranyaka Upanishad (2.4.12). Jivananda Vidyasagara's 1889 print (p. 2): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "186": {
+    "check": "Page image of the 1858 print, printed p. 5 (leaf n15), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "198": {
+    "check": "Page image of the 1858 print, printed p. 6, lines 1 and 2 (archive.org `in.ernet.dli.2015.553869`, leaf n16), read twice independently on 2026-11-22 with matching results (see the corrections log). The print ends the second line स्वभावात्तद्व्यवस्थितिरिति, the इति closing the quotation in Madhava's prose; it is left off and the visarga restored, as the 1924 print sets it (स्वभावात्तद्व्यवस्थितिः ॥ इति ।). Jivananda Vidyasagara's 1889 print (p. 6, leaf n11): agrees letter for letter. Abhyankar's 1924 edition (p. 13, darshana 1, lines 107 to 108, leaf n179) reads समस्पर्शस्तथानिलः (the air neither hot nor cold to the touch) for शीतस्पर्शस्तथानिलः; which reading is right is not settled, so the verse is `doubtful` and the base reading is kept. Madhava gives the verse with तदुक्तम् (\"so it is said\") as the materialist's answer to the question how the world can vary if no unseen merit shapes it; the prose after it names Brihaspati for the verses that follow, not for this one. Meaning compared with Cowell and Gough, 1882, p. 10."
+   },
+   "208": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "216": {
+    "check": "Page image of the 1858 print, printed p. 6, lines 4 and 5, read twice independently on 2026-11-22 with matching results. Jivananda Vidyasagara's 1889 print (p. 6): agrees. Abhyankar's 1924 edition (p. 13, darshana 1, lines 110 to 111, numbered ॥ १ ॥ among the verses Madhava gives as Brihaspati's): agrees. The first of the verses that Madhava introduces with तदेतत्सर्वं बृहस्पतिनाप्युक्तम् (\"all this Brihaspati too has said\"). Meaning compared with Cowell and Gough, 1882, p. 10."
+   },
+   "227": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Abhyankar's 1924 edition (p. 13, verse 2): agrees, apart from निर्मिता. Jivananda Vidyasagara's 1889 print (p. 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "238": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Abhyankar's 1924 edition (p. 13, verse 3): agrees. Jivananda Vidyasagara's 1889 print (p. 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "249": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. The 1889 print reads मृतामामपि, its own misprint. Abhyankar's 1924 edition (pp. 13 to 14) divides these lines differently: its verse 4 pairs the first line with निर्वाणस्य प्रदीपस्य स्नेहः संवर्धयेच्छिखाम्, and its verse 5 adds गेहस्थकृतश्राद्धेन पथि तृप्तिरवारिता after the second, lines the 1858 print lacks (see the README). Jivananda Vidyasagara's 1889 print (p. 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "260": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Abhyankar's 1924 edition (p. 14, verse 6): agrees. Jivananda Vidyasagara's 1889 print (p. 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "271": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match: the print reads पिवेत्, with व, as both readers saw. Abhyankar's 1924 edition (p. 14, the first half of verse 7) reads यावज्जीवेत्सुखं ... पिबेत्, the same words. Its second half is 1.12cd, stored as its own block. Jivananda Vidyasagara's 1889 print (p. 6): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "281": {
+    "check": "Page image of the 1858 print, printed p. 6, line 15, read twice independently on 2026-11-22 with matching results. The first half of its verse (यावज्जीवेत् ..., the advice to live for pleasure on borrowed money) is stored as its own block, 1.12ab, so that this half keeps its own reference and caution. Jivananda Vidyasagara's 1889 print (p. 6): agrees. Abhyankar's 1924 edition (p. 14, darshana 1, line 123, the second half of the verse he numbers ॥ ७ ॥): agrees. The same half-line closes a popular saying that Madhava quotes in the prose of printed pp. 1 to 2 with another first half, नास्ति मृत्योरगोचरः (\"nothing lies beyond death's reach\"). Meaning compared with Cowell and Gough, 1882, p. 10."
+   },
+   "291": {
+    "check": "Page image of the 1858 print, printed p. 6, lines 16 and 17, read twice independently on 2026-11-22 with matching results. Jivananda Vidyasagara's 1889 print (p. 6): agrees. Abhyankar's 1924 edition (p. 14, darshana 1, lines 124 to 125, numbered ॥ ८ ॥): agrees, apart from word division (गच्छेत्परं). Meaning compared with Cowell and Gough, 1882, p. 10."
+   },
+   "30": {
+    "check": "Page image of the 1858 print, printed p. 2 (leaf n12), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Two worn letters: reader B saw a damaged स्य in दुःखस्य and missed the first द of तस्माद्दुःख; a third look finds the stacked द्दु, and the 1889 print reads दुःखस्य and तस्माद् दुःख. Jivananda Vidyasagara's 1889 print (pp. 2 to 3): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "302": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Abhyankar's 1924 edition (p. 14, verse 9): agrees. Jivananda Vidyasagara's 1889 print (pp. 6 to 7): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "313": {
+    "check": "Page image of the 1858 print, printed p. 6 (leaf n16), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 7): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "324": {
+    "check": "Page image of the 1858 print, printed pp. 6 to 7 (leaves n16, n17), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). The 1858 print reads शिश्नन्त, with no u-sign, and ends the first line प्रकीर्त्तितम without a virama: reader B read both as printed, reader A read शिश्नन्तु and प्रकीर्त्तितम्, and a third look confirms the print. Both are type slips; शिश्नन्तु and प्रकीर्त्तितम् are stored as the 1889 print prints them (see the corrections log). Jivananda Vidyasagara's 1889 print (p. 7): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "335": {
+    "check": "Page image of the 1858 print, printed p. 7 (leaf n17), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 7): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "345": {
+    "check": "Page image of the 1858 print, printed p. 7 (leaf n17), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 7): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "353": {
+    "check": "Page image of the 1858 print, printed p. 7 (leaf n17), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). The tops of the letters in सङ्ग्रहे चार्व्वाक did not print in the 1858 copy; both readers saw only their lower halves. Stored as the 1889 print reads it, with the 1858 print's doubled व where it can be seen. Jivananda Vidyasagara's 1889 print (p. 7): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "48": {
+    "check": "Page image of the 1858 print, printed p. 3 (leaf n13), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match letter for letter. Jivananda Vidyasagara's 1889 print (p. 3): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "61": {
+    "check": "Page image of the 1858 print, printed p. 3 (leaf n13), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Two broken sorts (the ा of प्रामाण्य, the े of प्रतिक्षिप्तत्वेन): reader B marked them unreadable, reader A read them as stored, and the 1889 print agrees. Jivananda Vidyasagara's 1889 print (p. 3): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "7": {
+    "check": "Page image of the 1858 print, printed pp. 1 to 2 (leaves n11, n12), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). The 1858 print reads निःश्रेयमप्रदत्वम्: reader B read the letter after य as म, a third look agrees, and the 1889 print and the book's opening verse (निःश्रेयसनिधिं, p. 1) read निःश्रेयस; stored निःश्रेयस as a corrected misprint (see the corrections log). Reader B read the first letter of बृहस्पति as व, a letter this type barely tells from ब; बृह is stored, as the 1889 print and p. 6 of the 1858 print set it. In देहस्य (p. 2, line 1) and in the folk saying the type is worn; the letters are as the 1889 print reads them. The popular verse it quotes (यावज्जीवं ... कुत इति) is run into the prose here; its second half recurs as 1.12cd. Jivananda Vidyasagara's 1889 print (p. 2): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "72": {
+    "check": "Page image of the 1858 print, printed p. 3 (leaf n13), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). The first letter group of बुद्धि barely printed (reader B saw only its ु); stored as the 1889 print reads it. Reader B read बृहस्पतिः as वृहस्पतिः (see 1.p1). Jivananda Vidyasagara's 1889 print (p. 3): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "83": {
+    "check": "Page image of the 1858 print, printed p. 3 (leaf n13), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match letter for letter. The print sets a dot, not a danda, after राजा; it is not stored. Jivananda Vidyasagara's 1889 print (p. 3): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   },
+   "95": {
+    "check": "Page image of the 1858 print, printed p. 3 (leaf n13), read twice independently on 2026-11-22 (reader A, the ingesting worker; reader B, a fresh-context reader who saw only the page images). Both reads match. Jivananda Vidyasagara's 1889 print (p. 3): agrees, apart from its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक, कर्म्म), word division and punctuation, except as noted. Meaning compared with Cowell and Gough, 1882, chapter 1 (pp. 2 to 11)."
+   }
+  }
+ },
  "scriptures/gita/bhagavad-gita/chapter-01.md": {
   "intro": [
    "47 shlokas. Sanskrit: open gita/gita dataset, cleaned and cross-checked against GRETIL (see `README.md`). English: our own one-line meanings (2026-11-15), checked against the public-domain translations of Telang (1882), Arnold (1885) and Besant (1895). Quote the Sanskrit together with its reference and its meaning."
@@ -10,20 +120,23 @@
    "14": {
     "speaker": "सञ्जय उवाच"
    },
-   "167": {
+   "168": {
     "speaker": "अर्जुन उवाच"
    },
-   "192": {
+   "193": {
     "speaker": "संजय उवाच"
    },
-   "225": {
+   "226": {
     "speaker": "अर्जुन उवाच"
    },
-   "388": {
+   "389": {
     "speaker": "सञ्जय उवाच"
    },
    "5": {
     "speaker": "धृतराष्ट्र उवाच"
+   },
+   "63": {
+    "check": "print the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, printed p. 11, scan leaf 27): agrees, सौमदत्तिस्तथैव च; the print writes समितिंजयः with an anusvara for ञ्, a spelling convention. Recorded variant: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 10, leaf 12) sets सौमदत्तिर्जयद्रथः and notes that the Shridhara-commentary exemplar reads तथैव च, as six of its manuscripts do; the 1910 Vani Vilas print of Shankara's text (archive.org `wg1066`, p. 5) and GRETIL also read जयद्रथः; base reading kept. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 39, leaf 50, page image read once on 2026-11-22: सौमदत्तिस्तथैव च (it writes समितिञ्जयः). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here."
    }
   }
  },
@@ -166,6 +279,9 @@
    },
    "5": {
     "speaker": "अर्जुन उवाच"
+   },
+   "55": {
+    "check": "Gita Press reading kept. Every public-domain print read has असंशयः where we store असंशयम्: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 261, leaf 277), whose commentary glosses असंशयो न संशयोऽत्र विद्यते; the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 265, leaf 267), with no note of another Shridhara reading and Shridhara's gloss असंशयः; the 1910 Vani Vilas print (`wg1066`, p. 236); and GRETIL. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 385, leaf 404, page image read once on 2026-11-22: मामेवैष्यस्यसंशयम्, agreeing with the stored text. Under the README's rule that the Gita Press reading wins, the stored असंशयम् is kept and the public-domain reading असंशयः is a recorded variant. Witness-checked: the Gita Press print was read once."
    }
   }
  },
@@ -212,31 +328,41 @@
    "120": {
     "speaker": "अर्जुन उवाच"
    },
-   "291": {
+   "131": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 328, leaf 334) sets पश्यामि त्वा and notes श्रीधरटीकामूलादर्शपुस्तकेषु त्वामिति पाठः. Recorded variant of Shankara's and Madhusudana's text: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 321, leaf 337), whose commentary glosses त्वा त्वां, and GRETIL read त्वा; base reading kept. Both prints write सर्वतोनन्तरूपम् without the avagraha. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 528, leaf 547, page image read once on 2026-11-22: त्वां, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once."
+   },
+   "172": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 330, leaf 336) sets रूपमिदं तवोग्रं and notes रूपमुग्रं तवेदमिति श्रीधरटीकामूलपाठः, the reading of nine of its manuscripts too. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 323, leaf 339) and GRETIL read रूपमिदं तवोग्रं, the 1896 print noting रूपमुग्रं तवेदं in four manuscripts (ख घ छ झ); base reading kept. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 532, leaf 551, page image read once on 2026-11-22: रूपमुग्रं तवेदं, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once."
+   },
+   "183": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 331, leaf 337) sets अमी हि त्वा and notes that the Shridhara-commentary text reads त्वाम्. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 324, leaf 340) sets त्वा, with a footnote numeral over the word (not an anusvara) giving त्वां from three manuscripts (क ख झ); GRETIL reads त्वा; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes अमी हि त्वां सुरसङ्घा विशन्ति (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 532, leaf 551, page image read once on 2026-11-22: त्वां, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once."
+   },
+   "294": {
+    "check": "Gita Press reading kept. Every public-domain print read has ऋतेऽपि त्वा where we store त्वां: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 329, leaf 345), with a footnote numeral over त्वा giving त्वां from two manuscripts (क ख); the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 336, leaf 342), with no note of another Shridhara reading, and Shridhara's commentary quotes ऋतेऽपि त्वा; and GRETIL. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 540, leaf 559, page image read once on 2026-11-22: ऋतेऽपि त्वां, agreeing with the stored text. Under the README's rule that the Gita Press reading wins, the stored त्वां is kept and त्वा is a recorded variant. Witness-checked: the Gita Press print was read once.",
     "speaker": "श्रीभगवानुवाच"
    },
-   "328": {
+   "332": {
     "speaker": "सञ्जय उवाच"
    },
-   "339": {
+   "343": {
     "speaker": "अर्जुन उवाच"
    },
    "38": {
     "speaker": "श्रीभगवानुवाच"
    },
-   "450": {
+   "454": {
     "speaker": "श्रीभगवानुवाच"
    },
-   "481": {
+   "485": {
     "speaker": "सञ्जय उवाच"
    },
-   "492": {
+   "496": {
     "speaker": "अर्जुन उवाच"
    },
    "5": {
     "speaker": "अर्जुन उवाच"
    },
-   "501": {
+   "505": {
     "speaker": "श्रीभगवानुवाच"
    },
    "71": {
@@ -284,10 +410,13 @@
   "text": "Gita",
   "title": "Bhagavad Gita, chapter 14: गुणत्रयविभागयोग (Gunatraya Vibhaga Yoga, \"Yoga through Understanding the Three Modes of Material Nature\")",
   "verses": {
-   "166": {
+   "142": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 396, leaf 400) sets जघन्यगुणवृत्तस्था and notes श्रीधरटीकामूले जघन्यगुणवृत्तिस्था इति पाठः. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 419, leaf 435) and GRETIL read वृत्तस्था; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes जघन्यगुणवृत्तिस्था (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 639, leaf 658, page image read once on 2026-11-22: जघन्यगुणवृत्तिस्था, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once."
+   },
+   "167": {
     "speaker": "अर्जुन उवाच"
    },
-   "175": {
+   "176": {
     "speaker": "श्रीभगवानुवाच"
    },
    "5": {
@@ -316,6 +445,12 @@
   "text": "Gita",
   "title": "Bhagavad Gita, chapter 16: दैवासुरसम्पद्विभागयोग (Daivasura Sampad Vibhaga Yoga, \"Yoga through Discerning the Divine and Demoniac Natures\")",
   "verses": {
+   "121": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 428, leaf 431) sets लब्धमिदं and notes that Shridhara's text in its manuscripts घ and झ reads इमम् (reader B saw the second म of इममिति as close to भ; इभम् is no word). Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 446, leaf 462) and GRETIL read इदं; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes लब्धमिमं प्राप्स्ये मनोरथम् (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 680, leaf 699, page image read once on 2026-11-22: लब्धमिमं, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once."
+   },
+   "30": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 422, leaf 425) sets दर्पोऽतिमानश्च and notes that the manuscripts following Shridhara's commentary read अभिमानश्च. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 441, leaf 459) and GRETIL read अतिमानश्च, the 1896 print noting अभिमा° in three manuscripts (क ख छ); base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) glosses अभिमानः (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 674, leaf 693, page image read once on 2026-11-22: दर्पोऽभिमानश्च, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once."
+   },
    "5": {
     "speaker": "श्रीभगवानुवाच"
    }
@@ -351,10 +486,13 @@
    "5": {
     "speaker": "अर्जुन उवाच"
    },
-   "603": {
+   "563": {
+    "check": "print the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, printed p. 539, scan leaf 555): agrees, य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति, भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः, with Shankara's commentary glossing य इमं यथोक्तं; page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription) with matching results. Also य इमं: the 1910 Vani Vilas print (`wg1067`, p. 564, leaf 288), read twice. Gita Press witnesses (in copyright, compared only): the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 790, leaf 809, reads य इमं and discusses the word इमम्; the Gita Press print of Swami Ramsukhdas's Sadhaka-sanjivani (archive.org `Ommy_bhagavad-gita-with-sanjeevani-hindi-tika-illustration-by-swami-ramsukh-das-gita-press-gorakhpur`, p. 1149, leaf 1210) quotes य इमं परमं गुह्यम्; each page image read once on 2026-11-22. Recorded variants: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text; file ASS_045, p. 513, leaf 515) and GRETIL read इदं; the Sadhaka-sanjivani e-text in the gita/gita dataset's `commentary.json` reads इदं, a transcription error against its own print. On 2026-11-22 this line was briefly changed to इदं on the strength of that e-text; restored the same day."
+   },
+   "604": {
     "speaker": "अर्जुन उवाच"
    },
-   "612": {
+   "613": {
     "speaker": "सञ्जय उवाच"
    }
   }
@@ -5428,11 +5566,11 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2 of this block is not in the critical edition (it is in the CE apparatus). Status single-source: a line outside the critical text (the stricter reading of \"take the lower status\", applied to both builds on 2026-11-15)."
    },
    "24": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; शंम in the base is not a word, perhaps शंस (tell); the critical edition has a different second line.",
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected शंम -> शंस (tell) from the Kumbakonam print (Karna 72.2, read twice independently), whose text the base page follows and which the block now matches; the Bombay 1901 print and the critical edition have a different second line.",
     "speaker": "सञ्जय उवाच"
    },
    "243": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected सत्यस्यं -> सत्यस्य (typo; CE); सतिः in the base is not a word, most likely मतिः (view); the critical edition has a different second line."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected सत्यस्यं -> सत्यस्य (typo; CE); सतिः in the base is not a word, most likely मतिः (view); the critical edition has a different second line. Print check 2026-11-22: the Kumbakonam print (Karna 72.32, read twice independently) also reads मे सतिः, so the base copies its print faithfully and the slip, if it is one, is the print's; the Bombay 1901 print has a different second line (तत्त्वेनैव सुदुर्ज्ञेयं पश्य सत्यमनुष्ठितम्), so no witness gives मतिः and the base reading stays."
    },
    "252": {
     "check": "agrees with the critical edition."
@@ -5504,7 +5642,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "453": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; दृष्टपूर्वश्रुतो in the base is doubtful; the critical edition reads अप्रभूतश्रुतो (of little learning)."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; दृष्टपूर्वश्रुतो in the base is doubtful; the critical edition reads अप्रभूतश्रुतो (of little learning). Print check 2026-11-22: the Kumbakonam print (Karna 72.53, read twice independently) reads दृष्टपूर्वश्रुतो, as the base does; the Bombay 1901 print reads यथा चाल्पश्रुतो (of little learning), which agrees in sense with the critical edition; the base word is a printed reading, but its sense is still unexplained."
    },
    "464": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; the critical edition words this half-verse differently with the same sense."
@@ -5537,7 +5675,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected विनिश्चित्म् -> विनिश्चितम् (missing vowel sign restored; a mechanical fix, as no witness has this exact word (the CE line ends विचारितम्)); its middle line repeats 8.49.51ab."
    },
    "548": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2 of this block is not in the critical edition; the second line is not in the critical edition, which reads here 'in jest'; सर्वजात्या is doubtful."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2 of this block is not in the critical edition; the second line is not in the critical edition, which reads here 'in jest'; सर्वजात्या is doubtful. Print check 2026-11-22: the Kumbakonam print (Karna 72.62, read twice independently) reads the block exactly as the base, सर्वजात्या included, so the word is the print's; its grammar and sense are still unclear."
    },
    "559": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2 of this block is not in the critical edition (it is in the CE apparatus). Status single-source: a line outside the critical text (the stricter reading of \"take the lower status\", applied to both builds on 2026-11-15)."
@@ -5592,7 +5730,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
    },
    "730": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; यदा ह्यं in the base is garbled; the critical edition's first line says this 'killing' of the king will be understood as coming from Arjuna."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected यदा ह्यं -> यदा ह्ययं (a dropped syllable) and सत्वत्तोऽयुक्तं -> स्त्वत्तोऽयुक्तं (धर्मराजस्त्वत्तो split at the line break) from the Kumbakonam print (Karna 72.87, read twice independently), which the block now matches; both fixes give each line its 11 syllables, which the meter check had flagged; the Bombay 1901 print reads वधं ह्ययं पाण्डव धर्मराजस्त्वत्तोऽयुक्तं वेत्स्यते चैवमेषः, close to the critical edition, whose first line says this 'killing' of the king will be understood as coming from Arjuna."
    },
    "741": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected नृताद्वातृवधाच्च -> नृताद्भ्रातृवधाच्च (typo; CE)."
@@ -5748,7 +5886,7 @@
     "check": "the other lines show small differences from the critical edition (spelling, one word or an ending); line 1 of this block is not in the critical edition (in the CE apparatus)."
    },
    "472": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2: प्रत्यत्युद्ध्यन्त is not a known form and no witness gives the word (the critical edition reads anurudhyante, \"obey\"); reading uncertain."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2: प्रत्यत्युद्ध्यन्त is not a known form and no witness gives the word (the critical edition reads anurudhyante, \"obey\"); reading uncertain. Print check 2026-11-22: the Kumbakonam print (Sabha 15.19) has no त् after प्रत्य, so the base's extra syllable is a slip and the print's verb is the imperfect of prati-yudh, \"fought back\"; but the two independent reads differ on the next conjunct (first read प्रत्ययुद्ध्यन्त, second read प्रत्ययुध्यन्त) and on line 1 (तद्विद्धि or ताद्विद्धि), so the word is not corrected and the block stays doubtful until a clearer scan or a second print settles the conjunct."
    },
    "481": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
@@ -5766,7 +5904,7 @@
     "check": "agrees with the critical edition."
    },
    "518": {
-    "check": "the other lines differ from the critical edition in wording; base reading kept; line 1 of this block is not in the critical edition (in the CE apparatus); the base marks line 1 with quote marks as an added passage; line 3 repeats the second half of line 2 after पशूनामिव and is a syllable over the meter; the critical edition has instead 2.14.17cd (paśūnām iva kā prītir, \"what joy in life, as for beasts\"); reading uncertain."
+    "check": "the other lines differ from the critical edition in wording; base reading kept; line 1 of this block is not in the critical edition (in the CE apparatus); the base, like the Kumbakonam print, marks line 1 with quote marks as an added passage; line 3 corrected from पशूनामिव प्रमृष्टानां राज्ञां पशुपतेर्गृहे (a garbled repeat of line 2, a syllable over the meter) to पशूनामिव का प्रीतिर्जीविते भरतर्षभ from the Kumbakonam print (Sabha 15.24, read twice independently), which the block now matches; it opens as the critical edition's 2.14.17cd does (paśūnām iva kā prītir), so the heading now names the whole of 2.14.17."
    },
    "530": {
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
@@ -5794,7 +5932,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1 has संयोगे (in the encounter) where the critical edition reads saṃyuge (in battle), and line 2 reads सङ्गत्या जायतेऽसाम्यं (meeting produces inequality) where it reads saṃśayo jāyate sāmye (when they are equal, the outcome is in doubt)."
    },
    "596": {
-    "check": "a doublet of 2.16.4, which the critical edition has only once (the block above); never use in Index A; line 1: क्षयटः is not a word and is a syllable over the meter; the likely reading is क्षयः (ruin), which Ganguli's \"ends in defeat or destruction\" supports, but no Sanskrit witness gives the line, so the base reading is kept (it was corrected on Ganguli alone until the stage 5 review); reading uncertain."
+    "check": "a doublet of 2.16.4, which the critical edition has only once (the block above); never use in Index A; line 1: corrected क्षयटः -> क्षयः (ruin; the stray syllable put the line one over the meter) from the Kumbakonam print (Sabha 17.5, read twice independently), which the block now matches; Ganguli's \"ends in defeat or destruction\" agrees (the stage 5 review had withdrawn a correction made on Ganguli alone; the print is the Sanskrit witness it lacked)."
    },
    "605": {
     "check": "small differences from the critical edition (spelling, one word or an ending)."
@@ -5943,7 +6081,7 @@
     "check": "agrees with the critical edition."
    },
    "176": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1: the ending of कामार्थै is incomplete (कामार्थे or कामार्थैः); Ganguli \"He has no yearning for objects connected with profit and pleasure\" supports the word, and the critical edition reads mānārthe; reading uncertain."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 1: corrected कामार्थै -> कामार्थे from the Kumbakonam print (Shanti 237.18, read twice independently), which the block now matches; Ganguli \"He has no yearning for objects connected with profit and pleasure\" agrees; the critical edition reads mānārthe."
    },
    "185": {
     "check": "not in the critical edition, and the GRETIL file has no apparatus line for it; never use in Index A."
@@ -6023,7 +6161,7 @@
     "check": "agrees with the critical edition."
    },
    "148": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2: राजधर्मांश्चि is not a word (probably राजधर्मांश्च, \"and the duties of kings\"); the critical edition has a different line here, so no witness settles it; reading uncertain."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; line 2: corrected राजधर्मांश्चि -> राजधर्मांश्च from the Kumbakonam print (Shanti 45.22, read twice independently), which the block now matches; the critical edition has a different line here."
    },
    "157": {
     "check": "agrees with the critical edition; corrected धुंरधरे -> धुरंधरे (typo; CE)."
@@ -6075,7 +6213,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "299": {
-    "check": "line 2 ends पृष्टेन न सता पुनः where the critical edition reads pṛṣṭena ca satā punaḥ; the base's न makes no clear sense, and no Sanskrit witness for the vulgate settles it; base reading kept; reading uncertain."
+    "check": "line 2: corrected पृष्टेन न सता पुनः -> पृष्टेन च सता पुनः from the Kumbakonam print (Shanti 53.37, read twice independently), which the block now matches and which agrees with the critical edition (pṛṣṭena ca satā punaḥ)."
    },
    "30": {
     "check": "agrees with the critical edition.",
@@ -6201,7 +6339,7 @@
     "check": "the base wording differs from the critical edition in at least one line; base reading kept."
    },
    "300": {
-    "check": "the base wording differs from the critical edition in at least one line; base reading kept; the critical edition reads 'kinsmen' in place of the doubtful word; not corrected, since no witness gives यादवाः."
+    "check": "the base wording differs from the critical edition in at least one line; base reading kept; corrected वादवाः -> यादवाः from the Kumbakonam print (Shanti 81.31, read twice independently), which the block now matches; the critical edition reads 'kinsmen' in place of the word."
    },
    "36": {
     "check": "small differences from the critical edition (spelling, one word or an ending); corrected परर्म -> परमं (typo; CE).",
@@ -6447,7 +6585,7 @@
     "check": "agrees with the critical edition."
    },
    "67": {
-    "check": "line 1 agrees with the critical edition; line 2 is not in the critical edition, which reads a different half-verse here."
+    "check": "line 1 agrees with the critical edition; line 2 is not in the critical edition, which reads a different half-verse here. Print check 2026-11-22: the block agrees letter for letter with the Kumbakonam print (Udyoga 124.13, read twice independently) and with the Bombay 1901 print (124.13, read once), so line 2 is the vulgate's own reading, not a slip."
    },
    "76": {
     "check": "small differences from the critical edition (spelling, one word or an ending)."
@@ -6816,7 +6954,7 @@
     "check": "small differences from the critical edition (spelling, one word or an ending)."
    },
    "322": {
-    "check": "small differences from the critical edition (spelling, one word or an ending); the base page carries only the last quarter of this verse (its row is labeled 27f); देवं is the tail of a lost quarter, and the critical edition reads eṣa smṛtaḥ; the base also lacks the critical edition's 5.29.23cd and 24abc."
+    "check": "small differences from the critical edition (spelling, one word or an ending); the base page carries only the last quarter of this verse (its row is labeled 27f). Print check 2026-11-22: the Kumbakonam print (Udyoga 29.27, read twice independently) prints the whole verse; its third line ends स्या- and its fourth line, देवं स्मृतः शूद्रधर्मः पुराणः, is exactly the stored line, so देवं is the second half of स्यादेवं, not a lost word. The critical edition reads eṣa smṛtaḥ. The stored line matches the print, but it is a fragment that begins inside a word, so it is witness-checked, not print-checked; the first three quarters are not stored, and the base also lacks the critical edition's 5.29.23cd and 24abc."
    },
    "332": {
     "check": "small differences from the critical edition (spelling, one word or an ending)."
@@ -7390,7 +7528,7 @@
     "speaker": "विदुर उवाच"
    },
    "171": {
-    "check": "not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-18. The BORI apparatus gives this verse with a different second line and भागधेयेन, so the sense of the base reading is uncertain."
+    "check": "not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-18. The BORI apparatus gives this verse with a different second line and भागधेयेन. Print check 2026-11-22: agrees with the Kumbakonam print (Udyoga 33.18; read twice independently) and with the Bombay 1901 print (the second of five added verses after 33.15, printed without word spaces as भागधेयेनसंमतः; read twice, the second read unsure of one conjunct, च्च or श्च). Nilakantha's commentary in the Bombay print (both reads agree on it) reads it as भागधेये न संमतः, \"not accepted for a share of the kingdom, through the loss of the eyes' light\", and calls \"righteous\" irony; it gives भागधेयेन as a second reading. The meaning above follows the commentary's first reading."
    },
    "180": {
     "check": "not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-19. Corrected: क्लेषां → क्लेशां (BORI star-passage text and vulgate page agree)."
@@ -7399,10 +7537,10 @@
     "check": "not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; the critical edition has the same verse at 5.35.66; kept as in the base, never for Index A; vulgate page: 5-33-20."
    },
    "200": {
-    "check": "not in the critical edition: BORI star passage 169 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-22. Corrected: एकस्मात्वृक्षाद्यज्ञपत्राणि → एकस्माद्वृक्षाद्यज्ञपात्राणि (BORI star-passage text and vulgate page agree); द्रौणी → द्रोणी (BORI star-passage text and vulgate page agree)."
+    "check": "not in the critical edition: BORI star passage 169 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-22. Corrected: एकस्मात्वृक्षाद्यज्ञपत्राणि → एकस्माद्वृक्षाद्यज्ञपात्राणि (BORI star-passage text and vulgate page agree); द्रौणी → द्रोणी (BORI star-passage text and vulgate page agree). Print check 2026-11-22: the Kumbakonam print (Udyoga 33.22) sets the verse in quote marks as an added passage; the first read agrees with the base throughout, the second read took the last line's एकस्माद्वै as एकस्माद्धि (or द्धै) and was unsure of स्रुक्च, so the print check is not settled; the Bombay 1901 print does not have the verse. No commentary in either print glosses पेठनीपीडने, so what the pressing tools are stays uncertain, and the verse stays doubtful for its meaning."
    },
    "211": {
-    "check": "not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-21. Corrected: पण्दित → पण्डित (typo; the vulgate page and the BORI star-passage text confirm)."
+    "check": "not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-21. Corrected: पण्दित → पण्डित (typo; the vulgate page and the BORI star-passage text confirm). Print check 2026-11-22: agrees with the Kumbakonam print (Udyoga 33.21, spelled समारम्भ; read twice independently) and with the Bombay 1901 print (the fifth added verse after 33.15; read twice, the second read unsure at the scan's size whether the verb is कर्षन्ति); both prints repeat the second line of 5.33.17, so the repeat is the text, not a copying slip."
    },
    "220": {
     "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-33-23."
@@ -7478,7 +7616,7 @@
     "check": "not in the critical edition: BORI star passage 173 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-43. Corrected: नार्चति → न चार्चति (BORI star-passage text and vulgate page agree; the meter needs the syllable)."
    },
    "422": {
-    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-33-44."
+    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-33-44. Print check 2026-11-22: the Bombay 1901 print (33.36) and the Kumbakonam print (33.44) both read the second line अविश्वस्ते विश्वसिति मूढचेता नराधमः (\"trusts the untrustworthy\"; the Kumbakonam page read twice independently, the Bombay page twice, the second read unsure whether it prints विश्वासिति); a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. The sense of विश्वसत्यप्रमत्तेषु is still uncertain."
    },
    "43": {
     "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-33-5.",
@@ -8719,7 +8857,7 @@
     "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-38-43."
    },
    "414": {
-    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-38-44."
+    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-38-44. Print check 2026-11-22: agrees with the Kumbakonam print (38.44) and the Bombay 1901 print (38.44), each page read twice independently. Meaning revised from Nilakantha's commentary in the Bombay print (both reads agree on these words): it glosses विशेषाः as आधिक्यानि (extra favors; when they are shown, one's own people quarrel and the main purpose is lost) and प्रसङ्गिनः as causing friction (संघर्ष). The earlier \"the details only drag one along\" is withdrawn."
    },
    "423": {
     "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-38-45."
@@ -8827,7 +8965,7 @@
     "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-39-33."
    },
    "304": {
-    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-39-43."
+    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-39-43. Print check 2026-11-22: the Bombay 1901 print (39.43) and the Kumbakonam print (39.43) both read अकीर्तिं (\"ill fame\") for अवृत्तिं and agree otherwise, each page read twice independently; a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. Neither print glosses the verse, so the meaning stays uncertain."
    },
    "313": {
     "check": "critical edition: corrected, see below; vulgate page: 5-39-44. Corrected: क्षत्रेण → क्षेत्रेण (critical text and vulgate page agree)."
@@ -9067,10 +9205,10 @@
     "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-40-8."
    },
    "81": {
-    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-40-9."
+    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-40-9. Print check 2026-11-22: the Bombay 1901 and Kumbakonam prints (both 40.9) read रजतं च (\"silver\") for रथश्च and कुलीन (\"a man of good family\") for वयस्य, each page read twice independently; vulgate variants, recorded; the base reading, which is the critical edition's, is kept. Nilakantha (Bombay print) glosses only आकर्षः, as a drawer of poisons and the like (विषादीनां; one letter unclear in both reads), so what मध्वाकर्षः names stays uncertain."
    },
    "94": {
-    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-40-10."
+    "check": "critical edition: agrees apart from spelling and word division; vulgate page: 5-40-10. Print check 2026-11-22: the Bombay 1901 and Kumbakonam prints (both 40.10) read स्वर्णनाभोऽथ for स्वर्णं नाभिश्च and agree otherwise, each page read twice independently; a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. Nilakantha (Bombay print) glosses औदुम्बरं as copper vessels (citing the Vishva lexicon), विषम् as a metal (citing Sarvajna) and स्वर्णनाभ as a shalagrama stone; \"poison\" and \"musk\" in the meaning above stay uncertain."
    }
   }
  },
@@ -10549,7 +10687,7 @@
     "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 6 (PDF p. 20), page image read twice independently on 2026-11-21 with matching results: agrees letter for letter. Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 13 (PDF p. 33), page image read once: agrees, with भूतानि and आत्मन्येवानुपश्यति unjoined across its line break; the anusvara of चात्मानं does not show in the scan. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), PDF p. 18, page image read once: agrees. Comparison witnesses: GRETIL Isha (Kanva): agrees apart from spelling; Wikisource ईशोपनिषत् (rev. 37761, compared, not stored): agrees; the 108 Upanishads page: agrees apart from its own typos (सर्वानि, एबानु); recorded variant: Yajurveda 40.6 (Madhyandina) ends ततो न वि चिकित्सति (\"has no more doubt\"), a different recension; the Kanva reading is kept. Meaning compared with Max Müller, SBE 1, Isha 6."
    },
    "37": {
-    "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 67 (PDF p. 83), page image read twice independently on 2026-11-22: reader A and reader B agree letter for letter except at one vowel sign, the long ी of तृतीयः, which reader A read as printed and reader B read as a short ि (तृतियः, no such form); a third, enlarged look put the vowel stroke after त, where only the long ी of ती can stand, so तृतीयः is stored. The two reads do not match, so the line is witness-checked, not print-checked. Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 144 (PDF p. 163), page image read once: agrees, with मनुष्ये and अस्तीत्येके unjoined across its line break (no avagraha); the anusvara of त्वयाहं and the visarga of तृतीयः do not show clearly in the scan. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), printed pp. 86 to 87 (PDF pp. 91 to 92), page images read once: agrees, spelling येयम्प्रेते with a class nasal and writing त्वयाऽहं with an avagraha. Comparison witness: GRETIL Katha: agrees apart from word division. Meaning compared with Max Müller, SBE 15, Katha 1.20. The commentaries read the doubt differently: Shankara's (1910 print) as whether a self exists beyond the body, Madhva's (in the base print) as whether the Lord rules over the dead and the freed; our meaning keeps to the words, which say only that people disagree."
+    "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 67 (PDF p. 83), page image read twice independently on 2026-11-22: reader A and reader B agree letter for letter except at one vowel sign, the long ी of तृतीयः, which reader A read as printed and reader B read as a short ि (तृतियः, no such form); a third, enlarged look put the vowel stroke after त, where only the long ी of ती can stand, so तृतीयः is stored. Third independent read the same day (reader C, fresh context, the page image only, without the stored text or the earlier reads): agrees with reader A letter for letter, तृतीयः included (the stem stands right of त and its short hook ends before य, as in the long ी of अस्तीत्येके on the same line; the font's short ि stands left of its consonant), so two reads of the base page match and the line is print-checked. Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 144 (PDF p. 163), page image read once: agrees, with मनुष्ये and अस्तीत्येके unjoined across its line break (no avagraha); the anusvara of त्वयाहं and the visarga of तृतीयः do not show clearly in the scan. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), printed pp. 86 to 87 (PDF pp. 91 to 92), page images read once: agrees, spelling येयम्प्रेते with a class nasal and writing त्वयाऽहं with an avagraha. Comparison witness: GRETIL Katha: agrees apart from word division. Meaning compared with Max Müller, SBE 15, Katha 1.20. The commentaries read the doubt differently: Shankara's (1910 print) as whether a self exists beyond the body, Madhva's (in the base print) as whether the Lord rules over the dead and the freed; our meaning keeps to the words, which say only that people disagree."
    },
    "47": {
     "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 69 (PDF p. 85), page image read twice independently on 2026-11-22 with matching results: the words as stored; the print sets ॥२१॥ without inner spaces (spacing kept as in 1.1.20). Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 145 (PDF p. 164), page image read once: agrees, the anusvaras of अन्यं and वरं not showing in the scan; Shankara's commentary on that page glosses सुविज्ञेयं as सुष्ठु विज्ञेयम्. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), printed p. 87 (PDF p. 92), page image read once: agrees, spelling धर्म्मः with a doubled m and सृजैनं with an anusvara. Recorded variant: GRETIL Katha reads न हि सुज्ञेयम् (one syllable shorter); the three prints and Shankara's gloss read सुविज्ञेयम्, kept. Meaning compared with Max Müller, SBE 15, Katha 1.21. Nachiketas does not give way: in 1.1.22 he answers that this is why no other boon can equal it, and Death's teaching on the self follows from 1.2."
