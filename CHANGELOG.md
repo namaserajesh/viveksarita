@@ -436,6 +436,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Warmer words for the books (Rajesh Namase, 2026-11-22, "Perfect all 3 points"): the guide puts the person first and the
+  book second, names the book ("the Gita has a line for this"), and for the books together says "the old teachings" or
+  "this old wisdom", never "the texts", "the books" or "the scriptures". The footer line now names the Gita, Vidura and
+  Chanakya: "Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom".
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the
