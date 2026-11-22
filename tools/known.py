@@ -50,4 +50,22 @@ METER = {
     ('Chandogya Upanishad 7.1.4', 90): _PROSE,
     ('9.4.25', 90): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
     ('8', 27): 'Isha Upanishad 8: the second half runs three syllables past a jagati half-verse in both prints (the 1911 print sets समाभ्यः on a line of its own)',
+    # Kena Upanishad (meter keys use the bare heading; khandas 3 and 4 are prose)
+    ('1.3-4', 25): 'Kena 1.3-4: the 1911 print sets 1.3 and 1.4 as one verse, and this line ends with इति, the first word of the closing phrase',
+    ('3.1', 46): _PROSE,
+    ('3.2', 27): _PROSE,
+    ('3.3', 25): _PROSE,
+    ('3.4', 32): _PROSE,
+    ('3.6', 54): _PROSE,
+    ('3.7', 25): _PROSE,
+    ('3.8', 33): _PROSE,
+    ('3.9', 25): _PROSE,
+    ('3.10', 55): _PROSE,
+    ('3.11', 36): _PROSE,
+    ('3.12', 36): _PROSE,
+    ('4.2', 46): _PROSE,
+    ('4.3', 36): _PROSE,
+    ('4.6', 37): _PROSE,
+    ('4.7', 29): _PROSE,
+    ('4.9', 33): _PROSE,
 }

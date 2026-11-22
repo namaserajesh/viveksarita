@@ -34,7 +34,7 @@ scriptures/         texts verse by verse (full texts and selections)
   vedanta/          yoga-vasistha (5, a selection)
   marathi-saints/   dasbodh (100, a pilot selection, in Marathi)
   vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads, Vedanga Jyotisha (54)
-  upanishads/       complete texts for the Reading Room, not yet released: isha-upanishad (18)
+  upanishads/       complete texts for the Reading Room, not yet released: isha-upanishad (18), kena-upanishad (35)
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
 docs/               the graph (graph.json, diagrams in README.md), chapter data, and the site's tables:

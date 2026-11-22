@@ -5,6 +5,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The whole Kena Upanishad (four khandas, 35 verses in 34 blocks) as the second Reading Room text
+  (`scriptures/upanishads/kena-upanishad/`), from the page images of the 1911 Panini Office print, each verse read twice
+  independently, with the 1910 Vani Vilas print of Shankara's text as witness: 31 blocks print-checked, 3
+  witness-checked (two misprints of the base, देवेस्वथ in 2.1 and तिरोधे in 3.11, corrected from its own gloss and the
+  witness; 4.3, where the two reads differ at one vowel sign). Numbered as in Shankara's text; the 1911 print's single
+  verse for 1.3 and 1.4 is one block, `1.3-4`, so either citation finds it. Our own one-line meanings; `reading` layer
+  and `released: false`, as for the Isha.
 - The whole Isha Upanishad (18 verses) as the first Reading Room text (`scriptures/upanishads/isha-upanishad/`), copied
   from the page images of the 1911 Panini Office print (ed. B. D. Basu), each verse read twice independently, with the
   1910 Vani Vilas print as witness: 17 verses print-checked, verse 18 witness-checked (the two reads differ at one

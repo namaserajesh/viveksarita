@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 3,714 |
-| `derived` | a fixed rule anyone can rerun | 99 |
+| `text` | the files' own structure | 3,748 |
+| `derived` | a fixed rule anyone can rerun | 111 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,080 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
@@ -23,13 +23,13 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 147 |
 | situation | 236 |
-| text | 11 |
+| text | 12 |
 | theme | 41 |
-| verse | 3,714 |
+| verse | 3,748 |
 
-**Repeated lines (derived):** 76 verse pairs share an identical half-line and 23 share a
+**Repeated lines (derived):** 86 verse pairs share an identical half-line and 25 share a
 near-identical one (4-gram overlap of at least 0.6). Negative controls: 0 of
-200,000 fixed pseudo-random line pairs and 0 of 23 near pairs re-scored against the
+200,000 fixed pseudo-random line pairs and 0 of 25 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);

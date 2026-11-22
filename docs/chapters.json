@@ -10194,6 +10194,148 @@
    }
   }
  },
+ "scriptures/upanishads/kena-upanishad/khanda-1.md": {
+  "intro": [
+   "The first khanda of the Kena Upanishad (also *Talavakara*), from the 1911 Panini Office print (*Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`), each page image read twice independently on 2026-11-22, with the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`) read once as witness. Accents are dropped, the Vedic nasal sign is written ं, and line breaks follow the print (see README.md). Verses are numbered as in Shankara's text; the 1911 print prints verses 3 and 4 as one, stored here as one block, 1.3-4, and numbers the rest of this khanda one lower (its numbers are on each Check line). English: our own meanings, one line per verse."
+  ],
+  "sections": [],
+  "text": "Kena",
+  "title": "Kena Upanishad, khanda 1",
+  "verses": {
+   "14": {
+    "check": "base: the 1911 Panini Office print, printed p. 22 (PDF p. 38), its mantra 2, page image read twice independently on 2026-11-22 with matching results; the print writes वाचꣳ (written ं) and shows a break in the type inside श्रोत्रं, which both readers read as no mark. Witness: the 1910 Vani Vilas print, printed p. 38 (PDF p. 58), page image read once: agrees, breaking its lines at य-/द्वाचो and after प्राणः."
+   },
+   "23": {
+    "check": "base: the 1911 Panini Office print, printed p. 23 (PDF p. 39), its mantra 3, page image read twice independently on 2026-11-22 with matching results; the print sets this as one verse in three lines, joining अनुशिष्यादन्यदेव by sandhi, with a comma after अन्यदेव (dropped) and ॥ before इति (kept), and numbers it ॥३॥. Witness: the 1910 Vani Vilas print, printed pp. 42 to 43 (PDF pp. 62 to 63), page images read once: the same words as two verses, 3 ending यथैतदनुशिष्यात् ॥ ३ ॥ and 4 beginning अन्यदेव तद्विदितादथो अविदितादधि । इति शुश्रुम; that is the numbering used here, so this block answers to 1.3 and to 1.4."
+   },
+   "33": {
+    "check": "base: the 1911 Panini Office print, printed p. 24 (PDF p. 40), its mantra 4, page image read twice independently on 2026-11-22 with matching results; the print ends the first line with ॥, kept. Witness: the 1910 Vani Vilas print, printed p. 45 (PDF p. 65), page image read once: agrees, ending the first line with ।."
+   },
+   "42": {
+    "check": "base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra 5, page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 47 (PDF p. 67), page image read once: agrees."
+   },
+   "5": {
+    "check": "base: the 1911 Panini Office print, printed p. 22 (PDF p. 38), its mantra 1, page image read twice independently on 2026-11-22 with matching results; the print opens with ॐ, left out here as in the Isha Upanishad, and sets a comma after वदन्ति, dropped. Witness: the 1910 Vani Vilas print, printed p. 36 (PDF p. 56), page image read once: agrees; its anusvaras do not show in the scan."
+   },
+   "51": {
+    "check": "base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra 6, page image read twice independently on 2026-11-22 with matching results; the print writes चक्षूꣳषि (written ं), and its gloss चक्षूंषि. Witness: the 1910 Vani Vilas print, printed p. 48 (PDF p. 68), page image read once: agrees."
+   },
+   "60": {
+    "check": "base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra 7, page image read twice independently on 2026-11-22 with matching results; the same break in the type inside श्रोत्र as in 1.2. Witness: the 1910 Vani Vilas print, printed p. 48 (PDF p. 68), page image read once: agrees, writing श्रोत्रमिदꣳ before श्रुतम्."
+   },
+   "69": {
+    "check": "base: the 1911 Panini Office print, printed p. 26 (PDF p. 42), its mantra 8, page image read twice independently on 2026-11-22 with matching results; the print closes the khanda with इति प्रथमः खण्डः ॥ १ ॥, not stored. Witness: the 1910 Vani Vilas print, printed p. 49 (PDF p. 69), page image read once: agrees."
+   }
+  }
+ },
+ "scriptures/upanishads/kena-upanishad/khanda-2.md": {
+  "intro": [
+   "The second khanda of the Kena Upanishad, from the 1911 Panini Office print (*Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`), each page image read twice independently on 2026-11-22, with the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`) read once as witness. Accents are dropped and line breaks follow the print (see README.md). The print numbers each verse twice, through the whole text and within the khanda; the khanda number is kept. English: our own meanings, one line per verse."
+  ],
+  "sections": [],
+  "text": "Kena",
+  "title": "Kena Upanishad, khanda 2",
+  "verses": {
+   "14": {
+    "check": "base: the 1911 Panini Office print, printed p. 27 (PDF p. 43), its mantra 10 (khanda 2, mantra 2), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 53 (PDF p. 73), page image read once: agrees."
+   },
+   "23": {
+    "check": "base: the 1911 Panini Office print, printed p. 28 (PDF p. 44), its mantra 11 (khanda 2, mantra 3), page image read twice independently on 2026-11-22 with matching results; the print's number marks are slipped (॥ ११ ३ । ॥), written ॥ ३ ॥. Witness: the 1910 Vani Vilas print, printed pp. 54 to 55 (PDF pp. 74 to 75), page images read once: agrees."
+   },
+   "32": {
+    "check": "base: the 1911 Panini Office print, printed p. 29 (PDF p. 45), its mantra 12 (khanda 2, mantra 4), page image read twice independently on 2026-11-22 with matching results; the print divides प्रतिबोध विदितं, as does its gloss. Witness: the 1910 Vani Vilas print, printed pp. 55 to 56 (PDF pp. 75 to 76), page images read once: agrees, joining प्रतिबोधविदितं."
+   },
+   "41": {
+    "check": "base: the 1911 Panini Office print, printed p. 30 (PDF p. 46), its mantra 13 (khanda 2, mantra 5), page image read twice independently on 2026-11-22 with matching results; the print closes the khanda with इति द्वितीयः खण्डः ॥२॥, not stored. Witness: the 1910 Vani Vilas print, printed p. 59 (PDF p. 79), page image read once: agrees."
+   },
+   "5": {
+    "check": "base: the 1911 Panini Office print, printed p. 27 (PDF p. 43), its mantra 9 (khanda 2, mantra 1), page image read twice independently on 2026-11-22 with matching results, which run विदितम् onto a third line, joined here to the second. Both readers read देवेस्वथ, with स; it is a misprint (देवेसु is no Sanskrit form): the print's own gloss on the same page spells देवेषु and the witness reads देवेष्वथ, so देवेष्वथ is stored. The base differs at that letter, so the line is witness-checked. Witness: the 1910 Vani Vilas print, printed p. 50 (PDF p. 70), page image read once: agrees apart from two recorded readings of Shankara's text, दभ्रमेवापि for दहरमेवापि (both \"a little\"; the print's gloss reads \"Daharam, little\") and यदस्य देवेष्वथ without च; the base readings are kept. The last words, मन्ये विदितम्, are a separate saying in the base print's own English (\"I think I know\"), and our meaning sets them apart."
+   }
+  }
+ },
+ "scriptures/upanishads/kena-upanishad/khanda-3.md": {
+  "intro": [
+   "The third khanda of the Kena Upanishad, prose, from the 1911 Panini Office print (*Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`), each page image read twice independently on 2026-11-22, with the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`) read once as witness. Accents are dropped, the Vedic nasal sign is written ं, and each prose section is set on one line, a word the print divides at a line end written whole (see README.md). The print numbers each section twice, through the whole text and within the khanda; the khanda number is kept. English: our own meanings, one line per section."
+  ],
+  "sections": [],
+  "text": "Kena",
+  "title": "Kena Upanishad, khanda 3",
+  "verses": {
+   "13": {
+    "check": "base: the 1911 Panini Office print, printed p. 32 (PDF p. 48), its mantra 15 (khanda 3, mantra 2), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 62 (PDF p. 82), page image read once: agrees apart from one recorded reading of Shankara's text, व्यजानत for व्यजानन्त (the same verb, \"they did not know\"); the base reading is kept."
+   },
+   "21": {
+    "check": "base: the 1911 Panini Office print, printed p. 33 (PDF p. 49), its mantra 16 (khanda 3, mantra 3), page image read twice independently on 2026-11-22 with matching results; the print writes न्ज in अब्रुवन्जातवेद (not ञ्ज) and sets its numbers against the last word (तथेति१६।३), written ॥ ३ ॥. Witness: the 1910 Vani Vilas print, printed p. 63 (PDF p. 83), page image read once: agrees, dividing अब्रुवन् जातवेद."
+   },
+   "29": {
+    "check": "base: the 1911 Panini Office print, printed p. 33 (PDF p. 49), its mantra 17 (khanda 3, mantra 4), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 63 (PDF p. 83), page image read once: agrees."
+   },
+   "37": {
+    "check": "base: the 1911 Panini Office print, printed p. 33 (PDF p. 49), its mantra 18 (khanda 3, mantra 5), page image read twice independently on 2026-11-22 with matching results; the print writes अपीदꣳ (written ं) and divides पृथिव्या-/मिति. Witness: the 1910 Vani Vilas print, printed p. 63 (PDF p. 83), page image read once: agrees, writing तस्मिꣳस्त्वयि with the Vedic nasal sign where the base has an anusvara."
+   },
+   "45": {
+    "check": "base: the 1911 Panini Office print, printed p. 33 (PDF p. 49), its mantra 19 (khanda 3, mantra 6), page image read twice independently on 2026-11-22 with matching results, in three lines that divide यदेतद्यक्ष-/मिति. Witness: the 1910 Vani Vilas print, printed pp. 63 to 64 (PDF pp. 83 to 84), page images read once: agrees."
+   },
+   "5": {
+    "check": "base: the 1911 Panini Office print, printed p. 32 (PDF p. 48), its mantra 14 (khanda 3, mantra 1), page image read twice independently on 2026-11-22 with matching results, in three lines that divide महि-/मेति. Witness: the 1910 Vani Vilas print, printed p. 61 (PDF p. 81), page image read once: agrees."
+   },
+   "53": {
+    "check": "base: the 1911 Panini Office print, printed p. 34 (PDF p. 50), its mantra 20 (khanda 3, mantra 7), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees."
+   },
+   "61": {
+    "check": "base: the 1911 Panini Office print, printed p. 34 (PDF p. 50), its mantra 21 (khanda 3, mantra 8), page image read twice independently on 2026-11-22 with matching results, dividing अब्रवी-/न्मातरिश्वा. Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees."
+   },
+   "69": {
+    "check": "base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 22 (khanda 3, mantra 9), page image read twice independently on 2026-11-22 with matching results; the print writes अपीदꣳ (written ं). Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees, writing तस्मिꣳस्त्वयि."
+   },
+   "77": {
+    "check": "base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 23 (khanda 3, mantra 10), page image read twice independently on 2026-11-22 with matching results, in three lines that divide यदेतद्य-/क्षमिति. Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees."
+   },
+   "85": {
+    "check": "base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 24 (khanda 3, mantra 11), page image read twice independently on 2026-11-22 with matching results, both reads giving तस्मात्तिरोधे, with a single danda after the first line's यक्षमिति (dropped here). That is a misprint, one syllable short (तिरोधे is no form): the print's own gloss on p. 36 (PDF p. 52) reads तिरोदधे, \"Tirodadhe, disappeared\", and so does the witness, so तिरोदधे is stored. The base differs at that syllable, so the line is witness-checked. Witness: the 1910 Vani Vilas print, printed p. 66 (PDF p. 86), page image read once: agrees, with तिरोदधे."
+   },
+   "93": {
+    "check": "base: the 1911 Panini Office print, printed p. 36 (PDF p. 52), its mantra 25 (khanda 3, mantra 12), page image read twice independently on 2026-11-22 with matching results; the print writes ताꣳ (written ं), divides हैम-/वतीं and closes the khanda with इति तृतीयः खण्डः ॥ ३ ॥, not stored. Witness: the 1910 Vani Vilas print, printed p. 66 (PDF p. 86), page image read once: agrees."
+   }
+  }
+ },
+ "scriptures/upanishads/kena-upanishad/khanda-4.md": {
+  "intro": [
+   "The fourth khanda of the Kena Upanishad, prose, from the 1911 Panini Office print (*Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`), each page image read twice independently on 2026-11-22, with the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`) read once as witness. Accents are dropped and each prose section is set on one line, a word the print divides at a line end written whole (see README.md). The print numbers each section twice, through the whole text and within the khanda; the khanda number is kept. English: our own meanings, one line per section."
+  ],
+  "sections": [],
+  "text": "Kena",
+  "title": "Kena Upanishad, khanda 4",
+  "verses": {
+   "13": {
+    "check": "base: the 1911 Panini Office print, printed p. 38 (PDF p. 54), its mantra 27 (khanda 4, mantra 2), page image read twice independently on 2026-11-22 with matching results; the print sets its numbers without spaces (॥२७॥२॥). Witness: the 1910 Vani Vilas print, printed p. 68 (PDF p. 88), page image read once: agrees, writing ह्येनन्नेदिष्ठं where the base has ह्येनं नेदिष्ठं (the same words)."
+   },
+   "21": {
+    "check": "base: the 1911 Panini Office print, printed p. 39 (PDF p. 55), its mantra 28 (khanda 4, mantra 3), page image read twice independently on 2026-11-22: the reads agree except at one vowel sign, where reader A saw ह्येनन्नैदिष्ठं (two strokes over न्न) and reader B ह्येनन्नेदिष्ठं. A third look at 600 dpi shows two slanted strokes over न्न, the print's ै, so the print has a slip at that letter (नैदिष्ठ is no form): its own gloss on the same page reads नेदिष्ठं, \"Nedistham, nearest\", as do 4.2 and the witness, so नेदिष्ठं is stored. The two reads of the base page did not match and the base differs at that letter, so the line is witness-checked. Witness: the 1910 Vani Vilas print, printed p. 69 (PDF p. 89), page image read once: agrees, with नेदिष्ठं."
+   },
+   "29": {
+    "check": "base: the 1911 Panini Office print, printed p. 40 (PDF p. 56), its mantra 29 (khanda 4, mantra 4), page image read twice independently on 2026-11-22 with matching results; the ३ after each आ is the print's mark for a prolonged vowel, kept. Witness: the 1910 Vani Vilas print, printed p. 69 (PDF p. 89), page image read once: agrees apart from one recorded reading of Shankara's text, इतीन्न्यमीमिषदा३ for इतीति न्यमीमिषदा ३; the base reading is kept. \"That is said of the gods\" renders अधिदैवतम्, the teaching as it concerns the powers of nature, set against the self in 4.5."
+   },
+   "37": {
+    "check": "base: the 1911 Panini Office print, printed p. 41 (PDF p. 57), its mantra 30 (khanda 4, mantra 5), page image read twice independently on 2026-11-22 with matching results, dividing उपस्मरत्य-/भीक्ष्णं. Witness: the 1910 Vani Vilas print, printed p. 70 (PDF p. 90), page image read once: agrees."
+   },
+   "45": {
+    "check": "base: the 1911 Panini Office print, printed p. 41 (PDF p. 57), its mantra 31 (khanda 4, mantra 6), page image read twice independently on 2026-11-22 with matching results; the avagraha in वेदाऽभि follows the print. Witness: the 1910 Vani Vilas print, printed p. 71 (PDF p. 91), page image read once: agrees, writing वेदाभि without the avagraha."
+   },
+   "5": {
+    "check": "base: the 1911 Panini Office print, printed p. 38 (PDF p. 54), its mantra 26 (khanda 4, mantra 1), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 68 (PDF p. 88), page image read once: agrees."
+   },
+   "53": {
+    "check": "base: the 1911 Panini Office print, printed p. 42 (PDF p. 58), its mantra 32 (khanda 4, mantra 7), page image read twice independently on 2026-11-22 with matching results, dividing उपनिष-/दमब्रूमेति. Witness: the 1910 Vani Vilas print, printed p. 72 (PDF p. 92), page image read once: agrees."
+   },
+   "61": {
+    "check": "base: the 1911 Panini Office print, printed p. 43 (PDF p. 59), its mantra 33 (khanda 4, mantra 8), page image read twice independently on 2026-11-22 with matching results, dividing सत्यमा-/यतनम्. Witness: the 1910 Vani Vilas print, printed p. 74 (PDF p. 94), page image read once: agrees."
+   },
+   "69": {
+    "check": "base: the 1911 Panini Office print, printed p. 44 (PDF p. 60), its mantra 34 (khanda 4, mantra 9), page image read twice independently on 2026-11-22 with matching results; the print closes the khanda with इति चतुर्थः खण्डः ॥ ४ ॥, not stored. Witness: the 1910 Vani Vilas print, printed p. 75 (PDF p. 95), page image read once: agrees."
+   }
+  }
+ },
  "scriptures/vedanta/yoga-vasistha/mumukshu-2-6-9.md": {
   "intro": [
    "**Context.** Book 2 of the Yoga Vasistha (मुमुक्षुव्यवहारप्रकरणम्) has Vasistha teaching Rama in sargas 4 to 9 that human effort (पौरुष) outweighs destiny (दैव). Five verses from sargas 6, 8 and 9 are stored here.",
