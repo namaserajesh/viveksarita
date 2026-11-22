@@ -821,6 +821,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- A guide page's sitemap date now comes from its own file in `docs/guides/` (the Guides page from the newest of
+  them), instead of the library-wide date; found during the 2026-11-22 merges, before any guide is released.
 - The answer service now catches a reference typed in prose for a text the pack cites by a plain number
   ("Isha Upanishad 1", "Vedanga Jyotisha 2", and the Niti and Vairagya Shatakas once they are offered as guidance):
   its title, or the title's capitalized words, beside a plain number drops the line, as "Gita 2.47" already did. A
