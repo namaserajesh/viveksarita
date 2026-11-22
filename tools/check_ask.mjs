@@ -121,4 +121,36 @@ if (fs.existsSync(built) && fs.existsSync(home)) {
 } else {
   console.log('home page crisis check skipped: build the site first (tools/build_site.py)');
 }
+// The line under the home page's question box names the topics the typed words touch most (web/js/home.js, through
+// ask-core.js touchedTopics). For each question here the first topic named must be `top`, ahead of every other on its
+// own, and none of `never` may be among the three named. Seen 2026-11-22: "Does God exist?" named Devotion and Fate
+// and effort, not Faith.
+const WHEEL = [
+  ['shraddha', 'Does God exist? I am not sure I believe anymore', ['daiva']],
+  ['shraddha', 'Is there really a God, or is it all made up?', ['daiva']],
+  ['shraddha', 'god is there or not', ['daiva']],
+  ['shraddha', 'i dont believe in god', ['daiva']],
+  ['shraddha', 'my faith is shaking', ['daiva']],
+  ['shraddha', 'I doubt God exists', ['daiva']],
+  ['shraddha', 'does bhagwan really exist', ['daiva']],
+  ['bhakti', 'how do I pray', []],
+  ['bhakti', 'how to love God', []],
+];
+if (fs.existsSync(home)) {
+  const { touchedTopics, wheelIndex } = await import(pathToFileURL(path.join(root, 'web/js/ask-core.js')).href);
+  const carried = /<script type="application\/json" id="wheel-data">([\s\S]*?)<\/script>/.exec(fs.readFileSync(home, 'utf8'));
+  const W = wheelIndex(JSON.parse(carried[1].replace(/<\\\//g, '</')));
+  let off = 0;
+  for (const [top, q, never] of WHEEL) {
+    const lit = [...touchedTopics(W, q)].sort((a, b) => b[1] - a[1]);
+    const named = lit.slice(0, 3).map(([t]) => t);
+    if (!lit.length || lit[0][0] !== top || (lit[1] && lit[1][1] >= lit[0][1]) || named.some((t) => never.includes(t))) {
+      off++; console.log(`the wheel names ${named.join(', ') || 'nothing'} for: ${q}; expected ${top} first`);
+    }
+  }
+  console.log(`topics wheel: ${WHEEL.length} questions, ${off} named the wrong topics`);
+  bad += off;
+} else {
+  console.log('topics wheel skipped: build the site first (tools/build_site.py)');
+}
 process.exit(bad ? 1 : 0);

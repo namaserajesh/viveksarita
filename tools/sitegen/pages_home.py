@@ -2,12 +2,13 @@
 import collections
 import hashlib
 import json
+import os
 from html import escape as E
 
 from . import components as C
 from . import icons, pages_text, texts, urls, wheel
 from .layout import page
-from .model import BuildError
+from .model import BuildError, tsv_rows
 
 # The starting points shown on the home page, from the "What are you facing?" list in MAP.md.
 # The starting points shown on the home page, by their MAP.md label (a feeling's id is its place in the
@@ -35,6 +36,29 @@ PREV = _ui('<path d="m14.5 6-6 6 6 6"/>')
 NEXT = _ui('<path d="m9.5 6 6 6-6 6"/>')
 
 
+WHEEL_TOPICS = ('docs', 'ask', 'wheel-topics.tsv')
+
+
+def wheel_topics(lib):
+    """docs/ask/wheel-topics.tsv: situation id -> the topics (ids without `k:`) it lights on the wheel in place of
+    the three its lines teach most. An unknown id, a situation listed twice or one with no lexicon row stops the build."""
+    in_lexicon = {row['target'] for row in lib.meta['ask_lexicon']}
+    out = {}
+    for n, (sid, topics) in tsv_rows(os.path.join(lib.root, *WHEEL_TOPICS), ['situation', 'topics']):
+        ids = [t.strip() for t in topics.split(',') if t.strip()]
+        if lib.nodes.get(sid, {}).get('type') != 'situation':
+            raise BuildError(f'wheel-topics.tsv line {n}: unknown situation {sid}')
+        if sid in out:
+            raise BuildError(f'wheel-topics.tsv line {n}: {sid} listed twice')
+        if sid not in in_lexicon:
+            raise BuildError(f'wheel-topics.tsv line {n}: {sid} has no row in docs/ask/lexicon.tsv, so nothing lights it')
+        bad = [t for t in ids if lib.nodes.get(t, {}).get('type') != 'concept']
+        if not ids or bad:
+            raise BuildError(f'wheel-topics.tsv line {n}: {"unknown topic " + ", ".join(bad) if bad else "no topics"}')
+        out[sid] = [t[2:] for t in ids]
+    return out
+
+
 def wheel_data(lib):
     """What the page needs to light topics as a question is typed: the everyday-word lexicon, each
     topic's own words, and for a theme or situation the topics its lines teach most. It also lets the page
@@ -44,6 +68,7 @@ def wheel_data(lib):
         return [k[2:] for k, _ in sorted(seen.items(), key=lambda kv: (-kv[1], kv[0]))[:3]]
 
     lines = lambda s: lib.out(s, 'best') + lib.out(s, 'also')
+    named = wheel_topics(lib)
     rows = []
     for row in lib.meta['ask_lexicon']:
         target = row['target']
@@ -51,11 +76,15 @@ def wheel_data(lib):
             lit = [target[2:]]
         elif target.startswith('th:'):
             lit = topics_of([v for s in lib.out(target, 'has') for v in lines(s)])
+        elif target in named:
+            lit = named[target]
         elif target.startswith('s:'):
             lit = topics_of(lines(target))
         else:
             lit = []   # a crisis or abuse phrase lights nothing
         mark = {'crisis': 1} if target == 'crisis' else {'crisis': 1, 'abuse': 1} if target == 'abuse' else {}
+        if target in named:
+            mark['named'] = 1   # its topics count as if their own names were typed (web/js/ask-core.js, touchedTopics)
         rows.append({'cues': row['cues'], 'topics': lit, **mark})
     words = {t['id'][2:]: f"{t['label']} {t['gloss']}" for t in lib.topics}
     # The situations' map labels, which the Ask engine also learns its words from: with them and the cues the

@@ -1,4 +1,4 @@
-# Everyday questions and the situation whose advice must lead the answer. tools/check_ask.mjs asks each
+# Everyday questions and the situation (or, where no situation fits, the topic) whose advice must lead the answer. tools/check_ask.mjs asks each
 # one of the built site's Ask data (after tools/build_site.py) and fails if another situation leads.
 # Add a row whenever a real question was answered from the wrong place and the lexicon was fixed for it.
 lead	question
@@ -55,3 +55,13 @@ s:L10:giving-when-you-have-little	should I donate when money is tight
 s:L10:worried-about-money	my money is gone
 s:L20:wanting-a-peaceful-mind-at-the-end	I am 77 years old and waiting for god's call as I lived a life fully. What should I do
 s:L5:working-without-fretting-over-results	I did study well but question paper was quite tough, not sure from where did the questions set, I am worried
+s:L15:belief-and-unbelief	Does God exist? I am not sure I believe anymore
+s:L15:belief-and-unbelief	Is there really a God, or is it all made up?
+s:L15:belief-and-unbelief	god is there or not
+s:L15:belief-and-unbelief	i dont believe in god
+s:L15:belief-and-unbelief	my faith is shaking
+s:L15:belief-and-unbelief	I doubt God exists
+s:L15:belief-and-unbelief	is god just a story
+s:L15:belief-and-unbelief	does bhagwan really exist
+k:bhakti	how do I pray
+k:bhakti	how to love God
