@@ -15,7 +15,7 @@ never to use in a group.
 | Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
-| Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 4 (a selection: the materialist view, as Madhava reports it) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`) |
+| Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 33 blocks (chapter 1 whole: 17 verses and 15 prose passages, the materialist view as Madhava reports it; the other chapters not yet stored) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`), prose as `1.p3` |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 
@@ -97,7 +97,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vedic selection | 33 | 0 | 0 | 21 (every Upanishad line but Katha 1.1.20, 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
-| Sarvadarshanasangraha selection (2026-11-22) | 0 | 0 | 1 (1.6: the 1924 print reads समस्पर्श for शीतस्पर्श, not settled) | 3 (the 1858 page read twice) |
+| Sarvadarshanasangraha, chapter 1 (2026-11-22) | 8 (a worn letter or a type slip settled by a third look and the 1889 print) | 0 | 4 (1.6, 1.p7, 1.p9, 1.p10: a witness differs, not settled) | 21 (both reads of the 1858 page match and the 1889 print agrees) |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
 
