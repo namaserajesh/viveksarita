@@ -436,6 +436,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- The Disclaimer's "What is sent" section now says what Anthropic keeps, read word for word from its own pages on
+  2026-11-22: its Commercial Terms (effective 2025-06-17) bar training on what is sent, and its commercial retention
+  page (dated 2026-07-01) deletes API inputs and outputs within 30 days, keeping flagged ones up to 2 years and others
+  where the law requires. Both pages are linked; the Privacy page's pointer to it names Anthropic's retention too.
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the
