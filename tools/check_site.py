@@ -78,7 +78,7 @@ def painted_covers(out):
     if not os.path.exists(path):
         return
     covers = json.load(open(path, encoding='utf-8'))
-    registered = {t['id'] for t in texts.RECORDS}
+    registered = {t['id'] for t in texts.RECORDS if t['cover']}   # a text with `cover: null` keeps its drawn cover
     if set(covers) != registered:
         bad(f'docs/covers.json and docs/texts.json name different texts: {sorted(set(covers) ^ registered)} (run tools/make_covers.py)')
     for text_id, p in covers.items():

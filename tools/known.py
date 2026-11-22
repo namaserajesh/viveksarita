@@ -48,4 +48,6 @@ METER = {
     ('Chandogya Upanishad 7.1.3', 75): _PROSE,
     ('Chandogya Upanishad 7.1.4', 90): _PROSE,
     ('9.4.25', 90): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
+    ('1.17', 18): 'Sarvadarshanasangraha 1.17: a half-verse of 16 syllables with the इति that closes Madhava\'s quotation, '
+                  'kept as the 1858 and 1889 prints set it',
 }

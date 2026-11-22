@@ -5,6 +5,29 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Sarvadarshanasangraha: the rest of chapter 1, so the whole materialist chapter is readable (Rajesh Namase,
+  2026-11-22: "Yes, full book can be readable in reading section"). 29 more blocks (13 verses and 15 prose passages,
+  numbered 1.p1 to 1.p15, plus 1.12ab), transcribed from the page images of printed pp. 1 to 7 of the 1858 print, each
+  page read twice independently (the worker and three fresh-context readers), compared by script; differences settled
+  by a third look and logged. Witness: Jivananda Vidyasagara's 1889 print, read against every passage. Statuses: 21
+  `print-checked`, 8 `witness-checked`, 4 `doubtful` (1.6, 1.p7, 1.p9, 1.p10, each where the 1889 or 1924 print differs).
+  The verses kept out of the first four lines (the authors of the Vedas insulted, the obscene horse-sacrifice verse,
+  the borrow-and-drink-ghee line) now stand as readable text with caution labels; 18 passages carry a do-not-use reason
+  (1.p2, 1.p3 and 1.1 added after the stage 5 review of 2026-11-22, which found no wrong Sanskrit letter and also
+  corrected the meanings of 1.15 and 1.14, the 1.12cd Check line, the MAP quote of 1.6, and the danda spacing), and
+  only 1.6 is guidance. The print's closing इति is kept (1.5, 1.17) except in 1.6, where the 1924 print drops it. `tools/check_meter.py` skips prose headings numbered with a p; `tools/known.py` lists 1.17
+  (16 syllables and a closing इति). The other fifteen chapters are not stored.
+- The Sarvadarshanasangraha selection (`scriptures/darshana/sarvadarshanasangraha/`), a new `darshana` group and the
+  library's first text in the `reading` layer: four verses of chapter 1, the materialist (Charvaka) view as Madhava
+  reports it in the 14th century before refuting it (1.6, 1.7, 1.12cd, 1.13; decision "Go", Rajesh Namase,
+  2026-11-22). Transcribed from the page image of the 1858 Calcutta print (Bibliotheca Indica, ed. Isvaracandra
+  Vidyasagara; archive.org `in.ernet.dli.2015.553869`, p. 6), read twice independently with matching results;
+  witnesses: Jivananda Vidyasagara's 1889 print and Abhyankar's 1924 edition. 1.7, 1.12cd and 1.13 are
+  `print-checked`; 1.6 is `doubtful`, since the 1924 edition reads समस्पर्श for शीतस्पर्श. Every meaning begins "The
+  materialist view, as Madhava reports it:". Only 1.6 is offered as guidance (`Guide: yes`, in Index B and the MAP row
+  "Belief and unbelief"); 1.7, 1.12cd and 1.13 carry do-not-use reasons and caution labels, so a grieving or dying
+  reader is never handed "the dead do not return". The text has no painted cover: a registry record may now set
+  `cover` to null and keep the drawn cover (`tools/registry.py`, `tools/make_covers.py`, `tools/check_site.py`).
 - The first guide, unreleased: "When you tried your best and still failed"
   (`docs/guides/tried-your-best-and-still-failed.md`, 1,220 words). It answers the Fear and failure situations the
   library covers best (failed despite trying my best, losing heart after setbacks, afraid to start) and two beside them
