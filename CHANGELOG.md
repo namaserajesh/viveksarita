@@ -436,6 +436,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Print checks of the ten Bhagavad Gita verses marked doubtful, against the public-domain Anandashrama prints of 1896
+  (Shankara's text) and 1901 (Madhusudana's text, noting Shridhara's readings) and the 1910 Vani Vilas print, each page read
+  twice independently. 1.8 rises to print-checked (it agrees with the 1896 print). 11.16, 11.20, 11.21, 14.18, 16.4 and 16.13
+  rise to witness-checked: the stored readings are Shridhara's text, as the 1901 print's footnotes show. 18.68 now reads य इदं
+  for य इमं, the reading the Gita Press commentary quotes (the README rule that the Gita Press reading wins, Rajesh Namase,
+  2026-11-09), re-based on the 1901 print and print-checked; the 1901 print is added to `docs/editions.json`. 8.7 and 11.32
+  stay doubtful: every print read has the other form, and the Gita Press reading is unknown. The README's 2026-11-15 note
+  that the Gita Press commentary agrees with the stored text for nine verses is corrected (it quotes the word for four of
+  them only). Katha Upanishad 1.1.20 rises to print-checked after a third independent read of its 1911 page matched the first.
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the

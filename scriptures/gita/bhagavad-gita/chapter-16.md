@@ -33,7 +33,8 @@ Status: witness-checked
 
 EN (ours): Hypocrisy, arrogance, conceit, anger, harshness and ignorance belong, Partha, to one born with the demonic endowment.
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 422, leaf 425) sets दर्पोऽतिमानश्च and notes that the manuscripts following Shridhara's commentary read अभिमानश्च. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 441, leaf 459) and GRETIL read अतिमानश्च, the 1896 print noting अभिमा° in three manuscripts (क ख छ); base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) glosses अभिमानः (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets our reading in its main text.
 
 **Do not use in groups:** Labels people as demonic. Pointing them at anyone is a personal attack (README, "Do not use in groups").
 
@@ -123,7 +124,8 @@ Status: witness-checked
 
 EN (ours): "This I have gained today, and this wish I will fulfill; this wealth is mine, and this too will be mine hereafter."
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 428, leaf 431) sets लब्धमिदं and notes that Shridhara's text in its manuscripts घ and झ reads इमम् (reader B saw the second म of इममिति as close to भ; इभम् is no word). Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 446, leaf 462) and GRETIL read इदं; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes लब्धमिमं प्राप्स्ये मनोरथम् (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets our reading in its main text.
 
 **Do not use in groups:** Labels people as demonic. Pointing them at anyone is a personal attack (README, "Do not use in groups").
 

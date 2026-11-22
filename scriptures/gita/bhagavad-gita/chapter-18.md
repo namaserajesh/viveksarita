@@ -561,12 +561,14 @@ EN (ours): This should never be told to one without austerity, to one without de
 Status: witness-checked
 
 ## 18.68
-य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति।  
+य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति।  
 भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः॥18.68॥  
 
 EN (ours): Whoever teaches this supreme secret to my devotees, with supreme devotion to me, will without doubt come to me.
 
-Status: doubtful
+Status: print-checked  
+Edition: anandashram-gita-1901  
+Check: base the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, printed p. 513, scan leaf 515): य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति, भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः, with no note of another Shridhara reading. Corrected on 2026-11-22 from the dataset's इमं to इदं, the reading the Gita Press commentary e-text (Swami Ramsukhdas) quotes, य इदं परमं गुह्यम्, under the README's rule that the Gita Press reading wins. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 539, leaf 555) and the 1910 Vani Vilas print (`wg1067`, p. 564) read य इमं, as Shankara's commentary does (य इमं यथोक्तं); GRETIL reads इदं. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Meaning unchanged.
 
 ## 18.69
 न च तस्मान्मनुष्येषु कश्चिन्मे प्रियकृत्तमः।  

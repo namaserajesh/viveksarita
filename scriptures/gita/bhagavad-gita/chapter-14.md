@@ -145,7 +145,8 @@ Status: witness-checked
 
 EN (ours): Those established in goodness go upward, those of passion stay in the middle, and those of darkness, abiding in the lowest quality, go downward.
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 396, leaf 400) sets जघन्यगुणवृत्तस्था and notes श्रीधरटीकामूले जघन्यगुणवृत्तिस्था इति पाठः. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 419, leaf 435) and GRETIL read वृत्तस्था; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes जघन्यगुणवृत्तिस्था (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets our reading in its main text.
 
 ## 14.19
 नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति।  

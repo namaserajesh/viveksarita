@@ -18,6 +18,25 @@
    "log": "scriptures/gita/bhagavad-gita/README.md#sources-and-verification"
   },
   {
+   "id": "anandashram-gita-1901",
+   "title": "Srimadbhagavadgita with Madhusudana Sarasvati's Gudharthadipika and Shridhara's Subodhini, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 45, Poona, 1901",
+   "host": "a scan on the Internet Archive (item Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series, file ASS_045), read from the page images",
+   "url": "https://archive.org/details/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-22",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Srimadbhagavadgita, Anandashrama Sanskrit Series 45 (Poona, 1901); public domain, credited by choice.",
+   "witnesses": [
+    "Srimadbhagavadgita with Shankara's commentary and Anandagiri's gloss, Anandashrama Sanskrit Series 34, Poona, 1896 (same item, file ASS_034)",
+    "Works of Sri Sankaracharya, vols. 11 and 12 (Gita bhashya), Vani Vilas Press, Srirangam, 1910 (archive.org wg1066, wg1067)"
+   ],
+   "changes": "Gita 18.68 re-based on this print on 2026-11-22 (printed p. 513), the page image read twice independently with matching results: इदं for the dataset's इमं, the reading the Gita Press commentary quotes. Listed in the Gita corrections log.",
+   "log": "scriptures/gita/bhagavad-gita/README.md#sources-and-verification",
+   "note": "Printed in 1901 (title page: Shaka 1823, 1901 CE); public domain as a work published before 1930."
+  },
+  {
    "id": "sa-wikisource-bhagavata-11",
    "title": "Bhagavata Purana, book 11, chapters 6 to 29",
    "host": "Sanskrit Wikisource",
@@ -306,7 +325,7 @@
     "Works of Sri Sankaracharya, vols. 4 and 5, Vani Vilas Press, Srirangam, 1910 (archive.org wg1059, wg1060)",
     "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131)"
    ],
-   "changes": "Isha 1, 2 and 6, Katha 1.1.27 and 1.3.14, Mundaka 1.1.4, 1.1.5 and 3.1.6 re-based on this print on 2026-11-21, each page image read twice independently with matching results; accents dropped; one spelling change (Mundaka 3.1.6, the e-text's double avagraha dropped as the print sets it); the print's misprint जीविस्यामो in Katha 1.1.27 not followed. Katha 1.1.20 and 1.1.21 copied from this print on 2026-11-22, each page image read twice independently; the two reads of 1.1.20 differ at one vowel sign (तृतीयः), settled by a third look and the other two prints. Listed in the corrections log.",
+   "changes": "Isha 1, 2 and 6, Katha 1.1.27 and 1.3.14, Mundaka 1.1.4, 1.1.5 and 3.1.6 re-based on this print on 2026-11-21, each page image read twice independently with matching results; accents dropped; one spelling change (Mundaka 3.1.6, the e-text's double avagraha dropped as the print sets it); the print's misprint जीविस्यामो in Katha 1.1.27 not followed. Katha 1.1.20 and 1.1.21 copied from this print on 2026-11-22, each page image read twice independently; the two reads of 1.1.20 differ at one vowel sign (तृतीयः), and a third independent read the same day matched the first. Listed in the corrections log.",
    "log": "scriptures/vedic/README.md#corrections-log",
    "note": "Printed in 1911; public domain as a work published before 1930."
   },

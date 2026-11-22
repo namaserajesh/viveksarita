@@ -58,7 +58,8 @@ Status: witness-checked
 
 EN (ours): So at all times remember me and fight; with mind and understanding given over to me, you will come to me without doubt.
 
-Status: doubtful
+Status: doubtful  
+Check: open. Every print read has असंशयः where we store असंशयम्: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 261, leaf 277), whose commentary glosses असंशयो न संशयोऽत्र विद्यते; the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 265, leaf 267), with no note of another Shridhara reading and Shridhara's gloss असंशयः; the 1910 Vani Vilas print (`wg1066`, p. 236); and GRETIL. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. No witness for असंशयम् has been found, and the Gita Press commentary e-text (Swami Ramsukhdas) does not quote the word, so the Gita Press reading is unknown. Kept as stored until a Gita Press print is read.
 
 ## 8.8
 अभ्यासयोगयुक्तेन चेतसा नान्यगामिना।  

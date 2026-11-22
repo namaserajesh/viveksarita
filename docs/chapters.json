@@ -10,20 +10,23 @@
    "14": {
     "speaker": "सञ्जय उवाच"
    },
-   "167": {
+   "168": {
     "speaker": "अर्जुन उवाच"
    },
-   "192": {
+   "193": {
     "speaker": "संजय उवाच"
    },
-   "225": {
+   "226": {
     "speaker": "अर्जुन उवाच"
    },
-   "388": {
+   "389": {
     "speaker": "सञ्जय उवाच"
    },
    "5": {
     "speaker": "धृतराष्ट्र उवाच"
+   },
+   "63": {
+    "check": "print the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, printed p. 11, scan leaf 27): agrees, सौमदत्तिस्तथैव च; the print writes समितिंजयः with an anusvara for ञ्, a spelling convention. Recorded variant: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 10, leaf 12) sets सौमदत्तिर्जयद्रथः and notes that the Shridhara-commentary exemplar reads तथैव च, as six of its manuscripts do; the 1910 Vani Vilas print of Shankara's text (archive.org `wg1066`, p. 5) and GRETIL also read जयद्रथः; base reading kept. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here."
    }
   }
  },
@@ -166,6 +169,9 @@
    },
    "5": {
     "speaker": "अर्जुन उवाच"
+   },
+   "55": {
+    "check": "open. Every print read has असंशयः where we store असंशयम्: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 261, leaf 277), whose commentary glosses असंशयो न संशयोऽत्र विद्यते; the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 265, leaf 267), with no note of another Shridhara reading and Shridhara's gloss असंशयः; the 1910 Vani Vilas print (`wg1066`, p. 236); and GRETIL. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. No witness for असंशयम् has been found, and the Gita Press commentary e-text (Swami Ramsukhdas) does not quote the word, so the Gita Press reading is unknown. Kept as stored until a Gita Press print is read."
    }
   }
  },
@@ -212,31 +218,41 @@
    "120": {
     "speaker": "अर्जुन उवाच"
    },
-   "291": {
+   "131": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 328, leaf 334) sets पश्यामि त्वा and notes श्रीधरटीकामूलादर्शपुस्तकेषु त्वामिति पाठः. Recorded variant of Shankara's and Madhusudana's text: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 321, leaf 337), whose commentary glosses त्वा त्वां, and GRETIL read त्वा; base reading kept. Both prints write सर्वतोनन्तरूपम् without the avagraha. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked, not print-checked: no print read sets त्वां in its main text."
+   },
+   "172": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 330, leaf 336) sets रूपमिदं तवोग्रं and notes रूपमुग्रं तवेदमिति श्रीधरटीकामूलपाठः, the reading of nine of its manuscripts too. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 323, leaf 339) and GRETIL read रूपमिदं तवोग्रं, the 1896 print noting रूपमुग्रं तवेदं in four manuscripts (ख घ छ झ); base reading kept. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets our reading in its main text."
+   },
+   "183": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 331, leaf 337) sets अमी हि त्वा and notes that the Shridhara-commentary text reads त्वाम्. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 324, leaf 340) sets त्वा, with a footnote numeral over the word (not an anusvara) giving त्वां from three manuscripts (क ख झ); GRETIL reads त्वा; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes अमी हि त्वां सुरसङ्घा विशन्ति (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets त्वां in its main text."
+   },
+   "294": {
+    "check": "open. Every print read has ऋतेऽपि त्वा where we store त्वां: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 329, leaf 345), with a footnote numeral over त्वा giving त्वां from two manuscripts (क ख); the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 336, leaf 342), with no note of another Shridhara reading, and Shridhara's commentary quotes ऋतेऽपि त्वा; and GRETIL. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Our reading has only that manuscript note behind it, and the Gita Press commentary e-text does not quote the word. Kept as stored until a Gita Press print is read.",
     "speaker": "श्रीभगवानुवाच"
    },
-   "328": {
+   "332": {
     "speaker": "सञ्जय उवाच"
    },
-   "339": {
+   "343": {
     "speaker": "अर्जुन उवाच"
    },
    "38": {
     "speaker": "श्रीभगवानुवाच"
    },
-   "450": {
+   "454": {
     "speaker": "श्रीभगवानुवाच"
    },
-   "481": {
+   "485": {
     "speaker": "सञ्जय उवाच"
    },
-   "492": {
+   "496": {
     "speaker": "अर्जुन उवाच"
    },
    "5": {
     "speaker": "अर्जुन उवाच"
    },
-   "501": {
+   "505": {
     "speaker": "श्रीभगवानुवाच"
    },
    "71": {
@@ -284,10 +300,13 @@
   "text": "Gita",
   "title": "Bhagavad Gita, chapter 14: गुणत्रयविभागयोग (Gunatraya Vibhaga Yoga, \"Yoga through Understanding the Three Modes of Material Nature\")",
   "verses": {
-   "166": {
+   "142": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 396, leaf 400) sets जघन्यगुणवृत्तस्था and notes श्रीधरटीकामूले जघन्यगुणवृत्तिस्था इति पाठः. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 419, leaf 435) and GRETIL read वृत्तस्था; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes जघन्यगुणवृत्तिस्था (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets our reading in its main text."
+   },
+   "167": {
     "speaker": "अर्जुन उवाच"
    },
-   "175": {
+   "176": {
     "speaker": "श्रीभगवानुवाच"
    },
    "5": {
@@ -316,6 +335,12 @@
   "text": "Gita",
   "title": "Bhagavad Gita, chapter 16: दैवासुरसम्पद्विभागयोग (Daivasura Sampad Vibhaga Yoga, \"Yoga through Discerning the Divine and Demoniac Natures\")",
   "verses": {
+   "121": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 428, leaf 431) sets लब्धमिदं and notes that Shridhara's text in its manuscripts घ and झ reads इमम् (reader B saw the second म of इममिति as close to भ; इभम् is no word). Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 446, leaf 462) and GRETIL read इदं; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes लब्धमिमं प्राप्स्ये मनोरथम् (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets our reading in its main text."
+   },
+   "30": {
+    "check": "the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 422, leaf 425) sets दर्पोऽतिमानश्च and notes that the manuscripts following Shridhara's commentary read अभिमानश्च. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 441, leaf 459) and GRETIL read अतिमानश्च, the 1896 print noting अभिमा° in three manuscripts (क ख छ); base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) glosses अभिमानः (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Witness-checked: no print read sets our reading in its main text."
+   },
    "5": {
     "speaker": "श्रीभगवानुवाच"
    }
@@ -351,10 +376,13 @@
    "5": {
     "speaker": "अर्जुन उवाच"
    },
-   "603": {
+   "563": {
+    "check": "base the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, printed p. 513, scan leaf 515): य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति, भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः, with no note of another Shridhara reading. Corrected on 2026-11-22 from the dataset's इमं to इदं, the reading the Gita Press commentary e-text (Swami Ramsukhdas) quotes, य इदं परमं गुह्यम्, under the README's rule that the Gita Press reading wins. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 539, leaf 555) and the 1910 Vani Vilas print (`wg1067`, p. 564) read य इमं, as Shankara's commentary does (य इमं यथोक्तं); GRETIL reads इदं. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Meaning unchanged."
+   },
+   "605": {
     "speaker": "अर्जुन उवाच"
    },
-   "612": {
+   "614": {
     "speaker": "सञ्जय उवाच"
    }
   }
@@ -10343,7 +10371,7 @@
     "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 6 (PDF p. 20), page image read twice independently on 2026-11-21 with matching results: agrees letter for letter. Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 13 (PDF p. 33), page image read once: agrees, with भूतानि and आत्मन्येवानुपश्यति unjoined across its line break; the anusvara of चात्मानं does not show in the scan. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), PDF p. 18, page image read once: agrees. Comparison witnesses: GRETIL Isha (Kanva): agrees apart from spelling; Wikisource ईशोपनिषत् (rev. 37761, compared, not stored): agrees; the 108 Upanishads page: agrees apart from its own typos (सर्वानि, एबानु); recorded variant: Yajurveda 40.6 (Madhyandina) ends ततो न वि चिकित्सति (\"has no more doubt\"), a different recension; the Kanva reading is kept. Meaning compared with Max Müller, SBE 1, Isha 6."
    },
    "37": {
-    "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 67 (PDF p. 83), page image read twice independently on 2026-11-22: reader A and reader B agree letter for letter except at one vowel sign, the long ी of तृतीयः, which reader A read as printed and reader B read as a short ि (तृतियः, no such form); a third, enlarged look put the vowel stroke after त, where only the long ी of ती can stand, so तृतीयः is stored. The two reads do not match, so the line is witness-checked, not print-checked. Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 144 (PDF p. 163), page image read once: agrees, with मनुष्ये and अस्तीत्येके unjoined across its line break (no avagraha); the anusvara of त्वयाहं and the visarga of तृतीयः do not show clearly in the scan. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), printed pp. 86 to 87 (PDF pp. 91 to 92), page images read once: agrees, spelling येयम्प्रेते with a class nasal and writing त्वयाऽहं with an avagraha. Comparison witness: GRETIL Katha: agrees apart from word division. Meaning compared with Max Müller, SBE 15, Katha 1.20. The commentaries read the doubt differently: Shankara's (1910 print) as whether a self exists beyond the body, Madhva's (in the base print) as whether the Lord rules over the dead and the freed; our meaning keeps to the words, which say only that people disagree."
+    "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 67 (PDF p. 83), page image read twice independently on 2026-11-22: reader A and reader B agree letter for letter except at one vowel sign, the long ी of तृतीयः, which reader A read as printed and reader B read as a short ि (तृतियः, no such form); a third, enlarged look put the vowel stroke after त, where only the long ी of ती can stand, so तृतीयः is stored. Third independent read the same day (reader C, fresh context, the page image only, without the stored text or the earlier reads): agrees with reader A letter for letter, तृतीयः included (the stem stands right of त and its short hook ends before य, as in the long ी of अस्तीत्येके on the same line; the font's short ि stands left of its consonant), so two reads of the base page match and the line is print-checked. Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 144 (PDF p. 163), page image read once: agrees, with मनुष्ये and अस्तीत्येके unjoined across its line break (no avagraha); the anusvara of त्वयाहं and the visarga of तृतीयः do not show clearly in the scan. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), printed pp. 86 to 87 (PDF pp. 91 to 92), page images read once: agrees, spelling येयम्प्रेते with a class nasal and writing त्वयाऽहं with an avagraha. Comparison witness: GRETIL Katha: agrees apart from word division. Meaning compared with Max Müller, SBE 15, Katha 1.20. The commentaries read the doubt differently: Shankara's (1910 print) as whether a self exists beyond the body, Madhva's (in the base print) as whether the Lord rules over the dead and the freed; our meaning keeps to the words, which say only that people disagree."
    },
    "47": {
     "check": "base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org `isakenakathapran00basu`), printed p. 69 (PDF p. 85), page image read twice independently on 2026-11-22 with matching results: the words as stored; the print sets ॥२१॥ without inner spaces (spacing kept as in 1.1.20). Second print: *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (archive.org `wg1059`), printed p. 145 (PDF p. 164), page image read once: agrees, the anusvaras of अन्यं and वरं not showing in the scan; Shankara's commentary on that page glosses सुविज्ञेयं as सुष्ठु विज्ञेयम्. Third print: *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org `in.ernet.dli.2015.345131`), printed p. 87 (PDF p. 92), page image read once: agrees, spelling धर्म्मः with a doubled m and सृजैनं with an anusvara. Recorded variant: GRETIL Katha reads न हि सुज्ञेयम् (one syllable shorter); the three prints and Shankara's gloss read सुविज्ञेयम्, kept. Meaning compared with Max Müller, SBE 15, Katha 1.21. Nachiketas does not give way: in 1.1.22 he answers that this is why no other boon can equal it, and Death's teaching on the self follows from 1.2."
