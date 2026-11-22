@@ -415,10 +415,10 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 प्रयोजनेषु ये सक्ता न विशेषेषु भारत ।  
 तानहं पण्डितान्मन्ये विशेषा हि प्रसङ्गिनः ॥5.38.41॥  
 
-EN (ours): I count as wise, Bharata, those who hold to the purpose and not to the details, for the details only drag one along [reading uncertain].
+EN (ours): I count as wise, Bharata, those who are bent on the purpose and not on special advantages, for advantages breed friction.
 
-Status: doubtful  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-44.
+Status: print-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-38-44. Print check 2026-11-22: agrees with the Kumbakonam print (38.44) and the Bombay 1901 print (38.44), each page read twice independently. Meaning revised from Nilakantha's commentary in the Bombay print (both reads agree on these words): it glosses विशेषाः as आधिक्यानि (extra favors; when they are shown, one's own people quarrel and the main purpose is lost) and प्रसङ्गिनः as causing friction (संघर्ष). The earlier "the details only drag one along" is withdrawn.
 
 ## 5.38.42
 यं प्रशंसन्ति कितवा यं प्रशंसन्ति चारणाः ।  

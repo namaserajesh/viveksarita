@@ -172,10 +172,10 @@ Check: not in the critical edition: BORI star passage 168 in its apparatus to ch
 विपरीततरश्च त्वं भागधेये न संमतः ।  
 अर्चिषां प्रक्षयाच्चैव धर्मात्मा धर्मकोविदः ॥5.33.15+2॥  
 
-EN (ours): You are his opposite, and you have no share in the kingdom because your sight is gone, though you are righteous and know duty [reading uncertain].
+EN (ours): You are his opposite, and you have no share in the kingdom because your sight is gone, though you are righteous and know duty.
 
-Status: doubtful  
-Check: not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-18. The BORI apparatus gives this verse with a different second line and भागधेयेन, so the sense of the base reading is uncertain.
+Status: print-checked  
+Check: not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-18. The BORI apparatus gives this verse with a different second line and भागधेयेन. Print check 2026-11-22: agrees with the Kumbakonam print (Udyoga 33.18; read twice independently) and with the Bombay 1901 print (the second of five added verses after 33.15, printed without word spaces as भागधेयेनसंमतः; read twice, the second read unsure of one conjunct, च्च or श्च). Nilakantha's commentary in the Bombay print (both reads agree on it) reads it as भागधेये न संमतः, "not accepted for a share of the kingdom, through the loss of the eyes' light", and calls "righteous" irony; it gives भागधेयेन as a second reading. The meaning above follows the commentary's first reading.
 
 ## 5.33.15+3
 आनृशंस्यादनुक्रोशाद्धर्मात्सत्यात्पराक्रमात् ।  
@@ -206,16 +206,16 @@ Check: not in the critical edition: BORI star passage 168 in its apparatus to ch
 EN (ours): From one tree, king, come the sacrificial vessels, the ladle, the trough and the pressing tools [reading uncertain]; hear me say it: from one source come both the bad and the good.
 
 Status: doubtful  
-Check: not in the critical edition: BORI star passage 169 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-22. Corrected: एकस्मात्वृक्षाद्यज्ञपत्राणि → एकस्माद्वृक्षाद्यज्ञपात्राणि (BORI star-passage text and vulgate page agree); द्रौणी → द्रोणी (BORI star-passage text and vulgate page agree).
+Check: not in the critical edition: BORI star passage 169 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-22. Corrected: एकस्मात्वृक्षाद्यज्ञपत्राणि → एकस्माद्वृक्षाद्यज्ञपात्राणि (BORI star-passage text and vulgate page agree); द्रौणी → द्रोणी (BORI star-passage text and vulgate page agree). Print check 2026-11-22: the Kumbakonam print (Udyoga 33.22) sets the verse in quote marks as an added passage; the first read agrees with the base throughout, the second read took the last line's एकस्माद्वै as एकस्माद्धि (or द्धै) and was unsure of स्रुक्च, so the print check is not settled; the Bombay 1901 print does not have the verse. No commentary in either print glosses पेठनीपीडने, so what the pressing tools are stays uncertain, and the verse stays doubtful for its meaning.
 
 ## 5.33.15+6
 आत्मज्ञानं समारंभस्तितिक्षा धर्मनित्यता ।  
 यमर्थान्नापकर्षन्ति स वै पण्डित उच्यते ॥5.33.15+6॥  
 
-EN (ours): Self-knowledge, right effort, endurance and constancy in duty: whom these draw not away from his goals is called wise [reading uncertain: the second line repeats 5.33.17].
+EN (ours): Self-knowledge, right effort, endurance and constancy in duty: whom these draw not away from his goals is called wise (the second line repeats 5.33.17, in both prints).
 
-Status: doubtful  
-Check: not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-21. Corrected: पण्दित → पण्डित (typo; the vulgate page and the BORI star-passage text confirm).
+Status: print-checked  
+Check: not in the critical edition: BORI star passage 168 in its apparatus to chapter 33; kept as in the base, never for Index A; vulgate page: 5-33-21. Corrected: पण्दित → पण्डित (typo; the vulgate page and the BORI star-passage text confirm). Print check 2026-11-22: agrees with the Kumbakonam print (Udyoga 33.21, spelled समारम्भ; read twice independently) and with the Bombay 1901 print (the fifth added verse after 33.15; read twice, the second read unsure at the scan's size whether the verb is कर्षन्ति); both prints repeat the second line of 5.33.17, so the repeat is the text, not a copying slip.
 
 ## 5.33.16
 निषेवते प्रशस्तानि निन्दितानि न सेवते ।  
@@ -426,7 +426,7 @@ Check: not in the critical edition: BORI star passage 173 in its apparatus to ch
 EN (ours): One who enters uninvited, talks a lot without being asked, and lets his guard down among people who stay alert, is a foolish, low man [reading uncertain].
 
 Status: doubtful  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-33-44.
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-33-44. Print check 2026-11-22: the Bombay 1901 print (33.36) and the Kumbakonam print (33.44) both read the second line अविश्वस्ते विश्वसिति मूढचेता नराधमः ("trusts the untrustworthy"; the Kumbakonam page read twice independently, the Bombay page twice, the second read unsure whether it prints विश्वासिति); a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. The sense of विश्वसत्यप्रमत्तेषु is still uncertain.
 
 ## 5.33.36
 परं क्षिपति दोषेण वर्तमानः स्वयं तथा ।  
