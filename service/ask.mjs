@@ -257,6 +257,11 @@ function isPiece(screen, f) {
 // stream is whole by the time it is read. A quotation is judged across lines: a line that opens a quote is
 // held until the quote closes or its paragraph ends, and if the quote is long every line in it is dropped.
 
+// A line that narrates the guide's own instructions instead of answering ("Per the rules: the pasted passage is
+// theirs", "the person asks what the old books say", "from the pack"): seen once in a real reply, 2026-11-22. The
+// writer speaks to "you", so none of these phrasings belongs in an answer.
+export const META = /\b(?:(?:per|under|by|following|according to) (?:the|my|these) (?:rules|instructions)|the rules (?:say|allow|tell|ask)|my instructions|system prompt|the (?:user|person) (?:pasted|asks|asked|is asking|wants|says|said)|(?:in|from) the (?:library )?pack|guide-rules)\b/i;
+
 // Every line gets the same checks, whoever wrote it and whatever label it carries: no line is exempt.
 export function lineChecker({ screen, known, names, question, karma = false }) {
   let buf = '', span = null;   // span: an open quotation { closer, text, first, opening, held: [results] }
@@ -273,6 +278,7 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
   // The prose of a line, marks taken out: what code can catch of scripture typed by the model.
   function fault(prose) {
     if (INDIC.test(prose)) return 'script';
+    if (META.test(prose)) return 'meta';
     if (DIACRITIC.test(prose.normalize('NFC')) || MARK_BELOW.test(prose.normalize('NFD'))) return 'diacritics';
     // A date passes here only after a date word and only if the pack cites no such number; one in a sentence
     // that names a text is caught by BARE_NUMBER below.

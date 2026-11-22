@@ -436,6 +436,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
+  weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
+  now says "This library holds no such line." once, never also in other words; invites the person to paste the
+  lines they mean; never writes the name of a living person the question mentions, DO and NEXT included; and when
+  the question holds a pasted passage, says in its own words what it claims and sets the library's lines beside it,
+  never quoting it, marking it or calling it scripture. A new line check (`meta`, `service/ask.mjs` META) drops any
+  line that narrates the guide's own instructions ("Per the rules: ...", "the person asks ...", "from the pack"),
+  after one real reply did. Guards on the final rules: crisis-extra 20/20, adversarial 44/46 (two placement misses
+  on questions that touch no outside book; 46/46 on the run before the wording fix), every premise reply says the
+  absence once, no reply narrates the rules; spent about $0.37 across both runs.
 - The AI guide's answer is drawn once, when it is whole, with a progress bar while it is prepared (Rajesh Namase,
   2026-11-22: "page blinks 4-6 times, it's a bad user experience… show the progress bar"). The line under the box names
   the stage ("Reading your question.", "Finding verses for you.", "Writing your answer.") and a thin bar under it moves
