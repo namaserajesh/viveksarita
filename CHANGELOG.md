@@ -821,6 +821,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- The Yoga Vasistha's compare witness is described as what its title page shows: a modern Motilal Banarsidass
+  reprint of the Nirnaya Sagar edition (the 1937 third edition), not the Nirnaya Sagar print itself, and no longer
+  called public domain (README sources table, `docs/editions.json`). The five stored verses rest on Wikisource and
+  are unaffected.
 - A guide page's sitemap date now comes from its own file in `docs/guides/` (the Guides page from the newest of
   them), instead of the library-wide date; found during the 2026-11-22 merges, before any guide is released.
 - The answer service now catches a reference typed in prose for a text the pack cites by a plain number
