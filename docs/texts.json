@@ -345,6 +345,38 @@
    }
   },
   {
+   "id": "Niti Shataka",
+   "name": "Niti Shataka",
+   "short": "Niti Shataka",
+   "nav": null,
+   "in_sentence": "Bhartrihari's Niti Shataka",
+   "sa": "नीतिशतकम्",
+   "attested": "scriptures/niti/niti-shataka/README.md",
+   "lang": "sa",
+   "shelf": "niti",
+   "folder": "scriptures/niti/niti-shataka",
+   "url": "niti/niti-shataka",
+   "pigment": "nitishataka",
+   "icon": null,
+   "unit": "sections",
+   "numbering": "Verse numbers follow K. T. Telang's edition (Bombay Sanskrit Series 11, 1874), which numbers the 110 verses straight through: Niti Shataka 27 is the 27th verse there. Other editions order and count the verses differently, so quote the Sanskrit line with its number.",
+   "blurb": "Bhartrihari's hundred verses on conduct: fools and the wise, pride, money, friendship, courage, fate and effort.",
+   "aliases": [
+    "niti shataka",
+    "nitishataka",
+    "niti satakam",
+    "nitisataka",
+    "bhartrihari",
+    "ns"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "telang-bhartrihari"
+   ],
+   "cover": null
+  },
+  {
    "id": "Arthashastra",
    "name": "Arthashastra selection",
    "short": "Arthashastra",
@@ -497,6 +529,36 @@
    "released": true,
    "editions": [
     "bibliotheca-indica-sarvadarshana-1858"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Vairagya Shataka",
+   "name": "Vairagya Shataka",
+   "short": "Vairagya Shataka",
+   "nav": null,
+   "in_sentence": "the Vairagya Shataka",
+   "sa": "वैराग्यशतकम्",
+   "attested": "scriptures/kavya/vairagya-shataka/verses-001-010.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/kavya/vairagya-shataka",
+   "url": "scriptures/vairagya-shataka",
+   "pigment": "vairagya",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Verse numbers follow K. T. Telang's 1874 edition, which numbers its 113 verses straight through: Vairagya Shataka 31 is its verse 31. Other editions order and number the verses differently.",
+   "blurb": "Bhartrihari's hundred verses on letting go: craving, time, and the calm of wanting less.",
+   "aliases": [
+    "vairagya shataka",
+    "vairagyashataka",
+    "vairagya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "telang-bhartrihari",
+    "nsp-shatakatraya-1899"
    ],
    "cover": null
   }

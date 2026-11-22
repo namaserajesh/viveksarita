@@ -3964,6 +3964,520 @@
    }
   }
  },
+ "scriptures/kavya/vairagya-shataka/verses-001-010.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 5,
+    "title": "अथ वैराग्यशतकम्: here begins the Vairagya Shataka"
+   },
+   {
+    "line": 16,
+    "title": "अथ तृष्णादूषणम्: against craving"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 1 to 10: वैराग्यशतकम्",
+  "verses": {
+   "106": {
+    "check": "Telang 1874, printed p. 37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 10): agrees."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 2): agrees."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 3): agrees."
+   },
+   "40": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 4): agrees."
+   },
+   "51": {
+    "check": "Telang 1874, printed p. 36; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 5): variant परगृहेष्वाशङ्कया → परगृहे साशङ्कया ; जृम्भसि पापकर्मनिरते → दुर्मतिपापकर्मनिरते, base reading kept."
+   },
+   "62": {
+    "check": "Telang 1874, printed p. 36; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 6): variant प्रतिहतधियामञ्जलिरपि → प्रहसितधियामञ्जलिरपि ; किमु परमतो → किमपरमतो, base reading kept."
+   },
+   "7": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "73": {
+    "check": "Telang 1874, printed p. 36; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 7): agrees."
+   },
+   "84": {
+    "check": "Telang 1874, printed p. 36-37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 8): agrees."
+   },
+   "95": {
+    "check": "Telang 1874, printed p. 37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 9): variant शनैर्यष्ट्युत्थानं → शनैर्यष्ट्योत्थानं ; मरणापायचकितः → करणापायचकितः, base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-011-020.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 70,
+    "title": "तृष्णाधिकारमाह: on the reach of craving"
+   },
+   {
+    "line": 83,
+    "title": "मदनविडम्बनमाह: on the mockery desire makes of us"
+   },
+   {
+    "line": 96,
+    "title": "विषयाणामधिकारमाह: on the hold of the senses"
+   },
+   {
+    "line": 109,
+    "title": "रूपतिरस्कारमाह: on scorning bodily beauty"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 11 to 20",
+  "verses": {
+   "111": {
+    "check": "Telang 1874, printed p. 40; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 20): agrees."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 12): agrees."
+   },
+   "30": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 13): variant फलैर्वञ्चिताः → फलैर्वंचितम्, base reading kept."
+   },
+   "41": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 14): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 11): agrees."
+   },
+   "50": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 15): agrees."
+   },
+   "59": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 16): agrees."
+   },
+   "72": {
+    "check": "Telang 1874, printed p. 39; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 17): variant विकसति → विदधति, base reading kept."
+   },
+   "85": {
+    "check": "Telang 1874, printed p. 39; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "98": {
+    "check": "Telang 1874, printed p. 39; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 19): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-021-030.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 17,
+    "title": "अथ दुर्जनमुद्दिश्याह: on the wicked"
+   },
+   {
+    "line": 32,
+    "title": "मानितामुद्दिश्याह: on the proud"
+   },
+   {
+    "line": 45,
+    "title": "निस्पृहाणामधिकारमाह: on those who want nothing"
+   },
+   {
+    "line": 80,
+    "title": "दुर्भगसेवकस्य वाक्यमाह: the words of an unlucky servant"
+   },
+   {
+    "line": 104,
+    "title": "साहंकारं पुरुषमुद्दिश्याह: on the arrogant man"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 21 to 30",
+  "verses": {
+   "106": {
+    "check": "Telang 1874, printed p. 43; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 29): variant अलंकारविधये → अलङ्कारविषये, base reading kept."
+   },
+   "117": {
+    "check": "Telang 1874, printed p. 43; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 30): agrees."
+   },
+   "19": {
+    "check": "Telang 1874, printed p. 40; reads differed (A बिसमलम्, B विसमलम्[?]); enlarged look shows ब, and the 1899 print agrees; 1899 Nirnaya Sagar print (its verse 22): agrees."
+   },
+   "34": {
+    "check": "Telang 1874, printed p. 41; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 23): agrees."
+   },
+   "47": {
+    "check": "Telang 1874, printed p. 41; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 24): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 40; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 21): agrees."
+   },
+   "58": {
+    "check": "Telang 1874, printed p. 41; reads differed (A तदंशस्य, B सदंशस्य[?]); enlarged look shows a damaged त, and the 1899 print reads तदंशस्य; 1899 Nirnaya Sagar print (its verse 25): agrees."
+   },
+   "69": {
+    "check": "Telang 1874, printed p. 42; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 26): variant नन्वणु → न [?]णु (glyph reads like त्व; commentary glosses ननु अणुः), base reading kept."
+   },
+   "82": {
+    "check": "Telang 1874, printed p. 42; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 27): variant गायका → गायना, base reading kept."
+   },
+   "93": {
+    "check": "Telang 1874, printed p. 43; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 28): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-031-040.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 17,
+    "title": "निर्ममतास्वरूपमाह: on freedom from possessiveness"
+   },
+   {
+    "line": 55,
+    "title": "अथ भोगपद्धतिः: on pleasures"
+   },
+   {
+    "line": 91,
+    "title": "पुनः कालमुद्दिश्याह: again on Time"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 31 to 40",
+  "verses": {
+   "104": {
+    "check": "Telang 1874, printed p. 46; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 38): variant प्राणिसारैः → प्राणिशारैः, base reading kept."
+   },
+   "115": {
+    "check": "Telang 1874, printed p. 46; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 39): variant गुणोदारान्दारानुत → गुणोदर्कान् दारानुत ; शास्त्रौघानुत → शास्त्रौघान् द्रुत, base reading kept."
+   },
+   "19": {
+    "check": "Telang 1874, printed p. 44; reads differed (A शिवेति, B शिवेवि[?]); enlarged look shows a broken त, and the 1899 print reads शिवेति; 1899 Nirnaya Sagar print (its verse 31): variant लटभललनाभोगसुलभो → लटभललनाभोगसुभगो, base reading kept."
+   },
+   "32": {
+    "check": "Telang 1874, printed p. 44; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 32): agrees."
+   },
+   "43": {
+    "check": "Telang 1874, printed p. 44; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 33): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 43-44; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "57": {
+    "check": "Telang 1874, printed p. 45; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 34): agrees."
+   },
+   "69": {
+    "check": "Telang 1874, printed p. 45; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 35): variant कृते → कृतं ; द्रविणमदनिःसंज्ञमनसां → द्रविणमदनिःशंकमनसां, base reading kept."
+   },
+   "80": {
+    "check": "Telang 1874, printed p. 45; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 36): variant स्मृतिपथं → स्मृतिपदं, base reading kept."
+   },
+   "93": {
+    "check": "Telang 1874, printed p. 46; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 37): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-041-050.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 76,
+    "title": "साम्प्रतं निर्वेदतायाः स्वरूपमाह: now on world-weariness"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 41 to 50",
+  "verses": {
+   "102": {
+    "check": "Telang 1874, printed p. 49; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 47): variant विगुणपरिणामा विधिगतीः → विगुणपरिणामावधिगतीः, base reading kept."
+   },
+   "115": {
+    "check": "Telang 1874, printed p. 49; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 48): variant निर्विशेषो विशेषः → निर्विशेषावशेषः, base reading kept."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 47; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 41): variant बहुलबाष्पाप्लुतदृशः → बहुलबाष्पप्लुतदृशा, base reading kept."
+   },
+   "29": {
+    "check": "Telang 1874, printed p. 47; reads differed (A कालोयं, B काळोयं); enlarged look shows ळ, stored as printed; the 1899 print agrees apart from that spelling; 1899 Nirnaya Sagar print (its verse 42): variant सैवामरसरिद् → सैषा सुरसरिद्, base reading kept."
+   },
+   "42": {
+    "check": "Telang 1874, printed p. 47-48; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 47; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 40): agrees."
+   },
+   "53": {
+    "check": "Telang 1874, printed p. 48; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 43): agrees."
+   },
+   "65": {
+    "check": "Telang 1874, printed p. 48; reads differed (A ताद-ङ्, B तादृ-ङ्); enlarged look shows the ृ, stored तादृङ्; the 1899 print agrees; 1899 Nirnaya Sagar print (its verse 44): variant यो यं → योऽयं ; गाढगूढाभिमान- → गाढरूढाभिमानः, base reading kept."
+   },
+   "78": {
+    "check": "Telang 1874, printed p. 48; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 45): variant वर्धन्ते → वर्तन्ते, base reading kept."
+   },
+   "89": {
+    "check": "Telang 1874, printed p. 49; reads differed (A नोपार्जितं, B नोपार्जित[?]); the anusvara is not visible in the scan, and the 1899 print and the grammar have it, so stored नोपार्जितं; 1899 Nirnaya Sagar print (its verse 46): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-051-060.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 51 to 60",
+  "verses": {
+   "107": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 58): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 50; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 50): variant भैक्ष्यमक्षय्यमन्नं → भैक्षमक्षय्यमन्नं, base reading kept."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 50; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 51): agrees."
+   },
+   "38": {
+    "check": "Telang 1874, printed p. 50-51; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 52): agrees ((orthographic only: विधद्ध्वं → विधध्वं; footnote gives लालसा as a variant for लालना))."
+   },
+   "49": {
+    "check": "Telang 1874, printed p. 51; reads differed (A द्विजहुतहुत, B द्विजहूतहुत[?]); the stage-5 reviewer's read agrees with A, and the sragdhara meter needs a light 10th syllable, which rules out हूत; 1899 Nirnaya Sagar print (its verse 53): variant द्विजहुत → द्विजमुखहुत (its footnote gives हुतभुग्धूमधूम्रोपकण्ठम् as a variant), base reading kept."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 50; reads differed (A विमृशा-न्न, B विमृश-न्न); a second look after review (2026-11-22) shows the upright stroke is श's own stem, so the print reads विमृश-न्न; Telang's footnote LI(c) gives his text as विमृशन् and manuscript A's as विमृश्यन्नविरतम्, and the 1899 print reads विमृशन् न; stored विमृश-न्न; 1899 Nirnaya Sagar print (its verse 49): variant सहार्यैः → सहायैः, base reading kept."
+   },
+   "60": {
+    "check": "Telang 1874, printed p. 51; reads differed (A निवेश, B निवैश[?]); enlarged look shows निवेश with a stray mark, and the 1899 print reads निवेश; 1899 Nirnaya Sagar print (its verse 54): agrees."
+   },
+   "73": {
+    "check": "Telang 1874, printed p. 52; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 55): agrees."
+   },
+   "84": {
+    "check": "Telang 1874, printed p. 52; both reads gave उपैहि; the stage-5 reviewer read उपेहि (one stroke over प, like मे and ये on the same page), and a fresh reader given only that word read उपैहि; kept उपैहि as printed (the grammar would need उपेहि); 1899 Nirnaya Sagar print (its verse 56): उपैहि, and भंगुरो for भङ्गुरां (its misprint; its commentary reads भंगुरां), base reading kept."
+   },
+   "96": {
+    "check": "Telang 1874, printed p. 52; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 57): variant वृत्तिं → प्रीतिं ; भूशय्या नववल्कलैः → भूशय्यानववल्कलैः (word division only) ; अकरुणैः → अकरणैः ; चित्तव्याध्य → वित्तव्याध्य, base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-061-070.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 61 to 70",
+  "verses": {
+   "109": {
+    "check": "Telang 1874, printed p. 55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 68): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 60): agrees."
+   },
+   "29": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 61): variant सर्वभूतानुकम्पा → सर्वभूतानुम्पा (witness misprint, क dropped) ; अनुपहतविधिः श्रेयसामेष → अनुपहतविधिश्रेयसामेष, base reading kept."
+   },
+   "41": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 62): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 59): variant लीलावलयरणितं चामरग्राहिणीनाम् → लीलावशपरिणतिश्चामरग्राहिणीनाम्, base reading kept."
+   },
+   "52": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 63): variant किं जातमधुना येन यूयं यूयं वयं वयम् → किं जातमधुना मित्र येन यूयं वयं वयम् (मित्र added, one यूयं), base reading kept."
+   },
+   "61": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 64): agrees."
+   },
+   "74": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 65): variant ज्वरजाला → ज्वलज्ज्वाला, base reading kept."
+   },
+   "87": {
+    "check": "Telang 1874, printed p. 54-55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 66): agrees."
+   },
+   "98": {
+    "check": "Telang 1874, printed p. 55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 67): variant वल्कलिन्यश्च → वल्कलेभ्यश्च, base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-071-080.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 71 to 80",
+  "verses": {
+   "106": {
+    "check": "Telang 1874, printed p. 58; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 78): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 56; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 70): agrees ((orthographic only) निस्पृहः → निःस्पृहः)."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 56; reads differed (A सम्मानिताः, B सन्मानिताः); enlarged look shows न्म, stored सन्मानिताः; the 1899 print agrees; 1899 Nirnaya Sagar print (its verse 71): agrees."
+   },
+   "38": {
+    "check": "Telang 1874, printed p. 56; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 72): agrees."
+   },
+   "49": {
+    "check": "Telang 1874, printed p. 56; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 73): variant परमर्थनीयम् → परमार्थनीयम् (witness footnote records परमर्थनीयम् as पाठांतर), base reading kept."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 69): agrees."
+   },
+   "62": {
+    "check": "Telang 1874, printed p. 57; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 74): agrees."
+   },
+   "73": {
+    "check": "Telang 1874, printed p. 57; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 75): agrees."
+   },
+   "84": {
+    "check": "Telang 1874, printed p. 57; reads differed (A मत्वाबुधा, B मत्वानुधा[?]); the 1899 print reads मत्वा बुधा, stored मत्वाबुधा; 1899 Nirnaya Sagar print (its verse 76): agrees ((word division only) मत्वाबुधा → मत्वा बुधा; Sanskrit commentary glosses बुधाः पण्डिताः, Hindi gloss says निर्बुद्धि)."
+   },
+   "95": {
+    "check": "Telang 1874, printed p. 57-58; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 77): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-081-090.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 81 to 90",
+  "verses": {
+   "107": {
+    "check": "Telang 1874, printed p. 61; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 88): agrees."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 58-59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 80): agrees."
+   },
+   "29": {
+    "check": "Telang 1874, printed p. 59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 81): variant भोगाय → लोभाय, base reading kept."
+   },
+   "39": {
+    "check": "Telang 1874, printed p. 59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 82): variant मनुते → तनुते (commentary intro says मनुत इत्याह, gloss uses तनुते), base reading kept."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 58; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 79): agrees."
+   },
+   "50": {
+    "check": "Telang 1874, printed p. 59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 83): variant वनान्तस्थली → वनान्तःस्थली, base reading kept."
+   },
+   "61": {
+    "check": "Telang 1874, printed p. 59-60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 84): variant संप्राप्तकन्थासखो → संप्राप्तकन्थासखी (witness commentary also सखी; footnote gives कन्थाधर as पाठान्तर) ; note: verse text जनमध्यसङ्ग shows a damaged glyph read संमर[?], commentary has संगरहितः, so treated as agreeing, base reading kept."
+   },
+   "72": {
+    "check": "Telang 1874, printed p. 60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 85): agrees."
+   },
+   "85": {
+    "check": "Telang 1874, printed p. 60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 86): variant भवने तु → भवने च, base reading kept."
+   },
+   "96": {
+    "check": "Telang 1874, printed p. 60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 87): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-091-100.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 91 to 100",
+  "verses": {
+   "103": {
+    "check": "Telang 1874, printed p. 63; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 97): agrees."
+   },
+   "116": {
+    "check": "Telang 1874, printed p. 63; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 98): variant स्निग्धविदग्धमुग्धमधुरैः → स्निग्धविदग्धक्षेपमधुरैः (commentary has क्षेपो), base reading kept."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 61; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 90): variant रागाग्नौ → कामाग्नौ, base reading kept."
+   },
+   "31": {
+    "check": "Telang 1874, printed pp. 61 and 62; reads differed (A प्रभः, B प्रश्नः[?]); the 1899 print also looks like प्रश्नः[?]; stored प्रश्नः, but the sragdhara meter rules it out (syllable 19, क, must be light, and a following प्र would make it heavy); the stage-5 reviewer reads म with ग्न (मग्नः, absorbed) in the text and in footnote XCIII, uncertainly; the last word is unsettled."
+   },
+   "44": {
+    "check": "Telang 1874, printed p. 62; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 92): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 61; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 89): agrees."
+   },
+   "55": {
+    "check": "Telang 1874, printed p. 62; reads differed (A हरशिर, दुःखासिका; B हराशिर, दुःस्वासिका); the sragdhara meter needs a light 12th syllable, so हरा is impossible, and in this type ख looks like स्व (दुःस्वासिका is not a word); the 1899 print reads हरशिर and दुःखासिका; 1899 Nirnaya Sagar print (its verse 93): variant चुम्बिनीविच्छटायां → चुम्बिनीवच्छटायां (its commentary the same) ; कल्पयन्त्यां → कल्पयन्त्या (likely its misprint; its commentary has कल्पयंत्यां) ; वक्त्रं → वक्रं (its commentary the same), base reading kept."
+   },
+   "66": {
+    "check": "Telang 1874, printed p. 62; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 94): agrees."
+   },
+   "79": {
+    "check": "Telang 1874, printed p. 62-63; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 95): agrees."
+   },
+   "92": {
+    "check": "Telang 1874, printed p. 63; reads differed (A मृदमिव, B मृदामिव); the scan may show मृदामिव, which breaks the harini meter; the 1899 print reads मृदमिव, stored so (logged); 1899 Nirnaya Sagar print (its verse 96): variant परम्परा परिचयचले → परंपरातिपरिचपले (commentary: तयाऽतिपरिचपलं), base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-101-113.md": {
+  "intro": [
+   "13 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 101 to 113",
+  "verses": {
+   "102": {
+    "check": "Telang 1874, printed p. 66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 107): agrees."
+   },
+   "115": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 108): agrees."
+   },
+   "128": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 109): variant वक्त्रं → वक्रं (commentary same), base reading kept."
+   },
+   "141": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 110): agrees."
+   },
+   "152": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 111): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 64; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 100): agrees."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 64-65; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 101): agrees."
+   },
+   "38": {
+    "check": "Telang 1874, printed p. 65; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 102): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 64; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 99): agrees."
+   },
+   "51": {
+    "check": "Telang 1874, printed p. 65; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 103): agrees."
+   },
+   "64": {
+    "check": "Telang 1874, printed p. 65-66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 104): agrees."
+   },
+   "77": {
+    "check": "Telang 1874, printed p. 66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 105): agrees."
+   },
+   "90": {
+    "check": "Telang 1874, printed p. 66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 106): variant प्राप्तौ → प्राप्तो (commentary: प्राप्तो दृढप्रत्ययो), base reading kept."
+   }
+  }
+ },
  "scriptures/marathi-saints/dasbodh/samasa-11-5.md": {
   "intro": [
    "**Context.** Ramdas tells his listeners how a leader holds a community together: telling God's story, managing affairs, alertness in everything, and great diligence, with patience and forgiveness toward people. The title word, rajakarana, is the modern word for politics; here it means managing people and affairs, including quiet tactics (11.5.17, 11.5.19, 11.5.20).",
@@ -7405,6 +7919,446 @@
    },
    "89": {
     "check": "agrees with the critical edition."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-01.md": {
+  "intro": [
+   "Verses 1 to 14. The print opens with ॥ अथ नीतिशतकम् ॥ and closes this section with ॥ इति अज्ञनिन्दाप्रकरणम् ॥. Verse 1 is a salutation and verse 2 the poet's lament; the section proper, on fools, runs from verse 3. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 1: अज्ञनिन्दाप्रकरणम् (the fool)",
+  "verses": {
+   "108": {
+    "check": "base Telang's 1874 print, printed p. 3 (scan leaf 52), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 9 (scan image q0017): differs, base reading kept: line a: base स्वर्गात्पतति शिरसस्तत्क्षितिधरं | witness स्वर्गात्पशुपतिशिरस्तः क्षितिधरं; line c: base अधो गङ्गा | witness अथो गङ्गा."
+   },
+   "119": {
+    "check": "base Telang's 1874 print, printed p. 3 (scan leaf 52), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 10 (scan image q0018): differs, base reading kept: line a: base हुतभुक्छत्रेण | witness हुतभुक्शूर्पेण (commentary glosses शूर्पेण); line b: base दण्डेन गोगर्दभौ | witness दण्डेन गौर्गर्दभः; line c: base विविधैर्मन्त्रप्रयोगैर्विषं | witness विविधैर्मन्त्रैः प्रयोगैर्विषं."
+   },
+   "132": {
+    "check": "base Telang's 1874 print, printed pp. 3 to 4 (scan leaves 52 to 53), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "145": {
+    "check": "base Telang's 1874 print, printed p. 4 (scan leaf 53), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "158": {
+    "check": "base Telang's 1874 print, printed p. 4 (scan leaf 53), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "16": {
+    "check": "base Telang's 1874 print, printed p. 1 (scan leaf 50), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "27": {
+    "check": "base Telang's 1874 print, printed p. 1 (scan leaf 50), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 2 (scan image q0012): agrees apart from spelling."
+   },
+   "36": {
+    "check": "base Telang's 1874 print, printed p. 1 (scan leaf 50), page image read twice on 2026-11-22; the reads differed on one word and a third, zoomed read settled what the print shows: the print has मकरवक्त्रा (a long ā that breaks the prithvi meter); corrected to मकरवक्त्र, as the 1922 print reads; 1922 Nirnaya Sagar print (Pansikar), its verse 3 (scan image q0013): differs, base reading kept: line a: base मकरवक्त्रदंष्ट्राङ्कुरा- | witness मकरवक्त्रदंष्ट्रान्तरा-."
+   },
+   "49": {
+    "check": "base Telang's 1874 print, printed p. 2 (scan leaf 51), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 4 (scan image q0014): agrees apart from spelling."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 1 (scan leaf 50), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 1 (scan image q0011): differs, base reading kept: line b: base स्वानुभूत्येकसाराय | witness स्वानुभूत्येकमानाय."
+   },
+   "62": {
+    "check": "base Telang's 1874 print, printed p. 2 (scan leaf 51), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 5 (scan image q0014-q0015): differs, base reading kept: line b: base छेत्तुं वज्रमणीञ्छिरीषकुसुम | witness भेत्तुं वज्रमणिं शिरीषकुसुम; line b: base संनह्यते | witness सन्नह्यति; line d: base नेतुं वाञ्छति यः खलान्पथि सतां सूक्तैः | witness मूर्खान्यः प्रतिनेतुमिच्छति बलात्सूक्तैः."
+   },
+   "73": {
+    "check": "base Telang's 1874 print, printed p. 2 (scan leaf 51), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 6 (scan image q0015): differs, base reading kept: line a: base स्वायत्तमेकान्तगुणं | witness स्वायत्तमेकान्तहितं."
+   },
+   "85": {
+    "check": "base Telang's 1874 print, printed p. 2 (scan leaf 51), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 7 (scan image q0016): differs, base reading kept: line a: base किञ्चिज्ज्ञोहं द्विप इव मदान्धः | witness किंचिज्ज्ञोऽहं गज इव मदान्धः."
+   },
+   "97": {
+    "check": "base Telang's 1874 print, printed p. 3 (scan leaf 52), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 8 (scan image q0016): differs, base reading kept: line b: base खादन्नरास्थि निरामिषम् | witness खादन्खरास्थि निरामिषम्."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-02.md": {
+  "intro": [
+   "Verses 15 to 28. Headed अथ विद्वत्प्रशंसा and closed इति विद्वत्प्रशंसा in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 2: विद्वत्प्रशंसा (praise of the learned)",
+  "verses": {
+   "108": {
+    "check": "base Telang's 1874 print, printed p. 7 (scan leaf 56), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 20 (scan image q0024): agrees apart from spelling."
+   },
+   "117": {
+    "check": "base Telang's 1874 print, printed p. 7 (scan leaf 56), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "130": {
+    "check": "base Telang's 1874 print, printed p. 7 (scan leaf 56), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 54 (scan image q0042): differs, base reading kept: line d: base सामान्यः सर्वशास्त्रेष्वनुपहतविधिः | witness सामान्यं सर्वशास्त्रेष्वनुपहतविधिः."
+   },
+   "142": {
+    "check": "base Telang's 1874 print, printed pp. 7 to 8 (scan leaves 56 to 57), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 72 (scan image q0052): differs, base reading kept: line b: base विघ्नविहता विरमन्ति | witness विघ्ननिहता विरमन्ति (a reader's hand writes वि in the margin); line c: base विघ्नैः पुनःपुनरपि | witness विघ्नैर्मुहुर्मुहुरपि; line d: base प्रारभ्य चोत्तमजना न | witness प्रारब्धमुत्तमगुणा न."
+   },
+   "154": {
+    "check": "base Telang's 1874 print, printed p. 8 (scan leaf 57), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 56 (scan image q0043): differs, base reading kept: line c: base विपद्युच्चैः स्थेयं पदमनुविधेयं | witness विपद्युच्चैर्धैर्यं पदमनुविधेयं (the reph before धै is not clearly visible in the print)."
+   },
+   "16": {
+    "check": "base Telang's 1874 print, printed p. 5 (scan leaf 54), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 12 (scan image q0019): differs, base reading kept: line b: base (यत्सर्वदा) ह्यर्थिभ्यः | witness यत्सर्वदा-प्यर्थिभ्यः."
+   },
+   "27": {
+    "check": "base Telang's 1874 print, printed p. 5 (scan leaf 54), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 13 (scan image q0020): differs, base reading kept: line c: base अभिनवमदलेखाश्याम | witness अभिनवमदरेखाश्याम."
+   },
+   "38": {
+    "check": "base Telang's 1874 print, printed p. 5 (scan leaf 54), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 14 (scan image q0020-q0021): differs, base reading kept: line a: base अम्भोजिनीवननिवासविलासमेव | witness अम्भोजिनीवनविहारविलासमेव."
+   },
+   "49": {
+    "check": "base Telang's 1874 print, printed pp. 5 to 6 (scan leaves 54 to 55), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 15 (scan image q0021): differs, base reading kept: line a: base केयूरा न विभूषयन्ति | witness केयूराणि न भूषयन्ति; line d: base क्षीयन्ते खलु भूषणानि | witness क्षीयन्तेऽखिलभूषणानि."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 4 (scan leaf 53), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 11 (scan image q0018): differs, base reading kept: line c: base वसुधाधिपस्य कवयो ह्यर्थं विनापीश्वराः | witness वसुधाधिपस्य सुधियस्त्वर्थं विनापीश्वराः; line d: base कुपरीक्षका न मणयो | witness कुपरीक्षकैर्न मणयो."
+   },
+   "61": {
+    "check": "base Telang's 1874 print, printed p. 6 (scan leaf 55), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 16 (scan image q0022): differs, base reading kept: line c: base विद्या परं दैवतं | witness विद्या परा देवता; line d: base राजसु पूजिता न हि धनं | witness राजसु पूज्यते नहि धनं."
+   },
+   "72": {
+    "check": "base Telang's 1874 print, printed p. 6 (scan leaf 55), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 17 (scan image q0022): differs, base reading kept: line a: base क्षान्तिश्चेद्वचनेन किं | witness क्षान्तिश्चेत्कवचेन किं."
+   },
+   "83": {
+    "check": "base Telang's 1874 print, printed p. 6 (scan leaf 55), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 18 (scan image q0023): differs, base reading kept: line a: base दया परजने | witness दया परिजने; line b: base विद्वज्जनेष्वार्जवम् | witness विद्वज्जने चार्जवम्; line c: base नारीजने धूर्तता | witness कान्ताजने धृष्टता."
+   },
+   "96": {
+    "check": "base Telang's 1874 print, printed p. 7 (scan leaf 56), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 19 (scan image q0024): agrees apart from spelling."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-03.md": {
+  "intro": [
+   "Verses 29 to 38. Headed अथ मानशौर्यप्रशंसा and closed इति मानशौर्यप्रशंसा in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 3: मानशौर्यप्रशंसा (pride and courage)",
+  "verses": {
+   "16": {
+    "check": "base Telang's 1874 print, printed p. 9 (scan leaf 58), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 22 (scan image q0025): differs, base reading kept: line a: base स्वल्पं स्नायुवसावशेषमलिनं | witness स्वल्पस्नायुवसावसेकमलिनं; line b: base परितोषमेति न तु तत्तस्य | witness परितोषमेति न च तत्तस्य."
+   },
+   "27": {
+    "check": "base Telang's 1874 print, printed p. 9 (scan leaf 58), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 23 (scan image q0026): differs, base reading kept: line a: base मधश्चरणावपातं | witness मधश्चरणावघातं."
+   },
+   "38": {
+    "check": "base Telang's 1874 print, printed p. 9 (scan leaf 58), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 24 (scan image q0026): agrees apart from spelling."
+   },
+   "47": {
+    "check": "base Telang's 1874 print, printed p. 9 (scan leaf 58), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 25 (scan image q0026): differs, base reading kept: line a: base कुसुमस्तबकस्येव द्वे गती स्तो मनस्विनाम् | witness कुसुमस्तवकस्येव द्वयी वृत्तिर्मनस्विनः; line b: base विशीर्येत वनेथवा | witness शीर्यते वन एव वा (the same witness verse also matches base 104; स्तवक/स्तबक: ब or व unsure in the type)."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 8 (scan leaf 57), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 21 (scan image q0024-q0025): differs, base reading kept: line c: base विभिन्नकुम्भकवलग्रासैकबद्धस्पृहः | witness विभिन्नकुम्भपिशितग्रासैकबद्धस्पृहः."
+   },
+   "56": {
+    "check": "base Telang's 1874 print, printed pp. 9 to 10 (scan leaves 58 to 59), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 26 (scan image q0027): differs, base reading kept: line c: base दिनेश्वरनिशाप्राणेश्वरौ भासुरौ | witness दिवाकरनिशाप्राणेश्वरौ भास्वरौ; line d: base शीर्षावशेषीकृतः | witness शीर्षावशेषाकृतिः."
+   },
+   "67": {
+    "check": "base Telang's 1874 print, printed p. 10 (scan leaf 59), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 27 (scan image q0028): differs, base reading kept: line a: base भुवनश्रेणीं | witness भुवनश्रेणिं; line b: base सदा स विधार्यते | witness सदा स च धार्यते."
+   },
+   "78": {
+    "check": "base Telang's 1874 print, printed p. 10 (scan leaf 59), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 28 (scan image q0028): differs, base reading kept: line a: base वरं पक्षच्छेदः | witness वरं प्राणोच्छेदः; line b: base प्रहारैरुद्गच्छद्बहलदहनो | witness प्रहारैरुद्गच्छद्बहुलदहनो."
+   },
+   "89": {
+    "check": "base Telang's 1874 print, printed p. 10 (scan leaf 59), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 29 (scan image q0029): differs, base reading kept: line b: base परकृतविकृतिं | witness परकृतनिकृतिं."
+   },
+   "98": {
+    "check": "base Telang's 1874 print, printed pp. 10 to 11 (scan leaves 59 to 60), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 30 (scan image q0029): differs, base reading kept: line b: base वयस्तेजसो हेतुः | witness वयस्तेजसां हेतुः."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-04.md": {
+  "intro": [
+   "Verses 39 to 51. The print gives this run no heading (it follows इति मानशौर्यप्रशंसा directly); its verses are on wealth, rulers and asking, so we call it \"wealth\". Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 4: wealth (untitled in the print)",
+  "verses": {
+   "100": {
+    "check": "base Telang's 1874 print, printed p. 13 (scan leaf 62), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 38 (scan image q0034): differs, base reading kept: line d: base वेश्याङ्गनेव | witness वाराङ्गनेव."
+   },
+   "113": {
+    "check": "base Telang's 1874 print, printed p. 13 (scan leaf 62), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 39 (scan image q0034): agrees apart from spelling."
+   },
+   "126": {
+    "check": "base Telang's 1874 print, printed pp. 13 to 14 (scan leaves 62 to 63), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 40 (scan image q0035): differs, base reading kept: line b: base मेरौ ततो नाधिकम् | witness मेरौ च नातोऽधिकम्."
+   },
+   "137": {
+    "check": "base Telang's 1874 print, printed p. 14 (scan leaf 63), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "146": {
+    "check": "base Telang's 1874 print, printed p. 14 (scan leaf 63), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "18": {
+    "check": "base Telang's 1874 print, printed p. 11 (scan leaf 60), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "29": {
+    "check": "base Telang's 1874 print, printed p. 11 (scan leaf 60), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 32 (scan image q0030): agrees apart from spelling."
+   },
+   "42": {
+    "check": "base Telang's 1874 print, printed pp. 11 to 12 (scan leaves 60 to 61), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 33 (scan image q0031): agrees apart from spelling."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 11 (scan leaf 60), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 31 (scan image q0029): differs, base reading kept: line a: base गुणगणस्तस्याप्यधो गच्छतु | witness गुणगणस्तत्राप्यधो गच्छतां."
+   },
+   "55": {
+    "check": "base Telang's 1874 print, printed p. 12 (scan leaf 61), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 34 (scan image q0032): agrees apart from spelling."
+   },
+   "65": {
+    "check": "base Telang's 1874 print, printed p. 12 (scan leaf 61), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 35 (scan image q0032): differs, base reading kept: line a: base हेतिनिहतो | witness हेतिदलितो; line b: base शरदि सरितः श्यानपुलिनाः | witness शरदि सरिदाश्यानपुलिना; line d: base चार्थिषु जनाः | witness चार्थिषु नराः."
+   },
+   "78": {
+    "check": "base Telang's 1874 print, printed p. 12 (scan leaf 61), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 36 (scan image q0033): differs, base reading kept: line c: base अतश्चानैकान्त्याद्गुरुलघुतयार्थेषु | witness अतश्चानेकान्ता गुरुलघुतयार्थेषु."
+   },
+   "89": {
+    "check": "base Telang's 1874 print, printed p. 13 (scan leaf 62), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 37 (scan image q0033): differs, base reading kept: line a: base क्षितिधेनुमेतां | witness क्षितिधेनुमेनां; line c: base परिपोष्यमाणे | witness परिपुष्यमाणे; line d: base नानाफलैः फलति | witness नानाफलं फलति."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-05.md": {
+  "intro": [
+   "Verses 52 to 61. Headed अथ दुर्जनप्रशंसा (\"praise\" of the wicked, said with irony) and closed इति दुर्जनप्रशंसा in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 5: दुर्जनप्रशंसा (the wicked)",
+  "verses": {
+   "111": {
+    "check": "base Telang's 1874 print, printed p. 17 (scan leaf 66), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 50 (scan image q0039): differs, base reading kept: line a: base मृगमीनसज्जनानां | witness printed मृगमीनसज्जननां (misprint; a reader's hand adds ना above); line b: base निष्कारणवैरिणो | witness निष्कारणमेव वैरिणो."
+   },
+   "18": {
+    "check": "base Telang's 1874 print, printed p. 15 (scan leaf 64), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 42 (scan image q0036): differs, base reading kept: line a: base विद्यया भूषितोपि सन् | witness विद्ययालंकृतोऽपि सन्; line b: base मणिनालंकृतः सर्पः | witness मणिना भूषितः सर्पः."
+   },
+   "29": {
+    "check": "base Telang's 1874 print, printed p. 15 (scan leaf 64), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 43 (scan image q0036): differs, base reading kept: line c: base मुखरता वक्तर्यशक्तिः | witness मुखरता वक्तव्यशक्तिः (read at zoom; the witness reading looks like a slip)."
+   },
+   "42": {
+    "check": "base Telang's 1874 print, printed p. 15 (scan leaf 64), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 44 (scan image q0037): differs, base reading kept: line c: base सौजन्यं यदि किं गुणैः स्वमहिमा | witness सौजन्यं यदि किं बलेन महिमा; line d: base किं जनैरपयशो | witness किं धनैरपयशो."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 14 (scan leaf 63), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 41 (scan image q0035): agrees apart from spelling."
+   },
+   "53": {
+    "check": "base Telang's 1874 print, printed p. 15 (scan leaf 64), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 45 (scan image q0037): agrees apart from spelling."
+   },
+   "66": {
+    "check": "base Telang's 1874 print, printed p. 16 (scan leaf 65), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 46 (scan image q0038): agrees apart from spelling."
+   },
+   "75": {
+    "check": "base Telang's 1874 print, printed p. 16 (scan leaf 65), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 47 (scan image q0038): differs, base reading kept: line a: base प्रवचनपटुश्चाटुलो जल्पको वा | witness प्रवचनपटुर्वाचको जल्पको वा; line b: base पार्श्वे वसति च तदा दूरतश्चाप्रगल्भः | witness पार्श्वे भवति च वसन्दूरतोऽप्यप्रगल्भः."
+   },
+   "86": {
+    "check": "base Telang's 1874 print, printed p. 16 (scan leaf 65), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 48 (scan image q0038-q0039): differs, base reading kept: line b: base प्राग्जातविस्तृतनिजाधम | witness प्रोद्गाढविस्मृतनिजाधम (line a विशृङ्खलस्य is printed with the श्रृ ligature, treated as the same word)."
+   },
+   "99": {
+    "check": "base Telang's 1874 print, printed p. 16 (scan leaf 65), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 49 (scan image q0039): differs, base reading kept: line b: base वृद्धिमती च पश्चात् | witness printed वृद्धिमुपैति पश्चात् (underlined in this copy, with वृद्धिमती च पश्चात् written in the margin by a reader's hand)."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-06.md": {
+  "intro": [
+   "Verses 62 to 69. Headed अथ सुजनप्रशंसा and closed इति सुजनप्रशंसा in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 6: सुजनप्रशंसा (praise of the good)",
+  "verses": {
+   "18": {
+    "check": "base Telang's 1874 print, printed p. 17 (scan leaf 66), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 52 (scan image q0041): agrees apart from spelling."
+   },
+   "30": {
+    "check": "base Telang's 1874 print, printed p. 17 (scan leaf 66), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 57 (scan image q0044): agrees apart from spelling."
+   },
+   "42": {
+    "check": "base Telang's 1874 print, printed p. 18 (scan leaf 67), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 53 (scan image q0041): differs, base reading kept: line c: base हृदि स्वस्था वृत्तिः | witness हृदि स्वच्छा वृत्तिः."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 17 (scan leaf 66), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 51 (scan image q0040): differs, base reading kept: line a: base सज्जनसंगमे | witness सज्जनसंगतौ; line c-d: base संसर्गमुक्तिः खलेष्वेते येषु | witness संसर्गमुक्तिः खलैरेते येषु; line d: base तेभ्यो नरेभ्यो नमः | witness तेभ्यो महद्भ्यो नमः."
+   },
+   "53": {
+    "check": "base Telang's 1874 print, printed p. 18 (scan leaf 67), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 55 (scan image q0043): differs, base reading kept: line a: base चित्तं भवत्युत्पलकोमलम् | witness चित्तं भवेदुत्पलकोमलम्."
+   },
+   "63": {
+    "check": "base Telang's 1874 print, printed p. 18 (scan leaf 67), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 58 (scan image q0044): differs, base reading kept: line a: base नामापि न ज्ञायते | witness नामापि न श्रूयते; line b: base नलिनीपत्रस्थितं राजते | witness नलिनीपत्रस्थितं दृश्यते; line c: base स्वात्यां सागरशुक्ति | witness अन्तःसागरशुक्ति; line d: base प्रायेणाधममध्यमोत्तमगुणः संसर्गतो जायते | witness प्रायेणाधममध्यमोत्तमजुषामेवंविधा वृत्तयः."
+   },
+   "75": {
+    "check": "base Telang's 1874 print, printed p. 19 (scan leaf 68), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 59 (scan image q0045): agrees apart from spelling."
+   },
+   "86": {
+    "check": "base Telang's 1874 print, printed p. 19 (scan leaf 68), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 60 (scan image q0045): differs, base reading kept: line c: base मुखरमुखान्दुर्मुखान्दूषयन्तः | witness मुखरमुखान्दुर्जनान्दुःखयन्तः."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-07.md": {
+  "intro": [
+   "Verses 70 to 79. Headed अथ परोपकारपद्धतिः and closed इति परोपकारः in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 7: परोपकारपद्धतिः (helping others)",
+  "verses": {
+   "100": {
+    "check": "base Telang's 1874 print, printed p. 22 (scan leaf 71), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 70 (scan image q0051): differs, base reading kept: line b: base श्रेणिभिः पूरयन्तः | witness श्रेणिभिः प्रीणयन्तः."
+   },
+   "111": {
+    "check": "base Telang's 1874 print, printed p. 22 (scan leaf 71), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "17": {
+    "check": "base Telang's 1874 print, printed p. 20 (scan leaf 69), page image read twice on 2026-11-22; the reads differed on one word and a third, zoomed read settled what the print shows: the print has चन्देनन (the e-sign set on the wrong letter); corrected to चन्दनेन, as the 1922 print reads; 1922 Nirnaya Sagar print (Pansikar), its verse 62 (scan image q0046): differs, base reading kept: line c: base करुणापराणां | witness करुणाकुलानां; line d: base परोपकारैर्न तु | witness परोपकारेण न."
+   },
+   "29": {
+    "check": "base Telang's 1874 print, printed p. 20 (scan leaf 69), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 65 (scan image q0048): differs, base reading kept: line b: base गुह्यं च गूहति | witness गुह्यं निगूहति."
+   },
+   "41": {
+    "check": "base Telang's 1874 print, printed p. 20 (scan leaf 69), page image read twice independently on 2026-11-22 with matching results; the print numbers it ॥ ७४ ॥, a misprint (the next verse is also 74); 1922 Nirnaya Sagar print (Pansikar), its verse 63 (scan image q0047): differs, base reading kept: line a: base दिनकरो विकचीकरोति | witness दिनकरो विकचं करोति; line b: base विकाशयति | witness विकासयति; line d: base परहितेषु कृताभियोगाः | witness परहिते विहिताभियोगाः."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed pp. 19 to 20 (scan leaves 68 to 69), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 61 (scan image q0046): differs, base reading kept: line b: base र्नवाम्बुभिर्भूरिविलम्बिनो | witness र्नवाम्बुभिर्दूरविलम्बिनो."
+   },
+   "53": {
+    "check": "base Telang's 1874 print, printed p. 21 (scan leaf 70), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 64 (scan image q0047): differs, base reading kept: line a: base एके सत्पुरुषाः परार्थघटकाः स्वार्थं परित्यज्य | witness एते सत्पुरुषाः परार्थघटकाः स्वार्थान्परित्यज्य; line d: base ये निघ्नन्ति निरर्थकं | witness ये तु घ्नन्ति निरर्थकं."
+   },
+   "66": {
+    "check": "base Telang's 1874 print, printed p. 21 (scan leaf 70), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 66 (scan image q0048): differs, base reading kept: line b: base क्षीरे तापमवेक्ष्य तेन पयसा ह्यात्मा | witness क्षीरोत्तापमवेक्ष्य तेन पयसा स्वात्मा."
+   },
+   "77": {
+    "check": "base Telang's 1874 print, printed p. 21 (scan leaf 70), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 67 (scan image q0048-q0049): differs, base reading kept: line b: base शरणार्थिनः शिखरिणां | witness शरणार्थिनां शिखरिणां."
+   },
+   "88": {
+    "check": "base Telang's 1874 print, printed pp. 21 to 22 (scan leaves 70 to 71), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 69 (scan image q0050): differs, base reading kept: line c: base विद्विषोप्यनुनय प्रच्छादय स्वान्गुणान् | witness विद्विषोऽप्यनुनय प्रख्यापय प्रश्रयं."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-08.md": {
+  "intro": [
+   "Verses 80 to 87. Headed अथ धैर्यप्रशंसा and closed इति धैर्यप्रशंसा in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 8: धैर्यप्रशंसा (steadfastness)",
+  "verses": {
+   "16": {
+    "check": "base Telang's 1874 print, printed p. 23 (scan leaf 72), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 73 (scan image q0052): differs, base reading kept: line a: base क्वचिद्भूमौ शायी | witness क्वचित्पृथ्वीशय्यः; line b: base क्वचिच्छाकाहारी | witness क्वचिच्छाकाहारः."
+   },
+   "27": {
+    "check": "base Telang's 1874 print, printed p. 23 (scan leaf 72), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 80 (scan image q0055): agrees apart from spelling."
+   },
+   "39": {
+    "check": "base Telang's 1874 print, printed p. 23 (scan leaf 72), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 74 (scan image q0053): agrees apart from spelling."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 22 (scan leaf 71), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 71 (scan image q0051): differs, base reading kept: line a: base रत्नैर्महार्हैस्तुतुषुर्न | witness रत्नैर्महाब्धेस्तुतुषुर्न."
+   },
+   "50": {
+    "check": "base Telang's 1874 print, printed pp. 23 to 24 (scan leaves 72 to 73), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 82 (scan image q0056): differs, base reading kept: line a: base करण्डपीडिततनो | witness करण्डपिण्डिततनो; line d: base लोकाः पश्यत दैवमेव हि नृणां वृद्धौ | witness स्वस्थास्तिष्ठत दैवमेव हि परं वृद्धौ."
+   },
+   "62": {
+    "check": "base Telang's 1874 print, printed p. 24 (scan leaf 73), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it (witness 83 at q0057, यथा कन्दुकपातेनोत्पतत्यार्यः पतन्नपि । तथा त्वनार्यः पतति मृत्पिण्डपतनं यथा, treats the same ball image but is a different verse))."
+   },
+   "72": {
+    "check": "base Telang's 1874 print, printed p. 24 (scan leaf 73), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "82": {
+    "check": "base Telang's 1874 print, printed p. 24 (scan leaf 73), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 79 (scan image q0055): differs, base reading kept: line b: base संतप्यन्ते न विप्लुता लोके | witness संतप्यन्ते न लोकेषु."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-09.md": {
+  "intro": [
+   "Verses 88 to 93. Headed अथ दैवप्रशंसा and closed इति दैवप्रशंसा in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 9: दैवप्रशंसा (fate)",
+  "verses": {
+   "17": {
+    "check": "base Telang's 1874 print, printed p. 25 (scan leaf 74), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "26": {
+    "check": "base Telang's 1874 print, printed p. 25 (scan leaf 74), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 84 (scan image q0057): differs, base reading kept: line a: base संतापितो मस्तके | witness संतापिते मस्तके; line b: base वाञ्छन्देशमनातपं विधिवशात्तालस्य | witness गच्छन्देशमनातपं द्रुतगतिस्तालस्य; line d: base यत्र भाग्यरहितस्तत्रैव | witness यत्र दैवहतकस्तत्रैव."
+   },
+   "39": {
+    "check": "base Telang's 1874 print, printed p. 25 (scan leaf 74), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 85 (scan image q0057): differs, base reading kept: lines a and b in reverse order: witness puts गजभुजंग... first, then शशिदिवाकरयोर्ग्रहपीडनम्; line b: base गजभुजंगमयोरपि बन्धनम् | witness गजभुजंगविहंगमबन्धनं."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed pp. 24 to 25 (scan leaves 73 to 74), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 81 (scan image q0056): differs, base reading kept: line b: base किल हरेरैरावतो | witness खलु हरेरैरावतो; line c: base इत्यैश्वर्यबलान्वितोपि | witness इत्याश्चर्यबलान्वितोऽपि; line d: base तद्व्यक्तं वरमेव दैवशरणं | witness तद्व्यक्तं ननु दैवमेव शरणं."
+   },
+   "51": {
+    "check": "base Telang's 1874 print, printed pp. 25 to 26 (scan leaves 74 to 75), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 86 (scan image q0058): agrees apart from spelling."
+   },
+   "62": {
+    "check": "base Telang's 1874 print, printed p. 26 (scan leaf 75), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-10.md": {
+  "intro": [
+   "Verses 94 to 102. Headed अथ कर्मप्रशंसा and closed इति कर्मप्रशंसा in the print. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 10: कर्मप्रशंसा (deeds)",
+  "verses": {
+   "104": {
+    "check": "base Telang's 1874 print, printed p. 28 (scan leaf 77), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 100 (scan image q0064): differs, base reading kept: line a: base भवति तस्य पुरं | witness printed भवति यस्य पुरं (underlined; a reader's hand writes तस्येति पाठः in the margin); line b: base सुजनतामुपयाति | witness स्वजनतामुपयाति."
+   },
+   "18": {
+    "check": "base Telang's 1874 print, printed p. 26 (scan leaf 75), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 92 (scan image q0061): differs, base reading kept: line c: base भिक्षाटनं कारितः | witness भिक्षाटनं सेवते."
+   },
+   "31": {
+    "check": "base Telang's 1874 print, printed p. 27 (scan leaf 76), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 97 (scan image q0063): agrees apart from spelling."
+   },
+   "43": {
+    "check": "base Telang's 1874 print, printed p. 27 (scan leaf 76), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 99 (scan image q0064): agrees apart from spelling."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 26 (scan leaf 75), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 91 (scan image q0060): differs, base reading kept: line c: base फलं कर्मायत्तं किममरगणैः किं च विधिना | witness फलं कर्मायत्तं यदि किमपरैः किंच विधिना."
+   },
+   "56": {
+    "check": "base Telang's 1874 print, printed p. 27 (scan leaf 76), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 93 (scan image q0061): agrees apart from spelling."
+   },
+   "69": {
+    "check": "base Telang's 1874 print, printed p. 27 (scan leaf 76), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 95 (scan image q0062): differs, base reading kept: line a: base कुर्वता कार्यमादौ | witness कुर्वता कार्यजातं."
+   },
+   "81": {
+    "check": "base Telang's 1874 print, printed p. 28 (scan leaf 77), page image read twice on 2026-11-22; the reads differed on one word and a third, zoomed read settled what the print shows: the print has दैडूर्य (a broken व); corrected to वैडूर्य, beryl, which the 1922 print confirms with व (it spells the word वैदूर्य); 1922 Nirnaya Sagar print (Pansikar), its verse 96 (scan image q0062): differs, base reading kept: line a: base पचति तिलखलीमिन्धनैश्चन्दनाद्यैः | witness पचति तिलखलं चान्दनैरिन्धनौघैः; line b: base वसुधामर्कमूलस्य हेतोः | witness वसुधामर्कतूलस्य हेतोः; line d: base न चरति मनुजो | witness न भजति मनुजो."
+   },
+   "92": {
+    "check": "base Telang's 1874 print, printed p. 28 (scan leaf 77), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 98 (scan image q0063): differs, base reading kept: line b: base वाणिज्यं कृषिसेवनादि सकला | witness वाणिज्यं कृषिसेवने च सकला; line d: base भाग्यवशतो भाव्यस्य | witness कर्मवशतो भाव्यस्य."
+   }
+  }
+ },
+ "scriptures/niti/niti-shataka/section-11.md": {
+  "intro": [
+   "Verses 103 to 110. Headed अथ प्रत्यन्तरे श्लोकाः (\"verses in another copy\"): verses Telang found in other manuscripts and printed after the hundred. Sanskrit: K. T. Telang's 1874 print, read twice from the page images as described in `README.md`. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Niti Shataka",
+  "title": "Niti Shataka, section 11: प्रत्यन्तरे श्लोकाः (verses from another copy)",
+  "verses": {
+   "16": {
+    "check": "base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read twice independently on 2026-11-22 with matching results; the print numbers it ॥ १४ ॥, a misprint for 104; 1922 Nirnaya Sagar print (Pansikar), its verse 25 (scan image q0026): differs, base reading kept: line a: base मालतीकुसुमस्येव द्वे गती ह मनस्विनः | witness कुसुमस्तवकस्येव द्वयी वृत्तिर्मनस्विनः; line b agrees (the witness has one verse where the base has two, 33 and 104; it is listed under both)."
+   },
+   "25": {
+    "check": "base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "34": {
+    "check": "base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 76 (scan image q0054): differs, base reading kept: line d: base र्नाधः शिखा याति कदाचिदेव | witness र्नाधः शिखा यान्ति कदाचिदेव."
+   },
+   "46": {
+    "check": "base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 75 (scan image q0053): differs, base reading kept: line a: base न खनन्ति यस्य | witness न लुनन्ति यस्य; line c: base कर्षन्ति भूरिविषयाश्च | witness printed तर्षन्ति भूरिविषयाश्च (underlined, with कर्षन्ति written in the margin by a reader's hand); line c-d: base लोभपाशैर्लोकत्रयं | witness लोभपाशा लोकत्रयं."
+   },
+   "5": {
+    "check": "base Telang's 1874 print, printed p. 29 (scan leaf 78), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "57": {
+    "check": "base Telang's 1874 print, printed p. 30 (scan leaf 79), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
+   },
+   "66": {
+    "check": "base Telang's 1874 print, printed p. 30 (scan leaf 79), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 78 (scan image q0054): differs, base reading kept: line d: base लोकवल्लभतमं | witness लोकवल्लभतरं."
+   },
+   "77": {
+    "check": "base Telang's 1874 print, printed p. 30 (scan leaf 79), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it)."
    }
   }
  },
