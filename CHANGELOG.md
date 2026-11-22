@@ -5,6 +5,30 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Two pages in the About menu and the footer, published as the editors with no personal name and no brand name (the
+  editorial identity's name waits on the domain, Rajesh Namase, 2026-11-21): **Editorial standards**
+  (`about/editorial-standards/`: how texts are chosen from openly licensed or public-domain editions, copied by script
+  or read twice from a print, checked against the four status words and their tests, given our own plain meanings,
+  curated for guidance, and how hard teachings stay in their chapters under a caution label) and **Corrections**
+  (`about/corrections/`: what is corrected, the evidence a change needs, and the three places each correction is
+  recorded). The About page links both. Plan v2 Phase D, 7.1. No Organization data and no contact address yet.
+- `docs/DESIGN.md` records the address and language scheme (plan v2 7.3, items 4 and 6): English addresses stay as
+  they are with no prefix; Hindi and Marathi pages later under `/hi/` and `/mr/`, with `hreflang` only where a real
+  translation exists; no page per verse and none per AI answer; editorial articles at `guides/<slug>/` with a hub at
+  `guides/`; canonical links and the sitemap only with the public address, which waits on the domain.
+- A technical SEO gate in `tools/check_site.py` (plan v2 Phase D, 7.3.5; strict mode fails on any problem). Over the
+  checks it already had (one h1, a title of its own, a description): no two pages share a description; no orphan page
+  (every page reached from the home page by plain `<a href>` links); and on a whole build with a public address, made
+  twice and compared byte for byte, a self-referencing canonical on every indexable page and none on a noindex page, a
+  sitemap of exactly the indexable pages, once each, each with a real `lastmod`, the not-found page marked noindex and
+  out of the sitemap, robots.txt naming the sitemap, structured data of BreadcrumbList only, matching the visible
+  breadcrumbs step by step, and width, height and alt on every image. On the builder before the sitemap fix it flagged
+  292 pages without a lastmod and the search page missing from the sitemap; every other part found nothing.
+- sitemap.xml gives every page a `lastmod`: the date of the newest git commit that touched the files the page is made
+  from (a chapter's source file; a text's files and its folder README; for an About page its module, the registry and
+  the editions; for every other page the library's data), read by the new `tools/sitegen/lastmod.py` (plan v2 Phase D,
+  7.3.5). The build still reads no clock, so one checkout always gives the same bytes; a shallow clone dates every page
+  to its one commit, so a build for publishing is made from a full clone.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without
@@ -436,6 +460,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- The search page is marked noindex and the sitemap is now every page not marked noindex, worked out from the pages
+  themselves instead of a hand-kept list: the search page holds nothing until a word is typed, and it was indexable
+  yet missing from the sitemap.
 - Warmer words for the books (Rajesh Namase, 2026-11-22, "Perfect all 3 points"): the guide puts the person first and the
   book second, names the book ("the Gita has a line for this"), and for the books together says "the old teachings" or
   "this old wisdom", never "the texts", "the books" or "the scriptures". The footer line now names the Gita, Vidura and

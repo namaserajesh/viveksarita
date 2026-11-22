@@ -60,6 +60,8 @@ def about(site):
         'The advice, the map from situations to lines, the design and the code of this site are our own work. All rights reserved.',
         'This site names no author. Like the Vedas, which tradition holds to have none, it is the work of thousands of years: of Krishna, Chanakya, '
         'Vidura and the other voices in these texts, and of the many people who remembered the lines, copied them and kept the record. We have only arranged it.',
+        f'{site.link(depth, "about/editorial-standards/", "Editorial standards")} says how the texts are chosen, copied, checked and given '
+        f'meanings, and {site.link(depth, "about/corrections/", "Corrections")} how a mistake is put right.',
         f'Version {E(lib.meta["library_version"])}.'), ident='made')
     nxt = C.where_next(site, depth, [
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means, with the counts'),
@@ -224,6 +226,120 @@ def disclaimer(site):
                 body=cover + written + nots + sent + device + nxt, styles=('cover', 'shelf'))
 
 
+def editorial(site):
+    """How the editors choose, copy, check and mean the texts, and curate the lines offered as guidance (plan v2 7.1).
+    Published as "the editors": the site names no person, and the editorial identity's name waits on the domain
+    (Rajesh Namase, 2026-11-21), so there is no Organization data and no contact address yet. The facts follow
+    scriptures/README.md (status words, guide lines, edition lines) and CONTRIBUTING.md."""
+    from . import caution
+    path, depth = 'about/editorial-standards/', 2
+    cover = C.cover(site, depth, [('about/', 'About'), (path, 'Editorial standards')], 'Editorial standards',
+                    'How the editors of this library choose its texts, copy them, check them, write their meanings, and choose the few lines '
+                    'offered as guidance.')
+    who = C.band('Who makes this library', prose(
+        'The library is made and kept by its editors, and it names no single person as its author. The texts are the work of many centuries '
+        'and of the people who kept them; our part is to choose, check and arrange them, and this page says how we do it.',
+        f'When we get something wrong, we correct it in the open. {site.link(depth, "about/corrections/", "Corrections")} says how.'), ident='who')
+    chosen = C.band('How texts are chosen', prose(
+        'We publish a text only from an edition that is openly licensed or in the public domain. Each text names its base edition, '
+        f'the license it carries and the credit that license asks for; {site.link(depth, "about/sources/", "Sources")} lists them all.',
+        'Some editions online may be read but not copied: reference-only or non-commercial files, such as some critical editions. '
+        'We use those to check a reading and never copy their text. Where an online copy turns out to repeat such a file, the text is moved '
+        'onto a public-domain print and read again.',
+        'A new text is released only after its checks pass, a second reader has gone over it, and it has an introduction written by hand. '
+        'Texts are released a few at a time.'),
+        ident='chosen', cls='band-raised')
+    copied = C.band('How texts are copied', prose(
+        'A text from an online edition is copied by script, and the page revisions we copied are recorded, so anyone can see the text as we found it. '
+        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory.',
+        'An AI model’s reading of a word, a meaning or a match is treated as a lead and never as a fact. It counts only once an edition or a '
+        'print shows it.'), ident='copied')
+    statuses = ''.join(f'<div><dt>{E(C.STATUS[key])}</dt><dd>{E(text)}</dd></div>' for key, text in MEANS)
+    checked = C.band('How texts are checked', f'<dl class="marks">{statuses}</dl>' + prose(
+        'Every verse carries one of these four statuses, and each has a test anyone can repeat. There is no fifth status and no "unknown": '
+        'a verse that fits no test is checked until it does.',
+        'Where two statuses could apply, a verse takes the lower one. A status rises only with evidence. A reading from a scanned print '
+        'counts only when two separate reads of the page agree. A word in the original is changed only on the evidence of another copy '
+        'in that language: an edition, its notes, a commentary or a print. A translation can raise a doubt about a word, and it never changes one.',
+        f'{site.link(depth, "about/how-lines-are-checked/", "How lines are checked")} gives the count of each status, text by text.'),
+        ident='checked', cls='band-raised')
+    meant = C.band('How meanings are written', prose(
+        'Each verse has one plain English sentence of our own, written fresh from the original. We may read a public-domain translation to check '
+        'a meaning, and we never copy one. A translation still in copyright is never copied or reworded.',
+        'A verse whose wording is in doubt is marked as such, and its meaning may carry the words "reading uncertain".',
+        'The advice that opens an answer, and the map from situations to verses, are also our own writing. Each piece of advice stands on verses '
+        'shown right below it, so a reader can always check it against the text.'), ident='meant')
+    labels = ''.join(f'<li>{E(label)}</li>' for label, _ in caution.LABELS)
+    curated = C.band('How lines are chosen for guidance', prose(
+        'Every verse of a text can be read in its chapter. Guidance is offered only from chosen lines: in an answer, on a life page, and as '
+        'today’s verse.',
+        'A line is offered as guidance only when nothing about it keeps it out. The editors can also hold back a line that reads badly out of its '
+        'context, and a text kept for reading in full offers no lines until the editors promote them one at a time. Lines marked fine to forward '
+        'to a group must also be checked against a second source.',
+        'The AI guide that writes an answer reads only the lines chosen for the question, and it is told never to write a verse itself. Every verse '
+        f'on the page comes from the library. The {site.link(depth, "about/disclaimer/", "Disclaimer")} says more.',
+        'A line promoted to guidance and every correction are approved by the editors before they reach the site.'),
+        ident='curated', cls='band-raised')
+    hard = C.band('How hard teachings are handled', prose(
+        'These texts are old and speak in the voice of their age. Some verses rank people by birth, speak of women in the terms of their time, '
+        'threaten harm, or set people against each other. We keep every such verse in its chapter, as the text has it, because removing it would '
+        'misrepresent the text. We never soften or trim its wording.',
+        'Each one is shown under a caution label that says why, chosen and confirmed by hand from a short fixed list:')
+        + f'<ul class="labels">{labels}</ul>' + prose(
+        'A verse under a caution label is never offered as guidance, never set apart as the picture on a cover, and never placed among answers. '
+        'A verse that speaks from inside one faith’s worship, or is private counsel that reads as harsh when aimed at someone, is marked '
+        '"for your own reading" and is not offered for forwarding.',
+        f'{site.link(depth, "life/quoting-a-line/", "Quoting a line to others")} shows how many verses of each text carry each mark.'), ident='hard')
+    nxt = C.where_next(site, depth, [
+        ('about/corrections/', 'Corrections', 'How a mistake is put right and recorded'),
+        ('about/how-lines-are-checked/', 'How lines are checked', 'The count of each status, text by text'),
+        ('about/sources/', 'Sources', 'The editions behind each text')])
+    return page(site, path=path, title='Editorial standards | Wisdom Library',
+                description='How the Wisdom Library’s editors choose openly licensed texts, copy and check them, write plain meanings, choose lines for guidance and handle hard verses.',
+                body=cover + who + chosen + copied + checked + meant + curated + hard + nxt, styles=('cover', 'life', 'shelf'))
+
+
+def corrections(site):
+    """How a mistake is put right and where each correction is recorded (plan v2 7.1 and 7.4). There is no address
+    to report one to yet: the "Report a problem" control and a contact address come with the domain, and the page
+    reads complete without them."""
+    path, depth = 'about/corrections/', 2
+    cover = C.cover(site, depth, [('about/', 'About'), (path, 'Corrections')], 'Corrections',
+                    'How a mistake in a verse, a number or a meaning is put right, and where every correction is recorded.')
+    what = C.band('What we correct', '<dl class="marks">'
+                  '<div><dt>A word of the original</dt><dd>A letter or a word that differs from the edition, or a reading that a better copy settles.</dd></div>'
+                  '<div><dt>A verse number</dt><dd>A verse placed or numbered against its edition’s count.</dd></div>'
+                  '<div><dt>A meaning</dt><dd>An English sentence that misreads the original, or says more than the verse does.</dd></div>'
+                  '<div><dt>A status</dt><dd>A verse marked as more checked than its evidence allows.</dd></div>'
+                  '<div><dt>A line offered as guidance</dt><dd>A line that should carry a caution label, or should be kept for reading only.</dd></div>'
+                  '</dl>', ident='what')
+    found = C.band('How mistakes are found', prose(
+        'Before any change ships, the checks run over the whole library again: each quoted line against its verse, each status word against the '
+        'fixed set, and each link. A meter check flags verses whose count of syllables suggests a slip. Scanned prints are read a second time, '
+        'separately, before a status rises.'), ident='found', cls='band-raised')
+    made = C.band('How a correction is made', prose(
+        'A word of the original is changed only on the evidence of another copy in that language: an edition, its notes, a commentary or a print. '
+        f'A reading from a scanned print counts only when two separate reads agree. Until a question is settled, the verse is marked "{E(C.STATUS["doubtful"])}", '
+        'and its meaning may carry the words "reading uncertain".',
+        'A status goes down as soon as the evidence for it is in doubt, and goes up only when new evidence is in hand. A meaning is corrected by '
+        'writing it again from the original.',
+        'We never change a verse’s wording to make it read better or kinder. A hard verse stays as its text has it, under a caution label.'),
+        ident='made')
+    kept = C.band('Where a correction is recorded', prose(
+        'No correction is silent. Each one is recorded in the check note under the verse it touches, which you can read in its '
+        'chapter, and in the corrections log of that text, kept with its source files. The change log of the library notes the corrections in each release.',
+        f'{site.link(depth, "about/sources/", "Sources")} sums up the changes made to each text and links the page revisions as we found them. '
+        f'The version number at the foot of every page changes with each release. This is version {E(site.lib.meta["library_version"])}.'),
+        ident='kept', cls='band-raised')
+    nxt = C.where_next(site, depth, [
+        ('about/editorial-standards/', 'Editorial standards', 'How texts are chosen, checked and given meanings'),
+        ('about/how-lines-are-checked/', 'How lines are checked', 'What each status means, with the counts'),
+        ('about/sources/', 'Sources', 'The editions behind each text')])
+    return page(site, path=path, title='Corrections | Wisdom Library',
+                description='How the Wisdom Library corrects a mistake in a verse, a number or a meaning: the evidence a change needs, and where every correction is recorded.',
+                body=cover + what + found + made + kept + nxt, styles=('cover', 'life'))
+
+
 def privacy(site):
     path, depth = 'about/privacy/', 2
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'Privacy')], 'Privacy',
@@ -254,6 +370,7 @@ def privacy(site):
 
 
 def search(site):
+    """The search page. It holds nothing until a word is typed, so search engines are asked to leave it out."""
     path, depth = 'search/', 1
     cover = C.cover(site, depth, [(path, 'Search')], 'Search',
                     extra='<form class="search-form" id="search" role="search" novalidate><label for="search-q">A word, a Sanskrit word, a topic, or a reference such as Gita 2.47</label>'
@@ -274,7 +391,7 @@ def search(site):
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
                 description=f'Search {site.lib.meta["nodes"]["verse"]:,} verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
-                body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False)
+                body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False, listed=False)
 
 
 MISSING_LINE = 'v:Gita 2.16'
