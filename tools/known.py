@@ -26,6 +26,7 @@ INDEX = {
 
 # check_meter.py: (heading, syllables) -> reason. A changed count re-raises the warning.
 _PROSE = 'prose, no meter'
+_ARYA = 'arya meter, counted by morae (Niti Shataka; both reads of the 1874 print agree)'
 _REFRAIN = 'the refrain चरैवेति added to an 8-syllable line pair (16 + 4)'
 METER = {
     ('8.49.70 (vulgate 8.72.87)', 10): 'a doubtful reading (Status: doubtful), awaiting a print check',
@@ -48,5 +49,7 @@ METER = {
     ('Chandogya Upanishad 7.1.2', 90): _PROSE,
     ('Chandogya Upanishad 7.1.3', 75): _PROSE,
     ('Chandogya Upanishad 7.1.4', 90): _PROSE,
-    ('9.4.25', 90): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
+    ('9.4.25', 90): _PROSE,
+    # Niti Shataka (bare verse numbers): arya verses, measured by morae, not syllables; both reads of the 1874 print agree.
+    ('3', 18): _ARYA, ('43', 18): _ARYA, ('87', 18): _ARYA,  # Arthashastra 9.4.25 (meter keys use the bare heading)
 }

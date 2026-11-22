@@ -5,6 +5,18 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Bhartrihari's Niti Shataka, 110 verses in 11 sections (`scriptures/niti/niti-shataka/`; Rajesh Namase, 2026-11-22:
+  his Mama's sources, the Niti Shataka first). Base: K. T. Telang's 1874 print (Bombay Sanskrit Series 11, archive.org
+  `dli.granth.78136_202305`, public domain), transcribed from the page images and read twice independently: 107 verses
+  `print-checked`, 3 `witness-checked` where a misprint was corrected (4, 71, 100). Compared verse by verse with the
+  1922 Nirnaya Sagar *Subhashita-trishati* (Pansikar): 21 agree, 72 differ (another recension; base kept, each
+  difference in the Check line), 17 are not in it. Our own one-line meanings, Index A and B, 23 verses marked "Do not
+  use in groups", and a draft introduction in the README for the owner. A Reading Room text: `layer: reading`,
+  `released: false` (preview builds only); 26 verses carry `Guide: yes` as a proposal. Edition `telang-bhartrihari`.
+- A text may have no painted cover yet (`cover: null` in `docs/texts.json`): it keeps the drawing the builder makes,
+  `tools/make_covers.py` skips it and `tools/check_site.py` expects no painting for it. Index rows may cite a bare
+  verse number in bold (`**27**`) for a text numbered straight through. The Niti Shataka shares the slate pigment of
+  the short selections.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without

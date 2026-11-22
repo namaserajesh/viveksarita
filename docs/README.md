@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 3,696 |
-| `derived` | a fixed rule anyone can rerun | 95 |
+| `text` | the files' own structure | 3,806 |
+| `derived` | a fixed rule anyone can rerun | 104 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,080 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
@@ -23,13 +23,13 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 147 |
 | situation | 236 |
-| text | 10 |
+| text | 11 |
 | theme | 41 |
-| verse | 3,696 |
+| verse | 3,806 |
 
-**Repeated lines (derived):** 72 verse pairs share an identical half-line and 23 share a
+**Repeated lines (derived):** 80 verse pairs share an identical half-line and 24 share a
 near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
-200,000 fixed pseudo-random line pairs and 0 of 23 near pairs re-scored against the
+200,000 fixed pseudo-random line pairs and 0 of 24 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-21 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+27 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -767,6 +767,12 @@ flowchart TD
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L54) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |
 | [Chanakya 10.2](../scriptures/niti/chanakya-niti/chapter-10.md#L14) | [Uddhava 11.18.16](../scriptures/gita/uddhava-gita/chapter-18.md#L162) | identical |
+| [Chanakya 10.7](../scriptures/niti/chanakya-niti/chapter-10.md#L61) | [Niti Shataka 13](../scriptures/niti/niti-shataka/section-01.md#L145) | identical |
+| [Chanakya 12.3](../scriptures/niti/chanakya-niti/chapter-12.md#L29) | [Niti Shataka 22](../scriptures/niti/niti-shataka/section-02.md#L84) | identical |
+| [Chanakya 12.6](../scriptures/niti/chanakya-niti/chapter-12.md#L66) | [Niti Shataka 93](../scriptures/niti/niti-shataka/section-09.md#L59) | identical |
+| [Chanakya 13.18](../scriptures/niti/chanakya-niti/chapter-13.md#L158) | [Niti Shataka 89](../scriptures/niti/niti-shataka/section-09.md#L16) | identical |
+| [Chanakya 17.12](../scriptures/niti/chanakya-niti/chapter-17.md#L122) | [Niti Shataka 71](../scriptures/niti/niti-shataka/section-07.md#L17) | identical |
+| [Chanakya 17.4](../scriptures/niti/chanakya-niti/chapter-17.md#L36) | [Niti Shataka 55](../scriptures/niti/niti-shataka/section-05.md#L42) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
 | [Chanakya 4.17](../scriptures/niti/chanakya-niti/chapter-04.md#L161) | [Vidura 5.39.63](../scriptures/niti/vidura-niti/chapter-39.md#L597) | identical |

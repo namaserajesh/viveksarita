@@ -201,7 +201,7 @@ def check_readme(readme):
             section = 'A' if ('index a' in h or 'debate index' in h) else None
         if not row.startswith('|'):
             continue
-        refs = re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', row) or [c.strip() for c in row.split('|') if c.strip() in V and not c.strip()[:1].isdigit()]
+        refs = re.findall(r'\*\*(\d+(?:\.\d+){0,2})\*\*', row) or [c.strip() for c in row.split('|') if c.strip() in V and not c.strip()[:1].isdigit()]
         cells = [c for c in row.split('|') if re.search(r'[ऀ-ॿ]{4,}', c)]
         if not refs or not cells:
             continue
@@ -230,7 +230,7 @@ def index_refs(readme):
             h = line.lower()
             section = 'A' if ('index a' in h or 'debate index' in h) else 'B' if 'index b' in h else None
         elif section and line.startswith('|'):
-            out[section].update(re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', line))
+            out[section].update(re.findall(r'\*\*(\d+(?:\.\d+){0,2})\*\*', line))
             out[section].update(c.strip() for c in line.split('|') if c.strip() in names)
     return out
 

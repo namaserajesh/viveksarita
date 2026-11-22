@@ -12,6 +12,7 @@ never to use in a group.
 | Niti | [Chanakya Niti](niti/chanakya-niti/README.md) | 343 | Wikisource Darpana numbering (editions differ) |
 | Niti | [Vidura Niti](niti/vidura-niti/README.md) | 558 | Mahabharata critical edition 5.33 to 5.40 |
 | Niti | [Krishna Niti](niti/krishna-niti/README.md) | 570 (a selection) | Krishna's counsel in the Mahabharata (Sabha, Udyoga, Karna, Stri and Shanti Parvas), critical edition |
+| Niti | [Niti Shataka](niti/niti-shataka/README.md) | 110 (Reading Room, not yet released) | Bhartrihari, Telang's 1874 numbering, 1 to 110 straight through (`Niti Shataka 27`) |
 | Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
@@ -66,10 +67,10 @@ decides it in this order:
    - `Guide: no` keeps a line out of guidance although nothing flags it (a line that reads badly alone).
    - `Guide: yes` offers a line from a text whose registry record (`docs/texts.json`) is in the `reading` layer.
    A `Guide: yes` on a verse that a caution keeps out stops the build: settle the caution first.
-3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text today) offers each verse
+3. **Otherwise the text's layer decides.** A text in the `guide` layer (every released text today) offers each verse
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
-No verse carries a guide line yet; the default rule gives the same result as before the line existed.
+The Niti Shataka (2026-11-22) is the first text in the `reading` layer: 26 of its verses carry `Guide: yes`, a proposal for the owner to trim. No released text carries a guide line yet, so for them the default rule gives the same result as before the line existed.
 
 ## Edition lines
 
@@ -84,7 +85,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn and Katha 1.1.20 and 1.1.21:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21 and the Niti Shataka:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -94,6 +95,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |
 | Krishna Niti (570 blocks, two builds) | 505 | 51 (blocks with a line outside the critical text) | 14 (reading uncertain, Karna 8.49.70 from the meter check, and 2.17.5 and 12.54.37 after review) | 0 |
 | Vedic selection | 33 | 0 | 0 | 21 (every Upanishad line but Katha 1.1.20, 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
+| Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
