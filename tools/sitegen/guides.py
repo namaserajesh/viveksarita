@@ -50,7 +50,7 @@ STOCK = re.compile(r"\b(delve|delving|tapestry|navigat\w* the complexit\w*|fast-
                    r"testament to|unlock\w* (?:the|your) (?:power|potential)|game.changer|it is important to note|in conclusion)\b", re.I)
 # "not X, but Y" and "isn't X, it's Y": say Y.
 NOT_BUT = re.compile(r"\b(?:not|never|no longer)\b[^.;:?]{1,60},\s+but\b|\b(?:isn't|is not|wasn't|was not)\b[^.;:?]{1,60},\s+(?:it's|it is)\b", re.I)
-LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
+LINK = re.compile(r'\[([^\]]+)\]\(([^)\s][^)\n]*?)\)')   # a verse reference holds a space (v:Gita 2.47)
 CARD = re.compile(r'\[\[([^\]]+)\]\]')
 RUN = 8                        # words in a row from a cited verse's meaning that count as typing it in
 
@@ -109,6 +109,8 @@ def parse(path, text=None):
         if line.startswith('## '):
             if blocks is not None:
                 flush()
+            if LINK.search(line) or CARD.search(line):
+                raise BuildError(f'{where} line {n}: a heading takes plain words, no link or [[reference]]')
             blocks = []
             g['parts'].append((line[3:].strip(), blocks))
             continue
@@ -122,6 +124,8 @@ def parse(path, text=None):
             flush()
             blocks.append(('verse', CARD.fullmatch(line).group(1).strip()))
         elif line.startswith('- '):
+            if CARD.search(line):
+                raise BuildError(f'{where} line {n}: a [[reference]] goes on a line of its own, never in a list item')
             flush()
             if blocks and blocks[-1][0] == 'ul':
                 blocks[-1][1].append(line[2:].strip())
@@ -225,7 +229,7 @@ def check(lib, g):
             if hit:
                 raise BuildError(f'{where}: {what} ({hit.group(0)!r})')
     # No meaning typed in: a run of RUN words from a cited verse's meaning is refused.
-    said = ' '.join(re.findall(r"[a-z']+", ' '.join(lines).lower()))
+    said = ' '.join(re.findall(r"[a-z']+", ' '.join(lines).lower().replace('\u2019', "'")))
     for v in verses:
         mine = re.findall(r"[a-z']+", v['en'].lower())
         for i in range(len(mine) - RUN + 1):

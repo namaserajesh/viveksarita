@@ -16,11 +16,11 @@ Give yourself a day or two to feel the disappointment before you decide anything
 
 ## Effort that counts even when it falls short
 
-The first line comes from the Krishna Niti, from the night before a peace mission his host warned would fail. The speaker was told that the visit was useless and even dangerous, agreed with every word of the warning, and went anyway. One of his reasons is the line itself.
+The first line comes from the Krishna Niti, from the night before a plea for peace that his host warned would fail. The speaker was told that the visit was useless and even dangerous, agreed with every word of the warning, and went anyway. One of his reasons is the line itself.
 
 [[Krishna Niti 5.91.6]]
 
-Notice the two conditions it sets. The act has to be a right one, and the striving has to be with all your strength. When both hold, the line says the worth of the act is gained even if the goal is not reached, and it says so without doubt. That claim is modest, and it is the one you need in the week after a failure: the value of what you did does not depend on how it turned out.
+Notice the two conditions it sets. The act has to be a right one, and the striving has to be with all your strength. When both hold, the line says the worth of the act is gained even if the goal is not reached, and it says so without doubt. That claim is modest, and, read in today's terms, it is the one you need in the week after a failure: the value of what you did does not depend on how it turned out.
 
 If you tried in good faith, at something worth doing, you have not lost what the effort was worth. You may have lost the prize. Those are two different accounts, and a failure tempts you to close both at once.
 
@@ -50,7 +50,7 @@ Earlier in the same chapter, a line speaks about the path the chapter teaches, a
 
 [[Gita 2.40]]
 
-Read narrowly, the verse speaks only of that path, and it makes no promise about every project you start. The lesson you can draw for yourself sits close to it: practice that was real is not undone by falling short. The skill you built while preparing, the habits you formed, the steadiness you are building now all stay with you. Even a little of that practice, the line adds, guards against great fear. The fear after a failure usually says that you have lost everything. The line answers that fear directly.
+Read narrowly, the verse speaks only of that path, and it makes no promise about every project you start. The lesson you can draw for yourself sits close to it: practice that was real is not undone by falling short. The skill you built while preparing, the habits you formed, the steadiness you are building now all stay with you. Even a little of that practice, the line adds, guards against great fear. The fear after a failure usually says that you have lost everything. Read wider, the line is an answer to that fear.
 
 ## When the setbacks pile up
 
@@ -58,15 +58,16 @@ One failure is hard. A run of them is harder, because each new try starts from a
 
 [[Vidura 5.39.44]]
 
-The Vidura Niti treats keeping heart as the root that the other goods it names grow from: fortune, happiness and an end to sorrow. In its order, fortune grows from heart, which suggests that losing heart is the loss to guard against most. A result can often be made up later. The will to try again is harder to rebuild once it is gone.
+The Vidura Niti treats keeping heart as the root that the other goods it names grow from: fortune, happiness and an end to sorrow. Because the line makes keeping heart the root, losing heart is the loss to guard against most. A result can often be made up later. The will to try again is the thing to tend this week; it grows back with small steps.
 
 [[Aitareya Brahmana 7.15, verse 5]]
 
-The Aitareya Brahmana answers a run of setbacks with a picture. It repeats one refrain to a young man on the road, year after year: keep moving. The sun, it says, keeps moving and never tires. Movement here can be small. A single step taken today keeps you in motion, and it keeps one bad stretch from becoming the whole story.
+For a run of setbacks, the Aitareya Brahmana offers a picture. It repeats one refrain to a young man on the road, year after year: keep moving. The sun, it says, keeps moving and never tires. Movement here can be small. A single step taken today keeps you in motion, and it helps keep one bad stretch from becoming the whole story.
 
 ## What to do this week
 
 - Today, write the two columns: what was in your hands and what was not. Keep the sheet.
+- If feedback is available (a recheck, the interviewer, the client), ask for it once, then add it to your sheet.
 - Tomorrow, write down one thing you would keep and one thing you would change in how you tried. Keep it to one of each, so it stays usable.
 - Pick the smallest real step back toward the work, and take it before the week ends. Send one application, open the file, book one practice session.
 - Choose one fixed time each day to check on results, and keep the rest of the day for the work itself.
