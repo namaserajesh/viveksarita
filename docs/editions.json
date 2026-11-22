@@ -402,6 +402,23 @@
    "changes": "Chapter 1 (the materialist view, 17 verses and 15 prose passages) transcribed from the page images of printed pp. 1 to 7 on 2026-11-22, each page read twice independently. The closing इति of Madhava's prose left off verse 1.6, its visarga restored, as the 1924 print sets it; a gap in the type (देहातिरिक्त), two type slips (निःश्रेयस, शिश्नन्तु), a missing virama, two worn letter groups and the damaged closing line restored from the 1889 print; the editor's footnote mark and footnote left out. Listed in the corrections log.",
    "log": "scriptures/darshana/sarvadarshanasangraha/README.md#corrections-log",
    "note": "Printed in 1858; the Digital Library of India record marks it in the public domain."
+  },
+  {
+   "id": "telang-bhartrihari",
+   "title": "The Nitisataka and Vairagyasataka of Bhartrihari, with extracts from two Sanskrit commentaries, edited with notes by Kashinath Trimbak Telang (Bombay Sanskrit Series 11), 1874",
+   "host": "Internet Archive (scan from the Digital Library of India)",
+   "url": "https://archive.org/details/dli.granth.78136_202305",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-22",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "attribution": "Niti Shataka, Sanskrit text from K. T. Telang's edition (Bombay, 1874), public domain; scan on the Internet Archive, item dli.granth.78136_202305.",
+   "witnesses": [
+    "Subhashita-trishati of Bhartrihari with the commentary of Ramachandra Budhendra, ed. Vasudev Laxman Shastri Pansikar, Nirnaya Sagar Press, Bombay, 1922 (archive.org fgsq_subhashita-trisati-of-bhartrihari-ed-by-vasudev-laxman-pansikar-with-commentary-; page images compared verse by verse)"
+   ],
+   "changes": "Transcribed from the page images (the scan's OCR was too noisy to copy), each verse read twice independently; three misprints corrected and logged, each confirmed by the 1922 print and the meter; the print's two misnumbered verses (73, printed 74; 104, printed 14) numbered in sequence; the appendix of miscellaneous verses after verse 110 left out.",
+   "log": "scriptures/niti/niti-shataka/README.md#sources-and-verification"
   }
  ]
 }

@@ -331,4 +331,4 @@
 [data-pig="chanakya"] { --pig: var(--pig-chanakya); --pig-deep: var(--pig-chanakya-deep); --pig-soft: var(--pig-chanakya-soft); --pig-glow: var(--p-chanakya-lt); }
 [data-pig="vidura"] { --pig: var(--pig-vidura); --pig-deep: var(--pig-vidura-deep); --pig-soft: var(--pig-vidura-soft); --pig-glow: var(--p-vidura-lt); }
 [data-pig="krishna"] { --pig: var(--pig-krishna); --pig-deep: var(--pig-krishna-deep); --pig-soft: var(--pig-krishna-soft); --pig-glow: var(--p-krishna-lt); }
-[data-pig="arthashastra"], [data-pig="vasistha"], [data-pig="dasbodh"], [data-pig="sarvadarshana"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); --pig-soft: var(--pig-slate-soft); --pig-glow: var(--p-slate-lt); }
+[data-pig="arthashastra"], [data-pig="vasistha"], [data-pig="dasbodh"], [data-pig="sarvadarshana"], [data-pig="nitishataka"] { --pig: var(--pig-slate); --pig-deep: var(--pig-slate-deep); --pig-soft: var(--pig-slate-soft); --pig-glow: var(--p-slate-lt); }

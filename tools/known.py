@@ -26,6 +26,7 @@ INDEX = {
 
 # check_meter.py: (heading, syllables) -> reason. A changed count re-raises the warning.
 _PROSE = 'prose, no meter'
+_ARYA = 'arya meter, counted by morae (Niti Shataka; both reads of the 1874 print agree)'
 _REFRAIN = 'the refrain चरैवेति added to an 8-syllable line pair (16 + 4)'
 METER = {
     ('Aitareya Brahmana 7.15, verse 3', 20): _REFRAIN,
@@ -69,4 +70,6 @@ METER = {
     ('4.9', 33): _PROSE,
     ('1.17', 18): 'Sarvadarshanasangraha 1.17: a half-verse of 16 syllables with the इति that closes Madhava\'s quotation, '
                   'kept as the 1858 and 1889 prints set it',
+    # Niti Shataka (bare verse numbers): arya verses, measured by morae, not syllables; both reads of the 1874 print agree.
+    ('3', 18): _ARYA, ('43', 18): _ARYA, ('87', 18): _ARYA,
 }
