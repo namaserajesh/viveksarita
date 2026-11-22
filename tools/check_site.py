@@ -15,7 +15,8 @@ every TSV the site, graph and layout builders read row by row (all but the conce
 a row with the wrong number of columns;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
-build's links resolve; a text marked unreleased reaches only the preview build; and the build manifest lists
+build's links resolve; a text or a guide marked unreleased reaches only the preview build, and a guide cites only
+lines fit for guidance and checked, set from the library's data; and the build manifest lists
 every file with its sha256 while its audit finds no verse without a base edition and no broken relationship. It reads the built files and
 does not run the scripts. Standard library only.
 """
@@ -37,6 +38,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from sitegen import audit  # noqa: E402
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
+from sitegen import guides  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
@@ -157,6 +159,94 @@ def crisis_gates(out):
             m = re.search(rf'^export const {const} = (.*);$', text, re.M)
             if not m or json.loads(m.group(1)) != want:
                 bad(f'service/library.mjs carries {const} {m.group(1) if m else "nothing"}; the table has {want!r} approved and reviewed')
+
+
+def guides_gate(lib, public, preview, held_guides):
+    """Guides (docs/guides/, tools/sitegen/guides.py). From the files and docs/graph.json, without the builder's own
+    check: every verse a guide cites exists, is fit for guidance, is checked against a second source or a print and
+    wears no caution label, and no original is typed into the file. A guide marked unreleased (or held back by the
+    release-flag test) has no page in `_site` or in the public build of that test, and no file of either names its
+    address or its title; while no guide is released neither build has `guides/` at all. The preview build has every
+    guide's page, and on it each cited verse's meaning and original as the library stores them. Then the builder's
+    check is run on altered copies of a guide, so each refusal is proved."""
+    graph = {n['id']: n for n in json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))['nodes']}
+    every = guides.read(ROOT)
+    for g in every:
+        with open(os.path.join(ROOT, g['file']), encoding='utf-8') as f:
+            if re.search(r'[\u0900-\u097f]', f.read()):
+                bad(f'guides: {g["file"]} has Devanagari typed in; a verse is set with [[reference]] from the library')
+        for ref in g['verses']:
+            v = graph.get('v:' + ref)
+            if v is None or v['type'] != 'verse':
+                bad(f'guides: {g["file"]} cites {ref}, which is not a verse of the library')
+            elif not v.get('guide_ok') or v.get('flag') or v['status'] not in guides.CHECKED:
+                bad(f'guides: {g["file"]} cites {ref}, which is not guide-eligible (fit {v.get("guide_ok")}, caution {v.get("flag")}, {v["status"]})')
+        if guides.cards(g) != g['verses']:
+            bad(f'guides: {g["file"]} lists other verses in its header than its body sets')
+    hidden = [g for g in every if not g['released'] or g['slug'] in held_guides]
+    for out, name in ((SITE, '_site'), (public, 'the public build')):
+        held_here = hidden if name != '_site' else [g for g in every if not g['released']]
+        if all(g in held_here for g in every) and os.path.exists(os.path.join(out, 'guides')):
+            bad(f'guides: {name} has guides/ though no guide it shows is released')
+        for g in held_here:
+            if os.path.exists(os.path.join(out, 'guides', g['slug'])):
+                bad(f'guides: {name} has a page for {g["slug"]}, which is unreleased')
+        marks = [f'guides/{g["slug"]}' for g in held_here] + [E_attr(g['title']) for g in held_here]
+        if all(g in held_here for g in every):
+            marks.append('guides/')
+        for folder, _, names in os.walk(out):
+            for fname in sorted(names):
+                if fname.endswith(TEXT_FILES):
+                    body = open(os.path.join(folder, fname), encoding='utf-8').read()
+                    hit = next((m for m in marks if m in body), None)
+                    if hit:
+                        bad(f'guides: {name}, {os.path.relpath(os.path.join(folder, fname), out)} carries "{hit}" of an unreleased guide')
+        for g in every:
+            if g not in held_here and not os.path.isfile(os.path.join(out, 'guides', g['slug'], 'index.html')):
+                bad(f'guides: {name} has no page for {g["slug"]}, which is released')
+    for g in every:
+        page = os.path.join(preview, 'guides', g['slug'], 'index.html')
+        if not os.path.isfile(page):
+            bad(f'guides: the preview build has no page for {g["slug"]}')
+            continue
+        html = open(page, encoding='utf-8').read()
+        for ref in g['verses']:
+            v = graph.get('v:' + ref)
+            if v and C.tail(v['en']) not in html:
+                bad(f'guides: the preview page of {g["slug"]} does not set the meaning of {ref} from the library')
+            if v and C.sanskrit(v['sa'], 'sa', texts.lang(v['text'])) not in html:
+                bad(f'guides: the preview page of {g["slug"]} does not set the original of {ref} from the library')
+    # The builder's refusals, each on an altered copy of a guide.
+    if not every:
+        return
+    base = open(os.path.join(ROOT, every[0]['file']), encoding='utf-8').read()
+    first = every[0]['verses'][0]
+    unfit = next(v for v in lib.verses if not v.get('guide_ok'))
+    flagged = next(v for v in lib.verses if v.get('guide_ok') and v.get('flag'))
+    loose = unchecked_verse(lib)
+    swap = lambda ref: base.replace(f'[[{first}]]', f'[[{ref}]]', 1).replace(f'verses: {first}', f'verses: {ref}', 1)
+    meaning = ' '.join(graph['v:' + first]['en'].split()[:guides.RUN])
+    para = next(line for line in base.split('\n') if line and not line.startswith(('#', '-', '[[', '---')) and ':' not in line.split(' ')[0])
+    cases = [('the guide as it is', base, True),
+             ('a verse the library lacks', swap('Gita 99.99'), 'is not a verse'),
+             ('a line unfit for guidance', swap(unfit['label']), 'not fit for guidance'),
+             ('a line under a caution label', swap(flagged['label']), 'caution label'),
+             ('a line not checked against a second source', swap(loose['label']) if loose else base, 'a guide quotes only lines checked'),
+             ('a card the header does not list', base.replace(f'verses: {first}; ', 'verses: ', 1), 'list each [[reference]] once'),
+             ('a meaning typed in', base.replace(para, para + ' ' + meaning[0].upper() + meaning[1:] + '.', 1), 'types in'),
+             ('a dash in our words', base.replace(para, para + ' One more thing \u2014 this.', 1), 'no dash'),
+             ('a person named', base.replace(para, para + ' Arjuna knew this.', 1), 'names a person'),
+             ('a stock phrase', base.replace(para, para + ' Let us delve into it.', 1), 'stock phrase'),
+             ('a link to a situation the header does not list', base.replace(para, para + ' See [this](s:L3:grieving-someone-i-lost).', 1), 'points at nothing'),
+             ('released left blank', base.replace('released: false', 'released: ', 1).replace('released: true', 'released: ', 1), 'released is true or false')]
+    with tempfile.TemporaryDirectory() as tmp:
+        run_cases('guides', lambda path: guides.check(lib, guides.parse(path)), os.path.join(tmp, 'case-guide.md'), cases)
+
+
+def E_attr(text):
+    """Text as the builder escapes it into a page."""
+    from html import escape
+    return escape(text)
 
 
 def run_cases(name, load, path, cases):
@@ -617,9 +707,12 @@ def release_flag(tmp):
         sys.exit('check_site: fewer than two released texts are free of ladders and dialogues to hold back for the release-flag test')
     build = os.path.join(ROOT, 'tools', 'build_site.py')
     out, svc, prev = (os.path.join(tmp, name) for name in ('held', 'held-service', 'held-preview'))
+    # A released guide is held back the same way, so the guide flag is tested even once every guide is released.
+    held_guides = [g['slug'] for g in guides.read(ROOT) if g['released']][:1]
+    hg = [a for slug in held_guides for a in ('--hold-guide', slug)]
     held = None
     for big in reversed(plain[1:]):   # the largest the build accepts
-        run = subprocess.run([sys.executable, '-I', '-B', build, '--hold', plain[0], '--hold', big, '--site-url', 'https://example.org/library',
+        run = subprocess.run([sys.executable, '-I', '-B', build, '--hold', plain[0], '--hold', big, *hg, '--site-url', 'https://example.org/library',
                               '--out', out, '--service-out', svc], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if run.returncode == 0:
             held = [plain[0], big]
@@ -652,7 +745,7 @@ def release_flag(tmp):
         for x in covers.get(tid, {}).get('files', []):
             if not os.path.isfile(os.path.join(prev, 'assets', 'img', 'covers', x['file'])):
                 bad(f'release flag: the preview build lacks the cover picture {x["file"]}')
-    return out, prev
+    return out, prev, held_guides
 
 
 # The technical SEO gate (plan v2, 7.3.5) builds the site with this address. The real one waits on the domain
@@ -1023,7 +1116,8 @@ def main():
             bad(f'a second build differs from _site: the build is not deterministic, or _site is stale (run tools/build_site.py): {changed[:5]}')
         # The two builds of the release-flag test, with one text held back, serve the other checks too: the public
         # one is built with the public address, the other is the preview build.
-        named, preview = release_flag(tmp)
+        named, preview, held_guides = release_flag(tmp)
+        guides_gate(lib, named, preview, held_guides)
         # With the public address given, the not-found page starts its addresses at the site's own folder.
         if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
             bad('with --site-url, the not-found page does not start its addresses at the site folder')

@@ -1,0 +1,17 @@
+/* Guides: hand-written articles, one common trouble each (tools/sitegen/guides.py). The prose keeps the reading
+   measure of the About pages (.prose in shelf.css); a cited verse is the card an answer quotes a line in (verse.css),
+   held to the same measure so the page reads as one column. */
+
+.guide-body { max-width: 46rem; }
+.guide-body > .prose:first-child { margin-top: var(--space-4); }
+.guide-list { max-width: 42rem; margin-top: var(--space-4); padding-left: 1.25rem; list-style: disc; font: 400 var(--text-lg)/1.6 var(--font-read); text-wrap: pretty; }
+.guide-list li + li { margin-top: var(--space-2); }
+.guide-list li::marker { color: var(--s-muted); }
+.guide-quote { margin-block: var(--space-5); }
+.guide-body > .guide-quote + .prose { margin-top: var(--space-5); }
+
+/* In the library: the situations, topics and chapters the guide rests on, as three short lists that stack on a phone. */
+.guide-from { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--space-5) var(--grid-gap); margin-top: var(--space-5); }
+.guide-from h3 { font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.guide-from ul { margin-top: var(--space-2); }
+.guide-from li { padding-block: var(--space-2); border-bottom: 1px solid var(--s-border); font: 400 var(--text-md)/1.4 var(--font-ui); }

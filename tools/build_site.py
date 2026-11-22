@@ -2,7 +2,7 @@
 
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
-    python3 -I -B tools/build_site.py --preview       the same site for a private preview host, unreleased texts included (see --help)
+    python3 -I -B tools/build_site.py --preview       the same site for a private preview host, unreleased texts and guides included (see --help)
     python3 -I -B tools/build_site.py --site-url https://example.org/   with the public address: canonical links,
                                                       breadcrumb data, sitemap.xml and robots.txt
 
@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, chapters, design, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import audit, caution, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -89,7 +89,7 @@ def main():
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
                     help='for a private preview host: folder links name index.html, the home page is written without its document wrapper, '
-                         'and texts the registry (docs/texts.json) marks unreleased are built too. Never for publishing')
+                         'and texts the registry (docs/texts.json) marks unreleased are built too, as are guides (docs/guides/) marked released: false. Never for publishing')
     ap.add_argument('--design', action='store_true',
                     help='for judging open design choices: each page carries the live and the upgraded version of every open choice, '
                          'and a panel that switches between them (tools/sitegen/design.py). Never for publishing')
@@ -98,6 +98,8 @@ def main():
                          'adds canonical links, breadcrumb data, sitemap.xml and robots.txt, and tells the not-found page where the top is')
     ap.add_argument('--hold', action='append', default=[], metavar='TEXT_ID',
                     help='build as if this text were unreleased (repeatable); for tools/check_site.py\'s test of the release flag')
+    ap.add_argument('--hold-guide', action='append', default=[], metavar='SLUG',
+                    help='build as if this guide (docs/guides/SLUG.md) were unreleased (repeatable); for tools/check_site.py\'s test of the release flag')
     ap.add_argument('--service-out', default=os.path.join(ROOT, 'service'),
                     help='where the answer service\'s pack.txt and library.mjs go (default: service/)')
     ap.add_argument('--propose-labels', action='store_true',
@@ -122,6 +124,8 @@ def main():
             print(f'{os.path.relpath(path, ROOT)} written: review any new rows')
             return
         caution.load(lib)
+        # Guides (docs/guides/): every file is checked; the released ones are built, or all of them in a preview build.
+        guides.load(lib, preview=args.preview, hold=args.hold_guide)
         pages = {'': pages_home.build}              # folder address -> builder
         pages['life/'] = pages_life.hub
         for a in lib.areas:
@@ -153,6 +157,7 @@ def main():
             for f in chapters.files(lib, t['id']):
                 pages[chapters.path(lib, f)] = lambda s, f=f: pages_reader.chapter(s, f)
                 chapter_files[chapters.path(lib, f)] = f
+        pages.update(guides.pages(lib))
         pages['niti/'] = pages_niti.home
         pages['niti/topics/'] = pages_niti.topics
         pages['niti/shared-lines/'] = pages_niti.shared
@@ -268,6 +273,8 @@ def main():
     # held text is only counted); the full audit, unreleased texts included, is printed for whoever runs the build.
     report = audit.audit(ROOT)
     options = {'preview': args.preview, 'design': args.design, 'site_url': base, 'held': len(args.hold)}
+    if args.hold_guide:   # named only when used, so a plain build's manifest is the same bytes as before guides existed
+        options['held_guides'] = len(args.hold_guide)
     write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, audit.public(report, texts.shown()), args.service_out))
     print(audit.report(report))
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')

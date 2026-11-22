@@ -5,6 +5,29 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The first guide, unreleased: "When you tried your best and still failed"
+  (`docs/guides/tried-your-best-and-still-failed.md`, 1,220 words). It answers the Fear and failure situations the
+  library covers best (failed despite trying my best, losing heart after setbacks, afraid to start) and two beside them
+  (steady through a win or a loss, working without fretting over results), on six witness-checked lines fit for
+  guidance: Krishna Niti 5.91.6, Bhagavad Gita 2.47, 2.48 and 2.40, Vidura Niti 5.39.44 and Aitareya Brahmana 7.15,
+  verse 5. It waits for a second reader's check against its verses and the owner's reading before `released: true`.
+- Guides, the hand-written article layer of plan v2 section 7.2 (Rajesh Namase, 2026-11-16: "One issue = one blog
+  post with detailed explanation"; one at a time, each checked against its verses by a second reader and read by the
+  owner, never generated in bulk). A guide is `docs/guides/<slug>.md`: a small header (title, description, the
+  situations and topics it answers, the verses it cites, `released`) and a body of headings, paragraphs, lists and
+  `[[reference]]` lines. `tools/sitegen/guides.py` builds each at `guides/<slug>/` with the site's own bands, and sets
+  every cited verse as the card an answer quotes a line in, its original, meaning, names and check record read from the
+  library's data, so nothing of a verse is typed into an article. The builder refuses a guide that cites a line unfit for
+  guidance, under a caution label or not checked against a second source or a print; that types in eight words of a
+  cited meaning; that names a person, uses a dash, a stock phrase or a "not X, but Y" turn; whose links point at
+  anything its header does not list; or whose prose is outside 900 to 1,400 words. A guide marked `released: false` is
+  built only by `--preview`, as an unreleased text is; the section's index, the footer link and the "A longer read" line
+  under a situation or a topic's advice appear only while some guide is shown, so the public build is unchanged until
+  the first release. `--hold-guide SLUG` builds as if a guide were unreleased. `tools/check_site.py` checks, from the
+  files and the graph alone, that every cited verse is guide-eligible and no Devanagari is typed in; that no unreleased
+  or held guide has a page or leaves its address or title in `_site` or in the release-flag test's public build (which
+  now holds back a released guide too, once one exists); that the preview build sets each cited verse's meaning and
+  original; and it proves each of the builder's refusals on altered copies of a guide.
 - Two pages in the About menu and the footer, published as the editors with no personal name and no brand name (the
   editorial identity's name waits on the domain, Rajesh Namase, 2026-11-21): **Editorial standards**
   (`about/editorial-standards/`: how texts are chosen from openly licensed or public-domain editions, copied by script
