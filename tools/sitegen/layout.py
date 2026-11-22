@@ -13,8 +13,8 @@ SECTIONS = [('life/', 'Life areas'), ('scriptures/', 'Scriptures'), ('niti/', 'P
             ('wisdom-map/', 'How ideas connect')]
 MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
         ('life/kept/', 'Saved lines')]
-ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
-         ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
+ABOUT = [('about/', 'About'), ('about/editorial-standards/', 'Editorial standards'), ('about/how-lines-are-checked/', 'How lines are checked'),
+         ('about/sources/', 'Sources'), ('about/corrections/', 'Corrections'), ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
 # Sets the theme before the first paint, so a saved choice never flashes the other palette.
 THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');"
               "if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>")
@@ -169,8 +169,8 @@ def _footer(site, depth):
             f'<label><input type="radio" name="theme" value="dark"><span>Dark</span></label></div></fieldset></div>'
             # The one line that says answers come from an AI (Anthropic's Usage Policy: disclose it in the product
             # interface; decided 2026-11-22: at the very bottom, not beside the question box or on an answer).
-            f'<p class="foot-ai">Answers rest on the library’s scriptures: an AI guide finds the verses that fit your question and writes the '
-            f'answer around them. {site.link(depth, "about/disclaimer/", "How answers are written")}</p>'
+            f'<p class="foot-ai">Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom: an AI guide finds the lines that fit '
+            f'your question and writes the answer around them. {site.link(depth, "about/disclaimer/", "How answers are written")}</p>'
             f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 
@@ -209,8 +209,9 @@ def _fit_title(candidates):
 def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True, search=True):
     """A whole document. `path` is the folder address ('' for the home page). The home page is the
     question itself, so it drops the header's Ask button: one primary action per page; the search page
-    drops the header's search box for the same reason. A page that is not `listed` (the not-found page)
-    gets no canonical address and asks search engines to leave it out. A title too long for a search
+    drops the header's search box for the same reason. A page that is not `listed` (the not-found page, the
+    search page, the reader's saved lines) gets no canonical address, asks search engines to leave it out, and is kept
+    out of sitemap.xml. A title too long for a search
     result loses the site's name from its end before it loses any of its own words."""
     depth = path.count('/')
     up = site.up(depth)
