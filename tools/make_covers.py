@@ -31,9 +31,10 @@ DATA = os.path.join(ROOT, 'docs', 'covers.json')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import registry  # noqa: E402
 # text id: (master, base, show, show on the large cover, focus x, focus y, what the picture shows)
-COVERS = {t['id']: tuple(t['cover'][k] for k in ('master', 'base', 'show', 'show_big', 'fx', 'fy', 'alt')) for t in registry.load()}
+# A text whose `cover` is null has no painting yet and keeps the drawn cover (tools/sitegen/covers.py).
+COVERS = {t['id']: tuple(t['cover'][k] for k in ('master', 'base', 'show', 'show_big', 'fx', 'fy', 'alt')) for t in registry.load() if t['cover']}
 # A short selection's square close-up, for its slim cover: (master, focus x, focus y)
-SQUARES = {t['id']: tuple(t['cover']['square'][k] for k in ('master', 'fx', 'fy')) for t in registry.load() if 'square' in t['cover']}
+SQUARES = {t['id']: tuple(t['cover']['square'][k] for k in ('master', 'fx', 'fy')) for t in registry.load() if t['cover'] and 'square' in t['cover']}
 TALL, SQUARE = (512, 1024), (360,)
 
 

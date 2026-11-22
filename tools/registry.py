@@ -37,7 +37,8 @@ A record's fields:
   released   true to build it into the public site; false to build it only with build_site.py --preview
   editions   the ids of its source editions in docs/editions.json (at least one: the base text it was copied from)
   cover      the painted cover's inputs for make_covers.py: master file, ground line, framing, focus, alt
-             text, and for a short selection its square close-up
+             text, and for a short selection its square close-up; or null for a text with no painting yet, which
+             keeps the cover drawn from its own numbers (tools/sitegen/covers.py)
 
 Standard library only.
 """

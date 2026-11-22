@@ -10130,6 +10130,70 @@
    }
   }
  },
+ "scriptures/upanishads/isha-upanishad/isha.md": {
+  "intro": [
+   "All 18 verses of the Isha Upanishad (ईशावास्य), in the Kanva text, from the 1911 Panini Office print (*Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`), each page image read twice independently on 2026-11-22, with the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`) read once as witness. Accents are dropped, the Vedic nasal sign is written ँ, and line breaks follow the print (see README.md). English: our own meanings, one line per verse. Verses 1, 2 and 6 are also among the library's Vedic lines, where they are cited as Isha Upanishad 1, 2 and 6."
+  ],
+  "sections": [],
+  "text": "Isha",
+  "title": "Isha Upanishad: the whole text",
+  "verses": {
+   "104": {
+    "check": "base: the 1911 Panini Office print, printed p. 11 (PDF p. 25), page image read twice independently on 2026-11-22 with matching results; the print writes संभूत्याꣳ (written ँ); its gloss spells अन्धन्तमः, असम्भूतिम् and सम्भूत्याम्. Witness: the 1910 Vani Vilas print, printed p. 20 (PDF p. 40), page image read once: agrees."
+   },
+   "113": {
+    "check": "base: the 1911 Panini Office print, printed p. 11 (PDF p. 25), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed pp. 20 to 21 (PDF pp. 40 to 41), page images read once: agrees; the anusvaras of संभवात् and असंभवात् do not show in the scan."
+   },
+   "122": {
+    "check": "base: the 1911 Panini Office print, printed p. 11 (PDF p. 25), page image read twice independently on 2026-11-22 with matching results; the print writes उभयꣳ (written ँ). Witness: the 1910 Vani Vilas print, printed p. 21 (PDF p. 41), page image read once: agrees, spelling सम्भूतिं. The print's gloss takes संभूति as the Lord known as creator; our meaning keeps to the words."
+   },
+   "131": {
+    "check": "base: the 1911 Panini Office print, printed p. 12 (PDF p. 26), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 23 (PDF p. 43), page image read once: agrees."
+   },
+   "14": {
+    "check": "base: the 1911 Panini Office print, printed p. 3 (PDF p. 17), page image read twice independently on 2026-11-22 with matching results; the print writes शतꣳ (written ँ). Witness: the 1910 Vani Vilas print, printed p. 8 (PDF p. 28), page image read once: agrees."
+   },
+   "140": {
+    "check": "base: the 1911 Panini Office print, printed pp. 13 to 14 (PDF pp. 27 to 28), page images read twice independently on 2026-11-22 with matching results; the first two lines end the page with ॥ and no number, the third opens the next page (\"Mantra 16, continued\"). The print joins सूर्यप्राजापत्यव्यूह, रश्मीन्समूह and तेजोयत्ते; its gloss divides them. Witness: the 1910 Vani Vilas print, printed p. 23 (PDF p. 43), page image read once: agrees, dividing सूर्य प्राजापत्य व्यूह and तेजो यत्ते and setting no danda after समूह."
+   },
+   "150": {
+    "check": "base: the 1911 Panini Office print, printed pp. 14 and 16 (PDF pp. 28 and 30), page images read twice independently on 2026-11-22 with matching results; the first line closes p. 14 and the second opens p. 16, after the commentary; the print writes भस्मान्तꣳ and कृतꣳस्मर (written ँ) and sets ॥१७॥ without spaces. Witness: the 1910 Vani Vilas print, printed p. 24 (PDF p. 44), page image read once: agrees, dividing कृतꣳ स्मर. The ॐ inside the verse is part of it in both prints and is kept. क्रतो means \"resolve\" or \"sacrifice\"; we read it as the will, and the print's gloss takes it as a name of the Lord (\"O Sacrifice\")."
+   },
+   "159": {
+    "check": "base: the 1911 Panini Office print, printed p. 16 (PDF p. 30), page image read twice independently on 2026-11-22: the two reads agree except at one anusvara, which reader B read on उक्तिं and reader A did not see; a third look at 600 dpi showed the dot above the ि stroke, the print's gloss spells उक्तिम्, and Roer's 1850 print (archive.org `in.ernet.dli.2015.345131`, printed p. 27, PDF p. 32) reads नमउक्तिं, so उक्तिं is stored. The print sets ! after विद्वान्, written । here. The two reads of the base page do not match, so the line is witness-checked, not print-checked. Witness: the 1910 Vani Vilas print, printed p. 25 (PDF p. 45), page image read once: agrees in its words, joining नमउक्ति; the anusvaras of भूयिष्ठां and उक्तिं do not show in the scan."
+   },
+   "23": {
+    "check": "base: the 1911 Panini Office print, printed p. 4 (PDF p. 18), page image read twice independently on 2026-11-22 with matching results; the print writes ताꣳस्ते (written ँ). Witness: the 1910 Vani Vilas print, printed p. 9 (PDF p. 29), page image read once: agrees, dividing तमसा वृताः; its visarga there does not show in the scan."
+   },
+   "32": {
+    "check": "base: the 1911 Panini Office print, printed p. 4 (PDF p. 18), page image read twice independently on 2026-11-22 with matching results; reader B weighed तद्वावतो against तद्धावतो on a first pass and read द्ध on enlargement, as reader A did. Witness: the 1910 Vani Vilas print, printed p. 10 (PDF p. 30), page image read once: agrees. \"The senses\" renders देवाः, literally \"the gods\", here the powers of sense."
+   },
+   "41": {
+    "check": "base: the 1911 Panini Office print, printed p. 5 (PDF p. 19), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 12 (PDF p. 32), page image read once: agrees."
+   },
+   "5": {
+    "check": "base: the 1911 Panini Office print, printed p. 2 (PDF p. 16), page image read twice independently on 2026-11-22 with matching results; the print opens the verse with ॐ, which is left out here as in the Vedic selection's copy of this verse, and writes the Vedic nasal sign in इदꣳ (written ँ). Witness: the 1910 Vani Vilas print, printed p. 6 (PDF p. 26), page image read once: agrees, dividing ईशा वास्यम् and यत्किं च; the visarga of गृधः does not show in the scan. The Vedic selection's copy (`../../vedic/upanishads.md`) has the same words, spelled यत्किञ्च and divided ईशा वास्यम् and कस्यस्विद्धनम्."
+   },
+   "50": {
+    "check": "base: the 1911 Panini Office print, printed p. 6 (PDF p. 20), page image read twice independently on 2026-11-22 with matching results; a faint speck after अनुपश्यति, thinner than this page's anusvara dots, was read by both readers as no letter. Witness: the 1910 Vani Vilas print, printed p. 13 (PDF p. 33), page image read once: agrees; the anusvara of चात्मानं does not show in the scan. The Vedic selection's copy has the same words; the Madhyandina text (Yajurveda 40.6) ends ततो न वि चिकित्सति, a different recension."
+   },
+   "59": {
+    "check": "base: the 1911 Panini Office print, printed p. 7 (PDF p. 21), page image read twice independently on 2026-11-22 with matching results. Witness: the 1910 Vani Vilas print, printed p. 14 (PDF p. 34), page image read once: agrees; two visargas do not show clearly in the scan."
+   },
+   "68": {
+    "check": "base: the 1911 Panini Office print, printed p. 8 (PDF p. 22), page image read twice independently on 2026-11-22 with matching results; the print writes अस्नाविरꣳ (written ँ) and runs समाभ्यः onto a third line, joined here to the second. Reader A first took the mark over य in पर्यगात् for a stroke of another kind; a look at 600 dpi showed this font's curled repha, as reader B had read it; the print's own gloss spells पर्य्यगात्. A speck over मनीषी was read by both readers as no letter. Witness: the 1910 Vani Vilas print, printed p. 15 (PDF p. 35), page image read once: agrees, breaking its lines at अव्रण- and याथातथ्यतो-."
+   },
+   "77": {
+    "check": "base: the 1911 Panini Office print, printed p. 9 (PDF p. 23), page image read twice independently on 2026-11-22 with matching results; the print joins अन्धंतमः here (verse 12 divides it) and writes विद्यायाꣳ (written ँ). Witness: the 1910 Vani Vilas print, printed p. 18 (PDF p. 38), page image read once: agrees, writing ये अविद्याम् without the avagraha."
+   },
+   "86": {
+    "check": "base: the 1911 Panini Office print, printed p. 10 (PDF p. 24), page image read twice independently on 2026-11-22 with matching results; its old form of क्ष in विचचक्षिरे is confirmed by the print's gloss. Witness: the 1910 Vani Vilas print, printed p. 18 (PDF p. 38), page image read once: agrees."
+   },
+   "95": {
+    "check": "base: the 1911 Panini Office print, printed p. 10 (PDF p. 24), page image read twice independently on 2026-11-22 with matching results; the print writes उभयꣳ (written ँ). Witness: the 1910 Vani Vilas print, printed p. 19 (PDF p. 39), page image read once: agrees; three anusvaras do not show in the scan."
+   }
+  }
+ },
  "scriptures/vedanta/yoga-vasistha/mumukshu-2-6-9.md": {
   "intro": [
    "**Context.** Book 2 of the Yoga Vasistha (मुमुक्षुव्यवहारप्रकरणम्) has Vasistha teaching Rama in sargas 4 to 9 that human effort (पौरुष) outweighs destiny (दैव). Five verses from sargas 6, 8 and 9 are stored here.",

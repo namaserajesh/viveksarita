@@ -49,4 +49,5 @@ METER = {
     ('Chandogya Upanishad 7.1.3', 75): _PROSE,
     ('Chandogya Upanishad 7.1.4', 90): _PROSE,
     ('9.4.25', 90): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
+    ('8', 27): 'Isha Upanishad 8: the second half runs three syllables past a jagati half-verse in both prints (the 1911 print sets समाभ्यः on a line of its own)',
 }

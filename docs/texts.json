@@ -166,6 +166,37 @@
    }
   },
   {
+   "id": "Isha",
+   "name": "Isha Upanishad",
+   "short": "Isha",
+   "nav": null,
+   "in_sentence": "the Isha Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/isha-upanishad",
+   "url": "scriptures/isha-upanishad",
+   "pigment": "isha",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Verses are numbered 1 to 18, as in the Kanva text the 1911 Panini Office print gives and as in Shankara's text; the Madhyandina text (Yajurveda chapter 40) orders and words some verses differently.",
+   "blurb": "The whole Isha Upanishad, eighteen verses on the Lord in all things, work without clinging, and knowledge with action.",
+   "aliases": [
+    "isha upanishad",
+    "ishopanishad",
+    "ishavasya",
+    "isavasya",
+    "isha"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "basu-upanishads-1911"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",

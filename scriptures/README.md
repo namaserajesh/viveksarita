@@ -17,6 +17,7 @@ never to use in a group.
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
+| Upanishads | [Isha Upanishad](upanishads/isha-upanishad/README.md) | 18 (the whole text; Reading Room, not yet released) | Verse number (`Isha 15`); its verses 1, 2 and 6 are also in the Vedic selection |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -69,7 +70,9 @@ decides it in this order:
 3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text today) offers each verse
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
-No verse carries a guide line yet; the default rule gives the same result as before the line existed.
+No verse carries a guide line yet. The first texts in the `reading` layer are the whole Isha Upanishad (2026-11-22), whose
+verses are therefore not offered as guidance; its verses 1, 2 and 6 are offered from their copies in the Vedic selection, which
+is in the `guide` layer.
 
 ## Edition lines
 
@@ -84,7 +87,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn and Katha 1.1.20 and 1.1.21:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21 and the whole Isha Upanishad:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -94,6 +97,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |
 | Krishna Niti (570 blocks, two builds) | 505 | 51 (blocks with a line outside the critical text) | 14 (reading uncertain, Karna 8.49.70 from the meter check, and 2.17.5 and 12.54.37 after review) | 0 |
 | Vedic selection | 33 | 0 | 0 | 21 (every Upanishad line but Katha 1.1.20, 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
+| Isha Upanishad (whole text, 2026-11-22) | 1 (verse 18: the two reads of the 1911 print differ at one anusvara, settled by two other prints) | 0 | 0 | 17 (the 1911 print read twice independently) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |

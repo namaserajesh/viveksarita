@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The whole Isha Upanishad (18 verses) as the first Reading Room text (`scriptures/upanishads/isha-upanishad/`), copied
+  from the page images of the 1911 Panini Office print (ed. B. D. Basu), each verse read twice independently, with the
+  1910 Vani Vilas print as witness: 17 verses print-checked, verse 18 witness-checked (the two reads differ at one
+  anusvara, settled by a third look and two other prints). Our own one-line meanings. It is in the `reading` layer, so no
+  verse is offered as guidance, and `released: false`, so only preview builds carry it until its introduction is written
+  (decisions by Rajesh Namase, 2026-11-21: a Reading Room of complete texts beside a curated Guide; Upanishads next).
+  Isha 1, 2 and 6 stay in the Vedic selection, where they are cited. A registry record may now carry `cover: null` (no
+  painting yet, the drawn cover stands): `tools/make_covers.py` skips it and `tools/check_site.py` no longer expects it in
+  `docs/covers.json`.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without
