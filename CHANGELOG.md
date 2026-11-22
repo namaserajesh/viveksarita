@@ -463,6 +463,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - The search page is marked noindex and the sitemap is now every page not marked noindex, worked out from the pages
   themselves instead of a hand-kept list: the search page holds nothing until a word is typed, and it was indexable
   yet missing from the sitemap.
+- Warmer words for the books (Rajesh Namase, 2026-11-22, "Perfect all 3 points"): the guide puts the person first and the
+  book second, names the book ("the Gita has a line for this"), and for the books together says "the old teachings" or
+  "this old wisdom", never "the texts", "the books" or "the scriptures". The footer line now names the Gita, Vidura and
+  Chanakya: "Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom".
+- The Disclaimer's "What is sent" section now says what Anthropic keeps, read word for word from its own pages on
+  2026-11-22: its Commercial Terms (effective 2025-06-17) bar training on what is sent, and its commercial retention
+  page (dated 2026-07-01) deletes API inputs and outputs within 30 days, keeping flagged ones up to 2 years and others
+  where the law requires. Both pages are linked; the Privacy page's pointer to it names Anthropic's retention too.
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the
@@ -715,6 +723,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- A question about whether God exists now names Faith first on the line under the home page's question box, and places at Belief and unbelief (seen 2026-11-22: "Does God exist? I am not sure I believe anymore" named Devotion and Fate and effort, and "Is there really a God, or is it all made up?" and "god is there or not" placed nowhere). Cause: a situation lit the three topics its lines teach most, and four of Belief and unbelief's seven lines carry no idea tag, so Devotion (also lit by "God" in its own gloss) and Fate and effort led. The new `docs/ask/wheel-topics.tsv` names a situation's wheel topics outright (Belief and unbelief: Faith), and a topic named there counts as if its own name were typed. The Belief and unbelief cues add doubt, atheism, "faith is shaking" and Indian English phrasings ("god is there or not", "does bhagwan exist"); Devotion adds "love God". The wheel's matching moved from `home.js` to `ask-core.js` (`wheelIndex`, `touchedTopics`) unchanged otherwise, so `tools/check_ask.mjs` now tests the topics it names; crisis cues are untouched ("I wish god would take me" is still a crisis).
 - A writer answer that leaves out its `KIND:` line is no longer thrown away (Rajesh Namase, 2026-11-22: "Fix"; about
   1 reply in 100, seen on "my neighbor harasses me"). In the writer's reply only, a first line that is a plain
   paragraph (not a KIND line, not another label however dressed, not a bare mark) is read as an answer: one

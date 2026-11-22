@@ -195,10 +195,13 @@ def disclaimer(site):
         f'It is not a religious authority and does not tell you what to believe. {site.link(depth, "about/", "About")} says what this library is and how it handles hard verses.'),
         ident='not', cls='band-raised')
     sent = C.band('What is sent to write an answer', prose(
-        'Your question is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines; Anthropic handles it under its own '
-        'terms for its API. A follow-up you pick under an answer also sends up to two earlier questions with the answers they got, so the guide knows what '
-        'came before. With them goes only the version of the library your page holds: no name, account or cookie, and the answer service is given the '
-        'question alone, never your address.',
+        'Your question is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines. A follow-up you pick under an answer '
+        'also sends up to two earlier questions with the answers they got, so the guide knows what came before. With them goes only the version of the '
+        'library your page holds: no name, account or cookie, and the answer service is given the question alone, never your address.',
+        'Anthropic handles what is sent under its <a href="https://www.anthropic.com/legal/commercial-terms" rel="noopener">Commercial Terms</a>, which say '
+        'it may not train its models on what you send. Its <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" '
+        'rel="noopener">page on how long it keeps data</a> says it deletes questions and answers within 30 days. It keeps them for up to two years if its '
+        'automated safety checks flag them as breaking its Usage Policy, and for longer where the law requires it.',
         'Our own log of questions, to see where answers go wrong, is to keep each one for no more than 30 days, with nothing attached that identifies you. '
         'Email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name or a '
         'place, stays in it, so leave out what you would not want kept.',
@@ -344,7 +347,7 @@ def privacy(site):
     body = C.band('What the site keeps', (
         '<dl class="marks">'
         f'<div id="ai"><dt>Questions sent to the AI guide</dt><dd>A question you ask goes to the AI guide, which writes the answer; the '
-        f'{site.link(depth, "about/disclaimer/#sent", "Disclaimer")} says exactly what is sent, to whom, what our own log keeps and for how long, and how to keep '
+        f'{site.link(depth, "about/disclaimer/#sent", "Disclaimer")} says exactly what is sent and to whom, how long Anthropic and our own log keep it, and how to keep '
         'every answer on this device instead.</dd></div>'
         '<div><dt>Your question</dt><dd>On this device, it is matched to verses inside your browser. Either way, it is kept in the part of the address after the # sign, '
         'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'

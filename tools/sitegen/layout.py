@@ -163,8 +163,8 @@ def _footer(site, depth):
             f'<label><input type="radio" name="theme" value="dark"><span>Dark</span></label></div></fieldset></div>'
             # The one line that says answers come from an AI (Anthropic's Usage Policy: disclose it in the product
             # interface; decided 2026-11-22: at the very bottom, not beside the question box or on an answer).
-            f'<p class="foot-ai">Answers rest on the library’s scriptures: an AI guide finds the verses that fit your question and writes the '
-            f'answer around them. {site.link(depth, "about/disclaimer/", "How answers are written")}</p>'
+            f'<p class="foot-ai">Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom: an AI guide finds the lines that fit '
+            f'your question and writes the answer around them. {site.link(depth, "about/disclaimer/", "How answers are written")}</p>'
             f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 
