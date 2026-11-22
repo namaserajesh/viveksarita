@@ -16,6 +16,7 @@ never to use in a group.
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
+| Kavya | [Vairagya Shataka](kavya/vairagya-shataka/README.md) | 113 (Reading Room, unreleased) | Telang 1874 numbering (`Vairagya Shataka 31`) |
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
@@ -84,7 +85,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn and Katha 1.1.20 and 1.1.21:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base, 2026-11-22 for the Nasadiya hymn and Katha 1.1.20 and 1.1.21, and 2026-11-22 for the Vairagya Shataka:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -98,6 +99,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
+| Vairagya Shataka (2026-11-22; Telang's 1874 print read twice) | 10 (the reads differed; the 1899 print settles them) | 0 | 4 (51, 55, 93, 95: see its README) | 99 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
 The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).

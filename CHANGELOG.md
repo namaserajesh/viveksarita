@@ -6,8 +6,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Added
 - Bhartrihari's Vairagya Shataka, all 113 verses of K. T. Telang's 1874 print, in the Reading Room and unreleased (preview
-  builds only), with our own meanings and caution lines; statuses stay single-source until the second read and the 1899
-  witness comparison are done (Rajesh Namase, 2026-11-22). A text may now have no painted cover (`cover: null`), and
+  builds only), with our own meanings and caution lines; two independent reads of the page images (99 verses
+  print-checked, 10 witness-checked, 4 doubtful), compared verse by verse with the 1899 Nirnaya Sagar print, and 15
+  proposed guide lines (Rajesh Namase, 2026-11-22). A text may now have no painted cover (`cover: null`), and
   `check_index.py` reads bare bold verse numbers for a text numbered by verse alone.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,

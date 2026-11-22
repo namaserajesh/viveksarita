@@ -271,7 +271,9 @@ def apply_indexes(nodes, by_text):
             if not section or not line.startswith('|') or is_sep(line):
                 continue
             row = cells(line)
-            refs = re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', line) or [c for c in row if c in by_text.get(name, {}) and not c[:1].isdigit()]
+            # A text numbered by verse alone (the Vairagya Shataka) is cited by a bare bold number, as in check_index.py.
+            refs = (re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', line) or [r for r in re.findall(r'\*\*(\d+)\*\*', line) if r in by_text.get(name, {})]
+                    or [c for c in row if c in by_text.get(name, {}) and not c[:1].isdigit()])
             quote = next((c for c in row if re.search(r'[ऀ-ॿ]{4,}', c)), None)
             if not refs:
                 if quote:
