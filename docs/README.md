@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 3,891 |
-| `derived` | a fixed rule anyone can rerun | 121 |
+| `text` | the files' own structure | 4,004 |
+| `derived` | a fixed rule anyone can rerun | 127 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,081 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
 
@@ -23,12 +23,12 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 147 |
 | situation | 236 |
-| text | 14 |
+| text | 15 |
 | theme | 41 |
-| verse | 3,891 |
+| verse | 4,004 |
 
-**Repeated lines (derived):** 95 verse pairs share an identical half-line and 26 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
+**Repeated lines (derived):** 101 verse pairs share an identical half-line and 26 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
 200,000 fixed pseudo-random line pairs and 0 of 26 near pairs re-scored against the
 next verse reached the threshold.
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-30 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+36 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -771,6 +771,7 @@ flowchart TD
 | [Chanakya 12.3](../scriptures/niti/chanakya-niti/chapter-12.md#L29) | [Niti Shataka 22](../scriptures/niti/niti-shataka/section-02.md#L83) | identical |
 | [Chanakya 12.6](../scriptures/niti/chanakya-niti/chapter-12.md#L66) | [Niti Shataka 93](../scriptures/niti/niti-shataka/section-09.md#L62) | identical |
 | [Chanakya 13.18](../scriptures/niti/chanakya-niti/chapter-13.md#L158) | [Niti Shataka 89](../scriptures/niti/niti-shataka/section-09.md#L17) | identical |
+| [Chanakya 16.1](../scriptures/niti/chanakya-niti/chapter-16.md#L5) | [Vairagya Shataka 11](../scriptures/kavya/vairagya-shataka/verses-011-020.md#L5) | identical |
 | [Chanakya 17.12](../scriptures/niti/chanakya-niti/chapter-17.md#L122) | [Niti Shataka 71](../scriptures/niti/niti-shataka/section-07.md#L17) | identical |
 | [Chanakya 17.4](../scriptures/niti/chanakya-niti/chapter-17.md#L36) | [Niti Shataka 55](../scriptures/niti/niti-shataka/section-05.md#L42) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
@@ -787,6 +788,11 @@ flowchart TD
 | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
 | [Krishna Niti 5.141.44](../scriptures/niti/krishna-niti/udyoga-5-138-140-offer-to-karna.md#L448) | [Vidura 5.34.79](../scriptures/niti/vidura-niti/chapter-34.md#L739) | identical |
 | [Krishna Niti 5.29.49](../scriptures/niti/krishna-niti/udyoga-5-29-reply-to-sanjaya.md#L693) | [Vidura 5.37.59](../scriptures/niti/vidura-niti/chapter-37.md#L618) | identical |
+| [Niti Shataka 1](../scriptures/niti/niti-shataka/section-01.md#L5) | [Vairagya Shataka 1](../scriptures/kavya/vairagya-shataka/verses-001-010.md#L7) | identical |
+| [Niti Shataka 10](../scriptures/niti/niti-shataka/section-01.md#L108) | [Vairagya Shataka 44](../scriptures/kavya/vairagya-shataka/verses-041-050.md#L42) | identical |
+| [Niti Shataka 26](../scriptures/niti/niti-shataka/section-02.md#L130) | [Vairagya Shataka 63](../scriptures/kavya/vairagya-shataka/verses-061-070.md#L29) | identical |
+| [Niti Shataka 8](../scriptures/niti/niti-shataka/section-01.md#L85) | [Vairagya Shataka 31](../scriptures/kavya/vairagya-shataka/verses-031-040.md#L5) | identical |
+| [Niti Shataka 92](../scriptures/niti/niti-shataka/section-09.md#L51) | [Vairagya Shataka 110](../scriptures/kavya/vairagya-shataka/verses-101-113.md#L115) | identical |
 | [Ramayana 3.37.2](../scriptures/ramayana/aranya-3-37-39-maricha.md#L28) | [Vidura 5.37.14](../scriptures/niti/vidura-niti/chapter-37.md#L147) | identical |
 | [Ramayana 6.16.21](../scriptures/ramayana/yuddha-6-9-16-vibhishana.md#L1016) | [Vidura 5.37.14](../scriptures/niti/vidura-niti/chapter-37.md#L147) | identical |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |

@@ -531,6 +531,36 @@
     "bibliotheca-indica-sarvadarshana-1858"
    ],
    "cover": null
+  },
+  {
+   "id": "Vairagya Shataka",
+   "name": "Vairagya Shataka",
+   "short": "Vairagya Shataka",
+   "nav": null,
+   "in_sentence": "the Vairagya Shataka",
+   "sa": "वैराग्यशतकम्",
+   "attested": "scriptures/kavya/vairagya-shataka/verses-001-010.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/kavya/vairagya-shataka",
+   "url": "scriptures/vairagya-shataka",
+   "pigment": "vairagya",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Verse numbers follow K. T. Telang's 1874 edition, which numbers its 113 verses straight through: Vairagya Shataka 31 is its verse 31. Other editions order and number the verses differently.",
+   "blurb": "Bhartrihari's hundred verses on letting go: craving, time, and the calm of wanting less.",
+   "aliases": [
+    "vairagya shataka",
+    "vairagyashataka",
+    "vairagya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "telang-bhartrihari",
+    "nsp-shatakatraya-1899"
+   ],
+   "cover": null
   }
  ]
 }

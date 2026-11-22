@@ -3964,6 +3964,520 @@
    }
   }
  },
+ "scriptures/kavya/vairagya-shataka/verses-001-010.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 5,
+    "title": "अथ वैराग्यशतकम्: here begins the Vairagya Shataka"
+   },
+   {
+    "line": 16,
+    "title": "अथ तृष्णादूषणम्: against craving"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 1 to 10: वैराग्यशतकम्",
+  "verses": {
+   "106": {
+    "check": "Telang 1874, printed p. 37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 10): agrees."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 2): agrees."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 3): agrees."
+   },
+   "40": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 4): agrees."
+   },
+   "51": {
+    "check": "Telang 1874, printed p. 36; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 5): variant परगृहेष्वाशङ्कया → परगृहे साशङ्कया ; जृम्भसि पापकर्मनिरते → दुर्मतिपापकर्मनिरते, base reading kept."
+   },
+   "62": {
+    "check": "Telang 1874, printed p. 36; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 6): variant प्रतिहतधियामञ्जलिरपि → प्रहसितधियामञ्जलिरपि ; किमु परमतो → किमपरमतो, base reading kept."
+   },
+   "7": {
+    "check": "Telang 1874, printed p. 35; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "73": {
+    "check": "Telang 1874, printed p. 36; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 7): agrees."
+   },
+   "84": {
+    "check": "Telang 1874, printed p. 36-37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 8): agrees."
+   },
+   "95": {
+    "check": "Telang 1874, printed p. 37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 9): variant शनैर्यष्ट्युत्थानं → शनैर्यष्ट्योत्थानं ; मरणापायचकितः → करणापायचकितः, base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-011-020.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 70,
+    "title": "तृष्णाधिकारमाह: on the reach of craving"
+   },
+   {
+    "line": 83,
+    "title": "मदनविडम्बनमाह: on the mockery desire makes of us"
+   },
+   {
+    "line": 96,
+    "title": "विषयाणामधिकारमाह: on the hold of the senses"
+   },
+   {
+    "line": 109,
+    "title": "रूपतिरस्कारमाह: on scorning bodily beauty"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 11 to 20",
+  "verses": {
+   "111": {
+    "check": "Telang 1874, printed p. 40; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 20): agrees."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 12): agrees."
+   },
+   "30": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 13): variant फलैर्वञ्चिताः → फलैर्वंचितम्, base reading kept."
+   },
+   "41": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 14): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 37; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 11): agrees."
+   },
+   "50": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 15): agrees."
+   },
+   "59": {
+    "check": "Telang 1874, printed p. 38; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 16): agrees."
+   },
+   "72": {
+    "check": "Telang 1874, printed p. 39; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 17): variant विकसति → विदधति, base reading kept."
+   },
+   "85": {
+    "check": "Telang 1874, printed p. 39; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "98": {
+    "check": "Telang 1874, printed p. 39; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 19): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-021-030.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 17,
+    "title": "अथ दुर्जनमुद्दिश्याह: on the wicked"
+   },
+   {
+    "line": 32,
+    "title": "मानितामुद्दिश्याह: on the proud"
+   },
+   {
+    "line": 45,
+    "title": "निस्पृहाणामधिकारमाह: on those who want nothing"
+   },
+   {
+    "line": 80,
+    "title": "दुर्भगसेवकस्य वाक्यमाह: the words of an unlucky servant"
+   },
+   {
+    "line": 104,
+    "title": "साहंकारं पुरुषमुद्दिश्याह: on the arrogant man"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 21 to 30",
+  "verses": {
+   "106": {
+    "check": "Telang 1874, printed p. 43; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 29): variant अलंकारविधये → अलङ्कारविषये, base reading kept."
+   },
+   "117": {
+    "check": "Telang 1874, printed p. 43; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 30): agrees."
+   },
+   "19": {
+    "check": "Telang 1874, printed p. 40; reads differed (A बिसमलम्, B विसमलम्[?]); enlarged look shows ब, and the 1899 print agrees; 1899 Nirnaya Sagar print (its verse 22): agrees."
+   },
+   "34": {
+    "check": "Telang 1874, printed p. 41; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 23): agrees."
+   },
+   "47": {
+    "check": "Telang 1874, printed p. 41; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 24): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 40; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 21): agrees."
+   },
+   "58": {
+    "check": "Telang 1874, printed p. 41; reads differed (A तदंशस्य, B सदंशस्य[?]); enlarged look shows a damaged त, and the 1899 print reads तदंशस्य; 1899 Nirnaya Sagar print (its verse 25): agrees."
+   },
+   "69": {
+    "check": "Telang 1874, printed p. 42; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 26): variant नन्वणु → न [?]णु (glyph reads like त्व; commentary glosses ननु अणुः), base reading kept."
+   },
+   "82": {
+    "check": "Telang 1874, printed p. 42; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 27): variant गायका → गायना, base reading kept."
+   },
+   "93": {
+    "check": "Telang 1874, printed p. 43; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 28): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-031-040.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 17,
+    "title": "निर्ममतास्वरूपमाह: on freedom from possessiveness"
+   },
+   {
+    "line": 55,
+    "title": "अथ भोगपद्धतिः: on pleasures"
+   },
+   {
+    "line": 91,
+    "title": "पुनः कालमुद्दिश्याह: again on Time"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 31 to 40",
+  "verses": {
+   "104": {
+    "check": "Telang 1874, printed p. 46; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 38): variant प्राणिसारैः → प्राणिशारैः, base reading kept."
+   },
+   "115": {
+    "check": "Telang 1874, printed p. 46; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 39): variant गुणोदारान्दारानुत → गुणोदर्कान् दारानुत ; शास्त्रौघानुत → शास्त्रौघान् द्रुत, base reading kept."
+   },
+   "19": {
+    "check": "Telang 1874, printed p. 44; reads differed (A शिवेति, B शिवेवि[?]); enlarged look shows a broken त, and the 1899 print reads शिवेति; 1899 Nirnaya Sagar print (its verse 31): variant लटभललनाभोगसुलभो → लटभललनाभोगसुभगो, base reading kept."
+   },
+   "32": {
+    "check": "Telang 1874, printed p. 44; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 32): agrees."
+   },
+   "43": {
+    "check": "Telang 1874, printed p. 44; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 33): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 43-44; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "57": {
+    "check": "Telang 1874, printed p. 45; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 34): agrees."
+   },
+   "69": {
+    "check": "Telang 1874, printed p. 45; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 35): variant कृते → कृतं ; द्रविणमदनिःसंज्ञमनसां → द्रविणमदनिःशंकमनसां, base reading kept."
+   },
+   "80": {
+    "check": "Telang 1874, printed p. 45; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 36): variant स्मृतिपथं → स्मृतिपदं, base reading kept."
+   },
+   "93": {
+    "check": "Telang 1874, printed p. 46; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 37): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-041-050.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [
+   {
+    "line": 76,
+    "title": "साम्प्रतं निर्वेदतायाः स्वरूपमाह: now on world-weariness"
+   }
+  ],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 41 to 50",
+  "verses": {
+   "102": {
+    "check": "Telang 1874, printed p. 49; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 47): variant विगुणपरिणामा विधिगतीः → विगुणपरिणामावधिगतीः, base reading kept."
+   },
+   "115": {
+    "check": "Telang 1874, printed p. 49; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 48): variant निर्विशेषो विशेषः → निर्विशेषावशेषः, base reading kept."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 47; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 41): variant बहुलबाष्पाप्लुतदृशः → बहुलबाष्पप्लुतदृशा, base reading kept."
+   },
+   "29": {
+    "check": "Telang 1874, printed p. 47; reads differed (A कालोयं, B काळोयं); enlarged look shows ळ, stored as printed; the 1899 print agrees apart from that spelling; 1899 Nirnaya Sagar print (its verse 42): variant सैवामरसरिद् → सैषा सुरसरिद्, base reading kept."
+   },
+   "42": {
+    "check": "Telang 1874, printed p. 47-48; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print: verse not found there."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 47; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 40): agrees."
+   },
+   "53": {
+    "check": "Telang 1874, printed p. 48; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 43): agrees."
+   },
+   "65": {
+    "check": "Telang 1874, printed p. 48; reads differed (A ताद-ङ्, B तादृ-ङ्); enlarged look shows the ृ, stored तादृङ्; the 1899 print agrees; 1899 Nirnaya Sagar print (its verse 44): variant यो यं → योऽयं ; गाढगूढाभिमान- → गाढरूढाभिमानः, base reading kept."
+   },
+   "78": {
+    "check": "Telang 1874, printed p. 48; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 45): variant वर्धन्ते → वर्तन्ते, base reading kept."
+   },
+   "89": {
+    "check": "Telang 1874, printed p. 49; reads differed (A नोपार्जितं, B नोपार्जित[?]); the anusvara is not visible in the scan, and the 1899 print and the grammar have it, so stored नोपार्जितं; 1899 Nirnaya Sagar print (its verse 46): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-051-060.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 51 to 60",
+  "verses": {
+   "107": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 58): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 50; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 50): variant भैक्ष्यमक्षय्यमन्नं → भैक्षमक्षय्यमन्नं, base reading kept."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 50; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 51): agrees."
+   },
+   "38": {
+    "check": "Telang 1874, printed p. 50-51; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 52): agrees ((orthographic only: विधद्ध्वं → विधध्वं; footnote gives लालसा as a variant for लालना))."
+   },
+   "49": {
+    "check": "Telang 1874, printed p. 51; reads differed (A द्विजहुतहुत, B द्विजहूतहुत[?]); the stage-5 reviewer's read agrees with A, and the sragdhara meter needs a light 10th syllable, which rules out हूत; 1899 Nirnaya Sagar print (its verse 53): variant द्विजहुत → द्विजमुखहुत (its footnote gives हुतभुग्धूमधूम्रोपकण्ठम् as a variant), base reading kept."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 50; reads differed (A विमृशा-न्न, B विमृश-न्न); a second look after review (2026-11-22) shows the upright stroke is श's own stem, so the print reads विमृश-न्न; Telang's footnote LI(c) gives his text as विमृशन् and manuscript A's as विमृश्यन्नविरतम्, and the 1899 print reads विमृशन् न; stored विमृश-न्न; 1899 Nirnaya Sagar print (its verse 49): variant सहार्यैः → सहायैः, base reading kept."
+   },
+   "60": {
+    "check": "Telang 1874, printed p. 51; reads differed (A निवेश, B निवैश[?]); enlarged look shows निवेश with a stray mark, and the 1899 print reads निवेश; 1899 Nirnaya Sagar print (its verse 54): agrees."
+   },
+   "73": {
+    "check": "Telang 1874, printed p. 52; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 55): agrees."
+   },
+   "84": {
+    "check": "Telang 1874, printed p. 52; both reads gave उपैहि; the stage-5 reviewer read उपेहि (one stroke over प, like मे and ये on the same page), and a fresh reader given only that word read उपैहि; kept उपैहि as printed (the grammar would need उपेहि); 1899 Nirnaya Sagar print (its verse 56): उपैहि, and भंगुरो for भङ्गुरां (its misprint; its commentary reads भंगुरां), base reading kept."
+   },
+   "96": {
+    "check": "Telang 1874, printed p. 52; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 57): variant वृत्तिं → प्रीतिं ; भूशय्या नववल्कलैः → भूशय्यानववल्कलैः (word division only) ; अकरुणैः → अकरणैः ; चित्तव्याध्य → वित्तव्याध्य, base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-061-070.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 61 to 70",
+  "verses": {
+   "109": {
+    "check": "Telang 1874, printed p. 55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 68): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 60): agrees."
+   },
+   "29": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 61): variant सर्वभूतानुकम्पा → सर्वभूतानुम्पा (witness misprint, क dropped) ; अनुपहतविधिः श्रेयसामेष → अनुपहतविधिश्रेयसामेष, base reading kept."
+   },
+   "41": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 62): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 53; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 59): variant लीलावलयरणितं चामरग्राहिणीनाम् → लीलावशपरिणतिश्चामरग्राहिणीनाम्, base reading kept."
+   },
+   "52": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 63): variant किं जातमधुना येन यूयं यूयं वयं वयम् → किं जातमधुना मित्र येन यूयं वयं वयम् (मित्र added, one यूयं), base reading kept."
+   },
+   "61": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 64): agrees."
+   },
+   "74": {
+    "check": "Telang 1874, printed p. 54; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 65): variant ज्वरजाला → ज्वलज्ज्वाला, base reading kept."
+   },
+   "87": {
+    "check": "Telang 1874, printed p. 54-55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 66): agrees."
+   },
+   "98": {
+    "check": "Telang 1874, printed p. 55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 67): variant वल्कलिन्यश्च → वल्कलेभ्यश्च, base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-071-080.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 71 to 80",
+  "verses": {
+   "106": {
+    "check": "Telang 1874, printed p. 58; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 78): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 56; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 70): agrees ((orthographic only) निस्पृहः → निःस्पृहः)."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 56; reads differed (A सम्मानिताः, B सन्मानिताः); enlarged look shows न्म, stored सन्मानिताः; the 1899 print agrees; 1899 Nirnaya Sagar print (its verse 71): agrees."
+   },
+   "38": {
+    "check": "Telang 1874, printed p. 56; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 72): agrees."
+   },
+   "49": {
+    "check": "Telang 1874, printed p. 56; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 73): variant परमर्थनीयम् → परमार्थनीयम् (witness footnote records परमर्थनीयम् as पाठांतर), base reading kept."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 55; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 69): agrees."
+   },
+   "62": {
+    "check": "Telang 1874, printed p. 57; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 74): agrees."
+   },
+   "73": {
+    "check": "Telang 1874, printed p. 57; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 75): agrees."
+   },
+   "84": {
+    "check": "Telang 1874, printed p. 57; reads differed (A मत्वाबुधा, B मत्वानुधा[?]); the 1899 print reads मत्वा बुधा, stored मत्वाबुधा; 1899 Nirnaya Sagar print (its verse 76): agrees ((word division only) मत्वाबुधा → मत्वा बुधा; Sanskrit commentary glosses बुधाः पण्डिताः, Hindi gloss says निर्बुद्धि)."
+   },
+   "95": {
+    "check": "Telang 1874, printed p. 57-58; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 77): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-081-090.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 81 to 90",
+  "verses": {
+   "107": {
+    "check": "Telang 1874, printed p. 61; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 88): agrees."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 58-59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 80): agrees."
+   },
+   "29": {
+    "check": "Telang 1874, printed p. 59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 81): variant भोगाय → लोभाय, base reading kept."
+   },
+   "39": {
+    "check": "Telang 1874, printed p. 59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 82): variant मनुते → तनुते (commentary intro says मनुत इत्याह, gloss uses तनुते), base reading kept."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 58; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 79): agrees."
+   },
+   "50": {
+    "check": "Telang 1874, printed p. 59; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 83): variant वनान्तस्थली → वनान्तःस्थली, base reading kept."
+   },
+   "61": {
+    "check": "Telang 1874, printed p. 59-60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 84): variant संप्राप्तकन्थासखो → संप्राप्तकन्थासखी (witness commentary also सखी; footnote gives कन्थाधर as पाठान्तर) ; note: verse text जनमध्यसङ्ग shows a damaged glyph read संमर[?], commentary has संगरहितः, so treated as agreeing, base reading kept."
+   },
+   "72": {
+    "check": "Telang 1874, printed p. 60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 85): agrees."
+   },
+   "85": {
+    "check": "Telang 1874, printed p. 60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 86): variant भवने तु → भवने च, base reading kept."
+   },
+   "96": {
+    "check": "Telang 1874, printed p. 60; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 87): agrees."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-091-100.md": {
+  "intro": [
+   "10 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 91 to 100",
+  "verses": {
+   "103": {
+    "check": "Telang 1874, printed p. 63; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 97): agrees."
+   },
+   "116": {
+    "check": "Telang 1874, printed p. 63; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 98): variant स्निग्धविदग्धमुग्धमधुरैः → स्निग्धविदग्धक्षेपमधुरैः (commentary has क्षेपो), base reading kept."
+   },
+   "18": {
+    "check": "Telang 1874, printed p. 61; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 90): variant रागाग्नौ → कामाग्नौ, base reading kept."
+   },
+   "31": {
+    "check": "Telang 1874, printed pp. 61 and 62; reads differed (A प्रभः, B प्रश्नः[?]); the 1899 print also looks like प्रश्नः[?]; stored प्रश्नः, but the sragdhara meter rules it out (syllable 19, क, must be light, and a following प्र would make it heavy); the stage-5 reviewer reads म with ग्न (मग्नः, absorbed) in the text and in footnote XCIII, uncertainly; the last word is unsettled."
+   },
+   "44": {
+    "check": "Telang 1874, printed p. 62; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 92): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 61; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 89): agrees."
+   },
+   "55": {
+    "check": "Telang 1874, printed p. 62; reads differed (A हरशिर, दुःखासिका; B हराशिर, दुःस्वासिका); the sragdhara meter needs a light 12th syllable, so हरा is impossible, and in this type ख looks like स्व (दुःस्वासिका is not a word); the 1899 print reads हरशिर and दुःखासिका; 1899 Nirnaya Sagar print (its verse 93): variant चुम्बिनीविच्छटायां → चुम्बिनीवच्छटायां (its commentary the same) ; कल्पयन्त्यां → कल्पयन्त्या (likely its misprint; its commentary has कल्पयंत्यां) ; वक्त्रं → वक्रं (its commentary the same), base reading kept."
+   },
+   "66": {
+    "check": "Telang 1874, printed p. 62; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 94): agrees."
+   },
+   "79": {
+    "check": "Telang 1874, printed p. 62-63; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 95): agrees."
+   },
+   "92": {
+    "check": "Telang 1874, printed p. 63; reads differed (A मृदमिव, B मृदामिव); the scan may show मृदामिव, which breaks the harini meter; the 1899 print reads मृदमिव, stored so (logged); 1899 Nirnaya Sagar print (its verse 96): variant परम्परा परिचयचले → परंपरातिपरिचपले (commentary: तयाऽतिपरिचपलं), base reading kept."
+   }
+  }
+ },
+ "scriptures/kavya/vairagya-shataka/verses-101-113.md": {
+  "intro": [
+   "13 verses. Sanskrit: K. T. Telang's 1874 print (Bombay Sanskrit Series 11), read twice from the page images as described in `README.md`; the print's spellings and line breaks are kept, and it writes no avagraha. English: our own one-line meanings. Quote the Sanskrit with the number; give our meaning in plain English."
+  ],
+  "sections": [],
+  "text": "Vairagya Shataka",
+  "title": "Vairagya Shataka, verses 101 to 113",
+  "verses": {
+   "102": {
+    "check": "Telang 1874, printed p. 66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 107): agrees."
+   },
+   "115": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 108): agrees."
+   },
+   "128": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 109): variant वक्त्रं → वक्रं (commentary same), base reading kept."
+   },
+   "141": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 110): agrees."
+   },
+   "152": {
+    "check": "Telang 1874, printed p. 67; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 111): agrees."
+   },
+   "16": {
+    "check": "Telang 1874, printed p. 64; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 100): agrees."
+   },
+   "27": {
+    "check": "Telang 1874, printed p. 64-65; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 101): agrees."
+   },
+   "38": {
+    "check": "Telang 1874, printed p. 65; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 102): agrees."
+   },
+   "5": {
+    "check": "Telang 1874, printed p. 64; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 99): agrees."
+   },
+   "51": {
+    "check": "Telang 1874, printed p. 65; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 103): agrees."
+   },
+   "64": {
+    "check": "Telang 1874, printed p. 65-66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 104): agrees."
+   },
+   "77": {
+    "check": "Telang 1874, printed p. 66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 105): agrees."
+   },
+   "90": {
+    "check": "Telang 1874, printed p. 66; two independent reads of the page image agree (2026-11-22); 1899 Nirnaya Sagar print (its verse 106): variant प्राप्तौ → प्राप्तो (commentary: प्राप्तो दृढप्रत्ययो), base reading kept."
+   }
+  }
+ },
  "scriptures/marathi-saints/dasbodh/samasa-11-5.md": {
   "intro": [
    "**Context.** Ramdas tells his listeners how a leader holds a community together: telling God's story, managing affairs, alertness in everything, and great diligence, with patience and forgiveness toward people. The title word, rajakarana, is the modern word for politics; here it means managing people and affairs, including quiet tactics (11.5.17, 11.5.19, 11.5.20).",
