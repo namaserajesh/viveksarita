@@ -20,6 +20,13 @@ if (verses.length && rows.length) {
 
   const where = el('p', { class: 'byleaf-where', id: 'byleaf-title', text: reader.dataset.name || document.title });
   const count = el('p', { class: 'byleaf-count' });
+  // The reader's text size for the leaves: five steps, remembered on this device; 0.8 by default.
+  const SIZES = [0.7, 0.8, 0.9, 1, 1.15];
+  let sizeAt = 1;
+  try { const v = localStorage.getItem('byleaf-size'); if (v !== null && /^[0-4]$/.test(v)) sizeAt = Number(v); } catch (e) { /* storage is off */ }
+  const smaller = el('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Smaller text', text: 'A−' });
+  const larger = el('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Larger text', text: 'A+' });
+  const sizer = el('div', { class: 'byleaf-size', role: 'group', 'aria-label': 'Text size' }, smaller, larger);
   const close = el('button', { class: 'icon-btn byleaf-close', type: 'button', 'aria-label': 'Close and go back to the chapter' });
   close.innerHTML = ARROW('M6 6l12 12M18 6L6 18');
   const stage = el('div', { class: 'byleaf-stage', 'aria-live': 'polite' });
@@ -39,12 +46,36 @@ if (verses.length && rows.length) {
   const tools = el('div', { class: 'byleaf-tools' });
   const dialog = el('dialog', { class: 'byleaf surface-pig', 'aria-labelledby': 'byleaf-title', 'data-pig': reader.dataset.pig || false },
     el('div', { class: 'byleaf-in' },
-      el('header', { class: 'byleaf-top' }, where, count, close),
+      el('header', { class: 'byleaf-top' }, where, count, sizer, close),
       stage,
       el('footer', { class: 'byleaf-foot' }, tools, prev, el('div', { class: 'byleaf-rail' }, thread, hint), next)));
   document.body.append(dialog);
 
   const ref = (v) => v.querySelector('.rv-num a')?.textContent || '';
+
+  // A long verse steps its type down until the leaf fits the screen; the type never goes below a reading size,
+  // so past that the leaf scrolls.
+  function fit(leaf) {
+    for (const scale of [1, 0.86, 0.74, 0.64]) {
+      leaf.style.setProperty('--leaf-scale', scale);
+      if (stage.scrollHeight <= stage.clientHeight + 1) break;
+    }
+  }
+  function setSize(i) {
+    sizeAt = Math.max(0, Math.min(SIZES.length - 1, i));
+    dialog.style.setProperty('--leaf-user', SIZES[sizeAt]);
+    // A button that turns off while it has focus would drop focus to the page: hand it to the other one.
+    const toOff = (sizeAt === 0 && document.activeElement === smaller) ? larger : (sizeAt === SIZES.length - 1 && document.activeElement === larger) ? smaller : null;
+    smaller.disabled = sizeAt === 0;
+    larger.disabled = sizeAt === SIZES.length - 1;
+    if (toOff) toOff.focus();
+    const leaf = book.querySelector('.byleaf-leaf:not(.byleaf-gone)');
+    if (leaf) fit(leaf);
+  }
+  const keepSize = () => { try { localStorage.setItem('byleaf-size', String(sizeAt)); } catch (e) { /* this visit only */ } };
+  smaller.addEventListener('click', () => { setSize(sizeAt - 1); keepSize(); });
+  larger.addEventListener('click', () => { setSize(sizeAt + 1); keepSize(); });
+  setSize(sizeAt);
 
   // A leaf of the book: the string hole on the thread in the left margin, the words between the two ruled
   // margins, and in the right margin the book's short name and the leaf's number, as a manuscript carries them.
@@ -113,12 +144,7 @@ if (verses.length && rows.length) {
     tools.replaceChildren(...(src ? [...src.cloneNode(true).childNodes] : []));
     stack();
     stage.scrollTop = 0;
-    // A long verse steps its type down until the leaf fits the screen; the type never goes below a reading
-    // size, so past that the leaf scrolls.
-    for (const scale of [1, 0.86, 0.74, 0.64]) {
-      leaf.style.setProperty('--leaf-scale', scale);
-      if (stage.scrollHeight <= stage.clientHeight + 1) break;
-    }
+    fit(leaf);
     count.textContent = at === last ? 'The end' : `${at + 1} of ${last}`;
     thread.value = String(at);
     thread.setAttribute('aria-valuetext', at === last ? 'The end of the chapter' : `Verse ${ref(verses[at])}`);

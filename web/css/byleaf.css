@@ -23,6 +23,12 @@
 .byleaf::backdrop { background: var(--color-cover-bg); }
 .byleaf-in { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; padding-top: env(safe-area-inset-top, 0px); }
 .byleaf-top { display: flex; align-items: center; gap: var(--space-4); min-height: calc(var(--target) + var(--space-3)); padding: var(--space-2) var(--gutter); }
+/* The reader's own text size for the leaves (A− and A+ in the top bar): five steps, 0.8 by default (Rajesh Namase,
+   2026-11-22: the type was too big). The fit step-down for a long verse (--leaf-scale) works on top of it. */
+.byleaf { --leaf-user: 0.8; }
+.byleaf-size { display: flex; gap: var(--space-1); }
+.byleaf-size .icon-btn { width: auto; min-width: var(--target); padding-inline: var(--space-2); font: 600 var(--text-sm)/1 var(--font-ui); }
+.byleaf-size .icon-btn:disabled { opacity: 0.4; cursor: default; }
 .byleaf-where { flex: 1; min-width: 0; overflow: hidden; font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); text-overflow: ellipsis; white-space: nowrap; }
 .byleaf-count { font: 500 var(--text-sm)/1 var(--font-ui); font-variant-numeric: tabular-nums; color: var(--s-muted); white-space: nowrap; }
 
@@ -114,12 +120,12 @@
 
 .byleaf-section { margin-bottom: var(--space-3); font: 400 var(--text-lg)/1.3 var(--font-read); color: var(--s-muted); }
 .byleaf-ref { font: 600 var(--text-md)/1.4 var(--font-ui); font-variant-numeric: tabular-nums; color: var(--s-thread); }
-.byleaf .rv-speaker { margin: var(--space-4) 0 0; font-size: calc(var(--text-xl) * var(--leaf-scale)); }
-.byleaf .sa { margin-top: var(--space-3); font-size: max(1.25rem, calc(clamp(1.5rem, 0.85rem + 2.8vw, 3.125rem) * var(--leaf-scale))); line-height: 1.5; color: var(--s-sanskrit); }
+.byleaf .rv-speaker { margin: var(--space-4) 0 0; font-size: calc(var(--text-xl) * var(--leaf-scale) * var(--leaf-user)); }
+.byleaf .sa { margin-top: var(--space-3); font-size: calc(max(1.25rem, calc(clamp(1.5rem, 0.85rem + 2.8vw, 3.125rem) * var(--leaf-scale))) * var(--leaf-user)); line-height: 1.5; color: var(--s-sanskrit); }
 .byleaf-care .sa { color: var(--s-muted); }
 .byleaf-en {
   max-width: 44rem; margin-top: var(--space-5); font-family: var(--font-read); line-height: 1.5; text-wrap: pretty;
-  font-size: max(1rem, calc(clamp(1.125rem, 0.95rem + 0.75vw, 1.5rem) * var(--leaf-scale)));
+  font-size: calc(max(1rem, calc(clamp(1.125rem, 0.95rem + 0.75vw, 1.5rem) * var(--leaf-scale))) * var(--leaf-user));
 }
 .byleaf .rv-caution { margin-top: var(--space-4); }
 /* Copy, save and share: on the cloth under the book. The row keeps its height when a leaf has none, so nothing jumps. */
@@ -130,7 +136,7 @@
 /* What the reader chose to see in the chapter holds here too. The closing leaf is always shown whole. */
 .byleaf[data-show="sa"] .byleaf-leaf:not(.byleaf-end) .byleaf-en,
 .byleaf[data-show="en"] .sa, .byleaf[data-show="en"] .rv-speaker { display: none; }
-.byleaf[data-show="en"] .byleaf-en { margin-top: var(--space-3); font-size: max(1.125rem, calc(clamp(1.375rem, 1rem + 1.6vw, 2.25rem) * var(--leaf-scale))); line-height: 1.4; }
+.byleaf[data-show="en"] .byleaf-en { margin-top: var(--space-3); font-size: calc(max(1.125rem, calc(clamp(1.375rem, 1rem + 1.6vw, 2.25rem) * var(--leaf-scale))) * var(--leaf-user)); line-height: 1.4; }
 
 .byleaf-end .byleaf-body { display: flex; flex-direction: column; justify-content: center; }
 .byleaf-iti { font-size: clamp(2.75rem, 1.8rem + 5vw, 5.5rem); line-height: 1.2; color: var(--s-sanskrit); }

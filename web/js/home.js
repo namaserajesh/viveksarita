@@ -6,7 +6,7 @@ import { answerFor, crisisIndex, loadAsk } from './ask.js';
 import { safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { el as make } from './dom.js';
-import { guideDrawer, answerMode } from './ask-page.js';
+import { guideDrawer, privateNote } from './ask-page.js';
 import { takeIntent } from './intent.js';
 import { initWheel } from './wheel.js';
 import { note, readingPlace } from './site.js';
@@ -126,11 +126,9 @@ box.addEventListener('keydown', (e) => {
 // reader then reads; a streamed answer says once, through the answer's status line, when it is whole.
 const store = choiceStore();
 const privateLine = document.getElementById('ask-private');
-const modeLine = document.getElementById('ask-mode');
-const deviceSwitch = document.getElementById('ask-device');
 const answerStatus = document.getElementById('answer-status');
-// Under the box: the one "Answer on this device" tick box, shown where the service answers (ask-page.js).
-const syncLabel = answerMode({ store, line: modeLine, box: deviceSwitch, privateLine, win: window });
+// Under the box: the "Private" line, only where answers stay on this device (ask-page.js).
+const syncLabel = privateNote({ store, privateLine, win: window });
 
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 const FINDING = 'Finding lines for your question.', WRITING = 'The guide is writing your answer.';

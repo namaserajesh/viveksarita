@@ -38,21 +38,17 @@ export function guideDrawer({ body, title, present, leaves, active }) {
 }
 
 // ------------------------------------------------------------------ under the box
-// One tick box, "Answer on this device", shown only where the answer service is behind the page (decided 2026-11-22:
-// nothing else beside the question box). Ticked keeps every answer on this device; the "Private" line shows only then,
-// or where no service answers. The disclosure that answers come from an AI guide is a fixed line in the site footer.
-// Follows the setting changed in another tab or on the Disclaimer page. Returns sync(here), for home.js to call when
-// the probe answers or the service fails for the visit.
-export function answerMode({ store, line, box, privateLine, win }) {
+// Nothing beside the question box but the "Private" line, and that only where answers stay on this device: the
+// "Answer every question on this device" setting (the Disclaimer page) or no answer service behind the page (decided
+// 2026-11-22: no tick box here). The disclosure that answers come from an AI guide is a fixed line in the site footer.
+// Follows the setting changed in another tab. Returns sync(here), for home.js to call when the probe answers or the
+// service fails for the visit.
+export function privateNote({ store, privateLine, win }) {
   let here = false;
   function sync(h = here) {
     here = h;
-    const device = store.choice() === 'device';
-    line.hidden = !here;
-    box.checked = device;
-    privateLine.hidden = here && !device;
+    privateLine.hidden = here && store.choice() !== 'device';
   }
-  box.addEventListener('change', () => { store.choose(box.checked ? 'device' : 'ai'); sync(); });
   win.addEventListener('storage', () => sync());   // the setting changed in another tab
   win.addEventListener('pageshow', () => sync());  // back from the Disclaimer page in this tab, restored from the cache
   sync();
