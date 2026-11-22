@@ -18,6 +18,8 @@ never to use in a group.
 | Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 33 blocks (chapter 1 whole: 17 verses and 15 prose passages, the materialist view as Madhava reports it; the other chapters not yet stored) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`), prose as `1.p3` |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
+| Upanishads | [Isha Upanishad](upanishads/isha-upanishad/README.md) | 18 (the whole text; Reading Room, not yet released) | Verse number (`Isha 15`); its verses 1, 2 and 6 are also in the Vedic selection |
+| Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room, not yet released) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -67,10 +69,12 @@ decides it in this order:
    - `Guide: no` keeps a line out of guidance although nothing flags it (a line that reads badly alone).
    - `Guide: yes` offers a line from a text whose registry record (`docs/texts.json`) is in the `reading` layer.
    A `Guide: yes` on a verse that a caution keeps out stops the build: settle the caution first.
-3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text but the Sarvadarshanasangraha) offers each verse
+3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text but the Sarvadarshanasangraha and the Isha and Kena Upanishads) offers each verse
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
-One verse carries a guide line: Sarvadarshanasangraha 1.6 (`Guide: yes`, 2026-11-22), the one line of that `reading`-layer text offered as guidance. Every other text keeps the default rule.
+One verse carries a guide line: Sarvadarshanasangraha 1.6 (`Guide: yes`, 2026-11-22), the one line of that `reading`-layer text offered as guidance.
+The whole Isha and Kena Upanishads (2026-11-22) are also in the `reading` layer, so their verses are not offered as guidance; Isha's verses 1, 2 and 6
+are offered from their copies in the Vedic selection, which is in the `guide` layer. Every other text keeps the default rule.
 
 ## Edition lines
 
@@ -85,7 +89,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check and the Sarvadarshanasangraha lines:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Sarvadarshanasangraha lines and the whole Isha and Kena Upanishads:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -95,6 +99,8 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 5 (meaning uncertain; four are vulgate variants in both prints, see its README) | 3 (5.33.15+2, 5.33.15+6, 5.38.41: Kumbakonam and Bombay 1901 prints, read twice, 2026-11-22) |
 | Krishna Niti (570 blocks, two builds) | 506 | 51 (blocks with a line outside the critical text) | 4 (8.49.27, 8.49.46cdef and 8.49.53ab, whose words the print shares; 2.14.12cd+13ab, one conjunct read two ways) | 9 (the Kumbakonam print, read twice, 2026-11-22; seven blocks corrected from it) |
 | Vedic selection | 32 | 0 | 0 | 22 (every Upanishad line but Katha 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
+| Isha Upanishad (whole text, 2026-11-22) | 1 (verse 18: the two reads of the 1911 print differ at one anusvara, settled by two other prints) | 0 | 0 | 17 (the 1911 print read twice independently) |
+| Kena Upanishad (whole text, 34 blocks, 2026-11-22) | 3 (2.1 and 3.11: a misprint of the 1911 print corrected from its gloss and the 1910 print; 4.3: the two reads differ at one vowel sign) | 0 | 0 | 31 (the 1911 print read twice independently) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 8 (a worn letter or a type slip settled by a third look and the 1889 print) | 0 | 4 (1.6, 1.p7, 1.p9, 1.p10: a witness differs, not settled) | 21 (both reads of the 1858 page match and the 1889 print agrees) |

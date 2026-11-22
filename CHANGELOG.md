@@ -5,6 +5,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The whole Kena Upanishad (four khandas, 35 verses in 34 blocks) as the second Reading Room text
+  (`scriptures/upanishads/kena-upanishad/`), from the page images of the 1911 Panini Office print, each verse read twice
+  independently, with the 1910 Vani Vilas print of Shankara's text as witness: 31 blocks print-checked, 3
+  witness-checked (two misprints of the base, देवेस्वथ in 2.1 and तिरोधे in 3.11, corrected from its own gloss and the
+  witness; 4.3, where the two reads differ at one vowel sign). Numbered as in Shankara's text; the 1911 print's single
+  verse for 1.3 and 1.4 is one block, `1.3-4`: index and MAP citations of either number resolve to it, and site search
+  now answers either number from a block holding a run of verses (`web/js/search.js`; Uddhava 11.11.12-13 gains the same). Our own one-line meanings; `reading` layer
+  and `released: false`, as for the Isha.
+- The whole Isha Upanishad (18 verses) as the first Reading Room text (`scriptures/upanishads/isha-upanishad/`), copied
+  from the page images of the 1911 Panini Office print (ed. B. D. Basu), each verse read twice independently, with the
+  1910 Vani Vilas print as witness: 17 verses print-checked, verse 18 witness-checked (the two reads differ at one
+  anusvara, settled by a third look and two other prints). Our own one-line meanings. It is in the `reading` layer, so no
+  verse is offered as guidance, and `released: false`, so only preview builds carry it until its introduction is written
+  (decisions by Rajesh Namase, 2026-11-21: a Reading Room of complete texts beside a curated Guide; Upanishads next).
+  Isha 1, 2 and 6 stay in the Vedic selection, where they are cited. A registry record may now carry `cover: null` (no
+  painting yet, the drawn cover stands): `tools/make_covers.py` skips it and `tools/check_site.py` no longer expects it in
+  `docs/covers.json`.
 - Sarvadarshanasangraha: the rest of chapter 1, so the whole materialist chapter is readable (Rajesh Namase,
   2026-11-22: "Yes, full book can be readable in reading section"). 29 more blocks (13 verses and 15 prose passages,
   numbered 1.p1 to 1.p15, plus 1.12ab), transcribed from the page images of printed pp. 1 to 7 of the 1858 print, each
