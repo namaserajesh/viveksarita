@@ -821,6 +821,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- The answer service now catches a reference typed in prose for a text the pack cites by a plain number
+  ("Isha Upanishad 1", "Vedanga Jyotisha 2", and the Niti and Vairagya Shatakas once they are offered as guidance):
+  its title, or the title's capitalized words, beside a plain number drops the line, as "Gita 2.47" already did. A
+  count after the title ("the Isha Upanishad's 18 verses") is left alone. New test in `service/test/ask.test.mjs`.
 - Known meter warnings in `tools/known.py` are keyed by text as well as heading and syllable count, as
   (registry id, heading, syllables). Keyed by heading alone, a key written for one text excused any line with the same
   heading and count in another (Kena 4.3 and a Gita 4.3, say, or the Niti Shataka's bare verse 3). No line was

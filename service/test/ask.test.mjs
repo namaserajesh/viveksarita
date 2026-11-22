@@ -147,6 +147,25 @@ for (const mode of ['picker+writer', 'single']) {
     assert.ok(linesOf(await collect(await ask(body('I was fired today')))).includes('Try yoga 20 minutes a day.'));
   });
 
+  test(`${mode}: a text cited by a plain number, typed with its number, is a reference`, async () => {
+    // The pack cites "Ramayana selection 4" and (added here) "Isha Upanishad 1": either title, or "Ramayana" alone,
+    // beside a plain number is a typed reference. A count, a year, an age or a range of times after it is not.
+    const pack = PACK.replace("12 | Ramayana selection 4 |", "13 | Isha Upanishad 1 | All this is to be covered by the Lord.\n12 | Ramayana selection 4 |");
+    const dropped = ['Ramayana selection 4 says so.', 'Ramayana 4 says so.', 'As Isha Upanishad 6 puts it, see all in yourself.',
+      'See Isha Upanishad, verse 6.', 'Read Isha Upanishad 1-3 tonight.', 'Isha  Upanishad #6 is clear.',
+      'Isha Upanishad 6 for people who envy.', 'Ramayana 4 at times feels harsh.', 'Isha Upanishad 6 and 7 in times of doubt help.'];
+    const kept = ["The Ramayana's 7 books are long.", "The Isha Upanishad's 18 short verses take ten minutes.",
+      'The Isha Upanishad, 2,500 years old, still speaks.', 'Read the Isha Upanishad 2 or 3 times.', 'Read the Isha Upanishad 2-3 times.',
+      'Give the Isha Upanishad 10 to 15 minutes a day.', 'In the Isha Upanishad, 1 idea stands out.', 'The Isha Upanishad 18-verse text is short.',
+      'Your friend Isha is 25.', "The Isha Upanishad's 18 mantras are short.", 'The Ramayana 7 kandas are long.',
+      'Read the Ramayana 3 nights in a row.', 'Fine words.'];
+    const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer', ...dropped, ...kept, '[[12]]')] }), { library: { ...library, PACK: pack } });
+    const lines = linesOf(await collect(await ask(body('I was fired today'))));
+    for (const l of dropped) assert.ok(!lines.includes(l), `should drop: ${l}`);
+    for (const l of kept) assert.ok(lines.includes(l), `should keep: ${l}`);
+    assert.ok(lines.includes('[[12]]'));
+  });
+
   test(`${mode}: a long quoted passage is dropped; the person's own words may be said back`, async () => {
     const q = 'my manager said "you will never be good enough for this team or any team" and I believe it';
     const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer',
