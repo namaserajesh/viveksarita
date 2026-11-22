@@ -440,20 +440,22 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   to confuse the user who is willing to get answers"; details belong on a Disclaimer page, not where an answer is
   shown). The choice card before the first answer is gone: the reader presses Enter and the question goes to the AI
   guide wherever the answer service answers behind the page (the bodiless probe, where only the service's own 405
-  counts), and the device answers where it does not. A permanent line under the box, "AI guide · answers from the
-  library's scriptures · How answers are written", is the disclosure that answers come from an AI, made once in the
-  product interface as Anthropic's Usage Policy asks of a consumer chatbot (read 2026-11-22 at
-  anthropic.com/legal/aup; it need not name Anthropic or the model); no line above or under an answer says what
-  wrote it. The new Disclaimer page (About menu) says how an answer is written, what it is not (no medical, legal or
+  counts), and the device answers where it does not. Beside the box stays one tick box, "Answer on this device",
+  shown where the service answers (Rajesh Namase, 2026-11-22: "Earlier there was only one checkbox", "Not along with
+  the input box"); the "Private" line shows only when answers stay on the device. The disclosure that answers come
+  from an AI is the last line of every page's footer: "Answers rest on the library's scriptures: an AI guide finds the
+  verses that fit your question and writes the answer around them", linking to the Disclaimer page (Rajesh Namase,
+  2026-11-22: "one line at the very bottom"), made in the product interface as Anthropic's Usage Policy asks of a
+  consumer chatbot (read 2026-11-22 at anthropic.com/legal/aup; it need not name Anthropic or the model). No line
+  above or under an answer says what wrote it. The new Disclaimer page (About menu) says how an answer is written, what it is not (no medical, legal or
   financial advice; Tele-MANAS 14416 and 112), what is sent and to whom, and holds the setting "Answer every question
-  on this device", which the home page line follows at once and across tabs. The tick box under the question box is
-  gone. A question from the address is still never sent on its own: the device answers with a "Get the full answer"
+  on this device", the same stored key as the home page's tick box, followed at once and across tabs. A question from the address is still never sent on its own: the device answers with a "Get the full answer"
   button. About and Privacy point to the Disclaimer page. Tests in `answer-page.test.mjs` and `answer-ui.test.mjs`
-  cover the send without a card, the address question that sends nothing, the label and the absence of any line on
-  an answer. The label follows where questions actually go: `makeAsker` tells the page (`ui.service`) before any
-  question is sent, so a probe that timed out at load cannot leave it saying "Private" while a question goes to the
-  guide, and it stops naming the guide once the service fails for the visit; the idle probe and a question asked
-  meanwhile share one GET; the label reads the setting again on `pageshow`. Where the browser keeps no site data, the
+  cover the send without a card, the address question that sends nothing, the tick box and the absence of any line
+  on an answer. The tick box follows where questions actually go: `makeAsker` tells the page (`ui.service`) before any
+  question is sent, so a probe that timed out at load cannot leave the "Private" line up while a question goes to the
+  guide, and it goes back to the device state once the service fails for the visit; the idle probe and a question
+  asked meanwhile share one GET; the setting is read again on `pageshow`. Where the browser keeps no site data, the
   Disclaimer page shows a note instead of a tick box that would look saved and not be (fresh review, 2026-11-22).
 - The guide answers elders near the end of life and students waiting on a result the way they asked (Rajesh Namase,
   2026-11-21: a 77-year-old waiting for God's call was given a productivity talk; "be in his shoes"; and a student

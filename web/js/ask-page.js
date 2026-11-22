@@ -17,7 +17,7 @@ export function guideDrawer({ body, title, present, leaves, active }) {
   const alike = (n, m) => n.className === m.className && n.textContent === m.textContent;
   const controls = () => [...body.querySelectorAll('a, button, summary')];
   // No line above or under an answer says what wrote it (decided 2026-11-22: such details go on the Disclaimer
-  // page, not where an answer shows). The interface says it once, in the line under the question box (guideLabel).
+  // page, not where an answer shows). The interface says it once, in the last line of the site footer (layout.py).
   function draw(A, question, lines, opts, first, whole) {
     const g = parseGuide(lines.join('\n'));
     if (!whole) g.next = [];
@@ -37,20 +37,22 @@ export function guideDrawer({ body, title, present, leaves, active }) {
   return draw;
 }
 
-// ------------------------------------------------------------------ the line under the box
-// Says where a question goes. With the answer service behind the page and no "Answer on this device" setting, it names
-// the AI guide once, in the interface (Anthropic's Usage Policy asks a chat to say it is AI at the start of a session or
-// in the product interface; read 2026-11-22), with a link to the Disclaimer page; otherwise it says the question stays
-// on this device. Follows a setting changed in another tab. Returns sync(here), for home.js to call once the probe answers.
-export function guideLabel({ store, text, privateLine, deviceWords, link, win }) {
+// ------------------------------------------------------------------ under the box
+// One tick box, "Answer on this device", shown only where the answer service is behind the page (decided 2026-11-22:
+// nothing else beside the question box). Ticked keeps every answer on this device; the "Private" line shows only then,
+// or where no service answers. The disclosure that answers come from an AI guide is a fixed line in the site footer.
+// Follows the setting changed in another tab or on the Disclaimer page. Returns sync(here), for home.js to call when
+// the probe answers or the service fails for the visit.
+export function answerMode({ store, line, box, privateLine, win }) {
   let here = false;
   function sync(h = here) {
     here = h;
-    const ai = here && store.choice() !== 'device';
-    if (ai) text.replaceChildren('AI guide · answers from the library’s scriptures · ', link());
-    else text.textContent = deviceWords;
-    privateLine.classList.toggle('is-ai', ai);
+    const device = store.choice() === 'device';
+    line.hidden = !here;
+    box.checked = device;
+    privateLine.hidden = here && !device;
   }
+  box.addEventListener('change', () => { store.choose(box.checked ? 'device' : 'ai'); sync(); });
   win.addEventListener('storage', () => sync());   // the setting changed in another tab
   win.addEventListener('pageshow', () => sync());  // back from the Disclaimer page in this tab, restored from the cache
   sync();

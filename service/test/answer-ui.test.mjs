@@ -1,6 +1,6 @@
 // The home page's drawing side of AI answers (web/js/ask-page.js and web/js/intent.js), on a small stand-in for the
 // document: the streamed reply (follow-ups only once whole, no line on an answer about what wrote it, focus kept across
-// redraws), the line under the box that names the AI guide (following the setting from another tab and on Back), and the
+// redraws), the one tick box under the box (following the setting from another tab and on Back), and the
 // one-shot marker that lets a starting point ask while a reload never sends.
 //   node --test "service/test/*.test.mjs"
 
@@ -41,7 +41,7 @@ class Node {
   fire(type) { for (const fn of this.listeners[type] || []) fn({ type }); }
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }), activeElement: null };
-const { guideDrawer, guideLabel } = await import('../../web/js/ask-page.js');
+const { guideDrawer, answerMode } = await import('../../web/js/ask-page.js');
 const { markIntent, takeIntent, INTENT } = await import('../../web/js/intent.js');
 const { choiceStore, makeAsker } = await import('../../web/js/ask-service.js');
 const { crisisIndex, indexAsk } = await import('../../web/js/ask.js');
@@ -115,29 +115,36 @@ test('a control that had focus gets it back after a redraw; the first drawing le
   assert.equal(globalThis.document.activeElement, elsewhere);
 });
 
-test('the line under the box names the AI guide only where the service is and no device setting is made', () => {
+test('under the box: one tick box where the service is, the Private line only when answers stay on this device', () => {
   const storage = memoryStorage();
   const store = choiceStore(() => storage);
-  const text = new Node('span'), privateLine = new Node('p'), win = new Node('window');
-  const link = () => { const a = new Node('a'); a.textContent = 'How answers are written'; return a; };
-  const sync = guideLabel({ store, text, privateLine, deviceWords: 'Private: stays here.', link, win });
-  assert.equal(text.textContent, 'Private: stays here.', 'before the probe answers: the device line');
+  const line = new Node('p'), box = new Node('input'), privateLine = new Node('p'), win = new Node('window');
+  const sync = answerMode({ store, line, box, privateLine, win });
+  assert.equal(line.hidden, true, 'before the probe answers: no tick box');
+  assert.equal(privateLine.hidden, false);
   sync(true);
-  assert.equal(text.textContent, 'AI guide · answers from the library’s scriptures · How answers are written');
-  assert.ok(privateLine.classList.contains('is-ai'));
+  assert.equal(line.hidden, false, 'the service is here: the tick box shows');
+  assert.equal(box.checked, false);
+  assert.equal(privateLine.hidden, true, 'nothing else beside the box');
+  box.checked = true; box.fire('change');
+  assert.equal(storage.getItem('answer-mode'), 'device', 'ticked: kept on this device');
+  assert.equal(privateLine.hidden, false);
+  box.checked = false; box.fire('change');
+  assert.equal(store.choice(), 'ai');
+  assert.equal(privateLine.hidden, true);
   storage.setItem('answer-mode', 'device');   // set on the Disclaimer page, in another tab
   win.fire('storage');
-  assert.equal(text.textContent, 'Private: stays here.');
-  assert.ok(!privateLine.classList.contains('is-ai'));
+  assert.equal(box.checked, true);
   storage.removeItem('answer-mode');
   win.fire('storage');
-  assert.match(text.textContent, /^AI guide/);
+  assert.equal(box.checked, false);
   storage.setItem('answer-mode', 'device');   // ticked on the Disclaimer page in this tab, then Back: no storage event
   win.fire('pageshow');
-  assert.equal(text.textContent, 'Private: stays here.', 'a page restored from the cache reads the setting again');
+  assert.equal(box.checked, true, 'a page restored from the cache reads the setting again');
   storage.removeItem('answer-mode');
   sync(false);
-  assert.equal(text.textContent, 'Private: stays here.', 'no service behind the page: the device line');
+  assert.equal(line.hidden, true, 'no service behind the page: no tick box');
+  assert.equal(privateLine.hidden, false, 'and the Private line');
 });
 
 test('the ask marker: a starting point on another page marks its question once; other links mark nothing', () => {

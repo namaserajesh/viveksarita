@@ -171,7 +171,8 @@ def sources(site):
 def disclaimer(site):
     """How an answer is written, what it is not, what is sent to write it, and the setting that keeps every answer on this
     device (Rajesh Namase, 2026-11-22: such details go here, not where an answer shows). The interface names the AI guide
-    once, in the line under the question box, which links here."""
+    once, in the last line of the site footer, which links here; the home page keeps one "Answer on this device" tick
+    box beside the question box (Rajesh Namase, 2026-11-22)."""
     path, depth = 'about/disclaimer/', 2
     cover = C.cover(site, depth, [('about/', 'About'), (path, 'Disclaimer')], 'Disclaimer',
                     'How an answer is written, what it is and is not, and what is sent to write it.')

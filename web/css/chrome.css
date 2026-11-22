@@ -113,6 +113,8 @@ html:not(.js) .theme-toggle { display: none; }
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-6);
   margin-top: var(--space-7); padding-top: var(--space-5); border-top: 1px solid var(--s-border); font-size: var(--text-sm); color: var(--s-muted);
 }
+/* The last line of every page: answers come from an AI guide working from the library's lines. */
+.foot-ai { max-width: 65ch; margin-top: var(--space-4); font-size: var(--text-sm); color: var(--s-muted); text-wrap: pretty; }
 /* The theme: three options side by side in one frame, the chosen one filled (.seg, base.css). */
 html:not(.js) .foot-theme { display: none; }
 /* A chapter closes with its own iti; the footer does not say it a second time one screen lower. */

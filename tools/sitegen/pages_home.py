@@ -239,6 +239,7 @@ def build(site):
         f'<div class="ask-bar">{hint}<button class="ask-send" type="submit">{UP}<span class="vh" id="ask-send-name">Ask</span></button></div></div>'
         '<p class="ask-error" id="ask-error" role="alert"></p>'
         f'<p class="ask-private" id="ask-private">{LOCK}<span id="ask-private-text">Private: your question stays on this device.</span></p>'
+        '<p class="ask-mode" id="ask-mode" hidden><label><input type="checkbox" id="ask-device" switch> Answer on this device</label></p>'
         # While a question is typed this line names the topics its words touch; at rest it is empty and keeps its height.
         '<p class="ask-touches" id="ask-touches" role="status"></p></form>')
     answer = ('<section class="answer" id="answer" aria-labelledby="answer-title" hidden>'

@@ -6,7 +6,7 @@ import { answerFor, crisisIndex, loadAsk } from './ask.js';
 import { safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { el as make } from './dom.js';
-import { guideDrawer, guideLabel } from './ask-page.js';
+import { guideDrawer, answerMode } from './ask-page.js';
 import { takeIntent } from './intent.js';
 import { initWheel } from './wheel.js';
 import { note, readingPlace } from './site.js';
@@ -126,12 +126,11 @@ box.addEventListener('keydown', (e) => {
 // reader then reads; a streamed answer says once, through the answer's status line, when it is whole.
 const store = choiceStore();
 const privateLine = document.getElementById('ask-private');
-const privateText = document.getElementById('ask-private-text');
+const modeLine = document.getElementById('ask-mode');
+const deviceSwitch = document.getElementById('ask-device');
 const answerStatus = document.getElementById('answer-status');
-const explicit = main.hasAttribute('data-explicit') ? 'index.html' : '';
-// The line under the box says where a question goes: the AI guide, once the probe finds the service, or this device.
-const syncLabel = guideLabel({ store, text: privateText, privateLine, deviceWords: privateText.textContent, win: window,
-  link: () => make('a', { href: root + 'about/disclaimer/' + explicit, text: 'How answers are written' }) });
+// Under the box: the one "Answer on this device" tick box, shown where the service answers (ask-page.js).
+const syncLabel = answerMode({ store, line: modeLine, box: deviceSwitch, privateLine, win: window });
 
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 const FINDING = 'Finding lines for your question.', WRITING = 'The guide is writing your answer.';
