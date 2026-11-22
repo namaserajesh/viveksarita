@@ -436,6 +436,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Leaf by leaf has its own text size (Rajesh Namase, 2026-11-22: "Add option to + and -", the type felt too big):
+  "A−" and "A+" in the reader's top bar step the leaves' Sanskrit, speaker and meaning through five sizes (0.7, 0.8,
+  0.9, 1 and 1.15 of the earlier size), 0.8 by default, so the Sanskrit on a wide screen is 40px where it was 50px.
+  The choice is kept on this device (`byleaf-size`); a button at its end turns off and hands focus to the other one;
+  the step-down that fits a long verse to the screen still works on top of it.
 - Asking works like a search box (Rajesh Namase, 2026-11-22: "similar to Joost Ask, user will hit enter, don't want
   to confuse the user who is willing to get answers"; details belong on a Disclaimer page, not where an answer is
   shown). The choice card before the first answer is gone: the reader presses Enter and the question goes to the AI
