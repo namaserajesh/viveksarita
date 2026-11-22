@@ -286,28 +286,41 @@ def _pass_ids(work, name):
     return {r[0] for r in read_tsv(os.path.join(work, 'in', f'{name}.tsv'))[1:] if r}
 
 
-def _split_base(name, work):
-    """tags.tsv without the pass's own rows: the file the pass appends to, rebuilt exactly. A verse pass's own
-    rows are those on its verses; an idea pass's are those on its verses with one of its ideas."""
-    lines = open(TAGS, encoding='utf-8').read().splitlines(keepends=True)
-    if not lines or lines[0] != HEADER:
-        sys.exit('tags.tsv header changed; refusing to append')
+def _own_rows(name, work):
+    """Which rows a pass owns: a verse pass's are those on its verses; an idea pass's are those on its verses with
+    one of its ideas."""
     ids = _pass_ids(work, name)
     if not ids:
         sys.exit(f'no in/{name}.tsv in the work directory; run prepare-pass first')
     ideas = IDEA_PASSES.get(name)
-    own = (lambda f: f[0] in ids and f[1] in ideas) if ideas else (lambda f: f[0] in ids)
+    return (lambda f: f[0] in ids and f[1] in ideas) if ideas else (lambda f: f[0] in ids)
+
+
+def _base_of(text, own):
+    """A tags.tsv text without the rows `own` selects: (rows, text)."""
+    lines = text.splitlines(keepends=True)
+    if not lines or lines[0] != HEADER:
+        sys.exit('tags.tsv header changed; refusing to append')
     base = [l for l in lines[1:] if not own(l.split('\t', 2))]
     return base, HEADER + ''.join(base)
+
+
+def _split_base(name, work):
+    """tags.tsv without the pass's own rows: the file the pass appends to, rebuilt exactly."""
+    return _base_of(open(TAGS, encoding='utf-8').read(), _own_rows(name, work))
 
 
 def _unrepaired(text, repairs):
     """tags.tsv text as it stood before the logged repairs: each repaired row's evidence put back and each withdrawn
     row (kind "withdraw", logged with its full text and line) put back where it stood, newest first."""
+    import bisect
     lines = text.splitlines(keepends=True)
     for r in reversed(repairs):
         if r.get('kind') == 'withdraw':
-            lines.insert(r['line'] - 1, r['row'])
+            # Back into its sorted place (tags.tsv is sorted and unique by verse and idea), not by its old line
+            # number, which is wrong in a pass's base and after later changes.
+            keys = [tuple(l.split('\t', 2)[:2]) for l in lines[1:]]
+            lines.insert(1 + bisect.bisect_left(keys, (r['verse'], r['concept'])), r['row'])
             continue
         for i, line in enumerate(lines):
             f = line.rstrip('\n').split('\t')
@@ -317,11 +330,15 @@ def _unrepaired(text, repairs):
     return ''.join(lines)
 
 
-def _base_matches(base_text, recorded, report):
-    """A pass's base is unchanged if it hashes to what the pass recorded, or does once the logged repairs (which
-    change one evidence word each, never a verdict) and withdrawals (which remove one row each) are undone."""
+def _base_matches(recorded, report, name, work):
+    """A pass's base is unchanged if it hashes to what the pass recorded, or does once the newest logged repairs
+    (which change one evidence word each, never a verdict) and withdrawals (which remove one row each) are undone.
+    The undo runs on the whole file and the pass's own rows are split off after it, so a withdrawn row goes back
+    where it belongs even when it was one of the pass's own; only a suffix of the history is undone, since changes
+    logged before the pass recorded its base are already in that base."""
     repairs = report.get('audit', {}).get('repairs', [])
-    return _sha(base_text) == recorded or bool(repairs) and _sha(_unrepaired(base_text, repairs)) == recorded
+    whole, own = open(TAGS, encoding='utf-8').read(), _own_rows(name, work)
+    return any(_sha(_base_of(_unrepaired(whole, repairs[k:]), own)[1]) == recorded for k in range(len(repairs), -1, -1))
 
 
 def _distance(a, b):
@@ -345,7 +362,7 @@ def adjudicate(work, append=None):
         rec = report.setdefault('append', {}).get(append, {})
         base_sha = _sha(base_text)
         ids = _pass_ids(work, append)
-        if rec and not _base_matches(base_text, rec.get('base_tags_sha256'), report):
+        if rec and not _base_matches(rec.get('base_tags_sha256'), report, append, work):
             sys.exit('the rows this pass appends to changed since its first run; refusing to append')
         prior = rec.get('prior_audit') or report.get('audit', {})
         ideas = IDEA_PASSES.get(append)
@@ -419,12 +436,18 @@ def _score(work, name, live):
     s = [k for k, v in key.items() if v == 's']; d = [k for k, v in key.items() if v == 'd']
     if not s:
         sys.exit(f'{name}: no sampled rows found in {os.path.join(work, "key", name + "-key.tsv")}')
-    stale = [k for k in s if jud.get(k) == 'correct' and rows[k] not in live]  # wrong ones are refused on purpose
+    # A tag withdrawn after its verse's text changed (logged in audit.repairs) is gone on purpose, like a refused one:
+    # it is reported, not counted as stale.
+    gone = {(r['verse'], r['concept']) for r in json.load(open(REVIEW, encoding='utf-8')).get('audit', {}).get('repairs', [])
+            if r.get('kind') == 'withdraw'} if os.path.exists(REVIEW) else set()
+    stale = [k for k in s if jud.get(k) == 'correct' and rows[k] not in live and rows[k] not in gone]  # wrong ones are refused on purpose
+    withdrawn = [k for k in s if rows[k] not in live and rows[k] in gone]
     ok = sum(jud.get(k) == 'correct' for k in s); caught = sum(jud.get(k) == 'wrong' for k in d)
     p = ok / len(s); se = (p * (1 - p) / len(s)) ** 0.5
     return {'sample_size': len(s), 'sample_correct': ok, 'precision': round(p, 3),
             'ci95': [round(p - 1.96 * se, 3), round(p + 1.96 * se, 3)], 'hard_decoys': len(d),
             'hard_decoys_caught': caught, 'unjudged': sum(k not in jud for k in key), 'stale': len(stale),
+            'withdrawn': len(withdrawn),
             'passed': p >= AUDIT_MIN and caught == len(d) and not stale and all(k in jud for k in key)}
 
 
@@ -447,7 +470,7 @@ def audit(work, append=None):
         new = _score(work, name, live)
         checks = {'prior_audit_passed': prior.get('passed') is True,
                   'appended_to_audited_file': prior.get('tags_sha256') == rec['base_tags_sha256'],
-                  'existing_rows_unchanged': _base_matches(base_text, rec['base_tags_sha256'], report)}
+                  'existing_rows_unchanged': _base_matches(rec['base_tags_sha256'], report, append, work)}
         superseded = dict(prior.get('superseded', {}))
         for k, v in report.get('audit', {}).get('superseded', {}).items():  # failed append audits recorded earlier
             superseded.setdefault(k, v)

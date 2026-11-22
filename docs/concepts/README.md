@@ -22,7 +22,9 @@ removes that one tag instead, only if its evidence no longer occurs in the verse
 `audit.repairs` history (kind `withdraw`), and a tag that still fits comes back only through a retag pass. Both steps read
 the verse text from the source files through `build_graph.py`, and `build_graph.py` now fails while any accepted tag's
 evidence is missing from its verse, so a text change can no longer leave a stale tag shipping (2026-11-22, after the
-Chanakya print check). A rerun of an earlier append pass undoes the logged repairs and withdrawals before it compares its base. A
+Chanakya print check). A rerun of an earlier append pass undoes the newest logged repairs and withdrawals (a withdrawn
+row goes back into its sorted place) on the whole file, splits off its own rows and then compares its base; an audit
+rerun reports a sampled tag that was later withdrawn as withdrawn, not as stale. A
 full rerun of `adjudicate` reads the work directory's proposals, which still quote the old word, so it would refuse
 the repaired tag: repeat the repair after any full rerun. A flagged verse gets an idea only when its flag is purely about who may
 hear it (religion-specific, private counsel, devotional); every verse flagged for what it says (caste,
