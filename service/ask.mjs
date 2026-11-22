@@ -116,6 +116,10 @@ const PERSONS = new Set(['krishna', 'krsna', 'krshna', 'vidura', 'chanakya', 'ud
 // Text names that are everyday words too: kept out, so "yoga 20 minutes" and "katha" stay plain words.
 const COMMON = new Set(['Yoga', 'Isha', 'Katha']);
 const TEXT_WORD = /\b(?:texts?|verses?|scriptures?|slokas?|shlokas?|sutras?)\b/i;   // a quotation opened beside these is a passage
+// After a plain-numbered title, what makes the number a count rather than a verse: at most one describing word (never a
+// preposition or a verb, so "Isha Upanishad 6 for people who envy" stays a reference), then a unit of counting.
+const BARE_SLOT = '(?:(?!(?:in|at|for|on|of|to|by|with|from|about|over|under|and|or|but|that|this|says?|said|gives?|gave|has|had|have|is|are|was|were|tells?|teaches?|shows?|puts?|speaks?|offers?|reminds?)\\b)[a-z]+\\s+)?';
+const BARE_COUNT = `(?:${VERSE_WORD}|${CHAPTER}|khandas?|sections?|parts?|lines?|years?|times?|days?|nights?|evenings?|mornings?|weeks?|months?|minutes?|hours?|people|ways?|things?|ideas?|percent|bce|ce|bc|ad)`;
 const QUOTES = { '"': '"', '“': '”', '«': '»', '„': '“' };   // an opening mark and the mark that closes it
 
 // The narrowed pack the writer reads opens with this, so it knows why it sees so few lines.
@@ -216,8 +220,7 @@ export function makeScreen(pack, library) {
       // A count after it ("the Isha Upanishad's 18 verses", "Ramayana 7 books") is no reference.
       bare: pack.bare?.length ? new RegExp(`\\b(?:${pack.bare.map((t) => t.split(/\s+/).map(escape).join('\\s+')).join('|')})(?:['\u2019]s)?`
         + `[\\s,;:(\\[#]*(?:(?:verse|v\\.?|sloka|shloka|no\\.?)\\s*)?\\d{1,3}\\b(?![.:/,%]\\d|\\s*(?:%|-[a-z]))`
-        + `(?!(?:\\s*(?:-|to|or|and)\\s*\\d{1,3})?\\s*(?:[a-z]+\\s+)?(?:verses?|lines?|slokas?|shlokas?|chapters?|sections?|khandas?|books?|parts?`
-        + `|years?|times?|days?|weeks?|months?|minutes?|hours?|people|ways?|things?|ideas?|percent|bce|ce|bc|ad)\\b)`, 'i') : null,
+        + `(?!(?:\\s*(?:-|to|or|and)\\s*\\d{1,3})?\\s*${BARE_SLOT}${BARE_COUNT}\\b)`, 'i') : null,
       voice: new RegExp(`\\b${v}\\b`, 'i'),
       // "the Gita's second chapter", "the second chapter of the Gita", "Gita chapter two": a chapter tied to a
       // text. "The second chapter of your life" stays plain, even in a sentence that names the Gita.
