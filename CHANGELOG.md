@@ -12,8 +12,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   by a third look and logged. Witness: Jivananda Vidyasagara's 1889 print, read against every passage. Statuses: 21
   `print-checked`, 8 `witness-checked`, 4 `doubtful` (1.6, 1.p7, 1.p9, 1.p10, each where the 1889 or 1924 print differs).
   The verses kept out of the first four lines (the authors of the Vedas insulted, the obscene horse-sacrifice verse,
-  the borrow-and-drink-ghee line) now stand as readable text with caution labels; 15 passages carry a do-not-use reason,
-  and only 1.6 is guidance. `tools/check_meter.py` skips prose headings numbered with a p; `tools/known.py` lists 1.17
+  the borrow-and-drink-ghee line) now stand as readable text with caution labels; 18 passages carry a do-not-use reason
+  (1.p2, 1.p3 and 1.1 added after the stage 5 review of 2026-11-22, which found no wrong Sanskrit letter and also
+  corrected the meanings of 1.15 and 1.14, the 1.12cd Check line, the MAP quote of 1.6, and the danda spacing), and
+  only 1.6 is guidance. The print's closing इति is kept (1.5, 1.17) except in 1.6, where the 1924 print drops it. `tools/check_meter.py` skips prose headings numbered with a p; `tools/known.py` lists 1.17
   (16 syllables and a closing इति). The other fifteen chapters are not stored.
 - The Sarvadarshanasangraha selection (`scriptures/darshana/sarvadarshanasangraha/`), a new `darshana` group and the
   library's first text in the `reading` layer: four verses of chapter 1, the materialist (Charvaka) view as Madhava

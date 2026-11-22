@@ -11,7 +11,7 @@ verse: what the texts say when you cannot decide, are afraid of failing, have lo
 your mind, or are unsure of your path. Finding a line to quote in a group or in public writing is one
 feature among several (Rajesh Namase, 2026-11-15: life guidance is the main aim). It is Rajesh Namase's
 library of Indian and world wisdom. Four texts are stored
-in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with five
+in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with six
 selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, Vedic and Upanishad
 lines, and short passages from the Arthashastra and the Yoga Vasistha, with the first chapter of Madhava's
 Sarvadarshanasangraha, the materialist view as he reports it (readable, one line offered as guidance). That is 3,629 verse blocks in

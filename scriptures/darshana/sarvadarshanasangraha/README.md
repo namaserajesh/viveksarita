@@ -22,8 +22,11 @@ of them, so it fits none of the existing groups: it is not Vedic and not Niti, a
 Madhava's own school, Advaita Vedanta, is the one his book ranks highest (it names Shankara's system last and leaves it
 to another work), the opposite of what these passages state. `darshana/` is a new group for such works.
 
-**Build status.** Ingest, check, meanings and indexes done 2026-11-22 by one worker; the fresh-context review (stage 5)
-is still to come.
+**Build status.** Ingest, check, meanings and indexes done 2026-11-22 by one worker. The fresh-context review (stage 5)
+was done the same day; it found no wrong Sanskrit letter, and its fixes are applied: the meaning of 1.15 (वेदस्य is
+singular: "the Veda had three authors"), the Check line of 1.12cd, caution reasons for 1.p2, 1.p3 and 1.1, the rule for
+the closing इति (below), the MAP quote of 1.6, the meaning of 1.14 reworded away from Cowell and Gough, and one danda
+spacing for the whole file (a space before । and ॥).
 
 ## Numbering: order of appearance in the 1858 print
 
@@ -78,9 +81,10 @@ None. These passages state a view that denies what most readers hold; none is fi
 | 1.7 | Denies heaven, liberation and any self after death, and calls the rites of others fruitless: said to someone grieving or dying it wounds, and in a group it attacks the faith of others. Never guidance |
 | 1.12cd | "What return can there be" for a body burned to ash: said to someone grieving or dying it wounds, and in a group it mocks belief in rebirth. Never guidance |
 | 1.13 | Asks why the dead never come back to their families: cruel to a bereaved reader, and in a group it mocks belief in a life after death. Never guidance |
-| 1.15, 1.16, 1.17 | The authors of the Vedas called clowns, cheats and night-prowling fiends; an obscene account of a rite of the horse sacrifice; the rites' meat-eating ascribed to fiends. Insults to the faith of others, and 1.16 is sexual content. Readable only, with caution labels |
+| 1.15, 1.16, 1.17 | The Veda's three authors called clowns, cheats and night-prowling fiends; an obscene account of a rite of the horse sacrifice; the rites' meat-eating ascribed to fiends. Insults to the faith of others, and 1.16 is sexual content. Readable only, with caution labels |
 | 1.2, 1.8 to 1.11, 1.14, 1.p4, 1.p5 | They mock the fire offering, the Vedas, animal sacrifice and the rites for the dead, call the Vedic teachers cheats, accuse brahmins of inventing the rites for a living, and call liberation the body's destruction. Said to a grieving family or a dying person they wound; in a group they attack the faith of others. Readable only, with caution labels |
-| 1.12ab | Live for pleasure and drink ghee on borrowed money: never counsel |
+| 1.12ab, 1.1, 1.p3 | Live for pleasure, drink ghee on borrowed money, and call the one who gives up pleasure a fool: counsel to hedonism, never counsel |
+| 1.p2 | "After death there is no awareness" and no self beyond the body: said to someone grieving or dying it wounds, as 1.12cd and 1.13 do. Never guidance |
 | 1.6 as proof that there is no God | Madhava reports it as one school's answer and spends the rest of his book refuting that school; quoted as a verdict against a believer, it misleads and starts a fight. Index B only |
 | Any passage as the materialists' own words | Their works are lost; this is what an opponent chose to report |
 
@@ -121,8 +125,8 @@ Sanskrit Wikisource and GRETIL were not used: their source edition is not named 
 the इति that closes Madhava's quotation, kept as both prints set it (listed in `tools/known.py`).
 
 **Guidance.** The text is in the `reading` layer, so none of its passages is offered as guidance unless promoted. 1.6
-alone carries `Guide: yes`. Fifteen passages carry a "Do not use in groups" reason and a caution label (1.2, 1.7 to
-1.11, 1.12ab, 1.12cd, 1.13 to 1.17, 1.p4, 1.p5), which keeps them out of guidance whatever the layer: a grieving or
+alone carries `Guide: yes`. Eighteen passages carry a "Do not use in groups" reason and a caution label (1.1, 1.2, 1.7
+to 1.11, 1.12ab, 1.12cd, 1.13 to 1.17, 1.p2 to 1.p5), which keeps them out of guidance whatever the layer: a grieving or
 dying reader must never be handed "the dead do not return" or "no liberation".
 
 ## Corrections log
@@ -168,6 +172,9 @@ dying reader must never be handed "the dead do not return" or "no liberation".
     Both are type slips; शिश्नन्तु and प्रकीर्त्तितम् are stored as the 1889 print prints them.
   - **1.p15:** the tops of the letters in सङ्ग्रहे चार्व्वाक did not print in this copy; both readers saw only their lower
     halves. Stored as the 1889 print reads it, keeping the 1858 print's doubled व.
+- **The closing इति (rule):** where a quoted verse ends with Madhava's इति, the print's इति is kept, as in 1.5
+  (…सम्भवेदौपचारिकीति ॥) and 1.17 (…समीरितमिति ॥). The one exception is 1.6, whose इति is left off with its visarga
+  restored, because the 1924 edition prints it so (see above).
 - **Joined lines:** where a word runs on to the next printed line without a hyphen (वचन / श्रवण, सम्प्रयुक्त / विषय,
   काणाद / मत, सम्बन्धादि / बोधकत्वेन), it is stored as one word, as the 1889 print sets it.
 
@@ -177,4 +184,3 @@ dying reader must never be handed "the dead do not return" or "no liberation".
 - **The four doubtful readings** (1.6, 1.p7, 1.p9, 1.p10): Abhyankar's 1924 edition, read from its page images for the
   prose passages (it was read only for the verses on pp. 13 to 14), or another independent print would settle them and
   could raise their status.
-- **Stage 5:** the fresh-context review of the chapter, its meanings, caution labels and index rows.
