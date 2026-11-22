@@ -821,6 +821,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- The Yoga Vasistha's compare witness is described as what its title page shows: a modern Motilal Banarsidass
+  reprint of the Nirnaya Sagar edition (the 1937 third edition), not the Nirnaya Sagar print itself, and no longer
+  called public domain (README sources table, `docs/editions.json`). The five stored verses rest on Wikisource and
+  are unaffected.
 - Known meter warnings in `tools/known.py` are keyed by text as well as heading and syllable count, as
   (registry id, heading, syllables). Keyed by heading alone, a key written for one text excused any line with the same
   heading and count in another (Kena 4.3 and a Gita 4.3, say, or the Niti Shataka's bare verse 3). No line was
