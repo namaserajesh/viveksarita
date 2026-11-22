@@ -821,6 +821,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- A guide page's sitemap date now comes from its own file in `docs/guides/` (the Guides page from the newest of
+  them), instead of the library-wide date; found during the 2026-11-22 merges, before any guide is released.
 - Known meter warnings in `tools/known.py` are keyed by text as well as heading and syllable count, as
   (registry id, heading, syllables). Keyed by heading alone, a key written for one text excused any line with the same
   heading and count in another (Kena 4.3 and a Gita 4.3, say, or the Niti Shataka's bare verse 3). No line was
