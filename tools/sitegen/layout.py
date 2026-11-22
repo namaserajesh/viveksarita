@@ -203,8 +203,9 @@ def _fit_title(candidates):
 def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True, search=True):
     """A whole document. `path` is the folder address ('' for the home page). The home page is the
     question itself, so it drops the header's Ask button: one primary action per page; the search page
-    drops the header's search box for the same reason. A page that is not `listed` (the not-found page)
-    gets no canonical address and asks search engines to leave it out. A title too long for a search
+    drops the header's search box for the same reason. A page that is not `listed` (the not-found page, the
+    search page, the reader's saved lines) gets no canonical address, asks search engines to leave it out, and is kept
+    out of sitemap.xml. A title too long for a search
     result loses the site's name from its end before it loses any of its own words."""
     depth = path.count('/')
     up = site.up(depth)

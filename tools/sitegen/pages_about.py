@@ -251,6 +251,7 @@ def privacy(site):
 
 
 def search(site):
+    """The search page. It holds nothing until a word is typed, so search engines are asked to leave it out."""
     path, depth = 'search/', 1
     cover = C.cover(site, depth, [(path, 'Search')], 'Search',
                     extra='<form class="search-form" id="search" role="search" novalidate><label for="search-q">A word, a Sanskrit word, a topic, or a reference such as Gita 2.47</label>'
@@ -271,7 +272,7 @@ def search(site):
         ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
                 description=f'Search {site.lib.meta["nodes"]["verse"]:,} verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
-                body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False)
+                body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False, listed=False)
 
 
 MISSING_LINE = 'v:Gita 2.16'

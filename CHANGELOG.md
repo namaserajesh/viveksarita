@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- sitemap.xml gives every page a `lastmod`: the date of the newest git commit that touched the files the page is made
+  from (a chapter's source file; a text's files and its folder README; for an About page its module, the registry and
+  the editions; for every other page the library's data), read by the new `tools/sitegen/lastmod.py` (plan v2 Phase D,
+  7.3.5). The build still reads no clock, so one checkout always gives the same bytes; a shallow clone dates every page
+  to its one commit, so a build for publishing is made from a full clone.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without
@@ -436,6 +441,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- The search page is marked noindex and the sitemap is now every page not marked noindex, worked out from the pages
+  themselves instead of a hand-kept list: the search page holds nothing until a word is typed, and it was indexable
+  yet missing from the sitemap.
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the
