@@ -436,6 +436,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- The AI guide's answer is drawn once, when it is whole, with a progress bar while it is prepared (Rajesh Namase,
+  2026-11-22: "page blinks 4-6 times, it's a bad user experience… show the progress bar"). The line under the box names
+  the stage ("Reading your question.", "Finding verses for you.", "Writing your answer.") and a thin bar under it moves
+  on as lines arrive, creeping within each stage, fills when the answer shows, then hides; it shows only after 300 ms,
+  so a device answer never flashes it. `role="progressbar"` with `aria-valuenow`; no transition under reduced motion;
+  a border and Highlight fill in forced colors. Checked in Brave with one real question: one draw, the bar 15 to 100.
 - Leaf by leaf has its own text size (Rajesh Namase, 2026-11-22: "Add option to + and -", the type felt too big):
   "A−" and "A+" in the reader's top bar step the leaves' Sanskrit, speaker and meaning through five sizes (0.7, 0.8,
   0.9, 1 and 1.15 of the earlier size), 0.8 by default, so the Sanskrit on a wide screen is 40px where it was 50px.

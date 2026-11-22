@@ -240,7 +240,10 @@ def build(site):
         '<p class="ask-error" id="ask-error" role="alert"></p>'
         f'<p class="ask-private" id="ask-private">{LOCK}<span id="ask-private-text">Private: your question stays on this device.</span></p>'
         # While a question is typed this line names the topics its words touch; at rest it is empty and keeps its height.
-        '<p class="ask-touches" id="ask-touches" role="status"></p></form>')
+        '<p class="ask-touches" id="ask-touches" role="status"></p>'
+        # While an answer is prepared: one bar that moves on as the reply comes in; the answer is drawn once, whole.
+        '<div class="ask-progress" id="ask-progress" role="progressbar" aria-label="Preparing your answer" aria-valuemin="0" '
+        'aria-valuemax="100" aria-valuenow="0" hidden><span class="ask-progress-bar"></span></div></form>')
     answer = ('<section class="answer" id="answer" aria-labelledby="answer-title" hidden>'
               f'<p class="answer-top"><button class="btn btn-quiet ask-again" type="button">{BACK}Ask another question</button></p>'
               '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div>'

@@ -131,20 +131,44 @@ const answerStatus = document.getElementById('answer-status');
 const syncLabel = privateNote({ store, privateLine, win: window });
 
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
-const FINDING = 'Finding lines for your question.', WRITING = 'The guide is writing your answer.';
+// While an answer is prepared, the line under the box names the stage and one bar moves on: reading the question,
+// finding verses (the guide is asked), writing (lines arrive). The answer is drawn once, when it is whole, so the page
+// does not redraw at every line (decided 2026-11-22: the redraws made the page blink). The bar creeps on slowly within
+// each stage so it never looks stuck, and fills when the answer is shown.
+const READING = 'Reading your question.', FINDING = 'Finding verses for you.', WRITING = 'Writing your answer.';
+const STAGES = new Set([READING, FINDING, WRITING]);
+const bar = document.getElementById('ask-progress');
+let at = 0, cap = 0, creep = 0;
+function progress(value, ceiling = value) {
+  at = Math.max(at, value); cap = Math.max(cap, ceiling);
+  bar.style.setProperty('--at', at / 100);
+  bar.setAttribute('aria-valuenow', String(Math.round(at)));
+}
 function busy(state) {
   clearTimeout(slow);
   if (!state) {
+    clearInterval(creep); creep = 0;
     button.removeAttribute('aria-busy');
     buttonName.textContent = 'Ask';
-    if (touches.textContent === FINDING || touches.textContent === WRITING) read();
+    if (STAGES.has(touches.textContent)) read();
+    if (!bar.hidden) { progress(100); setTimeout(() => { if (!button.hasAttribute('aria-busy')) bar.hidden = true; }, 250); }
     return;
   }
   button.setAttribute('aria-busy', 'true');
-  // On a slow connection the first question waits for the library, and the guide takes a moment to begin: after a
-  // moment the button and the line say so.
-  const say = () => { buttonName.textContent = 'Asking…'; touches.textContent = state === 'writing' ? WRITING : FINDING; };
+  // A device answer comes at once: the stage and the bar show only after a moment, so a quick answer never flashes them.
+  const say = () => {
+    buttonName.textContent = 'Asking…';
+    if (state === 'writing') { touches.textContent = FINDING; progress(15, 45); } else { touches.textContent = READING; progress(5, 15); }
+    if (bar.hidden) { at = 0; cap = 0; progress(state === 'writing' ? 15 : 5, state === 'writing' ? 45 : 15); bar.hidden = false; }
+    if (!creep) creep = setInterval(() => { if (at < cap) progress(Math.min(cap, at + 1)); }, 400);
+  };
   if (buttonName.textContent === 'Asking…') say(); else slow = setTimeout(say, 300);
+}
+// Each line of the reply moves the bar on; nothing is drawn until the reply is whole.
+function writing(lines) {
+  if (touches.textContent !== WRITING && button.hasAttribute('aria-busy')) touches.textContent = WRITING;
+  const n = lines.filter((l) => l.trim()).length;
+  progress(Math.min(90, 45 + n * 3), 92);
 }
 
 const quiet = (cls, ...kids) => make('p', { class: cls }, ...kids);
@@ -177,7 +201,7 @@ const asker = makeAsker({
       if (note === 'offer') answerBody.prepend(quiet('answer-note', 'A short answer, worked out on this device. ', make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Get the full answer' })));
       else if (note) answerBody.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device.'));
     },
-    lines: (A, question, lines, opts, first) => drawGuide(A, question, lines, opts, first, false),
+    lines: (A, question, lines) => { writing(lines); return false; },   // drawn once, by end()
     end(A, question, lines, opts, first) {
       if (!drawGuide(A, question, lines, opts, first, true)) return false;
       document.dispatchEvent(new Event('leaves'));   // the quotes are whole: the site script marks the ones already kept
