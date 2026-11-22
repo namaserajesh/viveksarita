@@ -11,8 +11,7 @@ owner to trim (see "Proposed guide lines").
 
 ## Introduction (draft for the owner's approval)
 
-*Written 2026-11-22 for the text's Reading Room page; nothing renders it yet, because the site builder has no place for a
-text's introduction. It goes live only once approved.*
+*Written 2026-11-22 for the text's Reading Room page, where preview builds show it as a draft. It goes live only once approved.*
 
 > Bhartrihari's hundred verses on conduct have been read and quoted in India for centuries. Little is
 > known for certain about the poet: tradition makes him a king who gave up his throne, and three "hundreds" carry his

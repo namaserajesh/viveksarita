@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- A text's home page shows its hand-written introduction in an "About this text" band, read from the
+  `## Introduction` section of the text's README (the quoted block under the heading; `texts.introduction()`).
+  While the heading says "(draft ...)" the band is marked as a draft, and a released text with a draft
+  introduction stops the build, so an introduction goes live only once approved (plan v2, 7.2). Draft
+  introductions for the Isha and Kena Upanishads, for the owner's approval; the Niti and Vairagya Shataka drafts render the same way.
 - Bhartrihari's Vairagya Shataka, all 113 verses of K. T. Telang's 1874 print, in the Reading Room and unreleased (preview
   builds only), with our own meanings and caution lines; two independent reads of the page images (99 verses
   print-checked, 13 witness-checked, 1 doubtful after review), compared verse by verse with the 1899 Nirnaya Sagar print, and 12

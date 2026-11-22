@@ -14,6 +14,7 @@ production never links to or exposes it). `TEXTS` lists the texts this build sho
 import collections
 import importlib.util
 import os
+import re
 
 _spec = importlib.util.spec_from_file_location('registry', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'registry.py'))
 registry = importlib.util.module_from_spec(_spec)
@@ -51,6 +52,43 @@ NAV = [(r['id'], r['nav']) for r in RECORDS if r['nav']]
 ICON = {r['id']: r['icon'] for r in RECORDS}
 ALIASES = {r['id']: r['aliases'] for r in RECORDS}
 EDITIONS = {r['id']: r['editions'] for r in RECORDS}   # each text's source editions, ids into docs/editions.json
+FOLDER = {r['id']: r['folder'] for r in RECORDS}       # where each text's files and README live in the repo
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def introduction(text_id):
+    """A text's hand-written introduction, from the `## Introduction` section of its README: (paragraphs, draft).
+    The introduction is the quoted block (`> ` lines) under that heading, paragraphs split at a bare `>`; anything
+    else in the section (a note on when it was written) stays in the README. `draft` is True while the heading still
+    says it awaits approval ("## Introduction (draft ...)"). A text with no such section returns ([], False)."""
+    path = os.path.join(ROOT, FOLDER[text_id], 'README.md')
+    if not os.path.exists(path):
+        return [], False
+    paras, cur, draft, inside = [], [], False, False
+    with open(path, encoding='utf-8') as f:
+        for line in f:
+            line = line.rstrip()
+            if re.match(r'#{1,6} ', line):
+                if inside:
+                    break          # any heading ends the section, a ### subheading included
+                inside = re.fullmatch(r'## introduction(?: \(.*\))?', line, re.I) is not None
+                draft = inside and 'draft' in line.lower()
+                continue
+            if not inside:
+                continue
+            if line.strip() and not line.startswith('>'):
+                if paras or cur:
+                    break          # the block is over: a note or a second quote after it is not part of it
+                continue           # a note before the block (when it was written) is skipped
+            body = line[1:].strip() if line.startswith('>') else ''
+            if body:
+                cur.append(body)
+            elif cur:              # a bare `>` or a blank line ends the paragraph
+                paras.append(' '.join(cur))
+                cur = []
+    if cur:
+        paras.append(' '.join(cur))
+    return paras, draft
 
 
 def select(preview=False, hold=()):

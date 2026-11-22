@@ -17,7 +17,7 @@ collections.
 
 ## Introduction (draft for the owner to read and correct)
 
-The builder has no place for a text introduction yet, so the draft lives here.
+Preview builds show this draft on the text's Reading Room page, marked as a draft; it goes live only once approved.
 
 > **What it is.** More than a thousand years ago a poet named Bhartrihari wrote three "centuries" of short poems: one
 > on worldly wisdom (Niti), one on love (Shringara) and one on letting go (Vairagya). Tradition makes him a king; little
