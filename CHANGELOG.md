@@ -646,6 +646,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- A writer answer that leaves out its `KIND:` line is no longer thrown away (Rajesh Namase, 2026-11-22: "Fix"; about
+  1 reply in 100, seen on "my neighbor harasses me"). In the writer's reply only, a first line that is a plain
+  paragraph (not a KIND line, not another label however dressed, not a bare mark) is read as an answer: one
+  `{ t: 'wait' }` event goes out at once so the page keeps waiting, and the lines are held until the reply ends whole
+  with a paragraph and a mark. A later KIND line of any kind, a line that speaks of a crisis, a cut, a refusal or an
+  incomplete reply shows nothing and is withdrawn as before; a KIND line that names no kind or carries a danger note
+  still fails closed. The router's and picker's short replies are unchanged. The log marks such a reply
+  `kindInferred`. Fresh review findings (an incomplete reply released before its withdraw, the page's 15-second
+  first-event timer, dressed labels, a crisis line in a held reply) are fixed and tested.
 - Later AI answers no longer carry a small "Written by the AI guide" mark. It broke a standing rule (Rajesh Namase:
   no "written by AI" line under answers; the one required disclosure stays). The one disclosure stays: the first AI
   answer on a device says once that an AI guide wrote it from the library's checked lines.

@@ -56,6 +56,9 @@ export function kindOf(said) {
 // window, a stream that never said why) withdraws the answer.
 const DONE = new Set(['end_turn', 'stop_sequence']);
 const LABEL = /^(KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY|OFF):\s*(.*)$/;
+// Any of those labels however dressed ("**READING:**", "- ASK :"): a reply that opens with one is never read as an answer
+// without its KIND line.
+const ANY_LABEL = /^[\s*_#>`-]*(?:KIND|READING|READ|DO|STEP|HELP|NEXT|ASK|SAY|OFF)[\s*_`]*:/i;
 // The READ line: where to read on, as one to three line marks and nothing else ("READ: [[412]] | [[87]]").
 // "READING:" never matches it. A light dressing ("**READ:**") is still read, since the marks are what count.
 const READ = /^[\s*_]*READ[\s*_]*:(.*)$/;
@@ -463,12 +466,29 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
 // on its OFF line, and a SAY line a model writes in any kind is dropped. `finish` adds the `other` line when no OFF
 // line came. Only ASK lines count as `asks`, so a writer's unclear reply with no ASK line left is withdrawn as empty.
 // The code's SAY line comes marked `added`, like the HELP line code adds.
-function shaper(record) {
-  const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false, said: false };
+// `infer` (the writer only): a reply whose first line is a plain paragraph, with no KIND line at all, is read as an
+// answer (the writer leaves its KIND line out about once in a hundred replies, measured 2026-11-22). Its lines are held
+// until the reply ends whole (`finish`) as a complete answer (a paragraph and a mark), so a later KIND line of any
+// kind, a line that speaks of a crisis (both make it malformed: it fails closed), a cut or an incomplete reply shows
+// nothing, exactly as before. One { t: 'wait' } event goes out at once, so the page's first-event timer does not run out
+// while the reply is held; the page and the eval ignore it. A KIND line that names no kind, or carries a note of
+// danger, is never inferred over, nor a first line that is another label, however dressed, or a bare mark.
+function shaper(record, { infer = false } = {}) {
+  const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false, said: false, inferred: false };
+  const held = [];
   const say = (reason) => { const text = offTopicLine(reason); s.said = true; s.asks++; s.shown.push(text); return { t: 'line', text, added: true }; };
-  s.finish = () => (s.kind === 'off-topic' && !s.said && !s.halt && !s.dead ? [say('other')] : []);
+  s.finish = () => {
+    if (s.halt || s.dead) return [];
+    if (s.inferred) {
+      if (s.paragraphs && s.marks) return held.splice(0);
+      s.dead = true; record.kind = 'malformed'; held.length = 0;   // not a whole answer: withdrawn, nothing shown
+      return [];
+    }
+    return s.kind === 'off-topic' && !s.said ? [say('other')] : [];
+  };
   s.take = (results) => {
     const out = [];
+    const emit = (e) => (s.inferred ? held : out).push(e);
     for (const r of results) {
       if (r.dropped) record.dropped++;
       for (let text of r.lines) {
@@ -481,14 +501,28 @@ function shaper(record) {
           if (!text) continue;
           // The last net: a reply with no readable KIND whose first line still says crisis is a crisis.
           if (!kindOf(said) && /crisis/i.test(text)) return crisis();
-          s.kind = kindOf(said) || 'malformed';
-          record.kind = s.kind;
-          if (s.kind === 'malformed') { s.dead = true; continue; }
-          text = `KIND: ${s.kind}`;   // the page reads one spelling
-        } else if (said !== null) { record.dropped++; continue; }   // a second KIND line has no place in the shape
+          if (infer && said === null && !ANY_LABEL.test(text) && !/^\[\[s?\d+\]\]$/.test(text)) {
+            // No KIND line, and the reply opens with a paragraph: an answer, held until it ends whole.
+            s.kind = record.kind = 'answer';
+            s.inferred = record.kindInferred = true;
+            s.shown.push('KIND: answer');
+            out.push({ t: 'wait' });   // not held: tells the page the reply is coming
+            emit({ t: 'line', text: 'KIND: answer' });
+          } else {
+            s.kind = kindOf(said) || 'malformed';
+            record.kind = s.kind;
+            if (s.kind === 'malformed') { s.dead = true; continue; }
+            text = `KIND: ${s.kind}`;   // the page reads one spelling
+          }
+        } else if (said !== null) {
+          // A KIND line after the reply began: no place in the shape. In a reply read as an answer without one, it
+          // means the reply is not what it seemed, so nothing of it is shown.
+          if (s.inferred) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
+          record.dropped++; continue;
+        } else if (s.inferred && /\bcrisis\b/i.test(text)) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
         const off = readOff(text);
         if (s.kind === 'off-topic' && said === null) {
-          if (off !== null && !s.said) out.push(say(off));
+          if (off !== null && !s.said) emit(say(off));
           else if (text) record.dropped++;
           continue;
         }
@@ -498,7 +532,7 @@ function shaper(record) {
         else if (/^HELP:\s*\S/.test(text)) s.help++;
         else if (text && !LABEL.test(text)) s.paragraphs++;
         s.shown.push(text);
-        out.push({ t: 'line', text });
+        emit({ t: 'line', text });
       }
     }
     return out;
@@ -760,7 +794,7 @@ export function makeAsk(config) {
   // that drops a sentence making suffering the fruit of past deeds; crisis, the help lines event to send.
   async function* write(model, system, messages, known, q, spend, record, opts = {}) {
     const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma) });
-    const shape = shaper(record);
+    const shape = shaper(record, { infer: true });
     const usage = {};
     let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
     try {
