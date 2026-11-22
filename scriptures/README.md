@@ -99,7 +99,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
-| Vairagya Shataka (2026-11-22; Telang's 1874 print read twice) | 10 (the reads differed; the 1899 print settles them) | 0 | 4 (51, 55, 93, 95: see its README) | 99 |
+| Vairagya Shataka (2026-11-22; Telang's 1874 print read twice, then reviewed) | 13 (the reads differed; the 1899 print or the meter settles them) | 0 | 1 (93: see its README) | 99 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
 The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).

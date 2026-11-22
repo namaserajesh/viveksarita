@@ -19,9 +19,9 @@ collections.
 
 The builder has no place for a text introduction yet, so the draft lives here.
 
-> **What it is.** About fifteen hundred years ago a poet named Bhartrihari wrote three "centuries" of short poems: one
-> on worldly wisdom (Niti), one on love (Shringara) and one on letting go (Vairagya). Tradition makes him a king who gave
-> up his throne; nothing certain is known. The Vairagya Shataka is the third: about a hundred self-contained verses,
+> **What it is.** More than a thousand years ago a poet named Bhartrihari wrote three "centuries" of short poems: one
+> on worldly wisdom (Niti), one on love (Shringara) and one on letting go (Vairagya). Tradition makes him a king; little
+> else about him is certain. The Vairagya Shataka is the third: about a hundred self-contained verses,
 > each a small picture with a sting at the end. It is poetry, not doctrine. The speaker begs at rich men's doors and
 > hates himself for it, watches his body age, laughs at kings who quarrel over a clod of earth, and keeps turning to
 > the same question: why do we hold on so tightly to what is certain to leave us?
@@ -31,12 +31,12 @@ The builder has no place for a text introduction yet, so the draft lives here.
 > lets them run. Many are spoken to the poet's own mind ("Heart, why do you suffer so"), and they read best that way:
 > as someone talking himself out of a habit. Expect sharp pictures and strong words. A few verses speak about women,
 > the body or worldly life with a disgust that belongs to an ascetic tradition and to its age; they are kept, so the
-> book is whole, and marked so that no one quotes them as counsel. The closing verses are devotional, addressed to
-> Shiva.
+> book is whole, and marked so that no one quotes them as counsel. Verses 91 to 100 are devotional, addressed to
+> Shiva, and verses 101 to 112 are mostly about impermanence.
 >
-> **Which situations it speaks to.** Wanting more and never feeling it is enough (verses 12, 14, 50); chasing other
-> people's approval (34); the pride that comes with a little knowledge (31); putting off what matters until it is too
-> late (88); the slow work of letting go of something we have outgrown (16, 108). It is a book for a quiet hour and a
+> **Which situations it speaks to.** Wanting more and never feeling it is enough (verses 12, 50); chasing other
+> people's approval (34); the pride that comes with a little knowledge (31); the slow work of letting go of something we have
+> outgrown (108). It is a book for a quiet hour and a
 > settled mind. It is not a book to hand to someone grieving or in crisis: its talk of the body as worthless and of life
 > as empty was written for people choosing renunciation, and it can wound someone who did not choose their loss.
 
@@ -65,7 +65,8 @@ half-verses.
 2. Quote **one line** unless the verse is short. Give the reference and our one-line meaning in plain English.
 3. Format: `वैराग्यशतकम् 50: "मनसि च परितुष्टे कोर्थवान्को दरिद्रः" (when the mind is content, who is rich and who is poor?).`
 4. Never hand a verse about the body, old age or the emptiness of life to someone who is grieving, ill or in crisis as if
-   their loss did not matter. Those verses are marked "Do not use in groups" and are never offered as guidance.
+   their loss did not matter. The harshest of them (3, 87, 96, 105 to 107, 109 to 111) are marked "Do not use in groups";
+   others on age and Time (9, 14, 16, 37 to 39, 71, 88, 112) carry no caution but are kept out of guidance (see below).
 
 ## Index A: for groups
 
@@ -76,7 +77,6 @@ any faith frame. Meanings are ours.
 |---|---|---|---|
 | Someone who is sure they know it all | **31** | यदा किञ्चिज्ज्ञोहं द्विप इव मदान्धः समभवं / तदा सर्वज्ञोस्मीत्यभवदवलिप्तं मम मनः। | When I knew a little I was blind with pride and thought I knew everything (the second half: learning more from the wise, I saw I was a fool) |
 | Contentment over comparison | **50** | मनसि च परितुष्टे कोर्थवान्को दरिद्रः॥ | When the mind is content, who is rich and who is poor? |
-| Putting off what matters | **88** | प्रोद्दीप्ते भवने तु कूपखननं प्रत्युद्यमः कीदृशः॥ | When the house is already on fire, what use is starting to dig a well? |
 | Wanting more and more | **12** | तृष्णा न जीर्णा वयमेव जीर्णाः॥ | Craving did not grow old; we grew old |
 | What every tradition agrees on | **63** | सामान्यः सर्वशास्त्रेष्वनुपहतविधिः श्रेयसामेष पन्थाः॥ | This is the path to the good, common to all the scriptures (the verse lists it: no harm, no theft, truthful speech, giving, humility, compassion) |
 
@@ -84,24 +84,21 @@ any faith frame. Meanings are ours.
 
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
-| Letting go of something before it leaves you | **16** | स्वयं त्यक्ता ह्येते शमसुखमनन्तं विदधति॥ | Given up by choice, pleasures bring endless peace |
 | Living for other people's approval | **34** | परेषां चेतांसि प्रतिदिवसमाराध्य बहु हा | Heart, why work every day to win the favor of others? |
-| Knowing better and doing it anyway | **21** | विजानन्तोप्येते वयमिह विपज्जालजटिला- | We know full well and still do not let go: how deep delusion runs |
+| Knowing better and doing it anyway | **21** | विजानन्तोप्येते वयमिह विपज्जालजटिला- / न्न मुञ्चामः कामानहह गहनो मोहमहिमा॥ (both lines) | We know full well, caught in a net of troubles, and still do not let go of desires: how deep delusion runs |
 | Clinging to wishes you never even had | **108** | वाञ्छामात्रपरिग्रहाण्यपि परं त्यक्तुं न शक्ता वयम्॥ | We cannot give up even what we hold only in wishing |
 | A gift that turns to pride | **90** | ज्ञानं सतां मानमदादिनाशनं / केषाञ्चिदेतन्मदमानकारणम्। | Knowledge ends pride in the good and breeds it in some |
-| Age and the wish that does not age | **14** | गात्राणि शिथिलायन्ते तृष्णैका तरुणायते॥ | The limbs grow slack; craving alone grows young |
+| Fear in every good thing | **35** | सर्वं वस्तु भयान्वितं भुवि नृणां वैराग्यमेवाभयम्॥ | Everything carries fear; detachment alone is fearless |
 | Small upsets | **83** | शफरीस्फुरितेनाब्धेः क्षुब्धता जातु जायते॥ | Does the ocean stir because a little fish leaps? |
 
 ## Proposed guide lines
 
 The text is in the Reading Room, so a verse is offered as guidance only with a `Guide: yes` line. The lines below
-carry one; this is a proposal for the owner to trim. Each is print-checked, carries no caution, and reads well alone.
+carry one (twelve after the stage-5 review, 2026-11-22); this is a proposal for the owner to trim. Each is print-checked, carries no caution, and reads well alone.
 
 | Verse | Why |
 |---|---|
 | 12 | Craving outlasts us: said without despair, as a wry observation |
-| 14 | The same thought in two lines, easy to remember |
-| 16 | Letting go by choice brings peace; a gentle counsel on change |
 | 21 | Knowing better and still holding on: honest about habit |
 | 31 | Pride in a little knowledge; useful for anyone, about oneself |
 | 34 | Chasing approval, and peace found within |
@@ -111,19 +108,29 @@ carry one; this is a proposal for the owner to trim. Each is print-checked, carr
 | 58 | The mind told to settle and be at peace now |
 | 63 | Plain ethics, said to be common to all scriptures |
 | 83 | A great mind is not moved by small things |
-| 88 | Act on what matters while you are able |
 | 90 | Knowledge and solitude help the right person and harm the wrong one |
 | 108 | We cling even to what we never had |
 
-Left out on purpose: the time and impermanence verses that call life or the body worthless (3, 105, 106, 107, 111), which
-are marked "Do not use in groups", and the verses on old age (9, 112) and Time (37 to 39, 71), which can wound someone who is
-ageing, ill or grieving even though they carry no caution. They stay in the Reading Room for one's own reading.
+Left out on purpose:
+- The verses marked "Do not use in groups" for despair (3, 87, 96, 105 to 107, 109 to 111), among them 109 (old age a
+  tigress, life leaking away) and 110 (Fate destroys the best of people in a moment), which can wound someone grieving.
+- 14 (the body grows slack, craving grows young) and the other old-age verses (9, 112): to someone old or ill they read
+  as a verdict on their body.
+- 16 (pleasures given up by choice bring peace): to a bereaved person it says they suffer for not letting go first.
+- 88 (strive while the body is sound; no digging a well once the house is burning): to someone ill or old it says it is
+  too late. It is out of Index A for the same reason.
+- The verses on Time (37 to 39, 71), which carry no caution but are hard on anyone grieving.
+
+They stay in the Reading Room for one's own reading.
 
 ## Do not use in groups
 
 The verse files mark every such verse with a "Do not use in groups" line and the reason.
 
-Verses 3, 105, 106, 107 and 111 (despair: they say life holds no happiness), 96 (welcomes death; Kashi), 11, 20, 27, 60, 62 and 106 (women and the body), 56 (caste names as labels), 81 (dismisses Vedic ritual), 22 (calls a person wicked; private counsel only), and the Shiva devotion verses (32, 42, 43, 49, 72, 75, 91, 93, 97, 99, 100, 113: religion-specific).
+Verses 3, 87, 105, 106, 107, 109, 110 and 111 (despair: they say life holds no happiness, bid farewell to life, or show old
+age and fate as pure loss), 96 (welcomes death; Kashi), 11, 20, 27, 48, 60, 62, 66, 67, 92, 104 and 106 (women and the body),
+56 (caste names as labels), 81 (dismisses Vedic ritual), 22 (calls the newly rich wicked: an insult), and the Shiva
+devotion verses (32, 42, 43, 49, 72, 75, 91, 93, 97, 99, 100, 113: religion-specific).
 
 ## Sources and verification
 
@@ -135,10 +142,10 @@ Verses 3, 105, 106, 107 and 111 (despair: they say life holds no happiness), 96 
 
 Not used: Kosambi's 1948 critical edition (its copyright status is unclear), Sanskrit Wikisource and GRETIL.
 
-**Result (2026-11-22):** 113 verses; print-checked 99 (the two reads agree letter for letter), witness-checked 10 (the
-reads differed and the 1899 print settles the stored reading), doubtful 4 (51, 55, 93, 95). Against the 1899 print, 67
-verses agree and 42 carry a recorded variant, the base reading kept (listed in each verse's Check line). Every line
-passes the meter check.
+**Result (2026-11-22, after the stage-5 review):** 113 verses; print-checked 99, witness-checked 13, doubtful 1 (93). Against the 1899 print, 67
+verses agree and 42 carry a recorded variant, the base reading kept (listed in each verse's Check line). `tools/check_meter.py`
+finds no line with a syllable count outside the common meters; it counts syllables only and does not check light and
+heavy syllables, so the meter points in the log below were checked by hand.
 
 ## Corrections log
 
@@ -158,10 +165,10 @@ passes the meter check.
 | 73 | सम्मानिताः | सन्मानिताः | the print has न्म; stored सन्मानिताः (reader A corrected) | witness-checked |
 | 78 | मत्वाबुधा | मत्वानुधा[?] | the 1899 print reads मत्वा बुधा | witness-checked |
 | 98 | मृदमिव | मृदामिव | the scan may show मृदामिव, which breaks the harini meter; the 1899 print reads मृदमिव, stored so | witness-checked |
-| 51 | विमृशा-न्न | विमृश-न्न | the 1899 print reads विमृशन्; Telang's footnote lists विमृशन् as other manuscripts' reading, which supports विमृशा; not settled by a second print | doubtful |
-| 55 | द्विजहुतहुत | द्विजहूतहुत[?] | the 1899 print reads द्विजमुखहुत; stored reader A's reading | doubtful |
-| 93 | प्रभः | प्रश्नः[?] | the 1899 print also looks like प्रश्नः[?]; stored प्रश्नः, the word unclear in both prints; our meaning says so | doubtful |
-| 95 | हरशिर, दुःखासिका | हराशिर, दुःस्वासिका | the 1899 print reads हरशिर and दुःखासिका, stored so; Telang's scan may show हरा | doubtful |
+| 51 | विमृशा-न्न | विमृश-न्न | after review, the upright stroke is श's own stem: the print reads विमृश-न्न; Telang's footnote LI(c) gives his text as विमृशन् and manuscript A's as विमृश्यन्नविरतम्, and the 1899 print reads विमृशन्; stored विमृश-न्न (reader A corrected) | witness-checked |
+| 55 | द्विजहुतहुत | द्विजहूतहुत[?] | the stage-5 reviewer reads द्विजहुतहुत, and the sragdhara meter needs a light 10th syllable, which rules out हूत; the 1899 print's द्विजमुखहुत is recorded as a variant | print-checked |
+| 93 | प्रभः | प्रश्नः[?] | the 1899 print also looks like प्रश्नः[?]; stored प्रश्नः, but the sragdhara meter rules it out (syllable 19, क, must be light, and प्र after it makes it heavy); the stage-5 reviewer reads मग्नः (absorbed) uncertainly in the text and footnote XCIII; unsettled, and our meaning says so | doubtful |
+| 95 | हरशिर, दुःखासिका | हराशिर, दुःस्वासिका | the sragdhara meter needs a light 12th syllable, so हरा is impossible; in this type ख looks like स्व, and दुःस्वासिका is not a word; the 1899 print reads हरशिर and दुःखासिका | witness-checked |
 
 - **Witness readings worth a second look** although both reads agree on Telang: 59 (1899: वित्तव्याध्य, "the disease of
   wealth", for चित्तव्याध्य), 67 (ज्वलज्ज्वाला for ज्वरजाला), 95 (चुम्बिनीवच्छटायां for चुम्बिनीविच्छटायां). Telang's
@@ -169,3 +176,8 @@ passes the meter check.
 - **Kept as printed:** the print writes no avagraha (कोपि, मोहोस्माकं), spells some words its own way (पत्त्र in 36,
   बहु हा in 34, यो यं in 46), and splits words over lines with a hyphen; all kept.
 - Verse 27, printed on four short lines, is stored as two half-verses.
+- **2026-11-22, stage-5 review.** Verse 58: both reads gave उपैहि; the reviewer read उपेहि (one stroke over प). A fresh
+  reader given only a crop of that word read उपैहि, two strokes with a clear gap between them (high confidence), so उपैहि
+  is kept as printed, though the grammar needs उपेहि; the 1899 print also reads उपैहि; status lowered to witness-checked.
+  Meanings of 25, 47, 55, 63, 73, 87 and 95 corrected; cautions added to 48, 66, 67, 87, 92, 104, 109 and 110, and 22
+  relabeled as an insult; Guide: yes removed from 14, 16 and 88.
