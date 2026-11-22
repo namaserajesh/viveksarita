@@ -15,7 +15,7 @@ not a treatise: it is neither Niti (its companion, the Niti Shataka, belongs the
 verses turn to Brahman and to Shiva. A `kavya` group keeps it apart from both and leaves room for other poem
 collections.
 
-## Introduction (draft for the owner to read and correct)
+## Introduction (approved by Rajesh Namase, 2026-11-22)
 
 Preview builds show this draft on the text's Reading Room page, marked as a draft; it goes live only once approved.
 
