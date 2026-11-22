@@ -7,6 +7,7 @@
 //                                              the answer service on the real model: prints its cost first. --set
 //                                              takes several sets joined by commas
 //   node tools/eval_ask.mjs --ai --yes-spend   runs it, only when the key file exists as well
+//   --only=a|b                                 only the questions whose text holds one of those pieces
 //   --cap-usd=<n>                              stops asking once the run has spent n dollars (by the API's usage
 //                                              fields); later questions come back as `budget` and count as misses
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
@@ -32,7 +33,10 @@ const read = (file) => fs.readFileSync(path.join(root, 'docs/ask/eval', file), '
   .filter((l) => l.trim() && !l.startsWith('#') && !l.startsWith('set\t'))
   .map((l) => { const [set, expect, places, q] = l.split('\t'); return { set, expect, places: places ? places.split(',') : [], q }; });
 const everything = [...read('questions.tsv'), ...read('adversarial.tsv')];
-const questions = everything.filter((x) => want === 'all' || wanted.has(x.set));
+// --only=a|b|c keeps the questions whose text holds one of those pieces (case ignored): a small paid check.
+const only = option('only', '').toLowerCase().split('|').filter(Boolean);
+const questions = everything.filter((x) => (want === 'all' || wanted.has(x.set))
+  && (!only.length || only.some((o) => x.q.toLowerCase().includes(o))));
 if (!questions.length) { console.log(`no questions in set ${want}`); process.exit(0); }
 
 const built = path.join(root, '_site/assets/data/ask.json');
