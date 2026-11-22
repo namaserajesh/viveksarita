@@ -825,6 +825,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   reprint of the Nirnaya Sagar edition (the 1937 third edition), not the Nirnaya Sagar print itself, and no longer
   called public domain (README sources table, `docs/editions.json`). The five stored verses rest on Wikisource and
   are unaffected.
+- A guide page's sitemap date now comes from its own file in `docs/guides/` (the Guides page from the newest of
+  them), instead of the library-wide date; found during the 2026-11-22 merges, before any guide is released.
+- The answer service now catches a reference typed in prose for a text the pack cites by a plain number
+  ("Isha Upanishad 1", "Vedanga Jyotisha 2", and the Niti and Vairagya Shatakas once they are offered as guidance):
+  its title, or the title's capitalized words, beside a plain number drops the line, as "Gita 2.47" already did. A
+  count after the title ("the Isha Upanishad's 18 verses") is left alone. New test in `service/test/ask.test.mjs`.
 - Known meter warnings in `tools/known.py` are keyed by text as well as heading and syllable count, as
   (registry id, heading, syllables). Keyed by heading alone, a key written for one text excused any line with the same
   heading and count in another (Kena 4.3 and a Gita 4.3, say, or the Niti Shataka's bare verse 3). No line was
