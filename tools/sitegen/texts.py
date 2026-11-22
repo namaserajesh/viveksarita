@@ -14,6 +14,7 @@ production never links to or exposes it). `TEXTS` lists the texts this build sho
 import collections
 import importlib.util
 import os
+import re
 
 _spec = importlib.util.spec_from_file_location('registry', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'registry.py'))
 registry = importlib.util.module_from_spec(_spec)
@@ -66,19 +67,19 @@ def introduction(text_id):
     paras, cur, draft, inside = [], [], False, False
     with open(path, encoding='utf-8') as f:
         for line in f:
-            line = line.rstrip('\n')
-            if line.startswith('## '):
+            line = line.rstrip()
+            if re.match(r'#{1,6} ', line):
                 if inside:
-                    break
-                inside = line == '## Introduction' or line.startswith('## Introduction (')
-                draft = inside and '(draft' in line
+                    break          # any heading ends the section, a ### subheading included
+                inside = re.match(r'## Introduction\b', line) is not None
+                draft = inside and re.search(r'\bdraft\b', line, re.I) is not None
                 continue
-            if not inside or not line.startswith('>'):
+            if not inside:
                 continue
-            body = line[1:].strip()
+            body = line[1:].strip() if line.startswith('>') else ''
             if body:
                 cur.append(body)
-            elif cur:
+            elif cur:              # a bare `>`, a blank line or any other line ends the paragraph
                 paras.append(' '.join(cur))
                 cur = []
     if cur:
