@@ -1,6 +1,6 @@
 # Rigveda: a selection
 
-12 verses from 7 hymns. Sanskrit: Sanskrit Wikisource hymn pages (one per hymn, revisions listed in `README.md`), unaccented text as given there. English: our own meanings. Quote the Sanskrit with the reference (mandala.hymn.verse); give our meaning in plain English.
+19 verses from 8 hymns. Sanskrit: Sanskrit Wikisource hymn pages (one per hymn, revisions listed in `README.md`), unaccented text as given there. English: our own meanings. Quote the Sanskrit with the reference (mandala.hymn.verse); give our meaning in plain English.
 
 ## Rigveda 1.89.1
 आ नो भद्राः क्रतवो यन्तु विश्वतोऽदब्धासो अपरीतास उद्भिदः ।  
@@ -86,6 +86,69 @@ Status: witness-checked
 Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; Sayana-commentary text on the same Wikisource page: agrees. Meaning compared with Griffith 10.117.6.
 
 **Do not use in groups:** "it will be his death" turns the line into a curse once it points at anyone; keep it as private counsel on sharing.
+
+## Rigveda 10.129.1
+नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्।  
+किमावरीवः कुह कस्य शर्मन्नम्भः किमासीद्गहनं गभीरम्॥१॥  
+
+EN (ours): Then there was neither what is not nor what is; there was no realm of air and no sky beyond it. What covered it all, and where, and in whose keeping? Was there water, deep beyond measure?
+
+Status: witness-checked  
+Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; Sayana-commentary text on the same Wikisource page: agrees. Meaning compared with Griffith 10.129.1. The hymn's opening words (नासदासीत्, "there was not the non-existent") give it its name, the Nasadiya hymn.
+
+## Rigveda 10.129.2
+न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः।  
+आनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किं चनास॥२॥  
+
+EN (ours): There was no death then, and no deathlessness; no sign set night apart from day. That One breathed without wind, by its own power; apart from it there was nothing at all.
+
+Status: witness-checked  
+Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; Sayana-commentary text on the same Wikisource page: agrees apart from word division. Meaning compared with Griffith 10.129.2.
+
+## Rigveda 10.129.3
+तम आसीत्तमसा गूळ्हमग्रेऽप्रकेतं सलिलं सर्वमा इदम्।  
+तुच्छ्येनाभ्वपिहितं यदासीत्तपसस्तन्महिनाजायतैकम्॥३॥  
+
+EN (ours): At first darkness lay hidden in darkness; all this was water without a mark. What was coming to be lay covered by the void; that One was born by the power of heat (तपस्, inner fervor).
+
+Status: witness-checked  
+Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; Sayana-commentary text on the same Wikisource page: agrees apart from word division. Meaning compared with Griffith 10.129.3.
+
+## Rigveda 10.129.4
+कामस्तदग्रे समवर्तताधि मनसो रेतः प्रथमं यदासीत्।  
+सतो बन्धुमसति निरविन्दन् हृदि प्रतीष्या कवयो मनीषा॥४॥  
+
+EN (ours): In the beginning desire arose in it, the first seed of mind. Searching in their hearts with wisdom, the poets found the bond of what is in what is not.
+
+Status: witness-checked  
+Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; Sayana-commentary text on the same Wikisource page: agrees apart from word division. Meaning compared with Griffith 10.129.4.
+
+## Rigveda 10.129.5
+तिरश्चीनो विततो रश्मिरेषामधः स्विदासी३दुपरि स्विदासी३त्।  
+रेतोधा आसन्महिमान आसन्त्स्वधा अवस्तात्प्रयतिः परस्तात्॥५॥  
+
+EN (ours): Their cord was stretched across: was there a below? was there an above? There were bearers of seed and there were great powers, inherent force below and impulse above.
+
+Status: witness-checked  
+Check: GRETIL Rigveda (Aufrecht) and the Sayana-commentary text on the same Wikisource page: agree apart from word division, except that both write आसन्स्वधा, where the base writes आसन्त्स्वधा: the optional t that may be inserted between a final n and a following s, a spelling of the same words; the base reading is kept. Meaning compared with Griffith 10.129.5. The sign ३ after स्विदासी marks a drawn-out vowel, the tone of a question; it is part of the text.
+
+## Rigveda 10.129.6
+को अद्धा वेद क इह प्र वोचत्कुत आजाता कुत इयं विसृष्टिः।  
+अर्वाग्देवा अस्य विसर्जनेनाथा को वेद यत आबभूव॥६॥  
+
+EN (ours): Who truly knows? Who here can declare it: where it was born from, where this creation came from? The gods came later than its making, so who knows from where it arose?
+
+Status: witness-checked  
+Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; Sayana-commentary text on the same Wikisource page: agrees apart from word division. Meaning compared with Griffith 10.129.6. This verse and the next are the hymn's doubt: the poet asks who could know how the world began, and does not answer.
+
+## Rigveda 10.129.7
+इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न।  
+यो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद॥७॥  
+
+EN (ours): Where this creation came from, whether it was made or was not made: the one who watches over it in the highest heaven surely knows, or perhaps he does not know.
+
+Status: witness-checked  
+Check: GRETIL Rigveda (Aufrecht) and the Sayana-commentary text on the same Wikisource page: agree apart from word division, except that both write व्योमन्सो, where the base writes व्योमन्त्सो: the optional t that may be inserted between a final n and a following s, a spelling of the same words; the base reading is kept. Meaning compared with Griffith 10.129.7. Sayana's commentary on the same page names the hymn's subject as the Supreme Self (परमात्मा), the maker of all; the verse itself leaves open whether even the overseer knows.
 
 ## Rigveda 10.191.2
 सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् ।  

@@ -13,7 +13,7 @@ feature among several (Rajesh Namase, 2026-11-15: life guidance is the main aim)
 library of Indian and world wisdom. Four texts are stored
 in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with five
 selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, Vedic and Upanishad
-lines, and short passages from the Arthashastra and the Yoga Vasistha. That is 3,587 verse blocks in
+lines, and short passages from the Arthashastra and the Yoga Vasistha. That is 3,596 verse blocks in
 Sanskrit checked against independent witnesses, with our own one-line English meanings and situation indexes
 (the 15 blocks added on 2026-11-16 included). Since 2026-11-20 it also holds its first Marathi text, a pilot of
 100 ovis from Samarth Ramdas's Dasbodh, checked against two prints, whose meanings wait for a second reader. Short
@@ -33,7 +33,7 @@ scriptures/         texts verse by verse (full texts and selections)
   ramayana/         a selection: the Kachchit sarga, Maricha, Vibhishana, the refuge council (323)
   vedanta/          yoga-vasistha (5, a selection)
   marathi-saints/   dasbodh (100, a pilot selection, in Marathi)
-  vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads, Vedanga Jyotisha (45)
+  vedic/            a selection: Rigveda, Atharvaveda, Yajurveda, Aitareya Brahmana, Upanishads, Vedanga Jyotisha (54)
 sayings/            short lines, one file per tradition (saints, proverbs, Greek, Stoic, Chinese, Thirukkural, Rahim, Kabir...)
 words/              uncommon English words
 docs/               the graph (graph.json, diagrams in README.md), chapter data, and the site's tables:
