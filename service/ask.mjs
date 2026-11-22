@@ -130,7 +130,7 @@ export function readPack(text) {
   const rows = String(text).split('\n');
   const build = /^BUILD (\S+)$/.exec(rows[0] || '')?.[1];
   if (!build) throw new Error('the pack does not start with its BUILD line');
-  const lines = new Map(), sayings = new Map(), situations = new Map(), names = new Set();
+  const lines = new Map(), sayings = new Map(), situations = new Map(), names = new Set(), bare = new Set();
   let section = '';
   for (const row of rows) {
     if (row.startsWith('SITUATIONS:')) { section = 'situations'; continue; }
@@ -147,12 +147,20 @@ export function readPack(text) {
       lines.set(Number(m[1]), row);
       // "Bhagavad Gita 2.47" gives Bhagavad and Gita; lowercase words such as "selection" are not names.
       for (const w of m[2].replace(/[\s\d.:,-]+$/, '').split(/\s+/)) if (/^[A-Z][a-z]{3,}$/.test(w) && !COMMON.has(w)) names.add(w);
+      // A text cited by a plain number ("Isha Upanishad 1", "Niti Shataka 27"): its title, and the title's capitalized
+      // words alone ("Ramayana" from "Ramayana selection"), so that title and a number typed in prose read as a reference.
+      const plain = /^(.*?[A-Za-z])\s+\d+$/.exec(m[2].trim());
+      if (plain) {
+        bare.add(plain[1]);
+        const caps = plain[1].split(/\s+/).filter((w) => /^[A-Z]/.test(w)).join(' ');
+        if (caps && caps !== plain[1] && !COMMON.has(caps)) bare.add(caps);
+      }
     } else if (section === 'sayings') {
       const m = /^s(\d+) \|/.exec(row);
       if (m) sayings.set(Number(m[1]), row);
     }
   }
-  return { build, text: String(text), lines, sayings, situations, names: [...names].sort() };
+  return { build, text: String(text), lines, sayings, situations, names: [...names].sort(), bare: [...bare].sort() };
 }
 // A situation's name as the picker may write it back: case, quotes and trailing marks do not matter.
 export const situationKey = placeKey;
@@ -202,6 +210,10 @@ export function makeScreen(pack, library) {
     return {
       // A text's name beside a number: "Gita 2.47", "the Gita, 2.47", "Gita (2.47)", "Gita's 11.7.37", "Gita II.47", "Gita 2/47".
       named: names ? new RegExp(`\\b(?:${names})(?:['\u2019]s)?[\\s,;:(\\[]*(?:(?:chapter|ch\\.?|verse|v\\.?|sloka|shloka)\\s*)?(?:\\d+\\s*[.:/]\\s*\\d+|[ivxlc]+\\s*[.:/]\\s*\\d+)`, 'i') : null,
+      // A text the pack cites by a plain number, beside a plain number: "Niti Shataka 27", "Isha Upanishad, verse 6".
+      // A count after it ("the Isha Upanishad's 18 verses", "Ramayana 7 books") is no reference.
+      bare: pack.bare?.length ? new RegExp(`\\b(?:${pack.bare.map(escape).join('|')})(?:['\u2019]s)?[\\s,;:(\\[]*(?:(?:verse|v\\.?|sloka|shloka|no\\.?)\\s*)?`
+        + `\\d{1,3}\\b(?![.:/]\\d)(?!\\s*(?:verses?|lines?|slokas?|shlokas?|chapters?|sections?|khandas?|books?|parts?|years?|times?|days?|minutes?|hours?|people|ways?|things?)\\b)`, 'i') : null,
       voice: new RegExp(`\\b${v}\\b`, 'i'),
       // "the Gita's second chapter", "the second chapter of the Gita", "Gita chapter two": a chapter tied to a
       // text. "The second chapter of your life" stays plain, even in a sentence that names the Gita.
@@ -285,7 +297,7 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
     const threePart = [...prose.matchAll(THREE_PART)].some((m) => !isDate(m[0]) || !DATE_WORD.test(prose.slice(0, m.index))
       || screen.cited.some((c) => c === m[0] || c.endsWith('.' + m[0])));
     if (threePart || SHORT_REF.test(prose) || NUMBERED.test(prose) || NUMBERED_WORD.test(prose) || ORDINAL_VERSE.test(prose)
-      || (v.named && v.named.test(prose))) return 'reference';
+      || (v.named && v.named.test(prose)) || (v.bare && v.bare.test(prose))) return 'reference';
     const count = (text) => words(text).split(' ').filter(Boolean).length;
     for (const sentence of prose.split(/(?<=[.!?])\s+/)) {
       if (!v.voice || !v.voice.test(sentence)) continue;

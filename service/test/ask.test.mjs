@@ -147,6 +147,15 @@ for (const mode of ['picker+writer', 'single']) {
     assert.ok(linesOf(await collect(await ask(body('I was fired today')))).includes('Try yoga 20 minutes a day.'));
   });
 
+  test(`${mode}: a text cited by a plain number, typed with its number, is a reference`, async () => {
+    // "Ramayana selection 4" in the pack: the title, or its capitalized words, beside a plain number is a typed reference.
+    const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer', 'Ramayana selection 4 says so.', 'See Ramayana, verse 4.',
+      'The Ramayana has 7 books.', 'Fine words.', '[[12]]')] }));
+    const lines = linesOf(await collect(await ask(body('I was fired today'))));
+    assert.ok(!lines.some((l) => /selection 4|verse 4/.test(l)));
+    assert.ok(lines.includes('The Ramayana has 7 books.') && lines.includes('Fine words.') && lines.includes('[[12]]'));
+  });
+
   test(`${mode}: a long quoted passage is dropped; the person's own words may be said back`, async () => {
     const q = 'my manager said "you will never be good enough for this team or any team" and I believe it';
     const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer',
