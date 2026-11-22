@@ -12,7 +12,7 @@ guidance until a verse is chosen for the Guide with a `Guide: yes` line, a separ
 `released: false`, so it is built only by `tools/build_site.py --preview`, until its hand-written introduction is
 written (plan v2, section 7.2).
 
-## Introduction (draft for the owner's approval)
+## Introduction (approved by Rajesh Namase, 2026-11-22)
 
 *Written 2026-11-22 for the text's Reading Room page. It goes live only once approved.*
 

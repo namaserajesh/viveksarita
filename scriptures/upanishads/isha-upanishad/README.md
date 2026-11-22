@@ -17,7 +17,7 @@ stay where they are, as the guide-layer copies; the verses here are separate blo
 no citation changes. The words agree; the spelling differs where the selection kept its earlier form (यत्किञ्च,
 ईशा वास्यम्) and this text follows the print (यत्किंच, ईशावास्यम्).
 
-## Introduction (draft for the owner's approval)
+## Introduction (approved by Rajesh Namase, 2026-11-22)
 
 *Written 2026-11-22 for the text's Reading Room page. It goes live only once approved.*
 

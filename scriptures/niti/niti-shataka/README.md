@@ -9,7 +9,7 @@ English meaning. Built 2026-11-22 (Rajesh Namase, 2026-11-22: his Mama's sources
 layer a verse is offered as guidance only when its block carries `Guide: yes`; the 23 such lines are a proposal for the
 owner to trim (see "Proposed guide lines").
 
-## Introduction (draft for the owner's approval)
+## Introduction (approved by Rajesh Namase, 2026-11-22)
 
 *Written 2026-11-22 for the text's Reading Room page, where preview builds show it as a draft. It goes live only once approved.*
 
