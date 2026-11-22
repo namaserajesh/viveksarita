@@ -520,7 +520,7 @@ Check: agrees with the critical edition.
 प्रोक्षितानां प्रमृष्टानां राज्ञां पशुपतेर्गृहे ।  
 पशूनामिव का प्रीतिर्जीविते भरतर्षभ ॥2.14.17॥  
 
-EN (ours): The king worships Kapardin (Shiva) at Tandulaprasthaka; for the kings sprinkled and wiped clean in the house of Pashupati, like beasts for sacrifice, what joy is there in life, bull of the Bharatas?
+EN (ours): The king worships Kapardin (Shiva) at Tandulaprasthaka (taken as a place; it may instead mean "with a measure of rice"); for the kings sprinkled and wiped clean in the house of Pashupati, like beasts for sacrifice, what joy is there in life, bull of the Bharatas?
 
 Status: print-checked  
 Check: the other lines differ from the critical edition in wording; base reading kept; line 1 of this block is not in the critical edition (in the CE apparatus); the base, like the Kumbakonam print, marks line 1 with quote marks as an added passage; line 3 corrected from पशूनामिव प्रमृष्टानां राज्ञां पशुपतेर्गृहे (a garbled repeat of line 2, a syllable over the meter) to पशूनामिव का प्रीतिर्जीविते भरतर्षभ from the Kumbakonam print (Sabha 15.24, read twice independently), which the block now matches; it opens as the critical edition's 2.14.17cd does (paśūnām iva kā prītir), so the heading now names the whole of 2.14.17.

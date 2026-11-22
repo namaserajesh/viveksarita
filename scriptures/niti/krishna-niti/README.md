@@ -301,7 +301,8 @@ one invisible joiner character removed (8.72.65). The base's spelling खङ्�
 - 15 blocks are wholly outside the critical edition (headed "Not in the critical edition"), and 16 more contain a line
   outside it; each says so. **Stricter reading applied:** a block with even one line outside the critical edition's
   main text (an apparatus line, a line with no counterpart, or a line the base itself puts in quote marks as added) is
-  `single-source`, since on the line the lower status wins (scriptures/README.md). The first build kept such blocks at
+  `single-source`, since on the line the lower status wins (scriptures/README.md), unless a print read twice is its
+  witness, which makes it `print-checked` (Print check, 2026-11-22). The first build kept such blocks at
   `witness-checked`; on 2026-11-15 the same reading was applied to it: 13 first-build blocks with an apparatus-only
   line became `single-source`, and the 8.49.50ab block was split so its critical-text line keeps `witness-checked`.
 - Presentation changes, as in the first build: danda marks normalized (a `।` added after a half-verse line where the
@@ -312,10 +313,10 @@ one invisible joiner character removed (8.72.65). The base's spelling खङ्�
   (vulgate 5.29.5) and one withdrawn (vulgate 2.17.5, which rested on Ganguli alone and is now `doubtful`).
 - 104 blocks carry a do-not-use line (98 from stage 4, 6 added at the review, one of them the first-half flag on 5.29.25), and Index A has 23 rows and Index B 11
   from these files (stage 4, below, and the review).
-- Both checkers end at 0 problems; no meter flag on the new lines. Two lines pass the meter check only because their
+- Both checkers end at 0 problems; no meter flag on the new lines. One line passes the meter check only because its
   count happens to fit another meter: 5.29.13cd+14ab (vulgate 5.29.15) line 3 (13 syllables, a tristubh quarter two over, with तथा, which the
-  critical edition lacks) and 2.14.17ab line 3 (17 syllables; the block was `doubtful`, and its line 3 was corrected from the Kumbakonam print on
-  2026-11-22, when the block became 2.14.17).
+  critical edition lacks). 2.14.17ab line 3 (17 syllables) was the second until its line 3 was corrected from the Kumbakonam
+  print on 2026-11-22, when the block became 2.14.17 and the line came to 16 syllables.
 
 **Meanings, second build (stage 3, 2026-11-15).** All 274 blocks now carry an `EN (ours):` line, written from the
 stored Sanskrit of that block in one or two sentences; unlike the first build, a meaning opens with the speaker ("Krishna

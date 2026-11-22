@@ -733,7 +733,7 @@ Check: not in the critical edition (it is in the CE apparatus as an added passag
 ततोऽस्य पादावभिवाद्य पश्चा  
 च्छ्रेयो ब्रूयात्सान्त्वयुक्तं हितं च ॥8.49.70॥  
 
-EN (ours): When this Pandava, the king of dharma, has received this improper word from you, and then what is proper, bow at his feet and speak gentle, kind and soothing words.
+EN (ours): When this king of dharma, Pandava, has received this improper word from you, and then what is proper, bow at his feet and speak gentle, kind and soothing words.
 
 Status: print-checked  
 Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected यदा ह्यं -> यदा ह्ययं (a dropped syllable) and सत्वत्तोऽयुक्तं -> स्त्वत्तोऽयुक्तं (धर्मराजस्त्वत्तो split at the line break) from the Kumbakonam print (Karna 72.87, read twice independently), which the block now matches; both fixes give each line its 11 syllables, which the meter check had flagged; the Bombay 1901 print reads वधं ह्ययं पाण्डव धर्मराजस्त्वत्तोऽयुक्तं वेत्स्यते चैवमेषः, close to the critical edition, whose first line says this 'killing' of the king will be understood as coming from Arjuna.
