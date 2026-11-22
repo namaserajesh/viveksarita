@@ -5,6 +5,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Guides, the hand-written article layer of plan v2 section 7.2 (Rajesh Namase, 2026-11-16: "One issue = one blog
+  post with detailed explanation"; one at a time, each checked against its verses by a second reader and read by the
+  owner, never generated in bulk). A guide is `docs/guides/<slug>.md`: a small header (title, description, the
+  situations and topics it answers, the verses it cites, `released`) and a body of headings, paragraphs, lists and
+  `[[reference]]` lines. `tools/sitegen/guides.py` builds each at `guides/<slug>/` with the site's own bands, and sets
+  every cited verse as the card an answer quotes a line in, its original, meaning, names and check record read from the
+  library's data, so nothing of a verse is typed into an article. The builder refuses a guide that cites a line unfit for
+  guidance, under a caution label or not checked against a second source or a print; that types in eight words of a
+  cited meaning; that names a person, uses a dash, a stock phrase or a "not X, but Y" turn; whose links point at
+  anything its header does not list; or whose prose is outside 900 to 1,400 words. A guide marked `released: false` is
+  built only by `--preview`, as an unreleased text is; the section's index, the footer link and the "A longer read" line
+  under a situation or a topic's advice appear only while some guide is shown, so the public build is unchanged until
+  the first release. `--hold-guide SLUG` builds as if a guide were unreleased. `tools/check_site.py` checks, from the
+  files and the graph alone, that every cited verse is guide-eligible and no Devanagari is typed in; that no unreleased
+  or held guide has a page or leaves its address or title in `_site` or in the release-flag test's public build (which
+  now holds back a released guide too, once one exists); that the preview build sets each cited verse's meaning and
+  original; and it proves each of the builder's refusals on altered copies of a guide.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without

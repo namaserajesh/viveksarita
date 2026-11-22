@@ -299,6 +299,21 @@ the search for a point, then "What is drawn" (the filters for points and ties, a
 outside. The chosen point's card stands over the picture's right side and scrolls inside itself. A round
 button fills the screen through the browser's own full-screen mode where it has one. On a narrow screen the
 same parts stack: the search and the two folds, the picture, then the chosen point's card.
+## Guides
+
+Plan v2 section 7.2, the editorial knowledge layer (Rajesh Namase, 2026-11-16: "One issue = one blog post with
+detailed explanation"). A guide is one common trouble, written by hand in `docs/guides/<slug>.md` and built by
+`tools/sitegen/guides.py`; the file's header and body rules are in that module's docstring.
+
+| Rule | Why |
+|---|---|
+| Address `guides/<slug>/`, the slug being the file's name; the index is `guides/` | One folder per kind of page, as the other sections; the slug is chosen once and never changes |
+| A guide reads like a hub: the opening band on paper with the title and the description as its lede, then one band per heading with its knot, then "In the library" (its situations, topics and chapters) on the wash, then "Where next" | The parts of a page are bands tied to the thread; the closing lists make every guide a door back into the library |
+| Prose keeps the About pages' reading measure (`.prose`); a cited verse is the card an answer quotes a line in, our meaning first, the original in its quiet box, the check record and the actions | One look for a quoted line wherever it appears |
+| A verse is set by reference (`[[Gita 2.47]]`) from the library's data, and only a line fit for guidance, under no caution label, checked against a second source or a print | The article never carries its own copy of a verse, so a correction to the line reaches the guide at the next build |
+| Unreleased guides are built only in a preview build; the index, the footer's "Guides" and the "A longer read" line under a situation or a topic's advice exist only while a guide is shown | The release flag of section 4.5, mirrored: production never links to an unreleased page |
+| No byline and no person named; no medical, legal or financial advice beyond pointing to a counselor or a doctor when a weight lasts | The site names no author, and a guide is reading, not a consultation |
+
 ## Painted covers
 
 Rajesh Namase, 2026-11-20, after seeing a painted and a drawn shelf side by side on the real page: painted.
