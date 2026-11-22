@@ -26,8 +26,7 @@
    "layer": "guide",
    "released": true,
    "editions": [
-    "gita-gita-dataset",
-    "anandashram-gita-1901"
+    "gita-gita-dataset"
    ],
    "cover": {
     "master": "gita2",

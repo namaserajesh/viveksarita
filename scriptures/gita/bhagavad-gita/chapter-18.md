@@ -561,14 +561,13 @@ EN (ours): This should never be told to one without austerity, to one without de
 Status: witness-checked
 
 ## 18.68
-य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति।  
+य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति।  
 भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः॥18.68॥  
 
 EN (ours): Whoever teaches this supreme secret to my devotees, with supreme devotion to me, will without doubt come to me.
 
 Status: print-checked  
-Edition: anandashram-gita-1901  
-Check: base the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, printed p. 513, scan leaf 515): य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति, भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः, with no note of another Shridhara reading. Corrected on 2026-11-22 from the dataset's इमं to इदं, the reading the Gita Press commentary e-text (Swami Ramsukhdas) quotes, य इदं परमं गुह्यम्, under the README's rule that the Gita Press reading wins. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 539, leaf 555) and the 1910 Vani Vilas print (`wg1067`, p. 564) read य इमं, as Shankara's commentary does (य इमं यथोक्तं); GRETIL reads इदं. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Meaning unchanged.
+Check: print the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, printed p. 539, scan leaf 555): agrees, य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति, भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः, with Shankara's commentary glossing य इमं यथोक्तं; page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription) with matching results. Also य इमं: the 1910 Vani Vilas print (`wg1067`, p. 564, leaf 288), read twice. Gita Press witnesses (in copyright, compared only): the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 790, leaf 809, reads य इमं and discusses the word इमम्; the Gita Press print of Swami Ramsukhdas's Sadhaka-sanjivani (archive.org `Ommy_bhagavad-gita-with-sanjeevani-hindi-tika-illustration-by-swami-ramsukh-das-gita-press-gorakhpur`, p. 1149, leaf 1210) quotes य इमं परमं गुह्यम्; each page image read once on 2026-11-22. Recorded variants: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text; file ASS_045, p. 513, leaf 515) and GRETIL read इदं; the Sadhaka-sanjivani e-text in the gita/gita dataset's `commentary.json` reads इदं, a transcription error against its own print. On 2026-11-22 this line was briefly changed to इदं on the strength of that e-text; restored the same day.
 
 ## 18.69
 न च तस्मान्मनुष्येषु कश्चिन्मे प्रियकृत्तमः।  

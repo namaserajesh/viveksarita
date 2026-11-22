@@ -82,13 +82,13 @@ another edition, such as a line re-based on a print, carries one line beside its
 The id must be in `docs/editions.json` and in the text's `editions` list (so the Sources page names it), or
 `tools/build_graph.py` stops. Every build's audit counts verses whose edition is missing; it must be 0. Today the 24
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
-21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`). Gita 18.68 carries one too since 2026-11-22, re-based on the 1901 Anandashrama print (see the Gita README).
+21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
 Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21 and the Gita print checks:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
-| Bhagavad Gita (701 blocks, with the unnumbered 13.0) | 692 | 5 (18.36, 18.37, 18.51 to 18.53: grouped in GRETIL, not compared one to one) | 2 (8.7 and 11.32: every public-domain print read has the other form, and the Gita Press reading is unknown) | 2 (1.8 and 18.68, 2026-11-22) |
+| Bhagavad Gita (701 blocks, with the unnumbered 13.0) | 694 | 5 (18.36, 18.37, 18.51 to 18.53: grouped in GRETIL, not compared one to one) | 0 | 2 (1.8 and 18.68, on the 1896 Anandashrama print, 2026-11-22) |
 | Uddhava Gita | 1,040 | 0 | 0 | 0 |
 | Chanakya Niti | 253 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 50 (the second copy differs and the 1905 print is not yet checked, or the reading is uncertain) | 0 |
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 8 (reading uncertain) | 0 |

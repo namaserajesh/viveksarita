@@ -8,9 +8,10 @@ reference to proper shloka whenever possible to make our points stronger").
 
 **Gita Press (Gorakhpur) is a valid source and our reference edition** (Rajesh Namase, 2026-11-09). Verse
 numbers here follow its count, and where a reading differs between editions, the Gita Press reading wins.
-No free official Gita Press text is online (search on 2026-11-09 found only booksellers). The alternate readings
-listed at the end were checked against public-domain prints on 2026-11-22 (see Print checks); two of them, 8.7 and
-11.32, still need a printed Gita Press copy before use.
+No free official Gita Press text is online, but scans of Gita Press books are on archive.org (found 2026-11-22). They are in
+copyright: use them only as witnesses to compare a reading, and store nothing from them. The alternate readings listed at the
+end were checked on 2026-11-22 against public-domain prints and against the Gita Press print with Jayadayal Goyandka's
+Tattva-vivechani commentary (see Print checks); the stored text agrees with that Gita Press print in all ten.
 
 **Citing chapter 13:** Gita Press leaves Arjuna's opening question unnumbered; ISKCON's Vedabase numbers
 it, so its chapter 13 numbers run one ahead and it also groups verses (Gita Press 13.7 to 13.11,
@@ -94,7 +95,8 @@ present them as one, never as if the verse named those rules.
 | Part | Source | Check |
 |---|---|---|
 | Sanskrit | Open dataset `gita/gita` (GitHub, Unlicense), `data/verse.json`, downloaded 2026-11-09 | Every shloka compared, after Devanagari-to-IAST conversion, with two GRETIL (Göttingen) editions: `sa_bhagavadgItA-comm` (chapters 1 to 17) and `sa_bhagavadgItA-4comm` (all 18) |
-| Prints (public domain) | *Śrīmadbhagavadgītā* with Shankara's commentary and Anandagiri's gloss, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 34, Poona, 1896 (title page: Shaka 1818, 1896 CE), file ASS_034 in archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`; *Śrīmadbhagavadgītā* with Madhusudana Sarasvati's *Gūḍhārthadīpikā* and Shridhara's *Subodhinī*, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 45, Poona, 1901 (title page: Shaka 1823, 1901 CE), file ASS_045 in the same item, which prints Madhusudana's text and notes where the manuscripts of Shridhara's commentary read otherwise; *Works of Sri Sankaracharya* vols. 11 and 12 (Gita bhashya), Vani Vilas Press, Srirangam, 1910, archive.org `wg1066`, `wg1067` | Page images read twice independently on 2026-11-22 for the ten verses once marked doubtful (1.8, 8.7, 11.16, 11.20, 11.21, 11.32, 14.18, 16.4, 16.13, 18.68; the 1910 print for 1.8, 8.7 and 18.68 only). The 1901 print is the base of 18.68 since that day |
+| Gita Press witnesses (in copyright, compared only, nothing stored) | *Śrīmadbhagavadgītā* with Jayadayal Goyandka's *Tattva-vivechanī* Hindi commentary, Gita Press, Gorakhpur, archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; Swami Ramsukhdas, *Sādhaka-sañjīvanī*, Gita Press, archive.org `Ommy_bhagavad-gita-with-sanjeevani-hindi-tika-illustration-by-swami-ramsukh-das-gita-press-gorakhpur` | Page images read once on 2026-11-22 for the ten verses once marked doubtful (Tattva-vivechani pp. 39, 385, 528, 532, 540, 639, 674, 680, 790; Sadhaka-sanjivani p. 1149 for 18.68) |
+| Prints (public domain) | *Śrīmadbhagavadgītā* with Shankara's commentary and Anandagiri's gloss, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 34, Poona, 1896 (title page: Shaka 1818, 1896 CE), file ASS_034 in archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`; *Śrīmadbhagavadgītā* with Madhusudana Sarasvati's *Gūḍhārthadīpikā* and Shridhara's *Subodhinī*, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 45, Poona, 1901 (title page: Shaka 1823, 1901 CE), file ASS_045 in the same item, which prints Madhusudana's text and notes where the manuscripts of Shridhara's commentary read otherwise; *Works of Sri Sankaracharya* vols. 11 and 12 (Gita bhashya), Vani Vilas Press, Srirangam, 1910, archive.org `wg1066`, `wg1067` | Page images read twice independently on 2026-11-22 for the ten verses once marked doubtful (1.8, 8.7, 11.16, 11.20, 11.21, 11.32, 14.18, 16.4, 16.13, 18.68; the 1910 print for 1.8, 8.7 and 18.68 only). 1.8 and 18.68 are print-checked on the 1896 print |
 | English | Our own one-line meanings (`EN (ours):`), written 2026-11-15 from the Sanskrit in each block | Checked against the public-domain translations of K. T. Telang (*Sacred Books of the East* vol. 8, 1882), Edwin Arnold (*The Song Celestial*, 1885, Project Gutenberg) and Annie Besant (1895; English Wikisource text of the 4th edition). A 7-word-run check against all three leaves no distinctive copied run (see the corrections log). Shri Purohit Swami's translation (1935), stored here until 2026-11-15, was removed because it is likely still in copyright in the US |
 
 **Result (2026-11-09):**
@@ -140,9 +142,8 @@ citation would have been off by one.
 
 **Alternate readings** (stored form first; GRETIL reads the second): 1.8 सौमदत्तिस्तथैव च / सौमदत्तिर्जयद्रथः;
 8.7 असंशयम् / असंशयः; 11.16, 11.21, 11.32 त्वां / त्वा; 11.20 रूपमुग्रं तवेदं / रूपमिदं तवोग्रं; 14.18 वृत्तिस्थाः /
-वृत्तस्थाः; 16.4 अभिमानः / अतिमानः; 16.13 इमं / इदं. 18.68 was stored as इमं until 2026-11-22 and now reads इदं, as GRETIL
-does. Settled against public-domain prints on 2026-11-22 (Print checks, below), except 8.7 and 11.32: before quoting either,
-check the reading in a printed Gita Press copy and use that.
+वृत्तस्थाः; 16.4 अभिमानः / अतिमानः; 16.13 इमं / इदं; 18.68 इमं / इदं. Settled on 2026-11-22 (Print checks, below): in all ten the stored
+form is the Gita Press reading.
 
 **Lead for 18.68 (2026-11-15):** the Gita Press commentary of Swami Ramsukhdas (*Sādhaka-Sañjīvanī*, in the
 gita/gita dataset's `commentary.json`) quotes the verse as य इदं परमं गुह्यम्, so the Gita Press print probably
@@ -151,35 +152,42 @@ with our stored reading for 1.8, 8.7, 11.16, 11.20, 11.21, 11.32, 14.18, 16.4 an
 check). The commentary is Gita Press copyright: used as a witness note only, never stored. **Corrected 2026-11-22:** the
 sentence before this one overstated the lead. A search of the commentary e-text (`commentary.json`, Swami Ramsukhdas entries)
 finds the verse words quoted only for 11.21 (त्वां), 14.18 (जघन्यगुणवृत्तिस्था), 16.4 (अभिमानः), 16.13 (इमं) and 18.68 (इदं);
-for 1.8, 8.7, 11.16, 11.20 and 11.32 the commentary does not quote the disputed word, so it says nothing about them.
+for 1.8, 8.7, 11.16, 11.20 and 11.32 the commentary does not quote the disputed word, so it says nothing about them. The
+lead itself was wrong too: the scanned Gita Press print of the same commentary (Sadhaka-sanjivani p. 1149) quotes य इमं परमं
+गुह्यम्, so the e-text's इदं is a transcription error. 18.68 was changed to इदं on that lead earlier on 2026-11-22 and restored
+to इमं the same day after a fresh verifier read the Gita Press prints.
 
 **Print checks (2026-11-22):** the ten verses above were read in three public-domain prints (sources table): the 1896
 Anandashrama print of Shankara's text, the 1901 Anandashrama print of Madhusudana's text, which marks in its footnotes the
 readings of the manuscripts of Shridhara's commentary, and, for 1.8, 8.7 and 18.68, the 1910 Vani Vilas print of Shankara's
-text. Every page image was read twice, by reader A and by reader B in fresh context, each without the other's transcription;
+text. Every public-domain page image was read twice, by reader A and by reader B in fresh context, each without the other's transcription;
 the two reads agree on every verse word and every footnote cited in the Check lines (they differ only on one manuscript siglum
 and some page-number digits, none of which bears on a reading). In the 1896 print a small footnote numeral above त्वा (11.21,
 11.32) or रूप (11.20) can pass for an anusvara at low zoom; both readers read it as a numeral, which its footnote confirms.
-The pattern: the stored readings of 11.16, 11.20, 11.21, 14.18, 16.4 and 16.13 are the readings of Shridhara's text, and
-the Gita Press commentary quotes Shridhara's form wherever it quotes the word at all.
+The Gita Press print with the Tattva-vivechani commentary (sources table) was read once for all ten verses, and agrees with the
+stored text in each. The pattern: the stored readings of 11.16, 11.20, 11.21, 14.18, 16.4 and 16.13 are Shridhara's, while in
+8.7, 11.32 and 18.68 Gita Press keeps a form that Shridhara's text, as the 1901 print reports it, does not have.
+
+**Spelling conventions in print checks:** an anusvara written for a class nasal (समितिंजयः for समितिञ्जयः) counts as a
+spelling convention, not a difference, as does a missing avagraha (सर्वतोनन्तरूपम् for सर्वतोऽनन्तरूपम्). A print that differs
+from the stored line only in such spellings agrees with it.
 
 | Verse | Prints read | Result | Status |
 |---|---|---|---|
-| 1.8 | 1896 p. 11 (तथैव च); 1901 p. 10 (जयद्रथः, Shridhara तथैव च); 1910 p. 5 (जयद्रथः) | Stored reading agrees with the 1896 print | doubtful to print-checked |
-| 8.7 | 1896 p. 261, 1901 p. 265, 1910 p. 236: all असंशयः | No witness for the stored असंशयम्; Gita Press unknown | stays doubtful |
-| 11.16 | 1896 p. 321 (त्वा); 1901 p. 328 (त्वा, Shridhara त्वाम्) | Stored reading is Shridhara's | doubtful to witness-checked |
-| 11.20 | 1896 p. 323 (रूपमिदं तवोग्रं, four manuscripts as stored); 1901 p. 330 (the same, Shridhara as stored) | Stored reading is Shridhara's | doubtful to witness-checked |
-| 11.21 | 1896 p. 324 (त्वा, three manuscripts त्वां); 1901 p. 331 (त्वा, Shridhara त्वाम्) | Stored reading is Shridhara's | doubtful to witness-checked |
-| 11.32 | 1896 p. 329 (त्वा, two manuscripts त्वां); 1901 p. 336 (त्वा; Shridhara's commentary quotes त्वा) | Only a manuscript note for the stored त्वां; Gita Press unknown | stays doubtful |
-| 14.18 | 1896 p. 419 and 1901 p. 396 (वृत्तस्था; Shridhara वृत्तिस्था) | Stored reading is Shridhara's | doubtful to witness-checked |
-| 16.4 | 1896 p. 441 (अतिमान, three manuscripts अभिमान); 1901 p. 422 (अतिमान, Shridhara अभिमान) | Stored reading is Shridhara's | doubtful to witness-checked |
-| 16.13 | 1896 p. 446 and 1901 p. 428 (इदं; Shridhara इमम्) | Stored reading is Shridhara's | doubtful to witness-checked |
-| 18.68 | 1896 p. 539 and 1910 p. 564 (इमं); 1901 p. 513 (इदं, no Shridhara note) | Text changed to इदं, the Gita Press reading by the commentary's quotation; based on the 1901 print | doubtful to print-checked |
+| 1.8 | 1896 p. 11 (तथैव च); 1901 p. 10 (जयद्रथः, Shridhara तथैव च); 1910 p. 5 (जयद्रथः); Gita Press p. 39 (तथैव च) | Stored reading agrees with the 1896 print | doubtful to print-checked |
+| 8.7 | 1896 p. 261, 1901 p. 265, 1910 p. 236: all असंशयः; Gita Press p. 385 (असंशयम्) | Stored reading is the Gita Press reading | doubtful to witness-checked |
+| 11.16 | 1896 p. 321 (त्वा); 1901 p. 328 (त्वा, Shridhara त्वाम्); Gita Press p. 528 (as stored) | Stored reading is Shridhara's | doubtful to witness-checked |
+| 11.20 | 1896 p. 323 (रूपमिदं तवोग्रं, four manuscripts as stored); 1901 p. 330 (the same, Shridhara as stored); Gita Press p. 532 (as stored) | Stored reading is Shridhara's | doubtful to witness-checked |
+| 11.21 | 1896 p. 324 (त्वा, three manuscripts त्वां); 1901 p. 331 (त्वा, Shridhara त्वाम्); Gita Press p. 532 (as stored) | Stored reading is Shridhara's | doubtful to witness-checked |
+| 11.32 | 1896 p. 329 (त्वा, two manuscripts त्वां); 1901 p. 336 (त्वा; Shridhara's commentary quotes त्वा); Gita Press p. 540 (त्वां) | Stored reading is the Gita Press reading | doubtful to witness-checked |
+| 14.18 | 1896 p. 419 and 1901 p. 396 (वृत्तस्था; Shridhara वृत्तिस्था); Gita Press p. 639 (as stored) | Stored reading is Shridhara's | doubtful to witness-checked |
+| 16.4 | 1896 p. 441 (अतिमान, three manuscripts अभिमान); 1901 p. 422 (अतिमान, Shridhara अभिमान); Gita Press p. 674 (as stored) | Stored reading is Shridhara's | doubtful to witness-checked |
+| 16.13 | 1896 p. 446 and 1901 p. 428 (इदं; Shridhara इमम्); Gita Press p. 680 (as stored) | Stored reading is Shridhara's | doubtful to witness-checked |
+| 18.68 | 1896 p. 539 and 1910 p. 564 (इमं); 1901 p. 513 (इदं, no Shridhara note); Gita Press p. 790 and Sadhaka-sanjivani p. 1149 (इमं) | Stored reading agrees with the 1896 print and Gita Press; text unchanged | doubtful to print-checked |
 
-The six Shridhara readings are witness-checked, not print-checked, because no print read sets them in its main text; a
-public-domain print of Shridhara's own text, or a Gita Press print, would raise them. The 18.68 correction follows the rule
-that the Gita Press reading wins (Rajesh Namase, 2026-11-09); the evidence for the Gita Press form is its commentary's
-quotation, so the change should be reversed if a Gita Press print reads इमं.
+The eight witness-checked verses rest on the Gita Press print read once; a second independent read of those Gita Press
+pages, or a public-domain print that sets the readings in its main text, would make them print-checked. Where the prints
+differ, the stored form follows Gita Press, under the rule that the Gita Press reading wins (Rajesh Namase, 2026-11-09).
 
 **GRETIL licenses (read 2026-11-15):** both checking witnesses, `sa_bhagavadgItA-comm` and
 `sa_bhagavadgItA-4comm` (data entry: Gaudiya Grantha Mandira), are distributed under CC BY-NC-SA 4.0. We
