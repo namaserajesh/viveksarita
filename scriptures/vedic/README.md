@@ -126,7 +126,7 @@ it applies.
 | The same, the two kinds named | Mundaka Upanishad 1.1.5 | तत्रापरा ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषमिति । अथ परा यया तदक्षरमधिगम्यते | Of these, the lower is the Rigveda, the Yajurveda, the Samaveda and the Atharvaveda, with phonetics, ritual, grammar, etymology, meter and jyotisha (reckoning time by the sky). The higher is that by which the imperishable is reached. It ranks jyotisha with the four Vedas themselves as the lower knowledge and rejects none of them |
 | Learned and skilled, and still unhappy | Chandogya Upanishad 7.1.3 | मन्त्रविदेवास्मि नाऽऽत्मविच्छ्रुतँ ह्येव मे भगवद्दृशेभ्यस्तरति शोकमात्मविदिति | I know only the sacred texts; I do not know the self. I have heard from people like you that one who knows the self crosses over sorrow. Narada says it after listing every science he knows, the science of the stars among them (7.1.2) |
 | Asking what is enough | Chandogya Upanishad 7.23.1 | नाल्पे सुखमस्ति भूमैव सुखं | There is no happiness in the small; the vast alone is happiness. "The vast" means the boundless whole, the opposite of piling up more things |
-| Wondering how anything came to be | Rigveda 10.129.1 | नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्। | Then there was neither what is not nor what is; there was no realm of air and no sky beyond it. The hymn's opening, which goes on to ask what was there at all |
+| Wondering how anything came to be | Rigveda 10.129.1 | नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्। | Then there was neither what is not nor what is; there was neither the middle air nor the vault of heaven beyond it. The hymn's opening, which goes on to ask what was there at all |
 | Doubting that anyone knows how the world began, or whether there is a God | Rigveda 10.129.6 | को अद्धा वेद क इह प्र वोचत्कुत आजाता कुत इयं विसृष्टिः। | Who truly knows? Who here can declare it: where it was born from, where this creation came from? The poet asks and gives no answer; the gods, he says, came later |
 | The same, the hymn's last word | Rigveda 10.129.7 | यो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद | The one who watches over it in the highest heaven surely knows, or perhaps he does not know. The oldest Veda ends its creation hymn on an open question |
 | Whether anything of a person survives death | Katha Upanishad 1.1.20 | येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायमस्तीति चैके । | There is this doubt about a person who has died: some say he is, and some say he is not. Nachiketas puts it to Death as his third boon; the Upanishad's answer is its teaching on the self, which is its own belief |
@@ -227,7 +227,10 @@ lines. Every other print was read once.
   compared by script. GRETIL reads न हि सुज्ञेयम् in 1.1.21, against सुविज्ञेयम् in all three prints and in Shankara's gloss
   (सुष्ठु विज्ञेयम्, 1910 print p. 145); the print reading is kept and GRETIL's recorded as a variant. Meanings compared with
   Griffith and Max Müller, SBE 15. Ingest, check, meanings and indexes were done by one worker on 2026-11-22; the fresh-context
-  review (stage 5) is still to come (see Not yet done).
+  review (stage 5, the same day) found the 14 Rigveda lines byte-identical to rev. 402226 and no slant in the nine
+  meanings; its fixes: the situation's counsel now gives the hymn's whole ending ("surely knows, or perhaps he does not")
+  and is cut to 53 words, the guidance rows no longer point at a named text or seeker, the explanation no longer cites
+  1.1.21 (not in the MAP row), and the 10.129.1 and 1.1.21 meanings were reworded away from Griffith and Max Müller.
 - **Meanings:** every meaning was read against the public-domain translation named in its Check line.
 - **Index lines:** every quoted line in Index A and Index B was checked by script to occur verbatim in the
   verse it cites (2026-11-15). `tools/check_index.py` reads this folder too, keying each verse by its full
@@ -374,5 +377,3 @@ Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there bef
   as evidence. It needs a repair pass in `tools/concept_review.py`; changing `tags.tsv` by hand would void the audit that every
   shipped tag rests on. No build gate checks tag evidence, so the tag still ships until that pass runs; a hand edit to the evidence
   column would change the file's SHA-256, which `build_graph.py` compares with the audit record, and no tag at all would ship.
-- **The 2026-11-22 additions, stage 5:** Rigveda 10.129 and Katha 1.1.20 and 1.1.21 have not had their fresh-context review
-  (text, references, meanings, statuses, the guidance tie-in). Until it runs, treat their meanings and index rows as a first draft.

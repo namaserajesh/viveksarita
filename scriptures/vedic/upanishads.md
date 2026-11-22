@@ -48,7 +48,7 @@ Check: base *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D
 देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः ।  
 अन्यं वरं नचिकेतो वृणीष्व मा मोपरोत्सीरति मा सृजैनम् ॥ २१ ॥  
 
-EN (ours): Even the gods of old were in doubt about this; it is not easy to know, so subtle is this matter. Choose another boon, Nachiketas; do not press me; release me from this one. (Death answering.)
+EN (ours): Even the gods of old were in doubt about this; it is not easy to know, so subtle is this matter. Choose another boon, Nachiketas; do not hold me to this one; let it go. (Death answering.)
 
 Status: print-checked  
 Edition: basu-upanishads-1911  

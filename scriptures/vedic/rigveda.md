@@ -91,7 +91,7 @@ Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; 
 नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्।  
 किमावरीवः कुह कस्य शर्मन्नम्भः किमासीद्गहनं गभीरम्॥१॥  
 
-EN (ours): Then there was neither what is not nor what is; there was no realm of air and no sky beyond it. What covered it all, and where, and in whose keeping? Was there water, deep beyond measure?
+EN (ours): Then there was neither what is not nor what is; there was neither the middle air nor the vault of heaven beyond it. What covered it all, and where, and in whose keeping? Was there water, deep beyond measure?
 
 Status: witness-checked  
 Check: GRETIL Rigveda (Aufrecht): agrees apart from spelling and word division; Sayana-commentary text on the same Wikisource page: agrees. Meaning compared with Griffith 10.129.1. The hymn's opening words (नासदासीत्, "there was not the non-existent") give it its name, the Nasadiya hymn.
