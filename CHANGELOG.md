@@ -5,6 +5,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The first guide, unreleased: "When you tried your best and still failed"
+  (`docs/guides/tried-your-best-and-still-failed.md`, 1,220 words). It answers the Fear and failure situations the
+  library covers best (failed despite trying my best, losing heart after setbacks, afraid to start) and two beside them
+  (steady through a win or a loss, working without fretting over results), on six witness-checked lines fit for
+  guidance: Krishna Niti 5.91.6, Bhagavad Gita 2.47, 2.48 and 2.40, Vidura Niti 5.39.44 and Aitareya Brahmana 7.15,
+  verse 5. It waits for a second reader's check against its verses and the owner's reading before `released: true`.
 - Guides, the hand-written article layer of plan v2 section 7.2 (Rajesh Namase, 2026-11-16: "One issue = one blog
   post with detailed explanation"; one at a time, each checked against its verses by a second reader and read by the
   owner, never generated in bulk). A guide is `docs/guides/<slug>.md`: a small header (title, description, the
