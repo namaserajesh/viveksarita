@@ -181,6 +181,8 @@ groups:
 | Second witness | Sanskrit Wikisource chapter pages महाभारतम्-05-उद्योगपर्व-033 to -040 (vulgate, CC BY-SA), revisions 415478, 20807, 118204, 20808, 20081, 20082, 312584, 415479 | Used to confirm corrections and for the vulgate numbers. The 035 page follows the critical text's numbering and readings, so it is not an independent witness for chapter 35 |
 | English witness | Kisari Mohan Ganguli, *The Mahabharata*, Udyoga Parva, sections XXXIII to XL (1883 to 1896, public domain), from Project Gutenberg eBook #15475 (*The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 2*, the sacred-texts.com text by J. B. Hare) | Read in full to check our meanings; not quoted. sacred-texts.com answered with a Cloudflare block page (HTTP 403), which was left alone |
 | English meanings | Our own, written 2026-11-15 | One line each, from the Sanskrit; checked against Ganguli where he renders the verse |
+| Print (public domain): Kumbakonam | *Sriman Mahabharatam, a new edition mainly based on the South Indian texts*, ed. T. R. Krishnacharya and T. R. Vyasacharya, Udyogaparva, Nirnayasagar Press, Bombay, 1907, archive.org `in.gov.ignca.9005` (vulgate numbers; it prints the star passages of chapter 33 as 33.17 to 33.22) | The print check of 2026-11-22 (below): page images read twice independently for the eight doubtful verses |
+| Print (public domain): Bombay 1901 | *Mahabharata with the commentary Bhavadipa of Nilakantha*, ed. Vasudev Shastri Ainapure, parts 5 and 6 (Udyoga, Bhishma), Bombay, 1901, archive.org `in.gov.ignca.8997` | Second print for the same check, with Nilakantha's commentary for the meaning of 5.33.15+2, 5.38.41, 5.40.8 and 5.40.9; nothing copied from it |
 
 **Result (2026-11-15):**
 - 558 verses: 530 in the critical edition (all 530 critical verses are present, in order, none missing or
@@ -190,8 +192,8 @@ groups:
 - Spelling differences left as in the base: श्रेयः करं for श्रेयस्करं (5.34.2, 5.34.5), उडुराड् for उडुराट्
   (5.34.53), मानाग्निहोत्रं उत (5.33.61+1), ँल्ल for ṃl (5.33.50, 5.33.63, 5.33.97), the base's word divisions
   inside compounds (प्रज्ञा पूर्वं, मूढ बुद्धिः and the like), and the base's periods, which are printed here as । and ॥.
-- 8 meanings carry "[reading uncertain]": 5.33.15+2, 5.33.15+5, 5.33.15+6, 5.33.35, 5.38.41, 5.39.32, 5.40.8,
-  5.40.9.
+- 8 meanings carried "[reading uncertain]": 5.33.15+2, 5.33.15+5, 5.33.15+6, 5.33.35, 5.38.41, 5.39.32, 5.40.8,
+  5.40.9. After the print check of 2026-11-22 (below) five still do: 5.33.15+5, 5.33.35, 5.39.32, 5.40.8 and 5.40.9.
 - 130 verses carry a "Do not use in groups" line.
 - Every line in Index A and Index B was checked by script against the stored verse (each quoted piece must occur
   in the verse exactly), and every Index A verse is a critical-edition verse with no do-not-use flag.
@@ -296,3 +298,29 @@ groups:
 - 5.40.1: अलं moved from the end of line 3 to the start of line 4, the base's सन्तमलं printed as सन्तम् / अलं (the meter requires it)
 
 **Fresh-context review 2026-11-15:** index rows checked verbatim against stored verses and BORI; fixes applied: 5.39.44 meaning (सुखस्य is happiness), 5.35.49 rows reframed (our own practice; a standard, never at named members), 5.34.30 caution and its situation moved to 5.39.4, 5.36.5 quote widened to both lines and meaning fixed (तितिक्षितः, borne), 5.36.9 and 5.33.95 meanings, 5.37.22 "way of living (or pay)", 5.33.37 corrected to अज्ञाय, 5.39.45 word division, 5.38.5 and 5.40.1 line division, the family-greatness range in Index B.
+
+## Print check (2026-11-22)
+
+The eight `doubtful` verses were checked against page images of two public-domain prints (sources table above): the
+Kumbakonam print and the Bombay 1901 print with Nilakantha's commentary. Read 1 was made in the main session from crops of
+the page images; read 2 by a fresh agent in its own context, from the same crops, without seeing read 1. Leaf numbers
+are archive.org page indexes (`page/nN`). No Sanskrit was changed. Three verses became `print-checked`; five stay
+`doubtful`, each with its open question on its Check line. 5.33.15+2 and 5.33.15+6 are star passages: a print read
+twice is an independent witness for them, so they rise above `single-source`, but they stay out of Index A like every
+"+" verse.
+
+| Verse | Print, leaf | Read 1 | Read 2 | Result |
+|---|---|---|---|---|
+| 5.33.15+2 | K Udyoga 33.18, `9005` n61; B the second added verse after 33.15, `8997` n28 | K: as the base, भागधेये न संमतः; B: the same letters, unspaced (भागधेयेनसंमतः); B's commentary: भागधेये राज्यांशे ... न संमतस्त्वं धर्मात्माऽपि सन्निति उपहासः, and भागधेयेन as a second reading | K the same; B the same, one conjunct (च्च or श्च) unsure; the commentary the same | `print-checked`; meaning kept, as the commentary's first reading |
+| 5.33.15+5 | K 33.22, n61 (in quote marks); not in B | as the base | the last line's एकस्माद्वै read as एकस्माद्धि (or द्धै); स्रुक्च unsure | reads differ on one word; पेठनीपीडने unglossed; stays `doubtful` |
+| 5.33.15+6 | K 33.21, n61; B the fifth added verse, n28 | as the base in both (K spells समारम्भ) | K the same; B the verb unsure (कर्षन्ति?) at the scan's size | `print-checked` on K; the repeat of 5.33.17's second line is the text |
+| 5.33.35 | K 33.44, n62; B 33.36, `8997` n29 | both: अविश्वस्ते विश्वसिति मूढचेता नराधमः | K the same; B the same, perhaps विश्वासिति | a vulgate variant, recorded; stays `doubtful` |
+| 5.38.41 | K 38.44, `9005` n83; B 38.44, `8997` n40 | as the base in both; B's commentary: विशेषाः = आधिक्यानि, ... कलहप्रसंगान्मुख्यं प्रयोजनं नश्यति, प्रसंगिनः = संघर्षकारिणः | the same (two letters of the commentary unclear) | `print-checked`; meaning revised from the commentary |
+| 5.39.32 | K 39.43, n85; B 39.43, `8997` n41 | both: अकीर्तिं विनयो हन्ति, otherwise as the base | the same | a vulgate variant, recorded; stays `doubtful` |
+| 5.40.8 | K 40.9, n87; B 40.9, `8997` n42 | both: अजाश्च कांस्यं रजतं च नित्यं ... कुलीन | the same | vulgate variants, recorded; मध्वाकर्षः still unclear; stays `doubtful` |
+| 5.40.9 | K 40.10, n87; B 40.10, n42 | both: स्वर्णनाभोऽथ रोचना; B's commentary glosses औदुम्बरं, विषं, स्वर्णनाभ | the same | a vulgate variant, recorded; stays `doubtful` |
+
+Both prints read 5.33.35, 5.39.32, 5.40.8 and 5.40.9 with the northern and southern vulgate's words where our base has
+the critical edition's, so these four are recension variants, recorded with the base kept; they stay `doubtful` only
+because their meanings still carry "[reading uncertain]". A Sanskrit commentary on the critical edition's wording, or
+the critical edition's own apparatus volume (Udyogaparvan, ed. S. K. De, 1940), is the next witness to try.

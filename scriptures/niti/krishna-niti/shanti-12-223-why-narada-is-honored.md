@@ -174,13 +174,13 @@ Status: witness-checked
 Check: agrees with the critical edition.
 
 ## 12.223.17 (vulgate 12.237.18)
-समाधिर्नास्य कामार्थै नात्मानं स्तौति कर्हिचित् ।  
+समाधिर्नास्य कामार्थे नात्मानं स्तौति कर्हिचित् ।  
 अनीर्षुर्मृदुसंवादस्तस्मात्सर्वत्र पूजितः ॥12.223.17॥  
 
-EN (ours): His mind is not set on pleasure and gain, and he never praises himself; free of envy and gentle in speech: that is why he is honored everywhere [reading uncertain: the ending of कामार्थै is incomplete; the critical edition's reading would mean his mind is not set on honor].
+EN (ours): His mind is not set on pleasure and gain, and he never praises himself; free of envy and gentle in speech: that is why he is honored everywhere.
 
-Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1: the ending of कामार्थै is incomplete (कामार्थे or कामार्थैः); Ganguli "He has no yearning for objects connected with profit and pleasure" supports the word, and the critical edition reads mānārthe; reading uncertain.
+Status: print-checked  
+Check: the base wording differs from the critical edition in at least one line; base reading kept; line 1: corrected कामार्थै -> कामार्थे from the Kumbakonam print (Shanti 237.18, read twice independently), which the block now matches; Ganguli "He has no yearning for objects connected with profit and pleasure" agrees; the critical edition reads mānārthe.
 
 ## Not in the critical edition (after 12.223.17; vulgate 12.237.19)
 नाहंकारे मुक्तिरस्य चारित्रे बुद्धिरास्थिता ।  

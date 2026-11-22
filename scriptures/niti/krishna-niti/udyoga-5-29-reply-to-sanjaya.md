@@ -322,10 +322,10 @@ Check: the other lines show small differences from the critical edition (spellin
 ## 5.29.24d (vulgate 5.29.27)
 देवं स्मृतः शूद्रधर्मः पुराणः ॥5.29.24d॥  
 
-EN (ours): ... is remembered as the ancient law of the Shudra [reading uncertain: the base keeps only this last quarter, and देवं is what remains of a lost word; the critical edition reads "this is", so the line says: this is remembered as the ancient law of the Shudra].
+EN (ours): ... thus is remembered the ancient law of the Shudra (the base keeps only this last quarter; देवं is the end of स्यादेवं, "...should be; thus", cut at a printed line break).
 
-Status: doubtful  
-Check: small differences from the critical edition (spelling, one word or an ending); the base page carries only the last quarter of this verse (its row is labeled 27f); देवं is the tail of a lost quarter, and the critical edition reads eṣa smṛtaḥ; the base also lacks the critical edition's 5.29.23cd and 24abc.
+Status: witness-checked  
+Check: small differences from the critical edition (spelling, one word or an ending); the base page carries only the last quarter of this verse (its row is labeled 27f). Print check 2026-11-22: the Kumbakonam print (Udyoga 29.27, read twice independently) prints the whole verse; its third line ends स्या- and its fourth line, देवं स्मृतः शूद्रधर्मः पुराणः, is exactly the stored line, so देवं is the second half of स्यादेवं, not a lost word. The critical edition reads eṣa smṛtaḥ. The stored line matches the print, but it is a fragment that begins inside a word, so it is witness-checked, not print-checked; the first three quarters are not stored, and the base also lacks the critical edition's 5.29.23cd and 24abc.
 
 **Do not use in groups:** duties or roles by class (varna); reads as a caste rule.
 

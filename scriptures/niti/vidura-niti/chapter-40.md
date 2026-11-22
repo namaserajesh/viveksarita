@@ -87,7 +87,7 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 EN (ours): Goats, bronze, a chariot, a honey extract, a bird, a brahmin learned in the Veda, an aged kinsman and a friend fallen on hard times: may these always be in your house [reading uncertain].
 
 Status: doubtful  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-40-9.
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-40-9. Print check 2026-11-22: the Bombay 1901 and Kumbakonam prints (both 40.9) read रजतं च ("silver") for रथश्च and कुलीन ("a man of good family") for वयस्य, each page read twice independently; vulgate variants, recorded; the base reading, which is the critical edition's, is kept. Nilakantha (Bombay print) glosses only आकर्षः, as a drawer of poisons and the like (विषादीनां; one letter unclear in both reads), so what मध्वाकर्षः names stays uncertain.
 
 **Do not use in groups:** religion-specific.
 
@@ -98,7 +98,7 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 EN (ours): A goat, a bull, sandalwood, a vina, a mirror, honey and ghee, poison, copper, a conch, gold, musk and gorochana [reading uncertain]:
 
 Status: doubtful  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-40-10.
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-40-10. Print check 2026-11-22: the Bombay 1901 and Kumbakonam prints (both 40.10) read स्वर्णनाभोऽथ for स्वर्णं नाभिश्च and agree otherwise, each page read twice independently; a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. Nilakantha (Bombay print) glosses औदुम्बरं as copper vessels (citing the Vishva lexicon), विषम् as a metal (citing Sarvajna) and स्वर्णनाभ as a shalagrama stone; "poison" and "musk" in the meaning above stay uncertain.
 
 **Do not use in groups:** religion-specific.
 

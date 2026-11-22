@@ -1,0 +1,11 @@
+# The topics a situation lights on the home page's topics wheel when the question matches its lexicon cues
+# (docs/ask/lexicon.tsv). Without a row here a situation lights the three topics its lines teach most, which fits
+# when its lines are well tagged. A row names the topics outright where those tags fit the question poorly, and a
+# topic named here counts as if the question had typed the topic's own name. Only the wheel and the line under the
+# question box read this file; the Ask engine's answer is not changed by it. Every id must exist and every situation
+# must have a lexicon row, or the build stops.
+#
+# Belief and unbelief: four of its seven lines carry no idea tag and the other three are tagged Devotion, Fate and
+# effort, and Faith, so "Does God exist?" lit Devotion and Fate and effort ahead of Faith (seen 2026-11-22).
+situation	topics
+s:L15:belief-and-unbelief	k:shraddha

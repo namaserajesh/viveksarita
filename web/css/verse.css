@@ -190,3 +190,8 @@
 }
 
 /* Today's card keeps its drawn edges in forced colors in home.css, with the rest of the card. */
+
+/* The quiet line under a situation or a topic's advice that names a guide on it (tools/sitegen/guides.py); shown
+   only once a guide is released. */
+.sit-guide { max-width: 38rem; margin-top: var(--space-4); font: 400 var(--text-md)/1.5 var(--font-ui); color: var(--s-muted); }
+.sit-guide a { font-weight: 600; color: var(--s-text); }
