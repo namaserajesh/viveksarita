@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 4,004 |
 | `derived` | a fixed rule anyone can rerun | 126 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,081 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,356 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,353 |
 
 | Node type | Count |
 |---|---|
@@ -828,12 +828,12 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Fear | भय | 7 |
 | Forgiveness and forbearance | क्षमा | 42 |
 | Free while living | स्थितप्रज्ञ | 20 |
-| Friendship | मित्र | 35 |
-| Giving | दान | 49 |
+| Friendship | मित्र | 34 |
+| Giving | दान | 48 |
 | Gratitude | कृतज्ञता | 12 |
 | Greed | लोभ | 31 |
 | Grief | शोक | 12 |
-| Impermanence | अनित्य | 58 |
+| Impermanence | अनित्य | 57 |
 | Leadership | नेतृत्व | 44 |
 | Learning | विद्या | 81 |
 | Liberation | मोक्ष | 46 |

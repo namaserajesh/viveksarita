@@ -42,8 +42,9 @@ Usage: concept_review.py prepare <workdir>
        concept_review.py adjudicate <workdir> [--append <pass>]
        concept_review.py audit <workdir> [--append <pass>]   score the independent audit and record it
        concept_review.py repair <verse id> <concept> <new evidence> <reason>   mend one tag's evidence word after a re-based reading
+       concept_review.py withdraw <verse id> <concept> <reason>   remove one tag whose evidence left its verse after a text change
 """
-import csv, glob, hashlib, json, os, re, sys
+import csv, glob, hashlib, importlib.util, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOCAB = os.path.join(ROOT, 'docs', 'concepts', 'vocabulary.tsv')
@@ -285,25 +286,44 @@ def _pass_ids(work, name):
     return {r[0] for r in read_tsv(os.path.join(work, 'in', f'{name}.tsv'))[1:] if r}
 
 
-def _split_base(name, work):
-    """tags.tsv without the pass's own rows: the file the pass appends to, rebuilt exactly. A verse pass's own
-    rows are those on its verses; an idea pass's are those on its verses with one of its ideas."""
-    lines = open(TAGS, encoding='utf-8').read().splitlines(keepends=True)
-    if not lines or lines[0] != HEADER:
-        sys.exit('tags.tsv header changed; refusing to append')
+def _own_rows(name, work):
+    """Which rows a pass owns: a verse pass's are those on its verses; an idea pass's are those on its verses with
+    one of its ideas."""
     ids = _pass_ids(work, name)
     if not ids:
         sys.exit(f'no in/{name}.tsv in the work directory; run prepare-pass first')
     ideas = IDEA_PASSES.get(name)
-    own = (lambda f: f[0] in ids and f[1] in ideas) if ideas else (lambda f: f[0] in ids)
+    return (lambda f: f[0] in ids and f[1] in ideas) if ideas else (lambda f: f[0] in ids)
+
+
+def _base_of(text, own):
+    """A tags.tsv text without the rows `own` selects: (rows, text)."""
+    lines = text.splitlines(keepends=True)
+    if not lines or lines[0] != HEADER:
+        sys.exit('tags.tsv header changed; refusing to append')
     base = [l for l in lines[1:] if not own(l.split('\t', 2))]
     return base, HEADER + ''.join(base)
 
 
+def _split_base(name, work):
+    """tags.tsv without the pass's own rows: the file the pass appends to, rebuilt exactly."""
+    return _base_of(open(TAGS, encoding='utf-8').read(), _own_rows(name, work))
+
+
 def _unrepaired(text, repairs):
-    """tags.tsv text as it stood before the logged repairs: each repaired row's evidence put back, newest first."""
+    """tags.tsv text as it stood before the logged repairs: each repaired row's evidence put back and each withdrawn
+    row (kind "withdraw", logged with its full text and line) put back where it stood, newest first."""
+    import bisect
     lines = text.splitlines(keepends=True)
     for r in reversed(repairs):
+        if r.get('kind') == 'withdraw':
+            # Back into its sorted place (tags.tsv is sorted and unique by verse and idea), not by its old line
+            # number, which is wrong in a pass's base and after later changes.
+            keys = [tuple(l.split('\t', 2)[:2]) for l in lines[1:]]
+            if keys != sorted(keys):
+                sys.exit('tags.tsv is not sorted by verse and idea; a withdrawn row cannot be put back')
+            lines.insert(1 + bisect.bisect_left(keys, (r['verse'], r['concept'])), r['row'])
+            continue
         for i, line in enumerate(lines):
             f = line.rstrip('\n').split('\t')
             if f[:2] == [r['verse'], r['concept']] and len(f) > 2 and f[2] == r['new_evidence']:
@@ -312,11 +332,15 @@ def _unrepaired(text, repairs):
     return ''.join(lines)
 
 
-def _base_matches(base_text, recorded, report):
-    """A pass's base is unchanged if it hashes to what the pass recorded, or does once the logged repairs (which
-    change one evidence word each, never a verdict) are undone."""
+def _base_matches(recorded, report, name, work):
+    """A pass's base is unchanged if it hashes to what the pass recorded, or does once the newest logged repairs
+    (which change one evidence word each, never a verdict) and withdrawals (which remove one row each) are undone.
+    The undo runs on the whole file and the pass's own rows are split off after it, so a withdrawn row goes back
+    where it belongs even when it was one of the pass's own; only a suffix of the history is undone, since changes
+    logged before the pass recorded its base are already in that base."""
     repairs = report.get('audit', {}).get('repairs', [])
-    return _sha(base_text) == recorded or bool(repairs) and _sha(_unrepaired(base_text, repairs)) == recorded
+    whole, own = open(TAGS, encoding='utf-8').read(), _own_rows(name, work)
+    return any(_sha(_base_of(_unrepaired(whole, repairs[k:]), own)[1]) == recorded for k in range(len(repairs), -1, -1))
 
 
 def _distance(a, b):
@@ -340,7 +364,7 @@ def adjudicate(work, append=None):
         rec = report.setdefault('append', {}).get(append, {})
         base_sha = _sha(base_text)
         ids = _pass_ids(work, append)
-        if rec and not _base_matches(base_text, rec.get('base_tags_sha256'), report):
+        if rec and not _base_matches(rec.get('base_tags_sha256'), report, append, work):
             sys.exit('the rows this pass appends to changed since its first run; refusing to append')
         prior = rec.get('prior_audit') or report.get('audit', {})
         ideas = IDEA_PASSES.get(append)
@@ -373,7 +397,9 @@ def adjudicate(work, append=None):
         merged = sorted(base_lines + new_lines, key=lambda l: tuple(l.split('\t', 2)[:2]))
         open(TAGS, 'w', encoding='utf-8').write(HEADER + ''.join(merged))
         report.setdefault('chunks', {})[append] = entry
-        report['append'][append] = {'base_tags_sha256': base_sha, 'base_rows': len(base_lines),
+        # A rerun keeps the first run's base: the base its audit covered, which _base_matches compares against.
+        report['append'][append] = {'base_tags_sha256': rec.get('base_tags_sha256', base_sha),
+                                    'base_rows': rec.get('base_rows', len(base_lines)),
                                     'new_rows': len(new_lines), 'prior_audit': prior}
         acc = {tuple(l.split('\t', 4)[:2]) for l in merged if l.split('\t', 4)[3] == 'accepted'}
         report['baseline'] = _baseline(V, text, acc)
@@ -390,7 +416,7 @@ def adjudicate(work, append=None):
         out.extend(rows)
         report['chunks'][name] = entry
     report['baseline'] = _baseline(V, text, {(r[0], r[1]) for r in out if r[3] == 'accepted'})
-    out.sort(key=lambda r: (r[0], r[1]))
+    out.sort(key=lambda r: (clean(r[0]), clean(r[1])))   # sorted as written, so the file is sorted by verse and idea
     with open(TAGS, 'w', encoding='utf-8') as f:
         f.write(HEADER)
         for r in out:
@@ -414,12 +440,18 @@ def _score(work, name, live):
     s = [k for k, v in key.items() if v == 's']; d = [k for k, v in key.items() if v == 'd']
     if not s:
         sys.exit(f'{name}: no sampled rows found in {os.path.join(work, "key", name + "-key.tsv")}')
-    stale = [k for k in s if jud.get(k) == 'correct' and rows[k] not in live]  # wrong ones are refused on purpose
+    # A tag withdrawn after its verse's text changed (logged in audit.repairs) is gone on purpose, like a refused one:
+    # it is reported, not counted as stale.
+    gone = {(r['verse'], r['concept']) for r in json.load(open(REVIEW, encoding='utf-8')).get('audit', {}).get('repairs', [])
+            if r.get('kind') == 'withdraw'} if os.path.exists(REVIEW) else set()
+    stale = [k for k in s if jud.get(k) == 'correct' and rows[k] not in live and rows[k] not in gone]  # wrong ones are refused on purpose
+    withdrawn = [k for k in s if rows[k] not in live and rows[k] in gone]
     ok = sum(jud.get(k) == 'correct' for k in s); caught = sum(jud.get(k) == 'wrong' for k in d)
     p = ok / len(s); se = (p * (1 - p) / len(s)) ** 0.5
     return {'sample_size': len(s), 'sample_correct': ok, 'precision': round(p, 3),
             'ci95': [round(p - 1.96 * se, 3), round(p + 1.96 * se, 3)], 'hard_decoys': len(d),
             'hard_decoys_caught': caught, 'unjudged': sum(k not in jud for k in key), 'stale': len(stale),
+            'withdrawn': len(withdrawn),
             'passed': p >= AUDIT_MIN and caught == len(d) and not stale and all(k in jud for k in key)}
 
 
@@ -437,12 +469,11 @@ def audit(work, append=None):
         if not rec:
             sys.exit(f'run adjudicate --append {append} first')
         prior = rec['prior_audit']
-        _, base_text = _split_base(append, work)
         name = f'audit-{append}'
         new = _score(work, name, live)
         checks = {'prior_audit_passed': prior.get('passed') is True,
                   'appended_to_audited_file': prior.get('tags_sha256') == rec['base_tags_sha256'],
-                  'existing_rows_unchanged': _base_matches(base_text, rec['base_tags_sha256'], report)}
+                  'existing_rows_unchanged': _base_matches(rec['base_tags_sha256'], report, append, work)}
         superseded = dict(prior.get('superseded', {}))
         for k, v in report.get('audit', {}).get('superseded', {}).items():  # failed append audits recorded earlier
             superseded.setdefault(k, v)
@@ -468,6 +499,70 @@ def audit(work, append=None):
     print(json.dumps(report['audit'], indent=1))
 
 
+STALE_EVIDENCE = 'no longer occurs in'   # build_graph.py's message for an accepted tag whose evidence left its verse
+
+
+def _verse_texts():
+    """Verse id -> stored text, built from the source files by build_graph.py itself (not from docs/graph.json, which
+    cannot be rebuilt while a tag's evidence has left its verse). Any build problem other than such stale evidence
+    stops the caller: a repair or withdrawal must start from an otherwise sound library."""
+    spec = importlib.util.spec_from_file_location('build_graph', os.path.join(ROOT, 'tools', 'build_graph.py'))
+    bg = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bg)
+    _, nodes, _ = bg.build()
+    other = [e for e in bg.ERRORS if not (e.startswith('docs/concepts/tags.tsv:') and STALE_EVIDENCE in e)]
+    if other:
+        sys.exit('the library has other build problems; fix them first:\n' + '\n'.join(other[:10]))
+    nodes = nodes.values() if isinstance(nodes, dict) else nodes
+    return {n['id']: n.get('sa', '') for n in nodes if n.get('type') == 'verse'}
+
+
+def _audited_tags(report):
+    """The bytes of tags.tsv, refusing unless they are the file the last passed audit (or repair) recorded."""
+    before = open(TAGS, 'rb').read()
+    audit_rec = report.get('audit', {})
+    if audit_rec.get('passed') is not True or audit_rec.get('tags_sha256') != _sha(before):
+        sys.exit('tags.tsv is not the file the last passed audit recorded; a repair cannot start from it')
+    return before, audit_rec
+
+
+def withdraw(verse_id, concept, reason):
+    """Remove one accepted tag whose audited evidence has left its verse (a print check or re-base changed the words),
+    without a new audit. Removing a tag only narrows what the audit covered: every remaining row stays byte for byte
+    as audited. Allowed only from the file the last passed audit (or repair) recorded, for exactly one accepted row,
+    and only when its evidence no longer occurs in the verse; a tag whose evidence is still there is a judgment for a
+    retag pass, not for this. The new SHA-256 and the withdrawal are written to the audit record."""
+    report = json.load(open(REVIEW, encoding='utf-8'))
+    before, audit_rec = _audited_tags(report)
+    text = _verse_texts().get(verse_id)
+    if text is None:
+        sys.exit(f'unknown verse {verse_id!r}')
+    lines = before.decode('utf-8').splitlines(keepends=True)
+    hits = [i for i, l in enumerate(lines[1:], 1) if l.split('\t')[:2] == [verse_id, concept]]
+    if len(hits) != 1:
+        sys.exit(f'{len(hits)} rows for {verse_id} / {concept}; a withdrawal removes exactly one')
+    i = hits[0]
+    f = lines[i].rstrip('\n').split('\t')
+    if len(f) < 4 or f[3] != 'accepted':
+        sys.exit(f'line {i + 1} is not an accepted tag')
+    if norm(f[2]) in norm(text):
+        sys.exit(f'the audited evidence {f[2]!r} still occurs in the verse; a withdrawal is only for evidence that left it')
+    removed = lines.pop(i)
+    after = ''.join(lines).encode('utf-8')
+    if after.count(b'\n') != before.count(b'\n') - 1 or before.decode('utf-8').replace(removed, '', 1).encode('utf-8') != after:
+        sys.exit('the withdrawal would change more than one row; nothing written')
+    open(TAGS, 'wb').write(after)
+    # Logged with the repairs, in one ordered history that every audit carries forward, so an append pass's
+    # "existing rows unchanged" check can undo it (_unrepaired puts the row back where it stood).
+    audit_rec.setdefault('repairs', []).append({
+        'kind': 'withdraw', 'line': i + 1, 'verse': verse_id, 'concept': concept, 'evidence': f[2], 'row': removed,
+        'from_sha256': _sha(before), 'to_sha256': _sha(after), 'reason': reason})
+    audit_rec['tags_sha256'] = _sha(after)
+    report['audit'] = audit_rec
+    json.dump(report, open(REVIEW, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+    print(f'line {i + 1}: withdrew {verse_id} / {concept}; audit now records {_sha(after)[:12]}')
+
+
 def repair(verse_id, concept, evidence, reason):
     """Mend one accepted tag after its verse's stored text changed (a re-based reading), without a new audit.
     Only the evidence word may change: the same verse, the same idea, the same verdict and every other byte of
@@ -475,16 +570,9 @@ def repair(verse_id, concept, evidence, reason):
     the old word no longer occurs in the verse, and the new word (3 or more letters) does. The new SHA-256 is
     written to the audit with the repair on record, so build_graph.py keeps shipping tags. A rerun of an earlier
     append pass's audit would now see a changed base row; the record names the repair for that reader."""
-    import subprocess
-    if subprocess.run([sys.executable, '-I', '-B', os.path.join(ROOT, 'tools', 'build_graph.py'), '--check'],
-                      capture_output=True).returncode != 0:   # the verse text is read from the built graph
-        sys.exit('docs/graph.json is not current; run tools/build_graph.py first')
     report = json.load(open(REVIEW, encoding='utf-8'))
-    audit_rec = report.get('audit', {})
-    before = open(TAGS, 'rb').read()
-    if audit_rec.get('passed') is not True or audit_rec.get('tags_sha256') != _sha(before):
-        sys.exit('tags.tsv is not the file the last passed audit recorded; a repair cannot start from it')
-    text = {n['id']: n.get('sa', '') for n in verses()}.get(verse_id)
+    before, audit_rec = _audited_tags(report)
+    text = _verse_texts().get(verse_id)   # read from the source files, so a stale tag cannot block its own repair
     if text is None:
         sys.exit(f'unknown verse {verse_id!r}')
     lines = before.decode('utf-8').splitlines(keepends=True)
@@ -526,6 +614,11 @@ if __name__ == '__main__':
         if len(sys.argv) != 6:
             sys.exit('usage: concept_review.py repair <verse id> <concept> <new evidence> <reason>')
         repair(*sys.argv[2:6])
+        sys.exit(0)
+    if len(sys.argv) > 1 and sys.argv[1] == 'withdraw':
+        if len(sys.argv) != 5:
+            sys.exit('usage: concept_review.py withdraw <verse id> <concept> <reason>')
+        withdraw(*sys.argv[2:5])
         sys.exit(0)
     cmd, work = sys.argv[1], os.path.realpath(sys.argv[2])
     if work == ROOT or work.startswith(ROOT + os.sep):

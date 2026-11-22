@@ -834,6 +834,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- Concept tags: `tools/build_graph.py` fails when an accepted tag's evidence no longer occurs in its verse, so a text
+  change can no longer leave a stale tag shipping; new `concept_review.py withdraw` removes one such tag without a new
+  audit (logged in `audit.repairs`, undone by append passes like a repair); `repair` and `withdraw` read verse text from
+  the source files. The five tags the Chanakya print check left stale are withdrawn: 1.7 anitya, 2.14 mitra, 4.17 vak,
+  5.16 dana, 15.5 artha (2,356 reviewed edges to 2,353; two sat on flagged verses). 1.7, 5.16 and 15.5 still fit their
+  verses and can return through a retag pass.
 - The Yoga Vasistha's compare witness is described as what its title page shows: a modern Motilal Banarsidass
   reprint of the Nirnaya Sagar edition (the 1937 third edition), not the Nirnaya Sagar print itself, and no longer
   called public domain (README sources table, `docs/editions.json`). The five stored verses rest on Wikisource and
