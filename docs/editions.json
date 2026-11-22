@@ -244,11 +244,11 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "attribution": "Yoga Vasistha, book 2, sargas 6, 8 and 9 (vulgate), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
    "witnesses": [
-    "The Yoga-Vasistha of Valmiki, Part I, Nirnaya Sagar Press, ed. W. L. S. Pansikar (archive.org; public domain)",
+    "The Yogavasistha of Valmiki, Part I, ed. V. L. S. Pansikar: a Motilal Banarsidass reprint of the Nirnaya Sagar edition (1937 third edition), archive.org; compared only, nothing copied",
     "GRETIL sa_mokSopAya (CC BY-NC-SA 4.0; compared and for its numbers, never stored)",
     "V. L. Mitra, The Yoga-Vasishtha Maharamayana (1891; public domain), for the meanings"
    ],
-   "changes": "Every stored word compared with the Nirnaya Sagar print, since the base pages came from unproofread scan text; corrections are listed in the corrections log. Each correction is also noted in the Check line of the verse it touches.",
+   "changes": "Every stored word compared with the Nirnaya Sagar text (in a Motilal Banarsidass reprint), since the base pages came from unproofread scan text; corrections are listed in the corrections log. Each correction is also noted in the Check line of the verse it touches.",
    "log": "scriptures/vedanta/yoga-vasistha/README.md#corrections-log"
   },
   {
