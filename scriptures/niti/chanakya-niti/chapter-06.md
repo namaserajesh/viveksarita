@@ -18,18 +18,18 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): The crow is the chandala among birds, the dog among animals, the sinner among ascetics, and the slanderer is the chandala of all.
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 30, leaf n33; two independent reads agree): it reads काकः पक्षिषु चांडालः पशूनां चैव कुक्कुरः । पापो मुनीनां चांडालः सर्वेषां चैव निंदकः, a third wording (and the base पक्षिणः looks like a slip for the second copy's पक्षिणां); the sense is the same in all three, the wording is not settled.
 
 **Do not use in groups:** caste.
 
 ## 6.3
-भस्मना शुद्ध्यते कास्यं ताम्रमम्लेन शुद्ध्यति ।  
+भस्मना शुद्ध्यते कांस्यं ताम्रमम्लेन शुद्ध्यति ।  
 रजसा शुद्ध्यते नारी नदी वेगेन शुद्ध्यति ॥6.3॥  
 
 EN (ours): Bronze is cleaned with ash, copper with acid, a woman is purified by her menses, and a river by its current.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 31, leaf n34; two independent reads agree with this text, spelled शुध्यते). Corrected 2026-11-22: कास्यं → कांस्यं (bronze; 1905 print and second copy agree).
 
 **Do not use in groups:** misogyny.
 

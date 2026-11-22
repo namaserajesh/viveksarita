@@ -94,13 +94,13 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
 | Bhagavad Gita (701 blocks, with the unnumbered 13.0) | 694 | 5 (18.36, 18.37, 18.51 to 18.53: grouped in GRETIL, not compared one to one) | 0 | 2 (1.8 and 18.68, on the 1896 Anandashrama print, 2026-11-22) |
 | Uddhava Gita | 1,040 | 0 | 0 | 0 |
-| Chanakya Niti | 253 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 50 (the second copy differs and the 1905 print is not yet checked, or the reading is uncertain) | 0 |
+| Chanakya Niti | 258 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 9 (a third wording in the 1905 print, or the two reads of it differ or are unsure at one letter; see its README) | 36 (the 1905 Khemraj print, read twice, 2026-11-22; 24 corrected from it) |
 | Vidura Niti | 525 | 25 (passages outside the critical text) | 5 (meaning uncertain; four are vulgate variants in both prints, see its README) | 3 (5.33.15+2, 5.33.15+6, 5.38.41: Kumbakonam and Bombay 1901 prints, read twice, 2026-11-22) |
 | Krishna Niti (570 blocks, two builds) | 506 | 51 (blocks with a line outside the critical text) | 4 (8.49.27, 8.49.46cdef and 8.49.53ab, whose words the print shares; 2.14.12cd+13ab, one conjunct read two ways) | 9 (the Kumbakonam print, read twice, 2026-11-22; seven blocks corrected from it) |
 | Vedic selection | 32 | 0 | 0 | 22 (every Upanishad line but Katha 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |

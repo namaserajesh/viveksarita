@@ -105,16 +105,16 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A mother and father who do not educate their children are their enemies; such children look out of place in an assembly, like a heron among swans.
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 10, leaf n13; two independent reads agree): it reads माता रिपुः पिता शत्रुर्बालो याभ्यां न पाठ्यते । सभामध्ये न शोभते, a third wording; the three witnesses differ in words, not in sense, so the base wording is kept and not settled.
 
 ## 2.12
-लालनाद्बहवो दोषास्ताडने बहवो गुणाः ।  
-अतश्छात्रश्च पुत्रश्च ताडयेन्न तु लालयेत् ॥2.12॥  
+लालनाद्बहवो दोषास्ताडनाद्बहवो गुणाः ।  
+तस्मात्पुत्रं च शिष्यं च ताडयेन्न तु लालयेत् ॥2.12॥  
 
-EN (ours): Pampering breeds many faults and beating breeds many virtues; so a pupil and a son should be beaten and not pampered.
+EN (ours): Pampering breeds many faults and beating breeds many virtues; so a son and a pupil should be beaten and not pampered.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 10, leaf n13; two independent reads agree with this text). Corrected 2026-11-22: ताडने → ताडनाद्, अतश्छात्रश्च पुत्रश्च → तस्मात्पुत्रं च शिष्यं च (1905 print and second copy agree; the base had nominatives with ताडयेत्).
 
 **Do not use in groups:** corporal punishment.
 
@@ -124,17 +124,19 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 
 EN (ours): Do not let a day go barren: fill it with giving, study, and work, even if only one verse, half a verse, a quarter of it, or a single syllable.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 11, leaf n14; two independent reads agree with this text, spelled तदर्द्धेन, तदर्द्धार्द्धाक्षरेण, अवंध्यं).
 
 ## 2.14
-कान्तावियोगः स्वजनापमानं ऋणस्य शेषं कुनृपस्य सेवा ।  
-दारिद्र्यभावाद्विमुखं च मित्रं विनाग्निना पञ्च दहन्ति कायम् ॥2.14॥  
+कान्तावियोगः स्वजनापमानो  
+रणस्य शेषः कुनृपस्य सेवा ।  
+दरिद्रभावो विषमा सभा च  
+विनाग्निमेते प्रदहन्ति कायम् ॥2.14॥  
 
-EN (ours): Separation from one's beloved, insult from one's own people, an unpaid remnant of debt, service to a bad king, and a friend who turns away because one is poor: these five burn the body without fire.
+EN (ours): Separation from one's beloved, insult from one's own people, an enemy left over from a battle, service to a bad king, poverty, and a hostile assembly: these burn the body without fire.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 11, leaf n14; two independent reads agree with this text). Corrected 2026-11-22: the base page read स्वजनापमानं ऋणस्य शेषं कुनृपस्य सेवा । दारिद्र्यभावाद्विमुखं च मित्रं विनाग्निना पञ्च दहन्ति कायम्; the 1905 print and the second copy agree on रणस्य शेषः and दरिद्रभावो विषमा सभा च, and the last quarter follows the print (विनाग्निमेते; the second copy विनाग्निना ते). The print's commentary reads रणस्य शेषः as an enemy left over from a battle (युद्धकरके बचा शत्रु).
 
 ## 2.15
 नदीतीरे च ये वृक्षाः परगेहेषु कामिनी ।  
@@ -193,9 +195,9 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 2.20
 समाने शोभते प्रीतिः राज्ञि सेवा च शोभते ।  
-वाणिज्यं व्यवहारेषु दिव्या स्त्री शोभते गृहे ॥2.20॥  
+वाणिज्यं व्यवहारेषु स्त्री दिव्या शोभते गृहे ॥2.20॥  
 
 EN (ours): Friendship shines between equals, service shines under a king, trade shines in business dealings, and a worthy woman shines in the home.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 13, leaf n16; two independent reads agree with this text, spelled प्रीती before राज्ञि). Corrected 2026-11-22: दिव्या स्त्री → स्त्री दिव्या (word order of the 1905 print and the second copy).

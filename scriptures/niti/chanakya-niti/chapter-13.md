@@ -153,7 +153,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): As a man who digs with a spade finds water in the ground, so a student who serves his teacher attains the knowledge the teacher holds.
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 78, leaf n81; two independent reads agree): it reads यथा खात्वा खनित्रेण; ours खनित्वा हि खनित्रेण, the second copy यत् खनित्वा खनित्रेण; same sense, the opening not settled.
 
 ## 13.18
 कर्मायत्तं फलं पुंसां बुद्धिः कर्मानुसारिणी ।  
@@ -170,8 +170,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): Be content with three things: your own wife, your food and your wealth; never be content with three: study, chanting (japa) and giving.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked. Note: repeats 7.4.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 78, leaf n81; two independent reads agree with this text; the print also repeats 7.4 here, as its 13.19). Note: repeats 7.4.
 
 ## 13.20
 एकाक्षरप्रदातारं यो गुरुं नाभिवन्दते ।  

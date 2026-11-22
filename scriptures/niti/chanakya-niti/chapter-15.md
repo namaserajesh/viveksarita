@@ -44,14 +44,14 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 15.5
 त्यजन्ति मित्राणि धनैर्विहीनं  
-पुत्राश्च दाराश्च सुहृज्जनाश्च ।  
-तमर्थवन्तं पुनराश्रयन्ति  
-अर्थो हि लोके मनुषस्य बन्धुः ॥15.5॥  
+दाराश्च भृत्याश्च सुहृज्जनाश्च ।  
+तं चार्थवन्तं पुनराश्रयन्ते  
+ऽतोऽर्थो हि लोके पुरुषस्य बन्धुः ॥15.5॥  
 
-EN (ours): Friends, sons, wives and companions abandon a man who has lost his wealth, and when he has wealth again they return to him; in this world wealth alone is a man's true kin.
+EN (ours): Friends, wives, servants and companions abandon a man who has lost his wealth, and when he has wealth again they return to him; so in this world wealth alone is a man's true kin.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 86, leaf n89; two independent reads agree with this text, printed पुनराश्रयंतेऽतोर्थों). Corrected 2026-11-22: पुत्राश्च दाराश्च → दाराश्च भृत्याश्च, तमर्थवन्तं पुनराश्रयन्ति अर्थो → तं चार्थवन्तं पुनराश्रयन्तेऽतोऽर्थो, मनुषस्य → पुरुषस्य (1905 print; the second copy agrees except ह्यर्थो for अतोऽर्थो).
 
 **Do not use in groups:** money-worship or cynicism.
 
@@ -81,8 +81,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): True food is what remains after brahmins have eaten; true friendship is that shown to others; true wisdom commits no sin; true dharma is done without hypocrisy.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 87, leaf n90; two independent reads agree with this text, printed यद्विज with one द).
 
 **Do not use in groups:** caste.
 
@@ -205,6 +205,6 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A second reading of 15.18, which this edition prints again with one word changed: you held up a rather small mountain as a game and are praised for it in heaven and on earth as the lifter of Govardhana, while my carrying you, who bear the three worlds, on the tips of my breasts is reckoned only as that. What use are many words, Keshava: fame comes by merit [reading uncertain].
 
 Status: doubtful  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked. Corrected: कुचयोर्गरेण → कुचयोरग्रेण (typo; second Wikisource copy reads कुचयोरग्रेण). Note: second reading of 15.18.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 91, leaf n94; the two independent reads agree on all but one letter): the print has this verse once, as 15.19, with the second line तेन त्वं दिवि भूतले च विदितो गोवर्द्धनोद्धारकः (ours and the second copy सततं गोवर्धनो गीयसे) ; in the third line the two reads differ on one letter, कुचयोरग्रेण (read 1) or कुचयोरग्रेन (read 2, a dental न, that is 15.18's अग्रे न तद्गण्यते). The print's commentary glosses it यह कुछभी नहीं गिना जाता (not counted at all), as 15.18 reads. Not settled. Corrected: कुचयोर्गरेण → कुचयोरग्रेण (typo; second Wikisource copy reads कुचयोरग्रेण). Note: second reading of 15.18.
 
 **Do not use in groups:** sexual content.

@@ -11,9 +11,9 @@ Every edge says how we know it:
 | Basis | Meaning | Edges |
 |---|---|---|
 | `text` | the files' own structure | 4,004 |
-| `derived` | a fixed rule anyone can rerun | 127 |
+| `derived` | a fixed rule anyone can rerun | 126 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,081 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,358 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,356 |
 
 | Node type | Count |
 |---|---|
@@ -27,9 +27,9 @@ Every edge says how we know it:
 | theme | 41 |
 | verse | 4,004 |
 
-**Repeated lines (derived):** 101 verse pairs share an identical half-line and 26 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
-200,000 fixed pseudo-random line pairs and 0 of 26 near pairs re-scored against the
+**Repeated lines (derived):** 99 verse pairs share an identical half-line and 27 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 0 of
+200,000 fixed pseudo-random line pairs and 0 of 27 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-36 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+35 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -776,7 +776,6 @@ flowchart TD
 | [Chanakya 17.4](../scriptures/niti/chanakya-niti/chapter-17.md#L36) | [Niti Shataka 55](../scriptures/niti/niti-shataka/section-05.md#L42) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
-| [Chanakya 4.17](../scriptures/niti/chanakya-niti/chapter-04.md#L161) | [Vidura 5.39.63](../scriptures/niti/vidura-niti/chapter-39.md#L597) | identical |
 | [Gita 16.21](../scriptures/gita/bhagavad-gita/chapter-16.md#L202) | [Vidura 5.33.57+2](../scriptures/niti/vidura-niti/chapter-33.md#L700) | identical |
 | [Gita 6.5](../scriptures/gita/bhagavad-gita/chapter-06.md#L38) | [Vidura 5.34.62](../scriptures/niti/vidura-niti/chapter-34.md#L572) | identical |
 | [Isha 1](../scriptures/upanishads/isha-upanishad/isha.md#L5) | [Isha Upanishad 1](../scriptures/vedic/upanishads.md#L7) | identical |
@@ -845,7 +844,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | One's own path | स्वधर्म | 8 |
 | Patience and steadiness | धैर्य | 26 |
 | Pride and arrogance | मद | 42 |
-| Quarrel and division | कलह | 32 |
+| Quarrel and division | कलह | 31 |
 | Renunciation | त्याग | 32 |
 | Respect for elders | वृद्ध | 45 |
 | Right conduct | धर्म | 70 |
@@ -864,4 +863,4 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Trust | विश्वास | 14 |
 | Truth | सत्य | 53 |
 | Unity | ऐक्य | 33 |
-| Wealth | अर्थ | 37 |
+| Wealth | अर्थ | 36 |

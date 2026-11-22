@@ -37,8 +37,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): In the Kali age, after ten thousand years Hari leaves the earth, after half that time the water of the Ganga leaves, and after half of that the village deities leave.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 60, leaf n63; two independent reads agree): it reads विष्णुस्तिष्ठति मेदिनीम् where ours and the second copy read हरिस्त्यजति मेदिनीम्; variant recorded, base kept (the print's own commentary says विष्णु पृथ्वीको छोड देते हैं, leaves the earth, as ours).
 
 **Do not use in groups:** religion-specific.
 
@@ -73,7 +73,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 EN (ours): A wicked person with filth inside is not purified even by a hundred baths at holy places, just as a pot that held liquor stays impure even after it is put through fire.
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 61, leaf n64; two independent reads agree): it reads दाहितं च तत् at the end; ours सत्, the second copy यत्; same sense, the last word not settled.
 
 ## 11.8
 न वेत्ति यो यस्य गुणप्रकर्षं  
@@ -101,17 +101,17 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): A student should avoid eight things: lust, anger, greed, a taste for fine food, adornment, idle amusement, too much sleep, and excessive indulgence.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 62, leaf n65; two independent reads agree with this text).
 
 ## 11.11
 अकृष्टफलमूलानि वनवासरतिः सदा ।  
-कुरुतेऽहरहः श्राद्धं ऋषिर्विप्रः स उच्यते ॥11.11॥  
+कुरुतेऽहरहः श्राद्धमृषिर्विप्रः स उच्यते ॥11.11॥  
 
 EN (ours): One who lives on fruit and roots from unplowed land, always delights in forest life, and performs the shraddha rite every day is called a rishi brahmin.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 62, leaf n65; two independent reads agree with this text). Corrected 2026-11-22: श्राद्धं ऋषिर् → श्राद्धमृषिर् (sandhi; 1905 print and second copy agree).
 
 ## 11.12
 एकाहारेण संतुष्टः षट्कर्मनिरतः सदा ।  
@@ -177,9 +177,9 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 देयं भोज्यधनं धनं सुकृतिभिर्नो सञ्चयस्तस्य वै  
 श्रीकर्णस्य बलेश्च विक्रमपतेरद्यापि कीर्तिः स्थिता ।  
 अस्माकं मधुदानभोगरहितं नष्टं चिरात्सञ्चितं  
-निर्वाणादिति नैजपादयुगलं धर्षन्त्यहो मक्षिकाः ॥11.18॥  
+निर्वाणादिति नैजपादयुगलं घर्षन्त्यहो मक्षिकाः ॥11.18॥  
 
-EN (ours): The virtuous should give away food and wealth and never hoard them; the fame of Karna, Bali and Vikramaditya stands even today. Look how the bees rub their feet together in grief that the honey they hoarded so long, never given away or enjoyed, is lost. [reading uncertain]
+EN (ours): The virtuous should give away food and wealth and never hoard them; the fame of Karna, Bali and Vikramaditya stands even today. Look how the bees rub their feet together in grief that the honey they hoarded so long, never given away or enjoyed, is lost.
 
-Status: doubtful  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 64, leaf n67; two independent reads agree with this text). Corrected 2026-11-22: धर्षन्त्यहो → घर्षन्त्यहो (rub; 1905 print, whose commentary reads दोनों पाओंको घिसाकरती हैं; the second copy reads घर्षन्यहो).

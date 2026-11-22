@@ -23,13 +23,13 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 ## 9.3
 गन्धः सुवर्णे फलमिक्षुदण्डे  
 नाकारि पुष्पं खलु चन्दनस्य ।  
-विद्वान्धनाढ्यश्च नृपश्चिरायुः  
+विद्वान्धनी भूपतिदीर्घजीवी  
 धातुः पुरा कोऽपि न बुद्धिदोऽभूत् ॥9.3॥  
 
 EN (ours): No one put fragrance in gold, fruit on sugarcane, or flowers on sandalwood, and no one made the learned rich or the king long lived; it seems the Creator once had no one to give him good counsel.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 49, leaf n52; two independent reads agree with this text). Corrected 2026-11-22: विद्वान्धनाढ्यश्च नृपश्चिरायुः → विद्वान्धनी भूपतिदीर्घजीवी (1905 print and second copy agree).
 
 ## 9.4
 सर्वौषधीनाममृता प्रधाना  
@@ -69,7 +69,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A snake, a king, a tiger, an old person, a child, someone else's dog and a fool: do not wake these seven when they are asleep.
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 50, leaf n53; two independent reads agree): its verse reads किटिं (a boar) where ours has वृद्धं, while its own Hindi verse and commentary (leaf n54) list a wasp (बर्रै), as the second copy's बरटि seems to; three readings of the fifth sleeper, not settled.
 
 ## 9.8
 अर्धाधीताश्च यैर्वेदास्तथा शूद्रान्नभोजनाः ।  
@@ -117,8 +117,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): A garland strung by one's own hand, sandalwood paste ground by one's own hand, and a hymn written in one's own hand would rob even Indra of his fortune.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 52, leaf n55; two independent reads agree with this text).
 
 ## 9.13
 इक्षुदण्डास्तिलाः शूद्राः कान्ता हेम च मेदिनी ।  
