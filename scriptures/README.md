@@ -12,11 +12,13 @@ never to use in a group.
 | Niti | [Chanakya Niti](niti/chanakya-niti/README.md) | 343 | Wikisource Darpana numbering (editions differ) |
 | Niti | [Vidura Niti](niti/vidura-niti/README.md) | 558 | Mahabharata critical edition 5.33 to 5.40 |
 | Niti | [Krishna Niti](niti/krishna-niti/README.md) | 570 (a selection) | Krishna's counsel in the Mahabharata (Sabha, Udyoga, Karna, Stri and Shanti Parvas), critical edition |
+| Niti | [Niti Shataka](niti/niti-shataka/README.md) | 110 (Reading Room, not yet released) | Bhartrihari, Telang's 1874 numbering, 1 to 110 straight through (`Niti Shataka 27`) |
 | Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
 | Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 33 blocks (chapter 1 whole: 17 verses and 15 prose passages, the materialist view as Madhava reports it; the other chapters not yet stored) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`), prose as `1.p3` |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
+| Kavya | [Vairagya Shataka](kavya/vairagya-shataka/README.md) | 113 (Reading Room, unreleased) | Telang 1874 numbering (`Vairagya Shataka 31`) |
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 | Upanishads | [Isha Upanishad](upanishads/isha-upanishad/README.md) | 18 (the whole text; Reading Room, not yet released) | Verse number (`Isha 15`); its verses 1, 2 and 6 are also in the Vedic selection |
 | Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room, not yet released) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
@@ -69,12 +71,15 @@ decides it in this order:
    - `Guide: no` keeps a line out of guidance although nothing flags it (a line that reads badly alone).
    - `Guide: yes` offers a line from a text whose registry record (`docs/texts.json`) is in the `reading` layer.
    A `Guide: yes` on a verse that a caution keeps out stops the build: settle the caution first.
-3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text but the Sarvadarshanasangraha and the Isha and Kena Upanishads) offers each verse
+3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text but the Sarvadarshanasangraha, the Isha and Kena Upanishads and the Niti and Vairagya Shatakas) offers each verse
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
-One verse carries a guide line: Sarvadarshanasangraha 1.6 (`Guide: yes`, 2026-11-22), the one line of that `reading`-layer text offered as guidance.
+Of the released texts, one verse carries a guide line: Sarvadarshanasangraha 1.6 (`Guide: yes`, 2026-11-22), the one line of that `reading`-layer text offered as guidance.
 The whole Isha and Kena Upanishads (2026-11-22) are also in the `reading` layer, so their verses are not offered as guidance; Isha's verses 1, 2 and 6
-are offered from their copies in the Vedic selection, which is in the `guide` layer. Every other text keeps the default rule.
+are offered from their copies in the Vedic selection, which is in the `guide` layer.
+The Niti Shataka (2026-11-22, unreleased) is in the `reading` layer too: 23 of its verses carry `Guide: yes` (and 6 fate verses `Guide: no`),
+a proposal for the owner to trim. The Vairagya Shataka (2026-11-22, unreleased) is in the `reading` layer as well: 12 of its verses carry `Guide: yes`.
+Every other text keeps the default rule.
 
 ## Edition lines
 
@@ -89,7 +94,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines and the whole Isha and Kena Upanishads:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -101,11 +106,13 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vedic selection | 32 | 0 | 0 | 22 (every Upanishad line but Katha 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
 | Isha Upanishad (whole text, 2026-11-22) | 1 (verse 18: the two reads of the 1911 print differ at one anusvara, settled by two other prints) | 0 | 0 | 17 (the 1911 print read twice independently) |
 | Kena Upanishad (whole text, 34 blocks, 2026-11-22) | 3 (2.1 and 3.11: a misprint of the 1911 print corrected from its gloss and the 1910 print; 4.3: the two reads differ at one vowel sign) | 0 | 0 | 31 (the 1911 print read twice independently) |
+| Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 8 (a worn letter or a type slip settled by a third look and the 1889 print) | 0 | 4 (1.6, 1.p7, 1.p9, 1.p10: a witness differs, not settled) | 21 (both reads of the 1858 page match and the 1889 print agrees) |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
+| Vairagya Shataka (2026-11-22; Telang's 1874 print read twice, then reviewed) | 13 (the reads differed; the 1899 print or the meter settles them) | 0 | 1 (93: see its README) | 99 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
 The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).

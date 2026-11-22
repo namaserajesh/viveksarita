@@ -17,6 +17,28 @@ stay where they are, as the guide-layer copies; the verses here are separate blo
 no citation changes. The words agree; the spelling differs where the selection kept its earlier form (यत्किञ्च,
 ईशा वास्यम्) and this text follows the print (यत्किंच, ईशावास्यम्).
 
+## Introduction (draft for the owner's approval)
+
+*Written 2026-11-22 for the text's Reading Room page. It goes live only once approved.*
+
+> The Isha Upanishad is one of the shortest of the Upanishads: eighteen verses, the closing chapter of the White
+> Yajurveda. It takes its name from its first word, "the Lord", and its first verse holds the whole teaching in small:
+> everything that moves in this world is to be covered by the Lord, so enjoy it by letting go, and do not covet what
+> belongs to anyone else.
+>
+> Many Upanishads turn away from the world; this one keeps both hands in it. Its second verse tells the reader to do
+> the day's work and wish for a full hundred years of life, because work done in this spirit does not cling. The
+> middle verses describe the One that stands still and yet outruns the mind, far away and yet close, and draw from it
+> a way of seeing: a person who sees every being in himself and himself in every being shrinks from no one, and finds
+> nothing left to confuse or grieve him. Then come two short riddles of three verses each, on knowledge and ignorance
+> and on the manifest and the unmanifest. Each warns against holding to one side alone, so read each set of three
+> together. The text closes with prayers: to the sun, to uncover the face of truth hidden behind a golden vessel; for
+> breath and body as they part; and to fire, to lead by the good road.
+>
+> Read it in one sitting first; it takes about ten minutes. Verses 1, 2, 6 and 7 speak most directly to everyday life:
+> holding what we own lightly, envy, doing our work without fretting over its fruit, and meeting other people without
+> fear or contempt. The closing prayers speak from within one faith.
+
 ## Numbering
 
 Verses 1 to 18, as the 1911 print numbers them; Shankara's text, in the 1910 witness, has the same order and numbers.

@@ -3,6 +3,7 @@ from html import escape as E
 
 from . import chapters, charts, covers, textgraph, texts, urls
 from . import components as C
+from .model import BuildError
 from .layout import page
 
 
@@ -93,6 +94,13 @@ def home(site, text_id):
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
                     display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=plate if plate else covers.drawing(lib, text_id),
                     extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + '</p>')
+    # The text's introduction, written by hand (plan v2, 7.2: a Reading Room text is released only with one). A draft
+    # shows only in preview builds, marked as a draft; a released text whose introduction is still a draft stops the build.
+    paras, draft = texts.introduction(text_id)
+    if draft and text_id in texts.RELEASED:
+        raise BuildError(f'{text_id}: its introduction is still a draft; approve it (drop "(draft ...)" from the heading) before release')
+    about = C.band('About this text', ''.join(f'<p class="prose">{C.inline(p)}</p>' for p in paras), ident='about',
+                   note='Draft introduction, waiting for approval: preview builds only.' if draft else '') if paras else ''
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []
     for f in files:
@@ -125,7 +133,7 @@ def home(site, text_id):
     return page(site, path=path, title=[f'{name}: every verse in {language} and plain English', f'{name}: {language} and plain English'],
                 description=f'{name} in the Wisdom Library: {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each in {language} with a plain English meaning, '
                             'its topics and how it was checked.',
-                body=cover + parts + graph + numbering + used_band + checked + nxt,
+                body=cover + about + parts + graph + numbering + used_band + checked + nxt,
                 styles=('cover', 'verse', 'shelf', 'charts') + (('wheel', 'textgraph') if graph else ()),
                 scripts=('textgraph',) if graph else (), section=section)
 

@@ -12,6 +12,29 @@ guidance until a verse is chosen for the Guide with a `Guide: yes` line, a separ
 `released: false`, so it is built only by `tools/build_site.py --preview`, until its hand-written introduction is
 written (plan v2, section 7.2).
 
+## Introduction (draft for the owner's approval)
+
+*Written 2026-11-22 for the text's Reading Room page. It goes live only once approved.*
+
+> The Kena Upanishad takes its name from its first word, "by whom". It belongs to the Talavakara school of the
+> Samaveda and is short: four sections, the first two in verse and the last two in prose, thirty-five verses in all.
+>
+> It opens with a question anyone can ask: what sets the mind thinking, the breath moving, the tongue speaking, the eye
+> and ear at work? Its answer is that what we are looking for is the ear of the ear and the mind of the mind, the
+> awareness by which we know anything at all, which can never be held as one more thing known. Hence its best-known
+> turn: it is known by the one who does not claim to know it, and the one who claims to know it does not. The line
+> warns against the pride of a settled answer.
+>
+> The prose half tells the same truth as a story. After a victory the gods grow proud and call it their own. A strange
+> being appears before them. Agni, the fire, boasts that he can burn up the whole earth, and cannot burn a blade of
+> grass set in front of him; Vayu, the wind, cannot lift it. When Indra comes near, the being vanishes, and in its place
+> stands Uma, a woman of great radiance, who tells him the victory was Brahman's. Anyone can follow the story, and its
+> point stays: success we call our own was never wholly ours.
+>
+> Read the story first (sections 3 and 4), then the verses. The second section speaks most directly to everyday life:
+> humility about what we know, and seeing the same life in every being. The lines on worship and on the gods speak
+> from within one faith and are kept as the text has them.
+
 ## Numbering
 
 Cited as khanda.verse in the numbering of Shankara's text (35 verses: 9, 5, 12 and 9), the numbering of the 1910
