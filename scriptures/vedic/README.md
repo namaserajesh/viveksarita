@@ -1,6 +1,6 @@
 # Vedic and Upanishad lines: a selection
 
-45 lines from the Vedas (Rigveda, Atharvaveda, Yajurveda), the Aitareya Brahmana, six Upanishads and the
+54 lines from the Vedas (Rigveda, Atharvaveda, Yajurveda), the Aitareya Brahmana, six Upanishads and the
 Vedanga Jyotisha, chosen for everyday use: unity and camps, truth, speech, greed and money, effort, giving, good
 ideas from anywhere, calm. Built 2026-11-15. Eight more were added on 2026-11-16 for the astrology and prediction
 passages (Mundaka 1.1.4 and 1.1.5, Brihadaranyaka 4.4.5, Chandogya 7.1.2 to 7.1.4, Vedanga Jyotisha 35 and 36);
@@ -8,7 +8,10 @@ they have passed ingest, check, meanings and indexes (stage 4: Index A and B, th
 2026-11-16), and their fresh-context review (stage 5, 2026-11-16), whose fixes re-based Brihadaranyaka 4.4.5 on the 1916 print. On 2026-11-21 the nine Isha, Katha and Mundaka lines
 were re-based on the 1911 Panini Office print (Katha 1.2.2 on the 1910 Vani Vilas print), because their Wikisource pages copy a restricted e-text, and the
 Taittiriya, Chandogya and two other Brihadaranyaka lines on 1889 to 1916 prints for the same reason (see the corrections log).
-Every Upanishad line now rests on a public-domain print.
+Every Upanishad line now rests on a public-domain print. On 2026-11-22 nine lines were added that take doubt seriously, so that a
+question about God can be answered from the library honestly (Rajesh Namase, 2026-11-22: "Proceed with all 3"): the whole
+Nasadiya hymn (Rigveda 10.129.1 to 10.129.7), which asks who knows how creation began, and Katha 1.1.20 and 1.1.21, where
+Nachiketas asks Death about the disagreement over what remains of a person after death.
 
 **Why a selection.** Rajesh Namase, 2026-11-15: "a short selection, not the full text". Most of the Vedic
 corpus is hymn and rite for the fire ritual; the lines that speak to daily conduct are the ones worth
@@ -17,11 +20,11 @@ library already maps (see `../../MAP.md`), checked against a witness, and given 
 
 | File | What | Lines |
 |---|---|---|
-| [rigveda.md](rigveda.md) | Concord (10.191), giving (10.117), speech (10.71), good resolve (1.89), one truth (1.164.46), the gambler (10.34.13), meeting kind people on the road (5.51.15) | 12 |
+| [rigveda.md](rigveda.md) | Concord (10.191), giving (10.117), speech (10.71), good resolve (1.89), one truth (1.164.46), the gambler (10.34.13), meeting kind people on the road (5.51.15), the creation hymn and its doubt (10.129) | 19 |
 | [atharvaveda.md](atharvaveda.md) | Concord (3.30), the Earth hymn (12.1.12, 12.1.45) | 5 |
 | [yajurveda.md](yajurveda.md) | The eye of a friend (36.18) | 1 |
 | [aitareya-brahmana.md](aitareya-brahmana.md) | चरैवेति, "keep moving" (7.15) | 3 |
-| [upanishads.md](upanishads.md) | Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya | 22 |
+| [upanishads.md](upanishads.md) | Isha, Katha, Mundaka, Taittiriya, Brihadaranyaka, Chandogya | 24 |
 | [vedanga-jyotisha.md](vedanga-jyotisha.md) | Jyotisha at the head of the Vedangas (35), why the Vedas need it (36) | 2 |
 
 ## Numbering and editions
@@ -123,6 +126,11 @@ it applies.
 | The same, the two kinds named | Mundaka Upanishad 1.1.5 | तत्रापरा ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषमिति । अथ परा यया तदक्षरमधिगम्यते | Of these, the lower is the Rigveda, the Yajurveda, the Samaveda and the Atharvaveda, with phonetics, ritual, grammar, etymology, meter and jyotisha (reckoning time by the sky). The higher is that by which the imperishable is reached. It ranks jyotisha with the four Vedas themselves as the lower knowledge and rejects none of them |
 | Learned and skilled, and still unhappy | Chandogya Upanishad 7.1.3 | मन्त्रविदेवास्मि नाऽऽत्मविच्छ्रुतँ ह्येव मे भगवद्दृशेभ्यस्तरति शोकमात्मविदिति | I know only the sacred texts; I do not know the self. I have heard from people like you that one who knows the self crosses over sorrow. Narada says it after listing every science he knows, the science of the stars among them (7.1.2) |
 | Asking what is enough | Chandogya Upanishad 7.23.1 | नाल्पे सुखमस्ति भूमैव सुखं | There is no happiness in the small; the vast alone is happiness. "The vast" means the boundless whole, the opposite of piling up more things |
+| Wondering how anything came to be | Rigveda 10.129.1 | नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत्। | Then there was neither what is not nor what is; there was neither the middle air nor the vault of heaven beyond it. The hymn's opening, which goes on to ask what was there at all |
+| Doubting that anyone knows how the world began, or whether there is a God | Rigveda 10.129.6 | को अद्धा वेद क इह प्र वोचत्कुत आजाता कुत इयं विसृष्टिः। | Who truly knows? Who here can declare it: where it was born from, where this creation came from? The poet asks and gives no answer; the gods, he says, came later |
+| The same, the hymn's last word | Rigveda 10.129.7 | यो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद | The one who watches over it in the highest heaven surely knows, or perhaps he does not know. The oldest Veda ends its creation hymn on an open question |
+| Whether anything of a person survives death | Katha Upanishad 1.1.20 | येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायमस्तीति चैके । | There is this doubt about a person who has died: some say he is, and some say he is not. Nachiketas puts it to Death as his third boon; the Upanishad's answer is its teaching on the self, which is its own belief |
+| A question with no easy answer | Katha Upanishad 1.1.21 | देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः । | Even the gods of old were in doubt about this; it is not easy to know, so subtle is this matter. Death's reply; Nachiketas refuses every other boon and keeps asking |
 
 ## Do not use in groups
 
@@ -143,18 +151,19 @@ it applies.
 | Mundaka 1.1.5 and Chandogya 7.1.2 to 7.1.4 as proof that astrology, or the Vedas, are worthless | Both rank all learning, the four Vedas included, below knowledge of the self; Chandogya calls it all "only name" and in the same breath says "revere name" (7.1.4), then leads on step by step. Quoted to sneer at someone's astrology, or as "the Vedas are lower knowledge" in a group, they mislead and start a fight. Index B only |
 | Brihadaranyaka 4.4.5 beyond साधुर्भवति, and any of it said to someone suffering | पापकारी पापो भवति aimed at anyone calls them evil; "as one acts, so one becomes" said to someone ill, bereaved or ruined blames them for it |
 | वसुधैव कुटुम्बकम् | Not Vedic: it is from the Maha Upanishad (6.71, a late text) and the Hitopadesha (1.71). It sits in `../../sayings/sanskrit-one-liners.md` under the Hitopadesha; never cite it as Vedic (the Maha Upanishad reference was not re-checked here) |
+| Rigveda 10.129.6 and 10.129.7, Katha 1.1.20 and 1.1.21 as a verdict on whether God exists | The hymn asks who knows how creation began and leaves it open: it neither denies a God nor proves one, and Sayana reads its subject as the Supreme Self. Katha 1.1.20 reports a disagreement that the Upanishad goes on to answer with its own teaching. Quoted as "even the Veda doubts God" against a believer, or as settling the question for a doubter, they mislead and start a fight. Index B only |
 
 ## Sources and rights
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | Sanskrit Wikisource, fetched 2026-11-15: ऋग्वेदः सूक्तं १.८९ (rev. 292662), १.१६४ (402071), ५.५१ (196869), १०.३४ (206574), १०.७१ (333626), १०.११७ (219288), १०.१९१ (208444); अथर्ववेदः/काण्डं ३/सूक्तम् ३० (226775), अथर्ववेदः/काण्डं १२/सूक्तम् ०१ (224201); शुक्लयजुर्वेदः/अध्यायः ३६ (310472); ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (400069); Fetched 2026-11-16: Jyautisha Vedangam/आर्चज्यौतिषम् (203727), transcluding the validated page पृष्ठम्:Jyautisha Vedangam.pdf/57 (204701), Sudhakara Dvivedi's edition of the Vedanga Jyotisha with his commentary (Prabhakari Granthalaya, Varanasi; the Wikisource index gives the year 1963, which matches the Vikrama year in the commentary's closing verse, about 1906 CE, so the printing date is unclear) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution |
+| Base text | Sanskrit Wikisource, fetched 2026-11-15: ऋग्वेदः सूक्तं १.८९ (rev. 292662), १.१६४ (402071), ५.५१ (196869), १०.३४ (206574), १०.७१ (333626), १०.११७ (219288), १०.१९१ (208444); अथर्ववेदः/काण्डं ३/सूक्तम् ३० (226775), अथर्ववेदः/काण्डं १२/सूक्तम् ०१ (224201); शुक्लयजुर्वेदः/अध्यायः ३६ (310472); ऐतरेय ब्राह्मणम्/पञ्चिका ७ (सप्तम पञ्चिका) (400069); Fetched 2026-11-22: ऋग्वेदः सूक्तं १०.१२९ (402226); Fetched 2026-11-16: Jyautisha Vedangam/आर्चज्यौतिषम् (203727), transcluding the validated page पृष्ठम्:Jyautisha Vedangam.pdf/57 (204701), Sudhakara Dvivedi's edition of the Vedanga Jyotisha with his commentary (Prabhakari Granthalaya, Varanasi; the Wikisource index gives the year 1963, which matches the Vikrama year in the commentary's closing verse, about 1906 CE, so the printing date is unclear) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution |
 | Wikisource witnesses, former base | ईशोपनिषत् (rev. 37761); कठोपनिषत्/प्रथमोध्यायः/प्रथमवल्ली (403120), द्वितीयवल्ली (403128), तृतीयवल्ली (403129); मुण्डकोपनिषद् (415828). The base text of the nine Isha, Katha and Mundaka lines until 2026-11-21: the 2026-11-21 source audit found them to be copies of sanskritdocuments.org e-texts (shared slips: Mundaka श्रुणुयाम, Isha's hyphen split अव्रण-/मस्नाविरँ, Katha's line breaks), whose terms allow personal study only and forbid reposting. Also, until the same day, the base of the Taittiriya, Chandogya and Brihadaranyaka 1.3.28 and 5.2.3 lines: तैत्तिरीयोपनिषदत्/शिक्षावल्ली (415078), ब्रह्मानन्दवल्ली (417713), भृगुवल्ली (404064) and छान्दोग्योपनिषद्/अध्यायः १ (409248), अध्यायः ७ (223782), also copies of sanskritdocuments.org e-texts (shared slips: Taittiriya 3.10.1 एदद्वा; Chandogya 7.2.1 drops नक्षत्रविद्यां as that e-text does; its header restricts it to teaching and private scholarly research); बृहदारण्यक उपनिषद् 1a (308886) and 5p (324627), copies of GRETIL's Kanva e-text (CC BY-NC-SA 4.0) | Compared, not stored (CONTRIBUTING rule 4) |
 | Wikisource witnesses | ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-०१-१० (rev. 81377), a separate transcription with its own typos; मुण्डकोपनिषद्भाष्यम् (399676, Shankara's commentary with the text); शुक्लयजुर्वेदः/अध्यायः ४० (310965, Madhyandina Isha); शाङ्खायनश्रौतसूत्रम्/अध्यायः १५ (400526, a parallel only). Added 2026-11-16: ऋग्वेदाङ्गज्योतिषं सुधाकरभाष्यसहितम् (402505, a second transcription of Sudhakara's edition); वेदाङ्गज्योतिषम् (402506, an unspaced transcription of both recensions from ankaloka.in); याजुषज्योतिषम् (400233); पृष्ठम्:Jyautisha Vedangam.pdf/17 and /18 (204409, 204412, Sudhakara's Yajus text); बृहदारण्यकोपनिषद्भाष्यम् (119169); छान्दोग्योपनिषद्भाष्यम् (334093); शतपथब्राह्मणम्/काण्डम् १४/अध्यायः ७/ब्राह्मणम् २ (82092, Madhyandina parallel) | CC BY-SA 4.0; compared, not stored |
 | GRETIL, license CC BY-NC-SA 4.0 | `sa_Rgveda-edAufrecht` (Aufrecht 1877, data entry van Nooten and Holland); `sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm`; `sa_kathopaniSad`; `sa_taittirIyopaniSad-zaMkarabhASya`; `sa_bRhadAraNyakopaniSadkANva-recension-comm`; `sa_chAndogyopaniSad-comm` | Read to compare readings; never stored |
 | GRETIL, header "for reference purposes only" | `lagrvvju` (Vedanga Jyotisha, Rk recension, after K. V. Sarma's edition; input by Oliver Hellwig, 2001 to 2002; verses 1 to 35 only) | Read to compare readings; never stored |
 | GRETIL, header "for reference purposes only" | `avs___u.htm` (Atharvaveda Shaunaka, unaccented; Orlandi 1991 collated with Roth and Whitney 1856); `sb_14_u.htm` (Shatapatha Brahmana 14, Madhyandina) | Read to compare readings; never stored |
-| Prints (public domain) | *Atharvavedasaṃhitā*, Vaidika Yantrālaya, Ajmer, 1879, archive.org `india.history.resource.77377`, page images read for 3.30 (PDF p. 35) and 12.1 (PDF pp. 178, 180); Th. Aufrecht, *Das Aitareya Brāhmaṇa*, Bonn: Adolph Marcus, 1879, archive.org `dli.ernet.104121`, scan text pp. 197 to 198; *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu (with Madhva's commentary), Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the base of eight of the nine Isha, Katha and Mundaka lines since 2026-11-21: page images read twice for Isha 1, 2 and 6 (printed pp. 2, 3, 6; PDF pp. 16, 17, 20), Katha 1.1.27 (p. 72, PDF p. 88, its gloss on p. 73), 1.2.2 (p. 75, PDF p. 91, its gloss on p. 76) and 1.3.14 (p. 99, PDF p. 115), Mundaka 1.1.4 and 1.1.5 (p. 204, PDF p. 222) and 3.1.6 (p. 252, PDF p. 270); *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha, Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1059`, and vol. 5 (Mundaka, Mandukya, Aitareya), archive.org `wg1060`, page images read once as the witness of the same nine lines (vol. 4 pp. 6, 8, 13, 149, 153, 182; vol. 5 pp. 12 to 13, 65 to 66), and vol. 4 p. 153 read again in the deeper check as the base of Katha 1.2.2; *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, page images read once in the deeper check of 2026-11-21 as a third print of the same nine lines and the witness of Katha 1.2.2 (PDF pp. 9 to 12, 18, 95 to 96, 98 to 99, 124, 270 to 272, 317); *Works of Sri Sankaracharya* vol. 9 (Brihadaranyaka 3 to 4 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1064`, scan text; since 2026-11-21 the base of the Taittiriya lines, *Taittiriyopanishat* with Shankara's commentary, Anandagiri's gloss and two dipikas, ed. Vamanashastri Islampurkar, Anandashrama Sanskrit Series 12, Poona, Shaka 1811 (1889 CE), file ASS_012 in archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`, page images read twice for pp. 26 to 28, 37 and 91 (PDF pp. 29 to 31, 40, 94); of the Chandogya lines, *Chandogyopanishat* with Rangaramanuja's Prakashika, ed. Ganeshashastri Gokhale, Anandashrama Sanskrit Series 63, 1910 (title page: Shaka 1832, 1910 CE), file ASS_063 in the same item, page images read twice for pp. 257, 526, 527 and 552 (PDF pp. 13, 280, 281, 306; the series' Chandogya with Shankara's commentary, ASS_014, is a 1934 printing and was not used); of Brihadaranyaka 1.3.28, *Brihadaranyakopanishat* with Shankara's commentary and Anandagiri's gloss, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 15, 1891 (title page: Shaka 1813, 1891 CE), file ASS_015 in the same item, page image read twice for p. 85 (PDF p. 103); their witness, *Works of Sri Sankaracharya* vols. 6, 7, 8 and 10 (Taittiriya and Chandogya 1 to 3, Chandogya 4 to 8, Brihadaranyaka 1 to 2, Brihadaranyaka 5 to 6), Vani Vilas Press, Srirangam, 1910, archive.org `wg1061`, `wg1062`, `wg1063`, `wg1065`, page images read once (vol. 6 pp. 17, 41, 42, 58, 141; vol. 7 pp. 416 to 420, 458; vol. 8 p. 72; vol. 10 p. 698); *The Brihadaranyaka Upanishad*, Panini Office, Allahabad, 1916, archive.org `in.ernet.dli.2015.284174` (the second volume, from p. 372: Book 1 is not in it), scan text, and the base of Brihadaranyaka 4.4.5 (printed p. 533, page image read twice, with the 1910 print's p. 611 as its witness) and, since 2026-11-21, of 5.2.3 (p. 601, PDF p. 231, page image read twice, with vol. 10 p. 698 as its witness) | Read once each, except the base pages of the Upanishad lines, each read twice (the 1910 Vani Vilas pages for 4.4.5 too); the 1911, 1889, 1910 Anandashrama, 1891 and 1916 prints and the 1910 Vani Vilas print (Katha 1.2.2 only) are the base of the Upanishad lines, and nothing else is copied beyond what the base text already holds |
+| Prints (public domain) | *Atharvavedasaṃhitā*, Vaidika Yantrālaya, Ajmer, 1879, archive.org `india.history.resource.77377`, page images read for 3.30 (PDF p. 35) and 12.1 (PDF pp. 178, 180); Th. Aufrecht, *Das Aitareya Brāhmaṇa*, Bonn: Adolph Marcus, 1879, archive.org `dli.ernet.104121`, scan text pp. 197 to 198; *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu (with Madhva's commentary), Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the base of eight of the nine Isha, Katha and Mundaka lines since 2026-11-21: page images read twice for Isha 1, 2 and 6 (printed pp. 2, 3, 6; PDF pp. 16, 17, 20), Katha 1.1.27 (p. 72, PDF p. 88, its gloss on p. 73), 1.2.2 (p. 75, PDF p. 91, its gloss on p. 76) and 1.3.14 (p. 99, PDF p. 115), Mundaka 1.1.4 and 1.1.5 (p. 204, PDF p. 222) and 3.1.6 (p. 252, PDF p. 270), and since 2026-11-22 of Katha 1.1.20 (p. 67, PDF p. 83) and 1.1.21 (p. 69, PDF p. 85), page images read twice; *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha, Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1059`, and vol. 5 (Mundaka, Mandukya, Aitareya), archive.org `wg1060`, page images read once as the witness of the same nine lines (vol. 4 pp. 6, 8, 13, 149, 153, 182; vol. 5 pp. 12 to 13, 65 to 66) and of Katha 1.1.20 and 1.1.21 (vol. 4 pp. 144 to 145, PDF pp. 163 to 164), and vol. 4 p. 153 read again in the deeper check as the base of Katha 1.2.2; *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, page images read once in the deeper check of 2026-11-21 as a third print of the same nine lines and the witness of Katha 1.2.2 (PDF pp. 9 to 12, 18, 95 to 96, 98 to 99, 124, 270 to 272, 317), and on 2026-11-22 for Katha 1.1.20 and 1.1.21 (printed pp. 86 to 87, PDF pp. 91 to 92); *Works of Sri Sankaracharya* vol. 9 (Brihadaranyaka 3 to 4 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1064`, scan text; since 2026-11-21 the base of the Taittiriya lines, *Taittiriyopanishat* with Shankara's commentary, Anandagiri's gloss and two dipikas, ed. Vamanashastri Islampurkar, Anandashrama Sanskrit Series 12, Poona, Shaka 1811 (1889 CE), file ASS_012 in archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`, page images read twice for pp. 26 to 28, 37 and 91 (PDF pp. 29 to 31, 40, 94); of the Chandogya lines, *Chandogyopanishat* with Rangaramanuja's Prakashika, ed. Ganeshashastri Gokhale, Anandashrama Sanskrit Series 63, 1910 (title page: Shaka 1832, 1910 CE), file ASS_063 in the same item, page images read twice for pp. 257, 526, 527 and 552 (PDF pp. 13, 280, 281, 306; the series' Chandogya with Shankara's commentary, ASS_014, is a 1934 printing and was not used); of Brihadaranyaka 1.3.28, *Brihadaranyakopanishat* with Shankara's commentary and Anandagiri's gloss, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 15, 1891 (title page: Shaka 1813, 1891 CE), file ASS_015 in the same item, page image read twice for p. 85 (PDF p. 103); their witness, *Works of Sri Sankaracharya* vols. 6, 7, 8 and 10 (Taittiriya and Chandogya 1 to 3, Chandogya 4 to 8, Brihadaranyaka 1 to 2, Brihadaranyaka 5 to 6), Vani Vilas Press, Srirangam, 1910, archive.org `wg1061`, `wg1062`, `wg1063`, `wg1065`, page images read once (vol. 6 pp. 17, 41, 42, 58, 141; vol. 7 pp. 416 to 420, 458; vol. 8 p. 72; vol. 10 p. 698); *The Brihadaranyaka Upanishad*, Panini Office, Allahabad, 1916, archive.org `in.ernet.dli.2015.284174` (the second volume, from p. 372: Book 1 is not in it), scan text, and the base of Brihadaranyaka 4.4.5 (printed p. 533, page image read twice, with the 1910 print's p. 611 as its witness) and, since 2026-11-21, of 5.2.3 (p. 601, PDF p. 231, page image read twice, with vol. 10 p. 698 as its witness) | Read once each, except the base pages of the Upanishad lines, each read twice (the 1910 Vani Vilas pages for 4.4.5 too); the 1911, 1889, 1910 Anandashrama, 1891 and 1916 prints and the 1910 Vani Vilas print (Katha 1.2.2 only) are the base of the Upanishad lines, and nothing else is copied beyond what the base text already holds |
 | Print in copyright | T. S. Kuppanna Sastry and K. V. Sarma, *Vedāṅga Jyotiṣa of Lagadha in its Ṛk and Yajus Recensions*, Indian National Science Academy, New Delhi, 1985, archive.org `VedangaJyotisa`, scan text | Read once to compare readings and its apparatus; never stored |
 | Meaning witnesses (public domain) | R. T. H. Griffith, *The Hymns of the Rigveda* (English Wikisource); W. D. Whitney, *Atharva-Veda Samhita*, 1905 (English Wikisource); R. T. H. Griffith, *The Texts of the White Yajurveda*, 2nd ed. 1927, archive.org `in.ernet.dli.2015.126078`; F. Max Müller, *The Upanishads*, SBE 1 (1879) and 15 (1884), archive.org `upanishads01ml`, `upanishads02ml` | Used to check that our meanings match; none of their wording copied |
 | English | Our own meanings, written 2026-11-15 | Ours |
@@ -167,8 +176,8 @@ the Aitareya Brahmana without a file, so prints or Wikisource copies served as w
 
 | Status | Count |
 |---|---|
-| print-checked | 20 |
-| witness-checked | 25 |
+| print-checked | 21 |
+| witness-checked | 33 |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -177,12 +186,17 @@ Status words follow the library's closed vocabulary (Rajesh Namase, 2026-11-15).
 and 6, Katha 1.3.14, Mundaka 1.1.4, 1.1.5 and 3.1.6), and the twelve Taittiriya, Chandogya and Brihadaranyaka 1.3.28 and 5.2.3 lines
 re-based the same day, each base page read twice independently with a 1910 Vani Vilas print read once as witness. Katha 1.1.27 stays witness-checked (one letter of the base print is a misprint, corrected from the print's own gloss and the
 1910 print), and Katha 1.2.2 is witness-checked on the 1910 Vani Vilas print of Shankara's text, with Roer's 1850 print as witness (the 1911
-print's योगक्षेमान् is recorded as a variant). Every other print was read once.
+print's योगक्षेमान् is recorded as a variant). Of the lines added on 2026-11-22, Katha 1.1.21 is print-checked (its 1911 page read twice
+independently with matching results, two more prints agreeing); Katha 1.1.20 is witness-checked, because the two reads of its 1911
+page differ at one vowel sign (see the corrections log); the seven Rigveda 10.129 verses are witness-checked like the other Rigveda
+lines. Every other print was read once.
 
 **What was checked, per text:**
-- **Rigveda (12):** each verse compared by script with GRETIL (Aufrecht) after transliteration, and with the
+- **Rigveda (19):** each verse compared by script with GRETIL (Aufrecht) after transliteration, and with the
   separately entered accented text inside Sayana's commentary on the same Wikisource page. All agree apart
-  from spelling and word division.
+  from spelling and word division. In 10.129.5 and 10.129.7 both witnesses write आसन्स्वधा and व्योमन्सो where the
+  base writes आसन्त्स्वधा and व्योमन्त्सो, the optional t between a final n and a following s; the base reading is kept.
+  The base page and GRETIL differ in that spelling, so the base is not a copy of the GRETIL e-text.
 - **Atharvaveda (5):** the Wikisource page and GRETIL share the slip in 3.30.5; GRETIL shares the slip, so it
   counts as a copy of the same input. Every verse was read against the 1879 Ajmer print page images: all agree, and the
   print settles the 3.30.5 slip.
@@ -208,15 +222,25 @@ print's योगक्षेमान् is recorded as a variant). Every other
   variants of the other recension. The base Brihadaranyaka page and the GRETIL Kanva file share their layout and
   a slip, so they count as one input, not two. Their meanings were written on 2026-11-16, and their index rows
   (Index A, Index B, the do-not-use list) the same day.
+- **Added 2026-11-22 (9):** Rigveda 10.129.1 to 10.129.7 as above; Katha 1.1.20 and 1.1.21 copied from the 1911 Basu print
+  (page images read twice in fresh context), with the 1910 Vani Vilas and 1850 Roer prints read once as witnesses and GRETIL
+  compared by script. GRETIL reads न हि सुज्ञेयम् in 1.1.21, against सुविज्ञेयम् in all three prints and in Shankara's gloss
+  (सुष्ठु विज्ञेयम्, 1910 print p. 145); the print reading is kept and GRETIL's recorded as a variant. Meanings compared with
+  Griffith and Max Müller, SBE 15. Ingest, check, meanings and indexes were done by one worker on 2026-11-22; the fresh-context
+  review (stage 5, the same day) found the 14 Rigveda lines byte-identical to rev. 402226 and no slant in the nine
+  meanings; its fixes: the situation's counsel now gives the hymn's whole ending ("surely knows, or perhaps he does not")
+  and is cut to 53 words, the guidance rows no longer point at a named text or seeker, the explanation no longer cites
+  1.1.21 (not in the MAP row), and the 10.129.1 and 1.1.21 meanings were reworded away from Griffith and Max Müller.
 - **Meanings:** every meaning was read against the public-domain translation named in its Check line.
 - **Index lines:** every quoted line in Index A and Index B was checked by script to occur verbatim in the
   verse it cites (2026-11-15). `tools/check_index.py` reads this folder too, keying each verse by its full
   heading ("Rigveda 10.191.2").
-- **Syllable counts:** `tools/check_meter.py` flags 18 lines here (12 on 2026-11-15, 6 more on 2026-11-16), none
+- **Syllable counts:** `tools/check_meter.py` flags 19 lines here (12 on 2026-11-15, 6 more on 2026-11-16, 1 on 2026-11-22), none
   of them a typo: the prose passages (Taittiriya 1.11.1, 1.11.2 and the peace chant, Brihadaranyaka 4.4.5 and
   5.2.3, Chandogya 1.1.10 and 7.1.2 to 7.1.4, Mundaka 1.1.4 and 1.1.5), the
   Aitareya lines that carry the refrain चरैवेति, Atharvaveda 12.1.12 (a three-line verse on two lines),
-  Mundaka 3.1.6 (its irregular first quarter, 10 syllables, as in every witness) and Rigveda 10.117.5 line 2
+  Mundaka 3.1.6 (its irregular first quarter, 10 syllables, as in every witness), Rigveda 10.129.7 line 1 (20 syllables: its
+  second quarter यदि वा दधे यदि वा न is short in every witness) and Rigveda 10.117.5 line 2
   (20 written syllables against 22 for its meter; the contractions in रथ्येव and चक्रान्यम् probably account for the gap, and both
   witnesses agree).
 
@@ -335,6 +359,14 @@ Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there bef
   since it opens the print's 1.11.3, whose stored excerpt starts later. Words unchanged; the two meanings follow (the
   duties to gods and ancestors move to 1.11.2, and its "and nothing else" goes with नो इतराणि). The Index A quotes of both
   blocks are unaffected; the do-not-use rows now name 1.11.2's first sentence. The 1910 Vani Vilas print sets the same breaks.
+- **Katha 1.1.20 and 1.1.21, ingest (2026-11-22):** copied from the 1911 Basu print, the base of the other Katha lines, since
+  the Wikisource Katha pages copy a restricted e-text. Each page image was read by reader A and reader B in fresh context, each
+  without seeing the other's transcription. On 1.1.21 the two final transcriptions match letter for letter. On 1.1.20 they match
+  except at one vowel sign: reader A read वरस्तृतीयः, reader B वरस्तृतियः (a short ि, no such form). A third, enlarged look found
+  the vowel stroke standing after त and before य, where only the long ी of ती can stand (a short ि on य would put its stroke
+  before य and read तयि); the 1910 and 1850 prints and GRETIL all read तृतीयः. तृतीयः is stored, and the line stays
+  witness-checked, since the two reads of its base page do not match. Verse-number spacing follows the library's ॥ २१ ॥ where
+  the print sets ॥२१॥.
 
 ## Not yet done
 
