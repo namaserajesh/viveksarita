@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- `docs/DESIGN.md` records the address and language scheme (plan v2 7.3, items 4 and 6): English addresses stay as
+  they are with no prefix; Hindi and Marathi pages later under `/hi/` and `/mr/`, with `hreflang` only where a real
+  translation exists; no page per verse and none per AI answer; editorial articles at `guides/<slug>/` with a hub at
+  `guides/`; canonical links and the sitemap only with the public address, which waits on the domain.
 - A technical SEO gate in `tools/check_site.py` (plan v2 Phase D, 7.3.5; strict mode fails on any problem). Over the
   checks it already had (one h1, a title of its own, a description): no two pages share a description; no orphan page
   (every page reached from the home page by plain `<a href>` links); and on a whole build with a public address, made
