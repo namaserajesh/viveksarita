@@ -483,6 +483,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Print checks of the ten Bhagavad Gita verses marked doubtful, against the public-domain Anandashrama prints of 1896
+  (Shankara's text) and 1901 (Madhusudana's text, noting Shridhara's readings) and the 1910 Vani Vilas print, each page read
+  twice independently, and against the Gita Press print with the Tattva-vivechani commentary (read once; in copyright, used
+  only to compare). The stored text agrees with that Gita Press print in all ten. 1.8 and 18.68 rise to print-checked (they
+  agree with the 1896 print); 8.7, 11.16, 11.20, 11.21, 11.32, 14.18, 16.4 and 16.13 rise to witness-checked, the
+  public-domain prints setting the other form or giving ours only in their notes. No verse text changed: a change of 18.68 to
+  य इदं, made earlier the same day on the Sadhaka-sanjivani e-text's quotation, was reverted after the scanned Gita Press print
+  of that commentary was found to read य इमं, so the e-text's इदं is a transcription error. The Gita README now says that an
+  anusvara for a class nasal counts as a spelling convention in print checks, and corrects its 2026-11-15 note on that
+  commentary. Katha Upanishad 1.1.20 rises to print-checked after a third independent read of its 1911 page matched the first.
 - The search page is marked noindex and the sitemap is now every page not marked noindex, worked out from the pages
   themselves instead of a hand-kept list: the search page holds nothing until a word is typed, and it was indexable
   yet missing from the sitemap.

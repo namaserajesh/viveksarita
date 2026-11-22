@@ -33,7 +33,8 @@ Status: witness-checked
 
 EN (ours): Hypocrisy, arrogance, conceit, anger, harshness and ignorance belong, Partha, to one born with the demonic endowment.
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 422, leaf 425) sets दर्पोऽतिमानश्च and notes that the manuscripts following Shridhara's commentary read अभिमानश्च. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 441, leaf 459) and GRETIL read अतिमानश्च, the 1896 print noting अभिमा° in three manuscripts (क ख छ); base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) glosses अभिमानः (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 674, leaf 693, page image read once on 2026-11-22: दर्पोऽभिमानश्च, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once.
 
 **Do not use in groups:** Labels people as demonic. Pointing them at anyone is a personal attack (README, "Do not use in groups").
 
@@ -123,7 +124,8 @@ Status: witness-checked
 
 EN (ours): "This I have gained today, and this wish I will fulfill; this wealth is mine, and this too will be mine hereafter."
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 428, leaf 431) sets लब्धमिदं and notes that Shridhara's text in its manuscripts घ and झ reads इमम् (reader B saw the second म of इममिति as close to भ; इभम् is no word). Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 446, leaf 462) and GRETIL read इदं; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes लब्धमिमं प्राप्स्ये मनोरथम् (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 680, leaf 699, page image read once on 2026-11-22: लब्धमिमं, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once.
 
 **Do not use in groups:** Labels people as demonic. Pointing them at anyone is a personal attack (README, "Do not use in groups").
 
