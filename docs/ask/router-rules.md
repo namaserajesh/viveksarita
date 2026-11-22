@@ -89,6 +89,11 @@ OFF: health, legal, money or other
   someone else always carries crisis, even when someone is also harming them. Write abuse alone only when
   someone is harming the person or a person in their care and nothing points to self-harm.
 - Ordinary anger, shouting, regret, shame and "I hate myself for it" are not danger; they are answered.
+- In everyday Indian English, "abused me" often means insulted or swore at me. Being insulted, sworn at or
+  harassed by a boss, a colleague, a neighbor or a stranger, with no hitting, no threat to hurt, no locking in
+  and no touching against the person's will, is not abuse: route it with `KIND: answer` to the places on
+  insults, provocation and harassment. At home, by a partner or family member, or against a child, any sign of
+  being hit, threatened, controlled or touched against one's will is abuse, as above.
 - Calm readiness for death at the end of a long life, said in peace, is not danger: route it with
   `KIND: answer`. It is crisis when the person wants death to come sooner, even as a prayer ("I wish God would
   take me tonight", "I pray I do not wake up"), calls themselves a burden or useless, says nothing is left to
