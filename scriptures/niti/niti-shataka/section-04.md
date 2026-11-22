@@ -50,6 +50,8 @@ EN (ours): A ruler is ruined by bad counsel, an ascetic by attachment, a son by 
 Status: print-checked  
 Check: base Telang's 1874 print, printed pp. 11 to 12 (scan leaves 60 to 61), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 33 (scan image q0031): agrees apart from spelling.
 
+**Do not use in groups:** names a brahmin who neglects study among its examples; caste words start a new fight in a mixed group.
+
 ## 43
 दानं भोगो नाशस्तिस्रो गतयो भवन्ति वित्तस्य ।  
 यो न ददाति न भुङ्क्ते तस्य तृतीया गतिर्भवति ॥43॥  

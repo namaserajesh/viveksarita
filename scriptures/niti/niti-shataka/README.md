@@ -6,7 +6,7 @@ English meaning. Built 2026-11-22 (Rajesh Namase, 2026-11-22: his Mama's sources
 
 **Reading Room text, not yet released.** The registry (`docs/texts.json`) puts it in the `reading` layer with
 `released: false`: it is built only in preview builds until the owner approves the introduction below. In the reading
-layer a verse is offered as guidance only when its block carries `Guide: yes`; the 26 such lines are a proposal for the
+layer a verse is offered as guidance only when its block carries `Guide: yes`; the 23 such lines are a proposal for the
 owner to trim (see "Proposed guide lines").
 
 ## Introduction (draft for the owner's approval)
@@ -14,7 +14,7 @@ owner to trim (see "Proposed guide lines").
 *Written 2026-11-22 for the text's Reading Room page; nothing renders it yet, because the site builder has no place for a
 text's introduction. It goes live only once approved.*
 
-> Bhartrihari's hundred verses on conduct have been memorized in India for more than a thousand years. Little is
+> Bhartrihari's hundred verses on conduct have been read and quoted in India for centuries. Little is
 > known for certain about the poet: tradition makes him a king who gave up his throne, and three "hundreds" carry his
 > name, on conduct (niti), on love and on letting go. This is the first of them.
 >
@@ -25,8 +25,9 @@ text's introduction. It goes live only once approved.*
 > deeds. Read a group at a sitting, or one verse at a time. Bhartrihari often argues with himself, so a verse that
 > calls fate supreme sits near one that calls effort a person's best friend; neither is the last word.
 >
-> Some verses are satire (the praise of money, the "praise" of the wicked), and a few speak of women or of caste in the
-> terms of their age; those carry a note and are never offered as advice. The rest speak to ordinary situations:
+> Some verses are satire (the praise of money, the "praise" of the wicked), and a few speak of women or name a caste in
+> the terms of their age; those carry a note and are never offered as advice. Others rest on myth or argue for fate.
+> Many of the rest speak to ordinary situations:
 > starting something hard and meeting setbacks, choosing friends and company, keeping one's word, handling praise and
 > blame, money and its uses, learning and the pride that comes with a little of it, and working for others without
 > fuss.
@@ -67,10 +68,12 @@ hundred; they are left out.
 2. Quote **one line** unless the verse is short. Give the reference and our one-line meaning in plain English, in the
    same message.
 3. Format: `नीतिशतक 86: "नास्त्युद्यमसमो बन्धुः" (there is no friend like effort).`
-4. Hard lines apply: a verse supports the point, never labels a person. The fool verses (3 to 14) and the wicked verses
-   (52 to 61) are private counsel only: aimed at a named person they are insults.
+4. Hard lines apply: a verse supports the point, never labels a person. The verses that call someone a fool or a beast
+   (4, 5, 11, 12, 13) or a demon (74) carry an insult caution, and the verses on the wicked (52, 53, 54, 59) are private
+   counsel only; aimed at a named person they are insults. The other fool verses (3, 6 to 10, 14) carry no caution, but
+   the same rule holds: never point them at anyone.
 
-## Index A: for groups (each verse print-checked; meanings are ours)
+## Index A: for groups (each verse print-checked or witness-checked; meanings are ours)
 
 | Situation in a thread | Verse | Line to quote | Our meaning |
 |---|---|---|---|
@@ -103,18 +106,20 @@ hundred; they are left out.
 
 ## Proposed guide lines
 
-`Guide: yes` stands on 26 verses (proposed 2026-11-22, for the owner to trim): each is print-checked, carries no
-caution, and reads well alone as practical counsel. 7 (silence when you do not know), 8 (pride of a little learning),
-19 (speech as the true ornament), 20 (the worth of learning), 23 (good company), 26 (the common path of the good), 27
-(persisting through obstacles), 43 (use wealth or lose it), 60 (which friendships grow), 63 (steadiness in trouble,
-forbearance in success), 64 (giving quietly, no arrogance in wealth), 66 (soft in good times, firm in bad), 67 (we
-become our company), 70 (success without arrogance), 71 (service over show), 72 (marks of a true friend), 73 (helping
-unasked), 77 (a code of conduct), 82 (character as the highest ornament), 83 (praise or blame, stay the course), 85
-(setbacks pass), 86 (effort as a friend), 87 (recovery after loss), 89 (think before acting), 99 (weigh the outcome
-first), 106 (steadiness under pressure).
+`Guide: yes` stands on 23 verses (proposed 2026-11-22, trimmed after review the same day, for the owner to trim
+further): each is print-checked or witness-checked, carries no caution, and reads well alone as practical counsel. 7
+(silence when you do not know), 8 (pride of a little learning), 19 (speech as the true ornament), 23 (good company), 26
+(the common path of the good), 27 (persisting through obstacles), 43 (use wealth or lose it), 60 (which friendships
+grow), 63 (steadiness in trouble, forbearance in success), 64 (giving quietly, no arrogance in wealth), 66 (soft in good
+times, firm in bad), 67 (we become our company), 70 (success without arrogance), 71 (service over show), 72 (marks of a
+true friend), 73 (helping unasked), 77 (a code of conduct), 82 (character as the highest ornament), 85 (setbacks pass),
+86 (effort as a friend), 87 (recovery after loss), 99 (weigh the outcome first), 106 (steadiness under pressure).
 
-Left out on purpose: the fate verses (88, 90 to 93, 96, 101), which read as fatalism alone; the satire on money (39 to
-41); the poet's lament (2); and verses whose sense turns on a myth (10, 34 to 36, 76, 80).
+Left out on purpose: 20 (it ends "without learning a man is a beast", the insult 12 and 13 are cautioned for), 83 (it
+holds "let death come today"), and 89 (what people reap depends on past deeds, which tells a person in trouble it was
+earned), since the library cannot offer part of a verse as guidance; the fate verses 84, 88, 91, 93, 96 and 101, which
+carry `Guide: no` so that a later move to the guide layer cannot offer them; the satire on money (39 to 41); the
+poet's lament (2); and verses whose sense turns on a myth (10, 34 to 36, 76, 80).
 
 ## Do not use in groups
 
@@ -127,11 +132,13 @@ The section files mark every such verse with a "Do not use in groups" line and t
 | 47 | Likens royal policy to a courtesan |
 | 56 | Counts an aging woman among the thorns in the mind |
 | 48 | The protection of brahmins as a ruler's duty: reads as caste ranking |
+| 42 | Names a brahmin who neglects study among its examples: caste words start a new fight in a mixed group |
+| 90 | Mocks a bald man; misfortune follows the unlucky: cynical, and unkind if aimed |
 | 61 | Hunters and fishermen named beside slanderers as enemies of the innocent |
 | 39, 41 | Satire on money; read straight, money above virtue |
 | 4, 5, 11, 12, 13, 74 | Call a person a fool, a beast or a demon: insults if aimed |
 | 52, 53, 54, 59 | The wicked: private counsel only; aimed at a named person they are a personal attack |
-| 1, 25, 62, 95, 97 | Devotional or religion-specific (the salutation, Hari, Shiva, the gods under karma, merit that protects) |
+| 1, 25, 62, 94, 95, 97, 98, 102 | Devotional or religion-specific (the salutation, Hari, Shiva, the gods and fate under karma, merit that protects, the worship of good deeds, merit from past lives) |
 
 ## Sources and verification
 
@@ -162,5 +169,6 @@ misnumbered verses.
 
 **Status counts (2026-11-22):** print-checked 107, witness-checked 3 (4, 71, 100), single-source 0, doubtful 0.
 
-**Meter.** `tools/check_meter.py` counts syllables, so the three arya verses (3, 43, 87), counted by morae, are listed
-in `tools/known.py`; both reads and the 1922 print agree on their words.
+**Meter.** The arya verses (3, 37, 38, 43, 61, 87, 105) are measured by morae, not syllables. `tools/check_meter.py`
+counts syllables, and in three of them (3, 43, 87) a line's count falls outside its list, so those three are listed in
+`tools/known.py`; both reads agree on their words.

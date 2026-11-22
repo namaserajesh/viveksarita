@@ -67,7 +67,6 @@ Check: base Telang's 1874 print, printed pp. 5 to 6 (scan leaves 54 to 55), page
 EN (ours): Learning is a person's finer beauty and hidden wealth; it brings pleasure, fame and happiness, it is the teacher of teachers, a friend in a foreign land, the highest god; rulers honor learning, not money; without learning a man is a beast.
 
 Status: print-checked  
-Guide: yes  
 Check: base Telang's 1874 print, printed p. 6 (scan leaf 55), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 16 (scan image q0022): differs, base reading kept: line c: base विद्या परं दैवतं | witness विद्या परा देवता; line d: base राजसु पूजिता न हि धनं | witness राजसु पूज्यते नहि धनं.
 
 ## 21
@@ -134,7 +133,7 @@ Check: base Telang's 1874 print, printed p. 7 (scan leaf 56), page image read tw
 तृष्णास्रोतोविभङ्गो गुरुषु च विनयः सर्वभूतानुकम्पा  
 सामान्यः सर्वशास्त्रेष्वनुपहतविधिः श्रेयसामेष पन्थाः ॥26॥  
 
-EN (ours): Not taking life, not taking what belongs to others, speaking the truth, giving what one can at the right time, saying nothing of other men's young wives, damming the flood of craving, humility before elders and compassion for every creature: this is the road to the good, common to all the scriptures and never overruled.
+EN (ours): Not taking life, not taking what belongs to others, speaking the truth, giving what one can at the right time, saying nothing of other people's young women, damming the flood of craving, humility before elders and compassion for every creature: this is the road to the good, common to all the scriptures and never overruled.
 
 Status: print-checked  
 Guide: yes  

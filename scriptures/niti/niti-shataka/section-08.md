@@ -45,7 +45,6 @@ Check: base Telang's 1874 print, printed p. 23 (scan leaf 72), page image read t
 EN (ours): Let the worldly-wise blame or praise, let fortune come or go as she pleases, let death come today or ages from now: the steadfast do not stray a step from the right path.
 
 Status: print-checked  
-Guide: yes  
 Check: base Telang's 1874 print, printed p. 23 (scan leaf 72), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 74 (scan image q0053): agrees apart from spelling.
 
 ## 84
@@ -57,6 +56,7 @@ Check: base Telang's 1874 print, printed p. 23 (scan leaf 72), page image read t
 EN (ours): A snake lay hopeless, crushed in a basket, its senses faint with hunger; at night a rat gnawed a hole and fell straight into its mouth; fed on its flesh, the snake slipped out quickly by the same way: look, people, fate alone decides whether we rise or fall.
 
 Status: print-checked  
+Guide: no  
 Check: base Telang's 1874 print, printed pp. 23 to 24 (scan leaves 72 to 73), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 82 (scan image q0056): differs, base reading kept: line a: base करण्डपीडिततनो | witness करण्डपिण्डिततनो; line d: base लोकाः पश्यत दैवमेव हि नृणां वृद्धौ | witness स्वस्थास्तिष्ठत दैवमेव हि परं वृद्धौ.
 
 ## 85

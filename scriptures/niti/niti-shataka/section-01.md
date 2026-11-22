@@ -19,7 +19,7 @@ Check: base Telang's 1874 print, printed p. 1 (scan leaf 50), page image read tw
 अस्मत्कृते च परितुष्यति काचिदन्या  
 धिक्तां च तं च मदनं च इमां च मां च ॥2॥  
 
-EN (ours): The woman I think of day and night cares nothing for me; she wants another man, and he loves someone else, while some other woman pines for me: shame on her, on him, on Love, on that woman and on me.
+EN (ours): The woman I think of day and night cares nothing for me; she wants another man, and he loves someone else, while some other woman is pleased with me: shame on her, on him, on Love, on that woman and on me.
 
 Status: print-checked  
 Check: base Telang's 1874 print, printed p. 1 (scan leaf 50), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar): not in its Niti Shataka (not found in the witness: not among Niti verses 1 to 100 (q0011 to q0064), and a fuzzy search of the OCR of all 200 pages (Shringara and Vairagya, footnotes and the verse index included) found no line of it).

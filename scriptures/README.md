@@ -70,7 +70,7 @@ decides it in this order:
 3. **Otherwise the text's layer decides.** A text in the `guide` layer (every released text today) offers each verse
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
-The Niti Shataka (2026-11-22) is the first text in the `reading` layer: 26 of its verses carry `Guide: yes`, a proposal for the owner to trim. No released text carries a guide line yet, so for them the default rule gives the same result as before the line existed.
+The Niti Shataka (2026-11-22) is the first text in the `reading` layer: 23 of its verses carry `Guide: yes` (and 6 fate verses `Guide: no`), a proposal for the owner to trim. No released text carries a guide line yet, so for them the default rule gives the same result as before the line existed.
 
 ## Edition lines
 

@@ -13,6 +13,8 @@ EN (ours): We bow to the gods, but they too are in the power of wretched fate; f
 Status: print-checked  
 Check: base Telang's 1874 print, printed p. 26 (scan leaf 75), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 91 (scan image q0060): differs, base reading kept: line c: base फलं कर्मायत्तं किममरगणैः किं च विधिना | witness फलं कर्मायत्तं यदि किमपरैः किंच विधिना.
 
+**Do not use in groups:** religion-specific.
+
 ## 95
 ब्रह्मा येन कुलालवन्नियमितो ब्रह्माण्डभाण्डोदरे  
 विष्णुर्येन दशावतारगहने क्षिप्तो महासंकटे ।  
@@ -35,6 +37,7 @@ Check: base Telang's 1874 print, printed p. 26 (scan leaf 75), page image read t
 EN (ours): Neither looks nor family nor character nor learning nor service done with effort bears fruit; the fortune stored up by discipline in earlier lives bears fruit for a person in its season, as trees do.
 
 Status: print-checked  
+Guide: no  
 Check: base Telang's 1874 print, printed p. 27 (scan leaf 76), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 97 (scan image q0063): agrees apart from spelling.
 
 ## 97
@@ -60,6 +63,8 @@ EN (ours): If you want the fruit you long for, worship the blessed power of good
 
 Status: print-checked  
 Check: base Telang's 1874 print, printed p. 27 (scan leaf 76), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 93 (scan image q0061): agrees apart from spelling.
+
+**Do not use in groups:** religion-specific.
 
 ## 99
 गुणवदगुणवद्वा कुर्वता कार्यमादौ  
@@ -93,6 +98,7 @@ Check: base Telang's 1874 print, printed p. 28 (scan leaf 77), page image read t
 EN (ours): A man may dive into the sea, climb to the peak of Meru, defeat his enemies in battle, learn trade, farming, service and every art and science, or fly through the wide sky like a bird with great effort: by the power of fortune, what is not to be will not happen, and what is to be cannot fail.
 
 Status: print-checked  
+Guide: no  
 Check: base Telang's 1874 print, printed p. 28 (scan leaf 77), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 98 (scan image q0063): differs, base reading kept: line b: base वाणिज्यं कृषिसेवनादि सकला | witness वाणिज्यं कृषिसेवने च सकला; line d: base भाग्यवशतो भाव्यस्य | witness कर्मवशतो भाव्यस्य.
 
 ## 102
@@ -105,3 +111,5 @@ EN (ours): For a man who has much good done in the past, a fearsome forest becom
 
 Status: print-checked  
 Check: base Telang's 1874 print, printed p. 28 (scan leaf 77), page image read twice independently on 2026-11-22 with matching results; 1922 Nirnaya Sagar print (Pansikar), its verse 100 (scan image q0064): differs, base reading kept: line a: base भवति तस्य पुरं | witness printed भवति यस्य पुरं (underlined; a reader's hand writes तस्येति पाठः in the margin); line b: base सुजनतामुपयाति | witness स्वजनतामुपयाति.
+
+**Do not use in groups:** religion-specific.
