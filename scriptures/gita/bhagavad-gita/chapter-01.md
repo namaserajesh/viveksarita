@@ -66,7 +66,8 @@ Status: witness-checked
 
 EN (ours): You yourself, Bhishma, Karna and Kripa, winner of battles, Ashvatthama, Vikarna and the son of Somadatta.
 
-Status: doubtful
+Status: print-checked  
+Check: print the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, printed p. 11, scan leaf 27): agrees, सौमदत्तिस्तथैव च; the print writes समितिंजयः with an anusvara for ञ्, a spelling convention. Recorded variant: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 10, leaf 12) sets सौमदत्तिर्जयद्रथः and notes that the Shridhara-commentary exemplar reads तथैव च, as six of its manuscripts do; the 1910 Vani Vilas print of Shankara's text (archive.org `wg1066`, p. 5) and GRETIL also read जयद्रथः; base reading kept. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 39, leaf 50, page image read once on 2026-11-22: सौमदत्तिस्तथैव च (it writes समितिञ्जयः). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here.
 
 ## 1.9
 अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः।  

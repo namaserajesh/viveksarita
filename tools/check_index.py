@@ -201,7 +201,7 @@ def check_readme(readme):
             section = 'A' if ('index a' in h or 'debate index' in h) else None
         if not row.startswith('|'):
             continue
-        # A text numbered by verse alone (the Vairagya Shataka: **31**) is cited by a bare bold number; it counts
+        # A text numbered by verse alone (the Niti and Vairagya Shatakas: **31**) is cited by a bare bold number; it counts
         # only where the folder has a verse with that key, so a bold number in another README stays text.
         refs = (re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', row) or [r for r in re.findall(r'\*\*(\d+)\*\*', row) if r in V]
                 or [c.strip() for c in row.split('|') if c.strip() in V and not c.strip()[:1].isdigit()])

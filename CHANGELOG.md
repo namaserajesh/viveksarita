@@ -10,6 +10,105 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   print-checked, 13 witness-checked, 1 doubtful after review), compared verse by verse with the 1899 Nirnaya Sagar print, and 12
   proposed guide lines (Rajesh Namase, 2026-11-22). A text may now have no painted cover (`cover: null`), and
   `check_index.py` reads bare bold verse numbers for a text numbered by verse alone.
+- Bhartrihari's Niti Shataka, 110 verses in 11 sections (`scriptures/niti/niti-shataka/`; Rajesh Namase, 2026-11-22:
+  his Mama's sources, the Niti Shataka first). Base: K. T. Telang's 1874 print (Bombay Sanskrit Series 11, archive.org
+  `dli.granth.78136_202305`, public domain), transcribed from the page images and read twice independently: 107 verses
+  `print-checked`, 3 `witness-checked` where a misprint was corrected (4, 71, 100). Compared verse by verse with the
+  1922 Nirnaya Sagar *Subhashita-trishati* (Pansikar): 21 agree, 72 differ (another recension; base kept, each
+  difference in the Check line), 17 are not in it. Our own one-line meanings, Index A and B, 28 verses marked "Do not
+  use in groups", and a draft introduction in the README for the owner. A Reading Room text: `layer: reading`,
+  `released: false` (preview builds only); 23 verses carry `Guide: yes` as a proposal, and 6 fate verses `Guide: no`. Edition `telang-bhartrihari`.
+- A text may have no painted cover yet (`cover: null` in `docs/texts.json`): it keeps the drawing the builder makes,
+  `tools/make_covers.py` skips it and `tools/check_site.py` expects no painting for it. Index rows may cite a bare
+  verse number in bold (`**27**`) for a text numbered straight through. The Niti Shataka shares the slate pigment of
+  the short selections.
+- The whole Kena Upanishad (four khandas, 35 verses in 34 blocks) as the second Reading Room text
+  (`scriptures/upanishads/kena-upanishad/`), from the page images of the 1911 Panini Office print, each verse read twice
+  independently, with the 1910 Vani Vilas print of Shankara's text as witness: 31 blocks print-checked, 3
+  witness-checked (two misprints of the base, देवेस्वथ in 2.1 and तिरोधे in 3.11, corrected from its own gloss and the
+  witness; 4.3, where the two reads differ at one vowel sign). Numbered as in Shankara's text; the 1911 print's single
+  verse for 1.3 and 1.4 is one block, `1.3-4`: index and MAP citations of either number resolve to it, and site search
+  now answers either number from a block holding a run of verses (`web/js/search.js`; Uddhava 11.11.12-13 gains the same). Our own one-line meanings; `reading` layer
+  and `released: false`, as for the Isha.
+- The whole Isha Upanishad (18 verses) as the first Reading Room text (`scriptures/upanishads/isha-upanishad/`), copied
+  from the page images of the 1911 Panini Office print (ed. B. D. Basu), each verse read twice independently, with the
+  1910 Vani Vilas print as witness: 17 verses print-checked, verse 18 witness-checked (the two reads differ at one
+  anusvara, settled by a third look and two other prints). Our own one-line meanings. It is in the `reading` layer, so no
+  verse is offered as guidance, and `released: false`, so only preview builds carry it until its introduction is written
+  (decisions by Rajesh Namase, 2026-11-21: a Reading Room of complete texts beside a curated Guide; Upanishads next).
+  Isha 1, 2 and 6 stay in the Vedic selection, where they are cited. A registry record may now carry `cover: null` (no
+  painting yet, the drawn cover stands): `tools/make_covers.py` skips it and `tools/check_site.py` no longer expects it in
+  `docs/covers.json`.
+- Sarvadarshanasangraha: the rest of chapter 1, so the whole materialist chapter is readable (Rajesh Namase,
+  2026-11-22: "Yes, full book can be readable in reading section"). 29 more blocks (13 verses and 15 prose passages,
+  numbered 1.p1 to 1.p15, plus 1.12ab), transcribed from the page images of printed pp. 1 to 7 of the 1858 print, each
+  page read twice independently (the worker and three fresh-context readers), compared by script; differences settled
+  by a third look and logged. Witness: Jivananda Vidyasagara's 1889 print, read against every passage. Statuses: 21
+  `print-checked`, 8 `witness-checked`, 4 `doubtful` (1.6, 1.p7, 1.p9, 1.p10, each where the 1889 or 1924 print differs).
+  The verses kept out of the first four lines (the authors of the Vedas insulted, the obscene horse-sacrifice verse,
+  the borrow-and-drink-ghee line) now stand as readable text with caution labels; 18 passages carry a do-not-use reason
+  (1.p2, 1.p3 and 1.1 added after the stage 5 review of 2026-11-22, which found no wrong Sanskrit letter and also
+  corrected the meanings of 1.15 and 1.14, the 1.12cd Check line, the MAP quote of 1.6, and the danda spacing), and
+  only 1.6 is guidance. The print's closing इति is kept (1.5, 1.17) except in 1.6, where the 1924 print drops it. `tools/check_meter.py` skips prose headings numbered with a p; `tools/known.py` lists 1.17
+  (16 syllables and a closing इति). The other fifteen chapters are not stored.
+- The Sarvadarshanasangraha selection (`scriptures/darshana/sarvadarshanasangraha/`), a new `darshana` group and the
+  library's first text in the `reading` layer: four verses of chapter 1, the materialist (Charvaka) view as Madhava
+  reports it in the 14th century before refuting it (1.6, 1.7, 1.12cd, 1.13; decision "Go", Rajesh Namase,
+  2026-11-22). Transcribed from the page image of the 1858 Calcutta print (Bibliotheca Indica, ed. Isvaracandra
+  Vidyasagara; archive.org `in.ernet.dli.2015.553869`, p. 6), read twice independently with matching results;
+  witnesses: Jivananda Vidyasagara's 1889 print and Abhyankar's 1924 edition. 1.7, 1.12cd and 1.13 are
+  `print-checked`; 1.6 is `doubtful`, since the 1924 edition reads समस्पर्श for शीतस्पर्श. Every meaning begins "The
+  materialist view, as Madhava reports it:". Only 1.6 is offered as guidance (`Guide: yes`, in Index B and the MAP row
+  "Belief and unbelief"); 1.7, 1.12cd and 1.13 carry do-not-use reasons and caution labels, so a grieving or dying
+  reader is never handed "the dead do not return". The text has no painted cover: a registry record may now set
+  `cover` to null and keep the drawn cover (`tools/registry.py`, `tools/make_covers.py`, `tools/check_site.py`).
+- The first guide, unreleased: "When you tried your best and still failed"
+  (`docs/guides/tried-your-best-and-still-failed.md`, 1,220 words). It answers the Fear and failure situations the
+  library covers best (failed despite trying my best, losing heart after setbacks, afraid to start) and two beside them
+  (steady through a win or a loss, working without fretting over results), on six witness-checked lines fit for
+  guidance: Krishna Niti 5.91.6, Bhagavad Gita 2.47, 2.48 and 2.40, Vidura Niti 5.39.44 and Aitareya Brahmana 7.15,
+  verse 5. It waits for a second reader's check against its verses and the owner's reading before `released: true`.
+- Guides, the hand-written article layer of plan v2 section 7.2 (Rajesh Namase, 2026-11-16: "One issue = one blog
+  post with detailed explanation"; one at a time, each checked against its verses by a second reader and read by the
+  owner, never generated in bulk). A guide is `docs/guides/<slug>.md`: a small header (title, description, the
+  situations and topics it answers, the verses it cites, `released`) and a body of headings, paragraphs, lists and
+  `[[reference]]` lines. `tools/sitegen/guides.py` builds each at `guides/<slug>/` with the site's own bands, and sets
+  every cited verse as the card an answer quotes a line in, its original, meaning, names and check record read from the
+  library's data, so nothing of a verse is typed into an article. The builder refuses a guide that cites a line unfit for
+  guidance, under a caution label or not checked against a second source or a print; that types in eight words of a
+  cited meaning; that names a person, uses a dash, a stock phrase or a "not X, but Y" turn; whose links point at
+  anything its header does not list; or whose prose is outside 900 to 1,400 words. A guide marked `released: false` is
+  built only by `--preview`, as an unreleased text is; the section's index, the footer link and the "A longer read" line
+  under a situation or a topic's advice appear only while some guide is shown, so the public build is unchanged until
+  the first release. `--hold-guide SLUG` builds as if a guide were unreleased. `tools/check_site.py` checks, from the
+  files and the graph alone, that every cited verse is guide-eligible and no Devanagari is typed in; that no unreleased
+  or held guide has a page or leaves its address or title in `_site` or in the release-flag test's public build (which
+  now holds back a released guide too, once one exists); that the preview build sets each cited verse's meaning and
+  original; and it proves each of the builder's refusals on altered copies of a guide.
+- Two pages in the About menu and the footer, published as the editors with no personal name and no brand name (the
+  editorial identity's name waits on the domain, Rajesh Namase, 2026-11-21): **Editorial standards**
+  (`about/editorial-standards/`: how texts are chosen from openly licensed or public-domain editions, copied by script
+  or read twice from a print, checked against the four status words and their tests, given our own plain meanings,
+  curated for guidance, and how hard teachings stay in their chapters under a caution label) and **Corrections**
+  (`about/corrections/`: what is corrected, the evidence a change needs, and the three places each correction is
+  recorded). The About page links both. Plan v2 Phase D, 7.1. No Organization data and no contact address yet.
+- `docs/DESIGN.md` records the address and language scheme (plan v2 7.3, items 4 and 6): English addresses stay as
+  they are with no prefix; Hindi and Marathi pages later under `/hi/` and `/mr/`, with `hreflang` only where a real
+  translation exists; no page per verse and none per AI answer; editorial articles at `guides/<slug>/` with a hub at
+  `guides/`; canonical links and the sitemap only with the public address, which waits on the domain.
+- A technical SEO gate in `tools/check_site.py` (plan v2 Phase D, 7.3.5; strict mode fails on any problem). Over the
+  checks it already had (one h1, a title of its own, a description): no two pages share a description; no orphan page
+  (every page reached from the home page by plain `<a href>` links); and on a whole build with a public address, made
+  twice and compared byte for byte, a self-referencing canonical on every indexable page and none on a noindex page, a
+  sitemap of exactly the indexable pages, once each, each with a real `lastmod`, the not-found page marked noindex and
+  out of the sitemap, robots.txt naming the sitemap, structured data of BreadcrumbList only, matching the visible
+  breadcrumbs step by step, and width, height and alt on every image. On the builder before the sitemap fix it flagged
+  292 pages without a lastmod and the search page missing from the sitemap; every other part found nothing.
+- sitemap.xml gives every page a `lastmod`: the date of the newest git commit that touched the files the page is made
+  from (a chapter's source file; a text's files and its folder README; for an About page its module, the registry and
+  the editions; for every other page the library's data), read by the new `tools/sitegen/lastmod.py` (plan v2 Phase D,
+  7.3.5). The build still reads no clock, so one checkout always gives the same bytes; a shallow clone dates every page
+  to its one commit, so a build for publishing is made from a full clone.
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without
@@ -441,6 +540,35 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Vidura Niti and Krishna Niti: the 22 `doubtful` verses checked against page images of two public-domain prints, the
+  Kumbakonam edition (1906 to 1907) and the Bombay 1901 edition with Nilakantha's commentary, each page read twice
+  independently and both reads logged in the two READMEs. Seven Krishna Niti blocks corrected from the Kumbakonam
+  print, which the base pages follow (8.49.2 शंस, 8.49.70 ह्ययं and स्त्वत्तो, 2.14.17 line 3, the doublet after
+  2.16.4 क्षयः, 12.46.22, 12.54.37 च, 12.82.30ef यादवाः, 12.223.17 कामार्थे); 2.14.17ab now heads as 2.14.17. Twelve
+  verses became `print-checked` (three Vidura, nine Krishna) and 5.29.24d `witness-checked`; nine stay `doubtful`,
+  each Check line saying what remains open. Vidura 5.38.41 has a new meaning from Nilakantha's gloss. The stale meter
+  exception for 8.49.70 is removed.
+- Print checks of the ten Bhagavad Gita verses marked doubtful, against the public-domain Anandashrama prints of 1896
+  (Shankara's text) and 1901 (Madhusudana's text, noting Shridhara's readings) and the 1910 Vani Vilas print, each page read
+  twice independently, and against the Gita Press print with the Tattva-vivechani commentary (read once; in copyright, used
+  only to compare). The stored text agrees with that Gita Press print in all ten. 1.8 and 18.68 rise to print-checked (they
+  agree with the 1896 print); 8.7, 11.16, 11.20, 11.21, 11.32, 14.18, 16.4 and 16.13 rise to witness-checked, the
+  public-domain prints setting the other form or giving ours only in their notes. No verse text changed: a change of 18.68 to
+  य इदं, made earlier the same day on the Sadhaka-sanjivani e-text's quotation, was reverted after the scanned Gita Press print
+  of that commentary was found to read य इमं, so the e-text's इदं is a transcription error. The Gita README now says that an
+  anusvara for a class nasal counts as a spelling convention in print checks, and corrects its 2026-11-15 note on that
+  commentary. Katha Upanishad 1.1.20 rises to print-checked after a third independent read of its 1911 page matched the first.
+- The search page is marked noindex and the sitemap is now every page not marked noindex, worked out from the pages
+  themselves instead of a hand-kept list: the search page holds nothing until a word is typed, and it was indexable
+  yet missing from the sitemap.
+- Warmer words for the books (Rajesh Namase, 2026-11-22, "Perfect all 3 points"): the guide puts the person first and the
+  book second, names the book ("the Gita has a line for this"), and for the books together says "the old teachings" or
+  "this old wisdom", never "the texts", "the books" or "the scriptures". The footer line now names the Gita, Vidura and
+  Chanakya: "Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom".
+- The Disclaimer's "What is sent" section now says what Anthropic keeps, read word for word from its own pages on
+  2026-11-22: its Commercial Terms (effective 2025-06-17) bar training on what is sent, and its commercial retention
+  page (dated 2026-07-01) deletes API inputs and outputs within 30 days, keeping flagged ones up to 2 years and others
+  where the law requires. Both pages are linked; the Privacy page's pointer to it names Anthropic's retention too.
 - A question about a book, author or teacher the library does not hold (Rajesh Namase, 2026-11-22: web search was
   weighed and not taken, since it would put unchecked text beside checked lines; "Proceed with all 3"). The guide
   now says "This library holds no such line." once, never also in other words; invites the person to paste the
@@ -693,6 +821,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- A question about whether God exists now names Faith first on the line under the home page's question box, and places at Belief and unbelief (seen 2026-11-22: "Does God exist? I am not sure I believe anymore" named Devotion and Fate and effort, and "Is there really a God, or is it all made up?" and "god is there or not" placed nowhere). Cause: a situation lit the three topics its lines teach most, and four of Belief and unbelief's seven lines carry no idea tag, so Devotion (also lit by "God" in its own gloss) and Fate and effort led. The new `docs/ask/wheel-topics.tsv` names a situation's wheel topics outright (Belief and unbelief: Faith), and a topic named there counts as if its own name were typed. The Belief and unbelief cues add doubt, atheism, "faith is shaking" and Indian English phrasings ("god is there or not", "does bhagwan exist"); Devotion adds "love God". The wheel's matching moved from `home.js` to `ask-core.js` (`wheelIndex`, `touchedTopics`) unchanged otherwise, so `tools/check_ask.mjs` now tests the topics it names; crisis cues are untouched ("I wish god would take me" is still a crisis).
 - A writer answer that leaves out its `KIND:` line is no longer thrown away (Rajesh Namase, 2026-11-22: "Fix"; about
   1 reply in 100, seen on "my neighbor harasses me"). In the writer's reply only, a first line that is a plain
   paragraph (not a KIND line, not another label however dressed, not a bare mark) is read as an answer: one

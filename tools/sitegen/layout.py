@@ -13,8 +13,8 @@ SECTIONS = [('life/', 'Life areas'), ('scriptures/', 'Scriptures'), ('niti/', 'P
             ('wisdom-map/', 'How ideas connect')]
 MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
         ('life/kept/', 'Saved lines')]
-ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
-         ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
+ABOUT = [('about/', 'About'), ('about/editorial-standards/', 'Editorial standards'), ('about/how-lines-are-checked/', 'How lines are checked'),
+         ('about/sources/', 'Sources'), ('about/corrections/', 'Corrections'), ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
 # Sets the theme before the first paint, so a saved choice never flashes the other palette.
 THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');"
               "if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>")
@@ -146,6 +146,12 @@ def _header(site, depth, section, ask, search=True, path=''):
             f'</div></div></header>{_menu(site, depth, path)}')
 
 
+def guides_item():
+    """The footer's way to the guides, only while some guide is shown (a public build with none has no guides/)."""
+    from . import guides
+    return [(guides.SECTION, guides.NAME)] if guides.SHOWN else []
+
+
 def _footer(site, depth):
     lib = site.lib
     col = lambda title, items: (f'<div class="foot-col"><h2>{E(title)}</h2><ul>'
@@ -154,7 +160,7 @@ def _footer(site, depth):
     counts = lib.meta['nodes']
     return (f'<footer class="site-footer surface-page" id="site-map"><div class="wrap">'
             f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
-            f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE)}{col("About", ABOUT)}</nav>'
+            f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE + guides_item())}{col("About", ABOUT)}</nav>'
             f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
             f'<fieldset class="seg foot-theme" id="theme"><legend>Theme</legend><div class="seg-in">'
@@ -163,8 +169,8 @@ def _footer(site, depth):
             f'<label><input type="radio" name="theme" value="dark"><span>Dark</span></label></div></fieldset></div>'
             # The one line that says answers come from an AI (Anthropic's Usage Policy: disclose it in the product
             # interface; decided 2026-11-22: at the very bottom, not beside the question box or on an answer).
-            f'<p class="foot-ai">Answers rest on the library’s scriptures: an AI guide finds the verses that fit your question and writes the '
-            f'answer around them. {site.link(depth, "about/disclaimer/", "How answers are written")}</p>'
+            f'<p class="foot-ai">Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom: an AI guide finds the lines that fit '
+            f'your question and writes the answer around them. {site.link(depth, "about/disclaimer/", "How answers are written")}</p>'
             f'</div><p class="vh" id="copy-live" role="status"></p><div class="notice" hidden><p id="notice-text"></p>'
             f'<button class="icon-btn notice-close" type="button" aria-label="Dismiss this notice">{C.CLOSE}</button></div></footer>')
 
@@ -203,8 +209,9 @@ def _fit_title(candidates):
 def page(site, *, path, title, description, body, styles=(), scripts=(), section=None, body_class='', ask=True, listed=True, search=True):
     """A whole document. `path` is the folder address ('' for the home page). The home page is the
     question itself, so it drops the header's Ask button: one primary action per page; the search page
-    drops the header's search box for the same reason. A page that is not `listed` (the not-found page)
-    gets no canonical address and asks search engines to leave it out. A title too long for a search
+    drops the header's search box for the same reason. A page that is not `listed` (the not-found page, the
+    search page, the reader's saved lines) gets no canonical address, asks search engines to leave it out, and is kept
+    out of sitemap.xml. A title too long for a search
     result loses the site's name from its end before it loses any of its own words."""
     depth = path.count('/')
     up = site.up(depth)

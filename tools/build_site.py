@@ -2,7 +2,7 @@
 
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
-    python3 -I -B tools/build_site.py --preview       the same site for a private preview host, unreleased texts included (see --help)
+    python3 -I -B tools/build_site.py --preview       the same site for a private preview host, unreleased texts and guides included (see --help)
     python3 -I -B tools/build_site.py --site-url https://example.org/   with the public address: canonical links,
                                                       breadcrumb data, sitemap.xml and robots.txt
 
@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, chapters, design, indexes, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import audit, caution, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -89,7 +89,7 @@ def main():
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
                     help='for a private preview host: folder links name index.html, the home page is written without its document wrapper, '
-                         'and texts the registry (docs/texts.json) marks unreleased are built too. Never for publishing')
+                         'and texts the registry (docs/texts.json) marks unreleased are built too, as are guides (docs/guides/) marked released: false. Never for publishing')
     ap.add_argument('--design', action='store_true',
                     help='for judging open design choices: each page carries the live and the upgraded version of every open choice, '
                          'and a panel that switches between them (tools/sitegen/design.py). Never for publishing')
@@ -98,6 +98,8 @@ def main():
                          'adds canonical links, breadcrumb data, sitemap.xml and robots.txt, and tells the not-found page where the top is')
     ap.add_argument('--hold', action='append', default=[], metavar='TEXT_ID',
                     help='build as if this text were unreleased (repeatable); for tools/check_site.py\'s test of the release flag')
+    ap.add_argument('--hold-guide', action='append', default=[], metavar='SLUG',
+                    help='build as if this guide (docs/guides/SLUG.md) were unreleased (repeatable); for tools/check_site.py\'s test of the release flag')
     ap.add_argument('--service-out', default=os.path.join(ROOT, 'service'),
                     help='where the answer service\'s pack.txt and library.mjs go (default: service/)')
     ap.add_argument('--propose-labels', action='store_true',
@@ -122,6 +124,8 @@ def main():
             print(f'{os.path.relpath(path, ROOT)} written: review any new rows')
             return
         caution.load(lib)
+        # Guides (docs/guides/): every file is checked; the released ones are built, or all of them in a preview build.
+        guides.load(lib, preview=args.preview, hold=args.hold_guide)
         pages = {'': pages_home.build}              # folder address -> builder
         pages['life/'] = pages_life.hub
         for a in lib.areas:
@@ -141,13 +145,19 @@ def main():
         pages['about/'] = pages_about.about
         pages['about/how-lines-are-checked/'] = pages_about.checked
         pages['about/sources/'] = pages_about.sources
+        pages['about/editorial-standards/'] = pages_about.editorial
+        pages['about/corrections/'] = pages_about.corrections
         pages['about/disclaimer/'] = pages_about.disclaimer
         pages['about/privacy/'] = pages_about.privacy
         pages['scriptures/'] = pages_text.scriptures
+        chapter_files, home_files = {}, {}   # what these pages are made from, for the sitemap's dates
         for t in texts.TEXTS:
             pages[urls.TEXT_HOME[t['id']] + '/'] = lambda s, tid=t['id']: pages_text.home(s, tid)
+            home_files[urls.TEXT_HOME[t['id']] + '/'] = chapters.files(lib, t['id'])
             for f in chapters.files(lib, t['id']):
                 pages[chapters.path(lib, f)] = lambda s, f=f: pages_reader.chapter(s, f)
+                chapter_files[chapters.path(lib, f)] = f
+        pages.update(guides.pages(lib))
         pages['niti/'] = pages_niti.home
         pages['niti/topics/'] = pages_niti.topics
         pages['niti/shared-lines/'] = pages_niti.shared
@@ -180,9 +190,22 @@ def main():
                 sys.exit('build_site: --design is for looking at open choices and cannot be combined with --site-url')
             data.update(design.files(lib.meta['library_version']))
         if base:
-            listed = [p for p in sorted(pages) if p not in ('search/', 'life/kept/')]   # nothing to index: one waits for a word, the other shows the reader's own lines
+            # Every page search engines may index, each with the date its sources last changed in git (sitegen/lastmod.py).
+            # A page marked noindex (the search page, which waits for a word; the reader's own saved lines) stays out.
+            listed = [p for p in sorted(pages) if '<meta name="robots" content="noindex">' not in rendered[p]]
+            known = lastmod.dates(ROOT)
+            if not known:
+                print('build_site: no git history to date the pages; sitemap.xml is written without lastmod', file=sys.stderr)
+            elif lastmod.shallow(ROOT):
+                print('build_site: a shallow clone gives every page the newest commit\'s date; build for publishing from a full clone', file=sys.stderr)
+            day_of = {p: lastmod.newest(known, lastmod.sources(p, chapter_files, home_files)) for p in listed}
+            undated = [p for p in listed if not day_of[p]]
+            if known and undated:
+                print(f'build_site: {len(undated)} page(s) have no lastmod because their sources are not committed yet, '
+                      f'for example {undated[0]}', file=sys.stderr)
+            stamp = lambda p: f'<lastmod>{day_of[p]}</lastmod>' if day_of[p] else ''
             data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                   + ''.join(f'<url><loc>{X(site.url(p))}</loc></url>\n' for p in listed) + '</urlset>\n')
+                                   + ''.join(f'<url><loc>{X(site.url(p))}</loc>{stamp(p)}</url>\n' for p in listed) + '</urlset>\n')
             data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'
     except (BuildError, ValueError) as e:
         sys.exit(f'build_site: {e}')
@@ -250,6 +273,8 @@ def main():
     # held text is only counted); the full audit, unreleased texts included, is printed for whoever runs the build.
     report = audit.audit(ROOT)
     options = {'preview': args.preview, 'design': args.design, 'site_url': base, 'held': len(args.hold)}
+    if args.hold_guide:   # named only when used, so a plain build's manifest is the same bytes as before guides existed
+        options['held_guides'] = len(args.hold_guide)
     write(args.out, audit.NAME, audit.manifest(ROOT, args.out, options, audit.public(report, texts.shown()), args.service_out))
     print(audit.report(report))
     print(f'{len(rendered)} page(s) written to {os.path.relpath(args.out, ROOT)}')

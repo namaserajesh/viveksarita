@@ -11,7 +11,7 @@ INDEX = {
     'Chanakya 5.12 sandhi': 'Index A and MAP quote the popular split form वह्निः; the verse reads '
                             'वह्निर्नास्ति (sandhi). Kept so the line reads as people know it.',
     'Vidura 5.33.17 ambiguous': 'Its second line recurs in 5.33.15+6, a passage outside the critical '
-                                'text (single-source); cite 5.33.17.',
+                                'text (never for Index A); cite 5.33.17.',
     'Brihadaranyaka Upanishad 4.4.5 flagged': 'its flag covers the part from पापकारी पापो भवति on; Index A quotes '
                                               'only the first two sentences, to साधुर्भवति.',
     'Katha Upanishad 1.2.2 flagged': 'its flag covers only the last quarter (मन्दः, "the fool"); Index A quotes '
@@ -26,9 +26,9 @@ INDEX = {
 
 # check_meter.py: (heading, syllables) -> reason. A changed count re-raises the warning.
 _PROSE = 'prose, no meter'
+_ARYA = 'arya meter, counted by morae (Niti Shataka; both reads of the 1874 print agree)'
 _REFRAIN = 'the refrain चरैवेति added to an 8-syllable line pair (16 + 4)'
 METER = {
-    ('8.49.70 (vulgate 8.72.87)', 10): 'a doubtful reading (Status: doubtful), awaiting a print check',
     ('Aitareya Brahmana 7.15, verse 3', 20): _REFRAIN,
     ('Aitareya Brahmana 7.15, verse 4', 20): _REFRAIN,
     ('Aitareya Brahmana 7.15, verse 5', 20): _REFRAIN,
@@ -49,4 +49,27 @@ METER = {
     ('Chandogya Upanishad 7.1.3', 75): _PROSE,
     ('Chandogya Upanishad 7.1.4', 90): _PROSE,
     ('9.4.25', 90): _PROSE,  # Arthashastra 9.4.25 (meter keys use the bare heading)
+    ('8', 27): 'Isha Upanishad 8: the second half runs three syllables past a jagati half-verse in both prints (the 1911 print sets समाभ्यः on a line of its own)',
+    # Kena Upanishad (meter keys use the bare heading; khandas 3 and 4 are prose)
+    ('1.3-4', 25): 'Kena 1.3-4: the 1911 print sets 1.3 and 1.4 as one verse, and this line ends with इति, the first word of the closing phrase',
+    ('3.1', 46): _PROSE,
+    ('3.2', 27): _PROSE,
+    ('3.3', 25): _PROSE,
+    ('3.4', 32): _PROSE,
+    ('3.6', 54): _PROSE,
+    ('3.7', 25): _PROSE,
+    ('3.8', 33): _PROSE,
+    ('3.9', 25): _PROSE,
+    ('3.10', 55): _PROSE,
+    ('3.11', 36): _PROSE,
+    ('3.12', 36): _PROSE,
+    ('4.2', 46): _PROSE,
+    ('4.3', 36): _PROSE,
+    ('4.6', 37): _PROSE,
+    ('4.7', 29): _PROSE,
+    ('4.9', 33): _PROSE,
+    ('1.17', 18): 'Sarvadarshanasangraha 1.17: a half-verse of 16 syllables with the इति that closes Madhava\'s quotation, '
+                  'kept as the 1858 and 1889 prints set it',
+    # Niti Shataka (bare verse numbers): arya verses, measured by morae, not syllables; both reads of the 1874 print agree.
+    ('3', 18): _ARYA, ('43', 18): _ARYA, ('87', 18): _ARYA,
 }
