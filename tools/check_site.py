@@ -4,7 +4,10 @@
     python3 -I -B tools/check_site.py --strict   also fail on links to pages not built yet
 
 Every internal link and anchor resolves; every verse has exactly one anchor; each page has one h1, a
-title of its own and a description; no line unfit for guidance is on a leaf, in the Ask data, able to
+title of its own and a description of its own, and is reached from the home page by plain links (no orphan); a
+build with a public address passes the technical SEO gate (seo_gate: self-canonicals, a sitemap of exactly the
+indexable pages with real lastmod dates, a not-found page marked noindex, breadcrumb data that matches the visible
+breadcrumbs and no other structured data) and is the same bytes when built twice; every image has width, height and alt; no line unfit for guidance is on a leaf, in the Ask data, able to
 stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text; the crisis
 reply's comforting lines reach the page only approved and reviewed, and the build refuses a bad table;
@@ -26,6 +29,8 @@ import re
 import subprocess
 import sys
 import tempfile
+from html import unescape
+from urllib.parse import urljoin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -650,18 +655,148 @@ def release_flag(tmp):
     return out, prev
 
 
+# The technical SEO gate (plan v2, 7.3.5) builds the site with this address. The real one waits on the domain
+# (Rajesh Namase, 2026-11-20: localhost until the domain is chosen); the gate tests the mechanism, not the name.
+GATE_URL = 'https://example.org/library/'
+NOINDEX = re.compile(r'<meta name="robots" content="[^"]*\bnoindex\b')
+# Structured data the site may carry: each type only where it repeats what the page shows. Organization waits on the
+# site's name (Rajesh Namase, 2026-11-21); no type is added for a rich result alone.
+SCHEMA_TYPES = {'BreadcrumbList'}
+
+
+def built_pages(out):
+    """Every page of a build: folder address -> HTML."""
+    found = {}
+    for folder, _, files in os.walk(out):
+        if 'index.html' in files:
+            rel = os.path.relpath(folder, out).replace(os.sep, '/')
+            found['' if rel == '.' else rel + '/'] = open(os.path.join(folder, 'index.html'), encoding='utf-8').read()
+    return found
+
+
+def images_sized(out):
+    """Every <img> in every HTML file of a build carries width, height and alt (alt="" for a picture that only decorates)."""
+    flagged = 0
+    for folder, _, files in os.walk(out):
+        for name in sorted(files):
+            if not name.endswith('.html'):
+                continue
+            path = os.path.join(folder, name)
+            for tag in re.findall(r'<img\b[^>]*>', open(path, encoding='utf-8').read()):
+                missing = [a for a in ('width', 'height', 'alt') if not re.search(rf'\s{a}="', tag)]
+                if missing:
+                    flagged += 1
+                    bad(f'{os.path.relpath(path, out)}: an image without {", ".join(missing)}: {tag[:100]}')
+    return flagged
+
+
+def orphans(pages, links):
+    """Pages no crawler can reach: every page must be reachable from the home page through plain <a href> links
+    (`links`: page -> the built pages it links to, as main() collects them)."""
+    seen, todo = {''}, ['']
+    while todo:
+        for target in links.get(todo.pop(), ()):
+            if target not in seen:
+                seen.add(target)
+                todo.append(target)
+    lost = sorted(set(pages) - seen)
+    for p in lost:
+        bad(f'{p}: an orphan page, reached by no <a href> from the home page')
+    return len(lost)
+
+
+def seo_gate(out):
+    """The technical SEO gate on a build made with a public address (GATE_URL): a self-referencing canonical on every
+    page search engines may index and none on a page marked noindex; a sitemap that lists exactly the indexable pages,
+    once each, each with its canonical address and a real lastmod; the not-found page marked noindex and kept out of
+    the sitemap; robots.txt naming the sitemap; structured data of an allowed type only, the breadcrumb data saying what
+    the visible breadcrumbs say. Returns the count each part flagged."""
+    import datetime
+    counts = collections.Counter(dict.fromkeys(('canonical', 'sitemap', 'lastmod', '404', 'schema'), 0))
+
+    def flag(part, msg):
+        counts[part] += 1
+        bad(msg)
+
+    pages = built_pages(out)
+    noindex = {p for p, html in pages.items() if NOINDEX.search(html)}
+    for p, html in sorted(pages.items()):
+        canon = re.findall(r'<link rel="canonical" href="([^"]*)"', html)
+        if p in noindex:
+            if canon:
+                flag('canonical', f'{p}: marked noindex, yet names a canonical address')
+        elif canon != [GATE_URL + p]:
+            flag('canonical', f'{p}: canonical {canon!r}, expected one, its own address {GATE_URL + p}')
+    lost = open(os.path.join(out, '404.html'), encoding='utf-8').read() if os.path.exists(os.path.join(out, '404.html')) else ''
+    if not NOINDEX.search(lost):
+        flag('404', '404.html is not marked noindex')
+    if re.search(r'<link rel="canonical"', lost):
+        flag('404', '404.html names a canonical address')
+    # The sitemap: exactly the indexable pages, each once, with its canonical address and a date that is real.
+    path = os.path.join(out, 'sitemap.xml')
+    entries = re.findall(r'<url>(.*?)</url>', open(path, encoding='utf-8').read(), re.S) if os.path.exists(path) else []
+    if not entries:
+        flag('sitemap', 'sitemap.xml is missing or empty')
+    today = datetime.date.today().isoformat()
+    listed = collections.Counter()
+    for e in entries:
+        loc = re.search(r'<loc>([^<]*)</loc>', e)
+        mod = re.search(r'<lastmod>([^<]*)</lastmod>', e)
+        loc = unescape(loc.group(1)) if loc else ''
+        p = loc[len(GATE_URL):] if loc.startswith(GATE_URL) else None
+        listed[p] += 1
+        if p is None or p not in pages:
+            flag('sitemap', f'sitemap.xml lists {loc!r}, which is not a page of the build')
+        elif p in noindex:
+            flag('sitemap', f'sitemap.xml lists {loc}, a page marked noindex')
+        if not mod or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', mod.group(1)) or not '2025-01-01' <= mod.group(1) <= today:
+            flag('lastmod', f'sitemap.xml: {loc} has no real lastmod ({mod.group(1) if mod else "none"})')
+    for p, n in listed.items():
+        if n > 1:
+            flag('sitemap', f'sitemap.xml lists {GATE_URL}{p} {n} times')
+    for p in sorted(set(pages) - noindex - set(listed)):
+        flag('sitemap', f'sitemap.xml leaves out {p}, a page search engines may index')
+    robots = os.path.join(out, 'robots.txt')
+    if not os.path.exists(robots) or f'Sitemap: {GATE_URL}sitemap.xml' not in open(robots, encoding='utf-8').read():
+        flag('sitemap', 'robots.txt does not name the sitemap')
+    # Structured data: an allowed type, and breadcrumb data that is the visible trail, step by step.
+    for p, html in sorted(pages.items()):
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        for raw in blocks:
+            try:
+                ld = json.loads(raw)
+            except ValueError:
+                flag('schema', f'{p}: structured data that is not JSON')
+                continue
+            kind = ld.get('@type')
+            if kind not in SCHEMA_TYPES:
+                flag('schema', f'{p}: structured data of type {kind!r}, which the site does not carry ({sorted(SCHEMA_TYPES)})')
+                continue
+            nav = re.search(r'<nav class="crumbs"[^>]*><ol>(.*?)</ol></nav>', html, re.S)
+            if not nav:
+                flag('schema', f'{p}: breadcrumb data with no visible breadcrumbs')
+                continue
+            seen = []
+            for item in re.findall(r'<li[^>]*>(.*?)</li>', nav.group(1), re.S):
+                a = re.fullmatch(r'<a\b[^>]*\shref="([^"]*)"[^>]*>(.*?)</a>', item, re.S)
+                if a:
+                    seen.append((unescape(re.sub(r'<[^>]+>', '', a.group(2))), urljoin(GATE_URL + p, unescape(a.group(1)))))
+                else:
+                    seen.append((unescape(re.sub(r'<[^>]+>', '', item)), GATE_URL + p))
+            data = [(x.get('name'), x.get('item')) for x in sorted(ld.get('itemListElement', []), key=lambda x: x.get('position', 0))]
+            if data != seen:
+                flag('schema', f'{p}: the breadcrumb data says {data}, the page shows {seen}')
+    return counts
+
+
 def main():
     strict = '--strict' in sys.argv
     lib = Library(ROOT)
     caution.load(lib)
     print(f'text graph: {rings_hold_back(lib)} rings laid out again with a text held back, none shows it', file=sys.stderr)
-    pages = {}
-    for folder, _, files in os.walk(SITE):
-        if 'index.html' in files:
-            rel = os.path.relpath(folder, SITE).replace(os.sep, '/')
-            pages['' if rel == '.' else rel + '/'] = open(os.path.join(folder, 'index.html'), encoding='utf-8').read()
+    pages = built_pages(SITE)
     ids = {path: set(re.findall(r'\sid="([^"]+)"', html)) for path, html in pages.items()}
-    titles, soon, sizes = collections.Counter(), 0, []
+    titles, descriptions, links, soon, sizes = collections.Counter(), collections.Counter(), collections.defaultdict(set), 0, []
 
     for path, html in sorted(pages.items()):
         sizes.append((len(html.encode('utf-8')), path))
@@ -673,7 +808,9 @@ def main():
             bad(f'{path}: {len(re.findall(r"<h1[ >]", html))} h1 elements')
         title = re.search(r'<title>(.*?)</title>', html, re.S)
         titles[title.group(1) if title else ''] += 1
-        if not re.search(r'<meta name="description" content="[^"]{40,}"', html):
+        description = re.search(r'<meta name="description" content="([^"]*)"', html)
+        descriptions[description.group(1) if description else ''] += 1
+        if not description or len(description.group(1)) < 40:
             bad(f'{path}: no description, or a very short one')
         if re.search(r'<form[^>]*\saction=', html):
             bad(f'{path}: a form with an action')
@@ -694,6 +831,7 @@ def main():
                 if folder in pages:
                     bad(f'{path}: a link marked "not built yet" points to a page that exists: {href}')
                 continue
+            links[path].add(folder)
             if folder not in pages:
                 bad(f'{path}: link to a missing page: {href}')
             elif frag and not frag.startswith(('q=', 'id=')) and frag not in ids[folder]:
@@ -702,6 +840,10 @@ def main():
     for title, n in titles.items():
         if n > 1 or not title:
             bad(f'{n} pages share the title {title!r}')
+    for description, n in descriptions.items():
+        if n > 1:
+            bad(f'{n} pages share the description {description[:80]!r}')
+    gate = collections.Counter(description=sum(n for n in descriptions.values() if n > 1), orphan=orphans(pages, links))
 
     # Every verse: exactly one anchor, on its own chapter page.
     for v in lib.verses:
@@ -882,18 +1024,21 @@ def main():
         # The two builds of the release-flag test, with one text held back, serve the other checks too: the public
         # one is built with the public address, the other is the preview build.
         named, preview = release_flag(tmp)
-        # With the public address given: a canonical link and breadcrumb data on the pages, a sitemap of
-        # every page but the search page and the reader's own kept lines, and a not-found page whose addresses start at the site's own folder.
-        built = sorted(os.path.relpath(f, named).replace(os.sep, '/') + '/' for f, _, names in os.walk(named) if 'index.html' in names)
-        built = ['' if p == './' else p for p in built]
-        locs = re.findall(r'<loc>([^<]+)</loc>', open(os.path.join(named, 'sitemap.xml'), encoding='utf-8').read())
-        if sorted(locs) != sorted('https://example.org/library/' + p for p in built if p not in ('search/', 'life/kept/')):
-            bad('sitemap.xml does not list every page but the search page and the kept lines page, once each')
-        sample = open(os.path.join(named, 'life', 'mind', 'index.html'), encoding='utf-8').read()
-        if '<link rel="canonical" href="https://example.org/library/life/mind/">' not in sample or '"@type":"BreadcrumbList"' not in sample:
-            bad('with --site-url, a page has no canonical link or no breadcrumb data')
+        # With the public address given, the not-found page starts its addresses at the site's own folder.
         if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
             bad('with --site-url, the not-found page does not start its addresses at the site folder')
+        # The technical SEO gate runs on a whole public build, every text shown, made twice: the sitemap's dates come
+        # from git, and two builds of one checkout must still be the same bytes.
+        public = [os.path.join(tmp, name) for name in ('public', 'public-again')]
+        for where in public:
+            subprocess.run([sys.executable, '-I', '-B', build, '--site-url', GATE_URL, '--out', where, '--service-out', where + '-service'],
+                           check=True, stdout=subprocess.DEVNULL)
+        changed = differ(filecmp.dircmp(*public))
+        if changed:
+            bad(f'two builds with a public address differ: the build is not deterministic: {changed[:5]}')
+        gate.update(seo_gate(public[0]))
+        gate['image'] = images_sized(public[0])
+        print('seo gate: ' + ', '.join(f'{k} {v}' for k, v in sorted(gate.items())), file=sys.stderr)
         # The preview build names index.html in every folder link: each must be a file that exists.
         for folder, _, files in os.walk(preview):
             if 'index.html' not in files:

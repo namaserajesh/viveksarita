@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- A technical SEO gate in `tools/check_site.py` (plan v2 Phase D, 7.3.5; strict mode fails on any problem). Over the
+  checks it already had (one h1, a title of its own, a description): no two pages share a description; no orphan page
+  (every page reached from the home page by plain `<a href>` links); and on a whole build with a public address, made
+  twice and compared byte for byte, a self-referencing canonical on every indexable page and none on a noindex page, a
+  sitemap of exactly the indexable pages, once each, each with a real `lastmod`, the not-found page marked noindex and
+  out of the sitemap, robots.txt naming the sitemap, structured data of BreadcrumbList only, matching the visible
+  breadcrumbs step by step, and width, height and alt on every image. On the builder before the sitemap fix it flagged
+  292 pages without a lastmod and the search page missing from the sitemap; every other part found nothing.
 - sitemap.xml gives every page a `lastmod`: the date of the newest git commit that touched the files the page is made
   from (a chapter's source file; a text's files and its folder README; for an About page its module, the registry and
   the editions; for every other page the library's data), read by the new `tools/sitegen/lastmod.py` (plan v2 Phase D,
