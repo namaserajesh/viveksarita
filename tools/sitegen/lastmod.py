@@ -22,8 +22,12 @@ LIBRARY = ['docs/', 'sayings/']
 def dates(root):
     """Path (relative to the repository, with forward slashes) -> the YYYY-MM-DD of the newest commit that touched it."""
     try:
-        out = subprocess.run(['git', '-C', root, '-c', 'core.quotePath=false', 'log', '--format=%x00%cs', '--name-only', '--no-renames', 'HEAD'],
-                             capture_output=True, text=True, encoding='utf-8', check=True, timeout=120).stdout
+        # Dates in UTC, whatever the committer's zone: check_site compares them with today's UTC date, and a commit at
+        # 00:30 in India is still the day before in UTC.
+        out = subprocess.run(['git', '-C', root, '-c', 'core.quotePath=false', 'log', '--format=%x00%cd', '--date=format-local:%Y-%m-%d',
+                              '--name-only', '--no-renames', 'HEAD'],
+                             capture_output=True, text=True, encoding='utf-8', check=True, timeout=120,
+                             env={**os.environ, 'TZ': 'UTC'}).stdout
     except (OSError, subprocess.SubprocessError):
         return {}
     found = {}
@@ -33,6 +37,15 @@ def dates(root):
             if f and day > found.get(f, ''):
                 found[f] = day
     return found
+
+
+def shallow(root):
+    """True in a shallow clone, where every file carries the newest commit's date."""
+    try:
+        return subprocess.run(['git', '-C', root, 'rev-parse', '--is-shallow-repository'], capture_output=True, text=True,
+                              timeout=30).stdout.strip() == 'true'
+    except (OSError, subprocess.SubprocessError):
+        return False
 
 
 def newest(known, sources):

@@ -248,7 +248,7 @@ def editorial(site):
         ident='chosen', cls='band-raised')
     copied = C.band('How texts are copied', prose(
         'A text from an online edition is copied by script, and the page revisions we copied are recorded, so anyone can see the text as we found it. '
-        'A text from a scanned print is read from the page twice, separately, and the two reads must agree. No verse is typed from memory.',
+        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory.',
         'An AI model’s reading of a word, a meaning or a match is treated as a lead and never as a fact. It counts only once an edition or a '
         'print shows it.'), ident='copied')
     statuses = ''.join(f'<div><dt>{E(C.STATUS[key])}</dt><dd>{E(text)}</dd></div>' for key, text in MEANS)
@@ -323,8 +323,8 @@ def corrections(site):
         'We never change a verse’s wording to make it read better or kinder. A hard verse stays as its text has it, under a caution label.'),
         ident='made')
     kept = C.band('Where a correction is recorded', prose(
-        'No correction is silent. Each one is recorded in three places: in the check note under the verse it touches, which you can read in its '
-        'chapter; in the corrections log of that text, kept with its source files; and in the change log of the library.',
+        'No correction is silent. Each one is recorded in the check note under the verse it touches, which you can read in its '
+        'chapter, and in the corrections log of that text, kept with its source files. The change log of the library notes the corrections in each release.',
         f'{site.link(depth, "about/sources/", "Sources")} sums up the changes made to each text and links the page revisions as we found them. '
         f'The version number at the foot of every page changes with each release. This is version {E(site.lib.meta["library_version"])}.'),
         ident='kept', cls='band-raised')
@@ -333,7 +333,7 @@ def corrections(site):
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each status means, with the counts'),
         ('about/sources/', 'Sources', 'The editions behind each text')])
     return page(site, path=path, title='Corrections | Wisdom Library',
-                description='How the Wisdom Library corrects a mistake in a verse, a number or a meaning: the evidence a change needs, and the three places every correction is recorded.',
+                description='How the Wisdom Library corrects a mistake in a verse, a number or a meaning: the evidence a change needs, and where every correction is recorded.',
                 body=cover + what + found + made + kept + nxt, styles=('cover', 'life'))
 
 

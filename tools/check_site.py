@@ -737,7 +737,7 @@ def seo_gate(out):
     entries = re.findall(r'<url>(.*?)</url>', open(path, encoding='utf-8').read(), re.S) if os.path.exists(path) else []
     if not entries:
         flag('sitemap', 'sitemap.xml is missing or empty')
-    today = datetime.date.today().isoformat()
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()   # lastmod dates are UTC (sitegen/lastmod.py)
     listed = collections.Counter()
     for e in entries:
         loc = re.search(r'<loc>([^<]*)</loc>', e)

@@ -191,7 +191,14 @@ def main():
             known = lastmod.dates(ROOT)
             if not known:
                 print('build_site: no git history to date the pages; sitemap.xml is written without lastmod', file=sys.stderr)
-            stamp = lambda p: (lambda day: f'<lastmod>{day}</lastmod>' if day else '')(lastmod.newest(known, lastmod.sources(p, chapter_files, home_files)))
+            elif lastmod.shallow(ROOT):
+                print('build_site: a shallow clone gives every page the newest commit\'s date; build for publishing from a full clone', file=sys.stderr)
+            day_of = {p: lastmod.newest(known, lastmod.sources(p, chapter_files, home_files)) for p in listed}
+            undated = [p for p in listed if not day_of[p]]
+            if known and undated:
+                print(f'build_site: {len(undated)} page(s) have no lastmod because their sources are not committed yet, '
+                      f'for example {undated[0]}', file=sys.stderr)
+            stamp = lambda p: f'<lastmod>{day_of[p]}</lastmod>' if day_of[p] else ''
             data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                    + ''.join(f'<url><loc>{X(site.url(p))}</loc>{stamp(p)}</url>\n' for p in listed) + '</urlset>\n')
             data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'
