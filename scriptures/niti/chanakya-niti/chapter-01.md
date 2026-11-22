@@ -63,13 +63,13 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 **Do not use in groups:** misogyny.
 
 ## 1.7
-आपदर्थे धनं रक्षेच्श्रीमतां कुत आपदः ।  
-कदाचिच्चलते लक्ष्मीः संचितोऽपि विनश्यति ॥1.7॥  
+आपदर्थे धनं रक्षेच्छ्रीमतश्च किमापदः ।  
+कदाचिच्चलिता लक्ष्मीः संचितोऽपि विनश्यति ॥1.7॥  
 
-EN (ours): Save money for times of trouble; should someone ask what trouble the rich can have, fortune is fickle at times, and even a hoard can be lost.
+EN (ours): Save money for times of trouble; should someone ask what trouble the rich can have, fortune moves on at times, and even a hoard can be lost.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 4, leaf n7; two independent reads agree): it reads रक्षेच्छ्रीमतश्च किमापदः, कदाचिच्चलिता and संचितापि (feminine, with लक्ष्मीः); variant संचितापि recorded, संचितोऽपि kept with the second copy. Corrected 2026-11-22: रक्षेच्श्रीमतां कुत आपदः → रक्षेच्छ्रीमतश्च किमापदः, चलते → चलिता (1905 print; the second copy reads रक्षेच्छ्रीमतश्च किमापदः and चलेता).
 
 ## 1.8
 यस्मिन्देशे न संमानो न वृत्तिर्न च बान्धवाः ।  
@@ -91,12 +91,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 1.10
 लोकयात्रा भयं लज्जा दाक्षिण्यं त्यागशीलता ।  
-पञ्च यत्र न विद्यन्ते न कुर्यात्तत्र संस्थितिम् ॥1.10॥  
+पञ्च यत्र न विद्यन्ते न कुर्यात्तत्र संगतिम् ॥1.10॥  
 
-EN (ours): Do not settle where these five are absent: a means of livelihood, fear of wrongdoing, a sense of shame, courtesy, and a spirit of giving.
+EN (ours): Do not keep company with the people of a place where these five are absent: a means of livelihood, fear of wrongdoing, a sense of shame, courtesy, and a spirit of giving.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 5, leaf n8; two independent reads agree with this text). Corrected 2026-11-22: संस्थितिम् → संगतिम् (1905 print, whose commentary reads वहांके लोगोंके साथ संगति न करनी चाहिये; the second copy reads सङ्गतिम्).
 
 ## 1.11
 जानीयात्प्रेषणे भृत्यान्बान्धवान्व्यसनागमे ।  

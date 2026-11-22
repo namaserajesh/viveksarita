@@ -4,12 +4,12 @@
 
 ## 14.1
 पृथिव्यां त्रीणि रत्नानि जलमन्नं सुभाषितम् ।  
-मूढैः पाषाणखण्डेषु रत्नसंज्ञा विधीयते ॥14.1॥  
+मूढैः पाषाणखण्डेषु रत्नसंख्या विधीयते ॥14.1॥  
 
-EN (ours): There are three jewels on earth: water, food and wise speech; fools give the name jewel to pieces of stone.
+EN (ours): There are three jewels on earth: water, food and wise speech; fools count pieces of stone as jewels.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 79, leaf n82; two independent reads agree with this text). Corrected 2026-11-22: रत्नसंज्ञा → रत्नसंख्या (1905 print, whose commentary reads रत्नकी गिनती की है; the second copy, which has the verse at the end of its chapter 13 as 13.21 with अन्नमापः for जलमन्नं, also reads रत्नसंख्या).
 
 ## 14.2
 आत्मापराधवृक्षस्य फलान्येतानि देहिनाम् ।  
@@ -95,13 +95,15 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 **Do not use in groups:** money-worship or cynicism.
 
 ## 14.11
-अत्यासन्ना विनाशाय दूरस्था न फलप्रदा ।  
-तस्मादाहृत्य दातव्या भूमिः पार्थिवसत्तम ॥14.11॥  
+अत्यासन्ना विनाशाय दूरस्था न फलप्रदाः ।  
+सेव्यतां मध्यभागेन राजा वह्निर्गुरुः स्त्रियः ॥14.11॥  
 
-EN (ours): Too near, it brings ruin; too far, it yields no fruit; therefore, best of kings, land should be given after bringing it within reach [reading uncertain].
+EN (ours): Too near, they bring ruin; too far, they bear no fruit: so keep a middle distance in serving a king, fire, a teacher and women.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 82, leaf n85; two independent reads agree with this text). Corrected 2026-11-22: फलप्रदा → फलप्रदाः, तस्मादाहृत्य दातव्या भूमिः पार्थिवसत्तम → सेव्यतां मध्यभागेन राजा वह्निर्गुरुः स्त्रियः (1905 print, whose commentary reads राजा, अग्नि, गुरु और स्त्री इनको मध्यम अवस्थासे सेवना चाहिये; the second copy, where it is 14.10, agrees).
+
+**Do not use in groups:** misogyny.
 
 ## 14.12
 अग्निरापः स्त्रियो मूर्खाः सर्पा राजकुलानि च ।  

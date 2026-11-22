@@ -19,10 +19,10 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 अनन्तपारं समुपैति राजन्  
 यद्दीयते तन्न लभेद्द्विजेभ्यः ॥12.2॥  
 
-EN (ours): Whatever little a compassionate person gives with faith to brahmins in distress returns without limit, O king, far beyond what was given to the brahmins. [reading uncertain]
+EN (ours): Whatever little a compassionate person gives with faith to brahmins in distress comes back to him without limit, O king; what is given is not received back from the brahmins (so the 1905 commentary reads the last quarter).
 
-Status: doubtful  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 65, leaf n68; two independent reads agree with this text, printed लभेद्विजेभ्यः with one द). Meaning revised from the print's commentary: जो दयावान् पुरुष आर्त ब्राह्मणोंको श्रद्धासे थोडाभी दान देता है उस पुरुषको अनन्त होकर वह मिलता है, जो दियाजाता है वह ब्राह्मणोंसे नहीं मिलताहै.
 
 **Do not use in groups:** caste.
 
@@ -171,14 +171,14 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 12.16
 काष्ठं कल्पतरुः सुमेरुरचलश्चिन्तामणिः प्रस्तरः  
-सूर्यस्तीव्रकरः शशी च विकलः क्षारो हि वारां निधिः ।  
-कामो नष्टतनुर्बलिर्दितिसुतो नन्दी पशुः कामगो  
+सूर्यस्तीव्रकरः शशी क्षयकरः क्षारो हि वारां निधिः ।  
+कामो नष्टतनुर्बलिर्दितिसुतो नित्यं पशुः कामगो  
 नैतांस्ते तुलयामि भो रघुपते कस्योपमा दीयते ॥12.16॥  
 
-EN (ours): The wish granting tree is mere wood, golden Meru is a motionless mountain, the wish fulfilling gem is a stone, the sun has scorching rays, the moon wanes, the ocean is salty, Kama has lost his body, Bali is a son of Diti, and the wish granting cow is a beast; I cannot compare you with these, O lord of the Raghus, so to what can you be likened? [reading uncertain]
+EN (ours): The wish granting tree is mere wood, golden Meru is a motionless mountain, the wish fulfilling gem is a stone, the sun has scorching rays, the moon wanes, the ocean is salty, Kama has lost his body, Bali is a son of Diti, and the wish granting cow is forever a beast; I cannot compare you with these, O lord of the Raghus, so to what can you be likened? [reading uncertain]
 
 Status: doubtful  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 71, leaf n74; the two independent reads agree on शशी क्षयकरः and नित्यं पशुः कामगौ, and both are unsure of the syllable that opens the last line, र्नै or नौ, so whether the print reads कामगौर्नैतांस्ते as ours does is not settled). Corrected 2026-11-22: शशी च विकलः → शशी क्षयकरः, नन्दी पशुः → नित्यं पशुः (1905 print, whose commentary reads चन्द्रमाकी किरण क्षीण होजाती है and कामधेनु सदा पशुही है; the second copy agrees).
 
 **Do not use in groups:** religion-specific.
 
@@ -206,10 +206,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 अनालोक्य व्ययं कर्ता अनाथः कलहप्रियः ।  
 आतुरः सर्वक्षेत्रेषु नरः शीघ्रं विनश्यति ॥12.19॥  
 
-EN (ours): A man who spends without looking at the cost, who has no protector, who loves quarrels, and who is restless with craving in every field soon comes to ruin. [reading uncertain]
+EN (ours): A man who spends without looking at the cost, who loves quarrels though he has no one to back him, and who craves women of every kind soon comes to ruin.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 72, leaf n75; two independent reads agree with this text). Meaning revised from the print's commentary, which reads आतुरः सर्वक्षेत्रेषु as सब जातिकी स्त्रियोंमें भोगकेलिये व्याकुल (craving women of every kind); the second copy's आर्तः स्त्रीसर्वक्षेत्रेषु points the same way.
+
+**Do not use in groups:** sexual content.
 
 ## 12.20
 नाहारं चिन्तयेत्प्राज्ञो धर्ममेकं हि चिन्तयेत् ।  

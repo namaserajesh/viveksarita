@@ -48,13 +48,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 4.6
-एकोऽपि गुणवान्पुत्रो निर्गुणेन शतेन किम् ।  
+एकोऽपि गुणवान्पुत्रो निर्गुणैश्च शतैर्वरः ।  
 एकश्चन्द्रस्तमो हन्ति न च ताराः सहस्रशः ॥4.6॥  
 
-EN (ours): One virtuous son is worth more than a hundred worthless ones; the single moon dispels the darkness, which thousands of stars cannot do.
+EN (ours): One virtuous son is better than a hundred worthless ones; the single moon dispels the darkness, which thousands of stars cannot do.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 20, leaf n23; two independent reads agree with this text). Corrected 2026-11-22: निर्गुणेन शतेन किम् → निर्गुणैश्च शतैर्वरः (1905 print and second copy agree).
 
 ## 4.7
 मूर्खश्चिरायुर्जातोऽपि तस्माज्जातमृतो वरः ।  
@@ -159,13 +159,13 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 **Do not use in groups:** misogyny.
 
 ## 4.17
-अध्वा जरा देहवतां पर्वतानां जलं जरा ।  
-असंभोगो जरा स्त्रीणां वाक्शल्यं मनसो जरा ॥4.17॥  
+अध्वा जरा मनुष्याणां वाजिनां बन्धनं जरा ।  
+अमैथुनं जरा स्त्रीणां वस्त्राणामातपो जरा ॥4.17॥  
 
-EN (ours): Constant travel ages the body, water ages the mountains, lack of sexual union ages women, and harsh words age the mind.
+EN (ours): Constant travel ages men, being kept tied up ages horses, lack of sexual union ages women, and the sun ages clothes.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 23, leaf n26; two independent reads agree with this text). Corrected 2026-11-22: the base page read अध्वा जरा देहवतां पर्वतानां जलं जरा । असंभोगो जरा स्त्रीणां वाक्शल्यं मनसो जरा; the 1905 print and the second copy agree on मनुष्याणां वाजिनां बन्धनं जरा । अमैथुनं जरा स्त्रीणां वस्त्राणामातपो जरा (the second copy आतपं).
 
 **Do not use in groups:** sexual content, misogyny.
 

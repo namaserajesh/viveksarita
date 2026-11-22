@@ -18,13 +18,13 @@ Known differences:
 
 | Where | Base page (ours) | Other witnesses |
 |---|---|---|
-| 8.12 and 8.13 | The same verse, given twice | The 1905 print and the second Wikisource copy count it once, so **our 8.14 (शान्तितुल्यं तपो नास्ति) is 8.13 there** |
+| 8.12 and 8.13 | The same verse, given twice | The 1905 print and the second Wikisource copy count it once, so **our 8.14 (शान्तितुल्यं तपो नास्ति) is 8.13 there**. The print also sets it before न देवो विद्यते काष्ठे (our 8.11), as its 8.11, and that verse as its 8.12 |
 | 8.14 in the second copy | Absent | क्रोधो वैवस्वतो राजा तृष्णा वैतरणी नदी (anger is Yama, craving the river of hell): in the second copy only |
 | 13.6 and 13.7 | The same verse, given twice | Counted once elsewhere |
 | 13.19 | Repeats 7.4 (सन्तोषस्त्रिषु कर्तव्यः) | |
 | 13.4 in the second copy | Absent from chapter 13 (आयुः कर्म च वित्तं च, the five things fixed before birth) | |
-| Chapter 14 | 14.1 is पृथिव्यां त्रीणि रत्नानि | The second copy lacks it, so its chapter 14 runs one behind ours; the 1905 print agrees with ours (14.15 = 14.15) |
-| 15.18 and 15.19 | Two readings of the same verse | The 1905 print has the verse once, as 15.19 |
+| Chapter 14 | 14.1 is पृथिव्यां त्रीणि रत्नानि | The second copy has it at the end of its chapter 13 (13.21), so its chapter 14 runs one behind ours; the 1905 print agrees with ours (14.15 = 14.15) |
+| 15.18 and 15.19 | Two readings of the same verse | The 1905 print has the verse once, as 15.19, with its own second line (विदितो गोवर्द्धनोद्धारकः); its third line is read two ways, see the print check below |
 
 ## How to use a verse
 
@@ -38,8 +38,9 @@ Known differences:
 4. Hard lines apply: a verse supports the point, never labels a person. Never aim a verse
    about the wicked (दुर्जन) or false friends at a named person, and never use one that sets a community
    or a gender against another (BNS ss.196, 299). One reference per reply.
-5. For a verse marked **"not checked against the 1905 print"** in its chapter file, read that page of the
-   print first (source below) if the exact wording matters.
+5. For a verse whose Check line says **"1905 print: not checked"**, or any verse marked `doubtful`, read that page
+   of the print first (source below) if the exact wording matters. The nine verses still `doubtful` after the print
+   check of 2026-11-22 are listed in its log below.
 
 ## Index A: for groups (each verse checked against the 1905 print; meanings are ours)
 
@@ -118,9 +119,10 @@ block was left alone.
 - All 343 verses parse in sequence (1 to n in every chapter).
 - Against the second copy: 252 verses agree apart from spelling, 49 differ (a variant reading or a typo on
   one side), and 42 have no second copy (chapters 16 and 17). Each chapter file states which, per verse.
-- 8 meanings carry "[reading uncertain]" where the Sanskrit looks corrupt (5.10, 8.7, 11.18, 12.2, 12.16,
-  12.19, 14.11, 15.19); check the 1905 print before quoting any of them.
-- 107 verses carry a "Do not use in groups" line.
+- 8 meanings carried "[reading uncertain]" where the Sanskrit looked corrupt (5.10, 8.7, 11.18, 12.2, 12.16,
+  12.19, 14.11, 15.19). After the print check of 2026-11-22 (below) three still do: 5.10, 12.16 and 15.19.
+- 109 verses carry a "Do not use in groups" line (107 before the print check, which added 12.19 and 14.11 once their
+  meanings were settled).
 - Every verse in Index A and Index B was read against the 1905 print, and a fresh-context review on 2026-11-15
   checked every index line against the stored verse and 25 sampled meanings against the Sanskrit. Variants found there are stated in
   the index rows (16.20, 10.16) or corrected below.
@@ -143,3 +145,75 @@ block was left alone.
 
 **Variant kept as in the base page:** 7.10 reads प्रतिलोमेन दुर्जनम् (handle the wicked by opposing them); the
 1905 print reads दुर्बलम् (the weak). Do not quote 7.10 until a clean copy settles it.
+
+## Print check (2026-11-22)
+
+The 50 verses marked `doubtful` were read against page images of the 1905 Khemraj print (sources table above;
+archive.org `ChanakyaNeetiDarpan1905KhemrajPublishers`, leaf numbers are its page indexes, `page/nN`, and pages are the
+printed page numbers). The OCR text was used only to find the pages. Read 1 was made in the main session from the page
+images and crops; read 2 by a fresh agent in its own context, from the same images, given only the leaf and verse
+numbers, without read 1 or our text. The two reads were compared by script after removing word spaces and spelling
+conventions (anusvara for a nasal, र्द्ध for र्ध, व for ब, avagraha). Corrections follow the print only where both reads
+agree and the second Wikisource copy agrees with the print, or where ours is an evident slip; where the second copy
+sides with ours, our reading is kept and the print's is recorded.
+
+Result: 36 `print-checked` (12 as they stood, 24 corrected to the print), 5 `witness-checked` (1.7, 3.20, 7.8, 10.1,
+11.4: the print has a variant the second copy does not share; 1.7, 3.20 and 7.8 also corrected where print and second
+copy agree), 9 still `doubtful` (2.11, 5.10, 6.2, 9.7, 10.15, 11.7, 12.16, 13.17, 15.19; 5.10 and 12.16 corrected in part). In all, the Sanskrit of 29 verses changed. Meanings changed where a
+correction changed the sense; 12.2 and 12.19 got new meanings from the print's Hindi commentary, and 12.19 and 14.11
+gained a "Do not use in groups" line. Every Check line names the page and what was changed.
+
+| Verse | Print page, leaf | Read 1 | Read 2 | Result |
+|---|---|---|---|---|
+| 1.7 | p. 4, n7 | रक्षेच्छ्रीमतश्च किमापदः; कदाचिच्चलिता; संचितापि | the same | first line and चलिता corrected; संचितापि recorded, संचितोऽपि kept with the second copy; `witness-checked` |
+| 1.10 | p. 5, n8 | न कुर्यात्तत्र संगतिम् | the same | corrected from संस्थितिम्; meaning changed (company, not settling); `print-checked` |
+| 2.11 | p. 10, n13 | माता रिपुः पिता शत्रुर्बालो याभ्यां न पाठ्यते; न शोभते | the same (the print's ब looks like व) | a third wording, same sense; `doubtful` |
+| 2.12 | p. 10, n13 | ताडनाद्; तस्मात्पुत्रं च शिष्यं च | the same | corrected (the second copy agrees); `print-checked` |
+| 2.13 | p. 11, n14 | as ours (तदर्द्धेन, अवंध्यं) | the same | `print-checked` |
+| 2.14 | p. 11, n14 | स्वजनापमानो रणस्य शेषः ... दरिद्रभावो विषमा सभा च विनाग्निमेते प्रदहन्ति कायम् | the same | corrected from the base's ऋणस्य शेषं ... विमुखं च मित्रं (the second copy agrees with the print but for the last quarter); meaning changed; `print-checked` |
+| 2.20 | p. 13, n16 | स्त्री दिव्या (प्रीती) | the same | word order corrected; `print-checked` |
+| 3.5 | p. 14, n17 | एतदर्थं; न त्यजन्ति च ते नृपम् | the same | corrected; meaning changed; `print-checked` |
+| 3.9 | p. 15, n18 | as ours | the same | `print-checked` |
+| 3.14 | p. 16, n19 | as ours | the same (one conjunct of तद्वनं unsure) | `print-checked` |
+| 3.20 | p. 18, n21 | मोक्षेषु यस्य कोपि न विद्यते; जन्म फलं हि मर्त्येषु | the same | मोक्षेषु corrected; यस्य कोपि and जन्म फलं हि recorded, ours kept with the second copy; `witness-checked` |
+| 4.6 | p. 20, n23 | निर्गुणैश्च शतैर्वरः | the same | corrected; `print-checked` |
+| 4.17 | p. 23, n26 | मनुष्याणां वाजिनां बन्धनं जरा; अमैथुनं; वस्त्राणामातपो जरा | the same | corrected from a different base wording; meaning changed; `print-checked` |
+| 5.10 | p. 26, n29 | वेदपाण्डित्यं शास्त्रमाचारमन्यथा; यद्वदञ्छान्तं (unsure) | first line the same; यद्वदच्छांतं (unsure, could be ञ्छ) | first line corrected; third quarter not settled; `doubtful` |
+| 5.16 | p. 28, n31 | तृप्तेषु; धनाढ्येषु | the same | corrected; `print-checked` |
+| 6.2 | p. 30, n33 | काकः पक्षिषु चांडालः ... पापो मुनीनां चांडालः सर्वेषां चैव निंदकः | the same | a third wording, same sense; `doubtful` |
+| 6.3 | p. 31, n34 | कांस्यं (शुध्यते) | the same | कास्यं corrected; `print-checked` |
+| 7.5 | p. 37, n40 | as ours | the same (वह्न्यो could be read वह्नचो) | `print-checked` |
+| 7.6 | p. 38, n41 | as ours | the same | `print-checked` |
+| 7.8 | p. 38, n41 | हस्ती ह्यंकुशमात्रेण; लकुटहस्तेन | the same | लकुट corrected; ह्यंकुश recorded; `witness-checked` |
+| 7.11 | p. 39, n42 | राज्ञो ब्राह्मणो ब्रह्मविद्बली | the same (printed वाहु; anusvara of वीर्यं unsure) | corrected; `print-checked` |
+| 8.7 | p. 44, n47 | भोजनान्ते विषप्रदम् | the same | corrected; meaning changed; `print-checked` |
+| 8.9 | p. 44, n47 | as ours | the same | `print-checked` |
+| 8.12 | p. 45, n48 (its 8.11) | विष्णोः प्रसादतः | the same | corrected; `print-checked` |
+| 8.19 | p. 47, n50 | देवैरपि सुपूज्यते | the same | corrected; `print-checked` |
+| 8.20 | p. 47, n50 | विद्वान्सर्वत्र गौरवम् | the same | corrected; `print-checked` |
+| 8.22 | p. 48, n51 | मांसभक्षैः; मूर्खैः; भाराक्रान्तास्ति | the same | corrected; `print-checked` |
+| 9.3 | p. 49, n52 | विद्वान्धनी भूपतिदीर्घजीवी | the same | corrected; `print-checked` |
+| 9.7 | p. 50, n53; gloss n54 | किटिं च बालकं; gloss बर्रै (a wasp) | the same; प्त of सप्त सुप्तान्न unsure at the type size | three readings of the fifth sleeper (ours वृद्धं); `doubtful` |
+| 9.12 | p. 52, n55 | as ours | the same | `print-checked` |
+| 10.1 | p. 53, n56 | विद्यारत्नेन यो हीनः | the same | word order recorded, ours kept with the second copy; `witness-checked` |
+| 10.4 | p. 54, n57 | किं न कुर्वन्ति योषितः in line 1; किं न खादन्ति वायसाः | the same (printed किन्न once) | corrected; meaning reordered; `print-checked` |
+| 10.7 | p. 55, n58 | न चापि शीलं; मृत्युलोके | the same | corrected; meaning changed; `print-checked` |
+| 10.15 | p. 57, n60 | प्रभाते दिक्षु दशसु यान्ति का परिदेवना | the same | three wordings of the second line, same sense; `doubtful` |
+| 10.20 | p. 59, n62 | शाकेन | the same | शोकेन corrected; meaning changed; `print-checked` |
+| 11.4 | p. 60, n63 | विष्णुस्तिष्ठति मेदिनीम् | the same | recorded, ours (हरिस्त्यजति) kept with the second copy and the print's own commentary; `witness-checked` |
+| 11.7 | p. 61, n64 | दाहितं च तत् | the same | ours सत्, the second copy यत्; `doubtful` |
+| 11.10 | p. 62, n65 | as ours | the same | `print-checked` |
+| 11.11 | p. 62, n65 | श्राद्धमृषिर् | the same | sandhi corrected; `print-checked` |
+| 11.18 | p. 64, n67 | घर्षंत्यहो | the same (repha unsure) | धर्षन्त्यहो corrected; "[reading uncertain]" removed; `print-checked` |
+| 12.2 | p. 65, n68 | as ours, printed लभेद्विजेभ्यः | the same | meaning from the commentary; `print-checked` |
+| 12.16 | p. 71, n74 | शशी क्षयकरः; नित्यं पशुः कामगौ; line 4 opens नो or नौ | the same; line 4 opens र्नै or नौं | two corrections; the syllable after कामगौ not settled; `doubtful` |
+| 12.19 | p. 72, n75 | as ours | the same | meaning from the commentary; `print-checked` |
+| 13.17 | p. 78, n81 | यथा खात्वा खनित्रेण | the same | three openings, same sense; `doubtful` |
+| 13.19 | p. 78, n81 | as ours (the print repeats 7.4 here too) | the same | `print-checked` |
+| 14.1 | p. 79, n82 | रत्नसंख्या | the same | संज्ञा corrected (the second copy, at its 13.21, agrees); meaning changed; `print-checked` |
+| 14.11 | p. 82, n85 | फलप्रदाः । सेव्यतां मध्यभागेन राजा वह्निर्गुरुः स्त्रियः | the same | corrected from an unrelated base line (the second copy, at its 14.10, agrees); meaning changed; `print-checked` |
+| 15.5 | p. 86, n89 | दाराश्च भृत्याश्च; तं चार्थवन्तं पुनराश्रयन्तेऽतोऽर्थो; पुरुषस्य | the same (one avagraha printed) | corrected; `print-checked` |
+| 15.8 | p. 87, n90 | as ours (read 1 noted यद्द्विज) | the same, printed यद्विज with one द | `print-checked` |
+| 15.19 | p. 91, n94 | विदितो गोवर्द्धनोद्धारकः; कुचयोरग्रेण | विदितो गोवर्द्धनोद्धारकः; कुचयोरग्रेन | the reads differ on one letter (ण or न, the latter being 15.18's अग्रे न, as the commentary reads); `doubtful` |
+
+Also seen, outside the 50: the print's 4.18 reads कस्याहं where ours has कश्चाहं (read once, not changed).

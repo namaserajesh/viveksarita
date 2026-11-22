@@ -43,13 +43,13 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 **Do not use in groups:** private counsel only: aimed at a named person it is a personal attack.
 
 ## 3.5
-एतदर्थे कुलीनानां नृपाः कुर्वन्ति संग्रहम् ।  
-आदिमध्यावसानेषु न ते गच्छन्ति विक्रियाम् ॥3.5॥  
+एतदर्थं कुलीनानां नृपाः कुर्वन्ति संग्रहम् ।  
+आदिमध्यावसानेषु न त्यजन्ति च ते नृपम् ॥3.5॥  
 
-EN (ours): For this reason kings gather men of good family around them: such men do not turn bad at the beginning, the middle, or the end.
+EN (ours): For this reason kings gather men of good family around them: such men do not abandon the king at the beginning, the middle, or the end.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 14, leaf n17; two independent reads agree with this text). Corrected 2026-11-22: एतदर्थे → एतदर्थं, न ते गच्छन्ति विक्रियाम् → न त्यजन्ति च ते नृपम् (1905 print, whose commentary reads राजाको नहीं छोडते; the second copy agrees, with typos).
 
 ## 3.6
 प्रलये भिन्नमर्यादा भवन्ति किल सागराः ।  
@@ -84,8 +84,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): The koel's beauty is its voice, a woman's beauty is devotion to her husband, an ugly man's beauty is learning, and an ascetic's beauty is forgiveness.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 15, leaf n18; two independent reads agree with this text).
 
 **Do not use in groups:** misogyny.
 
@@ -135,8 +135,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): Just as a single fine tree in bloom and fragrant scents the whole forest, so one good son graces the whole family.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 16, leaf n19; two independent reads agree with this text).
 
 ## 3.15
 एकेन शुष्कवृक्षेण दह्यमानेन वह्निना ।  
@@ -186,13 +186,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 3.20
-धर्मार्थकाममोक्षाणां यस्यैकोऽपि न विद्यते ।  
+धर्मार्थकाममोक्षेषु यस्यैकोऽपि न विद्यते ।  
 जन्मजन्मनि मर्त्येषु मरणं तस्य केवलम् ॥3.20॥  
 
 EN (ours): A person who has not even one of the four aims of life (righteousness, wealth, pleasure, liberation) is born among mortals life after life only to die.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 18, leaf n21; two independent reads agree): it reads यस्य कोपि (no ऐ sign, no avagraha) and जन्म फलं हि मर्त्येषु in the second line, variants recorded; the base wording of those words is kept with the second copy. Corrected 2026-11-22: धर्मार्थकाममोक्षाणां → धर्मार्थकाममोक्षेषु (1905 print and second copy agree).
 
 **Do not use in groups:** religion-specific.
 

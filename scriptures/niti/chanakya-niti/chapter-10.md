@@ -8,8 +8,8 @@
 
 EN (ours): A man without money is not poor, he is surely rich; the one who lacks the jewel of learning is poor in every respect.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 53, leaf n56; two independent reads agree): it reads विद्यारत्नेन यो हीनः, the same words in another order; ours and the second copy read हीनो यः, kept, variant recorded (the second copy differs from ours only by a heading line before the verse).
 
 ## 10.2
 दृष्टिपूतं न्यसेत्पादं वस्त्रपूतं पिबेज्जलम् ।  
@@ -30,13 +30,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 10.4
-कवयः किं न पश्यन्ति किं न भक्षन्ति वायसाः ।  
-मद्यपाः किं न जल्पन्ति किं न कुर्वन्ति योषितः ॥10.4॥  
+कवयः किं न पश्यन्ति किं न कुर्वन्ति योषितः ।  
+मद्यपाः किं न जल्पन्ति किं न खादन्ति वायसाः ॥10.4॥  
 
-EN (ours): What do poets not see? What do crows not eat? What do drunkards not babble? What do women not do?
+EN (ours): What do poets not see? What do women not do? What do drunkards not babble? What do crows not eat?
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 54, leaf n57; two independent reads agree with this text). Corrected 2026-11-22: the half lines किं न भक्षन्ति वायसाः and किं न कुर्वन्ति योषितः swapped into the print's order, and भक्षन्ति → खादन्ति (1905 print and second copy agree).
 
 **Do not use in groups:** misogyny.
 
@@ -60,14 +60,14 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 10.7
 येषां न विद्या न तपो न दानं  
-ज्ञानं न शीलं न गुणो न धर्मः ।  
-ते मर्त्यलोके भुवि भारभूता  
+न चापि शीलं न गुणो न धर्मः ।  
+ते मृत्युलोके भुवि भारभूता  
 मनुष्यरूपेण मृगाश्चरन्ति ॥10.7॥  
 
-EN (ours): Those who have no learning, no austerity, no charity, no knowledge, no good conduct, no virtue and no righteousness are a burden on the earth, beasts wandering in human form.
+EN (ours): Those who have no learning, no austerity, no charity, no good conduct, no virtue and no righteousness are a burden on the earth in this mortal world, beasts wandering in human form.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 55, leaf n58; two independent reads agree with this text). Corrected 2026-11-22: ज्ञानं न शीलं → न चापि शीलं, मर्त्यलोके → मृत्युलोके (1905 print and second copy agree).
 
 ## 10.8
 अन्तःसारविहीनानामुपदेशो न जायते ।  
@@ -149,7 +149,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): Birds of many colors roost on one tree and at dawn fly off in the ten directions; why grieve over that?
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 57, leaf n60; two independent reads agree): it reads प्रभाते दिक्षु दशसु यान्ति का परिदेवना; the second copy reads प्रभाते दिक्षु दशसु का तत्र परिवेदना, ours प्रातर्दश दिशो यान्ति का तत्र परिदेवना; same sense, the wording not settled.
 
 ## 10.16
 बुद्धिर्यस्य बलं तस्य निर्बुद्धेश्च कुतो बलम् ।  
@@ -194,10 +194,10 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 10.20
-शोकेन रोगा वर्धन्ते पयसा वर्धते तनुः ।  
+शाकेन रोगा वर्धन्ते पयसा वर्धते तनुः ।  
 घृतेन वर्धते वीर्यं मांसान्मांसं प्रवर्धते ॥10.20॥  
 
-EN (ours): Grief makes diseases grow, milk makes the body grow, ghee increases virility, and meat increases flesh.
+EN (ours): Leafy vegetables make diseases grow, milk makes the body grow, ghee increases virility, and meat increases flesh.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 59, leaf n62; two independent reads agree with this text, spelled वर्द्धन्ते). Corrected 2026-11-22: शोकेन → शाकेन (1905 print, whose commentary reads शाकसे रोग; the second copy agrees).

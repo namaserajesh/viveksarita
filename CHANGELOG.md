@@ -523,6 +523,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Chanakya Niti: the 50 `doubtful` verses checked against page images of the 1905 Khemraj print (archive.org
+  `ChanakyaNeetiDarpan1905KhemrajPublishers`), each verse read twice independently (main session, then a fresh agent
+  given only leaf and verse numbers) and both reads logged in the README's new print check section. 36 became
+  `print-checked` (24 corrected to the print where the second Wikisource copy agrees or ours was a slip, among them
+  2.14, 4.17 and 14.11, where the base page had other wordings, 8.7 विषप्रदम्, 10.20 शाकेन, 14.1 रत्नसंख्या),
+  5 `witness-checked` (a print variant kept out because the second copy sides with ours), 9 stay `doubtful`. Meanings
+  revised where the sense changed, 12.2 and 12.19 from the print's Hindi commentary; 12.19 and 14.11 gained a "Do not
+  use in groups" line. "[reading uncertain]" now remains on three verses (5.10, 12.16, 15.19).
 - Vidura Niti and Krishna Niti: the 22 `doubtful` verses checked against page images of two public-domain prints, the
   Kumbakonam edition (1906 to 1907) and the Bombay 1901 edition with Nilakantha's commentary, each page read twice
   independently and both reads logged in the two READMEs. Seven Krishna Niti blocks corrected from the Kumbakonam

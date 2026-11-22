@@ -64,12 +64,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 8.7
 अजीर्णे भेषजं वारि जीर्णे वारि बलप्रदम् ।  
-भोजने चामृतं वारि भोजनान्ते विषापहम् ॥8.7॥  
+भोजने चामृतं वारि भोजनान्ते विषप्रदम् ॥8.7॥  
 
-EN (ours): Water is medicine during indigestion, gives strength once food is digested, is nectar during a meal, and removes poison after the meal. [reading uncertain]
+EN (ours): Water is medicine during indigestion, gives strength once food is digested, is nectar during a meal, and acts as poison at the end of the meal.
 
-Status: doubtful  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 44, leaf n47; two independent reads agree with this text). Corrected 2026-11-22: विषापहम् → विषप्रदम् (1905 print, whose commentary reads भोजनके अन्तमें विषका फल देता है; the second copy agrees).
 
 ## 8.8
 हतं ज्ञानं क्रियाहीनं हतश्चाज्ञानतो नरः ।  
@@ -88,8 +88,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): A wife who dies in a man's old age, wealth that has passed into the hands of relatives, and food that depends on someone else: these three are a man's humiliations.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 44, leaf n47; two independent reads agree with this text).
 
 ## 8.10
 नाग्निहोत्रं विना वेदा न च दानं विना क्रिया ।  
@@ -113,12 +113,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 8.12
 काष्ठपाषाणधातूनां कृत्वा भावेन सेवनम् ।  
-श्रद्धया च तथा सिद्धिस्तस्य विष्णुप्रसादतः ॥8.12॥  
+श्रद्धया च तथा सिद्धिस्तस्य विष्णोः प्रसादतः ॥8.12॥  
 
 EN (ours): One who worships images of wood, stone or metal with devotion and with faith gains success through the grace of Vishnu.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 45, leaf n48; two independent reads agree with this text; the print numbers it 8.11 and sets it before न देवो विद्यते काष्ठे, our 8.11). Corrected 2026-11-22: विष्णुप्रसादतः → विष्णोः प्रसादतः (1905 print and second copy agree).
 
 **Do not use in groups:** religion-specific.
 
@@ -180,21 +180,21 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 8.19
 किं कुलेन विशालेन विद्याहीनेन देहिनाम् ।  
-दुष्कुलं चापि विदुषो देवैरपि स पूज्यते ॥8.19॥  
+दुष्कुलं चापि विदुषो देवैरपि सुपूज्यते ॥8.19॥  
 
-EN (ours): What use is a great family to people without learning? A learned man, even from a lowly family, is honored by the gods themselves.
+EN (ours): What use is a great family to people without learning? The family of a learned man, however lowly, is honored even by the gods.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 47, leaf n50; two independent reads agree with this text). Corrected 2026-11-22: स पूज्यते → सुपूज्यते (1905 print and second copy agree).
 
 ## 8.20
-विद्वान्प्रशस्यते लोके विद्वान्सर्वत्र पूज्यते ।  
+विद्वान्प्रशस्यते लोके विद्वान्सर्वत्र गौरवम् ।  
 विद्यया लभते सर्वं विद्या सर्वत्र पूज्यते ॥8.20॥  
 
-EN (ours): A learned man is praised in the world and honored everywhere; through learning one gains everything, and learning is honored everywhere.
+EN (ours): A learned man is praised in the world and respected everywhere; through learning one gains everything, and learning is honored everywhere.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 47, leaf n50; two independent reads agree with this text). Corrected 2026-11-22: the first line's second पूज्यते → गौरवम् (1905 print and second copy agree).
 
 ## 8.21
 रूपयौवनसम्पन्ना विशालकुलसम्भवाः ।  
@@ -206,13 +206,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 8.22
-मांसभक्ष्यैः सुरापानैर्मुखैश्चाक्षरवर्जितैः ।  
-पशुभिः पुरुषाकारैर्भाराक्रान्ता हि मेदिनी ॥8.22॥  
+मांसभक्षैः सुरापानैर्मूर्खैश्चाक्षरवर्जितैः ।  
+पशुभिः पुरुषाकारैर्भाराक्रान्तास्ति मेदिनी ॥8.22॥  
 
 EN (ours): The earth is weighed down by meat eaters, liquor drinkers and illiterate fools, who are beasts in human form.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 48, leaf n51; two independent reads agree with this text). Corrected 2026-11-22: मांसभक्ष्यैः → मांसभक्षैः, र्मुखैश्चाक्षरवर्जितैः → र्मूर्खैश्चाक्षरवर्जितैः, भाराक्रान्ता हि → भाराक्रान्तास्ति (1905 print and second copy agree).
 
 **Do not use in groups:** insult to a group.
 

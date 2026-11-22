@@ -92,13 +92,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 
 ## 5.10
-अन्यथा वेदशास्त्राणि ज्ञानपाण्डित्यमन्यथा ।  
+अन्यथा वेदपाण्डित्यं शास्त्रमाचारमन्यथा ।  
 अन्यथा तत्पदं शान्तं लोकाः क्लिश्यन्ति चान्यथा ॥5.10॥  
 
-EN (ours): People take the Vedas and scriptures one wrong way, knowledge and learning another, and that tranquil supreme state yet another, and so they suffer needlessly. [reading uncertain]
+EN (ours): People take Vedic learning one wrong way, scripture and right conduct another, and that tranquil state yet another, and so they suffer needlessly. [reading uncertain]
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 26, leaf n29; the two independent reads agree on the first line and on यद्वद at the start of the third quarter, and differ on one conjunct after it, ञ्छ or च्छ, both reads unsure): it reads अन्यथा वेदपाण्डित्यं शास्त्रमाचारमन्यथा । अन्यथा यद्वद(ञ्छ/च्छ)ान्तं लोकाः क्लिश्यन्ति चान्यथा; its commentary takes the verse as people who make a vain show of Vedic learning, dispute scripture and conduct, and speak ill of the calm (शांत पुरुषको अन्यथा कहनेवाला). The third quarter (ours तत्पदं शान्तं, the second copy वदता शांतं) is not settled. Corrected 2026-11-22: वेदशास्त्राणि ज्ञानपाण्डित्यमन्यथा → वेदपाण्डित्यं शास्त्रमाचारमन्यथा (1905 print and second copy agree).
 
 **Do not use in groups:** religion-specific.
 
@@ -150,13 +150,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 5.16
-वृथा वृष्टिः समुद्रेषु वृथा तृप्तस्य भोजनम् ।  
-वृथा दानं समर्थस्य वृथा दीपो दिवापि च ॥5.16॥  
+वृथा वृष्टिः समुद्रेषु वृथा तृप्तेषु भोजनम् ।  
+वृथा दानं धनाढ्येषु वृथा दीपो दिवापि च ॥5.16॥  
 
-EN (ours): Rain on the ocean is wasted, food for one who is full is wasted, a gift to the well-off is wasted, and a lamp by day is wasted.
+EN (ours): Rain on the ocean is wasted, food for those who are full is wasted, a gift to the rich is wasted, and a lamp by day is wasted.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 28, leaf n31; two independent reads agree with this text). Corrected 2026-11-22: तृप्तस्य → तृप्तेषु, समर्थस्य → धनाढ्येषु (1905 print and second copy agree).
 
 ## 5.17
 नास्ति मेघसमं तोयं नास्ति चात्मसमं बलम् ।  

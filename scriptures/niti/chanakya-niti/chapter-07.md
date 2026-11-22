@@ -44,8 +44,8 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 EN (ours): Do not walk between two brahmins, between a brahmin and a sacred fire, between husband and wife, between master and servant, or between a plough and its ox.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 37, leaf n40; two independent reads agree with this text).
 
 ## 7.6
 पादाभ्यां न स्पृशेदग्निं गुरुं ब्राह्मणमेव च ।  
@@ -53,8 +53,8 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 
 EN (ours): Do not touch with your feet a fire, a teacher, a brahmin, a cow, a young unmarried girl, an old person, or a child.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 38, leaf n41; two independent reads agree with this text).
 
 ## 7.7
 शकटं पञ्चहस्तेन दशहस्तेन वाजिनम् ।  
@@ -69,12 +69,12 @@ Check: second Wikisource copy: differs (variant reading or typo on one side); 19
 
 ## 7.8
 हस्ती अङ्कुशमात्रेण वाजी हस्तेन ताड्यते ।  
-शृङ्गी लगुडहस्तेन खड्गहस्तेन दुर्जनः ॥7.8॥  
+शृङ्गी लकुटहस्तेन खड्गहस्तेन दुर्जनः ॥7.8॥  
 
 EN (ours): An elephant is controlled by the goad alone, a horse by a slap of the hand, a horned beast by a hand holding a stick, and a wicked person by a hand holding a sword.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: witness-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 38, leaf n41; two independent reads agree): it reads हस्ती ह्यंकुशमात्रेण (हि filling the hiatus), variant recorded; अङ्कुश without हि kept with the second copy. Corrected 2026-11-22: लगुडहस्तेन → लकुटहस्तेन (the same word, a club; the 1905 print and the second copy spell it लकुट).
 
 **Do not use in groups:** violence or threat.
 
@@ -97,13 +97,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked (reads प्रतिलोमेन दुर्बलम्; unresolved variant, do not quote).
 
 ## 7.11
-बाहुवीर्यं बलं राज्ञां ब्रह्मणो ब्राह्मविद्बली ।  
+बाहुवीर्यं बलं राज्ञो ब्राह्मणो ब्रह्मविद्बली ।  
 रूपयौवनमाधुर्यं स्त्रीणां बलमनुत्तमम् ॥7.11॥  
 
 EN (ours): The strength of kings is the might of their arms, a brahmin's strength is knowledge of Brahman, and the supreme strength of women is beauty, youth and charm.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: not checked.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 39, leaf n42; two independent reads agree with this text, which prints the first word वाहु). Corrected 2026-11-22: राज्ञां → राज्ञो, ब्रह्मणो ब्राह्मविद्बली → ब्राह्मणो ब्रह्मविद्बली (1905 print; the second copy also reads राज्ञो and ब्रह्मवित्).
 
 ## 7.12
 नात्यन्तं सरलैर्भाव्यं गत्वा पश्य वनस्थलीम् ।  
