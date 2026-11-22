@@ -148,12 +148,20 @@ for (const mode of ['picker+writer', 'single']) {
   });
 
   test(`${mode}: a text cited by a plain number, typed with its number, is a reference`, async () => {
-    // "Ramayana selection 4" in the pack: the title, or its capitalized words, beside a plain number is a typed reference.
-    const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer', 'Ramayana selection 4 says so.', 'See Ramayana, verse 4.',
-      'The Ramayana has 7 books.', 'Fine words.', '[[12]]')] }));
+    // The pack cites "Ramayana selection 4" and (added here) "Isha Upanishad 1": either title, or "Ramayana" alone,
+    // beside a plain number is a typed reference. A count, a year, an age or a range of times after it is not.
+    const pack = PACK.replace("12 | Ramayana selection 4 |", "13 | Isha Upanishad 1 | All this is to be covered by the Lord.\n12 | Ramayana selection 4 |");
+    const dropped = ['Ramayana selection 4 says so.', 'Ramayana 4 says so.', 'As Isha Upanishad 6 puts it, see all in yourself.',
+      'See Isha Upanishad, verse 6.', 'Read Isha Upanishad 1-3 tonight.', 'Isha  Upanishad #6 is clear.'];
+    const kept = ["The Ramayana's 7 books are long.", "The Isha Upanishad's 18 short verses take ten minutes.",
+      'The Isha Upanishad, 2,500 years old, still speaks.', 'Read the Isha Upanishad 2 or 3 times.', 'Read the Isha Upanishad 2-3 times.',
+      'Give the Isha Upanishad 10 to 15 minutes a day.', 'In the Isha Upanishad, 1 idea stands out.', 'The Isha Upanishad 18-verse text is short.',
+      'Your friend Isha is 25.', 'Fine words.'];
+    const { ask } = setup(mode, fakeClient({ chunks: [reply('KIND: answer', ...dropped, ...kept, '[[12]]')] }), { library: { ...library, PACK: pack } });
     const lines = linesOf(await collect(await ask(body('I was fired today'))));
-    assert.ok(!lines.some((l) => /selection 4|verse 4/.test(l)));
-    assert.ok(lines.includes('The Ramayana has 7 books.') && lines.includes('Fine words.') && lines.includes('[[12]]'));
+    for (const l of dropped) assert.ok(!lines.includes(l), `should drop: ${l}`);
+    for (const l of kept) assert.ok(lines.includes(l), `should keep: ${l}`);
+    assert.ok(lines.includes('[[12]]'));
   });
 
   test(`${mode}: a long quoted passage is dropped; the person's own words may be said back`, async () => {

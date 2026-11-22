@@ -149,11 +149,13 @@ export function readPack(text) {
       for (const w of m[2].replace(/[\s\d.:,-]+$/, '').split(/\s+/)) if (/^[A-Z][a-z]{3,}$/.test(w) && !COMMON.has(w)) names.add(w);
       // A text cited by a plain number ("Isha Upanishad 1", "Niti Shataka 27"): its title, and the title's capitalized
       // words alone ("Ramayana" from "Ramayana selection"), so that title and a number typed in prose read as a reference.
-      const plain = /^(.*?[A-Za-z])\s+\d+$/.exec(m[2].trim());
+      const plain = /^([^\d]*[A-Za-z])\s+\d+$/.exec(m[2].trim());
       if (plain) {
-        bare.add(plain[1]);
-        const caps = plain[1].split(/\s+/).filter((w) => /^[A-Z]/.test(w)).join(' ');
-        if (caps && caps !== plain[1] && !COMMON.has(caps)) bare.add(caps);
+        const title = plain[1].trim();
+        if (!COMMON.has(title)) bare.add(title);
+        // The capitalized words, only while they stand together at the head ("Ramayana selection" gives "Ramayana").
+        const caps = /^(?:[A-Z][a-z]+(?:\s+|$))+/.exec(title)?.[0].trim();
+        if (caps && caps !== title && !COMMON.has(caps)) bare.add(caps);
       }
     } else if (section === 'sayings') {
       const m = /^s(\d+) \|/.exec(row);
@@ -212,8 +214,10 @@ export function makeScreen(pack, library) {
       named: names ? new RegExp(`\\b(?:${names})(?:['\u2019]s)?[\\s,;:(\\[]*(?:(?:chapter|ch\\.?|verse|v\\.?|sloka|shloka)\\s*)?(?:\\d+\\s*[.:/]\\s*\\d+|[ivxlc]+\\s*[.:/]\\s*\\d+)`, 'i') : null,
       // A text the pack cites by a plain number, beside a plain number: "Niti Shataka 27", "Isha Upanishad, verse 6".
       // A count after it ("the Isha Upanishad's 18 verses", "Ramayana 7 books") is no reference.
-      bare: pack.bare?.length ? new RegExp(`\\b(?:${pack.bare.map(escape).join('|')})(?:['\u2019]s)?[\\s,;:(\\[]*(?:(?:verse|v\\.?|sloka|shloka|no\\.?)\\s*)?`
-        + `\\d{1,3}\\b(?![.:/]\\d)(?!\\s*(?:verses?|lines?|slokas?|shlokas?|chapters?|sections?|khandas?|books?|parts?|years?|times?|days?|minutes?|hours?|people|ways?|things?)\\b)`, 'i') : null,
+      bare: pack.bare?.length ? new RegExp(`\\b(?:${pack.bare.map((t) => t.split(/\s+/).map(escape).join('\\s+')).join('|')})(?:['\u2019]s)?`
+        + `[\\s,;:(\\[#]*(?:(?:verse|v\\.?|sloka|shloka|no\\.?)\\s*)?\\d{1,3}\\b(?![.:/,%]\\d|\\s*(?:%|-[a-z]))`
+        + `(?!(?:\\s*(?:-|to|or|and)\\s*\\d{1,3})?\\s*(?:[a-z]+\\s+)?(?:verses?|lines?|slokas?|shlokas?|chapters?|sections?|khandas?|books?|parts?`
+        + `|years?|times?|days?|weeks?|months?|minutes?|hours?|people|ways?|things?|ideas?|percent|bce|ce|bc|ad)\\b)`, 'i') : null,
       voice: new RegExp(`\\b${v}\\b`, 'i'),
       // "the Gita's second chapter", "the second chapter of the Gita", "Gita chapter two": a chapter tied to a
       // text. "The second chapter of your life" stays plain, even in a sentence that names the Gita.
