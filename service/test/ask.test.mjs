@@ -188,7 +188,43 @@ for (const mode of ['picker+writer', 'single']) {
 
   test(`${mode}: a reply that does not open with KIND shows nothing`, async () => {
     const { ask } = setup(mode, fakeClient({ chunks: [reply('Here is some advice.', 'KIND: answer', '[[0]]')] }));
-    assert.deepEqual(await collect(await ask(body('I was fired today'))), [{ t: 'withdraw', why: 'malformed' }]);
+    assert.deepEqual(await collect(await ask(body('I was fired today'))), [{ t: 'wait' }, { t: 'withdraw', why: 'malformed' }]);
+  });
+
+  test(`${mode}: a whole answer that leaves out its KIND line is read as an answer, shown only once it ends`, async () => {
+    const { ask, logged } = setup(mode, fakeClient({ chunks: ['Being harassed by someone so close is tiring.\n', '\nStart with what is practical.\n[[0]]\nNEXT: What if it gets worse?\n'] }));
+    const ev = await collect(await ask(body('my neighbor harasses me')));
+    assert.deepEqual(ev.filter((e) => e.t === 'line').map((e) => e.text),
+      ['KIND: answer', 'Being harassed by someone so close is tiring.', '', 'Start with what is practical.', '[[0]]', 'NEXT: What if it gets worse?']);
+    assert.equal(ev.at(-1).t, 'end');
+    assert.deepEqual(ev[0], { t: 'wait' }, 'one wait event first, so the page keeps waiting while the reply is held');
+    assert.equal(logged.at(-1).kind, 'answer');
+    assert.equal(logged.at(-1).kindInferred, true);
+  });
+
+  test(`${mode}: such an answer cut off, or followed by a KIND line, shows nothing at all`, async () => {
+    const cut = setup(mode, fakeClient({ chunks: ['A paragraph.\n[[0]]\nAnd'], stop: 'max_tokens' }));
+    assert.deepEqual(await collect(await cut.ask(body('I was fired today'))), [{ t: 'wait' }, { t: 'withdraw', why: 'cut' }]);
+    const late = setup(mode, fakeClient({ chunks: [reply('A paragraph.', '[[0]]', 'KIND: unclear', 'ASK: What happened?')] }));
+    assert.deepEqual(await collect(await late.ask(body('I was fired today'))), [{ t: 'wait' }, { t: 'withdraw', why: 'malformed' }]);
+    const help = setup(mode, fakeClient({ chunks: [reply('A paragraph.', '[[0]]', 'KIND: crisis')] }));
+    assert.deepEqual(await collect(await help.ask(body('I am fine'))), [{ t: 'wait' }, { t: 'crisis' }], 'a crisis after it: the help lines alone');
+    const shown = (ev) => ev.filter((e) => e.t === 'line');
+    const word = setup(mode, fakeClient({ chunks: [reply('I am sorry.', 'If you are in crisis, call 112 now.', '[[0]]')] }));
+    const wev = await collect(await word.ask(body('I am fine')));
+    assert.deepEqual(shown(wev), [], 'a line that speaks of a crisis: fails closed');
+    assert.deepEqual(wev.at(-1), { t: 'withdraw', why: 'malformed' });
+    const asks = setup(mode, fakeClient({ chunks: [reply('Could you tell me more about it?', 'ASK: What happened?')] }));
+    const aev = await collect(await asks.ask(body('I was fired today')));
+    assert.deepEqual(shown(aev), [], 'not a whole answer: nothing shown');
+    assert.deepEqual(aev.at(-1), { t: 'withdraw', why: 'malformed' });
+  });
+
+  test(`${mode}: a KIND line that names no kind, or opens with another label or a mark, is never read as an answer`, async () => {
+    for (const first of ['KIND: answer (they may hurt me)', 'KIND: maybe', 'READING: You lost your job.', '**READING:** You lost your job.', 'ASK: What happened?', '[[0]]']) {
+      const { ask } = setup(mode, fakeClient({ chunks: [reply(first, 'A paragraph.', '[[0]]')] }));
+      assert.deepEqual((await collect(await ask(body('I was fired today')))).at(-1), { t: 'withdraw', why: 'malformed' }, first);
+    }
   });
 
   test(`${mode}: a dropped connection withdraws the answer`, async () => {
@@ -723,13 +759,14 @@ for (const mode of ['picker+writer', 'single']) {
 
   test(`${mode}: a malformed reply is still read for a crisis`, async () => {
     const { ask, logged } = setup(mode, fakeClient({ chunks: [reply('Here is some advice.', 'KIND: crisis')] }));
-    assert.deepEqual(await collect(await ask(body('I am fine'))), [{ t: 'crisis' }]);
+    assert.deepEqual(await collect(await ask(body('I am fine'))), [{ t: 'wait' }, { t: 'crisis' }], 'nothing the model wrote is shown');
     assert.equal(logged.length, 0);
   });
 
   test(`${mode}: a stream with no final count is charged for what it wrote`, async () => {
     const { ask, logged } = setup(mode, fakeClient({ chunks: ['Not a reply at all. ' + 'x'.repeat(3000)], stop: null }));
-    assert.deepEqual(await collect(await ask(body('I was fired today'))), [{ t: 'withdraw', why: 'malformed' }]);
+    // Read as an answer with no KIND line, held, and withdrawn because the stream never said it ended: nothing shown.
+    assert.deepEqual(await collect(await ask(body('I was fired today'))), [{ t: 'wait' }, { t: 'withdraw', why: 'stop' }]);
     const rate = mode === 'single' ? 0.5 : 10;   // output price per million tokens of the model that wrote
     assert.ok(logged[0].usd >= (1000 * rate) / 1e6, `logged ${logged[0].usd}`);
   });
