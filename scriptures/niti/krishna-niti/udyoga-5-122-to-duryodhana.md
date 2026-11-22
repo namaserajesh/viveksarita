@@ -68,10 +68,10 @@ Check: agrees with the critical edition.
 अधर्मश्चानुबन्धोऽत्र घोरः प्राणहरो महान् ।  
 अनिष्टश्चानिमित्तश्च न च शक्यश्च भारत ॥5.122.10cd॥  
 
-EN (ours): That conduct is wrong and its outcome dreadful, deadly and vast, unwanted and without cause, Bharata, and beyond control [reading uncertain].
+EN (ours): That conduct is wrong and its outcome dreadful, deadly and vast, unwanted and without cause, Bharata, and impossible to carry through.
 
-Status: doubtful  
-Check: line 1 agrees with the critical edition; line 2 is not in the critical edition, which reads a different half-verse here.
+Status: print-checked  
+Check: line 1 agrees with the critical edition; line 2 is not in the critical edition, which reads a different half-verse here. Print check 2026-11-22: the block agrees letter for letter with the Kumbakonam print (Udyoga 124.13, read twice independently) and with the Bombay 1901 print (124.13, read once), so line 2 is the vulgate's own reading, not a slip.
 
 ## 5.122.11cd+12ab (vulgate 5.124.14)
 तमनर्थं परिहरन्नात्मश्रेयः करिष्यसि ।  

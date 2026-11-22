@@ -166,6 +166,67 @@
    }
   },
   {
+   "id": "Isha",
+   "name": "Isha Upanishad",
+   "short": "Isha",
+   "nav": null,
+   "in_sentence": "the Isha Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/isha-upanishad",
+   "url": "scriptures/isha-upanishad",
+   "pigment": "isha",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Verses are numbered 1 to 18, as in the Kanva text the 1911 Panini Office print gives and as in Shankara's text; the Madhyandina text (Yajurveda chapter 40) orders and words some verses differently.",
+   "blurb": "The whole Isha Upanishad, eighteen verses on the Lord in all things, work without clinging, and knowledge with action.",
+   "aliases": [
+    "isha upanishad",
+    "ishopanishad",
+    "ishavasya",
+    "isavasya",
+    "isha"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "basu-upanishads-1911"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Kena",
+   "name": "Kena Upanishad",
+   "short": "Kena",
+   "nav": null,
+   "in_sentence": "the Kena Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/kena-upanishad",
+   "url": "scriptures/kena-upanishad",
+   "pigment": "kena",
+   "icon": null,
+   "unit": "khandas",
+   "numbering": "Cited as khanda and verse: 2.4 is khanda 2, verse 4, in the numbering of Shankara's text (35 verses). The 1911 print counts 34, printing 1.3 and 1.4 as one verse (stored as one block, 1.3-4) and numbering 1.5 to 1.9 as its 4 to 8.",
+   "blurb": "The whole Kena Upanishad: who moves the mind and the senses, and the gods who could not know the spirit before them.",
+   "aliases": [
+    "kena upanishad",
+    "kenopanishad",
+    "talavakara",
+    "kena"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "basu-upanishads-1911"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",
@@ -440,6 +501,36 @@
      "fy": 0.47
     }
    }
+  },
+  {
+   "id": "Sarvadarshanasangraha",
+   "name": "Sarvadarshanasangraha selection",
+   "short": "Sarvadarshanasangraha",
+   "nav": null,
+   "in_sentence": "the Sarvadarshanasangraha selection",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/darshana/sarvadarshanasangraha",
+   "url": "scriptures/sarvadarshanasangraha",
+   "pigment": "sarvadarshana",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by chapter and number in the 1858 Calcutta print, which numbers nothing: the verses of chapter 1 are counted in the order they appear (1.7 is its seventh verse; 1.12cd the second half of verse 12), and its prose passages are counted separately with a p (1.p3 is the third prose passage).",
+   "blurb": "The materialist view, as Madhava reports it in the 14th century before refuting it: the whole first chapter of his survey of the schools.",
+   "aliases": [
+    "sarvadarshanasangraha",
+    "sarvadarsanasangraha",
+    "sarva darshana sangraha",
+    "sds"
+   ],
+   "layer": "reading",
+   "released": true,
+   "editions": [
+    "bibliotheca-indica-sarvadarshana-1858"
+   ],
+   "cover": null
   }
  ]
 }

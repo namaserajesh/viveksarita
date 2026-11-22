@@ -136,7 +136,8 @@ Status: witness-checked
 
 EN (ours): I see you everywhere, endless in form, with countless arms, bellies, mouths and eyes; I see no end in you, no middle and no beginning, Lord of the universe, whose form is the universe.
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 328, leaf 334) sets पश्यामि त्वा and notes श्रीधरटीकामूलादर्शपुस्तकेषु त्वामिति पाठः. Recorded variant of Shankara's and Madhusudana's text: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 321, leaf 337), whose commentary glosses त्वा त्वां, and GRETIL read त्वा; base reading kept. Both prints write सर्वतोनन्तरूपम् without the avagraha. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 528, leaf 547, page image read once on 2026-11-22: त्वां, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once.
 
 ## 11.17
 किरीटिनं गदिनं चक्रिणं च  
@@ -176,7 +177,8 @@ Status: witness-checked
 
 EN (ours): You alone fill all the directions and the space between earth and sky; seeing this wondrous and terrible form of yours, great one, the three worlds tremble.
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 330, leaf 336) sets रूपमिदं तवोग्रं and notes रूपमुग्रं तवेदमिति श्रीधरटीकामूलपाठः, the reading of nine of its manuscripts too. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 323, leaf 339) and GRETIL read रूपमिदं तवोग्रं, the 1896 print noting रूपमुग्रं तवेदं in four manuscripts (ख घ छ झ); base reading kept. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 532, leaf 551, page image read once on 2026-11-22: रूपमुग्रं तवेदं, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once.
 
 ## 11.21
 अमी हि त्वां सुरसङ्घा विशन्ति  
@@ -186,7 +188,8 @@ Status: doubtful
 
 EN (ours): Hosts of gods enter into you; some, afraid, praise you with joined palms; crying "May it be well," hosts of great sages and perfected ones praise you with abundant hymns.
 
-Status: doubtful
+Status: witness-checked  
+Check: the Shridhara text has our reading: the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 331, leaf 337) sets अमी हि त्वा and notes that the Shridhara-commentary text reads त्वाम्. Recorded variant: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 324, leaf 340) sets त्वा, with a footnote numeral over the word (not an anusvara) giving त्वां from three manuscripts (क ख झ); GRETIL reads त्वा; base reading kept. The Gita Press commentary e-text (Swami Ramsukhdas) quotes अमी हि त्वां सुरसङ्घा विशन्ति (a lead). Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 532, leaf 551, page image read once on 2026-11-22: त्वां, agreeing with the stored text. Witness-checked, not print-checked: the public-domain prints give this reading only in their notes, and the Gita Press print was read once.
 
 ## 11.22
 रुद्रादित्या वसवो ये च साध्या  
@@ -297,7 +300,8 @@ Status: witness-checked
 
 EN (ours): The Lord said: I am Time, grown mighty, the destroyer of worlds, now engaged in sweeping away these peoples. Even without you, none of the warriors drawn up in the opposing ranks will survive.
 
-Status: doubtful
+Status: witness-checked  
+Check: Gita Press reading kept. Every public-domain print read has ऋतेऽपि त्वा where we store त्वां: the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, Shankara's text; file ASS_034, p. 329, leaf 345), with a footnote numeral over त्वा giving त्वां from two manuscripts (क ख); the 1901 Anandashrama print (Anandashrama Sanskrit Series 45, Madhusudana's text with Shridhara's readings noted; file ASS_045, p. 336, leaf 342), with no note of another Shridhara reading, and Shridhara's commentary quotes ऋतेऽपि त्वा; and GRETIL. Each page image read twice independently on 2026-11-22 (reader A, and reader B in fresh context without the other's transcription), the reads agreeing on every word and note cited here. Gita Press witness: the Gita Press print with Jayadayal Goyandka's Tattva-vivechani commentary (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 540, leaf 559, page image read once on 2026-11-22: ऋतेऽपि त्वां, agreeing with the stored text. Under the README's rule that the Gita Press reading wins, the stored त्वां is kept and त्वा is a recorded variant. Witness-checked: the Gita Press print was read once.
 
 **Do not use in groups:** About destruction; reads as menace (README, "Do not use in groups").
 

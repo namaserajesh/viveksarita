@@ -9,6 +9,7 @@ Each Sanskrit line in a chapter file is one half-verse (two padas) or, in long m
 
 Folders in NO_METER hold verse in another language and are skipped by name (added 2026-11-20): Marathi ovi,
 as in the Dasbodh, has no fixed syllable count. Every Sanskrit text is checked exactly as before.
+Prose passages keyed with a p (`## 1.p3`) are skipped by their heading (added 2026-11-22).
 """
 import re, sys, glob, os, importlib.util
 
@@ -23,6 +24,9 @@ OK = {8, 11, 12, 13, 14, 15, 17, 19, 21,  # single pada (4-line layouts; 13 = pr
       16, 22, 23, 24, 26, 28, 30, 34, 38, 42}  # two padas per line (anustubh 16, tristubh 22, jagati 24 ...)
 
 NO_METER = ('scriptures/marathi-saints/',)   # Marathi ovi: no fixed count (Dasbodh)
+# A prose passage numbered with a p (Sarvadarshanasangraha 1.p3, added 2026-11-22) has no meter and is skipped by its
+# heading; its verses are checked as before.
+PROSE_HEADING = re.compile(r'\.p\d+$')
 
 
 def syllables(line):
@@ -44,6 +48,8 @@ def verse_lines(path):
         line = raw.rstrip('\n')
         if line.startswith('## '):
             ref = line[3:].strip()
+            if PROSE_HEADING.search(ref):
+                ref = None
             continue
         if not ref or line.startswith(('*', 'EN', 'Check', '**', '#', '>', '|')):
             continue

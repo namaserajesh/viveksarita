@@ -232,7 +232,7 @@ group. The main groups:
 | 2.13.33 and the added verse after it (vulgate 2.14.36); 2.13.36, 39; 2.13.40 to 42 (two suicides); 2.13.46cd+47ab ("kill my husband's killer"); 2.13.66; 2.16.5 (Index B only); 2.18.1, 6; 2.20.12; the added verse after 5.29.27f (vulgate 5.29.31); 5.140.10 to 11; 11.25.44ab+45ab; 12.55.12 to 13 | Killing, suicide, a call for revenge, drinking an enemy's blood |
 | 2.20.20 to 24; 5.29.43 to 44 | Threats ("release all the kings or go to Yama's abode") |
 | 2.14.18; 2.16.9; 2.20.14 to 18; 5.29.18; 5.29.29cdef; 5.140.20 | Death in battle praised as the road to heaven, or death met in the course of duty praised |
-| 2.13.63ab; 2.14.17ab; 2.20.8, 10; 5.29.46; 12.46.10 to 19; 12.54.25 to 26, 31; the two added verses after 12.223.17 (vulgate 12.237.19 to 20); 12.223.15 | Religion-specific or devotional (Shiva and a human sacrifice, Krishna as the root of all, Bhishma's refuge in Krishna, Vedic ritual, "firm in devotion") |
+| 2.13.63ab; 2.14.17; 2.20.8, 10; 5.29.46; 12.46.10 to 19; 12.54.25 to 26, 31; the two added verses after 12.223.17 (vulgate 12.237.19 to 20); 12.223.15 | Religion-specific or devotional (Shiva and a human sacrifice, Krishna as the root of all, Bhishma's refuge in Krishna, Vedic ritual, "firm in devotion") |
 | 5.29.15, 20 to 24d and the added verse after 5.29.21; 5.29.25ab (नियोजयन्सर्ववर्णान्स्वधर्मे; quote only the second half, which is in Index A); 2.20.11; 11.26.5; 12.223.8 | Duties, roles or rank by class (varna) or by birth |
 | 5.138.8 to 9, 15; 5.29.31, 33, 36cdef | Women: a child born before marriage, a woman offered with a kingdom, the treatment of Draupadi |
 | 11.25.40 to 42; 11.25.45cd+46 | Gandhari's curse, and the ruin of one's own clan that Krishna foretells |
@@ -251,6 +251,8 @@ group. The main groups:
 | Base Sanskrit (second build) | Sanskrit Wikisource (CC BY-SA 4.0), pages महाभारतम्-02-सभापर्व-014 (rev. 50291), -015 (rev. 327970), -017 (rev. 50309), -020 (rev. 50327), -022 (rev. 50341); महाभारतम्-05-उद्योगपर्व-029 (rev. 98875), -140 (rev. 20894), -142 (rev. 20896), -143 (rev. 120641); महाभारतम्-11-स्त्रीपर्व-025 (rev. 55013), -026 (rev. 55014); महाभारतम्-12-शांतिपर्व-045 (rev. 402175), -053 (rev. 55151), -054 (rev. 55153), -237 (rev. 316005); fetched 2026-11-15 through the MediaWiki API with a plain client User-Agent | Stored text, copied exactly apart from the logged corrections. The Wikisource आरण्यकपर्व pages (rev. 206526 to 206528) were fetched and compared only; they carry the critical-edition text, so nothing from them is stored |
 | Critical edition (second build) | GRETIL e-texts of the BORI critical edition, Sabha, Aranyaka, Udyoga, Stri and Santi Parvans; each file's header reads "Electronic text (C) Bhandarkar Oriental Research Institute, Pune, India, 1999 ... THIS GRETIL TEXT FILE IS FOR REFERENCE PURPOSES ONLY! COPYRIGHT AND TERMS OF USAGE AS FOR SOURCE FILE" | Numbering, alignment, readings and the apparatus lines the files carry; nothing copied except single words and short critical-edition readings cited in Check lines |
 | English witness (second build) | Ganguli, Project Gutenberg ebooks 15474 (Sabha), 15475 (Udyoga) and 15476 (Stri 25, 26; Santi); sections as in the episode table | Locating passages, support for several readings, and the only witness for our meanings (stage 3); our English is our own |
+| Print (public domain): Kumbakonam | *Sriman Mahabharatam, a new edition mainly based on the South Indian texts*, ed. T. R. Krishnacharya and T. R. Vyasacharya, Nirnayasagar Press, Bombay, 1906 to 1910: Sabhaparva (1906), archive.org `in.gov.ignca.9003`; Udyogaparva (1907), `in.gov.ignca.9005`; Karnaparva (1907), `in.gov.ignca.9008`; Shantiparva (1907), `in.gov.ignca.9012`. Its chapter and verse numbers are the base's vulgate numbers, and the base pages follow its text | The print check of 2026-11-22: page images (leaf numbers in the "Print check" section) read twice independently for the doubtful blocks; corrections from it are in the table below |
+| Print (public domain): Bombay 1901 | *Mahabharata with the commentary Bhavadipa of Nilakantha*, ed. Vasudev Shastri Ainapure, Bombay, 1901: parts 5 and 6 (Udyoga, Bhishma), archive.org `in.gov.ignca.8997`; 7 to 9 (Drona, Karna, Shalya), `in.gov.ignca.8998`. The northern vulgate; its chapter numbers differ (Karna 69 for the base's 72) | Second print for the Karna and Udyoga blocks of the print check, read twice for Karna 69.2, 31, 53 and 87, and once for Udyoga 124.13; nothing copied from it |
 
 **Method.** Each base line was transliterated to IAST and matched, half-verse by half-verse, against the critical
 edition's lines and its apparatus of added passages, by script (scratch work, not stored). The match decides the
@@ -267,7 +269,7 @@ one invisible joiner character removed (8.72.65). The base's spelling खङ्�
 - 295 blocks across seven files (296 since the 8.49.50ab split described below); 55 corrections, all listed below; 76
   blocks carry a do-not-use line.
 - 24 blocks are wholly or partly outside the critical edition; each says so.
-- 7 meanings carry "[reading uncertain]": 12.82.30ef (vulgate 12.81.31), 8.49.2 (vulgate 8.72.2), 8.49.27 (vulgate 8.72.32), 8.49.46cdef (vulgate 8.72.53), 8.49.53ab (vulgate 8.72.62), 8.49.70 (vulgate 8.72.87), 5.122.10cd (vulgate 5.124.13). Do not quote these until a printed vulgate (Chitrashala or Kumbhakonam) settles the word.
+- 7 meanings carry "[reading uncertain]": 12.82.30ef (vulgate 12.81.31), 8.49.2 (vulgate 8.72.2), 8.49.27 (vulgate 8.72.32), 8.49.46cdef (vulgate 8.72.53), 8.49.53ab (vulgate 8.72.62), 8.49.70 (vulgate 8.72.87), 5.122.10cd (vulgate 5.124.13). Do not quote these until a printed vulgate (Chitrashala or Kumbhakonam) settles the word. The Kumbakonam print settled four on 2026-11-22 (12.82.30ef, 8.49.2, 8.49.70, 5.122.10cd; see "Print check" below); 8.49.27, 8.49.46cdef and 8.49.53ab stay doubtful.
 - Index A (19 rows) and Index B (19 rows) checked by script against the stored verses.
 - Fresh-context review 2026-11-15: index rows checked verbatim against stored verses and BORI; fixes applied: intro on the Karna episode (the vow kept without a killing), "and followed" dropped from the 12.82 note, 8.49.28 and 5.126.33 glosses, 8.49.45 cited as an apparatus line, the 5.93.48 row notes the two blocks it spans, the 5.91.15 row reframed as an invitation to mediate, the lying note (items 1, 2, 3 and 5), 12.82.7 meaning, 5.122.10cd Check line.
 
@@ -276,29 +278,31 @@ one invisible joiner character removed (8.72.65). The base's spelling खङ्�
   shanti 12.223 27); every block carries our English meaning (stage 3, below).
 - Status counts, second build (after the stage 5 review): 238 witness-checked, 29 single-source, 7 doubtful, 0
   print-checked. Across all thirteen files (570 blocks): 505 witness-checked, 51 single-source, 14 doubtful, 0
-  print-checked.
+  print-checked. After the print check of 2026-11-22 (below): 506 witness-checked, 51 single-source, 4 doubtful, 9
+  print-checked, as in this table.
 
-  | File | witness-checked | single-source | doubtful |
-  |---|---|---|---|
-  | `shanti-12-82-narada.md` | 30 | 0 | 1 |
-  | `karna-8-49-truth-and-falsehood.md` | 50 | 17 | 5 |
-  | `udyoga-5-70-71-before-the-mission.md` | 14 | 0 | 0 |
-  | `udyoga-5-91-to-vidura.md` | 21 | 0 | 0 |
-  | `udyoga-5-93-assembly-speech.md` | 62 | 1 | 0 |
-  | `udyoga-5-122-to-duryodhana.md` | 53 | 1 | 1 |
-  | `udyoga-5-126-reply-and-counsel-to-elders.md` | 37 | 3 | 0 |
-  | `sabha-2-13-to-2-20-jarasandha.md` | 76 | 14 | 3 (2.14.12cd+13ab, 2.14.17ab, the added verse after 2.16.4) |
-  | `udyoga-5-29-reply-to-sanjaya.md` | 51 | 8 | 1 (5.29.24d) |
-  | `udyoga-5-138-140-offer-to-karna.md` | 45 | 1 | 0 |
-  | `stri-11-25-26-reply-to-gandhari.md` | 12 | 2 | 0 |
-  | `shanti-12-46-54-55-sending-to-bhishma.md` | 32 | 0 | 2 (12.46.22, 12.54.37) |
-  | `shanti-12-223-why-narada-is-honored.md` | 22 | 4 | 1 (12.223.17) |
-  | **All thirteen files** | **505** | **51** | **14** |
+  | File | witness-checked | single-source | doubtful | print-checked |
+  |---|---|---|---|---|
+  | `shanti-12-82-narada.md` | 30 | 0 | 0 | 1 |
+  | `karna-8-49-truth-and-falsehood.md` | 50 | 17 | 3 (8.49.27, 8.49.46cdef, 8.49.53ab) | 2 |
+  | `udyoga-5-70-71-before-the-mission.md` | 14 | 0 | 0 | 0 |
+  | `udyoga-5-91-to-vidura.md` | 21 | 0 | 0 | 0 |
+  | `udyoga-5-93-assembly-speech.md` | 62 | 1 | 0 | 0 |
+  | `udyoga-5-122-to-duryodhana.md` | 53 | 1 | 0 | 1 |
+  | `udyoga-5-126-reply-and-counsel-to-elders.md` | 37 | 3 | 0 | 0 |
+  | `sabha-2-13-to-2-20-jarasandha.md` | 76 | 14 | 1 (2.14.12cd+13ab) | 2 |
+  | `udyoga-5-29-reply-to-sanjaya.md` | 52 | 8 | 0 | 0 |
+  | `udyoga-5-138-140-offer-to-karna.md` | 45 | 1 | 0 | 0 |
+  | `stri-11-25-26-reply-to-gandhari.md` | 12 | 2 | 0 | 0 |
+  | `shanti-12-46-54-55-sending-to-bhishma.md` | 32 | 0 | 0 | 2 |
+  | `shanti-12-223-why-narada-is-honored.md` | 22 | 4 | 0 | 1 |
+  | **All thirteen files** | **506** | **51** | **4** | **9** |
 
 - 15 blocks are wholly outside the critical edition (headed "Not in the critical edition"), and 16 more contain a line
   outside it; each says so. **Stricter reading applied:** a block with even one line outside the critical edition's
   main text (an apparatus line, a line with no counterpart, or a line the base itself puts in quote marks as added) is
-  `single-source`, since on the line the lower status wins (scriptures/README.md). The first build kept such blocks at
+  `single-source`, since on the line the lower status wins (scriptures/README.md), unless a print read twice is its
+  witness, which makes it `print-checked` (Print check, 2026-11-22). The first build kept such blocks at
   `witness-checked`; on 2026-11-15 the same reading was applied to it: 13 first-build blocks with an apparatus-only
   line became `single-source`, and the 8.49.50ab block was split so its critical-text line keeps `witness-checked`.
 - Presentation changes, as in the first build: danda marks normalized (a `।` added after a half-verse line where the
@@ -309,9 +313,10 @@ one invisible joiner character removed (8.72.65). The base's spelling खङ्�
   (vulgate 5.29.5) and one withdrawn (vulgate 2.17.5, which rested on Ganguli alone and is now `doubtful`).
 - 104 blocks carry a do-not-use line (98 from stage 4, 6 added at the review, one of them the first-half flag on 5.29.25), and Index A has 23 rows and Index B 11
   from these files (stage 4, below, and the review).
-- Both checkers end at 0 problems; no meter flag on the new lines. Two lines pass the meter check only because their
+- Both checkers end at 0 problems; no meter flag on the new lines. One line passes the meter check only because its
   count happens to fit another meter: 5.29.13cd+14ab (vulgate 5.29.15) line 3 (13 syllables, a tristubh quarter two over, with तथा, which the
-  critical edition lacks) and 2.14.17ab line 3 (17 syllables; the block is `doubtful`).
+  critical edition lacks). 2.14.17ab line 3 (17 syllables) was the second until its line 3 was corrected from the Kumbakonam
+  print on 2026-11-22, when the block became 2.14.17 and the line came to 16 syllables.
 
 **Meanings, second build (stage 3, 2026-11-15).** All 274 blocks now carry an `EN (ours):` line, written from the
 stored Sanskrit of that block in one or two sentences; unlike the first build, a meaning opens with the speaker ("Krishna
@@ -478,10 +483,21 @@ one second-build correction that rested on Ganguli alone (vulgate 2.17.5) was wi
 | `shanti-12-46-54-55-sending-to-bhishma.md` | 12.53.39 (12.54.39) | पौत्रेश्च -> पौत्रैश्च | typo; CE |
 | `shanti-12-223-why-narada-is-honored.md` | 12.237.12 (12.223.11) | वेदश्रूतिभि -> वेदश्रुतिभि | typo; CE |
 | `shanti-12-223-why-narada-is-honored.md` | 12.237.23 (12.223.19) | कालोऽवश्यात्मा -> कालो वश्यात्मा | the avagraha made it "self not controlled"; CE vaśyātmā, and Ganguli "His soul is under his control" |
+| `karna-8-49-truth-and-falsehood.md` | 8.72.2 (8.49.2) | शंम -> शंस | Kumbakonam print, Karna 72.2, read twice independently (2026-11-22) |
+| `karna-8-49-truth-and-falsehood.md` | 8.72.87 (8.49.70) | यदा ह्यं -> यदा ह्ययं; सत्वत्तोऽयुक्तं -> स्त्वत्तोऽयुक्तं | Kumbakonam print, Karna 72.87, read twice independently; a dropped syllable and a conjunct split at the line break; each line now has its 11 syllables (2026-11-22) |
+| `sabha-2-13-to-2-20-jarasandha.md` | 2.15.24 (2.14.17) | line 3 पशूनामिव प्रमृष्टानां राज्ञां पशुपतेर्गृहे -> पशूनामिव का प्रीतिर्जीविते भरतर्षभ | Kumbakonam print, Sabha 15.24, read twice independently; the base had repeated line 2; the critical edition's 2.14.17cd opens the same way (2026-11-22) |
+| `sabha-2-13-to-2-20-jarasandha.md` | 2.17.5 (not in CE) | क्षयटः -> क्षयः | Kumbakonam print, Sabha 17.5, read twice independently; Ganguli agrees (2026-11-22) |
+| `shanti-12-46-54-55-sending-to-bhishma.md` | 12.45.22 (12.46.22) | राजधर्मांश्चि -> राजधर्मांश्च | Kumbakonam print, Shanti 45.22, read twice independently (2026-11-22) |
+| `shanti-12-46-54-55-sending-to-bhishma.md` | 12.53.37 (12.54.37) | पृष्टेन न सता -> पृष्टेन च सता | Kumbakonam print, Shanti 53.37, read twice independently; CE agrees (2026-11-22) |
+| `shanti-12-82-narada.md` | 12.81.31 (12.82.30ef) | वादवाः -> यादवाः | Kumbakonam print, Shanti 81.31, read twice independently (2026-11-22) |
+| `shanti-12-223-why-narada-is-honored.md` | 12.237.18 (12.223.17) | कामार्थै -> कामार्थे | Kumbakonam print, Shanti 237.18, read twice independently; Ganguli agrees (2026-11-22) |
 
 **Readings left as printed, though doubtful:** 12.81.31 वादवाः (probably यादवाः), 5.95.31 राथिनो (probably रथिनो), 8.72.2
 शंम (perhaps शंस), 8.72.32 सतिः (probably मतिः), 8.72.53 दृष्टपूर्वश्रुतो, 8.72.62 सर्वजात्या, 8.72.87 यदा ह्यं, and the second
-line of 5.124.13. No witness gives the likely word, so none was changed.
+line of 5.124.13. No witness gives the likely word, so none was changed. **2026-11-22:** the Kumbakonam print settled
+12.81.31, 8.72.2 and 8.72.87 (corrected, see the table above) and attests the second line of 5.124.13 as printed; it
+also prints सतिः, दृष्टपूर्वश्रुतो and सर्वजात्या as the base does, so those three stay doubtful. 5.95.31 राथिनो was not part
+of that check.
 
 **Second build, readings left as printed, though doubtful:** 2.15.19 प्रत्यत्युद्ध्यन्त (not a known form; the critical
 edition reads anurudhyante), 2.15.24 line 3 (a garbled repeat, a syllable over the meter), 5.29.27 देवं (the tail of a
@@ -489,15 +505,51 @@ quarter the base page lost), 12.45.22 राजधर्मांश्चि (p
 and two added after the stage 5 review: 2.17.5 क्षयटः (probably क्षयः, "ruin", which Ganguli's "ends in defeat or
 destruction" supports; the line is not in the critical edition, so no Sanskrit witness gives it) and 12.53.37 न सता
 पुनः (the critical edition reads च, "and when asked"). Vulgate numbers; each block is `doubtful` and its Check line
-explains. No Sanskrit witness for the vulgate gives the exact word, so none was changed.
+explains. No Sanskrit witness for the vulgate gives the exact word, so none was changed. **2026-11-22:** the Kumbakonam
+print settled 2.15.24 line 3, 12.45.22, 12.237.18, 2.17.5 and 12.53.37 (corrected, see the table above) and 5.29.27
+(देवं is the end of स्यादेवं, cut at the print's line break; not a lost word). 2.15.19 stays doubtful: the print has no
+त् after प्रत्य, but the two reads of its next conjunct differ (see "Print check").
+
+## Print check (2026-11-22)
+
+The 14 `doubtful` blocks were checked against page images of the Kumbakonam print, the edition the base pages follow
+(sources table above), with the Bombay 1901 print as a second print for the Karna and Udyoga blocks. Read 1 was made in
+the main session from crops of the page images; read 2 by a fresh agent in its own context, from the same crops, without
+seeing read 1. Leaf numbers are archive.org page indexes (`page/nN`). Status changes: 9 to `print-checked`, 1 to
+`witness-checked`, 4 stay `doubtful`. A line outside the critical edition's main text keeps a block `single-source`
+when the critical edition's apparatus is its only witness; a print read twice is an independent witness, so 2.14.17
+(line 1 an added passage) and the doublet after 2.16.4 rise to `print-checked`. Neither enters Index A.
+
+| Block (vulgate) | Print, leaf | Read 1 | Read 2 | Result |
+|---|---|---|---|---|
+| 8.49.2 (8.72.2) | Kumbakonam Karna 72.2, `9008` n140; Bombay Karna 69.2, `8998` n243 | K: ...गृह्णास्यर्जुन शंस मे; B: उवाच किमिदं पार्थ गृहीतः खड्ग इत्युत | the same | शंम -> शंस; `print-checked` |
+| 8.49.27 (8.72.32) | K 72.32, n141; B 69.31, n243 | K: तत्सत्यमिति मे सतिः; B: तत्त्वेनैव सुदुर्ज्ञेयं पश्य सत्यमनुष्ठितम् | the same | the print has सतिः too; no witness gives मतिः; stays `doubtful` |
+| 8.49.46cdef (8.72.53) | K 72.53, n142; B 69.53, n244 | K: दृष्टपूर्वश्रुतो मूढो, as the base; B: यथा चाल्पश्रुतो मूढो | the same (K's first letter could be read हृ) | a printed reading, sense unexplained; stays `doubtful` |
+| 8.49.53ab (8.72.62) | K 72.62, n142 | the block exactly, सर्वजात्या included | the same (zoom: plain ज) | grammar unclear; stays `doubtful` |
+| 8.49.70 (8.72.87) | K 72.87, n144; B 69.87, n245 | K: यदा ह्ययं पाण्डव धर्मराज-/स्त्वत्तोऽयुक्तं लप्स्यते चैव साधु, then as the base; B: वधं ह्ययं पाण्डव धर्मराजस्त्वत्तोऽयुक्तं वेत्स्यते चैवमेषः | the same | two fixes; `print-checked` |
+| 2.14.12cd+13ab (2.15.19) | K Sabha 15.19, `9003` n34 | न चैनं प्रत्ययुद्ध्यन्त; line 1 जरासन्धस्तद्विद्धि | प्रत्ययुध्यन्त; line 1 जरासन्धस्ताद्विद्धि | reads differ; text unchanged; stays `doubtful` |
+| 2.14.17ab, now 2.14.17 (2.15.24) | K 15.24, n34 | line 1 in quote marks; line 3 पशूनामिव का प्रीतिर्जीविते भरतर्षभ | the same | line 3 corrected; `print-checked` |
+| after 2.16.4 (2.17.5) | K 17.5, `9003` n36 | ...संयुगे परमः क्षयः, then as the base | the same | क्षयटः -> क्षयः; `print-checked` |
+| 12.223.17 (12.237.18) | K Shanti 237.18, `9012` n394 | समाधिर्नास्य कामार्थे | the same | `print-checked` |
+| 12.46.22 (12.45.22) | K 45.22, n76 | राजधर्मांश्च निखिलान्पृच्छैनं | the same | `print-checked` |
+| 12.54.37 (12.53.37) | K 53.37, n92 | पृष्टेन च सता पुनः | the same | `print-checked` |
+| 12.82.30ef (12.81.31) | K 81.31, n142 | ...मेधन्ते यादवाः सुखम् | the same | `print-checked` |
+| 5.122.10cd (5.124.13) | K Udyoga 124.13, `9005` n196; B 124.13, `8997` n105 (read once) | the block exactly | the same (K) | line 2 is the vulgate's own; `print-checked` |
+| 5.29.24d (5.29.27) | K 29.27, n50 | the whole verse; line 3 ends स्या-, line 4 is the stored line | the same | देवं = end of स्यादेवं; a fragment, so `witness-checked` |
 
 ## Not yet done
 
 - The doubtful readings above need a printed vulgate edition (Chitrashala, Kumbhakonam or Gita Press) to settle them.
+  Done for most on 2026-11-22 ("Print check"); four blocks stay doubtful: 8.49.27 (सतिः, also in the print), 8.49.46cdef
+  (दृष्टपूर्वश्रुतो, also in the print), 8.49.53ab (सर्वजात्या, also in the print) and 2.14.12cd+13ab (one conjunct of the
+  print read two ways; a clearer scan, or the Bombay 1901 print's Sabha 15.19 on leaf n222 of `in.gov.ignca.8995`, can
+  settle it).
 - Ganguli was read for each episode as a whole and for specific readings; the meanings were not compared with him verse
   by verse.
 - Second build: the meanings (stage 3), the indexes and do-not-use lines (stage 4) and the fresh-context review
   (stage 5) are done; MAP rows for the new Index A lines are still to do.
 - Second build: the seven doubtful readings above, and the base page gaps in 5.29 (vulgate rows 27f, 30f and 46f), need a
-  printed vulgate edition to settle or fill them.
+  printed vulgate edition to settle or fill them. Six of the seven readings were settled on 2026-11-22; the 5.29 gaps
+  (rows 30f and 46f, and the first three quarters of row 27f) can be filled from the Kumbakonam print (Udyoga, leaf n50
+  of `in.gov.ignca.9005` for row 27), which was read only for row 27.
 - Vana Parva 3.13 to 3.15 can be added once a vulgate e-text with a clear license is found.

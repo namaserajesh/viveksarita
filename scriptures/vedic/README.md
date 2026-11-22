@@ -176,19 +176,19 @@ the Aitareya Brahmana without a file, so prints or Wikisource copies served as w
 
 | Status | Count |
 |---|---|
-| print-checked | 21 |
-| witness-checked | 33 |
+| print-checked | 22 |
+| witness-checked | 32 |
 | single-source | 0 |
 | doubtful | 0 |
 
-Status words follow the library's closed vocabulary (Rajesh Namase, 2026-11-15). Twenty lines are print-checked: Brihadaranyaka 4.4.5
+Status words follow the library's closed vocabulary (Rajesh Namase, 2026-11-15). Of the 22 print-checked lines, twenty date from before 2026-11-22: Brihadaranyaka 4.4.5
 (its 1916 print page read twice independently), seven of the nine lines re-based on the 1911 Basu print on 2026-11-21 (Isha 1, 2
 and 6, Katha 1.3.14, Mundaka 1.1.4, 1.1.5 and 3.1.6), and the twelve Taittiriya, Chandogya and Brihadaranyaka 1.3.28 and 5.2.3 lines
 re-based the same day, each base page read twice independently with a 1910 Vani Vilas print read once as witness. Katha 1.1.27 stays witness-checked (one letter of the base print is a misprint, corrected from the print's own gloss and the
 1910 print), and Katha 1.2.2 is witness-checked on the 1910 Vani Vilas print of Shankara's text, with Roer's 1850 print as witness (the 1911
 print's योगक्षेमान् is recorded as a variant). Of the lines added on 2026-11-22, Katha 1.1.21 is print-checked (its 1911 page read twice
-independently with matching results, two more prints agreeing); Katha 1.1.20 is witness-checked, because the two reads of its 1911
-page differ at one vowel sign (see the corrections log); the seven Rigveda 10.129 verses are witness-checked like the other Rigveda
+independently with matching results, two more prints agreeing), and so is Katha 1.1.20 since a third independent read of its 1911
+page the same day matched the first (see the corrections log); the seven Rigveda 10.129 verses are witness-checked like the other Rigveda
 lines. Every other print was read once.
 
 **What was checked, per text:**
@@ -367,6 +367,10 @@ Duplicates with `../../sayings/`: none. No Vedic or Upanishad line was there bef
   before य and read तयि); the 1910 and 1850 prints and GRETIL all read तृतीयः. तृतीयः is stored, and the line stays
   witness-checked, since the two reads of its base page do not match. Verse-number spacing follows the library's ॥ २१ ॥ where
   the print sets ॥२१॥.
+- **Katha 1.1.20, third read (2026-11-22):** reader C, a fresh-context agent given only the page image (scan leaf 83, printed
+  p. 67), without the stored text or the earlier reads, transcribed the verse letter for letter as reader A did, तृतीयः included,
+  noting that the stem stands right of त with a short hook ending before य, like the long ी of अस्तीत्येके, while the font's short
+  ि stands left of its consonant. Two independent reads of the base page now match: status raised to `print-checked`. Words unchanged.
 
 ## Not yet done
 

@@ -298,11 +298,11 @@ Check: the base wording differs from the critical edition in at least one line; 
 **Do not use in groups:** religion-specific (Krishna as teacher of all beings).
 
 ## 12.82.30ef (vulgate 12.81.31)
-त्वामासाद्य यदुश्रेष्ठमेधन्ते वादवाः सुखम् ॥12.82.30ef॥  
+त्वामासाद्य यदुश्रेष्ठमेधन्ते यादवाः सुखम् ॥12.82.30ef॥  
 
-EN (ours): Having you, best of the Yadus, the Yadavas live in happiness [reading uncertain: the base has the non-word वादवाः, most likely यादवाः].
+EN (ours): Having you, best of the Yadus, the Yadavas live in happiness.
 
-Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; the critical edition reads 'kinsmen' in place of the doubtful word; not corrected, since no witness gives यादवाः.
+Status: print-checked  
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected वादवाः -> यादवाः from the Kumbakonam print (Shanti 81.31, read twice independently), which the block now matches; the critical edition reads 'kinsmen' in place of the word.
 
-**Do not use in groups:** religion-specific, and the reading is uncertain.
+**Do not use in groups:** religion-specific.

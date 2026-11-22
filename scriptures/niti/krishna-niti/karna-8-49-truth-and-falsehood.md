@@ -24,12 +24,12 @@ Wikisource page महाभारतम्-08-कर्णपर्व-072 (vul
 ## 8.49.2 (vulgate 8.72.2)
 *सञ्जय उवाच*  
 तस्य कोपं समाज्ञाय चित्तज्ञः केशवस्तदा ।  
-उवाच किमिदं खङ्गं गृह्णास्यर्जुन शंम मे ॥8.49.2॥  
+उवाच किमिदं खङ्गं गृह्णास्यर्जुन शंस मे ॥8.49.2॥  
 
-EN (ours): Seeing his anger, Keshava, who could read minds, said: 'Why are you taking up the sword, Arjuna? Tell me [reading uncertain].'
+EN (ours): Seeing his anger, Keshava, who could read minds, said: 'Why are you taking up the sword, Arjuna? Tell me.'
 
-Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; शंम in the base is not a word, perhaps शंस (tell); the critical edition has a different second line.
+Status: print-checked  
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected शंम -> शंस (tell) from the Kumbakonam print (Karna 72.2, read twice independently), whose text the base page follows and which the block now matches; the Bombay 1901 print and the critical edition have a different second line.
 
 ## 8.49.3 (vulgate 8.72.3)
 नेह पश्यामि योद्धव्यं त्वया किञ्चिद्धनञ्जय ।  
@@ -247,7 +247,7 @@ Check: the base wording differs from the critical edition in at least one line; 
 EN (ours): To speak the truth is good; nothing is higher than truth. Yet what truth really is, is very hard to know: that is my view [reading uncertain].
 
 Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected सत्यस्यं -> सत्यस्य (typo; CE); सतिः in the base is not a word, most likely मतिः (view); the critical edition has a different second line.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected सत्यस्यं -> सत्यस्य (typo; CE); सतिः in the base is not a word, most likely मतिः (view); the critical edition has a different second line. Print check 2026-11-22: the Kumbakonam print (Karna 72.32, read twice independently) also reads मे सतिः, so the base copies its print faithfully and the slip, if it is one, is the print's; the Bombay 1901 print has a different second line (तत्त्वेनैव सुदुर्ज्ञेयं पश्य सत्यमनुष्ठितम्), so no witness gives मतिः and the base reading stays.
 
 ## 8.49.28ab+29cd (vulgate 8.72.33)
 भवेत्सत्यमवक्तव्यं वक्तव्यमनृतं भवेत् ।  
@@ -457,7 +457,7 @@ Check: small differences from the critical edition (spelling, one word or an end
 EN (ours): went to a very painful hell, blind to the truth in the subtleties of dharma, a fool of narrow learning [reading uncertain] and no skill in dharma.
 
 Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; दृष्टपूर्वश्रुतो in the base is doubtful; the critical edition reads अप्रभूतश्रुतो (of little learning).
+Check: the base wording differs from the critical edition in at least one line; base reading kept; दृष्टपूर्वश्रुतो in the base is doubtful; the critical edition reads अप्रभूतश्रुतो (of little learning). Print check 2026-11-22: the Kumbakonam print (Karna 72.53, read twice independently) reads दृष्टपूर्वश्रुतो, as the base does; the Bombay 1901 print reads यथा चाल्पश्रुतो (of little learning), which agrees in sense with the critical edition; the base word is a printed reading, but its sense is still unexplained.
 
 **Do not use in groups:** religion-specific (hell), and calls a person a fool.
 
@@ -552,7 +552,7 @@ Check: the base wording differs from the critical edition in at least one line; 
 EN (ours): When life is at stake, at a marriage, in a great danger to all one's people [reading uncertain], or when all one's property is being lost, a falsehood may be spoken.
 
 Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; line 2 of this block is not in the critical edition; the second line is not in the critical edition, which reads here 'in jest'; सर्वजात्या is doubtful.
+Check: the base wording differs from the critical edition in at least one line; base reading kept; line 2 of this block is not in the critical edition; the second line is not in the critical edition, which reads here 'in jest'; सर्वजात्या is doubtful. Print check 2026-11-22: the Kumbakonam print (Karna 72.62, read twice independently) reads the block exactly as the base, सर्वजात्या included, so the word is the print's; its grammar and sense are still unclear.
 
 **Do not use in groups:** a permission to lie; private counsel only.
 
@@ -728,15 +728,15 @@ Check: not in the critical edition (it is in the CE apparatus as an added passag
 **Do not use in groups:** 'killing without killing'; reads as a threat.
 
 ## 8.49.70 (vulgate 8.72.87)
-यदा ह्यं पाण्डव धर्मराज  
-सत्वत्तोऽयुक्तं लप्स्यते चैव साधु ।  
+यदा ह्ययं पाण्डव धर्मराज  
+स्त्वत्तोऽयुक्तं लप्स्यते चैव साधु ।  
 ततोऽस्य पादावभिवाद्य पश्चा  
 च्छ्रेयो ब्रूयात्सान्त्वयुक्तं हितं च ॥8.49.70॥  
 
-EN (ours): When this king of dharma has received this improper word from you [reading uncertain], then bow at his feet and speak gentle, kind and soothing words.
+EN (ours): When this king of dharma, Pandava, has received this improper word from you, and then what is proper, bow at his feet and speak gentle, kind and soothing words.
 
-Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; यदा ह्यं in the base is garbled; the critical edition's first line says this 'killing' of the king will be understood as coming from Arjuna.
+Status: print-checked  
+Check: the base wording differs from the critical edition in at least one line; base reading kept; corrected यदा ह्यं -> यदा ह्ययं (a dropped syllable) and सत्वत्तोऽयुक्तं -> स्त्वत्तोऽयुक्तं (धर्मराजस्त्वत्तो split at the line break) from the Kumbakonam print (Karna 72.87, read twice independently), which the block now matches; both fixes give each line its 11 syllables, which the meter check had flagged; the Bombay 1901 print reads वधं ह्ययं पाण्डव धर्मराजस्त्वत्तोऽयुक्तं वेत्स्यते चैवमेषः, close to the critical edition, whose first line says this 'killing' of the king will be understood as coming from Arjuna.
 
 ## 8.49.71 (vulgate 8.72.88)
 भ्राता प्राज्ञस्तव कोपं न जातु  

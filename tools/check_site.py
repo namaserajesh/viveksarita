@@ -4,7 +4,10 @@
     python3 -I -B tools/check_site.py --strict   also fail on links to pages not built yet
 
 Every internal link and anchor resolves; every verse has exactly one anchor; each page has one h1, a
-title of its own and a description; no line unfit for guidance is on a leaf, in the Ask data, able to
+title of its own and a description of its own, and is reached from the home page by plain links (no orphan); a
+build with a public address passes the technical SEO gate (seo_gate: self-canonicals, a sitemap of exactly the
+indexable pages with real lastmod dates, a not-found page marked noindex, breadcrumb data that matches the visible
+breadcrumbs and no other structured data) and is the same bytes when built twice; every image has width, height and alt; no line unfit for guidance is on a leaf, in the Ask data, able to
 stand at the center of a connection map or on a ladder among answers; the addresses in the data files resolve;
 nothing a reader types can be sent anywhere (no named text field, no form action); no garbled text; the crisis
 reply's comforting lines reach the page only approved and reviewed, and the build refuses a bad table;
@@ -12,7 +15,8 @@ every TSV the site, graph and layout builders read row by row (all but the conce
 a row with the wrong number of columns;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
-build's links resolve; a text marked unreleased reaches only the preview build; and the build manifest lists
+build's links resolve; a text or a guide marked unreleased reaches only the preview build, and a guide cites only
+lines fit for guidance and checked, set from the library's data; and the build manifest lists
 every file with its sha256 while its audit finds no verse without a base edition and no broken relationship. It reads the built files and
 does not run the scripts. Standard library only.
 """
@@ -26,12 +30,15 @@ import re
 import subprocess
 import sys
 import tempfile
+from html import unescape
+from urllib.parse import urljoin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from sitegen import audit  # noqa: E402
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
+from sitegen import guides  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
@@ -71,7 +78,7 @@ def painted_covers(out):
     if not os.path.exists(path):
         return
     covers = json.load(open(path, encoding='utf-8'))
-    registered = {t['id'] for t in texts.RECORDS if t['cover']}   # a text without a painting (cover null) keeps its drawing
+    registered = {t['id'] for t in texts.RECORDS if t['cover']}   # a text with `cover: null` keeps its drawn cover
     if set(covers) != registered:
         bad(f'docs/covers.json and docs/texts.json name different texts: {sorted(set(covers) ^ registered)} (run tools/make_covers.py)')
     for text_id, p in covers.items():
@@ -152,6 +159,94 @@ def crisis_gates(out):
             m = re.search(rf'^export const {const} = (.*);$', text, re.M)
             if not m or json.loads(m.group(1)) != want:
                 bad(f'service/library.mjs carries {const} {m.group(1) if m else "nothing"}; the table has {want!r} approved and reviewed')
+
+
+def guides_gate(lib, public, preview, held_guides):
+    """Guides (docs/guides/, tools/sitegen/guides.py). From the files and docs/graph.json, without the builder's own
+    check: every verse a guide cites exists, is fit for guidance, is checked against a second source or a print and
+    wears no caution label, and no original is typed into the file. A guide marked unreleased (or held back by the
+    release-flag test) has no page in `_site` or in the public build of that test, and no file of either names its
+    address or its title; while no guide is released neither build has `guides/` at all. The preview build has every
+    guide's page, and on it each cited verse's meaning and original as the library stores them. Then the builder's
+    check is run on altered copies of a guide, so each refusal is proved."""
+    graph = {n['id']: n for n in json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))['nodes']}
+    every = guides.read(ROOT)
+    for g in every:
+        with open(os.path.join(ROOT, g['file']), encoding='utf-8') as f:
+            if re.search(r'[\u0900-\u097f]', f.read()):
+                bad(f'guides: {g["file"]} has Devanagari typed in; a verse is set with [[reference]] from the library')
+        for ref in g['verses']:
+            v = graph.get('v:' + ref)
+            if v is None or v['type'] != 'verse':
+                bad(f'guides: {g["file"]} cites {ref}, which is not a verse of the library')
+            elif not v.get('guide_ok') or v.get('flag') or v['status'] not in guides.CHECKED:
+                bad(f'guides: {g["file"]} cites {ref}, which is not guide-eligible (fit {v.get("guide_ok")}, caution {v.get("flag")}, {v["status"]})')
+        if guides.cards(g) != g['verses']:
+            bad(f'guides: {g["file"]} lists other verses in its header than its body sets')
+    hidden = [g for g in every if not g['released'] or g['slug'] in held_guides]
+    for out, name in ((SITE, '_site'), (public, 'the public build')):
+        held_here = hidden if name != '_site' else [g for g in every if not g['released']]
+        if all(g in held_here for g in every) and os.path.exists(os.path.join(out, 'guides')):
+            bad(f'guides: {name} has guides/ though no guide it shows is released')
+        for g in held_here:
+            if os.path.exists(os.path.join(out, 'guides', g['slug'])):
+                bad(f'guides: {name} has a page for {g["slug"]}, which is unreleased')
+        marks = [f'guides/{g["slug"]}' for g in held_here] + [E_attr(g['title']) for g in held_here]
+        if all(g in held_here for g in every):
+            marks.append('guides/')
+        for folder, _, names in os.walk(out):
+            for fname in sorted(names):
+                if fname.endswith(TEXT_FILES):
+                    body = open(os.path.join(folder, fname), encoding='utf-8').read()
+                    hit = next((m for m in marks if m in body), None)
+                    if hit:
+                        bad(f'guides: {name}, {os.path.relpath(os.path.join(folder, fname), out)} carries "{hit}" of an unreleased guide')
+        for g in every:
+            if g not in held_here and not os.path.isfile(os.path.join(out, 'guides', g['slug'], 'index.html')):
+                bad(f'guides: {name} has no page for {g["slug"]}, which is released')
+    for g in every:
+        page = os.path.join(preview, 'guides', g['slug'], 'index.html')
+        if not os.path.isfile(page):
+            bad(f'guides: the preview build has no page for {g["slug"]}')
+            continue
+        html = open(page, encoding='utf-8').read()
+        for ref in g['verses']:
+            v = graph.get('v:' + ref)
+            if v and C.tail(v['en']) not in html:
+                bad(f'guides: the preview page of {g["slug"]} does not set the meaning of {ref} from the library')
+            if v and C.sanskrit(v['sa'], 'sa', texts.lang(v['text'])) not in html:
+                bad(f'guides: the preview page of {g["slug"]} does not set the original of {ref} from the library')
+    # The builder's refusals, each on an altered copy of a guide.
+    if not every:
+        return
+    base = open(os.path.join(ROOT, every[0]['file']), encoding='utf-8').read()
+    first = every[0]['verses'][0]
+    unfit = next(v for v in lib.verses if not v.get('guide_ok'))
+    flagged = next(v for v in lib.verses if v.get('guide_ok') and v.get('flag'))
+    loose = unchecked_verse(lib)
+    swap = lambda ref: base.replace(f'[[{first}]]', f'[[{ref}]]', 1).replace(f'verses: {first}', f'verses: {ref}', 1)
+    meaning = ' '.join(graph['v:' + first]['en'].split()[:guides.RUN])
+    para = next(line for line in base.split('\n') if line and not line.startswith(('#', '-', '[[', '---')) and ':' not in line.split(' ')[0])
+    cases = [('the guide as it is', base, True),
+             ('a verse the library lacks', swap('Gita 99.99'), 'is not a verse'),
+             ('a line unfit for guidance', swap(unfit['label']), 'not fit for guidance'),
+             ('a line under a caution label', swap(flagged['label']), 'caution label'),
+             ('a line not checked against a second source', swap(loose['label']) if loose else base, 'a guide quotes only lines checked'),
+             ('a card the header does not list', base.replace(f'verses: {first}; ', 'verses: ', 1), 'list each [[reference]] once'),
+             ('a meaning typed in', base.replace(para, para + ' ' + meaning[0].upper() + meaning[1:] + '.', 1), 'types in'),
+             ('a dash in our words', base.replace(para, para + ' One more thing \u2014 this.', 1), 'no dash'),
+             ('a person named', base.replace(para, para + ' Arjuna knew this.', 1), 'names a person'),
+             ('a stock phrase', base.replace(para, para + ' Let us delve into it.', 1), 'stock phrase'),
+             ('a link to a situation the header does not list', base.replace(para, para + ' See [this](s:L3:grieving-someone-i-lost).', 1), 'points at nothing'),
+             ('released left blank', base.replace('released: false', 'released: ', 1).replace('released: true', 'released: ', 1), 'released is true or false')]
+    with tempfile.TemporaryDirectory() as tmp:
+        run_cases('guides', lambda path: guides.check(lib, guides.parse(path)), os.path.join(tmp, 'case-guide.md'), cases)
+
+
+def E_attr(text):
+    """Text as the builder escapes it into a page."""
+    from html import escape
+    return escape(text)
 
 
 def run_cases(name, load, path, cases):
@@ -612,9 +707,12 @@ def release_flag(tmp):
         sys.exit('check_site: fewer than two released texts are free of ladders and dialogues to hold back for the release-flag test')
     build = os.path.join(ROOT, 'tools', 'build_site.py')
     out, svc, prev = (os.path.join(tmp, name) for name in ('held', 'held-service', 'held-preview'))
+    # A released guide is held back the same way, so the guide flag is tested even once every guide is released.
+    held_guides = [g['slug'] for g in guides.read(ROOT) if g['released']][:1]
+    hg = [a for slug in held_guides for a in ('--hold-guide', slug)]
     held = None
     for big in reversed(plain[1:]):   # the largest the build accepts
-        run = subprocess.run([sys.executable, '-I', '-B', build, '--hold', plain[0], '--hold', big, '--site-url', 'https://example.org/library',
+        run = subprocess.run([sys.executable, '-I', '-B', build, '--hold', plain[0], '--hold', big, *hg, '--site-url', 'https://example.org/library',
                               '--out', out, '--service-out', svc], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if run.returncode == 0:
             held = [plain[0], big]
@@ -647,7 +745,141 @@ def release_flag(tmp):
         for x in covers.get(tid, {}).get('files', []):
             if not os.path.isfile(os.path.join(prev, 'assets', 'img', 'covers', x['file'])):
                 bad(f'release flag: the preview build lacks the cover picture {x["file"]}')
-    return out, prev
+    return out, prev, held_guides
+
+
+# The technical SEO gate (plan v2, 7.3.5) builds the site with this address. The real one waits on the domain
+# (Rajesh Namase, 2026-11-20: localhost until the domain is chosen); the gate tests the mechanism, not the name.
+GATE_URL = 'https://example.org/library/'
+NOINDEX = re.compile(r'<meta name="robots" content="[^"]*\bnoindex\b')
+# Structured data the site may carry: each type only where it repeats what the page shows. Organization waits on the
+# site's name (Rajesh Namase, 2026-11-21); no type is added for a rich result alone.
+SCHEMA_TYPES = {'BreadcrumbList'}
+
+
+def built_pages(out):
+    """Every page of a build: folder address -> HTML."""
+    found = {}
+    for folder, _, files in os.walk(out):
+        if 'index.html' in files:
+            rel = os.path.relpath(folder, out).replace(os.sep, '/')
+            found['' if rel == '.' else rel + '/'] = open(os.path.join(folder, 'index.html'), encoding='utf-8').read()
+    return found
+
+
+def images_sized(out):
+    """Every <img> in every HTML file of a build carries width, height and alt (alt="" for a picture that only decorates)."""
+    flagged = 0
+    for folder, _, files in os.walk(out):
+        for name in sorted(files):
+            if not name.endswith('.html'):
+                continue
+            path = os.path.join(folder, name)
+            for tag in re.findall(r'<img\b[^>]*>', open(path, encoding='utf-8').read()):
+                missing = [a for a in ('width', 'height', 'alt') if not re.search(rf'\s{a}="', tag)]
+                if missing:
+                    flagged += 1
+                    bad(f'{os.path.relpath(path, out)}: an image without {", ".join(missing)}: {tag[:100]}')
+    return flagged
+
+
+def orphans(pages, links):
+    """Pages no crawler can reach: every page must be reachable from the home page through plain <a href> links
+    (`links`: page -> the built pages it links to, as main() collects them)."""
+    seen, todo = {''}, ['']
+    while todo:
+        for target in links.get(todo.pop(), ()):
+            if target not in seen:
+                seen.add(target)
+                todo.append(target)
+    lost = sorted(set(pages) - seen)
+    for p in lost:
+        bad(f'{p}: an orphan page, reached by no <a href> from the home page')
+    return len(lost)
+
+
+def seo_gate(out):
+    """The technical SEO gate on a build made with a public address (GATE_URL): a self-referencing canonical on every
+    page search engines may index and none on a page marked noindex; a sitemap that lists exactly the indexable pages,
+    once each, each with its canonical address and a real lastmod; the not-found page marked noindex and kept out of
+    the sitemap; robots.txt naming the sitemap; structured data of an allowed type only, the breadcrumb data saying what
+    the visible breadcrumbs say. Returns the count each part flagged."""
+    import datetime
+    counts = collections.Counter(dict.fromkeys(('canonical', 'sitemap', 'lastmod', '404', 'schema'), 0))
+
+    def flag(part, msg):
+        counts[part] += 1
+        bad(msg)
+
+    pages = built_pages(out)
+    noindex = {p for p, html in pages.items() if NOINDEX.search(html)}
+    for p, html in sorted(pages.items()):
+        canon = re.findall(r'<link rel="canonical" href="([^"]*)"', html)
+        if p in noindex:
+            if canon:
+                flag('canonical', f'{p}: marked noindex, yet names a canonical address')
+        elif canon != [GATE_URL + p]:
+            flag('canonical', f'{p}: canonical {canon!r}, expected one, its own address {GATE_URL + p}')
+    lost = open(os.path.join(out, '404.html'), encoding='utf-8').read() if os.path.exists(os.path.join(out, '404.html')) else ''
+    if not NOINDEX.search(lost):
+        flag('404', '404.html is not marked noindex')
+    if re.search(r'<link rel="canonical"', lost):
+        flag('404', '404.html names a canonical address')
+    # The sitemap: exactly the indexable pages, each once, with its canonical address and a date that is real.
+    path = os.path.join(out, 'sitemap.xml')
+    entries = re.findall(r'<url>(.*?)</url>', open(path, encoding='utf-8').read(), re.S) if os.path.exists(path) else []
+    if not entries:
+        flag('sitemap', 'sitemap.xml is missing or empty')
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()   # lastmod dates are UTC (sitegen/lastmod.py)
+    listed = collections.Counter()
+    for e in entries:
+        loc = re.search(r'<loc>([^<]*)</loc>', e)
+        mod = re.search(r'<lastmod>([^<]*)</lastmod>', e)
+        loc = unescape(loc.group(1)) if loc else ''
+        p = loc[len(GATE_URL):] if loc.startswith(GATE_URL) else None
+        listed[p] += 1
+        if p is None or p not in pages:
+            flag('sitemap', f'sitemap.xml lists {loc!r}, which is not a page of the build')
+        elif p in noindex:
+            flag('sitemap', f'sitemap.xml lists {loc}, a page marked noindex')
+        if not mod or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', mod.group(1)) or not '2025-01-01' <= mod.group(1) <= today:
+            flag('lastmod', f'sitemap.xml: {loc} has no real lastmod ({mod.group(1) if mod else "none"})')
+    for p, n in listed.items():
+        if n > 1:
+            flag('sitemap', f'sitemap.xml lists {GATE_URL}{p} {n} times')
+    for p in sorted(set(pages) - noindex - set(listed)):
+        flag('sitemap', f'sitemap.xml leaves out {p}, a page search engines may index')
+    robots = os.path.join(out, 'robots.txt')
+    if not os.path.exists(robots) or f'Sitemap: {GATE_URL}sitemap.xml' not in open(robots, encoding='utf-8').read():
+        flag('sitemap', 'robots.txt does not name the sitemap')
+    # Structured data: an allowed type, and breadcrumb data that is the visible trail, step by step.
+    for p, html in sorted(pages.items()):
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        for raw in blocks:
+            try:
+                ld = json.loads(raw)
+            except ValueError:
+                flag('schema', f'{p}: structured data that is not JSON')
+                continue
+            kind = ld.get('@type')
+            if kind not in SCHEMA_TYPES:
+                flag('schema', f'{p}: structured data of type {kind!r}, which the site does not carry ({sorted(SCHEMA_TYPES)})')
+                continue
+            nav = re.search(r'<nav class="crumbs"[^>]*><ol>(.*?)</ol></nav>', html, re.S)
+            if not nav:
+                flag('schema', f'{p}: breadcrumb data with no visible breadcrumbs')
+                continue
+            seen = []
+            for item in re.findall(r'<li[^>]*>(.*?)</li>', nav.group(1), re.S):
+                a = re.fullmatch(r'<a\b[^>]*\shref="([^"]*)"[^>]*>(.*?)</a>', item, re.S)
+                if a:
+                    seen.append((unescape(re.sub(r'<[^>]+>', '', a.group(2))), urljoin(GATE_URL + p, unescape(a.group(1)))))
+                else:
+                    seen.append((unescape(re.sub(r'<[^>]+>', '', item)), GATE_URL + p))
+            data = [(x.get('name'), x.get('item')) for x in sorted(ld.get('itemListElement', []), key=lambda x: x.get('position', 0))]
+            if data != seen:
+                flag('schema', f'{p}: the breadcrumb data says {data}, the page shows {seen}')
+    return counts
 
 
 def main():
@@ -655,13 +887,9 @@ def main():
     lib = Library(ROOT)
     caution.load(lib)
     print(f'text graph: {rings_hold_back(lib)} rings laid out again with a text held back, none shows it', file=sys.stderr)
-    pages = {}
-    for folder, _, files in os.walk(SITE):
-        if 'index.html' in files:
-            rel = os.path.relpath(folder, SITE).replace(os.sep, '/')
-            pages['' if rel == '.' else rel + '/'] = open(os.path.join(folder, 'index.html'), encoding='utf-8').read()
+    pages = built_pages(SITE)
     ids = {path: set(re.findall(r'\sid="([^"]+)"', html)) for path, html in pages.items()}
-    titles, soon, sizes = collections.Counter(), 0, []
+    titles, descriptions, links, soon, sizes = collections.Counter(), collections.Counter(), collections.defaultdict(set), 0, []
 
     for path, html in sorted(pages.items()):
         sizes.append((len(html.encode('utf-8')), path))
@@ -673,7 +901,9 @@ def main():
             bad(f'{path}: {len(re.findall(r"<h1[ >]", html))} h1 elements')
         title = re.search(r'<title>(.*?)</title>', html, re.S)
         titles[title.group(1) if title else ''] += 1
-        if not re.search(r'<meta name="description" content="[^"]{40,}"', html):
+        description = re.search(r'<meta name="description" content="([^"]*)"', html)
+        descriptions[description.group(1) if description else ''] += 1
+        if not description or len(description.group(1)) < 40:
             bad(f'{path}: no description, or a very short one')
         if re.search(r'<form[^>]*\saction=', html):
             bad(f'{path}: a form with an action')
@@ -694,6 +924,7 @@ def main():
                 if folder in pages:
                     bad(f'{path}: a link marked "not built yet" points to a page that exists: {href}')
                 continue
+            links[path].add(folder)
             if folder not in pages:
                 bad(f'{path}: link to a missing page: {href}')
             elif frag and not frag.startswith(('q=', 'id=')) and frag not in ids[folder]:
@@ -702,6 +933,10 @@ def main():
     for title, n in titles.items():
         if n > 1 or not title:
             bad(f'{n} pages share the title {title!r}')
+    for description, n in descriptions.items():
+        if n > 1:
+            bad(f'{n} pages share the description {description[:80]!r}')
+    gate = collections.Counter(description=sum(n for n in descriptions.values() if n > 1), orphan=orphans(pages, links))
 
     # Every verse: exactly one anchor, on its own chapter page.
     for v in lib.verses:
@@ -881,19 +1116,23 @@ def main():
             bad(f'a second build differs from _site: the build is not deterministic, or _site is stale (run tools/build_site.py): {changed[:5]}')
         # The two builds of the release-flag test, with one text held back, serve the other checks too: the public
         # one is built with the public address, the other is the preview build.
-        named, preview = release_flag(tmp)
-        # With the public address given: a canonical link and breadcrumb data on the pages, a sitemap of
-        # every page but the search page and the reader's own kept lines, and a not-found page whose addresses start at the site's own folder.
-        built = sorted(os.path.relpath(f, named).replace(os.sep, '/') + '/' for f, _, names in os.walk(named) if 'index.html' in names)
-        built = ['' if p == './' else p for p in built]
-        locs = re.findall(r'<loc>([^<]+)</loc>', open(os.path.join(named, 'sitemap.xml'), encoding='utf-8').read())
-        if sorted(locs) != sorted('https://example.org/library/' + p for p in built if p not in ('search/', 'life/kept/')):
-            bad('sitemap.xml does not list every page but the search page and the kept lines page, once each')
-        sample = open(os.path.join(named, 'life', 'mind', 'index.html'), encoding='utf-8').read()
-        if '<link rel="canonical" href="https://example.org/library/life/mind/">' not in sample or '"@type":"BreadcrumbList"' not in sample:
-            bad('with --site-url, a page has no canonical link or no breadcrumb data')
+        named, preview, held_guides = release_flag(tmp)
+        guides_gate(lib, named, preview, held_guides)
+        # With the public address given, the not-found page starts its addresses at the site's own folder.
         if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
             bad('with --site-url, the not-found page does not start its addresses at the site folder')
+        # The technical SEO gate runs on a whole public build, every text shown, made twice: the sitemap's dates come
+        # from git, and two builds of one checkout must still be the same bytes.
+        public = [os.path.join(tmp, name) for name in ('public', 'public-again')]
+        for where in public:
+            subprocess.run([sys.executable, '-I', '-B', build, '--site-url', GATE_URL, '--out', where, '--service-out', where + '-service'],
+                           check=True, stdout=subprocess.DEVNULL)
+        changed = differ(filecmp.dircmp(*public))
+        if changed:
+            bad(f'two builds with a public address differ: the build is not deterministic: {changed[:5]}')
+        gate.update(seo_gate(public[0]))
+        gate['image'] = images_sized(public[0])
+        print('seo gate: ' + ', '.join(f'{k} {v}' for k, v in sorted(gate.items())), file=sys.stderr)
         # The preview build names index.html in every folder link: each must be a file that exists.
         for folder, _, files in os.walk(preview):
             if 'index.html' not in files:

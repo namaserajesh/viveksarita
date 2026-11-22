@@ -308,7 +308,7 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 EN (ours): Modesty overcomes want, valor overcomes misfortune, forgiveness always overcomes anger, and good conduct overcomes ill omens [reading uncertain].
 
 Status: doubtful  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-39-43.
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-39-43. Print check 2026-11-22: the Bombay 1901 print (39.43) and the Kumbakonam print (39.43) both read अकीर्तिं ("ill fame") for अवृत्तिं and agree otherwise, each page read twice independently; a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. Neither print glosses the verse, so the meaning stays uncertain.
 
 ## 5.39.33
 परिच्छदेन क्षेत्रेण वेश्मना परिचर्यया ।  
