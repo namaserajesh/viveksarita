@@ -1,7 +1,7 @@
 // The home page: the question box, the topics wheel that answers to it, the answer itself, and the
 // reading band under them (today's verse, the place kept on this device, a few lines to live by).
 
-import { cleanText, stem, stems } from './ask-core.js';
+import { stems, touchedTopics, wheelIndex } from './ask-core.js';
 import { answerFor, crisisIndex, loadAsk } from './ask.js';
 import { safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
@@ -36,27 +36,8 @@ const resting = { touches: '' };   // at rest the line is empty and keeps its he
 const preCrisis = crisisIndex(data.rows, data.sits);
 
 // The same matching the Ask engine uses: a phrase cue is found in the whole sentence, a word cue by its stem.
-const rows = data.rows.map((r) => ({
-  topics: r.topics,
-  phrases: r.cues.filter((c) => c.includes(' ')).map((c) => ' ' + cleanText(c).trim() + ' '),
-  words: r.cues.filter((c) => !c.includes(' ')).map(stem),
-}));
-const ownWords = Object.entries(data.words).map(([id, text]) => [id, [...stems(text)]]);
-
-// Topic id -> how strongly the typed words point at it (a phrase counts double, the topic's own name most).
-// "Giving up" is one idea and has nothing to do with the topic Giving, so the pair is read as "quit".
-const GIVE_UP = /\b(?:giv(?:e|es|ing|en)|gave)(?:\s+(?:it|them|this|that))?\s+up\b/gi;
-function touched(question) {
-  const text = cleanText(question), q = stems(question.replace(GIVE_UP, ' quit ')), lit = new Map();
-  if (!q.size) return lit;
-  const add = (t, n) => lit.set(t, (lit.get(t) || 0) + n);
-  for (const r of rows) {
-    const n = r.phrases.filter((p) => text.includes(p)).length * 2 + r.words.filter((w) => q.has(w)).length;
-    if (n) r.topics.forEach((t) => add(t, n));
-  }
-  for (const [id, words] of ownWords) if (words.some((w) => q.has(w))) add(id, 3);
-  return lit;
-}
+const wheelWords = wheelIndex(data);
+const touched = (question) => touchedTopics(wheelWords, question);
 
 const el = (tag, cls) => { const e = document.createElement(tag); e.className = cls; e.setAttribute('aria-hidden', 'true'); return e; };
 let lit = new Map();      // topics the typed question touches, with their strength

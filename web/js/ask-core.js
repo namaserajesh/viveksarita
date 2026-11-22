@@ -34,3 +34,34 @@ export function oneSlip(a, b) {
 }
 
 export const stems = (t) => new Set(cleanText(t).split(' ').filter((w) => w && !STOP.has(w.replace(/'/g, ''))).map(stem));
+
+// The topics wheel's reading of a question, moved from home.js so tools/check_ask.mjs can test it: `data` is the
+// wheel data the home page carries (tools/sitegen/pages_home.py, wheel_data). A lexicon row lights its topics; a
+// topic's own words (its name and gloss) light it most. A row marked `named` (docs/ask/wheel-topics.tsv) names its
+// topics outright, so they count as if their own names were typed: once, however many ways the question names them.
+export function wheelIndex(data) {
+  return {
+    rows: data.rows.map((r) => ({
+      topics: r.topics, named: Boolean(r.named),
+      phrases: r.cues.filter((c) => c.includes(' ')).map((c) => ' ' + cleanText(c).trim() + ' '),
+      words: r.cues.filter((c) => !c.includes(' ')).map(stem),
+    })),
+    own: Object.entries(data.words).map(([id, text]) => [id, [...stems(text)]]),
+  };
+}
+
+// Topic id -> how strongly the typed words point at it (a phrase counts double, the topic's own name most).
+// "Giving up" is one idea and has nothing to do with the topic Giving, so the pair is read as "quit".
+const GIVE_UP = /\b(?:giv(?:e|es|ing|en)|gave)(?:\s+(?:it|them|this|that))?\s+up\b/gi;
+export function touchedTopics(W, question) {
+  const text = cleanText(question), q = stems(question.replace(GIVE_UP, ' quit ')), lit = new Map(), own = new Set();
+  if (!q.size) return lit;
+  const add = (t, n) => lit.set(t, (lit.get(t) || 0) + n);
+  for (const r of W.rows) {
+    const n = r.phrases.filter((p) => text.includes(p)).length * 2 + r.words.filter((w) => q.has(w)).length;
+    if (n) r.topics.forEach((t) => { add(t, n); if (r.named) own.add(t); });
+  }
+  for (const [id, words] of W.own) if (words.some((w) => q.has(w))) own.add(id);
+  for (const id of own) add(id, 3);
+  return lit;
+}
