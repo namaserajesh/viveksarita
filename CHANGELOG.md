@@ -5,6 +5,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The Sarvadarshanasangraha selection (`scriptures/darshana/sarvadarshanasangraha/`), a new `darshana` group and the
+  library's first text in the `reading` layer: four verses of chapter 1, the materialist (Charvaka) view as Madhava
+  reports it in the 14th century before refuting it (1.6, 1.7, 1.12cd, 1.13; decision "Go", Rajesh Namase,
+  2026-11-22). Transcribed from the page image of the 1858 Calcutta print (Bibliotheca Indica, ed. Isvaracandra
+  Vidyasagara; archive.org `in.ernet.dli.2015.553869`, p. 6), read twice independently with matching results;
+  witnesses: Jivananda Vidyasagara's 1889 print and Abhyankar's 1924 edition. 1.7, 1.12cd and 1.13 are
+  `print-checked`; 1.6 is `doubtful`, since the 1924 edition reads समस्पर्श for शीतस्पर्श. Every meaning begins "The
+  materialist view, as Madhava reports it:". Only 1.6 is offered as guidance (`Guide: yes`, in Index B and the MAP row
+  "Belief and unbelief"); 1.7, 1.12cd and 1.13 carry do-not-use reasons and caution labels, so a grieving or dying
+  reader is never handed "the dead do not return". The text has no painted cover: a registry record may now set
+  `cover` to null and keep the drawn cover (`tools/registry.py`, `tools/make_covers.py`, `tools/check_site.py`).
 - The home page's question box asks the AI answer service when the reader has chosen AI answers (plan v2 Phase C,
   slice 1; decisions by Rajesh Namase, 2026-11-16 and 2026-11-21: AI answers on by default after a one-time choice,
   an "Answer on this device" switch, the guide disclosed as an AI once, the question log kept 30 days without

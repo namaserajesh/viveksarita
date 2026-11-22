@@ -382,6 +382,26 @@
    "changes": "Brihadaranyaka 1.3.28 re-based on this print on 2026-11-21 (printed p. 85), its page image read twice independently with matching results; avagraha follows the print (मृत्योर्माऽमृतं). Listed in the corrections log.",
    "log": "scriptures/vedic/README.md#corrections-log",
    "note": "Printed in 1891; public domain as a work published before 1930."
+  },
+  {
+   "id": "bibliotheca-indica-sarvadarshana-1858",
+   "title": "Sarvadarsana Sangraha by Madhavacharya, ed. Isvaracandra Vidyasagara, Bibliotheca Indica nos. 63 and 142, Baptist Mission Press, Calcutta, 1858",
+   "host": "a scan on the Internet Archive (item in.ernet.dli.2015.553869, from the Digital Library of India), read from the page images",
+   "url": "https://archive.org/details/in.ernet.dli.2015.553869",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-22",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Sarvadarsana Sangraha, ed. Isvaracandra Vidyasagara (Bibliotheca Indica, Calcutta, 1858); public domain, credited by choice.",
+   "witnesses": [
+    "Sarvadarsanasangraha, ed. Jivananda Vidyasagara, Calcutta, 1889 (archive.org pwqf_sarvadarsanasangraha-jivananda-vidyasagara-1889-jivananda-vidyasagar-calcutta; CC0)",
+    "Sarva-Darsana-Samgraha of Sayana-Madhava, ed. Vasudev Shastri Abhyankar, Government Oriental Series, Bhandarkar Oriental Research Institute, Poona, 1924 (archive.org in.ernet.dli.2015.281910; public domain)",
+    "E. B. Cowell and A. E. Gough, The Sarva-Darsana-Samgraha (1882; public domain), to understand the lines only"
+   ],
+   "changes": "Four verses of chapter 1 (the materialist view) transcribed from the page image of printed p. 6 on 2026-11-22, read twice independently; the closing इति of Madhava's prose left off verse 1.6, its visarga restored, as the 1924 print sets it. Listed in the corrections log.",
+   "log": "scriptures/darshana/sarvadarshanasangraha/README.md#corrections-log",
+   "note": "Printed in 1858; the Digital Library of India record marks it in the public domain."
   }
  ]
 }

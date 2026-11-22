@@ -13,7 +13,8 @@ feature among several (Rajesh Namase, 2026-11-15: life guidance is the main aim)
 library of Indian and world wisdom. Four texts are stored
 in full, verse by verse (the Bhagavad Gita, the Uddhava Gita, Chanakya Niti and Vidura Niti), with five
 selections: Krishna's counsel in the Mahabharata, the Ramayana's counsel passages, Vedic and Upanishad
-lines, and short passages from the Arthashastra and the Yoga Vasistha. That is 3,596 verse blocks in
+lines, and short passages from the Arthashastra and the Yoga Vasistha, with four lines of the materialist view as Madhava's
+Sarvadarshanasangraha reports it (readable, one of them offered as guidance). That is 3,600 verse blocks in
 Sanskrit checked against independent witnesses, with our own one-line English meanings and situation indexes
 (the 15 blocks added on 2026-11-16 included). Since 2026-11-20 it also holds its first Marathi text, a pilot of
 100 ovis from Samarth Ramdas's Dasbodh, checked against two prints, whose meanings wait for a second reader. Short

@@ -1,4 +1,27 @@
 {
+ "scriptures/darshana/sarvadarshanasangraha/carvaka-darshana.md": {
+  "intro": [
+   "**Context.** Madhava's *Sarvadarshanasangraha* (14th century) surveys the schools of Indian thought, each answered by the next. Its first chapter, चार्वाकदर्शनम्, sets out the materialist (Charvaka or Lokayata) view so that the book can refute it. The school's own works are lost; these verses survive only in summaries by its opponents, and here they are Madhava's report of the view, not the school's own words. Four verses from printed page 6 are stored.",
+   "4 verses, numbered by their order of appearance in chapter 1 of the 1858 print (see `README.md`). Base: the 1858 Calcutta print (Bibliotheca Indica), transcribed from the page image. Witnesses: Jivananda Vidyasagara's print of 1889 and Abhyankar's edition of 1924. Ingest, check and meanings done 2026-11-22. English: our own meanings. Quote the Sanskrit with the reference; give our meaning in plain English, as the view Madhava reports."
+  ],
+  "sections": [],
+  "text": "Sarvadarshanasangraha",
+  "title": "Sarvadarshanasangraha 1: the materialist view, as Madhava reports it (a selection)",
+  "verses": {
+   "17": {
+    "check": "Page image of the 1858 print, printed p. 6, lines 4 and 5, read twice independently on 2026-11-22 with matching results. Jivananda Vidyasagara's 1889 print (p. 6): agrees. Abhyankar's 1924 edition (p. 13, darshana 1, lines 110 to 111, numbered ॥ १ ॥ among the verses Madhava gives as Brihaspati's): agrees. The first of the verses that Madhava introduces with तदेतत्सर्वं बृहस्पतिनाप्युक्तम् (\"all this Brihaspati too has said\"). Meaning compared with Cowell and Gough, 1882, p. 10."
+   },
+   "28": {
+    "check": "Page image of the 1858 print, printed p. 6, line 15, read twice independently on 2026-11-22 with matching results. Stored without the first half of its verse (1.12ab, यावज्जीवेत् ..., the advice to live for pleasure on borrowed money), which the library keeps out. Jivananda Vidyasagara's 1889 print (p. 6): agrees. Abhyankar's 1924 edition (p. 14, darshana 1, line 123, the second half of the verse he numbers ॥ ७ ॥): agrees. The same half-line closes a popular saying that Madhava quotes in the prose of printed pp. 1 to 2 with another first half, नास्ति मृत्योरगोचरः (\"nothing lies beyond death's reach\"). Meaning compared with Cowell and Gough, 1882, p. 10."
+   },
+   "38": {
+    "check": "Page image of the 1858 print, printed p. 6, lines 16 and 17, read twice independently on 2026-11-22 with matching results. Jivananda Vidyasagara's 1889 print (p. 6): agrees. Abhyankar's 1924 edition (p. 14, darshana 1, lines 124 to 125, numbered ॥ ८ ॥): agrees, apart from word division (गच्छेत्परं). Meaning compared with Cowell and Gough, 1882, p. 10."
+   },
+   "7": {
+    "check": "Page image of the 1858 print, printed p. 6, lines 1 and 2 (archive.org `in.ernet.dli.2015.553869`, leaf n16), read twice independently on 2026-11-22 with matching results (see the corrections log). The print ends the second line स्वभावात्तद्व्यवस्थितिरिति, the इति closing the quotation in Madhava's prose; it is left off and the visarga restored, as the 1924 print sets it (स्वभावात्तद्व्यवस्थितिः ॥ इति ।). Jivananda Vidyasagara's 1889 print (p. 6, leaf n11): agrees letter for letter. Abhyankar's 1924 edition (p. 13, darshana 1, lines 107 to 108, leaf n179) reads समस्पर्शस्तथानिलः (the air neither hot nor cold to the touch) for शीतस्पर्शस्तथानिलः; which reading is right is not settled, so the verse is `doubtful` and the base reading is kept. Madhava gives the verse with तदुक्तम् (\"so it is said\") as the materialist's answer to the question how the world can vary if no unseen merit shapes it; the prose after it names Brihaspati for the verses that follow, not for this one. Meaning compared with Cowell and Gough, 1882, p. 10."
+   }
+  }
+ },
  "scriptures/gita/bhagavad-gita/chapter-01.md": {
   "intro": [
    "47 shlokas. Sanskrit: open gita/gita dataset, cleaned and cross-checked against GRETIL (see `README.md`). English: our own one-line meanings (2026-11-15), checked against the public-domain translations of Telang (1882), Arnold (1885) and Besant (1895). Quote the Sanskrit together with its reference and its meaning."
