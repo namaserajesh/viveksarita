@@ -6,7 +6,7 @@ import { answerFor, crisisIndex, loadAsk } from './ask.js';
 import { safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { el as make } from './dom.js';
-import { choiceFlow, guideDrawer, modeSwitch } from './ask-page.js';
+import { guideDrawer, guideLabel } from './ask-page.js';
 import { takeIntent } from './intent.js';
 import { initWheel } from './wheel.js';
 import { note, readingPlace } from './site.js';
@@ -121,19 +121,17 @@ box.addEventListener('keydown', (e) => {
 });
 
 // Asking. The order lives in ask-service.js: the crisis check on the device first (such a question is never sent),
-// then the one-time choice, then the answer service or the engine here in the browser. This part draws. The answer is
+// then the answer service (or the engine here in the browser, where there is no service or the reader set it). This part draws. The answer is
 // written under the question with the thread drawn down to it, and focus moves to the answer's heading, which a screen
 // reader then reads; a streamed answer says once, through the answer's status line, when it is whole.
 const store = choiceStore();
-const modeLine = document.getElementById('ask-mode');
-const deviceSwitch = document.getElementById('ask-device');
 const privateLine = document.getElementById('ask-private');
 const privateText = document.getElementById('ask-private-text');
 const answerStatus = document.getElementById('answer-status');
-const PRIVATE = { device: privateText.textContent, ai: 'AI answers: your question is sent to Anthropic’s Claude to write the answer.' };
-
-// The switch under the box shows once a choice exists, and the line above it says where a question goes (ask-page.js).
-const syncMode = modeSwitch({ store, line: modeLine, box: deviceSwitch, text: privateText, privateLine, words: PRIVATE, win: window });
+const explicit = main.hasAttribute('data-explicit') ? 'index.html' : '';
+// The line under the box says where a question goes: the AI guide, once the probe finds the service, or this device.
+const syncLabel = guideLabel({ store, text: privateText, privateLine, deviceWords: privateText.textContent, win: window,
+  link: () => make('a', { href: root + 'about/disclaimer/' + explicit, text: 'How answers are written' }) });
 
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 const FINDING = 'Finding lines for your question.', WRITING = 'The guide is writing your answer.';
@@ -153,9 +151,8 @@ function busy(state) {
 }
 
 const quiet = (cls, ...kids) => make('p', { class: cls }, ...kids);
-const privacyLink = (text) => make('a', { href: root + 'about/privacy/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#ai', text });
 // The guide's reply so far, drawn again at every line (ask-page.js).
-const drawGuide = guideDrawer({ body: answerBody, title: answerTitle, store, present, privacy: privacyLink,
+const drawGuide = guideDrawer({ body: answerBody, title: answerTitle, present,
   leaves: () => document.dispatchEvent(new Event('leaves')), active: () => document.activeElement });
 
 const asker = makeAsker({
@@ -163,6 +160,7 @@ const asker = makeAsker({
   log: (why) => console.info('Wisdom Library: answered on this device:', why),
   ui: {
     busy,
+    service: (on) => syncLabel(on),   // before any question is sent, and when the service fails for the visit
     failed(err) {
       console.error('Wisdom Library: the Ask data did not load', err);
       read();
@@ -175,21 +173,16 @@ const asker = makeAsker({
       if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
       present(() => writeCrisis({ d: safetyData(data) }, answerBody, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
     },
-    choose(question, opts) {
-      choice.wait(question, opts);
-      present(() => { answerBody.replaceChildren(choiceCard()); return 'Answer with AI, or on this device?'; }, { moveFocus: opts.moveFocus });
-    },
     device(A, question, result, note, opts) {
       show(A, question, result, opts.moveFocus);
       if (result.crisis) return;
-      // A question from the address is never sent again on its own: one press asks the AI guide.
-      if (note === 'offer') answerBody.prepend(quiet('answer-note', 'Answered on this device. ', make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Ask the AI guide' })));
-      else if (note) answerBody.prepend(quiet('answer-note', 'Answered on this device: the AI guide could not answer just now.'));
+      // A question from the address is never sent again on its own: one press asks the guide for the full answer.
+      if (note === 'offer') answerBody.prepend(quiet('answer-note', 'A short answer, worked out on this device. ', make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Get the full answer' })));
+      else if (note) answerBody.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device.'));
     },
     lines: (A, question, lines, opts, first) => drawGuide(A, question, lines, opts, first, false),
     end(A, question, lines, opts, first) {
       if (!drawGuide(A, question, lines, opts, first, true)) return false;
-      drawGuide.told();
       document.dispatchEvent(new Event('leaves'));   // the quotes are whole: the site script marks the ones already kept
       answerStatus.textContent = 'The answer is complete.';
       return true;
@@ -197,35 +190,15 @@ const asker = makeAsker({
   },
 });
 const ask = (question, opts = {}) => asker.ask(question, { moveFocus: true, ...opts });
+// Once the page is idle, one bodiless GET asks whether the answer service is here, so the line under the box can name the
+// AI guide (ask-service.js serviceProbe, shared with a question asked meanwhile; the answer reaches the line through
+// ui.service). A question asked before then sets the line itself, before it is sent.
+(window.requestIdleCallback || ((f) => setTimeout(f, 200)))(() => asker.here());
 
-// The one-time choice, inside the answer area: two buttons and what each means. Until one is pressed nothing is sent;
-// the question waits in the choice flow and is asked the way chosen (ask-page.js).
-const choice = choiceFlow({ store, sync: syncMode, ask });
-function choiceCard() {
-  return make('div', { class: 'answer-choice' },
-    quiet('choice-what', 'With AI, your question is sent to Anthropic’s Claude to write an answer from the library’s checked lines; our own log is to '
-      + 'keep it no more than 30 days, with nothing attached that identifies you. On this device, it never leaves your browser. ', privacyLink('What is sent, and what is kept')),
-    make('div', { class: 'choice-actions' },
-      make('button', { class: 'btn', type: 'button', 'data-choose': 'ai', text: 'Answer with AI' }),
-      make('button', { class: 'btn btn-quiet', type: 'button', 'data-choose': 'device', text: 'Answer on this device' })),
-    quiet('choice-later', 'You can change this at any time with “Answer on this device” under the question box.'));
-}
 answer.addEventListener('click', (e) => {
   const ai = e.target.closest('.ask-ai[data-q]');
-  if (ai) { ask(ai.dataset.q); return; }   // asked by a press, so it may be sent
-  const b = e.target.closest('[data-choose]');
-  if (!b) return;
-  // AI chosen: the card gives way at once to the writing state, so it cannot be pressed twice while the guide begins.
-  const waiting = choice.waiting();
-  if (b.dataset.choose === 'ai' && waiting) writing(waiting);
-  choice.press(b.dataset.choose);
+  if (ai) ask(ai.dataset.q);   // asked by a press, so it may be sent
 });
-function writing(question) {
-  const said = question.length > 90 ? question.slice(0, 87).trimEnd() + '…' : question;
-  answerTitle.textContent = 'For “' + said + '”';
-  answerBody.replaceChildren(quiet('answer-note', WRITING));
-  answerTitle.focus({ preventScroll: true });   // the pressed button is gone: focus stays in the answer
-}
 
 // Writes into the answer area: `draw` fills the body and returns the heading. The heading and the starting points step
 // away and the box becomes one line holding the question; the thread is drawn from the box down the answer's parts.
@@ -334,7 +307,6 @@ answer.addEventListener('click', (e) => {
 });
 function rest() {
   asker.cancel();   // an answer still on its way is dropped (a stream is closed), and the button goes back to rest
-  choice.drop();
   clearTimeout(slow);
   button.removeAttribute('aria-busy');
   buttonName.textContent = 'Ask';
