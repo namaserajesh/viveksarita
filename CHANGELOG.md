@@ -5,6 +5,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Two pages in the About menu and the footer, published as the editors with no personal name and no brand name (the
+  editorial identity's name waits on the domain, Rajesh Namase, 2026-11-21): **Editorial standards**
+  (`about/editorial-standards/`: how texts are chosen from openly licensed or public-domain editions, copied by script
+  or read twice from a print, checked against the four status words and their tests, given our own plain meanings,
+  curated for guidance, and how hard teachings stay in their chapters under a caution label) and **Corrections**
+  (`about/corrections/`: what is corrected, the evidence a change needs, and the three places each correction is
+  recorded). The About page links both. Plan v2 Phase D, 7.1. No Organization data and no contact address yet.
 - `docs/DESIGN.md` records the address and language scheme (plan v2 7.3, items 4 and 6): English addresses stay as
   they are with no prefix; Hindi and Marathi pages later under `/hi/` and `/mr/`, with `hreflang` only where a real
   translation exists; no page per verse and none per AI answer; editorial articles at `guides/<slug>/` with a hub at

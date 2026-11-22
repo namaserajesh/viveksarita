@@ -13,8 +13,8 @@ SECTIONS = [('life/', 'Life areas'), ('scriptures/', 'Scriptures'), ('niti/', 'P
             ('wisdom-map/', 'How ideas connect')]
 MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('life/quoting-a-line/', 'Quoting a line to others'),
         ('life/kept/', 'Saved lines')]
-ABOUT = [('about/', 'About'), ('about/how-lines-are-checked/', 'How lines are checked'), ('about/sources/', 'Sources'),
-         ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
+ABOUT = [('about/', 'About'), ('about/editorial-standards/', 'Editorial standards'), ('about/how-lines-are-checked/', 'How lines are checked'),
+         ('about/sources/', 'Sources'), ('about/corrections/', 'Corrections'), ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
 # Sets the theme before the first paint, so a saved choice never flashes the other palette.
 THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');"
               "if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>")
