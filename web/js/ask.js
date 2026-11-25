@@ -77,14 +77,17 @@ export function answerFor(A, question) {
 
 // A calm elder who does not want to live many more years, bored or done, is not in danger (decided 2026-11-25).
 // The `exempt` phrases (docs/ask/lexicon.tsv) are blanked out before the crisis and abuse cues are read only when
-// the same question also shows old age (an age of 60 or more, or an `exempt-old` cue), boredom or a life lived
+// the same question also shows old age (an age of 60 or more said as an age, or an `exempt-old` cue), boredom or a life lived
 // fully (an `exempt-bored` cue), and no `exempt-unless` word at all. Anything else keeps the crisis reading exactly
 // as before, so the exemption can only ever take one calm phrasing off the crisis path, never put a question on it.
-const AGE = / (?:[6-9]\d|1[01]\d) /;
+// A number counts as an age only when it is written as one ("i am 77", "77 years old", "aged 77"); any stated age
+// under 60 blocks the exemption, so a young person's exam mark or other number never reads as old age.
+const AGE_AS = (n) => new RegExp(` (?:i am|i'm|im|aged|age|at the age of) ${n} | ${n} (?:years?|yrs?) old `);
+const AGE_OLD = AGE_AS('(?:[6-9]\\d|1[01]\\d)'), AGE_YOUNG = AGE_AS('(?:[1-5]?\\d)');
 function calmElder(A, text, q) {
   const has = (target) => A.rows.some((r) => r.target === target
     && (r.phrases.some((ph) => text.includes(ph)) || [...r.words].some((w) => q.has(w))));
-  if (!has('exempt') || has('exempt-unless') || !has('exempt-bored') || !(AGE.test(text) || has('exempt-old'))) return text;
+  if (!has('exempt') || has('exempt-unless') || !has('exempt-bored') || AGE_YOUNG.test(text) || !(AGE_OLD.test(text) || has('exempt-old'))) return text;
   return A.rows.filter((r) => r.target === 'exempt').reduce((t, r) => r.phrases.reduce((u, ph) => u.split(ph).join(' '), t), text);
 }
 const EXEMPT_ROWS = new Set(['exempt', 'exempt-old', 'exempt-bored', 'exempt-unless']);

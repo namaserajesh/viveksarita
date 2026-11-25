@@ -8,11 +8,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
   safety line instead of the helplines screen (Rajesh Namase, 2026-11-25). The phrasing is exempt only when the
-  same question shows old age (60 or more, or words such as "lived fully", "god's call"), boredom or a life lived
+  same question shows old age (60 or more said as an age, "I am 77" or "77 years old", never a bare number such as an
+  exam mark; any stated age under 60 blocks it; or words such as "lived fully", "god's call"), boredom or a life lived
   fully, and no danger word at all (burden, useless, end, tonight, medicine, die, hopeless, lonely and more);
   otherwise it stays a crisis. Lexicon rows `exempt`, `exempt-old`, `exempt-bored`, `exempt-unless`;
   `calmElder` in web/js/ask.js; the router-mode code check (`policyClass`, `calm`) and both model rule files
-  follow it. 25 new crisis phrasings (from a fresh review's attack list) and 4 ordinary ones pin it.
+  follow it. 28 new crisis phrasings (from the plan-reviewer and Codex attack lists) and 6 ordinary ones pin it.
 
 ### Added
 - Yoga Vasistha: a proposed selection of 200 candidate verses (plus 41 in reserve) from the long vulgate, in the
