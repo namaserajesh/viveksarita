@@ -83,8 +83,8 @@ def wheel_data(lib):
         elif target.startswith('s:'):
             lit = topics_of(lines(target))
         else:
-            lit = []   # a crisis or abuse phrase lights nothing
-        mark = {'crisis': 1} if target == 'crisis' else {'crisis': 1, 'abuse': 1} if target == 'abuse' else {}
+            lit = []   # a crisis, abuse or exempt cue lights nothing
+        mark = {'crisis': 1} if target == 'crisis' else {'crisis': 1, 'abuse': 1} if target == 'abuse' else {'exempt': target} if target.startswith('exempt') else {}
         if target in named:
             mark['named'] = 1   # its topics count as if their own names were typed (web/js/ask-core.js, touchedTopics)
         rows.append({'cues': row['cues'], 'topics': lit, **mark})

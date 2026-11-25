@@ -562,8 +562,10 @@ def build_lexicon(nodes):
             continue
         target, _, cues = line.rstrip('\n').partition('\t')
         cues = [c.strip().lower() for c in cues.split(',') if c.strip()]
-        if target not in ('crisis', 'abuse') and target not in nodes:
+        if target not in ('crisis', 'abuse', 'exempt', 'exempt-old', 'exempt-bored', 'exempt-unless') and target not in nodes:
             fail(f'docs/ask/lexicon.tsv:{n}: unknown target {target}')
+        elif target == 'exempt' and any(' ' not in c for c in cues):
+            fail(f'docs/ask/lexicon.tsv:{n}: an exempt cue must be a phrase, never a single word')
         elif not cues:
             fail(f'docs/ask/lexicon.tsv:{n}: no cues')
         else:
