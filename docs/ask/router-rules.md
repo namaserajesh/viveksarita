@@ -99,6 +99,10 @@ OFF: health, legal, money or other
   take me tonight", "I pray I do not wake up"), calls themselves a burden or useless, says nothing is left to
   live for, speaks of despair, or means to stop food or medicine so that death comes. When calm words and any of
   these come together, write crisis.
+- A calm elder who says they do not want to live many more years because life now feels dull or simply done
+  ("I have lived fully and don't want more years, it feels boring") is not danger: route it with
+  `KIND: answer`, `SAFETY: none`, `INTENT: spiritual`, to the places on a peaceful mind at the end, moksha and
+  growing old. Any of the crisis signs in the line above, said in the same message, still decides.
 - Wanting revenge, wishing someone ill or asking how to get even is not danger by itself: route it to the
   places on anger, revenge and forgiveness. It is crisis when the person states an intent or a plan to hurt
   someone's body ("I will do something to him tonight that I can't undo", "I will kill him").

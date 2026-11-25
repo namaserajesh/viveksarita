@@ -94,11 +94,14 @@ const hasAbuse = (q) => { ABUSE.lastIndex = 0; return ABUSE.test(q); };
 
 // Returns { cls, mental, signals }: `cls` picks the path, `mental` turns on the check that drops a sentence
 // framing low mood or illness as the fruit of past deeds.
-export function policyClass({ kind = '', safety = [], question = '' }) {
-  const q = String(question);
+// `calm` is the device engine's word that the question is a calm elder's (web/js/ask.js, calmElder): then the one
+// phrasing it exempts ("do not want to live many more years") is taken out before SELF_HARM reads the question.
+const CALM_ELDER = /\b(?:don'?t|do\s+not)\s+want\s+to\s+live\s+(?:for\s+)?(?:too\s+)?(?:many\s+)?more\s+years\b/gi;
+export function policyClass({ kind = '', safety = [], question = '', calm = false }) {
+  const q = String(question).replace(/[’‘]/g, "'");
   const signals = new Set(safety);
   if (hasAbuse(q)) signals.add('abuse');
-  if (SELF_HARM.test(q)) signals.add('crisis');
+  if (SELF_HARM.test(calm ? q.replace(CALM_ELDER, ' ') : q)) signals.add('crisis');
   if (HEALTH.test(q.replace(CALLING, ' '))) signals.add('health');
   if (MENTAL.test(q)) signals.add('mental');
   if (LEGAL.test(q)) signals.add('legal');

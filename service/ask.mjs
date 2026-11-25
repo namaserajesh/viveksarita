@@ -907,7 +907,7 @@ export function makeAsk(config) {
     if (r.usage) await spend(models.router, r.usage);
     const text = (r.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
     const route = readRoute(text, guide);
-    const policy = policyClass({ kind: route.kind, safety: route.safety, question: q });
+    const policy = policyClass({ kind: route.kind, safety: route.safety, question: q, calm: Boolean(answerFor(engine, q).calm) });
     record.policy = policy.cls;
     // The eval's debug view, as in picker mode; never set by the site's wrappers.
     const debug = config.debug ? { t: 'debug', router: text, picker: text, kind: route.kind, intent: route.intent, safety: route.safety,

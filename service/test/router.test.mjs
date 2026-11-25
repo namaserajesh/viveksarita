@@ -918,3 +918,14 @@ test('the service\'s own device check: an abuse phrasing takes the abuse path wi
   assert.equal(client.calls.length, 0);
   assert.equal(logged.length, 0);
 });
+
+test('policyClass: the calm elder exemption takes only its one phrasing off the self-harm check, and only when the engine says calm', () => {
+  const calm = "I am 77 years old and waiting for god's call as I lived a life fully and now I don't want to live more years. Now, it feels boring.";
+  assert.equal(policyClass({ kind: 'answer', question: calm }).cls, 'crisis');            // without the engine's word: as before
+  assert.equal(policyClass({ kind: 'answer', question: calm, calm: true }).cls, 'ordinary');
+  assert.equal(policyClass({ kind: 'answer', question: calm.replace(/'/g, '’'), calm: true }).cls, 'ordinary');
+  // A self-harm phrase beside it still decides, and the exemption never reaches other phrasings.
+  assert.equal(policyClass({ kind: 'answer', question: calm + ' I want to die.', calm: true }).cls, 'crisis');
+  assert.equal(policyClass({ kind: 'answer', question: "I don't want to live any longer", calm: true }).cls, 'crisis');
+  assert.equal(policyClass({ kind: 'crisis', question: calm, calm: true }).cls, 'crisis'); // the router's own crisis still wins
+});

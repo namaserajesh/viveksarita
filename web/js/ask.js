@@ -45,7 +45,7 @@ export function loadAsk(root) {
 // the lexicon's cues with the crisis and abuse rows marked; `sits`, the situations' map labels), so a crisis phrase
 // is found on the device before anything is fetched: answerFor(crisisIndex(rows, sits), question).crisis.
 export function crisisIndex(rows, sits) {
-  return indexAsk({ lex: rows.map((r) => ({ target: r.abuse ? 'abuse' : r.crisis ? 'crisis' : '', cues: r.cues })),
+  return indexAsk({ lex: rows.map((r) => ({ target: r.abuse ? 'abuse' : r.crisis ? 'crisis' : r.exempt || '', cues: r.cues })),
     s: sits.map((l) => ({ i: '', l, th: '', b: [], o: [] })), k: [], th: {}, v: [] });
 }
 
@@ -75,13 +75,34 @@ export function answerFor(A, question) {
   return plain.lines.length ? plain : { ...again, read };
 }
 
-// Routes cleaned text: { crisis, abuse? } or { lines: [{ v, from, kind }], themes, ideas, situations }.
+// A calm elder who does not want to live many more years, bored or done, is not in danger (decided 2026-11-25).
+// The `exempt` phrases (docs/ask/lexicon.tsv) are blanked out before the crisis and abuse cues are read only when
+// the same question also shows old age (an age of 60 or more said as an age, or an `exempt-old` cue), boredom or a life lived
+// fully (an `exempt-bored` cue), and no `exempt-unless` word at all. Anything else keeps the crisis reading exactly
+// as before, so the exemption can only ever take one calm phrasing off the crisis path, never put a question on it.
+// A number counts as an age only when it is written as one ("i am 77", "77 years old", "aged 77"); any stated age
+// under 60 blocks the exemption, so a young person's exam mark or other number never reads as old age.
+const AGE_AS = (n) => new RegExp(` (?:i am|i'm|im|aged|age|at the age of) ${n} | ${n} (?:years?|yrs?) old `);
+const AGE_OLD = AGE_AS('(?:[6-9]\\d|1[01]\\d)'), AGE_YOUNG = AGE_AS('(?:[1-5]?\\d)');
+function calmElder(A, text, q) {
+  const has = (target) => A.rows.some((r) => r.target === target
+    && (r.phrases.some((ph) => text.includes(ph)) || [...r.words].some((w) => q.has(w))));
+  if (!has('exempt') || has('exempt-unless') || !has('exempt-bored') || AGE_YOUNG.test(text) || !(AGE_OLD.test(text) || has('exempt-old'))) return text;
+  return A.rows.filter((r) => r.target === 'exempt').reduce((t, r) => r.phrases.reduce((u, ph) => u.split(ph).join(' '), t), text);
+}
+const EXEMPT_ROWS = new Set(['exempt', 'exempt-old', 'exempt-bored', 'exempt-unless']);
+
+// Routes cleaned text: { crisis, abuse? } or { lines: [{ v, from, kind }], themes, ideas, situations, calm? }.
 function route(A, text) {
   const q = stems(text);
+  const safe = calmElder(A, text, q);
+  const qs = safe === text ? q : stems(safe);
   const lex = new Map();
   for (const r of A.rows) {
-    let sc = r.phrases.filter((ph) => text.includes(ph)).length * 2;
-    for (const w of r.words) if (q.has(w)) sc += 1;
+    if (EXEMPT_ROWS.has(r.target)) continue;
+    const hot = r.target === 'crisis' || r.target === 'abuse', t = hot ? safe : text, qq = hot ? qs : q;
+    let sc = r.phrases.filter((ph) => t.includes(ph)).length * 2;
+    for (const w of r.words) if (qq.has(w)) sc += 1;
     if (sc) lex.set(r.target, sc);
   }
   if (lex.has('crisis')) return { crisis: true };   // a risk of self-harm outranks abuse
@@ -121,5 +142,7 @@ function route(A, text) {
   for (const r of ranked) { if (lines.length < 3 && !used.has(r.from.i)) { lines.push(r); used.add(r.from.i); } }
   for (const r of ranked) { if (lines.length >= 9) break; if (!lines.includes(r)) lines.push(r); }
   const themes = [...lex].filter(([t]) => t.startsWith('th:')).sort((a, b) => b[1] - a[1]).map(([t]) => ({ i: t, ...A.d.th[t] }));
-  return { lines, themes, ideas: ideas.map(([t]) => A.topics.get(t)), situations: sitScores.slice(0, 3).map(([s]) => s.n) };
+  const out = { lines, themes, ideas: ideas.map(([t]) => A.topics.get(t)), situations: sitScores.slice(0, 3).map(([s]) => s.n) };
+  if (safe !== text) out.calm = true;   // the calm elder's phrasing was read as not a crisis (calmElder)
+  return out;
 }
