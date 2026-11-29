@@ -4,6 +4,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Yoga Vasistha: 190 verses of the 200-verse selection stored (books 1 to 6), each read from the page image of the
+  Nirnaya Sagar print (1937 Part I for books 1 to 5, 1911 Part II for book 6) and compared with Sanskrit Wikisource:
+  189 witness-checked, 1 doubtful; 10 dropped where the Sanskrit does not say what the selection's gist said. Our own
+  meanings; caution lines carried over from the selection notes. Edition record lists the 108 Wikisource revisions.
+
 ### Changed
 - Yoga Vasistha: book 6 verses are numbered in four parts, 6.1.S.V (first half) and 6.2.S.V (second half),
   matching the 1911 print's two sarga series and Wikisource's own markers; the 75 selection and reserve rows are

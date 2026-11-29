@@ -75,7 +75,7 @@ read twice from the base prints (see Sources and rights) before it is stored. Th
 
 **How it was chosen.** The candidates were picked by reading Vihari Lala Mitra's public-domain English (vols. 1 to 4,
 1891 to 1899, the archive.org full-text files of `rbanms.1602.yogavasishthamah0000viha`, `dli.bengal.10689.7196`,
-`yoga-vasistha-maharamayana-vol-3` and `in.ernet.dli.2015.96046`) in five passes: book 2 sargas 1 to 20 in full,
+`yoga-vasishtha-maharamayana-vol-3` and `in.ernet.dli.2015.96046`) in five passes: book 2 sargas 1 to 20 in full,
 and the teaching passages of books 1 and 3, books 4 and 5, and each half of book 6. The picks are our own judgment;
 no modern anthology or list was consulted. A verse was taken when a modern reader can use it alone, without the story
 around it, on one of the situations the map answers: effort versus fate, a restless mind, desire and contentment,
@@ -86,7 +86,7 @@ pick, or a pick needs care, the Note says so. Book 1 chapters 18 (the body) and 
 
 **Counts.** Book 1 (Vairagya) 14, book 2 (Mumukshu) 46, book 3 (Utpatti) 20, book 4 (Sthiti) 12, book 5 (Upasama) 46,
 book 6 (Nirvana) 62: 34 from the first half and 28 from the second. Total 200. A reserve of 41 further candidates
-is listed after the table.
+is listed after the table. **Read 2026-11-29:** 190 of the candidates stored, 10 dropped at the print reading (see Verification).
 
 **Numbering.** Book.sarga.verse of the vulgate, read from Mitra, whose chapters and verse numbers follow it. The
 vulgate numbers the sargas of book 6's two halves separately, so a book 6 verse has four parts: `6.1.S.V` for the
@@ -363,7 +363,7 @@ the best places to look if more candidates are wanted.
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | Sanskrit Wikisource, fetched 2026-11-16: योगवासिष्ठः/प्रकरणम् २ (मुमुक्षुव्यवहारप्रकरणम्)/सर्गः ०६ (rev. 108349), सर्गः ०८ (rev. 108351), सर्गः ०९ (rev. 114402) | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution. The Wikisource index page says books 1 to 5 came from unproofread scan text, so every stored word was compared with the print |
+| Base text | Sanskrit Wikisource, fetched 2026-11-16: योगवासिष्ठः/प्रकरणम् २ (मुमुक्षुव्यवहारप्रकरणम्)/सर्गः ०६ (rev. 108349), सर्गः ०८ (rev. 108351), सर्गः ०९ (rev. 114402); for the 2026-11-29 selection, the sarga pages of books 1 to 6, 108 revisions in all, listed in `docs/editions.json` (`sa-wikisource-yoga-vasistha`) and on each verse's Check line | CC BY-SA 4.0 (Wikimedia text license); stored with this attribution. The Wikisource index page says books 1 to 5 came from unproofread scan text, so every stored word was compared with the print |
 | Vulgate print | *The Yogavasistha of Valmiki*, Part I, ed. Vasudeva Laxmana Sharma Pansikar: a modern Motilal Banarsidass reprint (the title page's imprint: Delhi, Varanasi, Patna) of the Nirnaya Sagar Press edition, which the 2026-11-22 source audit found to reproduce the 1937 third edition with its preface; archive.org `TheYogaVasisthaOfValmikiINirnayaSagarPress` (the item's name says Nirnaya Sagar; earlier notes here took it for the Nirnaya Sagar print itself), scan text; page image of printed p. 86 (leaf n105) read for 2.6.35 and its commentary | Read once to compare; nothing copied beyond what the base already holds |
 | Moksopaya critical edition | GRETIL `sa_mokSopAya` (Slaje, Krause-Stinner and others, *Anonymus Casmiriensis: Mokṣopāya*, Historisch-kritische Gesamtausgabe 1, Wiesbaden 2011, for book 2) | CC BY-NC-SA 4.0; read to compare and for its numbers, never stored |
 | Meaning witnesses (public domain) | Vihari Lala Mitra, *The Yoga-Vasishtha Maharamayana of Valmiki*, vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha` (chapters and verses follow the vulgate numbers) | Used to check that our meanings match; none of its wording copied |
@@ -374,17 +374,28 @@ the best places to look if more candidates are wanted.
 | Status | Count |
 |---|---|
 | print-checked | 0 |
-| witness-checked | 5 |
+| witness-checked | 194 |
 | single-source | 0 |
-| doubtful | 0 |
+| doubtful | 1 |
 
-No verse is print-checked: the print was read once, in its scan text, which garbles letters but shows the words and the
-verse numbers. Every verse agrees with the vulgate print under the same number. The Moksopaya readings are a different
-recension: where they differ they are recorded on the Check line and the vulgate reading is kept (the
-`scriptures/README.md` test for `witness-checked` allows a recorded variant of another recension). For 2.6.35 the
-first half has no Moksopaya counterpart, so its only witness is the vulgate print.
+The five passages of 2026-11-16 (`mumukshu-2-6-9.md`) were compared with the Pansikar reprint's scan text and the
+Moksopaya; see their Check lines. The 190 selection verses of 2026-11-29 (`vairagya-1.md`, `mumukshu-2.md`,
+`utpatti-3.md`, `sthiti-4.md`, `upasama-5.md`, `nirvana-6-1.md`, `nirvana-6-2.md`) were each read once from the page
+image of the base print (books 1 to 5: the 1937 Nirnaya Sagar Part I; book 6: the 1911 Part II), the scan text serving
+only to find the page, and compared with the Sanskrit Wikisource page of the sarga. Where the two differ the print's
+reading is stored and the Wikisource reading recorded on the Check line. One reading of the print is not two, so none
+is `print-checked`; a second, independent read of the page images would raise them. The one `doubtful` verse is
+6.1.120.20, where the print has दुखदः and Wikisource and the meter want दुःखदः.
 
-`tools/check_meter.py` flags none of the five verses: each line has 16 syllables (anustubh).
+Dropped at the print reading (10), because the Sanskrit under the number does not say what the selection's gist (taken
+from Mitra's English) says: 1.22.11 (the gist is 1.22.12), 2.5.6 ("tomorrow" is Mitra's; the words say the present
+effort wins quickly), 3.22.30 (the verse says the reverse of the gist), 5.18.10 (the peace-keeping clause is Mitra's),
+5.18.60 (the gist's verse is the print's 5.18.61), 5.20.39 (close to the reverse; the gist's idea is 5.20.40),
+5.66.32 (a lament for the body, not praise of it), 6.1.93.51 (one paradox, not two contrasting souls), 6.1.104.43
+(Mitra's free paraphrase) and 6.2.2.36 (half a sentence that ends in verse 37). Candidates to read in their place:
+1.22.12, 5.18.61, 5.20.40 and 5.18.9.
+
+`tools/check_meter.py` flags none of the stored verses.
 
 ## Corrections log
 
@@ -392,7 +403,7 @@ None: every stored word is as on the base pages.
 
 ## Not yet done
 
-Nothing for these five passages.
-
-The curated selection: each of the 200 kept verses is read twice from the base prints before it is stored; one that
-does not check out is dropped. Book 6 is numbered 6.1.S.V and 6.2.S.V (see Numbering above).
+- A second, independent read of the page images for the 190 selection verses, which would make them `print-checked`.
+- Mitra's English was compared verse by verse for most selection verses; the Check line says where it was not.
+- The four replacement candidates named under Verification, if wanted.
+- Concept tags for the selection verses (a later append pass).
