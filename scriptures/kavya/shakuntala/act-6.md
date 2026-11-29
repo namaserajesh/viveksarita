@@ -12,6 +12,6 @@
 
 EN (ours): Day after day one cannot even know one's own slips made through carelessness; who then has the power to know fully which of the people goes by which road?
 
-Status: witness-checked  
-Check: base 1922 Nirnaya Sagar print, printed p. 224 (scan leaf n235), page image read once on 2026-11-29; GRETIL KSak_6.26 (Kale 6.26): agrees, apart from a slip in the e-text (ke for केन) and its word division. The negative of line b carries into line d, as Raghavabhatta's gloss on the same page says (शक्तिर्नास्तीति संबन्धः); our meaning follows it. No English translation consulted.
+Status: print-checked  
+Check: base 1922 Nirnaya Sagar print, printed p. 224 (scan leaf n235), page image read once on 2026-11-29; GRETIL KSak_6.26 (Kale 6.26): agrees, apart from a slip in the e-text (ke for केन) and its word division. The negative of line b carries into line d, as Raghavabhatta's gloss on the same page says (शक्तिर्नास्तीति संबन्धः); our meaning follows it. No English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

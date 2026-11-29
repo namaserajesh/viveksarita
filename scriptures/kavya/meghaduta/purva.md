@@ -12,8 +12,8 @@
 
 EN (ours): I know you are born of the famous line of the Pushkara and Avartaka clouds, Indra's chief minister, able to take any form; so I, cut off from my dear one by fate, come to you with a request. Better a request refused by someone of worth than one granted by someone low.
 
-Status: witness-checked  
-Check: base Nandargikar 1894, printed p. 6 (archive.org leaf n105), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 1.6 and GRETIL Meghaduta KMgD_6 agree. The print's footnote records पुष्कलावर्तकानाम् (for पुष्करावर्तकानाम्) and वंध्या (for मोघा) in some of its manuscripts; base reading kept. Quote the last line alone, from याच्ञा मोघा.
+Status: print-checked  
+Check: base Nandargikar 1894, printed p. 6 (archive.org leaf n105), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 1.6 and GRETIL Meghaduta KMgD_6 agree. The print's footnote records पुष्कलावर्तकानाम् (for पुष्करावर्तकानाम्) and वंध्या (for मोघा) in some of its manuscripts; base reading kept. Quote the last line alone, from याच्ञा मोघा. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 1.20
@@ -24,6 +24,6 @@ Guide: yes
 
 EN (ours): Once you have poured out your rain, take up her water, scented by the ichor of wild elephants and slowed by thickets of rose-apple trees, and move on; with substance inside you, cloud, the wind cannot toss you about. Whatever is empty is light; fullness gives weight.
 
-Status: witness-checked  
-Check: base Nandargikar 1894, printed p. 16 (archive.org leaf n111), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 1.20 and GRETIL Meghaduta KMgD_20 agree. The print's footnote records what appears to be तीक्ष्णैः (for तिक्तैः) and जम्बूखण्ड° (for जम्बूकुञ्ज°) in some of its manuscripts; base reading kept. "Her" is the river Narmada (the Reva), named in the verse before. Quote the last line alone, from रिक्तः सर्वो.
+Status: print-checked  
+Check: base Nandargikar 1894, printed p. 16 (archive.org leaf n111), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 1.20 and GRETIL Meghaduta KMgD_20 agree. The print's footnote records what appears to be तीक्ष्णैः (for तिक्तैः) and जम्बूखण्ड° (for जम्बूकुञ्ज°) in some of its manuscripts; base reading kept. "Her" is the river Narmada (the Reva), named in the verse before. Quote the last line alone, from रिक्तः सर्वो. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

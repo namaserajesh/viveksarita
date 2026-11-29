@@ -10,9 +10,9 @@
 
 EN (ours): What he said was never false, and what he gave he never took back; the one rule he broke was in uprooting enemies and then setting them up again.
 
-Status: witness-checked  
+Status: print-checked  
 Edition: pandit-raghuvamsa-1874  
-Check: base Pandit's 1874 print, printed p. 507 (scan leaf 191), page image read once on 2026-11-29; GRETIL Ragh_17.42: agrees (so 'bhūd, the print without avagraha). The second line is a play on words: he "broke his vow" only in restoring defeated kings. The first line stands alone. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Check: base Pandit's 1874 print, printed p. 507 (scan leaf 191), page image read once on 2026-11-29; GRETIL Ragh_17.42: agrees (so 'bhūd, the print without avagraha). The second line is a play on words: he "broke his vow" only in restoring defeated kings. The first line stands alone. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 
 ## 17.43
 वयोरूपविभूतीनामेकैकं मदकारणम् ।  
@@ -20,9 +20,9 @@ Check: base Pandit's 1874 print, printed p. 507 (scan leaf 191), page image read
 
 EN (ours): Youth, good looks and wealth: each one alone can make a person proud. He had all three, yet his mind did not swell.
 
-Status: witness-checked  
+Status: print-checked  
 Edition: pandit-raghuvamsa-1874  
-Check: base Pandit's 1874 print, line a at the foot of printed p. 507 (scan leaf 191), line b at the head of p. 508 (scan leaf 192), page images read once on 2026-11-29; GRETIL Ragh_17.43: agrees. In the scan the vowel sign under भ in विभूतीनाम् is broken; the letter is read as भू with the witness. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Check: base Pandit's 1874 print, line a at the foot of printed p. 507 (scan leaf 191), line b at the head of p. 508 (scan leaf 192), page images read once on 2026-11-29; GRETIL Ragh_17.43: agrees. In the scan the vowel sign under भ in विभूतीनाम् is broken; the letter is read as भू with the witness. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 17.45
@@ -31,9 +31,9 @@ Guide: yes
 
 EN (ours): Outer enemies come and go and are far away, so he first conquered the six enemies within, which are always present.
 
-Status: witness-checked  
+Status: print-checked  
 Edition: pandit-raghuvamsa-1874  
-Check: base Pandit's 1874 print, printed p. 508 (scan leaf 192), page image read once on 2026-11-29; GRETIL Ragh_17.45: agrees (so 'bhyantarān, the print without avagraha). The six inner enemies are, in the usual list, desire, anger, greed, delusion, pride and envy. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Check: base Pandit's 1874 print, printed p. 508 (scan leaf 192), page image read once on 2026-11-29; GRETIL Ragh_17.45: agrees (so 'bhyantarān, the print without avagraha). The six inner enemies are, in the usual list, desire, anger, greed, delusion, pride and envy. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 17.47
@@ -42,9 +42,9 @@ Guide: yes
 
 EN (ours): Strategy alone is timidity, and courage alone is how a wild beast behaves; so he sought success through the two together.
 
-Status: witness-checked  
+Status: print-checked  
 Edition: pandit-raghuvamsa-1874  
-Check: base Pandit's 1874 print, printed p. 508 (scan leaf 192), page image read once on 2026-11-29; GRETIL Ragh_17.47: agrees. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Check: base Pandit's 1874 print, printed p. 508 (scan leaf 192), page image read once on 2026-11-29; GRETIL Ragh_17.47: agrees. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 17.57
@@ -53,9 +53,9 @@ Guide: yes
 
 EN (ours): He did not let wealth or pleasure crowd out duty, nor duty crowd them out, nor pleasure override wealth, nor wealth override pleasure: he gave the three their equal due.
 
-Status: witness-checked  
+Status: print-checked  
 Edition: pandit-raghuvamsa-1874  
-Check: base Pandit's 1874 print, printed p. 512 (scan leaf 196), page image read once on 2026-11-29; GRETIL Ragh_17.57: agrees (so 'rthena, the print without avagraha). The page is heavily inked and the first letter of line b is clipped; every letter agrees with the witness. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Check: base Pandit's 1874 print, printed p. 512 (scan leaf 196), page image read once on 2026-11-29; GRETIL Ragh_17.57: agrees (so 'rthena, the print without avagraha). The page is heavily inked and the first letter of line b is clipped; every letter agrees with the witness. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 17.73
@@ -64,7 +64,7 @@ Guide: yes
 
 EN (ours): Though he did only what deserved praise, he was embarrassed to be praised; even so, his fame grew, though he disliked those who sang it.
 
-Status: witness-checked  
+Status: print-checked  
 Edition: pandit-raghuvamsa-1874  
-Check: base Pandit's 1874 print, printed p. 516 (scan leaf 200), page image read once on 2026-11-29; GRETIL Ragh_17.73: agrees apart from a slip in the e-text (tatkāridveṣino for तत्कारिद्वेषिणो). Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Check: base Pandit's 1874 print, printed p. 516 (scan leaf 200), page image read once on 2026-11-29; GRETIL Ragh_17.73: agrees apart from a slip in the e-text (tatkāridveṣino for तत्कारिद्वेषिणो). Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

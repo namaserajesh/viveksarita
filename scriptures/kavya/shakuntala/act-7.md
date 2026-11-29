@@ -12,6 +12,6 @@
 
 EN (ours): When those given a task succeed even in great undertakings, know that the credit belongs to the esteem of the masters who chose them: could Aruna, the dawn, break the darkness if the thousand-rayed sun had not placed him at the front of his chariot?
 
-Status: witness-checked  
-Check: base 1922 Nirnaya Sagar print, printed pp. 232 to 233 (scan leaves n243 to n244), page images read once on 2026-11-29; GRETIL KSak_7.4 (Kale 7.4): agrees, apart from word division (the print spaces संभावना गुणम्, which the e-text joins as saṃbhāvanāguṇam and Raghavabhatta's gloss reads as one phrase, "the virtue of the masters' esteem"; the print joins किंवाभविष्यद्, the e-text writes kiṃ vābhaviṣyad). Meaning written from the Sanskrit and that gloss; no English translation consulted.
+Status: print-checked  
+Check: base 1922 Nirnaya Sagar print, printed pp. 232 to 233 (scan leaves n243 to n244), page images read once on 2026-11-29; GRETIL KSak_7.4 (Kale 7.4): agrees, apart from word division (the print spaces संभावना गुणम्, which the e-text joins as saṃbhāvanāguṇam and Raghavabhatta's gloss reads as one phrase, "the virtue of the masters' esteem"; the print joins किंवाभविष्यद्, the e-text writes kiṃ vābhaviṣyad). Meaning written from the Sanskrit and that gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

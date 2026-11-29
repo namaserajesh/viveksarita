@@ -78,19 +78,20 @@ the commentary printed in the base volume.
 
 | Status | Count |
 |---|---|
-| print-checked | 0 |
-| witness-checked | 14 |
+| print-checked | 13 |
+| witness-checked | 1 |
 | single-source | 0 |
 | doubtful | 0 |
 
-Each verse was transcribed from the base print's page image by one reader and compared with a second witness
-(`witness-checked`). A second, blind read of the page images (2026-11-29) raises a verse to `print-checked` where the
-two reads agree letter for letter.
+Each verse was transcribed from the base print's page image by one reader and compared with a second witness, then
+read again from the same page image by a second reader who saw only the verse number and the leaf (2026-11-29). A
+verse is `print-checked` where the two reads agree letter for letter; a `witness-checked` verse is a corrected
+misprint, or a mark the two reads took differently that a third look at the page settled (its Check line says which).
 
 ## Corrections log
 
 - **5.7:** the print's पादापस्तीव्रमुष्णं breaks the meter; corrected to पादपस्तीव्रमुष्णं from the 1891 page image, the commentary (पादपो वृक्षः) and the witness; logged on the Check line.
-- **2.7:** the print reads तपोवनेषु, the witness tapodhaneṣu; the 1891 page agrees with the print, though Raghavabhatta's gloss explains tapodhana. Kept, and left for the second read.
+- **2.7:** the print reads तपोवनेषु, the witness tapodhaneṣu; the 1891 page agrees with the print, though Raghavabhatta's gloss explains tapodhana. Kept; the blind second read of the page agrees with तपोवनेषु.
 - **4.5, 5.2, 5.6:** the witness differs (कथं नु; पर्युत्सुको भवति; वृत्तिरेव, यथा श्रमाय); the 1891 print sides with the base each time.
 
 ## Not yet done

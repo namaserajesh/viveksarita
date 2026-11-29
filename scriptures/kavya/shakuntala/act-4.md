@@ -12,8 +12,8 @@
 
 EN (ours): "Shakuntala goes today": at the thought my heart is gripped with sorrow, my voice is thick with tears held back, my eyes are dull with worry. If affection shakes even me, a forest dweller, like this, how must householders suffer at the fresh pain of parting from a daughter?
 
-Status: witness-checked  
-Check: base 1922 Nirnaya Sagar print, printed p. 132 (scan leaf n143), page image read once on 2026-11-29; a handwritten circled numeral in the margin is not part of the print. GRETIL KSak_4.6 (Kale 4.6): differs, base reading kept: line d: base कथं न | witness kathaṃ nu. The 1891 Nirnaya Sagar print (archive.org `b30094616`, scan leaf n147, its scan text only) also reads कथं न. Meaning written from the Sanskrit and Raghavabhatta's gloss on the same page; no English translation consulted.
+Status: print-checked  
+Check: base 1922 Nirnaya Sagar print, printed p. 132 (scan leaf n143), page image read once on 2026-11-29; a handwritten circled numeral in the margin is not part of the print. GRETIL KSak_4.6 (Kale 4.6): differs, base reading kept: line d: base कथं न | witness kathaṃ nu. The 1891 Nirnaya Sagar print (archive.org `b30094616`, scan leaf n147, its scan text only) also reads कथं न. Meaning written from the Sanskrit and Raghavabhatta's gloss on the same page; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 4.17
@@ -24,7 +24,7 @@ Guide: yes
 
 EN (ours): Serve your elders; treat your fellow wives as dear friends; even if your husband wrongs you, do not turn against him in anger; be generous to those who serve you and not proud in good fortune. That is how young women become mistress of the house; those who go the other way are a grief to the family.
 
-Status: witness-checked  
-Check: base 1922 Nirnaya Sagar print, printed p. 143 (scan leaf n154), page image read once on 2026-11-29; a handwritten numeral in the margin is not part of the print. GRETIL KSak_4.18 (Kale 4.18): agrees, apart from the e-text's word division (bhartṛviprakṛtā api). Kanva's counsel to Shakuntala as she leaves for her husband's house. Meaning written from the Sanskrit and Raghavabhatta's gloss on the same page; no English translation consulted.
+Status: print-checked  
+Check: base 1922 Nirnaya Sagar print, printed p. 143 (scan leaf n154), page image read once on 2026-11-29; a handwritten numeral in the margin is not part of the print. GRETIL KSak_4.18 (Kale 4.18): agrees, apart from the e-text's word division (bhartṛviprakṛtā api). Kanva's counsel to Shakuntala as she leaves for her husband's house. Meaning written from the Sanskrit and Raghavabhatta's gloss on the same page; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 
 **Do not use in groups:** advice to a bride of its age: it tells a wife to bear her husband's wrongs without protest and to accept co-wives, and it calls wives who do otherwise an affliction on the family. Never offer it as advice on marriage. Its general points (respect for elders, kindness to those who work for you, no pride in good fortune) are better taken from other lines in the library.

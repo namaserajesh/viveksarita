@@ -12,6 +12,6 @@
 
 EN (ours): In groves of penance where calm prevails there is a hidden power that burns: like sunstones, cool to the touch, they throw out fire when another's heat overpowers them.
 
-Status: witness-checked  
-Check: base 1922 Nirnaya Sagar print, printed pp. 67 to 68 (scan leaves n78 to n79), page images read once on 2026-11-29; GRETIL KSak_2.7 (Kale 2.7): differs, base reading kept: line a: base तपोवनेषु | witness तपोधनेषु; line c: base स्पर्शानुकूला इव | witness sparśānukūleva; the e-text's dātātmakam is a slip for दाहात्मकम्. The 1891 Nirnaya Sagar print (archive.org `b30094616`, printed p. 67, scan leaf n82, page image read once) also reads तपोवनेषु, but Raghavabhatta's gloss in both prints explains the word as तप एव धनं येषां (those whose wealth is penance), that is, the witness's तपोधनेषु. Meaning written from the Sanskrit and that gloss; no English translation consulted.
+Status: print-checked  
+Check: base 1922 Nirnaya Sagar print, printed pp. 67 to 68 (scan leaves n78 to n79), page images read once on 2026-11-29; GRETIL KSak_2.7 (Kale 2.7): differs, base reading kept: line a: base तपोवनेषु | witness तपोधनेषु; line c: base स्पर्शानुकूला इव | witness sparśānukūleva; the e-text's dātātmakam is a slip for दाहात्मकम्. The 1891 Nirnaya Sagar print (archive.org `b30094616`, printed p. 67, scan leaf n82, page image read once) also reads तपोवनेषु, but Raghavabhatta's gloss in both prints explains the word as तप एव धनं येषां (those whose wealth is penance), that is, the witness's तपोधनेषु. Meaning written from the Sanskrit and that gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

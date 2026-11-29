@@ -10,8 +10,8 @@
 
 EN (ours): You too serve a master and know this, for you take great pains over your pine tree: no one can stand before the one who gave him a charge after letting that charge be destroyed while he himself came away unharmed.
 
-Status: witness-checked  
-Check: base Kale's 1922 print, printed p. 43 (scan leaf 96), page image read once on 2026-11-29; GRETIL Ragh_2.56: agrees. The lion guards a deodar tree for Shiva; the second line stands alone as a rule of trust. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Status: print-checked  
+Check: base Kale's 1922 print, printed p. 43 (scan leaf 96), page image read once on 2026-11-29; GRETIL Ragh_2.56: agrees. The lion guards a deodar tree for Shiva; the second line stands alone as a rule of trust. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 
 ## 2.57
 किमप्यहिंस्यस्तव चेन्मतोऽहं यशःशरीरे भव मे दयालुः ।  
@@ -19,8 +19,8 @@ Check: base Kale's 1922 print, printed p. 43 (scan leaf 96), page image read onc
 
 EN (ours): If you think I should not be harmed, be kind to the body of my good name; people like me set no store by bodies of flesh, which are bound to perish.
 
-Status: witness-checked  
-Check: base Kale's 1922 print, printed p. 43 (scan leaf 96), page image read once on 2026-11-29; GRETIL Ragh_2.57: agrees apart from a slip in the e-text (ekāntavidhaṃsiṣu for एकान्तविध्वंसिषु); the print is kept. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Status: print-checked  
+Check: base Kale's 1922 print, printed p. 43 (scan leaf 96), page image read once on 2026-11-29; GRETIL Ragh_2.57: agrees apart from a slip in the e-text (ekāntavidhaṃsiṣu for एकान्तविध्वंसिषु); the print is kept. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 
 ## 2.58
 संबन्धमाभाषणपूर्वमाहुर्वृत्तः स नौ संगतयोर्वनान्ते ।  
@@ -28,6 +28,6 @@ Check: base Kale's 1922 print, printed p. 43 (scan leaf 96), page image read onc
 
 EN (ours): They say a bond begins with conversation, and we two, meeting in this forest, have formed one; so, servant of Shiva, you should not turn down the request of one now bound to you.
 
-Status: witness-checked  
-Check: base Kale's 1922 print, printed p. 44 (scan leaf 97), page image read once on 2026-11-29; GRETIL Ragh_2.58: agrees. The first quarter (संबन्धमाभाषणपूर्वमाहुः) stands alone; the rest is addressed to the lion. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted.
+Status: print-checked  
+Check: base Kale's 1922 print, printed p. 44 (scan leaf 97), page image read once on 2026-11-29; GRETIL Ragh_2.58: agrees. The first quarter (संबन्धमाभाषणपूर्वमाहुः) stands alone; the rest is addressed to the lion. Meaning written from the Sanskrit and Mallinatha's gloss; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

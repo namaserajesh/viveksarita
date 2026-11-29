@@ -12,8 +12,8 @@
 
 EN (ours): Turning many thoughts over, I hold myself up by my own strength; so you too, dear one, must not give way to fear. Who has ever met with nothing but happiness, or nothing but sorrow? Our state goes down and comes up again, like the rim of a turning wheel.
 
-Status: witness-checked  
-Check: base Nandargikar 1894, printed p. 94 (archive.org leaf n189), page image read once on 2026-11-29. Witnesses: GRETIL Meghaduta (Kale) 2.49 and GRETIL Meghaduta KMgD_106 read नन्वात्मानं for नत्वात्मानं and कस्यात्यन्तं for कस्यैकान्तं; the plain file also reads आत्मना नावलम्बे for आत्मनैवावलम्बे and सुतरां for नितरां (the Kale file agrees with the print in both). Recorded variants of other manuscripts, base reading kept: the print's own footnote lists नन्वात्मानं (ननु), आत्मना नावलम्बे, सुतरां, कस्यात्यन्तं and उपगतं among its manuscripts' readings. The last two lines agree with both witnesses apart from कस्यैकान्तं. Quote the second half, from कस्यैकान्तं.
+Status: print-checked  
+Check: base Nandargikar 1894, printed p. 94 (archive.org leaf n189), page image read once on 2026-11-29. Witnesses: GRETIL Meghaduta (Kale) 2.49 and GRETIL Meghaduta KMgD_106 read नन्वात्मानं for नत्वात्मानं and कस्यात्यन्तं for कस्यैकान्तं; the plain file also reads आत्मना नावलम्बे for आत्मनैवावलम्बे and सुतरां for नितरां (the Kale file agrees with the print in both). Recorded variants of other manuscripts, base reading kept: the print's own footnote lists नन्वात्मानं (ननु), आत्मना नावलम्बे, सुतरां, कस्यात्यन्तं and उपगतं among its manuscripts' readings. The last two lines agree with both witnesses apart from कस्यैकान्तं. Quote the second half, from कस्यैकान्तं. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 2.51
@@ -24,8 +24,8 @@ Guide: yes
 
 EN (ours): Know from this token that I am well, and do not let gossip make you doubt me, dark-eyed one. People say love somehow wastes away in separation; in truth, kept from what it longs for, its feeling deepens and it grows into a store of love.
 
-Status: witness-checked  
-Check: base Nandargikar 1894, printed p. 97 (archive.org leaf n192), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 2.52 agrees; GRETIL Meghaduta KMgD_109 reads ह्रासिनस्ते ह्यभोगाद् for ध्वंसिनस्ते त्वभोगाद्, a recorded variant (the print's footnote lists ह्रासिनस्ते and similar readings among its manuscripts); base reading kept. Quote the second half, from स्नेहानाहुः.
+Status: print-checked  
+Check: base Nandargikar 1894, printed p. 97 (archive.org leaf n192), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 2.52 agrees; GRETIL Meghaduta KMgD_109 reads ह्रासिनस्ते ह्यभोगाद् for ध्वंसिनस्ते त्वभोगाद्, a recorded variant (the print's footnote lists ह्रासिनस्ते and similar readings among its manuscripts); base reading kept. Quote the second half, from स्नेहानाहुः. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 2.53
@@ -36,6 +36,6 @@ Guide: yes
 
 EN (ours): Gentle friend, have you taken on this kind office for me? I do not read your silence as a refusal: you give the chataka birds water when they ask, without a word. Among good people, the answer to a request is simply doing what was asked.
 
-Status: witness-checked  
-Check: base Nandargikar 1894, printed p. 99 (archive.org leaf n194), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 2.54 and GRETIL Meghaduta KMgD_110 agree (कच् चित् split in one file, a spelling convention). The print's footnote lists other manuscript readings for प्रत्यादेशात्, धीरतां, कल्पयामि and याचितः; base reading kept. Quote the last line alone, from प्रत्युक्तं हि.
+Status: print-checked  
+Check: base Nandargikar 1894, printed p. 99 (archive.org leaf n194), page image read once on 2026-11-29; GRETIL Meghaduta (Kale) 2.54 and GRETIL Meghaduta KMgD_110 agree (कच् चित् split in one file, a spelling convention). The print's footnote lists other manuscript readings for प्रत्यादेशात्, धीरतां, कल्पयामि and याचितः; base reading kept. Quote the last line alone, from प्रत्युक्तं हि. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

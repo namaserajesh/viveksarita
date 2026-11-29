@@ -11,6 +11,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   with a GRETIL or Wikisource witness; our own meanings; two misprints corrected and logged (Raghuvamsha 1.79,
   Shakuntala 5.7). Five registry records, six edition records, a README per work with Index A and B and the
   do-not-use list, 12 caution label rows, and 36 `Guide: yes` lines proposed on the Index A verses.
+  A blind second read of every page image: 51 verses print-checked; 5 witness-checked (two corrected misprints,
+  three marks settled by a third look: footnote figures or a stray mark read as an anusvara).
 - Idea tags for the new texts (append pass `newtexts`): 237 accepted on the Isha and Kena Upanishads, the Niti and
   Vairagya Shatakas and the Dasbodh pilot, plus Chanakya 1.7 and 15.5 retagged after the print check; audit 237 of 240
   correct, 16 of 16 decoys caught; 102 enter the graph now, the rest when their verses open to guidance.

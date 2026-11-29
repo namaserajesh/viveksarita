@@ -12,8 +12,8 @@
 
 EN (ours): Not every poem is good just because it is old, and no poem is to be faulted just because it is new. The wise test both and choose the better; a fool lets other people's opinion lead his judgment.
 
-Status: witness-checked  
-Check: base 1908 Sri Vani Vilas print, printed p. 4 (scan leaf n30), page image read once on 2026-11-29; Sanskrit Wikisource मालविकाग्निमित्रम्/प्रथमोऽङ्कः (its verse 2): agrees. Meaning written from the Sanskrit and the two commentaries printed on the same page (Nilakantha's and Katayavema's); no English translation consulted.
+Status: print-checked  
+Check: base 1908 Sri Vani Vilas print, printed p. 4 (scan leaf n30), page image read once on 2026-11-29; Sanskrit Wikisource मालविकाग्निमित्रम्/प्रथमोऽङ्कः (its verse 2): agrees. Meaning written from the Sanskrit and the two commentaries printed on the same page (Nilakantha's and Katayavema's); no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 1.9
@@ -22,8 +22,8 @@ Guide: yes
 
 EN (ours): A leader can reach a goal that meets obstacles only with helpers: even someone with good eyes cannot see a thing in the dark without a lamp.
 
-Status: witness-checked  
-Check: base 1908 Sri Vani Vilas print, printed p. 21 (scan leaf n47), page image read once on 2026-11-29; the print's footnote records a variant सप्रतिबन्धं कार्यं. Sanskrit Wikisource मालविकाग्निमित्रम्/प्रथमोऽङ्कः (its verse 9): agrees, apart from a slip in the e-text (अर्थ for अर्थं). The king's words to his friend, who has just whispered a plan. Meaning written from the Sanskrit and the two commentaries on the same page; no English translation consulted.
+Status: print-checked  
+Check: base 1908 Sri Vani Vilas print, printed p. 21 (scan leaf n47), page image read once on 2026-11-29; the print's footnote records a variant सप्रतिबन्धं कार्यं. Sanskrit Wikisource मालविकाग्निमित्रम्/प्रथमोऽङ्कः (its verse 9): agrees, apart from a slip in the e-text (अर्थ for अर्थं). The king's words to his friend, who has just whispered a plan. Meaning written from the Sanskrit and the two commentaries on the same page; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 1.16
@@ -34,6 +34,6 @@ Guide: yes
 
 EN (ours): One person's skill is polished but stays within himself; another excels at passing it on. The one who does both well deserves to be placed at the head of teachers.
 
-Status: witness-checked  
-Check: base 1908 Sri Vani Vilas print, printed p. 29 (scan leaf n55), page image read once on 2026-11-29; Sanskrit Wikisource मालविकाग्निमित्रम्/प्रथमोऽङ्कः (its verse 16): differs, base reading kept: line a: base श्लिष्टा | witness शिष्टा; the 1908 print's own footnote lists शिष्टा as a variant, and its first commentary glosses शिष्टा क्रिया (fine practice) while the second glosses श्लिष्टा (fitting). Spoken by the nun Kaushiki when asked how to judge between the two teachers. Meaning written from the Sanskrit and those commentaries; no English translation consulted.
+Status: print-checked  
+Check: base 1908 Sri Vani Vilas print, printed p. 29 (scan leaf n55), page image read once on 2026-11-29; Sanskrit Wikisource मालविकाग्निमित्रम्/प्रथमोऽङ्कः (its verse 16): differs, base reading kept: line a: base श्लिष्टा | witness शिष्टा; the 1908 print's own footnote lists शिष्टा as a variant, and its first commentary glosses शिष्टा क्रिया (fine practice) while the second glosses श्लिष्टा (fitting). Spoken by the nun Kaushiki when asked how to judge between the two teachers. Meaning written from the Sanskrit and those commentaries; no English translation consulted. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes

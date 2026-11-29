@@ -99,7 +99,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the second Niti print check, the Ramayana, Sarvadarshanasangraha and Dasbodh print checks and the Yoga Vasistha print reading:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the second Niti print check, the Ramayana, Sarvadarshanasangraha and Dasbodh print checks the Yoga Vasistha print reading and the Kalidasa selection:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -118,6 +118,11 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Ramayana selection | 318 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 0 | 4 (2.100.11, 2.100.14, 6.16.8, 6.18.22: the 1873 and 1886 prints, read twice, 2026-11-29) |
 | Yoga Vasistha selection | 7 (the five passages of 2026-11-16; 5.50.16 and 6.1.57.10) | 0 | 5 (2.14.37, 5.9.27, 5.10.24, 5.64.12, 6.1.120.20: the print looks misprinted) | 183 (the Nirnaya Sagar page images read twice, blind, 2026-11-29) |
 | Vairagya Shataka (2026-11-22; Telang's 1874 print read twice, then reviewed) | 13 (the reads differed; the 1899 print or the meter settles them) | 0 | 1 (93: see its README) | 99 |
+| Raghuvamsha selection (2026-11-29; Kale 1922 and Pandit 1874 read, then a blind second read) | 1 (1.79: a misprint corrected) | 0 | 0 | 21 |
+| Kumarasambhava selection (2026-11-29; Kale 1917, read twice, the second blind) | 3 (1.12, 5.1, 5.39: a mark the reads took differently, settled by a third look) | 0 | 0 | 9 |
+| Meghaduta selection (2026-11-29; Nandargikar 1894, read twice, the second blind) | 0 | 0 | 0 | 5 |
+| Abhijnana Shakuntala selection (2026-11-29; Nirnaya Sagar 1922, read twice, the second blind) | 1 (5.7: a misprint corrected) | 0 | 0 | 13 |
+| Malavikagnimitra selection (2026-11-29; Sri Vani Vilas 1908, read twice, the second blind) | 0 | 0 | 0 | 3 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
 The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).

@@ -71,14 +71,15 @@ the commentary printed in the base volume.
 
 | Status | Count |
 |---|---|
-| print-checked | 0 |
-| witness-checked | 22 |
+| print-checked | 21 |
+| witness-checked | 1 |
 | single-source | 0 |
 | doubtful | 0 |
 
-Each verse was transcribed from the base print's page image by one reader and compared with a second witness
-(`witness-checked`). A second, blind read of the page images (2026-11-29) raises a verse to `print-checked` where the
-two reads agree letter for letter.
+Each verse was transcribed from the base print's page image by one reader and compared with a second witness, then
+read again from the same page image by a second reader who saw only the verse number and the leaf (2026-11-29). A
+verse is `print-checked` where the two reads agree letter for letter; a `witness-checked` verse is a corrected
+misprint, or a mark the two reads took differently that a third look at the page settled (its Check line says which).
 
 ## Corrections log
 

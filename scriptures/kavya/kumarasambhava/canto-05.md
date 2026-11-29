@@ -13,7 +13,7 @@
 EN (ours): Her hopes broken when Shiva burned the god of love before her eyes, Parvati cursed her beauty in her heart, for loveliness bears its fruit in being loved by the one it is meant for.
 
 Status: witness-checked  
-Check: base Kale 1917, printed p. 80 (archive.org leaf n115), page image read once on 2026-11-29; GRETIL Ks_5.1 agrees. The print's footnote 1 gives प्रिये हि as a variant for प्रियेषु; base reading kept.
+Check: base Kale 1917, printed p. 80 (archive.org leaf n115), page image read once on 2026-11-29; GRETIL Ks_5.1 agrees. The print's footnote 1 gives प्रिये हि as a variant for प्रियेषु; base reading kept. Blind second read of the page image (2026-11-29): agrees apart from reading प्रियेषुं; a third look shows the mark is footnote figure १ (variant प्रिये हि), not an anusvara.
 
 **Do not use in groups:** the last line says beauty exists to win a husband's favor; quoted alone it measures a woman by her looks and her marriage. It is the starting point of the canto, which turns from beauty to effort.
 
@@ -25,8 +25,8 @@ Check: base Kale 1917, printed p. 80 (archive.org leaf n115), page image read on
 
 EN (ours): Though she pleaded with her, Mena could not hold back her daughter, whose wish was fixed: who can turn back a mind firmly set on what it wants, or water running downhill?
 
-Status: witness-checked  
-Check: base Kale 1917, printed p. 82 (archive.org leaf n117), page image read once on 2026-11-29; GRETIL Ks_5.5 agrees. The print's footnote 1, worn in the scan, appears to give मतेच्छाम् and श्रुते° as variants touching ध्रुवेच्छाम् in line a; base reading kept.
+Status: print-checked  
+Check: base Kale 1917, printed p. 82 (archive.org leaf n117), page image read once on 2026-11-29; GRETIL Ks_5.5 agrees. The print's footnote 1, worn in the scan, appears to give मतेच्छाम् and श्रुते° as variants touching ध्रुवेच्छाम् in line a; base reading kept. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 5.16
@@ -37,8 +37,8 @@ Guide: yes
 
 EN (ours): Sages came to see her as she bathed, tended the fire, wore bark for an upper cloth and recited her texts: among those grown great in virtue, age is not what counts.
 
-Status: witness-checked  
-Check: base Kale 1917, printed p. 86 (archive.org leaf n121), page image read once on 2026-11-29; GRETIL Ks_5.16 agrees. The print joins अभ्युपागमन् न across the line break (अभ्युपागम- / न्न) and writes ऋषयोभ्युपागम- without the avagraha (GRETIL ṛṣayo 'bhyupāgaman); both kept as printed, a spelling convention. Quote the last line alone, from न धर्मवृद्धेषु.
+Status: print-checked  
+Check: base Kale 1917, printed p. 86 (archive.org leaf n121), page image read once on 2026-11-29; GRETIL Ks_5.16 agrees. The print joins अभ्युपागमन् न across the line break (अभ्युपागम- / न्न) and writes ऋषयोभ्युपागम- without the avagraha (GRETIL ṛṣayo 'bhyupāgaman); both kept as printed, a spelling convention. Quote the last line alone, from न धर्मवृद्धेषु. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 5.33
@@ -49,8 +49,8 @@ Guide: yes
 
 EN (ours): Are fuel and sacred grass easy to find for your rites, and is the water fit for bathing? Do you practice austerity only as far as your strength allows? The body is, after all, the first means of doing what is right.
 
-Status: witness-checked  
-Check: base Kale 1917, printed p. 92 (archive.org leaf n127), page image read once on 2026-11-29; GRETIL Ks_5.33 agrees. The print's footnotes give अयि (for अपि), क्रियार्थे (for क्रियार्थं) and a third reading for विधि that the scan shows too worn to transcribe; base readings kept. The disguised Shiva is speaking.
+Status: print-checked  
+Check: base Kale 1917, printed p. 92 (archive.org leaf n127), page image read once on 2026-11-29; GRETIL Ks_5.33 agrees. The print's footnotes give अयि (for अपि), क्रियार्थे (for क्रियार्थं) and a third reading for विधि that the scan shows too worn to transcribe; base readings kept. The disguised Shiva is speaking. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 5.39
@@ -62,7 +62,7 @@ Guide: yes
 EN (ours): You have welcomed me with special honor yourself, so you should not treat me as a stranger: the wise say friendship between good people is made in seven steps taken together.
 
 Status: witness-checked  
-Check: base Kale 1917, printed p. 95 (archive.org leaf n130), page image read once on 2026-11-29; GRETIL Ks_5.39 agrees (संनत and संगतं spelled with anusvara, a spelling convention). The print's footnote 1 gives यथा as a variant for यतः; base reading kept.
+Check: base Kale 1917, printed p. 95 (archive.org leaf n130), page image read once on 2026-11-29; GRETIL Ks_5.39 agrees (संनत and संगतं spelled with anusvara, a spelling convention). The print's footnote 1 gives यथा as a variant for यतः; base reading kept. Blind second read of the page image (2026-11-29): agrees apart from reading यंतः; a third look shows the mark is footnote figure १ (variant यथा), not an anusvara.
 Guide: yes
 
 ## 5.45
@@ -73,8 +73,8 @@ Guide: yes
 
 EN (ours): If you want heaven, your toil is wasted, for your father's lands are already the gods' country; if you want a husband, stop this penance: a jewel does not go searching, it is searched for.
 
-Status: witness-checked  
-Check: base Kale 1917, printed p. 97 (archive.org leaf n132), page image read once on 2026-11-29; GRETIL Ks_5.45 agrees. Quote the last line alone, from न रत्नमन्विष्यति: true worth is sought out by others.
+Status: print-checked  
+Check: base Kale 1917, printed p. 97 (archive.org leaf n132), page image read once on 2026-11-29; GRETIL Ks_5.45 agrees. Quote the last line alone, from न रत्नमन्विष्यति: true worth is sought out by others. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
 
 ## 5.75
@@ -85,8 +85,8 @@ Guide: yes
 
 EN (ours): She said to him: you surely do not know Shiva as he truly is, since you speak to me like this. Dull minds resent the conduct of great people, which is unlike the common run and has reasons they cannot fathom.
 
-Status: witness-checked  
-Check: base Kale 1917, printed p. 109 (archive.org leaf n144), page image read once on 2026-11-29; GRETIL Ks_5.75 agrees.
+Status: print-checked  
+Check: base Kale 1917, printed p. 109 (archive.org leaf n144), page image read once on 2026-11-29; GRETIL Ks_5.75 agrees. Blind second read of the page image (2026-11-29): agrees letter for letter.
 
 **Do not use in groups:** aimed at a person, the last line calls them dull; it is private counsel on not judging what one does not understand (Index B).
 
@@ -98,8 +98,8 @@ Check: base Kale 1917, printed p. 109 (archive.org leaf n144), page image read o
 
 EN (ours): Friend, stop this boy; his lip is trembling, he wants to speak again. Not only the one who speaks ill of the great does wrong, but also the one who listens to him.
 
-Status: witness-checked  
-Check: base Kale 1917, printed p. 112 (archive.org leaf n147), page image read once on 2026-11-29; GRETIL Ks_5.83 agrees. The print's footnotes give तोन्नताधरः (for the end of स्फुरितोत्तराधरः) and महता विभाषते (for महतोऽपभाषते) as variants; base readings kept. Quote the second half alone, from न केवलं.
+Status: print-checked  
+Check: base Kale 1917, printed p. 112 (archive.org leaf n147), page image read once on 2026-11-29; GRETIL Ks_5.83 agrees. The print's footnotes give तोन्नताधरः (for the end of स्फुरितोत्तराधरः) and महता विभाषते (for महतोऽपभाषते) as variants; base readings kept. Quote the second half alone, from न केवलं. Blind second read of the page image (2026-11-29): agrees letter for letter.
 
 **Do not use in groups:** posted in reply to someone, it brands the speaker and everyone listening as sharing in wrong; use it as private counsel against joining in gossip (Index B).
 
@@ -111,6 +111,6 @@ Check: base Kale 1917, printed p. 112 (archive.org leaf n147), page image read o
 
 EN (ours): When the moon-crested god said, "From today I am your servant, bought by your austerities," she at once let go of the weariness her discipline had cost her: hardship, once it bears fruit, makes a person new again.
 
-Status: witness-checked  
-Check: base Kale 1917, printed p. 113 (archive.org leaf n148), page image read once on 2026-11-29; GRETIL Ks_5.86 agrees. The last verse of canto 5 (the print's colophon names the canto तपःफलोदयः). Quote the last line alone, from क्लेशः फलेन.
+Status: print-checked  
+Check: base Kale 1917, printed p. 113 (archive.org leaf n148), page image read once on 2026-11-29; GRETIL Ks_5.86 agrees. The last verse of canto 5 (the print's colophon names the canto तपःफलोदयः). Quote the last line alone, from क्लेशः फलेन. Blind second read of the page image (2026-11-29): agrees letter for letter.
 Guide: yes
