@@ -45,19 +45,26 @@ const data = JSON.parse(fs.readFileSync(path.join(root, '_site/assets/data/ask.j
 // A mark means a verse only in the build that wrote the reply: refuse to read replies from another build.
 const builds = new Set(rows.map((r) => r.build).filter(Boolean));
 if (builds.size && !(builds.size === 1 && builds.has(data.id))) { console.log(`these replies come from build ${[...builds].join(', ')}, the site is ${data.id}: rebuild or rerun`); process.exit(1); }
-const readOn = (line, v) => {
-  const refs = [...line.matchAll(/\[\[(\d+)\]\]/g)].map((m) => v?.[Number(m[1])]?.r).filter(Boolean);
+// The page's own parser decides which marks a READ line holds (each once, at most three), so the panel cannot
+// drift from it.
+const { parseGuide } = await import(pathToFileURL(path.join(root, 'web/js/guide.js')).href);
+const isRead = (l) => /^READ:/.test(l.trim());
+const readOn = (text) => {
+  const refs = parseGuide(text).read.map((n) => data.v?.[n]?.r).filter(Boolean);
   return refs.length ? `Read on: ${refs.join(', ')}` : null;
 };
-const shown = (text) => String(text)
-  .split('\n').filter((l) => !/^(KIND|NEXT):/.test(l))
-  .map((l) => (l.startsWith('READ:') ? readOn(l, data.v) : l)).filter((l) => l !== null)
+const shown = (text) => {
+  const lines = String(text).split('\n').filter((l) => !/^(KIND|NEXT):/.test(l.trim()));
+  const first = lines.findIndex(isRead);
+  const out = lines.filter((l, i) => !isRead(l) || i === first).map((l) => (isRead(l) ? readOn(String(text)) : l));
+  return out.filter((l) => l !== null)
   .join('\n')
   .replace(/\[\[(s?)(\d+)\]\]/g, (m, s, n) => {
     const v = s ? data.y?.[Number(n)] : data.v?.[Number(n)];
     if (!v) return m;
     return s ? `(a saying of ${v.w}: "${v.m}")` : `(a verse, ${v.r}: "${v.e}")`;
   });
+};
 
 const BRIEF = `You are the person who typed the question below into a website that answers life questions from old
 Indian texts. Take on that person fully: their age, their situation and their mood, as far as the question shows
