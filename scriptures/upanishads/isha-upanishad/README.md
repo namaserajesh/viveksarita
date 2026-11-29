@@ -8,8 +8,8 @@ the same day).
 
 **Layer and release.** The text is in the `reading` layer of `docs/texts.json`: none of its verses is offered as
 guidance (the Ask page, life pages, today's verse) until a verse is chosen for the Guide with a `Guide: yes` line, a
-separate later step. It is marked `released: false`, so it is built only by `tools/build_site.py --preview` and never
-in the public site, until its hand-written introduction is written (plan v2, section 7.2).
+separate later step. It is marked `released: true` (Rajesh Namase, 2026-11-29: "Do it"), its hand-written introduction approved
+(plan v2, section 7.2).
 
 **Three verses are also in the Vedic selection.** Isha 1, 2 and 6 were stored in `../../vedic/upanishads.md` before
 this text existed and are cited from there by MAP.md, its Index A and the guide (as "Isha Upanishad 1"). Those blocks

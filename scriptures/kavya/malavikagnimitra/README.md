@@ -3,10 +3,9 @@
 Kalidasa's first play, *Mālavikāgnimitram*, on King Agnimitra and the dancer Malavika. Stored: 3 verses in [`act-1.md`](act-1.md). Added 2026-11-29 (Rajesh Namase, 2026-11-29: "Yes" to a curated Kalidasa
 selection of about 50 lines, after the assessment of 2026-11-25, when Kalidasa was added to his Mama's sources).
 
-The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **not released**: it builds only in a
-preview build (`tools/build_site.py --preview`) until a hand-written introduction is approved (Rajesh Namase, 2026-11-21).
-A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
-to trim before release.
+The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **released** (Rajesh Namase, 2026-11-29: "Do it"), its introduction
+approved. A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, accepted as
+they stand at release (Rajesh Namase, 2026-11-29).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-29)
 
@@ -80,8 +79,3 @@ misprint, or a mark the two reads took differently that a third look at the page
 
 - No corrections. **1.16:** the witness reads शिष्टा, the base श्लिष्टा; the base's own footnote lists शिष्टा as a variant. Base kept.
 - **1.9:** the witness's अर्थ for अर्थं is a slip in the e-text.
-
-## Not yet done
-
-- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
-- The `Guide: yes` proposals wait for the owner's trim.

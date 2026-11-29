@@ -4,10 +4,9 @@ Bhartrihari's *Nītiśataka* (नीतिशतकम्, the print's own title
 110 verses, one file per section of the print (`section-01.md` to `section-11.md`), each verse with our own one-line
 English meaning. Built 2026-11-22 (Rajesh Namase, 2026-11-22: his Mama's sources go in, the Niti Shataka first).
 
-**Reading Room text, not yet released.** The registry (`docs/texts.json`) puts it in the `reading` layer with
-`released: false`: it is built only in preview builds until the owner approves the introduction below. In the reading
-layer a verse is offered as guidance only when its block carries `Guide: yes`; the 23 such lines are a proposal for the
-owner to trim (see "Proposed guide lines").
+**Reading Room text, released** (Rajesh Namase, 2026-11-29: "Do it"). The registry (`docs/texts.json`) puts it in the `reading` layer with
+`released: true`. In the reading layer a verse is offered as guidance only when its block carries `Guide: yes`; the 23
+such lines were accepted as they stand at release (Rajesh Namase, 2026-11-29).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-22)
 
@@ -105,8 +104,8 @@ hundred; they are left out.
 
 ## Proposed guide lines
 
-`Guide: yes` stands on 23 verses (proposed 2026-11-22, trimmed after review the same day, for the owner to trim
-further): each is print-checked or witness-checked, carries no caution, and reads well alone as practical counsel. 7
+`Guide: yes` stands on 23 verses (proposed 2026-11-22, trimmed after review the same day, accepted at
+release, Rajesh Namase, 2026-11-29): each is print-checked or witness-checked, carries no caution, and reads well alone as practical counsel. 7
 (silence when you do not know), 8 (pride of a little learning), 19 (speech as the true ornament), 23 (good company), 26
 (the common path of the good), 27 (persisting through obstacles), 43 (use wealth or lose it), 60 (which friendships
 grow), 63 (steadiness in trouble, forbearance in success), 64 (giving quietly, no arrogance in wealth), 66 (soft in good
