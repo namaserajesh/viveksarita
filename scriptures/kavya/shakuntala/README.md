@@ -3,10 +3,9 @@
 Kalidasa's play *Abhijñānaśākuntalam*, on Shakuntala and King Dushyanta. Stored: 14 verses in [`act-1.md`](act-1.md), [`act-2.md`](act-2.md), [`act-4.md`](act-4.md), [`act-5.md`](act-5.md), [`act-6.md`](act-6.md), [`act-7.md`](act-7.md). Added 2026-11-29 (Rajesh Namase, 2026-11-29: "Yes" to a curated Kalidasa
 selection of about 50 lines, after the assessment of 2026-11-25, when Kalidasa was added to his Mama's sources).
 
-The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **not released**: it builds only in a
-preview build (`tools/build_site.py --preview`) until a hand-written introduction is approved (Rajesh Namase, 2026-11-21).
-A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
-to trim before release.
+The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **released** (Rajesh Namase, 2026-11-29: "Do it"), its introduction
+approved. A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, accepted as
+they stand at release (Rajesh Namase, 2026-11-29).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-29)
 
@@ -105,8 +104,3 @@ misprint, or a mark the two reads took differently that a third look at the page
 - **5.7:** the print's पादापस्तीव्रमुष्णं breaks the meter; corrected to पादपस्तीव्रमुष्णं from the 1891 page image, the commentary (पादपो वृक्षः) and the witness; logged on the Check line.
 - **2.7:** the print reads तपोवनेषु, the witness tapodhaneṣu; the 1891 page agrees with the print, though Raghavabhatta's gloss explains tapodhana. Kept; the blind second read of the page agrees with तपोवनेषु.
 - **4.5, 5.2, 5.6:** the witness differs (कथं नु; पर्युत्सुको भवति; वृत्तिरेव, यथा श्रमाय); the 1891 print sides with the base each time.
-
-## Not yet done
-
-- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
-- The `Guide: yes` proposals wait for the owner's trim.

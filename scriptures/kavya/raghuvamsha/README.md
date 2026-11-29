@@ -3,10 +3,9 @@
 Kalidasa's *Raghuvaṃśa*, the poem on the kings of the solar line from Dilipa to Agnivarna. Stored: 22 verses in [`sarga-01.md`](sarga-01.md), [`sarga-02.md`](sarga-02.md), [`sarga-08.md`](sarga-08.md), [`sarga-17.md`](sarga-17.md). Added 2026-11-29 (Rajesh Namase, 2026-11-29: "Yes" to a curated Kalidasa
 selection of about 50 lines, after the assessment of 2026-11-25, when Kalidasa was added to his Mama's sources).
 
-The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **not released**: it builds only in a
-preview build (`tools/build_site.py --preview`) until a hand-written introduction is approved (Rajesh Namase, 2026-11-21).
-A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
-to trim before release.
+The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **released** (Rajesh Namase, 2026-11-29: "Do it"), its introduction
+approved. A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, accepted as
+they stand at release (Rajesh Namase, 2026-11-29).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-29)
 
@@ -98,8 +97,3 @@ misprint, or a mark the two reads took differently that a third look at the page
 - **1.79:** the print's misprint corrected to प्रतिबध्नाति (confirmed by the meter, Mallinatha's gloss and the witness); logged on the verse's Check line.
 - **8.84:** the print's समुपस्थिते kept.
 - **Canto 17:** Pandit's print marks no avagraha (सोभूत् for सोऽभूत्); its spelling is kept.
-
-## Not yet done
-
-- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
-- The `Guide: yes` proposals wait for the owner's trim.

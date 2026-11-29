@@ -9,8 +9,7 @@ content order, the same day). No verse of the Kena was stored before.
 
 **Layer and release.** The text is in the `reading` layer of `docs/texts.json`: none of its verses is offered as
 guidance until a verse is chosen for the Guide with a `Guide: yes` line, a separate later step. It is marked
-`released: false`, so it is built only by `tools/build_site.py --preview`, until its hand-written introduction is
-written (plan v2, section 7.2).
+`released: true` (Rajesh Namase, 2026-11-29: "Do it"), its hand-written introduction approved (plan v2, section 7.2).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-22)
 
