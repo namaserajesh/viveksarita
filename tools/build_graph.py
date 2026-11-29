@@ -436,7 +436,7 @@ def build_map(nodes, edges, by_text, sayings):
             steps = []
             found = re.findall(r'([^()→;]+?)\s*\((\d+(?:\.\d+){2,3})(?:, private)?\)', row[1])
             if not text or len(found) != len(re.findall(r'\(\d', row[1])):
-                fail(f'MAP.md:{n}: arc has a step reference the builder cannot read (expected "(k.s.v)" or "(k.s.v, private)")')
+                fail(f'MAP.md:{n}: arc has a step reference the builder cannot read (expected "(k.s.v)", "(k.h.s.v)" or the same with ", private")')
             for gloss, ref in found:
                 for vid in resolve(by_text, nodes, text, ref, None, f'MAP.md:{n}'):
                     steps.append({'v': vid, 'gloss': gloss.strip(' ,')})

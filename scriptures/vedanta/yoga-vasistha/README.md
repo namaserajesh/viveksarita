@@ -91,7 +91,7 @@ is listed after the table.
 **Numbering.** Book.sarga.verse of the vulgate, read from Mitra, whose chapters and verse numbers follow it. The
 vulgate numbers the sargas of book 6's two halves separately, so a book 6 verse has four parts: `6.1.S.V` for the
 first half (purvardha, Mitra vol. 3) and `6.2.S.V` for the second (uttarardha, Mitra vol. 4); for example 6.1.26.8
-and 6.2.67.20. Decided 2026-11-29 (the form was left to us, Rajesh Namase, 2026-11-22: "Check deeply and do the
+and 6.2.67.20. Decided by us on 2026-11-29 (inferred, under the delegation: the form was left to us, Rajesh Namase, 2026-11-22: "Check deeply and do the
 needful"). Evidence: the 1911 Nirnaya Sagar Part II prints the halves as निर्वाणप्रकरणं पूर्वार्धम् and उत्तरार्धम्, with
 page numbers running on and sarga numbers restarting (first half 1 to 128, second half 1 to 216); Sanskrit
 Wikisource titles its pages प्रकरणम् ६ (निर्वाणप्रकरणस्य पूर्वार्धम्/उत्तरार्धम्) and marks second-half verses inline as
