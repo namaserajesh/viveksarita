@@ -119,9 +119,9 @@ the Unicode sequence differs), and word spacing (12.10.9). The 1915 print modern
 | Samasa | print-checked | witness-checked | single-source | doubtful |
 |---|---|---|---|---|
 | 11.5 | 20 | 5 | 0 | 2 |
-| 12.9 | 24 | 4 | 0 | 2 |
+| 12.9 | 24 | 5 | 0 | 1 |
 | 12.10 | 36 | 6 | 0 | 1 |
-| All | 80 | 15 | 0 | 5 |
+| All | 80 | 16 | 0 | 4 |
 
 How the prints were read (2026-11-20): one worker read every ovi once in full in both prints. A second reader then
 read the Dev page images independently for all 100 ovis: the disputed words of the 15 ovis where the base differed
@@ -138,14 +138,14 @@ when both reads of the Dev page covered the whole ovi and both agree with the ba
 definition, "Agrees with a scanned printed edition named in the text's README, read twice independently with
 matching results", and its rule that "a print read twice moves a verse to `print-checked`" (`../../README.md`,
 status words); the Dev print is the edition named here, and the 1915 print is compared as well. 80 ovis meet it.
-15 stay `witness-checked` (11.5.4, 11.5.11, 11.5.14, 11.5.18, 11.5.21, 12.9.3, 12.9.16, 12.9.25, 12.9.26, 12.10.19, 12.10.20, 12.10.23, 12.10.24, 12.10.35, 12.10.42): in the 12 corrected ovis the second read covered only the corrected words,
+15 stay `witness-checked` (11.5.4, 11.5.11, 11.5.14, 11.5.18, 11.5.21, 12.9.3, 12.9.16, 12.9.25, 12.9.26, 12.10.19, 12.10.20, 12.10.23, 12.10.24, 12.10.35, 12.10.42), and since 2026-11-29 a sixteenth, 12.9.27: in the 12 corrected ovis (13 with 12.9.27) the second read covered only the corrected words,
 so the rest of each ovi has one read, and in three ovis one letter of Dev is not legible. An ovi where the base
 differs from the Dev print in a letter beyond those conventions is `doubtful`, whatever the 1915 print reads,
 because the base claims to follow Dev.
 
 ## Differences between the base and the Dev print
 
-The five ovis that stay `doubtful` after the second read of the Dev print (11.5.15, 11.5.17, 12.9.1, 12.9.27, 12.10.34). In 11.5.15 and 12.9.1 the
+Five ovis stayed `doubtful` after the second read of the Dev print (11.5.15, 11.5.17, 12.9.1, 12.9.27, 12.10.34); four still do. 12.9.27 was settled on 2026-11-29: the base is corrected to the Dev print's काये (both reads of Dev agree on the word, and the base writes काये in 5 other ovis of these samasas, so its काय is a slip from the edition it follows) and the ovi is `witness-checked`. For the other four, a search of archive.org on 2026-11-29 found no third print of the Marathi text (only translations, recordings, later commentaries and the two prints already compared), so they stay open. In 11.5.15 and 12.9.1 the
 two prints differ from each other. In 12.9.27 the first read's other difference turned out to be a footnote numeral;
 the one left is the second word, and the 1915 print's agreement with the base is not independent, since it uses the
 shorter form throughout. 11.5.17 is a difference the first read missed and the spot check found. 12.10.34 is one the
@@ -158,7 +158,7 @@ print have, which the second reader judges most likely a misprint in Dev, since 
 | 11.5.15 | सान्निध for सन्निध | सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा |
 | 11.5.17 | प्राचितीस for प्रचितीस (found by the second reader) | as the base on this vowel |
 | 12.9.1 | वेस्तें for वेस्त; दुर्बळ for दुर्बल | ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त |
-| 12.9.27 | काये for काय (the first read's other difference was a footnote numeral) | as the base, not independently |
+| 12.9.27 | काये for काय (the first read's other difference was a footnote numeral); settled 2026-11-29, base corrected to काये | as the base, not independently |
 | 12.10.34 | मगावें for मागावें (found by the second reader; most likely a misprint in Dev) | as the base on this vowel |
 
 ## Letters not legible in the Dev scan
@@ -200,6 +200,8 @@ root in 12.10.8.
 | 11.5.5 | आक्शप | आक्षप |
 | 11.5.5 | क्श्मा | क्ष्मा |
 
+Corrected on 2026-11-29: 12.9.27 काय -> काये, to the Dev print (both reads of Dev agree on the word; the 1915 print reads काय, as it does throughout, so it does not side with either). See Differences between the base and the Dev print.
+
 Status changes on 2026-11-20, after the second reader's whole-ovi reads of the Dev print: 80 ovis rose from
 `witness-checked` to `print-checked`, and 12.10.34 went from `witness-checked` to `doubtful`. No word was corrected
 in that pass.
@@ -210,6 +212,6 @@ in that pass.
   of the words.
 - A better scan of the Dev pages for the three letters not legible (11.5.21, 12.9.26, 12.10.42); a second
   whole-ovi read of the Dev pages for the 12 corrected ovis, after which they could rise to `print-checked`; and a
-  decision on the five doubtful ovis.
+  decision on the four doubtful ovis (11.5.15, 11.5.17, 12.9.1, 12.10.34), which needs a third print or the manuscript.
 - Stage 4 (indexes, `MAP.md`, topic tags) and stage 5 (fresh-context review).
 - The other six samasas of the selection.

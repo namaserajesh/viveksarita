@@ -120,17 +120,17 @@ Ramayana files named below):
    base has it; `doubtful` where a suspected slip is open, or (since the stage 5 review) where the critical edition
    and the same-recension vulgate print both read against the base.
 
-## Status counts (2026-11-15, after the stage 5 review)
+## Status counts (2026-11-29, after the print check of the eight doubtful verses)
 
 | File | witness-checked | single-source | doubtful | print-checked | Blocks |
 |---|---|---|---|---|---|
-| Kachchit (2.100) | 72 | 0 | 5 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72) | 0 | 77 |
+| Kachchit (2.100) | 75 | 0 | 0 | 2 (2.100.11, 2.100.14) | 77 |
 | Maricha (3.37 to 3.39) | 42 | 1 (3.37.22) | 0 | 0 | 43 |
-| Vibhishana (6.9 to 6.16) | 94 | 0 | 2 (6.10.20, 6.16.8) | 0 | 96 |
-| Refuge (6.17 to 6.18) | 106 | 0 | 1 (6.18.22) | 0 | 107 |
-| **Total** | **314** | **1** | **8** | **0** | **323** |
+| Vibhishana (6.9 to 6.16) | 95 | 0 | 0 | 1 (6.16.8) | 96 |
+| Refuge (6.17 to 6.18) | 106 | 0 | 0 | 1 (6.18.22) | 107 |
+| **Total** | **318** | **1** | **0** | **4** | **323** |
 
-None is `print-checked`: each print page was read once. 116 blocks are wholly or partly outside the critical edition
+Four are `print-checked` (2026-11-29): for the eight verses that were `doubtful`, the print page was read twice independently (see the print check below), and these four agree with it letter for letter after correction; every other print page was read once. 116 blocks are wholly or partly outside the critical edition
 at their place (112 of them witness-checked); for those lines the print is the only witness, and they stay out of
 Index A whatever their status.
 
@@ -146,6 +146,12 @@ Old -> new, with the witness. Each also appears on its block's Check line.
 | `aranya-3-37-39-maricha.md` | 3.39.20 (3.37.19cd) | युद्धस्व -> युध्यस्व | Not a verb form; critical edition and 1873 print |
 | `yuddha-6-17-18-refuge.md` | 6.18.26 (6.12.13ab) | पुत्रोण -> पुत्रेण | Wrong vowel sign; critical edition and 1886 print |
 | `yuddha-6-17-18-refuge.md` | 6.18.30 (6.12.17cd) | आनाय -> आदाय | No sense here; critical edition and 1886 print |
+| `ayodhya-2-100-kachchit.md` | 2.100.11 (2.94.6ab) | सा तात कच्चित्कौसल्या -> तात कच्चिच्च कौसल्या | 2026-11-29: critical edition and 1873 print (read twice) |
+| `ayodhya-2-100-kachchit.md` | 2.100.14 (not in it) | पितऽन् मातऽर्गुरून् -> पितॄन् भृत्यान् गुरून्; तत -> तात | 2026-11-29: 1873 print (read twice); the base forms were not words as stored |
+| `ayodhya-2-100-kachchit.md` | 2.100.43 (2.94.36cd) | सुमुदितां -> समुदितां | 2026-11-29: critical edition and 1873 print (read twice) |
+| `ayodhya-2-100-kachchit.md` | 2.100.44 (2.94.37ab) | चित्यशतैर् -> चैत्यशतैर् | 2026-11-29: critical edition and 1873 print (read twice) |
+| `ayodhya-2-100-kachchit.md` | 2.100.72 (not in it) | मन्त्र -> मन्त्रं | 2026-11-29: the object lacked its anusvara; 1873 print (read twice) |
+| `yuddha-6-9-16-vibhishana.md` | 6.16.8 (6.10.8cd) | कुकष्टं विहितं -> सुकष्टं विदितं | 2026-11-29: critical edition and 1886 print (read twice) |
 
 **Presentation changes (not corrections):** the base page for 2.100 types an ASCII colon for the visarga (114 times);
 each was replaced with `ः`. The base's `।।` and verse numbers are rewritten as `॥2.100.1॥` with Arabic digits, and
@@ -154,22 +160,27 @@ avagrahas in 2.100.57 (`ऽ ऽक्षारितश्`) was closed up. The 
 across two quarters of a long-meter verse is kept. The base spells some words with a doubled consonant after r
 (आहर्त्ता, कर्त्तुं, आर्य्या); these are kept as printed.
 
-**Open questions (status `doubtful`; nothing changed):**
+**Print check of the eight doubtful verses (2026-11-29).** Each print page was read twice independently: once by the
+worker, once by a fresh-context reader given only the cropped image, without the expected answer; the two reads agree
+on every word at issue. The critical edition was checked again in the GRETIL file. Results:
 
-| Verse | Base | What the witnesses show | Proposed |
+| Verse | Print (scan leaf), both reads | Result | Status |
 |---|---|---|---|
-| 2.100.14 | कच्चिद्देवान् पितऽन् मातऽर्गुरून् ... वृद्धांश्च तत | The base types ऽ where the vowel sign ॄ belongs. Not in the critical edition. The 1873 print reads पितॄन्भृत्यान्गुरून् and तात | पितॄन् and तात; मातऽर् is probably मातॄर्, which no witness shows. Needs a second independent read of the print, or a second print |
-| 2.100.72 | मन्त्र मन्त्रयसे मिथः | Not in the critical edition. The 1873 print reads मन्त्रं मन्त्रयसे बुध | मन्त्रं (the object's anusvara). Needs a second read |
-| 6.16.8 | कुकष्टं विहितं च नः | The critical edition and the 1886 print both read सुकष्टं विदितं | Possibly a slip in the base, but both base words exist; check a printed southern vulgate (Gita Press or Kumbhakonam) |
-| 2.100.11 | सा तात कच्चित्कौसल्या | The critical edition and the 1873 print begin तात कच्चिच्च | Same sense either way; a second independent read of the print could settle it (stage 5) |
-| 2.100.43 | सुमुदितां | The critical edition and the 1873 print read समुदितां | As above (stage 5) |
-| 2.100.44 | चित्यशतैर् | The critical edition and the 1873 print read चैत्यशतैर्; the print's Tilaka glosses the word as चयनप्रदेशैः and records "कच्चिच्चैत्यशतैरिति पाठः" as another reading, which may favor the base | As above (stage 5) |
-| 6.10.20 | पिण्डिताः | Not in the critical edition. The 1886 print reads पीडिताः (stage 5 read); the stage 2 read had recorded agreement | The two reads disagree; a further independent read of leaf n24 decides (stage 5) |
-| 6.18.22 | स दुष्टो ... मम शक्तः | The critical edition reads सुदुष्टो ... ममाशक्तः; the 1886 print reads ममाशक्तः | A second independent read of the print could settle it (stage 5) |
+| 2.100.11 | 1873, n275: तात कच्चिच्च कौसल्या, as the critical edition | Corrected from सा तात कच्चित्कौसल्या; sense unchanged | `print-checked` |
+| 2.100.14 | 1873, n275: पितॄन्भृत्यान्गुरून्, तात | Corrected to the print: the base's पितऽन् मातऽर् were not words as stored (ऽ typed for a vowel sign), and मातॄर्, the likely intent, has no witness; meaning now "the servants" for "the mothers" | `print-checked` |
+| 2.100.43 | 1873, n277: समुदितां, as the critical edition; the print reads परिरक्षसे | Corrected सुमुदितां -> समुदितां; परिरक्षसि kept with the critical edition | `witness-checked` |
+| 2.100.44 | 1873, n277: चैत्यशतैर्, as the critical edition; its Tilaka glosses altar sites and notes "कच्चिच्चैत्यशतैरिति पाठः" | Corrected चित्यशतैर् -> चैत्यशतैर्; the Tilaka note is recorded on the Check line | `witness-checked` |
+| 2.100.72 | 1873, n279: मंत्रं मंत्रयसे बुध, यथोद्दिष्टं; the Tilaka records यथोद्दिष्टैः as another reading | Corrected मन्त्र -> मन्त्रं; मिथः and यथोद्दिष्टैः kept as variants | `witness-checked` |
+| 6.10.20 | 1886, n24: पीडिताः | Settles the stage 2 and stage 5 disagreement for the stage 5 read; both are words, so पिण्डिताः is kept and पीडिताः recorded | `witness-checked` |
+| 6.16.8 | 1886, n35: सुकष्टं विदितं च नः, as the critical edition | Corrected from कुकष्टं विहितं | `print-checked` |
+| 6.18.22 | 1886, n45: सदुष्टो ... ममशक्तः, the base reading, and its commentary reads the line as a question (शक्तः किं) | No change; the stage 5 note that the print reads ममाशक्तः was a misreading. The critical edition's सुदुष्टो and ममाशक्तः are recorded | `print-checked` |
+
+Not used: the IIT Kanpur e-text (heritage.iitk.ac.in), whose robots.txt disallows AI agents (see Looked at and not used).
 
 **Readings kept although both witnesses differ:** the four base readings listed here at stage 2 (2.100.11, 2.100.43,
-2.100.44, 6.18.22) are real words, but the stage 5 review lowered them to `doubtful` (table above), since the critical
-edition and the same-recension vulgate print agree against the base. Two base readings that differ from the critical edition are supported by the
+2.100.44, 6.18.22) are real words, but the stage 5 review lowered them to `doubtful`, since the critical edition and
+the same-recension vulgate print seemed to agree against the base; the 2026-11-29 print check (above) corrected the
+first three and found that the print supports the base at 6.18.22. Two base readings that differ from the critical edition are supported by the
 print and kept: 3.37.21 (उपजीवितम्) and 6.16.19 (भ्रान्तोऽसि; the critical edition has भ्राताऽसि).
 
 **Status and Check-line changes (stage 5 review, 2026-11-15).** No Sanskrit word changed.
@@ -222,9 +233,10 @@ these files carry no speaker lines). Each was checked against the public-domain 
 (prose, 1891 to 1894; Project Gutenberg ebooks 57265, 57826 and 60188), which cover every passage, and Ralph T. H.
 Griffith (verse, 1870 to 1874; Project Gutenberg ebook 24869), which leaves out the Kachchit sarga and condenses the
 Yuddha passages. No modern translation was used. A script compared every meaning with the full text of both: no run
-of 7 or more words is shared. The eight `doubtful` verses (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8,
-6.18.22) translate the stored reading and give the other reading's sense in brackets (five of them since the stage 5
-review). Where a vulgate line differs from the critical edition, the meaning follows
+of 7 or more words is shared. The eight verses that were `doubtful` until 2026-11-29 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20,
+6.16.8, 6.18.22) had bracketed notes giving the other reading's sense; after the print check their meanings follow
+the stored reading without brackets, and 2.100.14, 2.100.43, 2.100.44 and 6.16.8 were reworded where the corrected
+word changed the sense. Where a vulgate line differs from the critical edition, the meaning follows
 the stored line.
 
 ## Index A: for groups (critical-text verses, witness-checked; meanings are ours)
@@ -360,7 +372,7 @@ compound or a sandhi), to help readers search. Standard names not used in these 
 ## Not yet done
 
 - MAP rows (stage 4, added by the parent).
-- The eight open questions above (each needs a second independent read of the print page, or a second print), and a
-  second independent read of the print pages for any verse that is to rise to `print-checked`.
-- The Ramayana row in `../README.md` (Status words, counts) still shows the stage 2 counts; it should read 314
-  witness-checked, 1 single-source, 8 doubtful.
+- A second independent read of the print pages for any other verse that is to rise to `print-checked` (the eight
+  former open questions were settled on 2026-11-29).
+- The Ramayana row in `../README.md` (Status words, counts) still shows older counts; it should read 318
+  witness-checked, 1 single-source, 0 doubtful, 4 print-checked (2026-11-29).

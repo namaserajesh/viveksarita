@@ -137,7 +137,7 @@ Check: Dev print, printed p. 416 (leaf n527), page image read twice, independent
 EN (ours): Learn a great deal by heart; keep careful thought always close at hand; be ready at all times to help others.
 
 Status: doubtful  
-Check: Dev print, printed p. 416 (leaf n527), page image read twice, independently, on 2026-11-20 (the second read for the disputed words only): reads सान्निध for सन्निध. 1915 print, printed p. 269: reads सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा. The second read confirms both prints' readings; they differ from each other, so the base reading is kept.
+Check: Dev print, printed p. 416 (leaf n527), page image read twice, independently, on 2026-11-20 (the second read for the disputed words only): reads सान्निध for सन्निध. 1915 print, printed p. 269: reads सन्निध without चि (as the base); सर्वदा असावें for सदा सर्वदा. The second read confirms both prints' readings; they differ from each other, so the base reading is kept. Rechecked 2026-11-29: archive.org was searched for a third print of the Marathi text; the hits were translations, recordings, later commentaries and the two prints already compared, so no third witness was read and the difference stays open.
 
 ## 11.5.16
 शांती करून करवावी । तऱ्हे सांडून सांडवावी ।  
@@ -155,7 +155,7 @@ Check: Dev print, printed p. 416 (leaf n527), page image read twice, independent
 EN (ours): If you mean to do someone harm, do not announce it; let him feel it indirectly, by other hands.
 
 Status: doubtful  
-Check: Dev print, printed p. 416 (leaf n527), page image read twice, independently, on 2026-11-20: reads प्राचितीस for प्रचितीस, a long vowel the first read missed and the second read found. 1915 print, printed p. 269: reads असला अपाय for असेल अपाये; प्रत्यय for प्रत्यये; it has no long vowel after the first conjunct of प्रचितीस, as the base. The base reading is kept until the difference is settled. Our meaning: second reading, 2026-11-20: confirmed; harm, landed indirectly without one's own hand showing.
+Check: Dev print, printed p. 416 (leaf n527), page image read twice, independently, on 2026-11-20: reads प्राचितीस for प्रचितीस, a long vowel the first read missed and the second read found. 1915 print, printed p. 269: reads असला अपाय for असेल अपाये; प्रत्यय for प्रत्यये; it has no long vowel after the first conjunct of प्रचितीस, as the base. The base reading is kept until the difference is settled. Rechecked 2026-11-29: archive.org was searched for a third print of the Marathi text; the hits were translations, recordings, later commentaries and the two prints already compared, so no third witness was read and the difference stays open. Our meaning: second reading, 2026-11-20: confirmed; harm, landed indirectly without one's own hand showing.
 
 **Do not use in groups:** advice to take a harmful step covertly, through others; read alone it sounds like permission for hidden harm and deceit.
 

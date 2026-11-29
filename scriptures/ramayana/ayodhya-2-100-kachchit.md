@@ -102,13 +102,13 @@ Status: witness-checked
 Check: critical edition 2.94.5ab, 2.94.5cd: agrees with the critical edition.
 
 ## 2.100.11
-सा तात कच्चित्कौसल्या सुमित्रा च प्रजावती ।  
+तात कच्चिच्च कौसल्या सुमित्रा च प्रजावती ।  
 सुखिनी कच्चिदार्य्या च देवी नन्दति कैकयी ॥2.100.11॥  
 
-EN (ours): Are Kausalya and Sumitra, the mother of sons, happy, my dear? And is the noble queen Kaikeyi content? [reading uncertain: the critical edition and the 1873 print begin तात कच्चिच्च, with the same sense]
+EN (ours): Are Kausalya and Sumitra, the mother of sons, happy, my dear? And is the noble queen Kaikeyi content?
 
-Status: doubtful  
-Check: critical edition 2.94.6ab, 2.94.6cd: small differences from the critical edition (spelling, one word or an ending); the critical edition and the 1873 print begin तात कच्चिच्च; base reading kept. Doubtful (stage 5 review, 2026-11-15): the critical edition and the same-recension vulgate print both read against the base, so the base's सा may be a slip; a second independent read of the print could settle it.
+Status: print-checked  
+Check: critical edition 2.94.6ab, 2.94.6cd: agrees with the critical edition. 1873 Nirnaya Sagar print (scan leaf n275, folio 161, its verse 10), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: तातकच्चिच्चकौसल्यासुमित्राचप्रजावती॥सुखिनीकच्चिदार्याचदेवीनंदतिकैकयी. Corrected 2026-11-29: सा तात कच्चित्कौसल्या -> तात कच्चिच्च कौसल्या (print and critical edition agree; the sense is unchanged). The base's आर्य्या is its spelling of the print's आर्या.
 
 ## 2.100.12
 कच्चिद्विनयसम्पन्नः कुलपुत्रो बहुश्रुतः ।  
@@ -129,13 +129,13 @@ Status: witness-checked
 Check: critical edition 2.94.8ab, 2.94.8cd: agrees with the critical edition.
 
 ## 2.100.14
-कच्चिद्देवान् पितऽन् मातऽर्गुरून् पितृसमानपि ।  
-वृद्धांश्च तत वैद्यांश्च ब्राह्मणांश्चाभिमन्यसे ॥2.100.14॥  
+कच्चिद्देवान् पितॄन् भृत्यान् गुरून् पितृसमानपि ।  
+वृद्धांश्च तात वैद्यांश्च ब्राह्मणांश्चाभिमन्यसे ॥2.100.14॥  
 
-EN (ours): Do you honor the gods, the ancestors, the mothers, the teachers and those equal to fathers, the elders, the physicians and the brahmins, my dear? [reading uncertain: the base types ऽ for the vowel ॄ in पितऽन् and मातऽर्, and reads तत; the 1873 print reads पितॄन्भृत्यान्गुरून् and तात: the ancestors, the servants, the teachers]
+EN (ours): Do you honor the gods, the ancestors, the servants, the teachers and those equal to fathers, the elders, the physicians and the brahmins, my dear?
 
-Status: doubtful  
-Check: not in the critical edition (never for Index A); the 1873 Nirnaya Sagar print (scan leaf n275) has the verse; open question: the base types ऽ where the vowel sign ॄ belongs (पितऽन्, मातऽर्), and reads तत; the 1873 print reads पितॄन्भृत्यान्गुरून् and तात. Proposed: पितॄन्, and तात for तत; मातऽर् is probably मातॄर् (mothers), which no witness shows. Not changed: the print is the only witness and has been read once; a second independent read is needed (scriptures/README.md, two-reads rule).
+Status: print-checked  
+Check: not in the critical edition (never for Index A). 1873 Nirnaya Sagar print (scan leaf n275, folio 161, its verse 12), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: कच्चिद्देवान्पितॄन्भृत्यान्गुरून्पितृसमानपि॥वृद्धांश्चतातवैद्यांश्चब्राह्मणांश्चाभिमन्यसे. Corrected 2026-11-29 to the print: पितऽन् मातऽर्गुरून् -> पितॄन् भृत्यान् गुरून्, तत -> तात. The base had typed ऽ where a vowel sign belongs, so its पितऽन् and मातऽर् were not words as stored; the second was probably मातॄर् (the mothers), which no witness shows, so the print's भृत्यान् (the servants) is taken. The print is the only witness for this verse.
 
 **Do not use in groups:** brahmins honored first, as in 2.100.62; it starts a new fight in a mixed group.
 
@@ -407,21 +407,21 @@ Check: critical edition 2.94.35ab, 2.94.35cd: small differences from the critica
 
 ## 2.100.43
 प्रासादैर्विविधाकारैर्वृतां वैद्यजनाकुलाम् ।  
-कच्चित्सुमुदितां स्फीतामयोध्यां परिरक्षसि ॥2.100.43॥  
+कच्चित्समुदितां स्फीतामयोध्यां परिरक्षसि ॥2.100.43॥  
 
-EN (ours): surrounded by palaces of many shapes and thronged with learned men: do you guard that joyful, flourishing Ayodhya? [reading uncertain: the critical edition and the 1873 print read समुदितां: that prosperous, flourishing Ayodhya]
+EN (ours): surrounded by palaces of many shapes and thronged with learned men: do you guard that prosperous, flourishing Ayodhya?
 
-Status: doubtful  
-Check: critical edition 2.94.36ab, 2.94.36cd: small differences from the critical edition (spelling, one word or an ending); the critical edition and the 1873 print read समुदितां for सुमुदितां; base reading kept (a real word, so not corrected). Doubtful (stage 5 review, 2026-11-15): the critical edition and the same-recension vulgate print both read against the base; a second independent read of the print could settle it.
+Status: witness-checked  
+Check: critical edition 2.94.36ab, 2.94.36cd: agrees with the critical edition. 1873 Nirnaya Sagar print (scan leaf n277, folio 163, its verse 42), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: प्रासादैर्विविधाकारैर्वृतांवैद्यजनाकुलां॥कच्चित्समुदितांस्फीतामयोध्यांपरिरक्षसे; its Tilaka glosses the word समुदितां सिद्धां. Corrected 2026-11-29: सुमुदितां -> समुदितां (print and critical edition agree). The print reads परिरक्षसे for परिरक्षसि; the base reading is kept with the critical edition, so this block is witness-checked, not print-checked.
 
 ## 2.100.44
-कच्चिच्चित्यशतैर्जुष्टः सुनिविष्टजनाकुलः ।  
+कच्चिच्चैत्यशतैर्जुष्टः सुनिविष्टजनाकुलः ।  
 देवस्थानैः प्रपाभिश्च तटाकैश्चोपशोभितः ॥2.100.44॥  
 
-EN (ours): Is the countryside, graced with hundreds of altars, thronged with well-settled people, and adorned with temples, water stalls and tanks, [reading uncertain: the critical edition and the 1873 print read चैत्यशतैर्: hundreds of shrines]
+EN (ours): Is the countryside, graced with hundreds of shrines, thronged with well-settled people, and adorned with temples, water stalls and tanks,
 
-Status: doubtful  
-Check: critical edition 2.94.37ab, 2.94.37cd: small differences from the critical edition (spelling, one word or an ending); the critical edition and the 1873 print read चैत्यशतैर् for चित्यशतैर्; base reading kept (a real word, so not corrected). Doubtful (stage 5 review, 2026-11-15): the critical edition and the same-recension vulgate print both read against the base; a second independent read of the print could settle it. The print's Tilaka commentary glosses the word as चयनप्रदेशैः and records "कच्चिच्चैत्यशतैरिति पाठः" as another reading, which may favor the base's चित्य.
+Status: witness-checked  
+Check: critical edition 2.94.37ab, 2.94.37cd: small differences from the critical edition (it reads तडागैश् for तटाकैश्). 1873 Nirnaya Sagar print (scan leaf n277, folio 163, its verse 43), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: कच्चिच्चैत्यशतैर्जुष्टःसुनिविष्टजनाकुलः॥देवस्थानैःप्रपाभिश्चतटाकैश्चोपशोभितः. Corrected 2026-11-29: चित्यशतैर् -> चैत्यशतैर् (print and critical edition agree). The print's Tilaka heads its gloss चैत्यशतैः, explains it as sites where altars are built for sacrifices up to the horse sacrifice (अश्वमेधांतयागानेकचयनप्रदेशैः, read across a line break), and then notes "कच्चिच्चैत्यशतैरिति पाठः"; that note may mean the commentator knew a different word here, perhaps the base's चित्य, but the print does not say which. Witness-checked, not print-checked, for that reason.
 
 ## 2.100.45
 प्रहृष्टनरनारीकः समाजोत्सवशोभितः ।  
@@ -678,12 +678,12 @@ Check: not in the critical edition (never for Index A); the 1873 Nirnaya Sagar p
 
 ## 2.100.72
 मन्त्रिभिस्त्वं यथोद्दिष्टैश्चतुर्भिस्त्रिभिरेव वा ।  
-कच्चित् समस्तैर्व्यस्तैश्च मन्त्र मन्त्रयसे मिथः ॥2.100.72॥  
+कच्चित् समस्तैर्व्यस्तैश्च मन्त्रं मन्त्रयसे मिथः ॥2.100.72॥  
 
-EN (ours): Do you hold counsel in private with your counselors as prescribed, four or three of them, both all together and one by one? [reading uncertain: the base reads मन्त्र मन्त्रयसे मिथः; the 1873 print reads मन्त्रं मन्त्रयसे बुध: do you, wise one, take counsel]
+EN (ours): Do you hold counsel in private with your counselors as prescribed, four or three of them, both all together and one by one?
 
-Status: doubtful  
-Check: not in the critical edition (never for Index A); the 1873 Nirnaya Sagar print (scan leaf n279) has the verse; open question: मन्त्र मन्त्रयसे lacks the anusvara of the object; the 1873 print reads मन्त्रं मन्त्रयसे बुध and यथोद्दिष्टं (its commentary records यथोद्दिष्टैः as another reading). Proposed: मन्त्रं. Not changed: the print is the only witness and has been read once.
+Status: witness-checked  
+Check: not in the critical edition (never for Index A). 1873 Nirnaya Sagar print (scan leaf n279, folio 165, its verse 71), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: मंत्रिभिस्त्वंयथोद्दिष्टंचतुर्भिस्त्रिभिरेववा॥कच्चित्समस्तैर्व्यस्तैश्चमंत्रंमंत्रयसेबुध. Corrected 2026-11-29: मन्त्र -> मन्त्रं (the object lacked its anusvara; the print has it). The print reads यथोद्दिष्टं for यथोद्दिष्टैः and बुध (wise one) for मिथः; its Tilaka records यथोद्दिष्टैरिति पाठे as another reading, so the base's यथोद्दिष्टैः is attested; both base readings are kept as variants of the same passage, with the print's recorded here.
 
 ## 2.100.73
 कच्चित्ते सफला वेदाः कच्चित्ते सफलाः क्रियाः ।  
