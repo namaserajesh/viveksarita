@@ -272,7 +272,7 @@ def apply_indexes(nodes, by_text):
                 continue
             row = cells(line)
             # A text numbered by verse alone (the Niti and Vairagya Shatakas) is cited by a bare bold number, as in check_index.py.
-            refs = (re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', line) or [r for r in re.findall(r'\*\*(\d+)\*\*', line) if r in by_text.get(name, {})]
+            refs = (re.findall(r'\*\*(\d+(?:\.\d+){1,3})\*\*', line) or [r for r in re.findall(r'\*\*(\d+)\*\*', line) if r in by_text.get(name, {})]
                     or [c for c in row if c in by_text.get(name, {}) and not c[:1].isdigit()])
             quote = next((c for c in row if re.search(r'[ऀ-ॿ]{4,}', c)), None)
             if not refs:
@@ -434,7 +434,7 @@ def build_map(nodes, edges, by_text, sayings):
             text = next((t for t in sorted(CI.TEXTS, key=len, reverse=True) if f'({t}' in label), None)
             aid = f'a:{slug(label.split(" (")[0])}'
             steps = []
-            found = re.findall(r'([^()→;]+?)\s*\((\d+\.\d+\.\d+)(?:, private)?\)', row[1])
+            found = re.findall(r'([^()→;]+?)\s*\((\d+(?:\.\d+){2,3})(?:, private)?\)', row[1])
             if not text or len(found) != len(re.findall(r'\(\d', row[1])):
                 fail(f'MAP.md:{n}: arc has a step reference the builder cannot read (expected "(k.s.v)" or "(k.s.v, private)")')
             for gloss, ref in found:
