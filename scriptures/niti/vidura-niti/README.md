@@ -193,7 +193,9 @@ groups:
   (5.34.53), मानाग्निहोत्रं उत (5.33.61+1), ँल्ल for ṃl (5.33.50, 5.33.63, 5.33.97), the base's word divisions
   inside compounds (प्रज्ञा पूर्वं, मूढ बुद्धिः and the like), and the base's periods, which are printed here as । and ॥.
 - 8 meanings carried "[reading uncertain]": 5.33.15+2, 5.33.15+5, 5.33.15+6, 5.33.35, 5.38.41, 5.39.32, 5.40.8,
-  5.40.9. After the print check of 2026-11-22 (below) five still do: 5.33.15+5, 5.33.35, 5.39.32, 5.40.8 and 5.40.9.
+  5.40.9. After the print check of 2026-11-22 (below) five still did: 5.33.15+5, 5.33.35, 5.39.32, 5.40.8 and 5.40.9.
+  On 2026-11-29 Monier-Williams settled the meaning of 5.39.32 (अवृत्ति "want of livelihood", अलक्षण "an inauspicious
+  sign", the latter cited from Manu 4.156, which ends आचारो हन्त्यलक्षणम्), so it became `witness-checked`; four remain.
 - 130 verses carry a "Do not use in groups" line.
 - Every line in Index A and Index B was checked by script against the stored verse (each quoted piece must occur
   in the verse exactly), and every Index A verse is a critical-edition verse with no do-not-use flag.

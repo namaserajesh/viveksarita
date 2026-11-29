@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 4,004 |
 | `derived` | a fixed rule anyone can rerun | 126 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,081 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,353 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,352 |
 
 | Node type | Count |
 |---|---|
@@ -833,7 +833,7 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 | Gratitude | कृतज्ञता | 12 |
 | Greed | लोभ | 31 |
 | Grief | शोक | 12 |
-| Impermanence | अनित्य | 57 |
+| Impermanence | अनित्य | 56 |
 | Leadership | नेतृत्व | 44 |
 | Learning | विद्या | 81 |
 | Liberation | मोक्ष | 46 |

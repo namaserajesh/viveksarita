@@ -68,12 +68,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked. 
 
 ## 11.7
 अन्तर्गतमलो दुष्टस्तीर्थस्नानशतैरपि ।  
-न शुध्यति यथा भाण्डं सुराया दाहितं च सत् ॥11.7॥  
+न शुध्यति यथा भाण्डं सुराया दाहितं च तत् ॥11.7॥  
 
 EN (ours): A wicked person with filth inside is not purified even by a hundred baths at holy places, just as a pot that held liquor stays impure even after it is put through fire.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 61, leaf n64; two independent reads agree): it reads दाहितं च तत् at the end; ours सत्, the second copy यत्; same sense, the last word not settled.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 61, leaf n64; two independent reads agree): it reads दाहितं च तत् at the end; ours सत्, the second copy यत्; same sense. Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 26, leaf n35; two independent reads agree, 2026-11-29): दाहितञ्च तत्, as the 1905 print. Corrected 2026-11-29: सत् → तत् (two prints agree; the second copy's यत् recorded).
 
 ## 11.8
 न वेत्ति यो यस्य गुणप्रकर्षं  

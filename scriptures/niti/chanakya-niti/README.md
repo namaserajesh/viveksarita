@@ -39,8 +39,8 @@ Known differences:
    about the wicked (दुर्जन) or false friends at a named person, and never use one that sets a community
    or a gender against another (BNS ss.196, 299). One reference per reply.
 5. For a verse whose Check line says **"1905 print: not checked"**, or any verse marked `doubtful`, read that page
-   of the print first (source below) if the exact wording matters. The nine verses still `doubtful` after the print
-   check of 2026-11-22 are listed in its log below.
+   of the print first (source below) if the exact wording matters. The two verses still `doubtful` after the print
+   checks of 2026-11-22 and 2026-11-29 (2.11 and 9.7) are listed in their logs below.
 
 ## Index A: for groups (each verse checked against the 1905 print; meanings are ours)
 
@@ -110,6 +110,9 @@ The chapter files mark every such verse with a "Do not use in groups" line and t
 | Base text | Sanskrit Wikisource, page चाणक्यनीतिदर्पणः, revision 330162, fetched 2026-11-15 (17 chapters, 343 verses) | Compared verse by verse with the second copy below; quoted verses read against the 1905 print |
 | Second copy | Sanskrit Wikisource, page चाणक्यनीतिः, revision 414528 (chapters 1 to 15 only) | A separate transcription with its own typos |
 | 1905 print | *Chāṇakyanītidarpaṇa* with Hindi verse and prose commentary, ed. Pandit Mehar Chand Sharma, Khemraj Shrikrishnadas, Shri Venkateshwar Steam Press, Bombay, 1905; public domain; archive.org item `ChanakyaNeetiDarpan1905KhemrajPublishers` (scan and OCR text) | The OCR runs words together and garbles conjuncts, so it confirms a verse by eye, never automatically |
+| Lahore 1888 print | *Chāṇakyanītiśāstram* (Elements of Polity), bare Sanskrit text, Virajananda press, Lahore, samvat 1945 (1888); public domain; archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection` | An independent text of the same recension (its own readings, e.g. 2.11 येन); used in the print check of 2026-11-29 |
+| Mathura 1914 print | *Chāṇakyanītidarpaṇa* with Hindi commentary, Shyam Kashi Press, Mathura, 1914; public domain; archive.org `ChanakyaNeetiDarpan1914ShyamKashiPressMathura` | Its Hindi commentary is the 1905 print's, its verse text differs in places (5.10, 15.19), so it is a second witness for the 1905 text, not a fully independent one; used in the print check of 2026-11-29 |
+| Satyanam print | *Chāṇakyanītidarpaṇa* with Hindi doha and commentary, Satyanam Press, Benares, undated; archive.org `ChanakyaNeetiDarpanBenaresSatyanamPress` | Read for 9.7 only (2026-11-29) |
 | English | Our own one-line meanings (written 2026-11-15) | No public-domain English translation was found; the Satya Vrat Shastri (Bharatiya Vidya Bhavan) and Diamond Pocket Books editions are in copyright, whatever archive.org's upload label says, and nothing was taken from them |
 
 Not used: GRETIL has no Chanakya Niti; sanskritdocuments.org refuses scripted requests (HTTP 403), and that
@@ -120,7 +123,8 @@ block was left alone.
 - Against the second copy: 252 verses agree apart from spelling, 49 differ (a variant reading or a typo on
   one side), and 42 have no second copy (chapters 16 and 17). Each chapter file states which, per verse.
 - 8 meanings carried "[reading uncertain]" where the Sanskrit looked corrupt (5.10, 8.7, 11.18, 12.2, 12.16,
-  12.19, 14.11, 15.19). After the print check of 2026-11-22 (below) three still do: 5.10, 12.16 and 15.19.
+  12.19, 14.11, 15.19). After the print check of 2026-11-22 (below) three still did: 5.10, 12.16 and 15.19; the second print check of
+  2026-11-29 settled those three and marked 9.7 instead, whose वृद्धं no print has.
 - 109 verses carry a "Do not use in groups" line (107 before the print check, which added 12.19 and 14.11 once their
   meanings were settled).
 - Every verse in Index A and Index B was read against the 1905 print, and a fresh-context review on 2026-11-15
@@ -217,3 +221,29 @@ gained a "Do not use in groups" line. Every Check line names the page and what w
 | 15.19 | p. 91, n94 | विदितो गोवर्द्धनोद्धारकः; कुचयोरग्रेण | विदितो गोवर्द्धनोद्धारकः; कुचयोरग्रेन | the reads differ on one letter (ण or न, the latter being 15.18's अग्रे न, as the commentary reads); `doubtful` |
 
 Also seen, outside the 50: the print's 4.18 reads कस्याहं where ours has कश्चाहं (read once, not changed).
+
+## Print check (2026-11-29)
+
+The nine verses left `doubtful` on 2026-11-22 were read against page images of two more public-domain prints (sources
+table above): the Lahore 1888 print for all nine, the Mathura 1914 print for 5.10, 12.16 and 15.19, and the Satyanam
+print for 9.7. Read 1 was made in the main session from the page images and crops; read 2 by a fresh agent in its own
+context, from the same images, given only the leaf and verse numbers, without read 1 or our text. The two reads agree on
+every item but the first syllable of the Lahore print's word in 9.7, which both leave open (वृ or बृ). Corrections
+follow the method of 2026-11-22, with a second print counting as a witness: a reading is taken when two prints agree, or
+one print and the second Wikisource copy agree; where the second copy sides with ours, ours is kept.
+
+Result: 6 `print-checked` (5.10, 10.15, 11.7, 12.16, 13.17, 15.19), 1 `witness-checked` (6.2), 2 still `doubtful` (2.11,
+9.7). The Sanskrit of 7 verses changed; meanings changed for 5.10 (from the commentary) and 15.19 (now the same verse as
+15.18), "[reading uncertain]" was removed from 5.10, 12.16 and 15.19 and added to 9.7.
+
+| Verse | Lahore 1888 page, leaf | Other print read | Result |
+|---|---|---|---|
+| 2.11 | p. 4, n11: माता रिपुः पिता शत्रुर्बालो येन न पाठ्यते । सभामध्ये न शोभन्ते | | a fourth wording; `doubtful` |
+| 5.10 | p. 10, n19: अन्यथा यद्वदन् शांतं | Mathura p. 28, n31: अन्यथावदनाः शान्तं | तत्पदं शान्तं → यद्वदन् शान्तं (the 1905 print's यद्वदञ्छान्तं unsandhied); meaning from the commentary; `print-checked` |
+| 6.2 | p. 12, n21: पक्षिणां काकश्चाण्डालः ... मुनीनां पापश्चाण्डालः सर्वचाण्डालो निंदकः | | पक्षिणः → पक्षिणां, चण्डालः → चाण्डालः (with the second copy); last quarter kept with the second copy; `witness-checked` |
+| 9.7 | p. 21, n30: (वृ or बृ)टिं च बालकं | Satyanam p. 54, n53: बृटि च बालकं | no print has वृद्धं; the word is not settled (बरटि, बृटि, किटिं); meaning marked uncertain; `doubtful` |
+| 10.15 | p. 24, n33: प्रभाते दिक्षु दशसु का तत्र परिदेवना | | second line corrected (with the second copy); `print-checked` |
+| 11.7 | p. 26, n35: दाहितञ्च तत् | | सत् → तत् (with the 1905 print); `print-checked` |
+| 12.16 | p. 31, n40: नित्यं पशुः कामगौः । नो तांस्ते | Mathura p. 75, n78: नित्यं पशुः कामगौ । नैतांस्ते | कामगो → कामगौः; नैतांस्ते kept (Mathura, second copy), Lahore's नो recorded; `print-checked` |
+| 13.17 | p. 34, n43: यथा खात्वा खनित्रेण | | खनित्वा हि → यथा खात्वा (with the 1905 print); `print-checked` |
+| 15.19 | p. 40, n49: कुचयोरग्रे न तद्गण्यते (the verse once) | Mathura p. 92, n95: कुचयोरग्रेन तद्गण्यते, glossed "not counted at all" | कुचयोरग्रेण → कुचयोरग्रे न; now repeats 15.18; `print-checked` |

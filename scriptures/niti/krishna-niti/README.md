@@ -508,7 +508,10 @@ destruction" supports; the line is not in the critical edition, so no Sanskrit w
 explains. No Sanskrit witness for the vulgate gives the exact word, so none was changed. **2026-11-22:** the Kumbakonam
 print settled 2.15.24 line 3, 12.45.22, 12.237.18, 2.17.5 and 12.53.37 (corrected, see the table above) and 5.29.27
 (देवं is the end of स्यादेवं, cut at the print's line break; not a lost word). 2.15.19 stays doubtful: the print has no
-त् after प्रत्य, but the two reads of its next conjunct differ (see "Print check").
+त् after प्रत्य, but the two reads of its next conjunct differ (see "Print check"). **2026-11-29:** the two reads
+(प्रत्ययुद्ध्यन्त, प्रत्ययुध्यन्त) differ only in a doubled consonant, a spelling convention, so the verb was corrected to
+प्रत्ययुद्ध्यन्त ("fought back") and "[reading uncertain]" removed; the block stays doubtful because the reads still differ
+on line 1 (तद्विद्धि or ताद्विद्धि).
 
 ## Print check (2026-11-22)
 

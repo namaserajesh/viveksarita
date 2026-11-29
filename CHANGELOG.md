@@ -5,6 +5,18 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Print checks of the 19 Niti verses still marked doubtful (2026-11-29): 9 settled, 10 still doubtful, each with
+  its open question on its Check line. Chanakya Niti: two more public-domain prints (Lahore 1888, Mathura 1914; the
+  Satyanam print for 9.7), each page read twice independently, settled 7 of 9: 5.10, 10.15, 11.7, 12.16, 13.17 and 15.19
+  became `print-checked` and 6.2 `witness-checked`, with the Sanskrit corrected where two prints, or a print and the
+  second Wikisource copy, agree (5.10 यद्वदन् शान्तं, 10.15 प्रभाते दिक्षु दशसु, 11.7 तत्, 12.16 कामगौः, 13.17 यथा खात्वा,
+  15.19 अग्रे न, which makes it a repeat of 15.18, 6.2 पक्षिणां and चाण्डालः); 2.11 (four wordings) and 9.7 (no print has
+  our वृद्धं; its meaning is now marked uncertain) stay doubtful. Vidura Niti: 5.39.32 became `witness-checked` once
+  Monier-Williams and its Manu 4.156 citation settled the meaning; 5.33.15+5, 5.33.35, 5.40.8 and 5.40.9 stay doubtful.
+  Krishna Niti: the verb of 2.14.12cd+13ab corrected to प्रत्ययुद्ध्यन्त ("fought back"), but the block stays doubtful
+  over a vowel sign in line 1; 8.49.27, 8.49.46cdef and 8.49.53ab stay doubtful (the print shares their words, whose
+  sense is unexplained). Arthashastra 9.4.25 stays doubtful (no new witness). The concept tag Chanakya 10.15 `anitya`
+  quotes the old second line and needs a repair.
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
   safety line instead of the helplines screen (Rajesh Namase, 2026-11-25). The phrasing is exempt only when the

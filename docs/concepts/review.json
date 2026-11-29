@@ -215,6 +215,17 @@
     "row": "v:Chanakya 5.16\tdana\tवृथा दानं समर्थस्य\taccepted\tA gift to the well-off is wasted.\tGift to the well-off is wasted.\n",
     "to_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
     "verse": "v:Chanakya 5.16"
+   },
+   {
+    "concept": "anitya",
+    "evidence": "प्रातर्दश दिशो यान्ति का तत्र परिदेवना",
+    "from_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+    "kind": "withdraw",
+    "line": 37,
+    "reason": "Chanakya print check 2026-11-29 changed the verse to the Lahore 1888 reading; the audited evidence left it",
+    "row": "v:Chanakya 10.15\tanitya\tप्रातर्दश दिशो यान्ति का तत्र परिदेवना\taccepted\tPartings are natural; do not grieve.\tBirds disperse at dawn; why grieve.\n",
+    "to_sha256": "33f85b69b116b5a3ae9d232b441908967bed307a8f3366d48c07d3f42f38f431",
+    "verse": "v:Chanakya 10.15"
    }
   ],
   "samples": {
@@ -292,7 +303,7 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+  "tags_sha256": "33f85b69b116b5a3ae9d232b441908967bed307a8f3366d48c07d3f42f38f431",
   "threshold": 0.9
  },
  "baseline": {
