@@ -128,3 +128,27 @@ the audit passes, its SHA-256 of the whole file stops the graph from reading any
 
 Every row of `tags.tsv` keeps its verdict and the reason given, refused ones included. To challenge a tag,
 open a "Report a reading" issue with the verse and the reason.
+
+## The 2026-11-29 append pass: the new texts, with pair rows
+
+The texts added since the last pass carried no idea tags: the Isha and Kena Upanishads, Bhartrihari's Niti and Vairagya
+Shatakas, the Charvaka lines of the Sarvadarshanasangraha and the Dasbodh pilot. Three Chanakya tags had also been
+withdrawn after the 2026-11-22 print check changed their verses (1.7 `anitya`, 5.16 `dana`, 15.5 `artha`), and a verse
+append pass refuses those verses because they keep other tags. So `concept_review.py` gained pair rows: the ids file
+may list a verse as `<verse id><TAB><idea>,<idea>`, and the pass then owns only those (verse, idea) pairs on it. Its
+first run refuses a pair already in `tags.tsv`, a proposal on a pair verse may name only its listed ideas, and a decoy
+never repeats an existing tag. The base is every other row, so the append rule and the audit chain are unchanged.
+
+| Measure | Result |
+|---|---|
+| Verses read | 410: every untagged verse of the six texts, plus the three Chanakya pairs |
+| Tags proposed | 257 on 221 verses (none on the Charvaka lines, which state a view the library does not offer as guidance) |
+| Hard decoys planted / accepted by the attacker | 31 / 0 |
+| Tags accepted by the attacker | 240 (17 rejected: an evidence word carrying another idea, list items and asides, narrative, a line that would mislead as guidance) |
+| Audit | every accepted tag judged: 237 of 240 correct (98.8%); hard decoys from ideas never tagged together on one verse caught 16 of 16 |
+| Tags accepted | 237; the 3 the audit judged wrong are refused (Chanakya 5.16 `dana` and Niti Shataka 44 `dana`, each one item in a list; Niti Shataka 68 `mitra`, one of three gifts of fortune) |
+| Tags in the graph | 102; the other 135 sit on verses not open to guidance yet (the reading-layer texts and lines flagged for what they say) and enter the graph when a verse is promoted |
+
+Accepted by text: Vairagya Shataka 83, Niti Shataka 72, Dasbodh 68, Isha 9, Kena 3, Chanakya 2 (1.7 `anitya` and 15.5
+`artha`; 5.16 stays untagged). The audit carries every earlier audit forward and confirms by SHA-256 that the 3,008
+rows it appended to are the file they passed, byte for byte.
