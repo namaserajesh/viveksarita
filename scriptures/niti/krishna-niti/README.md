@@ -279,7 +279,8 @@ one invisible joiner character removed (8.72.65). The base's spelling खङ्�
 - Status counts, second build (after the stage 5 review): 238 witness-checked, 29 single-source, 7 doubtful, 0
   print-checked. Across all thirteen files (570 blocks): 505 witness-checked, 51 single-source, 14 doubtful, 0
   print-checked. After the print check of 2026-11-22 (below): 506 witness-checked, 51 single-source, 4 doubtful, 9
-  print-checked, as in this table.
+  print-checked; after the Bombay print's reading of 2026-11-29 (2.14.12cd+13ab), 507 witness-checked and 3 doubtful, as in
+  this table.
 
   | File | witness-checked | single-source | doubtful | print-checked |
   |---|---|---|---|---|
@@ -290,13 +291,13 @@ one invisible joiner character removed (8.72.65). The base's spelling खङ्�
   | `udyoga-5-93-assembly-speech.md` | 62 | 1 | 0 | 0 |
   | `udyoga-5-122-to-duryodhana.md` | 53 | 1 | 0 | 1 |
   | `udyoga-5-126-reply-and-counsel-to-elders.md` | 37 | 3 | 0 | 0 |
-  | `sabha-2-13-to-2-20-jarasandha.md` | 76 | 14 | 1 (2.14.12cd+13ab) | 2 |
+  | `sabha-2-13-to-2-20-jarasandha.md` | 77 | 14 | 0 | 2 |
   | `udyoga-5-29-reply-to-sanjaya.md` | 52 | 8 | 0 | 0 |
   | `udyoga-5-138-140-offer-to-karna.md` | 45 | 1 | 0 | 0 |
   | `stri-11-25-26-reply-to-gandhari.md` | 12 | 2 | 0 | 0 |
   | `shanti-12-46-54-55-sending-to-bhishma.md` | 32 | 0 | 0 | 2 |
   | `shanti-12-223-why-narada-is-honored.md` | 22 | 4 | 0 | 1 |
-  | **All thirteen files** | **506** | **51** | **4** | **9** |
+  | **All thirteen files** | **507** | **51** | **3** | **9** |
 
 - 15 blocks are wholly outside the critical edition (headed "Not in the critical edition"), and 16 more contain a line
   outside it; each says so. **Stricter reading applied:** a block with even one line outside the critical edition's
@@ -511,7 +512,9 @@ print settled 2.15.24 line 3, 12.45.22, 12.237.18, 2.17.5 and 12.53.37 (correcte
 त् after प्रत्य, but the two reads of its next conjunct differ (see "Print check"). **2026-11-29:** the two reads
 (प्रत्ययुद्ध्यन्त, प्रत्ययुध्यन्त) differ only in a doubled consonant, a spelling convention, so the verb was corrected to
 प्रत्ययुद्ध्यन्त ("fought back") and "[reading uncertain]" removed; the block stays doubtful because the reads still differ
-on line 1 (तद्विद्धि or ताद्विद्धि).
+on line 1 (तद्विद्धि or ताद्विद्धि). Later on 2026-11-29 the Bombay 1901 print (Sabha 15.17 to 18, `in.gov.ignca.8995` leaf
+n222, read twice independently) settled line 1 as तद्विद्धि, as stored; its line 2 has the critical edition's
+अनुरुद्ध्यंते, a vulgate variant recorded. The block is now `witness-checked`.
 
 ## Print check (2026-11-22)
 
@@ -543,10 +546,10 @@ when the critical edition's apparatus is its only witness; a print read twice is
 ## Not yet done
 
 - The doubtful readings above need a printed vulgate edition (Chitrashala, Kumbhakonam or Gita Press) to settle them.
-  Done for most on 2026-11-22 ("Print check"); four blocks stay doubtful: 8.49.27 (सतिः, also in the print), 8.49.46cdef
+  Done for most on 2026-11-22 ("Print check"); four blocks stayed doubtful, three still do: 8.49.27 (सतिः, also in the print), 8.49.46cdef
   (दृष्टपूर्वश्रुतो, also in the print), 8.49.53ab (सर्वजात्या, also in the print) and 2.14.12cd+13ab (one conjunct of the
-  print read two ways; a clearer scan, or the Bombay 1901 print's Sabha 15.19 on leaf n222 of `in.gov.ignca.8995`, can
-  settle it).
+  print read two ways; settled 2026-11-29 from the Bombay 1901 print, leaf n222 of `in.gov.ignca.8995`, now
+  `witness-checked`).
 - Ganguli was read for each episode as a whole and for specific readings; the meanings were not compared with him verse
   by verse.
 - Second build: the meanings (stage 3), the indexes and do-not-use lines (stage 4) and the fresh-context review
