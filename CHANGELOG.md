@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
+  Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
+  print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared
+  with a GRETIL or Wikisource witness; our own meanings; two misprints corrected and logged (Raghuvamsha 1.79,
+  Shakuntala 5.7). Five registry records, six edition records, a README per work with Index A and B and the
+  do-not-use list, 12 caution label rows, and 36 `Guide: yes` lines proposed on the Index A verses.
+  A blind second read of every page image: 51 verses print-checked; 5 witness-checked (two corrected misprints,
+  three marks settled by a third look: footnote figures or a stray mark read as an anusvara).
 - Idea tags for the new texts (append pass `newtexts`): 237 accepted on the Isha and Kena Upanishads, the Niti and
   Vairagya Shatakas and the Dasbodh pilot, plus Chanakya 1.7 and 15.5 retagged after the print check; audit 237 of 240
   correct, 16 of 16 decoys caught; 102 enter the graph now, the rest when their verses open to guidance.
@@ -893,6 +901,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- `scriptures/README.md`: the counts table after the #71 merge carried two header sentences and four stale rows
+  (Yoga Vasistha, Sarvadarshanasangraha, Dasbodh, Ramayana); one header and the current rows remain.
 - Concept tags: `tools/build_graph.py` fails when an accepted tag's evidence no longer occurs in its verse, so a text
   change can no longer leave a stale tag shipping; new `concept_review.py withdraw` removes one such tag without a new
   audit (logged in `audit.repairs`, undone by append passes like a repair); `repair` and `withdraw` read verse text from

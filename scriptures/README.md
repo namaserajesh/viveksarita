@@ -19,6 +19,11 @@ never to use in a group.
 | Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 33 blocks (chapter 1 whole: 17 verses and 15 prose passages, the materialist view as Madhava reports it; the other chapters not yet stored) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`), prose as `1.p3` |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Kavya | [Vairagya Shataka](kavya/vairagya-shataka/README.md) | 113 (Reading Room, unreleased) | Telang 1874 numbering (`Vairagya Shataka 31`) |
+| Kavya | [Raghuvamsha](kavya/raghuvamsha/README.md) | 22 (a selection; Reading Room, unreleased) | Kalidasa, canto.verse (`Raghuvamsha 17.47`): Kale 1922 for cantos 1 to 10, Pandit 1874 for canto 17 |
+| Kavya | [Kumarasambhava](kavya/kumarasambhava/README.md) | 12 (a selection; Reading Room, unreleased) | Kalidasa, canto.verse in Kale's 1917 edition (`Kumarasambhava 5.33`) |
+| Kavya | [Meghaduta](kavya/meghaduta/README.md) | 5 (a selection; Reading Room, unreleased) | Kalidasa, part.verse in Nandargikar's 1894 edition (`Meghaduta 2.48`; Kale counts the Uttaramegha one higher) |
+| Kavya | [Abhijnana Shakuntala](kavya/shakuntala/README.md) | 14 (a selection; Reading Room, unreleased) | Kalidasa, act.verse in the 1922 Nirnaya Sagar print (`Shakuntala 5.7`; Kale counts one higher in acts 1 and 4) |
+| Kavya | [Malavikagnimitra](kavya/malavikagnimitra/README.md) | 3 (a selection; Reading Room, unreleased) | Kalidasa, act.verse in the 1908 Sri Vani Vilas print (`Malavikagnimitra 1.2`) |
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 | Upanishads | [Isha Upanishad](upanishads/isha-upanishad/README.md) | 18 (the whole text; Reading Room, not yet released) | Verse number (`Isha 15`); its verses 1, 2 and 6 are also in the Vedic selection |
 | Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room, not yet released) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
@@ -94,8 +99,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the Ramayana, Sarvadarshanasangraha and Dasbodh print checks:
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the second Niti print check:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the second Niti print check, the Ramayana, Sarvadarshanasangraha and Dasbodh print checks the Yoga Vasistha print reading and the Kalidasa selection:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -109,15 +113,16 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Kena Upanishad (whole text, 34 blocks, 2026-11-22) | 3 (2.1 and 3.11: a misprint of the 1911 print corrected from its gloss and the 1910 print; 4.3: the two reads differ at one vowel sign) | 0 | 0 | 31 (the 1911 print read twice independently) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
-| Yoga Vasistha selection | 5 | 0 | 0 | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 16 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan; 12.9.27, 2026-11-29) | 0 | 4 (the base differs from Dev's print, or the prints differ; no third print found; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 318 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 0 | 4 (2.100.11, 2.100.14, 6.16.8, 6.18.22: the 1873 and 1886 prints, read twice, 2026-11-29) |
 | Yoga Vasistha selection | 7 (the five passages of 2026-11-16; 5.50.16 and 6.1.57.10) | 0 | 5 (2.14.37, 5.9.27, 5.10.24, 5.64.12, 6.1.120.20: the print looks misprinted) | 183 (the Nirnaya Sagar page images read twice, blind, 2026-11-29) |
-| Sarvadarshanasangraha, chapter 1 (2026-11-22) | 8 (a worn letter or a type slip settled by a third look and the 1889 print) | 0 | 4 (1.6, 1.p7, 1.p9, 1.p10: a witness differs, not settled) | 21 (both reads of the 1858 page match and the 1889 print agrees) |
-| Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
-| Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
 | Vairagya Shataka (2026-11-22; Telang's 1874 print read twice, then reviewed) | 13 (the reads differed; the 1899 print or the meter settles them) | 0 | 1 (93: see its README) | 99 |
+| Raghuvamsha selection (2026-11-29; Kale 1922 and Pandit 1874 read, then a blind second read) | 1 (1.79: a misprint corrected) | 0 | 0 | 21 |
+| Kumarasambhava selection (2026-11-29; Kale 1917, read twice, the second blind) | 3 (1.12, 5.1, 5.39: a mark the reads took differently, settled by a third look) | 0 | 0 | 9 |
+| Meghaduta selection (2026-11-29; Nandargikar 1894, read twice, the second blind) | 0 | 0 | 0 | 5 |
+| Abhijnana Shakuntala selection (2026-11-29; Nirnaya Sagar 1922, read twice, the second blind) | 1 (5.7: a misprint corrected) | 0 | 0 | 13 |
+| Malavikagnimitra selection (2026-11-29; Sri Vani Vilas 1908, read twice, the second blind) | 0 | 0 | 0 | 3 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.
 The `doubtful` and `single-source` verses are the work list for print checks; contributors with access to a printed edition can help (see CONTRIBUTING.md).
