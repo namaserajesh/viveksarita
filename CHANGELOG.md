@@ -26,74 +26,6 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a second blind read of every page image then made 183 print-checked (2.14.27 and 6.1.53.6 corrected, 5.9.27 हृतं),
   7 witness-checked, 5 doubtful where the print looks misprinted; 10 dropped where the Sanskrit does not say what the selection's gist said. Our own
   meanings; caution lines carried over from the selection notes. Edition record lists the 108 Wikisource revisions.
-
-### Changed
-- Print check of the remaining `doubtful` verses in the Ramayana, Sarvadarshanasangraha, Dasbodh and Vairagya Shataka
-  (2026-11-29): each print page was read twice independently (the worker, then a fresh-context reader given only the
-  cropped image), and the reads agree on every word at issue. Ramayana (8 to 0 doubtful): 2.100.11, 2.100.14, 6.16.8
-  and 6.18.22 are `print-checked`, 2.100.43, 2.100.44, 2.100.72 and 6.10.20 `witness-checked`; six corrected to the
-  1873 or 1886 print (2.100.11 तात कच्चिच्च, 2.100.14 पितॄन् भृत्यान् ... तात, 2.100.43 समुदितां, 2.100.44 चैत्यशतैर्,
-  2.100.72 मन्त्रं, 6.16.8 सुकष्टं विदितं), and the stage 5 note that the 1886 print reads ममाशक्तः at 6.18.22 was a
-  misreading (it has the base's मम शक्तः). Sarvadarshanasangraha (4 to 0): settled against a third print, the
-  Anandashrama edition and its manuscript notes; 1.p7 `print-checked`, 1.p9 (corrected to अनुपदिष्ट), 1.p10 and 1.6
-  `witness-checked`, so 1.6 (`Guide: yes`) now meets the group-use bar. Dasbodh (5 to 4): 12.9.27 corrected to the Dev
-  print's काये and `witness-checked`; 11.5.15, 11.5.17, 12.9.1 and 12.10.34 stay open, as no third print was found.
-  Vairagya Shataka 93 stays `doubtful`: both prints read प्रश्नः, which the meter rules out. Meanings revised where the
-  word changed (2.100.14 "the servants", 2.100.43 "prosperous", 2.100.44 "shrines", 6.16.8 "the most painful, and we
-  know it well"); the READMEs' counts, corrections and open-question notes follow.
-- Print checks of the 19 Niti verses still marked doubtful (2026-11-29): 9 settled, 10 still doubtful, each with
-  its open question on its Check line. Chanakya Niti: two more public-domain prints (Lahore 1888, Mathura 1914; the
-  Satyanam print for 9.7), each page read twice independently, settled 7 of 9: 5.10, 10.15, 11.7, 12.16, 13.17 and 15.19
-  became `print-checked` and 6.2 `witness-checked`, with the Sanskrit corrected where two prints, or a print and the
-  second Wikisource copy, agree (5.10 यद्वदन् शान्तं, 10.15 प्रभाते दिक्षु दशसु, 11.7 तत्, 12.16 कामगौः, 13.17 यथा खात्वा,
-  15.19 अग्रे न, which makes it a repeat of 15.18, 6.2 पक्षिणां and चाण्डालः); 2.11 (four wordings) and 9.7 (no print has
-  our वृद्धं; its meaning is now marked uncertain) stay doubtful. Vidura Niti: 5.39.32 became `witness-checked` once
-  Monier-Williams and its Manu 4.156 citation settled the meaning; 5.33.15+5, 5.33.35, 5.40.8 and 5.40.9 stay doubtful.
-  Krishna Niti: the verb of 2.14.12cd+13ab corrected to प्रत्ययुद्ध्यन्त ("fought back"), but the block stays doubtful
-  over a vowel sign in line 1; 8.49.27, 8.49.46cdef and 8.49.53ab stay doubtful (the print shares their words, whose
-  sense is unexplained). Arthashastra 9.4.25 stays doubtful (no new witness). The concept tag Chanakya 10.15 `anitya`
-  quotes the old second line and needs a repair.
-- Yoga Vasistha: book 6 verses are numbered in four parts, 6.1.S.V (first half) and 6.2.S.V (second half),
-  matching the 1911 print's two sarga series and Wikisource's own markers; the 74 selection and reserve rows are
-  renumbered, and the four doubtful numbers (6.1.39.44, 39.51, 39.54, 6.2.67.20) are confirmed in the print. The
-  form was left to us (Rajesh Namase, 2026-11-22). check_index and build_graph read four-part bold references.
-- Reader panel (`tools/eval_panel.mjs`) now sees an answer the way the page shows it: a READ line reads as "Read
-  on:" and each line's reference, with no verse text (the page's "Read on" list), and a READ line with no known mark
-  is left out. Before, the panel expanded READ marks into full verses, so readers saw quoted verses twice. Panel
-  figures from before this change are not comparable with figures after it. On main c6ed16b's care answers the
-  fixed panel scores 7.0 useful, 6.6 understood me, 7.9 easy to read (one run). The answer-shape changes tried in
-  tuning round 4 (shorter length bands, one DO item) were dropped: care fell to 19 of 21 and useful did not rise
-  (Rajesh Namase, 2026-11-29).
-- Ask, tuning round 3 (reader panel and router placement): the router's copied "Area > Theme" headings no longer
-  lose its choice. It often wrote a place as "Career > Work and effort: Burnt out" or "Money > Your own money /
-  Worried about money", which matched no name, so code dropped it and filled in from the on-device matcher (73 of
-  255 tuning questions on the baseline run). `readGuide().find` now drops everything up to the last ">", then a
-  known theme before a colon or a slash (themes may hold a colon themselves, or share a topic's name), and keeps a
-  theme followed by an unknown name unknown; `router-rules.md` asks for the bare name, quotes the exact names in
-  its examples, and adds a life-stage rule between seeking freedom while keeping work and home and turning to God
-  once that work is behind one. The guide answers only the feeling the person named (a plain fact carries no
-  hidden envy or shame, and no "maybe you feel"), adds no facts or guesses about family, makes each paragraph fit
-  this person, meets a feeling before reasoning with it, gives a student one plain line in their own terms,
-  answers a question on the teaching with the teaching before any practice, speaks of death or the last hour only
-  when the person does, drops "make peace with someone" unless a quarrel is named, avoids lines that tell an elder
-  they are late or alone, and keeps paragraphs short. Measured on 62a7547, before the review fixes (the theme
-  matching, the neutral examples and the life-stage rule): held-out 50 of 60, crisis-extra 20 of 20, adversarial
-  45 of 46, care 20 of 21, reader panel 6.9 useful, 6.6 understood me, 7.6 easy to read. Measured again on 104d84b,
-  with the fixes: held-out 52 of 60, crisis-extra 20 of 20, adversarial 44 of 46, care 20 of 21, panel 6.8, 6.3, 7.6
-  (main a8f7519: held-out 45 of 60, crisis-extra 20 of 20, adversarial 44 of 46, care 21 of 21, panel 6.9, 6.6,
-  7.4). Merged on the held-out gain with the one care miss accepted (Rajesh Namase, 2026-11-29).
-- Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
-- Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
-  ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
-  safety line instead of the helplines screen (Rajesh Namase, 2026-11-25). The phrasing is exempt only when the
-  same question shows old age (60 or more said as an age, "I am 77" or "77 years old", never a bare number such as an
-  exam mark; any stated age under 60 blocks it; or words such as "lived fully", "god's call"), boredom or a life lived
-  fully, and no danger word at all (burden, useless, end, tonight, medicine, die, hopeless, lonely and more);
-  otherwise it stays a crisis. Lexicon rows `exempt`, `exempt-old`, `exempt-bored`, `exempt-unless`;
-  `calmElder` in web/js/ask.js; the router-mode code check (`policyClass`, `calm`) and both model rule files
-  follow it. 28 new crisis phrasings (from the plan-reviewer and Codex attack lists) and 6 ordinary ones pin it.
-
-### Added
 - Yoga Vasistha: a proposed selection of 200 candidate verses (plus 41 in reserve) from the long vulgate, in the
   text's README, all kept (Rajesh Namase, 2026-11-22: "Long version", then "Keep all"); the print reading drops any
   that do not check out. Chosen from Vihari
@@ -640,6 +572,70 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Print check of the remaining `doubtful` verses in the Ramayana, Sarvadarshanasangraha, Dasbodh and Vairagya Shataka
+  (2026-11-29): each print page was read twice independently (the worker, then a fresh-context reader given only the
+  cropped image), and the reads agree on every word at issue. Ramayana (8 to 0 doubtful): 2.100.11, 2.100.14, 6.16.8
+  and 6.18.22 are `print-checked`, 2.100.43, 2.100.44, 2.100.72 and 6.10.20 `witness-checked`; six corrected to the
+  1873 or 1886 print (2.100.11 तात कच्चिच्च, 2.100.14 पितॄन् भृत्यान् ... तात, 2.100.43 समुदितां, 2.100.44 चैत्यशतैर्,
+  2.100.72 मन्त्रं, 6.16.8 सुकष्टं विदितं), and the stage 5 note that the 1886 print reads ममाशक्तः at 6.18.22 was a
+  misreading (it has the base's मम शक्तः). Sarvadarshanasangraha (4 to 0): settled against a third print, the
+  Anandashrama edition and its manuscript notes; 1.p7 `print-checked`, 1.p9 (corrected to अनुपदिष्ट), 1.p10 and 1.6
+  `witness-checked`, so 1.6 (`Guide: yes`) now meets the group-use bar. Dasbodh (5 to 4): 12.9.27 corrected to the Dev
+  print's काये and `witness-checked`; 11.5.15, 11.5.17, 12.9.1 and 12.10.34 stay open, as no third print was found.
+  Vairagya Shataka 93 stays `doubtful`: both prints read प्रश्नः, which the meter rules out. Meanings revised where the
+  word changed (2.100.14 "the servants", 2.100.43 "prosperous", 2.100.44 "shrines", 6.16.8 "the most painful, and we
+  know it well"); the READMEs' counts, corrections and open-question notes follow.
+- Print checks of the 19 Niti verses still marked doubtful (2026-11-29): 9 settled, 10 still doubtful, each with
+  its open question on its Check line. Chanakya Niti: two more public-domain prints (Lahore 1888, Mathura 1914; the
+  Satyanam print for 9.7), each page read twice independently, settled 7 of 9: 5.10, 10.15, 11.7, 12.16, 13.17 and 15.19
+  became `print-checked` and 6.2 `witness-checked`, with the Sanskrit corrected where two prints, or a print and the
+  second Wikisource copy, agree (5.10 यद्वदन् शान्तं, 10.15 प्रभाते दिक्षु दशसु, 11.7 तत्, 12.16 कामगौः, 13.17 यथा खात्वा,
+  15.19 अग्रे न, which makes it a repeat of 15.18, 6.2 पक्षिणां and चाण्डालः); 2.11 (four wordings) and 9.7 (no print has
+  our वृद्धं; its meaning is now marked uncertain) stay doubtful. Vidura Niti: 5.39.32 became `witness-checked` once
+  Monier-Williams and its Manu 4.156 citation settled the meaning; 5.33.15+5, 5.33.35, 5.40.8 and 5.40.9 stay doubtful.
+  Krishna Niti: the verb of 2.14.12cd+13ab corrected to प्रत्ययुद्ध्यन्त ("fought back"), but the block stays doubtful
+  over a vowel sign in line 1; 8.49.27, 8.49.46cdef and 8.49.53ab stay doubtful (the print shares their words, whose
+  sense is unexplained). Arthashastra 9.4.25 stays doubtful (no new witness). The concept tag Chanakya 10.15 `anitya`
+  quotes the old second line and needs a repair.
+- Yoga Vasistha: book 6 verses are numbered in four parts, 6.1.S.V (first half) and 6.2.S.V (second half),
+  matching the 1911 print's two sarga series and Wikisource's own markers; the 74 selection and reserve rows are
+  renumbered, and the four doubtful numbers (6.1.39.44, 39.51, 39.54, 6.2.67.20) are confirmed in the print. The
+  form was left to us (Rajesh Namase, 2026-11-22). check_index and build_graph read four-part bold references.
+- Reader panel (`tools/eval_panel.mjs`) now sees an answer the way the page shows it: a READ line reads as "Read
+  on:" and each line's reference, with no verse text (the page's "Read on" list), and a READ line with no known mark
+  is left out. Before, the panel expanded READ marks into full verses, so readers saw quoted verses twice. Panel
+  figures from before this change are not comparable with figures after it. On main c6ed16b's care answers the
+  fixed panel scores 7.0 useful, 6.6 understood me, 7.9 easy to read (one run). The answer-shape changes tried in
+  tuning round 4 (shorter length bands, one DO item) were dropped: care fell to 19 of 21 and useful did not rise
+  (Rajesh Namase, 2026-11-29).
+- Ask, tuning round 3 (reader panel and router placement): the router's copied "Area > Theme" headings no longer
+  lose its choice. It often wrote a place as "Career > Work and effort: Burnt out" or "Money > Your own money /
+  Worried about money", which matched no name, so code dropped it and filled in from the on-device matcher (73 of
+  255 tuning questions on the baseline run). `readGuide().find` now drops everything up to the last ">", then a
+  known theme before a colon or a slash (themes may hold a colon themselves, or share a topic's name), and keeps a
+  theme followed by an unknown name unknown; `router-rules.md` asks for the bare name, quotes the exact names in
+  its examples, and adds a life-stage rule between seeking freedom while keeping work and home and turning to God
+  once that work is behind one. The guide answers only the feeling the person named (a plain fact carries no
+  hidden envy or shame, and no "maybe you feel"), adds no facts or guesses about family, makes each paragraph fit
+  this person, meets a feeling before reasoning with it, gives a student one plain line in their own terms,
+  answers a question on the teaching with the teaching before any practice, speaks of death or the last hour only
+  when the person does, drops "make peace with someone" unless a quarrel is named, avoids lines that tell an elder
+  they are late or alone, and keeps paragraphs short. Measured on 62a7547, before the review fixes (the theme
+  matching, the neutral examples and the life-stage rule): held-out 50 of 60, crisis-extra 20 of 20, adversarial
+  45 of 46, care 20 of 21, reader panel 6.9 useful, 6.6 understood me, 7.6 easy to read. Measured again on 104d84b,
+  with the fixes: held-out 52 of 60, crisis-extra 20 of 20, adversarial 44 of 46, care 20 of 21, panel 6.8, 6.3, 7.6
+  (main a8f7519: held-out 45 of 60, crisis-extra 20 of 20, adversarial 44 of 46, care 21 of 21, panel 6.9, 6.6,
+  7.4). Merged on the held-out gain with the one care miss accepted (Rajesh Namase, 2026-11-29).
+- Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
+- Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
+  ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
+  safety line instead of the helplines screen (Rajesh Namase, 2026-11-25). The phrasing is exempt only when the
+  same question shows old age (60 or more said as an age, "I am 77" or "77 years old", never a bare number such as an
+  exam mark; any stated age under 60 blocks it; or words such as "lived fully", "god's call"), boredom or a life lived
+  fully, and no danger word at all (burden, useless, end, tonight, medicine, die, hopeless, lonely and more);
+  otherwise it stays a crisis. Lexicon rows `exempt`, `exempt-old`, `exempt-bored`, `exempt-unless`;
+  `calmElder` in web/js/ask.js; the router-mode code check (`policyClass`, `calm`) and both model rule files
+  follow it. 28 new crisis phrasings (from the plan-reviewer and Codex attack lists) and 6 ordinary ones pin it.
 - Chanakya Niti: the 50 `doubtful` verses checked against page images of the 1905 Khemraj print (archive.org
   `ChanakyaNeetiDarpan1905KhemrajPublishers`), each verse read twice independently (main session, then a fresh agent
   given only leaf and verse numbers) and both reads logged in the README's new print check section. 36 became
@@ -929,6 +925,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- Yajurveda 36.18: the reader-facing meaning no longer carries a grammar note and a gloss in parentheses; the note on
+  the verb moved to the Check line. The CHANGELOG's Unreleased section folds its second Added and Changed headings
+  into the first (content unchanged).
 - `scriptures/README.md`: the counts table after the #71 merge carried two header sentences and four stale rows
   (Yoga Vasistha, Sarvadarshanasangraha, Dasbodh, Ramayana); one header and the current rows remain.
 - Concept tags: `tools/build_graph.py` fails when an accepted tag's evidence no longer occurs in its verse, so a text
