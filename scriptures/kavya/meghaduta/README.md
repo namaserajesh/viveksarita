@@ -8,6 +8,18 @@ preview build (`tools/build_site.py --preview`) until a hand-written introductio
 A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
 to trim before release.
 
+## Introduction (approved by Rajesh Namase, 2026-11-29)
+
+*Written 2026-11-29 for the text's Reading Room page. It goes live only once approved.*
+
+> **What it is.** The Meghaduta, "the cloud messenger", is Kalidasa's poem of a yaksha exiled for a year to a hermitage in central India, far from his wife. At the start of the monsoon he sees a rain cloud and asks it to carry a message to her in Alaka, in the Himalaya. The first part, the Purvamegha, is his plea and the route he lays out for the cloud; the second, the Uttaramegha, pictures Alaka and his wife pining there, then gives the message itself: he is alive, the curse will end in four more months, and she should hold on.
+>
+> **What the selection covers.** Only five verses are stored, two from the first part and three from the message. Each ends on a line that holds true beyond the story. The poem's descriptions of the route and of Alaka are not stored here.
+>
+> **How to read it.** Read each verse whole first, so the closing line keeps its picture: a cloud grown heavy with rain, a lover reassuring the one he left behind. Then the last line stands on its own. The verses that speak most to everyday life are on bearing a bad patch, since fortune turns like the rim of a wheel (2.48), and on substance giving weight where emptiness leaves us light (1.20). Verse 2.53, on answering a request by simply doing it, suits anyone who has been asked a favor; 2.51, on love that deepens in absence, suits families living apart.
+>
+> **A note on numbering.** The numbers follow an 1894 print. In the second part they run one lower than in some other editions, so a verse you find quoted elsewhere as 2.49 is 2.48 here.
+
 ## Numbering
 
 Cited as part and verse, as in G. R. Nandargikar's 1894 edition: **1.6** is Purvamegha verse 6, **2.48** Uttaramegha
@@ -74,5 +86,5 @@ misprint, or a mark the two reads took differently that a third look at the page
 
 ## Not yet done
 
-- A hand-written introduction (what it is, how to read it, which situations draw on it) before release.
+- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
 - The `Guide: yes` proposals wait for the owner's trim.

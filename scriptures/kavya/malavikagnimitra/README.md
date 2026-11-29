@@ -8,6 +8,18 @@ preview build (`tools/build_site.py --preview`) until a hand-written introductio
 A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
 to trim before release.
 
+## Introduction (approved by Rajesh Namase, 2026-11-29)
+
+*Written 2026-11-29 for the text's Reading Room page. It goes live only once approved.*
+
+> **What it is.** The Malavikagnimitra is Kalidasa's first play, about King Agnimitra and the dancer Malavika. This page holds a very small selection: three verses, all from the first act. The story of the play is not told in them, and the rest of the play is not stored here.
+>
+> **What the selection covers.** The play opens with the stage manager being asked why an audience should watch a new poet's work when the old masters are at hand; his answer is the first verse here (1.2). Then the king plans with his friend how to reach a goal that meets obstacles (1.9), and a wandering nun is asked to judge between two rival dance teachers, and says what makes a true teacher (1.16).
+>
+> **How to read it.** All three lines stand on their own and suit a group. Verse 1.2 is for any time a new idea is dismissed only because it is new: the wise test both the old and the new and keep the better. Verse 1.9 is a reminder that a hard goal needs helpers, as even good eyes need a lamp in the dark. Verse 1.16 honors the teacher who both masters a skill and passes it on, and fits a farewell to a teacher or mentor.
+>
+> **A note.** The last words of 1.2 call a person who lets others decide for him a fool. Quote the line for its point about judging on merit, and never aim it at someone in the conversation.
+
 ## Numbering
 
 Cited as act and verse, as in the 1908 Sri Vani Vilas print: **1.2** is act 1, verse 2.
@@ -71,5 +83,5 @@ misprint, or a mark the two reads took differently that a third look at the page
 
 ## Not yet done
 
-- A hand-written introduction (what it is, how to read it, which situations draw on it) before release.
+- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
 - The `Guide: yes` proposals wait for the owner's trim.
