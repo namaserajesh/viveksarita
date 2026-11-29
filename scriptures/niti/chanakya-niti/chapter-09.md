@@ -66,10 +66,10 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 अहिं नृपं च शार्दूलं वृद्धं च बालकं तथा ।  
 परश्वानं च मूर्खं च सप्त सुप्तान्न बोधयेत् ॥9.7॥  
 
-EN (ours): A snake, a king, a tiger, an old person, a child, someone else's dog and a fool: do not wake these seven when they are asleep.
+EN (ours): A snake, a king, a tiger, an old person [reading uncertain: no print has this word], a child, someone else's dog and a fool: do not wake these seven when they are asleep.
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 50, leaf n53; two independent reads agree): its verse reads किटिं (a boar) where ours has वृद्धं, while its own Hindi verse and commentary (leaf n54) list a wasp (बर्रै), as the second copy's बरटि seems to; three readings of the fifth sleeper, not settled.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 50, leaf n53; two independent reads agree): its verse reads किटिं (a boar) where ours has वृद्धं, while its own Hindi verse and commentary (leaf n54) list a wasp (बर्रै), as the second copy's बरटि seems to; three readings of the fifth sleeper, not settled. Two more prints, 2026-11-29: the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 21, leaf n30; two independent reads) has a word ending in टिं whose first syllable both reads take as वृ or बृ, unsure; the Benares Satyanam Press print (archive.org `ChanakyaNeetiDarpanBenaresSatyanamPress`, p. 54, leaf n53; two independent reads agree) reads बृटि. So no print has our वृद्धं, and the witnesses point to बरटि / बृटि (a wasp, as the 1905 gloss बर्रै) or किटिं; which form is right is still not settled, so the text is unchanged and the meaning is marked uncertain.
 
 ## 9.8
 अर्धाधीताश्च यैर्वेदास्तथा शूद्रान्नभोजनाः ।  

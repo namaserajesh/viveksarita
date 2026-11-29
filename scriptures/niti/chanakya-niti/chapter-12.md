@@ -172,13 +172,13 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 ## 12.16
 काष्ठं कल्पतरुः सुमेरुरचलश्चिन्तामणिः प्रस्तरः  
 सूर्यस्तीव्रकरः शशी क्षयकरः क्षारो हि वारां निधिः ।  
-कामो नष्टतनुर्बलिर्दितिसुतो नित्यं पशुः कामगो  
+कामो नष्टतनुर्बलिर्दितिसुतो नित्यं पशुः कामगौः  
 नैतांस्ते तुलयामि भो रघुपते कस्योपमा दीयते ॥12.16॥  
 
-EN (ours): The wish granting tree is mere wood, golden Meru is a motionless mountain, the wish fulfilling gem is a stone, the sun has scorching rays, the moon wanes, the ocean is salty, Kama has lost his body, Bali is a son of Diti, and the wish granting cow is forever a beast; I cannot compare you with these, O lord of the Raghus, so to what can you be likened? [reading uncertain]
+EN (ours): The wish granting tree is mere wood, golden Meru is a motionless mountain, the wish fulfilling gem is a stone, the sun has scorching rays, the moon wanes, the ocean is salty, Kama has lost his body, Bali is a son of Diti, and the wish granting cow is forever a beast; I cannot compare you with these, O lord of the Raghus, so to what can you be likened?
 
-Status: doubtful  
-Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 71, leaf n74; the two independent reads agree on शशी क्षयकरः and नित्यं पशुः कामगौ, and both are unsure of the syllable that opens the last line, र्नै or नौ, so whether the print reads कामगौर्नैतांस्ते as ours does is not settled). Corrected 2026-11-22: शशी च विकलः → शशी क्षयकरः, नन्दी पशुः → नित्यं पशुः (1905 print, whose commentary reads चन्द्रमाकी किरण क्षीण होजाती है and कामधेनु सदा पशुही है; the second copy agrees).
+Status: print-checked  
+Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked 2026-11-22 (p. 71, leaf n74; the two independent reads agree on शशी क्षयकरः and नित्यं पशुः कामगौ, and both are unsure of the syllable that opens the last line, र्नै or नौ, so whether the print reads कामगौर्नैतांस्ते is not settled). Settled 2026-11-29 by the Mathura 1914 print (archive.org `ChanakyaNeetiDarpan1914ShyamKashiPressMathura`, p. 75, leaf n78; two independent reads agree, 2026-11-29): its verse agrees with ours throughout, line 3 ending नित्यं पशुः कामगौ । and line 4 opening नैतांस्ते, with the same Hindi commentary as the 1905 print; the second copy has नैस्तांस्ते. Corrected 2026-11-29: कामगो → कामगौः (the wish granting cow, the subject of नित्यं पशुः; ours had kept the base page's कामगो, which went with its नन्दी; the Lahore print's spelling, the 1905 and Mathura prints' word); "[reading uncertain]" removed. Variant recorded: the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 31, leaf n40; two independent reads agree, 2026-11-29) opens line 4 नो तांस्ते ("I do not compare these"), same sense. Corrected 2026-11-22: शशी च विकलः → शशी क्षयकरः, नन्दी पशुः → नित्यं पशुः (1905 print, whose commentary reads चन्द्रमाकी किरण क्षीण होजाती है and कामधेनु सदा पशुही है; the second copy agrees).
 
 **Do not use in groups:** religion-specific.
 

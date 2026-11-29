@@ -147,13 +147,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 13.17
-खनित्वा हि खनित्रेण भूतले वारि विन्दति ।  
+यथा खात्वा खनित्रेण भूतले वारि विन्दति ।  
 तथा गुरुगतां विद्यां शुश्रूषुरधिगच्छति ॥13.17॥  
 
 EN (ours): As a man who digs with a spade finds water in the ground, so a student who serves his teacher attains the knowledge the teacher holds.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 78, leaf n81; two independent reads agree): it reads यथा खात्वा खनित्रेण; ours खनित्वा हि खनित्रेण, the second copy यत् खनित्वा खनित्रेण; same sense, the opening not settled.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 78, leaf n81; two independent reads agree): it reads यथा खात्वा खनित्रेण; ours खनित्वा हि खनित्रेण, the second copy यत् खनित्वा खनित्रेण; same sense. Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 34, leaf n43; two independent reads agree, 2026-11-29): यथा खात्वा खनित्रेण, as the 1905 print, second line as ours. Corrected 2026-11-29: खनित्वा हि → यथा खात्वा (two prints agree; the second copy's यत् खनित्वा recorded).
 
 ## 13.18
 कर्मायत्तं फलं पुंसां बुद्धिः कर्मानुसारिणी ।  

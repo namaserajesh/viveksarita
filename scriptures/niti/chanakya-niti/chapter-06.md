@@ -12,13 +12,13 @@ Status: witness-checked
 Check: second Wikisource copy: agrees apart from spelling; 1905 print: not checked.
 
 ## 6.2
-पक्षिणः काकश्चण्डालः पशूनां चैव कुक्कुरः ।  
-मुनीनां पापश्चण्डालः सर्वचाण्डालनिन्दकः ॥6.2॥  
+पक्षिणां काकश्चाण्डालः पशूनां चैव कुक्कुरः ।  
+मुनीनां पापश्चाण्डालः सर्वचाण्डालनिन्दकः ॥6.2॥  
 
 EN (ours): The crow is the chandala among birds, the dog among animals, the sinner among ascetics, and the slanderer is the chandala of all.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 30, leaf n33; two independent reads agree): it reads काकः पक्षिषु चांडालः पशूनां चैव कुक्कुरः । पापो मुनीनां चांडालः सर्वेषां चैव निंदकः, a third wording (and the base पक्षिणः looks like a slip for the second copy's पक्षिणां); the sense is the same in all three, the wording is not settled.
+Status: witness-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 30, leaf n33; two independent reads agree): it reads काकः पक्षिषु चांडालः पशूनां चैव कुक्कुरः । पापो मुनीनां चांडालः सर्वेषां चैव निंदकः, a third wording (and the base पक्षिणः looks like a slip for the second copy's पक्षिणां); the sense is the same in all three. Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 12, leaf n21; two independent reads agree, 2026-11-29): पक्षिणां काकश्चाण्डालः पशूनाञ्चैव कुक्कुरः । मुनीनां पापश्चाण्डालः सर्वचाण्डालो निंदकः, the base wording but for पक्षिणां, चाण्डालः and the split last quarter. Corrected 2026-11-29: पक्षिणः → पक्षिणां and चण्डालः → चाण्डालः twice (Lahore print and second copy agree); सर्वचाण्डालनिन्दकः kept with the second copy, the Lahore print's सर्वचाण्डालो निंदकः recorded; the 1905 wording recorded as another recension.
 
 **Do not use in groups:** caste.
 

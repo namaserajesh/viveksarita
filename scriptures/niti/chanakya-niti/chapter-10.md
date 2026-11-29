@@ -144,12 +144,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 
 ## 10.15
 एकवृक्षसमारूढा नानावर्णा विहंगमाः ।  
-प्रातर्दश दिशो यान्ति का तत्र परिदेवना ॥10.15॥  
+प्रभाते दिक्षु दशसु का तत्र परिदेवना ॥10.15॥  
 
 EN (ours): Birds of many colors roost on one tree and at dawn fly off in the ten directions; why grieve over that?
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 57, leaf n60; two independent reads agree): it reads प्रभाते दिक्षु दशसु यान्ति का परिदेवना; the second copy reads प्रभाते दिक्षु दशसु का तत्र परिवेदना, ours प्रातर्दश दिशो यान्ति का तत्र परिदेवना; same sense, the wording not settled.
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 57, leaf n60; two independent reads agree): it reads प्रभाते दिक्षु दशसु यान्ति का परिदेवना; the second copy reads प्रभाते दिक्षु दशसु का तत्र परिवेदना, ours प्रातर्दश दिशो यान्ति का तत्र परिदेवना; same sense. Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 24, leaf n33; two independent reads agree, 2026-11-29): प्रभाते दिक्षु दशसु का तत्र परिदेवना, the second copy's wording (its परिवेदना a slip); first line as ours (printed समारुढा). Corrected 2026-11-29: प्रातर्दश दिशो यान्ति → प्रभाते दिक्षु दशसु (Lahore print and second copy agree); the 1905 print's यान्ति recorded.
 
 ## 10.16
 बुद्धिर्यस्य बलं तस्य निर्बुद्धेश्च कुतो बलम् ।  
