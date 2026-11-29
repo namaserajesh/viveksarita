@@ -42,14 +42,26 @@ export function readGuide(G) {
   return {
     G, places, byId,
     // A name as the router wrote it: exactly, or without the gist it may have copied after a colon. Some names
-    // hold a colon themselves ("A pointless argument: stay out"), so the longest match wins.
+    // hold a colon themselves ("A pointless argument: stay out"), so the longest match wins. The router also
+    // copies the index's "Area > Theme" header in front of a name, joined by a colon, a slash or another ">"
+    // ("Career > Work and effort: Burnt out: gist", "Money > Your own money / Worried about money"). No name holds
+    // ">" or "/", so the header is dropped: first as "Theme: name", then as the bare tail, which also covers a
+    // header written alone whose theme is a topic's name ("Karma > Fate and effort").
     find(name) {
-      const parts = String(name).replace(/^[\s*_#>`-]+/, '').split(':');
-      for (let i = parts.length; i > 0; i--) {
-        const hit = places.get(placeKey(parts.slice(0, i).join(':')));
-        if (hit) return hit;
-      }
-      return null;
+      const longest = (text) => {
+        const parts = text.split(':');
+        for (let i = parts.length; i > 0; i--) {
+          const hit = places.get(placeKey(parts.slice(0, i).join(':')));
+          if (hit) return hit;
+        }
+        return null;
+      };
+      const text = String(name).replace(/^[\s*_#>`-]+/, '');
+      const hit = longest(text);
+      if (hit || !text.includes('>')) return hit;
+      const after = text.slice(text.lastIndexOf('>') + 1).replace(/\s+\/\s+/g, ': ');
+      const colon = after.indexOf(':');
+      return (colon >= 0 && longest(after.slice(colon + 1))) || longest(after);
     },
     stemsOf(n) {
       if (!meaning.has(n)) meaning.set(n, G.v[n] ? stems(G.v[n].e) : new Set());

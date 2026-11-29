@@ -54,6 +54,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   matching the 1911 print's two sarga series and Wikisource's own markers; the 74 selection and reserve rows are
   renumbered, and the four doubtful numbers (6.1.39.44, 39.51, 39.54, 6.2.67.20) are confirmed in the print. The
   form was left to us (Rajesh Namase, 2026-11-22). check_index and build_graph read four-part bold references.
+- Ask, tuning round 3 (reader panel and router placement): the router's copied "Area > Theme" headings no longer
+  lose its choice. It often wrote a place as "Career > Work and effort: Burnt out" or "Money > Your own money /
+  Worried about money", which matched no name, so code dropped it and filled in from the on-device matcher (73 of
+  255 tuning questions). `readGuide().find` now drops the heading before a colon, a slash or ">", and reads a
+  heading alone as its theme when that is a topic's name; `router-rules.md` asks for the bare name and quotes the
+  exact names in its examples. The guide answers only the feeling the person named (a plain fact such as "I
+  scored less" carries no envy or shame, and no "maybe you feel"), adds no facts or guesses about family, makes
+  each paragraph fit this person, meets a feeling before reasoning with it, gives a student one plain line in
+  their own terms, answers a spiritual question with the teaching before any practice, keeps death talk to
+  those who raise it, drops "make peace with someone" unless a quarrel is named, avoids lines that tell an elder
+  they are late or alone, and keeps paragraphs short. Tuning placement 211 to about 225 of 255 (the 74 changed
+  or missed questions rerun, the rest carried); care placement 21 to 20 of 21; reader panel useful 6.9 to 6.9,
+  understood 6.6 to 6.5, easy to read 7.4 to 7.7 (one run each, so within noise except easy to read).
 - Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no

@@ -109,6 +109,18 @@ test('readRoute: dressed labels, a copied gist, a name holding a colon, and seve
   assert.equal(r.intent, 'practical');
 });
 
+test('readRoute: a copied "Area > Theme" heading is dropped before the name, after a colon, a slash or ">"', () => {
+  const read = (place) => readRoute(`KIND: answer\nPLACE: ${place}`, guide);
+  assert.deepEqual(read('Career > Work: Losing a job: You lost your job.').places.map((p) => p.i), ['s:job']);
+  assert.deepEqual(read('Career > Work / Losing a job').places.map((p) => p.i), ['s:job']);
+  assert.deepEqual(read('Career > Work > Losing a job: You lost your job.').places.map((p) => p.i), ['s:job']);
+  assert.deepEqual(read('Leadership > Quarrels > A pointless argument: stay out').places.map((p) => p.i), ['s:argue']);
+  assert.deepEqual(read('Leadership > Quarrels: A pointless argument: stay out').places.map((p) => p.i), ['s:argue']);
+  // A heading alone is read as its theme, which here is a topic's name; one that names nothing stays unknown.
+  assert.deepEqual(read('Ethics > Duty').places.map((p) => p.i), ['k:duty']);
+  assert.deepEqual(read('Career > Work').unknown, ['Career > Work']);
+});
+
 test('readRoute: unknown names are dropped and listed, none is skipped, and at most three places are kept', () => {
   const r = readRoute('KIND: answer\nPLACE: Losing a job\nPLACE: Fighting dragons\nPLACE: none\nPLACE: Duty\nPLACE: A pointless argument: stay out\nPLACE: Trouble with my husband or wife', guide);
   assert.deepEqual(r.unknown, ['Fighting dragons']);

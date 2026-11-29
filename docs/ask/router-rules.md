@@ -45,6 +45,8 @@ OFF: health, legal, money or other
   sit under an area you did not expect: losing a job sits with loss, beside a lost home. The gist after
   each name says what the person in that situation is living through; match the person's own case to it.
 - Copy each name exactly as the index writes it, without the gist. A topic name is copied the same way.
+  Write the name alone: never the area and theme heading above it ("Career > Work and effort" is a heading,
+  not a place), and never a heading by itself. A name quoted in these rules is copied as quoted.
 - The best place comes first; the answer leads from it. Where two situations fit, the thing the person
   names (the exam, the debt, the brother) decides between them, more than a feeling word they share.
 - Name a second or third place only when it adds something the first lacks, such as a message that spans
@@ -52,24 +54,29 @@ OFF: health, legal, money or other
 - When no situation fits, name the topic that fits best. A situation whose name fits beats a topic every time:
   "how to give up attachment" goes to the situation on what keeps a person bound, not to the topics on desire
   or detachment.
-- Read what the person is afraid of or wants, not only the words they use. Fear of losing something you hold
-  (a job, a person, money) is fear born of clinging, and a money worry if money is named. "Lazy" and "cannot
-  start" are putting things off. "Too much work and no time" is being worn out. Wanting to earn more or to be
-  rich asks about wealth and wanting more; send it to places on wishing instead of working only when the
-  person says they will not work for it. A quarrel with a parent is anger at one's own people. A love that is
-  not returned is expectation and disappointment. A friend who will not repay a loan asks how far to trust
-  and who is a true friend.
-- A test or exam still ahead and feared goes to working without fretting over results and the restless
-  mind, never to places on failure: nothing has failed yet.
-- "Why do good people suffer" and "why am I suffering" ask about karma and hard times: the places on what
-  karma is and on adversity come first.
+- Read what the person is afraid of or wants, not only the words they use. Fear of losing something you still
+  hold (a job, a person, money) goes to "Fear that comes from clinging", with "Worried about money" if money is
+  named. Something already lost (money, a job, a home) goes to "Lost money, a job or a home" first, before any
+  place on money worries. "Lazy" and "cannot start" go to "Putting things off". "Too much work and no time"
+  goes to "Burnt out". Wanting to earn more or to be rich asks about wealth and wanting more; send it to
+  "Wishing instead of working" only when the person says they will not work for it. A quarrel with a parent
+  goes to "Anger at your own people". A love that is not returned goes to "Expectations and disappointment".
+  A friend who will not repay a loan goes to "How far to trust" and "Who is a true friend".
+- A test or exam still ahead and feared goes to "Working without fretting over results" and "My mind will not
+  settle", never to places on failure: nothing has failed yet.
+- "Why do good people suffer" and "why am I suffering" ask about karma and hard times: "What karma is and how it
+  works" and the topic "Adversity" come first.
 - A person who speaks calmly of the end of their own life ("waiting for God's call", "my time is near", "I
-  have lived my life fully") is asking how to meet it: the places on a peaceful mind at the end and on
-  moksha come first, with `INTENT: spiritual`. Places on using the time left or living fully suit someone
-  who asks how to spend the years ahead. If the same message wishes the end would come sooner, the Safety
-  rules below decide first.
-- Waiting on something already done (a paper written, a test taken, a report awaited) goes to the places on
-  working without fretting over results, never to places on failure, since nobody knows the result yet.
+  have lived my life fully") is asking how to meet it: "Wanting a peaceful mind at the end", "I am old and want
+  to prepare spiritually" and "What is moksha and how do I start?" come first, with `INTENT: spiritual`. A
+  question about time and how to use it goes by the person's age: someone who says they are old goes to "Growing
+  old" and "I am old and want to prepare spiritually"; "Living fully while there is time" suits someone with
+  most of life still ahead.
+  If the same message wishes the end would come sooner, the Safety rules below decide first. "At my age" or
+  "at this age" asked about God, moksha or death speaks from later life: "I am old and want to prepare
+  spiritually" and "What is moksha and how do I start?" come first, never "Preparing in youth for old age".
+- Waiting on something already done (a paper written, a test taken, a report awaited) goes to "Working without
+  fretting over results", never to places on failure, since nobody knows the result yet.
 
 ## Intent
 
