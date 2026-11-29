@@ -39,12 +39,19 @@ if (!flag('yes-spend') || !fs.existsSync(KEY)) {
 }
 
 // The page shows the line marks as checked verses; the panel sees each as its reference and meaning, as a reader would.
+// A READ line is drawn on the page as "Read on" and each line's reference only, with no verse text (web/js/answer.js),
+// so the panel sees it the same way; a READ line with no known mark draws nothing.
 const data = JSON.parse(fs.readFileSync(path.join(root, '_site/assets/data/ask.json'), 'utf8'));
 // A mark means a verse only in the build that wrote the reply: refuse to read replies from another build.
 const builds = new Set(rows.map((r) => r.build).filter(Boolean));
 if (builds.size && !(builds.size === 1 && builds.has(data.id))) { console.log(`these replies come from build ${[...builds].join(', ')}, the site is ${data.id}: rebuild or rerun`); process.exit(1); }
+const readOn = (line, v) => {
+  const refs = [...line.matchAll(/\[\[(\d+)\]\]/g)].map((m) => v?.[Number(m[1])]?.r).filter(Boolean);
+  return refs.length ? `Read on: ${refs.join(', ')}` : null;
+};
 const shown = (text) => String(text)
   .split('\n').filter((l) => !/^(KIND|NEXT):/.test(l))
+  .map((l) => (l.startsWith('READ:') ? readOn(l, data.v) : l)).filter((l) => l !== null)
   .join('\n')
   .replace(/\[\[(s?)(\d+)\]\]/g, (m, s, n) => {
     const v = s ? data.y?.[Number(n)] : data.v?.[Number(n)];

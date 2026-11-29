@@ -57,6 +57,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   matching the 1911 print's two sarga series and Wikisource's own markers; the 74 selection and reserve rows are
   renumbered, and the four doubtful numbers (6.1.39.44, 39.51, 39.54, 6.2.67.20) are confirmed in the print. The
   form was left to us (Rajesh Namase, 2026-11-22). check_index and build_graph read four-part bold references.
+- Reader panel (`tools/eval_panel.mjs`) now sees an answer the way the page shows it: a READ line reads as "Read
+  on:" and each line's reference, with no verse text (the page's "Read on" list), and a READ line with no known mark
+  is left out. Before, the panel expanded READ marks into full verses, so readers saw quoted verses twice. Panel
+  figures from before this change are not comparable with figures after it. On main c6ed16b's care answers the
+  fixed panel scores 7.0 useful, 6.6 understood me, 7.9 easy to read (one run). The answer-shape changes tried in
+  tuning round 4 (shorter length bands, one DO item) were dropped: care fell to 19 of 21 and useful did not rise
+  (Rajesh Namase, 2026-11-29).
 - Ask, tuning round 3 (reader panel and router placement): the router's copied "Area > Theme" headings no longer
   lose its choice. It often wrote a place as "Career > Work and effort: Burnt out" or "Money > Your own money /
   Worried about money", which matched no name, so code dropped it and filled in from the on-device matcher (73 of
