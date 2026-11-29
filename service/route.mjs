@@ -38,15 +38,19 @@ export function readGuide(G) {
     byId.set(k.i, p);
     if (!places.has(placeKey(k.n))) places.set(placeKey(k.n), p);   // a situation keeps its name if a topic shares it
   }
+  const themes = new Set(G.s.map((s) => placeKey(s.t)));   // the index's theme headings, for find()
   const meaning = new Map();   // line number -> the stems of its meaning, worked out when first needed
   return {
     G, places, byId,
     // A name as the router wrote it: exactly, or without the gist it may have copied after a colon. Some names
     // hold a colon themselves ("A pointless argument: stay out"), so the longest match wins. The router also
-    // copies the index's "Area > Theme" header in front of a name, joined by a colon, a slash or another ">"
+    // copies the index's "Area > Theme" heading in front of a name, joined by a colon, a slash or another ">"
     // ("Career > Work and effort: Burnt out: gist", "Money > Your own money / Worried about money"). No name holds
-    // ">" or "/", so the header is dropped: first as "Theme: name", then as the bare tail, which also covers a
-    // header written alone whose theme is a topic's name ("Karma > Fate and effort").
+    // ">" or "/", so everything up to the last ">" is dropped. A theme that starts what is left, up to a colon,
+    // is dropped too and only the rest may match, since a theme's name can hold a colon itself ("The paths:
+    // knowledge, devotion, action and meditation") or be a topic's name too ("Fate and effort"): a theme
+    // followed by a name that matches nothing stays unknown. A heading written alone is read as its theme, which
+    // matches only when a topic shares the name.
     find(name) {
       const longest = (text) => {
         const parts = text.split(':');
@@ -56,12 +60,15 @@ export function readGuide(G) {
         }
         return null;
       };
-      const text = String(name).replace(/^[\s*_#>`-]+/, '');
-      const hit = longest(text);
-      if (hit || !text.includes('>')) return hit;
-      const after = text.slice(text.lastIndexOf('>') + 1).replace(/\s+\/\s+/g, ': ');
-      const colon = after.indexOf(':');
-      return (colon >= 0 && longest(after.slice(colon + 1))) || longest(after);
+      let text = String(name).replace(/^[\s*_#>`-]+/, '');
+      if (text.includes('>')) text = text.slice(text.lastIndexOf('>') + 1).replace(/\s+\/\s+/g, ': ');
+      const exact = places.get(placeKey(text));
+      if (exact) return exact;
+      const parts = text.split(':');
+      for (let i = parts.length - 1; i > 0; i--) {
+        if (themes.has(placeKey(parts.slice(0, i).join(':')))) return longest(parts.slice(i).join(':'));
+      }
+      return longest(text);
     },
     stemsOf(n) {
       if (!meaning.has(n)) meaning.set(n, G.v[n] ? stems(G.v[n].e) : new Set());

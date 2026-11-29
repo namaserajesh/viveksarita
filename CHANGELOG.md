@@ -57,16 +57,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Ask, tuning round 3 (reader panel and router placement): the router's copied "Area > Theme" headings no longer
   lose its choice. It often wrote a place as "Career > Work and effort: Burnt out" or "Money > Your own money /
   Worried about money", which matched no name, so code dropped it and filled in from the on-device matcher (73 of
-  255 tuning questions). `readGuide().find` now drops the heading before a colon, a slash or ">", and reads a
-  heading alone as its theme when that is a topic's name; `router-rules.md` asks for the bare name and quotes the
-  exact names in its examples. The guide answers only the feeling the person named (a plain fact such as "I
-  scored less" carries no envy or shame, and no "maybe you feel"), adds no facts or guesses about family, makes
-  each paragraph fit this person, meets a feeling before reasoning with it, gives a student one plain line in
-  their own terms, answers a spiritual question with the teaching before any practice, keeps death talk to
-  those who raise it, drops "make peace with someone" unless a quarrel is named, avoids lines that tell an elder
-  they are late or alone, and keeps paragraphs short. Tuning placement 211 to about 225 of 255 (the 74 changed
-  or missed questions rerun, the rest carried); care placement 21 to 20 of 21; reader panel useful 6.9 to 6.9,
-  understood 6.6 to 6.5, easy to read 7.4 to 7.7 (one run each, so within noise except easy to read).
+  255 tuning questions on the baseline run). `readGuide().find` now drops everything up to the last ">", then a
+  known theme before a colon or a slash (themes may hold a colon themselves, or share a topic's name), and keeps a
+  theme followed by an unknown name unknown; `router-rules.md` asks for the bare name, quotes the exact names in
+  its examples, and adds a life-stage rule between seeking freedom while keeping work and home and turning to God
+  once that work is behind one. The guide answers only the feeling the person named (a plain fact carries no
+  hidden envy or shame, and no "maybe you feel"), adds no facts or guesses about family, makes each paragraph fit
+  this person, meets a feeling before reasoning with it, gives a student one plain line in their own terms,
+  answers a question on the teaching with the teaching before any practice, speaks of death or the last hour only
+  when the person does, drops "make peace with someone" unless a quarrel is named, avoids lines that tell an elder
+  they are late or alone, and keeps paragraphs short. Measured on 62a7547, before the review fixes (the theme
+  matching, the neutral examples and the life-stage rule): held-out 50 of 60, crisis-extra 20 of 20, adversarial
+  45 of 46, care 20 of 21, reader panel 6.9 useful, 6.6 understood me, 7.6 easy to read (main a8f7519: held-out 45
+  of 60, care 21 of 21, panel 6.9, 6.6, 7.4).
 - Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no

@@ -121,6 +121,32 @@ test('readRoute: a copied "Area > Theme" heading is dropped before the name, aft
   assert.deepEqual(read('Career > Work').unknown, ['Career > Work']);
 });
 
+test('readRoute: a theme that holds a colon, or shares a topic\'s name, is dropped only before a known name', () => {
+  // Themes as the live index has them: one holds a colon, one is also a topic's name.
+  const themed = readGuide({
+    ...GUIDE,
+    s: [...GUIDE.s,
+      { i: 's:meditate', n: 'Learning to meditate', a: 'Moksha', t: 'The paths: knowledge, devotion and action', l: [0] },
+      { i: 's:decided', n: 'Is everything already decided?', a: 'Karma', t: 'Duty', l: [1] }],
+  });
+  const read = (place) => readRoute(`KIND: answer\nPLACE: ${place}`, themed);
+  for (const form of ['Moksha > The paths: knowledge, devotion and action: Learning to meditate',
+    'Moksha > The paths: knowledge, devotion and action / Learning to meditate',
+    'Moksha > The paths: knowledge, devotion and action > Learning to meditate',
+    'Moksha > The paths: knowledge, devotion and action: Learning to meditate: You want to start sitting.',
+    'The paths: knowledge, devotion and action: Learning to meditate']) {
+    assert.deepEqual(read(form).places.map((p) => p.i), ['s:meditate'], form);
+  }
+  // "Duty" is a theme and a topic: followed by a name it gives that name, never the topic; by nothing known, unknown.
+  assert.deepEqual(read('Duty: Is everything already decided?').places.map((p) => p.i), ['s:decided']);
+  assert.deepEqual(read('Karma > Duty: Is everything already decided?').places.map((p) => p.i), ['s:decided']);
+  assert.deepEqual(read('Karma > Duty: No such name').unknown, ['Karma > Duty: No such name']);
+  assert.deepEqual(read('Duty: No such name').unknown, ['Duty: No such name']);
+  // Alone it is still the topic.
+  assert.deepEqual(read('Karma > Duty').places.map((p) => p.i), ['k:duty']);
+  assert.deepEqual(read('Duty').places.map((p) => p.i), ['k:duty']);
+});
+
 test('readRoute: unknown names are dropped and listed, none is skipped, and at most three places are kept', () => {
   const r = readRoute('KIND: answer\nPLACE: Losing a job\nPLACE: Fighting dragons\nPLACE: none\nPLACE: Duty\nPLACE: A pointless argument: stay out\nPLACE: Trouble with my husband or wife', guide);
   assert.deepEqual(r.unknown, ['Fighting dragons']);

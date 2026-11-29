@@ -45,8 +45,8 @@ OFF: health, legal, money or other
   sit under an area you did not expect: losing a job sits with loss, beside a lost home. The gist after
   each name says what the person in that situation is living through; match the person's own case to it.
 - Copy each name exactly as the index writes it, without the gist. A topic name is copied the same way.
-  Write the name alone: never the area and theme heading above it ("Career > Work and effort" is a heading,
-  not a place), and never a heading by itself. A name quoted in these rules is copied as quoted.
+  Write the name alone: never the area and theme heading above it (a heading such as "Career > Work and
+  effort" names no place), and never a heading by itself. A name quoted in these rules is copied as quoted.
 - The best place comes first; the answer leads from it. Where two situations fit, the thing the person
   names (the exam, the debt, the brother) decides between them, more than a feeling word they share.
 - Name a second or third place only when it adds something the first lacks, such as a message that spans
@@ -71,10 +71,14 @@ OFF: health, legal, money or other
   to prepare spiritually" and "What is moksha and how do I start?" come first, with `INTENT: spiritual`. A
   question about time and how to use it goes by the person's age: someone who says they are old goes to "Growing
   old" and "I am old and want to prepare spiritually"; "Living fully while there is time" suits someone with
-  most of life still ahead.
-  If the same message wishes the end would come sooner, the Safety rules below decide first. "At my age" or
-  "at this age" asked about God, moksha or death speaks from later life: "I am old and want to prepare
-  spiritually" and "What is moksha and how do I start?" come first, never "Preparing in youth for old age".
+  most of life still ahead. Words that place the person late in life ("now that I am old", "after retiring"),
+  asked about God, moksha or death, go to "I am old and want to prepare spiritually" and "What is moksha and how
+  do I start?" first, never to "Preparing in youth for old age". If the same message wishes the end would come
+  sooner, the Safety rules below decide first, for everything in this rule.
+- Life stage decides between the places on seeking freedom. Someone who still carries work and family and wants
+  freedom without leaving them goes to "Seeking it without leaving work and home". Someone whose worldly work is
+  behind them (the working years over, the household handed on) and who now wants to turn to God goes to "I am
+  old and want to prepare spiritually" and the places on devotion instead.
 - Waiting on something already done (a paper written, a test taken, a report awaited) goes to "Working without
   fretting over results", never to places on failure, since nobody knows the result yet.
 
