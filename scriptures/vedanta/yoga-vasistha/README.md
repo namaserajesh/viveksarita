@@ -373,19 +373,24 @@ the best places to look if more candidates are wanted.
 
 | Status | Count |
 |---|---|
-| print-checked | 0 |
-| witness-checked | 194 |
+| print-checked | 183 |
+| witness-checked | 7 |
 | single-source | 0 |
-| doubtful | 1 |
+| doubtful | 5 |
 
 The five passages of 2026-11-16 (`mumukshu-2-6-9.md`) were compared with the Pansikar reprint's scan text and the
 Moksopaya; see their Check lines. The 190 selection verses of 2026-11-29 (`vairagya-1.md`, `mumukshu-2.md`,
 `utpatti-3.md`, `sthiti-4.md`, `upasama-5.md`, `nirvana-6-1.md`, `nirvana-6-2.md`) were each read once from the page
 image of the base print (books 1 to 5: the 1937 Nirnaya Sagar Part I; book 6: the 1911 Part II), the scan text serving
 only to find the page, and compared with the Sanskrit Wikisource page of the sarga. Where the two differ the print's
-reading is stored and the Wikisource reading recorded on the Check line. One reading of the print is not two, so none
-is `print-checked`; a second, independent read of the page images would raise them. The one `doubtful` verse is
-6.1.120.20, where the print has दुखदः and Wikisource and the meter want दुःखदः.
+reading is stored and the Wikisource reading recorded on the Check line. A second reader then transcribed every page
+image blind, from the verse number and leaf alone, and a script compared the two reads: 181 agree letter for letter and
+are `print-checked`. Of the 9 that differed, a third look at the page image settled 2 in the second reader's favor
+(2.14.27 संसारश्चिरवेतालो, 6.1.53.6 शृणोतु; both corrected and `print-checked`) and found 4 where the print itself
+looks misprinted (2.14.37, 5.9.27, 5.10.24, 5.64.12: our reading kept, `doubtful`); 5.9.27 also gained हृतं for हतं.
+5.50.16 (व or ब in a stacked conjunct) and 6.1.57.10 (a first line that belongs to verse 9, read once) stay
+`witness-checked`, as do the five passages of 2026-11-16. 6.1.120.20 stays `doubtful`: both reads give the print's
+दुखदः, and the meter wants दुःखदः.
 
 Dropped at the print reading (10), because the Sanskrit under the number does not say what the selection's gist (taken
 from Mitra's English) says: 1.22.11 (the gist is 1.22.12), 2.5.6 ("tomorrow" is Mitra's; the words say the present
@@ -403,7 +408,7 @@ None: every stored word is as on the base pages.
 
 ## Not yet done
 
-- A second, independent read of the page images for the 190 selection verses, which would make them `print-checked`.
+- A second print for the five `doubtful` verses (2.14.37, 5.9.27, 5.10.24, 5.64.12, 6.1.120.20).
 - Mitra's English was compared verse by verse for most selection verses; the Check line says where it was not.
 - The four replacement candidates named under Verification, if wanted.
 - Concept tags for the selection verses (a later append pass).

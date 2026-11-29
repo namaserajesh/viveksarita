@@ -12,8 +12,8 @@
 
 EN (ours): Three kinds of people are hard to find: a rich man nobody blames, a brave man who does not boast, and a master who looks on all alike.
 
-Status: witness-checked  
-Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 30, leaf n44, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १३ (rev. 131238): agrees. Rama speaking, in his lament on wealth. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees.
+Status: print-checked  
+Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed p. 30, leaf n44, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १३ (rev. 131238): agrees. Rama speaking, in his lament on wealth. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.14
 
@@ -23,8 +23,8 @@ Check: Base print, Nirnaya Sagar 1937 (archive.org `dli.ernet.383737`), printed 
 
 EN (ours): But for those who have known what is to be known and rest in the boundless state, taking having and not having with the same ease, life becomes a joy.
 
-Status: witness-checked  
-Check: Base print, printed p. 31, leaf n45, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 131239): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 14, verse 3; he reads it the same way.
+Status: print-checked  
+Check: Base print, printed p. 31, leaf n45, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 131239): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 14, verse 3; he reads it the same way. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ## 1.14.15
 अविश्रान्तमनापूर्णमापदां परमास्पदम् ।  
@@ -32,8 +32,8 @@ Check: Base print, printed p. 31, leaf n45, read from the page image on 2026-11-
 
 EN (ours): A life that never rests and is never filled is the chief home of misfortune, a nest where the birds of disease settle, a hard and tiring thing.
 
-Status: witness-checked  
-Check: Base print, printed p. 32, leaf n46, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 131239): agrees. The subject of the verse is life (आयुः), restless and never filled; Mitra, vol. 1, Book 1, chapter 14, verse 15, renders it as "the discontented mind", which the Selection gist follows. Our meaning keeps the Sanskrit's subject.
+Status: print-checked  
+Check: Base print, printed p. 32, leaf n46, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १४ (rev. 131239): agrees. The subject of the verse is life (आयुः), restless and never filled; Mitra, vol. 1, Book 1, chapter 14, verse 15, renders it as "the discontented mind", which the Selection gist follows. Our meaning keeps the Sanskrit's subject. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.15
 
@@ -43,8 +43,8 @@ Check: Base print, printed p. 32, leaf n46, read from the page image on 2026-11-
 
 EN (ours): If the sense of "I" is there, sage, then in trouble I suffer; if it is not, I am at ease. So it is better to be free of the ego.
 
-Status: witness-checked  
-Check: Base print, printed p. 33, leaf n47, read from the page image on 2026-11-29, same number; a small footnote mark stands above वरम्, and its note was not read. Sanskrit Wikisource, सर्गः १५ (rev. 131268): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 15, verse 10.
+Status: print-checked  
+Check: Base print, printed p. 33, leaf n47, read from the page image on 2026-11-29, same number; a small footnote mark stands above वरम्, and its note was not read. Sanskrit Wikisource, सर्गः १५ (rev. 131268): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 15, verse 10. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.16
 
@@ -54,8 +54,8 @@ Check: Base print, printed p. 33, leaf n47, read from the page image on 2026-11-
 
 EN (ours): The roving mind gains hardly anything anywhere, and even when great riches come, it is never full inside, like a wicker basket filled with water.
 
-Status: witness-checked  
-Check: Base print, printed p. 34, leaf n48, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १६ (rev. 80418): agrees. The subject, the mind, is named in verse 2 (इतश्चेतश्च सुव्यग्रं व्यर्थमेवाभिधावति). Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees.
+Status: print-checked  
+Check: Base print, printed p. 34, leaf n48, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १६ (rev. 80418): agrees. The subject, the mind, is named in verse 2 (इतश्चेतश्च सुव्यग्रं व्यर्थमेवाभिधावति). Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ## 1.16.26
 चित्तादिमानि सुखदुःखशतानि नून-  
@@ -65,8 +65,8 @@ Check: Base print, printed p. 34, leaf n48, read from the page image on 2026-11-
 
 EN (ours): These hundreds of joys and sorrows surely come from the mind, as forests spread from a great mountain. Once the mind grows thin through clear discernment, sage, I think they fall away completely.
 
-Status: witness-checked  
-Check: Base print, printed p. 35, leaf n49, read from the page image on 2026-11-29, same number; four lines (vasantatilaka), the word नूनम् split across the first two lines as printed. Sanskrit Wikisource, सर्गः १६ (rev. 80418): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 16, verse 26; his "scythe of reason" is his image, the Sanskrit says only that the mind thins through discernment.
+Status: print-checked  
+Check: Base print, printed p. 35, leaf n49, read from the page image on 2026-11-29, same number; four lines (vasantatilaka), the word नूनम् split across the first two lines as printed. Sanskrit Wikisource, सर्गः १६ (rev. 80418): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 16, verse 26; his "scythe of reason" is his image, the Sanskrit says only that the mind thins through discernment. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.17
 
@@ -76,8 +76,8 @@ Check: Base print, printed p. 35, leaf n49, read from the page image on 2026-11-
 
 EN (ours): The blossom of worry, like a chickpea plant watered by a dew of words, bright in a golden garden, keeps opening wider. (The commentary: the dew is the tears of our spoken laments.)
 
-Status: witness-checked  
-Check: Base print, printed p. 36, leaf n50, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १७ (rev. 131269): agrees. The print's commentary on this verse (scan text, same page) explains the first word: तत्तदार्तिविलापवचोभिर्विरचिताश्रुनीहारजलकणा (the dew drops are tears formed by words of lament over each trouble); our meaning follows it. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees with the commentary.
+Status: print-checked  
+Check: Base print, printed p. 36, leaf n50, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १७ (rev. 131269): agrees. The print's commentary on this verse (scan text, same page) explains the first word: तत्तदार्तिविलापवचोभिर्विरचिताश्रुनीहारजलकणा (the dew drops are tears formed by words of lament over each trouble); our meaning follows it. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees with the commentary. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ## 1.17.43
 लोकोऽयमखिलं दुःखं चिन्तयोज्झितयोज्झति ।  
@@ -85,8 +85,8 @@ Check: Base print, printed p. 36, leaf n50, read from the page image on 2026-11-
 
 EN (ours): When worry is dropped, people drop all their misery with it; giving up worry is called the cure for the sickness of craving.
 
-Status: witness-checked  
-Check: Base print, printed p. 38, leaf n52, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १७ (rev. 131269): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 17, verse 43; विषूचिका is literally cholera, and मन्त्र a healing spell; our "cure" gives the sense.
+Status: print-checked  
+Check: Base print, printed p. 38, leaf n52, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १७ (rev. 131269): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 17, verse 43; विषूचिका is literally cholera, and मन्त्र a healing spell; our "cure" gives the sense. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.26
 
@@ -96,8 +96,8 @@ Check: Base print, printed p. 38, leaf n52, read from the page image on 2026-11-
 
 EN (ours): I think only the awakened person is happy, with a mind that works for the good of others, feels the pain of others, and stays cool within itself.
 
-Status: witness-checked  
-Check: Base print, printed p. 57, leaf n71, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः २६ (rev. 226168): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 26, verse 39. बुद्ध here is "one who has understood", not a name.
+Status: print-checked  
+Check: Base print, printed p. 57, leaf n71, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः २६ (rev. 226168): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 26, verse 39. बुद्ध here is "one who has understood", not a name. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.28
 
@@ -107,8 +107,8 @@ Check: Base print, printed p. 57, leaf n71, read from the page image on 2026-11-
 
 EN (ours): For people caught in the round of life, which brings things to light and takes them away, neither bad times nor good times last.
 
-Status: witness-checked  
-Check: Base print, printed p. 64, leaf n78, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः २८ (rev. 132569): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 28, verse 41.
+Status: print-checked  
+Check: Base print, printed p. 64, leaf n78, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः २८ (rev. 132569): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 28, verse 41. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.29
 
@@ -118,8 +118,8 @@ Check: Base print, printed p. 64, leaf n78, read from the page image on 2026-11-
 
 EN (ours): "I lack this, I have that": this error, a smear left by worldly dealings, shakes the restless mind the way wind scatters a heap of dust.
 
-Status: witness-checked  
-Check: Base print, printed p. 65 (running head सर्गः २९), leaf n79, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः २९ (rev. 132570): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 29, verse 18.
+Status: print-checked  
+Check: Base print, printed p. 65 (running head सर्गः २९), leaf n79, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः २९ (rev. 132570): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 29, verse 18. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ## 1.29.22
 विद्यन्त एवेह न ते महात्मन्  
@@ -129,8 +129,8 @@ Check: Base print, printed p. 65 (running head सर्गः २९), leaf n79
 
 EN (ours): Great sage, there are no hard worries here that do not fade away in the company of noble minds, as the dark of night fades before the moon.
 
-Status: witness-checked  
-Check: Base print, printed p. 66, leaf n80, read from the page image on 2026-11-29, same number; four lines (upajati). Sanskrit Wikisource, सर्गः २९ (rev. 132570): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 29, verse 22.
+Status: print-checked  
+Check: Base print, printed p. 66, leaf n80, read from the page image on 2026-11-29, same number; four lines (upajati). Sanskrit Wikisource, सर्गः २९ (rev. 132570): agrees. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 29, verse 22. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ### Sarga 1.31
 
@@ -140,5 +140,5 @@ Check: Base print, printed p. 66, leaf n80, read from the page image on 2026-11-
 
 EN (ours): When desire turns back and ripens into contentment, the world grows lovely, as if bathed in milk, the way the earth grows lovely in spring, white with flowers.
 
-Status: witness-checked  
-Check: Base print, printed p. 68, leaf n82, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ३१ (rev. 132572): agrees. The print's commentary (scan text, same page) glosses the first word as आशायाः प्रतिकूलो विपाकः पूर्णकामता (the reverse ripening of desire, that is, being content) and supplies the subject संसार (the world); our meaning follows it. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 31, verse 9. The same chapter ends (verses 22 to 26) with Rama's vow to stop eating and give up the body; those verses are not stored.
+Status: print-checked  
+Check: Base print, printed p. 68, leaf n82, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ३१ (rev. 132572): agrees. The print's commentary (scan text, same page) glosses the first word as आशायाः प्रतिकूलो विपाकः पूर्णकामता (the reverse ripening of desire, that is, being content) and supplies the subject संसार (the world); our meaning follows it. Meaning compared with Vihari Lala Mitra, vol. 1, Book 1, chapter 31, verse 9. The same chapter ends (verses 22 to 26) with Rama's vow to stop eating and give up the body; those verses are not stored. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
