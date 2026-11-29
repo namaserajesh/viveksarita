@@ -36,8 +36,16 @@ new ideas to verses that already carry tags: IDEA_PASSES names the ideas it may 
 of an idea outside the pass (all existing rows, since the ideas are new), its proposals may name only the
 pass's ideas, and its decoys draw on the same ideas. The append rule and the audit chain are unchanged.
 
+Pair rows (2026-11-29, for the newtexts pass). A verse pass may also re-tag named (verse, idea) pairs on verses
+that already carry other tags, such as a tag withdrawn after a print check whose verse keeps its other tags. The
+ids file then lists such a verse as "<verse id><TAB><idea>,<idea>", and in/<pass>.tsv carries those ideas in a
+fourth column, only_ideas. The pass owns every row on its plain (untagged) verses and only the named pairs on the
+others; its first run refuses a plain verse that is already tagged or a named pair already in tags.tsv; proposals
+on a pair verse may name only its listed ideas; and a decoy never repeats an existing tag. The base is every
+other row, so the append rule and the audit chain are unchanged.
+
 Usage: concept_review.py prepare <workdir>
-       concept_review.py prepare-pass <workdir> <pass> <file of verse ids, one per line>
+       concept_review.py prepare-pass <workdir> <pass> <file of verse ids, one per line; a pair row is "<id><TAB><idea>,<idea>">
        concept_review.py attack <workdir> [chunk ...]
        concept_review.py adjudicate <workdir> [--append <pass>]
        concept_review.py audit <workdir> [--append <pass>]   score the independent audit and record it
@@ -59,10 +67,11 @@ CHUNKS = [  # (name, text, first ref, last ref) by file order; None means the wh
     ('supplement', None, None, None),  # cross-text pass for ideas added later; its verses are listed in in/supplement.tsv
     ('astrology', None, None, None),   # append pass, 2026-11-16: verses on astrology, prediction, fate and effort
     ('moksha', None, None, None),      # idea pass, 2026-11-21: six new ideas for the Moksha area on existing verses
+    ('newtexts', None, None, None),    # append pass, 2026-11-29: the untagged texts plus three re-tagged Chanakya pairs
 ]
-APPEND_PASSES = ('astrology', 'moksha')  # passes judged with adjudicate --append; their verses are listed in in/<pass>.tsv
+APPEND_PASSES = ('astrology', 'moksha', 'newtexts')  # passes judged with adjudicate --append; their verses are listed in in/<pass>.tsv
 IDEA_PASSES = {'moksha': ('atmajnana', 'dhyana', 'tyaga', 'guru', 'sthitaprajna', 'moksha')}  # new ideas on tagged verses
-HARD_DECOYS = ('supplement', 'astrology', 'moksha')  # chunks whose decoys reuse a proposer's real evidence word (the 2026-11-15 main run used a random word)
+HARD_DECOYS = ('supplement', 'astrology', 'moksha', 'newtexts')  # chunks whose decoys reuse a proposer's real evidence word (the 2026-11-15 main run used a random word)
 SUPPLEMENT_IDEAS = ('bhaya', 'shoka', 'manas', 'svadharma')  # added 2026-11-15 for life guidance
 SUPPLEMENT_HINT = re.compile(r'fear|afraid|dread|terr|grie|sorrow|mourn|lament|weep|tears|mind|thought|restless|own duty|own path|own nature|one.s own', re.I)
 
@@ -142,16 +151,26 @@ def prepare_pass(work, name, ids_file):
     """Input file for an append pass: the listed verses only, in file order."""
     if name not in APPEND_PASSES:
         sys.exit(f'{name} is not an append pass; add it to APPEND_PASSES and CHUNKS first')
-    want = {l.strip() for l in open(ids_file, encoding='utf-8') if l.strip()}
+    want, only = set(), {}
+    for l in open(ids_file, encoding='utf-8'):
+        vid, _, ideas = l.rstrip('\n').partition('\t')
+        if vid.strip():
+            want.add(vid.strip())
+            if ideas.strip():   # a pair row: only these ideas on an already tagged verse
+                only[vid.strip()] = ','.join(sorted({i.strip() for i in ideas.split(',') if i.strip()}))
+    unknown = sorted({i for v in only.values() for i in v.split(',')} - set(vocab()))
+    if unknown:
+        sys.exit('ideas not in the vocabulary: ' + ', '.join(unknown))
     vs = [v for v in sorted(verses(), key=lambda v: (v['file'], v['line'])) if v['id'] in want]
     missing = sorted(want - {v['id'] for v in vs})
     if missing:
         sys.exit('not in docs/graph.json (run build_graph.py first): ' + ', '.join(missing))
     os.makedirs(os.path.join(work, 'in'), exist_ok=True)
     with open(os.path.join(work, 'in', f'{name}.tsv'), 'w', encoding='utf-8') as f:
-        f.write('verse_id\tsanskrit\tour_meaning\n')
+        f.write('verse_id\tsanskrit\tour_meaning' + ('\tonly_ideas\n' if only else '\n'))
         for v in vs:
-            f.write(f"{v['id']}\t{v['sa'].replace(chr(10), ' / ')}\t{v['en']}\n")
+            tail = f"\t{only.get(v['id'], '')}" if only else ''
+            f.write(f"{v['id']}\t{v['sa'].replace(chr(10), ' / ')}\t{v['en']}{tail}\n")
     print(f'{name}: {len(vs)} verses')
 
 
@@ -169,6 +188,9 @@ def attack(work, only=()):
         proposed = {(r[0], r[1]) for r in props}
         ids = sorted({r[0] for r in props if r[0] in text})
         ids_all = sorted(r[0] for r in read_tsv(os.path.join(work, 'in', f'{name}.tsv'))[1:])
+        # On a pair verse (one that keeps other tags) a decoy must not repeat a tag it already carries.
+        held = ({(r[0], r[1]) for r in read_tsv(TAGS)[1:] if len(r) > 1}
+                if name in APPEND_PASSES and _pass_pairs(work, name) else set())
         want = max(5, round(len(props) * DECOY_SHARE))
         tries = 0
         while sum(1 for r in rows if r[0] == 'd') < want and tries < want * 50:
@@ -179,7 +201,7 @@ def attack(work, only=()):
             cid = pool[next(R) % len(pool)]
             body = norm(text[vid]['sa'])
             # a decoy is an idea nobody proposed for the verse whose keywords are absent from it
-            if (vid, cid) in proposed or any(s in body for s in V[cid]['stems']):
+            if (vid, cid) in proposed or (vid, cid) in held or any(s in body for s in V[cid]['stems']):
                 continue
             words = [w for w in re.split(r'[\s/।॥]+', text[vid]['sa']) if len(norm(w)) >= 3]
             if name in HARD_DECOYS:  # a real carrying word from a proposal on this verse, paired with the wrong idea
@@ -286,6 +308,12 @@ def _pass_ids(work, name):
     return {r[0] for r in read_tsv(os.path.join(work, 'in', f'{name}.tsv'))[1:] if r}
 
 
+def _pass_pairs(work, name):
+    """A pass's pair rows: verse -> the only ideas it may re-tag there (in/<pass>.tsv, fourth column)."""
+    return {r[0]: set(r[3].split(',')) for r in read_tsv(os.path.join(work, 'in', f'{name}.tsv'))[1:]
+            if len(r) > 3 and r[3].strip()}
+
+
 def _own_rows(name, work):
     """Which rows a pass owns: a verse pass's are those on its verses; an idea pass's are those on its verses with
     one of its ideas."""
@@ -293,7 +321,10 @@ def _own_rows(name, work):
     if not ids:
         sys.exit(f'no in/{name}.tsv in the work directory; run prepare-pass first')
     ideas = IDEA_PASSES.get(name)
-    return (lambda f: f[0] in ids and f[1] in ideas) if ideas else (lambda f: f[0] in ids)
+    if ideas:
+        return lambda f: f[0] in ids and f[1] in ideas
+    pairs = _pass_pairs(work, name)
+    return lambda f: f[0] in ids and (f[0] not in pairs or f[1] in pairs[f[0]])
 
 
 def _base_of(text, own):
@@ -375,9 +406,13 @@ def adjudicate(work, append=None):
                 if tagged:
                     sys.exit(f'idea passes take new ideas only; already in tags.tsv: {", ".join(tagged)}')
             else:
-                tagged = sorted(ids & {f[0] for f in rows_now})
+                pairs = _pass_pairs(work, append)
+                tagged = sorted((ids - set(pairs)) & {f[0] for f in rows_now})
                 if tagged:
                     sys.exit(f'append passes take new verses only; already tagged: {", ".join(tagged[:5])}')
+                held = sorted(f'{f[0]} {f[1]}' for f in rows_now if f[0] in pairs and f[1] in pairs[f[0]])
+                if held:
+                    sys.exit(f'pair rows re-tag absent pairs only; already in tags.tsv: {", ".join(held[:5])}')
             if prior.get('passed') is not True or prior.get('tags_sha256') != base_sha:
                 sys.exit('tags.tsv is not a file whose last audit passed; append only onto an audited file')
         judged = _judge(work, append, V, text, refuse)
@@ -387,6 +422,10 @@ def adjudicate(work, append=None):
         stray = sorted({r[0] for r in rows} - ids)  # written rows outside the pass would be read as base later
         if stray:
             sys.exit(f'proposals name verses outside in/{append}.tsv; fix proposed/{append}.tsv: {", ".join(stray[:5])}')
+        pairs = _pass_pairs(work, append)
+        offpair = sorted(f'{r[0]} {r[1]}' for r in rows if r[0] in pairs and r[1] not in pairs[r[0]])
+        if offpair:
+            sys.exit(f'proposals on pair verses name ideas not listed for them; fix proposed/{append}.tsv: {", ".join(offpair[:5])}')
         foreign = sorted({r[1] for r in rows} - set(ideas)) if ideas else []
         if foreign:
             sys.exit(f'proposals name ideas outside the pass ({", ".join(ideas)}); fix proposed/{append}.tsv: {", ".join(foreign)}')

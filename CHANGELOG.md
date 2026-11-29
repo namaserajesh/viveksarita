@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Idea tags for the new texts (append pass `newtexts`): 237 accepted on the Isha and Kena Upanishads, the Niti and
+  Vairagya Shatakas and the Dasbodh pilot, plus Chanakya 1.7 and 15.5 retagged after the print check; audit 237 of 240
+  correct, 16 of 16 decoys caught; 102 enter the graph now, the rest when their verses open to guidance.
+- `tools/concept_review.py`: pair rows, so an append pass can own named (verse, idea) pairs on a verse that keeps
+  other tags.
 - Yoga Vasistha: 190 verses of the 200-verse selection stored (books 1 to 6), each read from the page image of the
   Nirnaya Sagar print (1937 Part I for books 1 to 5, 1911 Part II for book 6) and compared with Sanskrit Wikisource:
   a second blind read of every page image then made 183 print-checked (2.14.27 and 6.1.53.6 corrected, 5.9.27 हृतं),
