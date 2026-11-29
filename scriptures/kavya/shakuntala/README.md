@@ -18,7 +18,7 @@ to trim before release.
 >
 > **How to read it.** Every verse is spoken by a character in a scene, so read the short note at the head of each act before you quote. The lines that speak most to everyday life are on a parent's grief when a child leaves home (4.5), the weight of high office (5.6), working so that others may rest in the shade (5.7), how little we see of our own lapses (6.26), and the credit owed to those who trusted us with a task (7.4). Verse 5.24, on testing a bond before trusting it, is kept for one's own decisions.
 >
-> **A caution.** Two verses carry the values of their age. In 1.19 the king judges Shakuntala fit for marriage by her caste, and in 4.17 Kanva tells the bride to bear her husband's wrongs and accept co-wives. Both are kept so the scenes stay whole, and both are marked so that no one offers them as advice. Lines elsewhere in the play that belittle women are not stored.
+> **A caution.** Two verses carry the values of their age. In 1.19 the king judges Shakuntala fit for marriage by her caste, and in 4.17 Kanva tells the bride to bear her husband's wrongs and accept co-wives. Both are kept so the scenes stay whole, and both are marked so that no one offers them as advice. The act 5 lines that belittle women are not stored.
 
 ## Numbering
 
