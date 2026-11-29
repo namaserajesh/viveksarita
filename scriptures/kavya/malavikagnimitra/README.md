@@ -8,9 +8,9 @@ preview build (`tools/build_site.py --preview`) until a hand-written introductio
 A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
 to trim before release.
 
-## Introduction (draft, awaiting approval)
+## Introduction (approved by Rajesh Namase, 2026-11-29)
 
-*Written 2026-11-29 for the text's Reading Room page, where preview builds show it as a draft. It goes live only once approved.*
+*Written 2026-11-29 for the text's Reading Room page. It goes live only once approved.*
 
 > **What it is.** The Malavikagnimitra is Kalidasa's first play, about King Agnimitra and the dancer Malavika. This page holds a very small selection: three verses, all from the first act. The story of the play is not told in them, and the rest of the play is not stored here.
 >
@@ -83,5 +83,5 @@ misprint, or a mark the two reads took differently that a third look at the page
 
 ## Not yet done
 
-- The owner's approval of the draft introduction (written 2026-11-29) before release.
+- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
 - The `Guide: yes` proposals wait for the owner's trim.
