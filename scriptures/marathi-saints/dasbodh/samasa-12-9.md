@@ -11,7 +11,7 @@
 EN (ours): Poor, helpless, hard up, lazy, gluttonous, in debt, everything in a mess through his own foolishness: he has nothing at all.
 
 Status: doubtful  
-Check: Dev print, printed p. 447 (leaf n558), page image read twice, independently, on 2026-11-20 (the second read for the disputed words only): reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. The second read confirms both prints' readings; they differ from each other, so the base reading is kept. Our meaning: second reading, 2026-11-20: hard up, short of money; in disarray rather than ruined.
+Check: Dev print, printed p. 447 (leaf n558), page image read twice, independently, on 2026-11-20 (the second read for the disputed words only): reads वेस्तें for वेस्त; दुर्बळ for दुर्बल. 1915 print, printed p. 288: reads ऋणग्रस्त for रिणगस्त; अव्यवस्थ for वेस्त. The second read confirms both prints' readings; they differ from each other, so the base reading is kept. Rechecked 2026-11-29: archive.org was searched for a third print of the Marathi text; the hits were translations, recordings, later commentaries and the two prints already compared, so no third witness was read and the difference stays open. Our meaning: second reading, 2026-11-20: hard up, short of money; in disarray rather than ruined.
 
 **Do not use in groups:** private counsel only: aimed at a person in poverty it calls them lazy, foolish and luckless.
 
@@ -269,13 +269,13 @@ Check: Dev print, printed p. 449 (leaf n560), page image read twice, independent
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 
 ## 12.9.27
-सांग महंती संगीत गाणें । तेथें वैभवास काय उणें ।  
+सांग महंती संगीत गाणें । तेथें वैभवास काये उणें ।  
 नभामाजी तारांगणें । तैसे लोक ॥ १२.९.२७ ॥  
 
 EN (ours): Where the leadership is complete and the singing is musical, what can be lacking in glory? People gather like the stars in the sky.
 
-Status: doubtful  
-Check: Dev print, printed p. 449 (leaf n560), page image read twice, independently, on 2026-11-20 (the second read for the disputed words only): agrees on संगीत (the mark above its last letter is a footnote numeral, which the first read took for a vowel sign); the one difference is काये for काय. 1915 print, printed p. 289: agrees with the base (संगीत, काय), but it writes काय for the Dev print's काये throughout, so its agreement is not independent. The base reading is kept for now: its one supporting print is not independent, and the base writes the Dev print's form काये in 5 other ovis of these samasas. Our meaning: second reading, 2026-11-20: confirmed, leadership complete in all its parts.
+Status: witness-checked  
+Check: Dev print, printed p. 449 (leaf n560), page image read twice, independently, on 2026-11-20 (the second read for the disputed words only): agrees on संगीत (the mark above its last letter is a footnote numeral, which the first read took for a vowel sign); the one difference was काये for काय. 1915 print, printed p. 289: reads काय, but it writes काय for the Dev print's काये throughout, so its agreement is not independent. Corrected 2026-11-29: काय -> काये (Dev print, both reads agree on the word; the base itself writes काये in 5 other ovis of these samasas, so its काय here is a slip from the edition it follows; the two forms mean the same, "what"). Witness-checked, not print-checked: the second read of the Dev page covered only the disputed words. Our meaning: second reading, 2026-11-20: confirmed, leadership complete in all its parts.
 
 **Do not use in groups:** A kirtan leader's conduct (12.9.17 to 12.9.27): devotional performance practice, not general guidance.
 

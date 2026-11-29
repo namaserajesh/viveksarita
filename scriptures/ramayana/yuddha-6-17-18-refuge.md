@@ -866,10 +866,10 @@ Check: critical edition 6.12.8ab, 6.12.8cd: agrees with the critical edition.
 स दुष्टो वाप्यदुष्टो वा किमेष रजनीचरः ।  
 सूक्ष्ममप्यहितं कर्तुं मम शक्तः कथंचन ॥6.18.22॥  
 
-EN (ours): Rama said: Wicked or not wicked, what of this night-ranger? Could he in any way do me even the slightest harm? [reading uncertain: the critical edition and the 1886 print read ममाशक्तः: he is in no way able to do me even the slightest harm]
+EN (ours): Rama said: Wicked or not wicked, what of this night-ranger? Could he in any way do me even the slightest harm?
 
-Status: doubtful  
-Check: critical edition 6.12.9ab, 6.12.9cd: small differences from the critical edition (spelling, one word or an ending); the critical edition and the 1886 print read ममाशक्तः (unable to harm me) for मम शक्तः, and the critical edition reads सुदुष्टो for स दुष्टो; base reading kept (it reads as a rhetorical question). Doubtful (stage 5 review, 2026-11-15): the critical edition and the same-recension vulgate print both read against the base; a second independent read of the print could settle it.
+Status: print-checked  
+Check: critical edition 6.12.9ab, 6.12.9cd: small differences from the critical edition, which reads सुदुष्टो for स दुष्टो and ममाशक्तः (unable to harm me) for मम शक्तः; the sense is the same. 1886 Gopal Narayan print (scan leaf n45, its verse 22), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: सदुष्टोवाप्यदुष्टोवाकिमेषरजनीचरः॥सूक्ष्ममप्यहितंकर्तुंममशक्तःकथंचन, the base reading; the stage 5 note that the print reads ममाशक्तः was a misreading. Its commentary takes the line as a question: स एष दुष्टोऽदुष्टो वा ... मम सूक्ष्ममपि अहितं कर्तुं ... शक्तः किं न कथमपि शक्त इत्यर्थः. Base reading kept.
 
 ## 6.18.23
 पिशाचान् दानवान् यक्षान् पृथिव्यां चैव राक्षसान् ।  

@@ -72,7 +72,7 @@ None. These passages state a view that denies what most readers hold; none is fi
 
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
-| Wondering whether the world needs a maker to explain its variety | **1.6** | अग्निरुष्णो जलं शीतं शीतस्पर्शस्तथानिलः । केनेदं चित्रितं तस्मात् स्वभावात्तद्व्यवस्थितिः ॥ (both lines) | The materialist view, as Madhava reports it: fire is hot, water cold, air cool to the touch; nobody painted that variety, each thing is as it is by its own nature. Madhava states it in order to answer it in the chapters that follow. The verse is `doubtful` (the 1924 print reads "neither hot nor cold" for the air) |
+| Wondering whether the world needs a maker to explain its variety | **1.6** | अग्निरुष्णो जलं शीतं शीतस्पर्शस्तथानिलः । केनेदं चित्रितं तस्मात् स्वभावात्तद्व्यवस्थितिः ॥ (both lines) | The materialist view, as Madhava reports it: fire is hot, water cold, air cool to the touch; nobody painted that variety, each thing is as it is by its own nature. Madhava states it in order to answer it in the chapters that follow. The verse is `witness-checked` (the Poona prints of 1924 and the Anandashrama read "neither hot nor cold" for the air; the base reading is the 1889 print's and four manuscripts') |
 
 ## Do not use in groups
 
@@ -97,6 +97,7 @@ caution.
 |---|---|---|
 | Base text | *Sarvadarsana Sangraha* by Madhavacharya, ed. Isvaracandra Vidyasagara, Bibliotheca Indica nos. 63 and 142, J. Thomas at the Baptist Mission Press, Calcutta, 1858; archive.org `in.ernet.dli.2015.553869` (Digital Library of India, scanned at Visva-Bharati), page images of printed pp. 1 to 7 (leaves n11 to n17), each read twice | Public domain (printed 1858; the Digital Library of India record reads "In Public Domain"). The scan's machine text is too garbled to copy, so the chapter was transcribed from the page images |
 | Witness prints (public domain) | *Sarvadarsanasangraha*, ed. Jivananda Vidyasagara, Calcutta, 1889, archive.org `pwqf_sarvadarsanasangraha-jivananda-vidyasagara-1889-jivananda-vidyasagar-calcutta` (CC0), pp. 2 to 7 (leaves n7 to n12) read once against every passage; *Sarva-Darsana-Samgraha of Sayana-Madhava*, ed. Vasudev Shastri Abhyankar, Government Oriental Series, Bhandarkar Oriental Research Institute, Poona, 1924, archive.org `in.ernet.dli.2015.281910`, pp. 13 to 14 (leaves n179, n180) read once, for the verses on them | Read to compare; nothing copied beyond the letters restored where the 1858 type failed (see the corrections log) |
+| Third print (2026-11-29) | *Sarvadarshanasangraha*, Anandashrama press, Poona, archive.org `in.ernet.dli.2015.326430` (Digital Library of India catalog date 1940; editor not checked), printed pp. 3 and 4 (leaves n23, n24), page images read twice independently; its footnotes cite manuscripts क to च | Copyright status not established, so used only to compare four readings; nothing copied beyond the words named on the Check lines |
 | Meaning witness (public domain) | E. B. Cowell and A. E. Gough, *The Sarva-Darsana-Samgraha*, London: Trübner, 1882, archive.org `thesarvadarsanas00madhuoft`, chapter 1 (pp. 2 to 11) | Used to understand the passages; our meanings were checked against it and reworded where they came close |
 
 Sanskrit Wikisource and GRETIL were not used: their source edition is not named and may be a modern one in copyright.
@@ -105,21 +106,26 @@ Sanskrit Wikisource and GRETIL were not used: their source edition is not named 
 
 | Status | Count |
 |---|---|
-| print-checked | 21 |
-| witness-checked | 8 |
+| print-checked | 22 |
+| witness-checked | 11 |
 | single-source | 0 |
-| doubtful | 4 |
+| doubtful | 0 |
 
-- **print-checked (21):** the two reads of the 1858 page match letter for letter and the 1889 print agrees, apart from
+- **print-checked (22, with 1.p7 since 2026-11-29):** the two reads of the 1858 page match letter for letter and the 1889 print agrees, apart from
   its spelling of r with a single following consonant (सर्व, चार्वाक, कर्म where the 1858 print writes सर्व्व, चार्व्वाक,
   कर्म्म), word division, punctuation, and three misprints of its own (वितष्टेषु in 1.p2, मृतामामपि in 1.10, both noted
   on their Check lines).
-- **witness-checked (8):** 1.p1, 1.p2, 1.p3, 1.p4, 1.2, 1.p8, 1.16 and 1.p15. The reads differed at a worn or broken
+- **witness-checked (11):** 1.p1, 1.p2, 1.p3, 1.p4, 1.2, 1.p8, 1.16 and 1.p15, and since 2026-11-29 1.p9, 1.p10 and 1.6 (see the next point). The reads differed at a worn or broken
   letter and a third look settled it, or the 1858 type failed (a gap, a slip, a missing sign, letters that did not
   print) and the stored letters are the 1889 print's. Each is logged below.
-- **doubtful (4):** 1.6 (the 1924 edition reads समस्पर्श for शीतस्पर्श), 1.p7 (the 1889 print reads स्यादेव for स्यादेष),
-  1.p9 (the 1889 print reads अनुपदिष्ट for अनपदिष्ट) and 1.p10 (the 1889 print adds च before व्यावर्त्तयितुम्). In each
-  the base reading is kept and the variant is on the Check line.
+- **doubtful (0).** The four that were doubtful (1.6, 1.p7, 1.p9, 1.p10) were settled on 2026-11-29 against a third
+  print, the Anandashrama edition (archive.org `in.ernet.dli.2015.326430`, pp. 3 and 4), whose page images were read
+  twice independently and whose footnotes cite its manuscripts: 1.p7, the Anandashrama print agrees with the 1858
+  स्यादेष, so the 1889 स्यादेव is its misprint (`print-checked`); 1.p9, it reads अनुपदिष्ट with the 1889 print, so the
+  1858 अनपदिष्ट is taken as a u-sign that did not print and corrected (`witness-checked`); 1.p10, its footnote 9 gives
+  manuscript च without the च, so the 1858 reading is kept as a manuscript variant (`witness-checked`); 1.6, its text
+  reads समस्पर्श but its footnote 17 gives शीतस्पर्श for manuscripts क to घ, so the base reading is kept as the other
+  print line's (`witness-checked`).
 
 `tools/check_meter.py` skips the prose passages and flags one verse line: 1.17, 18 syllables, a half-verse of 16 with
 the इति that closes Madhava's quotation, kept as both prints set it (listed in `tools/known.py`).
@@ -162,8 +168,9 @@ dying reader must never be handed "the dead do not return" or "no liberation".
     बुद्धि), marked unreadable by B; stored as A read them and as the 1889 print prints them.
   - **1.p8, विजृम्भणम्:** B read a dot over वि as an anusvara; the third look takes it for a stray mark, and the 1889 print
     reads विजृम्भणम्.
-  - **1.p9, अनपदिष्ट:** B read अनुपदिष्ट; the third look finds no u-sign, so the print reads अनपदिष्ट, stored. The 1889
-    print reads अनुपदिष्ट (the passage is `doubtful`).
+  - **1.p9, अनपदिष्ट:** B read अनुपदिष्ट; the third look finds no u-sign, so the print shows अनपदिष्ट. The 1889
+    print reads अनुपदिष्ट. Corrected 2026-11-29 to अनुपदिष्ट, after the Anandashrama print (pp. 3 to 4, read twice)
+    was found to read it too; the u-sign is taken as one the 1858 type failed to print.
   - **1.p10, सकर्तृकत्वं and आचार्य्यैश्चेति:** A read सकर्त्तृकत्वं and आचार्य्यैरिति; the third look agrees with B, as does
     the 1889 print. The editor's footnote mark (१) after आचार्य्यैश्चेति, and the footnote verse at the foot of p. 5, are
     not stored.
@@ -181,6 +188,5 @@ dying reader must never be handed "the dead do not return" or "no liberation".
 ## Not yet done
 
 - **The other fifteen chapters** of the *Sarvadarshanasangraha*: not stored.
-- **The four doubtful readings** (1.6, 1.p7, 1.p9, 1.p10): Abhyankar's 1924 edition, read from its page images for the
-  prose passages (it was read only for the verses on pp. 13 to 14), or another independent print would settle them and
-  could raise their status.
+- **Abhyankar's 1924 edition for the prose** (it was read only for the verses on pp. 13 to 14); the four former doubtful
+  readings were settled on 2026-11-29 from the Anandashrama print instead.

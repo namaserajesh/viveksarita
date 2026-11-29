@@ -262,10 +262,10 @@ Check: not in the critical edition (never for Index A); the 1886 Gopal Narayan p
 गृध्राश्च परिलीयन्ते पुरीमुपरि पिण्डिताः ।  
 उपपन्नाश्च संध्ये द्वे व्याहरन्त्यशिवं शिवाः ॥6.10.20॥  
 
-EN (ours): Vultures cluster and hover over the city, and at both twilights jackals come and howl ill-omened cries. [reading uncertain: the 1886 print reads पीडिताः for पिण्डिताः: vultures in distress hover over the city]
+EN (ours): Vultures cluster and hover over the city, and at both twilights jackals come and howl ill-omened cries.
 
-Status: doubtful  
-Check: not in the critical edition (never for Index A); the 1886 Gopal Narayan print (scan leaf n24) has the verse but reads पीडिताः for पिण्डिताः (corrected by the stage 5 review, 2026-11-15; the stage 2 read had recorded agreement). The two reads disagree, so the verse stays doubtful until a second independent read of the print settles it.
+Status: witness-checked  
+Check: not in the critical edition (never for Index A). 1886 Gopal Narayan print (scan leaf n24, its verse 20), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: गृध्राश्चपरिलीयंतेपुरीमुपरिपीडिताः॥उपपन्नाश्चसंध्येद्वेव्याहरंत्यशिवंशिवाः. This settles the earlier disagreement between the stage 2 and stage 5 reads: the print reads पीडिताः (vultures in distress) for पिण्डिताः (clustered). Both are words and fit the line; the print's commentary glosses only पुरीमुपरि and उपपन्नाः, so it does not decide. The base reading is kept as a recorded variant.
 
 ## 6.10.21
 क्रव्यादानां मृगाणां च पुरीद्वारेषु संघशः ।  
@@ -879,12 +879,12 @@ Check: critical edition 6.10.7ab, 6.10.7cd: agrees with the critical edition.
 
 ## 6.16.8
 उपायमेते वक्ष्यन्ति ग्रहणे नात्र संशयः ।  
-कृत्स्नाद् भयाज्ज्ञातिभयं कुकष्टं विहितं च नः ॥6.16.8॥  
+कृत्स्नाद् भयाज्ज्ञातिभयं सुकष्टं विदितं च नः ॥6.16.8॥  
 
-EN (ours): They will tell the way to capture us, no doubt of that. Of all fears, the fear of kinsmen is the worst hardship, and it has been laid on us. [the critical edition and the 1886 print read सुकष्टं विदितं: it is known to us as the most painful]
+EN (ours): They will tell the way to capture us, no doubt of that. Of all fears, the fear of kinsmen is the most painful, and we know it well.
 
-Status: doubtful  
-Check: critical edition 6.10.8ab, 6.10.8cd: small differences from the critical edition (spelling, one word or an ending); open question: the critical edition (6.10.8cd) and the 1886 print both read सुकष्टं विदितं for कुकष्टं विहितं; the base pair may be a slip, but both are possible words, so nothing was changed; check a printed southern vulgate (Gita Press or Kumbhakonam) before quoting.
+Status: print-checked  
+Check: critical edition 6.10.8ab, 6.10.8cd: agrees with the critical edition. 1886 Gopal Narayan print (scan leaf n35, its verse 8), read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the cropped image), the two reads agree: उपायमेतेवक्ष्यंतिग्रहणेनात्रसंशयः॥कृत्स्नाद्भयाज्ज्ञातिभयंसुकष्टंविदितंचनः; its commentary reads नो विदितं च शतशोऽनुभूतं च (known to us and felt a hundred times). Corrected 2026-11-29: कुकष्टं विहितं -> सुकष्टं विदितं (print and critical edition agree; the base had two letters wrong).
 
 **Do not use in groups:** kinsmen as enemies; in a group it sets families against one another.
 

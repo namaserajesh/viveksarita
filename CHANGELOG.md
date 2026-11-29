@@ -17,6 +17,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   meanings; caution lines carried over from the selection notes. Edition record lists the 108 Wikisource revisions.
 
 ### Changed
+- Print check of the remaining `doubtful` verses in the Ramayana, Sarvadarshanasangraha, Dasbodh and Vairagya Shataka
+  (2026-11-29): each print page was read twice independently (the worker, then a fresh-context reader given only the
+  cropped image), and the reads agree on every word at issue. Ramayana (8 to 0 doubtful): 2.100.11, 2.100.14, 6.16.8
+  and 6.18.22 are `print-checked`, 2.100.43, 2.100.44, 2.100.72 and 6.10.20 `witness-checked`; six corrected to the
+  1873 or 1886 print (2.100.11 तात कच्चिच्च, 2.100.14 पितॄन् भृत्यान् ... तात, 2.100.43 समुदितां, 2.100.44 चैत्यशतैर्,
+  2.100.72 मन्त्रं, 6.16.8 सुकष्टं विदितं), and the stage 5 note that the 1886 print reads ममाशक्तः at 6.18.22 was a
+  misreading (it has the base's मम शक्तः). Sarvadarshanasangraha (4 to 0): settled against a third print, the
+  Anandashrama edition and its manuscript notes; 1.p7 `print-checked`, 1.p9 (corrected to अनुपदिष्ट), 1.p10 and 1.6
+  `witness-checked`, so 1.6 (`Guide: yes`) now meets the group-use bar. Dasbodh (5 to 4): 12.9.27 corrected to the Dev
+  print's काये and `witness-checked`; 11.5.15, 11.5.17, 12.9.1 and 12.10.34 stay open, as no third print was found.
+  Vairagya Shataka 93 stays `doubtful`: both prints read प्रश्नः, which the meter rules out. Meanings revised where the
+  word changed (2.100.14 "the servants", 2.100.43 "prosperous", 2.100.44 "shrines", 6.16.8 "the most painful, and we
+  know it well"); the READMEs' counts, corrections and open-question notes follow.
 - Print checks of the 19 Niti verses still marked doubtful (2026-11-29): 9 settled, 10 still doubtful, each with
   its open question on its Check line. Chanakya Niti: two more public-domain prints (Lahore 1888, Mathura 1914; the
   Satyanam print for 9.7), each page read twice independently, settled 7 of 9: 5.10, 10.15, 11.7, 12.16, 13.17 and 15.19
