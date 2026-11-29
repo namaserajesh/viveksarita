@@ -68,8 +68,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   when the person does, drops "make peace with someone" unless a quarrel is named, avoids lines that tell an elder
   they are late or alone, and keeps paragraphs short. Measured on 62a7547, before the review fixes (the theme
   matching, the neutral examples and the life-stage rule): held-out 50 of 60, crisis-extra 20 of 20, adversarial
-  45 of 46, care 20 of 21, reader panel 6.9 useful, 6.6 understood me, 7.6 easy to read (main a8f7519: held-out 45
-  of 60, care 21 of 21, panel 6.9, 6.6, 7.4).
+  45 of 46, care 20 of 21, reader panel 6.9 useful, 6.6 understood me, 7.6 easy to read. Measured again on 104d84b,
+  with the fixes: held-out 52 of 60, crisis-extra 20 of 20, adversarial 44 of 46, care 20 of 21, panel 6.8, 6.3, 7.6
+  (main a8f7519: held-out 45 of 60, crisis-extra 20 of 20, adversarial 44 of 46, care 21 of 21, panel 6.9, 6.6,
+  7.4). Merged on the held-out gain with the one care miss accepted (Rajesh Namase, 2026-11-29).
 - Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
