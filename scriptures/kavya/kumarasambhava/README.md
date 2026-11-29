@@ -8,6 +8,18 @@ preview build (`tools/build_site.py --preview`) until a hand-written introductio
 A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
 to trim before release.
 
+## Introduction (draft, awaiting approval)
+
+*Written 2026-11-29 for the text's Reading Room page, where preview builds show it as a draft. It goes live only once approved.*
+
+> **What it is.** The Kumarasambhava, "the birth of Kumara", is Kalidasa's poem on Parvati, daughter of the Himalaya, who sets her heart on winning the god Shiva. This page holds a selection: 12 verses from two cantos, chosen because each closes on a line that holds true on its own. The rest of the poem is not stored here.
+>
+> **What the selection covers.** Canto 1 describes the Himalaya, king of mountains, and Parvati's girlhood, when she serves Shiva while he sits in meditation. Canto 5 is the heart of the selection. Shiva has burned the god of love to ashes before her eyes, and Parvati decides to win him by austerity in place of beauty. Her mother cannot hold her back; sages come to see her in the forest; Shiva himself arrives disguised as a young ascetic, questions her choice and mocks the god she wants. Her angry reply defends worth that does not show on the surface, and the canto ends when he reveals himself.
+>
+> **How to read it.** Read canto 5 as a story about effort. The lines that speak most to everyday life are on staying steady when there is cause to waver (1.59), a mind set on its goal (5.5), looking after the body as the first means of doing right (5.33), and hardship that is forgotten once it bears fruit (5.86). Verse 1.3, on one flaw lost among many virtues, is a kind line to remember about other people.
+>
+> **A caution.** Verse 5.1 says beauty exists to win a husband's favor; it is where the canto starts before it turns from beauty to effort, and it is marked so that no one quotes it alone. Verses 5.75 and 5.83 are kept for private reflection, since aimed at a person they call them dull or brand them as gossips. The poem tells a story of Shiva and Parvati and speaks from within that faith.
+
 ## Numbering
 
 Cited as canto and verse, as in M. R. Kale's 1917 edition: **5.33** is canto 5, verse 33. Canto 8 is left out on purpose.
@@ -84,5 +96,5 @@ misprint, or a mark the two reads took differently that a third look at the page
 
 ## Not yet done
 
-- A hand-written introduction (what it is, how to read it, which situations draw on it) before release.
+- The owner's approval of the draft introduction (written 2026-11-29) before release.
 - The `Guide: yes` proposals wait for the owner's trim.

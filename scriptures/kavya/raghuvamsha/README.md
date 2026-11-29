@@ -8,6 +8,18 @@ preview build (`tools/build_site.py --preview`) until a hand-written introductio
 A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
 to trim before release.
 
+## Introduction (draft, awaiting approval)
+
+*Written 2026-11-29 for the text's Reading Room page, where preview builds show it as a draft. It goes live only once approved.*
+
+> **What it is.** The Raghuvamsha is Kalidasa's poem on the kings of the solar line, the family Rama was born into, from Dilipa down to Agnivarna. This page holds a selection: 22 verses from four of its cantos, chosen for lines a reader can carry into daily life. The rest of the poem is not stored here.
+>
+> **What the selection covers.** Canto 1 opens with the poet's joke at his own expense, a short man reaching for fruit only a tall man can reach (1.3), and then draws King Dilipa as the model ruler. In canto 2 Dilipa offers his own body to a lion to save the cow in his care, and the attack turns out to be a test. Canto 8 gives part of the message the sage Vasishtha sends to King Aja, who is mourning his queen. Canto 17 describes how King Atithi ruled.
+>
+> **How to read it.** Most of these verses describe a king. Read them as the portrait of a person worth becoming: take the habit and leave the throne aside. The lines that speak most to everyday life are on keeping duty, money and pleasure each in its place (1.21, 17.57), learning worn lightly (1.22), success without pride (17.43, 17.73), mastering the enemies within before the ones outside (17.45), joining planning with courage (17.47), and keeping one's composure when hard times come (8.84).
+>
+> **A caution.** The canto 8 verses were a teacher's counsel to a grieving king, and some read harshly today. Verse 8.83 tells the widower to stop brooding and take the earth as his wife, and 8.88 treats grief as the mark of a confused mind. Verses 8.85 and 8.87 are kept for one's own reflection on loss. All four are marked so that no one offers them to a person newly bereaved.
+
 ## Numbering
 
 Cited as canto and verse: **1.21** is canto 1, verse 21. Cantos 1 to 10 follow M. R. Kale's 1922 edition, canto 17 S. P.
@@ -89,5 +101,5 @@ misprint, or a mark the two reads took differently that a third look at the page
 
 ## Not yet done
 
-- A hand-written introduction (what it is, how to read it, which situations draw on it) before release.
+- The owner's approval of the draft introduction (written 2026-11-29) before release.
 - The `Guide: yes` proposals wait for the owner's trim.

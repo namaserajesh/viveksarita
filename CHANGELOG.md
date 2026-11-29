@@ -13,6 +13,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   do-not-use list, 12 caution label rows, and 36 `Guide: yes` lines proposed on the Index A verses.
   A blind second read of every page image: 51 verses print-checked; 5 witness-checked (two corrected misprints,
   three marks settled by a third look: footnote figures or a stray mark read as an anusvara).
+  Draft introductions for all five works (2026-11-29), in each README's `## Introduction (draft, awaiting approval)`
+  section, for the owner's approval: what the work is, what the selection covers, which verses speak to everyday life,
+  and a caution on the dated or harsh lines. Preview builds show them on each text's page; the texts stay unreleased.
 - Idea tags for the new texts (append pass `newtexts`): 237 accepted on the Isha and Kena Upanishads, the Niti and
   Vairagya Shatakas and the Dasbodh pilot, plus Chanakya 1.7 and 15.5 retagged after the print check; audit 237 of 240
   correct, 16 of 16 decoys caught; 102 enter the graph now, the rest when their verses open to guidance.
