@@ -15,7 +15,7 @@ never to use in a group.
 | Niti | [Niti Shataka](niti/niti-shataka/README.md) | 110 (Reading Room, not yet released) | Bhartrihari, Telang's 1874 numbering, 1 to 110 straight through (`Niti Shataka 27`) |
 | Niti | [Arthashastra](niti/arthashastra/README.md) | 2 (a selection) | Kangle book.chapter.paragraph (`Arthashastra 9.4.26`) |
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
-| Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 5 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`), with Moksopaya cross-references |
+| Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 195 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`; book 6 as `6.1.S.V` and `6.2.S.V`), with Moksopaya cross-references |
 | Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 33 blocks (chapter 1 whole: 17 verses and 15 prose passages, the materialist view as Madhava reports it; the other chapters not yet stored) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`), prose as `1.p3` |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Kavya | [Vairagya Shataka](kavya/vairagya-shataka/README.md) | 113 (Reading Room, unreleased) | Telang 1874 numbering (`Vairagya Shataka 31`) |
@@ -95,14 +95,15 @@ Upanishad passages carry the line, each resting on a public-domain print (Brihad
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
 Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the Ramayana, Sarvadarshanasangraha and Dasbodh print checks:
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the second Niti print check:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
 | Bhagavad Gita (701 blocks, with the unnumbered 13.0) | 694 | 5 (18.36, 18.37, 18.51 to 18.53: grouped in GRETIL, not compared one to one) | 0 | 2 (1.8 and 18.68, on the 1896 Anandashrama print, 2026-11-22) |
 | Uddhava Gita | 1,040 | 0 | 0 | 0 |
-| Chanakya Niti | 258 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 9 (a third wording in the 1905 print, or the two reads of it differ or are unsure at one letter; see its README) | 36 (the 1905 Khemraj print, read twice, 2026-11-22; 24 corrected from it) |
-| Vidura Niti | 525 | 25 (passages outside the critical text) | 5 (meaning uncertain; four are vulgate variants in both prints, see its README) | 3 (5.33.15+2, 5.33.15+6, 5.38.41: Kumbakonam and Bombay 1901 prints, read twice, 2026-11-22) |
-| Krishna Niti (570 blocks, two builds) | 506 | 51 (blocks with a line outside the critical text) | 4 (8.49.27, 8.49.46cdef and 8.49.53ab, whose words the print shares; 2.14.12cd+13ab, one conjunct read two ways) | 9 (the Kumbakonam print, read twice, 2026-11-22; seven blocks corrected from it) |
+| Chanakya Niti | 259 | 40 (chapters 16 and 17: the second copy stops at chapter 15) | 2 (2.11 and 9.7: no print supports one wording; see its README) | 42 (the 1905 Khemraj print, read twice, 2026-11-22, 24 corrected from it; six more settled 2026-11-29 from the Lahore 1888 and Mathura 1914 prints, read twice) |
+| Vidura Niti | 526 | 25 (passages outside the critical text) | 4 (meaning uncertain; vulgate variants in both prints, see its README) | 3 (5.33.15+2, 5.33.15+6, 5.38.41: Kumbakonam and Bombay 1901 prints, read twice, 2026-11-22) |
+| Krishna Niti (570 blocks, two builds) | 506 | 51 (blocks with a line outside the critical text) | 4 (8.49.27, 8.49.46cdef and 8.49.53ab, whose words the print shares; 2.14.12cd+13ab, one vowel sign in its first line read two ways) | 9 (the Kumbakonam print, read twice, 2026-11-22; seven blocks corrected from it) |
 | Vedic selection | 32 | 0 | 0 | 22 (every Upanishad line but Katha 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
 | Isha Upanishad (whole text, 2026-11-22) | 1 (verse 18: the two reads of the 1911 print differ at one anusvara, settled by two other prints) | 0 | 0 | 17 (the 1911 print read twice independently) |
 | Kena Upanishad (whole text, 34 blocks, 2026-11-22) | 3 (2.1 and 3.11: a misprint of the 1911 print corrected from its gloss and the 1910 print; 4.3: the two reads differ at one vowel sign) | 0 | 0 | 31 (the 1911 print read twice independently) |
@@ -112,6 +113,10 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 16 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan; 12.9.27, 2026-11-29) | 0 | 4 (the base differs from Dev's print, or the prints differ; no third print found; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 318 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 0 | 4 (2.100.11, 2.100.14, 6.16.8, 6.18.22: the 1873 and 1886 prints, read twice, 2026-11-29) |
+| Yoga Vasistha selection | 7 (the five passages of 2026-11-16; 5.50.16 and 6.1.57.10) | 0 | 5 (2.14.37, 5.9.27, 5.10.24, 5.64.12, 6.1.120.20: the print looks misprinted) | 183 (the Nirnaya Sagar page images read twice, blind, 2026-11-29) |
+| Sarvadarshanasangraha, chapter 1 (2026-11-22) | 8 (a worn letter or a type slip settled by a third look and the 1889 print) | 0 | 4 (1.6, 1.p7, 1.p9, 1.p10: a witness differs, not settled) | 21 (both reads of the 1858 page match and the 1889 print agrees) |
+| Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 15 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan) | 0 | 5 (the base differs from Dev's print, or the prints differ; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
+| Ramayana selection | 314 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 8 (2.100.11, 2.100.14, 2.100.43, 2.100.44, 2.100.72, 6.10.20, 6.16.8, 6.18.22: each needs a second read of the print) | 0 |
 | Vairagya Shataka (2026-11-22; Telang's 1874 print read twice, then reviewed) | 13 (the reads differed; the 1899 print or the meter settles them) | 0 | 1 (93: see its README) | 99 |
 
 The earlier print checks (the 1905 Chanakya print) were single reads, so they count as `witness-checked`.

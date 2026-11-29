@@ -10,10 +10,10 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 4,004 |
-| `derived` | a fixed rule anyone can rerun | 126 |
+| `text` | the files' own structure | 4,194 |
+| `derived` | a fixed rule anyone can rerun | 131 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,081 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,353 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
 | Node type | Count |
 |---|---|
@@ -25,11 +25,11 @@ Every edge says how we know it:
 | situation | 236 |
 | text | 15 |
 | theme | 41 |
-| verse | 4,004 |
+| verse | 4,194 |
 
-**Repeated lines (derived):** 99 verse pairs share an identical half-line and 27 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 0 of
-200,000 fixed pseudo-random line pairs and 0 of 27 near pairs re-scored against the
+**Repeated lines (derived):** 100 verse pairs share an identical half-line and 31 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
+200,000 fixed pseudo-random line pairs and 0 of 31 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,11 +756,14 @@ flowchart TD
 
 ## The same line in two texts
 
-35 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+39 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
 | [Chanakya 5.9](../scriptures/niti/chanakya-niti/chapter-05.md#L85) | [Vidura 5.34.37](../scriptures/niti/vidura-niti/chapter-34.md#L341) | near, 0.727 |
+| [Gita 12.17](../scriptures/gita/bhagavad-gita/chapter-12.md#L135) | [Yoga Vasistha 5.18.7](../scriptures/vedanta/yoga-vasistha/upasama-5.md#L155) | near, 0.6 |
+| [Gita 2.48](../scriptures/gita/bhagavad-gita/chapter-02.md#L426) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | near, 0.816 |
+| [Gita 4.19](../scriptures/gita/bhagavad-gita/chapter-04.md#L158) | [Yoga Vasistha 6.2.169.9](../scriptures/vedanta/yoga-vasistha/nirvana-6-2.md#L221) | near, 0.757 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
@@ -777,6 +780,7 @@ flowchart TD
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
 | [Gita 16.21](../scriptures/gita/bhagavad-gita/chapter-16.md#L202) | [Vidura 5.33.57+2](../scriptures/niti/vidura-niti/chapter-33.md#L700) | identical |
+| [Gita 2.47](../scriptures/gita/bhagavad-gita/chapter-02.md#L418) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | identical |
 | [Gita 6.5](../scriptures/gita/bhagavad-gita/chapter-06.md#L38) | [Vidura 5.34.62](../scriptures/niti/vidura-niti/chapter-34.md#L572) | identical |
 | [Isha 1](../scriptures/upanishads/isha-upanishad/isha.md#L5) | [Isha Upanishad 1](../scriptures/vedic/upanishads.md#L7) | identical |
 | [Isha 2](../scriptures/upanishads/isha-upanishad/isha.md#L14) | [Isha Upanishad 2](../scriptures/vedic/upanishads.md#L17) | identical |
@@ -804,63 +808,63 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 |---|---|---|
 | A sense of shame | ह्री | 6 |
 | Action without clinging to results | कर्म | 62 |
-| Adversity | आपद् | 14 |
-| Anger | क्रोध | 52 |
+| Adversity | आपद् | 17 |
+| Anger | क्रोध | 53 |
 | Assemblies | सभा | 4 |
 | Astrology and prediction | ज्योतिष | 3 |
-| Calm | शान्ति | 37 |
-| Compassion | दया | 24 |
-| Contentment | सन्तोष | 34 |
-| Counsel and secrecy | मन्त्र | 42 |
-| Delusion | मोह | 55 |
-| Desire and craving | काम | 54 |
-| Detachment | वैराग्य | 105 |
-| Devotion | भक्ति | 125 |
-| Discernment | विवेक | 66 |
+| Calm | शान्ति | 41 |
+| Compassion | दया | 28 |
+| Contentment | सन्तोष | 35 |
+| Counsel and secrecy | मन्त्र | 43 |
+| Delusion | मोह | 56 |
+| Desire and craving | काम | 58 |
+| Detachment | वैराग्य | 109 |
+| Devotion | भक्ति | 127 |
+| Discernment | विवेक | 72 |
 | Discipline | तपस् | 30 |
 | Discipline and punishment | दण्ड | 9 |
-| Effort | उद्यम | 46 |
+| Effort | उद्यम | 56 |
 | Enemies and false friends | शत्रु | 12 |
-| Envy | मत्सर | 20 |
+| Envy | मत्सर | 21 |
 | Equanimity | समत्व | 61 |
 | Faith | श्रद्धा | 33 |
 | Fate and effort | दैव | 21 |
-| Fear | भय | 7 |
-| Forgiveness and forbearance | क्षमा | 42 |
+| Fear | भय | 8 |
+| Forgiveness and forbearance | क्षमा | 49 |
 | Free while living | स्थितप्रज्ञ | 20 |
-| Friendship | मित्र | 34 |
-| Giving | दान | 48 |
+| Friendship | मित्र | 36 |
+| Giving | दान | 50 |
 | Gratitude | कृतज्ञता | 12 |
 | Greed | लोभ | 31 |
 | Grief | शोक | 12 |
-| Impermanence | अनित्य | 57 |
+| Impermanence | अनित्य | 58 |
 | Leadership | नेतृत्व | 44 |
-| Learning | विद्या | 81 |
+| Learning | विद्या | 84 |
 | Liberation | मोक्ष | 46 |
 | Lifting oneself | आत्मोद्धार | 20 |
 | Making peace | सन्धि | 32 |
 | Meditation | ध्यान | 27 |
-| Non-harm | अहिंसा | 28 |
+| Non-harm | अहिंसा | 31 |
 | One's own path | स्वधर्म | 8 |
-| Patience and steadiness | धैर्य | 26 |
-| Pride and arrogance | मद | 42 |
-| Quarrel and division | कलह | 31 |
-| Renunciation | त्याग | 32 |
+| Patience and steadiness | धैर्य | 28 |
+| Pride and arrogance | मद | 46 |
+| Quarrel and division | कलह | 33 |
+| Renunciation | त्याग | 33 |
 | Respect for elders | वृद्ध | 45 |
-| Right conduct | धर्म | 70 |
+| Right conduct | धर्म | 74 |
 | Self-control | दम | 133 |
 | Self-knowledge | आत्मज्ञान | 38 |
-| Silence | मौन | 14 |
-| Speech | वाक् | 69 |
-| The company one keeps | सङ्ग | 44 |
-| The fool | मूर्ख | 28 |
-| The good person | साधु | 27 |
-| The restless mind | मनस् | 51 |
-| The right time | काल | 25 |
+| Silence | मौन | 15 |
+| Speech | वाक् | 77 |
+| The company one keeps | सङ्ग | 47 |
+| The fool | मूर्ख | 29 |
+| The good person | साधु | 33 |
+| The restless mind | मनस् | 53 |
+| The right time | काल | 26 |
 | The teacher | गुरु | 16 |
-| The wicked | दुर्जन | 24 |
+| The wicked | दुर्जन | 25 |
 | The wise person | पण्डित | 38 |
 | Trust | विश्वास | 14 |
-| Truth | सत्य | 53 |
+| Truth | सत्य | 56 |
 | Unity | ऐक्य | 33 |
-| Wealth | अर्थ | 36 |
+| Wealth | अर्थ | 37 |

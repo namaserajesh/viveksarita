@@ -93,12 +93,12 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: checked.
 
 ## 5.10
 अन्यथा वेदपाण्डित्यं शास्त्रमाचारमन्यथा ।  
-अन्यथा तत्पदं शान्तं लोकाः क्लिश्यन्ति चान्यथा ॥5.10॥  
+अन्यथा यद्वदन् शान्तं लोकाः क्लिश्यन्ति चान्यथा ॥5.10॥  
 
-EN (ours): People take Vedic learning one wrong way, scripture and right conduct another, and that tranquil state yet another, and so they suffer needlessly. [reading uncertain]
+EN (ours): Those who make a vain show of Vedic learning, who dispute scripture and conduct, and who speak wrongly of the calm person: such people suffer for nothing.
 
-Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 26, leaf n29; the two independent reads agree on the first line and on यद्वद at the start of the third quarter, and differ on one conjunct after it, ञ्छ or च्छ, both reads unsure): it reads अन्यथा वेदपाण्डित्यं शास्त्रमाचारमन्यथा । अन्यथा यद्वद(ञ्छ/च्छ)ान्तं लोकाः क्लिश्यन्ति चान्यथा; its commentary takes the verse as people who make a vain show of Vedic learning, dispute scripture and conduct, and speak ill of the calm (शांत पुरुषको अन्यथा कहनेवाला). The third quarter (ours तत्पदं शान्तं, the second copy वदता शांतं) is not settled. Corrected 2026-11-22: वेदशास्त्राणि ज्ञानपाण्डित्यमन्यथा → वेदपाण्डित्यं शास्त्रमाचारमन्यथा (1905 print and second copy agree).
+Status: print-checked  
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 26, leaf n29; the two independent reads agree on the first line and on यद्वद at the start of the third quarter, and differ on one conjunct after it, ञ्छ or च्छ, both reads unsure): it reads अन्यथा वेदपाण्डित्यं शास्त्रमाचारमन्यथा । अन्यथा यद्वद(ञ्छ/च्छ)ान्तं लोकाः क्लिश्यन्ति चान्यथा; its commentary takes the verse as people who make a vain show of Vedic learning, dispute scripture and conduct, and speak ill of the calm (शांत पुरुषको अन्यथा कहनेवाला). Settled 2026-11-29 by the Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 10, leaf n19; two independent reads agree, 2026-11-29), which prints the third quarter अन्यथा यद्वदन् शांतं, the words of the 1905 print's यद्वदञ्छान्तं before sandhi, so the 1905 conjunct is ञ्छ. Corrected 2026-11-29: तत्पदं शान्तं → यद्वदन् शान्तं (as the Lahore print, anusvara written as the class nasal); meaning rewritten from the 1905 commentary, "[reading uncertain]" removed. Variants recorded: the second copy वदता शांतं, the Mathura 1914 print (archive.org `ChanakyaNeetiDarpan1914ShyamKashiPressMathura`, p. 28, leaf n31; two independent reads agree, 2026-11-29) अन्यथावदनाः शान्तं with the same Hindi commentary. Corrected 2026-11-22: वेदशास्त्राणि ज्ञानपाण्डित्यमन्यथा → वेदपाण्डित्यं शास्त्रमाचारमन्यथा (1905 print and second copy agree).
 
 **Do not use in groups:** religion-specific.
 

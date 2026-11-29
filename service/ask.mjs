@@ -90,11 +90,11 @@ const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a 
 const INDIC = /[\u0900-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF]/;   // Devanagari and the other Indic scripts
 const DIACRITIC = /[āīūṛṝḷḹṅñṭḍṇśṣṃṁḥĀĪŪṚṜḶḸṄÑṬḌṆŚṢṂṀḤ]/;   // Sanskrit in Roman letters with its marks
 const MARK_BELOW = /[\u0304\u0310\u0323\u0325\u0331]/;      // the same marks written apart: macron, candrabindu, dot, ring and line below
-const THREE_PART = /\b\d{1,3}\.\d{1,3}\.\d{1,3}\b/g;        // "11.23.30"; a date with a four-digit year is not one
+const THREE_PART = /\b\d{1,3}(?:\.\d{1,3}){2,3}\b/g;      // "11.23.30", and four parts for Yoga Vasistha book 6 ("6.1.39.44"); a date with a four-digit year is not one
 // "on 15.08.26": a day, a month and a two-digit year, after a word that introduces a date. Read in fault(),
 // where a number the pack cites is never a date (34 of its references, such as 11.7.37, look like one).
 const DATE_WORD = /\b(?:on|by|dated|until|till|since|before|after|from|due)\s+(?:the\s+)?$/i;
-const isDate = (m) => { const [d, mo] = m.split('.').map(Number); return d >= 1 && d <= 31 && mo >= 1 && mo <= 12 && m.split('.')[2].length === 2; };
+const isDate = (m) => { const p = m.split('.'); const [d, mo] = p.map(Number); return p.length === 3 && d >= 1 && d <= 31 && mo >= 1 && mo <= 12 && p[2].length === 2; };
 const SHORT_REF = /\b(?:BG|CN|VN|UG|KN|YV)\s*\d+\s*[.:/]\s*\d+/;
 const VERSE_WORD = '(?:verses?|slokas?|shlokas?|stanzas?|cantos?|adhyayas?|sutras?|mantras?)';
 const NUMBER_WORD = '(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[a-z]+teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)';

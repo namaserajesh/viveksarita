@@ -471,12 +471,12 @@ Check: the other lines show small differences from the critical edition (spellin
 
 ## 2.14.12cd+13ab (vulgate 2.15.19)
 बार्हद्रथो जरासन्धस्तद्विद्धि भरतर्षभ ।  
-न चैनं प्रत्यत्युद्ध्यन्त कुलान्येकशतं नृपाः ॥2.14.12cd+13ab॥  
+न चैनं प्रत्ययुद्ध्यन्त कुलान्येकशतं नृपाः ॥2.14.12cd+13ab॥  
 
-EN (ours): Know that Jarasandha, son of Brihadratha, is such a man, bull of the Bharatas; a hundred and one royal houses do not stand against him [reading uncertain: the verb is not a known form; it seems to mean "fight back"].
+EN (ours): Know that Jarasandha, son of Brihadratha, is such a man, bull of the Bharatas; a hundred and one royal houses did not fight back against him.
 
 Status: doubtful  
-Check: the base wording differs from the critical edition in at least one line; base reading kept; line 2: प्रत्यत्युद्ध्यन्त is not a known form and no witness gives the word (the critical edition reads anurudhyante, "obey"); reading uncertain. Print check 2026-11-22: the Kumbakonam print (Sabha 15.19) has no त् after प्रत्य, so the base's extra syllable is a slip and the print's verb is the imperfect of prati-yudh, "fought back"; but the two independent reads differ on the next conjunct (first read प्रत्ययुद्ध्यन्त, second read प्रत्ययुध्यन्त) and on line 1 (तद्विद्धि or ताद्विद्धि), so the word is not corrected and the block stays doubtful until a clearer scan or a second print settles the conjunct.
+Check: the base wording differs from the critical edition in at least one line; line 2: the critical edition reads anurudhyante ("obey"). Print check 2026-11-22: the Kumbakonam print (Sabha 15.19, `in.gov.ignca.9003` leaf n34) has no त् after प्रत्य; read 1 प्रत्ययुद्ध्यन्त, read 2 प्रत्ययुध्यन्त, which differ only in the doubled consonant before य (the convention of र्द्ध for र्ध), so both give the imperfect of prati-yudh, "fought back". Corrected 2026-11-29: प्रत्यत्युद्ध्यन्त → प्रत्ययुद्ध्यन्त (the base's extra त् dropped, spelling as read 1 and the base; "[reading uncertain]" removed from the meaning). Still open: the two reads differ on line 1 (जरासन्धस्तद्विद्धि or ...स्ताद्विद्धि); our तद् is kept, and the print's own footnote cites manuscript क as बार्हद्रथं जरासन्धं तं विद्धि (re-read 2026-11-29 from the same page image, once), which supports a pronoun there, but the print's vowel sign is not settled by two reads, so the block stays doubtful.
 
 ## 2.14.13cd (vulgate 2.15.20)
 तस्मादिह बलादेव साम्राज्यं कुरुते हि सः ॥2.14.13cd॥  

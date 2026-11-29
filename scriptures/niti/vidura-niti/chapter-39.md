@@ -305,10 +305,10 @@ Check: critical edition: agrees apart from spelling and word division; vulgate p
 अवृत्तिं विनयो हन्ति हन्त्यनर्थं पराक्रमः ।  
 हन्ति नित्यं क्षमा क्रोधमाचारो हन्त्यलक्षणम् ॥5.39.32॥  
 
-EN (ours): Modesty overcomes want, valor overcomes misfortune, forgiveness always overcomes anger, and good conduct overcomes ill omens [reading uncertain].
+EN (ours): Modesty overcomes want, valor overcomes misfortune, forgiveness always overcomes anger, and good conduct overcomes ill omens.
 
-Status: doubtful  
-Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-39-43. Print check 2026-11-22: the Bombay 1901 print (39.43) and the Kumbakonam print (39.43) both read अकीर्तिं ("ill fame") for अवृत्तिं and agree otherwise, each page read twice independently; a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. Neither print glosses the verse, so the meaning stays uncertain.
+Status: witness-checked  
+Check: critical edition: agrees apart from spelling and word division; vulgate page: 5-39-43. Print check 2026-11-22: the Bombay 1901 print (39.43) and the Kumbakonam print (39.43) both read अकीर्तिं ("ill fame") for अवृत्तिं and agree otherwise, each page read twice independently; a vulgate variant, recorded; the base reading, which is the critical edition's, is kept. Meaning settled 2026-11-29: Monier-Williams (Cologne online, printed p. 110) gives अ-वृत्ति as "absence of subsistence or livelihood" (citing Manu, Apastamba, Gautama) and (p. 94) अ-लक्षण n. as "a bad, inauspicious sign", citing Manu 4.156, which ends with the same words (GRETIL Manusmriti e-text: ācāro hanty alakṣaṇam); "[reading uncertain]" removed, status raised from doubtful.
 
 ## 5.39.33
 परिच्छदेन क्षेत्रेण वेश्मना परिचर्यया ।  

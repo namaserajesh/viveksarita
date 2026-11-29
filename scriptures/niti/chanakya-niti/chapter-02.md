@@ -105,7 +105,7 @@ Check: second Wikisource copy: agrees apart from spelling; 1905 print: not check
 EN (ours): A mother and father who do not educate their children are their enemies; such children look out of place in an assembly, like a heron among swans.
 
 Status: doubtful  
-Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 10, leaf n13; two independent reads agree): it reads माता रिपुः पिता शत्रुर्बालो याभ्यां न पाठ्यते । सभामध्ये न शोभते, a third wording; the three witnesses differ in words, not in sense, so the base wording is kept and not settled.
+Check: second Wikisource copy: differs (variant reading or typo on one side); 1905 print: checked 2026-11-22 (p. 10, leaf n13; two independent reads agree): it reads माता रिपुः पिता शत्रुर्बालो याभ्यां न पाठ्यते । सभामध्ये न शोभते, a third wording; the three witnesses differ in words, not in sense, so the base wording is kept and not settled. Lahore 1888 print (archive.org `zJGf_chanakya-niti-sastram-1888-lahore-gurukul-kangri-collection`, p. 4, leaf n11; two independent reads agree, 2026-11-29): माता रिपुः पिता शत्रुर्बालो येन न पाठ्यते । सभामध्ये न शोभन्ते हंसमध्ये बको यथा (printed वको), a fourth wording: its first line agrees with the 1905 print but for येन (the second copy's word), its second line with ours. Every half line of ours has a witness except बाला न पाठिताः, so the verse stays doubtful; same sense in all four.
 
 ## 2.12
 लालनाद्बहवो दोषास्ताडनाद्बहवो गुणाः ।  

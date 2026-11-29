@@ -136,6 +136,168 @@
     "tags_sha256": "6117b1177c81b4cdf07be22dcb94bdbffa6242b01a84ea6d7dbb83164d75e86d",
     "threshold": 0.9
    }
+  },
+  "newtexts": {
+   "base_rows": 3008,
+   "base_tags_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+   "new_rows": 257,
+   "prior_audit": {
+    "append_checks": {
+     "appended_to_audited_file": true,
+     "existing_rows_unchanged": true,
+     "prior_audit_passed": true
+    },
+    "carried_forward": [
+     "audit",
+     "audit-astrology",
+     "audit-supplement-2"
+    ],
+    "passed": true,
+    "repairs": [
+     {
+      "concept": "dama",
+      "from_sha256": "ecf12e802c28d4b15e5f0e54414c02133520d4b49685c017d6975982d7896690",
+      "line": 17,
+      "new_evidence": "दाम्यत",
+      "old_evidence": "दम्यत",
+      "reason": "Brihadaranyaka 5.2.3 re-based on the 1916 print (f8e2e46), which reads दाम्यत; the tag's verdict stands, only its evidence word follows the stored text (Rajesh Namase, 2026-11-21: yes to the repair pass)",
+      "to_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
+      "verse": "v:Brihadaranyaka Upanishad 5.2.3"
+     },
+     {
+      "concept": "anitya",
+      "evidence": "कदाचिच्चलते लक्ष्मीः",
+      "from_sha256": "3e98371f6503006cef3df7619e471a982b65a994e5236304f0d8e26766154b66",
+      "kind": "withdraw",
+      "line": 32,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 1.7\tanitya\tकदाचिच्चलते लक्ष्मीः\taccepted\tFortune is fickle.\tFortune is fickle.\n",
+      "to_sha256": "1d07128a17572cfc40c06e13b84297621ddcf0ecd2f6d69c9fa3c99cb9ed4bd0",
+      "verse": "v:Chanakya 1.7"
+     },
+     {
+      "concept": "artha",
+      "evidence": "अर्थो हि लोके मनुषस्य बन्धुः",
+      "from_sha256": "1d07128a17572cfc40c06e13b84297621ddcf0ecd2f6d69c9fa3c99cb9ed4bd0",
+      "kind": "withdraw",
+      "line": 154,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 15.5\tartha\tअर्थो हि लोके मनुषस्य बन्धुः\taccepted\tWealth is a man's real kin.\tWealth alone is a man's kin.\n",
+      "to_sha256": "2be1c56679aa4f9200efb23dec804de2398a397909eddfe11a9d9bea2cb1e4de",
+      "verse": "v:Chanakya 15.5"
+     },
+     {
+      "concept": "mitra",
+      "evidence": "दारिद्र्यभावाद्विमुखं च मित्रं",
+      "from_sha256": "2be1c56679aa4f9200efb23dec804de2398a397909eddfe11a9d9bea2cb1e4de",
+      "kind": "withdraw",
+      "line": 202,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 2.14\tmitra\tदारिद्र्यभावाद्विमुखं च मित्रं\taccepted\tA friend who turns away in poverty burns.\tFriend who turns away in poverty.\n",
+      "to_sha256": "bdc5ccfb541ed419bc28de7a851c2b7253a9359ae32f02cade7ca6260b7e7ec2",
+      "verse": "v:Chanakya 2.14"
+     },
+     {
+      "concept": "vak",
+      "evidence": "वाक्शल्यं मनसो जरा",
+      "from_sha256": "bdc5ccfb541ed419bc28de7a851c2b7253a9359ae32f02cade7ca6260b7e7ec2",
+      "kind": "withdraw",
+      "line": 243,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 4.17\tvak\tवाक्शल्यं मनसो जरा\taccepted\tHarsh words wear down the mind.\tHarsh words age the mind.\n",
+      "to_sha256": "86f83ef713742ff2fbe4d31c9cfa94340703644605690c8f5ed41146eb367b9b",
+      "verse": "v:Chanakya 4.17"
+     },
+     {
+      "concept": "dana",
+      "evidence": "वृथा दानं समर्थस्य",
+      "from_sha256": "86f83ef713742ff2fbe4d31c9cfa94340703644605690c8f5ed41146eb367b9b",
+      "kind": "withdraw",
+      "line": 261,
+      "reason": "Chanakya print check 2026-11-22 (PR #61) changed the verse to the 1905 Khemraj print; the audited evidence left it",
+      "row": "v:Chanakya 5.16\tdana\tवृथा दानं समर्थस्य\taccepted\tA gift to the well-off is wasted.\tGift to the well-off is wasted.\n",
+      "to_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+      "verse": "v:Chanakya 5.16"
+     }
+    ],
+    "samples": {
+     "audit": {
+      "ci95": [
+       0.926,
+       0.984
+      ],
+      "hard_decoys": 25,
+      "hard_decoys_caught": 25,
+      "passed": true,
+      "precision": 0.955,
+      "sample_correct": 191,
+      "sample_size": 200,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-astrology": {
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "hard_decoys": 6,
+      "hard_decoys_caught": 6,
+      "passed": true,
+      "precision": 1.0,
+      "sample_correct": 17,
+      "sample_size": 17,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-moksha": {
+      "ci95": [
+       0.958,
+       0.999
+      ],
+      "hard_decoys": 16,
+      "hard_decoys_caught": 16,
+      "passed": true,
+      "precision": 0.979,
+      "sample_correct": 183,
+      "sample_size": 187,
+      "stale": 0,
+      "unjudged": 0
+     },
+     "audit-supplement-2": {
+      "ci95": [
+       0.882,
+       1.018
+      ],
+      "hard_decoys": 8,
+      "hard_decoys_caught": 8,
+      "passed": true,
+      "precision": 0.95,
+      "sample_correct": 38,
+      "sample_size": 40,
+      "stale": 0,
+      "unjudged": 0
+     }
+    },
+    "superseded": {
+     "audit-supplement": {
+      "action": "below the threshold (fear tags were often an aside); the supplement was re-attacked under a stricter brief, the rows judged wrong were refused, and a fresh sample was audited",
+      "ci95": [
+       0.818,
+       0.957
+      ],
+      "hard_decoys": 10,
+      "hard_decoys_caught": 10,
+      "passed": false,
+      "precision": 0.887,
+      "sample_correct": 71,
+      "sample_size": 80,
+      "stale": 24,
+      "unjudged": 0
+     }
+    },
+    "tags_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+    "threshold": 0.9
+   }
   }
  },
  "audit": {
@@ -147,6 +309,7 @@
   "carried_forward": [
    "audit",
    "audit-astrology",
+   "audit-moksha",
    "audit-supplement-2"
   ],
   "passed": true,
@@ -215,6 +378,17 @@
     "row": "v:Chanakya 5.16\tdana\tवृथा दानं समर्थस्य\taccepted\tA gift to the well-off is wasted.\tGift to the well-off is wasted.\n",
     "to_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
     "verse": "v:Chanakya 5.16"
+   },
+   {
+    "concept": "anitya",
+    "evidence": "प्रातर्दश दिशो यान्ति का तत्र परिदेवना",
+    "from_sha256": "b275e2351d9fefccf72cd5f300b3a57751df8720ce1b6bcc5759b727c453b554",
+    "kind": "withdraw",
+    "line": 38,
+    "reason": "Chanakya print check 2026-11-29 changed the verse to the Lahore 1888 reading; the audited evidence left it",
+    "row": "v:Chanakya 10.15\tanitya\tप्रातर्दश दिशो यान्ति का तत्र परिदेवना\taccepted\tPartings are natural; do not grieve.\tBirds disperse at dawn; why grieve.\n",
+    "to_sha256": "bbc7fffc53948b042b33561ddd51cec96d86361d0af4c86a00e2ab3ef878f375",
+    "verse": "v:Chanakya 10.15"
    }
   ],
   "samples": {
@@ -260,6 +434,21 @@
     "stale": 0,
     "unjudged": 0
    },
+   "audit-newtexts": {
+    "ci95": [
+     0.973,
+     1.002
+    ],
+    "hard_decoys": 16,
+    "hard_decoys_caught": 16,
+    "passed": true,
+    "precision": 0.988,
+    "sample_correct": 237,
+    "sample_size": 240,
+    "stale": 0,
+    "unjudged": 0,
+    "withdrawn": 1
+   },
    "audit-supplement-2": {
     "ci95": [
      0.882,
@@ -292,14 +481,14 @@
     "unjudged": 0
    }
   },
-  "tags_sha256": "41fcea0c51d46d16fd6508512f91c58286874bc87b12916b6a2980eab634abe5",
+  "tags_sha256": "bbc7fffc53948b042b33561ddd51cec96d86361d0af4c86a00e2ab3ef878f375",
   "threshold": 0.9
  },
  "baseline": {
-  "accepted_also_in_baseline": 1313,
-  "accepted_not_in_baseline": 1516,
-  "accepted_tags": 2829,
-  "baseline_tags": 5989
+  "accepted_also_in_baseline": 1415,
+  "accepted_not_in_baseline": 1646,
+  "accepted_tags": 3061,
+  "baseline_tags": 6751
  },
  "chunks": {
   "astrology": {
@@ -383,6 +572,24 @@
    "passed": true,
    "proposals": 219,
    "refused": 36,
+   "rounds": {
+    "first": {
+     "decoys_accepted": 0,
+     "missing_verdicts": 0,
+     "passed": true
+    }
+   },
+   "withheld": 0
+  },
+  "newtexts": {
+   "accepted": 237,
+   "decoy_rate": 0.0,
+   "decoys": 31,
+   "decoys_accepted": 0,
+   "missing_verdicts": 0,
+   "passed": true,
+   "proposals": 257,
+   "refused": 20,
    "rounds": {
     "first": {
      "decoys_accepted": 0,

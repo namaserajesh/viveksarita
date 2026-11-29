@@ -4,6 +4,18 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Idea tags for the new texts (append pass `newtexts`): 237 accepted on the Isha and Kena Upanishads, the Niti and
+  Vairagya Shatakas and the Dasbodh pilot, plus Chanakya 1.7 and 15.5 retagged after the print check; audit 237 of 240
+  correct, 16 of 16 decoys caught; 102 enter the graph now, the rest when their verses open to guidance.
+- `tools/concept_review.py`: pair rows, so an append pass can own named (verse, idea) pairs on a verse that keeps
+  other tags.
+- Yoga Vasistha: 190 verses of the 200-verse selection stored (books 1 to 6), each read from the page image of the
+  Nirnaya Sagar print (1937 Part I for books 1 to 5, 1911 Part II for book 6) and compared with Sanskrit Wikisource:
+  a second blind read of every page image then made 183 print-checked (2.14.27 and 6.1.53.6 corrected, 5.9.27 हृतं),
+  7 witness-checked, 5 doubtful where the print looks misprinted; 10 dropped where the Sanskrit does not say what the selection's gist said. Our own
+  meanings; caution lines carried over from the selection notes. Edition record lists the 108 Wikisource revisions.
+
 ### Changed
 - Print check of the remaining `doubtful` verses in the Ramayana, Sarvadarshanasangraha, Dasbodh and Vairagya Shataka
   (2026-11-29): each print page was read twice independently (the worker, then a fresh-context reader given only the
@@ -18,6 +30,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Vairagya Shataka 93 stays `doubtful`: both prints read प्रश्नः, which the meter rules out. Meanings revised where the
   word changed (2.100.14 "the servants", 2.100.43 "prosperous", 2.100.44 "shrines", 6.16.8 "the most painful, and we
   know it well"); the READMEs' counts, corrections and open-question notes follow.
+- Print checks of the 19 Niti verses still marked doubtful (2026-11-29): 9 settled, 10 still doubtful, each with
+  its open question on its Check line. Chanakya Niti: two more public-domain prints (Lahore 1888, Mathura 1914; the
+  Satyanam print for 9.7), each page read twice independently, settled 7 of 9: 5.10, 10.15, 11.7, 12.16, 13.17 and 15.19
+  became `print-checked` and 6.2 `witness-checked`, with the Sanskrit corrected where two prints, or a print and the
+  second Wikisource copy, agree (5.10 यद्वदन् शान्तं, 10.15 प्रभाते दिक्षु दशसु, 11.7 तत्, 12.16 कामगौः, 13.17 यथा खात्वा,
+  15.19 अग्रे न, which makes it a repeat of 15.18, 6.2 पक्षिणां and चाण्डालः); 2.11 (four wordings) and 9.7 (no print has
+  our वृद्धं; its meaning is now marked uncertain) stay doubtful. Vidura Niti: 5.39.32 became `witness-checked` once
+  Monier-Williams and its Manu 4.156 citation settled the meaning; 5.33.15+5, 5.33.35, 5.40.8 and 5.40.9 stay doubtful.
+  Krishna Niti: the verb of 2.14.12cd+13ab corrected to प्रत्ययुद्ध्यन्त ("fought back"), but the block stays doubtful
+  over a vowel sign in line 1; 8.49.27, 8.49.46cdef and 8.49.53ab stay doubtful (the print shares their words, whose
+  sense is unexplained). Arthashastra 9.4.25 stays doubtful (no new witness). The concept tag Chanakya 10.15 `anitya`
+  quotes the old second line and needs a repair.
+- Yoga Vasistha: book 6 verses are numbered in four parts, 6.1.S.V (first half) and 6.2.S.V (second half),
+  matching the 1911 print's two sarga series and Wikisource's own markers; the 74 selection and reserve rows are
+  renumbered, and the four doubtful numbers (6.1.39.44, 39.51, 39.54, 6.2.67.20) are confirmed in the print. The
+  form was left to us (Rajesh Namase, 2026-11-22). check_index and build_graph read four-part bold references.
+- Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
   safety line instead of the helplines screen (Rajesh Namase, 2026-11-25). The phrasing is exempt only when the

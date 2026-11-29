@@ -55,7 +55,7 @@ VEDIC = [p for t in RECORDS for p in t.get('parts') or []]
 STATUSES = ('doubtful', 'single-source', 'witness-checked', 'print-checked')  # lowest to highest
 GROUP_OK = {'witness-checked', 'print-checked'}
 # Longest name first, so a name that begins another can never take its place.
-CITE = re.compile(r'(' + '|'.join(re.escape(n) for n in sorted(NAMES, key=lambda n: (-len(n), n))) + r') (\d+(?:\.\d+){0,2}(?:, verse \d+)?(?: \(peace chant\))?) \((A|B|file)\): "([^"]+)"')
+CITE = re.compile(r'(' + '|'.join(re.escape(n) for n in sorted(NAMES, key=lambda n: (-len(n), n))) + r') (\d+(?:\.\d+){0,3}(?:, verse \d+)?(?: \(peace chant\))?) \((A|B|file)\): "([^"]+)"')
 
 def key(head):
     """Verse key from a heading: the number for numbered texts, else the full heading without ' (excerpt)'."""
@@ -203,7 +203,7 @@ def check_readme(readme):
             continue
         # A text numbered by verse alone (the Niti and Vairagya Shatakas: **31**) is cited by a bare bold number; it counts
         # only where the folder has a verse with that key, so a bold number in another README stays text.
-        refs = (re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', row) or [r for r in re.findall(r'\*\*(\d+)\*\*', row) if r in V]
+        refs = (re.findall(r'\*\*(\d+(?:\.\d+){1,3})\*\*', row) or [r for r in re.findall(r'\*\*(\d+)\*\*', row) if r in V]
                 or [c.strip() for c in row.split('|') if c.strip() in V and not c.strip()[:1].isdigit()])
         cells = [c for c in row.split('|') if re.search(r'[ऀ-ॿ]{4,}', c)]
         if not refs or not cells:
@@ -234,7 +234,7 @@ def index_refs(readme):
             h = line.lower()
             section = 'A' if ('index a' in h or 'debate index' in h) else 'B' if 'index b' in h else None
         elif section and line.startswith('|'):
-            out[section].update(re.findall(r'\*\*(\d+(?:\.\d+){1,2})\*\*', line))
+            out[section].update(re.findall(r'\*\*(\d+(?:\.\d+){1,3})\*\*', line))
             out[section].update(r for r in re.findall(r'\*\*(\d+)\*\*', line) if r in V)
             out[section].update(c.strip() for c in line.split('|') if c.strip() in names)
     return out
