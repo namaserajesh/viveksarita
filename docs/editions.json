@@ -544,6 +544,116 @@
    "changes": "Used as the second witness for the Vairagya Shataka: compared verse by verse with the Telang base; differences recorded as variants, the base reading kept. No text copied from it.",
    "log": "scriptures/kavya/vairagya-shataka/README.md#corrections-log",
    "note": "Printed in 1899; public domain as a work published before 1930. The archive.org item is marked CC0."
+  },
+  {
+   "id": "kale-raghuvamsa-1922",
+   "title": "The Raghuvamsa of Kalidasa, with the commentary (the Samjivani) of Mallinatha, cantos I to X, edited with a literal English translation, notes and various readings by M. R. Kale, Bombay: P. S. Rege, 1922",
+   "host": "a scan on the Internet Archive (item raghuvamsaofkali00kliduoft), read from the page images",
+   "url": "https://archive.org/details/raghuvamsaofkali00kliduoft",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-29",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "attribution": "Raghuvamsha, cantos 1 to 10: Sanskrit text from M. R. Kale's edition (Bombay, 1922), public domain; scan on the Internet Archive, item raghuvamsaofkali00kliduoft.",
+   "witnesses": [
+    "GRETIL e-text of the Raghuvamsha (Scharpé, 1964) (CC BY-NC-SA; compared only, never stored)"
+   ],
+   "changes": "Transcribed from the page images; one misprint corrected (1.79, to प्रतिबध्नाति) and logged in the verse's Check line; the print's own spellings kept.",
+   "log": "scriptures/kavya/raghuvamsha/README.md#sources-and-verification",
+   "note": "Printed in 1922; public domain as a work published before 1930."
+  },
+  {
+   "id": "pandit-raghuvamsa-1874",
+   "title": "The Raghuvamsa of Kalidasa, with the commentary of Mallinatha, edited by Shankar P. Pandit, Part III, Bombay Sanskrit Series XIII, 1874",
+   "host": "a scan on the Internet Archive (item raghuvamsa00pandgoog), read from the page images",
+   "url": "https://archive.org/details/raghuvamsa00pandgoog",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-29",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "attribution": "Raghuvamsha, canto 17: Sanskrit text from S. P. Pandit's edition (Bombay Sanskrit Series, 1874), public domain; scan on the Internet Archive, item raghuvamsa00pandgoog.",
+   "witnesses": [
+    "GRETIL e-text of the Raghuvamsha (Scharpé, 1964) (CC BY-NC-SA; compared only, never stored)"
+   ],
+   "changes": "Transcribed from the page images; the print marks no avagraha and its spelling is kept.",
+   "log": "scriptures/kavya/raghuvamsha/README.md#sources-and-verification",
+   "note": "Printed in 1874; public domain as a work published before 1930."
+  },
+  {
+   "id": "kale-kumarasambhava-1917",
+   "title": "Kalidasa's Kumarasambhava, cantos I to VII, with the commentary of Mallinatha, edited with an English translation and notes by M. R. Kale, second edition, Bombay: The Standard Publishing Co., 1917",
+   "host": "a scan on the Internet Archive (item in.ernet.dli.2015.53790), read from the page images",
+   "url": "https://archive.org/details/in.ernet.dli.2015.53790",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-29",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "attribution": "Kumarasambhava: Sanskrit text from M. R. Kale's edition (second edition, Bombay, 1917), public domain; scan on the Internet Archive, item in.ernet.dli.2015.53790.",
+   "witnesses": [
+    "GRETIL e-text of the Kumarasambhava (input by Utz Podzeit) (CC BY-NC-SA; compared only, never stored)"
+   ],
+   "changes": "Transcribed from the page images; a stray mark in 1.12 read as a type flaw (सतीव), confirmed by the meter, the commentary on the page and the witness; logged in the verse's Check line.",
+   "log": "scriptures/kavya/kumarasambhava/README.md#sources-and-verification",
+   "note": "Printed in 1917; public domain as a work published before 1930."
+  },
+  {
+   "id": "nandargikar-meghaduta-1894",
+   "title": "The Meghaduta of Kalidas, with the commentary of Mallinatha, an English translation and various readings, edited by G. R. Nandargikar, Bombay: Gopal Narayen and Co., 1894",
+   "host": "a scan on the Internet Archive (item ksu.p2448.meghadutaofkalid0000gopa), read from the page images",
+   "url": "https://archive.org/details/ksu.p2448.meghadutaofkalid0000gopa",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-29",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "attribution": "Meghaduta: Sanskrit text from G. R. Nandargikar's edition (Bombay, 1894), public domain; scan on the Internet Archive, item ksu.p2448.meghadutaofkalid0000gopa.",
+   "witnesses": [
+    "GRETIL e-text of the Meghaduta based on M. R. Kale's edition (CC BY-NC-SA; compared only, never stored)",
+    "GRETIL e-text of the Meghaduta (plain file, numbered straight through) (CC BY-NC-SA; compared only, never stored)"
+   ],
+   "changes": "Transcribed from the page images; no corrections; manuscript readings from the print's footnotes are recorded in the Check lines.",
+   "log": "scriptures/kavya/meghaduta/README.md#sources-and-verification",
+   "note": "Printed in 1894; public domain as a work published before 1930."
+  },
+  {
+   "id": "nsp-shakuntala-1922",
+   "title": "The Abhijnana-Sakuntala of Kalidasa, with the commentary (Arthadyotanika) of Raghavabhatta, edited by Narayana Balakrishna Godbole, eighth edition, Bombay: Nirnaya Sagar Press, 1922",
+   "host": "a scan on the Internet Archive (item ksu.o2185.abhijnanasakunta0000nara), read from the page images",
+   "url": "https://archive.org/details/ksu.o2185.abhijnanasakunta0000nara",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-29",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "attribution": "Abhijnana Shakuntala: Sanskrit text from the Nirnaya Sagar edition (eighth edition, Bombay, 1922), public domain; scan on the Internet Archive, item ksu.o2185.abhijnanasakunta0000nara.",
+   "witnesses": [
+    "GRETIL e-text of the Abhijnana Shakuntala, M. R. Kale's edition (input by Muneo Tokunaga) (CC BY-NC-SA; compared only, never stored)",
+    "The Nirnaya Sagar print of 1891, edited by Godbole and Parab (archive.org b30094616; public domain), page images for 2.7 and 5.7"
+   ],
+   "changes": "Transcribed from the page images; one misprint corrected (5.7, to पादपस्तीव्रमुष्णं), confirmed by the 1891 print, the commentary and the meter, and logged in the verse's Check line.",
+   "log": "scriptures/kavya/shakuntala/README.md#sources-and-verification",
+   "note": "Printed in 1922; public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-malavikagnimitra-1908",
+   "title": "Malavikagnimitra, with the commentaries of Nilakantha and Katayavema, Sri Vani Vilas Sanskrit Series 5, 1908",
+   "host": "a scan on the Internet Archive (item Malavikagnimitra), read from the page images",
+   "url": "https://archive.org/details/Malavikagnimitra",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-11-29",
+   "license": "Public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "attribution": "Malavikagnimitra: Sanskrit text from the Sri Vani Vilas edition (1908), public domain; scan on the Internet Archive, item Malavikagnimitra.",
+   "witnesses": [
+    "Sanskrit Wikisource, मालविकाग्निमित्रम्/प्रथमोऽङ्कः, revision 253163 (CC BY-SA; compared only)"
+   ],
+   "changes": "Transcribed from the page images; no corrections.",
+   "log": "scriptures/kavya/malavikagnimitra/README.md#sources-and-verification",
+   "note": "Printed in 1908; public domain as a work published before 1930."
   }
  ]
 }

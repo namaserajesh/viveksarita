@@ -561,6 +561,156 @@
     "nsp-shatakatraya-1899"
    ],
    "cover": null
+  },
+  {
+   "id": "Raghuvamsha",
+   "name": "Raghuvamsha selection",
+   "short": "Raghuvamsha",
+   "nav": null,
+   "in_sentence": "Kalidasa's Raghuvamsha",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/kavya/raghuvamsha",
+   "url": "scriptures/raghuvamsha",
+   "pigment": "raghuvamsha",
+   "icon": null,
+   "unit": "cantos",
+   "numbering": "Cited as canto and verse: Raghuvamsha 1.21 is canto 1, verse 21. Cantos 1 to 10 follow M. R. Kale's 1922 edition and canto 17 follows S. P. Pandit's 1874 edition; for the verses stored, the GRETIL e-text has the same numbers.",
+   "blurb": "Kalidasa's poem on the kings of Rama's line: lines on the model ruler, on grief and on governing oneself.",
+   "aliases": [
+    "raghuvamsha",
+    "raghuvamsa",
+    "raghuvansh",
+    "raghu"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "kale-raghuvamsa-1922",
+    "pandit-raghuvamsa-1874"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Kumarasambhava",
+   "name": "Kumarasambhava selection",
+   "short": "Kumarasambhava",
+   "nav": null,
+   "in_sentence": "Kalidasa's Kumarasambhava",
+   "sa": "कुमारसंभवम्",
+   "attested": "scriptures/kavya/kumarasambhava/canto-01.md",
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/kavya/kumarasambhava",
+   "url": "scriptures/kumarasambhava",
+   "pigment": "kumarasambhava",
+   "icon": null,
+   "unit": "cantos",
+   "numbering": "Cited as canto and verse, as in M. R. Kale's 1917 edition: Kumarasambhava 5.33 is canto 5, verse 33.",
+   "blurb": "Kalidasa's poem on Parvati's resolve: lines on virtue, steadiness and effort.",
+   "aliases": [
+    "kumarasambhava",
+    "kumarasambhavam",
+    "kumarasambhav"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "kale-kumarasambhava-1917"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Meghaduta",
+   "name": "Meghaduta selection",
+   "short": "Meghaduta",
+   "nav": null,
+   "in_sentence": "Kalidasa's Meghaduta",
+   "sa": "मेघदूतम्",
+   "attested": "scriptures/kavya/meghaduta/purva.md",
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/kavya/meghaduta",
+   "url": "scriptures/meghaduta",
+   "pigment": "meghaduta",
+   "icon": null,
+   "unit": "parts",
+   "numbering": "Cited as part and verse, as in G. R. Nandargikar's 1894 edition: 1 is the Purvamegha and 2 the Uttaramegha. In the Uttaramegha this count runs one lower than M. R. Kale's edition (Meghaduta 2.48 is Kale's 2.49).",
+   "blurb": "Kalidasa's cloud messenger: a few lines on asking, fullness and the turning of fortune.",
+   "aliases": [
+    "meghaduta",
+    "meghadutam",
+    "meghdoot",
+    "meghdut"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "nandargikar-meghaduta-1894"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Shakuntala",
+   "name": "Abhijnana Shakuntala selection",
+   "short": "Shakuntala",
+   "nav": null,
+   "in_sentence": "Kalidasa's Abhijnana Shakuntala",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/kavya/shakuntala",
+   "url": "scriptures/shakuntala",
+   "pigment": "shakuntala",
+   "icon": null,
+   "unit": "acts",
+   "numbering": "Cited as act and verse, as in the 1922 Nirnaya Sagar print: Shakuntala 5.7 is act 5, verse 7. M. R. Kale's edition counts one higher from act 1 verse 10 on and in act 4; each verse's Check line gives Kale's number.",
+   "blurb": "Kalidasa's play of Shakuntala and Dushyanta: lines on duty, power, testing a bond and a father's parting.",
+   "aliases": [
+    "shakuntala",
+    "sakuntala",
+    "abhijnana shakuntala",
+    "abhijnanasakuntalam",
+    "shakuntalam"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "nsp-shakuntala-1922"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Malavikagnimitra",
+   "name": "Malavikagnimitra selection",
+   "short": "Malavikagnimitra",
+   "nav": null,
+   "in_sentence": "Kalidasa's Malavikagnimitra",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "short",
+   "folder": "scriptures/kavya/malavikagnimitra",
+   "url": "scriptures/malavikagnimitra",
+   "pigment": "malavikagnimitra",
+   "icon": null,
+   "unit": "acts",
+   "numbering": "Cited as act and verse, as in the 1908 Sri Vani Vilas print: Malavikagnimitra 1.2 is act 1, verse 2.",
+   "blurb": "Kalidasa's first play: three lines on judging the new and the old, helpers and teachers.",
+   "aliases": [
+    "malavikagnimitra",
+    "malavikagnimitram",
+    "malavika"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "vani-vilas-malavikagnimitra-1908"
+   ],
+   "cover": null
   }
  ]
 }

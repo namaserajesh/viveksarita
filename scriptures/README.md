@@ -19,6 +19,11 @@ never to use in a group.
 | Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 33 blocks (chapter 1 whole: 17 verses and 15 prose passages, the materialist view as Madhava reports it; the other chapters not yet stored) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`), prose as `1.p3` |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Kavya | [Vairagya Shataka](kavya/vairagya-shataka/README.md) | 113 (Reading Room, unreleased) | Telang 1874 numbering (`Vairagya Shataka 31`) |
+| Kavya | [Raghuvamsha](kavya/raghuvamsha/README.md) | 22 (a selection; Reading Room, unreleased) | Kalidasa, canto.verse (`Raghuvamsha 17.47`): Kale 1922 for cantos 1 to 10, Pandit 1874 for canto 17 |
+| Kavya | [Kumarasambhava](kavya/kumarasambhava/README.md) | 12 (a selection; Reading Room, unreleased) | Kalidasa, canto.verse in Kale's 1917 edition (`Kumarasambhava 5.33`) |
+| Kavya | [Meghaduta](kavya/meghaduta/README.md) | 5 (a selection; Reading Room, unreleased) | Kalidasa, part.verse in Nandargikar's 1894 edition (`Meghaduta 2.48`; Kale counts the Uttaramegha one higher) |
+| Kavya | [Abhijnana Shakuntala](kavya/shakuntala/README.md) | 14 (a selection; Reading Room, unreleased) | Kalidasa, act.verse in the 1922 Nirnaya Sagar print (`Shakuntala 5.7`; Kale counts one higher in acts 1 and 4) |
+| Kavya | [Malavikagnimitra](kavya/malavikagnimitra/README.md) | 3 (a selection; Reading Room, unreleased) | Kalidasa, act.verse in the 1908 Sri Vani Vilas print (`Malavikagnimitra 1.2`) |
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 | Upanishads | [Isha Upanishad](upanishads/isha-upanishad/README.md) | 18 (the whole text; Reading Room, not yet released) | Verse number (`Isha 15`); its verses 1, 2 and 6 are also in the Vedic selection |
 | Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room, not yet released) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
