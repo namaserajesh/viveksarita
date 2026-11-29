@@ -10,8 +10,18 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   correct, 16 of 16 decoys caught; 102 enter the graph now, the rest when their verses open to guidance.
 - `tools/concept_review.py`: pair rows, so an append pass can own named (verse, idea) pairs on a verse that keeps
   other tags.
+- Yoga Vasistha: 190 verses of the 200-verse selection stored (books 1 to 6), each read from the page image of the
+  Nirnaya Sagar print (1937 Part I for books 1 to 5, 1911 Part II for book 6) and compared with Sanskrit Wikisource:
+  a second blind read of every page image then made 183 print-checked (2.14.27 and 6.1.53.6 corrected, 5.9.27 हृतं),
+  7 witness-checked, 5 doubtful where the print looks misprinted; 10 dropped where the Sanskrit does not say what the selection's gist said. Our own
+  meanings; caution lines carried over from the selection notes. Edition record lists the 108 Wikisource revisions.
 
 ### Changed
+- Yoga Vasistha: book 6 verses are numbered in four parts, 6.1.S.V (first half) and 6.2.S.V (second half),
+  matching the 1911 print's two sarga series and Wikisource's own markers; the 74 selection and reserve rows are
+  renumbered, and the four doubtful numbers (6.1.39.44, 39.51, 39.54, 6.2.67.20) are confirmed in the print. The
+  form was left to us (Rajesh Namase, 2026-11-22). check_index and build_graph read four-part bold references.
+- Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
   safety line instead of the helplines screen (Rajesh Namase, 2026-11-25). The phrasing is exempt only when the

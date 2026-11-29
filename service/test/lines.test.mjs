@@ -234,6 +234,7 @@ test('a three-part number the pack cites is never a date, and a date needs a dat
   drops('Meet him 15.08.26 and say it plainly.', 'reference');   // no date word
   passes('Meet him on 15.08.26 and say it plainly.');
   passes('Pay it by 01.09.26 and be done.');
+  drops('Read it from 6.1.39.44 tonight.', 'reference');   // a four-part number is never a date
 });
 
 test('a passage around "as the Gita says", and a long passage in straight single quotes, are caught; apostrophes are not quotes', () => {
