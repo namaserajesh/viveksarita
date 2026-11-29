@@ -20,7 +20,7 @@ verse 48. The Purvamegha numbers agree with M. R. Kale's edition; in the Uttaram
 0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). In a mixed-faith thread, use the
    references in `../../../sayings/` instead.
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open the verse's file, copy the Sanskrit
-   exactly, and keep the reference and our meaning with it. Where a row quotes the second line only, quote that line.
+   exactly, and keep the reference and our meaning with it. Where a row quotes the last line only, quote that line.
 2. Hard lines apply: a line supports the point and never labels a person. This is court poetry and drama: many lines
    are spoken by a character to another in a scene, so read the Context paragraph of the file before quoting.
 
@@ -28,11 +28,11 @@ verse 48. The Purvamegha numbers agree with M. R. Kale's edition; in the Uttaram
 
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
-| Better a refusal from the worthy than a yes from the base | **1.6** | याच्ञा मोघा वरमधिगुणे नाधमे लब्धकामा ॥ (second line) | I know you are born of the famous line of the Pushkara and Avartaka clouds, Indra's chief minister, able to take any form; so I, cut off from my dear one by fate, come to you with a request. Better a request refused by someone of worth than one granted by someone low. |
-| Substance gives weight; the empty are light | **1.20** | रिक्तः सर्वो भवति हि लघुः पूर्णता गौरवाय ॥ (second line) | Once you have poured out your rain, take up her water, scented by the ichor of wild elephants and slowed by thickets of rose-apple trees, and move on; with substance inside you, cloud, the wind cannot toss you about. Whatever is empty is light; fullness gives weight. |
-| No one has only joy or only sorrow: fortune turns like a wheel | **2.48** | नीचैर्गच्छत्युपरि च दशा चक्रनेमिक्रमेण ॥ (second line) | Turning many thoughts over, I hold myself up by my own strength; so you too, dear one, must not give way to fear. Who has ever met with nothing but happiness, or nothing but sorrow? Our state goes down and comes up again, like the rim of a turning wheel. |
-| Love kept apart grows stronger | **2.51** | दिष्टे वस्तुन्युपचितरसाः प्रेमराशीभवन्ति ॥ (second line) | Know from this token that I am well, and do not let gossip make you doubt me, dark-eyed one. People say love somehow wastes away in separation; in truth, kept from what it longs for, its feeling deepens and it grows into a store of love. |
-| The good answer a request by doing it | **2.53** | प्रत्युक्तं हि प्रणयिषु सतामीप्सितार्थक्रियैव ॥ (second line) | Gentle friend, have you taken on this kind office for me? I do not read your silence as a refusal: you give the chataka birds water when they ask, without a word. Among good people, the answer to a request is simply doing what was asked. |
+| Better a refusal from the worthy than a yes from the base | **1.6** | याच्ञा मोघा वरमधिगुणे नाधमे लब्धकामा ॥ (last line) | I know you are born of the famous line of the Pushkara and Avartaka clouds, Indra's chief minister, able to take any form; so I, cut off from my dear one by fate, come to you with a request. Better a request refused by someone of worth than one granted by someone low. |
+| Substance gives weight; the empty are light | **1.20** | रिक्तः सर्वो भवति हि लघुः पूर्णता गौरवाय ॥ (last line) | Once you have poured out your rain, take up her water, scented by the ichor of wild elephants and slowed by thickets of rose-apple trees, and move on; with substance inside you, cloud, the wind cannot toss you about. Whatever is empty is light; fullness gives weight. |
+| No one has only joy or only sorrow: fortune turns like a wheel | **2.48** | नीचैर्गच्छत्युपरि च दशा चक्रनेमिक्रमेण ॥ (last line) | Turning many thoughts over, I hold myself up by my own strength; so you too, dear one, must not give way to fear. Who has ever met with nothing but happiness, or nothing but sorrow? Our state goes down and comes up again, like the rim of a turning wheel. |
+| Love kept apart grows stronger | **2.51** | एतस्मान्मां कुशलिनमभिज्ञानदानाद्विदित्वा मा कौलीनादसितनयने मय्यविश्वासिनी भूः । स्नेहानाहुः किमपि विरहे ध्वंसिनस्ते त्वभोगा- दिष्टे वस्तुन्युपचितरसाः प्रेमराशीभवन्ति ॥ | Know from this token that I am well, and do not let gossip make you doubt me, dark-eyed one. People say love somehow wastes away in separation; in truth, kept from what it longs for, its feeling deepens and it grows into a store of love. |
+| The good answer a request by doing it | **2.53** | प्रत्युक्तं हि प्रणयिषु सतामीप्सितार्थक्रियैव ॥ (last line) | Gentle friend, have you taken on this kind office for me? I do not read your silence as a refusal: you give the chataka birds water when they ask, without a word. Among good people, the answer to a request is simply doing what was asked. |
 
 ## Index B: personal counsel (for one's own decisions; not for quoting at a person)
 

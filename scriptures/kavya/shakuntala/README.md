@@ -28,7 +28,7 @@ Kale's 5.12 is already held as Niti Shataka 70, and is not stored again.
 0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). In a mixed-faith thread, use the
    references in `../../../sayings/` instead.
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open the verse's file, copy the Sanskrit
-   exactly, and keep the reference and our meaning with it. Where a row quotes the second line only, quote that line.
+   exactly, and keep the reference and our meaning with it. Where a row quotes the last line only, quote that line.
 2. Hard lines apply: a line supports the point and never labels a person. This is court poetry and drama: many lines
    are spoken by a character to another in a scene, so read the Context paragraph of the file before quoting.
 
@@ -37,7 +37,7 @@ Kale's 5.12 is already held as Niti Shataka 70, and is not stored again.
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
 | No skill counts until those who know are satisfied | **1.2** | आ परितोषाद्विदुषां न साधु मन्ये प्रयोगविज्ञानम् । बलवदपि शिक्षितानामात्मन्यप्रत्ययं चेतः ॥ | Until the learned are satisfied, I do not count skill in performance as good; even the well-trained mind does not fully trust itself. |
-| Power is for protecting the suffering, not striking the innocent | **1.10** | आर्तत्राणाय वः शस्त्रं न प्रहर्तुमनागसि ॥ (second line) | So take back the arrow you have aimed so well: your weapon is for protecting the suffering, not for striking the innocent. |
+| Power is for protecting the suffering, not striking the innocent | **1.10** | आर्तत्राणाय वः शस्त्रं न प्रहर्तुमनागसि ॥ (last line) | So take back the arrow you have aimed so well: your weapon is for protecting the suffering, not for striking the innocent. |
 | The calm hold a fire that flares when provoked | **2.7** | शमप्रधानेषु तपोवनेषु गूढं हि दाहात्मकमस्ति तेजः । स्पर्शानुकूला इव सूर्यकान्ता- स्तदन्यतेजोऽभिभवाद्वमन्ति ॥ | In groves of penance where calm prevails there is a hidden power that burns: like sunstones, cool to the touch, they throw out fire when another's heat overpowers them. |
 | A parent's grief at a child's leaving home | **4.5** | यास्यत्यद्य शकुन्तलेति हृदयं संस्पृष्टमुत्कण्ठया कण्ठः स्तम्भितबाष्पवृत्तिकलुषश्चिन्ताजडं दर्शनम् । वैक्लव्यं मम तावदीदृशमिदं स्नेहादरण्यौकसः पीड्यन्ते गृहिणः कथं न तनयाविश्लेषदुःखैर्नवैः ॥ | "Shakuntala goes today": at the thought my heart is gripped with sorrow, my voice is thick with tears held back, my eyes are dull with worry. If affection shakes even me, a forest dweller, like this, how must householders suffer at the fresh pain of parting from a daughter? |
 | Duty that never rests | **5.4** | भानुः सकृद्युक्ततुरङ्ग एव रात्रिंदिवं गन्धवहः प्रयाति । शेषः सदैवाहितभूमिभारः षष्ठांशवृत्तेरपि धर्म एषः ॥ | The sun yoked his horses once and has driven ever since; the wind blows night and day; Shesha bears the weight of the earth forever: such too is the duty of the king, who lives on a sixth share of the harvest. |
@@ -50,7 +50,7 @@ Kale's 5.12 is already held as Niti Shataka 70, and is not stored again.
 
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
-| Power that forgets its promises | **5.18** | मूर्च्छन्त्यमी विकाराः प्रायेणैश्वर्यमत्तेषु ॥ (second line) | Is this hatred of a deed once done, a turning away from duty, contempt for what was agreed? Such distortions mostly swell in those drunk with power. |
+| Power that forgets its promises | **5.18** | मूर्च्छन्त्यमी विकाराः प्रायेणैश्वर्यमत्तेषु ॥ (last line) | Is this hatred of a deed once done, a turning away from duty, contempt for what was agreed? Such distortions mostly swell in those drunk with power. |
 | Testing before forming a bond, above all a secret one | **5.24** | अतः परीक्ष्य कर्तव्यं विशेषात्संगतं रहः । अज्ञातहृदयेष्वेवं वैरीभवति सौहृदम् ॥ | So a bond, above all a secret one, should be formed only after testing: with people whose hearts we do not know, friendship turns to enmity like this. |
 
 ## Do not use in groups

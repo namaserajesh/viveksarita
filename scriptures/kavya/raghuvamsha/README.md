@@ -19,7 +19,7 @@ has the same number.
 0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). In a mixed-faith thread, use the
    references in `../../../sayings/` instead.
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open the verse's file, copy the Sanskrit
-   exactly, and keep the reference and our meaning with it. Where a row quotes the second line only, quote that line.
+   exactly, and keep the reference and our meaning with it. Where a row quotes the last line only, quote that line.
 2. Hard lines apply: a line supports the point and never labels a person. This is court poetry and drama: many lines
    are spoken by a character to another in a scene, so read the Context paragraph of the file before quoting.
 
