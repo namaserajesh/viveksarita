@@ -9,6 +9,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   matching the 1911 print's two sarga series and Wikisource's own markers; the 74 selection and reserve rows are
   renumbered, and the four doubtful numbers (6.1.39.44, 39.51, 39.54, 6.2.67.20) are confirmed in the print. The
   form was left to us (Rajesh Namase, 2026-11-22). check_index and build_graph read four-part bold references.
+- Ask: the AI guide is told to write US English spelling (a live answer wrote "practise" and "neighbour").
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no
   safety line instead of the helplines screen (Rajesh Namase, 2026-11-25). The phrasing is exempt only when the
