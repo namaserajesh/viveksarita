@@ -13,7 +13,7 @@ Every edge says how we know it:
 | `text` | the files' own structure | 4,004 |
 | `derived` | a fixed rule anyone can rerun | 126 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,081 |
-| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,353 |
+| `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,455 |
 
 | Node type | Count |
 |---|---|
@@ -804,63 +804,63 @@ Concept tags accepted after review (docs/concepts/README.md explains the review)
 |---|---|---|
 | A sense of shame | ह्री | 6 |
 | Action without clinging to results | कर्म | 62 |
-| Adversity | आपद् | 14 |
-| Anger | क्रोध | 52 |
+| Adversity | आपद् | 17 |
+| Anger | क्रोध | 53 |
 | Assemblies | सभा | 4 |
 | Astrology and prediction | ज्योतिष | 3 |
-| Calm | शान्ति | 37 |
-| Compassion | दया | 24 |
-| Contentment | सन्तोष | 34 |
-| Counsel and secrecy | मन्त्र | 42 |
-| Delusion | मोह | 55 |
-| Desire and craving | काम | 54 |
-| Detachment | वैराग्य | 105 |
-| Devotion | भक्ति | 125 |
-| Discernment | विवेक | 66 |
+| Calm | शान्ति | 41 |
+| Compassion | दया | 28 |
+| Contentment | सन्तोष | 35 |
+| Counsel and secrecy | मन्त्र | 43 |
+| Delusion | मोह | 56 |
+| Desire and craving | काम | 58 |
+| Detachment | वैराग्य | 109 |
+| Devotion | भक्ति | 127 |
+| Discernment | विवेक | 72 |
 | Discipline | तपस् | 30 |
 | Discipline and punishment | दण्ड | 9 |
-| Effort | उद्यम | 46 |
+| Effort | उद्यम | 56 |
 | Enemies and false friends | शत्रु | 12 |
-| Envy | मत्सर | 20 |
+| Envy | मत्सर | 21 |
 | Equanimity | समत्व | 61 |
 | Faith | श्रद्धा | 33 |
 | Fate and effort | दैव | 21 |
-| Fear | भय | 7 |
-| Forgiveness and forbearance | क्षमा | 42 |
+| Fear | भय | 8 |
+| Forgiveness and forbearance | क्षमा | 49 |
 | Free while living | स्थितप्रज्ञ | 20 |
-| Friendship | मित्र | 34 |
-| Giving | दान | 48 |
+| Friendship | मित्र | 36 |
+| Giving | दान | 50 |
 | Gratitude | कृतज्ञता | 12 |
 | Greed | लोभ | 31 |
 | Grief | शोक | 12 |
-| Impermanence | अनित्य | 57 |
+| Impermanence | अनित्य | 59 |
 | Leadership | नेतृत्व | 44 |
-| Learning | विद्या | 81 |
+| Learning | विद्या | 84 |
 | Liberation | मोक्ष | 46 |
 | Lifting oneself | आत्मोद्धार | 20 |
 | Making peace | सन्धि | 32 |
 | Meditation | ध्यान | 27 |
-| Non-harm | अहिंसा | 28 |
+| Non-harm | अहिंसा | 31 |
 | One's own path | स्वधर्म | 8 |
-| Patience and steadiness | धैर्य | 26 |
-| Pride and arrogance | मद | 42 |
-| Quarrel and division | कलह | 31 |
-| Renunciation | त्याग | 32 |
+| Patience and steadiness | धैर्य | 28 |
+| Pride and arrogance | मद | 46 |
+| Quarrel and division | कलह | 33 |
+| Renunciation | त्याग | 33 |
 | Respect for elders | वृद्ध | 45 |
-| Right conduct | धर्म | 70 |
+| Right conduct | धर्म | 74 |
 | Self-control | दम | 133 |
 | Self-knowledge | आत्मज्ञान | 38 |
-| Silence | मौन | 14 |
-| Speech | वाक् | 69 |
-| The company one keeps | सङ्ग | 44 |
-| The fool | मूर्ख | 28 |
-| The good person | साधु | 27 |
-| The restless mind | मनस् | 51 |
-| The right time | काल | 25 |
+| Silence | मौन | 15 |
+| Speech | वाक् | 77 |
+| The company one keeps | सङ्ग | 47 |
+| The fool | मूर्ख | 29 |
+| The good person | साधु | 33 |
+| The restless mind | मनस् | 53 |
+| The right time | काल | 26 |
 | The teacher | गुरु | 16 |
-| The wicked | दुर्जन | 24 |
+| The wicked | दुर्जन | 25 |
 | The wise person | पण्डित | 38 |
 | Trust | विश्वास | 14 |
-| Truth | सत्य | 53 |
+| Truth | सत्य | 56 |
 | Unity | ऐक्य | 33 |
-| Wealth | अर्थ | 36 |
+| Wealth | अर्थ | 37 |

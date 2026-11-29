@@ -4,6 +4,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Idea tags for the new texts (append pass `newtexts`): 237 accepted on the Isha and Kena Upanishads, the Niti and
+  Vairagya Shatakas and the Dasbodh pilot, plus Chanakya 1.7 and 15.5 retagged after the print check; audit 237 of 240
+  correct, 16 of 16 decoys caught; 102 enter the graph now, the rest when their verses open to guidance.
+- `tools/concept_review.py`: pair rows, so an append pass can own named (verse, idea) pairs on a verse that keeps
+  other tags.
+
 ### Changed
 - Ask: a calm elder who says they do not want to live many more years because life feels boring or done ("I am 77
   ... lived a life fully and now I don't want to live more years. Now, it feels boring.") gets an answer with no

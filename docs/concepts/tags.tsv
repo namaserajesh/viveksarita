@@ -29,6 +29,7 @@ v:Chanakya 1.4	sanga	दुःखितैः संप्रयोगेण	acc
 v:Chanakya 1.5	shatru	शठं मित्रं	accepted	A deceitful friend is deadly.	Deceitful friend is death.
 v:Chanakya 1.6	apad	आपदर्थे	accepted	Preparation for adversity.	Save for times of trouble.
 v:Chanakya 1.6	artha	आपदर्थे धनं रक्षेद्दारान्रक्षेद्धनैरपि	accepted	Save money for hard times.	Save money for trouble.
+v:Chanakya 1.7	anitya	कदाचिच्चलिता	accepted	Fortune moves on and even a hoard can be lost, so save for trouble.	The verse grounds saving for trouble in the fickleness of fortune, and the word names wealth moving on.
 v:Chanakya 1.7	artha	आपदर्थे धनं	accepted	Save money; even hoards are lost.	Save money for hard times.
 v:Chanakya 10.1	vidya	विद्यारत्नेन हीनो	accepted	Lacking learning is the true poverty.	Lacking learning is true poverty.
 v:Chanakya 10.10	durjana	दुर्जनं सज्जनं कर्तुमुपायो नहि	accepted	The wicked cannot be made good.	No way to make the wicked good.
@@ -151,6 +152,7 @@ v:Chanakya 15.2	vriddha	गुरुः शिष्यं प्रबोधय
 v:Chanakya 15.3	danda	उपानन्मुखभङ्गो	accepted	Strike the wicked, or keep them away.	Shoe to the face of the wicked.
 v:Chanakya 15.3	durjana	खलानां कण्टकानां	accepted	Two remedies for the wicked.	Remedies for the wicked.
 v:Chanakya 15.4	vak	निष्ठुरभाषिणं	accepted	Fortune leaves the harsh-spoken.	Harsh speech drives fortune away.
+v:Chanakya 15.5	artha	धनैर्विहीनं	accepted	Everyone abandons a man without wealth and returns when he has it.	The verse teaches that wealth is a man's only kin in this world.
 v:Chanakya 15.5	mitra	त्यजन्ति मित्राणि धनैर्विहीनं	accepted	Friends leave when wealth goes.	Friends abandon the poor: test of friends.
 v:Chanakya 15.6	artha	अन्यायोपार्जितं द्रव्यं	accepted	Ill-gotten wealth perishes.	Ill-gotten wealth perishes.
 v:Chanakya 15.8	dharma	दम्भं विना यः क्रियते स धर्मः	accepted	True dharma is done without hypocrisy.	Dharma done without hypocrisy.
@@ -258,6 +260,7 @@ v:Chanakya 5.13	atmoddhara	भुनक्त्येकः शुभाशु�
 v:Chanakya 5.14	vairagya	निःस्पृहस्य तृणं जगत्	accepted	To the desireless the world is a straw.	World is straw to one free of craving.
 v:Chanakya 5.15	dharma	धर्मो मित्रं मृतस्य च	accepted	Righteousness is the friend after death.	Dharma is the friend of the dead.
 v:Chanakya 5.15	vidya	विद्या मित्रं प्रवासेषु	accepted	Learning is a friend abroad.	Learning named as a friend abroad.
+v:Chanakya 5.16	dana	दानं	refused	A gift to the rich is as wasted as rain on the ocean.	judged wrong by audit-newtexts: A gift to the rich is one item in a list of wasted things; the verse is about futility, not a teaching on giving.
 v:Chanakya 5.17	atmoddhara	नास्ति चात्मसमं बलम्	accepted	No strength equals one's own.	No strength equals one's own.
 v:Chanakya 5.19	satya	सर्वं सत्ये प्रतिष्ठितम्	accepted	Everything rests on truth.	Everything rests on truth.
 v:Chanakya 5.20	anitya	चला लक्ष्मीश्चलाः प्राणाश्	accepted	Fortune and life are fleeting.	Fortune and breath are fleeting.
@@ -358,7 +361,77 @@ v:Chandogya Upanishad 7.1.3	guru	भगवाञ्छोकस्य पार�
 v:Chandogya Upanishad 7.1.3	shoka	शोचामि	accepted	The verse is about crossing over sorrow: one who knows the self crosses grief, and Narada asks to be taken to the far shore of sorrow.	Narada says he is in sorrow and asks to be taken across it; shoka and shochami carry grief as the verse's subject.
 v:Chandogya Upanishad 7.1.3	vidya	मन्त्रविदेवास्मि	accepted	Narada confesses that knowing the sacred texts without knowing the self leaves him in sorrow, and is told all his study is only name, a lesson on the limits of book learning.	The verse contrasts knowing the texts (mantravid) with knowing the self, a central point about the limits of learning.
 v:Chandogya Upanishad 7.23.1	atmajnana	विजिज्ञासितव्य	accepted	The verse teaches that the vast (bhuma, the infinite reality) alone is happiness and must be sought to be known, and the student asks to know it.	The vast must be sought to be understood; the inquiry word carries self-knowledge.
+v:Dasbodh 11.5.10	durjana	दुर्जन	accepted	When you catch a wicked man, do him good and let him go.	The verse teaches how to deal with a wicked man once caught.
+v:Dasbodh 11.5.11	udyama	प्रेत्नें	accepted	Get even the seemingly impossible done by long effort.	The verse urges long effort to achieve the seemingly impossible.
+v:Dasbodh 11.5.12	kalaha	अतिवाद	accepted	Keep the group from breaking up and do not argue too hard with anyone.	The verse teaches keeping a group together and not arguing too hard.
+v:Dasbodh 11.5.13	kshama	सोसावें	accepted	Bear a great deal from many people.	The verse teaches bearing a great deal from many people.
+v:Dasbodh 11.5.14	daya	वांटून	accepted	Know another's sorrow and share it by listening.	The verse teaches sharing another's sorrow, a direct act of compassion.
+v:Dasbodh 11.5.16	shanti	शांती	accepted	Keep calm yourself and bring others to calm.	The verse teaches keeping calm and bringing others to calm.
+v:Dasbodh 11.5.18	kshama	सोसीना	accepted	One who will not bear with many will not have many with him.	The verse teaches that bearing with many people wins their company.
+v:Dasbodh 11.5.19	ahimsa	परपीडेवरी	accepted	Never let your heart turn to hurting others.	The verse directly forbids turning the heart to hurting others.
+v:Dasbodh 11.5.19	mantra	कळोंच	accepted	Manage affairs a great deal but let no one see it.	The verse teaches managing affairs without letting anyone see, keeping plans close.
+v:Dasbodh 11.5.21	sanga	हिरवटासी	accepted	Keep away from immature and petty people and step aside if entangled.	The verse teaches keeping away from immature and petty company.
+v:Dasbodh 11.5.24	vairagya	अभिळासीना	accepted	The true worker does not covet wealth that comes or fame offered.	The verse describes one who does not covet the wealth that comes to him.
+v:Dasbodh 11.5.26	tyaga	त्यागेंवीण	refused	When people refuse even what is good for them, only letting go works.	Here the word means leaving a hopeless situation, not renunciation of possessions or the world.
+v:Dasbodh 11.5.5	kshama	क्ष्मा	accepted	Keep forgiving wrongs, large or small.	The verse teaches forgiving wrongs large or small.
+v:Dasbodh 11.5.5	udyama	साक्षप	accepted	Great diligence is the fourth duty.	The verse names great diligence as a quality to keep.
+v:Dasbodh 11.5.6	dharma	नीतिन्यायासि	accepted	Never let distance open between you and right conduct and justice.	The verse enjoins never drifting from right conduct and justice.
+v:Dasbodh 11.5.6	vairagya	उदासीनता	accepted	Stay detached at all times.	The verse enjoins staying detached at all times.
+v:Dasbodh 11.5.8	dhairya	धीर	accepted	Keep great patience.	The verse enjoins great patience.
+v:Dasbodh 11.5.8	kala	प्रपंचसमयो	accepted	Read what the moment calls for in worldly matters.	The verse teaches reading what the moment calls for.
+v:Dasbodh 11.5.9	vairagya	उपाधींत	accepted	Spread your work wide but never get caught in it.	The verse teaches working widely without getting caught in the work.
+v:Dasbodh 12.10.1	dana	वाटणें	accepted	Eat your fill and share out the food left, never waste it.	The verse teaches sharing leftover food rather than wasting it.
+v:Dasbodh 12.10.10	krodha	रागास	accepted	Never give way to anger.	The verse enjoins never giving way to anger.
+v:Dasbodh 12.10.10	kshama	क्ष्मारूपें	accepted	Be forgiveness itself.	The verse enjoins being forgiveness itself.
+v:Dasbodh 12.10.11	matsara	शब्दमत्सर	accepted	Never carp at another's words out of envy.	The verse forbids envious carping at others' words.
+v:Dasbodh 12.10.11	udyama	आलस्य	accepted	Drive out laziness entirely and make great effort.	The verse enjoins driving out laziness and making effort.
+v:Dasbodh 12.10.12	vak	शब्द	accepted	Choose your words before you speak.	The verse enjoins choosing words before speaking.
+v:Dasbodh 12.10.13	anitya	मरणाचें	accepted	Keep death in mind.	The verse enjoins keeping death in mind.
+v:Dasbodh 12.10.16	sadhu	साधु	accepted	Blessed are the good who get along even with the wicked.	The verse describes the good who stay calm under scorn and get along with the wicked.
+v:Dasbodh 12.10.16	shanti	शांति	accepted	Even under scorn they do not let their calm be shaken.	The verse teaches not letting calm be shaken by scorn.
+v:Dasbodh 12.10.17	sadhu	भला	accepted	One adorned with good qualities, knowledge and detachment is the good person.	The verse defines the good person by good qualities, knowledge and detachment.
+v:Dasbodh 12.10.18	kshama	सोसित	accepted	Keep bearing with many.	The verse enjoins bearing with many people.
+v:Dasbodh 12.10.18	udyama	कष्टावें	accepted	Work hard yourself and wear yourself out for a good name.	The verse enjoins working hard oneself.
+v:Dasbodh 12.10.19	viveka	विचारेंविण	accepted	Without careful thought there is contentment nowhere.	The verse teaches that contentment needs careful thought.
+v:Dasbodh 12.10.2	vidya	ज्ञान	accepted	Fill yourself with knowledge and pass it on to others.	The verse teaches filling oneself with knowledge and passing it on.
+v:Dasbodh 12.10.20	kshama	क्ष्मासीळ	accepted	A forgiving person's worth suffers no loss.	The verse praises the forgiving person.
+v:Dasbodh 12.10.21	udyama	कामास	accepted	Do all work, your own or another's; dodging work is not right.	The verse teaches not dodging work when the moment comes.
+v:Dasbodh 12.10.22	vak	बोलतां	accepted	Kind words make people happy, so treat others as yourself.	The verse teaches that kind words make people happy.
+v:Dasbodh 12.10.23	vak	कठिण	accepted	Harsh words hurt, so why speak ill at all.	The verse teaches that harsh words hurt, so do not speak ill.
+v:Dasbodh 12.10.24	ahimsa	राखत	accepted	Judge by your own pain and keep others from hurt.	The verse teaches keeping others from hurt by one's own experience of pain.
+v:Dasbodh 12.10.25	vak	वैखरी	accepted	Speech that hurts another is impure and rebounds on the speaker.	The verse teaches that hurtful speech is impure and ruins the speaker.
+v:Dasbodh 12.10.26	vak	कर्कश	accepted	As you speak so comes the answer, so do not speak harshly.	The verse teaches that harsh speech returns in kind.
+v:Dasbodh 12.10.27	ahimsa	कष्टी	accepted	Use strength and wealth to make people happy; making them suffer is demonic.	The verse teaches that making people suffer is demonic.
+v:Dasbodh 12.10.29	sadhu	भला	accepted	One graced with good qualities is truly good and sought after.	The verse describes the good person graced with good qualities.
+v:Dasbodh 12.10.3	satya	मिथ्या	accepted	Words spoken without living them are false.	The verse teaches that words not lived out are false.
+v:Dasbodh 12.10.30	vidya	शब्दज्ञान	accepted	Learning of words without action is worthless.	The verse teaches that verbal learning without action is worthless.
+v:Dasbodh 12.10.31	bhakti	भक्ति	accepted	Worship with all your heart and hold to good qualities.	The verse enjoins heartfelt devotion.
+v:Dasbodh 12.10.32	bhakti	भक्तियोगें	accepted	By the path of devotion make the God of gods your own.	The verse teaches making God one's own by the path of devotion.
 v:Dasbodh 12.10.34	guru	शिष्यासी	accepted	It states the teacher's vow to ask nothing of a disciple and to point him to the Lord.	The verse states the teacher's vow to ask nothing of a disciple and point him to the Lord.
+v:Dasbodh 12.10.39	satya	बोलण्यासारिखें	accepted	People trust one whose walk matches his talk.	The verse teaches that one whose walk matches his talk is believed.
+v:Dasbodh 12.10.41	viveka	विवेकानें	accepted	Teach companions respectfully and lead them slowly with discernment.	The verse teaches leading companions slowly with discernment.
+v:Dasbodh 12.10.42	kalaha	भांडोंच	refused	Those without discernment just start quarreling.	Quarreling is only the foil here; the verse is about discernment.
+v:Dasbodh 12.10.42	viveka	विवेकी	accepted	The discerning do these tasks by method while the confused quarrel.	The verse teaches that these tasks need the discerning.
+v:Dasbodh 12.10.43	kalaha	भांडतां	accepted	A lone man quarreling with many is worn down, so keep people content.	The verse teaches the folly of quarreling with many.
+v:Dasbodh 12.10.5	daya	परोपकारीं	accepted	Put your body to work for others and help many.	The verse teaches putting one's body to work for others.
+v:Dasbodh 12.10.6	vak	मृदवचनें	accepted	Speak gently to everyone.	The verse enjoins speaking gently to everyone.
+v:Dasbodh 12.10.7	daya	दुःखें	accepted	Feel pain at another's pain.	The verse teaches feeling pain at another's pain.
+v:Dasbodh 12.10.7	vak	शब्दें	accepted	Win every being over with kind words.	The verse teaches winning every being over with kind words.
+v:Dasbodh 12.10.8	kshama	क्ष्मावे	accepted	Forgive the wrongs of many.	The verse enjoins forgiving the wrongs of many.
+v:Dasbodh 12.9.1	murkha	मूर्खपणें	accepted	Everything is in a mess through his own foolishness and laziness.	The verse lists the marks of one ruined by his own foolishness.
+v:Dasbodh 12.9.14	vidya	अर्थांतर	accepted	Read carefully and go over things again to understand the deeper meaning.	The verse teaches careful study to reach the deeper meaning.
+v:Dasbodh 12.9.15	satya	प्रत्ययेंविण	accepted	Speaking without having verified for yourself is a sin.	The verse calls speaking without verifying a sin, a teaching on truthfulness.
+v:Dasbodh 12.9.16	dharma	नीतिमर्यादा	accepted	Keep within the bounds of right conduct.	The verse enjoins keeping within the bounds of right conduct.
+v:Dasbodh 12.9.17	kala	प्रसंग	accepted	Always act according to the occasion.	The verse teaches always acting according to the occasion.
+v:Dasbodh 12.9.23	netritva	महंतलीळा	accepted	Walking as you talk gives one the bearing of a leader.	The verse teaches that a leader's bearing comes from walking as one talks.
+v:Dasbodh 12.9.25	ahimsa	वेथा	accepted	Never cause people pain.	The verse forbids causing people pain.
+v:Dasbodh 12.9.26	vairagya	उदासवृत्तिस	accepted	People accept one whose mind is detached.	The verse teaches that people accept one whose mind is detached.
+v:Dasbodh 12.9.28	viveka	आकलबंद	accepted	Without good sense everything falls apart.	The verse teaches that without good sense everything falls apart.
+v:Dasbodh 12.9.29	viveka	अकलेचा	accepted	A wide sweep of understanding leaves no room for misfortune.	The verse urges a wide sweep of understanding against misfortune.
+v:Dasbodh 12.9.6	udyama	केल्यावेगळें	accepted	No work gets done without doing it; be alert and you will prosper.	The verse teaches that no work gets done without doing it.
+v:Dasbodh 12.9.7	udyama	येत्न	accepted	Without inner alertness effort never comes to completion.	The verse teaches that effort reaches completion only with inner alertness.
+v:Dasbodh 12.9.8	manas	दुश्चितपणाचा	accepted	Break the hold of a scattered mind by force.	The verse enjoins breaking the hold of a scattered mind.
+v:Dasbodh 12.9.8	udyama	आळस	accepted	Give up laziness and take up effort with diligence.	The verse enjoins giving up laziness and taking up effort.
 v:Gita 1.30	manas	भ्रमतीव च मे मनः	refused	Arjuna says his mind reels and he cannot stay steady.	NARRATIVE: Arjuna describing his own reeling mind.
 v:Gita 1.38	lobha	लोभोपहतचेतसः	accepted	Greed clouds the minds of those who see no wrong.	Minds clouded by greed.
 v:Gita 1.38	mitra	मित्रद्रोहे	accepted	Betraying friends is named a sin.	Betraying friends named a sin.
@@ -1001,6 +1074,17 @@ v:Gita 9.32	moksha	परां	accepted	Teaches that all who take refuge in the
 v:Gita 9.33	anitya	अनित्यमसुखं लोकमिमं	accepted	This world is transient and joyless.	This transient, joyless world.
 v:Gita 9.33	bhakti	भजस्व माम्	accepted	Having come into this world, worship the Lord.	Worship me.
 v:Gita 9.34	bhakti	मद्भक्तो	accepted	Be devoted, worship and bow down.	Be my devotee.
+v:Isha 1	lobha	गृधः	accepted	Do not covet anyone's wealth.	The verse forbids coveting anyone's wealth.
+v:Isha 1	tyaga	त्यक्तेन	accepted	Enjoy the world by letting go.	The verse teaches enjoying the world by letting it go.
+v:Isha 11	moksha	विद्ययामृतमश्नुते	accepted	By knowledge one reaches the deathless.	The verse teaches reaching the deathless by knowledge.
+v:Isha 15	satya	सत्यस्यापिहितं	refused	The face of truth is hidden by a golden vessel and the seeker asks to see it.	Truth here is the hidden face of ultimate reality, not truthfulness in word and deed.
+v:Isha 16	atmajnana	सोऽहमस्मि	accepted	The seer recognizes the person in the sun as himself.	The verse closes with the seer's realization that he is that person.
+v:Isha 17	anitya	भस्मान्तँ	refused	The body ends in ashes and breath returns to the wind.	A deathbed prayer that mentions the body's ashes; it is not a teaching on impermanence.
+v:Isha 2	karma	लिप्यते	accepted	Doing one's work through a full life, the work does not cling to the doer.	The verse teaches working so that the work does not cling.
+v:Isha 6	atmajnana	भूतान्यात्मन्येवानुपश्यति	accepted	One who sees all beings in the self and the self in all shrinks from no one.	The verse teaches seeing all beings in oneself and oneself in all.
+v:Isha 7	atmajnana	एकत्वमनुपश्यतः	accepted	One who sees every being as his own self sees oneness.	The verse teaches the knowledge of oneness of the self in all beings.
+v:Isha 7	moha	मोहः	accepted	For one who sees oneness there is no delusion.	The verse teaches that seeing oneness ends delusion.
+v:Isha 7	shoka	शोक	accepted	For one who sees oneness there is no grief.	The verse teaches that seeing oneness ends grief.
 v:Isha Upanishad 1	lobha	मा गृधः कस्यस्विद्धनम्	accepted	Do not covet anyone's wealth.	Do not covet anyone's wealth.
 v:Isha Upanishad 1	tyaga	तेन त्यक्तेन भुञ्जीथा	accepted	The verse teaches enjoying the world only through renunciation, without coveting anyone's wealth.	Enjoy by letting go and do not covet is a teaching on renunciation; the phrase carries it.
 v:Isha Upanishad 1	vairagya	तेन त्यक्तेन भुञ्जीथा	accepted	Enjoy by letting go.	Enjoy by letting go.
@@ -1013,6 +1097,10 @@ v:Katha Upanishad 1.2.2	viveka	विविनक्ति धीरः	accepted
 v:Katha Upanishad 1.3.14	guru	प्राप्य वरान्निबोधत	accepted	The verse urges the seeker to go to the worthy teachers and learn from them the razor-edged path.	The verse urges going to the worthy and learning from them on the razor-edged path.
 v:Katha Upanishad 1.3.14	udyama	उत्तिष्ठत जाग्रत	accepted	Arise, awake.	Arise, awake: exertion.
 v:Katha Upanishad 1.3.14	vidya	प्राप्य वरान्निबोधत	accepted	Learn from the worthy.	Go to the worthy and learn.
+v:Kena 1.2	moksha	प्रेत्यास्माल्लोकादमृता	accepted	Letting go of the senses, the wise leave this world and become immortal.	The verse teaches that the wise become immortal by knowing the inner self.
+v:Kena 2.4	moksha	मतममृतत्वं	accepted	Knowing it in every act of knowing one gains immortality.	The verse teaches that true knowing gains immortality.
+v:Kena 2.5	moksha	प्रेत्यास्माल्लोकादमृता	accepted	Seeing it in every being the wise become immortal; not knowing it here is great loss.	The verse teaches that the wise who see it in all beings become immortal.
+v:Kena 3.1	mada	अमहीयन्त	refused	The gods grew proud, claiming Brahman's victory as their own.	A narrative setup reporting the gods' pride, not a teaching on it in this verse.
 v:Krishna Niti 11.25.44cd	daiva	दैवादेव	accepted	The Vrishnis will perish by fate.	Verse plainly concerns fate and effort; evidence carries it.
 v:Krishna Niti 11.26.1	atmoddhara	ह्यपराधेन	refused	The ruin came through her own fault.	Blaming Gandhari's fault; not lifting oneself.
 v:Krishna Niti 11.26.1	shoka	मा च शोके मनः कृथाः	refused	Krishna tells Gandhari not to give her mind to grief.	NARRATIVE: Krishna rebuking Gandhari in a scene.
@@ -1347,6 +1435,83 @@ v:Mundaka Upanishad 1.1.5	atmajnana	अथ परा यया तदक्ष�
 v:Mundaka Upanishad 1.1.5	jyotisha	ज्योतिषमिति	refused	It explicitly ranks jyotisha among the lower knowledge beneath the knowledge of the imperishable, which tells a reader how this tradition placed astrology.	Jyotisha is one item in a list of the six limbs of the lower knowledge, not the verse's subject.
 v:Mundaka Upanishad 1.1.5	vidya	तत्रापरा	accepted	It divides all learning into the lower (the Vedas and their auxiliary sciences) and the higher by which the imperishable is reached, ranking kinds of knowledge.	The verse defines lower knowledge by its contents and higher knowledge by its aim; tatrapara carries apara vidya.
 v:Mundaka Upanishad 3.1.6	satya	सत्यमेव जयते नानृतं	accepted	Truth alone wins.	Truth alone wins.
+v:Niti Shataka 10	viveka	विवेकभ्रष्टानां	accepted	Those who lose their judgment fall in a hundred ways.	The verse teaches that losing judgment brings a hundred falls.
+v:Niti Shataka 100	tapas	यस्तपो	accepted	One born in this land of deeds who does not practice discipline wastes a precious chance.	The verse teaches that one born to act who does not practice discipline wastes his life.
+v:Niti Shataka 101	daiva	भाग्यवशतो	accepted	By fortune's power what is not to be will not happen, whatever effort is made.	The verse teaches that fortune decides outcomes over effort.
+v:Niti Shataka 102	daiva	पूर्वसुकृतं	accepted	For one with much past merit, a forest becomes a city and all turn kind.	The verse teaches that past merit shapes one's lot.
+v:Niti Shataka 105	vak	प्रियवचनाढ्यैः	accepted	The earth is graced by people poor in harsh words and rich in kind ones.	The verse praises those rich in kind words and poor in harsh ones.
+v:Niti Shataka 106	dhairya	धैर्यगुणः	accepted	The steadiness of the steadfast cannot be wiped out by harassment.	The verse teaches that steadiness cannot be wiped out by harassment.
+v:Niti Shataka 107	dhairya	धीरः	accepted	One unmoved by lust, anger and greed is the steadfast man who conquers the worlds.	The verse defines the steadfast man unmoved by desire, anger and greed.
+v:Niti Shataka 11	murkha	मूर्खस्य	accepted	There is a remedy for everything except a fool.	The verse teaches that there is no remedy for a fool.
+v:Niti Shataka 110	satya	सत्यव्रतव्यसनिनो	accepted	People devoted to truth give up life sooner than a promise.	The verse teaches keeping a promise above life itself.
+v:Niti Shataka 14	sanga	मूर्खजनसंपर्कः	accepted	Better to roam the wilds than keep company with fools even in a palace.	The verse teaches avoiding the company of fools.
+v:Niti Shataka 16	vidya	विद्याख्यमन्तर्धनं	accepted	Learning is an inner wealth no thief can take that grows when given.	The verse praises learning as inner wealth that grows when given.
+v:Niti Shataka 17	pandita	अधिगतपरमार्थान्पण्डितान्मावमंस्था	accepted	Do not look down on the wise, whom wealth cannot hold.	The verse teaches not to look down on the wise.
+v:Niti Shataka 18	viveka	दुग्धजलभेदविधौ	accepted	Fate cannot take away the swan's skill of separating milk from water.	The verse praises the swan's skill at parting milk from water, the emblem of discernment.
+v:Niti Shataka 19	vak	वाग्भूषणं	accepted	Cultivated speech is the only lasting ornament.	The verse teaches that cultivated speech is the only lasting ornament.
+v:Niti Shataka 20	vidya	विद्या	accepted	Learning is hidden wealth, a friend abroad and honored above money.	The verse praises learning above all.
+v:Niti Shataka 23	sanga	सत्संगतिः	accepted	Good company clears the mind, brings truth and calms the heart.	The verse praises good company for all it does.
+v:Niti Shataka 26	dharma	श्रेयसामेष	accepted	Not harming, not stealing, truth, giving and compassion form the path of good common to all scriptures.	The verse sums up a list of virtues as the road to the good.
+v:Niti Shataka 27	udyama	प्रारभ्य	accepted	The best, struck by obstacles again and again, do not give up what they began.	The verse praises those who persevere despite repeated obstacles.
+v:Niti Shataka 28	apad	विपद्युच्चैः	refused	Stand tall in hard times.	Standing tall in hard times is one item in a list of the good's vows.
+v:Niti Shataka 28	sadhu	सतां	accepted	The hard vow of the good: honest living, refusing mean acts, standing tall.	The verse describes the hard vow of the good.
+v:Niti Shataka 3	murkha	ज्ञानलवदुर्विदग्धं	accepted	A man puffed up with a scrap of knowledge cannot be won over.	The verse teaches that a man puffed up with a scrap of knowledge cannot be won over.
+v:Niti Shataka 39	artha	निपतत्वर्थोस्तु	refused	The satirist says without money all virtues are worth straw.	The verse ironically voices money worship over virtue and would mislead as guidance.
+v:Niti Shataka 4	murkha	प्रतिनिविष्टमूर्खजनचित्तमाराधयेत्	accepted	A fool who has made up his mind can never be won over.	The verse teaches that an obstinate fool cannot be won over.
+v:Niti Shataka 40	artha	अर्थोष्मणा	accepted	The same man becomes someone else once he loses the warmth of wealth.	The verse observes how losing wealth changes a man in others' eyes.
+v:Niti Shataka 41	artha	वित्तं	accepted	Every virtue takes shelter in gold; the man with money is thought learned and well born.	The verse observes that every virtue is credited to the man with money.
+v:Niti Shataka 43	artha	वित्तस्य	accepted	Wealth goes only three ways: giving, enjoying or losing.	The verse names the three ways wealth goes.
+v:Niti Shataka 43	dana	दानं	accepted	Wealth that is neither given nor enjoyed is lost.	The verse teaches that wealth not given or enjoyed is lost.
+v:Niti Shataka 44	dana	गलितविभवाश्चार्थिषु	refused	Generous men whose wealth has gone to the needy look finer for being lean.	judged wrong by audit-newtexts: Generous men are one item in a list of things that look finer when lean; giving is not the teaching.
+v:Niti Shataka 46	netritva	राजन्दुधुक्षसि	accepted	A ruler who wants the earth's yield must nourish his people.	The verse teaches a ruler to nourish the people as one feeds a calf.
+v:Niti Shataka 47	netritva	नृपनीतिरनेकरूपा	accepted	Royal policy has many faces, true and false, harsh and kind.	The verse describes the many faces of royal policy.
+v:Niti Shataka 48	netritva	पार्थिवोपाश्रयेण	accepted	Royal power is useless without authority, giving and care of friends.	The verse names the six marks without which royal power is useless.
+v:Niti Shataka 49	daiva	यद्धात्रा	accepted	One gets the wealth fate wrote, no more, so do not plead with the rich.	The verse teaches that one gets the wealth fate wrote, so do not plead with the rich.
+v:Niti Shataka 5	murkha	प्रतिनिविष्टमूर्खजनचित्तमाराधयेत्	accepted	Impossible things are easier than winning over an obstinate fool.	The verse teaches that an obstinate fool cannot be won over.
+v:Niti Shataka 52	durjana	दुरात्मनाम्	accepted	No pity, causeless quarrels and coveting others' goods are the inborn nature of the wicked.	The verse lists the inborn nature of the wicked.
+v:Niti Shataka 53	durjana	दुर्जनः	accepted	Avoid a wicked man even if learning adorns him.	The verse teaches avoiding a wicked man even if learned.
+v:Niti Shataka 54	durjana	दुर्जनैर्नाङ्कितः	accepted	The wicked smear every virtue of the virtuous as a fault.	The verse shows how the wicked smear every virtue.
+v:Niti Shataka 57	krodha	कश्चिच्चण्डकोपानामात्मीयो	accepted	Rulers of fierce temper hold no one as their own.	The verse warns that fierce-tempered rulers hold no one as their own.
+v:Niti Shataka 59	durjana	नीचस्य	accepted	No one can live at ease near a low man enriched by luck who hates merit.	The verse describes the low man no one can live near at ease.
+v:Niti Shataka 6	durjana	खलान्पथि	accepted	Leading the wicked to the good path with sweet words is futile.	The verse teaches the futility of leading the wicked with sweet words.
+v:Niti Shataka 60	mitra	मैत्री	accepted	Friendship with the wicked shrinks while friendship with the good grows.	The verse contrasts friendship with the wicked and with the good.
+v:Niti Shataka 61	shatru	निष्कारणवैरिणो	accepted	The good, like deer and fish, have enemies without any cause.	The verse names causeless enemies of the good.
+v:Niti Shataka 64	sadhu	सतां	accepted	Giving in secret, silence after a kindness and no arrogance in wealth are the hard vow of the good.	The verse describes the hard vow of the good.
+v:Niti Shataka 66	apad	आपत्सु	accepted	In bad times the great become hard as mountain rock.	The verse teaches that the great grow firm as rock in bad times.
+v:Niti Shataka 67	sanga	संसर्गतो	accepted	Low, middling or high qualities mostly come from the company one keeps.	The verse teaches that qualities come from the company one keeps.
+v:Niti Shataka 68	mitra	तन्मित्रमापदि	refused	A true friend is the same in trouble and in happiness.	judged wrong by audit-newtexts: The true friend is one of three items in a list of things the fortunate obtain.
+v:Niti Shataka 69	sadhu	सन्तः	accepted	The good rise by bowing, work for others and shame slanderers by patience.	The verse describes the wondrous ways of the good.
+v:Niti Shataka 7	mauna	मौनमपण्डितानाम्	accepted	Silence is the cover and ornament of the unlearned among the learned.	The verse teaches that silence covers ignorance among the learned.
+v:Niti Shataka 70	mada	अनुद्धताः	accepted	Good people are not puffed up by wealth, as trees bend with fruit.	The verse teaches that the good are not puffed up by wealth.
+v:Niti Shataka 71	daya	करुणापराणां	accepted	The compassionate are adorned by helping others, not by sandal paste.	The verse teaches that the compassionate are graced by helping others.
+v:Niti Shataka 72	mitra	सन्मित्रलक्षणमिदं	accepted	A true friend keeps you from wrong, keeps secrets and stays in trouble.	The verse lists the marks of a true friend.
+v:Niti Shataka 73	sadhu	सन्तः	accepted	The good take up others' welfare unasked.	The verse teaches that the good take up others' welfare unasked.
+v:Niti Shataka 74	durjana	मानुषराक्षसाः	accepted	Those who wreck another's good for their own gain are demons in human form.	The verse names those who wreck another's good for gain as demons.
+v:Niti Shataka 74	sadhu	सत्पुरुषाः	accepted	The good work for others even at the cost of their own interest.	The verse describes the good who work for others at their own cost.
+v:Niti Shataka 75	mitra	मैत्री	accepted	The friendship of the good is like milk and water sharing each other's fate.	The verse illustrates the friendship of the good through milk and water.
+v:Niti Shataka 77	sadhu	दयामेतत्सतां	accepted	Cutting craving, forbearance, truth and compassion are how the good behave.	The verse sums up a list of virtues as how the good behave.
+v:Niti Shataka 78	sadhu	सन्तः	accepted	Rare are the good who magnify others' smallest merits and fill the world with kindness.	The verse describes the rare good person full of kindness.
+v:Niti Shataka 79	sanga	यदाश्रयेण	accepted	Under the Malaya mountain's shelter even common trees become sandalwood.	The verse teaches that good shelter transforms what grows under it, the influence of company.
+v:Niti Shataka 8	mada	मदान्धः	accepted	A little learning brought blind pride; learning more from the wise cured it.	The verse recounts pride born of a little knowledge and its cure.
+v:Niti Shataka 80	dhairya	धीराः	accepted	The steadfast do not give up a purpose once it is fixed.	The verse teaches that the steadfast do not give up a fixed purpose.
+v:Niti Shataka 81	dhairya	मनस्वी	accepted	A resolute person intent on a task ignores hardship and comfort alike.	The verse describes the resolute person who cares nothing for hardship or comfort.
+v:Niti Shataka 83	dhairya	धीराः	accepted	Whatever blame, loss or death comes, the steadfast do not stray.	The verse teaches that the steadfast hold firm through praise, blame and death.
+v:Niti Shataka 83	dharma	न्याय्यात्पथः	accepted	The steadfast do not stray a step from the right path.	The verse teaches not straying from the right path.
+v:Niti Shataka 84	daiva	दैवमेव	accepted	The snake and rat show that fate alone decides rise or fall.	The verse teaches that fate decides rise and fall.
+v:Niti Shataka 85	apad	विपत्तयः	accepted	The troubles of the upright mostly do not last.	The verse teaches that the troubles of the upright do not last.
+v:Niti Shataka 86	udyama	नास्त्युद्यमसमो	accepted	Laziness is the great enemy and effort the greatest friend.	The verse teaches that there is no friend like effort.
+v:Niti Shataka 87	apad	विप्लुता	accepted	Like a cut tree regrowing, the good are not distressed when misfortune strikes.	The verse teaches the good not to be distressed in misfortune.
+v:Niti Shataka 88	daiva	दैवशरणं	accepted	Even mighty Indra lost, so fate is the only refuge and effort vain.	The verse argues that fate outweighs human effort.
+v:Niti Shataka 89	viveka	सुविचार्यैव	accepted	Though fruits follow past deeds, the wise should act after careful thought.	The verse teaches acting only after careful thought.
+v:Niti Shataka 90	daiva	भाग्यरहितस्तत्रैव	accepted	Wherever the unlucky go, misfortune follows.	The verse teaches that misfortune follows the unlucky.
+v:Niti Shataka 91	daiva	विधिरहो	accepted	Eclipses, captive elephants and poor wise men show fate is mighty.	The verse concludes that fate is mighty.
+v:Niti Shataka 92	anitya	तत्क्षणभङ्गि	refused	Even a jewel among men is destroyed in a moment.	The verse laments the caprice of fate rather than teaching impermanence.
+v:Niti Shataka 93	daiva	विधिना	accepted	No one can wipe out what fate wrote on the forehead.	The verse teaches that no one can erase what fate wrote.
+v:Niti Shataka 94	daiva	विधिर्वन्द्यः	accepted	Fate only grants the fruit of one's deeds, so bow to deeds over gods and fate.	The verse weighs fate against one's own deeds.
+v:Niti Shataka 95	daiva	कर्मणे	accepted	Karma governs even Brahma, Vishnu, Rudra and the sun.	The verse bows to karma that rules even the gods, a teaching on destiny.
+v:Niti Shataka 96	daiva	भाग्यानि	accepted	Fortune stored by past discipline, not looks or effort, bears fruit in season.	The verse teaches that stored fortune bears fruit in its season.
+v:Niti Shataka 97	daiva	पुण्यानि	accepted	Good deeds done before protect a person in every danger.	The verse teaches that past good deeds protect a person.
+v:Niti Shataka 99	viveka	परिणतिरवधार्या	accepted	Think carefully how a deed will turn out before acting; hasty deeds burn the heart.	The verse teaches thinking through outcomes before acting.
 v:Ramayana 2.100.10	vriddha	पूज्यते	accepted	The family preceptor should be honored duly.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 2.100.14	vriddha	वृद्धांश्च	accepted	Honoring elders, teachers and ancestors.	Verse plainly concerns this idea and the evidence carries it.
 v:Ramayana 2.100.15	vriddha	सुधन्वानमुपाध्यायं	accepted	Respect for one's preceptor.	Verse plainly concerns this idea and the evidence carries it.
@@ -2384,6 +2549,98 @@ v:Uddhava 11.9.33	samatva	समचित्तो	accepted	Yadu became even-min
 v:Uddhava 11.9.33	vairagya	सर्वसङ्गविनिर्मुक्तः	accepted	Yadu became free of all attachment.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.9.4	shanti	चिन्तया मुक्तौ	accepted	The child and the one beyond gunas are free of worry.	Verse teaches this idea; evidence carries it.
 v:Uddhava 11.9.4	sthitaprajna	गुणेभ्यः	refused	Describes the one who has gone beyond the gunas as free of worry and immersed in supreme joy.	Gunebhyah means only from the gunas; it does not carry the free state, which other words express.
+v:Vairagya Shataka 100	dhyana	चेतश्चुम्बितचन्द्रचूडचरणध्यानामृतं	accepted	A mind full of meditation on Shiva is unmoved by love's lures.	The verse turns from desire to the nectar of meditation.
+v:Vairagya Shataka 101	samatva	मित्रामित्रसमानतातिविमला	accepted	The yogi holds friend and foe alike and lives happily.	The verse describes the yogi who holds friend and foe alike.
+v:Vairagya Shataka 102	anitya	भङ्गुरवृत्तयो	accepted	Pleasures are fleeting, so striving for them is pointless.	The verse teaches that pleasures are fleeting.
+v:Vairagya Shataka 102	kama	कामोच्छित्तिवशे	accepted	Rest the mind where desire is cut away and hope's nooses are calmed.	The verse urges resting the mind where desire is cut away.
+v:Vairagya Shataka 103	dhyana	ध्यायता	accepted	Blessed are those meditating on the supreme light in mountain caves.	The verse praises those who meditate on the supreme light in mountain caves.
+v:Vairagya Shataka 104	anitya	रस्थैर्येण	accepted	Everything is swallowed by something: birth by death, youth by age, prosperity by instability.	The verse teaches that everything, prosperity included, is swallowed by instability.
+v:Vairagya Shataka 105	anitya	मृत्युः	accepted	Death quickly claims every born thing and nothing is secure.	The verse teaches that death makes every born thing its own.
+v:Vairagya Shataka 107	anitya	वारितरङ्गचञ्चलतरे	accepted	A hundred-year life is mostly lost and is as unsteady as a wave.	The verse teaches that life is unsteady as a wave.
+v:Vairagya Shataka 108	tyaga	त्यक्तुं	accepted	The wise give up wealth while we cannot give up even things we only wish for.	The verse praises giving up pleasures and wealth and confesses our inability to let go.
+v:Vairagya Shataka 109	anitya	परिस्रवति	accepted	Life leaks away like water from a cracked pot while age and disease close in.	The verse teaches that life leaks away like water from a cracked pot.
+v:Vairagya Shataka 110	anitya	तत्क्षणभङ्गि	refused	Even a jewel among men is made to perish in a moment.	The verse laments the caprice of fate rather than teaching impermanence.
+v:Vairagya Shataka 112	anitya	क्षणं	accepted	Childhood, youth, wealth and age pass in moments before death's curtain.	The verse teaches that each stage of life lasts only a moment before death.
+v:Vairagya Shataka 113	samatva	समदृशो	accepted	The poet sees serpent and necklace, enemy and friend, all alike.	The verse describes seeing serpent and necklace, foe and friend alike.
+v:Vairagya Shataka 12	kama	स्तृष्णा	accepted	Craving never grows old though we do.	The verse teaches that craving does not age though we do.
+v:Vairagya Shataka 14	kama	तृष्णैका	accepted	As the body ages craving alone grows young.	The verse teaches that craving alone grows young in old age.
+v:Vairagya Shataka 16	shanti	शमसुखमनन्तं	accepted	Voluntary renunciation yields endless calm.	The verse teaches that pleasures given up by choice bring endless peace.
+v:Vairagya Shataka 16	tyaga	त्यक्ता	accepted	Pleasures given up by choice bring endless peace, unlike those that leave on their own.	The verse teaches giving up pleasures by choice before they leave us.
+v:Vairagya Shataka 17	kama	तृषा	accepted	Thirst for more grows in the attached, even in the king of gods.	The verse is about thirst for pleasure and how it spreads in the attached.
+v:Vairagya Shataka 17	viveka	विवेकव्याकोशे	accepted	When discernment opens, thirst dies down.	The verse teaches that craving dies down when discernment opens.
+v:Vairagya Shataka 18	kama	मदनः	accepted	Desire strikes even a wretched, broken creature.	The verse shows desire striking even the wretched.
+v:Vairagya Shataka 19	kama	विषया	accepted	Sense pleasures do not let go even of a beggar who has nothing.	The verse laments that sense pleasures do not let go even of the ascetic.
+v:Vairagya Shataka 2	mada	स्मयदूषिताः	refused	The powerful are spoiled by pride.	Pride is one of three faults named in a lament about unheard verse, not a teaching on pride.
+v:Vairagya Shataka 2	matsara	मत्सरग्रस्ताः	refused	Envy among those able to understand keeps good verse unheard.	Envy is one of three faults named in a lament about unheard verse, not a teaching on envy.
+v:Vairagya Shataka 21	kama	कामानहह	accepted	Unlike the moth and the fish we know the danger and still do not let go of desires.	The verse laments that we knowingly do not let go of desires.
+v:Vairagya Shataka 21	moha	मोहमहिमा	accepted	We cling to desires knowingly, showing the depth of delusion.	The verse marvels at the depth of delusion.
+v:Vairagya Shataka 22	durjana	दुर्जनानाम्	accepted	The poet prefers a bare life to putting up with the arrogance of wicked men drunk on new wealth.	The verse refuses to put up with the arrogance of the wicked newly rich.
+v:Vairagya Shataka 23	mada	मदज्वरः	accepted	The fever of pride in men who rule a few towns is ridiculed.	The verse mocks the fever of pride in petty rulers.
+v:Vairagya Shataka 28	vidya	विद्वत्तासीदुपशमवतां	accepted	Learning has sunk from serving peace to serving pleasure and neglect.	The verse laments the decline of learning.
+v:Vairagya Shataka 29	mada	पुंसामयमतुलदर्पज्वरभरः	accepted	The verse mocks the fever of pride in men to whom a few people bow.	The verse mocks the fever of pride in men today.
+v:Vairagya Shataka 3	vairagya	संसारोत्पन्नं	refused	No course of worldly life ends well, so pleasures held long bring grief.	The evidence word means born of worldly life and does not itself carry detachment.
+v:Vairagya Shataka 31	mada	मदान्धः	accepted	A little learning made him blind with pride; learning more from the wise cured it.	The verse recounts pride born of a little knowledge and its cure.
+v:Vairagya Shataka 34	shanti	प्रसन्ने	accepted	Peace within fulfills every wish, so there is no need to court others' favor.	The verse teaches that peace within fulfills every wish.
+v:Vairagya Shataka 35	bhaya	भयान्वितं	accepted	Every worldly thing carries its own fear.	The verse teaches that everything in this world carries fear.
+v:Vairagya Shataka 35	vairagya	वैराग्यमेवाभयम्	accepted	Everything carries fear and only detachment is fearless.	The verse teaches that detachment alone is fearless.
+v:Vairagya Shataka 37	anitya	कालाय	accepted	Kings, courts and splendor have all passed into memory by the power of Time.	The verse teaches that Time sweeps away king and court alike.
+v:Vairagya Shataka 38	anitya	प्रतिदिवसमासन्नपतना	accepted	Elders and peers are gone and we near our fall each day.	The verse teaches that we draw nearer our fall each day.
+v:Vairagya Shataka 39	anitya	कालः	accepted	Time plays with living beings, emptying houses in the end.	The verse teaches that Time plays with living beings and leaves no one.
+v:Vairagya Shataka 4	kama	तृष्णेधुना	accepted	After endless fruitless striving the poet asks Craving to release him.	The verse renounces craving after fruitless pursuits.
+v:Vairagya Shataka 40	anitya	कतिपयनिमेषायुषि	accepted	Life lasts only a few blinks.	The verse dwells on a life that lasts a few blinks.
+v:Vairagya Shataka 41	dhyana	ब्रह्मध्यानाभ्यसनविधिना	accepted	The poet longs to sit in the lotus posture absorbed in meditation on Brahman.	The verse longs for meditation on Brahman beside the Ganga.
+v:Vairagya Shataka 44	viveka	विवेकभ्रष्टानां	accepted	Those who fall from discernment fall in a hundred ways.	The verse teaches that those who lose discernment fall in a hundred ways.
+v:Vairagya Shataka 45	kama	आशा	accepted	Hope is a river of wishes and craving that only the pure-minded cross.	The verse depicts hope and craving as a river the yogis must cross.
+v:Vairagya Shataka 46	dama	संयमालानलीलाम्	accepted	No one has managed to tie the mind drunk on pleasure to the post of restraint.	The verse names the post of restraint for the mind, a teaching on self-control.
+v:Vairagya Shataka 46	manas	क्षीबस्यान्तःकरणकरिणः	accepted	The mind is an elephant hard to tie down.	The verse teaches that no one ties the drunken elephant of the mind to restraint.
+v:Vairagya Shataka 49	tyaga	वितीर्णे	accepted	Giving away all they own, they retire to a holy forest.	The verse describes giving away all one owns to live in a holy forest.
+v:Vairagya Shataka 5	kama	त्तृष्णे	accepted	Craving keeps swelling despite humiliation and gain of nothing.	The verse rebukes craving that is never satisfied.
+v:Vairagya Shataka 5	santosha	संतुष्यसि	refused	Craving is never satisfied, the lack of contentment.	The verse is about insatiable craving, and the word is said of craving, not a teaching on contentment.
+v:Vairagya Shataka 50	kama	तृष्णा	accepted	The truly poor one is the one whose craving is vast.	The verse teaches that vast craving is the true poverty.
+v:Vairagya Shataka 50	santosha	परितुष्टे	accepted	When the mind is content there is no rich or poor.	The verse teaches that a content mind makes rich and poor alike.
+v:Vairagya Shataka 52	santosha	स्वात्मसंतोषिणस्ते	accepted	The blessed are content in themselves.	The verse praises those content in themselves.
+v:Vairagya Shataka 52	vairagya	निःसङ्गताङ्गीकरणपरिणतिः	accepted	Those who have chosen freedom from attachment are blessed.	The verse praises those who have chosen freedom from attachment.
+v:Vairagya Shataka 53	tapas	तपसः	accepted	For the wise nothing is better than austerity.	The verse teaches that for the wise nothing is better than austerity.
+v:Vairagya Shataka 54	anitya	आयुर्वायुविघट्टिताभ्रपटलीलीनाम्बुवद्भङ्गुरम्	accepted	Pleasures, life and youth are all fleeting.	The verse teaches that life is as fragile as water in a torn cloud.
+v:Vairagya Shataka 54	dhyana	धैर्यसमाधिसिद्धिसुलभे	accepted	Knowing life is brief, set the mind on yoga and meditation.	The verse urges turning to yoga made easy by steadiness and meditation.
+v:Vairagya Shataka 56	samatva	तुष्टमनसो	accepted	Yogis go their way neither angry nor pleased at people's chatter.	The verse describes yogis neither angry nor pleased at people's guesses about them.
+v:Vairagya Shataka 57	vairagya	केचित्त्रुटितभवबन्धव्यतिकरा	accepted	Blessed are those who have broken worldly bonds and left the senses behind.	The verse praises those who have broken the tangle of worldly bonds.
+v:Vairagya Shataka 58	manas	चेतः	accepted	The mind is urged to give up its restless ways.	The verse addresses the restless mind and bids it turn to calm.
+v:Vairagya Shataka 58	shanti	शान्तं	accepted	The mind is told to accept a calm state and be at peace.	The verse bids the mind accept a calm state and be at peace.
+v:Vairagya Shataka 6	kama	मोघाशे	accepted	Empty hope makes a person dance through humiliation.	The verse rebukes empty hope that makes one dance to its tune.
+v:Vairagya Shataka 60	anitya	बुद्बुदेषु	refused	No trust can be placed in things as fleeting as bubbles and lightning.	The verse lists women among things not to be trusted and would harm as guidance.
+v:Vairagya Shataka 60	moha	मोहं	refused	The mind is told to wipe away delusion.	The verse lists women among things not to be trusted and would harm as guidance.
+v:Vairagya Shataka 61	dhyana	समाधौ	accepted	Without worldly luxuries the mind should enter meditative stillness.	The verse bids the mind enter the stillness of meditation.
+v:Vairagya Shataka 63	dharma	श्रेयसामेष	accepted	Not harming, not stealing, truth, giving and compassion form the path of good common to all scriptures.	The verse sums up a list of virtues as the path to the good.
+v:Vairagya Shataka 64	vairagya	निस्पृहाणामसि	accepted	Wealth means nothing to those who want nothing.	The verse dismisses wealth from one who wants nothing.
+v:Vairagya Shataka 66	moha	मोहस्तृणमिव	accepted	With delusion gone the world looks like straw.	The verse declares delusion gone and the world seen as straw.
+v:Vairagya Shataka 68	anitya	च्छायाचञ्चलमाकलय्य	accepted	The good leave for the forest seeing the world as unsteady as a flickering shadow.	The verse teaches that the whole world is as unsteady as a flickering shadow.
+v:Vairagya Shataka 7	anitya	संक्षीयते	accepted	Life wears away day by day while people ignore death.	The verse teaches that life wears away with every sunrise.
+v:Vairagya Shataka 7	moha	मोहमयीं	accepted	The world is drunk on the wine of delusion and does not see its end.	The verse depicts the world drunk on the wine of delusion.
+v:Vairagya Shataka 71	anitya	शरीरे	refused	If Meru and the oceans perish, the body is far more fleeting.	The evidence word means the body; the impermanence is carried by the comparison, not this word.
+v:Vairagya Shataka 72	vairagya	निस्पृहः	accepted	The poet longs to be alone, wanting nothing and calm.	The verse longs to be alone and wanting nothing.
+v:Vairagya Shataka 74	atmajnana	व्यक्तज्योतिर्न	accepted	Without the inner light dawning, outer splendor is worthless.	The verse teaches that without the inner light all splendor is worthless.
+v:Vairagya Shataka 75	sanga	संसर्गदोषरहिता	refused	Places free of bad company are prized.	Freedom from bad company is one item in a list of wishes.
+v:Vairagya Shataka 75	vairagya	वैराग्यमस्ति	accepted	Detachment with freedom from clinging to kin and desire is the highest thing to ask for.	The verse names detachment as the crown of all one could ask for.
+v:Vairagya Shataka 76	dhyana	चिन्तय	accepted	Meditate on the endless Brahman instead of false fancies.	The verse bids one meditate on Brahman.
+v:Vairagya Shataka 77	manas	मानसचापलेन	accepted	The restless mind roams everywhere but never recalls the Brahman within.	The verse rebukes the restless mind roaming everywhere.
+v:Vairagya Shataka 78	moha	मोहान्न	accepted	Worn down by the same round of pleasures, we are not ashamed of our delusion.	The verse asks why we are not ashamed of our delusion.
+v:Vairagya Shataka 79	shanti	शान्तः	accepted	The sage with nothing sleeps at peace like a wealthy king.	The verse depicts the sage sleeping at peace.
+v:Vairagya Shataka 79	vairagya	विरतिवनितासङ्गमुदितः	accepted	The sage is glad in the company of renunciation.	The verse depicts the sage glad in the company of renunciation.
+v:Vairagya Shataka 80	vairagya	यत्स्वादाद्विरसा	accepted	Beside the one supreme joy, sense pleasures and even world rule lose their savor.	The verse teaches that one supreme joy makes all sense pleasures lose their savor.
+v:Vairagya Shataka 81	atmajnana	स्वात्मानन्दपदप्रवेशकलनं	accepted	Only entering the bliss of one's own self ends worldly misery; all else is trade.	The verse teaches that entering the bliss of one's own self alone ends worldly bonds.
+v:Vairagya Shataka 82	anitya	कल्लोललोलं	accepted	Life, youth, wealth and pleasure are as unsteady as a wave.	The verse teaches that life is as unsteady as a wave.
+v:Vairagya Shataka 84	viveka	पटुतरविवेकाञ्जनजुषां	accepted	Sharper discernment replaced the ignorance of desire and made sight even.	The verse credits sharper discernment for even sight.
+v:Vairagya Shataka 85	anitya	रम्यमनित्यतामुपगते	accepted	To a mind that has seen impermanence nothing lovely holds.	The verse teaches that to a mind that has seen impermanence nothing is lovely.
+v:Vairagya Shataka 88	kala	यावत्स्वस्थमिदं	accepted	Strive while the body is sound; digging a well when the house burns is too late.	The verse teaches acting while the body is sound, before it is too late.
+v:Vairagya Shataka 88	udyama	प्रयत्नो	accepted	The wise should strive hard for their own good.	The verse urges striving hard for one's own good while able.
+v:Vairagya Shataka 90	mada	केषाञ्चिदेतन्मदमानकारणम्	accepted	Knowledge that ends pride in the good becomes a cause of pride in some.	The verse teaches that knowledge can become a cause of pride.
+v:Vairagya Shataka 91	anitya	बलवान्कालः	accepted	Wishes wither, youth turns to age and merciless Time rushes on.	The verse dwells on mighty Time rushing on as wishes wither.
+v:Vairagya Shataka 92	moha	विपर्यस्यति	accepted	People mistake the cure of a want for happiness.	The verse teaches that people mistake the cure of an illness for happiness.
+v:Vairagya Shataka 93	dhyana	ध्यानं	accepted	The poet longs to fix his mind in meditation in a mountain cave.	The verse describes fixing the mind on the object of meditation.
+v:Vairagya Shataka 93	moksha	दुःखान्मोक्ष्ये	accepted	He asks when he will be freed from sorrow.	The verse longs to be freed from sorrow, the aim of liberation.
+v:Vairagya Shataka 98	daiva	विधिः	accepted	Fate spins the mind like a potter's wheel and no one knows what it will make.	The verse depicts fate kneading the mind like clay.
+v:Vairagya Shataka 99	bhakti	भक्तिस्तरुणेन्दुशेखरे	accepted	Seeing no difference between Shiva and Vishnu, his devotion still goes to Shiva.	The verse declares devotion to Shiva.
 v:Vedanga Jyotisha 35	jyotisha	ज्यौतिषं	accepted	It ranks jyotisha at the head of the Vedic auxiliary sciences, a direct statement about the standing of the discipline.	The verse is wholly about the standing of jyotisha among the Vedic sciences.
 v:Vedanga Jyotisha 36	jyotisha	ज्यौतिषं	accepted	It explains that jyotisha is the science that fixes the times for the sacrifices, so whoever knows it knows the sacrifices, a statement of the discipline's purpose.	The verse calls jyotisha the science that fixes the times of sacrifice, the auspicious-time sense of the idea.
 v:Vidura 5.33.100	mantra	मन्त्रे गुप्ते	accepted	Counsel kept secret ensures success.	Secret counsel ensures success.
