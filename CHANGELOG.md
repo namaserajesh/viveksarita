@@ -21,6 +21,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   per day, "Today: day N", Continue, and Start over; a chapter opened from a day shows "Day N of M in the ... plan"
   with Mark as read and a link to the next day. Without scripts the pages list every day and its link. The Privacy
   page names the two stored items. `tools/check_site.py` adds a plans gate. The site has 363 pages (356 before).
+- "See the printed page (Internet Archive)" on the reader: a verse whose Check line names a print on the Internet Archive and the leaf it was
+  read from links to that leaf (`archive.org/details/<item>/page/n<leaf>`), so a reader can compare our text with the
+  page (Rajesh Namase, 2026-12-02). 608 verses in 14 texts. The link is worked out at build time by
+  `tools/sitegen/prints.py` and stored as `print_url` in `docs/chapters.json`, only when the item and the leaf belong to
+  the same print in the same clause; short print names ("Dev print", "the 1905 print") resolve through the new
+  `docs/prints.tsv`, each identifier copied from the text's README, which the build checks. A self-test of real Check
+  lines runs with `build_graph.py`. Not linked: bare leaf numbers other than Telang's (the Raghuvamsha, the Gita's
+  Anandashrama files), PDF page numbers, in-copyright prints. A plain link: nothing is fetched from the archive.
 - Common claims, checked (approved as a feature by Rajesh Namase, 2026-12-02): `docs/myth-checks.tsv` holds popular claims
   about a text the library holds, each with a verdict (Not in the text; In the text, but different; In the text), a
   short check in our own words and the verses it cites. Seven drafts: five on the Bhagavad Gita (creation as play,
