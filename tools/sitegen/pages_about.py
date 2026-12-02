@@ -251,7 +251,9 @@ def editorial(site):
         ident='chosen', cls='band-raised')
     copied = C.band('How texts are copied', prose(
         'A text from an online edition is copied by script, and the page revisions we copied are recorded, so anyone can see the text as we found it. '
-        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory.',
+        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory. '
+        'Where a verse’s check note names a print on the Internet Archive and the leaf it was read from, the verse links to that leaf '
+        '("See the print"), so you can compare our text with the page.',
         'An AI model’s reading of a word, a meaning or a match is treated as a lead and never as a fact. It counts only once an edition or a '
         'print shows it.'), ident='copied')
     statuses = ''.join(f'<div><dt>{E(C.STATUS[key])}</dt><dd>{E(text)}</dd></div>' for key, text in MEANS)

@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- "See the print" on the reader: a verse whose Check line names a print on the Internet Archive and the leaf it was
+  read from links to that leaf (`archive.org/details/<item>/page/n<leaf>`), so a reader can compare our text with the
+  page (Rajesh Namase, 2026-12-02). 608 verses in 14 texts. The link is worked out at build time by
+  `tools/sitegen/prints.py` and stored as `print_url` in `docs/chapters.json`, only when the item and the leaf belong to
+  the same print in the same clause; short print names ("Dev print", "the 1905 print") resolve through the new
+  `docs/prints.tsv`, each identifier copied from the text's README, which the build checks. A self-test of real Check
+  lines runs with `build_graph.py`. Not linked: bare leaf numbers other than Telang's (the Raghuvamsha, the Gita's
+  Anandashrama files), PDF page numbers, in-copyright prints. A plain link: nothing is fetched from the archive.
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
   print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared
