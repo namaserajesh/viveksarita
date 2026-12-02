@@ -88,7 +88,7 @@ def topic(site, k):
     across = ''
     if intro:
         from .pages_life import rests_on
-        across = C.band('Across the books', f'<p class="answer-explain">{E(intro["text"])}</p>'
+        across = C.band('What the books say together', f'<p class="answer-explain">{E(intro["text"])}</p>'
                         f'<p class="advice-from">{rests_on(site, depth, intro["verses"], "Drawn from")}</p>', ident='across',
                         note='Draft wording, waiting for approval: shown only in the preview build.' if intro['status'] == 'draft'
                         else 'What this topic means in the books, in our own words.')
@@ -122,4 +122,4 @@ def topic(site, k):
                 description=[f'{node["label"]} ({gloss}): {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning, grouped by text.',
                              f'{node["label"]} ({gloss}): {total} verses, each in Sanskrit with a plain English meaning.',
                              f'{node["label"]}: {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning.'],
-                body=cover + across + plain + ''.join(sections) + homes + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')
+                body=cover + plain + across + ''.join(sections) + homes + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')

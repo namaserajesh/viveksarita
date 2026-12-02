@@ -12,7 +12,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Added
 - Topic intros: what each of the 62 ideas means across the books, two to four sentences of our own per topic, each resting
   on one to three of its lines from at least two books (`docs/topic-intros.tsv`, read by `model.read_topic_intros`). They
-  open the topic page in an "Across the books" band with the lines linked under them. Every idea of the vocabulary already
+  open the topic page in an "What the books say together" band (after "In plain words") with the lines linked under them. Every idea of the vocabulary already
   has its topic page grouped by text, so the intros enrich those pages and no new page is made (Rajesh Namase, 2026-12-02,
   approving the term pages). All 62 are drafts: a draft shows only in a preview build, and the public site gets an intro
   once its status is `approved`. The loader refuses a line unfit for guidance or not tagged with the topic, a person's name,

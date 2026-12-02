@@ -1,7 +1,7 @@
 # Topic intros: what each topic means across the books, said in our own plain words, at the head of the topic's page
 # (Rajesh Namase, 2026-12-02, approving one page per key idea: every idea already has its topic page, so the idea pages
 # are these intros on the topic pages, not new pages). The topic page builder (tools/sitegen/pages_topics.py) shows a
-# topic's intro in a band of its own, "Across the books", after the opening band, with links to the lines it rests on.
+# topic's intro in a band of its own, "What the books say together", after "In plain words", with links to the lines it rests on.
 #
 # Columns:
 #   topic    a concept id from docs/concepts/vocabulary.tsv, one row each
