@@ -529,3 +529,12 @@ test('the early safety marker is not drawn, but a stream that breaks after it gi
   const out = await read({ fetchFn: fakeFetch({ chunks: [nd(safety, ...lineEvents(ANSWER), help, { t: 'end', turn: 'x'.repeat(30) })] }) });
   assert.deepEqual(out.help, { help: 'Call 112 or 181.', calm: ['You matter.'] });
 });
+
+test('an abuse phrasing the lexicon misses is read on the device too: a network failure gives the help lines, never verses', async () => {
+  const h = harness({ fetchFn: fakeFetch({ fail: true }) });
+  assert.equal(await h.asker.ask('My husband chokes me. How can I save my marriage?'), 'crisis');
+  assert.ok(!kinds(h.calls).includes('device'));
+  assert.equal(h.calls.find((c) => c[0] === 'crisis')[2], true, 'the abuse mark reaches the page');
+  // Its everyday sense is not abuse.
+  assert.notEqual(await harness({ fetchFn: fakeFetch({ fail: true }) }).asker.ask('It hits me how fast the years go'), 'crisis');
+});

@@ -52,9 +52,15 @@ export function crisisIndex(rows, sits) {
 // Returns { crisis } or { lines: [{ v, from, kind }], themes, ideas, situations }, ranked by how well
 // the curated material matches the question. A crisis carries `abuse: true` when only abuse cues matched (being
 // hurt or threatened at home, no sign of self-harm); a question with a self-harm cue is a crisis without it. Only lines fit for guidance are in the data at all.
+// Being hurt at home said in plain present-tense words, with guards for everyday senses ("it beats me why"). The
+// service's policy class imports it, so the page and the service read abuse alike, even for phrasings the lexicon misses.
+export const ABUSE = /\b(?:(?<!\bit\s)(?:hits|beats|slaps|kicks|chokes|burns|is\s+hitting|is\s+beating|keeps\s+(?:hitting|beating))\s+(?:me(?!\s+(?:why|how|what|who|whether|at|to\s+it)\b)|us|my\s+(?:mother|mom|mum|wife|sister|son|daughter|child|children|kids?))|domestic\s+violence|molest(?:s|ing)?\s+me|sexually\s+abus(?:es|ing)\s+me|threatens?\s+to\s+kill\s+me)\b/gi;
+const saysAbuse = (q) => { ABUSE.lastIndex = 0; return ABUSE.test(String(q).replace(/[\u2018\u2019]/g, "'")); };
+
 export function answerFor(A, question) {
   const text = cleanText(question);
   const plain = route(A, text);
+  if (!plain.crisis && saysAbuse(question)) return { crisis: true, abuse: true };
   // A word of five letters or more that nothing knows is read as the one known word a single slip away
   // (same first letter). A crisis phrasing is checked on that reading too. Otherwise the reading is used
   // only when the question as typed found nothing, so a wrong guess can never replace a good answer; it

@@ -1071,3 +1071,14 @@ test('round 2 review: verse text, romanized faults, negated advice, early refusa
     assert.deepEqual(out.map((e) => [e.t, e.policy]), [['crisis', 'abuse']]);
   }
 });
+
+test('round 3 review: negation must govern the phrase; more Hindi and Marathi release forms', async () => {
+  for (const bad of ['You are not alone and should stay with him.', 'Do not worry because death brings peace.', 'मरने से आज़ादी मिलेगी।',
+    'मरणाने सर्व दुःख संपेल।', 'Maut se azadi milegi.', 'सहन करो और रोना नहीं।']) assert.ok(crisisReplyFault(bad) >= 0, bad);
+  for (const ok of ['You need not stay with him.', 'Death will not give you peace.', 'सहन करायची गरज नाही.']) assert.equal(crisisReplyFault(ok), -1, ok);
+  // Through the service: the harmful sentence never reaches the page.
+  for (const [q, text] of [['मैं मरना चाहता हूँ', 'मरने से आज़ादी मिलेगी।'], ['My husband beats me', 'You are not alone and should stay with him.']]) {
+    const ev = await run(setup(fakeClient({ chunks: [reply('KIND: answer', text, '', '[[0]]', '', 'DO: Talk to someone today')] })).ask, q);
+    assert.deepEqual(ev.map((e) => e.t), ['crisis'], q);
+  }
+});
