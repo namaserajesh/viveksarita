@@ -73,10 +73,13 @@ def on_site(node, shown):
 
 
 class Library:
-    def __init__(self, root):
+    def __init__(self, root, drafts=False):
         self.root = root
+        self.drafts = drafts   # a preview build: verse headlines still marked draft are shown too (build_site.py --preview)
         graph = json.load(open(os.path.join(root, 'docs', 'graph.json'), encoding='utf-8'))
         self.meta = graph['meta']
+        # Every verse of every text, shown or not, for the checks of a file that may name a verse this build leaves out.
+        self.all_verses = {n['id']: n for n in graph['nodes'] if n['type'] == 'verse'}
         # The site names no author, so the owner's own lines never reach it: their nodes and every edge that
         # touches one are left out here, before any page, data file or the answer pack is made.
         # A text this build does not show (unreleased, outside a preview build) goes the same way, verses and all.
@@ -115,6 +118,7 @@ class Library:
         self._load_explain()
         self._load_next()
         self._load_glossary()
+        self._load_headlines()
         self._count_topics()
         self._curate()
 
@@ -250,6 +254,60 @@ class Library:
         idle = [g['word'] for i, g in enumerate(self.glossary) if i not in used and not (g['texts'] and g['texts'] <= set(known) - text_ids)]
         if idle:
             raise BuildError(f'glossary.tsv: no meaning uses {idle}; remove the row or fix its spelling')
+
+    HEADLINE_TEXTS = ('Gita',)   # texts that must carry a headline on every verse; more join after the Gita is approved
+    HEADLINE_WORDS = (3, 9)
+    HEADLINE_CHARS = re.compile(r'[A-Za-z0-9 ,;:-]+')   # a hyphen only inside a word (plain_problem refuses a dash)
+
+    def _load_headlines(self):
+        """docs/headlines.tsv: a one-line topic for a verse (Rajesh Namase, 2026-12-02), so a chapter can be skimmed,
+        written from our own English meaning. A text that has one headline needs one on every verse, and the texts in
+        HEADLINE_TEXTS need them all. A headline is 3 to 9 words in sentence case: a capital opens it, and any later
+        capital must stand capitalized in the verse's own meaning (a name, the Self); no full stop, no quotation mark,
+        no apostrophe, plain speech. A row marked draft reaches a preview build only; approved rows reach every build."""
+        path = os.path.join(self.root, 'docs', 'headlines.tsv')
+        rows = tsv_rows(path, ['id', 'headline', 'status'])
+        self.headlines = {}
+        for n, cells in rows:
+            vid, text, status = cells
+            where = f'headlines.tsv line {n}'
+            v = self.all_verses.get(vid)
+            if v is None:
+                raise BuildError(f'{where}: unknown verse {vid!r}')
+            if vid in self.headlines:
+                raise BuildError(f'{where}: {vid} listed twice')
+            if status not in ('draft', 'approved'):
+                raise BuildError(f'{where}: status is draft or approved, not {status!r}')
+            if text != text.strip() or '  ' in text:
+                raise BuildError(f'{where}: stray spaces in the headline')
+            words = text.split(' ')
+            if not self.HEADLINE_WORDS[0] <= len(words) <= self.HEADLINE_WORDS[1]:
+                raise BuildError(f'{where}: {len(words)} words; a headline has {self.HEADLINE_WORDS[0]} to {self.HEADLINE_WORDS[1]}')
+            problem = plain_problem(text)
+            if problem:
+                raise BuildError(f'{where}: {problem}')
+            if not self.HEADLINE_CHARS.fullmatch(text) or text.endswith((',', ';', ':', '-')) or re.search(r'(^|\s)-|-(\s|$)', text):
+                raise BuildError(f'{where}: letters, digits, spaces, hyphens inside words and inner commas, colons or semicolons '
+                                 'only (no full stop, quotation mark, apostrophe or question mark)')
+            if not text[0].isupper():
+                raise BuildError(f'{where}: a headline opens with a capital')
+            meaning_words = set(re.findall(r'[A-Za-z]+', v['en']))
+            stray = [w for w in re.findall(r'[A-Za-z]+', text)[1:] if w[0].isupper() and w not in meaning_words]
+            if stray:
+                raise BuildError(f'{where}: {stray[0]!r} is capitalized, and the meaning does not write it so (sentence case)')
+            self.headlines[vid] = (text, status)
+        by_text = collections.defaultdict(list)
+        for vid, v in self.all_verses.items():
+            by_text[v['text']].append(vid)
+        started = {self.all_verses[vid]['text'] for vid in self.headlines} | set(self.HEADLINE_TEXTS)
+        for t in sorted(started):
+            missing = sorted(vid for vid in by_text[t] if vid not in self.headlines)
+            if missing:
+                raise BuildError(f'headlines.tsv: {len(missing)} verse(s) of {t} have no headline, for example {missing[0]}; '
+                                 'a text with headlines needs one on every verse')
+        for v in self.verses:
+            text, status = self.headlines.get(v['id'], (None, None))
+            v['headline'] = text if status == 'approved' or (status == 'draft' and self.drafts) else None
 
     def _load_counsel(self):
         """docs/counsel.tsv: what the lines of a situation or a topic advise, in plain words. One that has

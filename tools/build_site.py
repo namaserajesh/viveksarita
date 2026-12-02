@@ -89,7 +89,8 @@ def main():
     ap.add_argument('--out', default=os.path.join(ROOT, '_site'))
     ap.add_argument('--preview', action='store_true',
                     help='for a private preview host: folder links name index.html, the home page is written without its document wrapper, '
-                         'and texts the registry (docs/texts.json) marks unreleased are built too, as are guides (docs/guides/) marked released: false. Never for publishing')
+                         'and texts the registry (docs/texts.json) marks unreleased are built too, as are guides (docs/guides/) marked released: false '
+                         'and verse headlines (docs/headlines.tsv) marked draft. Never for publishing')
     ap.add_argument('--design', action='store_true',
                     help='for judging open design choices: each page carries the live and the upgraded version of every open choice, '
                          'and a panel that switches between them (tools/sitegen/design.py). Never for publishing')
@@ -114,7 +115,7 @@ def main():
     # Which texts this build shows: the released ones; a preview build shows every text (docs/texts.json, `released`).
     texts.select(preview=args.preview, hold=args.hold)
     try:
-        lib = Library(ROOT)
+        lib = Library(ROOT, drafts=args.preview)   # a preview build shows the verse headlines still in draft (docs/headlines.tsv)
         texts.check(lib)
         if args.propose_labels:
             path = os.path.join(ROOT, caution.FILE)

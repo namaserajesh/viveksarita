@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Verse headlines (Rajesh Namase, 2026-12-02): a one-line topic for every verse of the Bhagavad Gita (701), in
+  `docs/headlines.tsv`, written from our own English meanings; hard verses get a neutral, descriptive line. The reader
+  shows it inside each verse's heading after the number (so the heading list reads as a list of topics, with no new
+  headings) and in the Go to verse list. Every row is a draft: only `build_site.py --preview` shows them until Rajesh
+  approves. The builder refuses an unknown or repeated verse, a text with a verse left out, and any line outside 3 to 9
+  words, sentence case and plain characters; `tools/check_site.py` checks that the public build carries only approved
+  headlines and no draft words anywhere, that the preview build carries every row, and proves each refusal on an altered
+  copy of the file.
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
   print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared
