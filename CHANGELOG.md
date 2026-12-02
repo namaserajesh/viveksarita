@@ -946,6 +946,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- Doubtful verses, round 3 (2026-11-29): a second print read twice settled six. The 1896 Bombay Yoga Vasistha print
+  agrees with our text in 2.14.37, 5.9.27, 5.10.24 and 5.64.12 (the 1937 print's readings there are its misprints) and
+  reads दुःखदः in 6.1.120.20, now corrected; the Bombay 1901 Sabha page settles Krishna Niti 2.14.12cd+13ab line 1 as
+  stored. All six are `witness-checked`.
+- Vairagya Shataka 93 (2026-12-02): line 4 now follows Kosambi's 1948 critical edition (Group II verse 345, read
+  twice from the page image, the second read blind), which Chowkhamba 1988, two Sanskrit Wikisource texts, a commentary
+  print and two English translations share. Telang's line 4, whose last word breaks the sragdhara meter in every print
+  that has it, is kept in the Check line as a variant; the meaning is rewritten for the new line. `print-checked`; the
+  Vairagya Shataka has no doubtful verse left. Its `moksha` idea tag is withdrawn (the evidence word left the verse, and
+  the new line asks release from the sorrow of serving a rich man, not liberation); the `dhyana` tag stays.
 - Yajurveda 36.18: the reader-facing meaning no longer carries a grammar note and a gloss in parentheses; the note on
   the verb moved to the Check line. The CHANGELOG's Unreleased section folds its second Added and Changed headings
   into the first (content unchanged).
