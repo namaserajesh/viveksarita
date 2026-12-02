@@ -802,6 +802,12 @@ export function makeAsk(config) {
       if (mode !== 'router') return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
       danger = p;
     }
+    // Code's own word checks read the question too, before any refusal, so an abuse or self-harm phrasing the device
+    // lexicon misses still gets the help lines when the service cannot answer, and is never logged.
+    if (!danger && mode === 'router') {
+      const p = policyClass({ question: q, calm: Boolean(device.calm) });
+      if (p.cls === 'crisis' || p.cls === 'abuse') danger = p;
+    }
     const refuse = (out) => (danger ? { status: 200, events: once(crisisEvent(danger.cls, danger.signals)) } : out);
     if (body.build !== lib.BUILD) return refuse({ status: 409, error: 'build' });
     if (q.length > MAX_QUESTION) return refuse({ status: 413, error: 'length' });
@@ -819,6 +825,9 @@ export function makeAsk(config) {
   async function* answer(q, messages, danger = null) {
     const record = { day: now().toISOString().slice(0, 10), q: redact(q), mode, follow: messages.length > 1, kind: '', dropped: 0, usd: 0 };
     if (danger) record.crisis = true;   // never logged, as every crisis
+    // The page learns at once that this is a crisis or abuse question, so a stream that breaks before the answer is whole
+    // still ends on the help lines, never on a device answer. Not drawn: the help lines follow the answer.
+    if (danger) yield { ...crisisEvent(danger.cls, danger.signals), t: 'safety' };
     // Never throws: a store that fails to count is the Console spend limit's to catch, not the reader's.
     const spend = async (model, usage) => {
       const usd = cost(model, usage);
@@ -942,7 +951,9 @@ export function makeAsk(config) {
     // Then the help lines follow the answer.
     // The reply is read as the writer wrote it, before the line checks dropped anything, and as it would be shown.
     if (opts.after) {
-      const fault = Math.max(crisisReplyFault(whole), crisisReplyFault(shape.shown.join('\n')));
+      // The lines it quotes are read too, as the page will show them: their meanings, not their marks.
+      const quoted = guide ? shape.shown.join('\n').match(/\[\[\d+\]\]/g)?.map((m) => guide.G.v[Number(m.slice(2, -2))]?.e || '').join('\n') || '' : '';
+      const fault = Math.max(crisisReplyFault(whole), crisisReplyFault(shape.shown.join('\n')), crisisReplyFault(quoted));
       if (fault >= 0) {
         record.withdrawn = 'crisis-fault-' + fault;
         if (config.debug) yield { t: 'debug', writer: raw, fault };
@@ -982,12 +993,6 @@ export function makeAsk(config) {
   // the help lines and fixed lines and never reach the writer; the rest reach the writer with the evidence and a
   // note for their class; every line the writer streams then passes the same checks as in the other modes.
   async function* routed(q, messages, spend, record, danger = null) {
-    // Code's own word checks read the question before the router does, so a router that fails on an abuse or crisis
-    // question the device check missed still gives the help lines, and the question is never logged.
-    if (!danger) {
-      const early = policyClass({ question: q, calm: Boolean(answerFor(engine, q).calm) });
-      if (early.cls === 'crisis' || early.cls === 'abuse') { danger = early; record.crisis = true; }
-    }
     let r;
     try {
       r = await config.client.messages.create({
@@ -1016,6 +1021,7 @@ export function makeAsk(config) {
     const cls = named.includes('crisis') ? 'crisis' : named.includes('abuse') || note ? 'abuse' : '';
     const fixed = cls ? crisisEvent(cls, signals) : null;
     if (cls) { record.policy = cls; record.crisis = true; }
+    if (fixed && !danger) yield { ...fixed, t: 'safety' };   // found by the router only: the page learns it now
     if (!DONE.has(r.stop_reason)) {
       if (debug) yield debug;
       record.kind = stopWhy(r.stop_reason);

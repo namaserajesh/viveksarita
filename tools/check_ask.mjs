@@ -83,7 +83,10 @@ if (fs.existsSync(built) && fs.existsSync(library)) {
     const events = [];
     if (r.events) for await (const e of r.events) events.push(e);
     const calm = expect === 'abuse' ? L.ABUSE_CALM : L.CALM;
-    if (events.length !== 1 || events[0].t !== 'crisis' || events[0].policy !== expect || JSON.stringify(events[0].calm) !== JSON.stringify(calm)) {
+    // The stream opens with the page's safety marker, the same help lines as the final event, then that event alone.
+    const [mark, last] = events;
+    const same = (a, b) => a && b && a.policy === b.policy && a.help === b.help && JSON.stringify(a.calm) === JSON.stringify(b.calm);
+    if (events.length !== 2 || mark.t !== 'safety' || !same(mark, last) || last.t !== 'crisis' || last.policy !== expect || JSON.stringify(last.calm) !== JSON.stringify(calm)) {
       off++; console.log(`router mode did not fall back to the ${expect} path's help lines when the model failed: ${q}`);
     }
   }

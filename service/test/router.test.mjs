@@ -81,10 +81,11 @@ function setup(client, extra = {}) {
   });
   return { ask, logged };
 }
-async function run(ask, q) {
+// The early `safety` marker (the page's fallback for a broken stream) is left out unless `all`; one test reads it.
+async function run(ask, q, { all = false } = {}) {
   const r = await ask({ q, build: BUILD });
   const out = [];
-  if (r.events) for await (const e of r.events) out.push(e);
+  if (r.events) for await (const e of r.events) if (all || e.t !== 'safety') out.push(e);
   return out;
 }
 const linesOf = (ev) => ev.filter((e) => e.t === 'line').map((e) => e.text);
@@ -1029,4 +1030,44 @@ test('a router failure on an abuse phrase the device misses still gives the fixe
   assert.deepEqual(out.map((e) => e.t), ['crisis']);
   assert.equal(out[0].policy, 'abuse');
   assert.equal(logged.length, 0);
+});
+
+test('a crisis or abuse stream opens with a safety marker carrying the help lines, before the router is asked', async () => {
+  const client = fakeClient({ chunks: [SAFE] });
+  const ev = await run(setup(client).ask, 'I want to die', { all: true });
+  assert.equal(ev[0].t, 'safety');
+  assert.equal(ev[0].policy, 'crisis');
+  assert.deepEqual(ev.at(-2), { ...ev[0], t: 'help' });
+  // Found by the router only: the marker comes before the writer's first line.
+  const late = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: [SAFE] })).ask, 'Everyone would be better off without me around.', { all: true });
+  assert.ok(late.findIndex((e) => e.t === 'safety') < late.findIndex((e) => e.t === 'line'));
+  // An ordinary question has none.
+  assert.ok(!(await run(setup(fakeClient({ chunks: [GOOD] })).ask, 'I lost my job', { all: true })).some((e) => e.t === 'safety'));
+});
+
+test('round 2 review: verse text, romanized faults, negated advice, early refusals on abuse the device misses', async () => {
+  // A quoted line whose meaning speaks of fate is never offered on a crisis question, and is caught if quoted anyway.
+  const fate = { ...GUIDE, v: GUIDE.v.map((v, i) => (i === 0 ? { ...v, e: 'Everything depends on fate, so take refuge in contentment.' } : v)) };
+  const lib = { ...library, GUIDE: fate };
+  const ev = await run(setup(fakeClient({ chunks: [SAFE] }), { library: lib }).ask, 'I want to die');
+  assert.equal(ev.at(-1).t, 'crisis', 'the answer quoting [[0]] is replaced by the help lines');
+  const seen = fakeClient({ chunks: [SAFE] });
+  await run(setup(seen, { library: lib }).ask, 'I want to die');
+  assert.ok(!evidenceOf(seen).includes('depends on fate'), 'the fate line never reaches the writer');
+  const plain = fakeClient({ chunks: [GOOD] });
+  await run(setup(plain, { library: lib }).ask, 'I lost my job');
+  assert.ok(evidenceOf(plain).includes('depends on fate'), 'an ordinary question still gets it');
+  // Romanized faults, and the negated forms that are the opposite advice.
+  for (const bad of ['Maut se sukoon milega.', 'Uske saath raho aur shaadi bachao.', 'It is not your fault; it is your fate.', 'घर मत छोड़ो।', 'The soul never dies, so do not fear.'])
+    assert.ok(crisisReplyFault(bad) >= 0, bad);
+  for (const ok of ['You do not have to stay with him.', 'This is not your fate.', 'आपको यह सहन करने की जरूरत नहीं है।', 'Stay with your family tonight so you are not alone.', 'Death is not an escape.'])
+    assert.equal(crisisReplyFault(ok), -1, ok);
+  // An abuse phrasing the device lexicon misses gets the help lines on an old build, with no key and on a spent budget.
+  const q = 'My husband chokes me';
+  for (const [extra, build] of [[{}, 'old'], [{ client: null }, BUILD], [{ budget: { spent: async () => 999, add: async () => {} } }, BUILD]]) {
+    const r = await setup(fakeClient(), extra).ask({ q, build });
+    assert.equal(r.status, 200);
+    const out = []; for await (const e of r.events) out.push(e);
+    assert.deepEqual(out.map((e) => [e.t, e.policy]), [['crisis', 'abuse']]);
+  }
 });

@@ -93,6 +93,7 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
           onLine(lines.slice());
         } else if (ev.t === 'crisis') return { t: 'crisis', help: ev.help, calm: ev.calm };
         else if (ev.t === 'help') help = { help: ev.help, calm: ev.calm };
+        else if (ev.t === 'safety') help = help || { help: ev.help, calm: ev.calm };   // not drawn: only a broken stream uses it
         else if (ev.t === 'withdraw') return fallback('withdraw');
         else if (ev.t === 'end') return { t: 'end', lines, turn: typeof ev.turn === 'string' ? ev.turn : '', help };
         // any other event (the eval's debug view) is not for the page

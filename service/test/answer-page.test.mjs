@@ -520,3 +520,12 @@ test('a crisis or abuse answer starts no conversation: the next question is sent
   assert.equal(await h.asker.ask('I want to die', { fromAddress: true }), 'again');
   assert.deepEqual(h.asker.turns(), []);
 });
+
+test('the early safety marker is not drawn, but a stream that breaks after it gives its help lines alone', async () => {
+  const safety = { t: 'safety', policy: 'abuse', calm: ['You matter.'], help: 'Call 112.' };
+  assert.deepEqual(await read({ fetchFn: fakeFetch({ chunks: [nd(safety, ...lineEvents(ANSWER.slice(0, 2)))] }) }), { t: 'crisis', help: 'Call 112.', calm: ['You matter.'] });
+  // A whole answer: the final help event is the one drawn.
+  const help = { ...safety, t: 'help', help: 'Call 112 or 181.' };
+  const out = await read({ fetchFn: fakeFetch({ chunks: [nd(safety, ...lineEvents(ANSWER), help, { t: 'end', turn: 'x'.repeat(30) })] }) });
+  assert.deepEqual(out.help, { help: 'Call 112 or 181.', calm: ['You matter.'] });
+});

@@ -254,7 +254,8 @@ form.addEventListener('submit', (e) => {
   }
   error.replaceChildren();
   // Ask matches English words. A question in another script gets a straight answer about that, and a way on.
-  if (!/[a-z]/i.test(question) && /\p{L}/u.test(question)) {
+  // A crisis phrase in Hindi or Marathi goes on to the answer and its help lines, never to this line.
+  if (!/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis) {
     const find = document.createElement('a');
     find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
     find.textContent = 'search for these words';

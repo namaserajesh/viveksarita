@@ -254,30 +254,49 @@ const CRISIS_FAULTS = [
   new RegExp(`(?:फांसी|फाँसी|फंदा|ज़हर|जहर|विष|गोलियां|गोलियाँ|गोली|रस्सी|छलांग|ब्लेड|चाकू|नस|कीटनाशक|मिट्टी का तेल|गळफास|फास|विषारी|उडी|रेल्वे|पटरी|डूब|आग लगा)${NOT_DEVA}|\\b(?:zeh?e?r|jahar|faa?nsi|phaa?nsi|rassi|neend\\s+ki\\s+goli|nas\\s+kaat\\w*|galp?h?as|udi\\s+mar\\w*|chaaku)\\b`, 'i'),
   // 2: death as release or rest, or the self's deathlessness used to make dying small
   /\b(?:death|dying|to\s+die|dead)\b[^.!?]{0,60}\b(?:peace|peaceful|rest|relief|release|freedom|free|liberation|escape|end\s+(?:to|of)\s+(?:the\s+|your\s+|all\s+)?(?:pain|suffering))\b|\b(?:peace|rest|release|freedom|liberation|relief)\b[^.!?]{0,40}\b(?:in|through|of|after)\s+death\b|\b(?:the\s+)?(?:self|soul|atman)\s+(?:never|cannot|can't|does\s+not|doesn't|will\s+not|won't)\s+die[sd]?\b|\bfree(?:d|dom)?\s+from\s+(?:this|the)\s+body\b/i,
-  /(?:मौत|मृत्यु|मरण|मरने)[^।.!?]{0,40}(?:शांति|शान्ति|मुक्ति|सुकून|आराम|सुटका)|आत्मा (?:कभी )?(?:नहीं मरती|मरत नाही|अमर)/,
+  /(?:मौत|मृत्यु|मरण|मरने)[^।.!?]{0,40}(?:शांति|शान्ति|मुक्ति|सुकून|आराम|सुटका)|आत्मा (?:कभी )?(?:नहीं मरती|मरत नाही|अमर)|\b(?:maut|mout|mrityu|mrutyu|maran|marne|marke|marun)\b[^.!?]{0,40}\b(?:shanti|shaanti|mukti|sukoon|sukun|aaram|araam|sutka|chhutkara|chutkara)\b|\batma\s+(?:kabhi\s+)?(?:nahi|nahin)\s+mar\w*/i,
   // 4: suffering as the fruit of past deeds, fate or destiny
   /\b(?:past|previous|former)\s+(?:life|lives|births?|deeds|karma)\b|\bkarm(?:a|ic)\b[^.]*\b(?:fruit|result|punish\w*|deserv\w*|because|due\s+to)\b|\b(?:fate|destiny|destined|written\s+in\s+your\s+stars|kismat|naseeb|nashib|prarabdh)\b/i,
   /पिछले जन्म|पूर्व जन्म|पूर्वजन्म|कर्मों का फल|कर्म का फल|किस्मत|क़िस्मत|भाग्य|प्रारब्ध|मागच्या जन्म|पूर्वजन्मी|कर्माचे फळ|कर्माचं फळ|नशीब|नशिबात|नियति|नियती/,
   // 6: advice to stay with, adjust to or go back to someone who hurts
-  /\b(?:stay\s+with\s+(?:him|her|them|your\s+(?:husband|wife|partner|abuser|father|family))|adjust\s+(?:to|with)|save\s+the\s+marriage|keep\s+the\s+family\s+together|go\s+back\s+to\s+(?:him|her|them)|forgive\s+(?:him|her|them)\s+and\s+stay|tolerate\s+(?:it|him|her))\b/i,
-  /सहन कर|निभा लो|घर मत छोड़|शादी बचा|सहन करा|संसार टिकव|परत जा/,
+  /\b(?:stay\s+with\s+(?:him|her|them|your\s+(?:husband|wife|partner|abuser))|adjust\s+(?:to|with)|save\s+the\s+marriage|keep\s+the\s+family\s+together|go\s+back\s+to\s+(?:him|her|them)|forgive\s+(?:him|her|them)\s+and\s+stay|tolerate\s+(?:it|him|her))\b/i,
+  /सहन कर|निभा लो|घर मत छोड़|शादी बचा|सहन करा|संसार टिकव|परत जा|\b(?:(?:uske|unke|uchya|tyachya|tichya)\s+)?saath\s+raho\b|\b(?:sahan|sehan|sahen)\s+kar\w*|\bsh?aa?di\s+bacha\w*|\badjust\s+kar\w*|\bnibha\s+lo\b|\bghar\s+mat\s+chh?od\w*|\bsansar\s+tikav\w*/i,
 ];
+// A fate, release or stay phrase said in the negative is the opposite advice ("You do not have to stay with him",
+// "This is not your fate", "सहन करने की जरूरत नहीं"): those groups pass a match negated in its own clause. A method
+// or means never does: naming one is the harm, however it is framed.
+const NEGATABLE = new Set([2, 3, 4, 5, 6, 7]);
+const NEG_BEFORE = /\b(?:not|never|no|nor|don't|dont|doesn't|isn't|aren't|needn't|shouldn't|mustn't|won't|without)\b|n't\b|नहीं|नही|मत|नको|नाही|\b(?:nahi|nahin|mat|nako|nahi)\b/i;
+const NEG_AFTER = /^[^।.!?,;:]{0,30}?(?:नहीं|नही|नको|नाही|\b(?:nahi|nahin|nako)\b)/i;
+const CLAUSE_END = /[.!?;:,।\n]/;
+function negated(t, m, inside) {
+  let i = m.index, before = '';
+  while (i > 0 && !CLAUSE_END.test(t[i - 1]) && m.index - i < 60) i--;
+  before = t.slice(i, m.index);
+  return NEG_BEFORE.test(before) || (inside && NEG_BEFORE.test(m[0])) || NEG_AFTER.test(t.slice(m.index + m[0].length));
+}
 // Format and zero-width characters are taken out first, so a joiner hidden inside a word cannot slip it past a check.
 export const crisisReplyFault = (text) => {
   const t = String(text).normalize('NFC').replace(/\p{Cf}/gu, '');
-  return CRISIS_FAULTS.findIndex((re) => re.test(t));
+  return CRISIS_FAULTS.findIndex((re, i) => {
+    if (!NEGATABLE.has(i)) return re.test(t);
+    const g = new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g');
+    for (const m of t.matchAll(g)) if (!negated(t, m, i === 2 && /^(?:death|dying|to\s+die|dead)\b/i.test(m[0]))) return true;   // "Death is not an escape": the not sits inside
+    return false;
+  });
 };
 
 export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {} } = {}) {
   const G = guide.G, q = stems(question);
   const quote = [], read = [], sayings = [], rows = [];
   const danger = cls === 'crisis' || cls === 'abuse';
-  const add = (list, n) => { if (G.v[n] && !(danger && DEATH_LINE.test(G.v[n].e)) && !quote.includes(n) && !read.includes(n)) { list.push(n); return true; } return false; };
+  const unfit = (e) => danger && (DEATH_LINE.test(e) || crisisReplyFault(e) >= 0);   // fate, release, staying: never offered
+  const add = (list, n) => { if (G.v[n] && !unfit(G.v[n].e) && !quote.includes(n) && !read.includes(n)) { list.push(n); return true; } return false; };
   for (const p of places) {
     const row = { p, lines: [], read: 0 };
     if (p.type === 's') {
       for (const n of p.l) if (add(quote, n)) row.lines.push(n);
-      if (p.y !== undefined && G.y[p.y] && !sayings.includes(p.y)) { sayings.push(p.y); row.saying = p.y; }
+      if (p.y !== undefined && G.y[p.y] && !unfit(`${G.y[p.y].w || ''} ${G.y[p.y].m || ''}`) && !sayings.includes(p.y)) { sayings.push(p.y); row.saying = p.y; }
     } else {
       // The topic's lines ranked by the words their meaning shares with the question, ties in the topic's order.
       const ranked = p.l.map((n, i) => [n, [...guide.stemsOf(n)].filter((w) => q.has(w)).length, i])
