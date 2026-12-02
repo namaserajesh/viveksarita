@@ -13,6 +13,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 
 from . import components as C
 from . import texts, urls
@@ -386,7 +387,51 @@ def sanskrit_words(lib):
     return sorted({f for v in lib.verses for w in plain_roman(v['sa']).split() if len(f := fold_roman(w)) >= 5})
 
 
-def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=()):
+# The library's verses in Devanagari, as runs of two and three words and long words alone, held in a Bloom filter: a reply in Hindi or
+# Marathi may use Devanagari, but a line that repeats such a run is a verse typed out and is dropped (service/ask.mjs,
+# verseLike). The service hashes the same way, step for step; change both or neither.
+DEVA_WORD = re.compile(r'[\u0900-\u0963\u0970-\u097F]+')
+DEVA_FALSE_RATE = 0.001
+
+
+def _fnv(s):
+    h = 0x811c9dc5
+    for b in s.encode('utf-8'):
+        h = ((h ^ b) * 0x01000193) & 0xffffffff
+    return h
+
+
+DEVA_LONG = 7   # letters and signs in a word long enough to count alone (Sanskrit joins words into long compounds)
+
+
+def deva_runs(text):
+    """The two- and three-word runs of a text's Devanagari words, each tagged with its length, and its long words
+    alone (tag 1)."""
+    w = DEVA_WORD.findall(unicodedata.normalize('NFC', text))
+    runs = {f'{n}|' + ' '.join(w[i:i + n]) for n in (2, 3) for i in range(len(w) - n + 1)}
+    return runs | {'1|' + x for x in w if len(x) >= DEVA_LONG}
+
+
+def deva_filter(lib):
+    """{m, k, bits}: a Bloom filter (bits as base64) over every verse's Devanagari runs."""
+    import base64
+    import math
+    runs = set()
+    for v in lib.verses:
+        runs |= deva_runs(v['sa'])
+    n = max(len(runs), 1)
+    m = int(math.ceil(-n * math.log(DEVA_FALSE_RATE) / (math.log(2) ** 2) / 8)) * 8
+    k = max(1, round(m / n * math.log(2)))
+    bits = bytearray(m // 8)
+    for r in sorted(runs):
+        h1, h2 = _fnv(r), _fnv(r + '#') | 1
+        for i in range(k):
+            j = (h1 + i * h2) % m
+            bits[j >> 3] |= 1 << (j & 7)
+    return {'m': m, 'k': k, 'bits': base64.b64encode(bytes(bits)).decode('ascii')}
+
+
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=(), deva=None):
     """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
     server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
     very lexicon and situation names the page's engine reads, so both read a question alike.
@@ -416,7 +461,8 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
             f'export const POLICY = {js(policy_notes(policy_tsv) if policy_tsv else {})};\n'
             f'export const CALM = {js(list(calm))};\n'
             f'export const ABUSE = {js(list(abuse))};\n'
-            f'export const ABUSE_CALM = {js(list(abuse_calm))};\n')
+            f'export const ABUSE_CALM = {js(list(abuse_calm))};\n'
+            f'export const DEVA = {js(deva or {})};\n')
 
 
 def search(site):

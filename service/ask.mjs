@@ -90,6 +90,20 @@ const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a 
 // Scripture typed by the model, as far as code can see it. Each pattern is tested on a line's prose with
 // its marks taken out.
 const INDIC = /[\u0900-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF]/;   // Devanagari and the other Indic scripts
+// A question in Devanagari (Hindi or Marathi) is answered in it (Rajesh Namase, 2026-12-02), so Devanagari prose is
+// allowed for that request only. Still dropped: every other Indic script, Vedic accents, a double danda or a danda
+// before a number (how verses end), a verse number, and any run of words the library's own verses hold (verseLike).
+const DEVA = /[\u0900-\u097F]/;
+const DEVA_WORD = /[\u0900-\u0963\u0970-\u097F]+/g;   // tools/sitegen/indexes.py DEVA_WORD
+const DEVA_LONG = 7;   // tools/sitegen/indexes.py DEVA_LONG
+const OTHER_INDIC = /[\u0980-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF\u0951-\u0954]/;
+const VERSE_END = /\u0965|\u0964\s*\u0964|\u0964\s*[\u0966-\u096F0-9]/;
+const DEVA_NUMBER = /[\u0966-\u096F]+\s*[.:/]\s*[\u0966-\u096F]+/;
+// A clock time in Hindi or Marathi ("९:३० बजे", "4:15 वाजता", "रात 9:30"): taken out before the number checks, as CLOCK
+// is for English (Codex review, PR #86).
+const DIGIT = '[0-9\u0966-\u096F]';
+const DEVA_CLOCK = new RegExp(`(?:(?:रात|सुबह|सुबे|शाम|दोपहर|सकाळी|सकाळ|संध्याकाळी|दुपारी|रात्री)\\s*)?${DIGIT}{1,2}\\s*[:.]\\s*${DIGIT}{2}\\s*(?:बजे|बजकर|वाजता|वाजले|वाजे)`
+  + `|(?:रात|सुबह|शाम|दोपहर|सकाळी|संध्याकाळी|दुपारी|रात्री)\\s*${DIGIT}{1,2}\\s*[:.]\\s*${DIGIT}{2}`, 'g');
 const DIACRITIC = /[āīūṛṝḷḹṅñṭḍṇśṣṃṁḥĀĪŪṚṜḶḸṄÑṬḌṆŚṢṂṀḤ]/;   // Sanskrit in Roman letters with its marks
 const MARK_BELOW = /[\u0304\u0310\u0323\u0325\u0331]/;      // the same marks written apart: macron, candrabindu, dot, ring and line below
 const THREE_PART = /\b\d{1,3}(?:\.\d{1,3}){2,3}\b/g;      // "11.23.30", and four parts for Yoga Vasistha book 6 ("6.1.39.44"); a date with a four-digit year is not one
@@ -196,6 +210,35 @@ export function namesPattern(names) {
   return parts.size ? new RegExp(`(?:^|[^a-z0-9])(?:${[...parts].map(escape).join('|')})(?:$|[^a-z0-9])`) : null;
 }
 
+// The library's Devanagari verse runs (tools/sitegen/indexes.py deva_filter): a line is verse-like when it repeats one
+// two- or three-word run, or two of its long words. Measured 2026-12-02: 98% of the
+// library's verse lines and 92% of their first halves are caught, and none of 32 lines of Marathi prose (a real reply,
+// its quoted verses aside). Hashing matches the builder's, step for step. No filter, nothing is verse-like.
+function fnv(s) {
+  let h = 0x811c9dc5;
+  for (const b of new TextEncoder().encode(s)) h = Math.imul(h ^ b, 0x01000193) >>> 0;
+  return h;
+}
+function devaFilter(f) {
+  if (!f || !f.bits || !f.m) return () => false;
+  const raw = atob(f.bits), bits = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) bits[i] = raw.charCodeAt(i);
+  const has = (r) => {
+    const h1 = fnv(r), h2 = (fnv(r + '#') | 1) >>> 0;
+    for (let i = 0; i < f.k; i++) { const j = (h1 + i * h2) % f.m; if (!(bits[j >> 3] & (1 << (j & 7)))) return false; }
+    return true;
+  };
+  return (text) => {
+    const w = String(text).normalize('NFC').match(DEVA_WORD) || [];
+    let pairs = 0;
+    const long = new Set(w.filter((x) => x.length >= DEVA_LONG && has('1|' + x)));
+    for (let i = 0; i + 1 < w.length; i++) {
+      if ((i + 2 < w.length && has('3|' + w.slice(i, i + 3).join(' '))) || has('2|' + w[i] + ' ' + w[i + 1])) pairs++;
+    }
+    return pairs >= 1 || long.size >= 2;
+  };
+}
+
 // What every line is screened against, built once: the patterns that name a text, and the library's own
 // Sanskrit as plain letters, less every word its English uses (karma, dharma and the like stay plain words).
 export function makeScreen(pack, library) {
@@ -205,6 +248,7 @@ export function makeScreen(pack, library) {
   const grams = new Set();   // every five-letter run of every word, so a piece of a joined word is found too
   for (const w of sanskrit) for (let i = 0; i + 5 <= w.length; i++) grams.add(w.slice(i, i + 5));
   const cache = new Map();
+  const verseLike = devaFilter(library.DEVA);
 
   // The patterns that name a text or a voice. A private person in the question who shares a voice's name
   // (`drop`) leaves only the paraphrase patterns: a number or a chapter beside the name is still a reference.
@@ -241,7 +285,7 @@ export function makeScreen(pack, library) {
   // The numbers the pack cites, from its references ("Uddhava Gita 11.7.37" gives 11.7.37).
   const cited = [...pack.lines.values()].map((row) => (/^\d+ \| [^|]*?(\d+(?:\.\d+)+)\s*\|/.exec(row) || [])[1]).filter(Boolean);
   return {
-    english, sanskrit, grams, cited,
+    english, sanskrit, grams, cited, verseLike,
     for(question) {
       const drop = new Set([...pack.names, ...SPEAKERS].map((n) => n.toLowerCase()).filter((n) => PERSONS.has(n) && privatePerson(question, n)));
       const key = [...drop].sort().join(' ');
@@ -290,15 +334,23 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
   const lineMarks = new Set(), sayingMarks = new Set();
   const asked = ' ' + words(question) + ' ';
   const askedWords = new Set(String(question).split(/[^A-Za-z]+/).map(foldRoman));
+  const indic = DEVA.test(question);   // this request may be answered in Devanagari
+  const askedDeva = ' ' + (String(question).normalize('NFC').match(DEVA_WORD) || []).join(' ') + ' ';
 
+  // A long quotation, in Roman letters or Devanagari, unless it only gives the person's own words back.
   const tooLong = (text) => {
-    const said = words(text);
-    return said.split(' ').filter(Boolean).length >= LONG_QUOTE && !asked.includes(' ' + said + ' ');
+    const said = words(text), deva = String(text).normalize('NFC').match(DEVA_WORD) || [];
+    if (said.split(' ').filter(Boolean).length + deva.length < LONG_QUOTE) return false;
+    return !((!said || asked.includes(' ' + said + ' ')) && (!deva.length || askedDeva.includes(' ' + deva.join(' ') + ' ')));
   };
 
   // The prose of a line, marks taken out: what code can catch of scripture typed by the model.
   function fault(prose) {
-    if (INDIC.test(prose)) return 'script';
+    if (indic && DEVA.test(prose)) {
+      if (OTHER_INDIC.test(prose) || VERSE_END.test(prose) || screen.verseLike(prose)) return 'script';
+      const plain = prose.replace(DEVA_CLOCK, ' ').replace(CLOCK, ' ');
+      if (DEVA_NUMBER.test(plain) || BARE_NUMBER.test(plain)) return 'reference';
+    } else if (INDIC.test(prose)) return 'script';
     if (META.test(prose)) return 'meta';
     if (DIACRITIC.test(prose.normalize('NFC')) || MARK_BELOW.test(prose.normalize('NFD'))) return 'diacritics';
     // A date passes here only after a date word and only if the pack cites no such number; one in a sentence

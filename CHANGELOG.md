@@ -5,6 +5,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Answers in Hindi and Marathi (Rajesh Namase, 2026-12-02): a question written in Devanagari is answered in its own
+  language (guide rules), and the line check no longer drops every line with Devanagari for that request. It still
+  drops any other Indic script, Vedic accents, a double danda or a danda before a number, a verse number in either
+  numeral, a long quotation in Devanagari, and any line that repeats the library's own verses: a Bloom filter of every
+  verse's two- and three-word Devanagari runs and long words (`indexes.deva_filter`, `DEVA` in `service/library.mjs`,
+  about 210 KB). Measured: 98% of verse lines and 92% of their first halves caught, none of 32 lines of real Marathi
+  prose. English questions keep the old rule. Tests in `service/test/indic.test.mjs`. Not yet covered: the on-device
+  crisis phrases hold no Hindi or Marathi, and a Marathi paraphrase introduced by a book's name is not caught the way
+  the English one is.
+
+### Changed
 - The answer service defaults to router mode everywhere (wrangler.toml, the endpoint fallback, the service, the local
   server and the eval runner); picker+writer runs only when named. check_ask still proves crisis and abuse phrasings
   never reach the model in picker+writer, by naming the mode.
