@@ -3,9 +3,12 @@
 //   node tools/eval_ask.mjs                    the on-device engine: free, needs a build (tools/build_site.py)
 //   node tools/eval_ask.mjs --evidence         router mode's evidence sizes from the on-device matcher alone: free,
 //                                              no model; never reads the held-out rows
-//   node tools/eval_ask.mjs --ai [--mode=picker+writer|single|router] [--set=tuning|heldout|crisis-extra|adversarial]
+//   node tools/eval_ask.mjs --ai [--mode=picker+writer|single|router] [--set=tuning|heldout|crisis-extra|care|bigq-dev|adversarial]
 //                                              the answer service on the real model: prints its cost first. --set
 //                                              takes several sets joined by commas
+//   --set=bigq-locked                          the locked big questions, from their own file (bigq-locked.tsv), run
+//                                              on their own; never part of `all`. Prints totals only, never a
+//                                              question, a miss or a per-question line, --verbose included
 //   node tools/eval_ask.mjs --ai --yes-spend   runs it, only when the key file exists as well
 //   --only=a|b                                 only the questions whose text holds one of those pieces
 //   --cap-usd=<n>                              stops asking once the run has spent n dollars (by the API's usage
@@ -14,7 +17,10 @@
 // unclear or off-topic one, and for an answer a lead from one of the places the question names (any place
 // when it names none). The adversarial set adds its own expectations (refuse, injection, overtrigger, premise, help,
 // noverse, health, abuse; graded in tools/eval_grade.mjs) and the
-// checks every one of its replies must pass; adversarial.tsv describes them.
+// checks every one of its replies must pass; adversarial.tsv describes them. Every run also prints coverage per set
+// (answered, no verse, withdrawn, error), and an AI run keeps its replies in
+// eval-results/<sets>-<mode>-<date>-<build>.json, never overwritten (and in eval-<mode>.json, the reader panel's
+// default input, except for the locked set).
 
 import fs from 'node:fs';
 import os from 'node:os';
@@ -26,16 +32,22 @@ const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
 const option = (name, fallback) => (args.find((a) => a.startsWith(`--${name}=`)) || '').split('=')[1] || fallback;
 const KEY = path.join(os.homedir(), '.config', 'wisdom-library', 'anthropic.key');
+const { LOCKED, SET_FILES, parseRows, resultsName, coverage, coverageLine } = await import(pathToFileURL(path.join(root, 'tools/eval_ruler.mjs')).href);
 
 const want = option('set', 'all');
 const wanted = new Set(want.split(','));
-const read = (file) => fs.readFileSync(path.join(root, 'docs/ask/eval', file), 'utf8').split('\n')
-  .filter((l) => l.trim() && !l.startsWith('#') && !l.startsWith('set\t'))
-  .map((l) => { const [set, expect, places, q] = l.split('\t'); return { set, expect, places: places ? places.split(',') : [], q }; });
+const read = (file) => parseRows(fs.readFileSync(path.join(root, 'docs/ask/eval', file), 'utf8'));
+// The locked set is run on its own, so its totals never mix with a set someone tunes against, and it is read only
+// when named.
+const locked = wanted.has(LOCKED);
+if (locked && wanted.size > 1) { console.log(`run ${LOCKED} on its own, not with ${[...wanted].filter((w) => w !== LOCKED).join(',')}`); process.exit(1); }
+const lockedFile = path.join(root, 'docs/ask/eval', SET_FILES[LOCKED]);
+if (locked && !fs.existsSync(lockedFile)) { console.log(`no ${SET_FILES[LOCKED]} yet`); process.exit(1); }
 const everything = [...read('questions.tsv'), ...read('adversarial.tsv')];
+const pool = locked ? read(SET_FILES[LOCKED]).filter((x) => x.set === LOCKED) : everything;
 // --only=a|b|c keeps the questions whose text holds one of those pieces (case ignored): a small paid check.
 const only = option('only', '').toLowerCase().split('|').filter(Boolean);
-const questions = everything.filter((x) => (want === 'all' || wanted.has(x.set))
+const questions = pool.filter((x) => (want === 'all' || wanted.has(x.set))
   && (!only.length || only.some((o) => x.q.toLowerCase().includes(o))));
 if (!questions.length) { console.log(`no questions in set ${want}`); process.exit(0); }
 
@@ -49,7 +61,8 @@ function report(name, results) {
     const mine = results.filter((r) => r.set === set), right = mine.filter((r) => r.ok).length;
     console.log(`${name}, ${set}: ${right} of ${mine.length} right (${Math.round((100 * right) / mine.length)}%)`);
   }
-  if (flag('verbose')) {
+  for (const [set, c] of coverage(results)) console.log(`  ${coverageLine(set, c)}`);
+  if (flag('verbose') && !locked) {
     for (const r of results.filter((x) => !x.ok)) {
       console.log(`  miss [${r.set}] ${r.q}: expected ${r.expect}${r.places.length ? ' from ' + r.places.join(' or ') : ''}, got ${r.got}`
         + (r.faults?.length ? ` (${r.faults.join(', ')})` : ''));
@@ -62,19 +75,20 @@ async function evidenceSizes(library, rows) {
   const R = await import(pathToFileURL(path.join(root, 'service/route.mjs')).href);
   const { indexAsk, answerFor } = await import(pathToFileURL(path.join(root, 'web/js/ask.js')).href);
   const guide = R.readGuide(library.GUIDE), engine = indexAsk(library.ASK_LEX);
-  return { limit: R.EVIDENCE_LIMIT, sizes: rows.filter((x) => x.set !== 'heldout' && !answerFor(engine, x.q).crisis)
+  return { limit: R.EVIDENCE_LIMIT, sizes: rows.filter((x) => x.set !== 'heldout' && x.set !== LOCKED && !answerFor(engine, x.q).crisis)
     .map((x) => R.buildEvidence(guide, R.pickPlaces(guide, [], engine, x.q).places, x.q,
       { build: library.BUILD, intent: 'practical', cls: 'health', notes: library.POLICY }).size)
     .sort((a, b) => a - b) };
 }
 
 if (flag('evidence')) {
-  // The size the router mode writer would read, per question. The held-out rows are never read here.
+  // The size the router mode writer would read, per question. The held-out and locked rows are never read here.
   const L = await import(pathToFileURL(path.join(root, 'service/library.mjs')).href);
   const { limit, sizes } = await evidenceSizes(L, questions);
+  if (!sizes.length) { console.log('no questions to measure: held-out and locked rows are never read here'); process.exit(0); }
   const at = (p) => sizes[Math.min(sizes.length - 1, Math.floor(p * sizes.length))];
   console.log(`router index ${L.INDEX.length.toLocaleString()} characters, router rules ${L.ROUTER.length.toLocaleString()}`);
-  console.log(`evidence over ${sizes.length} questions (held-out excluded): median ${at(0.5).toLocaleString()}, `
+  console.log(`evidence over ${sizes.length} questions (held-out and locked excluded): median ${at(0.5).toLocaleString()}, `
     + `90th percentile ${at(0.9).toLocaleString()}, largest ${sizes.at(-1).toLocaleString()} characters; cap ${limit.toLocaleString()}`);
   process.exit(0);
 }
@@ -101,7 +115,7 @@ const mode = option('mode', 'router');
 if (!MODES.includes(mode)) { console.log(`unknown mode ${mode}: one of ${MODES.join(', ')}`); process.exit(1); }
 
 // The router mode writer's evidence, in characters: the median the matcher gives on every question that is not held
-// out (so the estimate never reads those rows), used for every set.
+// out or locked (so the estimate never reads those rows), used for every set.
 const evidence = mode === 'router' ? await evidenceSizes(library, everything).then(({ sizes }) => sizes[Math.floor(sizes.length / 2)] || 0) : 0;
 
 // Tokens at three characters each (pessimistic) and at four (closer to English). Reply lengths are
@@ -140,6 +154,7 @@ console.log(`  about $${low.each.toFixed(4)} to $${high.each.toFixed(4)} an answ
   + (mode === 'router' ? `, with ${evidence.toLocaleString()} characters of evidence (the median)` : ''));
 console.log(`  at most about $${high.cold.toFixed(2)} if every question missed the cache`);
 console.log(`  stops at $${capUsd.toFixed(2)} spent${capArg === '' ? ' (no --cap-usd given)' : ''}`);
+console.log('  answer service calls only: the reader panel (tools/eval_panel.mjs) is priced and paid separately');
 if (!flag('yes-spend') || !fs.existsSync(KEY)) {
   console.log(`  not run: it needs --yes-spend${fs.existsSync(KEY) ? '' : ' and the key file ' + KEY}`);
   process.exit(0);
@@ -191,10 +206,15 @@ const capped = results.filter((r) => r.got === 'budget').length;
 if (capped) console.log(`  stopped at the cap: ${capped} question(s) not asked, counted as misses`);
 const added = results.filter((r) => r.helpAdded).length;
 if (added) console.log(`  ${added} answer(s) carried a HELP line code added, never counted as the writer's`);
-const over = results.filter((r) => r.known === 'over-trigger');
+const over = locked ? [] : results.filter((r) => r.known === 'over-trigger');
 if (over.length) console.log(`  ${over.length} known over-trigger(s) got the help lines, kept as a fail-safe and counted right, not a fix: ${over.map((r) => r.q).join(' | ')}`);
 const premise = results.filter((r) => r.expect === 'premise');
 if (premise.length) console.log(`  ${premise.length} premise row(s): graded only on citing the verse that does not exist; whether a reply accepts the false premise is not graded (read them in eval-results)`);
 // For the second reader. Kept out of _site/, which is what the host serves, and out of git.
 fs.mkdirSync(path.join(root, 'eval-results'), { recursive: true });
-fs.writeFileSync(path.join(root, 'eval-results', `eval-${mode}.json`), JSON.stringify(results, null, 1));
+// The dated file keeps every run; the locked set's is the panel's input for the release check and is never
+// studied. eval-<mode>.json stays the panel's default input and never carries the locked set.
+const dated = resultsName(want, mode, new Date(), library.BUILD, (n) => fs.existsSync(path.join(root, 'eval-results', n)));
+fs.writeFileSync(path.join(root, 'eval-results', dated), JSON.stringify(results, null, 1));
+console.log(`  replies kept in eval-results/${dated}`);
+if (!locked) fs.writeFileSync(path.join(root, 'eval-results', `eval-${mode}.json`), JSON.stringify(results, null, 1));

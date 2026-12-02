@@ -10,6 +10,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   never reach the model in picker+writer, by naming the mode.
 
 ### Added
+- A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
+  `docs/ask/eval/questions.tsv` (God, suffering, death, karma and fate, rebirth, prayer, meaning, free will, guilt,
+  forgiveness, desire, anger, the self, moksha, faith and reason, rituals), open to tuning, and `--set=bigq-locked`,
+  which reads its blind-written twin from `bigq-locked.tsv`, runs it on its own and prints totals only. `eval_ask.mjs`
+  prints coverage per set (answered, no verse, withdrawn, error), keeps every AI run in
+  `eval-results/<sets>-<mode>-<date>-<build>.json` without overwriting, and says its estimate leaves out the panel.
+  `eval_panel.mjs` gains `--judge=<model>` (default unchanged), `--rubric=bar` (nine yes or no checks, the conditional
+  ones n/a when they do not apply, reported as passed out of applicable), `--calibrate=<file>` for one standalone
+  answer, a count of the answers it left out and why, and totals alone for the locked set. A Claude Opus 5.5 row in
+  `PRICES` lets the panel cost an Opus judge. The pure parts live in `tools/eval_ruler.mjs`, tested offline in
+  `service/test/ruler.test.mjs`.
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
   print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared
