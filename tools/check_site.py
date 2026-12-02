@@ -15,7 +15,7 @@ every TSV the site, graph and layout builders read row by row (all but the conce
 a row with the wrong number of columns;
 the answer service's pack carries the site's build id, holds only lines fit for guidance and names each
 by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
-build's links resolve; a text or a guide marked unreleased reaches only the preview build, and a guide cites only
+build's links resolve; a text, a guide or a draft common claim marked unreleased, or a verse headline marked draft, reaches only the preview build, and a guide cites only
 lines fit for guidance and checked, set from the library's data; and the build manifest lists
 every file with its sha256 while its audit finds no verse without a base edition and no broken relationship. It reads the built files and
 does not run the scripts. Standard library only.
@@ -42,10 +42,11 @@ from sitegen import guides  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
+from sitegen import plans  # noqa: E402
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import BuildError, Library, read_area_guide, read_area_openings, read_topic_intros, tsv_rows  # noqa: E402 -- tools/ goes on sys.path above, so this import must follow it
+from sitegen.model import WHOLE_TEXTS, BuildError, Library, read_area_guide, read_area_openings, read_topic_intros, tsv_rows  # noqa: E402 -- tools/ goes on sys.path above, so this import must follow it
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -537,7 +538,7 @@ def sayings_gate():
 
 # The TSV files sitegen/model.py loads, each read by sitegen.tsv.tsv_rows with exactly its header's columns.
 LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'area-guide.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv',
-               'next.tsv', 'topic-intros.tsv')
+               'next.tsv', 'myth-checks.tsv', 'headlines.tsv', 'topic-intros.tsv')
 
 
 def _column_cases(lines):
@@ -642,6 +643,28 @@ def column_gates():
             with open(os.path.join(concepts, 'vocabulary.tsv'), 'w', encoding='utf-8') as f:
                 f.write('\n'.join(lines[:i] + [row] + lines[i + 1:]))
             _column_verdict('concepts/vocabulary.tsv', i, what, graph_error)
+
+
+def plans_gate(lib, pages):
+    """Reading plans (docs/plans.tsv): each plan the build shows has its page, listing every day once, and the plans'
+    check refuses a day whose range is missing, a day dropped, and two days swapped."""
+    plans.load(lib)
+    if not plans.SHOWN:
+        bad('plans gate: no reading plan is shown')
+    for plan in plans.SHOWN:
+        html = pages.get(plans.path(plan), '')
+        found = [int(n) for n in re.findall(r'data-plan-day="(\d+)"', html)]
+        if found != list(range(1, len(plan['days']) + 1)):
+            bad(f'plans gate: {plans.path(plan)} does not list days 1 to {len(plan["days"])} once each')
+    plan = plans.SHOWN[0]
+    real = plan['days']
+    broken = [dict(real[0], last=len(lib.by_file[real[0]['file']]))] + real[1:]
+    for what, ds in (('a range past the chapter end', broken), ('a day dropped', real[1:]), ('two days swapped', [real[1], real[0]] + real[2:])):
+        try:
+            plans.check(lib, plan, ds)
+        except BuildError:
+            continue
+        bad(f'plans gate: {what} in {plan["id"]} was accepted')
 
 
 def names_no_one(out):
@@ -774,6 +797,72 @@ def rings_hold_back(lib):
     return tried
 
 
+def claims_gate(lib, public, preview):
+    """Common claims, checked (docs/myth-checks.tsv, the home page's claims band). A draft row reaches only the
+    preview build: no file of `_site` or of the public build of the release-flag test carries its claim or its
+    anchor, and while no row is approved neither home page has the band at all. The preview home page has every
+    row, each citing its verses by their own addresses. Then the loader's refusals are proved on altered copies of
+    the file: a claim of absence from a text the library holds only in part, a verse the library lacks, a verse of
+    another text, an unknown status and a dash in the check."""
+    rows = lib.myth_checks
+    held = [r for r in rows if r['status'] != 'approved']
+    for out, name in ((SITE, '_site'), (public, 'the public build')):
+        marks = [E_attr(r['claim']) for r in held] + [f'id="claim-{r["id"]}"' for r in held]
+        if len(held) == len(rows):
+            marks.append('home-claims')
+        for folder, _, names in os.walk(out):
+            for fname in sorted(names):
+                if fname.endswith(TEXT_FILES) and not fname.endswith('.css'):   # the stylesheet names the band's classes in every build
+                    body = open(os.path.join(folder, fname), encoding='utf-8').read()
+                    hit = next((m for m in marks if m in body), None)
+                    if hit:
+                        bad(f'claims: {name}, {os.path.relpath(os.path.join(folder, fname), out)} carries "{hit[:60]}" of a draft claim')
+    home = open(os.path.join(preview, 'index.html'), encoding='utf-8').read()
+    for r in rows:
+        if f'id="claim-{r["id"]}"' not in home or E_attr(r['claim']) not in home:
+            bad(f'claims: the preview home page lacks the claim {r["id"]}')
+        for vid in r['verses']:
+            if '#' + urls.anchor(lib.nodes[vid]) + '"' not in home:
+                bad(f'claims: the preview home page does not link {vid[2:]} for the claim {r["id"]}')
+    if not rows:
+        return
+    real = os.path.join(ROOT, 'docs', 'myth-checks.tsv')
+    lines = open(real, encoding='utf-8').read().split('\n')
+    i = next(j for j, line in enumerate(lines) if line.startswith(rows[0]['id'] + '\t'))
+    cells = lines[i].split('\t')
+    part = next(t for t in texts.ALL if t['id'] not in WHOLE_TEXTS
+                and t['id'] in lib.shown and any(v['text'] == t['id'] and v.get('guide_ok') and not v.get('flag') for v in lib.verses))
+    part_verse = next(v for v in lib.verses if v['text'] == part['id'] and v.get('guide_ok') and not v.get('flag'))
+    other = next(v for v in lib.verses if v['text'] != cells[3] and v['text'] in WHOLE_TEXTS
+                 and v.get('guide_ok') and not v.get('flag'))
+
+    def change(**kw):
+        c = list(cells)
+        for k, val in kw.items():
+            c[lib.MYTH_COLUMNS.index(k)] = val
+        return '\t'.join(c)
+    cases = [('absence from a text held in part', change(verdict='Not in the text', text=part['id'], verses=part_verse['id'][2:]), 'selection'),
+             ('a verse the library lacks', change(verses=cells[5] + '; ' + cells[3] + ' 99.99'), 'not a verse of the library'),
+             ('a verse of another text', change(verses=other['id'][2:]), 'not a verse of'),
+             ('an unknown status', change(status='done'), 'draft or approved'),
+             ('a dash in the check', change(check=cells[4].replace(' ', ' -- ', 1)), 'no dash')]
+    docs = os.path.join(ROOT, 'docs')
+    with tempfile.TemporaryDirectory() as tmp:
+        os.makedirs(os.path.join(tmp, 'docs'))
+        for entry in os.listdir(docs):
+            if entry != 'myth-checks.tsv':
+                os.symlink(os.path.join(docs, entry), os.path.join(tmp, 'docs', entry))
+        for what, row, want in cases:
+            with open(os.path.join(tmp, 'docs', 'myth-checks.tsv'), 'w', encoding='utf-8') as f:
+                f.write('\n'.join(lines[:i] + [row] + lines[i + 1:]))
+            try:
+                Library(tmp)
+                bad(f'claims: the loader accepted {what}')
+            except BuildError as e:
+                if want not in str(e):
+                    bad(f'claims: {what} was refused for another reason: {e}')
+
+
 def release_flag(tmp):
     """A text the registry marks unreleased never reaches the public build, and a preview build brings it in. No
     real text is unreleased today, so the test holds two back (build_site.py --hold): the smallest released text
@@ -847,6 +936,102 @@ NOINDEX = re.compile(r'<meta name="robots" content="[^"]*\bnoindex\b')
 # Structured data the site may carry: each type only where it repeats what the page shows. Organization waits on the
 # site's name (Rajesh Namase, 2026-11-21); no type is added for a rich result alone.
 SCHEMA_TYPES = {'BreadcrumbList'}
+
+
+def _headline_rows():
+    """docs/headlines.tsv as verse id -> (headline, status), read here without the builder's checks."""
+    from sitegen.tsv import tsv_rows
+    return {cells[0]: (cells[1], cells[2]) for _, cells in tsv_rows(os.path.join(ROOT, 'docs', 'headlines.tsv'), ['id', 'headline', 'status'])}
+
+
+HEAD = re.compile(r'<article class="rv[^"]*" id="([^"]+)"><h3 class="rv-num"><a [^>]*>[^<]*</a>(?: <span class="rv-head">([^<]*)</span>)?</h3>')
+
+
+def headline_gates(lib, site, preview):
+    """Verse headlines (docs/headlines.tsv). In the public build (`site`) every verse heading carries its headline
+    exactly when the row is approved, and no file the build writes holds the words of a headline still marked draft:
+    pages, data, scripts and the not-found page alike. The preview build carries every row, draft or approved, on its
+    verse. Then the builder's check is run on altered copies of the file, so each refusal is proved."""
+    rows = _headline_rows()
+    drafts = sorted({h for h, status in rows.values() if status == 'draft'})
+    for name, out, shown in (('_site', site, ('approved',)), ('preview build', preview, ('approved', 'draft'))):
+        pages = built_pages(out)
+        seen = 0
+        for v in lib.verses:
+            page = pages.get(urls.chapter(v))
+            if page is None:
+                continue
+            found = {a: h for a, h in HEAD.findall(page)}
+            anchor = urls.anchor(v)
+            if anchor not in found:
+                bad(f'headlines: {name}, {v["id"]} has no verse heading the gate can read')
+                continue
+            want = rows[v['id']][0] if v['id'] in rows and rows[v['id']][1] in shown else ''
+            got = unescape(found[anchor] or '')
+            if got != want:
+                bad(f'headlines: {name}, {v["id"]} shows {got!r}, and its row asks for {want!r}')
+            seen += bool(got)
+        if name == 'preview build' and rows and not seen:
+            bad('headlines: the preview build shows no headline at all, so the draft gate tested nothing')
+    blobs = []
+    for folder, _, files in os.walk(site):
+        for f in files:
+            if f.endswith(('.html', '.json', '.js', '.mjs', '.txt', '.xml', '.css')):
+                blobs.append(open(os.path.join(folder, f), encoding='utf-8', errors='replace').read())
+    every = '\x00'.join(blobs)
+    # A headline that repeats words of a meaning or another of our texts word for word (A lamp sheltered from the wind
+    # does not flicker) is found in those texts too: for it, only the headline standing as a whole value counts, as an
+    # element's whole text or a whole string in a data file.
+    words = '\x00'.join(n.get('en', '') + '\x00' + n.get('label', '') for n in lib.all_verses.values())
+    leaked = [h for h in drafts if (f'>{h}<' in every or f'"{h}"' in every) if h in words] + \
+             [h for h in drafts if h not in words and h in every]
+    if leaked:
+        bad(f'headlines: _site holds {len(leaked)} headline(s) still marked draft, for example {leaked[0]!r}')
+    # The builder's refusals, each proved on an altered copy of the file.
+    real = open(os.path.join(ROOT, 'docs', 'headlines.tsv'), encoding='utf-8').read().split('\n')
+    first = next(i for i, line in enumerate(real) if line.startswith('v:'))
+    vid, text, status = real[first].split('\t')
+    other = next(n['id'] for n in lib.all_verses.values() if n['text'] != vid.split(' ')[0][2:] and n['text'] not in lib.HEADLINE_TEXTS)
+    cases = [('an unknown verse', [f'v:Nowhere 1.1\t{text}\t{status}'], 'unknown verse'),
+             ('a verse listed twice', [real[first]], 'listed twice'),
+             ('a status of its own', [f'{vid}\t{text}\tdone'], 'status is draft or approved'),
+             ('ten words', [f'{vid}\tOne two three four five six seven eight nine ten\t{status}'], '10 words'),
+             ('two words', [f'{vid}\tToo short\t{status}'], '2 words'),
+             ('a full stop', [f'{vid}\t{text}.\t{status}'], 'letters, digits, spaces'),
+             ('a quotation mark', [f'{vid}\tThe word "this" stands here\t{status}'], 'letters, digits, spaces'),
+             ('an apostrophe', [f'{vid}\tThe teacher\'s word stands here\t{status}'], 'letters, digits, spaces'),
+             ('a spaced hyphen', [f'{vid}\tWords here - and words there\t{status}'], 'plain speech'),
+             ('an em dash', [f'{vid}\tWords here\u2014and words there\t{status}'], 'plain speech'),
+             ('a capital the meaning lacks', [f'{vid}\tWords about the Moonbeam here\t{status}'], 'sentence case'),
+             ('a lower-case opening', [f'{vid}\twords about the theme here\t{status}'], 'opens with a capital'),
+             ('a headline on one verse of another text', [f'{other}\tWords about the theme here\tdraft'], 'no headline')]
+    lines_without = real[:first] + real[first + 1:]
+    def library_error(tmp):
+        try:
+            Library(tmp)
+        except BuildError as e:
+            return str(e)
+        return None
+    with tempfile.TemporaryDirectory() as tmp:
+        docs = os.path.join(tmp, 'docs')
+        os.makedirs(docs)
+        for entry in os.listdir(os.path.join(ROOT, 'docs')):
+            if entry != 'headlines.tsv':
+                os.symlink(os.path.join(ROOT, 'docs', entry), os.path.join(docs, entry))
+        for what, add, expect in cases:
+            body = (real if what == 'a verse listed twice' else lines_without)[:]
+            body[first:first] = add
+            with open(os.path.join(docs, 'headlines.tsv'), 'w', encoding='utf-8') as f:
+                f.write('\n'.join(body))
+            err = library_error(tmp)
+            if err is None or expect not in err:
+                bad(f'headlines: a file with {what} was {"accepted" if err is None else "refused as " + repr(err)}; it must be refused ({expect})')
+        with open(os.path.join(docs, 'headlines.tsv'), 'w', encoding='utf-8') as f:
+            f.write('\n'.join(lines_without))
+        err = library_error(tmp)
+        if err is None or 'no headline' not in err:
+            bad(f'headlines: a file missing one verse of a text with headlines was {"accepted" if err is None else "refused as " + repr(err)}')
+    return len(drafts), len(rows) - len(drafts)
 
 
 def built_pages(out):
@@ -1210,6 +1395,8 @@ def main():
         # one is built with the public address, the other is the preview build.
         named, preview, held_guides = release_flag(tmp)
         guides_gate(lib, named, preview, held_guides)
+        claims_gate(lib, named, preview)
+        print('headlines: {} draft, {} approved; drafts only in the preview build'.format(*headline_gates(lib, SITE, preview)), file=sys.stderr)
         intro_gates(named, preview)
         # With the public address given, the not-found page starts its addresses at the site's own folder.
         if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
@@ -1242,6 +1429,7 @@ def main():
     column_gates()
     guide_gates()
     sayings_gate()
+    plans_gate(lib, pages)
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:

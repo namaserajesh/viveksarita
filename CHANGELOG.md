@@ -20,6 +20,46 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   proceed yourself"). A draft shows only in a preview build. The loader refuses a line unfit for guidance or not tagged with the topic, a person's name,
   a dash, Sanskrit typed in, and any sentence already on another page; `check_site.py` proves each refusal and checks that
   no draft reaches a public build. A preview build now knows it is one (`texts.PREVIEW`).
+- Verse headlines (Rajesh Namase, 2026-12-02): a one-line topic for every verse of the Bhagavad Gita (701), in
+  `docs/headlines.tsv`, written from our own English meanings; hard verses get a neutral, descriptive line. The reader
+  shows it inside each verse's heading after the number (so the heading list reads as a list of topics, with no new
+  headings) and in the Go to verse list. All 701 rows are approved for the public build after a line-by-line review
+  against the meanings (a second reader, then us): 168 reworded for plain words, neutral lines on hard verses and no
+  added claims, and the two speakers always named Krishna and Arjuna, never by an epithet (Rajesh Namase, 2026-12-02:
+  "Review yourself or review by Codex and proceed yourself"; design review item 28). The sentence-case check accepts
+  those two names even where a meaning uses an epithet. The builder refuses an unknown or repeated verse, a text with a verse left out, and any line outside 3 to 9
+  words, sentence case and plain characters; `tools/check_site.py` checks that the public build carries only approved
+  headlines and no draft words anywhere, that the preview build carries every row, and proves each refusal on an altered
+  copy of the file.
+- Reading plans: a whole text divided into a day's reading, at `scriptures/plans/` (an index and one page per plan),
+  linked from the Scriptures bar, the menu, the footer and each planned text's home. Six plans for the texts held whole
+  and released: the Bhagavad Gita in 18 days (a chapter a day), the Uddhava Gita in 42, Chanakya Niti in 17, Vidura Niti
+  in 22, the Niti Shataka in 11 and the Vairagya Shataka in 11. `docs/plans.tsv` names the text and the amount a day;
+  the days are worked out at build time from the chapters (a chapter over 40 verses split into near-equal days), and
+  the build stops if a day's range is missing or the days do not cover the text once in order. A plan shows only while
+  its text is released and only for a text that `scriptures/README.md` lists as whole. Progress stays in the browser
+  (`reading-plans` in local storage, `plan-arrival` in the tab's session storage): Start this plan, a Read checkbox
+  per day, "Today: day N", Continue, and Start over; a chapter opened from a day shows "Day N of M in the ... plan"
+  with Mark as read and a link to the next day. Without scripts the pages list every day and its link. The Privacy
+  page names the two stored items. `tools/check_site.py` adds a plans gate. The site has 363 pages (356 before).
+- "See the printed page (Internet Archive)" on the reader: a verse whose Check line names a print on the Internet Archive and the leaf it was
+  read from links to that leaf (`archive.org/details/<item>/page/n<leaf>`), so a reader can compare our text with the
+  page (Rajesh Namase, 2026-12-02). 608 verses in 14 texts. The link is worked out at build time by
+  `tools/sitegen/prints.py` and stored as `print_url` in `docs/chapters.json`, only when the item and the leaf belong to
+  the same print in the same clause; short print names ("Dev print", "the 1905 print") resolve through the new
+  `docs/prints.tsv`, each identifier copied from the text's README, which the build checks. A self-test of real Check
+  lines runs with `build_graph.py`. Not linked: bare leaf numbers other than Telang's (the Raghuvamsha, the Gita's
+  Anandashrama files), PDF page numbers, in-copyright prints. A plain link: nothing is fetched from the archive.
+- Common claims, checked (approved as a feature by Rajesh Namase, 2026-12-02): `docs/myth-checks.tsv` holds popular claims
+  about a text the library holds, each with a verdict (Not in the text; In the text, but different; In the text), a
+  short check in our own words and the verses it cites. Seven drafts: five on the Bhagavad Gita (creation as play,
+  "whatever happened was for the good", "change is the law of the universe", "empty-handed", "do not care about
+  results") and two on the Chanakya Niti (the three questions before work; the straight trees, 7.12). Each absence
+  was checked against every verse of the whole text, Sanskrit and our meaning. The loader (`sitegen/model.py`)
+  refuses a claim of absence from a text held only in part, a verse that is missing, of another text, unfit for
+  guidance or under a caution label, and our prose rules. The home page shows the approved rows as a band of
+  disclosures under Read today; draft rows reach only a preview build, and `check_site.py` proves both, the
+  loader's refusals and the file's column guard. All seven approved for the public build (Rajesh Namase, 2026-12-02: "7 claims logic/answers look fine").
 - A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
   `docs/ask/eval/questions.tsv` (God, suffering, death, karma and fate, rebirth, prayer, meaning, free will, guilt,
   forgiveness, desire, anger, the self, moksha, faith and reason, rituals), open to tuning, and `--set=bigq-locked`,

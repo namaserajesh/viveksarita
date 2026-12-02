@@ -43,6 +43,11 @@ AREAS_COLUMNS = ['kind', 'id', 'area', 'name', 'blurb', 'topics']
 # no speaker: the lines quoted beside them carry the names.
 NAMED = re.compile(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)')
 
+# The texts the library holds whole, every verse of the work as its README describes it: only against one of these
+# can a check say a claim is "Not in the text" (docs/myth-checks.tsv). The Ramayana and Krishna Niti are selections,
+# and Vidura Niti is whole only as Vidura Niti, never as the Mahabharata it sits in.
+WHOLE_TEXTS = frozenset({'Gita', 'Uddhava', 'Vidura', 'Chanakya'})
+
 
 def slug(text):
     """A URL segment from a label. Never shortened: two long labels must not collide."""
@@ -73,10 +78,13 @@ def on_site(node, shown):
 
 
 class Library:
-    def __init__(self, root):
+    def __init__(self, root, drafts=False):
         self.root = root
+        self.drafts = drafts   # a preview build: verse headlines still marked draft are shown too (build_site.py --preview)
         graph = json.load(open(os.path.join(root, 'docs', 'graph.json'), encoding='utf-8'))
         self.meta = graph['meta']
+        # Every verse of every text, shown or not, for the checks of a file that may name a verse this build leaves out.
+        self.all_verses = {n['id']: n for n in graph['nodes'] if n['type'] == 'verse'}
         # The site names no author, so the owner's own lines never reach it: their nodes and every edge that
         # touches one are left out here, before any page, data file or the answer pack is made.
         # A text this build does not show (unreleased, outside a preview build) goes the same way, verses and all.
@@ -117,6 +125,8 @@ class Library:
         self._load_explain()
         self._load_next()
         self._load_glossary()
+        self._load_myth_checks()
+        self._load_headlines()
         self._count_topics()
         self._load_topic_intros()
         self._curate()
@@ -254,6 +264,62 @@ class Library:
         if idle:
             raise BuildError(f'glossary.tsv: no meaning uses {idle}; remove the row or fix its spelling')
 
+    HEADLINE_TEXTS = ('Gita',)   # texts that must carry a headline on every verse; more join after the Gita is approved
+    HEADLINE_WORDS = (3, 9)
+    HEADLINE_CHARS = re.compile(r'[A-Za-z0-9 ,;:-]+')   # a hyphen only inside a word (plain_problem refuses a dash)
+
+    def _load_headlines(self):
+        """docs/headlines.tsv: a one-line topic for a verse (Rajesh Namase, 2026-12-02), so a chapter can be skimmed,
+        written from our own English meaning. A text that has one headline needs one on every verse, and the texts in
+        HEADLINE_TEXTS need them all. A headline is 3 to 9 words in sentence case: a capital opens it, and any later
+        capital must stand capitalized in the verse's own meaning (a name, the Self); no full stop, no quotation mark,
+        no apostrophe, plain speech. A row marked draft reaches a preview build only; approved rows reach every build."""
+        path = os.path.join(self.root, 'docs', 'headlines.tsv')
+        rows = tsv_rows(path, ['id', 'headline', 'status'])
+        self.headlines = {}
+        for n, cells in rows:
+            vid, text, status = cells
+            where = f'headlines.tsv line {n}'
+            v = self.all_verses.get(vid)
+            if v is None:
+                raise BuildError(f'{where}: unknown verse {vid!r}')
+            if vid in self.headlines:
+                raise BuildError(f'{where}: {vid} listed twice')
+            if status not in ('draft', 'approved'):
+                raise BuildError(f'{where}: status is draft or approved, not {status!r}')
+            if text != text.strip() or '  ' in text:
+                raise BuildError(f'{where}: stray spaces in the headline')
+            words = text.split(' ')
+            if not self.HEADLINE_WORDS[0] <= len(words) <= self.HEADLINE_WORDS[1]:
+                raise BuildError(f'{where}: {len(words)} words; a headline has {self.HEADLINE_WORDS[0]} to {self.HEADLINE_WORDS[1]}')
+            problem = plain_problem(text)
+            if problem:
+                raise BuildError(f'{where}: {problem}')
+            if not self.HEADLINE_CHARS.fullmatch(text) or text.endswith((',', ';', ':', '-')) or re.search(r'(^|\s)-|-(\s|$)', text):
+                raise BuildError(f'{where}: letters, digits, spaces, hyphens inside words and inner commas, colons or semicolons '
+                                 'only (no full stop, quotation mark, apostrophe or question mark)')
+            if not text[0].isupper():
+                raise BuildError(f'{where}: a headline opens with a capital')
+            # The two speakers are always named Krishna and Arjuna, even where the meaning calls them by an epithet
+            # (Rajesh Namase, 2026-12-02, design review item 28).
+            meaning_words = set(re.findall(r'[A-Za-z]+', v['en'])) | {'Krishna', 'Arjuna'}
+            stray = [w for w in re.findall(r'[A-Za-z]+', text)[1:] if w[0].isupper() and w not in meaning_words]
+            if stray:
+                raise BuildError(f'{where}: {stray[0]!r} is capitalized, and the meaning does not write it so (sentence case)')
+            self.headlines[vid] = (text, status)
+        by_text = collections.defaultdict(list)
+        for vid, v in self.all_verses.items():
+            by_text[v['text']].append(vid)
+        started = {self.all_verses[vid]['text'] for vid in self.headlines} | set(self.HEADLINE_TEXTS)
+        for t in sorted(started):
+            missing = sorted(vid for vid in by_text[t] if vid not in self.headlines)
+            if missing:
+                raise BuildError(f'headlines.tsv: {len(missing)} verse(s) of {t} have no headline, for example {missing[0]}; '
+                                 'a text with headlines needs one on every verse')
+        for v in self.verses:
+            text, status = self.headlines.get(v['id'], (None, None))
+            v['headline'] = text if status == 'approved' or (status == 'draft' and self.drafts) else None
+
     def _load_counsel(self):
         """docs/counsel.tsv: what the lines of a situation or a topic advise, in plain words. One that has
         a row opens with it wherever it answers someone; one without a row shows its lines as before."""
@@ -357,6 +423,58 @@ class Library:
                 if named:
                     raise BuildError(f'{where}: the "{label}" step names {named.group(0)}; it names no text and no speaker')
             node['next'] = parts
+
+    # ------------------------------------------------------------ common claims, checked
+
+    MYTH_COLUMNS = ['id', 'claim', 'verdict', 'text', 'check', 'verses', 'status']
+    MYTH_VERDICTS = ('Not in the text', 'In the text, but different', 'In the text')
+
+    def _load_myth_checks(self):
+        """docs/myth-checks.tsv: popular claims about a text the library holds, each with a short check in our own
+        words and the verses it cites (the home page's "Common claims, checked"). Every row is checked in every
+        build, draft or approved, so a bad draft fails the public build too; pages_home shows the approved ones, or
+        all of them in a preview build. An absence can only be shown from a whole text (WHOLE_TEXTS)."""
+        path = os.path.join(self.root, 'docs', 'myth-checks.tsv')
+        self.myth_checks = []
+        seen = set()
+        for line, cells in tsv_rows(path, self.MYTH_COLUMNS):
+            row = dict(zip(self.MYTH_COLUMNS, (c.strip() for c in cells)))
+            where = f'myth-checks.tsv line {line} ({row["id"] or "no id"})'
+            if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', row['id']):
+                raise BuildError(f'{where}: the id is lower-case words joined by hyphens')
+            if row['id'] in seen:
+                raise BuildError(f'{where}: listed twice')
+            seen.add(row['id'])
+            if row['verdict'] not in self.MYTH_VERDICTS:
+                raise BuildError(f'{where}: the verdict is one of: {"; ".join(self.MYTH_VERDICTS)}')
+            if row['status'] not in ('draft', 'approved'):
+                raise BuildError(f'{where}: the status is draft or approved')
+            if row['text'] not in self.all_texts:
+                raise BuildError(f'{where}: unknown text {row["text"]!r}')
+            if row['verdict'] == 'Not in the text' and row['text'] not in WHOLE_TEXTS:
+                raise BuildError(f'{where}: the library holds only a selection of {row["text"]}, so a check cannot say a claim is not in it')
+            if not 20 <= len(row['claim']) <= 160:
+                raise BuildError(f'{where}: a claim is 20 to 160 characters, as people say it')
+            sentences = re.split(r'(?<=[.?])\s+(?=[A-Z0-9])', row['check'])
+            if not 2 <= len(sentences) <= 4 or not 120 <= len(row['check']) <= 640 or not row['check'].endswith(('.', '?')):
+                raise BuildError(f'{where}: a check is two to four full sentences (120 to 640 characters)')
+            for label in ('claim', 'check'):
+                problem = plain_problem(row[label])
+                if problem:
+                    raise BuildError(f'{where}: the {label}: {problem}')
+            refs = [r.strip() for r in row['verses'].split(';') if r.strip()]
+            if not refs or len(set(refs)) != len(refs):
+                raise BuildError(f'{where}: cite at least one verse, each once, joined by "; "')
+            for ref in refs:
+                v = self.nodes.get('v:' + ref)
+                if v is None or v['type'] != 'verse':
+                    raise BuildError(f'{where}: cites {ref}, which is not a verse of the library')
+                if v['text'] != row['text']:
+                    raise BuildError(f'{where}: cites {ref}, which is not a verse of {row["text"]}, the text the claim is checked against')
+                if not v.get('guide_ok') or v.get('flag'):
+                    raise BuildError(f'{where}: cites {ref}, which is not fit for guidance or carries a caution label')
+            row['verses'] = ['v:' + r for r in refs]
+            self.myth_checks.append(row)
 
     # ------------------------------------------------------------ topics
 
