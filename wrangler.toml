@@ -15,4 +15,4 @@ ASK_MODE = "router"
 
 [[kv_namespaces]]
 binding = "ASK_KV"
-id = "SET-AT-DEPLOY"
+id = "7f0c4602d4204c24957a986219e0ce1d"   # viveksarita-ask, made 2026-12-02
