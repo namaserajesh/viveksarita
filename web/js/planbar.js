@@ -3,7 +3,7 @@
 // (site.js, planArrival); a chapter reached any other way shows nothing.
 
 import { el } from './dom.js';
-import { announce, planArrival, planArriveNext, planDays, setPlanDays } from './site.js';
+import { announce, planArrival, planArriveAt, planArriveNext, planDays, setPlanDays } from './site.js';
 
 const reader = document.querySelector('.reader');
 let arrival = null, bars = [];
@@ -35,10 +35,12 @@ function show() {
     bars.push({ bar, button, next });
   };
   make((bar) => document.getElementById('reader-tools').before(bar));
-  // A second bar where the day's reading ends, unless that is the chapter's last verse (the first bar is then a
-  // scroll away from the chapter's close, and the pager follows).
-  const last = arrival.last ? document.getElementById(arrival.last) : null;
-  if (last && last.nextElementSibling) make((bar) => last.after(bar));
+  // A second bar where the day's reading ends, the chapter's last verse included, so the day can be marked and
+  // carried on without scrolling back up (Codex review, PR #83). A whole-chapter day names no last verse: its bar
+  // goes after the chapter's last verse.
+  const verses = reader.querySelectorAll('.rv[id]');
+  const last = arrival.last ? document.getElementById(arrival.last) : verses[verses.length - 1];
+  if (last) make((bar) => last.after(bar));
   draw();
 }
 
@@ -62,4 +64,12 @@ reader?.addEventListener('click', (e) => {
   announce(!ok ? 'This browser refused to save the change.' : was ? `Day ${day} no longer marked as read.` : `Day ${day} marked as read.`);
 });
 addEventListener('storage', (e) => { if (e.key === 'reading-plans') draw(); });   // another tab marked a day
+// Back or Forward within this chapter (two days of a split chapter share the page): the bars follow the day whose
+// first verse the address now names, so a day is never marked against the wrong reading (Codex review, PR #83).
+addEventListener('hashchange', () => {
+  if (!arrival) return;
+  const hash = location.hash.slice(1);
+  const i = arrival.days.findIndex(([u, first]) => u === reader.dataset.path && (first || '') === hash);
+  if (i >= 0 && i + 1 !== arrival.d) { planArriveAt(arrival, i + 1); show(); }
+});
 show();

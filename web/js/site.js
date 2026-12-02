@@ -330,11 +330,12 @@ export function planArrival() {
   return { p: a.p, d: a.d, of: a.days.length, name: a.name, u, first, last, days: a.days, back: a.back,
            backHref: page(a.back), nextHref: next ? page(next[0] + (next[1] ? '#' + next[1] : '')) : '' };
 }
-// Moves the noted day on by one, for the next day's link on a chapter page.
-export function planArriveNext(arrival) {
-  try { sessionStorage.setItem('plan-arrival', JSON.stringify({ p: arrival.p, d: arrival.d + 1, name: arrival.name, back: arrival.back, days: arrival.days })); }
+// Notes another day of the same plan: the next day's link on a chapter page, or the day the address goes back to.
+export function planArriveAt(arrival, d) {
+  try { sessionStorage.setItem('plan-arrival', JSON.stringify({ p: arrival.p, d, name: arrival.name, back: arrival.back, days: arrival.days })); }
   catch (e) { /* storage is off: the next chapter simply opens */ }
 }
+export function planArriveNext(arrival) { planArriveAt(arrival, arrival.d + 1); }
 export { announce };
 
 for (const slot of document.querySelectorAll('[data-continue]')) {
