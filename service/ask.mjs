@@ -25,6 +25,8 @@ export const MAX_BODY = 16_000;  // bytes of request body
 export const PRICES = {
   'claude-haiku-5-5': { in: 0.10, out: 0.50, longIn: 0.50, longOut: 2.50, long: 100_000, read: 0.1, write: 1.25 },
   'claude-sonnet-5-5': { in: 2.00, out: 10.00, read: 0.05, write: 1.25 },
+  // The reader panel's judge (tools/eval_panel.mjs --judge); list price per the claude-api skill, cached 2026-11-03.
+  'claude-opus-5-5': { in: 4.00, out: 20.00, read: 0.05, write: 1.25 },
 };
 export const MODELS = { picker: 'claude-haiku-5-5', writer: 'claude-sonnet-5-5', single: 'claude-haiku-5-5', router: 'claude-haiku-5-5' };
 // picker+writer: the measured baseline of 2026-11-21 (a picker reads the whole pack). single: one model reads the
@@ -646,7 +648,8 @@ export function cost(model, usage) {
 //   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT, ROUTER, INDEX, GUIDE, POLICY, CALM, ABUSE, ABUSE_CALM }  as
 //            tools/build_site.py writes service/library.mjs; router mode reads the last five, the others PACK
 //   client   the model client (the official SDK client, or a stand-in in tests); null switches the service off
-//   mode     'picker+writer' (default, the measured baseline), 'single' or 'router' (plan v2, 5.1 and 5.3)
+//   mode     'router' (default: every score since 2026-11-21 was measured in it, plan v2 5.1 and 5.3), 'picker+writer'
+//            (the first measured baseline, reads the whole pack) or 'single'
 //   names    names no line may carry, given at start from outside the repo
 //   budget   { spent(): Promise<usd>, add(usd) }: this month's spend; capUsd, stopShare: stop at 90% of $5.
 //            A budget.add that throws never changes an answer: the spend is lost from the count, and the
@@ -660,7 +663,7 @@ export function cost(model, usage) {
 
 export function makeAsk(config) {
   const lib = config.library;
-  const mode = config.mode || 'picker+writer';
+  const mode = config.mode || 'router';
   if (!MODES.includes(mode)) throw new Error(`unknown mode: ${mode}`);
   const own = readPack(lib.PACK);
   if (own.build !== lib.BUILD) throw new Error(`the pack is build ${own.build}, the library says ${lib.BUILD}`);

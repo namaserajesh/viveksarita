@@ -262,13 +262,13 @@ Status: print-checked
 Check: 1911 print, printed p. 1044, page image n283 (page image read): agrees, same number. Wikisource सर्गः १२० (rev. 119053): same words, same number. Meaning compared with Mitra, vol. 3, ch. 120, v. 13. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
 
 ## 6.1.120.20
-नासौ सुखायते नासौ नाशकाले न दुखदः ।  
+नासौ सुखायते नासौ नाशकाले न दुःखदः ।  
 क्षीणवासनया बुद्ध्या यत्कर्म क्रियतेऽनघ ॥ ६.१.१२०.२० ॥  
 
 EN (ours): Work done, sinless one, with an understanding whose cravings have worn away neither turns into pleasure nor brings pain when it comes to nothing.
 
-Status: doubtful  
-Check: 1911 print, printed p. 1044, page image n283 (page image read, the first line also at full size): same words and number as Wikisource apart from one: the print reads दुखदः, Wikisource सर्गः १२० (rev. 119053) दुःखदः. The print reading is stored as the base rule requires; दुःखदः is the usual spelling and keeps the sixth syllable of the even pada long, so the print may have dropped a visarga, but no second print has been read to settle it. Wikisource also shows a stray blank line inside the verse. Meaning compared with Mitra, vol. 3, ch. 120, v. 20; the meaning is the same under either reading.
+Status: witness-checked  
+Check: 1911 print, printed p. 1044, page image n283 (page image read, the first line also at full size): same words and number as Wikisource apart from one: the print reads दुखदः, Wikisource सर्गः १२० (rev. 119053) दुःखदः. The print reading is stored as the base rule requires; दुःखदः is the usual spelling and keeps the sixth syllable of the even pada long, so the print may have dropped a visarga, but no second print has been read to settle it. Wikisource also shows a stray blank line inside the verse. Meaning compared with Mitra, vol. 3, ch. 120, v. 20; the meaning is the same under either reading. Second print, 2026-11-29: the 1896 Bombay print with the Tatparyaprakasha (Gopal Narayan and Co., archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`, leaf n1251), page image read twice independently on 2026-11-29 (this worker, then a fresh-context reader given only the crops): both read नासौसुखायतेनासौनाशकालेनदुःखदः with the visarga (the second reader also notes a stray mark above दु). With Wikisource and the meter, the second print shows that the 1911 print dropped the visarga. Corrected 2026-11-29: दुखदः → दुःखदः (copied from the 1896 page image and Wikisource rev. 119053); the meaning is unchanged. Status raised from doubtful to witness-checked.
 
 ### Sarga 6.1.122
 
