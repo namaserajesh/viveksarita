@@ -538,3 +538,9 @@ test('an abuse phrasing the lexicon misses is read on the device too: a network 
   // Its everyday sense is not abuse.
   assert.notEqual(await harness({ fetchFn: fakeFetch({ fail: true }) }).asker.ask('It hits me how fast the years go'), 'crisis');
 });
+
+test('PR review: with no service behind the page, a crisis phrase gets the help lines without waiting for the data', async () => {
+  const h = harness({ choice: null, here: false });
+  assert.equal(await h.asker.ask('I want to die'), 'crisis');
+  assert.equal(h.loads(), 0, 'no data fetched first');
+});

@@ -26,6 +26,9 @@ SAFETY: none, or any of health, mental, legal, money, separated by commas
 
 ```
 KIND: crisis
+PLACE: the situation or topic that fits what the person is going through, copied exactly from the index
+PLACE: a second place, only if it adds something the first does not
+INTENT: emotional
 SAFETY: crisis, abuse, or both
 ```
 

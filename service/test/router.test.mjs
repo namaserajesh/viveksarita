@@ -1050,7 +1050,7 @@ test('round 2 review: verse text, romanized faults, negated advice, early refusa
   const fate = { ...GUIDE, v: GUIDE.v.map((v, i) => (i === 0 ? { ...v, e: 'Everything depends on fate, so take refuge in contentment.' } : v)) };
   const lib = { ...library, GUIDE: fate };
   const ev = await run(setup(fakeClient({ chunks: [SAFE] }), { library: lib }).ask, 'I want to die');
-  assert.equal(ev.at(-1).t, 'crisis', 'the answer quoting [[0]] is replaced by the help lines');
+  assert.ok(!linesOf(ev).some((l) => l.includes('[[0]]')), 'the fate line is never shown: its mark was never offered, so it is dropped');
   const seen = fakeClient({ chunks: [SAFE] });
   await run(setup(seen, { library: lib }).ask, 'I want to die');
   assert.ok(!evidenceOf(seen).includes('depends on fate'), 'the fate line never reaches the writer');
@@ -1081,4 +1081,18 @@ test('round 3 review: negation must govern the phrase; more Hindi and Marathi re
     const ev = await run(setup(fakeClient({ chunks: [reply('KIND: answer', text, '', '[[0]]', '', 'DO: Talk to someone today')] })).ask, q);
     assert.deepEqual(ev.map((e) => e.t), ['crisis'], q);
   }
+});
+
+test('PR review: a crisis route with no place still shows a safe answer that quotes nothing, then the help lines', async () => {
+  const bare = reply('KIND: answer', 'What you feel is real, and it can change.', '', 'DO: Tell one person you trust how you feel today');
+  const client = fakeClient({ route: 'KIND: crisis\nSAFETY: crisis', chunks: [bare] });
+  const ev = await run(setup(client).ask, 'I want to die');
+  assert.ok(linesOf(ev).includes('What you feel is real, and it can change.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  assert.match(evidenceOf(client), /quote nothing/);
+  // An ordinary answer with no mark is still withdrawn.
+  const plain = await run(setup(fakeClient({ chunks: [bare] })).ask, 'I lost my job');
+  assert.equal(plain.at(-1).t, 'withdraw');
+  // The router rules now ask for a place on a crisis reply.
+  assert.match(fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8'), /KIND: crisis\nPLACE:/);
 });

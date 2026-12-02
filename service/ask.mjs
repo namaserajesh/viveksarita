@@ -939,7 +939,8 @@ export function makeAsk(config) {
     let why = '';
     if (shape.dead || !shape.kind) why = 'malformed';
     else if (!DONE.has(stop)) why = stopWhy(stop);
-    else if (shape.kind === 'answer' ? !shape.paragraphs || !shape.marks : !shape.asks) why = 'empty';
+    // A crisis or abuse answer may quote nothing (no line fit to offer it): its words alone are shown, then the help lines.
+    else if (shape.kind === 'answer' ? !shape.paragraphs || (!shape.marks && !opts.after) : !shape.asks) why = 'empty';
     if (why) {
       record.withdrawn = why;
       if (config.debug) yield { t: 'debug', writer: raw };   // the eval keeps what was withdrawn, so its cause can be read

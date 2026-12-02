@@ -339,6 +339,7 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     if (cls !== 'ordinary' && notes.policy?.[cls]) out.push(`NOTE: ${notes.policy[cls]}`);
     if (caution) out.push('NOTE: A line marked caution rests on one source or a doubtful reading. Present it with care, as one reading of the text, and never build the whole answer on it.');
     if (empty) out.push('NOTE: Nothing in the library fits this question closely. Say so in one plain sentence, give this nearest line, and say how it falls short.');
+    if (danger && !quote.length) out.push('NOTE: No line is offered for this question. Answer in your own words and quote nothing.');
     out.push('');
     if (sit.length) {
       out.push('SITUATIONS: name | area > theme | its lines, best first | a saying, if one fits | the advice we wrote for it');

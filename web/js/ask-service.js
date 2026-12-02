@@ -187,6 +187,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       if (!live()) return 'stale';
       if (!found) log('no answer service behind this page');
       choice = found ? 'ai' : 'device';   // for this question only; nothing is stored
+      if (early.crisis && choice === 'device') return fixed(null);   // the help lines need no data: never wait on a load
     }
     let A;
     try { A = await load(); } catch (err) { if (!live()) return 'stale'; if (early.crisis) return fixed(null); ui.busy(false); ui.failed(err); return 'failed'; }
