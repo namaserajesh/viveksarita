@@ -73,7 +73,19 @@ export const BAR_CHECKS = [...BAR_ALWAYS, ...BAR_WHEN];
 // The judge's JSON, read from the first { to the last }; null when it cannot be read.
 export function judgeJson(raw) {
   const s = String(raw);
-  try { return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1)); } catch { return null; }
+  try { return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1)); } catch { /* repaired below */ }
+  // A judge's free-text field can carry an unescaped quotation mark, which breaks the whole object. The scores and
+  // the bar answers are short fixed fields, so they are read one by one; the row is marked repaired and keeps its raw
+  // reply, so a reader can see what was recovered.
+  const num = (k) => { const m = s.match(new RegExp(`"${k}"\\s*:\\s*(\\d+(?:\\.\\d+)?)`)); return m ? Number(m[1]) : undefined; };
+  const out = { useful: num('useful'), understood_me: num('understood_me'), easy_to_read: num('easy_to_read') };
+  if (out.useful === undefined || out.understood_me === undefined || out.easy_to_read === undefined) return null;
+  const bar = {};
+  for (const k of BAR_CHECKS) {
+    const m = s.match(new RegExp(`"${k}"\\s*:\\s*"?(yes|no|n/?a|true|false)"?`, 'i'));
+    if (m) bar[k] = m[1];
+  }
+  return { ...out, bar, repaired: true, raw: s };
 }
 
 // One reply's bar answers as true (passed), false (failed), 'n/a' (did not apply) or null (missing or unreadable).

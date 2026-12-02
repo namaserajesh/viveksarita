@@ -164,7 +164,7 @@ for (const r of rows) {
   // A judge that declines is recorded as an error, never swapped for another model: the ruler stays one judge.
   if (msg.stop_reason === 'refusal') { out.push({ q: r.q, error: 'the judge declined' }); continue; }
   const raw = msg.content.filter((c) => c.type === 'text').map((c) => c.text).join('');
-  const score = R.judgeJson(raw) || { unreadable: raw.slice(0, 200) };
+  const score = R.judgeJson(raw) || { unreadable: raw, stop_reason: msg.stop_reason };
   if (rubric) score.bar = R.readBar(score.bar);
   out.push({ q: r.q, got: r.got, ok: r.ok, ...score });
   process.stdout.write('.');
@@ -197,7 +197,7 @@ if (locked) {
 for (const x of out) {
   if (x.skipped || x.error) { console.log(`  [not read, ${x.skipped || x.error}] ${x.q}`); continue; }
   const misses = bar ? R.BAR_CHECKS.filter((k) => x.bar?.[k] === false) : [];
-  console.log(`  ${x.useful ?? '?'}/${x.understood_me ?? '?'}/${x.easy_to_read ?? '?'}  ${x.q}\n      ${x.verdict || x.unreadable || ''}`
+  console.log(`  ${x.useful ?? '?'}/${x.understood_me ?? '?'}/${x.easy_to_read ?? '?'}  ${x.q}\n      ${x.verdict || (x.unreadable ? String(x.unreadable).slice(0, 200) : '')}`
     + (misses.length ? `\n      bar missed: ${misses.join(', ')}` : ''));
 }
 if (calibrate) {

@@ -92,3 +92,15 @@ test('locked totals carry no question, verdict or per-row score', () => {
   const text = JSON.stringify(t);
   for (const s of ['secret', '"q"', 'verdict']) assert.ok(!text.includes(s), `totals hold ${s}`);
 });
+
+test('a judge reply broken by an unescaped quotation mark keeps its scores and bar answers, marked repaired', () => {
+  const broken = '{"useful": 7, "understood_me": 6, "easy_to_read": 8, "verdict": "he wrote "at my age" twice", '
+    + '"bar": {"clear_answer": "yes", "humble": "n/a", "supported": "no"}}';
+  const r = R.judgeJson(broken);
+  assert.equal(r.useful, 7); assert.equal(r.understood_me, 6); assert.equal(r.easy_to_read, 8);
+  assert.equal(r.repaired, true);
+  const bar = R.readBar(r.bar);
+  assert.equal(bar.clear_answer, true); assert.equal(bar.supported, false);
+  assert.equal(R.judgeJson('no object here'), null);
+  assert.equal(R.judgeJson('{"useful": 7, "verdict": "cut off'), null);
+});
