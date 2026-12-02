@@ -25,6 +25,8 @@ export const MAX_BODY = 16_000;  // bytes of request body
 export const PRICES = {
   'claude-haiku-5-5': { in: 0.10, out: 0.50, longIn: 0.50, longOut: 2.50, long: 100_000, read: 0.1, write: 1.25 },
   'claude-sonnet-5-5': { in: 2.00, out: 10.00, read: 0.05, write: 1.25 },
+  // The reader panel's judge (tools/eval_panel.mjs --judge); list price per the claude-api skill, cached 2026-11-03.
+  'claude-opus-5-5': { in: 4.00, out: 20.00, read: 0.05, write: 1.25 },
 };
 export const MODELS = { picker: 'claude-haiku-5-5', writer: 'claude-sonnet-5-5', single: 'claude-haiku-5-5', router: 'claude-haiku-5-5' };
 // picker+writer: the measured baseline of 2026-11-21 (a picker reads the whole pack). single: one model reads the
