@@ -85,6 +85,7 @@ if (flag('evidence')) {
   // The size the router mode writer would read, per question. The held-out and locked rows are never read here.
   const L = await import(pathToFileURL(path.join(root, 'service/library.mjs')).href);
   const { limit, sizes } = await evidenceSizes(L, questions);
+  if (!sizes.length) { console.log('no questions to measure: held-out and locked rows are never read here'); process.exit(0); }
   const at = (p) => sizes[Math.min(sizes.length - 1, Math.floor(p * sizes.length))];
   console.log(`router index ${L.INDEX.length.toLocaleString()} characters, router rules ${L.ROUTER.length.toLocaleString()}`);
   console.log(`evidence over ${sizes.length} questions (held-out and locked excluded): median ${at(0.5).toLocaleString()}, `

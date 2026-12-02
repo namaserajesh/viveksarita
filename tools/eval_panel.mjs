@@ -53,7 +53,9 @@ if (calibrate) {
   const mine = JSON.parse(fs.readFileSync(file, 'utf8')).filter((r) => want.has(r.set) && r.expect === 'answer');
   // Only answers led by a quoted line are read; the rest are counted, so an average never hides what it left out.
   for (const r of mine) {
-    const kind = r.text ? R.coverageKind(r.got) : 'error';
+    // The reason comes from what the service returned; missing text is an error only on an otherwise answered row.
+    const got = R.coverageKind(r.got);
+    const kind = got === 'answered' && !r.text ? 'error' : got;
     if (kind !== 'answered') excluded.set(kind, (excluded.get(kind) || 0) + 1);
   }
   rows = mine.filter((r) => r.text && R.coverageKind(r.got) === 'answered');
