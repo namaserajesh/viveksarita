@@ -291,7 +291,9 @@ class Library:
                                  'only (no full stop, quotation mark, apostrophe or question mark)')
             if not text[0].isupper():
                 raise BuildError(f'{where}: a headline opens with a capital')
-            meaning_words = set(re.findall(r'[A-Za-z]+', v['en']))
+            # The two speakers are always named Krishna and Arjuna, even where the meaning calls them by an epithet
+            # (Rajesh Namase, 2026-12-02, design review item 28).
+            meaning_words = set(re.findall(r'[A-Za-z]+', v['en'])) | {'Krishna', 'Arjuna'}
             stray = [w for w in re.findall(r'[A-Za-z]+', text)[1:] if w[0].isupper() and w not in meaning_words]
             if stray:
                 raise BuildError(f'{where}: {stray[0]!r} is capitalized, and the meaning does not write it so (sentence case)')
