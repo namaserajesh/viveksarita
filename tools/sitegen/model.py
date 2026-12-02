@@ -749,6 +749,8 @@ def read_topic_intros(path, nodes, records, guide_lines, held, prose, preview=Fa
         again = next((x for x in _sentences(text) if x in elsewhere), None)
         if again:
             raise BuildError(f'{topic}: the sentence "{again[:60]}" is already on another page; every page is written for its own address')
+        # Each intro's sentences join the guard, so two topic pages never share one (Codex review, PR #85).
+        elsewhere.update(x for x in _sentences(text) if len(x) > 30)
         if shown:
             out[k] = {'status': status, 'verses': verses, 'text': text}
 

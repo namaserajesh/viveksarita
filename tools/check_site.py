@@ -455,6 +455,7 @@ def intro_gates(public, preview):
     other = next(v for v in lib.verses if v.get('guide_ok') and not v.get('flag') and v['status'] in ('witness-checked', 'print-checked')
                  and v['id'] not in tagged)
     copied = next(i['text'] for a in lib.areas for i in a['guide']['ideas'] if i['topic'] == 'k:krodha')
+    real = {ln.split('\t', 1)[0]: ln for ln in open(path, encoding='utf-8') if ln.strip() and not ln.startswith('#')}
     cases = [
         ('a plain row', head + row(), True),
         ('an unknown topic', head + row(topic='nosuch'), 'unknown topic'),
@@ -476,6 +477,8 @@ def intro_gates(public, preview):
         ('Sanskrit typed in', head + row(text=text.replace('a fire', 'a fire (\u0915\u094d\u0930\u094b\u0927)')), 'plain English letters'),
         ('a sentence already on another page', head + row(text=copied.split('. ')[0] + '. ' + text.split('. ', 1)[1]), 'already on another page'),
         ('the error names the file line', head + '# a comment line\n' + row(topic='nosuch'), 'topic-intros.tsv line 3:'),
+        ('one intro\'s words copied into another topic', head + real['ahimsa'] + real['aikya'].rsplit('\t', 1)[0] + '\t'
+         + real['ahimsa'].rsplit('\t', 1)[1], 'already on another page'),
     ]
     with tempfile.TemporaryDirectory() as tmp:
         case = os.path.join(tmp, 'topic-intros.tsv')
