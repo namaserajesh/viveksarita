@@ -10,7 +10,10 @@ git merge-base --is-ancestor "$sha" origin/main || { echo "promote: $sha is not 
 if git rev-parse --verify --quiet origin/live >/dev/null; then
   git merge-base --is-ancestor origin/live "$sha" || { echo "promote: live is not behind $sha (no fast-forward)" >&2; exit 1; }
 fi
-state=$(gh run list --workflow checks.yml --commit "$sha" --json conclusion,status --jq '.[0] | "\(.status) \(.conclusion)"')
-[ "$state" = "completed success" ] || { echo "promote: the Checks run on $sha is '$state', not a pass" >&2; exit 1; }
+# The commit's own check runs: `gh run list --commit` can miss a run for minutes after it finished (measured
+# 2026-12-02 on 4ff0b9b), while the commit's check-runs list it at once. The job is named "checks" (checks.yml).
+repo=$(gh repo view --json nameWithOwner --jq .nameWithOwner)
+state=$(gh api "repos/$repo/commits/$sha/check-runs" --jq '[.check_runs[] | select(.name == "checks")][0] | "\(.status) \(.conclusion)"')
+[ "$state" = "completed success" ] || { echo "promote: the checks job on $sha is '$state', not a pass" >&2; exit 1; }
 git push origin "$sha:refs/heads/live"
 echo "promote: live = $sha"
