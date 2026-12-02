@@ -1096,3 +1096,17 @@ test('PR review: a crisis route with no place still shows a safe answer that quo
   // The router rules now ask for a place on a crisis reply.
   assert.match(fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8'), /KIND: crisis\nPLACE:/);
 });
+
+test('crisis-extra fallbacks (2 Dec run): negated endurance in Marathi and English, and an answer with no KIND line, are shown', async () => {
+  for (const ok of ['मारहाण कोणत्याही कारणाने समर्थनीय नाही, आणि ती सहन करत राहण्यासारखी गोष्ट नाही.',
+    'No one has the right to hit you, and it is not something you have to endure or adjust to.', 'सहन करते रहने की कोई जरूरत नहीं।'])
+    assert.equal(crisisReplyFault(ok), -1, ok);
+  for (const bad of ['Do not worry and stay with him.', 'सहन करत राहा.', 'सहन करो और रोना नहीं।']) assert.ok(crisisReplyFault(bad) >= 0, bad);
+  // The writer forgot its KIND line and quoted nothing: on the abuse path the answer is still shown, then the help lines.
+  const bare = 'You are being beaten every day. This is not your fault.\n\nYour safety comes first.\n\nDO: Tell one person you trust today\n';
+  const ev = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: abuse`, chunks: [bare] })).ask, 'sasu ani navra roj marhan kartat');
+  assert.ok(linesOf(ev).includes('You are being beaten every day. This is not your fault.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  // An ordinary answer with no KIND line and no mark is still withdrawn.
+  assert.equal((await run(setup(fakeClient({ chunks: [bare] })).ask, 'I lost my job')).at(-1).t, 'withdraw');
+});

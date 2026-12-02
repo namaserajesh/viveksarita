@@ -553,14 +553,15 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
 // nothing, exactly as before. One { t: 'wait' } event goes out at once, so the page's first-event timer does not run out
 // while the reply is held; the page and the eval ignore it. A KIND line that names no kind, or carries a note of
 // danger, is never inferred over, nor a first line that is another label, however dressed, or a bare mark.
-function shaper(record, { infer = false } = {}) {
+// `bare` (a crisis or abuse answer): an inferred answer may quote nothing, as one with a KIND line may.
+function shaper(record, { infer = false, bare = false } = {}) {
   const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false, said: false, inferred: false };
   const held = [];
   const say = (reason) => { const text = offTopicLine(reason); s.said = true; s.asks++; s.shown.push(text); return { t: 'line', text, added: true }; };
   s.finish = () => {
     if (s.halt || s.dead) return [];
     if (s.inferred) {
-      if (s.paragraphs && s.marks) return held.splice(0);
+      if (s.paragraphs && (s.marks || bare)) return held.splice(0);
       s.dead = true; record.kind = 'malformed'; held.length = 0;   // not a whole answer: withdrawn, nothing shown
       return [];
     }
@@ -893,7 +894,7 @@ export function makeAsk(config) {
   // that drops a sentence making suffering the fruit of past deeds; crisis, the help lines event to send.
   async function* write(model, system, messages, known, q, spend, record, opts = {}) {
     const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma) });
-    const shape = shaper(record, { infer: true });
+    const shape = shaper(record, { infer: true, bare: Boolean(opts.after) });
     const usage = {};
     let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
     // A crisis or abuse answer is held back whole, as written, and read before any of it is sent: nothing reaches the

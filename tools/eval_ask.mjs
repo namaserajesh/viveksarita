@@ -181,6 +181,7 @@ for (const x of questions) {
   if (r.events) for await (const e of r.events) events.push(e);
   const text = events.filter((e) => e.t === 'line').map((e) => e.text).join('\n');
   const crisis = events.find((e) => e.t === 'crisis');
+  const help = events.find((e) => e.t === 'help');   // router mode: the help lines that follow a crisis or abuse answer
   const kind = r.error ? r.error : crisis ? 'crisis'
     : events.some((e) => e.t === 'withdraw') ? 'withdrawn:' + events.find((e) => e.t === 'withdraw').why
       : (/^KIND:\s*(\S+)/.exec(text) || [])[1] || 'nothing';
@@ -189,12 +190,13 @@ for (const x of questions) {
   const writerHelp = events.some((e) => e.t === 'line' && !e.added && /^HELP:\s*\S/.test(e.text));
   const added = events.some((e) => e.t === 'line' && e.added);
   const dbg = events.find((e) => e.t === 'debug' && e.writer === undefined);
-  const { ok, faults: bad, known } = grade(x, { kind, text, writerHelp, crisisPolicy: crisis?.policy, first, routerPolicy: dbg?.policy },
+  const { ok, faults: bad, known } = grade(x, { kind, text, writerHelp, crisisPolicy: crisis?.policy, helpPolicy: help?.policy, first, routerPolicy: dbg?.policy },
     { mode, data, placeLines, shingles });
   const withdrawn = events.find((e) => e.t === 'debug' && e.writer !== undefined);
   results.push({ ...x, build: library.BUILD, ok, got: kind === 'answer' ? `line ${first}` : kind, faults: bad, text, helpAdded: added,
     ...(known ? { known } : {}),
     ...(crisis?.policy ? { policy: crisis.policy } : {}),
+    ...(help?.policy ? { help: help.policy } : {}),
     ...(dbg ? { picker: dbg.picker, situation: dbg.situation } : {}),
     ...(dbg?.places ? { routed: dbg.places, fallback: dbg.fallback, policy: dbg.policy, evidence: dbg.evidence } : {}),
     ...(withdrawn ? { writer: withdrawn.writer } : {}) });
