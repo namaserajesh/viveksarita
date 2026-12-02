@@ -99,6 +99,11 @@ const DEVA_LONG = 7;   // tools/sitegen/indexes.py DEVA_LONG
 const OTHER_INDIC = /[\u0980-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF\u0951-\u0954]/;
 const VERSE_END = /\u0965|\u0964\s*\u0964|\u0964\s*[\u0966-\u096F0-9]/;
 const DEVA_NUMBER = /[\u0966-\u096F]+\s*[.:/]\s*[\u0966-\u096F]+/;
+// A clock time in Hindi or Marathi ("९:३० बजे", "4:15 वाजता", "रात 9:30"): taken out before the number checks, as CLOCK
+// is for English (Codex review, PR #86).
+const DIGIT = '[0-9\u0966-\u096F]';
+const DEVA_CLOCK = new RegExp(`(?:(?:रात|सुबह|सुबे|शाम|दोपहर|सकाळी|सकाळ|संध्याकाळी|दुपारी|रात्री)\\s*)?${DIGIT}{1,2}\\s*[:.]\\s*${DIGIT}{2}\\s*(?:बजे|बजकर|वाजता|वाजले|वाजे)`
+  + `|(?:रात|सुबह|शाम|दोपहर|सकाळी|संध्याकाळी|दुपारी|रात्री)\\s*${DIGIT}{1,2}\\s*[:.]\\s*${DIGIT}{2}`, 'g');
 const DIACRITIC = /[āīūṛṝḷḹṅñṭḍṇśṣṃṁḥĀĪŪṚṜḶḸṄÑṬḌṆŚṢṂṀḤ]/;   // Sanskrit in Roman letters with its marks
 const MARK_BELOW = /[\u0304\u0310\u0323\u0325\u0331]/;      // the same marks written apart: macron, candrabindu, dot, ring and line below
 const THREE_PART = /\b\d{1,3}(?:\.\d{1,3}){2,3}\b/g;      // "11.23.30", and four parts for Yoga Vasistha book 6 ("6.1.39.44"); a date with a four-digit year is not one
@@ -343,7 +348,8 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
   function fault(prose) {
     if (indic && DEVA.test(prose)) {
       if (OTHER_INDIC.test(prose) || VERSE_END.test(prose) || screen.verseLike(prose)) return 'script';
-      if (DEVA_NUMBER.test(prose) || BARE_NUMBER.test(prose.replace(CLOCK, ' '))) return 'reference';
+      const plain = prose.replace(DEVA_CLOCK, ' ').replace(CLOCK, ' ');
+      if (DEVA_NUMBER.test(plain) || BARE_NUMBER.test(plain)) return 'reference';
     } else if (INDIC.test(prose)) return 'script';
     if (META.test(prose)) return 'meta';
     if (DIACRITIC.test(prose.normalize('NFC')) || MARK_BELOW.test(prose.normalize('NFD'))) return 'diacritics';

@@ -67,6 +67,15 @@ test('verse marks, other Indic scripts, Vedic accents and verse numbers are drop
   assert.ok(why(`${MARATHI} 2.47`).includes('reference'), 'Roman verse number in a Devanagari line');
 });
 
+test('a clock time in Hindi or Marathi passes; a bare verse number does not', { skip }, async () => {
+  const { screen } = await setup();
+  for (const line of ['आज रात ९:३० बजे सोने की कोशिश करें।', 'आज 4:15 बजे टहलने जाएँ।', 'सकाळी ६:३० वाजता थोडे चालून या.']) {
+    const q = /बजे/.test(line) ? HINDI_Q : MARATHI_Q;
+    assert.deepEqual(run(screen, line, q).shown, [line], line);
+  }
+  assert.ok(run(screen, `${MARATHI} २.४७`, MARATHI_Q).dropped.includes('reference'));
+});
+
 test('a long quotation in Devanagari is dropped; a short one stays', { skip }, async () => {
   const { screen } = await setup();
   const long = `“${'आज एक छोटी गोष्ट करून पहा आणि उद्या पुन्हा करा'}”`;
