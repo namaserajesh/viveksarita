@@ -21,7 +21,11 @@ export function stem(w) {
   return w.length > 3 ? w.replace(/e$/, '') : w;
 }
 
-export const cleanText = (t) => ' ' + t.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' -]+/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+// Devanagari letters stay, so a question in Hindi or Marathi can meet the crisis cues on
+// the device; the danda and double danda are word breaks. One spelling is kept for the forms a keyboard varies: the
+// nukta is dropped (ख़ reads as ख), chandrabindu reads as anusvara, and zero-width joiners go.
+const deva = (t) => t.normalize('NFD').replace(/\u093C/g, '').replace(/\u0901/g, '\u0902').replace(/[\u200C\u200D]/g, '').normalize('NFC');
+export const cleanText = (t) => ' ' + deva(t.toLowerCase()).replace(/[’‘]/g, "'").replace(/[^a-z0-9\u0900-\u0963\u0966-\u097F' -]+/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
 
 // True when two words differ by one letter changed, added, dropped, or two neighbors swapped.
 export function oneSlip(a, b) {
