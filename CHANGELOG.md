@@ -23,6 +23,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   has not released a folder and nowhere it has, and no page carries an executable inline script.
 
 ### Changed
+- `.python-version` pins `3.13.3`, the version the Cloudflare Pages v3 build image ships. `3.13` made the image
+  build 3.13.12 from source on every deploy, adding minutes to each one.
 - The site is named Vivek Sarita everywhere a reader sees it: header, titles, footer, About pages, manifest, the share
   card and the picture a line is shared as (Rajesh Namase, 2026-12-02). The repository keeps its name for now.
 - The theme script that runs before the first paint is a file (`web/js/boot.js`), not inline, so the policy can
