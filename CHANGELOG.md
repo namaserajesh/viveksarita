@@ -10,7 +10,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   never reach the model in picker+writer, by naming the mode.
 
 ### Added
-- "See the print" on the reader: a verse whose Check line names a print on the Internet Archive and the leaf it was
+- "See the printed page (Internet Archive)" on the reader: a verse whose Check line names a print on the Internet Archive and the leaf it was
   read from links to that leaf (`archive.org/details/<item>/page/n<leaf>`), so a reader can compare our text with the
   page (Rajesh Namase, 2026-12-02). 608 verses in 14 texts. The link is worked out at build time by
   `tools/sitegen/prints.py` and stored as `print_url` in `docs/chapters.json`, only when the item and the leaf belong to

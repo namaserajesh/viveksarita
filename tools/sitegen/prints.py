@@ -1,4 +1,4 @@
-"""The print a verse's Check line names, as a link to that leaf on the Internet Archive ("See the print").
+"""The print a verse's Check line names, as a link to that leaf on the Internet Archive ("See the printed page").
 
 A Check line says which print a verse was compared against, often with the scan leaf: "Dev print, printed
 p. 415 (leaf n526)", "base Kale 1917, printed p. 7 (archive.org leaf n42)", "archive.org `wg1064` ...".
