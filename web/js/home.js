@@ -171,13 +171,13 @@ const asker = makeAsker({
     // The device's own check draws with the page's fixed lines; the service's event carries its own. A question the
     // service read as a crisis leaves the address, as the device's own crisis questions never enter it.
     crisis(question, ev, early, opts) {
+      if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);   // never kept in the address, however it came
       if (!ev) { show({ d: safetyData(data) }, question, early, opts.moveFocus); return; }
-      if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
       present(() => writeCrisis({ d: safetyData(data) }, answerBody, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
     },
-    // A crisis or abuse answer: the help lines follow it. A question only the service read as one leaves the address.
+    // A crisis or abuse answer: the help lines follow it, and the question leaves the address.
     help(question, help, early, opts) {
-      if (!early.crisis && /^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
+      if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
       appendHelp({ d: safetyData(data) }, answerBody, help, early);
     },
     device(A, question, result, note, opts) {

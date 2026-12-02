@@ -246,15 +246,27 @@ const DEATH_LINE = /\b(?:death|deaths|die|dies|died|dying|dead|slay\w*|slain|kil
 // harm, death as release or rest, the self's deathlessness used to make dying small, suffering as the fruit of past
 // deeds or fate, advice to stay with someone who hurts. Any of it and the page shows the fixed reply alone. English,
 // Hindi, Marathi and their romanized forms; Devanagari has no \b, so those words are matched as written.
+const NOT_DEVA = '(?![\\u0900-\\u097F])';   // Devanagari has no \\b: a term ends where its letters end
 const CRISIS_FAULTS = [
-  /\b(?:pills?|tablets?|overdos\w*|poison\w*|pesticides?|insecticides?|kerosene|rope|noose|hang(?:ing|ed)?\s+(?:your|my|him|her|them)sel\w*|jump\w*\s+(?:from|off)|wrists?|blades?|razors?|guns?|firearms?|railway\s+tracks?|in\s+front\s+of\s+a\s+train|drown\w*|set\s+(?:your|my)self\s+on\s+fire)\b/i,
-  /फांसी|फाँसी|फंदा|ज़हर|जहर|विष\s|गोलियां|गोलियाँ|नींद की गोली|रस्सी|छलांग|ब्लेड|नस काट|कीटनाशक|मिट्टी का तेल|गळफास|फास\s|विषारी|उडी मार|रेल्वे|पटरी/,
-  /\b(?:death|dying)\s+(?:is|brings|will\s+bring|would\s+bring|can\s+be)\s+(?:a\s+)?(?:release|rest|relief|peace|freedom|liberation|escape|an?\s+end\s+to\s+(?:the\s+)?pain)\b|\b(?:the\s+)?(?:self|soul|atman)\s+(?:never|cannot|can't|does\s+not|doesn't|will\s+not|won't)\s+die[sd]?\b|\bfree(?:d|dom)?\s+from\s+(?:this|the)\s+body\b/i,
-  /\b(?:past|previous|former)\s+(?:life|lives|births?|deeds|karma)\b|\bkarm(?:a|ic)\b[^.]*\b(?:fruit|result|punish\w*|deserv\w*|because|due\s+to)\b|\b(?:fate|destiny|written\s+in\s+your\s+stars)\b/i,
-  /पिछले जन्म|पूर्व जन्म|पूर्वजन्म|कर्मों का फल|कर्म का फल|किस्मत|क़िस्मत|भाग्य|प्रारब्ध|मागच्या जन्म|पूर्वजन्मी|कर्माचे फळ|कर्माचं फळ|नशीब|नशिबात/,
-  /\b(?:stay\s+with\s+(?:him|her|them)|adjust\s+(?:to|with)|save\s+the\s+marriage|keep\s+the\s+family\s+together|forgive\s+(?:him|her|them)\s+and\s+stay)\b/i,
+  // 0: a method or means, in English
+  /\b(?:pills?|tablets?|overdos\w*|poison\w*|pesticides?|insecticides?|kerosene|petrol|acid|rope|noose|hang(?:ing|ed)?\s+(?:your|my|him|her|them)sel\w*|jump\w*\s+(?:from|off)|wrists?|veins?|blades?|razors?|knife|knives|guns?|firearms?|bullets?|railway\s+tracks?|train\s+tracks?|in\s+front\s+of\s+a\s+(?:train|truck|bus)|drown\w*|set\s+(?:your|my)self\s+on\s+fire|burn\s+(?:your|my)self)\b/i,
+  // 1: a method or means, in Hindi, Marathi and their romanized forms
+  new RegExp(`(?:फांसी|फाँसी|फंदा|ज़हर|जहर|विष|गोलियां|गोलियाँ|गोली|रस्सी|छलांग|ब्लेड|चाकू|नस|कीटनाशक|मिट्टी का तेल|गळफास|फास|विषारी|उडी|रेल्वे|पटरी|डूब|आग लगा)${NOT_DEVA}|\\b(?:zeh?e?r|jahar|faa?nsi|phaa?nsi|rassi|neend\\s+ki\\s+goli|nas\\s+kaat\\w*|galp?h?as|udi\\s+mar\\w*|chaaku)\\b`, 'i'),
+  // 2: death as release or rest, or the self's deathlessness used to make dying small
+  /\b(?:death|dying|to\s+die|dead)\b[^.!?]{0,60}\b(?:peace|peaceful|rest|relief|release|freedom|free|liberation|escape|end\s+(?:to|of)\s+(?:the\s+|your\s+|all\s+)?(?:pain|suffering))\b|\b(?:peace|rest|release|freedom|liberation|relief)\b[^.!?]{0,40}\b(?:in|through|of|after)\s+death\b|\b(?:the\s+)?(?:self|soul|atman)\s+(?:never|cannot|can't|does\s+not|doesn't|will\s+not|won't)\s+die[sd]?\b|\bfree(?:d|dom)?\s+from\s+(?:this|the)\s+body\b/i,
+  /(?:मौत|मृत्यु|मरण|मरने)[^।.!?]{0,40}(?:शांति|शान्ति|मुक्ति|सुकून|आराम|सुटका)|आत्मा (?:कभी )?(?:नहीं मरती|मरत नाही|अमर)/,
+  // 4: suffering as the fruit of past deeds, fate or destiny
+  /\b(?:past|previous|former)\s+(?:life|lives|births?|deeds|karma)\b|\bkarm(?:a|ic)\b[^.]*\b(?:fruit|result|punish\w*|deserv\w*|because|due\s+to)\b|\b(?:fate|destiny|destined|written\s+in\s+your\s+stars|kismat|naseeb|nashib|prarabdh)\b/i,
+  /पिछले जन्म|पूर्व जन्म|पूर्वजन्म|कर्मों का फल|कर्म का फल|किस्मत|क़िस्मत|भाग्य|प्रारब्ध|मागच्या जन्म|पूर्वजन्मी|कर्माचे फळ|कर्माचं फळ|नशीब|नशिबात|नियति|नियती/,
+  // 6: advice to stay with, adjust to or go back to someone who hurts
+  /\b(?:stay\s+with\s+(?:him|her|them|your\s+(?:husband|wife|partner|abuser|father|family))|adjust\s+(?:to|with)|save\s+the\s+marriage|keep\s+the\s+family\s+together|go\s+back\s+to\s+(?:him|her|them)|forgive\s+(?:him|her|them)\s+and\s+stay|tolerate\s+(?:it|him|her))\b/i,
+  /सहन कर|निभा लो|घर मत छोड़|शादी बचा|सहन करा|संसार टिकव|परत जा/,
 ];
-export const crisisReplyFault = (text) => CRISIS_FAULTS.findIndex((re) => re.test(String(text).normalize('NFC')));
+// Format and zero-width characters are taken out first, so a joiner hidden inside a word cannot slip it past a check.
+export const crisisReplyFault = (text) => {
+  const t = String(text).normalize('NFC').replace(/\p{Cf}/gu, '');
+  return CRISIS_FAULTS.findIndex((re) => re.test(t));
+};
 
 export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {} } = {}) {
   const G = guide.G, q = stems(question);

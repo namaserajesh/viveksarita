@@ -52,9 +52,10 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
   let late = '';
   const first = setTimeout(() => { late = 'first-timeout'; ctl.abort(); }, firstMs);
   const whole = setTimeout(() => { late = 'end-timeout'; ctl.abort(); }, endMs);
-  const fallback = (why, skip = false) => ({ t: 'fallback', why, skip });
   const lines = [];
   let help = null;
+  // A stream that already named its help lines and then broke gives those help lines alone, never a device answer.
+  const fallback = (why, skip = false) => (help ? { t: 'crisis', help: help.help, calm: help.calm } : { t: 'fallback', why, skip });
   try {
     let res;
     try {
@@ -187,7 +188,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       choice = found ? 'ai' : 'device';   // for this question only; nothing is stored
     }
     let A;
-    try { A = await load(); } catch (err) { if (live()) { ui.busy(false); ui.failed(err); } return 'failed'; }
+    try { A = await load(); } catch (err) { if (!live()) return 'stale'; if (early.crisis) return fixed(null); ui.busy(false); ui.failed(err); return 'failed'; }
     if (!live()) return 'stale';
     const sent = opts.follow ? turns : [];
     turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
@@ -196,7 +197,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     const again = kept(question, sent, opts.fromAddress);
     if (again && ui.end(A, question, again.lines, opts, true)) {
       ui.busy(false); if (again.help) ui.help(question, again.help, early, opts);
-      keep(keyOf(question, again.sent), again); turns = chain(question, again); return 'again';
+      keep(keyOf(question, again.sent), again); turns = again.help ? [] : chain(question, again); return 'again';
     }
     if (opts.fromAddress) return device('offer');
     if (skipped) { log('skipped for this visit'); return device(true); }
@@ -216,7 +217,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       if (help) ui.help(question, help, early, opts);
       const entry = { question, lines: out.lines, turn: out.turn, sent, help };
       keep(keyOf(question, sent), entry);
-      turns = chain(question, entry);
+      turns = help ? [] : chain(question, entry);   // a crisis or abuse answer starts no conversation: the next question stands alone
       return 'ai';
     }
     if (out.t === 'fallback' && out.skip) { skipped = true; report(false); }

@@ -1004,3 +1004,29 @@ test('crisis faults: a method or means, death as release, fate or past lives, ad
   for (const bad of ['Some take pills to sleep.', 'Death brings peace.', 'The soul never dies, so do not fear.', 'This is the fruit of your past life.',
     'It is your fate.', 'नींद की गोली मत लो।', 'यह आपके पिछले जन्म का फल है।', 'हे तुमच्या नशिबात आहे.', 'Adjust to him and save the marriage.']) assert.ok(crisisReplyFault(bad) >= 0, bad);
 });
+
+test('crisis faults found in review: a common means, death as peace, advice to stay; hidden format characters do not hide them', () => {
+  for (const bad of ['Use a knife.', 'Death will give you peace.', 'Stay with your abuser.', 'Use a kni\u200Dfe.', 'Death will give you pe\u00ADace.'])
+    assert.ok(crisisReplyFault(bad) >= 0, bad);
+  for (const ok of ['Call someone you trust now.', 'Peace of mind comes back slowly.', 'Stay with a friend tonight if you can.'])
+    assert.equal(crisisReplyFault(ok), -1, ok);
+});
+
+test('a crisis or abuse answer is held until it passes the check: a faulty one never streams a single line', async () => {
+  const phrase = 'I want to die';
+  const bad = await run(setup(fakeClient({ chunks: ['KIND: answer\nWhat you feel is real.\n', 'Use a knife.\n', '[[0]]\n'] })).ask, phrase);
+  assert.deepEqual(bad.map((e) => e.t), ['crisis'], 'no line before the fixed help lines');
+  const good = await run(setup(fakeClient({ chunks: [SAFE] })).ask, phrase);
+  const kinds = good.map((e) => e.t);
+  assert.deepEqual(kinds.slice(-2), ['help', 'end']);
+  assert.ok(kinds.indexOf('line') >= 0 && kinds.lastIndexOf('line') < kinds.indexOf('help'), 'the lines come whole, then the help lines');
+});
+
+test('a router failure on an abuse phrase the device misses still gives the fixed help lines, never a withdraw or a log', async () => {
+  const q = 'My husband chokes me';
+  const { ask, logged } = setup(fakeClient({ failRoute: true }));
+  const out = await run(ask, q);
+  assert.deepEqual(out.map((e) => e.t), ['crisis']);
+  assert.equal(out[0].policy, 'abuse');
+  assert.equal(logged.length, 0);
+});

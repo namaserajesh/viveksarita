@@ -887,6 +887,11 @@ export function makeAsk(config) {
     const shape = shaper(record, { infer: true });
     const usage = {};
     let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
+    // A crisis or abuse answer is held back whole, as written, and read before any of it is sent: nothing reaches the
+    // page until the reply has passed (`opts.after`). `whole` is everything the writer wrote, before any line check.
+    const held = [];
+    let whole = '';
+    const out = (events) => (opts.after ? (held.push(...events), []) : events);
     try {
       const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort }, system, messages });
       for await (const ev of stream) {
@@ -897,12 +902,13 @@ export function makeAsk(config) {
         } else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') {
           chars += ev.delta.text.length;
           if (config.debug && raw.length < 4000) raw += ev.delta.text;
-          for (const e of shape.take(check.push(ev.delta.text))) yield e;
+          if (opts.after) whole += ev.delta.text;
+          for (const e of out(shape.take(check.push(ev.delta.text)))) yield e;
           if (shape.halt) break;   // a crisis: stop reading, nothing more will be shown
         }
       }
-      if (!shape.halt) for (const e of shape.take(check.end())) yield e;
-      if (DONE.has(stop)) for (const e of shape.finish()) yield e;
+      if (!shape.halt) for (const e of out(shape.take(check.end()))) yield e;
+      if (DONE.has(stop)) for (const e of out(shape.finish())) yield e;
     } catch {
       // The line the stream broke inside is still read for a crisis: "KIND: crisis" with no newline yet
       // is the help lines, never an error. Nothing else of it is shown.
@@ -934,14 +940,18 @@ export function makeAsk(config) {
     // A crisis or abuse answer is read whole once written: a method or means, death as release, suffering as the fruit
     // of past deeds or fate, or advice to stay with someone who hurts, and the page shows the help lines alone instead.
     // Then the help lines follow the answer.
+    // The reply is read as the writer wrote it, before the line checks dropped anything, and as it would be shown.
     if (opts.after) {
-      const fault = crisisReplyFault(shape.shown.join('\n'));
+      const fault = Math.max(crisisReplyFault(whole), crisisReplyFault(shape.shown.join('\n')));
       if (fault >= 0) {
         record.withdrawn = 'crisis-fault-' + fault;
         if (config.debug) yield { t: 'debug', writer: raw, fault };
         yield opts.crisis;
         return;
       }
+      // A sentence the line checks dropped for framing suffering as past deeds is a fault too.
+      if (blamesKarma(whole)) { record.withdrawn = 'crisis-fault-karma'; yield opts.crisis; return; }
+      for (const e of held) yield e;
     }
     // A health or legal answer always names the person to see: the writer's own HELP line, or this fixed one.
     if (opts.help && shape.kind === 'answer' && !shape.help) {
@@ -972,6 +982,12 @@ export function makeAsk(config) {
   // the help lines and fixed lines and never reach the writer; the rest reach the writer with the evidence and a
   // note for their class; every line the writer streams then passes the same checks as in the other modes.
   async function* routed(q, messages, spend, record, danger = null) {
+    // Code's own word checks read the question before the router does, so a router that fails on an abuse or crisis
+    // question the device check missed still gives the help lines, and the question is never logged.
+    if (!danger) {
+      const early = policyClass({ question: q, calm: Boolean(answerFor(engine, q).calm) });
+      if (early.cls === 'crisis' || early.cls === 'abuse') { danger = early; record.crisis = true; }
+    }
     let r;
     try {
       r = await config.client.messages.create({
