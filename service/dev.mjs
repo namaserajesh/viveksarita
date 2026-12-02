@@ -41,7 +41,7 @@ const names = fs.existsSync(namesFile)
 let spent = 0;
 const log = [];
 const ask = makeAsk({
-  library, client, names, mode: process.env.ASK_MODE || 'picker+writer',
+  library, client, names, mode: process.env.ASK_MODE || 'router',
   turnKey: randomBytes(32).toString('hex'),   // a fresh key each start: earlier turns do not outlive the process
   budget: { spent: async () => spent, add: async (usd) => { spent += usd; } },
   log: { put: async (entry) => { log.push(entry); } },

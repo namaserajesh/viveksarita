@@ -6,7 +6,7 @@
 //   ANTHROPIC_API_KEY  secret: the API key (its workspace carries the Console spend limit, the hard stop)
 //   TURN_KEY           secret: signs earlier turns, so a follow-up cannot carry words the guide never said
 //   VOICE_NAMES        secret: names no line of an answer may carry, one a line
-//   ASK_MODE           'picker+writer' (default), 'single' or 'router'
+//   ASK_MODE           'router' (default, the measured mode since 2026-11-21), 'picker+writer' or 'single'
 //   ASK_OFF            '1' switches the service off: every question is answered on the device
 //   ASK_KV             KV namespace: the month's spend and the thirty-day question log
 // Rate limits are Cloudflare's own rule on this path, so no address is ever stored here.
@@ -23,7 +23,7 @@ function build(env) {
   return makeAsk({
     library,
     client: env.ASK_OFF === '1' || !env.ANTHROPIC_API_KEY ? null : makeClient(env.ANTHROPIC_API_KEY),
-    mode: env.ASK_MODE || 'picker+writer',
+    mode: env.ASK_MODE || 'router',
     names: String(env.VOICE_NAMES || '').split('\n').map((n) => n.trim()).filter(Boolean),
     turnKey: env.TURN_KEY,
     // Not atomic: two answers at once can both read the same total, and KV takes about one write a second
