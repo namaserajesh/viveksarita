@@ -43,6 +43,11 @@ AREAS_COLUMNS = ['kind', 'id', 'area', 'name', 'blurb', 'topics']
 # no speaker: the lines quoted beside them carry the names.
 NAMED = re.compile(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)')
 
+# The texts the library holds whole, every verse of the work as its README describes it: only against one of these
+# can a check say a claim is "Not in the text" (docs/myth-checks.tsv). The Ramayana and Krishna Niti are selections,
+# and Vidura Niti is whole only as Vidura Niti, never as the Mahabharata it sits in.
+WHOLE_TEXTS = frozenset({'Gita', 'Uddhava', 'Vidura', 'Chanakya'})
+
 
 def slug(text):
     """A URL segment from a label. Never shortened: two long labels must not collide."""
@@ -115,6 +120,7 @@ class Library:
         self._load_explain()
         self._load_next()
         self._load_glossary()
+        self._load_myth_checks()
         self._count_topics()
         self._curate()
 
@@ -354,6 +360,58 @@ class Library:
                 if named:
                     raise BuildError(f'{where}: the "{label}" step names {named.group(0)}; it names no text and no speaker')
             node['next'] = parts
+
+    # ------------------------------------------------------------ common claims, checked
+
+    MYTH_COLUMNS = ['id', 'claim', 'verdict', 'text', 'check', 'verses', 'status']
+    MYTH_VERDICTS = ('Not in the text', 'In the text, but different', 'In the text')
+
+    def _load_myth_checks(self):
+        """docs/myth-checks.tsv: popular claims about a text the library holds, each with a short check in our own
+        words and the verses it cites (the home page's "Common claims, checked"). Every row is checked in every
+        build, draft or approved, so a bad draft fails the public build too; pages_home shows the approved ones, or
+        all of them in a preview build. An absence can only be shown from a whole text (WHOLE_TEXTS)."""
+        path = os.path.join(self.root, 'docs', 'myth-checks.tsv')
+        self.myth_checks = []
+        seen = set()
+        for line, cells in tsv_rows(path, self.MYTH_COLUMNS):
+            row = dict(zip(self.MYTH_COLUMNS, (c.strip() for c in cells)))
+            where = f'myth-checks.tsv line {line} ({row["id"] or "no id"})'
+            if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', row['id']):
+                raise BuildError(f'{where}: the id is lower-case words joined by hyphens')
+            if row['id'] in seen:
+                raise BuildError(f'{where}: listed twice')
+            seen.add(row['id'])
+            if row['verdict'] not in self.MYTH_VERDICTS:
+                raise BuildError(f'{where}: the verdict is one of: {"; ".join(self.MYTH_VERDICTS)}')
+            if row['status'] not in ('draft', 'approved'):
+                raise BuildError(f'{where}: the status is draft or approved')
+            if row['text'] not in self.all_texts:
+                raise BuildError(f'{where}: unknown text {row["text"]!r}')
+            if row['verdict'] == 'Not in the text' and row['text'] not in WHOLE_TEXTS:
+                raise BuildError(f'{where}: the library holds only a selection of {row["text"]}, so a check cannot say a claim is not in it')
+            if not 20 <= len(row['claim']) <= 160:
+                raise BuildError(f'{where}: a claim is 20 to 160 characters, as people say it')
+            sentences = re.split(r'(?<=[.?])\s+(?=[A-Z0-9])', row['check'])
+            if not 2 <= len(sentences) <= 4 or not 120 <= len(row['check']) <= 640 or not row['check'].endswith(('.', '?')):
+                raise BuildError(f'{where}: a check is two to four full sentences (120 to 640 characters)')
+            for label in ('claim', 'check'):
+                problem = plain_problem(row[label])
+                if problem:
+                    raise BuildError(f'{where}: the {label}: {problem}')
+            refs = [r.strip() for r in row['verses'].split(';') if r.strip()]
+            if not refs or len(set(refs)) != len(refs):
+                raise BuildError(f'{where}: cite at least one verse, each once, joined by "; "')
+            for ref in refs:
+                v = self.nodes.get('v:' + ref)
+                if v is None or v['type'] != 'verse':
+                    raise BuildError(f'{where}: cites {ref}, which is not a verse of the library')
+                if v['text'] != row['text']:
+                    raise BuildError(f'{where}: cites {ref}, which is not a verse of {row["text"]}, the text the claim is checked against')
+                if not v.get('guide_ok') or v.get('flag'):
+                    raise BuildError(f'{where}: cites {ref}, which is not fit for guidance or carries a caution label')
+            row['verses'] = ['v:' + r for r in refs]
+            self.myth_checks.append(row)
 
     # ------------------------------------------------------------ topics
 
