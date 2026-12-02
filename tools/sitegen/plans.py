@@ -147,8 +147,7 @@ def index(site):
     lib = site.lib
     depth = SECTION.count('/')
     cover = C.cover(site, depth, [('scriptures/', 'Scriptures'), (SECTION, NAME)], NAME,
-                    'A whole text, a day at a time. Each plan divides a text into short daily readings; this browser keeps your place '
-                    'and ticks off each day you read. No account, and nothing is sent anywhere.')
+                    'A whole text, a day at a time. Each plan divides a text into short daily readings. No account, and nothing is sent anywhere.')
     tiles = []
     for plan in SHOWN:
         total, low, high = counts(lib, plan)
@@ -157,14 +156,15 @@ def index(site):
                             counts=[f'<b>{len(plan["days"])}</b> days', f'{total:,} verses', each,
                                     f'<span class="plan-progress" data-plan-progress="{E(plan["id"])}" data-days="{len(plan["days"])}" hidden></span>']))
     listed = C.band('All plans', f'<ul class="tiles">{"".join(tiles)}</ul>', ident='all-plans',
-                    note='Read at your own pace: a day is one sitting, whenever you have it. Your progress stays in this browser, on this device only.')
+                    note='Read at your own pace: a day is one sitting, whenever you have it. '
+                         '<span data-plan-js hidden>Start a plan and this browser keeps your place and checks off each day you read, on this device only.</span>')
     nxt = C.where_next(site, depth, [('scriptures/', 'Scriptures', 'Every text on the shelf, to read in any order'),
                                      ('life/', 'Life areas', 'Every situation, with its advice and verses'),
                                      ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=SECTION, title=['Reading plans: a whole text, a day at a time', NAME],
-                description='Read the Bhagavad Gita and other whole texts a day at a time. Your browser keeps your place and ticks off each day; '
+                description='Read the Bhagavad Gita and other whole texts a day at a time. Your browser keeps your place and checks off each day; '
                             'nothing is sent anywhere.' if 'Gita' in texts.shown() else
-                            'Read a whole text a day at a time. Your browser keeps your place and ticks off each day; nothing is sent anywhere.',
+                            'Read a whole text a day at a time. Your browser keeps your place and checks off each day; nothing is sent anywhere.',
                 body=cover + listed + nxt, styles=('cover', 'plans'), scripts=('plans',), section='scriptures/')
 
 
@@ -182,7 +182,8 @@ def plan_page(site, pid):
     tools = (f'<div class="plan-tools" id="plan-tools" data-plan="{E(pid)}" data-days="{n}" data-name="{E(t['short'])} plan" data-path="{E(here)}" hidden>'
              '<p class="plan-status" id="plan-status">This browser keeps your place in the plan.</p>'
              '<p class="plan-actions"><button class="btn" type="button" id="plan-start">Start this plan</button>'
-             '<a class="btn" id="plan-continue" hidden>Continue</a></p></div>')
+             '<a class="btn" id="plan-continue" hidden>Continue</a>'
+             f'<a class="btn" id="plan-other" href="{E(site.href(depth, SECTION))}" hidden>Choose another plan</a></p></div>')
     cover = C.cover(site, depth, [('scriptures/', 'Scriptures'), (SECTION, NAME), (here, heading)], E(heading),
                     f'{E(plan["description"])} {n} days, {total:,} verses, {each}.', extra=tools)
     rows = []
@@ -193,14 +194,14 @@ def plan_page(site, pid):
             f'<li class="plan-day" data-day="{d["n"]}"><span class="plan-day-num">Day {d["n"]}</span>'
             f'<span class="plan-day-what">{site.link(depth, urls.verse(v), E(label(lib, d)), extra=f' data-plan-day="{d["n"]}" data-chapter="{E(ch)}" data-last="{E(urls.anchor(last_verse(lib, d)))}"')}'
             f'<span class="plan-day-count">{C.count(size(lib, d), "verse")}</span></span>'
-            f'<label class="plan-check" hidden><input type="checkbox" data-day="{d["n"]}"> <span>Read<span class="vh">: day {d["n"]}</span></span></label></li>')
+            f'<label class="plan-check" hidden><input type="checkbox" autocomplete="off" data-day="{d["n"]}"> <span>Read<span class="vh">: day {d["n"]}</span></span></label></li>')
     reset = ('<p class="plan-reset" id="plan-reset" hidden><button class="btn btn-quiet" type="button" id="plan-reset-ask">Start over</button>'
              '<span id="plan-reset-sure" hidden> Clear every day you marked in this plan? '
              '<button class="btn btn-quiet" type="button" id="plan-reset-yes">Yes, start over</button> '
              '<button class="btn btn-quiet" type="button" id="plan-reset-no">No, keep my place</button></span></p>')
     listed = C.band('The days', f'<ol class="plan-days" id="plan-days">{"".join(rows)}</ol>{reset}', ident='days',
-                    note='Each day opens its chapter at the first verse of the reading. Mark a day once you have read it; '
-                         'your place stays in this browser, on this device only.')
+                    note='Each day opens its chapter at the first verse of the reading. '
+                         '<span data-plan-js hidden>Mark a day once you have read it.</span>')
     nxt = C.where_next(site, depth, [(urls.TEXT_HOME[plan['text']] + '/', name, f'All its {t["unit"]}, and how it was checked'),
                                      (SECTION, NAME, 'The other texts you can read a day at a time'),
                                      ('', 'Ask', 'Say what weighs on you in your own words')])

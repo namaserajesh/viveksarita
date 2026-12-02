@@ -327,15 +327,17 @@ export function planArrival() {
       || !Array.isArray(a.days) || !Number.isInteger(a.d) || a.d < 1 || a.d > a.days.length) return null;
   if (!a.days.every((x) => Array.isArray(x) && folders(x[0]) && anchor(x[1]) && anchor(x[2]))) return null;
   const [u, first, last] = a.days[a.d - 1], next = a.days[a.d];
-  return { p: a.p, d: a.d, of: a.days.length, name: a.name, u, first, last, days: a.days, back: a.back,
+  return { p: a.p, d: a.d, of: a.days.length, name: a.name, u, first, last, days: a.days, back: a.back, fresh: a.fresh === 1,
            backHref: page(a.back), nextHref: next ? page(next[0] + (next[1] ? '#' + next[1] : '')) : '' };
 }
-// Notes another day of the same plan: the next day's link on a chapter page, or the day the address goes back to.
-export function planArriveAt(arrival, d) {
-  try { sessionStorage.setItem('plan-arrival', JSON.stringify({ p: arrival.p, d, name: arrival.name, back: arrival.back, days: arrival.days })); }
+// Notes another day of the same plan. `fresh` marks a day just chosen by a plan link (the plan page, or the bar's
+// Next): the chapter it opens shows the bar once and clears the mark, so the same chapter reached later from search
+// or the text's own page shows nothing.
+export function planArriveAt(arrival, d, fresh = false) {
+  try { sessionStorage.setItem('plan-arrival', JSON.stringify({ p: arrival.p, d, name: arrival.name, back: arrival.back, days: arrival.days, ...(fresh ? { fresh: 1 } : {}) })); }
   catch (e) { /* storage is off: the next chapter simply opens */ }
 }
-export function planArriveNext(arrival) { planArriveAt(arrival, arrival.d + 1); }
+export function planArriveNext(arrival) { planArriveAt(arrival, arrival.d + 1, true); }
 export { announce };
 
 for (const slot of document.querySelectorAll('[data-continue]')) {

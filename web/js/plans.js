@@ -5,6 +5,9 @@
 import { announce, planDays, setPlanDays } from './site.js';
 
 // ------------------------------------------------------------------ the list of plans: how far each one has got
+// Words that promise a kept place show only once this script runs and storage works: without them they would promise
+// what the page cannot do.
+if (planDays('', 0) !== null) for (const p of document.querySelectorAll('[data-plan-js]')) p.hidden = false;
 for (const slot of document.querySelectorAll('[data-plan-progress]')) {
   const of = Number(slot.dataset.days), read = planDays(slot.dataset.planProgress, of);
   if (!Array.isArray(read)) continue;
@@ -22,18 +25,19 @@ if (tools) {
   const reset = document.getElementById('plan-reset');
   const resetAsk = document.getElementById('plan-reset-ask');
   const resetSure = document.getElementById('plan-reset-sure');
+  const other = document.getElementById('plan-other');
   const rows = [...document.querySelectorAll('.plan-day')];
   const link = (row) => row.querySelector('a[data-plan-day]');
   tools.hidden = false;
 
-  // Today's day is the first one not yet marked: the plan goes at the reader's pace, not the calendar's.
+  // The next day is the first one not yet marked: the plan goes at the reader's pace, not the calendar's.
   const today = (read) => { for (let d = 1; d <= of; d++) if (!read.includes(d)) return d; return 0; };
 
   function draw() {
     const read = planDays(id, of);
     if (read === null) {
       status.textContent = 'This browser has storage switched off, so it cannot keep your place. The days below still open their readings.';
-      start.hidden = true; go.hidden = true; reset.hidden = true;
+      start.hidden = true; go.hidden = true; reset.hidden = true; other.hidden = true;
       for (const r of rows) r.querySelector('.plan-check').hidden = true;
       return;
     }
@@ -41,6 +45,7 @@ if (tools) {
     const next = started ? today(read) : 0;
     start.hidden = started;
     reset.hidden = !started;
+    other.hidden = !(started && !next);
     for (const r of rows) {
       const d = Number(r.dataset.day), box = r.querySelector('input');
       r.querySelector('.plan-check').hidden = !started;
@@ -48,16 +53,16 @@ if (tools) {
       r.classList.toggle('is-read', box.checked);
       r.classList.toggle('is-today', d === next);
       const num = r.querySelector('.plan-day-num');
-      num.textContent = d === next ? `Today: day ${d}` : `Day ${d}`;
+      num.textContent = d === next ? `Next: day ${d}` : `Day ${d}`;
     }
     if (!started) {
-      status.textContent = `${of} days. Start, and this browser keeps your place and ticks off each day you read.`;
+      status.textContent = 'Start, and this browser keeps your place and checks off each day you read.';
       go.hidden = true;
     } else if (!next) {
-      status.textContent = `All ${of} days read. The whole text is behind you.`;
+      status.textContent = `All ${of} days read. Plan finished.`;
       go.hidden = true;
     } else {
-      status.textContent = `${read.length} of ${of} days read. Today: day ${next}.`;
+      status.textContent = `${read.length} of ${of} days read. Next: day ${next}.`;
       const a = link(rows[next - 1]);
       go.href = a.href;
       go.textContent = read.length ? `Continue with day ${next}` : 'Begin with day 1';
@@ -67,9 +72,13 @@ if (tools) {
   }
 
   start.addEventListener('click', () => {
-    if (!setPlanDays(id, [])) { draw(); return; }
+    if (!setPlanDays(id, [])) {
+      status.textContent = 'This browser refused to save, so it cannot keep your place. The days below still open their readings.';
+      announce(status.textContent);
+      return;
+    }
     draw();
-    announce(`Started. Today: day 1 of ${of}.`);
+    announce(`Started. Next: day 1 of ${of}.`);
     go.focus();
   });
 
@@ -86,7 +95,7 @@ if (tools) {
   resetAsk.addEventListener('click', () => { resetSure.hidden = false; resetAsk.hidden = true; document.getElementById('plan-reset-no').focus(); });
   document.getElementById('plan-reset-no').addEventListener('click', () => { resetSure.hidden = true; resetAsk.hidden = false; resetAsk.focus(); });
   document.getElementById('plan-reset-yes').addEventListener('click', () => {
-    setPlanDays(id, null);
+    if (!setPlanDays(id, null)) { announce('This browser refused to save the change, so your place is kept.'); return; }
     resetSure.hidden = true; resetAsk.hidden = false;
     draw();
     announce('Your place in this plan is cleared.');
@@ -99,10 +108,12 @@ if (tools) {
     if (!a) return;
     const days = rows.map((r) => { const x = link(r); return [x.dataset.chapter, x.hash.slice(1), x.dataset.last]; });
     try {
-      sessionStorage.setItem('plan-arrival', JSON.stringify({ p: id, d: Number(a.dataset.planDay), name, back: tools.dataset.path, days }));
+      sessionStorage.setItem('plan-arrival', JSON.stringify({ p: id, d: Number(a.dataset.planDay), name, back: tools.dataset.path, days, fresh: 1 }));
     } catch (err) { /* storage is off: the chapter simply opens */ }
   });
 
   addEventListener('storage', (e) => { if (e.key === 'reading-plans') draw(); });   // another tab marked a day
+  // Drawn again whenever the page is shown, Back from a chapter included, so the boxes never keep a stale state.
+  addEventListener('pageshow', draw);
   draw();
 }

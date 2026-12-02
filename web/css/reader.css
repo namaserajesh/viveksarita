@@ -152,5 +152,11 @@ html:not(.js) .reader-tools { display: none; }
 .plan-bar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-5); }
 .plan-bar-actions .btn { min-height: var(--target); font-size: var(--text-sm); }
 .plan-bar-actions a:not(.btn) { display: inline-flex; align-items: center; min-height: var(--target); font-weight: 500; }
-.plan-bar-mark[aria-pressed="true"]::before { content: "\2713"; font-weight: 700; }
+.plan-bar-mark[aria-pressed="true"]::before { content: "\2713 "; content: "\2713 " / ""; font-weight: 700; }   /* as .keep-line: the tick is not read out, aria-pressed says it */
+.plan-bar-mark[aria-pressed="true"] { border-color: var(--s-text); }
+.plan-bar-note, .plan-bar-end { font-size: var(--text-sm); color: var(--s-text); }
+.plan-bar-note { font-weight: 600; }
+.plan-bar-note:empty, .plan-bar-end[hidden] { display: none; }
+.plan-bar { scroll-margin-top: 0.5rem; }
+@media (min-width: 44rem) { .plan-bar { scroll-margin-top: 9.5rem; } }   /* clear of the tools' bar, as .rv */
 @media (forced-colors: active) { .plan-bar { border-color: CanvasText; } }
