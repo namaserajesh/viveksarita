@@ -1,7 +1,7 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
 from html import escape as E
 
-from . import chapters, charts, covers, textgraph, texts, urls
+from . import chapters, charts, covers, plans, textgraph, texts, urls
 from . import components as C
 from .model import BuildError
 from .layout import page
@@ -93,7 +93,7 @@ def home(site, text_id):
     cover = C.cover(site, depth, [(section, section_name), (path, name)], E(name),
                     f'{E(t["blurb"])} {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each with its {language} and a plain English meaning.',
                     display=f'<p class="cover-sa" lang="{lang}">{E(t["sa"])}</p>' if t['sa'] else '', pig=t['pig'], art=plate if plate else covers.drawing(lib, text_id),
-                    extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + '</p>')
+                    extra='<p class="cover-actions">' + site.link(depth, chapters.path(lib, files[0]), 'Start reading', cls='btn') + plan_note(site, depth, text_id) + '</p>')
     # The text's introduction, written by hand (plan v2, 7.2: a Reading Room text is released only with one). A draft
     # shows only in preview builds, marked as a draft; a released text whose introduction is still a draft stops the build.
     paras, draft = texts.introduction(text_id)
@@ -136,6 +136,14 @@ def home(site, text_id):
                 body=cover + about + parts + graph + numbering + used_band + checked + nxt,
                 styles=('cover', 'verse', 'shelf', 'charts') + (('wheel', 'textgraph') if graph else ()),
                 scripts=('textgraph',) if graph else (), section=section)
+
+
+def plan_note(site, depth, text_id):
+    """Beside "Start reading" on a text's home: its reading plan, when it has one (plans.py)."""
+    plan = plans.for_text(text_id)
+    if not plan:
+        return ''
+    return f'<span class="cover-actions-note">{site.link(depth, plans.path(plan), f"Or read it in {len(plan["days"])} days")}, a day at a time</span>'
 
 
 def scriptures(site):

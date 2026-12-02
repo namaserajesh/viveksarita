@@ -288,6 +288,58 @@ export function readingPlace() {
   if (!place || typeof place.u !== 'string' || typeof place.name !== 'string' || !/^(?:[a-z0-9-]+\/)+$/.test(place.u) || !/^[\w-]*$/.test(place.a || '')) return null;
   return { href: page(place.u + (place.a ? '#' + place.a : '')), path: place.u, name: place.name, ref: typeof place.ref === 'string' ? place.ref : '' };
 }
+
+// Reading plans: which plans this reader started and the days marked read, as { "<plan id>": { "read": [1, 2] } }
+// under the key "reading-plans". A plan with an entry is started. readPlans() is null when storage is off, so a page
+// can say so instead of promising to keep a place.
+// shortcut: progress is kept by day number only, so a plan whose days are cut again (docs/plans.tsv) keeps its ticks
+// on the new days; store a signature of the cut with the progress once a published plan's days ever change.
+const folders = (u) => typeof u === 'string' && /^(?:[a-z0-9-]+\/)+$/.test(u);
+export function readPlans() {
+  try {
+    const all = JSON.parse(localStorage.getItem('reading-plans') || '{}');
+    return all && typeof all === 'object' && !Array.isArray(all) ? all : {};
+  } catch (e) { return null; }
+}
+// The days marked read in one plan of `of` days: an array, undefined when the plan is not started, null without storage.
+export function planDays(id, of) {
+  const all = readPlans();
+  if (all === null) return null;
+  const mine = all[id];
+  if (!mine || !Array.isArray(mine.read)) return undefined;
+  return mine.read.filter((d) => Number.isInteger(d) && d > 0 && (!of || d <= of));
+}
+// Saves the days read in one plan; null stops the plan (its entry goes). False when the browser refused.
+export function setPlanDays(id, days) {
+  const all = readPlans();
+  if (all === null) return false;
+  if (days === null) delete all[id]; else all[id] = { read: [...new Set(days)].sort((a, b) => a - b) };
+  try { localStorage.setItem('reading-plans', JSON.stringify(all)); return true; } catch (e) { return false; }
+}
+// A plan page notes, for this tab only, which day's link was followed and where every day of the plan starts and
+// ends, so the chapter can offer to mark the day read and lead on to the next one. Returns the day's own place
+// ({ u, a, last }), the next day's address, and the plan page's address, or null when nothing usable is noted.
+export function planArrival() {
+  let a = null;
+  try { a = JSON.parse(sessionStorage.getItem('plan-arrival') || 'null'); } catch (e) { return null; }
+  const anchor = (x) => typeof x === 'string' && /^[\w-]*$/.test(x);
+  if (!a || typeof a.p !== 'string' || !/^[a-z0-9-]+$/.test(a.p) || typeof a.name !== 'string' || !folders(a.back)
+      || !Array.isArray(a.days) || !Number.isInteger(a.d) || a.d < 1 || a.d > a.days.length) return null;
+  if (!a.days.every((x) => Array.isArray(x) && folders(x[0]) && anchor(x[1]) && anchor(x[2]))) return null;
+  const [u, first, last] = a.days[a.d - 1], next = a.days[a.d];
+  return { p: a.p, d: a.d, of: a.days.length, name: a.name, u, first, last, days: a.days, back: a.back, fresh: a.fresh === 1,
+           backHref: page(a.back), nextHref: next ? page(next[0] + (next[1] ? '#' + next[1] : '')) : '' };
+}
+// Notes another day of the same plan. `fresh` marks a day just chosen by a plan link (the plan page, or the bar's
+// Next): the chapter it opens shows the bar once and clears the mark, so the same chapter reached later from search
+// or the text's own page shows nothing.
+export function planArriveAt(arrival, d, fresh = false) {
+  try { sessionStorage.setItem('plan-arrival', JSON.stringify({ p: arrival.p, d, name: arrival.name, back: arrival.back, days: arrival.days, ...(fresh ? { fresh: 1 } : {}) })); }
+  catch (e) { /* storage is off: the next chapter simply opens */ }
+}
+export function planArriveNext(arrival) { planArriveAt(arrival, arrival.d + 1, true); }
+export { announce };
+
 for (const slot of document.querySelectorAll('[data-continue]')) {
   const place = readingPlace();
   if (!place) continue;

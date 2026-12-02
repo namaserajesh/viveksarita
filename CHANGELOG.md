@@ -10,6 +10,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   never reach the model in picker+writer, by naming the mode.
 
 ### Added
+- Reading plans: a whole text divided into a day's reading, at `scriptures/plans/` (an index and one page per plan),
+  linked from the Scriptures bar, the menu, the footer and each planned text's home. Six plans for the texts held whole
+  and released: the Bhagavad Gita in 18 days (a chapter a day), the Uddhava Gita in 42, Chanakya Niti in 17, Vidura Niti
+  in 22, the Niti Shataka in 11 and the Vairagya Shataka in 11. `docs/plans.tsv` names the text and the amount a day;
+  the days are worked out at build time from the chapters (a chapter over 40 verses split into near-equal days), and
+  the build stops if a day's range is missing or the days do not cover the text once in order. A plan shows only while
+  its text is released and only for a text that `scriptures/README.md` lists as whole. Progress stays in the browser
+  (`reading-plans` in local storage, `plan-arrival` in the tab's session storage): Start this plan, a Read checkbox
+  per day, "Today: day N", Continue, and Start over; a chapter opened from a day shows "Day N of M in the ... plan"
+  with Mark as read and a link to the next day. Without scripts the pages list every day and its link. The Privacy
+  page names the two stored items. `tools/check_site.py` adds a plans gate. The site has 363 pages (356 before).
 - "See the printed page (Internet Archive)" on the reader: a verse whose Check line names a print on the Internet Archive and the leaf it was
   read from links to that leaf (`archive.org/details/<item>/page/n<leaf>`), so a reader can compare our text with the
   page (Rajesh Namase, 2026-12-02). 608 verses in 14 texts. The link is worked out at build time by
