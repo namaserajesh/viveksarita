@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, texts, urls  # noqa: E402
+from sitegen import audit, caution, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, texts, urls  # noqa: E402
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -127,6 +127,8 @@ def main():
         caution.load(lib)
         # Guides (docs/guides/): every file is checked; the released ones are built, or all of them in a preview build.
         guides.load(lib, preview=args.preview, hold=args.hold_guide)
+        # Reading plans (docs/plans.tsv): every plan is checked; those whose text this build shows are built.
+        plans.load(lib)
         pages = {'': pages_home.build}              # folder address -> builder
         pages['life/'] = pages_life.hub
         for a in lib.areas:
@@ -159,6 +161,7 @@ def main():
                 pages[chapters.path(lib, f)] = lambda s, f=f: pages_reader.chapter(s, f)
                 chapter_files[chapters.path(lib, f)] = f
         pages.update(guides.pages(lib))
+        pages.update(plans.pages(lib))
         pages['niti/'] = pages_niti.home
         pages['niti/topics/'] = pages_niti.topics
         pages['niti/shared-lines/'] = pages_niti.shared
@@ -172,6 +175,8 @@ def main():
         for node in pages_map.chains(lib) + pages_map.arcs(lib):
             if pages_map.own_page(node):
                 pages[f'wisdom-map/{node["id"][2:]}/'] = lambda s, n=node['id']: pages_map.passage(s, n)
+        # Common claims, checked (docs/myth-checks.tsv): a draft row is shown only in a preview build.
+        pages_home.PREVIEW = args.preview
         if args.preview:
             pages_home.DAYS = 14   # the preview host takes a limited number of files: two weeks of daily lines is enough to try the page
         site = Site(lib, pages, explicit=args.preview, base=base, design=args.design)
