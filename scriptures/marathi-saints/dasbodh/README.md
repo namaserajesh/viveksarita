@@ -114,6 +114,12 @@ Dev has ह्म, runs चि and च onto the word before, and differs in plac
 the Unicode sequence differs), and word spacing (12.10.9). The 1915 print modernizes throughout: ए for ये, न द्यावा for नेदावा, संबंध for
 संमंध, क्षमा for क्ष्मा, यत्न for येत्न. Its word-level variants are recorded on each Check line.
 
+**Whole text, from dashak 6 on (Rajesh Namase, 2026-12-02).** For the dashaks beyond the pilot, the base page is
+in modern spelling (एक for येक, म्हणौनि for ह्मणोनि, आणि for आणी). Modern spelling of this kind is recorded as an
+allowed convention for those dashaks, listed per dashak in this section, and is not counted as a difference. Every
+ovi is compared once against the Dev print and is at most `witness-checked`; the full two-read print check is done
+only for ovis promoted to the Guide (`Guide: yes`), which then may rise to `print-checked`.
+
 ## Verification
 
 | Samasa | print-checked | witness-checked | single-source | doubtful |
