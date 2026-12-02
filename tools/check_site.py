@@ -45,7 +45,7 @@ from sitegen import pages_life  # noqa: E402
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import BuildError, Library, read_area_guide, read_area_openings  # noqa: E402
+from sitegen.model import BuildError, Library, read_area_guide, read_area_openings, read_topic_intros, tsv_rows  # noqa: E402 -- tools/ goes on sys.path above, so this import must follow it
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -429,6 +429,90 @@ def guide_gates():
         run_cases('area-guide.tsv', load, os.path.join(tmp, 'area-guide.tsv'), cases)
 
 
+def intro_gates(public, preview):
+    """docs/topic-intros.tsv: the loader refuses every malformed row a topic page could write, for the right reason, and
+    accepts the real file; a draft reaches only a preview build. Then the builds: no draft's words are in `_site` or in
+    the public build of the release-flag test, every draft's words are on its topic page in the preview build, and every
+    approved row's words are on its topic page in `_site`. Run on temporary copies; the real file is only read."""
+    lib = Library(ROOT)
+    path = os.path.join(ROOT, 'docs', 'topic-intros.tsv')
+    prose = [i['text'] for a in lib.areas for i in a['guide']['ideas']]
+    load = lambda p, preview=True, lines=lib.topic_guide_lines, held=lib.held_verses: read_topic_intros(
+        p, lib.nodes, texts.RECORDS, lines, held, prose, preview=preview)
+    try:
+        rows = load(path)
+    except BuildError as e:
+        bad(f'topic-intros.tsv gate: the real file was refused: {e}')
+        return
+    head = 'topic\tstatus\tverses\ttext\n'
+    text = ('Anger, in a test row, is a fire that ruins judgment. The Uddhava Gita says anger born of quarrels brings a darkness '
+            'that swallows understanding, and Chanakya Niti allows only anger that matches one\'s strength.')
+    refs = 'Uddhava 11.21.20; Chanakya 14.15'
+    row = lambda topic='krodha', status='draft', refs=refs, text=text: f'{topic}\t{status}\t{refs}\t{text}\n'
+    tagged = set(lib.into('k:krodha', 'teaches'))
+    unfit = next(v for v in lib.verses if not v.get('guide_ok'))
+    flagged = next(v for v in lib.verses if v.get('guide_ok') and v.get('flag'))
+    other = next(v for v in lib.verses if v.get('guide_ok') and not v.get('flag') and v['status'] in ('witness-checked', 'print-checked')
+                 and v['id'] not in tagged)
+    copied = next(i['text'] for a in lib.areas for i in a['guide']['ideas'] if i['topic'] == 'k:krodha')
+    cases = [
+        ('a plain row', head + row(), True),
+        ('an unknown topic', head + row(topic='nosuch'), 'unknown topic'),
+        ('a topic twice', head + row() + row(), 'two rows'),
+        ('an unknown status', head + row(status='ready'), 'status is draft or approved'),
+        ('a verse the library lacks', head + row(refs='Gita 99.99; Chanakya 14.15'), 'unknown verse'),
+        ('a line unfit for guidance', head + row(refs=f'{unfit["id"][2:]}; Chanakya 14.15'), 'not a checked line fit for guidance'),
+        ('a line under a caution label', head + row(refs=f'{flagged["id"][2:]}; Chanakya 14.15'), 'not a checked line fit for guidance'),
+        ('a line not tagged with the topic', head + row(refs=f'{other["id"][2:]}; Chanakya 14.15'), 'not tagged with the topic'),
+        ('a verse listed twice', head + row(refs='Chanakya 14.15; Chanakya 14.15'), 'listed twice'),
+        ('four verses', head + row(refs='Uddhava 11.21.20; Chanakya 14.15; Dasbodh 12.10.10; Gita 2.62'), '1 to 3 verses'),
+        ('one book for a topic taught by several', head + row(refs='Chanakya 14.15'), 'lines of at least two'),
+        ('one sentence', head + row(text=text.split('. ')[1]), 'full sentences'),
+        ('no full stop', head + row(text=text.rstrip('.')), 'ending in a full stop'),
+        ('a dash in our words', head + row(text=text.replace(', and', ' \u2014 and')), 'no dash'),
+        ('an exclamation mark', head + row(text=text[:-1] + '!'), 'no exclamation mark'),
+        ('a person named', head + row(text=text.replace('The Uddhava Gita says', 'Arjuna hears that')), 'names a person'),
+        ('a person no list holds', head + row(text=text.replace('The Uddhava Gita says', 'As Gargi learns,')), 'looks like a name'),
+        ('Sanskrit typed in', head + row(text=text.replace('a fire', 'a fire (\u0915\u094d\u0930\u094b\u0927)')), 'plain English letters'),
+        ('a sentence already on another page', head + row(text=copied.split('. ')[0] + '. ' + text.split('. ', 1)[1]), 'already on another page'),
+        ('the error names the file line', head + '# a comment line\n' + row(topic='nosuch'), 'topic-intros.tsv line 3:'),
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        case = os.path.join(tmp, 'topic-intros.tsv')
+        run_cases('topic-intros.tsv', load, case, cases)
+        # A topic with too few lines for a page of its own: one book and fewer than five lines.
+        one_line = lambda k: [v for v in lib.topic_guide_lines(k) if v['id'] == 'v:Chanakya 14.15']
+        run_cases('topic-intros.tsv', lambda p: load(p, lines=one_line), case,
+                  [('a topic with one line', head + row(refs='Chanakya 14.15'), 'an intro needs')])
+        # A row resting on a text the build does not show: held back as a draft, refused once it would be shown.
+        held = {'v:Chanakya 14.15': 'Chanakya'}
+        run_cases('topic-intros.tsv', lambda p: load(p, preview=False, held=held), case,
+                  [('a draft on a held text', head + row(), True),
+                   ('an approved row on a held text', head + row(status='approved'), 'does not show')])
+        with open(case, 'w', encoding='utf-8') as f:
+            f.write(head + row())
+        if load(case, preview=False) or not load(case, preview=True):
+            bad('topic-intros.tsv gate: a draft is shown outside a preview build, or not shown in one')
+    # The builds. The public builds show approved rows only; the preview build shows every row.
+    every = {}
+    for n, cells in tsv_rows(path, ['topic', 'status', 'verses', 'text']):
+        every[f'k:{cells[0]}'] = (cells[1], E_attr(cells[3]))
+    for k, (status, words) in sorted(every.items()):
+        if k not in lib.nodes:
+            continue
+        page = urls.topic(lib, k) + 'index.html'
+        for out, name in ((SITE, '_site'), (public, 'the public build')):
+            body = open(os.path.join(out, page), encoding='utf-8').read()
+            if status == 'draft' and words in body:
+                bad(f'topic intros: {name}, {page} shows the draft intro of {k[2:]}')
+            if status == 'approved' and name == '_site' and words not in body:
+                bad(f'topic intros: _site, {page} lacks the approved intro of {k[2:]}')
+        if words not in open(os.path.join(preview, page), encoding='utf-8').read():
+            bad(f'topic intros: the preview build, {page} lacks the intro of {k[2:]}')
+    drafts = sum(1 for s, _ in every.values() if s == 'draft')
+    print(f'topic intros: {len(every)} rows ({len(every) - drafts} approved, {drafts} draft); {len(rows)} shown in a preview build', file=sys.stderr)
+
+
 def sayings_gate():
     """The sayings page names its traditions in one sentence; the build stops when the files hold one it does not
     name. Proved with the list cut short, then restored."""
@@ -450,7 +534,7 @@ def sayings_gate():
 
 # The TSV files sitegen/model.py loads, each read by sitegen.tsv.tsv_rows with exactly its header's columns.
 LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'area-guide.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv',
-               'next.tsv')
+               'next.tsv', 'topic-intros.tsv')
 
 
 def _column_cases(lines):
@@ -1123,6 +1207,7 @@ def main():
         # one is built with the public address, the other is the preview build.
         named, preview, held_guides = release_flag(tmp)
         guides_gate(lib, named, preview, held_guides)
+        intro_gates(named, preview)
         # With the public address given, the not-found page starts its addresses at the site's own folder.
         if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
             bad('with --site-url, the not-found page does not start its addresses at the site folder')

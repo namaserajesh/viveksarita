@@ -82,6 +82,16 @@ def topic(site, k):
                     f'{C.explain(node, "h3")}{C.step(node, "h3")}</div>{more}', ident='plain') if node['counsel'] else '')
     if more and not node['counsel']:
         plain = C.band('Read further', more, ident='plain')
+    # What the topic means across the books (docs/topic-intros.tsv), in our words, with the lines it rests on. A draft
+    # reaches only a preview build, marked as a draft there; the public page has the band once the wording is approved.
+    intro = lib.topic_intro.get(k)
+    across = ''
+    if intro:
+        from .pages_life import rests_on
+        across = C.band('Across the books', f'<p class="answer-explain">{E(intro["text"])}</p>'
+                        f'<p class="advice-from">{rests_on(site, depth, intro["verses"], "Drawn from")}</p>', ident='across',
+                        note='Draft wording, waiting for approval: shown only in the preview build.' if intro['status'] == 'draft'
+                        else 'What this topic means in the books, in our own words.')
     homes = C.band('Where it lives', charts.topic_homes(site, depth, k), ident='homes',
                    note='Which texts teach this topic, and in which chapters.')
     sections = []
@@ -112,4 +122,4 @@ def topic(site, k):
                 description=[f'{node["label"]} ({gloss}): {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning, grouped by text.',
                              f'{node["label"]} ({gloss}): {total} verses, each in Sanskrit with a plain English meaning.',
                              f'{node["label"]}: {total} verses from the Gita, the Niti texts and more, each in Sanskrit with a plain English meaning.'],
-                body=cover + plain + ''.join(sections) + homes + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')
+                body=cover + across + plain + ''.join(sections) + homes + goes + C.where_next(site, depth, links), styles=('cover', 'verse', 'topics', 'charts'), section='topics/')

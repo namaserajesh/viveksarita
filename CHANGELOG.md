@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Topic intros: what each of the 62 ideas means across the books, two to four sentences of our own per topic, each resting
+  on one to three of its lines from at least two books (`docs/topic-intros.tsv`, read by `model.read_topic_intros`). They
+  open the topic page in an "Across the books" band with the lines linked under them. Every idea of the vocabulary already
+  has its topic page grouped by text, so the intros enrich those pages and no new page is made (Rajesh Namase, 2026-12-02,
+  approving the term pages). All 62 are drafts: a draft shows only in a preview build, and the public site gets an intro
+  once its status is `approved`. The loader refuses a line unfit for guidance or not tagged with the topic, a person's name,
+  a dash, Sanskrit typed in, and any sentence already on another page; `check_site.py` proves each refusal and checks that
+  no draft reaches a public build. A preview build now knows it is one (`texts.PREVIEW`).
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
   print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared
