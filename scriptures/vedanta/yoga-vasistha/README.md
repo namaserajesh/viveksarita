@@ -368,15 +368,16 @@ the best places to look if more candidates are wanted.
 | Moksopaya critical edition | GRETIL `sa_mokSopAya` (Slaje, Krause-Stinner and others, *Anonymus Casmiriensis: Mokṣopāya*, Historisch-kritische Gesamtausgabe 1, Wiesbaden 2011, for book 2) | CC BY-NC-SA 4.0; read to compare and for its numbers, never stored |
 | Meaning witnesses (public domain) | Vihari Lala Mitra, *The Yoga-Vasishtha Maharamayana of Valmiki*, vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha` (chapters and verses follow the vulgate numbers) | Used to check that our meanings match; none of its wording copied |
 | Base print for the selection (decided) | Books 1 to 5: the Nirnaya Sagar third edition of 1937, archive.org `dli.ernet.383737`, a recorded exception to the pre-1931 rule because no earlier Part I is readable. Book 6: the Nirnaya Sagar Part II of 1911, archive.org `ksu.q2940.yogavasisthaofva0000wasu_x4h6` (Rajesh Namase, 2026-11-22) | The Sanskrit of each chosen verse is to be read twice from these prints by separate readers |
+| Second print (public domain) | *Yogavasishtha Maharamayana* with the *Vasisthamaharamayanatatparyaprakasha*, Gopal Narayan and Co., Bombay, 1896 (Mumukshu Bhawan Varanasi collection, CC0 scan), archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`, all six books | Read for the five `doubtful` verses on 2026-11-29 (leaves n142, n688, n692, n847, n1251), each page image read twice independently; one word copied from it (6.1.120.20, see the corrections log) |
 
 ## Verification
 
 | Status | Count |
 |---|---|
 | print-checked | 183 |
-| witness-checked | 7 |
+| witness-checked | 12 |
 | single-source | 0 |
-| doubtful | 5 |
+| doubtful | 0 |
 
 The five passages of 2026-11-16 (`mumukshu-2-6-9.md`) were compared with the Pansikar reprint's scan text and the
 Moksopaya; see their Check lines. The 190 selection verses of 2026-11-29 (`vairagya-1.md`, `mumukshu-2.md`,
@@ -389,8 +390,11 @@ are `print-checked`. Of the 9 that differed, a third look at the page image sett
 (2.14.27 संसारश्चिरवेतालो, 6.1.53.6 शृणोतु; both corrected and `print-checked`) and found 4 where the print itself
 looks misprinted (2.14.37, 5.9.27, 5.10.24, 5.64.12: our reading kept, `doubtful`); 5.9.27 also gained हृतं for हतं.
 5.50.16 (व or ब in a stacked conjunct) and 6.1.57.10 (a first line that belongs to verse 9, read once) stay
-`witness-checked`, as do the five passages of 2026-11-16. 6.1.120.20 stays `doubtful`: both reads give the print's
-दुखदः, and the meter wants दुःखदः.
+`witness-checked`, as do the five passages of 2026-11-16. 6.1.120.20 was `doubtful`: both reads give the print's
+दुखदः, and the meter wants दुःखदः. On 2026-11-29 a second print (the 1896 Bombay print, see Sources) settled all five
+`doubtful` verses, each page image read twice independently: it agrees with our text in 2.14.37, 5.9.27, 5.10.24 and 5.64.12,
+so the 1937 print's readings there are its misprints, and it reads दुःखदः in 6.1.120.20, which was corrected. All five are now
+`witness-checked`.
 
 Dropped at the print reading (10), because the Sanskrit under the number does not say what the selection's gist (taken
 from Mitra's English) says: 1.22.11 (the gist is 1.22.12), 2.5.6 ("tomorrow" is Mitra's; the words say the present
@@ -404,11 +408,12 @@ effort wins quickly), 3.22.30 (the verse says the reverse of the gist), 5.18.10 
 
 ## Corrections log
 
-None: every stored word is as on the base pages.
+- 2026-11-29, 6.1.120.20: दुखदः → दुःखदः. The 1911 base print drops the visarga; the 1896 Bombay print (leaf n1251, read
+  twice independently) and Sanskrit Wikisource (rev. 119053) have it, and the meter needs the long syllable. Every other
+  stored word is as on the base pages.
 
 ## Not yet done
 
-- A second print for the five `doubtful` verses (2.14.37, 5.9.27, 5.10.24, 5.64.12, 6.1.120.20).
 - Mitra's English was compared verse by verse for most selection verses; the Check line says where it was not.
 - The four replacement candidates named under Verification, if wanted.
 - Concept tags for the selection verses (a later append pass).

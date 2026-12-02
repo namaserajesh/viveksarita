@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- The answer service defaults to router mode everywhere (wrangler.toml, the endpoint fallback, the service, the local
+  server and the eval runner); picker+writer runs only when named. check_ask still proves crisis and abuse phrasings
+  never reach the model in picker+writer, by naming the mode.
+
 ### Added
 - Topic intros: what each of the 62 ideas means across the books, two to four sentences of our own per topic, each resting
   on one to three of its lines from at least two books (`docs/topic-intros.tsv`, read by `model.read_topic_intros`). They
@@ -13,6 +18,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   once its status is `approved`. The loader refuses a line unfit for guidance or not tagged with the topic, a person's name,
   a dash, Sanskrit typed in, and any sentence already on another page; `check_site.py` proves each refusal and checks that
   no draft reaches a public build. A preview build now knows it is one (`texts.PREVIEW`).
+- A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
+  `docs/ask/eval/questions.tsv` (God, suffering, death, karma and fate, rebirth, prayer, meaning, free will, guilt,
+  forgiveness, desire, anger, the self, moksha, faith and reason, rituals), open to tuning, and `--set=bigq-locked`,
+  which reads its blind-written twin from `bigq-locked.tsv`, runs it on its own and prints totals only. `eval_ask.mjs`
+  prints coverage per set (answered, no verse, withdrawn, error), keeps every AI run in
+  `eval-results/<sets>-<mode>-<date>-<build>.json` without overwriting, and says its estimate leaves out the panel.
+  `eval_panel.mjs` gains `--judge=<model>` (default unchanged), `--rubric=bar` (nine yes or no checks, the conditional
+  ones n/a when they do not apply, reported as passed out of applicable), `--calibrate=<file>` for one standalone
+  answer, a count of the answers it left out and why, and totals alone for the locked set. A Claude Opus 5.5 row in
+  `PRICES` lets the panel cost an Opus judge. The pure parts live in `tools/eval_ruler.mjs`, tested offline in
+  `service/test/ruler.test.mjs`.
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
   print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared
@@ -938,6 +954,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   three lines on the wall are marked in their chapters for one's own reading, as CONTRIBUTING rule 6 allows.
 
 ### Fixed
+- Doubtful verses, round 3 (2026-11-29): a second print read twice settled six. The 1896 Bombay Yoga Vasistha print
+  agrees with our text in 2.14.37, 5.9.27, 5.10.24 and 5.64.12 (the 1937 print's readings there are its misprints) and
+  reads दुःखदः in 6.1.120.20, now corrected; the Bombay 1901 Sabha page settles Krishna Niti 2.14.12cd+13ab line 1 as
+  stored. All six are `witness-checked`.
+- Vairagya Shataka 93 (2026-12-02): line 4 now follows Kosambi's 1948 critical edition (Group II verse 345, read
+  twice from the page image, the second read blind), which Chowkhamba 1988, two Sanskrit Wikisource texts, a commentary
+  print and two English translations share. Telang's line 4, whose last word breaks the sragdhara meter in every print
+  that has it, is kept in the Check line as a variant; the meaning is rewritten for the new line. `print-checked`; the
+  Vairagya Shataka has no doubtful verse left. Its `moksha` idea tag is withdrawn (the evidence word left the verse, and
+  the new line asks release from the sorrow of serving a rich man, not liberation); the `dhyana` tag stays.
 - Yajurveda 36.18: the reader-facing meaning no longer carries a grammar note and a gloss in parentheses; the note on
   the verb moved to the Check line. The CHANGELOG's Unreleased section folds its second Added and Changed headings
   into the first (content unchanged).
