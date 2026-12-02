@@ -23,3 +23,6 @@ if [ $fail -ne 0 ]; then
   echo "Commit blocked. Remove the data, or if a hit is a public identifier (e.g. an institution's published email address), append the marker pii-allow on that line."
   exit 1
 fi
+# The public-repo guard (maintainer's machine only): no newsroom identifier enters this public repo.
+G="$HOME/.claude/bin/public-repo-guard.py"
+if [ -f "$G" ]; then python3 -I "$G" pre-commit || exit 1; fi

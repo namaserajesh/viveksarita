@@ -185,8 +185,9 @@ relationships) and writes `_site/build-manifest.json`.
 
 ## Contributing
 
-The repository is private since 2026-11-16 (Rajesh Namase, 2026-11-16), so pull requests and issues from
-outside are closed. Every change still needs a source a reader can check and both checks at 0 problems:
+The repository is public since 2026-12-02 (Rajesh Namase, 2026-12-02), with its full history from the first
+commit on 2026-11-15. Issues are open (use the "Report a reading" form for a wrong word or meaning), and a pull
+request is reviewed against the same method. Every change needs a source a reader can check and both checks at 0 problems:
 [`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method.
 
 ## License
