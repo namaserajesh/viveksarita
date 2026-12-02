@@ -272,7 +272,7 @@ def claims_band(site):
                        for v in (lib.nodes[vid] for vid in r['verses']))
         items.append(f'<li><details class="claim-fold" id="claim-{r["id"]}"><summary>'
                      f'<span class="claim-verdict" data-verdict="{VERDICT_KEY[r["verdict"]]}">{E(r["verdict"])}</span>'
-                     f'<h3 class="claim-q">{E(r["claim"])}</h3></summary>'
+                     f'<h3 class="claim-q">\u201c{E(r["claim"])}\u201d</h3></summary>'   # quoted, so a skimming reader never takes a claim for our own statement
                      f'<div class="claim-body"><p class="claim-check">{E(r["check"])}</p><p class="claim-scope">{scope}</p>'
                      f'<ul class="claim-refs" aria-label="Verses cited">{refs}</ul></div></details></li>')
     draft = any(r['status'] != 'approved' for r in rows)

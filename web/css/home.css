@@ -303,7 +303,7 @@
    Popular claims set against a text the library holds (docs/myth-checks.tsv; approved by Rajesh Namase,
    2026-12-02). Each is a real details element, so it opens without script and says its state; the verdict is a
    word, never a color (red is the thread's), and the fold carries its own chevron like a book of the reading. */
-.claims { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+.claims { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); border-bottom: 1px solid var(--s-border); }
 .claims > li { grid-column: span 6; min-width: 0; border-top: 1px solid var(--s-border); }
 .claim-fold > summary { position: relative; display: grid; gap: var(--space-1); padding: var(--space-4) 2.5rem var(--space-4) 0; min-height: var(--target); cursor: pointer; list-style: none; }
 .claim-fold > summary::-webkit-details-marker { display: none; }
@@ -312,8 +312,8 @@
   content: ""; position: absolute; right: 0.5rem; top: calc(var(--space-4) + 0.5rem); width: 0.6rem; height: 0.6rem;
   border-right: 2px solid var(--s-muted); border-bottom: 2px solid var(--s-muted); transform: rotate(45deg);
 }
-.claim-fold[open] > summary::after { transform: rotate(225deg); top: calc(var(--space-4) + 0.8rem); }
-.claim-verdict { justify-self: start; font: 600 var(--text-xs)/1.3 var(--font-ui); letter-spacing: 0.02em; color: var(--s-muted); }
+.claim-fold[open] > summary::after { transform: translateY(0.3rem) rotate(225deg); }   /* one top, so the chevron turns without a jump */
+.claim-verdict { justify-self: start; font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .claim-verdict[data-verdict="absent"] { color: var(--s-text); }
 .claim-q { font: 400 var(--text-lg)/1.45 var(--font-read); color: var(--s-text); text-wrap: pretty; }
 .claim-body { display: grid; gap: var(--space-3); padding: 0 0 var(--space-5); max-width: 40rem; }
@@ -321,10 +321,11 @@
 .claim-scope { font-size: var(--text-sm); color: var(--s-muted); }
 .claim-refs { display: grid; gap: var(--space-3); }
 .claim-refs li { display: grid; gap: var(--space-1); padding-left: var(--space-3); border-left: 2px solid var(--s-border); }
-.claim-refs a { justify-self: start; font: 600 var(--text-sm)/1.4 var(--font-ui); }
+.claim-refs a { justify-self: start; font: 600 var(--text-sm)/1.4 var(--font-ui); color: var(--s-thread); }   /* red marks a verse reference, as .advice-from a */
 .claim-en { font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted); text-wrap: pretty; }
 @media (prefers-reduced-motion: no-preference) { .claim-fold > summary::after { transition: transform var(--duration-fast) var(--ease-out); } }
-@media (max-width: 63.99rem) { .claims > li { grid-column: 1 / -1; } }
+/* Under 64rem one column: twelve tracks would keep eleven gaps and push the list past a phone's width. */
+@media (max-width: 63.99rem) { .claims { grid-template-columns: minmax(0, 1fr); } .claims > li { grid-column: auto; } }
 @media (pointer: coarse) { .claim-refs a { display: inline-flex; align-items: center; min-height: var(--target); } }
 @media (forced-colors: active) { .claim-fold > summary::after { border-color: CanvasText; } }
 @media print { .claim-fold > summary::after { display: none; } }
@@ -342,6 +343,9 @@
   .week-knot:hover { color: var(--s-text); }
   .week-knot:hover::before { border-width: 3px; }
   .today-card .verse-ref a:hover { background: color-mix(in oklab, var(--color-cover-text) 20%, transparent); }
+  .claim-fold > summary:hover { text-decoration: none; }
+  .claim-fold > summary:hover .claim-q { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
+  .claim-fold > summary:hover::after { border-color: var(--s-text); }
 }
 @media (pointer: coarse) {
   .crisis a, .ask-touches a, .line-why a, .today-card .verse-more a, .today-card .verse-use h4 a, .topic-group li a { display: inline-flex; align-items: center; min-height: var(--target); }

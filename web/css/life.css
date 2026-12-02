@@ -132,6 +132,11 @@ html:not(.js) .wall-tools { display: none; }
 .book-fold > .answer-longer .answer-explain { margin-top: 0; }
 .book-fold > .quote { margin-bottom: var(--space-5); }
 @media (prefers-reduced-motion: no-preference) { .book-fold > summary::after { transition: transform var(--duration-fast) var(--ease-out); } }
+@media (hover: hover) {
+  .book-fold > summary:hover { text-decoration: none; }
+  .book-fold > summary:hover .hub-h { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
+  .book-fold > summary:hover::after { border-color: var(--s-text); }
+}
 
 /* A quote's actions folded behind one control in a reading band. */
 .quote-more { margin-top: var(--space-3); }
