@@ -19,7 +19,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   refuses a claim of absence from a text held only in part, a verse that is missing, of another text, unfit for
   guidance or under a caution label, and our prose rules. The home page shows the approved rows as a band of
   disclosures under Read today; draft rows reach only a preview build, and `check_site.py` proves both, the
-  loader's refusals and the file's column guard. All seven wait for wording approval.
+  loader's refusals and the file's column guard. All seven approved for the public build (Rajesh Namase, 2026-12-02: "7 claims logic/answers look fine").
 - A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
   `docs/ask/eval/questions.tsv` (God, suffering, death, karma and fate, rebirth, prayer, meaning, free will, guilt,
   forgiveness, desire, anger, the self, moksha, faith and reason, rituals), open to tuning, and `--set=bigq-locked`,
