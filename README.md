@@ -104,8 +104,8 @@ node tools/eval_ask.mjs --ai --mode=router --set=heldout,crisis-extra,adversaria
 ```
 
 The service has three modes, chosen by `ASK_MODE` (master plan v2, approved by Rajesh Namase, 2026-11-21).
-`picker+writer`, the default and the measured baseline, has a picker read the whole pack and a writer answer from
-the lines it names. `router` has a router read a small index (the areas, every situation's name with a one-line
+`router` is the default (Rajesh Namase, 2026-12-02: every score since 21 Nov was measured in it). `picker+writer`,
+the first measured baseline, has a picker read the whole pack and a writer answer from the lines it names. `router` has a router read a small index (the areas, every situation's name with a one-line
 gist, the topic names; about 23,000 characters, cached), code gather those places' lines, meanings, advice and
 reading candidates as evidence (at most 16,000 characters, about 3,000 in practice), and the writer answer from
 that alone. The pack's 240,000-character ceiling limits only the two modes that read it. While the endpoint's

@@ -615,9 +615,11 @@ test('a bad body is refused', async () => {
 });
 
 test('the handler refuses to start on a mismatched library or an unpriced model', () => {
-  assert.throws(() => makeAsk({ library: { ...library, BUILD: 'other0000000' }, turnKey: 'k' }), /pack is build/);
-  assert.throws(() => makeAsk({ library, turnKey: 'k', models: { writer: 'claude-unknown' } }), /no price/);
-  assert.throws(() => makeAsk({ library }), /turn key/);
+  // This fixture library is built for the pack-reading modes, so the mode is named (the default is router).
+  const mode = 'picker+writer';
+  assert.throws(() => makeAsk({ library: { ...library, BUILD: 'other0000000' }, turnKey: 'k', mode }), /pack is build/);
+  assert.throws(() => makeAsk({ library, turnKey: 'k', mode, models: { writer: 'claude-unknown' } }), /no price/);
+  assert.throws(() => makeAsk({ library, mode }), /turn key/);
 });
 
 // ---------------------------------------------------------------------------------------------------------
