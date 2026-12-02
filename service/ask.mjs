@@ -646,7 +646,8 @@ export function cost(model, usage) {
 //   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT, ROUTER, INDEX, GUIDE, POLICY, CALM, ABUSE, ABUSE_CALM }  as
 //            tools/build_site.py writes service/library.mjs; router mode reads the last five, the others PACK
 //   client   the model client (the official SDK client, or a stand-in in tests); null switches the service off
-//   mode     'picker+writer' (default, the measured baseline), 'single' or 'router' (plan v2, 5.1 and 5.3)
+//   mode     'router' (default: every score since 2026-11-21 was measured in it, plan v2 5.1 and 5.3), 'picker+writer'
+//            (the first measured baseline, reads the whole pack) or 'single'
 //   names    names no line may carry, given at start from outside the repo
 //   budget   { spent(): Promise<usd>, add(usd) }: this month's spend; capUsd, stopShare: stop at 90% of $5.
 //            A budget.add that throws never changes an answer: the spend is lost from the count, and the
@@ -660,7 +661,7 @@ export function cost(model, usage) {
 
 export function makeAsk(config) {
   const lib = config.library;
-  const mode = config.mode || 'picker+writer';
+  const mode = config.mode || 'router';
   if (!MODES.includes(mode)) throw new Error(`unknown mode: ${mode}`);
   const own = readPack(lib.PACK);
   if (own.build !== lib.BUILD) throw new Error(`the pack is build ${own.build}, the library says ${lib.BUILD}`);

@@ -11,7 +11,7 @@ pages_build_output_dir = "_site"
 compatibility_date = "2026-11-01"
 
 [vars]
-ASK_MODE = "picker+writer"
+ASK_MODE = "router"
 
 [[kv_namespaces]]
 binding = "ASK_KV"

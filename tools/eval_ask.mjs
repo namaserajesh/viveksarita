@@ -97,7 +97,7 @@ const { makeAsk, PRICES, MODELS, MODES } = await import(pathToFileURL(path.join(
 const libraryFile = path.join(root, 'service/library.mjs');
 const library = await import(pathToFileURL(libraryFile).href);
 if (library.BUILD !== data.id) { console.log('service/library.mjs and the built site disagree: rebuild'); process.exit(1); }
-const mode = option('mode', 'picker+writer');
+const mode = option('mode', 'router');
 if (!MODES.includes(mode)) { console.log(`unknown mode ${mode}: one of ${MODES.join(', ')}`); process.exit(1); }
 
 // The router mode writer's evidence, in characters: the median the matcher gives on every question that is not held

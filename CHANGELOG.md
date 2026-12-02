@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- The answer service defaults to router mode everywhere (wrangler.toml, the endpoint fallback, the service, the local
+  server and the eval runner); picker+writer runs only when named. check_ask still proves crisis and abuse phrasings
+  never reach the model in picker+writer, by naming the mode.
+
 ### Added
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
