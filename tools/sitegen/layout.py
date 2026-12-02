@@ -15,9 +15,10 @@ MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('lif
         ('life/kept/', 'Saved lines')]
 ABOUT = [('about/', 'About'), ('about/editorial-standards/', 'Editorial standards'), ('about/how-lines-are-checked/', 'How lines are checked'),
          ('about/sources/', 'Sources'), ('about/corrections/', 'Corrections'), ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
-# Sets the theme before the first paint, so a saved choice never flashes the other palette.
-THEME_BOOT = ("<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');"
-              "if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>")
+# Sets the theme before the first paint, so a saved choice never flashes the other palette: a blocking file
+# (web/js/boot.js), not an inline script, so the Content-Security-Policy in _headers can refuse inline scripts.
+def theme_boot(up):
+    return f'<script src="{up}assets/js/boot.js"></script>'
 
 
 class Site:
@@ -138,7 +139,7 @@ def _header(site, depth, section, ask, search=True, path=''):
     # The key hint is written for any keyboard; the site script turns it into the Mac's sign on a Mac. It is a hint
     # for the eye only: a screen reader has its own ways to the search box.
     return (f'<header class="site-header surface-page"><div class="wrap site-header-in">'
-            f'<a class="brand" href="{home}">{C.MARK}<span>Wisdom Library</span></a>'
+            f'<a class="brand" href="{home}">{C.MARK}<span>Vivek Sarita</span></a>'
             f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav><div class="site-tools">'
             + (f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
                f'<span class="site-search-icon">{C.SEARCH}</span>'
@@ -167,7 +168,7 @@ def _footer(site, depth):
     return (f'<footer class="site-footer surface-page" id="site-map"><div class="wrap">'
             f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
             f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE + plans_item() + guides_item())}{col("About", ABOUT)}</nav>'
-            f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
+            f'<div class="foot-base"><p>Vivek Sarita {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
             f'<fieldset class="seg foot-theme" id="theme"><legend>Theme</legend><div class="seg-in">'
             f'<label><input type="radio" name="theme" value="system" checked><span>System</span></label>'
@@ -189,7 +190,7 @@ def _captions(body):
                   r'<p class="chart-cap" aria-hidden="true">\3</p>\1\2<caption class="vh">\3</caption>', body, flags=re.S)
 
 
-SUFFIX = ' | Wisdom Library'
+SUFFIX = ' | Vivek Sarita'
 TITLE_MAX = 60   # a search result cuts a longer title
 DESC_MAX = 158   # and a longer description
 
@@ -223,10 +224,10 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
     up = site.up(depth)
     title, description = _fit_title(title), _fit(description, DESC_MAX)
     meta = (f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:type" content="website">'
-            '<meta property="og:site_name" content="Wisdom Library">'
+            '<meta property="og:site_name" content="Vivek Sarita">'
             # The share card needs a full address, so it is named only once the site has one; until then a link shows words alone.
             + (f'<meta property="og:image" content="{E(site.base)}assets/img/share.jpg"><meta property="og:image:width" content="1200">'
-               '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="Wisdom Library: What weighs on you today?">'
+               '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vivek Sarita: What weighs on you today?">'
                '<meta name="twitter:card" content="summary_large_image">' if site.base else '<meta name="twitter:card" content="summary">') +
             # the browser's own bars take the header's paper: the light paper, or the dark one on a dark device
             # (web/css/tokens.css --lt-paper and --dk-paper as hex)
@@ -250,7 +251,7 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             f'<link rel="icon" href="{up}assets/mark.svg" type="image/svg+xml"><link rel="icon" href="{up}assets/img/icon-32.png" sizes="32x32" type="image/png">'
             f'<link rel="apple-touch-icon" href="{up}assets/img/icon-180.png"><link rel="manifest" href="{up}assets/site.webmanifest">'
             f'<link rel="preload" href="{up}assets/fonts/{FIRST_FONT}" as="font" type="font/woff2" crossorigin>'
-            f'{css}{THEME_BOOT}{design.head(up) if site.design else ""}</head>'
+            f'{css}{theme_boot(up)}{design.head(up) if site.design else ""}</head>'
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
             f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search, path)}'
             f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'

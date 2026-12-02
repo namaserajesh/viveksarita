@@ -30,7 +30,7 @@ let loading = null;
 export function loadAsk(root) {
   if (!loading) {
     const json = (r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
-    const more = fetch(root + 'assets/data/answer-text.json').then(json).catch((err) => { console.warn('Wisdom Library: the longer answers did not load', err); return {}; });
+    const more = fetch(root + 'assets/data/answer-text.json').then(json).catch((err) => { console.warn('Vivek Sarita: the longer answers did not load', err); return {}; });
     loading = Promise.all([fetch(root + 'assets/data/ask.json').then(json), more])
       .then(([d, text]) => {
         for (const item of [...d.s, ...d.k]) if (text[item.i]) Object.assign(item, text[item.i]);

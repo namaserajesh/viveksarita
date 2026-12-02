@@ -45,7 +45,7 @@ async function show() {
   if (!kept().length) { empty(); return; }
   let d;
   try { d = await load(); } catch (err) {
-    console.error('Wisdom Library: the library did not load', err);
+    console.error('Vivek Sarita: the library did not load', err);
     if (mine === drawn) status.textContent = 'The library did not load, so your saved lines cannot be shown. They are still saved. Check your connection, then reload.';
     return;
   }

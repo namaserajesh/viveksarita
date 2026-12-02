@@ -128,7 +128,7 @@ async function draw(v) {
   ctx.fillStyle = colors.bg; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = colors.text; ctx.stroke();
   ctx.font = face(400, 32, fonts.read);
   ctx.fillStyle = colors.muted;
-  ctx.fillText('Wisdom Library', LEFT + 72, base);
+  ctx.fillText('Vivek Sarita', LEFT + 72, base);
   // The picture twice over: as a file, to share, copy or save; and as an address that holds the picture itself,
   // which an image element can show on any host.
   const blob = await new Promise((done, fail) => canvas.toBlob((b) => (b ? done(b) : fail(new Error('no picture came back'))), 'image/png'));

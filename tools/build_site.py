@@ -1,4 +1,4 @@
-"""Builds the Wisdom Library site into _site/ from docs/graph.json and docs/areas.tsv.
+"""Builds the Vivek Sarita site into _site/ from docs/graph.json and docs/areas.tsv.
 
     python3 -I -B tools/build_site.py                 write _site/
     python3 -I -B tools/build_site.py --out DIR       write somewhere else
@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, texts, urls  # noqa: E402
+from sitegen import audit, caution, release, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -56,7 +56,7 @@ def fragment(html):
     """A page without its document wrapper, for a host that supplies its own: the title, the font
     and style links, the theme script and the body's contents."""
     head = re.search(r'<head>(.*)</head>', html, re.S).group(1)
-    keep = ''.join(re.findall(r'<title>.*?</title>|<link rel="(?:preconnect|stylesheet)"[^>]*>|<script>.*?</script>', head, re.S))
+    keep = ''.join(re.findall(r'<title>.*?</title>|<link rel="(?:preconnect|stylesheet)"[^>]*>|<script(?: src="[^"]*")?>.*?</script>', head, re.S))
     return keep + re.search(r'<body[^>]*>(.*)</body>', html, re.S).group(1)
 
 
@@ -109,6 +109,10 @@ def main():
     base = args.site_url.rstrip('/') + '/' if args.site_url else ''
     if base and not (urlsplit(base).scheme in ('http', 'https') and urlsplit(base).netloc):
         sys.exit('build_site: --site-url must be a full address, such as https://example.org/')
+    try:
+        indexed = release.load(ROOT)
+    except (OSError, ValueError, KeyError) as e:
+        sys.exit(f'build_site: {e}')
     unknown = sorted(set(args.hold) - set(texts.BY_ID))
     if unknown:
         sys.exit(f'build_site: --hold names a text the registry does not list: {unknown}')
@@ -198,7 +202,8 @@ def main():
         if base:
             # Every page search engines may index, each with the date its sources last changed in git (sitegen/lastmod.py).
             # A page marked noindex (the search page, which waits for a word; the reader's own saved lines) stays out.
-            listed = [p for p in sorted(pages) if '<meta name="robots" content="noindex">' not in rendered[p]]
+            # A page in a folder not yet released (docs/release.json) is live but served with noindex (_headers), so it stays out too.
+            listed = [p for p in sorted(pages) if '<meta name="robots" content="noindex">' not in rendered[p] and release.released(p, indexed)]
             known = lastmod.dates(ROOT)
             if not known:
                 print('build_site: no git history to date the pages; sitemap.xml is written without lastmod', file=sys.stderr)
@@ -213,6 +218,10 @@ def main():
             data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                    + ''.join(f'<url><loc>{X(site.url(p))}</loc>{stamp(p)}</url>\n' for p in listed) + '</urlset>\n')
             data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'
+        # What Cloudflare Pages serves with the files: security headers and the noindex of unreleased folders (_headers),
+        # and the one path that runs the answer service (_routes.json), so a page is never a Function call.
+        data['_headers'] = release.headers(urlsplit(base).path if base else '/', pages, indexed)[0]
+        data['_routes.json'] = json.dumps({'version': 1, 'include': ['/api/*'], 'exclude': []}) + '\n'
     except (BuildError, ValueError) as e:
         sys.exit(f'build_site: {e}')
     if os.path.isdir(args.out):
@@ -243,7 +252,7 @@ def main():
     shutil.copyfile(os.path.join(ROOT, 'web', 'img', 'icon-32.png'), os.path.join(args.out, 'favicon.ico'))
     # What a phone needs to keep the site on its home screen: the name and the mark. Addresses are relative to this file.
     write(args.out, 'assets/site.webmanifest', json.dumps({
-        'name': 'Wisdom Library', 'short_name': 'Wisdom', 'start_url': '../', 'scope': '../', 'display': 'browser',
+        'name': 'Vivek Sarita', 'short_name': 'Vivek Sarita', 'start_url': '../', 'scope': '../', 'display': 'browser',
         'background_color': '#f9f2e7', 'theme_color': '#f9f2e7',
         'icons': [{'src': 'img/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'img/icon-512.png', 'sizes': '512x512', 'type': 'image/png'}]},
         indent=1) + '\n')

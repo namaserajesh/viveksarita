@@ -131,7 +131,7 @@ def home(site, text_id):
         (urls.TEXT_HOME[others[0]] + '/', lib.nodes['t:' + others[0]]['label'], 'The next text on this shelf'),
         ('topics/', 'Topics A to Z', 'Find lines by what they are about')])
     return page(site, path=path, title=[f'{name}: every verse in {language} and plain English', f'{name}: {language} and plain English'],
-                description=f'{name} in the Wisdom Library: {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each in {language} with a plain English meaning, '
+                description=f'{name} in Vivek Sarita: {s["verses"]:,} verses in {texts.parts(text_id, len(files))}, each in {language} with a plain English meaning, '
                             'its topics and how it was checked.',
                 body=cover + about + parts + graph + numbering + used_band + checked + nxt,
                 styles=('cover', 'verse', 'shelf', 'charts') + (('wheel', 'textgraph') if graph else ()),

@@ -342,7 +342,7 @@ def library(site):
         ('wisdom-map/connections/', 'Connection map', 'One point in the middle, its ties around it as cards'),
         ('wisdom-map/', 'How ideas connect', 'All graphs, with their tables'),
         ('topics/', 'Topics A to Z', 'Every topic, with its lines')])
-    return page(site, path=path, title=('The whole library as one graph | Wisdom Library', 'The whole library as one graph'),
+    return page(site, path=path, title=('The whole library as one graph | Vivek Sarita', 'The whole library as one graph'),
                 description=f'All {counts["verse"]:,} verses, {counts["concept"]} topics and {counts["situation"]} situations on one graph you can turn: '
                             'choose a point to see its ties, or find the path between two.',
                 body=body + nxt, styles=('cover', 'verse', 'charts', 'library'), scripts=('library',), section='wisdom-map/')

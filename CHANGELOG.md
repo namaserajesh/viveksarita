@@ -4,7 +4,42 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
+  `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
+  limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add
+  directorywise nofollow ... slowly we will remove it"). `docs/release.json` lists the released folders (home, about,
+  life, topics); `tools/sitegen/release.py` writes `_site/_headers` with `X-Robots-Tag: noindex` on every other built
+  folder, on both pages.dev addresses, on `assets/` and on the build manifest, and the sitemap lists only released
+  folders. The noindex is a header, not robots.txt: a Disallow would hide the header from the crawler.
+- Security headers on every response (`_headers`): a Content-Security-Policy that allows scripts, fonts and requests
+  from the site alone (styles also inline, for `style=""` attributes), HSTS, nosniff, a referrer policy, a permissions
+  policy and frame denial. Fonts are cached for a year; other files keep Cloudflare's revalidating default.
+- `_routes.json`: only `/api/*` runs the Function, so a page view never does.
+- `tools/deploy-build.sh` (the Pages build command: full git history for the sitemap's dates, the service's package,
+  the build with the public address) and `tools/promote.sh` (moves `live` by fast-forward to a main commit whose
+  Checks run passed). `.python-version` pins Python 3.13 for the Pages build.
+- `check_site.py` gate `headers`: the `_headers` file holds the security headers, noindex where `docs/release.json`
+  has not released a folder and nowhere it has, and no page carries an executable inline script.
+
 ### Changed
+- The site is named Vivek Sarita everywhere a reader sees it: header, titles, footer, About pages, manifest, the share
+  card and the picture a line is shared as (Rajesh Namase, 2026-12-02). The repository keeps its name for now.
+- The theme script that runs before the first paint is a file (`web/js/boot.js`), not inline, so the policy can
+  refuse inline scripts.
+- The Pages Function answers every method (`onRequest`): the page's GET probe must reach the handler's own 405 reply,
+  or the page would never use the guide. `wrangler.toml` names the project `viveksarita`.
+- The crisis and abuse lines, reviewed again for an answer-first page by Claude and by ChatGPT (Codex) against WHO/IASP
+  2023, Samaritans 2020, the Action Alliance framework and WHO LIVES, with every Indian number checked on official 2026
+  sources (Rajesh Namase, 2026-12-02: "Review yourself and from ChatGPT and proceed"; the site launches before a
+  counselor's read, which stays due). Crisis line 3 no longer says the page "cannot talk with you" (it now answers
+  first); line 1 no longer files 112 with listening services; the abuse lines drop "in your own time", name any gender
+  or age, add "if you can do so safely", name the National Commission for Women and the 181 gap in West Bengal; the
+  helpline paragraph, the line on every page and the fallback name the emergency number and the mental health line
+  apart. The crisis note asks for "a person they trust or a trained helpline worker". Not taken: ChatGPT's suggestion
+  of a short safety-first reply in place of a full answer, which would reverse the decision of 2026-12-02.
+- The site's monthly cap for AI answers is $10 (`capUsd` in `functions/api/ask.js`; answers switch to the device at
+  90%), up from the $5 default (Rajesh Namase, 2026-12-02: "Set cap to $10 a month").
 - Crisis and abuse questions are answered like any other question, the full answer first and the help lines after it
   (Rajesh Namase, 2026-12-02: "Full response first then helpline numbers. Answer same like other questions"). This
   reverses the 2026-11-21 rule that such a question never reaches the model. In router mode the writer answers under
