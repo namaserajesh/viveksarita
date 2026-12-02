@@ -5,6 +5,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Common claims, checked (approved as a feature by Rajesh Namase, 2026-12-02): `docs/myth-checks.tsv` holds popular claims
+  about a text the library holds, each with a verdict (Not in the text; In the text, but different; In the text), a
+  short check in our own words and the verses it cites. Seven drafts: five on the Bhagavad Gita (creation as play,
+  "whatever happened was for the good", "change is the law of the universe", "empty-handed", "do not care about
+  results") and two on the Chanakya Niti (the three questions before work; the straight trees, 7.12). Each absence
+  was checked against every verse of the whole text, Sanskrit and our meaning. The loader (`sitegen/model.py`)
+  refuses a claim of absence from a text held only in part, a verse that is missing, of another text, unfit for
+  guidance or under a caution label, and our prose rules. The home page shows the approved rows as a band of
+  disclosures under Read today; draft rows reach only a preview build, and `check_site.py` proves both, the
+  loader's refusals and the file's column guard. All seven wait for wording approval.
 - Kalidasa, a curated selection of 56 verses in the Reading Room (unreleased): Raghuvamsha 22, Kumarasambhava 12,
   Meghaduta 5, Abhijnana Shakuntala 14 and Malavikagnimitra 3, each transcribed from the page images of a public-domain
   print (Kale 1922 and Pandit 1874, Kale 1917, Nandargikar 1894, Nirnaya Sagar 1922, Sri Vani Vilas 1908) and compared

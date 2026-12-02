@@ -25,6 +25,8 @@ CRISIS = ('Thinking of harming yourself, or not safe at home? In India, call <a 
           '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
           f'<a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
+PREVIEW = False         # build_site.py --preview sets it: draft rows of docs/myth-checks.tsv are shown only then
+VERDICT_KEY = {'Not in the text': 'absent', 'In the text, but different': 'different', 'In the text': 'present'}
 
 
 _ui = C.ui
@@ -244,6 +246,43 @@ def topic_list(site):
             f'<ul class="topic-groups">{"".join(groups)}</ul></details>')
 
 
+def claims(lib):
+    """The rows of docs/myth-checks.tsv this build shows: the approved ones, or every row in a preview build."""
+    return [r for r in lib.myth_checks if PREVIEW or r['status'] == 'approved']
+
+
+def claims_band(site):
+    """Common claims, checked: popular claims about a text the library holds, each a disclosure that opens without
+    script to our check, the text it was checked against and the verses it cites, with our meaning of each. Empty
+    (no band at all) while no row is shown, so a public build never carries a draft's words."""
+    from .model import WHOLE_TEXTS
+    lib = site.lib
+    rows = claims(lib)
+    if not rows:
+        return ''
+    counts = texts.stats(lib)
+    items = []
+    for r in rows:
+        n, name = counts[r['text']]['verses'], texts.IN_SENTENCE[r['text']]
+        scope = (f'Checked against all {n:,} verses of {E(name)}, which the library holds whole.' if r['text'] in WHOLE_TEXTS
+                 else f'Checked against the {n:,} verses of {E(name)} the library holds.')
+        # A meaning that opens in lower case finishes the verse before it: an ellipsis says so.
+        refs = ''.join(f'<li>{site.link(0, urls.verse(v), E(C.reference(lib, v)))}'
+                       f'<span class="claim-en">{"…" if v["en"][:1].islower() else ""}{E(v["en"])}</span></li>'
+                       for v in (lib.nodes[vid] for vid in r['verses']))
+        items.append(f'<li><details class="claim-fold" id="claim-{r["id"]}"><summary>'
+                     f'<span class="claim-verdict" data-verdict="{VERDICT_KEY[r["verdict"]]}">{E(r["verdict"])}</span>'
+                     f'<h3 class="claim-q">{E(r["claim"])}</h3></summary>'
+                     f'<div class="claim-body"><p class="claim-check">{E(r["check"])}</p><p class="claim-scope">{scope}</p>'
+                     f'<ul class="claim-refs" aria-label="Verses cited">{refs}</ul></div></details></li>')
+    draft = any(r['status'] != 'approved' for r in rows)
+    note = ('Draft wording, waiting for approval: preview builds only. ' if draft else '') + \
+        'Lines often credited to these texts, set against the text itself. Open one to see why, and the verses.'
+    return ('<section class="home-band surface-page home-claims" aria-labelledby="claims-title"><div class="wrap">'
+            '<div class="band-head"><h2 class="band-title" id="claims-title">Common claims, checked</h2>'
+            f'<p class="band-note">{note}</p></div><ul class="claims">{"".join(items)}</ul></div></section>')
+
+
 def build(site):
     lib = site.lib
     counts = lib.meta['nodes']
@@ -324,7 +363,7 @@ def build(site):
              f'<div class="band-head"><h2 class="band-title" id="texts">The texts</h2><p class="band-note">{note}</p></div>'
              f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False, bento=True)}</div></section>')
 
-    body = hero + read + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
+    body = hero + read + claims_band(site) + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
     return page(site, path='', title='Wisdom Library: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
