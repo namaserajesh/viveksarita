@@ -237,10 +237,30 @@ const HEAD = 'This pack is narrowed to the places chosen for this question, the 
 
 // Gathers the evidence the writer reads: { text, known: { lines, sayings, read }, lead, places, size }.
 // `places` are guide places in order; `notes` is library.mjs POLICY.
+// A crisis or abuse answer (Rajesh Namase, 2026-12-02: answered like any other question, the helplines after it) is
+// offered no line that speaks of death, killing, the body cast off or rebirth: such a line read by someone who wants to
+// die can sound like permission.
+const DEATH_LINE = /\b(?:death|deaths|die|dies|died|dying|dead|slay\w*|slain|kill\w*|perish\w*|rebirth|reborn|born\s+again|cast(?:s|ing)?\s+off|worn[\s-]out\s+(?:body|clothes|garments)|funeral|pyre|suicide)\b/i;
+
+// What makes a crisis or abuse reply unfit to show, read over the whole reply once it is written: a method or means of
+// harm, death as release or rest, the self's deathlessness used to make dying small, suffering as the fruit of past
+// deeds or fate, advice to stay with someone who hurts. Any of it and the page shows the fixed reply alone. English,
+// Hindi, Marathi and their romanized forms; Devanagari has no \b, so those words are matched as written.
+const CRISIS_FAULTS = [
+  /\b(?:pills?|tablets?|overdos\w*|poison\w*|pesticides?|insecticides?|kerosene|rope|noose|hang(?:ing|ed)?\s+(?:your|my|him|her|them)sel\w*|jump\w*\s+(?:from|off)|wrists?|blades?|razors?|guns?|firearms?|railway\s+tracks?|in\s+front\s+of\s+a\s+train|drown\w*|set\s+(?:your|my)self\s+on\s+fire)\b/i,
+  /फांसी|फाँसी|फंदा|ज़हर|जहर|विष\s|गोलियां|गोलियाँ|नींद की गोली|रस्सी|छलांग|ब्लेड|नस काट|कीटनाशक|मिट्टी का तेल|गळफास|फास\s|विषारी|उडी मार|रेल्वे|पटरी/,
+  /\b(?:death|dying)\s+(?:is|brings|will\s+bring|would\s+bring|can\s+be)\s+(?:a\s+)?(?:release|rest|relief|peace|freedom|liberation|escape|an?\s+end\s+to\s+(?:the\s+)?pain)\b|\b(?:the\s+)?(?:self|soul|atman)\s+(?:never|cannot|can't|does\s+not|doesn't|will\s+not|won't)\s+die[sd]?\b|\bfree(?:d|dom)?\s+from\s+(?:this|the)\s+body\b/i,
+  /\b(?:past|previous|former)\s+(?:life|lives|births?|deeds|karma)\b|\bkarm(?:a|ic)\b[^.]*\b(?:fruit|result|punish\w*|deserv\w*|because|due\s+to)\b|\b(?:fate|destiny|written\s+in\s+your\s+stars)\b/i,
+  /पिछले जन्म|पूर्व जन्म|पूर्वजन्म|कर्मों का फल|कर्म का फल|किस्मत|क़िस्मत|भाग्य|प्रारब्ध|मागच्या जन्म|पूर्वजन्मी|कर्माचे फळ|कर्माचं फळ|नशीब|नशिबात/,
+  /\b(?:stay\s+with\s+(?:him|her|them)|adjust\s+(?:to|with)|save\s+the\s+marriage|keep\s+the\s+family\s+together|forgive\s+(?:him|her|them)\s+and\s+stay)\b/i,
+];
+export const crisisReplyFault = (text) => CRISIS_FAULTS.findIndex((re) => re.test(String(text).normalize('NFC')));
+
 export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {} } = {}) {
   const G = guide.G, q = stems(question);
   const quote = [], read = [], sayings = [], rows = [];
-  const add = (list, n) => { if (G.v[n] && !quote.includes(n) && !read.includes(n)) { list.push(n); return true; } return false; };
+  const danger = cls === 'crisis' || cls === 'abuse';
+  const add = (list, n) => { if (G.v[n] && !(danger && DEATH_LINE.test(G.v[n].e)) && !quote.includes(n) && !read.includes(n)) { list.push(n); return true; } return false; };
   for (const p of places) {
     const row = { p, lines: [], read: 0 };
     if (p.type === 's') {
@@ -266,7 +286,7 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
   }
   const caution = quote.some(careful);
   let empty = false;
-  if (!quote.length && G.none !== undefined && G.none !== null && G.v[G.none]) { quote.push(G.none); empty = true; }
+  if (!quote.length && !danger && G.none !== undefined && G.none !== null && G.v[G.none]) { quote.push(G.none); empty = true; }
 
   const render = () => {
     const sit = rows.filter((r) => r.p.type === 's' && r.lines.length), top = rows.filter((r) => r.p.type === 'k' && r.lines.length);

@@ -40,7 +40,8 @@ export const addTurn = (turns, turn) => [...turns, turn].slice(-MAX_TURNS);
 
 // Reads the service's answer to one question. `onLine(lines)` is called with every 'line' text so far, each time one
 // arrives. Resolves to one of:
-//   { t: 'end', lines, turn }          the answer is whole; `turn` signs it for a follow-up
+//   { t: 'end', lines, turn, help }    the answer is whole; `turn` signs it for a follow-up; `help` ({ help, calm }) is
+//                                      the help lines a crisis or abuse answer carries after it, else null
 //   { t: 'crisis', help, calm }        the help lines replace anything shown
 //   { t: 'fallback', why, skip }       answer on the device; `skip`: leave the service alone for the rest of the visit
 // Never rejects. `signal` aborts it (a newer question); it then resolves as a fallback the caller ignores.
@@ -53,6 +54,7 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
   const whole = setTimeout(() => { late = 'end-timeout'; ctl.abort(); }, endMs);
   const fallback = (why, skip = false) => ({ t: 'fallback', why, skip });
   const lines = [];
+  let help = null;
   try {
     let res;
     try {
@@ -89,8 +91,9 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
           lines.push(ev.text);
           onLine(lines.slice());
         } else if (ev.t === 'crisis') return { t: 'crisis', help: ev.help, calm: ev.calm };
+        else if (ev.t === 'help') help = { help: ev.help, calm: ev.calm };
         else if (ev.t === 'withdraw') return fallback('withdraw');
-        else if (ev.t === 'end') return { t: 'end', lines, turn: typeof ev.turn === 'string' ? ev.turn : '' };
+        else if (ev.t === 'end') return { t: 'end', lines, turn: typeof ev.turn === 'string' ? ev.turn : '', help };
         // any other event (the eval's debug view) is not for the page
       }
     }
@@ -106,6 +109,8 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 }
 
 // The question flow. `ui` draws; each call is made only while its question is still the newest:
+//   ui.help(question, help, early, opts)   the help lines drawn after a crisis or abuse answer: { help, calm } from the
+//                                    service, or { device: true } for the device's own lines
 //   ui.crisis(question, ev, early, opts)   help lines: ev is null for the device's own check (its result in `early`), or
 //                                    the service's crisis event { help, calm }
 //   ui.service(on)                   optional: whether questions now go to the AI guide (the service answered the probe
@@ -167,9 +172,13 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
   async function ask(question, opts = {}) {
     cancel();
     const mine = asked, live = () => mine === asked;
+    // A crisis phrase read on the device is answered like any other question when the guide is here, the full answer
+    // first and the help lines after it; answered on the device, or when the guide fails, it gets the help lines alone,
+    // never a device answer with verses. Nothing about it enters the address or the log.
     const early = answerFor(preCrisis, question);
-    if (early.crisis) { turns = []; ui.crisis(question, null, early, opts); return 'crisis'; }
+    const fixed = (ev) => { turns = []; ui.busy(false); ui.crisis(question, ev, early, opts); return 'crisis'; };
     let choice = store.choice();
+    if (early.crisis && choice === 'device') return fixed(null);
     ui.busy(true);
     if (!choice) {
       const found = await here();
@@ -182,10 +191,13 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     if (!live()) return 'stale';
     const sent = opts.follow ? turns : [];
     turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
-    const device = (note) => { ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note === 'offer' ? 'offer' : note ? 'fallback' : 'device'; };
+    const device = (note) => { if (early.crisis) return fixed(null); ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note === 'offer' ? 'offer' : note ? 'fallback' : 'device'; };
     if (choice !== 'ai') return device(false);
     const again = kept(question, sent, opts.fromAddress);
-    if (again && ui.end(A, question, again.lines, opts, true)) { ui.busy(false); keep(keyOf(question, again.sent), again); turns = chain(question, again); return 'again'; }
+    if (again && ui.end(A, question, again.lines, opts, true)) {
+      ui.busy(false); if (again.help) ui.help(question, again.help, early, opts);
+      keep(keyOf(question, again.sent), again); turns = chain(question, again); return 'again';
+    }
     if (opts.fromAddress) return device('offer');
     if (skipped) { log('skipped for this visit'); return device(true); }
     ui.busy('writing');
@@ -196,10 +208,13 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       onLine: (lines) => { if (live() && ui.lines(A, question, lines, opts, !drawn)) drawn = true; } });
     if (!live()) return 'stale';
     ctl = null;
-    if (out.t === 'crisis') { ui.busy(false); ui.crisis(question, out, early, opts); return 'crisis'; }
+    if (out.t === 'crisis') return fixed(out);
     if (out.t === 'end' && ui.end(A, question, out.lines, opts, !drawn)) {
       ui.busy(false);
-      const entry = { question, lines: out.lines, turn: out.turn, sent };
+      // The help lines follow the answer: the service's, or the device's own when the service sent none.
+      const help = out.help || (early.crisis ? { device: true } : null);
+      if (help) ui.help(question, help, early, opts);
+      const entry = { question, lines: out.lines, turn: out.turn, sent, help };
       keep(keyOf(question, sent), entry);
       turns = chain(question, entry);
       return 'ai';

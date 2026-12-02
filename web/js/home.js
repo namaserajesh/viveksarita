@@ -3,7 +3,7 @@
 
 import { stems, touchedTopics, wheelIndex } from './ask-core.js';
 import { answerFor, crisisIndex, loadAsk } from './ask.js';
-import { safetyData, writeAnswer, writeCrisis } from './answer.js';
+import { appendHelp, safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { el as make } from './dom.js';
 import { guideDrawer, privateNote } from './ask-page.js';
@@ -174,6 +174,11 @@ const asker = makeAsker({
       if (!ev) { show({ d: safetyData(data) }, question, early, opts.moveFocus); return; }
       if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
       present(() => writeCrisis({ d: safetyData(data) }, answerBody, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
+    },
+    // A crisis or abuse answer: the help lines follow it. A question only the service read as one leaves the address.
+    help(question, help, early, opts) {
+      if (!early.crisis && /^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
+      appendHelp({ d: safetyData(data) }, answerBody, help, early);
     },
     device(A, question, result, note, opts) {
       show(A, question, result, opts.moveFocus);

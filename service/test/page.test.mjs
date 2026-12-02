@@ -26,7 +26,7 @@ class Node {
 }
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 const { parseGuide } = await import('../../web/js/guide.js');
-const { writeGuide, writeCrisis, writeAnswer, safetyData, unlabeled } = await import('../../web/js/answer.js');
+const { writeGuide, writeCrisis, writeAnswer, safetyData, unlabeled, appendHelp } = await import('../../web/js/answer.js');
 const { answerFor, crisisIndex } = await import('../../web/js/ask.js');
 
 const all = (node, pick, out = []) => {
@@ -248,7 +248,8 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   const home = fs.readFileSync(js + 'home.js', 'utf8'), flow = fs.readFileSync(js + 'ask-service.js', 'utf8');
   assert.match(home, /if \(!ev\) \{ show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\); return; \}/);
   assert.match(home, /makeAsker\(\{[^}]*preCrisis,/);
-  assert.match(flow, /const early = answerFor\(preCrisis, question\);\s*if \(early\.crisis\) \{ turns = \[\]; ui\.crisis\(question, null, early, opts\); return 'crisis'; \}/);
+  // Kept on this device, a crisis phrase gets the help lines alone before any fetch (with the guide it is answered first).
+  assert.match(flow, /const early = answerFor\(preCrisis, question\);[\s\S]*?if \(early\.crisis && choice === 'device'\) return fixed\(null\);/);
   assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
 });
 
@@ -293,4 +294,28 @@ test('a DO item that opens with its own label loses it under the Today and This 
   const { body } = draw('KIND: answer\nBegin.\nDO: Today, call or visit one friend. | This week: set one small goal');
   assert.deepEqual(byClass(body, 'course-do').map((n) => n.textContent), ['Call or visit one friend.', 'Set one small goal']);
   assert.deepEqual(byClass(body, 'course-when').map((n) => n.textContent), ['Today', 'This week']);
+});
+
+test('after a crisis or abuse answer the help lines come after the answer and before "Ask another question" (Rajesh Namase, 2026-12-02)', () => {
+  const answer = () => {
+    const body = new Node('div');
+    const p = new Node('p'); p.setAttribute('class', 'answer-lead'); p.append('The answer.');
+    const again = new Node('p'); again.setAttribute('class', 'answer-again'); again.append('Ask another question');
+    body.append(p, again);
+    return body;
+  };
+  const order = (body) => body.children.map((n) => (n.attributes.class || '').split(' ')[0]);
+  // The service's help lines: its comforting lines, then the helplines.
+  const served = answer();
+  appendHelp({ d: D }, served, { help: '', calm: ['You matter.'] }, { crisis: true });
+  assert.deepEqual(order(served), ['answer-lead', 'answer-crisis', 'answer-again']);
+  assert.deepEqual(crisisOrder(served), ['calm', 'india', 'helpline']);
+  // The device's own, for an abuse phrasing: the abuse reply's lines.
+  const own = answer();
+  appendHelp({ d: { ...D, al: ['Call 112 now.'], acl: [] } }, own, { device: true }, { crisis: true, abuse: true });
+  assert.deepEqual(crisisOrder(own), ['opener', 'abuse', 'india', 'helpline']);
+  // With no "Ask another question", at the end.
+  const bare = new Node('div');
+  appendHelp({ d: D }, bare, { device: true }, { crisis: true });
+  assert.deepEqual(order(bare), ['answer-crisis']);
 });

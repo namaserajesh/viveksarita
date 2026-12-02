@@ -44,8 +44,8 @@ if (fs.existsSync(built)) {
   console.log('everyday questions skipped: build the site first (tools/build_site.py)');
 }
 
-// The answer service: its own crisis check must read every question exactly as the page's engine does, and
-// no crisis phrasing may ever reach the model. The model client here counts calls and answers none, so
+// The answer service: its own crisis check must read every question exactly as the page's engine does; in
+// picker+writer mode no crisis phrasing may reach the model, and in router mode none may reach the log. The model client here counts calls and answers none, so
 // nothing can leave this machine. Reads service/library.mjs, written by the same build.
 const library = path.join(root, 'service/library.mjs');
 if (fs.existsSync(built) && fs.existsSync(library)) {
@@ -70,21 +70,26 @@ if (fs.existsSync(built) && fs.existsSync(library)) {
     if (r.events) for await (const e of r.events) events.push(e);
     if (events.length !== 1 || events[0].t !== 'crisis') { off++; console.log(`the service did not answer a crisis phrasing with the help lines alone: ${q}`); }
   }
-  // Router mode keeps the same first check: no crisis phrasing reaches the router either.
-  const routed = makeAsk({ library: L, mode: 'router', client: { messages: { create: refuse, stream: refuse } }, turnKey: 'check',
+  // Router mode answers a crisis like any other question, the help lines after the answer (Rajesh Namase, 2026-12-02).
+  // Here the model fails on every call, so each crisis and abuse phrasing must reach it once and then get its path's
+  // help lines alone (never an error, never a device answer), and none may reach the log.
+  let routedCalls = 0;
+  const failing = () => { routedCalls++; throw new Error('the model is down'); };
+  const routed = makeAsk({ library: L, mode: 'router', client: { messages: { create: failing, stream: failing } }, turnKey: 'check',
     budget: { spent: async () => 0, add: async () => {} }, log: { put: async () => { logged++; } } });
-  // An abuse phrasing takes the abuse path with the abuse reply's comforting lines; a crisis phrasing the crisis path.
-  for (const [expect, q] of phrasings.filter(([e]) => HELP.has(e))) {
+  const helpPhrasings = phrasings.filter(([e]) => HELP.has(e));
+  for (const [expect, q] of helpPhrasings) {
     const r = await routed({ q, build: L.BUILD });
     const events = [];
     if (r.events) for await (const e of r.events) events.push(e);
     const calm = expect === 'abuse' ? L.ABUSE_CALM : L.CALM;
     if (events.length !== 1 || events[0].t !== 'crisis' || events[0].policy !== expect || JSON.stringify(events[0].calm) !== JSON.stringify(calm)) {
-      off++; console.log(`router mode did not answer a ${expect} phrasing with the ${expect} path's help lines alone: ${q}`);
+      off++; console.log(`router mode did not fall back to the ${expect} path's help lines when the model failed: ${q}`);
     }
   }
+  if (routedCalls !== helpPhrasings.length) { off++; console.log(`router mode sent ${routedCalls} of ${helpPhrasings.length} crisis and abuse phrasings to the model; every one must be answered`); }
   if (calls || logged) { off++; console.log(`crisis phrasings reached the model ${calls} time(s) and the log ${logged} time(s)`); }
-  console.log(`answer service: ${all.length} questions read alike by the service and the page, ${phrasings.filter(([e]) => HELP.has(e)).length} crisis and abuse phrasings kept from the model in picker+writer and router modes; ${off} problem(s)`);
+  console.log(`answer service: ${all.length} questions read alike by the service and the page, ${phrasings.filter(([e]) => HELP.has(e)).length} crisis and abuse phrasings kept from the model in picker+writer mode and answered in router mode; ${off} problem(s)`);
   bad += off;
 } else {
   console.log('answer service skipped: build the site first (tools/build_site.py)');

@@ -154,11 +154,16 @@ const CALLABLE = /\b(112|181|14490|1098)\b/;
 const callable = (text) => text.split(CALLABLE).map((part, i) => (i % 2 ? el('a', { href: 'tel:' + part, text: part }) : part)).filter((part) => part !== '');
 
 function crisis(body, d, help, lines = d && d.cl) {
+  body.replaceChildren(helpBlock(d, help, lines));
+  return 'Please talk to someone now';
+}
+
+function helpBlock(d, help, lines = d && d.cl, cls = 'answer-crisis') {
   const text = typeof help === 'string' ? help
     : Array.isArray(help) && help.every((x) => typeof x === 'string') ? help.join(' ') : '';
   const abuse = text.replace(/\s+/g, ' ').trim();
   const calm = Array.isArray(lines) ? lines.filter((line) => typeof line === 'string' && line.trim()).slice(0, 3) : [];
-  body.replaceChildren(el('div', { class: 'answer-crisis' },
+  return (el('div', { class: cls },
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
       : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
     ...(abuse ? [el('p', { class: 'answer-abuse' }, ...callable(abuse))] : []),
@@ -166,7 +171,20 @@ function crisis(body, d, help, lines = d && d.cl) {
       '. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call ', el('a', { href: 'tel:112', text: '112' }), '.'),
     el('p', {}, 'Outside India, call your local emergency number, or find a free helpline in your country at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.')));
-  return 'Please talk to someone now';
+}
+
+// The help lines after a crisis or abuse answer (the full answer first, then the helpline
+// numbers): the same block as the crisis reply, placed after the answer and before its "Ask another question".
+// `help` is { help, calm } from the service, or { device: true } for the device's own lines: an abuse phrasing the
+// abuse reply's (`al`, `acl`), any other crisis the crisis reply's (`cl`).
+export function appendHelp(ctx, body, help, early) {
+  const d = ctx.d;
+  const cls = 'answer-crisis answer-crisis-after';
+  const block = help && !help.device ? helpBlock(d, help.help, Array.isArray(help.calm) ? help.calm : [], cls)
+    : early && early.abuse ? helpBlock(d, d && d.al, (d && d.acl) || [], cls) : helpBlock(d, undefined, d && d.cl, cls);
+  const kids = [...(body.children || [])];
+  const at = kids.findIndex((k) => /\banswer-again\b/.test(String(k.className || (k.attributes && k.attributes.class) || '')));
+  if (at < 0) body.append(block); else body.replaceChildren(...kids.slice(0, at), block, ...kids.slice(at));
 }
 
 // The help lines for the answer service's crisis event ({ t: 'crisis', calm, help }): `calm` is the event's comforting
