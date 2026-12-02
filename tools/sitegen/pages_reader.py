@@ -77,6 +77,11 @@ def verse_block(site, depth, v, extra):
         check = f'<details class="rv-check"{open_}><summary>{status}</summary><p>{C.inline(extra["check"][0].upper() + extra["check"][1:])}</p></details>'
     else:
         check = f'<p class="rv-check">{status}</p>'
+    # The print the Check line names, opened at the leaf it was read from: a plain link, nothing fetched from the
+    # archive (the address is worked out by tools/sitegen/prints.py from the Check line, only when it is certain).
+    if extra.get('print_url'):
+        name = f'See the printed page of {C.reference(lib, v)} on the Internet Archive'
+        check += f'<p class="rv-print"><a href="{E(extra["print_url"])}" rel="noopener noreferrer" aria-label="{E(name)}">See the printed page</a> (Internet Archive)</p>'
     speaker = f'<p class="rv-speaker" lang="{texts.lang(v["text"])}">{E(extra["speaker"])}</p>' if extra.get('speaker') else ''
     actions = (f'<div class="rv-actions">{C.copy_button(lib, v, "btn btn-text")}</div>') if v['guide_ok'] else ''
     cls = 'rv' + (' rv-care' if hard(v) else '')
