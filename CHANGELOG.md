@@ -26,6 +26,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Home page shelf, wide screens: the short selections now run across the page, three slim covers to a row, instead of
   one column with the rest of the row empty (Rajesh Namase, 2026-12-02: "They should not be one below another when right
   side have enough space"). With eleven full texts the wide covers fill whole rows, so the stack no longer has a place beside them.
+- `.python-version` pins `3.13.3`, the version the Cloudflare Pages v3 build image ships. `3.13` made the image
+  build 3.13.12 from source on every deploy, adding minutes to each one.
 - The site is named Vivek Sarita everywhere a reader sees it: header, titles, footer, About pages, manifest, the share
   card and the picture a line is shared as (Rajesh Namase, 2026-12-02). The repository keeps its name for now.
 - The theme script that runs before the first paint is a file (`web/js/boot.js`), not inline, so the policy can
