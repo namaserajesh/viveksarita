@@ -10,7 +10,9 @@ A link is made only when both the item and the leaf are certain and belong to th
 - the leaf is written "leaf n123" (archive.org's page index), or a bare "scan leaf 123" for an item whose
   row says its bare leaves are the same index;
 - the leaf follows that print's name in the same clause: no semicolon, no new sentence and no other print
-  between them, and nothing that says the print is in copyright.
+  between them, and nothing that says the print is in copyright;
+- the item is not an edition docs/editions.json records as neither public domain nor openly licensed (Kosambi
+  1948 is in copyright until 2027), whatever the Check line says.
 
 The first print named in the line that has its own leaf is linked. Anything less certain gets no link.
 """
@@ -48,6 +50,25 @@ def known_ids(root):
     return {i for i in found if ID.fullmatch(i)}
 
 
+def restricted_ids(root):
+    """The archive.org items of every edition docs/editions.json records under a license that is neither public
+    domain nor a Creative Commons one: never linked, whatever a Check line says (Codex review, PR #82)."""
+    import json
+    data = json.load(open(os.path.join(root, 'docs', 'editions.json'), encoding='utf-8'))
+    rows = data['editions'] if isinstance(data, dict) else data
+    rows = rows.values() if isinstance(rows, dict) else rows
+    out = set()
+    for e in rows:
+        lic = str(e.get('license', ''))
+        if lic == 'Public domain' or lic.startswith('CC '):
+            continue
+        for key in ('url', 'license_url'):
+            m = NAMED[1].search(str(e.get(key) or ''))
+            if m:
+                out.add(m.group(1))
+    return out
+
+
 def load(root):
     """The rows of docs/prints.tsv, each checked against the file it cites."""
     rows = []
@@ -67,9 +88,10 @@ def load(root):
 
 
 class Prints:
-    def __init__(self, root, rows=None, ids=None):
+    def __init__(self, root, rows=None, ids=None, restricted=None):
         self.rows = load(root) if rows is None else rows
         self.ids = known_ids(root) if ids is None else ids
+        self.restricted = restricted_ids(root) if restricted is None else restricted
         self.leaves = {}
         for r in self.rows:
             if self.leaves.setdefault(r['archive'], r['leaves']) != r['leaves']:
@@ -114,6 +136,8 @@ class Prints:
         """The archive.org address of the leaf a Check line names, or None."""
         found = self.mentions(rel, check)
         for i, (s, e, archive) in enumerate(found):
+            if archive in self.restricted:
+                continue
             stop = next((s2 for s2, _, a2 in found[i + 1:] if a2 != archive), len(check))
             leaf = self.leaf_after(check, e, stop, archive)
             if leaf is not None:
@@ -154,6 +178,9 @@ def self_test(root):
         ('scriptures/kavya/raghuvamsha/canto-1.md', "base Kale's 1922 print, printed p. 23 (scan leaf 76), page image read once", None),
         ('scriptures/gita/bhagavad-gita/chapter-01.md',
          "the Gita Press print (archive.org `dNXG_srimad-bhagavad-gita-with-tatva-vivechani-hindi-commentary-by-jay-dayal-goyandak`; in copyright, compared only), p. 39, leaf n50", None),
+        # An edition docs/editions.json records as in copyright is never linked, even when the line does not say so.
+        ('scriptures/kavya/vairagya-shataka/verses-091-100.md',
+         "Line 4 follows Kosambi's critical edition (Group II verse 345, printed p. 135, archive.org `dli.ernet.507472` leaf n239), read twice", None),
         # A leaf in the next clause belongs to another print.
         ('scriptures/vedic/upanishads.md', "Roer's 1850 print (archive.org `in.ernet.dli.2015.345131`, printed p. 27); the Telang print, leaf n12", None),
         # A multi-file item: a leaf names no page of the item.
