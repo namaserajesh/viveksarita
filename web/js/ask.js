@@ -63,7 +63,9 @@ export function answerFor(A, question) {
   let fixed = text;
   for (const w of text.split(' ')) {
     const s = stem(w);
-    if (w.length < 5 || s.length < 5 || STOP.has(w) || A.vocab.has(s)) continue;
+    // Devanagari words are never corrected: one changed letter turns everyday words into crisis cues
+    // (जीतना, to win, into जीना, to live; मानता, respects, into मारता, hits).
+    if (w.length < 5 || s.length < 5 || STOP.has(w) || A.vocab.has(s) || /[\u0900-\u097F]/.test(w)) continue;
     const near = [...A.vocab.keys()].filter((k) => k[0] === s[0] && oneSlip(k, s));
     if (near.length !== 1) continue;
     read.push([w, A.vocab.get(near[0])]);

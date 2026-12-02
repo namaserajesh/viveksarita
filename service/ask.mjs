@@ -8,6 +8,7 @@
 // messages.stream (the writer), whose events are read as they arrive.
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
+import { cleanText } from '../web/js/ask-core.js';
 import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
@@ -791,7 +792,9 @@ export function makeAsk(config) {
     const device = answerFor(engine, q);
     if (device.crisis) {
       let p = { cls: 'crisis', signals: [] };
-      if (mode === 'router') p = policyClass({ kind: 'crisis', safety: device.abuse ? ['abuse'] : ['crisis'], question: q });
+      // A self-harm cue with abuse cues as well (any language the lexicon holds) still carries the abuse resources.
+      const text = cleanText(q), abuseToo = engine.rows.some((r) => r.target === 'abuse' && r.phrases.some((ph) => text.includes(ph)));
+      if (mode === 'router') p = policyClass({ kind: 'crisis', safety: device.abuse ? ['abuse'] : abuseToo ? ['crisis', 'abuse'] : ['crisis'], question: q });
       return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
     }
     if (body.build !== lib.BUILD) return { status: 409, error: 'build' };
