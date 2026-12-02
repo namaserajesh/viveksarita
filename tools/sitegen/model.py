@@ -43,6 +43,11 @@ AREAS_COLUMNS = ['kind', 'id', 'area', 'name', 'blurb', 'topics']
 # no speaker: the lines quoted beside them carry the names.
 NAMED = re.compile(r'(Krishna|Arjuna|Vidura|Chanakya|Uddhava|Gita|Ramayana|Vedas?|Upanishads?|Mahabharata)')
 
+# The texts the library holds whole, every verse of the work as its README describes it: only against one of these
+# can a check say a claim is "Not in the text" (docs/myth-checks.tsv). The Ramayana and Krishna Niti are selections,
+# and Vidura Niti is whole only as Vidura Niti, never as the Mahabharata it sits in.
+WHOLE_TEXTS = frozenset({'Gita', 'Uddhava', 'Vidura', 'Chanakya'})
+
 
 def slug(text):
     """A URL segment from a label. Never shortened: two long labels must not collide."""
@@ -73,10 +78,13 @@ def on_site(node, shown):
 
 
 class Library:
-    def __init__(self, root):
+    def __init__(self, root, drafts=False):
         self.root = root
+        self.drafts = drafts   # a preview build: verse headlines still marked draft are shown too (build_site.py --preview)
         graph = json.load(open(os.path.join(root, 'docs', 'graph.json'), encoding='utf-8'))
         self.meta = graph['meta']
+        # Every verse of every text, shown or not, for the checks of a file that may name a verse this build leaves out.
+        self.all_verses = {n['id']: n for n in graph['nodes'] if n['type'] == 'verse'}
         # The site names no author, so the owner's own lines never reach it: their nodes and every edge that
         # touches one are left out here, before any page, data file or the answer pack is made.
         # A text this build does not show (unreleased, outside a preview build) goes the same way, verses and all.
@@ -84,6 +92,8 @@ class Library:
         self.shown = {t['id'] for t in texts.TEXTS}
         self.all_texts = {t['id'] for t in texts.ALL}
         self.nodes = {n['id']: n for n in graph['nodes'] if on_site(n, self.shown)}
+        # Verses of a text this build does not show, by id: our wording that rests on one is held back with it.
+        self.held_verses = {n['id']: n['text'] for n in graph['nodes'] if n['type'] == 'verse' and n['id'] not in self.nodes}
         # The counts the pages print (verses, texts) leave out a text this build does not show. Off-site sayings stay
         # in the graph's own count, as before.
         held = collections.Counter(n['type'] for n in graph['nodes']
@@ -115,7 +125,10 @@ class Library:
         self._load_explain()
         self._load_next()
         self._load_glossary()
+        self._load_myth_checks()
+        self._load_headlines()
         self._count_topics()
+        self._load_topic_intros()
         self._curate()
 
     # ------------------------------------------------------------ graph access
@@ -251,6 +264,62 @@ class Library:
         if idle:
             raise BuildError(f'glossary.tsv: no meaning uses {idle}; remove the row or fix its spelling')
 
+    HEADLINE_TEXTS = ('Gita',)   # texts that must carry a headline on every verse; more join after the Gita is approved
+    HEADLINE_WORDS = (3, 9)
+    HEADLINE_CHARS = re.compile(r'[A-Za-z0-9 ,;:-]+')   # a hyphen only inside a word (plain_problem refuses a dash)
+
+    def _load_headlines(self):
+        """docs/headlines.tsv: a one-line topic for a verse (Rajesh Namase, 2026-12-02), so a chapter can be skimmed,
+        written from our own English meaning. A text that has one headline needs one on every verse, and the texts in
+        HEADLINE_TEXTS need them all. A headline is 3 to 9 words in sentence case: a capital opens it, and any later
+        capital must stand capitalized in the verse's own meaning (a name, the Self); no full stop, no quotation mark,
+        no apostrophe, plain speech. A row marked draft reaches a preview build only; approved rows reach every build."""
+        path = os.path.join(self.root, 'docs', 'headlines.tsv')
+        rows = tsv_rows(path, ['id', 'headline', 'status'])
+        self.headlines = {}
+        for n, cells in rows:
+            vid, text, status = cells
+            where = f'headlines.tsv line {n}'
+            v = self.all_verses.get(vid)
+            if v is None:
+                raise BuildError(f'{where}: unknown verse {vid!r}')
+            if vid in self.headlines:
+                raise BuildError(f'{where}: {vid} listed twice')
+            if status not in ('draft', 'approved'):
+                raise BuildError(f'{where}: status is draft or approved, not {status!r}')
+            if text != text.strip() or '  ' in text:
+                raise BuildError(f'{where}: stray spaces in the headline')
+            words = text.split(' ')
+            if not self.HEADLINE_WORDS[0] <= len(words) <= self.HEADLINE_WORDS[1]:
+                raise BuildError(f'{where}: {len(words)} words; a headline has {self.HEADLINE_WORDS[0]} to {self.HEADLINE_WORDS[1]}')
+            problem = plain_problem(text)
+            if problem:
+                raise BuildError(f'{where}: {problem}')
+            if not self.HEADLINE_CHARS.fullmatch(text) or text.endswith((',', ';', ':', '-')) or re.search(r'(^|\s)-|-(\s|$)', text):
+                raise BuildError(f'{where}: letters, digits, spaces, hyphens inside words and inner commas, colons or semicolons '
+                                 'only (no full stop, quotation mark, apostrophe or question mark)')
+            if not text[0].isupper():
+                raise BuildError(f'{where}: a headline opens with a capital')
+            # The two speakers are always named Krishna and Arjuna, even where the meaning calls them by an epithet
+            # (Rajesh Namase, 2026-12-02, design review item 28).
+            meaning_words = set(re.findall(r'[A-Za-z]+', v['en'])) | {'Krishna', 'Arjuna'}
+            stray = [w for w in re.findall(r'[A-Za-z]+', text)[1:] if w[0].isupper() and w not in meaning_words]
+            if stray:
+                raise BuildError(f'{where}: {stray[0]!r} is capitalized, and the meaning does not write it so (sentence case)')
+            self.headlines[vid] = (text, status)
+        by_text = collections.defaultdict(list)
+        for vid, v in self.all_verses.items():
+            by_text[v['text']].append(vid)
+        started = {self.all_verses[vid]['text'] for vid in self.headlines} | set(self.HEADLINE_TEXTS)
+        for t in sorted(started):
+            missing = sorted(vid for vid in by_text[t] if vid not in self.headlines)
+            if missing:
+                raise BuildError(f'headlines.tsv: {len(missing)} verse(s) of {t} have no headline, for example {missing[0]}; '
+                                 'a text with headlines needs one on every verse')
+        for v in self.verses:
+            text, status = self.headlines.get(v['id'], (None, None))
+            v['headline'] = text if status == 'approved' or (status == 'draft' and self.drafts) else None
+
     def _load_counsel(self):
         """docs/counsel.tsv: what the lines of a situation or a topic advise, in plain words. One that has
         a row opens with it wherever it answers someone; one without a row shows its lines as before."""
@@ -355,7 +424,74 @@ class Library:
                     raise BuildError(f'{where}: the "{label}" step names {named.group(0)}; it names no text and no speaker')
             node['next'] = parts
 
+    # ------------------------------------------------------------ common claims, checked
+
+    MYTH_COLUMNS = ['id', 'claim', 'verdict', 'text', 'check', 'verses', 'status']
+    MYTH_VERDICTS = ('Not in the text', 'In the text, but different', 'In the text')
+
+    def _load_myth_checks(self):
+        """docs/myth-checks.tsv: popular claims about a text the library holds, each with a short check in our own
+        words and the verses it cites (the home page's "Common claims, checked"). Every row is checked in every
+        build, draft or approved, so a bad draft fails the public build too; pages_home shows the approved ones, or
+        all of them in a preview build. An absence can only be shown from a whole text (WHOLE_TEXTS)."""
+        path = os.path.join(self.root, 'docs', 'myth-checks.tsv')
+        self.myth_checks = []
+        seen = set()
+        for line, cells in tsv_rows(path, self.MYTH_COLUMNS):
+            row = dict(zip(self.MYTH_COLUMNS, (c.strip() for c in cells)))
+            where = f'myth-checks.tsv line {line} ({row["id"] or "no id"})'
+            if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', row['id']):
+                raise BuildError(f'{where}: the id is lower-case words joined by hyphens')
+            if row['id'] in seen:
+                raise BuildError(f'{where}: listed twice')
+            seen.add(row['id'])
+            if row['verdict'] not in self.MYTH_VERDICTS:
+                raise BuildError(f'{where}: the verdict is one of: {"; ".join(self.MYTH_VERDICTS)}')
+            if row['status'] not in ('draft', 'approved'):
+                raise BuildError(f'{where}: the status is draft or approved')
+            if row['text'] not in self.all_texts:
+                raise BuildError(f'{where}: unknown text {row["text"]!r}')
+            if row['verdict'] == 'Not in the text' and row['text'] not in WHOLE_TEXTS:
+                raise BuildError(f'{where}: the library holds only a selection of {row["text"]}, so a check cannot say a claim is not in it')
+            if not 20 <= len(row['claim']) <= 160:
+                raise BuildError(f'{where}: a claim is 20 to 160 characters, as people say it')
+            sentences = re.split(r'(?<=[.?])\s+(?=[A-Z0-9])', row['check'])
+            if not 2 <= len(sentences) <= 4 or not 120 <= len(row['check']) <= 640 or not row['check'].endswith(('.', '?')):
+                raise BuildError(f'{where}: a check is two to four full sentences (120 to 640 characters)')
+            for label in ('claim', 'check'):
+                problem = plain_problem(row[label])
+                if problem:
+                    raise BuildError(f'{where}: the {label}: {problem}')
+            refs = [r.strip() for r in row['verses'].split(';') if r.strip()]
+            if not refs or len(set(refs)) != len(refs):
+                raise BuildError(f'{where}: cite at least one verse, each once, joined by "; "')
+            for ref in refs:
+                v = self.nodes.get('v:' + ref)
+                if v is None or v['type'] != 'verse':
+                    raise BuildError(f'{where}: cites {ref}, which is not a verse of the library')
+                if v['text'] != row['text']:
+                    raise BuildError(f'{where}: cites {ref}, which is not a verse of {row["text"]}, the text the claim is checked against')
+                if not v.get('guide_ok') or v.get('flag'):
+                    raise BuildError(f'{where}: cites {ref}, which is not fit for guidance or carries a caution label')
+            row['verses'] = ['v:' + r for r in refs]
+            self.myth_checks.append(row)
+
     # ------------------------------------------------------------ topics
+
+    def _load_topic_intros(self):
+        """docs/topic-intros.tsv, read by read_topic_intros (below the class), which check_site.py also runs on temporary
+        copies to prove each refusal. `topic_intro` holds the rows this build shows: the approved ones, and the drafts
+        too in a preview build only, so no wording reaches the public site before it is approved."""
+        from . import texts
+        prose = [i['text'] for a in self.areas for i in a['guide']['ideas']] + [a['guide']['about']['text'] for a in self.areas if a['guide']['about']]
+        prose += [q['text'] for a in self.areas for q in a['guide']['questions']]
+        prose += [n.get('counsel') or '' for n in self.nodes.values()] + [' '.join(n.get('explain') or []) for n in self.nodes.values()]
+        self.topic_intro = read_topic_intros(os.path.join(self.root, 'docs', 'topic-intros.tsv'), self.nodes, texts.RECORDS,
+                                             self.topic_guide_lines, self.held_verses, prose, preview=texts.PREVIEW[0])
+
+    def topic_guide_lines(self, topic_id):
+        """The lines fit for guidance that teach a topic, as its page lists them."""
+        return [self.nodes[v] for v in self.into(topic_id, 'teaches') if self.nodes[v].get('guide_ok')]
 
     def _count_topics(self):
         """Lines per topic and pairs of topics that share a line. Only lines fit for guidance count."""
@@ -644,4 +780,101 @@ def read_area_guide(path, area_by_id, nodes, records, topic_area, teaches):
         missing = [k[2:] for k in sorted(k for k, a in topic_area.items() if a == area) if g['ideas'] and k not in {i['topic'] for i in g['ideas']}]
         if missing:
             raise BuildError(f'area-guide.tsv: {area} explains some of its topics but not {", ".join(missing)}')
+    return out
+
+
+# docs/topic-intros.tsv: what each topic means across the books, in our own words, resting on 1 to 3 of its lines.
+INTRO_STATUSES = ('draft', 'approved')
+INTRO_SIZE = (150, 600, 2, 4)   # shortest, longest, fewest sentences, most sentences
+# A topic gets an intro only when its lines come from at least two books or number at least five (Rajesh Namase,
+# 2026-12-02, approving the term pages): fewer would make a page that says less than its one line.
+INTRO_MIN_TEXTS, INTRO_MIN_LINES = 2, 5
+
+
+def _sentences(text):
+    return [' '.join(x.lower().split()) for x in re.split(r'(?<=[.?])\s+', text) if x.strip()]
+
+
+def read_topic_intros(path, nodes, records, guide_lines, held, prose, preview=False):
+    """docs/topic-intros.tsv: a topic's opening paragraph on its page, what the topic means across the books, in our
+    own plain words, resting on lines the page links to. Columns: topic (a concept id from docs/concepts/vocabulary.tsv),
+    status (draft or approved: a draft is shown only in a preview build), verses (1 to 3 references as the site writes
+    them, joined by "; "), text. Every row is checked in every build. `guide_lines(topic id)` gives the lines fit for
+    guidance that teach the topic; `held` the verses of texts this build does not show (a row resting on one is held
+    back with them, and refused if it would be shown); `prose` our wording already on other pages, none of whose
+    sentences an intro may repeat. Returns {topic id: {'status', 'verses', 'text'}} for the rows this build shows.
+    Raises BuildError on any bad row, naming its line in the file."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    rows = tsv_rows(path, ['topic', 'status', 'verses', 'text'])
+    titles, books = _titles(records), book_words(records)
+    words = library_words(nodes, *(c for _, cells in rows for c in cells[3:]))
+    elsewhere = {x for p in prose for x in _sentences(p) if len(x) > 30}
+    seen = set()
+
+    def one(cells):
+        topic, status, refs, text = (c.strip() for c in cells)
+        k = f'k:{topic}'
+        node = nodes.get(k)
+        if node is None or node['type'] != 'concept':
+            raise BuildError(f'unknown topic {topic!r}; use an id from docs/concepts/vocabulary.tsv')
+        if k in seen:
+            raise BuildError(f'{topic} has two rows')
+        seen.add(k)
+        if status not in INTRO_STATUSES:
+            raise BuildError(f'{topic}: status is {" or ".join(INTRO_STATUSES)}, not {status!r}')
+        shown = status == 'approved' or preview
+        lines = guide_lines(k)
+        verses, rest_texts, held_here = [], set(), False
+        for ref in filter(None, (r.strip() for r in refs.split(';'))):
+            vid = f'v:{ref}'
+            if vid in held:
+                held_here = True
+                continue
+            v = nodes.get(vid)
+            if v is None or v['type'] != 'verse':
+                raise BuildError(f'{topic}: unknown verse {ref!r}')
+            # What the books say rests only on a line fit for guidance that carries no caution label.
+            if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
+                raise BuildError(f'{topic}: {ref} is not a checked line fit for guidance')
+            if v not in lines:
+                raise BuildError(f'{topic}: {ref} is not tagged with the topic, so the intro cannot rest on it')
+            if vid in verses:
+                raise BuildError(f'{topic}: {ref} is listed twice')
+            verses.append(vid)
+            rest_texts.add(v['text'])
+        if held_here:
+            if shown:
+                raise BuildError(f'{topic}: it rests on a line of a text this build does not show; release that text first')
+            return
+        if not 1 <= len(verses) <= 3:
+            raise BuildError(f'{topic}: 1 to 3 verses, joined by "; " (found {len(verses)})')
+        line_texts = {v['text'] for v in lines}
+        if len(line_texts) < INTRO_MIN_TEXTS and len(lines) < INTRO_MIN_LINES:
+            raise BuildError(f'{topic}: its lines come from {len(line_texts)} book(s) and number {len(lines)}; an intro needs '
+                             f'{INTRO_MIN_TEXTS} books or {INTRO_MIN_LINES} lines')
+        if len(line_texts) >= 2 and len(rest_texts) < 2:
+            raise BuildError(f'{topic}: its lines come from several books, so the intro rests on lines of at least two')
+        problem = plain_problem(text) or name_problem(text, titles, words, books)
+        if problem:
+            raise BuildError(f'{topic}: {problem}')
+        low, high, few, many = INTRO_SIZE
+        sentences = re.split(r'(?<=[.?])\s+', text)
+        if not low <= len(text) <= high or not text.endswith('.') or not few <= len(sentences) <= many:
+            raise BuildError(f'{topic}: {few} to {many} full sentences of {low} to {high} characters, ending in a full stop '
+                             f'(found {len(sentences)} sentences, {len(text)} characters)')
+        again = next((x for x in _sentences(text) if x in elsewhere), None)
+        if again:
+            raise BuildError(f'{topic}: the sentence "{again[:60]}" is already on another page; every page is written for its own address')
+        # Each intro's sentences join the guard, so two topic pages never share one (Codex review, PR #85).
+        elsewhere.update(x for x in _sentences(text) if len(x) > 30)
+        if shown:
+            out[k] = {'status': status, 'verses': verses, 'text': text}
+
+    for line, cells in rows:
+        try:
+            one(cells)
+        except BuildError as e:
+            raise BuildError(f'topic-intros.tsv line {line}: {e}') from None
     return out

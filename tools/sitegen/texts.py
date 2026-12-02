@@ -36,6 +36,7 @@ ALL = [_row(r) for r in RECORDS]          # every text, released or not, in shel
 BY_ID = {t['id']: t for t in ALL}
 RELEASED = [r['id'] for r in RECORDS if r['released']]
 TEXTS = [t for t in ALL if t['id'] in RELEASED]   # the texts this build shows; select() changes it in place
+PREVIEW = [False]   # whether this is a preview build; select() sets it. Draft wording (docs/topic-intros.tsv) shows only there
 SHELF = {r['id']: r['shelf'] for r in RECORDS}
 # The texts this build shows on each shelf; select() changes them in place with TEXTS.
 NITI = [tid for tid in RELEASED if SHELF[tid] == 'niti']
@@ -97,6 +98,7 @@ def select(preview=False, hold=()):
     preview with them). Call it before the library is loaded: model.Library leaves out the verses of every text
     not shown."""
     TEXTS[:] = [t for t in ALL if preview or (t['id'] in RELEASED and t['id'] not in hold)]
+    PREVIEW[0] = bool(preview)
     for shelf, ids in (('niti', NITI), ('scriptures', SCRIPTURES), ('short', SHORT)):
         ids[:] = [t['id'] for t in TEXTS if SHELF[t['id']] == shelf]
 

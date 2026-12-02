@@ -251,7 +251,9 @@ def editorial(site):
         ident='chosen', cls='band-raised')
     copied = C.band('How texts are copied', prose(
         'A text from an online edition is copied by script, and the page revisions we copied are recorded, so anyone can see the text as we found it. '
-        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory.',
+        'A text from a scanned print is read from the page twice, separately. Where the two reads differ, the verse keeps a lower status until another print settles it. No verse is typed from memory. '
+        'Where a verse’s check note names a print on the Internet Archive and the leaf it was read from, the verse links to that leaf '
+        '("See the printed page"), so you can compare our text with the page.',
         'An AI model’s reading of a word, a meaning or a match is treated as a lead and never as a fact. It counts only once an edition or a '
         'print shows it.'), ident='copied')
     statuses = ''.join(f'<div><dt>{E(C.STATUS[key])}</dt><dd>{E(text)}</dd></div>' for key, text in MEANS)
@@ -357,6 +359,9 @@ def privacy(site):
         'It stays on this device; remove one line or all of them on that page.</dd></div>'
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
         '“Continue reading”. Only the last place is kept.</dd></div>'
+        '<div><dt>Reading plans</dt><dd>When you start a reading plan, this browser stores which plan and the days you marked read, on this device only. '
+        'Following a day’s link also notes that day for the open tab, so the chapter can offer to mark it; the note goes when the tab closes. '
+        '“Start over” on the plan’s page clears it.</dd></div>'
         '<div><dt>Accounts, cookies, analytics</dt><dd>None. There is nothing to sign in to, no cookie is set and no visit is counted.</dd></div>'
         '<div><dt>Fonts and pictures</dt><dd>Every file a page uses, its typefaces and pictures included, comes from this site. '
         'No page asks another company’s server for anything.</dd></div></dl>'), ident='keeps')

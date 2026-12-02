@@ -77,12 +77,20 @@ def verse_block(site, depth, v, extra):
         check = f'<details class="rv-check"{open_}><summary>{status}</summary><p>{C.inline(extra["check"][0].upper() + extra["check"][1:])}</p></details>'
     else:
         check = f'<p class="rv-check">{status}</p>'
+    # The print the Check line names, opened at the leaf it was read from: a plain link, nothing fetched from the
+    # archive (the address is worked out by tools/sitegen/prints.py from the Check line, only when it is certain).
+    if extra.get('print_url'):
+        name = f'See the printed page of {C.reference(lib, v)} on the Internet Archive'
+        check += f'<p class="rv-print"><a href="{E(extra["print_url"])}" rel="noopener noreferrer" aria-label="{E(name)}">See the printed page</a> (Internet Archive)</p>'
     speaker = f'<p class="rv-speaker" lang="{texts.lang(v["text"])}">{E(extra["speaker"])}</p>' if extra.get('speaker') else ''
     actions = (f'<div class="rv-actions">{C.copy_button(lib, v, "btn btn-text")}</div>') if v['guide_ok'] else ''
-    cls = 'rv' + (' rv-care' if hard(v) else '')
+    cls = 'rv' + (' rv-care' if hard(v) else '') + (' rv-headed' if v.get('headline') else '')
+    # The verse's one-line topic (docs/headlines.tsv) is part of its heading, so a screen reader's list of headings
+    # reads as a list of what each verse is about, and the outline gains no headings.
+    head = f' <span class="rv-head">{E(v["headline"])}</span>' if v.get('headline') else ''
     # The number is a permanent link for a pointer and the landing place of "Go to verse". It is not a tab
     # stop: in a chapter of 130 verses that is 130 fewer stops between a keyboard reader and the next action.
-    return (f'<article class="{cls}" id="{E(anchor)}"><h3 class="rv-num"><a href="#{E(anchor)}" tabindex="-1">{E(v["ref"])}</a></h3>'
+    return (f'<article class="{cls}" id="{E(anchor)}"><h3 class="rv-num"><a href="#{E(anchor)}" tabindex="-1">{E(v["ref"])}</a>{head}</h3>'
             f'<div class="rv-sa">{speaker}{C.verse_text(v)}</div>'
             f'<div class="rv-en"><p class="rv-meaning">{E(v["en"])}</p>{caution_note(v, extra)}{links}{check}{actions}</div></article>')
 
@@ -139,7 +147,8 @@ def chapter(site, file):
         ended += f' With it ends the {E(text_name)}: {C.count(whole, "verse")} in {len(order)} {t.get("unit", "parts")}.'
     colophon = (f'<p class="colophon"><span class="colophon-iti" lang="sa">इति</span> '
                 f'<span class="colophon-words">{ended}</span></p>')
-    options = ''.join(f'<option value="{E(a)}">{E(v["ref"])}</option>' for a, v in zip(anchors, verses))
+    options = ''.join(f'<option value="{E(a)}">{E(v["ref"])}{": " + E(v["headline"]) if v.get("headline") else ""}</option>'
+                      for a, v in zip(anchors, verses))
     tools = ('<div class="reader-tools" id="reader-tools">'
              '<fieldset class="seg"><legend>Show</legend><div class="seg-in">'
              '<label><input type="radio" name="show" value="both" checked><span>Both</span></label>'

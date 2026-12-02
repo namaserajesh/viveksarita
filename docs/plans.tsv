@@ -1,0 +1,14 @@
+# Reading plans: a whole text read a day at a time (tools/sitegen/plans.py builds the pages).
+# id: the plan's address (scriptures/plans/<id>/) and its key in the reader's browser storage; never rename one.
+# text: a text id from docs/texts.json. Only a text stored whole may have a plan, and a plan shows only while its text is released.
+# per_day: "chapter" for one chapter (or section) a day whatever its length, or a number: the day's target in verses.
+#   With a number, a chapter longer than 40 verses is split into near-equal days of about that many; a shorter one is a day.
+# description: one line on what the reader gets, in our own words. No day count here: the build works it out.
+# The days are worked out from the text's own chapters at build time, and the build stops if a day's range is missing.
+id	text	per_day	description
+bhagavad-gita	Gita	chapter	A chapter a day, from Arjuna's collapse on the battlefield to Krishna's closing counsel on action and surrender.
+uddhava-gita	Uddhava	30	Krishna's last teaching in short daily sittings: letting go, devotion, and how a free person lives among others.
+chanakya-niti	Chanakya	chapter	A chapter of maxims a day on friends, money, learning and judging people, each one short enough for a single sitting.
+vidura-niti	Vidura	30	Vidura's night of counsel to the blind king, in short daily sittings: the wise and the foolish, anger, speech and right conduct.
+niti-shataka	Niti Shataka	chapter	One section a day of Bhartrihari's verses on conduct: fools and the learned, pride, wealth, courage, fate and effort.
+vairagya-shataka	Vairagya Shataka	chapter	About ten verses a day from Bhartrihari on letting go: craving, the passing of time and the quiet of wanting less.
