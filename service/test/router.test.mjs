@@ -362,7 +362,7 @@ test('abuse lines: only approved and reviewed lines from the build, led by the f
   assert.equal(safetyEvent('abuse', [], [], lines).help, `${ABUSE_FLOOR} In India, call 181. For a child, call 1098.`);
   assert.equal(safetyEvent('abuse', [], [], [ABUSE_FLOOR, ...lines]).help, [ABUSE_FLOOR, ...lines].join(' '));
   // A reviewed line that already names 112, with the helplines in the same sentence, replaces the floor: 112 once.
-  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  const row1 = 'If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.';
   const help = safetyEvent('abuse', [], [], [row1]).help;
   assert.equal(help, row1);
   assert.equal(help.match(/\b112\b/g).length, 1);
@@ -622,7 +622,7 @@ test('the built library carries exactly the crisis, abuse and abuse comfort line
   assert.equal(L.ABUSE_CALM.length, 3);
   assert.equal(L.CALM.length, 3);
   // Row 1 names 112 with 181, 14490 and 1098 in one sentence, so the built abuse reply says 112 once, floor not added.
-  assert.match(L.ABUSE[0], /call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098\.$/);
+  assert.match(L.ABUSE[0], /call 112 if you can do so safely\. Women facing violence can call the Women Helpline 181 \(not yet in West Bengal\) or the National Commission for Women on 14490, both open 24 hours\. For a child, or a child calling for themselves, call 1098\.$/);
   const help = safetyEvent('abuse', L.CALM, [], L.ABUSE, L.ABUSE_CALM).help;
   assert.equal(help, L.ABUSE.join(' '));
   assert.equal(help.match(/\b112\b/g).length, 1);

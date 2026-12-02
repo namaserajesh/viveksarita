@@ -21,9 +21,9 @@ DAYS = 366              # at most one line for each day of a year before the rou
 HELPLINES = 'https://findahelpline.com/'
 # India first, as most readers are there: Tele-MANAS 14416 (free, 24x7; PIB, 4 Apr 2025 and 6 Feb 2026) and 112
 # for an emergency (MHA ERSS), then a free helpline anywhere else.
-CRISIS = ('Thinking of harming yourself, or not safe at home? In India, call <a href="tel:14416">Tele-MANAS 14416</a> '
-          '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
-          f'<a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
+CRISIS = ('Thinking of harming yourself, or not safe because of abuse? In India, call <a href="tel:112">112</a> in an emergency, '
+          'or <a href="tel:14416">Tele-MANAS 14416</a> for free mental health support, 24 hours. Elsewhere, call your local '
+          f'emergency number or find a free helpline at <a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
 PREVIEW = False         # build_site.py --preview sets it: draft rows of docs/myth-checks.tsv are shown only then
 VERDICT_KEY = {'Not in the text': 'absent', 'In the text, but different': 'different', 'In the text': 'present'}
