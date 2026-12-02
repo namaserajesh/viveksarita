@@ -76,14 +76,14 @@
   .book:has(h3 a:hover) { translate: 0 -3px; }
 }
 
-/* The home page's bento. Wide: the first text large over two rows, four covers beside it, then two wide
-   covers and the short selections stacked in the third place, so every row is filled. */
+/* The home page's bento. Wide: the first text large over two rows, four covers beside it, then the other
+   full texts three to a row, then the short selections across the page, three slim covers to a row. */
 @media (min-width: 72rem) {
   .shelf-bento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .shelf-bento .book-big { grid-column: 1 / span 6; grid-row: span 2; }
   .shelf-bento .book-m { grid-column: span 3; }
   .shelf-bento .book-w { grid-column: span 4; --art-h: 6.25rem; }
-  .shelf-bento .book-stack { grid-column: span 4; }
+  .shelf-bento .book-stack { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--grid-gap); }
   /* Here a slim cover is wide enough for the thread beside its words. */
   .shelf-bento .book-slim { grid-template-columns: minmax(0, 1fr) auto; }
   .shelf-bento .book-slim .book-art { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin: 0; }
