@@ -47,7 +47,7 @@ def about(site):
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
         'When you ask, an AI guide writes an answer for your situation from the library’s checked lines, unless you keep every answer on this device; '
         'the verses it shows are the library’s own. '
-        'A question about harming yourself or being hurt that your device recognizes is answered there with the help lines above, and never sent. '
+        'A question about harming yourself or being hurt is answered like any other, and the help lines above follow the answer; if you keep every answer on this device, or the guide cannot answer, you get the help lines alone. '
         f'The {site.link(depth, "about/disclaimer/", "Disclaimer")} says how answers are written and what is sent, and lets you keep every answer on this device.'),
         ident='limits', cls='band-raised')
     eds = texts.registry.editions()
@@ -205,8 +205,9 @@ def disclaimer(site):
         'Our own log of questions, to see where answers go wrong, is to keep each one for no more than 30 days, with nothing attached that identifies you. '
         'Email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name or a '
         'place, stays in it, so leave out what you would not want kept.',
-        'A question about harming yourself or being hurt that your device recognizes is answered there with help lines and never sent; one it misses is '
-        'answered by the service with the same help lines and not kept. Going Back or Forward, or opening a link someone shared, never sends a question by '
+        'A question about harming yourself or being hurt is sent like any other and answered by the guide, with the help lines after the answer; it is '
+        'never kept in the log or in the page address. If you keep every answer on this device, or the guide cannot answer, your device shows the help '
+        'lines alone and sends nothing. Going Back or Forward, or opening a link someone shared, never sends a question by '
         'itself: an answer already given in this visit is shown again, or your device answers and offers the full answer on a press.'), ident='sent')
     device = C.band('Answer on this device', prose(
         'To keep your questions to yourself, keep every answer on this device. Questions are then matched in your browser to the verses and the advice '

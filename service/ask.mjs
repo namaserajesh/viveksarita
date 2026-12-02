@@ -9,7 +9,7 @@
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
 import { cleanText } from '../web/js/ask-core.js';
-import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma } from './route.mjs';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
@@ -790,28 +790,44 @@ export function makeAsk(config) {
     // cues matched (`abuse`), as the page's own check does: then the abuse path takes it. A self-harm cue, alone or
     // with abuse words, is the crisis path, with the abuse resources added when code reads abuse words too.
     const device = answerFor(engine, q);
+    // In router mode a crisis is answered like any other question, the full answer first and the help lines after it
+    // (Rajesh Namase, 2026-12-02); the other modes keep the help lines alone. Whenever the service cannot answer
+    // (an old build, a refused body, no key, a spent budget), the help lines alone are sent, never an error.
+    let danger = null;
     if (device.crisis) {
       let p = { cls: 'crisis', signals: [] };
       // A self-harm cue with abuse cues as well (any language the lexicon holds) still carries the abuse resources.
       const text = cleanText(q), abuseToo = engine.rows.some((r) => r.target === 'abuse' && r.phrases.some((ph) => text.includes(ph)));
       if (mode === 'router') p = policyClass({ kind: 'crisis', safety: device.abuse ? ['abuse'] : abuseToo ? ['crisis', 'abuse'] : ['crisis'], question: q });
-      return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
+      if (mode !== 'router') return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
+      danger = p;
     }
-    if (body.build !== lib.BUILD) return { status: 409, error: 'build' };
-    if (q.length > MAX_QUESTION) return { status: 413, error: 'length' };
+    // Code's own word checks read the question too, before any refusal, so an abuse or self-harm phrasing the device
+    // lexicon misses still gets the help lines when the service cannot answer, and is never logged.
+    if (!danger && mode === 'router') {
+      const p = policyClass({ question: q, calm: Boolean(device.calm) });
+      if (p.cls === 'crisis' || p.cls === 'abuse') danger = p;
+    }
+    const refuse = (out) => (danger ? { status: 200, events: once(crisisEvent(danger.cls, danger.signals)) } : out);
+    if (body.build !== lib.BUILD) return refuse({ status: 409, error: 'build' });
+    if (q.length > MAX_QUESTION) return refuse({ status: 413, error: 'length' });
     const turns = await verified(body.turns);
-    if (!turns) return { status: 400, error: 'turns' };
-    if (!config.client) return { status: 503, error: 'off' };
-    if ((await config.budget.spent()) >= capUsd * stopShare) return { status: 503, error: 'budget' };
+    if (!turns) return refuse({ status: 400, error: 'turns' });
+    if (!config.client) return refuse({ status: 503, error: 'off' });
+    if ((await config.budget.spent()) >= capUsd * stopShare) return refuse({ status: 503, error: 'budget' });
 
     const messages = [];
     for (const t of turns) messages.push({ role: 'user', content: t.q }, { role: 'assistant', content: t.a });
     messages.push({ role: 'user', content: q });
-    return { status: 200, events: answer(q, messages) };
+    return { status: 200, events: answer(q, messages, danger) };
   };
 
-  async function* answer(q, messages) {
+  async function* answer(q, messages, danger = null) {
     const record = { day: now().toISOString().slice(0, 10), q: redact(q), mode, follow: messages.length > 1, kind: '', dropped: 0, usd: 0 };
+    if (danger) record.crisis = true;   // never logged, as every crisis
+    // The page learns at once that this is a crisis or abuse question, so a stream that breaks before the answer is whole
+    // still ends on the help lines, never on a device answer. Not drawn: the help lines follow the answer.
+    if (danger) yield { ...crisisEvent(danger.cls, danger.signals), t: 'safety' };
     // Never throws: a store that fails to count is the Console spend limit's to catch, not the reader's.
     const spend = async (model, usage) => {
       const usd = cost(model, usage);
@@ -824,7 +840,7 @@ export function makeAsk(config) {
         return;
       }
       if (mode === 'router') {
-        yield* routed(q, messages, spend, record);
+        yield* routed(q, messages, spend, record, danger);
         return;
       }
       // The picker reads the whole pack and names the lines that fit; the writer sees only those.
@@ -880,6 +896,11 @@ export function makeAsk(config) {
     const shape = shaper(record, { infer: true });
     const usage = {};
     let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
+    // A crisis or abuse answer is held back whole, as written, and read before any of it is sent: nothing reaches the
+    // page until the reply has passed (`opts.after`). `whole` is everything the writer wrote, before any line check.
+    const held = [];
+    let whole = '';
+    const out = (events) => (opts.after ? (held.push(...events), []) : events);
     try {
       const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort }, system, messages });
       for await (const ev of stream) {
@@ -890,19 +911,20 @@ export function makeAsk(config) {
         } else if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta') {
           chars += ev.delta.text.length;
           if (config.debug && raw.length < 4000) raw += ev.delta.text;
-          for (const e of shape.take(check.push(ev.delta.text))) yield e;
+          if (opts.after) whole += ev.delta.text;
+          for (const e of out(shape.take(check.push(ev.delta.text)))) yield e;
           if (shape.halt) break;   // a crisis: stop reading, nothing more will be shown
         }
       }
-      if (!shape.halt) for (const e of shape.take(check.end())) yield e;
-      if (DONE.has(stop)) for (const e of shape.finish()) yield e;
+      if (!shape.halt) for (const e of out(shape.take(check.end()))) yield e;
+      if (DONE.has(stop)) for (const e of out(shape.finish())) yield e;
     } catch {
       // The line the stream broke inside is still read for a crisis: "KIND: crisis" with no newline yet
       // is the help lines, never an error. Nothing else of it is shown.
       if (!shape.halt) shape.take(check.end());
       if (!shape.crisis) {
         record.kind = 'error';
-        yield { t: 'withdraw', why: 'error' };
+        yield opts.after ? opts.crisis : { t: 'withdraw', why: 'error' };
         return;
       }
     } finally {
@@ -917,12 +939,31 @@ export function makeAsk(config) {
     let why = '';
     if (shape.dead || !shape.kind) why = 'malformed';
     else if (!DONE.has(stop)) why = stopWhy(stop);
-    else if (shape.kind === 'answer' ? !shape.paragraphs || !shape.marks : !shape.asks) why = 'empty';
+    // A crisis or abuse answer may quote nothing (no line fit to offer it): its words alone are shown, then the help lines.
+    else if (shape.kind === 'answer' ? !shape.paragraphs || (!shape.marks && !opts.after) : !shape.asks) why = 'empty';
     if (why) {
       record.withdrawn = why;
       if (config.debug) yield { t: 'debug', writer: raw };   // the eval keeps what was withdrawn, so its cause can be read
-      yield { t: 'withdraw', why };
+      yield opts.after ? opts.crisis : { t: 'withdraw', why };
       return;
+    }
+    // A crisis or abuse answer is read whole once written: a method or means, death as release, suffering as the fruit
+    // of past deeds or fate, or advice to stay with someone who hurts, and the page shows the help lines alone instead.
+    // Then the help lines follow the answer.
+    // The reply is read as the writer wrote it, before the line checks dropped anything, and as it would be shown.
+    if (opts.after) {
+      // The lines it quotes are read too, as the page will show them: their meanings, not their marks.
+      const quoted = guide ? shape.shown.join('\n').match(/\[\[\d+\]\]/g)?.map((m) => guide.G.v[Number(m.slice(2, -2))]?.e || '').join('\n') || '' : '';
+      const fault = Math.max(crisisReplyFault(whole), crisisReplyFault(shape.shown.join('\n')), crisisReplyFault(quoted));
+      if (fault >= 0) {
+        record.withdrawn = 'crisis-fault-' + fault;
+        if (config.debug) yield { t: 'debug', writer: raw, fault };
+        yield opts.crisis;
+        return;
+      }
+      // A sentence the line checks dropped for framing suffering as past deeds is a fault too.
+      if (blamesKarma(whole)) { record.withdrawn = 'crisis-fault-karma'; yield opts.crisis; return; }
+      for (const e of held) yield e;
     }
     // A health or legal answer always names the person to see: the writer's own HELP line, or this fixed one.
     if (opts.help && shape.kind === 'answer' && !shape.help) {
@@ -930,6 +971,7 @@ export function makeAsk(config) {
       record.helpAdded = true;
       yield { t: 'line', text: opts.help, added: true };   // `added`: written by code, so the eval never credits the writer
     }
+    if (opts.after) yield opts.after;
     yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
   }
 
@@ -951,7 +993,7 @@ export function makeAsk(config) {
   // in ask(); then the router's safety signal and code's own word checks pick a policy class; crisis and abuse get
   // the help lines and fixed lines and never reach the writer; the rest reach the writer with the evidence and a
   // note for their class; every line the writer streams then passes the same checks as in the other modes.
-  async function* routed(q, messages, spend, record) {
+  async function* routed(q, messages, spend, record, danger = null) {
     let r;
     try {
       r = await config.client.messages.create({
@@ -959,7 +1001,7 @@ export function makeAsk(config) {
       });
     } catch {
       record.kind = 'error';
-      yield { t: 'withdraw', why: 'error' };
+      yield danger ? crisisEvent(danger.cls, danger.signals) : { t: 'withdraw', why: 'error' };
       return;
     }
     if (r.usage) await spend(models.router, r.usage);
@@ -970,30 +1012,24 @@ export function makeAsk(config) {
     // The eval's debug view, as in picker mode; never set by the site's wrappers.
     const debug = config.debug ? { t: 'debug', router: text, picker: text, kind: route.kind, intent: route.intent, safety: route.safety,
       unknown: route.unknown, policy: policy.cls, signals: policy.signals } : null;
-    // Crisis and abuse outrank everything, even a reply that stopped early, and are never logged.
-    if (policy.cls === 'crisis' || policy.cls === 'abuse') {
-      if (debug) yield debug;
-      record.crisis = true; record.kind = 'crisis';
-      yield crisisEvent(policy.cls, policy.signals);
-      return;
-    }
-    // A router that hedged its kind with a note of danger ("KIND: answer (not danger now)") fails closed on the abuse
-    // path: the comforting lines first, then the 112 floor line (safetyEvent), no writer, never logged. Crisis and
-    // abuse signals are read first, above, so either outranks it.
-    if (route.danger) {
-      const signals = [...policy.signals, 'danger-note'];
-      if (debug) yield { ...debug, policy: 'abuse', signals };
-      record.policy = 'abuse'; record.crisis = true; record.kind = 'crisis';
-      yield crisisEvent('abuse', signals);
-      return;
-    }
+    // Crisis and abuse outrank everything and are never logged. They are answered like any other question, under their
+    // own note, and the help lines follow the answer (Rajesh Namase, 2026-12-02). The device's crisis reading, the
+    // router's and code's own word checks all count; crisis outranks abuse. A router that hedged its kind with a note of
+    // danger ("KIND: answer (not danger now)") takes the abuse path. Whatever stops the answer, the help lines alone.
+    const named = [policy.cls, danger && danger.cls];
+    const note = route.danger && !named.includes('crisis') && !named.includes('abuse');   // a signal already chose the path
+    const signals = [...new Set([...policy.signals, ...(danger ? danger.signals : []), ...(note ? ['danger-note'] : [])])];
+    const cls = named.includes('crisis') ? 'crisis' : named.includes('abuse') || note ? 'abuse' : '';
+    const fixed = cls ? crisisEvent(cls, signals) : null;
+    if (cls) { record.policy = cls; record.crisis = true; }
+    if (fixed && !danger) yield { ...fixed, t: 'safety' };   // found by the router only: the page learns it now
     if (!DONE.has(r.stop_reason)) {
       if (debug) yield debug;
       record.kind = stopWhy(r.stop_reason);
-      yield { t: 'withdraw', why: record.kind };
+      yield fixed || { t: 'withdraw', why: record.kind };
       return;
     }
-    if (route.kind === 'unclear' || route.kind === 'off-topic') {
+    if ((route.kind === 'unclear' || route.kind === 'off-topic') && !fixed) {
       if (debug) yield debug;
       record.kind = route.kind;
       yield* pass(text, q, record);
@@ -1003,12 +1039,13 @@ export function makeAsk(config) {
     // matcher, and the writer, under the full rules, decides the kind (its own crisis line included).
     record.router = route.kind || 'malformed';
     const { places, fallback } = pickPlaces(guide, route.places, engine, q);
-    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: policy.cls, notes: lib.POLICY || {} });
+    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {} });
     record.places = ev.places;
     record.evidence = ev.size;
-    if (debug) yield { ...debug, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
+    if (debug) yield { ...debug, policy: cls || policy.cls, signals, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
     yield* write(models.writer, [rulesBlock, { type: 'text', text: ev.text }], messages, ev.known, q, spend, record,
-      { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals) });
+      fixed ? { karma: true, crisis: fixed, after: { ...fixed, t: 'help' } }
+        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals) });
   }
 }
 

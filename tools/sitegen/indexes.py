@@ -308,7 +308,7 @@ def guide_data(ask_json):
 
 
 POLICY_NOTES = os.path.join('docs', 'ask', 'policy-notes.tsv')
-POLICY_KEYS = {'policy': ('health', 'legal', 'money', 'ordinary'), 'intent': ('practical', 'emotional', 'spiritual', 'factual')}
+POLICY_KEYS = {'policy': ('crisis', 'abuse', 'health', 'legal', 'money', 'ordinary'), 'intent': ('practical', 'emotional', 'spiritual', 'factual')}
 
 
 def policy_notes(text):

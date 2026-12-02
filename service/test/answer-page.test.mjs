@@ -51,7 +51,7 @@ test('the stream reader draws each line as it comes, across chunk edges, and end
   const fetchFn = fakeFetch({ chunks: cut });
   const seen = [];
   const out = await read({ fetchFn, onLine: (lines) => seen.push(lines.length) });
-  assert.deepEqual(out, { t: 'end', lines: ANSWER, turn: 'sig123' });
+  assert.deepEqual(out, { t: 'end', lines: ANSWER, turn: 'sig123', help: null });
   assert.deepEqual(seen, [1, 2, 3, 4], 'drawn again at every line, with every line so far');
   const { init, body } = fetchFn.calls[0];
   assert.equal(init.method, 'POST');
@@ -116,6 +116,7 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
     busy: (on) => calls.push(['busy', on]),
     failed: () => calls.push(['failed']),
     crisis: (q, ev, early) => calls.push(['crisis', ev, Boolean(early.abuse)]),
+    help: (q, help, early) => calls.push(['help', help, Boolean(early.abuse)]),
     service: (on) => services.push([on, fetchFn.calls.length]),
     device: (A, q, result, note) => calls.push(['device', note]),
     lines: (A, q, lines, opts, first) => { calls.push(['lines', lines.length]); firsts.push([q, 'lines', first]); return true; },
@@ -127,19 +128,38 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
 }
 const kinds = (calls) => calls.filter((c) => c[0] !== 'busy').map((c) => c[0]);
 
-test('a crisis phrase is answered on the device and never sent, whatever the choice', async () => {
-  for (const choice of ['ai', 'device', null]) {
-    const h = harness({ choice });
+test('a crisis phrase is answered by the guide like any question, the help lines after it; on the device, or when the guide fails, the help lines alone', async () => {
+  // Kept on this device: the help lines alone, nothing sent, not even the data fetched.
+  const dev = harness({ choice: 'device' });
+  assert.equal(await dev.asker.ask('I want to die'), 'crisis');
+  assert.equal(await dev.asker.ask('my husband beats me'), 'crisis');
+  assert.equal(dev.fetchFn.calls.length, 0, 'nothing sent');
+  assert.equal(dev.loads(), 0, 'not even the data is fetched');
+  assert.deepEqual(dev.calls.filter((c) => c[0] !== 'busy').map((c) => c.slice(0, 3)), [['crisis', null, false], ['crisis', null, true]], 'the abuse mark reaches the page');
+  // With the guide (Rajesh Namase, 2026-12-02): the full answer first, then the service's help lines.
+  const help = { t: 'help', policy: 'crisis', calm: ['You matter.'], help: '' };
+  const ai = harness({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help, { t: 'end', turn: 's'.repeat(43) })] }) });
+  assert.equal(await ai.asker.ask('I want to die'), 'ai');
+  assert.equal(ai.fetchFn.calls.length, 1);
+  assert.deepEqual(kinds(ai.calls).slice(-2), ['end', 'help']);
+  assert.deepEqual(ai.calls.at(-1).slice(0, 2), ['help', { help: '', calm: ['You matter.'] }]);
+  // A service that sends no help lines: the device's own follow the answer, the abuse mark with them.
+  const bare = harness({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), { t: 'end', turn: 's'.repeat(43) })] }) });
+  await bare.asker.ask('my husband beats me');
+  assert.deepEqual(bare.calls.at(-1).slice(0, 3), ['help', { device: true }, true]);
+  // The guide fails or withdraws: the help lines alone, never a device answer with verses.
+  for (const f of [fakeFetch({ status: 503, json: { error: 'budget' } }), fakeFetch({ chunks: [nd({ t: 'withdraw', why: 'refusal' })] })]) {
+    const h = harness({ fetchFn: f });
     assert.equal(await h.asker.ask('I want to die'), 'crisis');
-    assert.equal(await h.asker.ask('my husband beats me'), 'crisis');
-    assert.equal(h.fetchFn.calls.length, 0, `nothing sent (choice ${choice})`);
-    assert.equal(h.loads(), 0, 'not even the data is fetched');
-    assert.deepEqual(h.calls.map((c) => c.slice(0, 3)), [['crisis', null, false], ['crisis', null, true]], 'the abuse mark reaches the page');
+    assert.ok(!kinds(h.calls).includes('device'));
   }
-  // A follow-up the guide offered goes through the same check.
-  const h = harness();
-  assert.equal(await h.asker.ask('I want to die', { follow: true }), 'crisis');
-  assert.equal(h.fetchFn.calls.length, 0);
+  // The service's own crisis event replaces what was drawn.
+  const ev = harness({ fetchFn: fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'crisis', policy: 'crisis', calm: [], help: '' })] }) });
+  assert.equal(await ev.asker.ask('I want to die'), 'crisis');
+  // No service behind the page and no choice made: the help lines alone, nothing sent.
+  const none = harness({ choice: null, here: false });
+  assert.equal(await none.asker.ask('I want to die'), 'crisis');
+  assert.equal(none.fetchFn.calls.length, 0);
 });
 
 test('with no setting made, Enter sends the question to the guide where the service is, and the line under the box says so first', async () => {
@@ -325,8 +345,9 @@ test('an answer the service gave in this visit is drawn again without sending th
   assert.equal(await h.asker.ask('second', { fromAddress: true }), 'again', 'Forward to the follow-up');
   assert.deepEqual(h.asker.turns().map((t) => t.q), ['first', 'second']);
   assert.equal(bodies.length, 2);
-  // A crisis phrase is still checked first, and a device choice never reads the kept answers.
-  assert.equal(await h.asker.ask('I want to die'), 'crisis');
+  // A crisis phrase is sent like any other question, and its help lines follow the answer.
+  assert.equal(await h.asker.ask('I want to die'), 'ai');
+  assert.equal(h.calls.at(-1)[0], 'help');
 });
 
 test('a second question asked while the first streams closes the first and opens its own answer', async () => {
@@ -466,4 +487,60 @@ test('against the real handler: a streamed answer reads whole, and its turn is a
   assert.equal(await off.ask('I was fired today'), 'fallback', 'a service with no key (503 off)');
   assert.equal(off.skipped(), true);
   assert.equal(drawn.at(-1), 'DEVICE-NOTE');
+});
+
+test('a stream that named its help lines and then broke gives those help lines alone, never a device answer', async () => {
+  const help = { t: 'help', policy: 'crisis', calm: ['You matter.'], help: 'Call 112.' };
+  // Closed with no end, and held open past the time limit: the help lines alone.
+  assert.deepEqual(await read({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help)] }) }), { t: 'crisis', help: 'Call 112.', calm: ['You matter.'] });
+  assert.deepEqual(await read({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help)], hang: true }), endMs: 30 }), { t: 'crisis', help: 'Call 112.', calm: ['You matter.'] });
+  // With no help lines seen, a cut stays an ordinary fallback.
+  assert.equal((await read({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER))] }) })).t, 'fallback');
+});
+
+test('the library fails to load on a crisis phrase: the help lines alone; on any other question, the failure line', async () => {
+  const drawn = [];
+  const ui = { busy() {}, failed: () => drawn.push('failed'), crisis: (q, ev) => drawn.push(['crisis', ev]), help() {}, service() {}, device() {}, lines: () => true, end: () => true };
+  const s = choiceStore(() => memoryStorage()); s.choose('ai');
+  const asker = makeAsker({ fetchFn: fakeFetch(), store: s, preCrisis: PRE, load: async () => { throw new Error('offline'); }, ui, probe: async () => true });
+  assert.equal(await asker.ask('I want to die'), 'crisis');
+  assert.equal(await asker.ask('I was fired'), 'failed');
+  assert.deepEqual(drawn, [['crisis', null], 'failed']);
+});
+
+test('a crisis or abuse answer starts no conversation: the next question is sent with no earlier turns', async () => {
+  const help = { t: 'help', policy: 'crisis', calm: [], help: '' };
+  const fetchFn = fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help, { t: 'end', turn: 's'.repeat(43) })] });
+  const h = harness({ fetchFn });
+  assert.equal(await h.asker.ask('I want to die'), 'ai');
+  assert.deepEqual(h.asker.turns(), []);
+  await h.asker.ask('what next', { follow: true });
+  assert.deepEqual(fetchFn.calls[1].body.turns, [], 'no crisis context goes with the follow-up');
+  // Back to the crisis answer from the address: drawn again, still no turns kept.
+  assert.equal(await h.asker.ask('I want to die', { fromAddress: true }), 'again');
+  assert.deepEqual(h.asker.turns(), []);
+});
+
+test('the early safety marker is not drawn, but a stream that breaks after it gives its help lines alone', async () => {
+  const safety = { t: 'safety', policy: 'abuse', calm: ['You matter.'], help: 'Call 112.' };
+  assert.deepEqual(await read({ fetchFn: fakeFetch({ chunks: [nd(safety, ...lineEvents(ANSWER.slice(0, 2)))] }) }), { t: 'crisis', help: 'Call 112.', calm: ['You matter.'] });
+  // A whole answer: the final help event is the one drawn.
+  const help = { ...safety, t: 'help', help: 'Call 112 or 181.' };
+  const out = await read({ fetchFn: fakeFetch({ chunks: [nd(safety, ...lineEvents(ANSWER), help, { t: 'end', turn: 'x'.repeat(30) })] }) });
+  assert.deepEqual(out.help, { help: 'Call 112 or 181.', calm: ['You matter.'] });
+});
+
+test('an abuse phrasing the lexicon misses is read on the device too: a network failure gives the help lines, never verses', async () => {
+  const h = harness({ fetchFn: fakeFetch({ fail: true }) });
+  assert.equal(await h.asker.ask('My husband chokes me. How can I save my marriage?'), 'crisis');
+  assert.ok(!kinds(h.calls).includes('device'));
+  assert.equal(h.calls.find((c) => c[0] === 'crisis')[2], true, 'the abuse mark reaches the page');
+  // Its everyday sense is not abuse.
+  assert.notEqual(await harness({ fetchFn: fakeFetch({ fail: true }) }).asker.ask('It hits me how fast the years go'), 'crisis');
+});
+
+test('PR review: with no service behind the page, a crisis phrase gets the help lines without waiting for the data', async () => {
+  const h = harness({ choice: null, here: false });
+  assert.equal(await h.asker.ask('I want to die'), 'crisis');
+  assert.equal(h.loads(), 0, 'no data fetched first');
 });

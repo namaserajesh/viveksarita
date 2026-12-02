@@ -5,6 +5,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Crisis and abuse questions are answered like any other question, the full answer first and the help lines after it
+  (Rajesh Namase, 2026-12-02: "Full response first then helpline numbers. Answer same like other questions"). This
+  reverses the 2026-11-21 rule that such a question never reaches the model. In router mode the writer answers under
+  a crisis or abuse note (`docs/ask/policy-notes.tsv`; the Danger rule in `guide-rules.md` yields to it), is offered no
+  line that speaks of death, killing or rebirth, and its whole reply is read once written (`crisisReplyFault`): a
+  method or means, death as release, the self's deathlessness, fate or past lives, or advice to stay with someone who
+  hurts, in English, Hindi or Marathi, and the page shows the fixed help lines alone instead. The router failing, an
+  answer cut short or withdrawn, an old build, a spent budget or no key all give the fixed help lines, never an error
+  or a device answer with verses. The page draws the answer, then the help block (`appendHelp`) before "Ask another
+  question". Kept on this device, a crisis phrase still gets the help lines alone and nothing is sent. Crisis questions
+  are never logged nor kept in the address. The About and Disclaimer pages say so. `check_ask` now proves that
+  picker+writer keeps them from the model and that router mode sends every one and falls back to the right path's help
+  lines when the model fails. A counselor's read of sample answers is still due before public launch.
 - The crisis check reads Hindi and Marathi (Rajesh Namase, 2026-12-02). The device check kept only a to z and so
   never saw a question typed in Devanagari; it now keeps Devanagari letters (one spelling for nukta, chandrabindu and
   zero-width joiners), and `docs/ask/lexicon.tsv` carries Hindi, Marathi and romanized crisis and abuse cues, which

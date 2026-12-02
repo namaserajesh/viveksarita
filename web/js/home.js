@@ -3,7 +3,7 @@
 
 import { stems, touchedTopics, wheelIndex } from './ask-core.js';
 import { answerFor, crisisIndex, loadAsk } from './ask.js';
-import { safetyData, writeAnswer, writeCrisis } from './answer.js';
+import { appendHelp, safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { el as make } from './dom.js';
 import { guideDrawer, privateNote } from './ask-page.js';
@@ -171,9 +171,14 @@ const asker = makeAsker({
     // The device's own check draws with the page's fixed lines; the service's event carries its own. A question the
     // service read as a crisis leaves the address, as the device's own crisis questions never enter it.
     crisis(question, ev, early, opts) {
+      if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);   // never kept in the address, however it came
       if (!ev) { show({ d: safetyData(data) }, question, early, opts.moveFocus); return; }
-      if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
       present(() => writeCrisis({ d: safetyData(data) }, answerBody, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
+    },
+    // A crisis or abuse answer: the help lines follow it, and the question leaves the address.
+    help(question, help, early, opts) {
+      if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
+      appendHelp({ d: safetyData(data) }, answerBody, help, early);
     },
     device(A, question, result, note, opts) {
       show(A, question, result, opts.moveFocus);
@@ -249,7 +254,8 @@ form.addEventListener('submit', (e) => {
   }
   error.replaceChildren();
   // Ask matches English words. A question in another script gets a straight answer about that, and a way on.
-  if (!/[a-z]/i.test(question) && /\p{L}/u.test(question)) {
+  // A crisis phrase in Hindi or Marathi goes on to the answer and its help lines, never to this line.
+  if (!/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis) {
     const find = document.createElement('a');
     find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
     find.textContent = 'search for these words';
