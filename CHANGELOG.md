@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Painted covers for the ten texts that had only a drawing: Isha and Kena Upanishads, Niti Shataka, Vairagya Shataka,
+  and the Sarvadarshanasangraha, Raghuvamsha, Kumarasambhava, Meghaduta, Shakuntala and Malavikagnimitra selections
+  (with a square close-up for each short selection), in the same house style as the first ten (Rajesh Namase,
+  2026-12-02: "Add featured images, arrange them properly"). Every text on the shelf now has a painting; the covers
+  are 1,309 KB of WebP in all, and the site check holds each cover's words at 4.5:1 or more on its painting.
 - Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
   `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
   limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add

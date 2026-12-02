@@ -127,6 +127,56 @@
   "show_big": 0.6,
   "top": "rgb(10 15 50)"
  },
+ "Isha": {
+  "alt": "A sage seated by a still pool at sunrise, deer grazing and a far village in one even light.",
+  "base": 0.67,
+  "bright": 0.0445,
+  "files": [
+   {
+    "bytes": 15552,
+    "file": "isha-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 65934,
+    "file": "isha-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(19 14 1)",
+  "fx": 0.3,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(35 25 2)"
+ },
+ "Kena": {
+  "alt": "Three small figures before a shining presence on a night plain, a goddess in pale gold near them.",
+  "base": 0.67,
+  "bright": 0.017,
+  "files": [
+   {
+    "bytes": 7740,
+    "file": "kena-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 27318,
+    "file": "kena-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(14 10 0)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(18 13 1)"
+ },
  "Krishna Niti": {
   "alt": "One standing figure in yellow speaking in a great court hall, elders seated on both sides.",
   "base": 0.6,
@@ -151,6 +201,187 @@
   "show": 0.41,
   "show_big": 0.5,
   "top": "rgb(46 4 6)"
+ },
+ "Kumarasambhava": {
+  "alt": "A young woman ascetic meditating before a small fire on a snowy Himalayan ledge at dawn.",
+  "base": 0.67,
+  "bright": 0.033,
+  "files": [
+   {
+    "bytes": 12272,
+    "file": "kumarasambhava-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 44714,
+    "file": "kumarasambhava-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(13 21 28)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0082,
+   "files": [
+    {
+     "bytes": 13764,
+     "file": "kumarasambhava-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.5,
+   "fy": 0.5,
+   "side": "rgb(16 23 31)"
+  },
+  "top": "rgb(27 38 48)"
+ },
+ "Malavikagnimitra": {
+  "alt": "A young dancer poised in a lamplit palace hall, teachers and a royal couple watching.",
+  "base": 0.67,
+  "bright": 0.0343,
+  "files": [
+   {
+    "bytes": 6530,
+    "file": "malavikagnimitra-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 24318,
+    "file": "malavikagnimitra-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(13 17 24)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0041,
+   "files": [
+    {
+     "bytes": 14348,
+     "file": "malavikagnimitra-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.5,
+   "fy": 0.5,
+   "side": "rgb(8 14 19)"
+  },
+  "top": "rgb(18 24 32)"
+ },
+ "Meghaduta": {
+  "alt": "A lone man on a hilltop speaking to a vast monsoon cloud drifting north, cranes beside it.",
+  "base": 0.67,
+  "bright": 0.0296,
+  "files": [
+   {
+    "bytes": 15818,
+    "file": "meghaduta-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 59748,
+    "file": "meghaduta-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(23 30 39)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0031,
+   "files": [
+    {
+     "bytes": 8996,
+     "file": "meghaduta-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.5,
+   "fy": 0.5,
+   "side": "rgb(5 11 17)"
+  },
+  "top": "rgb(35 44 54)"
+ },
+ "Niti Shataka": {
+  "alt": "A poet-king writing on palm leaves under a garden pavilion at dusk, people passing on the path below.",
+  "base": 0.67,
+  "bright": 0.036,
+  "files": [
+   {
+    "bytes": 15900,
+    "file": "niti-shataka-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 62576,
+    "file": "niti-shataka-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(18 25 35)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(35 44 57)"
+ },
+ "Raghuvamsha": {
+  "alt": "A royal barge with a gold canopy on a great river at dawn, a palace city on the bank.",
+  "base": 0.67,
+  "bright": 0.0527,
+  "files": [
+   {
+    "bytes": 9132,
+    "file": "raghuvamsha-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 39100,
+    "file": "raghuvamsha-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(32 39 48)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0074,
+   "files": [
+    {
+     "bytes": 17598,
+     "file": "raghuvamsha-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.5,
+   "fy": 0.5,
+   "side": "rgb(18 21 25)"
+  },
+  "top": "rgb(45 54 64)"
  },
  "Ramayana": {
   "alt": "A thatched hut in a forest clearing at dawn, a bow against its wall, two seated figures.",
@@ -177,6 +408,84 @@
   "show_big": 0.52,
   "top": "rgb(3 30 32)"
  },
+ "Sarvadarshanasangraha": {
+  "alt": "A scholar comparing palm-leaf manuscripts by lamplight in a pillared hall of learning.",
+  "base": 0.67,
+  "bright": 0.0401,
+  "files": [
+   {
+    "bytes": 13612,
+    "file": "sarvadarshanasangraha-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 60330,
+    "file": "sarvadarshanasangraha-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(22 33 43)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0067,
+   "files": [
+    {
+     "bytes": 10844,
+     "file": "sarvadarshanasangraha-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.5,
+   "fy": 0.5,
+   "side": "rgb(13 20 27)"
+  },
+  "top": "rgb(25 36 46)"
+ },
+ "Shakuntala": {
+  "alt": "A young woman leaving a forest hermitage, a fawn tugging her garment, a sage watching at the gate.",
+  "base": 0.67,
+  "bright": 0.0543,
+  "files": [
+   {
+    "bytes": 24562,
+    "file": "shakuntala-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 104502,
+    "file": "shakuntala-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(23 31 39)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "square": {
+   "bright": 0.0094,
+   "files": [
+    {
+     "bytes": 13220,
+     "file": "shakuntala-sq-360.webp",
+     "h": 360,
+     "w": 360
+    }
+   ],
+   "fx": 0.5,
+   "fy": 0.5,
+   "side": "rgb(20 25 30)"
+  },
+  "top": "rgb(41 50 58)"
+ },
  "Uddhava": {
   "alt": "Two men seated under a great tree on a shore at sunset.",
   "base": 0.7,
@@ -201,6 +510,31 @@
   "show": 0.43,
   "show_big": 0.52,
   "top": "rgb(29 8 2)"
+ },
+ "Vairagya Shataka": {
+  "alt": "An old renunciant seated before a mountain cave at dawn, a city faint in the mist far below.",
+  "base": 0.67,
+  "bright": 0.0726,
+  "files": [
+   {
+    "bytes": 8366,
+    "file": "vairagya-shataka-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 33238,
+    "file": "vairagya-shataka-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(24 31 41)",
+  "fx": 0.5,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(29 37 48)"
  },
  "Vedic": {
   "alt": "Three seated figures around a small fire on a river bank before sunrise.",
