@@ -3,10 +3,9 @@
 Kalidasa's *Meghadūta*, the exiled yaksha's message to his wife carried by a rain cloud. Stored: 5 verses in [`purva.md`](purva.md), [`uttara.md`](uttara.md). Added 2026-11-29 (Rajesh Namase, 2026-11-29: "Yes" to a curated Kalidasa
 selection of about 50 lines, after the assessment of 2026-11-25, when Kalidasa was added to his Mama's sources).
 
-The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **not released**: it builds only in a
-preview build (`tools/build_site.py --preview`) until a hand-written introduction is approved (Rajesh Namase, 2026-11-21).
-A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
-to trim before release.
+The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **released** (Rajesh Namase, 2026-11-29: "Do it"), its introduction
+approved. A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, accepted as
+they stand at release (Rajesh Namase, 2026-11-29).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-29)
 
@@ -83,8 +82,3 @@ misprint, or a mark the two reads took differently that a third look at the page
 ## Corrections log
 
 - No corrections. Manuscript readings from the print's footnotes, and the witnesses' variants (2.48 नन्वात्मानं, कस्यात्यन्तं; 2.51 ह्रासिनस्ते ह्यभोगाद्), are recorded on the Check lines; the base text is kept.
-
-## Not yet done
-
-- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
-- The `Guide: yes` proposals wait for the owner's trim.

@@ -572,6 +572,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (239,859 before), 236 situations, 804 lines held (827 before).
 
 ### Changed
+- Released to the public build (Rajesh Namase, 2026-11-29: "Do it"): the Isha and Kena Upanishads, the Niti and
+  Vairagya Shatakas, and the five Kalidasa works (Raghuvamsha, Kumarasambhava, Meghaduta, Abhijnana Shakuntala,
+  Malavikagnimitra), each with its approved introduction. Their 71 proposed `Guide: yes` lines (Niti 23, Vairagya 12,
+  Kalidasa 36) are accepted as they stand and now feed guidance. The release-flag test in check_site no longer holds
+  back a text that shares an edition with another released one, since the shared credit names both.
 - Print check of the remaining `doubtful` verses in the Ramayana, Sarvadarshanasangraha, Dasbodh and Vairagya Shataka
   (2026-11-29): each print page was read twice independently (the worker, then a fresh-context reader given only the
   cropped image), and the reads agree on every word at issue. Ramayana (8 to 0 doubtful): 2.100.11, 2.100.14, 6.16.8

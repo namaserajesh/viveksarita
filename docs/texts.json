@@ -190,7 +190,7 @@
     "isha"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "basu-upanishads-1911"
    ],
@@ -220,7 +220,7 @@
     "kena"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "basu-upanishads-1911"
    ],
@@ -370,7 +370,7 @@
     "ns"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "telang-bhartrihari"
    ],
@@ -555,7 +555,7 @@
     "vairagya"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "telang-bhartrihari",
     "nsp-shatakatraya-1899",
@@ -587,7 +587,7 @@
     "raghu"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "kale-raghuvamsa-1922",
     "pandit-raghuvamsa-1874"
@@ -617,7 +617,7 @@
     "kumarasambhav"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "kale-kumarasambhava-1917"
    ],
@@ -647,7 +647,7 @@
     "meghdut"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "nandargikar-meghaduta-1894"
    ],
@@ -678,7 +678,7 @@
     "shakuntalam"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "nsp-shakuntala-1922"
    ],
@@ -707,7 +707,7 @@
     "malavika"
    ],
    "layer": "reading",
-   "released": false,
+   "released": true,
    "editions": [
     "vani-vilas-malavikagnimitra-1908"
    ],

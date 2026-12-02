@@ -3,10 +3,9 @@
 Kalidasa's *Kumārasambhava*, the poem on Parvati's resolve to win Shiva and the birth of Kumara. Stored: 12 verses in [`canto-01.md`](canto-01.md), [`canto-05.md`](canto-05.md). Added 2026-11-29 (Rajesh Namase, 2026-11-29: "Yes" to a curated Kalidasa
 selection of about 50 lines, after the assessment of 2026-11-25, when Kalidasa was added to his Mama's sources).
 
-The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **not released**: it builds only in a
-preview build (`tools/build_site.py --preview`) until a hand-written introduction is approved (Rajesh Namase, 2026-11-21).
-A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, as a proposal for the owner
-to trim before release.
+The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **released** (Rajesh Namase, 2026-11-29: "Do it"), its introduction
+approved. A verse is offered as guidance only with a `Guide: yes` line; the Index A verses carry one, accepted as
+they stand at release (Rajesh Namase, 2026-11-29).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-29)
 
@@ -93,8 +92,3 @@ misprint, or a mark the two reads took differently that a third look at the page
 - **1.12:** a mark above स in सतीव read as a type flaw (the meter, Mallinatha's gloss सति सज्जने इव and the witness agree); logged on the Check line.
 - **5.16:** the print splits अभ्युपागम- / न्न across the line and marks no avagraha; kept.
 - **Spelling:** the witness writes the anusvara forms (संनिपाते, संनत); noted, the print kept.
-
-## Not yet done
-
-- The decision to release the text (introduction approved, Rajesh Namase, 2026-11-29).
-- The `Guide: yes` proposals wait for the owner's trim.

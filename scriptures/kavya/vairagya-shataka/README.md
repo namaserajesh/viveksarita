@@ -5,8 +5,8 @@ ten verses to a file (`verses-001-010.md` to `verses-091-100.md`, then `verses-1
 one-line English meaning. Added 2026-11-22 (Rajesh Namase, 2026-11-22: his Mama's sources go in the order Niti Shataka,
 Vairagya Shataka, Yoga Vasistha, then Mahabharata and Ramayana lines; the Shringara Shataka is not wanted).
 
-The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **not released**: it builds only
-in a preview build (`tools/build_site.py --preview`) until the introduction below is approved (Rajesh Namase,
+The text sits in the **Reading Room** (`layer: reading` in `docs/texts.json`) and is **released** (Rajesh Namase, 2026-11-29: "Do it"), its
+introduction approved (Rajesh Namase,
 2026-11-21: whole texts go into the Reading Room, only curated and checked lines are offered as guidance, and each
 Reading Room text gets a hand-written introduction before release).
 
@@ -16,8 +16,6 @@ verses turn to Brahman and to Shiva. A `kavya` group keeps it apart from both an
 collections.
 
 ## Introduction (approved by Rajesh Namase, 2026-11-22)
-
-Preview builds show this draft on the text's Reading Room page, marked as a draft; it goes live only once approved.
 
 > **What it is.** More than a thousand years ago a poet named Bhartrihari wrote three "centuries" of short poems: one
 > on worldly wisdom (Niti), one on love (Shringara) and one on letting go (Vairagya). Tradition makes him a king; little
@@ -94,7 +92,7 @@ any faith frame. Meanings are ours.
 ## Proposed guide lines
 
 The text is in the Reading Room, so a verse is offered as guidance only with a `Guide: yes` line. The lines below
-carry one (twelve after the stage-5 review, 2026-11-22); this is a proposal for the owner to trim. Each is print-checked, carries no caution, and reads well alone.
+carry one (twelve after the stage-5 review, 2026-11-22); accepted as they stand at release (Rajesh Namase, 2026-11-29). Each is print-checked, carries no caution, and reads well alone.
 
 | Verse | Why |
 |---|---|

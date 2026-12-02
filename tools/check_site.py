@@ -701,7 +701,12 @@ def release_flag(tmp):
     for n in graph['nodes']:
         if n['type'] == 'verse':
             by_text[n['text']].append(n['id'])
-    plain = sorted((r['id'] for r in texts.RECORDS if r['released'] and not r.get('parts') and not stepped & set(by_text[r['id']])),
+    # A text that shares an edition with another released text cannot be held: the shared edition's credit on the
+    # Sources page names both (the Niti and Vairagya Shatakas share Telang's 1874 print).
+    users = collections.Counter(e for r in texts.RECORDS if r['released'] for e in set(r.get('editions') or []))
+    shared = {r['id'] for r in texts.RECORDS if any(users[e] > 1 for e in set(r.get('editions') or []))}
+    plain = sorted((r['id'] for r in texts.RECORDS if r['released'] and not r.get('parts') and r['id'] not in shared
+                    and not stepped & set(by_text[r['id']])),
                    key=lambda t: (len(by_text[t]), t))
     if len(plain) < 2:
         sys.exit('check_site: fewer than two released texts are free of ladders and dialogues to hold back for the release-flag test')
