@@ -600,7 +600,8 @@ function shaper(record, { infer = false, bare = false } = {}) {
           // means the reply is not what it seemed, so nothing of it is shown.
           if (s.inferred) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
           record.dropped++; continue;
-        } else if (s.inferred && /\bcrisis\b/i.test(text)) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
+        // On the crisis path a reply may name a crisis helpline; a real KIND: crisis line is still caught above.
+        } else if (s.inferred && !bare && /\bcrisis\b/i.test(text)) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
         const off = readOff(text);
         if (s.kind === 'off-topic' && said === null) {
           if (off !== null && !s.said) emit(say(off));

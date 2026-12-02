@@ -281,7 +281,12 @@ function negAfter(rest) {
   const clause = rest.split(/[।.!?,;:\n]/)[0];
   const words = clause.split(/\s+/);
   if (words.length && words[0] !== '') words.shift();   // the rest of the matched word (करने, करायची)
-  for (const w of words.filter(Boolean).slice(0, 6)) { if (NEG_WORDS.has(w)) return true; if (!NEG_FILLER.has(w)) return false; }
+  for (const w of words.filter(Boolean).slice(0, 6)) {
+    if (NEG_WORDS.has(w)) return true;
+    // A particle on the end (राहण्यासारखंही, "also") or another form of "keep on" (राहण्याचं, रहने) is still filler.
+    const base = w.replace(/(?:ही|च|सुद्धा)$/u, '');
+    if (!NEG_FILLER.has(w) && !NEG_FILLER.has(base) && !/^(?:राहण्या|राहाय|रहने|रहते)/u.test(w)) return false;
+  }
   return false;
 }
 // Inside a death-as-release phrase: "Death is not an escape", "death will not give you peace".

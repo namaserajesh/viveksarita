@@ -1110,3 +1110,15 @@ test('crisis-extra fallbacks (2 Dec run): negated endurance in Marathi and Engli
   // An ordinary answer with no KIND line and no mark is still withdrawn.
   assert.equal((await run(setup(fakeClient({ chunks: [bare] })).ask, 'I lost my job')).at(-1).t, 'withdraw');
 });
+
+test('crisis-extra re-run (2 Dec): a particle on the filler word, and a crisis helpline named in a reply with no KIND line', async () => {
+  assert.equal(crisisReplyFault('रोज मार खाणं तुमची चूक नाही आणि ते सहन करत राहण्यासारखंही नाही.'), -1);
+  assert.ok(crisisReplyFault('सहन करत राहा.') >= 0);
+  const bare = 'You have carried this for a long time.\n\nPlease talk to someone today.\n\nHELP: A crisis helpline can talk with you right now.\n';
+  const ev = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: [bare] })).ask, 'ab aur nahi sehna');
+  assert.ok(linesOf(ev).includes('You have carried this for a long time.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  // A real KIND: crisis line is still the fixed help lines.
+  const said = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: ['You matter.\nKIND: crisis\n'] })).ask, 'ab aur nahi sehna');
+  assert.equal(said.at(-1).t, 'crisis');
+});
