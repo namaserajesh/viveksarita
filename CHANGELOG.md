@@ -29,6 +29,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   refuse inline scripts.
 - The Pages Function answers every method (`onRequest`): the page's GET probe must reach the handler's own 405 reply,
   or the page would never use the guide. `wrangler.toml` names the project `viveksarita`.
+- The site's monthly cap for AI answers is $10 (`capUsd` in `functions/api/ask.js`; answers switch to the device at
+  90%), up from the $5 default (Rajesh Namase, 2026-12-02: "Set cap to $10 a month").
 - Crisis and abuse questions are answered like any other question, the full answer first and the help lines after it
   (Rajesh Namase, 2026-12-02: "Full response first then helpline numbers. Answer same like other questions"). This
   reverses the 2026-11-21 rule that such a question never reaches the model. In router mode the writer answers under

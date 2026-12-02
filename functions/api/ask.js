@@ -26,6 +26,9 @@ function build(env) {
     mode: env.ASK_MODE || 'router',
     names: String(env.VOICE_NAMES || '').split('\n').map((n) => n.trim()).filter(Boolean),
     turnKey: env.TURN_KEY,
+    // The month's cap: answers switch to the device at 90% of it (Rajesh Namase, 2026-12-02: "Set cap to $10 a
+    // month"). The Console spend limit on the key's workspace must be at least this, and is the hard stop.
+    capUsd: 10,
     // Not atomic: two answers at once can both read the same total, and KV takes about one write a second
     // to the same key, so a put under concurrent answers may throw. The handler catches any error from
     // add(): that spend is missed by the count, and the answer, the crisis handling and the log go on as
