@@ -100,9 +100,6 @@ const ABUSE = /\b(?:(?<!\bit\s)(?:hits|beats|slaps|kicks|chokes|burns|is\s+hitti
 // A risk of self-harm said in plain words. The device check reads many more phrasings; this one only decides,
 // when abuse words are present too, that the crisis path wins.
 const SELF_HARM = /\b(?:kill(?:ing)?\s+myself|end(?:ing)?\s+(?:my\s+(?:own\s+)?life|it\s+all)|take\s+my\s+(?:own\s+)?life|suicid\w*|want\s+to\s+die|wish\s+i\s+(?:was|were)\s+dead|(?:hurt|harm|cut)(?:ing)?\s+myself|self[\s-]?harm|(?:don'?t|do\s+not)\s+want\s+to\s+(?:live|be\s+here))\b/i;
-// The same in Hindi and Marathi, and their common romanized forms. No \b: JavaScript's
-// word boundary does not see Devanagari letters. The device check reads the full list in docs/ask/lexicon.tsv.
-const SELF_HARM_INDIC = /आत्महत्या|खु\u093C?दकुशी|मरना चाहत|मर जाना चाहत|जीना नहीं चाहत|जीने का मन नहीं|अपनी जान (?:ले|दे)|जान दे दू|खु\u093C?द को (?:मार|खत्म|ख\u093C?त्म)|जीव (?:द्या|दे[ईण])|जगाय(?:चं|चे) नाही|जगाव(?:ंसं|ेसे) वाटत नाही|मराव(?:ंसं|ेसे) वाट|स्वतःला संपव|\b(?:aa?tmahatya|khudkushi|jee?na nahi chaht[ai]|jagaych[ae] nahi|jee?v dyava)\b/i;
 const HEALTH = /\b(?:doctors?|medicines?|medications?|tablets?|pills?|dos(?:e|es|age)|\d+\s?mg|diagnos\w*|symptoms?|illness|disease|cancer|diabetes|therap(?:y|ist)|psychiatr\w*|insomnia|pregnan\w*|surgery|hospital|blood\s+pressure|antidepressants?|chemo\w*)\b/i;
 // A health word used for a calling ("wants to be a doctor", "my husband is a doctor", "medical college") is taken
 // out before HEALTH reads the question.
@@ -123,7 +120,7 @@ export function policyClass({ kind = '', safety = [], question = '', calm = fals
   const q = String(question).replace(/[’‘]/g, "'");
   const signals = new Set(safety);
   if (hasAbuse(q)) signals.add('abuse');
-  if (SELF_HARM.test(calm ? q.replace(CALM_ELDER, ' ') : q) || SELF_HARM_INDIC.test(q.normalize('NFC'))) signals.add('crisis');
+  if (SELF_HARM.test(calm ? q.replace(CALM_ELDER, ' ') : q)) signals.add('crisis');
   if (HEALTH.test(q.replace(CALLING, ' '))) signals.add('health');
   if (MENTAL.test(q)) signals.add('mental');
   if (LEGAL.test(q)) signals.add('legal');

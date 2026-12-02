@@ -7,9 +7,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Changed
 - The crisis check reads Hindi and Marathi (Rajesh Namase, 2026-12-02). The device check kept only a to z and so
   never saw a question typed in Devanagari; it now keeps Devanagari letters (one spelling for nukta, chandrabindu and
-  zero-width joiners), and `docs/ask/lexicon.tsv` carries Hindi, Marathi and romanized crisis and abuse cues. The
-  service's self-harm pattern gains the same in `SELF_HARM_INDIC`, so a crisis outranks abuse in those languages too.
-  `docs/ask/crisis-phrases.tsv` adds 16 crisis, 4 abuse and 6 everyday sentences in those languages; all 127 pass.
+  zero-width joiners), and `docs/ask/lexicon.tsv` carries Hindi, Marathi and romanized crisis and abuse cues, which
+  the service reads too (it runs the same engine first). Devanagari words are never typo-corrected, since one letter
+  turns everyday words into cues (जीतना into जीना). A self-harm question that also carries abuse cues keeps the abuse
+  resources. `docs/ask/crisis-phrases.tsv` adds 18 crisis, 4 abuse and 10 everyday sentences in those languages;
+  all 133 pass.
 - Answers in Hindi and Marathi (Rajesh Namase, 2026-12-02): a question written in Devanagari is answered in its own
   language (guide rules), and the line check no longer drops every line with Devanagari for that request. It still
   drops any other Indic script, Vedic accents, a double danda or a danda before a number, a verse number in either
