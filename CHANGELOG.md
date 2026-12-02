@@ -12,10 +12,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ### Added
 - Topic intros: what each of the 62 ideas means across the books, two to four sentences of our own per topic, each resting
   on one to three of its lines from at least two books (`docs/topic-intros.tsv`, read by `model.read_topic_intros`). They
-  open the topic page in an "What the books say together" band (after "In plain words") with the lines linked under them. Every idea of the vocabulary already
+  open the topic page in a "What the books say together" band (after "In plain words") with the lines linked under them. Every idea of the vocabulary already
   has its topic page grouped by text, so the intros enrich those pages and no new page is made (Rajesh Namase, 2026-12-02,
-  approving the term pages). All 62 are drafts: a draft shows only in a preview build, and the public site gets an intro
-  once its status is `approved`. The loader refuses a line unfit for guidance or not tagged with the topic, a person's name,
+  approving the term pages). All 62 are approved after a second reader checked each against its cited meanings: 33 were
+  rewritten to drop claims the lines do not make (frequency claims, rankings, added metaphors, a wrong passage), keeping
+  each plain opening sentence where it was sound (Rajesh Namase, 2026-12-02: "Review yourself or review by Codex and
+  proceed yourself"). A draft shows only in a preview build. The loader refuses a line unfit for guidance or not tagged with the topic, a person's name,
   a dash, Sanskrit typed in, and any sentence already on another page; `check_site.py` proves each refusal and checks that
   no draft reaches a public build. A preview build now knows it is one (`texts.PREVIEW`).
 - A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
