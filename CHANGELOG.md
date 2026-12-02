@@ -21,6 +21,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   per day, "Today: day N", Continue, and Start over; a chapter opened from a day shows "Day N of M in the ... plan"
   with Mark as read and a link to the next day. Without scripts the pages list every day and its link. The Privacy
   page names the two stored items. `tools/check_site.py` adds a plans gate. The site has 363 pages (356 before).
+- Common claims, checked (approved as a feature by Rajesh Namase, 2026-12-02): `docs/myth-checks.tsv` holds popular claims
+  about a text the library holds, each with a verdict (Not in the text; In the text, but different; In the text), a
+  short check in our own words and the verses it cites. Seven drafts: five on the Bhagavad Gita (creation as play,
+  "whatever happened was for the good", "change is the law of the universe", "empty-handed", "do not care about
+  results") and two on the Chanakya Niti (the three questions before work; the straight trees, 7.12). Each absence
+  was checked against every verse of the whole text, Sanskrit and our meaning. The loader (`sitegen/model.py`)
+  refuses a claim of absence from a text held only in part, a verse that is missing, of another text, unfit for
+  guidance or under a caution label, and our prose rules. The home page shows the approved rows as a band of
+  disclosures under Read today; draft rows reach only a preview build, and `check_site.py` proves both, the
+  loader's refusals and the file's column guard. All seven approved for the public build (Rajesh Namase, 2026-12-02: "7 claims logic/answers look fine").
 - A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
   `docs/ask/eval/questions.tsv` (God, suffering, death, karma and fate, rebirth, prayer, meaning, free will, guilt,
   forgiveness, desire, anger, the self, moksha, faith and reason, rituals), open to tuning, and `--set=bigq-locked`,
