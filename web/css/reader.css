@@ -138,3 +138,19 @@ html:not(.js) .reader-tools { display: none; }
   .tools-next { margin-left: 0; }
 }
 @media (forced-colors: active) { .reader-tools { border: 1px solid CanvasText; } }
+
+/* A reading plan's bar (web/js/planbar.js): which day of a plan this chapter is, a quiet button that marks it read,
+   and the ways on. It sits above the tools and again after the day's last verse, on the raised fill with the large
+   radius, like the tools' bar; the pressed state is said in words and by aria-pressed, never by color alone. */
+.plan-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3) var(--space-5);
+  margin-bottom: var(--space-4); padding: var(--space-3) var(--space-4) var(--space-3) var(--space-5);
+  font-size: var(--text-sm); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-xl);
+}
+.rvs > .plan-bar { margin-block: var(--space-5); }
+.plan-bar-words { font: 500 var(--text-md)/1.4 var(--font-ui); color: var(--s-text); }
+.plan-bar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-5); }
+.plan-bar-actions .btn { min-height: var(--target); font-size: var(--text-sm); }
+.plan-bar-actions a:not(.btn) { display: inline-flex; align-items: center; min-height: var(--target); font-weight: 500; }
+.plan-bar-mark[aria-pressed="true"]::before { content: "\2713"; font-weight: 700; }
+@media (forced-colors: active) { .plan-bar { border-color: CanvasText; } }

@@ -357,6 +357,9 @@ def privacy(site):
         'It stays on this device; remove one line or all of them on that page.</dd></div>'
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
         '“Continue reading”. Only the last place is kept.</dd></div>'
+        '<div><dt>Reading plans</dt><dd>When you start a reading plan, this browser stores which plan and the days you marked read, on this device only. '
+        'Following a day’s link also notes that day for the open tab, so the chapter can offer to mark it; the note goes when the tab closes. '
+        '“Start over” on the plan’s page clears it.</dd></div>'
         '<div><dt>Accounts, cookies, analytics</dt><dd>None. There is nothing to sign in to, no cookie is set and no visit is counted.</dd></div>'
         '<div><dt>Fonts and pictures</dt><dd>Every file a page uses, its typefaces and pictures included, comes from this site. '
         'No page asks another company’s server for anything.</dd></div></dl>'), ident='keeps')

@@ -42,6 +42,7 @@ from sitegen import guides  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
+from sitegen import plans  # noqa: E402
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
@@ -555,6 +556,28 @@ def column_gates():
             with open(os.path.join(concepts, 'vocabulary.tsv'), 'w', encoding='utf-8') as f:
                 f.write('\n'.join(lines[:i] + [row] + lines[i + 1:]))
             _column_verdict('concepts/vocabulary.tsv', i, what, graph_error)
+
+
+def plans_gate(lib, pages):
+    """Reading plans (docs/plans.tsv): each plan the build shows has its page, listing every day once, and the plans'
+    check refuses a day whose range is missing, a day dropped, and two days swapped."""
+    plans.load(lib)
+    if not plans.SHOWN:
+        bad('plans gate: no reading plan is shown')
+    for plan in plans.SHOWN:
+        html = pages.get(plans.path(plan), '')
+        found = [int(n) for n in re.findall(r'data-plan-day="(\d+)"', html)]
+        if found != list(range(1, len(plan['days']) + 1)):
+            bad(f'plans gate: {plans.path(plan)} does not list days 1 to {len(plan["days"])} once each')
+    plan = plans.SHOWN[0]
+    real = plan['days']
+    broken = [dict(real[0], last=len(lib.by_file[real[0]['file']]))] + real[1:]
+    for what, ds in (('a range past the chapter end', broken), ('a day dropped', real[1:]), ('two days swapped', [real[1], real[0]] + real[2:])):
+        try:
+            plans.check(lib, plan, ds)
+        except BuildError:
+            continue
+        bad(f'plans gate: {what} in {plan["id"]} was accepted')
 
 
 def names_no_one(out):
@@ -1154,6 +1177,7 @@ def main():
     column_gates()
     guide_gates()
     sayings_gate()
+    plans_gate(lib, pages)
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:

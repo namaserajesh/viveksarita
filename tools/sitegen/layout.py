@@ -71,11 +71,17 @@ def texts_in(section):
     return [(texts.HOME[tid] + '/', label) for tid, label in texts.NAV if tid in shown and texts.HOME[tid].startswith(section)]
 
 
+def plans_item():
+    """The way to the reading plans, only while some plan is shown (a build with none writes no plan pages)."""
+    from . import plans
+    return plans.nav_item()
+
+
 def bars(lib):
     """The second row of navigation: each header section's own pages."""
     return {
         'life/': [(f'life/{a["slug"]}/', a['name']) for a in lib.areas] + MORE[:2],
-        'scriptures/': [('scriptures/', 'All books')] + texts_in('scriptures/'),
+        'scriptures/': [('scriptures/', 'All books')] + texts_in('scriptures/') + plans_item(),
         'niti/': [('niti/', 'Overview')] + texts_in('niti/') + [('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
         'topics/': [('topics/#popular', 'Popular')] + [(f'topics/#{L.lower()}', L) for L in pages_topics_letters(lib)],
         'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/library/', 'The whole library'), ('wisdom-map/connections/', 'Connection map'),
@@ -109,7 +115,7 @@ def _menu(site, depth, path=''):
                            # the area you are in is marked, as the section bar marks it
                            extra=' aria-current="page"' if path == f'life/{a["slug"]}/' else '') + '</li>'
         for a in lib.areas)
-    more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE)
+    more = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in MORE + plans_item())
     sections = ''.join('<li>' + site.link(depth, p, E(t)) + '</li>' for p, t in [('#ask', 'Ask a question')] + SECTIONS[1:] + [('search/', 'Search')] + ABOUT[:1])
     return (f'<dialog class="site-menu surface-page" id="site-menu" aria-labelledby="site-menu-title">'
             f'<div class="wrap site-menu-in"><div class="site-menu-top"><h2 id="site-menu-title">Areas of life</h2>'
@@ -160,7 +166,7 @@ def _footer(site, depth):
     counts = lib.meta['nodes']
     return (f'<footer class="site-footer surface-page" id="site-map"><div class="wrap">'
             f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
-            f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE + guides_item())}{col("About", ABOUT)}</nav>'
+            f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE + plans_item() + guides_item())}{col("About", ABOUT)}</nav>'
             f'<div class="foot-base"><p>Wisdom Library {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
             f'<fieldset class="seg foot-theme" id="theme"><legend>Theme</legend><div class="seg-in">'

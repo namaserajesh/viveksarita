@@ -96,3 +96,7 @@ const watch = new IntersectionObserver((entries) => {
   } catch (e) { /* storage is off: nothing is noted */ }
 }, { rootMargin: '-20% 0px -60% 0px' });
 reader.querySelectorAll('.rv').forEach((v) => watch.observe(v));
+
+// Arriving from a day of a reading plan: the plan's bar is fetched only then (planbar.js), so a chapter reached any
+// other way loads nothing more.
+try { if (sessionStorage.getItem('plan-arrival')) import('./planbar.js'); } catch (e) { /* storage is off: no plan bar */ }
