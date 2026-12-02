@@ -5,6 +5,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Patanjali's Yoga Sutras, the whole text (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must add"), ingest
+  and check only, unreleased: 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page
+  images of the sutra list in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org
+  `pys-agase-1904`), each page read twice independently. 191 sutras are print-checked and 4 witness-checked (two
+  misprints corrected, two letters cut by the scan's edge). Every sutra is compared with the Sanskrit Wikisource pages,
+  which are not used as the base because they carry the marks of a converted e-text of unrecorded origin; Mitra's
+  Bibliotheca Indica print settles where the two differ. Registered in `docs/texts.json` (`released: false`, `reading`
+  layer, no cover) with the edition `agashe-yogasutras-1904`. No meanings, indexes or guide lines yet.
 - Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
   `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
   limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add

@@ -139,6 +139,826 @@
    }
   }
  },
+ "scriptures/darshana/yoga-sutras/kaivalya-pada.md": {
+  "intro": [
+   "The sutras of the fourth pada, on liberation (34 sutras), from the sutra list (सूत्रपाठ) printed at the end of the 1904 Anandashrama edition (*Patanjalayogasutrani*, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 47, Poona; archive.org `pys-agase-1904`, leaves 283 to 287), each page image read twice independently on 2026-12-02. Compared with the Sanskrit Wikisource e-text योगसूत्रम्/पादः ४ (revision 31157; compared, never stored) and, where they differ, with Rajendralala Mitra's Bibliotheca Indica print with Bhoja's commentary (Calcutta, 1881 to 1883; archive.org `yogaaphorismspa00malwgoog`). Numbers are the print's, sutra by sutra within the pada. No English yet: meanings are a later stage (see README.md)."
+  ],
+  "sections": [],
+  "text": "Yoga Sutras",
+  "title": "Yoga Sutras 4: Kaivalya Pada",
+  "verses": {
+   "101": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): reads अपेक्षत्वात्; the Mitra print, printed p. 100 (archive.org `yogaaphorismspa00malwgoog` leaf n446), read once, has अपेक्षित्वात्, as the base (Mitra numbers it 4.16).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "107": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees. The Mitra print, printed p. 100 (archive.org `yogaaphorismspa00malwgoog` leaf n446), read once, gives Bhoja's wording पुरुषस्यापरिणामात्; the base reading is kept and the other recorded as a variant (Mitra numbers it 4.17).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "11": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "113": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "119": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "125": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "131": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "137": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "143": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): reads वासनाचित्रम्; the Mitra print, printed p. 107 (archive.org `yogaaphorismspa00malwgoog` leaf n453), read once, has वासनाभिश्चित्रम्, as the base (Mitra numbers it 4.23).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "149": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): reads भावनाविनिवृत्तिः; the Mitra print, printed p. 108 (archive.org `yogaaphorismspa00malwgoog` leaf n454), read once, has भावनानिवृत्तिः, as the base (Mitra numbers it 4.24).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "155": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "161": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "167": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "17": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, apart from punctuation and word division.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "173": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "179": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "185": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, writing ज्ञानस्यानन्त्यात् without the print's double avagraha.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "191": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): reads क्रमपरिसमाप्तिः; the Mitra print, printed p. 111 (archive.org `yogaaphorismspa00malwgoog` leaf n457), read once, has क्रमसमाप्तिः, as the base (Mitra numbers it 4.31).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "197": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "203": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, apart from punctuation and word division.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "23": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "29": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "35": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "41": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, apart from punctuation and word division.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "47": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "5": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "53": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "59": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, writing चाशिषो without the print's double avagraha.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "65": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "71": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "77": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "83": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "89": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   },
+   "95": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n287/mode/1up"
+   }
+  }
+ },
+ "scriptures/darshana/yoga-sutras/sadhana-pada.md": {
+  "intro": [
+   "The sutras of the second pada, on practice (55 sutras), from the sutra list (सूत्रपाठ) printed at the end of the 1904 Anandashrama edition (*Patanjalayogasutrani*, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 47, Poona; archive.org `pys-agase-1904`, leaves 283 to 287), each page image read twice independently on 2026-12-02. Compared with the Sanskrit Wikisource e-text योगसूत्रम्/पादः २ (revision 31155; compared, never stored) and, where they differ, with Rajendralala Mitra's Bibliotheca Indica print with Bhoja's commentary (Calcutta, 1881 to 1883; archive.org `yogaaphorismspa00malwgoog`). Numbers are the print's, sutra by sutra within the pada. No English yet: meanings are a later stage (see README.md)."
+  ],
+  "sections": [],
+  "text": "Yoga Sutras",
+  "title": "Yoga Sutras 2: Sadhana Pada",
+  "verses": {
+   "101": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "107": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "11": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "113": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "119": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "125": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "131": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, apart from punctuation and word division.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "137": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "143": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "149": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "155": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "161": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "167": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, apart from punctuation and word division (ज्ञानदीप्तिर् आविवेकख्यातेः).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "17": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "173": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "179": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "185": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "191": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "197": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "203": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed pp. 2 to 3 (leaves n284 to n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "209": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "215": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "221": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "227": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "23": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "233": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "239": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "245": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "251": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "257": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "263": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "269": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "275": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "281": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "287": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "29": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "293": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "299": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "305": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "311": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "317": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "323": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): reads चित्तस्य स्वरूपानुकार; the Mitra print, printed p. 58 (archive.org `yogaaphorismspa00malwgoog` leaf n404), read once, gives Bhoja's wording स्वस्वविषयसम्प्रयोगाभावे चित्तस्य स्वरूपानुकार, and its notes record स्वविषयासम्प्रयोगे from its manuscripts B and E; the base reading (the text with Vyasa's commentary) is kept and the other recorded as a variant.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "329": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "35": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "41": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "47": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "5": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "53": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "59": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "65": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "71": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "77": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "83": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "89": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "95": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   }
+  }
+ },
+ "scriptures/darshana/yoga-sutras/samadhi-pada.md": {
+  "intro": [
+   "The sutras of the first pada, on samadhi (51 sutras), from the sutra list (सूत्रपाठ) printed at the end of the 1904 Anandashrama edition (*Patanjalayogasutrani*, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 47, Poona; archive.org `pys-agase-1904`, leaves 283 to 287), each page image read twice independently on 2026-12-02. Compared with the Sanskrit Wikisource e-text योगसूत्रम्/पादः १ (revision 75719; compared, never stored) and, where they differ, with Rajendralala Mitra's Bibliotheca Indica print with Bhoja's commentary (Calcutta, 1881 to 1883; archive.org `yogaaphorismspa00malwgoog`). Numbers are the print's, sutra by sutra within the pada. No English yet: meanings are a later stage (see README.md)."
+  ],
+  "sections": [],
+  "text": "Yoga Sutras",
+  "title": "Yoga Sutras 1: Samadhi Pada",
+  "verses": {
+   "101": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "107": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "11": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "113": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "119": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "125": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "131": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "137": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "143": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "149": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "155": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "161": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "167": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "17": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "173": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "179": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, apart from a conversion slip of that e-text (भुउमिक for भूमिक) and a stray full stop.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "185": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "191": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "197": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): reads उपेक्षणां and runs it into सुख; the Mitra print, printed p. 21 (archive.org `yogaaphorismspa00malwgoog` leaf n367), read once, has उपेक्षाणां, as the base.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "203": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "209": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "215": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "221": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "227": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "23": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "233": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "239": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "245": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, apart from punctuation and word division.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "251": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "257": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "263": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. The last letter of एतयैव is cut by the edge of the scan; both reads took the visible part for व, and the e-text has एतयैव. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "269": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. The last letter of सूक्ष्मविषयत्वं is cut by the edge of the scan, its anusvara partly visible; both reads agree, and the e-text has सूक्ष्मविषयत्वं. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "275": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "281": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "287": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): reads र्तंभरा, a conversion slip of that e-text for ऋतंभरा.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "29": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing क्लिष्टा अक्लिष्टाः.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "293": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "299": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02. The two reads differ: reader A read प्रतिबन्धी, reader B प्रतिवन्धी; a third look at full resolution shows व without the inner stroke of this type's ब, as reader B read, so the print has the misprint प्रतिवन्धी. प्रतिबन्धी is stored from the e-text and from the Mitra print, printed p. 29 (archive.org `yogaaphorismspa00malwgoog` leaf n375), read once (see the corrections log). Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "305": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n284/mode/1up"
+   },
+   "35": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "41": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "47": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "5": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results; the print opens the pada with ॐ and a danda, left out here. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "53": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): reads विकल्पाः, a slip of that e-text; both reads of the print have विकल्पः.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "59": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "65": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "71": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "77": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "83": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "89": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   },
+   "95": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n283/mode/1up"
+   }
+  }
+ },
+ "scriptures/darshana/yoga-sutras/vibhuti-pada.md": {
+  "intro": [
+   "The sutras of the third pada, on the powers (55 sutras), from the sutra list (सूत्रपाठ) printed at the end of the 1904 Anandashrama edition (*Patanjalayogasutrani*, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 47, Poona; archive.org `pys-agase-1904`, leaves 283 to 287), each page image read twice independently on 2026-12-02. Compared with the Sanskrit Wikisource e-text योगसूत्रम्/पादः ३ (revision 31156; compared, never stored) and, where they differ, with Rajendralala Mitra's Bibliotheca Indica print with Bhoja's commentary (Calcutta, 1881 to 1883; archive.org `yogaaphorismspa00malwgoog`). Numbers are the print's, sutra by sutra within the pada. No English yet: meanings are a later stage (see README.md)."
+  ],
+  "sections": [],
+  "text": "Yoga Sutras",
+  "title": "Yoga Sutras 3: Vibhuti Pada",
+  "verses": {
+   "101": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, apart from punctuation and word division.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "107": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): reads साक्षत्, a slip of that e-text.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "11": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "113": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "119": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "125": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed pp. 3 to 4 (leaves n285 to n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, writing चक्षुःप्रकाश with a visarga where the print sets चक्षुष्प्रकाश.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "131": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, apart from punctuation and word division.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "137": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "143": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Both reads have वलेषु, with व where the same sutra sets ब in हस्तिबलादीनि: a misprint. बलेषु is stored from the e-text and from the Mitra print, printed p. 73 (archive.org `yogaaphorismspa00malwgoog` leaf n419), read once, whose gloss repeats बलेषु (see the corrections log). Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "149": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "155": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "161": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "167": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "17": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "173": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "179": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees. The Mitra print, printed p. 75 (archive.org `yogaaphorismspa00malwgoog` leaf n421), read once: agrees; the base sets त्पि as the old ligature, which reads like तिप at a glance, and both reads resolved it on enlargement.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "185": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "191": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "197": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "203": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "209": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): reads परार्थत्वात्; the Mitra print, printed p. 77 (archive.org `yogaaphorismspa00malwgoog` leaf n423), read once, gives Bhoja's wording परार्थान्यस्वार्थसंयमात्; the base reading (the text with Vyasa's commentary) is kept and the others recorded as variants.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "215": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "221": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "227": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "23": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "233": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "239": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "245": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "251": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "257": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "263": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "269": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "275": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "281": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "287": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "29": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "293": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "299": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "305": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "311": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "317": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "323": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "329": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n286/mode/1up"
+   },
+   "35": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "41": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "47": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "5": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "53": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "59": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "65": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "71": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "77": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "83": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "89": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   },
+   "95": {
+    "check": "base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.",
+    "print_url": "https://archive.org/details/pys-agase-1904/page/n285/mode/1up"
+   }
+  }
+ },
  "scriptures/gita/bhagavad-gita/chapter-01.md": {
   "intro": [
    "47 shlokas. Sanskrit: open gita/gita dataset, cleaned and cross-checked against GRETIL (see `README.md`). English: our own one-line meanings (2026-11-15), checked against the public-domain translations of Telang (1882), Arnold (1885) and Besant (1895). Quote the Sanskrit together with its reference and its meaning."
