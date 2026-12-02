@@ -55,7 +55,7 @@ if (fs.existsSync(built) && fs.existsSync(library)) {
   let calls = 0, logged = 0, off = 0;
   if (L.BUILD !== page.id) { off++; console.log(`service/library.mjs is build ${L.BUILD}, the site's ask.json is ${page.id}: rebuild`); }
   const refuse = () => { calls++; throw new Error('a crisis phrasing reached the model'); };
-  const ask = makeAsk({ library: L, client: { messages: { create: refuse, stream: refuse } }, turnKey: 'check',
+  const ask = makeAsk({ library: L, mode: 'picker+writer', client: { messages: { create: refuse, stream: refuse } }, turnKey: 'check',
     budget: { spent: async () => 0, add: async () => {} }, log: { put: async () => { logged++; } } });
   const P = indexAsk(page), S = indexAsk(L.ASK_LEX);
   const rows = (file) => fs.readFileSync(path.join(root, file), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#') && !/^(expect|lead)\t/.test(l)).map((l) => l.split('\t'));

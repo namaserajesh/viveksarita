@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- The answer service defaults to router mode everywhere (wrangler.toml, the endpoint fallback, the service, the local
+  server and the eval runner); picker+writer runs only when named. check_ask still proves crisis and abuse phrasings
+  never reach the model in picker+writer, by naming the mode.
+
 ### Added
 - A ruler for big-question answers (the answer bar plan, step 1): a `bigq-dev` set of 16 big questions in
   `docs/ask/eval/questions.tsv` (God, suffering, death, karma and fate, rebirth, prayer, meaning, free will, guilt,
