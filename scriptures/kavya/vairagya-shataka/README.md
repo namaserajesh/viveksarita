@@ -47,7 +47,7 @@ Verse numbers follow our base print, Telang's edition, which numbers the Vairagy
 order, so **always paste the Sanskrit line with the number**. The 1899 Nirnaya Sagar print, our second witness, arranges
 the verses in ten sections and numbers them differently; each verse's Check line gives its number beside ours where it has
 the verse. Telang's further "Miscellaneous" stanzas (printed pp. 68 onward) are not part of his text and are not stored.
-Kosambi's 1948 critical edition was not consulted, so no Kosambi numbers are given.
+Kosambi's 1948 critical edition was consulted only for line 4 of verse 93 (its verse 345), so no other Kosambi numbers are given.
 
 Telang prints headings between the early verses. They are kept in the files as section headings (in Devanagari, with
 our English gloss).
@@ -139,15 +139,14 @@ devotion verses (32, 42, 43, 49, 72, 75, 91, 93, 97, 99, 100, 113: religion-spec
 | Base text | K. T. Telang, *The Nitisataka and Vairagyasataka of Bhartrihari*, Bombay Sanskrit Series 11, Bombay, 1874; archive.org item `dli.granth.78136_202305` (Public Domain Mark), PDF pages 85 to 117 (printed pp. 35 to 67) | Read twice independently from the page images (the scan's OCR cannot read Devanagari); the reads compared verse by verse |
 | Second witness | *Nitishringaravairagyashatakas* with Hari Prasad's commentary, Nirnaya Sagar Press, Bombay, 1899; archive.org item `PLQL_niti-shringar-vairagya-shatakam-with-tika-by-hari-prasad-1899-nirnaya-sagar-press` (CC0), PDF pages 128 to 200 | Compared verse by verse from the page images; it numbers its 111 verses its own way and lacks Telang 1, 18, 31 and 44 |
 | English | Our own one-line meanings (2026-11-22) | Not taken from any published translation |
-
 | Line 4 of verse 93 | D. D. Kosambi, *The Epigrams Attributed to Bhartrhari*, Singhi Jain Series 23, Bharatiya Vidya Bhavan, Bombay, 1948; archive.org item `dli.ernet.507472`, leaf n239 (printed p. 135, verse 345) | One line cited from the critical edition's main text, read twice from the page image, the second read blind (2026-12-02); its apparatus on our line read once |
 
 Kosambi's edition is otherwise not used (Kosambi died in 1966, so it is in copyright in India until 2027); only the one
 line of verse 93 is quoted, with credit. Sanskrit Wikisource and GRETIL (Chowkhamba 1988) served as witnesses for that
 line only.
 
-**Result (2026-11-22, after the stage-5 review):** 113 verses; print-checked 100, witness-checked 13, doubtful 0 (93 settled 2026-12-02, see the log). Against the 1899 print, 67
-verses agree and 42 carry a recorded variant, the base reading kept (listed in each verse's Check line). `tools/check_meter.py`
+**Result (2026-11-22, after the stage-5 review):** 113 verses; print-checked 100, witness-checked 13, doubtful 0 (93 settled 2026-12-02, see the log). Against the 1899 print, 66
+verses agree, 42 carry a recorded variant with the base reading kept, and 93 follows Kosambi in line 4 (2026-12-02) (listed in each verse's Check line). `tools/check_meter.py`
 finds no line with a syllable count outside the common meters; it counts syllables only and does not check light and
 heavy syllables, so the meter points in the log below were checked by hand.
 

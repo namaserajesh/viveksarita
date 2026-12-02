@@ -508,7 +508,7 @@ destruction" supports; the line is not in the critical edition, so no Sanskrit w
 पुनः (the critical edition reads च, "and when asked"). Vulgate numbers; each block is `doubtful` and its Check line
 explains. No Sanskrit witness for the vulgate gives the exact word, so none was changed. **2026-11-22:** the Kumbakonam
 print settled 2.15.24 line 3, 12.45.22, 12.237.18, 2.17.5 and 12.53.37 (corrected, see the table above) and 5.29.27
-(देवं is the end of स्यादेवं, cut at the print's line break; not a lost word). 2.15.19 stays doubtful: the print has no
+(देवं is the end of स्यादेवं, cut at the print's line break; not a lost word). 2.15.19 stayed doubtful here (settled 2026-11-29 from the Bombay 1901 print, see below): the print has no
 त् after प्रत्य, but the two reads of its next conjunct differ (see "Print check"). **2026-11-29:** the two reads
 (प्रत्ययुद्ध्यन्त, प्रत्ययुध्यन्त) differ only in a doubled consonant, a spelling convention, so the verb was corrected to
 प्रत्ययुद्ध्यन्त ("fought back") and "[reading uncertain]" removed; the block stays doubtful because the reads still differ
@@ -533,7 +533,7 @@ when the critical edition's apparatus is its only witness; a print read twice is
 | 8.49.46cdef (8.72.53) | K 72.53, n142; B 69.53, n244 | K: दृष्टपूर्वश्रुतो मूढो, as the base; B: यथा चाल्पश्रुतो मूढो | the same (K's first letter could be read हृ) | a printed reading, sense unexplained; stays `doubtful` |
 | 8.49.53ab (8.72.62) | K 72.62, n142 | the block exactly, सर्वजात्या included | the same (zoom: plain ज) | grammar unclear; stays `doubtful` |
 | 8.49.70 (8.72.87) | K 72.87, n144; B 69.87, n245 | K: यदा ह्ययं पाण्डव धर्मराज-/स्त्वत्तोऽयुक्तं लप्स्यते चैव साधु, then as the base; B: वधं ह्ययं पाण्डव धर्मराजस्त्वत्तोऽयुक्तं वेत्स्यते चैवमेषः | the same | two fixes; `print-checked` |
-| 2.14.12cd+13ab (2.15.19) | K Sabha 15.19, `9003` n34 | न चैनं प्रत्ययुद्ध्यन्त; line 1 जरासन्धस्तद्विद्धि | प्रत्ययुध्यन्त; line 1 जरासन्धस्ताद्विद्धि | reads differ; text unchanged; stays `doubtful` |
+| 2.14.12cd+13ab (2.15.19) | K Sabha 15.19, `9003` n34 | न चैनं प्रत्ययुद्ध्यन्त; line 1 जरासन्धस्तद्विद्धि | प्रत्ययुध्यन्त; line 1 जरासन्धस्ताद्विद्धि | reads differed; text unchanged; settled 2026-11-29 from the Bombay 1901 print (leaf n222), now `witness-checked` |
 | 2.14.17ab, now 2.14.17 (2.15.24) | K 15.24, n34 | line 1 in quote marks; line 3 पशूनामिव का प्रीतिर्जीविते भरतर्षभ | the same | line 3 corrected; `print-checked` |
 | after 2.16.4 (2.17.5) | K 17.5, `9003` n36 | ...संयुगे परमः क्षयः, then as the base | the same | क्षयटः -> क्षयः; `print-checked` |
 | 12.223.17 (12.237.18) | K Shanti 237.18, `9012` n394 | समाधिर्नास्य कामार्थे | the same | `print-checked` |
