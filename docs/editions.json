@@ -654,6 +654,22 @@
    "changes": "Transcribed from the page images; no corrections.",
    "log": "scriptures/kavya/malavikagnimitra/README.md#sources-and-verification",
    "note": "Printed in 1908; public domain as a work published before 1930."
+  },
+  {
+   "id": "kosambi-bhartrhari-1948",
+   "title": "The Epigrams Attributed to Bhartrhari, critical edition by D. D. Kosambi (Singhi Jain Series 23), Bharatiya Vidya Bhavan, Bombay, 1948",
+   "host": "a scan on the Internet Archive (item dli.ernet.507472), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.507472",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-02",
+   "license": "In copyright in India until 2027; one line quoted with credit",
+   "license_url": "https://archive.org/details/dli.ernet.507472",
+   "attribution": "Vairagya Shataka 93, line 4: from D. D. Kosambi's critical edition, The Epigrams Attributed to Bhartrhari (Singhi Jain Series 23, Bombay, 1948), verse 345, printed p. 135; scan on the Internet Archive, item dli.ernet.507472.",
+   "witnesses": [],
+   "changes": "One line only: line 4 of Vairagya Shataka 93, read twice independently from the page image (leaf n239), the second read blind. Lines 1 to 3 of that verse and every other verse rest on Telang's 1874 edition.",
+   "log": "scriptures/kavya/vairagya-shataka/README.md",
+   "note": "Kosambi died in 1966, so the edition is in copyright in India until 2027; nothing beyond the one line is copied."
   }
  ]
 }
