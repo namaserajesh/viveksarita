@@ -10,6 +10,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   never reach the model in picker+writer, by naming the mode.
 
 ### Added
+- Verse headlines (Rajesh Namase, 2026-12-02): a one-line topic for every verse of the Bhagavad Gita (701), in
+  `docs/headlines.tsv`, written from our own English meanings; hard verses get a neutral, descriptive line. The reader
+  shows it inside each verse's heading after the number (so the heading list reads as a list of topics, with no new
+  headings) and in the Go to verse list. All 701 rows are approved for the public build after a line-by-line review
+  against the meanings (a second reader, then us): 168 reworded for plain words, neutral lines on hard verses and no
+  added claims, and the two speakers always named Krishna and Arjuna, never by an epithet (Rajesh Namase, 2026-12-02:
+  "Review yourself or review by Codex and proceed yourself"; design review item 28). The sentence-case check accepts
+  those two names even where a meaning uses an epithet. The builder refuses an unknown or repeated verse, a text with a verse left out, and any line outside 3 to 9
+  words, sentence case and plain characters; `tools/check_site.py` checks that the public build carries only approved
+  headlines and no draft words anywhere, that the preview build carries every row, and proves each refusal on an altered
+  copy of the file.
 - Reading plans: a whole text divided into a day's reading, at `scriptures/plans/` (an index and one page per plan),
   linked from the Scriptures bar, the menu, the footer and each planned text's home. Six plans for the texts held whole
   and released: the Bhagavad Gita in 18 days (a chapter a day), the Uddhava Gita in 42, Chanakya Niti in 17, Vidura Niti
