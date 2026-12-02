@@ -1,12 +1,12 @@
-# The site on Cloudflare Pages with the answer service at /api/ask (functions/api/ask.js). Written in
-# phase 2 of the answer plan and not deployed: every value below is confirmed against Cloudflare's own
-# documentation when the site ships (phase 5), and the KV id is filled in then. Secrets (ANTHROPIC_API_KEY,
-# TURN_KEY, VOICE_NAMES) are set on the project, never here.
+# The site on Cloudflare Pages (project "viveksarita", Rajesh Personal account) with the answer service at /api/ask
+# (functions/api/ask.js). With pages_build_output_dir set, Cloudflare reads this file as the project's configuration
+# and the dashboard cannot change these fields. Secrets (ANTHROPIC_API_KEY, TURN_KEY, VOICE_NAMES) are set on the
+# project, never here.
 #
-# Before a deploy: python3 -I -B tools/build_site.py (writes _site/ and service/library.mjs), then
-# (cd service && npm install).
+# Build command on Pages (tools/deploy-build.sh): the full git history (for the sitemap's dates), the service's
+# package for the Function, then the site.
 
-name = "wisdom-library"
+name = "viveksarita"
 pages_build_output_dir = "_site"
 compatibility_date = "2026-11-01"
 

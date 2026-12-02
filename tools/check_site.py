@@ -43,6 +43,7 @@ from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
 from sitegen import plans  # noqa: E402
+from sitegen import release  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
@@ -1075,6 +1076,57 @@ def orphans(pages, links):
     return len(lost)
 
 
+# An executable inline script: no src, and not a JSON data block. The Content-Security-Policy refuses every one.
+INLINE_SCRIPT = re.compile(r'<script(?![^>]*\ssrc=)(?![^>]*\stype="application/(?:ld\+)?json")[^>]*>')
+
+
+def headers_gate(out, prefix):
+    """The _headers file Cloudflare Pages serves (sitegen/release.py): the security headers on every path, noindex on
+    both pages.dev addresses and on every built folder docs/release.json has not released, none on a released one; no
+    page carries an executable inline script, which the Content-Security-Policy would refuse. Returns the count flagged."""
+    n = 0
+
+    def flag(msg):
+        nonlocal n
+        n += 1
+        bad(msg)
+
+    path = os.path.join(out, '_headers')
+    if not os.path.exists(path):
+        flag('_headers is missing')
+        return n
+    text = open(path, encoding='utf-8').read()
+    rules, current = {}, None
+    for line in text.splitlines():
+        if len(line) > release.MAX_LINE:
+            flag(f'_headers: a line over {release.MAX_LINE} characters')
+        if line and not line.startswith(' '):
+            current = rules.setdefault(line.strip(), [])
+        elif line.strip() and current is not None:
+            current.append(line.strip())
+    if len(rules) > release.MAX_RULES:
+        flag(f'_headers: {len(rules)} rules, over {release.MAX_RULES}')
+    if not any(h.startswith('Content-Security-Policy:') for h in rules.get('/*', [])):
+        flag('_headers: no Content-Security-Policy on /*')
+    noindex = lambda rule: 'X-Robots-Tag: noindex' in rules.get(rule, [])
+    for rule in ('https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*', f'{prefix}assets/*'):
+        if not noindex(rule):
+            flag(f'_headers: {rule} is not noindex')
+    indexed = release.load(ROOT)
+    folders = {release.folder(p) for p in built_pages(out)} - {''}
+    for f in sorted(folders):
+        if (f in indexed) == noindex(f'{prefix}{f}/*'):
+            flag(f'_headers: {prefix}{f}/ is {"released" if f in indexed else "not released"} in docs/release.json, '
+                 f'yet its noindex rule says the opposite')
+    for folder, _, files in os.walk(out):
+        for name in files:
+            if name.endswith('.html'):
+                with open(os.path.join(folder, name), encoding='utf-8') as fh:
+                    if INLINE_SCRIPT.search(fh.read()):
+                        flag(f'{os.path.relpath(os.path.join(folder, name), out)}: an inline script, which the Content-Security-Policy refuses')
+    return n
+
+
 def seo_gate(out):
     """The technical SEO gate on a build made with a public address (GATE_URL): a self-referencing canonical on every
     page search engines may index and none on a page marked noindex; a sitemap that lists exactly the indexable pages,
@@ -1090,6 +1142,10 @@ def seo_gate(out):
 
     pages = built_pages(out)
     noindex = {p for p, html in pages.items() if NOINDEX.search(html)}
+    # Pages in a folder not yet released (docs/release.json): live, served with an X-Robots-Tag noindex header, kept
+    # out of the sitemap, yet they keep their self-canonical, which is right on the day the folder is released.
+    indexed = release.load(ROOT)
+    held = {p for p in pages if not release.released(p, indexed)} - noindex
     for p, html in sorted(pages.items()):
         canon = re.findall(r'<link rel="canonical" href="([^"]*)"', html)
         if p in noindex:
@@ -1119,12 +1175,14 @@ def seo_gate(out):
             flag('sitemap', f'sitemap.xml lists {loc!r}, which is not a page of the build')
         elif p in noindex:
             flag('sitemap', f'sitemap.xml lists {loc}, a page marked noindex')
+        elif p in held:
+            flag('sitemap', f'sitemap.xml lists {loc}, in a folder docs/release.json has not released')
         if not mod or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', mod.group(1)) or not '2025-01-01' <= mod.group(1) <= today:
             flag('lastmod', f'sitemap.xml: {loc} has no real lastmod ({mod.group(1) if mod else "none"})')
     for p, n in listed.items():
         if n > 1:
             flag('sitemap', f'sitemap.xml lists {GATE_URL}{p} {n} times')
-    for p in sorted(set(pages) - noindex - set(listed)):
+    for p in sorted(set(pages) - noindex - held - set(listed)):
         flag('sitemap', f'sitemap.xml leaves out {p}, a page search engines may index')
     robots = os.path.join(out, 'robots.txt')
     if not os.path.exists(robots) or f'Sitemap: {GATE_URL}sitemap.xml' not in open(robots, encoding='utf-8').read():
@@ -1411,6 +1469,7 @@ def main():
         if changed:
             bad(f'two builds with a public address differ: the build is not deterministic: {changed[:5]}')
         gate.update(seo_gate(public[0]))
+        gate['headers'] = headers_gate(public[0], '/library/')
         gate['image'] = images_sized(public[0])
         print('seo gate: ' + ', '.join(f'{k} {v}' for k, v in sorted(gate.items())), file=sys.stderr)
         # The preview build names index.html in every folder link: each must be a file that exists.

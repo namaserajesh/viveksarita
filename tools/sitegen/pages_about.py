@@ -27,7 +27,7 @@ def about(site):
     path, depth = 'about/', 1
     n = lib.meta['nodes']
     cover = C.cover(site, depth, [(path, 'About')], 'About',
-                    f'Wisdom Library is a life guide built from {n["verse"]:,} verses in {n["text"]} texts in {texts.languages()}. '
+                    f'Vivek Sarita is a life guide built from {n["verse"]:,} verses in {n["text"]} texts in {texts.languages()}. '
                     'You say what weighs on you; it brings back lines that have answered that for a very long time.')
     what = C.band('What it is', prose(
         f'Every verse here is given in its own language ({texts.languages()}) as its source has it, with one plain English sentence of our own. {n["situation"]} situations people '
@@ -68,8 +68,8 @@ def about(site):
         ('about/sources/', 'Sources', 'The editions behind each text'),
         ('about/disclaimer/', 'Disclaimer', 'How answers are written, and what they are not'),
         ('about/privacy/', 'Privacy', 'What this site keeps, and where')])
-    return page(site, path=path, title='About the Wisdom Library | Wisdom Library',
-                description=f'What the Wisdom Library is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} texts in {texts.languages()}, how it is made, and what it is not.',
+    return page(site, path=path, title='About Vivek Sarita | Vivek Sarita',
+                description=f'What Vivek Sarita is: a life guide built from {n["verse"]:,} verses in {texts.count_word()} texts in {texts.languages()}, how it is made, and what it is not.',
                 body=cover + what + limits + made + nxt, styles=('cover', 'shelf'))
 
 
@@ -107,8 +107,8 @@ def checked(site):
         ('about/sources/', 'Sources', 'The editions behind each text'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'How lines are marked for sharing'),
         ('scriptures/', 'Scriptures', f'The {texts.count_word()} texts')])
-    return page(site, path=path, title='How lines are checked | Wisdom Library',
-                description='What each check status in the Wisdom Library means, how many verses of each text carry it, and how meanings, topics and shared lines are established.',
+    return page(site, path=path, title='How lines are checked | Vivek Sarita',
+                description='What each check status in Vivek Sarita means, how many verses of each text carry it, and how meanings, topics and shared lines are established.',
                 body=cover + what + bars + known + rest + nxt, styles=('cover', 'life', 'shelf', 'charts'))
 
 
@@ -165,8 +165,8 @@ def sources(site):
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('scriptures/', 'Scriptures', f'The {texts.count_word()} texts'),
         ('about/', 'About', 'What this guide is')])
-    return page(site, path=path, title='Sources and editions | Wisdom Library',
-                description='The editions behind each text of the Wisdom Library: where its text comes from, what it was checked against, and how verses are numbered.',
+    return page(site, path=path, title='Sources and editions | Vivek Sarita',
+                description='The editions behind each text of Vivek Sarita: where its text comes from, what it was checked against, and how verses are numbered.',
                 body=cover + ''.join(bands) + licence + nxt, styles=('cover', 'shelf', 'charts'))
 
 
@@ -222,8 +222,8 @@ def disclaimer(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/privacy/', 'Privacy', 'What this site keeps, and where'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
-    return page(site, path=path, title='Disclaimer | Wisdom Library',
-                description='How a Wisdom Library answer is written: verses from the library’s checked texts, with counsel written by an AI guide; what it is not, what is sent, and how to keep answers on this device.',
+    return page(site, path=path, title='Disclaimer | Vivek Sarita',
+                description='How a Vivek Sarita answer is written: verses from the library’s checked texts, with counsel written by an AI guide; what it is not, what is sent, and how to keep answers on this device.',
                 body=cover + written + nots + sent + device + nxt, styles=('cover', 'shelf'))
 
 
@@ -297,8 +297,8 @@ def editorial(site):
         ('about/corrections/', 'Corrections', 'How a mistake is put right and recorded'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'The count of each status, text by text'),
         ('about/sources/', 'Sources', 'The editions behind each text')])
-    return page(site, path=path, title='Editorial standards | Wisdom Library',
-                description='How the Wisdom Library’s editors choose openly licensed texts, copy and check them, write plain meanings, choose lines for guidance and handle hard verses.',
+    return page(site, path=path, title='Editorial standards | Vivek Sarita',
+                description='How Vivek Sarita’s editors choose openly licensed texts, copy and check them, write plain meanings, choose lines for guidance and handle hard verses.',
                 body=cover + who + chosen + copied + checked + meant + curated + hard + nxt, styles=('cover', 'life', 'shelf'))
 
 
@@ -338,8 +338,8 @@ def corrections(site):
         ('about/editorial-standards/', 'Editorial standards', 'How texts are chosen, checked and given meanings'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each status means, with the counts'),
         ('about/sources/', 'Sources', 'The editions behind each text')])
-    return page(site, path=path, title='Corrections | Wisdom Library',
-                description='How the Wisdom Library corrects a mistake in a verse, a number or a meaning: the evidence a change needs, and where every correction is recorded.',
+    return page(site, path=path, title='Corrections | Vivek Sarita',
+                description='How Vivek Sarita corrects a mistake in a verse, a number or a meaning: the evidence a change needs, and where every correction is recorded.',
                 body=cover + what + found + made + kept + nxt, styles=('cover', 'life'))
 
 
@@ -370,8 +370,8 @@ def privacy(site):
         ('about/', 'About', 'What this guide is'),
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
-    return page(site, path=path, title='Privacy | Wisdom Library',
-                description='What the Wisdom Library keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts, cookies or analytics.',
+    return page(site, path=path, title='Privacy | Vivek Sarita',
+                description='What Vivek Sarita keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts, cookies or analytics.',
                 body=cover + body + nxt, styles=('cover', 'life'))
 
 
@@ -395,7 +395,7 @@ def search(site):
         ('topics/', 'Topics A to Z', 'Browse every topic'),
         ('scriptures/', 'Scriptures', f'Browse the {texts.count_word()} texts'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title='Search the Wisdom Library | Wisdom Library',
+    return page(site, path=path, title='Search Vivek Sarita | Vivek Sarita',
                 description=f'Search {site.lib.meta["nodes"]["verse"]:,} verses by word, Sanskrit word, topic or reference, and jump straight to a verse such as Gita 2.47.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'search'), scripts=('search',), ask=False, search=False, listed=False)
 
@@ -419,5 +419,5 @@ def missing(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('search/', 'Search', 'Find a word or a verse number'),
         ('topics/', 'Topics A to Z', 'Browse every topic')])
-    return page(site, path='', title='Page not found | Wisdom Library', description='There is no page at this address. Ask a question, search, or browse the topics.',
+    return page(site, path='', title='Page not found | Vivek Sarita', description='There is no page at this address. Ask a question, search, or browse the topics.',
                 body=body + nxt, styles=('cover',), listed=False)

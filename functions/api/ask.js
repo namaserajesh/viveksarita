@@ -1,6 +1,6 @@
 // /api/ask on the site's own address: a Cloudflare Pages Function that runs the answer service's one
 // handler (service/ask.mjs). Nothing here decides anything about an answer; it only connects the handler
-// to the key, the month's spend and the question log. Not deployed until phase 5 of the plan.
+// to the key, the month's spend and the question log. Live on viveksarita.com from launch (Rajesh Namase, 2026-12-02).
 //
 // Settings, all on the Pages project, none in the repo:
 //   ANTHROPIC_API_KEY  secret: the API key (its workspace carries the Console spend limit, the hard stop)
@@ -44,7 +44,11 @@ function build(env) {
   });
 }
 
-export async function onRequestPost({ request, env }) {
+// Every method comes here, not only POST: the page asks with a GET whether the guide is present, and only the
+// handler's own 405 {error: 'method'} reply counts as present (web/js/ask-service.js serviceProbe). A Pages
+// Function that exported only onRequestPost would answer that GET with Pages' own 404, and the page would never
+// use the guide.
+export async function onRequest({ request, env }) {
   ask ||= build(env);
   return handleRequest(ask, request);
 }

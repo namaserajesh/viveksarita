@@ -360,7 +360,7 @@ def hub(site):
         ('life/lines/', 'Lines to live by', 'Every line the map uses, filtered by area, topic and text'),
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('topics/', 'Topics A to Z', 'Find a line by what it is about')])
-    return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from {lib.areas[0]["name"]} to {lib.areas[-1]["name"]} | Wisdom Library',
+    return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from {lib.areas[0]["name"]} to {lib.areas[-1]["name"]} | Vivek Sarita',
                 description=f'{len(feelings)} starting points and {len(lib.themes)} themes across {texts.word(len(lib.areas))} areas of life, '
                             'each answered in plain words, then with the verse behind the advice.',
                 body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
@@ -441,7 +441,7 @@ def lines(site):
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
         ('life/sayings/', 'Sayings', 'Proverbs and philosophers’ lines from other traditions'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title='Lines to live by: the verses the guide leans on | Wisdom Library',
+    return page(site, path=path, title='Lines to live by: the verses the guide leans on | Vivek Sarita',
                 description=f'{len(ids)} verses that answer real situations, from the Gita, the Niti texts, the Ramayana and the Upanishads, '
                             'with Sanskrit and plain English.',
                 body=cover + chosen + wall + nxt, styles=('cover', 'verse', 'life'), scripts=('lines',), section='life/')
@@ -472,7 +472,7 @@ def kept(site):
         ('life/lines/', 'Lines to live by', 'The lines the guide leans on, to keep from'),
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/privacy/', 'Privacy', 'Everything the site keeps, and where')])
-    return page(site, path=path, title='Saved lines | Wisdom Library',
+    return page(site, path=path, title='Saved lines | Vivek Sarita',
                 description='The verses you kept, stored in your own browser on this device only.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'life'), scripts=('kept',), section='life/', listed=False)
 
@@ -543,7 +543,7 @@ def sayings(site):
         ('life/lines/', 'Lines to live by', 'The verses the map uses as answers'),
         ('life/quoting-a-line/', 'Quoting a line to others', 'Five checks before you post one'),
         ('life/', 'Life areas', f'The {texts.word(len(lib.areas))} areas and every starting point')])
-    return page(site, path=path, title='Sayings: proverbs and philosophers’ lines by tradition | Wisdom Library',
+    return page(site, path=path, title='Sayings: proverbs and philosophers’ lines by tradition | Vivek Sarita',
                 description=f'{total} verified sayings from {len(groups)} traditions, from Marathi and Hindi proverbs to the Stoics, each with its meaning and the situation it fits.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'life'), section='life/')   # verse.css sets the opening's reading paragraphs
 
@@ -621,7 +621,7 @@ def quoting(site):
         ('life/lines/', 'Lines to live by', 'Turn on “Fine to forward” to see only the lines for a group that shares their tradition'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'What each check status means'),
         ('life/sayings/', 'Sayings', 'Lines from other traditions, for a mixed audience')])
-    return page(site, path=path, title='Quoting a line to others: five checks first | Wisdom Library',
+    return page(site, path=path, title='Quoting a line to others: five checks first | Vivek Sarita',
                 description='Five checks before you quote a verse to someone else, and how lines are marked: fine to forward, '
                             'for your own reading, or never offered as guidance.',
                 body=cover + five + marks + nxt, styles=('cover', 'life', 'charts'), section='life/')
