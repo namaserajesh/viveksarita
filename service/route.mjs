@@ -3,7 +3,7 @@
 // and the fixed lines code shows in place of anything a model would write. Nothing here calls a model; ask.mjs
 // reads the router's reply and runs the paths.
 
-import { stems } from '../web/js/ask-core.js';
+import { romanIndic, stems } from '../web/js/ask-core.js';
 import { answerFor, ABUSE } from '../web/js/ask.js';
 import { DEATH_LINE, crisisReplyFault } from '../web/js/crisis-screen.js';
 
@@ -290,6 +290,9 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     if (empty) out.push('NOTE: Nothing in the library fits this question closely. Say so in one plain sentence, give this nearest line, and say how it falls short.');
     if (danger && !quote.length) out.push('NOTE: No line is offered for this question. Answer in your own words and quote nothing.');
     if (deep && !danger) out.push(`NOTE: ${DEEP_NOTE}`);
+    // Hindi or Marathi typed in English letters is answered in Devanagari (Rajesh Namase, 2026-12-03). The rule alone left
+    // 6 of 24 Hindi questions answered in English letters (the 2026-12-03 roman run), so the request says it outright.
+    if (romanIndic(question)) out.push('NOTE: The question is Hindi or Marathi typed in English letters. Write the whole answer in that language, in Devanagari script: never in English letters, and never in English.');
     out.push('');
     if (sit.length) {
       out.push('SITUATIONS: name | area > theme | its lines, best first | a saying, if one fits | the advice we wrote for it | why it is so, if we wrote it');

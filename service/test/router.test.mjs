@@ -532,6 +532,14 @@ test('evidence: topic lines ranked by the words they share with the question, th
   assert.match(ev.text, /^READ ON, for the READ line only, never quoted: number \| reference$/m);
 });
 
+test('evidence: Hindi or Marathi typed in English letters carries the Devanagari note; English and Devanagari do not', () => {
+  const note = /^NOTE: The question is Hindi or Marathi typed in English letters\./m;
+  for (const q of ['mujhe apne kaam ka darr lagta hai', 'mala kamachi bhiti vatate'])
+    assert.match(buildEvidence(guide, [guide.byId.get('k:duty')], q, { build: BUILD }).text, note, q);
+  for (const q of ['how do I face my fear', 'what is karma', 'मुझे डर लगता है'])
+    assert.doesNotMatch(buildEvidence(guide, [guide.byId.get('k:duty')], q, { build: BUILD }).text, note, q);
+});
+
 test('evidence: a caution line stays out while checked lines exist, so it never leads; a saying only with its situation', () => {
   const ev = buildEvidence(guide, [guide.byId.get('s:marriage'), guide.byId.get('s:job')], 'my wife and my job', { build: BUILD });
   assert.ok(!ev.known.lines.has(3) && !ev.known.read.has(3), 'the caution line is left out');

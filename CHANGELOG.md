@@ -5,6 +5,26 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Hindi and Marathi typed in English letters on the device (issue #95, item 2): `docs/ask/lexicon.tsv` carries the
+  common romanized words beside their English cues (gussa and raag beside angry, karz and karj beside debt, naukri
+  and nokri beside job) and romanized phrases for the situations they lead to; the romanized little words of a
+  question (mujhe, kaise, nahi, majha, aahe) are stop words in `web/js/ask-core.js`, so the near-spelling reading no
+  longer turns them into English cues ("karta" read as karma, "paise" as praise). Measured with each question's
+  English twin: on the 30 tuning questions, Hinglish led from the twin's situation 3 times before and 26 after,
+  romanized Marathi 2 and 26; on 24 held-out questions written blind, 1 and 5, 0 and 2, and the questions that
+  found nothing at all fell from 11 to 4 (Hinglish) and 17 to 7 (Marathi). 52 of the tuning questions join
+  `docs/ask/everyday-questions.tsv`.
+- Hindi and Marathi typed in English letters are answered in Devanagari, in the question's own language (Rajesh
+  Namase, 2026-12-03: "If Hindi or Marathi is detected then Devnagari proper same language reply"). `romanIndic` in
+  `web/js/ask-core.js` finds such a question by two or more of the languages' little words, one of them not also an
+  English word, or in a question of six words or fewer by one such word; the guide rule asks for Devanagari, and the service's line check allows Devanagari prose for it as it
+  already did for a question typed in Devanagari, still dropping verses, verse numbers and other scripts. On the 54
+  tuning and held-out question triples: no English question taken for Hindi or Marathi, 54 of 54 Hinglish and 54 of
+  54 romanized Marathi found. The request to the model also says it outright for such a question (a NOTE line in
+  `service/route.mjs`). Measured on the 48 romanized rows of the new `roman` eval set (its 24 English twins are set
+  `roman-en`): with the rule alone, Marathi was answered in Devanagari Marathi 24 of 24 and Hindi 18 of 24 (the rest
+  in English letters); with the note, the six Hindi misses all came back in Devanagari Hindi. 47 of 48 answered on
+  the first run, 6 of 6 on the second, none withdrawn; $0.71 in all.
 - The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
   posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
   Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place
