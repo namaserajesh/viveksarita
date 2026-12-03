@@ -17,7 +17,7 @@ import unicodedata
 
 from . import components as C
 from . import texts, urls
-from .model import BuildError
+from .model import BuildError, tsv_rows
 
 NO_MATCH = 'v:Gita 4.34'   # "learn it by asking": shown when nothing matches the question
 
@@ -294,14 +294,16 @@ def router_index(ask_json):
     return text
 
 
-def guide_data(ask_json, explain=None):
+def guide_data(ask_json, explain=None, frames=None):
     """Everything the answer service's evidence step reads, with no ceiling on size: every situation (name, area,
     theme, lines best first, saying, advice), every topic (name, all its lines, advice), every line fit for guidance
     (reference, meaning, and a caution word when its text rests on one source or its reading is doubtful) and every
     saying with a meaning. Line numbers are places in ask.json, as in the pack, so a mark means the same line in
     both. No Sanskrit: the model is to see none it could copy. EXPLAIN is {id: paragraphs} from docs/explain.tsv: a
     situation or topic that has the longer answer carries it as `x`, so the writer can tell why the lines hold (it is
-    kept out of ask.json, so the build id does not move when it is edited)."""
+    kept out of ask.json, so the build id does not move when it is edited). FRAMES is {id: frame} from
+    docs/ask/frames.tsv (`read_frames`), carried as `f` only when the table has a row, so an empty table leaves the
+    module as it was; like EXPLAIN it stays out of ask.json."""
     d = json.loads(ask_json)
     one = lambda text: ' '.join(str(text).split())
     caution = {'single-source': 'one source only', 'doubtful': 'reading doubtful'}
@@ -314,7 +316,118 @@ def guide_data(ask_json, explain=None):
     topics = [{'i': k['i'], 'n': one(k['l']), 'l': k['v'], **({'c': one(' '.join(k['c']))} if 'c' in k else {}),
                **({'x': one(' '.join(explain[k['i']]))} if explain and explain.get(k['i']) else {})} for k in d['k']]
     sayings = [{'w': one(y['w']), 'm': said[n]} if said[n] else None for n, y in enumerate(d['y'])]
-    return {'s': situations, 'k': topics, 'v': lines, 'y': sayings, 'none': d['none']}
+    return {'s': situations, 'k': topics, 'v': lines, 'y': sayings, 'none': d['none'], **({'f': frames} if frames else {})}
+
+
+# Answer frames (plan step 3, approved by Rajesh Namase, 2026-12-03): our own outline of a good answer to a big
+# question, each point tied to stored lines, which the writer follows in its own words. A table of its own, because
+# tsv_rows allows no optional column: five more columns on docs/explain.tsv would touch every one of its rows.
+FRAMES = os.path.join('docs', 'ask', 'frames.tsv')
+FRAME_HEADER = ['id', 'on', 'reframe', 'sides', 'points', 'example']
+FRAME_SPLIT = ' ¶ '
+FRAME_DASH = re.compile('[\u2013\u2014\u2015]')   # en dash, em dash, horizontal bar: the site's prose uses none
+FRAME_DEVA = re.compile('[\u0900-\u097F]')         # the writer is to see no Sanskrit it could copy
+FRAME_POINT = re.compile(r'(.*?)\s*\[([^\[\]]*)\]')   # a point's words, then its references in one pair of brackets
+_CI = []
+
+
+def _citations():
+    """tools/check_index.py, loaded once: the repo's own reading of a citation (its text names, the key a heading is
+    stored under, and which block covers a verse split across blocks), so a frame cites a line as MAP.md does."""
+    if not _CI:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('check_index', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'check_index.py'))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        _CI.append(mod)
+    return _CI[0]
+
+
+def frame_line(lib, numbers, cite):
+    """The ask.json line number of one frame reference, written as MAP.md writes a citation without its tag and quote
+    ("Gita 8.5", "Isha Upanishad 1", "Krishna Niti 11.25.41abcd"), or an error message. The block headed by the
+    reference wins; else the one block that covers it (as tools/build_graph.py resolves a citation without a quote).
+    NUMBERS is {verse url: line number} from ask.json, which holds only lines fit for guidance."""
+    CI = _citations()
+    name = next((n for n in sorted(CI.NAMES, key=lambda n: (-len(n), n)) if cite.startswith(n + ' ')), None)
+    if name is None:
+        return None, f'{cite!r} names no text the library holds (write it as MAP.md does, such as Gita 8.5)'
+    text = CI.NAMES[name]
+    key = CI.lookup_ref(name, cite[len(name) + 1:].strip())
+    vid = f'v:{key}' if text in texts.HEADED else f'v:{text} {key}'   # tools/build_graph.py verse_id
+    node = lib.nodes.get(vid)
+    if node is None or node['type'] != 'verse':
+        covering = [n for n in lib.nodes.values() if n['type'] == 'verse' and n['text'] == text and CI.covers(n['ref'], key)]
+        if len(covering) > 1:
+            return None, f'{cite} is split across blocks ({", ".join(n["label"] for n in covering)}); cite the block'
+        node = covering[0] if covering else None
+    if node is None:
+        return None, f'{cite} is no verse the library holds'
+    n = numbers.get(urls.verse(node))
+    if n is None:
+        return None, f'{cite} is not a line in the guidance data (ask.json holds only lines fit for guidance that a situation or topic cites)'
+    return n, ''
+
+
+def read_frames(path, lib, ask_json):
+    """docs/ask/frames.tsv as {id: frame} for GUIDE: `on` (only true reaches visitors), `r` the reframe, `s` the
+    sides, `p` the points as {t: words, l: line numbers}, `e` the example, empty ones left out. Line numbers are
+    places in ask.json, as a situation's `l` are. A wrong header or column count, an `on` other than yes or no, an
+    unknown, adviceless or repeated id, fewer than two or more than three points, a point with no reference or more
+    than three, a reference that is not a guidance line, a single side, or a dash or Devanagari in any field fails
+    the build, naming the row. An empty table gives {}."""
+    d = json.loads(ask_json)
+    advised = {s['i'] for s in d['s'] if 'c' in s} | {k['i'] for k in d['k'] if 'c' in k}
+    numbers = {v['u']: n for n, v in enumerate(d['v'])}
+    name = os.path.basename(path)
+    out = {}
+    for n, cells in tsv_rows(path, FRAME_HEADER):
+        fid, on, reframe, sides, points, example = (' '.join(c.split()) for c in cells)
+
+        def fail(msg):
+            raise BuildError(f'{name} line {n}: {fid or "(no id)"}: {msg}')
+        if on not in ('yes', 'no'):
+            fail(f'on must be yes or no, not {on!r}')
+        if fid not in advised:
+            fail('not a situation or topic id that has advice in the guidance data')
+        if fid in out:
+            fail('listed twice')
+        for col, text in zip(FRAME_HEADER[2:], (reframe, sides, points, example)):
+            if FRAME_DASH.search(text):
+                fail(f'{col} holds a dash glyph; use a comma, a colon or a full stop')
+            if FRAME_DEVA.search(text):
+                fail(f'{col} holds Devanagari; a frame is written in English')
+        side_list = [s.strip() for s in sides.split(FRAME_SPLIT)] if sides else []
+        if len(side_list) == 1 or not all(side_list):
+            fail('sides is empty or two or more entries joined by " ¶ "')
+        point_list = [p.strip() for p in points.split(FRAME_SPLIT)] if points else []
+        if not 2 <= len(point_list) <= 3:
+            fail(f'{len(point_list)} point(s); a frame has two or three, joined by " ¶ "')
+        parsed = []
+        for i, point in enumerate(point_list, 1):
+            m = FRAME_POINT.fullmatch(point)
+            if not m or not m.group(1) or '[' in m.group(1) or ']' in m.group(1):
+                fail(f'point {i} needs its words, then its references in square brackets at its end: {point!r}')
+            cites = [c.strip() for c in m.group(2).split(';')]
+            if not 1 <= len(cites) <= 3 or not all(cites):
+                fail(f'point {i} has {len([c for c in cites if c])} reference(s); a point has one to three, joined by ";"')
+            lines = []
+            for cite in cites:
+                num, why = frame_line(lib, numbers, cite)
+                if why:
+                    fail(f'point {i}: {why}')
+                if num in lines:
+                    fail(f'point {i} cites {cite} twice')
+                lines.append(num)
+            parsed.append({'t': m.group(1), 'l': lines})
+        out[fid] = {'on': on == 'yes', 'p': parsed, **({'r': reframe} if reframe else {}), **({'s': side_list} if side_list else {}),
+                    **({'e': example} if example else {})}
+    return out
+
+
+def frames(site, ask_json):
+    """The build's frames: docs/ask/frames.tsv read against this build's library and ask.json (`read_frames`)."""
+    return read_frames(os.path.join(site.lib.root, FRAMES), site.lib, ask_json)
 
 
 POLICY_NOTES = os.path.join('docs', 'ask', 'policy-notes.tsv')
@@ -441,7 +554,7 @@ def deva_filter(lib):
     return {'m': m, 'k': k, 'bits': base64.b64encode(bytes(bits)).decode('ascii')}
 
 
-def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=(), deva=None, explain=None):
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=(), deva=None, explain=None, frames=None):
     """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
     server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
     very lexicon and situation names the page's engine reads, so both read a question alike.
@@ -450,7 +563,8 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
     build line alone, the service refuses the two modes that read the pack, and router mode, which reads INDEX and
     GUIDE instead, is unaffected. CALM is the crisis reply's comforting lines, ABUSE the abuse reply's fixed lines and
     ABUSE_CALM its comforting lines, each approved and reviewed (`crisis_lines`, `abuse_lines`, `abuse_comfort_lines`).
-    EXPLAIN is {id: paragraphs}, the longer answers (`explain_map`), carried into GUIDE."""
+    EXPLAIN is {id: paragraphs}, the longer answers (`explain_map`), and FRAMES {id: frame}, the answer frames
+    (`frames`), both carried into GUIDE."""
     d = json.loads(ask_json)
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
@@ -468,7 +582,7 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
             f'export const SANSKRIT = {js(' '.join(sanskrit))};\n'
             f'export const ROUTER = {js(model_text(router_doc) if router_doc else "")};\n'
             f'export const INDEX = {js(router_index(ask_json))};\n'
-            f'export const GUIDE = {js(guide_data(ask_json, explain))};\n'
+            f'export const GUIDE = {js(guide_data(ask_json, explain, frames))};\n'
             f'export const POLICY = {js(policy_notes(policy_tsv) if policy_tsv else {})};\n'
             f'export const CALM = {js(list(calm))};\n'
             f'export const ABUSE = {js(list(abuse))};\n'

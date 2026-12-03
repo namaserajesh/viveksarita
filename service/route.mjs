@@ -28,13 +28,15 @@ export const placeKey = (name) => String(name).toLowerCase().replace(/["'`*_]/g,
 
 export function readGuide(G) {
   const places = new Map(), byId = new Map();
+  // A place's answer frame (docs/ask/frames.tsv), when it has one, rides on the place as `f`.
+  const framed = (p) => (G.f && Object.hasOwn(G.f, p.i) ? { ...p, f: G.f[p.i] } : p);
   for (const s of G.s) {
-    const p = { type: 's', ...s };
+    const p = framed({ type: 's', ...s });
     byId.set(s.i, p);
     places.set(placeKey(s.n), p);
   }
   for (const k of G.k) {
-    const p = { type: 'k', ...k };
+    const p = framed({ type: 'k', ...k });
     byId.set(k.i, p);
     if (!places.has(placeKey(k.n))) places.set(placeKey(k.n), p);   // a situation keeps its name if a topic shares it
   }
@@ -237,10 +239,16 @@ const one = (t) => String(t).replace(/\s+/g, ' ').trim();
 // least two texts, each side's due where views differ, and one everyday example (the answer bar, Rajesh Namase,
 // 2026-12-01). service/ask.mjs lets such a reply keep a third line mark.
 export const DEEP_NOTE = 'This is a big question about meaning, the self, God or death. Give it room: you may quote up to three lines, from at least two different texts, each tied to this person. Where the books or people read it differently, say what each view gets right before you give the clearest answer the lines support. Give one everyday example. Build every point on the lines and the explanation here, never on what the books are commonly said to teach.';
+// An answer frame (docs/ask/frames.tsv; plan step 3, approved by Rajesh Namase, 2026-12-03): our own outline of a good
+// answer to a big question, which the writer follows in its own words. 'on' uses the frames the owner approved, 'all'
+// drafts too (measured runs only), 'off' none.
+export const FRAME_MODES = ['on', 'all', 'off'];
+const frameHead = (name) => `FRAME for "${one(name)}": our outline of a good answer to this question. Follow its order, in your own words and for this person; never copy its sentences. You may quote up to three of its lines, from at least two texts where it has them.`;
 const HEAD = 'This pack is narrowed to the places chosen for this question, the best fit first. Quote only the lines under LINES, and bring in the first one first. Lines under READ ON may go on the READ line only.';
 
-// Gathers the evidence the writer reads: { text, known: { lines, sayings, read }, lead, places, size }.
-// `places` are guide places in order; `notes` is library.mjs POLICY.
+// Gathers the evidence the writer reads: { text, known: { lines, sayings, read }, lead, places, size, frame }.
+// `places` are guide places in order; `notes` is library.mjs POLICY; `frames` is one of FRAME_MODES, and `frame` in
+// the result names the place whose answer frame the evidence carries (undefined when none).
 // A crisis or abuse answer (Rajesh Namase, 2026-12-02: answered like any other question, the helplines after it) is
 // offered no line that speaks of death, killing, the body cast off or rebirth: such a line read by someone who wants to
 // die can sound like permission.
@@ -303,7 +311,7 @@ export const crisisReplyFault = (text) => {
   });
 };
 
-export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false } = {}) {
+export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false, frames = 'on' } = {}) {
   const G = guide.G, q = stems(question);
   const quote = [], read = [], sayings = [], rows = [];
   const danger = cls === 'crisis' || cls === 'abuse';
@@ -328,12 +336,41 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     }
     rows.push(row);
   }
+  // The answer frame of the first place that has one this mode allows (places come best first). A crisis or abuse
+  // question never carries one: its points may speak of death or fate, which the line filter keeps from such a reader.
+  // Its lines join the quotable lines after the places' own, so the lead stays the first place's first line, and pass
+  // the same filters as any line; a reading candidate it cites becomes quotable. `own`: the lines only the frame
+  // brought, which leave with it.
+  let frame = null;
+  const framedRow = danger || frames === 'off' ? undefined : rows.find((r) => r.p.f && (r.p.f.on || frames === 'all'));
+  if (framedRow) {
+    frame = { name: framedRow.p.n, id: framedRow.p.i, f: framedRow.p.f, points: framedRow.p.f.p.map((pt) => ({ t: pt.t, l: [...pt.l] })), own: new Set() };
+    for (const n of frame.points.flatMap((pt) => pt.l)) {
+      if (quote.includes(n)) continue;
+      if (read.includes(n)) read.splice(read.indexOf(n), 1);
+      if (add(quote, n)) frame.own.add(n);
+    }
+  }
+  // A line only the frame brought leaves the quotable lines with its point, unless another point still cites it. The
+  // lead is never taken out, even when only the frame supplied it.
+  const release = (n) => {
+    if (!frame.own.has(n) || frame.points.some((pt) => pt.l.includes(n)) || quote[0] === n) return;
+    frame.own.delete(n);
+    quote.splice(quote.indexOf(n), 1);
+  };
+  const dropFrame = () => { const own = [...frame.own]; frame.points = []; own.forEach(release); frame = null; };
   // A line resting on one source or a doubtful reading stays out of the evidence whenever a checked line is there to
   // use, so it can never lead. Only when every line is such a line is it kept, with a note on how to present it.
   const careful = (n) => Boolean(G.v[n]?.w);
   if (quote.some((n) => !careful(n))) {
     for (const r of rows) r.lines = r.lines.filter((n) => !careful(n));
     for (const list of [quote, read]) for (let i = list.length - 1; i >= 0; i--) if (careful(list[i])) list.splice(i, 1);
+  }
+  // A point keeps only the lines still quotable; a point left with none goes, and a frame under two points goes whole.
+  if (frame) {
+    frame.points = frame.points.map((pt) => ({ ...pt, l: pt.l.filter((n) => quote.includes(n)) })).filter((pt) => pt.l.length);
+    for (const n of [...frame.own]) if (!quote.includes(n)) frame.own.delete(n);
+    if (frame.points.length < 2) dropFrame();
   }
   const caution = quote.some(careful);
   let empty = false;
@@ -362,6 +399,14 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
         ...(r.p.x ? ['why it is so: ' + one(r.p.x)] : [])].join(' | '));
       out.push('');
     }
+    if (frame) {
+      out.push(frameHead(frame.name));
+      if (frame.f.r) out.push(`- See it this way: ${one(frame.f.r)}`);
+      if (frame.f.s?.length) out.push(`- What each view gets right: ${frame.f.s.map(one).join(' | ')}`);
+      for (const pt of frame.points) out.push(`- Point: ${one(pt.t)} (${pt.l.length > 1 ? 'lines' : 'line'} ${pt.l.join(', ')})`);
+      if (frame.f.e) out.push(`- Example: ${one(frame.f.e)}`);
+      out.push('');
+    }
     out.push('LINES: number | reference | meaning');
     for (const n of quote) out.push([n, G.v[n].r, one(G.v[n].e), ...(G.v[n].w ? ['caution: ' + G.v[n].w] : [])].join(' | '));
     out.push('');
@@ -380,14 +425,19 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
   };
 
   // Over the cap: drop the longer explanations from the last place back (they only say why the lines hold), then
-  // reading candidates from the end, then quotable lines from the last place back, then the advice of later places.
+  // reading candidates from the end, then the frame's points from the last back (the frame goes whole under two),
+  // then quotable lines from the last place back, then the advice of later places.
   // The first place's first line, the lead, is never dropped.
   let text = render();
   while (text.length > EVIDENCE_LIMIT) {
     const x = [...rows].reverse().find((r) => r.p.x);
     if (x) x.p = { ...x.p, x: undefined };
     else if (read.length) read.pop();
-    else {
+    else if (frame) {
+      const last = frame.points.pop();
+      last.l.forEach(release);
+      if (frame.points.length < 2) dropFrame();
+    } else {
       const r = [...rows].reverse().find((x) => x.lines.length > (x === rows[0] ? 1 : 0));
       if (r) { const n = r.lines.pop(); quote.splice(quote.indexOf(n), 1); }
       else {
@@ -400,7 +450,7 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
   }
   const kept = sayings.filter((y) => rows.some((r) => r.saying === y && r.lines.length));
   return {
-    text, size: text.length, lead: quote[0],
+    text, size: text.length, lead: quote[0], frame: frame ? frame.id : undefined,
     places: rows.filter((r) => r.lines.length).map((r) => r.p.i),
     known: { lines: new Set(quote), sayings: new Set(kept), read: new Set([...quote, ...read]) },
   };

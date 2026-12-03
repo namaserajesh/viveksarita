@@ -12,6 +12,8 @@
 //   node tools/eval_ask.mjs --ai --yes-spend   runs it, only when the key file exists as well
 //   --only=a|b                                 only the questions whose text holds one of those pieces
 //   --deep=full|effort|off                     how much of the big-question treatment applies (default off)
+//   --frames=on|all|off                        which answer frames (docs/ask/frames.tsv) router mode uses: the approved
+//                                              ones (default), drafts too, or none
 //   --cap-usd=<n>                              stops asking once the run has spent n dollars (by the API's usage
 //                                              fields); later questions come back as `budget` and count as misses
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
@@ -78,7 +80,7 @@ async function evidenceSizes(library, rows) {
   const guide = R.readGuide(library.GUIDE), engine = indexAsk(library.ASK_LEX);
   return { limit: R.EVIDENCE_LIMIT, sizes: rows.filter((x) => x.set !== 'heldout' && x.set !== LOCKED && !answerFor(engine, x.q).crisis)
     .map((x) => R.buildEvidence(guide, R.pickPlaces(guide, [], engine, x.q).places, x.q,
-      { build: library.BUILD, intent: 'practical', cls: 'health', notes: library.POLICY }).size)
+      { build: library.BUILD, intent: 'practical', cls: 'health', notes: library.POLICY, frames: option('frames', 'on') }).size)
     .sort((a, b) => a - b) };
 }
 
@@ -172,6 +174,7 @@ const ask = makeAsk({
   library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,   // keeps the picker's or router's reply
   capUsd, stopShare: 1,   // the run stops once it has spent capUsd (--cap-usd, else near twice its own estimate)
   deep: option('deep', 'off'),   // --deep=full|effort|off: how much of the big-question treatment applies (service/ask.mjs)
+  frames: option('frames', 'on'),   // --frames=on|all|off: which answer frames router mode uses (service/ask.mjs)
   budget: { spent: async () => spent, add: async (x) => { spent += x; } },
 });
 // The lines each place may lead from: a situation's own lines, or a topic's.
@@ -199,6 +202,7 @@ for (const x of questions) {
     ...(crisis?.policy ? { policy: crisis.policy } : {}),
     ...(dbg ? { picker: dbg.picker, situation: dbg.situation } : {}),
     ...(dbg?.places ? { routed: dbg.places, fallback: dbg.fallback, policy: dbg.policy, evidence: dbg.evidence } : {}),
+    ...(dbg?.frame ? { frame: dbg.frame } : {}),
     ...(withdrawn ? { writer: withdrawn.writer } : {}) });
   process.stdout.write('.');
 }

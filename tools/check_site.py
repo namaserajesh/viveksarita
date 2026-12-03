@@ -269,6 +269,60 @@ def run_cases(name, load, path, cases):
             bad(f'{name} gate: {what} was {"accepted" if got is True else "refused with " + repr(got)}; expected a refusal naming {want!r}')
 
 
+def frame_gates(out):
+    """docs/ask/frames.tsv (answer frames; plan step 3, approved by Rajesh Namase, 2026-12-03): the build refuses every
+    malformed row, for the right reason and naming the row, and accepts the real file and an empty table. Run on
+    temporary copies; the real file is only read. The built service/library.mjs carries exactly the real file's frames
+    in GUIDE (`f`), and none at all while the table is empty."""
+    lib = Library(ROOT)
+    ask_json = open(os.path.join(out, 'assets', 'data', 'ask.json'), encoding='utf-8').read()
+    load = lambda path: indexes.read_frames(path, lib, ask_json)
+    try:
+        real = load(os.path.join(ROOT, indexes.FRAMES))
+    except BuildError as e:
+        bad(f'frames.tsv gate: the real file was refused: {e}')
+        real = None
+    head = '\t'.join(indexes.FRAME_HEADER) + '\n'
+    sid = 's:L20:wanting-a-peaceful-mind-at-the-end'
+    good = 'Remembering at the end is the fruit of remembering every day. [Gita 8.5] ¶ What lasts is not the body. [Gita 14.20; Gita 2.72]'
+    row = lambda fid=sid, on='no', reframe='Peace at the end is practiced now.', sides='', points=good, example='A daily quiet minute.': (
+        f'{fid}\t{on}\t{reframe}\t{sides}\t{points}\t{example}\n')
+    unfit = next(v for v in lib.verses if not v.get('guide_ok'))   # a verse the library holds that is not a guidance line
+    cases = [
+        ('an empty table', head, True),
+        ('a draft row', head + row(), True),
+        ('an approved row with sides and three points', head + row(on='yes', sides='One view. ¶ Another view.',
+                                                                   points=good + ' ¶ Ask those who know. [Gita 4.34]'), True),
+        ('a cited Vedic line, by its full heading', head + row(points=good.replace('Gita 2.72', 'Isha Upanishad 1')), True),
+        ('a wrong header', head.replace('reframe', 'turn') + row(), 'unexpected header'),
+        ('on neither yes nor no', head + row(on='maybe'), 'on must be yes or no'),
+        ('an unknown id', head + row(fid='s:L20:no-such-situation'), 'not a situation or topic id'),
+        ('an id listed twice', head + row() + row(), 'listed twice'),
+        ('one point only', head + row(points='Remembering at the end. [Gita 8.5]'), '1 point(s)'),
+        ('four points', head + row(points=' ¶ '.join(['A point. [Gita 8.5]'] * 4)), '4 point(s)'),
+        ('a point with no reference', head + row(points='Remembering at the end. ¶ What lasts. [Gita 14.20]'), 'references in square brackets'),
+        ('a point with four references', head + row(points='A point. [Gita 8.5; Gita 14.20; Gita 2.72; Gita 4.34] ¶ B. [Gita 8.5]'), '4 reference(s)'),
+        ('a reference to no verse', head + row(points='A point. [Gita 99.1] ¶ B. [Gita 8.5]'), 'is no verse the library holds'),
+        ('a reference to no text', head + row(points='A point. [Bible 3.16] ¶ B. [Gita 8.5]'), 'names no text'),
+        ('a reference that is no guidance line', head + row(points=f'A point. [{unfit["label"]}] ¶ B. [Gita 8.5]'), 'not a line in the guidance data'),
+        ('a verse split across blocks', head + row(points='A point. [Krishna Niti 11.25.41] ¶ B. [Gita 8.5]'), 'split across blocks'),
+        ('one side only', head + row(sides='Only one view.'), 'sides is empty or two or more'),
+        ('an em dash', head + row(reframe='Peace at the end \u2014 practiced now.'), 'dash glyph'),
+        ('an en dash', head + row(example='A quiet minute \u2013 daily.'), 'dash glyph'),
+        ('Devanagari', head + row(points=good.replace('every day', '\u0905\u0928\u094d\u0924')), 'Devanagari'),
+        ('a seventh column', head + row().rstrip('\n') + '\tmore words\n', '7 columns'),
+        ('the error names the file line', head + '# a comment line\n' + row(on='maybe'), 'frames.tsv line 3:'),
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        run_cases('frames.tsv', load, os.path.join(tmp, 'frames.tsv'), cases)
+    module = os.path.join(ROOT, 'service', 'library.mjs')
+    if real is not None and os.path.exists(module):
+        m = re.search(r'^export const GUIDE = (.*);$', open(module, encoding='utf-8').read(), re.M)
+        sent = json.loads(m.group(1)).get('f') if m else None
+        if (sent or {}) != real or (sent is not None and not sent):
+            bad(f'service/library.mjs carries frames {sorted(sent or {})}; docs/ask/frames.tsv has {sorted(real)} (run tools/build_site.py)')
+
+
 def unchecked_verse(lib):
     """A line fit for guidance, with no caution label, whose Sanskrit is not print- or witness-checked: picked from the
     data at run time, so the case keeps testing the status rule however the verses change."""
@@ -1484,6 +1538,7 @@ def main():
     build_manifest(SITE, strict)
     painted_covers(SITE)
     crisis_gates(SITE)
+    frame_gates(SITE)
     opening_gates()
     column_gates()
     guide_gates()

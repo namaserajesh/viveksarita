@@ -35,6 +35,12 @@ const GUIDE = {
   ],
   y: [{ w: 'A proverb', m: 'Slow and steady wins' }, null],
   none: 12,
+  // An answer frame (docs/ask/frames.tsv), a draft the owner has not approved: by default no test sees it.
+  f: {
+    's:job': { on: false, r: 'A lost job is a change of work, not of worth.', s: ['Grief at the loss is fair.', 'Hope for the next work is fair too.'],
+      p: [{ t: 'Do the next small task.', l: [0] }, { t: 'Face the fear of what comes.', l: [6, 2] }, { t: 'Ask those who know.', l: [12] }],
+      e: 'Send one letter today.' },
+  },
 };
 const INDEX = `BUILD ${BUILD}\n\nAREAS: Career\n\n## Career > Work\n- Losing a job: You lost your job.\n`;
 const POLICY = {
@@ -616,6 +622,149 @@ test('evidence: over the cap, reading candidates go first, then later lines; the
   assert.ok(ev.size <= EVIDENCE_LIMIT, `evidence is ${ev.size}`);
   assert.equal(ev.lead, 0);
   assert.ok(ev.known.lines.has(0));
+});
+
+// ---------------------------------------------------------------------------------------------------------
+// Answer frames (docs/ask/frames.tsv; plan step 3, approved by Rajesh Namase, 2026-12-03).
+
+// The fixture's frame, approved (`on`), with any of its fields changed.
+const framedGuide = (frame = {}, g = GUIDE) => readGuide({ ...g, f: { 's:job': { ...GUIDE.f['s:job'], on: true, ...frame } } });
+
+test('frames: a frame\'s lines arrive as quotable lines, after the place\'s own, and the FRAME block names their numbers', () => {
+  const ev = buildEvidence(guide, [guide.byId.get('s:job')], 'I lost my job', { build: BUILD, frames: 'all' });
+  assert.equal(ev.frame, 's:job');
+  assert.deepEqual([...ev.known.lines], [0, 1, 6, 2, 12]);
+  const block = [
+    'FRAME for "Losing a job": our outline of a good answer to this question. Follow its order, in your own words and for this person; never copy its sentences. You may quote up to three of its lines, from at least two texts where it has them.',
+    '- See it this way: A lost job is a change of work, not of worth.',
+    '- What each view gets right: Grief at the loss is fair. | Hope for the next work is fair too.',
+    '- Point: Do the next small task. (line 0)',
+    '- Point: Face the fear of what comes. (lines 6, 2)',
+    '- Point: Ask those who know. (line 12)',
+    '- Example: Send one letter today.',
+  ].join('\n');
+  assert.ok(ev.text.includes(`\n\n${block}\n\nLINES: number | reference | meaning\n`), ev.text);
+  assert.ok(ev.text.indexOf('SITUATIONS:') < ev.text.indexOf('FRAME for'));
+  for (const n of [6, 2, 12]) assert.match(ev.text, new RegExp(`^${n} \\| ${GUIDE.v[n].r} \\|`, 'm'));
+  // A frame with no reframe, sides or example shows its points alone.
+  const bare = framedGuide({ r: undefined, s: undefined, e: undefined });
+  const text = buildEvidence(bare, [bare.byId.get('s:job')], 'x', { build: BUILD }).text;
+  assert.ok(!/See it this way|What each view|Example:/.test(text));
+  assert.match(text, /^- Point: Ask those who know\. \(line 12\)$/m);
+});
+
+test('frames: a draft frame is ignored by default and used with frames "all"; an approved one by default; "off" ignores both', () => {
+  const p = [guide.byId.get('s:job')];
+  const plain = buildEvidence(guide, p, 'I lost my job', { build: BUILD });
+  assert.equal(plain.frame, undefined);
+  assert.ok(!/FRAME/.test(plain.text));
+  assert.deepEqual([...plain.known.lines], [0, 1]);
+  assert.equal(buildEvidence(guide, p, 'I lost my job', { build: BUILD, frames: 'on' }).text, plain.text);
+  assert.equal(buildEvidence(guide, p, 'I lost my job', { build: BUILD, frames: 'all' }).frame, 's:job');
+  const g = framedGuide();
+  assert.equal(buildEvidence(g, [g.byId.get('s:job')], 'I lost my job', { build: BUILD }).frame, 's:job');
+  for (const [G, frames] of [[g, 'off'], [guide, 'off']]) {
+    const ev = buildEvidence(G, [G.byId.get('s:job')], 'I lost my job', { build: BUILD, frames });
+    assert.equal(ev.text, plain.text, 'off: byte for byte the evidence without a frame');
+    assert.equal(ev.frame, undefined);
+  }
+  // The first place with a usable frame lends it; a later place's frame is used when the first has none.
+  const later = buildEvidence(g, [g.byId.get('k:duty'), g.byId.get('s:job')], 'fear', { build: BUILD });
+  assert.equal(later.frame, 's:job');
+  assert.equal(later.lead, 6, 'the first place still leads');
+});
+
+test('frames: a crisis or abuse question never carries a frame, approved or draft', async () => {
+  const g = framedGuide();
+  for (const cls of ['crisis', 'abuse']) {
+    for (const frames of ['on', 'all']) {
+      const ev = buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls, frames });
+      assert.equal(ev.frame, undefined, cls);
+      assert.ok(!/FRAME|Point:/.test(ev.text), cls);
+      assert.ok(!ev.known.lines.has(2) && !ev.known.lines.has(12), `${cls}: no frame line is offered`);
+    }
+  }
+  assert.equal(buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls: 'health' }).frame, 's:job', 'any other class keeps it');
+  // Through the service: an abuse question with an approved frame is written with no FRAME and is never logged.
+  const c = fakeClient({ route: `KIND: answer\n${JOB}\nSAFETY: abuse`, chunks: [SAFE_ABUSE] });
+  const { ask, logged } = setup(c, { library: { ...library, GUIDE: { ...GUIDE, f: { 's:job': { ...GUIDE.f['s:job'], on: true } } } }, frames: 'all' });
+  await run(ask, 'my husband hits me and I lost my job');
+  assert.ok(!/FRAME/.test(evidenceOf(c)));
+  assert.equal(logged.length, 0);
+});
+
+test('frames: a point whose lines are all filtered out goes, and a frame left under two points goes whole', () => {
+  // Line 3 rests on one source: while checked lines exist it is left out, so its point is left with nothing.
+  const g = framedGuide({ p: [{ t: 'A point on a careful line.', l: [3] }, { t: 'Do the next small task.', l: [0] }] });
+  const ev = buildEvidence(g, [g.byId.get('s:job')], 'I lost my job', { build: BUILD });
+  assert.equal(ev.frame, undefined);
+  assert.ok(!/FRAME/.test(ev.text));
+  assert.ok(!ev.known.lines.has(3));
+  const kept = framedGuide({ p: [{ t: 'A point on a careful line.', l: [3] }, { t: 'Do the next small task.', l: [0] }, { t: 'Ask.', l: [12] }] });
+  const two = buildEvidence(kept, [kept.byId.get('s:job')], 'I lost my job', { build: BUILD });
+  assert.equal(two.frame, 's:job');
+  assert.equal(two.text.match(/^- Point: /gm).length, 2);
+  assert.ok(!/careful line/.test(two.text));
+});
+
+test('frames: over the cap, frame points go after explanations and reading candidates; a frame under two points goes whole; the lead stays', () => {
+  const words = (n) => 'word '.repeat(n).trim() + '.';
+  const g0 = { ...GUIDE, s: GUIDE.s.map((s) => ({ ...s, x: words(1000) })), k: GUIDE.k.map((k) => ({ ...k, x: words(1000) })) };
+  const at = (len) => framedGuide({ p: [{ t: words(len), l: [0] }, { t: words(len), l: [6, 2] }, { t: words(len), l: [12] }] }, g0);
+  const placesOf = (g) => [g.byId.get('s:job'), g.byId.get('k:duty')];
+  // Three long points: the explanations and reading candidates go first, then the last point with its own line.
+  const g = at(1150);
+  const ev = buildEvidence(g, placesOf(g), 'fear', { build: BUILD });
+  assert.ok(ev.size <= EVIDENCE_LIMIT, `evidence is ${ev.size}`);
+  assert.ok(!/why it is so: /.test(ev.text), 'the explanations went first');
+  assert.ok(!/^READ ON/m.test(ev.text), 'then the reading candidates');
+  assert.equal(ev.frame, 's:job');
+  assert.equal(ev.text.match(/^- Point: /gm).length, 2, 'then the last point');
+  assert.ok(!ev.known.lines.has(12), 'the last point took its frame-only line with it');
+  assert.ok(ev.known.lines.has(2), 'a kept point keeps its lines');
+  assert.equal(ev.lead, 0);
+  // Longer points: two go, and the frame goes whole with its own lines; the places' own lines and the lead stay.
+  const h = at(1900);
+  const gone = buildEvidence(h, placesOf(h), 'fear', { build: BUILD });
+  assert.ok(gone.size <= EVIDENCE_LIMIT, `evidence is ${gone.size}`);
+  assert.equal(gone.frame, undefined);
+  assert.ok(!/FRAME|Point:/.test(gone.text));
+  assert.ok(!gone.known.lines.has(2) && !gone.known.lines.has(12));
+  assert.equal(gone.lead, 0);
+  for (const n of [0, 1, 6]) assert.ok(gone.known.lines.has(n), `the places' own line ${n} stays`);
+});
+
+test('frames: the lead is the place\'s own first line, with or without a frame, even when the frame cites another line first', () => {
+  const p = (g) => [g.byId.get('s:job')];
+  assert.equal(buildEvidence(guide, p(guide), 'I lost my job', { build: BUILD }).lead, 0);
+  const g = framedGuide({ p: [{ t: 'Ask those who know.', l: [12, 2] }, { t: 'Do the next small task.', l: [0] }] });
+  const ev = buildEvidence(g, p(g), 'I lost my job', { build: BUILD });
+  assert.equal(ev.frame, 's:job');
+  assert.equal(ev.lead, 0);
+  assert.deepEqual([...ev.known.lines], [0, 1, 12, 2]);
+});
+
+test('frames: with a frame the writer may keep three marks at the default effort; without one, two', async () => {
+  const route = 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: practical\nSAFETY: none';
+  const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[6]].', '', 'DO: Write one letter today');
+  const q = 'I lost my job and fear what comes';
+  const framed = fakeClient({ route, chunks: [three] });
+  const { ask, logged } = setup(framed, { frames: 'all', debug: true });
+  const ev = await run(ask, q);
+  assert.equal(linesOf(ev).join(' ').match(/\[\[\d+\]\]/g).length, 3);
+  assert.equal(framed.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'low');
+  assert.match(evidenceOf(framed), /^FRAME for "Losing a job"/m);
+  assert.equal(logged[0].frame, 's:job');
+  assert.equal(ev.find((e) => e.t === 'debug').frame, 's:job');
+  for (const frames of [undefined, 'off']) {
+    const plain = fakeClient({ route, chunks: [three] });
+    const { ask: a, logged: l } = setup(plain, frames ? { frames } : {});
+    const out = await run(a, q);
+    assert.equal(linesOf(out).join(' ').match(/\[\[\d+\]\]/g).length, 2, String(frames));
+    assert.ok(!/FRAME/.test(evidenceOf(plain)));
+    assert.equal(l[0].frame, undefined);
+  }
+  assert.throws(() => setup(fakeClient(), { frames: 'yes' }), /unknown frames setting/);
 });
 
 test('pickPlaces: the matcher fills in only when the router named fewer than two places', () => {

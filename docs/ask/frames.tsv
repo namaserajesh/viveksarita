@@ -1,0 +1,21 @@
+# Answer frames: our own outline of a good answer to a big question (God, death, karma, suffering, meaning), each
+# point tied to stored lines, which the writer follows in order, in its own words and for the person asking (plan
+# step 3, approved by Rajesh Namase, 2026-12-03: "Next lever for answer quality: proceed"). In router mode the first
+# gathered place with a usable frame lends it to the evidence as a FRAME block; its lines become quotable and the
+# answer may carry three line marks. Never on a crisis or abuse question.
+# A table of its own, not columns on docs/explain.tsv: the TSV reader allows no optional column, so five more
+# columns there would touch every one of its rows.
+# Columns:
+#   id       a situation (s:...) or topic (k:...) id that has advice (counsel.tsv)
+#   on       yes or no. Only yes rows reach visitors; no rows are drafts the owner has not approved, used only by
+#            measured runs (tools/eval_ask.mjs --frames=all)
+#   reframe  one or two sentences that turn the question so it can be answered; may be empty
+#   sides    empty, or two or more entries joined by ' ¶ ': what each view of the question gets right
+#   points   two or three entries joined by ' ¶ '. Each is a sentence or two of the answer, then its lines in square
+#            brackets, one to three joined by ';', cited as MAP.md cites a verse without its tag and quote:
+#            Remembering at the end is the fruit of remembering every day. [Gita 8.5; Gita 8.7]
+#            A reference must be a line in the guidance data (assets/data/ask.json), else the build fails.
+#   example  one everyday example; may be empty
+# Plain English only: no dash glyph and no Devanagari in any field. Read by tools/sitegen/indexes.py (read_frames),
+# which fails the build on any malformed row, naming it; tools/check_site.py (frame_gates) proves that it does.
+id	on	reframe	sides	points	example

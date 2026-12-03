@@ -5,6 +5,20 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Answer frames, the mechanism only (plan step 3, approved by Rajesh Namase, 2026-12-03: "Next lever for answer quality:
+  proceed"): `docs/ask/frames.tsv` holds our own outline of a good answer to a big question, per situation or topic (a
+  reframe, what each view gets right, two or three points each tied to one to three stored lines, an everyday example),
+  with `on` yes for approved rows and no for drafts. It ships with no rows. The build reads it in
+  `tools/sitegen/indexes.py` (`read_frames`), fails on any malformed row naming it (unknown or repeated id, `on` not yes
+  or no, two or three points, one to three references per point that resolve to guidance lines as MAP.md cites them, no
+  single side, no dash glyph or Devanagari), and carries the frames in `service/library.mjs` GUIDE as `f`, kept out of
+  ask.json so the build id does not move. In router mode, outside crisis and abuse, the first gathered place with a
+  usable frame adds its lines to the quotable lines after the places' own and a FRAME block to the evidence, which the
+  writer follows in its own words; such an answer may keep three line marks at the default effort. Over the evidence
+  cap, frame points go after explanations and reading candidates. New `frames` setting (`on`, `all` for drafts in
+  measured runs, `off`) and `tools/eval_ask.mjs --frames=`; `docs/ask/guide-rules.md` describes the FRAME. A separate
+  file because the TSV reader forbids optional columns, so five columns on `docs/explain.tsv` would touch every row.
+  `tools/check_site.py` (`frame_gates`) proves each refusal; seven router tests cover the service side.
 - Patanjali's Yoga Sutras, the whole text, unreleased (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must
   add"): 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page images of the sutra list
   in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org `pys-agase-1904`), each page read twice

@@ -9,7 +9,7 @@
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
 import { cleanText } from '../web/js/ask-core.js';
-import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault } from './route.mjs';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault, FRAME_MODES } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
@@ -84,7 +84,7 @@ export const readOff = (line) => { const m = OFF_LABEL.exec(String(line)); retur
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
 // The picker names up to three candidate lines and a READ line names up to three; an answer quotes at most
 // two of them (one by default, as the rules say) and one saying. A big question in router mode (spiritual intent)
-// may quote three (DEEP_QUOTES), as its evidence note says.
+// may quote three (DEEP_QUOTES), as its evidence note says, and so may an answer whose evidence carries a FRAME.
 const MAX_LINE_MARKS = 3, MAX_QUOTES = 2, DEEP_QUOTES = 3, MAX_SAYINGS = 1;
 const LONG_QUOTE = 8;      // words inside quotation marks that read as a quoted passage
 const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a passage passed off as scripture
@@ -713,6 +713,8 @@ export function cost(model, usage) {
 //            never changes what the reader got
 //   turnKey  the secret that signs earlier turns
 //   effort   'low' by default; tuned in phase 3. maxTokens: { picker, router, writer }
+//   frames   router mode's answer frames (docs/ask/frames.tsv): 'on' (default) uses the ones the owner approved, 'all'
+//            drafts too (measured runs only, tools/eval_ask.mjs --frames=), 'off' none
 //   debug    true only in tools/eval_ask.mjs: adds one { t: 'debug' } event with the picker's or the router's
 //            raw reply (in router mode also the places, the policy class and the evidence size)
 
@@ -752,6 +754,10 @@ export function makeAsk(config) {
   // 8/13 against 14/15 at baseline, plain words 8/13), so it stays only as a switch for later measured runs
   // (tools/eval_ask.mjs --deep=). 'effort' alone is not yet measured.
   const deepMode = config.deep || 'off';
+  // Answer frames (plan step 3, approved by Rajesh Namase, 2026-12-03). A frame lets the answer keep a third line mark
+  // at the default effort; without one nothing changes. Independent of `deep`.
+  const framesMode = config.frames || 'on';
+  if (!FRAME_MODES.includes(framesMode)) throw new Error(`unknown frames setting: ${framesMode}`);
   const maxTokens = { picker: 4000, router: 4000, writer: 8000, ...config.maxTokens };
   const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()), situations: pack.situations };
   const keyP = hmacKey(config.turnKey);
@@ -902,7 +908,7 @@ export function makeAsk(config) {
   // `opts` (router mode only): help, a fixed HELP line added when an answer ends without one; karma, the check
   // that drops a sentence making suffering the fruit of past deeds; crisis, the help lines event to send.
   async function* write(model, system, messages, known, q, spend, record, opts = {}) {
-    const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma), maxQuotes: opts.deep ? DEEP_QUOTES : MAX_QUOTES });
+    const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma), maxQuotes: opts.deep || opts.frame ? DEEP_QUOTES : MAX_QUOTES });
     const shape = shaper(record, { infer: true });
     const usage = {};
     let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
@@ -1051,14 +1057,17 @@ export function makeAsk(config) {
     const { places, fallback } = pickPlaces(guide, route.places, engine, q);
     const big = deepMode !== 'off' && route.intent === 'spiritual' && !fixed && !['crisis', 'abuse'].includes(cls || policy.cls);
     const deep = big && deepMode === 'full';
-    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep });
+    // buildEvidence never gives a crisis or abuse answer a frame.
+    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep, frames: framesMode });
     record.places = ev.places;
     record.evidence = ev.size;
     if (big) record.deep = deepMode;
-    if (debug) yield { ...debug, policy: cls || policy.cls, signals, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
+    if (ev.frame) record.frame = ev.frame;
+    if (debug) yield { ...debug, policy: cls || policy.cls, signals, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines],
+      ...(ev.frame ? { frame: ev.frame } : {}) };
     yield* write(models.writer, [rulesBlock, { type: 'text', text: ev.text }], messages, ev.known, q, spend, record,
       fixed ? { karma: true, crisis: fixed, after: { ...fixed, t: 'help' } }
-        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep, big });
+        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep, big, frame: Boolean(ev.frame) });
   }
 }
 
