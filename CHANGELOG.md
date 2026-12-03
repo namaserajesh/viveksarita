@@ -22,6 +22,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) with the edition
   `agashe-yogasutras-1904`. No guide lines or MAP rows yet: promotions wait for Rajesh's approval (Rajesh Namase,
   2026-11-21).
+- Painted covers for the ten texts that had only a drawing: Isha and Kena Upanishads, Niti Shataka, Vairagya Shataka,
+  and the Sarvadarshanasangraha, Raghuvamsha, Kumarasambhava, Meghaduta, Shakuntala and Malavikagnimitra selections
+  (with a square close-up for each short selection), in the same house style as the first ten (Rajesh Namase,
+  2026-12-02: "Add featured images, arrange them properly"). Every text on the shelf now has a painting; the covers
+  are 1,309 KB of WebP in all, and the site check holds each cover's words at 4.5:1 or more on its painting.
 - Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
   `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
   limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add
@@ -40,6 +45,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   has not released a folder and nowhere it has, and no page carries an executable inline script.
 
 ### Changed
+- Home page shelf, wide screens: the short selections now run across the page, three slim covers to a row, instead of
+  one column with the rest of the row empty (Rajesh Namase, 2026-12-02: "They should not be one below another when right
+  side have enough space"). With eleven full texts the wide covers fill whole rows, so the stack no longer has a place beside them.
 - `.python-version` pins `3.13.3`, the version the Cloudflare Pages v3 build image ships. `3.13` made the image
   build 3.13.12 from source on every deploy, adding minutes to each one.
 - The site is named Vivek Sarita everywhere a reader sees it: header, titles, footer, About pages, manifest, the share
