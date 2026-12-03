@@ -20,8 +20,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (stage 5) followed, and its fixes are applied: 19 meanings revised (4.22 among them) and the 8
   caution lines on 2.12 to 2.15, 1.34 and 2.49 to 2.51 added.
   Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) with the edition
-  `agashe-yogasutras-1904`. No guide lines or MAP rows yet: promotions wait for Rajesh's approval (Rajesh Namase,
-  2026-11-21).
+  `agashe-yogasutras-1904`. Guidance decisions (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions -
+  Proceed"): `Guide: yes` on 17 sutras, each print-checked and uncautioned (1.2, 1.12, 1.14, 1.30, 1.33, 2.3, 2.5,
+  2.7, 2.8, 2.16, 2.30, 2.31, 2.33, 2.34, 2.46, 3.51, 4.15), offered as guidance once the text is released; 2.42
+  (happiness from contentment) moves from the promised-result caution to a private-counsel one, since aimed at someone
+  with a grievance it tells them to accept their lot, with its row in `docs/caution-labels.tsv`; and the caution labels
+  drafted in stages 4 and 5 are confirmed as written. No MAP rows yet.
 - AI answers: the writer now reads our longer explanation ("why it is so", from `docs/explain.tsv`) for each
   chosen situation and topic, the first thing dropped if the evidence nears its cap; and a later-life question that
   speaks of meeting the end ("waiting for God's call") now routes to "Wanting a peaceful mind at the end" first, so
