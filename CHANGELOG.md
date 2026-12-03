@@ -20,6 +20,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   checks every local week's manifest for the owner's name; the name pattern (`NO_AUTHOR`) now lives in
   `sitegen/model.py` beside `OFF_SITE`, and the myth check's scope sentence comes from one helper
   (`pages_home.claim_scope`) used by the home page and the kit. `social/out/` and `.env` files are git-ignored.
+  Posts name the divine (Rajesh Namase, 2026-12-03: "Use Shree Krishna or name instead of God"): "The Lord said:" in
+  the Gita and the Uddhava Gita is shown as "Shree Krishna said:", "the gods" over a Sanskrit deva as "the devas", and
+  any other unnamed God, gods or Lord keeps the post out. CI now also runs when only `social/` changes.
 - CONTRIBUTING.md: steps for adding a text with your own AI agent, four stages the agent runs (bring in the text,
   check every line, write the meanings, indexes and cautions), each with its commands and what it may never do, then
   what the contributor does: review, correct, submit (Rajesh Namase, 2026-12-03).

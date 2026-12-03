@@ -93,6 +93,31 @@ SENSITIVE = re.compile(r'\b(suicid\w*|self-harm\w*|abus\w*|violen\w*|assault\w*|
                        r'illness\w*|disease\w*|cancer|divorc\w*|marri\w*|husband\w*|wife|wives|spouse\w*|in-laws?|'
                        r'pray\w*|worship\w*|devot\w*)\b', re.I)
 
+# The divine is named, never a bare "God" (Rajesh Namase, 2026-12-03: "Use Shree Krishna or name instead of God").
+# In the texts where Krishna speaks, the speaker line "The Lord said:" is shown as "Shree Krishna said:". Where a
+# meaning says "the gods" and its Sanskrit says deva, the post says "the devas", the word the verse itself uses. Any
+# other God, gods, Goddess or a Lord that no name follows keeps the post out; nothing is guessed.
+KRISHNA_SPEAKS = frozenset({'Gita', 'Uddhava'})
+SPEAKER_LINE = re.compile(r'\bThe Lord said:')
+GODS = re.compile(r'\b([Tt]he )?gods\b')
+UNNAMED_DIVINE = re.compile(r'\b(?:God|Gods|gods|Goddess|goddess|Lord(?!\s+[A-Z][a-z]))\b')
+
+
+def named(text, v=None):
+    """A meaning as a post shows it: the divine named where the verse lets us name it (see KRISHNA_SPEAKS)."""
+    if v is not None and v.get('text') in KRISHNA_SPEAKS:
+        text = SPEAKER_LINE.sub('Shree Krishna said:', text)
+    if v is not None and '\u0926\u0947\u0935' in (v.get('sa') or ''):   # deva in Devanagari
+        text = GODS.sub(lambda m: (m.group(1) or '') + 'devas', text)
+    return text
+
+
+def unnamed_divine(text):
+    """The words that still name the divine without a name, as a gate reason, or []."""
+    left = sorted(set(UNNAMED_DIVINE.findall(text)))
+    return [f'names the divine without a name ({", ".join(left)})'] if left else []
+
+
 MIX_COLUMNS = ['kind', 'count', 'every', 'replaces', 'window']
 ALLOW_COLUMNS = ['kind', 'id', 'approved', 'checksum', 'title', 'note']
 LOG_COLUMNS = ['week', 'kind', 'id']
@@ -201,6 +226,7 @@ def verse_gates(lib, v):
         out.append('its meaning stops mid-sentence')
     if en[:1].islower():
         out.append('its meaning opens mid-sentence')
+    out += unnamed_divine(named(en, v))
     return out
 
 
@@ -322,11 +348,12 @@ def compose(lib, kind, rid, myth_rows=None):
         lang = texts.language(v['text'])
         words = '; '.join(f'{lib.glossary[i]["word"]}: {lib.glossary[i]["gloss"]}' for i in v.get('gloss', []))
         url = link(urls.verse(v))
-        x = [f'{v["en"]}\n\n{ref}\n{url}\n\n{HASHTAGS["x"]}']
-        long = f'{v["en"]}\n\n{ref}' + (f'\n({words})' if words else '') + f'\n\nRead the verse in its chapter: {url}'
-        card = {'kicker': ref, 'headline': v.get('headline') or '', 'lead': v['en'], 'sa': v['sa'], 'lang': texts.lang(v['text']),
+        en = named(v['en'], v)
+        x = [f'{en}\n\n{ref}\n{url}\n\n{HASHTAGS["x"]}']
+        long = f'{en}\n\n{ref}' + (f'\n({words})' if words else '') + f'\n\nRead the verse in its chapter: {url}'
+        card = {'kicker': ref, 'headline': v.get('headline') or '', 'lead': en, 'sa': v['sa'], 'lang': texts.lang(v['text']),
                 'pig': texts.BY_ID[v['text']]['pig']}
-        alt = (f'Card from Vivek Sarita. {ref}. Our English meaning: {v["en"]} Below it, the verse in {lang}: '
+        alt = (f'Card from Vivek Sarita. {ref}. Our English meaning: {en} Below it, the verse in {lang}: '
                f'{" ".join(v["sa"].split())}')
         return _post(kind, rid, ref, url, x, long, card, alt)
     if kind == 'saying':
@@ -351,9 +378,9 @@ def compose(lib, kind, rid, myth_rows=None):
         lines = situation_lines(lib, s)
         url = link(urls.situation(lib, s))
         x = pack(sentences(lead), head=s['label'])
-        x += [f'{v["en"]}\n({C.reference(lib, v)})' for v in lines]
+        x += [f'{named(v["en"], v)}\n({C.reference(lib, v)})' for v in lines]
         x.append(f'A step to take: {step}\n\n{url}\n\n{HASHTAGS["x"]}')
-        quoted = ''.join(f'\n\n{v["en"]}\n{C.reference(lib, v)}' for v in lines)
+        quoted = ''.join(f'\n\n{named(v["en"], v)}\n{C.reference(lib, v)}' for v in lines)
         long = f'{s["label"]}\n\n{lead}{quoted}\n\nA step to take: {step}\n\nMore lines for this situation: {url}'
         card = {'kicker': 'When you face this', 'title': s['label'], 'lead': lead, 'step': step, 'pig': ''}
         alt = f'Card from Vivek Sarita. {s["label"]}. {lead} A step to take: {step}'
@@ -428,6 +455,8 @@ def post_gates(post, site=SITE):
             out.append('a channel lacks the page link')
             break
     out += [f'names someone behind the site at {w} ({hit})' for w, hit in behind_hits(post)]
+    words = ' '.join([*post['channels']['x']['posts'], post['channels']['linkedin']['text'], post['alt']])
+    out += unnamed_divine(words)
     return out
 
 
@@ -891,6 +920,22 @@ def self_test(lib=None):
     def expect(ok, what):
         if not ok:
             bad.append(what)
+
+    # The divine is named (KRISHNA_SPEAKS): Krishna's speaker line, deva as devas, and a bare God, gods or Lord refused.
+    gita = {'text': 'Gita', 'sa': ''}
+    expect(named('The Lord said: act.', gita) == 'Shree Krishna said: act.', 'the Gita speaker line is not named Shree Krishna')
+    expect(named('The Lord said: act.', {'text': 'Vedic', 'sa': ''}) == 'The Lord said: act.', 'a speaker outside Krishna\'s texts was renamed')
+    deva = {'text': 'Vedic', 'sa': '\u0926\u0947\u0935\u093e\u0903'}
+    expect(named('as the gods of old', deva) == 'as the devas of old', 'gods over deva is not shown as devas')
+    expect(named('as the gods of old', {'text': 'Vedic', 'sa': 'x'}) == 'as the gods of old', 'gods became devas without deva in the verse')
+    for phrase in ('God made the world.', 'the gods of old', 'the Lord dwells in all.', 'Goddess of wealth'):
+        expect(unnamed_divine(phrase), f'an unnamed divine passes: {phrase}')
+    for phrase in ('Shree Krishna said: act.', 'Lord Hari is near.', 'the devas of old', 'a goodness that lasts'):
+        expect(not unnamed_divine(phrase), f'a named or plain phrase is refused: {phrase}')
+    for vid in pages_home.daily(lib):
+        v = lib.nodes[vid]
+        if UNNAMED_DIVINE.search(named(v['en'], v)):
+            expect(verse_gates(lib, v), f'{vid} reaches the pool with an unnamed divine')
 
     # Verse gates: every line of the pool passes; real lines that are flagged, not group_ok or unchecked fail.
     pool, _, stats = candidates(lib, 'verse', [])
