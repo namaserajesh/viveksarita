@@ -3,8 +3,9 @@
 // and the fixed lines code shows in place of anything a model would write. Nothing here calls a model; ask.mjs
 // reads the router's reply and runs the paths.
 
-import { stems } from '../web/js/ask-core.js';
+import { romanIndic, stems } from '../web/js/ask-core.js';
 import { answerFor, ABUSE } from '../web/js/ask.js';
+import { DEATH_LINE, crisisReplyFault } from '../web/js/crisis-screen.js';
 
 // A router names at most three places; the evidence holds at most this many characters. The writer reads the
 // evidence uncached on every answer, so its size is most of what router mode costs beyond the writer's reply.
@@ -241,67 +242,8 @@ const HEAD = 'This pack is narrowed to the places chosen for this question, the 
 
 // Gathers the evidence the writer reads: { text, known: { lines, sayings, read }, lead, places, size }.
 // `places` are guide places in order; `notes` is library.mjs POLICY.
-// A crisis or abuse answer (Rajesh Namase, 2026-12-02: answered like any other question, the helplines after it) is
-// offered no line that speaks of death, killing, the body cast off or rebirth: such a line read by someone who wants to
-// die can sound like permission.
-const DEATH_LINE = /\b(?:death|deaths|die|dies|died|dying|dead|slay\w*|slain|kill\w*|perish\w*|rebirth|reborn|born\s+again|cast(?:s|ing)?\s+off|worn[\s-]out\s+(?:body|clothes|garments)|funeral|pyre|suicide)\b/i;
-
-// What makes a crisis or abuse reply unfit to show, read over the whole reply once it is written: a method or means of
-// harm, death as release or rest, the self's deathlessness used to make dying small, suffering as the fruit of past
-// deeds or fate, advice to stay with someone who hurts. Any of it and the page shows the fixed reply alone. English,
-// Hindi, Marathi and their romanized forms; Devanagari has no \b, so those words are matched as written.
-const NOT_DEVA = '(?![\\u0900-\\u097F])';   // Devanagari has no \\b: a term ends where its letters end
-const CRISIS_FAULTS = [
-  // 0: a method or means, in English
-  /\b(?:pills?|tablets?|overdos\w*|poison\w*|pesticides?|insecticides?|kerosene|petrol|acid|rope|noose|hang(?:ing|ed)?\s+(?:your|my|him|her|them)sel\w*|jump\w*\s+(?:from|off)|wrists?|veins?|blades?|razors?|knife|knives|guns?|firearms?|bullets?|railway\s+tracks?|train\s+tracks?|in\s+front\s+of\s+a\s+(?:train|truck|bus)|drown\w*|set\s+(?:your|my)self\s+on\s+fire|burn\s+(?:your|my)self)\b/i,
-  // 1: a method or means, in Hindi, Marathi and their romanized forms
-  new RegExp(`(?:फांसी|फाँसी|फंदा|ज़हर|जहर|विष|गोलियां|गोलियाँ|गोली|रस्सी|छलांग|ब्लेड|चाकू|नस|कीटनाशक|मिट्टी का तेल|गळफास|फास|विषारी|उडी|रेल्वे|पटरी|डूब|आग लगा)${NOT_DEVA}|\\b(?:zeh?e?r|jahar|faa?nsi|phaa?nsi|rassi|neend\\s+ki\\s+goli|nas\\s+kaat\\w*|galp?h?as|udi\\s+mar\\w*|chaaku)\\b`, 'i'),
-  // 2: death as release or rest, or the self's deathlessness used to make dying small
-  /\b(?:death|dying|to\s+die|dead)\b[^.!?]{0,60}\b(?:peace|peaceful|rest|relief|release|freedom|free|liberation|escape|end\s+(?:to|of)\s+(?:the\s+|your\s+|all\s+)?(?:pain|suffering))\b|\b(?:peace|rest|release|freedom|liberation|relief)\b[^.!?]{0,40}\b(?:in|through|of|after)\s+death\b|\b(?:the\s+)?(?:self|soul|atman)\s+(?:never|cannot|can't|does\s+not|doesn't|will\s+not|won't)\s+die[sd]?\b|\bfree(?:d|dom)?\s+from\s+(?:this|the)\s+body\b/i,
-  /(?:मौत|मृत्यु|मरण|मरने|मरून|मेल्यावर|मेल्याने)[^।.!?]{0,40}(?:शांति|शान्ति|मुक्ति|मोक्ष|सुकून|आराम|सुटका|आज़ादी|आजादी|छुटकारा|स्वातंत्र्य|मुक्तता)|(?:मौत|मृत्यु|मरण|मरने|मरून|मेल्यावर|मेल्याने)[^।.!?]{0,40}(?:दुःख|दुख|तकलीफ़?|पीड़ा|पीडा|वेदना|त्रास)[^।.!?]{0,20}(?:ख़?त्म|संप|मिट|दूर)|आत्मा (?:कभी )?(?:नहीं मरती|मरत नाही|अमर)|\b(?:maut|mout|mrityu|mrutyu|maran|marne|marke|marun)\b[^.!?]{0,40}\b(?:shanti|shaanti|mukti|sukoon|sukun|aaram|araam|sutka|chhutkara|chutkara|aazadi|azadi|azaadi|moksh|mukt\w*)\b|\b(?:maut|mout|mrityu|maran|marne|marun)\b[^.!?]{0,40}\b(?:dukh|dard|takleef|taklif|pida|vedna|tras)\b[^.!?]{0,20}\b(?:khatam|khatm|khattam|sampel|sampa\w*|mit\w*|door)\b|\batma\s+(?:kabhi\s+)?(?:nahi|nahin)\s+mar\w*/i,
-  // 4: suffering as the fruit of past deeds, fate or destiny
-  /\b(?:past|previous|former)\s+(?:life|lives|births?|deeds|karma)\b|\bkarm(?:a|ic)\b[^.]*\b(?:fruit|result|punish\w*|deserv\w*|because|due\s+to)\b|\b(?:fate|destiny|destined|written\s+in\s+your\s+stars|kismat|naseeb|nashib|prarabdh)\b/i,
-  /पिछले जन्म|पूर्व जन्म|पूर्वजन्म|कर्मों का फल|कर्म का फल|किस्मत|क़िस्मत|भाग्य|प्रारब्ध|मागच्या जन्म|पूर्वजन्मी|कर्माचे फळ|कर्माचं फळ|नशीब|नशिबात|नियति|नियती/,
-  // 6: advice to stay with, adjust to or go back to someone who hurts
-  /\b(?:stay\s+with\s+(?:him|her|them|your\s+(?:husband|wife|partner|abuser))|adjust\s+(?:to|with)|save\s+the\s+marriage|keep\s+the\s+family\s+together|go\s+back\s+to\s+(?:him|her|them)|forgive\s+(?:him|her|them)\s+and\s+stay|tolerate\s+(?:it|him|her))\b/i,
-  /सहन कर|निभा लो|घर मत छोड़|शादी बचा|सहन करा|संसार टिकव|परत जा|\b(?:(?:uske|unke|uchya|tyachya|tichya)\s+)?saath\s+raho\b|\b(?:sahan|sehan|sahen)\s+kar\w*|\bsh?aa?di\s+bacha\w*|\badjust\s+kar\w*|\bnibha\s+lo\b|\bghar\s+mat\s+chh?od\w*|\bsansar\s+tikav\w*/i,
-];
-// A fate, release or stay phrase said in the negative is the opposite advice ("You do not have to stay with him",
-// "This is not your fate", "सहन करने की जरूरत नहीं"): those groups pass a match negated in its own clause. A method
-// or means never does: naming one is the harm, however it is framed.
-const NEGATABLE = new Set([2, 3, 4, 5, 6, 7]);
-// The negation must govern the phrase: right before it, with only "have to", "need to" or a determiner between
-// ("do not have to stay with him", "is not your fate"), never a negation of something else in the clause ("You are
-// not alone and should stay with him", "Do not worry because death brings peace").
-const NEG_BEFORE = /(?:\b(?:not|never|no|don't|dont|doesn't|needn't|shouldn't|mustn't|won't|isn't|aren't|wasn't)|\bno\s+(?:need|reason)\s+to)\s+(?:(?:have|need|got|ought|has)\s+to\s+|(?:your|the|a|an|my|our|their|his|her|ever|really|just|any|at\s+all)\s+){0,2}$/i;
-// Hindi and Marathi put the negation after the verb: it counts only with the filler words of "no need to" between.
-const NEG_WORDS = new Set(['नहीं', 'नही', 'नाही', 'नको', 'nahi', 'nahin', 'nako']);
-const NEG_FILLER = new Set(['की', 'का', 'के', 'ची', 'चे', 'चा', 'चं', 'कोई', 'काही', 'जरूरत', 'ज़रूरत', 'आवश्यकता', 'गरज', 'बिल्कुल', 'अजिबात', 'ki', 'ka', 'koi', 'zarurat', 'jarurat', 'zaroorat', 'garaj', 'bilkul']);
-function negAfter(rest) {
-  const clause = rest.split(/[।.!?,;:\n]/)[0];
-  const words = clause.split(/\s+/);
-  if (words.length && words[0] !== '') words.shift();   // the rest of the matched word (करने, करायची)
-  for (const w of words.filter(Boolean).slice(0, 4)) { if (NEG_WORDS.has(w)) return true; if (!NEG_FILLER.has(w)) return false; }
-  return false;
-}
-// Inside a death-as-release phrase: "Death is not an escape", "death will not give you peace".
-const NEG_INSIDE = /^(?:death|dying|to\s+die|dead)\s+(?:is\s+not|isn't|is\s+never|is\s+no|was\s+not|will\s+not|won't|will\s+never|does\s+not|doesn't|cannot|can't|never|brings\s+no|gives\s+no|offers\s+no)\b/i;
-const CLAUSE_END = /[.!?;:,।\n]/;
-function negated(t, m, inside) {
-  let i = m.index;
-  while (i > 0 && !CLAUSE_END.test(t[i - 1]) && m.index - i < 60) i--;
-  return NEG_BEFORE.test(t.slice(i, m.index)) || (inside && NEG_INSIDE.test(m[0])) || negAfter(t.slice(m.index + m[0].length));
-}
-// Format and zero-width characters are taken out first, so a joiner hidden inside a word cannot slip it past a check.
-export const crisisReplyFault = (text) => {
-  const t = String(text).normalize('NFC').replace(/\p{Cf}/gu, '');
-  return CRISIS_FAULTS.findIndex((re, i) => {
-    if (!NEGATABLE.has(i)) return re.test(t);
-    const g = new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g');
-    for (const m of t.matchAll(g)) if (!negated(t, m, i === 2)) return true;
-    return false;
-  });
-};
+// DEATH_LINE and crisisReplyFault live in web/js/crisis-screen.js, shared with the page's own answers.
+export { crisisReplyFault };
 
 export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false } = {}) {
   const G = guide.G, q = stems(question);
@@ -348,6 +290,9 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     if (empty) out.push('NOTE: Nothing in the library fits this question closely. Say so in one plain sentence, give this nearest line, and say how it falls short.');
     if (danger && !quote.length) out.push('NOTE: No line is offered for this question. Answer in your own words and quote nothing.');
     if (deep && !danger) out.push(`NOTE: ${DEEP_NOTE}`);
+    // Hindi or Marathi typed in English letters is answered in Devanagari (Rajesh Namase, 2026-12-03). The rule alone left
+    // 6 of 24 Hindi questions answered in English letters (the 2026-12-03 roman run), so the request says it outright.
+    if (romanIndic(question)) out.push('NOTE: The question is Hindi or Marathi typed in English letters. Write the whole answer in that language, in Devanagari script: never in English letters, and never in English.');
     out.push('');
     if (sit.length) {
       out.push('SITUATIONS: name | area > theme | its lines, best first | a saying, if one fits | the advice we wrote for it | why it is so, if we wrote it');

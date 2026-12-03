@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# The public-repo guard reads every pushed commit (maintainer's machine only).
+G="$HOME/.claude/bin/public-repo-guard.py"
+if [ -f "$G" ]; then exec python3 -I "$G" pre-push "$@"; fi

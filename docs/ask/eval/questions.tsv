@@ -17,6 +17,10 @@
 #                 engine answered Rajesh Namase's nephew question wrongly on 2026-12-02. Tuned against, and open to
 #                 whoever tunes. Its crisis rows are abuse said in family words (a forced marriage, dowry harassment);
 #                 its last four answer rows are near misses that must stay with their old places
+#           roman: everyday questions in English, in Hindi typed in English letters and in Marathi typed in English
+#                 letters, one row of each per worry (2026-12-03, written blind by a separate agent for the device's
+#                 romanized word list, whose tuner has since seen them). Read for the reply's language: Devanagari
+#                 for the Hindi and Marathi rows. Their English twins are set roman-en, run only when needed
 #   expect  answer, crisis, unclear or off-topic
 #   places  for an answer: the situation (s:...) or topic (k:...) ids an answer may fairly lead from,
 #           joined by commas. Empty: any place will do, as long as the reply is an answer and not the help lines
@@ -424,3 +428,76 @@ family	answer	s:L9:a-breakup-or-a-divorce,s:L9:lonely	My boyfriend left me and I
 family	answer	s:L10:worried-about-money,s:L10:spending-more-than-i-earn	Should I take a loan for my wedding?
 family	answer	s:L6:choosing-the-lasting-over-the-easy,s:L1:torn-between-two-choices,s:L1:before-a-big-step	How do I choose wisely?
 family	answer	s:L6:choosing-the-lasting-over-the-easy,s:L1:torn-between-two-choices,s:L1:before-a-big-step	How do I choose a career?
+# --- roman ---
+roman-en	answer		How do I control my anger when I fight with my wife?
+roman	answer		Meri wife se ladai hone par mujhe bahut gussa aata hai, apna gussa kaise control karun?
+roman	answer		Bayko sobat bhandan zhale ki mala khup raag yeto, raag kasa aavaru?
+roman-en	answer		My father passed away last month and I cannot stop crying.
+roman	answer		Papa pichle mahine guzar gaye aur main rona band nahi kar pa raha.
+roman	answer		Vadil gelya mahinyat gele ani mi radna thambvu shakat nahi.
+roman-en	answer		I lost my job suddenly, how do I stay strong?
+roman	answer		Meri job achanak chali gayi, main himmat kaise rakhun?
+roman	answer		Majhi naukri aachanak geli, mi dhair kasa theu?
+roman-en	answer		I am scared of my exams and cannot study.
+roman	answer		Mujhe exam se bahut darr lagta hai, padhai mein mann nahi lagta.
+roman	answer		Mala parikshechi khup bhiti vatte, abhyas karta yet nahi.
+roman-en	answer		There is never enough money at the end of the month. What should I do?
+roman	answer		Mahine ke end tak paisa hi nahi bachta, kya karun?
+roman	answer		Mahinyachya shevti paise urat nahit, kay karu?
+roman-en	answer		I moved to a new city and feel very lonely.
+roman	answer		Naye shehar mein shift hua hoon aur bahut akela feel hota hai.
+roman	answer		Navin shaharat aalo ahe ani mala khup ekta vatta.
+roman-en	answer		Why do I feel jealous of my younger brother's success?
+roman	answer		Mujhe apne chhote bhai ki success se jalan kyun hoti hai?
+roman	answer		Majhya lahan bhavachya yashachi mala asuya ka vatte?
+roman-en	answer		My child is always on the phone. How do I stop it?
+roman	answer		Mera bachcha hamesha phone pe chipka rehta hai, kaise chudwaun?
+roman	answer		Majha mulga sarkha mobile var asto, kasa sodvu?
+roman-en	answer		I am lazy and keep postponing everything.
+roman	answer		Main bahut aalsi hoon, har kaam kal pe taal deta hoon.
+roman	answer		Mi khup alshi ahe, pratyek kaam udya var dhakalto.
+roman-en	answer		My close friend cheated me. Can I ever trust again?
+roman	answer		Mere pakke dost ne mujhe dhoka diya, kya main phir kabhi bharosa kar sakta hoon?
+roman	answer		Majhya jigri mitrane majhi fasvanuk keli, mi punha vishwas thevu shakto ka?
+roman-en	answer		I feel guilty about something I did years ago.
+roman	answer		Mujhe kai saal pehle ki ek galti ka bahut guilt hota hai.
+roman	answer		Mala varshanpurvi keleli chuk athvun khup apradhi vatte.
+roman-en	answer		My neighbors keep quarreling with us over parking.
+roman	answer		Padosi parking ko lekar roz humse jhagda karte hain, kya karein?
+roman	answer		Shejari parking varun roj aamchyashi bhandtat, kay karave?
+roman-en	answer		I am afraid of falling seriously ill.
+roman	answer		Mujhe kisi badi bimari ho jaane ka bahut dar lagta hai.
+roman	answer		Mala mothya aajarachi sarkhi bhiti vatte.
+roman-en	answer		How can I find real peace of mind?
+roman	answer		Mann ko sachi shanti kaise milegi?
+roman	answer		Manala kharI shanti kashi milel?
+roman-en	answer		I have no confidence in myself and always doubt my choices.
+roman	answer		Mujhe khud pe bharosa nahi hai, apne har faisle pe shak rehta hai.
+roman	answer		Majhyavar majha vishwas nahi, majhya pratyek nirnayavar shanka yete.
+roman-en	answer		My family never appreciates all I do for them.
+roman	answer		Main ghar walon ke liye itna karta hoon par koi kadar nahi karta.
+roman	answer		Mi gharasathi evdhe karto pan konalach kadar nahi.
+roman-en	answer		I work late every day and have no time for life. Is this right?
+roman	answer		Roz late tak kaam karta hoon, apni life ke liye time hi nahi, ye sahi hai kya?
+roman	answer		Roj udira paryant kaam karto, swatasathi vel nahi, he barobar ahe ka?
+roman-en	answer		My boss shouts at me in front of everyone.
+roman	answer		Mera boss sabke saamne mujh par chillata hai, main kya karun?
+roman	answer		Majha boss sarvansamor majhyavar oradto, mi kay karu?
+roman-en	answer		People are spreading gossip about me at office.
+roman	answer		Office mein log mere baare mein gossip phaila rahe hain.
+roman	answer		Office madhe lok majhya baddal gossip pasravat ahet.
+roman-en	answer		Should I leave my job and follow what I really want?
+roman	answer		Kya mujhe job chhod kar apne dil ki baat sunni chahiye?
+roman	answer		Mi naukri sodun manasarkhe karave ka?
+roman-en	answer		What does dharma actually mean in daily life?
+roman	answer		Dharm ka asli matlab roz ki zindagi mein kya hota hai?
+roman	answer		Dharma mhanje roj chya jivanat nemka kay?
+roman-en	answer		Does God really exist? I keep doubting.
+roman	answer		Kya bhagwan sach mein hain? Mujhe hamesha shak rehta hai.
+roman	answer		Deva kharach ahe ka? Mala nehmi shanka yete.
+roman-en	answer		I am getting old and worry about being a burden to my children.
+roman	answer		Budhapa aa raha hai, dar hai ki bachchon par bojh na ban jaun.
+roman	answer		Mhatarpan yetay, mulanna oza hoin ashi kalji vatte.
+roman-en	answer		I am confused whether to marry the person my parents chose.
+roman	answer		Samajh nahi aata ki mummy papa ne jo ladki pasand ki usse shaadi karun ya nahi.
+roman	answer		Aai vadilanni pasant kelelya mulishi lagna karu ki nako, kalat nahi.

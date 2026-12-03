@@ -2,6 +2,18 @@
    nothing here is read by color alone. Text always wears the text tokens. */
 
 .chart-take { max-width: 46rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.5 var(--font-read); text-wrap: pretty; }
+/* Each text's strongest topic, one text a row: the name, the topic, the count (charts.leaders_list). */
+.chart-leaders { max-width: 46rem; margin: var(--space-3) 0 0; padding: 0; list-style: none; display: grid; gap: var(--space-2);
+  font: 400 var(--text-md)/1.45 var(--font-read); }
+.chart-leaders li { display: grid; grid-template-columns: 10rem minmax(0, 1fr) auto; gap: var(--space-1) var(--space-4); align-items: baseline;
+  padding-bottom: var(--space-2); border-bottom: 1px solid var(--s-border); }
+.chart-leaders li:last-child { border-bottom: 0; }
+.chart-leaders b { font: 600 var(--text-sm)/1.45 var(--font-ui); }
+.chart-leaders .cl-n { font: 400 var(--text-sm)/1.45 var(--font-ui); color: var(--s-muted); white-space: nowrap; }
+@media (max-width: 40rem) {
+  .chart-leaders li { grid-template-columns: minmax(0, 1fr) auto; }
+  .chart-leaders li span:not(.cl-n) { grid-column: 1 / -1; grid-row: 2; }
+}
 .chart-cap { max-width: 46rem; margin-top: var(--space-5); font-size: var(--text-sm); color: var(--s-muted); }
 .chart-scroll { max-width: 100%; margin-top: var(--space-3); overflow-x: auto; }
 /* A table wider than its box: the edge it continues past fades out, and a line says so (set by the site script). */

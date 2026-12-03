@@ -42,6 +42,7 @@ docs/               the graph (graph.json, diagrams in README.md), chapter data,
                     areas.tsv, caution-labels.tsv, situation-names.tsv, counsel.tsv (the advice an answer
                     opens with), the Ask lexicon and its test questions, DESIGN.md
 web/                the site's styles and scripts
+social/             the social kit's weekly mix, allowlist and log (tools/make_social.py); its output, social/out/, is not in git
 tools/              check_index.py, check_meter.py, build_graph.py; build_site.py, check_site.py, serve.py
 ```
 
@@ -130,6 +131,31 @@ is deployed yet). The rules the model answers under are `docs/ask/guide-rules.md
 and, in router mode, `docs/ask/router-rules.md` and `docs/ask/policy-notes.tsv`; the eval's questions are
 `docs/ask/eval/questions.tsv` and `docs/ask/eval/adversarial.tsv`.
 
+## The social kit (stage 1: local drafts only)
+
+`tools/make_social.py` makes a week of draft posts for the site's social accounts (X, a LinkedIn page, a Facebook
+page): four a week, two verse cards, one situation thread and one saying, with a myth check in place of a verse card
+every other week (Rajesh Namase, 2026-12-03; the mix is `social/mix.tsv`). English captions are put together by code
+from the library's reviewed text only, with the page link on every post; each post gets a 1080x1350 card (LinkedIn,
+Facebook) and a 1200x675 card (X), alt text, and the address it will have on the media host. Nothing is uploaded or
+posted: stage 2 (the image host and the drafts in the scheduling tool) is not built.
+
+```
+python3 -I -B tools/build_site.py                        # links are checked against a fresh build
+python3 -I -B tools/make_social.py                       # next week; open social/out/<week>/preview.html
+python3 -I -B tools/make_social.py --show-proposed       # also the allowlist rows waiting for review, marked NOT APPROVED
+python3 -I -B tools/make_social.py --week 2026-W50 --mark-used   # after drafting: log the week, then commit social/log.tsv
+python3 -I -B tools/make_social.py --self-test           # the gates on fixed cases; check_site.py runs them too
+```
+
+Selection fails closed. A verse card takes a line of the home page's daily round that is fine to forward, checked and
+free of any caution. A situation or a saying is drawn only from a row of `social/allow.tsv` marked `approved` yes
+whose checksum still matches its words. A myth check is an approved row of `docs/myth-checks.tsv`, posted with its check
+and scope. A pick that fails a gate (an X post over 280 weighted characters, a card that overflows at 60% of its type,
+a link missing from the build, any name of the owner) is skipped with its reason, and a slot with nothing left stays
+empty. Drawing needs Playwright and an installed Chrome, as `tools/make_share.py` does. The output folder
+`social/out/` is not in git.
+
 ## Where it is used
 
 For decisions, writing, talks and group discussions: start at the map, then open the texts and sayings it
@@ -185,9 +211,10 @@ relationships) and writes `_site/build-manifest.json`.
 
 ## Contributing
 
-The repository is private since 2026-11-16 (Rajesh Namase, 2026-11-16), so pull requests and issues from
-outside are closed. Every change still needs a source a reader can check and both checks at 0 problems:
-[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method.
+The repository is public (Rajesh Namase, 2026-12-02), with its full history from the first commit on
+2026-11-15. Issues are open (use the "Report a reading" form for a wrong word or meaning), and a pull
+request is reviewed against the same method. Every change needs a source a reader can check and both checks at 0 problems:
+[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method, including the steps for adding a text with your own AI agent.
 
 ## License
 

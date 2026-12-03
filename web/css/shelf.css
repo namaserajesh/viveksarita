@@ -3,6 +3,9 @@
 
 .shelf { display: grid; gap: var(--space-5) var(--grid-gap); margin-top: var(--space-6); }
 .shelf-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+/* The short selections take a row of their own under the full texts, slim covers side by side. As one cell of the
+   row they stood nine high and stretched the full covers beside them into tall empty bands. */
+.shelf-grid > .book-stack { grid-column: 1 / -1; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); column-gap: var(--grid-gap); }
 
 .book {
   /* A book is a small cover: the cover's light type on the pigment's deep tone, in both themes. */
@@ -131,6 +134,9 @@
 .strip .strip-base { fill: var(--s-border-control); }
 .prose { max-width: 42rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.6 var(--font-read); text-wrap: pretty; }
 .prose + .prose { margin-top: var(--space-3); }
+/* A note that names its sources one a line (the Sources page's witnesses). */
+.prose .note-list { margin: var(--space-1) 0 0; padding-left: 1.1em; list-style: disc; }
+.prose .note-list li + li { margin-top: var(--space-1); }
 @media (min-width: 56rem) {
   .chapter { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
   .chapter-strip { padding-top: 0.6rem; }

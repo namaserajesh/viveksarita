@@ -251,11 +251,19 @@ def claims(lib):
     return [r for r in lib.myth_checks if PREVIEW or r['status'] == 'approved']
 
 
+def claim_scope(lib, r, counts=None):
+    """What a check of a common claim was set against, in one sentence: every verse of a text held whole, or the
+    verses of a selection. The home page and the social kit's myth-check posts (tools/make_social.py) both say it."""
+    from .model import WHOLE_TEXTS
+    n, name = (counts or texts.stats(lib))[r['text']]['verses'], texts.IN_SENTENCE[r['text']]
+    return (f'Checked against all {n:,} verses of {name}, which the library holds whole.' if r['text'] in WHOLE_TEXTS
+            else f'Checked against the {n:,} verses of {name} the library holds.')
+
+
 def claims_band(site):
     """Common claims, checked: popular claims about a text the library holds, each a disclosure that opens without
     script to our check, the text it was checked against and the verses it cites, with our meaning of each. Empty
     (no band at all) while no row is shown, so a public build never carries a draft's words."""
-    from .model import WHOLE_TEXTS
     lib = site.lib
     rows = claims(lib)
     if not rows:
@@ -263,9 +271,7 @@ def claims_band(site):
     counts = texts.stats(lib)
     items = []
     for r in rows:
-        n, name = counts[r['text']]['verses'], texts.IN_SENTENCE[r['text']]
-        scope = (f'Checked against all {n:,} verses of {E(name)}, which the library holds whole.' if r['text'] in WHOLE_TEXTS
-                 else f'Checked against the {n:,} verses of {E(name)} the library holds.')
+        scope = E(claim_scope(lib, r, counts))
         # A meaning that opens in lower case finishes the verse before it: an ellipsis says so.
         refs = ''.join(f'<li>{site.link(0, urls.verse(v), E(C.reference(lib, v)))}'
                        f'<span class="claim-en">{"…" if v["en"][:1].islower() else ""}{E(v["en"])}</span></li>'

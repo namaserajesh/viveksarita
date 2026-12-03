@@ -8,6 +8,7 @@
 __pycache__/
 *.pyc
 _site/
+_preview/
 service/pack.txt
 service/library.mjs
 service/node_modules/
@@ -16,3 +17,8 @@ eval-results/
 !web/img/**/*.webp
 !web/img/**/*.png
 !web/img/**/*.jpg
+
+# The social kit (tools/make_social.py): local output and any secrets for stage 2.
+social/out/
+.env
+.env.*

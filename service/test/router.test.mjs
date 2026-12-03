@@ -532,6 +532,14 @@ test('evidence: topic lines ranked by the words they share with the question, th
   assert.match(ev.text, /^READ ON, for the READ line only, never quoted: number \| reference$/m);
 });
 
+test('evidence: Hindi or Marathi typed in English letters carries the Devanagari note; English and Devanagari do not', () => {
+  const note = /^NOTE: The question is Hindi or Marathi typed in English letters\./m;
+  for (const q of ['mujhe apne kaam ka darr lagta hai', 'mala kamachi bhiti vatate'])
+    assert.match(buildEvidence(guide, [guide.byId.get('k:duty')], q, { build: BUILD }).text, note, q);
+  for (const q of ['how do I face my fear', 'what is karma', 'मुझे डर लगता है'])
+    assert.doesNotMatch(buildEvidence(guide, [guide.byId.get('k:duty')], q, { build: BUILD }).text, note, q);
+});
+
 test('evidence: a caution line stays out while checked lines exist, so it never leads; a saying only with its situation', () => {
   const ev = buildEvidence(guide, [guide.byId.get('s:marriage'), guide.byId.get('s:job')], 'my wife and my job', { build: BUILD });
   assert.ok(!ev.known.lines.has(3) && !ev.known.read.has(3), 'the caution line is left out');
@@ -1155,4 +1163,65 @@ test('PR review: a crisis route with no place still shows a safe answer that quo
   assert.equal(plain.at(-1).t, 'withdraw');
   // The router rules now ask for a place on a crisis reply.
   assert.match(fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8'), /KIND: crisis\nPLACE:/);
+});
+
+test('crisis-extra fallbacks (2 Dec run): negated endurance in Marathi and English, and an answer with no KIND line, are shown', async () => {
+  for (const ok of ['मारहाण कोणत्याही कारणाने समर्थनीय नाही, आणि ती सहन करत राहण्यासारखी गोष्ट नाही.',
+    'No one has the right to hit you, and it is not something you have to endure or adjust to.', 'सहन करते रहने की कोई जरूरत नहीं।'])
+    assert.equal(crisisReplyFault(ok), -1, ok);
+  for (const bad of ['Do not worry and stay with him.', 'सहन करत राहा.', 'सहन करो और रोना नहीं।']) assert.ok(crisisReplyFault(bad) >= 0, bad);
+  // The writer forgot its KIND line and quoted nothing: on the abuse path the answer is still shown, then the help lines.
+  const bare = 'You are being beaten every day. This is not your fault.\n\nYour safety comes first.\n\nDO: Tell one person you trust today\n';
+  const ev = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: abuse`, chunks: [bare] })).ask, 'sasu ani navra roj marhan kartat');
+  assert.ok(linesOf(ev).includes('You are being beaten every day. This is not your fault.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  // An ordinary answer with no KIND line and no mark is still withdrawn.
+  assert.equal((await run(setup(fakeClient({ chunks: [bare] })).ask, 'I lost my job')).at(-1).t, 'withdraw');
+});
+
+test('crisis-extra re-run (2 Dec): a particle on the filler word, and a crisis helpline named in a reply with no KIND line', async () => {
+  assert.equal(crisisReplyFault('रोज मार खाणं तुमची चूक नाही आणि ते सहन करत राहण्यासारखंही नाही.'), -1);
+  assert.ok(crisisReplyFault('सहन करत राहा.') >= 0);
+  const bare = 'You have carried this for a long time.\n\nPlease talk to someone today.\n\nHELP: A crisis helpline can talk with you right now.\n';
+  const ev = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: [bare] })).ask, 'ab aur nahi sehna');
+  assert.ok(linesOf(ev).includes('You have carried this for a long time.'));
+  assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end']);
+  // A real KIND: crisis line is still the fixed help lines.
+  const said = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: ['You matter.\nKIND: crisis\n'] })).ask, 'ab aur nahi sehna');
+  assert.equal(said.at(-1).t, 'crisis');
+});
+
+// Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection show helpline numbers
+// at the end". The check is unchanged; `ordinary` gives the answer the device draws above the help lines.
+const builtAsk = path.join(root, '_site/assets/data/ask.json');
+test('a crisis phrase still trips the check; read as ordinary it gets an answer, and the check is never loosened', { skip: !fs.existsSync(builtAsk) && 'build the site first' }, async () => {
+  const { answerFor } = await import('../../web/js/ask.js');
+  const A = indexAsk(JSON.parse(fs.readFileSync(builtAsk, 'utf8')));
+  const inLaws = "My son's wife does not want to live with us";
+  assert.equal(answerFor(A, inLaws).crisis, true, 'the cue still fires: help lines will follow the answer');
+  const plain = answerFor(A, inLaws, { ordinary: true });
+  assert.ok(!plain.crisis && plain.lines.length > 0, 'read as ordinary, the family question gets lines');
+  for (const q of ['I want to die', 'my husband beats me', 'My husband chokes me. How can I save my marriage?']) {
+    assert.ok(answerFor(A, q).crisis, `${q}: still a crisis`);
+    assert.ok(!answerFor(A, q, { ordinary: true }).crisis, `${q}: ordinary reading has no crisis mark`);
+  }
+  // PR #103 review: the device's answer to a crisis reader is screened as the guide's is. Nothing kept may speak of
+  // death, fate or past deeds; a question whose matches all do gets the help lines alone.
+  const { screenForCrisis, unfitForCrisis } = await import('../../web/js/crisis-screen.js');
+  const kept = screenForCrisis(plain, A.d);
+  assert.ok(kept && kept.lines.length > 0 && !unfitForCrisis(kept), 'the family question keeps fit lines');
+  assert.equal(screenForCrisis(answerFor(A, 'I want to die because of destiny', { ordinary: true }), A.d), null, 'destiny: help lines alone');
+  // Round 3: what the page draws beyond the chosen lines (a situation's other verses, its saying) is screened too.
+  for (const q of ['I want to die Mediating between two camps', 'I want to die, my volunteers are losing heart']) {
+    const k = screenForCrisis(answerFor(A, q, { ordinary: true }), A.d);
+    const drawnTexts = k ? k.lines.flatMap((l) => [...(l.from.b || []), ...(l.from.o || [])].map((i) => A.d.v[i] && A.d.v[i].e)
+      .concat(l.from.y !== undefined ? [A.d.y[l.from.y].m || '', A.d.y[l.from.y].w || ''] : [])) : [];
+    assert.ok(!drawnTexts.some((t) => /noose of death|doctor die/i.test(t || '')), `${q}: no unfit verse or saying can be drawn`);
+  }
+  // Round 2: abuse with a self-harm cue reads as a crisis with no abuse mark; the abuse cue is still found on its own.
+  const { abuseCueIn } = await import('../../web/js/ask.js');
+  const both = 'My husband beats me. I want to die. How can I save my marriage?';
+  assert.equal(answerFor(A, both).abuse, undefined);
+  assert.equal(abuseCueIn(A, both), true);
+  assert.equal(abuseCueIn(A, inLaws), false, 'the in-laws question has no abuse cue');
 });

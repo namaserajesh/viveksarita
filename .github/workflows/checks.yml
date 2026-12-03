@@ -12,16 +12,19 @@
 # Not optimized on purpose: no matrix (one Python is enough for stdlib scripts), no schedule (the checks
 # only change when files change), no browser run (the site check reads the built files), and no artifact
 # upload (nothing deploys from CI yet; the manifest is printed in the build step and stays in the run's
-# workspace). The repo is private since 2026-11-16, so each run costs one minute of the account's 2,000 a
-# month.
+# workspace). Minutes: while the repo is private (since 2026-11-16) each run costs one minute of the account's
+# 2,000 a month; once it is public (decided by Rajesh Namase, 2026-12-02), standard runners cost no minutes, and
+# the one-job shape stays so a private fork or a return to private costs the same one minute.
+# social/** is a path because check_site.py runs the social kit's self-test on its tables; the weekly log commit
+# adds about one run a week.
 name: Checks
 
 on:
   push:
     branches: [main]
-    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", "docs/**", "web/**", "service/**", "functions/**", "wrangler.toml", ".python-version", ".github/workflows/checks.yml"]
+    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", "docs/**", "social/**", "web/**", "service/**", "functions/**", "wrangler.toml", ".python-version", ".github/workflows/checks.yml"]
   pull_request:
-    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", "docs/**", "web/**", "service/**", "functions/**", "wrangler.toml", ".python-version", ".github/workflows/checks.yml"]
+    paths: ["scriptures/**", "sayings/**", "MAP.md", "tools/**", "docs/**", "social/**", "web/**", "service/**", "functions/**", "wrangler.toml", ".python-version", ".github/workflows/checks.yml"]
 
 concurrency:
   group: checks-${{ github.ref }}

@@ -38,10 +38,9 @@ def topics_chart(site, depth):
     lib = site.lib
     topics = niti_topics(lib)
     lead = charts.leaders(lib, texts.NITI, topics)
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])} says most about {E(charts.leader_names(lib, tied))} ({C.count(n, "line")}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
     heat = charts.heatmap(site, depth, texts.NITI, [('', topics)], topic_path=lambda k: topic_path(lib, k),
                           caption='Lines on each topic, by teacher. A deeper cell is a larger share of that teacher’s lines.')
-    return topics, f'<p class="chart-take">{says}.</p>{heat}'
+    return topics, f'{charts.leaders_list(lib, lead)}{heat}'
 
 
 def home(site):

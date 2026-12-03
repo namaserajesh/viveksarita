@@ -66,7 +66,8 @@ if (!rows.length) { console.log(`no answers for set ${[...want].join(',')} in ${
 
 const cost = (u) => ((u.input_tokens || 0) * price.in + (u.output_tokens || 0) * price.out) / 1e6;
 // About 1,500 tokens in (the brief, the question, the answer) and 350 out per answer; the bar rubric adds about 200
-// in and 150 out; a judge other than the default thinks first, assumed 1,200 tokens more out.
+// in and 150 out on average (measured 2026-12-03: 16 readings for $0.127, some past 700 out, so the cap at twice
+// the estimate is what covers a long run); a judge other than the default thinks first, assumed 1,200 tokens more out.
 const inTokens = 1500 + (rubric ? 200 : 0), outTokens = 350 + (rubric ? 150 : 0) + (MODEL === R.DEFAULT_JUDGE ? 0 : 1200);
 const each = (inTokens * price.in + outTokens * price.out) / 1e6;
 const capUsd = Number(option('cap-usd', String(Math.max(0.05, each * rows.length * 2))));

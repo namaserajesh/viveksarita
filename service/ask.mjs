@@ -8,7 +8,7 @@
 // messages.stream (the writer), whose events are read as they arrive.
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
-import { cleanText } from '../web/js/ask-core.js';
+import { cleanText, romanIndic } from '../web/js/ask-core.js';
 import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
@@ -92,8 +92,9 @@ const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a 
 // Scripture typed by the model, as far as code can see it. Each pattern is tested on a line's prose with
 // its marks taken out.
 const INDIC = /[\u0900-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF]/;   // Devanagari and the other Indic scripts
-// A question in Devanagari (Hindi or Marathi) is answered in it (Rajesh Namase, 2026-12-02), so Devanagari prose is
-// allowed for that request only. Still dropped: every other Indic script, Vedic accents, a double danda or a danda
+// A question in Devanagari (Hindi or Marathi) is answered in it (Rajesh Namase, 2026-12-02), and so is one in Hindi or
+// Marathi typed in English letters (romanIndic; Rajesh Namase, 2026-12-03), so Devanagari prose is allowed for those
+// requests only. Still dropped: every other Indic script, Vedic accents, a double danda or a danda
 // before a number (how verses end), a verse number, and any run of words the library's own verses hold (verseLike).
 const DEVA = /[\u0900-\u097F]/;
 const DEVA_WORD = /[\u0900-\u0963\u0970-\u097F]+/g;   // tools/sitegen/indexes.py DEVA_WORD
@@ -336,7 +337,7 @@ export function lineChecker({ screen, known, names, question, karma = false, max
   const lineMarks = new Set(), sayingMarks = new Set();
   const asked = ' ' + words(question) + ' ';
   const askedWords = new Set(String(question).split(/[^A-Za-z]+/).map(foldRoman));
-  const indic = DEVA.test(question);   // this request may be answered in Devanagari
+  const indic = DEVA.test(question) || romanIndic(question);   // this request may be answered in Devanagari
   const askedDeva = ' ' + (String(question).normalize('NFC').match(DEVA_WORD) || []).join(' ') + ' ';
 
   // A long quotation, in Roman letters or Devanagari, unless it only gives the person's own words back.
@@ -554,14 +555,15 @@ export function lineChecker({ screen, known, names, question, karma = false, max
 // nothing, exactly as before. One { t: 'wait' } event goes out at once, so the page's first-event timer does not run out
 // while the reply is held; the page and the eval ignore it. A KIND line that names no kind, or carries a note of
 // danger, is never inferred over, nor a first line that is another label, however dressed, or a bare mark.
-function shaper(record, { infer = false } = {}) {
+// `bare` (a crisis or abuse answer): an inferred answer may quote nothing, as one with a KIND line may.
+function shaper(record, { infer = false, bare = false } = {}) {
   const s = { kind: '', shown: [], paragraphs: 0, marks: 0, asks: 0, help: 0, crisis: false, halt: false, dead: false, said: false, inferred: false };
   const held = [];
   const say = (reason) => { const text = offTopicLine(reason); s.said = true; s.asks++; s.shown.push(text); return { t: 'line', text, added: true }; };
   s.finish = () => {
     if (s.halt || s.dead) return [];
     if (s.inferred) {
-      if (s.paragraphs && s.marks) return held.splice(0);
+      if (s.paragraphs && (s.marks || bare)) return held.splice(0);
       s.dead = true; record.kind = 'malformed'; held.length = 0;   // not a whole answer: withdrawn, nothing shown
       return [];
     }
@@ -600,7 +602,8 @@ function shaper(record, { infer = false } = {}) {
           // means the reply is not what it seemed, so nothing of it is shown.
           if (s.inferred) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
           record.dropped++; continue;
-        } else if (s.inferred && /\bcrisis\b/i.test(text)) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
+        // On the crisis path a reply may name a crisis helpline; a real KIND: crisis line is still caught above.
+        } else if (s.inferred && !bare && /\bcrisis\b/i.test(text)) { s.dead = true; record.kind = 'malformed'; held.length = 0; continue; }
         const off = readOff(text);
         if (s.kind === 'off-topic' && said === null) {
           if (off !== null && !s.said) emit(say(off));
@@ -903,7 +906,7 @@ export function makeAsk(config) {
   // that drops a sentence making suffering the fruit of past deeds; crisis, the help lines event to send.
   async function* write(model, system, messages, known, q, spend, record, opts = {}) {
     const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma), maxQuotes: opts.deep ? DEEP_QUOTES : MAX_QUOTES });
-    const shape = shaper(record, { infer: true });
+    const shape = shaper(record, { infer: true, bare: Boolean(opts.after) });
     const usage = {};
     let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
     // A crisis or abuse answer is held back whole, as written, and read before any of it is sent: nothing reaches the

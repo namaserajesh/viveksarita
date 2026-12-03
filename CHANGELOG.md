@@ -28,6 +28,75 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   (214 before; one question about a daughter's marriage now has its own place), care 17 of 21 and heldout 16 of 60,
   both unchanged. The in-law cue words moved from "Let down by family" to the new situation. The wording is a draft
   until Rajesh Namase confirms it.
+- Search finds an idea by its term in plain letters (issue #95, item 3): dharma reaches Right conduct, karma Action
+  without clinging to results, moksha Liberation, krodha Anger. Each topic in `search.json` carries its term (`r`).
+  The idea pages themselves are the topic pages with their approved intros (Rajesh Namase, 2026-12-02).
+
+### Fixed
+- Two everyday questions led from the wrong situation on the device: "I want to take revenge" from Volunteers who
+  give time and take abuse (the words take and abuse), and "I am very ill" from Standing by someone who is ill. They
+  now lead from Before picking a fight and Facing illness (first-person phrasings only, so a relative who is ill still
+  leads from Standing by someone who is ill), and both join `docs/ask/everyday-questions.tsv` with seven neighbors.
+- Long text set out properly (Rajesh Namase, 2026-12-03: "For such longer texts throughout the site, do proper
+  formatting"). Which text teaches what (Scriptures, the wisdom map) and What each teacher says most about (Niti):
+  each text's strongest topic is a list, one text a row with its topic and count, where one sentence chained them
+  all. A text with no line fit for guidance yet is left out of the list and the heatmap: at a count of nought
+  every topic tied, and Isha and Kena listed all sixty-odd topics joined by "and". A verse's check note that names
+  three sources or more lists them one a line (80 notes), and two sources are two paragraphs; the Sources page
+  lists three witnesses or more one a line. The notes over 380 characters run together fell from 87 to 15, each
+  left one account of a single reading.
+
+### Added
+- Hindi and Marathi typed in English letters on the device (issue #95, item 2): `docs/ask/lexicon.tsv` carries the
+  common romanized words beside their English cues (gussa and raag beside angry, karz and karj beside debt, naukri
+  and nokri beside job) and romanized phrases for the situations they lead to; the romanized little words of a
+  question (mujhe, kaise, nahi, majha, aahe) are stop words in `web/js/ask-core.js`, so the near-spelling reading no
+  longer turns them into English cues ("karta" read as karma, "paise" as praise). Measured with each question's
+  English twin: on the 30 tuning questions, Hinglish led from the twin's situation 3 times before and 26 after,
+  romanized Marathi 2 and 26; on 24 held-out questions written blind, 1 and 5, 0 and 2, and the questions that
+  found nothing at all fell from 11 to 4 (Hinglish) and 17 to 7 (Marathi). 52 of the tuning questions join
+  `docs/ask/everyday-questions.tsv`.
+- Hindi and Marathi typed in English letters are answered in Devanagari, in the question's own language (Rajesh
+  Namase, 2026-12-03: "If Hindi or Marathi is detected then Devnagari proper same language reply"). `romanIndic` in
+  `web/js/ask-core.js` finds such a question by two or more of the languages' little words, one of them not also an
+  English word, or in a question of six words or fewer by one such word; the guide rule asks for Devanagari, and the service's line check allows Devanagari prose for it as it
+  already did for a question typed in Devanagari, still dropping verses, verse numbers and other scripts. On the 54
+  tuning and held-out question triples: no English question taken for Hindi or Marathi, 54 of 54 Hinglish and 54 of
+  54 romanized Marathi found. The request to the model also says it outright for such a question (a NOTE line in
+  `service/route.mjs`). Measured on the 48 romanized rows of the new `roman` eval set (its 24 English twins are set
+  `roman-en`): with the rule alone, Marathi was answered in Devanagari Marathi 24 of 24 and Hindi 18 of 24 (the rest
+  in English letters); with the note, the six Hindi misses all came back in Devanagari Hindi. 47 of 48 answered on
+  the first run, 6 of 6 on the second, none withdrawn; $0.71 in all.
+- The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
+  posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
+  Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place
+  of one verse card every other week. Selection fails closed, through the site's own loaders: verses from the daily
+  round that are fine to forward, checked and uncautioned (95 of the round's 200 today); situations and sayings only
+  from rows of `social/allow.tsv` marked approved whose checksum matches their words (seeded with 12 situations and 20
+  sayings proposed for review, none approved, so none is drawn yet); approved myth checks with their check and scope.
+  Captions are assembled by code from reviewed text, X posts refused past 280 weighted characters and never cut, alt
+  text on every card, the page link on every post. Cards are drawn in Chrome with the site's fonts and colors, shrink
+  to fit down to 60% and fail past it, carry no PNG metadata and are named by content hash, with the address each will
+  have on the media host. `--mark-used` logs a reviewed week to `social/log.tsv`, which keeps an item from repeating
+  within its kind's window; a preview never writes the log. `tools/check_site.py` runs the kit's gates on fixed cases and
+  checks every local week's manifest for the owner's name; the name pattern (`NO_AUTHOR`) now lives in
+  `sitegen/model.py` beside `OFF_SITE`, and the myth check's scope sentence comes from one helper
+  (`pages_home.claim_scope`) used by the home page and the kit. `social/out/` and `.env` files are git-ignored.
+  Posts name the divine (Rajesh Namase, 2026-12-03: "Use Shree Krishna or name instead of God"): "The Lord said:" in
+  the Gita and the Uddhava Gita is shown as "Shree Krishna said:", "the gods" over a Sanskrit deva as "the devas", and
+  any other unnamed God, gods or Lord keeps the post out. CI now also runs when only `social/` changes.
+  Cards are drawn in the painted-cover design (Rajesh Namase, 2026-12-03, chosen over a manuscript-leaf and a thread
+  design): the text's own painting fades into the painting's floor color, and the words never stand on it (a tall card's
+  painting has faded out where the words' box begins, a wide card's painting starts right of the text column, and the
+  header sits on a darkening scrim). The Sanskrit is in orpiment with its dandas in the text red, a red thread with the
+  mark's node ties it to our meaning; a saying, which has no text, stands on the deep ground alone and uses the whole
+  width. The alt text describes the painting too, unless the description names the divine without a name. Measured
+  against the pixels under every word, for every painting, both sizes and three card kinds: 4.5:1 or more everywhere
+  (lowest 5.5:1, the header on the Raghuvamsha painting); a card that does not fit at 60% type is refused as before.
+  The 32 proposed allowlist rows (12 situations, 20 sayings) are approved (Rajesh Namase, 2026-12-03).
+- CONTRIBUTING.md: steps for adding a text with your own AI agent, four stages the agent runs (bring in the text,
+  check every line, write the meanings, indexes and cautions), each with its commands and what it may never do, then
+  what the contributor does: review, correct, submit (Rajesh Namase, 2026-12-03).
 - Patanjali's Yoga Sutras, the whole text, unreleased (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must
   add"): 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page images of the sutra list
   in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org `pys-agase-1904`), each page read twice
@@ -81,6 +150,27 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   has not released a folder and nowhere it has, and no page carries an executable inline script.
 
 ### Changed
+- Search: situations are listed right after any "Jump to" reference, ahead of topics and themes, and among the verses a line offered as guidance
+  comes before a line that only holds the words, within each match level (whole words first, as before). The search
+  data marks guide lines (`g`); the order lives in `web/js/search-rank.js` with its tests (issue #95, item 5).
+- The reader panel's default judge has room for 1,200 tokens instead of 700: the bar rubric's longer readings were
+  cut off (4 of 16 on bigq-dev, 2026-12-03); readings that fit before score the same (Rajesh Namase, 2026-12-03).
+  A bar-rubric total from before then with readings not scored covers fewer rows and is not comparable.
+- The repository opens to the public (Rajesh Namase, 2026-12-02: public, with its full history as the record of
+  when the work began): the README carries how to contribute, and the git hooks call the public-repo guard where it
+  is installed, so a commit or push naming a newsroom site is refused.
+- Crisis and abuse questions answered on this device now get the answer first and the help lines after it, as the
+  AI guide already does (Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection
+  show helpline numbers at the end"). The help lines still appear at once, before the library loads; when the library
+  has nothing for the words, or cannot load, they stay the whole reply. The crisis check itself is unchanged, so a
+  family question such as a daughter-in-law not wanting to live with the family gets its answer with the help lines
+  under it instead of the help lines alone.
+- The scriptures shelf: the short selections take a row of their own, slim covers side by side, instead of one
+  cell standing nine high beside the last full texts and stretching them into tall empty bands (Rajesh Namase,
+  2026-12-03: "Fix this now").
+- Krishna Niti carries a Devanagari title on its cover like Vidura Niti and Chanakya Niti; it is our own name for
+  the collection, recorded in its README (Rajesh Namase, 2026-12-03: "put krishnaniti - in devnagari
+  also like others", a reader's ask he passed on).
 - Home page shelf, wide screens: the short selections now run across the page, three slim covers to a row, instead of
   one column with the rest of the row empty (Rajesh Namase, 2026-12-02: "They should not be one below another when right
   side have enough space"). With eleven full texts the wide covers fill whole rows, so the stack no longer has a place beside them.

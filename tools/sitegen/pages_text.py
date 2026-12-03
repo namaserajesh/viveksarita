@@ -158,14 +158,14 @@ def scriptures(site):
                    note=f'The {texts.word(len(texts.SCRIPTURES))} here, the {texts.word(len(texts.NITI))} Niti texts, which also have a section of their own, '
                         f'and {texts.word(len(texts.SHORT))} short selections.')
     groups = [(area['name'], sorted(area['topics'], key=lambda k: (-lib.topic_lines[k], k))) for area in lib.areas]
-    big = texts.compared()
+    big = charts.counted(lib, texts.compared())
     lead = charts.leaders(lib, big, [t['id'] for t in lib.topics])
-    says = '; '.join(f'{E(texts.BY_ID[t]["short"])}: {E(charts.leader_names(lib, tied))} ({n}{" each" if len(tied) > 1 else ""})' for t, tied, n in lead)
     heat = charts.heatmap(site, depth, big, groups, topic_path=lambda k: urls.topic(lib, k),
                           caption='Lines on each topic, by text. A deeper cell is a larger share of that text’s lines.')
-    by_text = C.band('Which text teaches what', f'<p class="chart-take">The topic each text says most about. {says}.</p>{heat}', ident='by-text',
+    by_text = C.band('Which text teaches what', f'<p class="chart-take">The topic each text says most about:</p>{charts.leaders_list(lib, lead)}{heat}', ident='by-text',
                      note='Only lines fit for guidance are counted. Shading compares within a text, so a short text is not always pale. '
-                          'The short selections are left out: a few passages are too few to compare.')
+                          'The short selections are left out: a few passages are too few to compare'
+                          + ('; so is a text with no line fit for guidance yet.' if len(big) < len(texts.compared()) else '.'))
     checked = C.band('How the texts were checked', charts.status_bars(site, depth, order), ident='checked', cls='band-raised')
     from .pages_niti import who
     gita = [(urls.TEXT_HOME['Gita'] + '/', 'Bhagavad Gita', 'Eighteen chapters, the best-known text here')] if 'Gita' in texts.SCRIPTURES else []
