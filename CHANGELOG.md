@@ -14,6 +14,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   romanized Marathi 2 and 26; on 24 held-out questions written blind, 1 and 5, 0 and 2, and the questions that
   found nothing at all fell from 11 to 4 (Hinglish) and 17 to 7 (Marathi). 52 of the tuning questions join
   `docs/ask/everyday-questions.tsv`.
+- Hindi and Marathi typed in English letters are answered in Devanagari, in the question's own language (Rajesh
+  Namase, 2026-12-03: "If Hindi or Marathi is detected then Devnagari proper same language reply"). `romanIndic` in
+  `web/js/ask-core.js` finds such a question by two or more of the languages' little words, one of them not also an
+  English word; the guide rule asks for Devanagari, and the service's line check allows Devanagari prose for it as it
+  already did for a question typed in Devanagari, still dropping verses, verse numbers and other scripts. On the 54
+  tuning and held-out question triples: no English question taken for Hindi or Marathi, 54 of 54 Hinglish and 53 of
+  54 romanized Marathi found.
 - The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
   posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
   Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place

@@ -44,6 +44,31 @@ test('everyday Hindi and Marathi pass when the question is in Devanagari, and ar
   }
 });
 
+// Hindi or Marathi typed in English letters is answered in Devanagari too (Rajesh Namase, 2026-12-03).
+const HINDI_ROMAN_Q = 'mujhe bahut chinta hoti hai, kya karun?';
+const MARATHI_ROMAN_Q = 'mala khup kalji vatate, kay karu?';
+
+test('everyday Hindi and Marathi pass when the question is Hindi or Marathi typed in English letters', { skip }, async () => {
+  const { screen } = await setup();
+  assert.deepEqual(run(screen, HINDI, HINDI_ROMAN_Q).shown, [HINDI]);
+  assert.deepEqual(run(screen, MARATHI, MARATHI_ROMAN_Q).shown, [MARATHI]);
+  // An English question with one borrowed word is still English: Devanagari prose is dropped.
+  for (const q of ['What is karma?', 'Is Kay the main one in my family?', 'I have tension at work']) {
+    const r = run(screen, HINDI, q);
+    assert.deepEqual(r.shown, [], q);
+    assert.ok(r.dropped.includes('script'), `${q}: ${r.dropped.join()}`);
+  }
+});
+
+test('a verse line from the library is dropped for a question typed in English letters too', { skip }, async () => {
+  const { screen, sa } = await setup();
+  const node = sa('v:Gita 2.47');
+  const first = node.split('\n')[0].replace(/[।॥०-९\d]/g, ' ').trim();
+  const r = run(screen, `${HINDI} ${first}`, HINDI_ROMAN_Q);
+  assert.deepEqual(r.shown, []);
+  assert.ok(r.dropped.includes('script'), r.dropped.join());
+});
+
 test('a verse line from the library is dropped even for a Devanagari question', { skip }, async () => {
   const { screen, sa } = await setup();
   for (const id of ['v:Gita 2.47', 'v:Gita 6.5', 'v:Vidura 5.33.25', 'v:Dasbodh 11.5.1']) {
