@@ -134,6 +134,9 @@
 .strip .strip-base { fill: var(--s-border-control); }
 .prose { max-width: 42rem; margin-top: var(--space-4); font: 400 var(--text-lg)/1.6 var(--font-read); text-wrap: pretty; }
 .prose + .prose { margin-top: var(--space-3); }
+/* A note that names its sources one a line (the Sources page's witnesses). */
+.prose .note-list { margin: var(--space-1) 0 0; padding-left: 1.1em; list-style: disc; }
+.prose .note-list li + li { margin-top: var(--space-1); }
 @media (min-width: 56rem) {
   .chapter { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
   .chapter-strip { padding-top: 0.6rem; }

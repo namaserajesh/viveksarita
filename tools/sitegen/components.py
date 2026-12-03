@@ -337,6 +337,45 @@ def source_note(site, depth, text):
     return s.replace('GRETIL', 'GRETIL (the Göttingen archive of Sanskrit e-texts)', 1)
 
 
+# A verse's check note names its sources one after another: the base print, a second print, the witnesses, where
+# the meaning was compared. Run together they made a block of up to 2,000 characters; each source now starts its own
+# item (Rajesh Namase, 2026-12-03: "For such longer texts throughout the site, do proper formatting").
+NOTE_LABEL = re.compile(r"(?:[A-Z]|\d{4}\b)[^:;()]{0,48}?: ")   # "Second print: ", "1905 print: "; never a page number
+NOTE_SOURCE = re.compile(r"(?:[A-Z]|\d{4}\b)")
+NOTE_ABBREV = re.compile(r"(?:\b(?:p|pp|vol|vols|ed|eds|no|nos|cf|ca|c|vs|rev|ser|fol|ff)|\b[A-Z])$")   # "p. 269", "B. D. Basu"
+NOTE_LONG = 380   # characters past which a '; ' before a capital or a year also starts a new source
+
+
+def note_parts(text):
+    """A check note cut into its sources, never inside brackets: at '; ' or '. ' where the next part opens with a short
+    label and a colon, and, in a long note, also at '; ' where it opens with a capital or a year (the readings a
+    source lists are joined by '; ' too, but open with a small letter or Devanagari)."""
+    parts, depth, start, i = [], 0, 0, 0
+    while i < len(text):
+        ch = text[i]
+        if ch in '([':
+            depth += 1
+        elif ch in ')]':
+            depth = max(0, depth - 1)
+        elif depth == 0 and text.startswith(('; ', '. '), i):
+            label = NOTE_LABEL.match(text, i + 2) and not (ch == '.' and NOTE_ABBREV.search(text[start:i]))
+            if label or (ch == ';' and len(text) > NOTE_LONG and NOTE_SOURCE.match(text, i + 2)):
+                parts.append(text[start:i + (1 if ch == '.' else 0)].strip())
+                start = i = i + 2
+                continue
+        i += 1
+    parts.append(text[start:].strip())
+    return [x for x in parts if x]
+
+
+def note_html(text):
+    """A check note for the page: one paragraph, two paragraphs, or a list when it names three sources or more."""
+    parts = [inline(x[0].upper() + x[1:]) for x in note_parts(text)]
+    if len(parts) >= 3:
+        return '<ul class="note-list">' + ''.join(f'<li>{x}</li>' for x in parts) + '</ul>'
+    return ''.join(f'<p>{x}</p>' for x in parts)
+
+
 def inline(text):
     """A source paragraph for the page: escaped, with the files' own `code` and **bold** marks turned
     into plain emphasis. Nothing else in the text is touched."""
