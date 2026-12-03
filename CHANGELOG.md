@@ -13,6 +13,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   which are not used as the base because they carry the marks of a converted e-text of unrecorded origin; Mitra's
   Bibliotheca Indica print settles where the two differ. Registered in `docs/texts.json` (`released: false`, `reading`
   layer, no cover) with the edition `agashe-yogasutras-1904`. No meanings, indexes or guide lines yet.
+- Yoga Sutras, stage 3 (meanings), unreleased: our own one-line English for all 195 sutras, written fresh and checked
+  against the public-domain translations of Woods (1914), Vivekananda (1896) and Mitra (1883); 14 places where the
+  sutra is ambiguous or those translators differ are logged in the text's README. Sanskrit, statuses and Check lines
+  unchanged; no indexes, cautions or guide lines yet.
 - Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
   `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
   limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add
