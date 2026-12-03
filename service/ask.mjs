@@ -747,6 +747,11 @@ export function makeAsk(config) {
   // The writer's effort for a big question (router mode, spiritual intent): more thought where the answer bar asks
   // for reasoning across texts (the God-debate plan, step 2). Everything else keeps `effort`.
   const deepEffort = config.deepEffort || 'medium';
+  // How much of the big-question treatment applies: 'full' (effort, note and a third mark), 'effort' (the effort
+  // alone) or 'off'. Off by default: measured 2026-12-03 on bigq-dev, 'full' made answers less clear (clear answer
+  // 8/13 against 14/15 at baseline, plain words 8/13), so it stays only as a switch for later measured runs
+  // (tools/eval_ask.mjs --deep=). 'effort' alone is not yet measured.
+  const deepMode = config.deep || 'off';
   const maxTokens = { picker: 4000, router: 4000, writer: 8000, ...config.maxTokens };
   const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()), situations: pack.situations };
   const keyP = hmacKey(config.turnKey);
@@ -907,7 +912,7 @@ export function makeAsk(config) {
     let whole = '';
     const out = (events) => (opts.after ? (held.push(...events), []) : events);
     try {
-      const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort: opts.deep ? deepEffort : effort }, system, messages });
+      const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort: opts.big ? deepEffort : effort }, system, messages });
       for await (const ev of stream) {
         if (ev.type === 'message_start' && ev.message?.usage) Object.assign(usage, ev.message.usage);
         else if (ev.type === 'message_delta') {
@@ -1044,15 +1049,16 @@ export function makeAsk(config) {
     // matcher, and the writer, under the full rules, decides the kind (its own crisis line included).
     record.router = route.kind || 'malformed';
     const { places, fallback } = pickPlaces(guide, route.places, engine, q);
-    const deep = route.intent === 'spiritual' && !fixed && !['crisis', 'abuse'].includes(cls || policy.cls);
+    const big = deepMode !== 'off' && route.intent === 'spiritual' && !fixed && !['crisis', 'abuse'].includes(cls || policy.cls);
+    const deep = big && deepMode === 'full';
     const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep });
     record.places = ev.places;
     record.evidence = ev.size;
-    if (deep) record.deep = true;
+    if (big) record.deep = deepMode;
     if (debug) yield { ...debug, policy: cls || policy.cls, signals, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
     yield* write(models.writer, [rulesBlock, { type: 'text', text: ev.text }], messages, ev.known, q, spend, record,
       fixed ? { karma: true, crisis: fixed, after: { ...fixed, t: 'help' } }
-        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep });
+        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep, big });
   }
 }
 

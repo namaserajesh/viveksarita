@@ -572,15 +572,31 @@ test('evidence: a big question carries the deep note; an everyday one and a cris
   assert.ok(!/big question/.test(buildEvidence(guide, p, 'x', { build: BUILD, deep: true, cls: 'crisis' }).text));
 });
 
-test('router: a spiritual question is written at the deep effort and may keep three line marks; a practical one two', async () => {
+test('router: by default a spiritual question is written like any other: effort low, no note, two marks', async () => {
+  const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[4]].', '', 'DO: Sit quietly today');
+  const c = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: spiritual\nSAFETY: none', chunks: [three] });
+  const ev = await run(setup(c).ask, 'what is my life for now that the job is gone');
+  assert.equal(c.calls.find((x) => x.kind === 'stream').params.output_config.effort, 'low');
+  assert.ok(!/big question/.test(evidenceOf(c)));
+  assert.equal(linesOf(ev).join(' ').match(/\[\[\d+\]\]/g).length, 2);
+});
+
+test('router: deep "effort" raises only the writer\'s effort for a spiritual question', async () => {
+  const c = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nINTENT: spiritual\nSAFETY: none', chunks: [GOOD] });
+  await run(setup(c, { deep: 'effort' }).ask, 'what is my life for');
+  assert.equal(c.calls.find((x) => x.kind === 'stream').params.output_config.effort, 'medium');
+  assert.ok(!/big question/.test(evidenceOf(c)));
+});
+
+test('router: deep "full" writes a spiritual question at the deep effort with the note and three marks; a practical one two', async () => {
   const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[4]].', '', 'DO: Sit quietly today');
   const deepClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: spiritual\nSAFETY: none', chunks: [three] });
-  const deep = await run(setup(deepClient).ask, 'what is my life for now that the job is gone');
+  const deep = await run(setup(deepClient, { deep: 'full' }).ask, 'what is my life for now that the job is gone');
   assert.equal(deepClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'medium');
   assert.match(evidenceOf(deepClient), /^NOTE: This is a big question/m);
   assert.equal(linesOf(deep).join(' ').match(/\[\[\d+\]\]/g).length, 3);
   const dayClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: practical\nSAFETY: none', chunks: [three] });
-  const day = await run(setup(dayClient).ask, 'I lost my job today');
+  const day = await run(setup(dayClient, { deep: 'full' }).ask, 'I lost my job today');
   assert.equal(dayClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'low');
   assert.ok(!/big question/.test(evidenceOf(dayClient)));
   assert.equal(linesOf(day).join(' ').match(/\[\[\d+\]\]/g).length, 2);
