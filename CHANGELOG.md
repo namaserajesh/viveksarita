@@ -4,6 +4,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Fixed
+- Long text set out properly (Rajesh Namase, 2026-12-03: "For such longer texts throughout the site, do proper
+  formatting"). Which text teaches what (Scriptures, the wisdom map) and What each teacher says most about (Niti):
+  each text's strongest topic is a list, one text a row with its topic and count, where one sentence chained them
+  all. A text with no line fit for guidance yet is left out of the list and the heatmap: at a count of nought
+  every topic tied, and Isha and Kena listed all sixty-odd topics joined by "and". A verse's check note that names
+  three sources or more lists them one a line (80 notes), and two sources are two paragraphs; the Sources page
+  lists three witnesses or more one a line. The notes over 380 characters run together fell from 87 to 15, each
+  left one account of a single reading.
+
 ### Added
 - Hindi and Marathi typed in English letters on the device (issue #95, item 2): `docs/ask/lexicon.tsv` carries the
   common romanized words beside their English cues (gussa and raag beside angry, karz and karj beside debt, naukri
