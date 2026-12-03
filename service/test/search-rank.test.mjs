@@ -1,5 +1,5 @@
 // The order search shows verses in (web/js/search-rank.js): whole words first, and within that a line offered
-// as guidance before a line that only holds the words. Then the built search data: every guide line is marked.
+// as guidance before a line that only holds the words. Then the built search data: guide lines are marked, hard verses never.
 //   node --test "service/test/*.test.mjs"
 
 import { test } from 'node:test';

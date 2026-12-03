@@ -2,8 +2,8 @@
 //
 // Book order would put a verse that only carries a word inside a longer word, or in its reference, ahead of the
 // ones that say it. So a meaning with every word whole comes first, then a meaning with the word inside another,
-// then the rest. Within each of those, a line offered as guidance (`g` in search.json: fit for the Ask page, the
-// life pages and today's verse) comes before a line that only holds the words. The sort is stable, so each group
+// then the rest. Within each of those, a line that may be offered as guidance (`g` in search.json, the library's
+// guide_ok) comes before a line that only holds the words. The sort is stable, so each group
 // stays in reading order.
 
 const escape = (w) => w.replace(/[.+]/g, '\\$&');
