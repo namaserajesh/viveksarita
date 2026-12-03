@@ -2,8 +2,8 @@
 # service's abuse path and a router KIND line with a note of danger, and for an abuse phrasing the device's own check
 # finds (Rajesh Namase, 2026-11-21). At most three lines, approved by the owner (approved) and reviewed (reviewed).
 # `reviewed` is yes once a qualified counselor has read the line, or once it has passed the owner-accepted guideline
-# review below (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). A counselor's
-# read is still due before public launch. Never a verse, never model-written. The build sends a row on only when both
+# review below (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The site launches before a counselor's read (Rajesh Namase, 2026-12-02: "Review yourself and from ChatGPT and
+# proceed"); that read stays due, and its findings replace these lines. Never a verse, never model-written. The build sends a row on only when both
 # approved and reviewed say yes. The build fails on a row that is not four columns with yes or no in the first two,
 # on a PLACEHOLDER row marked yes in either, and on more than three approved rows.
 # Sources of the guideline review (2026-11-21): WHO with IASP, "Preventing suicide: a resource for media
@@ -11,6 +11,6 @@
 # Alliance for Suicide Prevention, Framework for Successful Messaging; WHO clinical handbook WHO/RHR/14.26 (2014),
 # first-line support (LIVES); the MHA ERSS page for 112.
 approved	reviewed	line	status
-yes	yes	What is happening to you is not your fault. No one deserves to be hurt or to live in fear.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21
-yes	yes	You are not alone, and help is available. You can decide what to do next, in your own time.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21
-yes	yes	Telling someone is a brave step. The people at these numbers can help you think about how to stay safe.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21
+yes	yes	What is happening to you is not your fault. No one, of any gender or age, deserves to be hurt or to live in fear.	review of 2026-12-02 by Claude and ChatGPT (Codex) against WHO/IASP 2023, Samaritans 2020, Action Alliance and WHO LIVES, with the numbers checked on official sources; accepted by Rajesh Namase, 2026-12-02 ("Review yourself and from ChatGPT and proceed"); not yet read by a counselor
+yes	yes	You are not alone, and you can choose your next steps. If you are in danger right now, get emergency help if you can do so safely.	review of 2026-12-02 by Claude and ChatGPT (Codex) against WHO/IASP 2023, Samaritans 2020, Action Alliance and WHO LIVES, with the numbers checked on official sources; accepted by Rajesh Namase, 2026-12-02 ("Review yourself and from ChatGPT and proceed"); not yet read by a counselor
+yes	yes	You deserve support. If it is safe to contact someone, the services below can help you think through how to stay safe.	review of 2026-12-02 by Claude and ChatGPT (Codex) against WHO/IASP 2023, Samaritans 2020, Action Alliance and WHO LIVES, with the numbers checked on official sources; accepted by Rajesh Namase, 2026-12-02 ("Review yourself and from ChatGPT and proceed"); not yet read by a counselor

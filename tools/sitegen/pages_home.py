@@ -21,9 +21,9 @@ DAYS = 366              # at most one line for each day of a year before the rou
 HELPLINES = 'https://findahelpline.com/'
 # India first, as most readers are there: Tele-MANAS 14416 (free, 24x7; PIB, 4 Apr 2025 and 6 Feb 2026) and 112
 # for an emergency (MHA ERSS), then a free helpline anywhere else.
-CRISIS = ('Thinking of harming yourself, or not safe at home? In India, call <a href="tel:14416">Tele-MANAS 14416</a> '
-          '(free, 24 hours), or <a href="tel:112">112</a> in an emergency. Elsewhere, find a free helpline at '
-          f'<a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
+CRISIS = ('Thinking of harming yourself, or not safe because of abuse? In India, call <a href="tel:112">112</a> in an emergency, '
+          'or <a href="tel:14416">Tele-MANAS 14416</a> for free mental health support, 24 hours. Elsewhere, call your local '
+          f'emergency number or find a free helpline at <a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
 PREVIEW = False         # build_site.py --preview sets it: draft rows of docs/myth-checks.tsv are shown only then
 VERDICT_KEY = {'Not in the text': 'absent', 'In the text, but different': 'different', 'In the text': 'present'}
@@ -364,7 +364,7 @@ def build(site):
              f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False, bento=True)}</div></section>')
 
     body = hero + read + claims_band(site) + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
-    return page(site, path='', title='Wisdom Library: a life guide from the Gita and Niti texts',
+    return page(site, path='', title='Vivek Sarita: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
                 body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home'), scripts=('home',), body_class='home', ask=False)

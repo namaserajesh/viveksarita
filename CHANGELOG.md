@@ -4,7 +4,94 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Patanjali's Yoga Sutras, the whole text, unreleased (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must
+  add"): 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page images of the sutra list
+  in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org `pys-agase-1904`), each page read twice
+  independently. 191 sutras are print-checked and 4 witness-checked: two misprints of the print corrected from both
+  witnesses (1.50, 3.24) and two letters cut by the scan's edge (1.44, 1.45). Every sutra is compared with the Sanskrit
+  Wikisource pages, which are not used as the base because they carry the marks of a converted e-text of unrecorded
+  origin; Mitra's Bibliotheca Indica print settles where the two differ. Our own one-line English on all 195 sutras,
+  checked against the public-domain translations of Woods (1914), Vivekananda (1896) and Mitra (1883), with 14 places
+  where the sutra is ambiguous or those translators differ logged in the text's README. Index A (11 rows, for groups),
+  Index B (15 rows, personal counsel) and a do-not-use list; 61 sutras carry a "Do not use in groups" line (Ishvara and
+  Om, the promised results, 2.40, the powers, karma and suffering in 2.12 to 2.15, and holding the breath in 1.34 and
+  2.49 to 2.51 with a medical note), each reason with its row in `docs/caution-labels.tsv`. A fresh-context review
+  (stage 5) followed, and its fixes are applied: 19 meanings revised (4.22 among them) and the 8
+  caution lines on 2.12 to 2.15, 1.34 and 2.49 to 2.51 added.
+  Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) with the edition
+  `agashe-yogasutras-1904`. Guidance decisions (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions -
+  Proceed"): `Guide: yes` on 17 sutras, each print-checked and uncautioned (1.2, 1.12, 1.14, 1.30, 1.33, 2.3, 2.5,
+  2.7, 2.8, 2.16, 2.30, 2.31, 2.33, 2.34, 2.46, 3.51, 4.15), offered as guidance once the text is released; 2.42
+  (happiness from contentment) moves from the promised-result caution to a private-counsel one, since aimed at someone
+  with a grievance it tells them to accept their lot, with its row in `docs/caution-labels.tsv`; and the caution labels
+  drafted in stages 4 and 5 are confirmed as written. No MAP rows yet.
+- AI answers: the writer now reads our longer explanation ("why it is so", from `docs/explain.tsv`) for each
+  chosen situation and topic, the first thing dropped if the evidence nears its cap; and a later-life question that
+  speaks of meeting the end ("waiting for God's call") now routes to "Wanting a peaceful mind at the end" first, so
+  Gita 8.5 reaches the answer (Rajesh's test question of 2026-12-02 opened on Gita 2.72). Measured on the 16 big
+  questions (bigq-dev, 2026-12-03, about $0.29): every question answered (none withdrawn), right place 15 of 16,
+  plain words 13/14 (12/15 before), accurate attribution 13/14 (11/15), an everyday example 12/14 (9/15); usefulness
+  flat at 6.7 against 7.0, within a run's noise. A fuller big-question mode (more effort, a note asking for each
+  view's due, a third quoted line) made answers less clear (clear answer 8/13) and is off by default
+  (`tools/eval_ask.mjs --deep=`). Answer bar plan, step 2.
+- Painted covers for the ten texts that had only a drawing: Isha and Kena Upanishads, Niti Shataka, Vairagya Shataka,
+  and the Sarvadarshanasangraha, Raghuvamsha, Kumarasambhava, Meghaduta, Shakuntala and Malavikagnimitra selections
+  (with a square close-up for each short selection), in the same house style as the first ten (Rajesh Namase,
+  2026-12-02: "Add featured images, arrange them properly"). Every text on the shelf now has a painting; the covers
+  are 1,309 KB of WebP in all, and the site check holds each cover's words at 4.5:1 or more on its painting.
+- Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
+  `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
+  limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add
+  directorywise nofollow ... slowly we will remove it"). `docs/release.json` lists the released folders (home, about,
+  life, topics); `tools/sitegen/release.py` writes `_site/_headers` with `X-Robots-Tag: noindex` on every other built
+  folder, on both pages.dev addresses, on `assets/` and on the build manifest, and the sitemap lists only released
+  folders. The noindex is a header, not robots.txt: a Disallow would hide the header from the crawler.
+- Security headers on every response (`_headers`): a Content-Security-Policy that allows scripts, fonts and requests
+  from the site alone (styles also inline, for `style=""` attributes), HSTS, nosniff, a referrer policy, a permissions
+  policy and frame denial. Fonts are cached for a year; other files keep Cloudflare's revalidating default.
+- `_routes.json`: only `/api/*` runs the Function, so a page view never does.
+- `tools/deploy-build.sh` (the Pages build command: full git history for the sitemap's dates, the service's package,
+  the build with the public address) and `tools/promote.sh` (moves `live` by fast-forward to a main commit whose
+  Checks run passed). `.python-version` pins Python 3.13 for the Pages build.
+- `check_site.py` gate `headers`: the `_headers` file holds the security headers, noindex where `docs/release.json`
+  has not released a folder and nowhere it has, and no page carries an executable inline script.
+
 ### Changed
+- Crisis and abuse questions answered on this device now get the answer first and the help lines after it, as the
+  AI guide already does (Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection
+  show helpline numbers at the end"). The help lines still appear at once, before the library loads; when the library
+  has nothing for the words, or cannot load, they stay the whole reply. The crisis check itself is unchanged, so a
+  family question such as a daughter-in-law not wanting to live with the family gets its answer with the help lines
+  under it instead of the help lines alone.
+- The scriptures shelf: the short selections take a row of their own, slim covers side by side, instead of one
+  cell standing nine high beside the last full texts and stretching them into tall empty bands (Rajesh Namase,
+  2026-12-03: "Fix this now").
+- Krishna Niti carries a Devanagari title on its cover like Vidura Niti and Chanakya Niti; it is our own name for
+  the collection, recorded in its README (Rajesh Namase, 2026-12-03: "put krishnaniti - in devnagari
+  also like others", a reader's ask he passed on).
+- Home page shelf, wide screens: the short selections now run across the page, three slim covers to a row, instead of
+  one column with the rest of the row empty (Rajesh Namase, 2026-12-02: "They should not be one below another when right
+  side have enough space"). With eleven full texts the wide covers fill whole rows, so the stack no longer has a place beside them.
+- `.python-version` pins `3.13.3`, the version the Cloudflare Pages v3 build image ships. `3.13` made the image
+  build 3.13.12 from source on every deploy, adding minutes to each one.
+- The site is named Vivek Sarita everywhere a reader sees it: header, titles, footer, About pages, manifest, the share
+  card and the picture a line is shared as (Rajesh Namase, 2026-12-02). The repository keeps its name for now.
+- The theme script that runs before the first paint is a file (`web/js/boot.js`), not inline, so the policy can
+  refuse inline scripts.
+- The Pages Function answers every method (`onRequest`): the page's GET probe must reach the handler's own 405 reply,
+  or the page would never use the guide. `wrangler.toml` names the project `viveksarita`.
+- The crisis and abuse lines, reviewed again for an answer-first page by Claude and by ChatGPT (Codex) against WHO/IASP
+  2023, Samaritans 2020, the Action Alliance framework and WHO LIVES, with every Indian number checked on official 2026
+  sources (Rajesh Namase, 2026-12-02: "Review yourself and from ChatGPT and proceed"; the site launches before a
+  counselor's read, which stays due). Crisis line 3 no longer says the page "cannot talk with you" (it now answers
+  first); line 1 no longer files 112 with listening services; the abuse lines drop "in your own time", name any gender
+  or age, add "if you can do so safely", name the National Commission for Women and the 181 gap in West Bengal; the
+  helpline paragraph, the line on every page and the fallback name the emergency number and the mental health line
+  apart. The crisis note asks for "a person they trust or a trained helpline worker". Not taken: ChatGPT's suggestion
+  of a short safety-first reply in place of a full answer, which would reverse the decision of 2026-12-02.
+- The site's monthly cap for AI answers is $10 (`capUsd` in `functions/api/ask.js`; answers switch to the device at
+  90%), up from the $5 default (Rajesh Namase, 2026-12-02: "Set cap to $10 a month").
 - Crisis and abuse questions are answered like any other question, the full answer first and the help lines after it
   (Rajesh Namase, 2026-12-02: "Full response first then helpline numbers. Answer same like other questions"). This
   reverses the 2026-11-21 rule that such a question never reaches the model. In router mode the writer answers under

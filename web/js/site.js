@@ -386,7 +386,7 @@ document.addEventListener('click', async (e) => {
     await Promise.race([show(b), late]);
     say('');
   } catch (err) {
-    console.error('Wisdom Library: the picture could not be made', err);
+    console.error('Vivek Sarita: the picture could not be made', err);
     const said = 'The picture could not be made here. Copy the line as a quote instead.';
     say(said, true);
     announce(said);

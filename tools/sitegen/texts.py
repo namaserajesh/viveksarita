@@ -3,7 +3,8 @@ on covers, tags and charts. The texts, their order and every fact about them com
 docs/texts.json (tools/registry.py explains each field); adding a text is one record there plus its files.
 
 `sa` is the text's own title in Devanagari, copied from where the repo attests it (never typed from
-memory); a text without an attested title shows its English name alone.
+memory); a text without an attested title shows its English name alone. A collection we named ourselves (Krishna
+Niti) is attested by its own README, which says the name is ours.
 
 `lang` is the language its verses and title are written in, as an HTML language tag: 'sa' (Sanskrit) unless the
 record says otherwise. The Dasbodh is Marathi ('mr'), added 2026-11-20; the site marks its text lang="mr".

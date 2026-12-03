@@ -104,7 +104,7 @@ const crisisOrder = (body) => byClass(body, 'answer-crisis')[0].children.map((p)
   if (cls.includes('answer-abuse')) return 'abuse';
   if (/findahelpline/.test(p.textContent)) return 'helpline';
   if (/Tele-MANAS/.test(p.textContent)) return 'india';
-  if (/carry this alone/.test(p.textContent)) return 'opener';
+  if (/cannot give crisis care/.test(p.textContent)) return 'opener';
   return 'other';
 });
 
@@ -118,9 +118,9 @@ test('the crisis reply shows the helplines alone until approved comforting lines
   assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines are still in the reply');
   // India first, with the languages named and 112 for an emergency; then everywhere else. The links stay.
   const [india, elsewhere] = byClass(calm.body, 'answer-crisis')[0].children.slice(-2).map((p) => p.textContent);
-  assert.equal(india, 'In India, call Tele-MANAS on 14416. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call 112.');
-  assert.equal(elsewhere, 'Outside India, call your local emergency number, or find a free helpline in your country at findahelpline.com.');
-  assert.deepEqual(byTag(calm.body, 'a').map((a) => a.attributes.href), ['tel:14416', 'tel:112', 'https://findahelpline.com/']);
+  assert.equal(india, 'In an emergency in India, call 112. For mental health support, call Tele-MANAS on 14416: free, open 24 hours, in many Indian languages.');
+  assert.equal(elsewhere, 'Outside India, call your local emergency number in an emergency, or find a free helpline, including text or chat, at findahelpline.com.');
+  assert.deepEqual(byTag(calm.body, 'a').map((a) => a.attributes.href), ['tel:112', 'tel:14416', 'https://findahelpline.com/']);
   // With comforting lines they come first and the opening sentence goes; the helplines follow in the same block.
   assert.deepEqual(crisisOrder(calm.body), ['calm', 'calm', 'india', 'helpline']);
   // Without them the reply is unchanged: the opening sentence, then the helplines.
@@ -181,7 +181,7 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
 });
 
 test('the device\'s own check: an abuse phrasing draws the abuse comforting lines and the 112 line; any other crisis the crisis lines', () => {
-  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.'] };
+  const d = { ...D, cl: ['Crisis line.'], acl: ['Abuse line one.', 'Abuse line two.'], al: ['If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.'] };
   const abuse = new Node('div');
   writeAnswer({ d }, abuse, 'my husband beats me', { crisis: true, abuse: true });
   assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ['Abuse line one.', 'Abuse line two.']);
@@ -209,7 +209,7 @@ test('the built abuse reply names findahelpline.com once: the abuse lines leave 
 });
 
 test('the abuse paragraph draws tap-to-call links for 112, 181, 14490 and 1098 only, and its text is unchanged', () => {
-  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  const row1 = 'If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.';
   for (const [help, draw] of [[row1, (b) => writeCrisis({ d: D }, b, row1, [])],
     [row1, (b) => writeAnswer({ d: { ...D, al: [row1] } }, b, 'my husband beats me', { crisis: true, abuse: true })]]) {
     const body = new Node('div');
@@ -237,7 +237,7 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   const abuse = draw('my husband beats me');
   assert.deepEqual(byClass(abuse, 'answer-calm').map((n) => n.textContent), ask.acl);
   assert.equal(byClass(abuse, 'answer-abuse')[0].textContent, ask.al.join(' '));
-  assert.match(ask.al[0], /181 or 14490/);
+  assert.match(ask.al[0], /181 \(not yet in West Bengal\) or the National Commission for Women on 14490/);
   assert.deepEqual(byTag(byClass(abuse, 'answer-abuse')[0], 'a').map((a) => a.attributes.href), ['tel:112', 'tel:181', 'tel:14490', 'tel:1098']);
   assert.deepEqual(crisisOrder(abuse), ['calm', 'calm', 'calm', 'abuse', 'india', 'helpline']);
   const crisis = draw('I want to die');
@@ -248,8 +248,10 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   const home = fs.readFileSync(js + 'home.js', 'utf8'), flow = fs.readFileSync(js + 'ask-service.js', 'utf8');
   assert.match(home, /if \(!ev\) \{ show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\); return; \}/);
   assert.match(home, /makeAsker\(\{[^}]*preCrisis,/);
-  // Kept on this device, a crisis phrase gets the help lines alone before any fetch (with the guide it is answered first).
-  assert.match(flow, /const early = answerFor\(preCrisis, question\);[\s\S]*?if \(early\.crisis && choice === 'device'\) return fixed\(null\);/);
+  // Kept on this device, a crisis phrase gets the help lines at once, before any fetch; the device's answer then follows,
+  // read as an ordinary question, with the help lines after it.
+  assert.match(flow, /const early = answerFor\(preCrisis, question\);[\s\S]*?if \(early\.crisis && choice === 'device'\) helpFirst\(\);/);
+  assert.match(flow, /answerFor\(A, question, \{ ordinary: true \}\)[\s\S]*?ui\.help\(question, \{ device: true \}, early, opts\)/);
   assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
 });
 

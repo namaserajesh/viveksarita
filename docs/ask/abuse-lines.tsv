@@ -1,8 +1,8 @@
 # The fixed lines the answer service's abuse reply shows (router mode, master plan v2, section 5.3, approved by Rajesh
 # Namase, 2026-11-21). Written by code, never by a model. A row reaches the service only when the owner approved it
 # (approved) and it was reviewed (reviewed): by a qualified counselor, or by the owner-accepted guideline review below
-# (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review; a counselor's read is still
-# due before public launch). Until a row is ready the abuse reply shows one hard-coded
+# (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review; the site launches before a counselor's read, Rajesh
+# Namase, 2026-12-02, and that read stays due). Until a row is ready the abuse reply shows one hard-coded
 # floor line, the emergency number 112, because it is plainly true. Row 1 carries 112 with the helplines for violence
 # at home and for a child in the same sentence (Rajesh Namase, 2026-11-21: "Okay add in the same sentence"); rows 2
 # and 3, the earlier separate wording of 181 and 1098, are folded into it and never shown; they stay as the record.
@@ -18,7 +18,7 @@
 # first-line support (LIVES); PIB releases 2118790 (4 Apr 2025) and 2224522 (6 Feb 2026) for Tele-MANAS 14416
 # (toll-free, 24x7, 20 languages as opted by States); the MHA ERSS page for 112.
 approved	reviewed	line	status
-yes	yes	If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21; the helplines in the same sentence (Rajesh Namase, 2026-11-21: "Okay add in the same sentence")
+yes	yes	If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.	review of 2026-12-02 by Claude and ChatGPT (Codex) against WHO/IASP 2023, Samaritans 2020, Action Alliance and WHO LIVES, with the numbers checked on official sources; accepted by Rajesh Namase, 2026-12-02 ("Review yourself and from ChatGPT and proceed"); not yet read by a counselor
 no	no	In India, a woman facing violence at home can call the Women Helpline 181, free and open day and night; in West Bengal, call 112.	folded into row 1 by Rajesh Namase, 2026-11-21
 no	no	For a child in danger, call the Child Helpline 1098.	folded into row 1 by Rajesh Namase, 2026-11-21
-yes	no	Outside India, find a free helpline in your country at findahelpline.com.	left out: the reply's helpline paragraph already names findahelpline.com (WHO 2023: mention a limited number of services); decision under Rajesh Namase's 2026-11-21 delegation
+no	no	Outside India, find a free helpline in your country at findahelpline.com.	left out: the reply's helpline paragraph already names findahelpline.com (WHO 2023: mention a limited number of services); decision under Rajesh Namase's 2026-11-21 delegation

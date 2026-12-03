@@ -2,8 +2,8 @@
 # three lines, approved by the owner (approved) and reviewed (reviewed). Until a row is ready the crisis reply shows
 # its opening sentence and the helplines alone.
 # `reviewed` is yes once a qualified counselor has read the line, or once it has passed the owner-accepted guideline
-# review below (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). A counselor's
-# read is still due before public launch. Never a verse, never model-written. The build sends a row on only when both
+# review below (Rajesh Namase, 2026-11-21: "do the needful yourself", in place of a counselor review). The site launches before a counselor's read (Rajesh Namase, 2026-12-02: "Review yourself and from ChatGPT and
+# proceed"); that read stays due, and its findings replace these lines. Never a verse, never model-written. The build sends a row on only when both
 # approved and reviewed say yes. The build fails on a row that is not four columns with yes or no in the first two,
 # on a PLACEHOLDER row marked yes in either, and on more than three approved rows.
 # Sources of the guideline review (2026-11-21): WHO with IASP, "Preventing suicide: a resource for media
@@ -12,6 +12,6 @@
 # first-line support (LIVES); PIB releases 2118790 (4 Apr 2025) and 2224522 (6 Feb 2026) for Tele-MANAS 14416
 # (toll-free, 24x7, 20 languages as opted by States); the MHA ERSS page for 112.
 approved	reviewed	line	status
-yes	yes	You are not alone in this. Your pain is real, and so is help. The people at these numbers are there to listen. Please call one now.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21
-yes	yes	How you feel right now can change, even if it does not seem so. For now, focus on staying safe, one hour at a time.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21
-yes	yes	Putting this into words takes courage. This page cannot talk with you or check on you later, so please take the next step with one of the people at these numbers.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21
+yes	yes	You are not alone in this. Your pain is real, and support is available. Please reach out to someone you trust, or call a helpline below, now.	review of 2026-12-02 by Claude and ChatGPT (Codex) against WHO/IASP 2023, Samaritans 2020, Action Alliance and WHO LIVES, with the numbers checked on official sources; accepted by Rajesh Namase, 2026-12-02 ("Review yourself and from ChatGPT and proceed"); not yet read by a counselor
+yes	yes	How you feel right now can change, even if it does not seem so. For now, focus on staying safe, one hour at a time.	wording from a review against published guidance (WHO 2023, Samaritans 2020, Action Alliance), not by a counselor; accepted in place of a counselor review by Rajesh Namase, 2026-11-21; review of 2026-12-02 by Claude and ChatGPT (Codex) against WHO/IASP 2023, Samaritans 2020, Action Alliance and WHO LIVES, with the numbers checked on official sources; accepted by Rajesh Namase, 2026-12-02 ("Review yourself and from ChatGPT and proceed"); not yet read by a counselor: kept
+yes	yes	Thank you for putting this into words. This page cannot give crisis care or check on you later, so please reach a person who can support you now.	review of 2026-12-02 by Claude and ChatGPT (Codex) against WHO/IASP 2023, Samaritans 2020, Action Alliance and WHO LIVES, with the numbers checked on official sources; accepted by Rajesh Namase, 2026-12-02 ("Review yourself and from ChatGPT and proceed"); not yet read by a counselor

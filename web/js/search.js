@@ -119,7 +119,7 @@ async function run(q, go) {
   status.textContent = 'Searching…';
   let d;
   try { d = await load(); } catch (err) {
-    console.error('Wisdom Library: the search data did not load', err);
+    console.error('Vivek Sarita: the search data did not load', err);
     if (mine === asked) {
       status.classList.add('is-error');
       status.textContent = 'The library did not load. Check your connection, then search again.';

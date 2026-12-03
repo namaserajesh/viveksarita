@@ -42,7 +42,7 @@ html, body {{ margin: 0; }}
 h1 {{ margin: auto 0 0; font-size: 84px; line-height: 0.98; font-weight: 700; letter-spacing: -0.035em; }}
 p {{ margin: 26px 0 0; max-width: 520px; font-size: 29px; line-height: 1.35; color: oklch(87% 0.03 85); }}
 </style><div class="card"><img src="data:image/webp;base64,{paint}" alt=""><div class="words">
-<div class="name">{mark}Wisdom Library</div><h1>{QUESTION}</h1><p>{LINE}</p></div></div>'''
+<div class="name">{mark}Vivek Sarita</div><h1>{QUESTION}</h1><p>{LINE}</p></div></div>'''
 
 
 def main():

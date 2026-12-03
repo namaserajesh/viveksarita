@@ -15,7 +15,8 @@ A record's fields:
   nav        its label in the header's second row of links, or null to leave it out of that row
   in_sentence how a sentence names it ('the Bhagavad Gita', 'Chanakya Niti'), as search's "no such verse" note does
   sa         its own title in Devanagari, copied from `attested` (never typed from memory), or null
-  attested   the repo file that holds `sa`, or null
+  attested   the repo file that holds `sa`, or null. For a collection we named ourselves (Krishna Niti) it is the
+             collection's README, whose line says the name is ours
   lang       the HTML language tag of its verses: 'sa' (Sanskrit) or 'mr' (Marathi)
   shelf      'scriptures', 'niti' or 'short' (a short selection: a few passages)
   folder     its verse files in the repo ('scriptures/gita/bhagavad-gita')

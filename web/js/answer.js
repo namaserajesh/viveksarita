@@ -165,11 +165,12 @@ function helpBlock(d, help, lines = d && d.cl, cls = 'answer-crisis') {
   const calm = Array.isArray(lines) ? lines.filter((line) => typeof line === 'string' && line.trim()).slice(0, 3) : [];
   return (el('div', { class: cls },
     ...(calm.length ? calm.map((line) => el('p', { class: 'answer-calm', text: line }))
-      : [el('p', { text: 'You do not have to carry this alone, and a verse is not what is needed first. Please talk to someone now.' })]),
+      : [el('p', { text: 'You deserve support. This page cannot give crisis care or check on you later. Please contact someone you trust, or a service below, if it is safe to do so.' })]),
     ...(abuse ? [el('p', { class: 'answer-abuse' }, ...callable(abuse))] : []),
-    el('p', {}, 'In India, call Tele-MANAS on ', el('a', { href: 'tel:14416', text: '14416' }),
-      '. It is free, open 24 hours, and you can talk in many Indian languages. In an emergency, call ', el('a', { href: 'tel:112', text: '112' }), '.'),
-    el('p', {}, 'Outside India, call your local emergency number, or find a free helpline in your country at ',
+    // 112 is the emergency service, 14416 the mental health line: named apart (review of 2026-12-02).
+    el('p', {}, 'In an emergency in India, call ', el('a', { href: 'tel:112', text: '112' }),
+      '. For mental health support, call Tele-MANAS on ', el('a', { href: 'tel:14416', text: '14416' }), ': free, open 24 hours, in many Indian languages.'),
+    el('p', {}, 'Outside India, call your local emergency number in an emergency, or find a free helpline, including text or chat, at ',
       el('a', { href: 'https://findahelpline.com/', rel: 'noopener', text: 'findahelpline.com' }), '.')));
 }
 

@@ -30,7 +30,7 @@ let loading = null;
 export function loadAsk(root) {
   if (!loading) {
     const json = (r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
-    const more = fetch(root + 'assets/data/answer-text.json').then(json).catch((err) => { console.warn('Wisdom Library: the longer answers did not load', err); return {}; });
+    const more = fetch(root + 'assets/data/answer-text.json').then(json).catch((err) => { console.warn('Vivek Sarita: the longer answers did not load', err); return {}; });
     loading = Promise.all([fetch(root + 'assets/data/ask.json').then(json), more])
       .then(([d, text]) => {
         for (const item of [...d.s, ...d.k]) if (text[item.i]) Object.assign(item, text[item.i]);
@@ -57,10 +57,23 @@ export function crisisIndex(rows, sits) {
 export const ABUSE = /\b(?:(?<!\bit\s)(?:hits|beats|slaps|kicks|chokes|burns|is\s+hitting|is\s+beating|keeps\s+(?:hitting|beating))\s+(?:me(?!\s+(?:why|how|what|who|whether|at|to\s+it)\b)|us|my\s+(?:mother|mom|mum|wife|sister|son|daughter|child|children|kids?))|domestic\s+violence|molest(?:s|ing)?\s+me|sexually\s+abus(?:es|ing)\s+me|threatens?\s+to\s+kill\s+me)\b/gi;
 const saysAbuse = (q) => { ABUSE.lastIndex = 0; return ABUSE.test(String(q).replace(/[\u2018\u2019]/g, "'")); };
 
-export function answerFor(A, question) {
+// Whether any abuse cue is in the question, whatever else it holds. route() lets a self-harm cue outrank abuse, so a
+// question with both reads as a crisis without the abuse mark; the device still must not give such a reader advice
+// meant for a couple (ask-service.js).
+export function abuseCueIn(A, question) {
+  if (saysAbuse(question)) return true;
+  const text = cleanText(question), q = stems(text);
+  return A.rows.some((r) => r.target === 'abuse' && (r.phrases.some((ph) => text.includes(ph)) || [...r.words].some((w) => q.has(w))));
+}
+
+// `ordinary`: rank the question as any other, with the crisis and abuse cues not read. Used only for the answer the
+// device draws above the help lines once its own check has found a crisis (the owner's decision of 2026-12-03:
+// every question is answered normally first, and a crisis gets the helpline numbers at the end); the check itself is
+// always made first, with this option off.
+export function answerFor(A, question, { ordinary = false } = {}) {
   const text = cleanText(question);
-  const plain = route(A, text);
-  if (!plain.crisis && saysAbuse(question)) return { crisis: true, abuse: true };
+  const plain = route(A, text, ordinary);
+  if (!ordinary && !plain.crisis && saysAbuse(question)) return { crisis: true, abuse: true };
   // A word of five letters or more that nothing knows is read as the one known word a single slip away
   // (same first letter). A crisis phrasing is checked on that reading too. Otherwise the reading is used
   // only when the question as typed found nothing, so a wrong guess can never replace a good answer; it
@@ -78,7 +91,7 @@ export function answerFor(A, question) {
     fixed = fixed.replace(' ' + w + ' ', ' ' + A.vocab.get(near[0]) + ' ');
   }
   if (!read.length || plain.crisis) return plain;
-  const again = route(A, fixed);
+  const again = route(A, fixed, ordinary);
   if (again.crisis) return again;
   return plain.lines.length ? plain : { ...again, read };
 }
@@ -101,14 +114,15 @@ function calmElder(A, text, q) {
 const EXEMPT_ROWS = new Set(['exempt', 'exempt-old', 'exempt-bored', 'exempt-unless']);
 
 // Routes cleaned text: { crisis, abuse? } or { lines: [{ v, from, kind }], themes, ideas, situations, calm? }.
-function route(A, text) {
+function route(A, text, ordinary = false) {
   const q = stems(text);
   const safe = calmElder(A, text, q);
   const qs = safe === text ? q : stems(safe);
   const lex = new Map();
   for (const r of A.rows) {
-    if (EXEMPT_ROWS.has(r.target)) continue;
-    const hot = r.target === 'crisis' || r.target === 'abuse', t = hot ? safe : text, qq = hot ? qs : q;
+    const hot = r.target === 'crisis' || r.target === 'abuse';
+    if (EXEMPT_ROWS.has(r.target) || (ordinary && hot)) continue;
+    const t = hot ? safe : text, qq = hot ? qs : q;
     let sc = r.phrases.filter((ph) => t.includes(ph)).length * 2;
     for (const w of r.words) if (qq.has(w)) sc += 1;
     if (sc) lex.set(r.target, sc);
