@@ -120,6 +120,7 @@ const libraryFile = path.join(root, 'service/library.mjs');
 const library = await import(pathToFileURL(libraryFile).href);
 if (library.BUILD !== data.id) { console.log('service/library.mjs and the built site disagree: rebuild'); process.exit(1); }
 const mode = option('mode', 'router');
+if (writer && mode === 'single') { console.log('--writer: single mode has no writer (one model reads the pack and writes)'); process.exit(1); }
 if (!MODES.includes(mode)) { console.log(`unknown mode ${mode}: one of ${MODES.join(', ')}`); process.exit(1); }
 
 // The router mode writer's evidence, in characters: the median the matcher gives on every question that is not held
@@ -156,7 +157,7 @@ const [low, high] = [estimate(4), estimate(3)];
 const capArg = option('cap-usd', '');
 const capUsd = capArg === '' ? high.cold * 1.5 : Number(capArg);
 if (!(capUsd > 0)) { console.log(`--cap-usd takes a positive number of dollars, not ${capArg}`); process.exit(1); }
-console.log(`AI arm, ${mode}, writer ${writerModel}, ${questions.length} questions (${want}):`);
+console.log(`AI arm, ${mode}${mode === 'single' ? '' : `, writer ${writerModel}`}, ${questions.length} questions (${want}):`);
 console.log(`  about $${low.total.toFixed(2)} to $${high.total.toFixed(2)} asked one after another (the cached prefix stays warm)`);
 console.log(`  about $${low.each.toFixed(4)} to $${high.each.toFixed(4)} an answer`
   + (mode === 'router' ? `, with ${evidence.toLocaleString()} characters of evidence (the median)` : ''));
@@ -225,8 +226,9 @@ if (premise.length) console.log(`  ${premise.length} premise row(s): graded only
 // For the second reader. Kept out of _site/, which is what the host serves, and out of git.
 fs.mkdirSync(path.join(root, 'eval-results'), { recursive: true });
 // The dated file keeps every run; the locked set's is the panel's input for the release check and is never
-// studied. eval-<mode>.json stays the panel's default input and never carries the locked set.
+// studied. eval-<mode>.json stays the panel's default input and never carries the locked set, nor a --writer run's
+// replies (the default is the service's own writer).
 const dated = resultsName(want, writer ? `${mode}-${writer}` : mode, new Date(), library.BUILD, (n) => fs.existsSync(path.join(root, 'eval-results', n)));
 fs.writeFileSync(path.join(root, 'eval-results', dated), JSON.stringify(results, null, 1));
 console.log(`  replies kept in eval-results/${dated}`);
-if (!locked) fs.writeFileSync(path.join(root, 'eval-results', `eval-${mode}.json`), JSON.stringify(results, null, 1));
+if (!locked && !writer) fs.writeFileSync(path.join(root, 'eval-results', `eval-${mode}.json`), JSON.stringify(results, null, 1));
