@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- AI answers: the writer now reads our longer explanation ("why it is so", from `docs/explain.tsv`) for each
+  chosen situation and topic, the first thing dropped if the evidence nears its cap; and a later-life question that
+  speaks of meeting the end ("waiting for God's call") now routes to "Wanting a peaceful mind at the end" first, so
+  Gita 8.5 reaches the answer (Rajesh's test question of 2026-12-02 opened on Gita 2.72). Measured on the 16 big
+  questions (bigq-dev, 2026-12-03, about $0.29): every question answered (none withdrawn), right place 15 of 16,
+  plain words 13/14 (12/15 before), accurate attribution 13/14 (11/15), an everyday example 12/14 (9/15); usefulness
+  flat at 6.7 against 7.0, within a run's noise. A fuller big-question mode (more effort, a note asking for each
+  view's due, a third quoted line) made answers less clear (clear answer 8/13) and is off by default
+  (`tools/eval_ask.mjs --deep=`). Answer bar plan, step 2.
 - Painted covers for the ten texts that had only a drawing: Isha and Kena Upanishads, Niti Shataka, Vairagya Shataka,
   and the Sarvadarshanasangraha, Raghuvamsha, Kumarasambhava, Meghaduta, Shakuntala and Malavikagnimitra selections
   (with a square close-up for each short selection), in the same house style as the first ten (Rajesh Namase,
