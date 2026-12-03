@@ -1,9 +1,121 @@
 {
+ "m-chanakya-straight-trees": {
+  "alt": "In a forest, woodcutters have felled the tall straight trees and left the crooked ones standing.",
+  "file": "m-chanakya-straight-trees.webp",
+  "floor": "rgb(25 2 31)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "m-chanakya-three-questions": {
+  "alt": "By a window before dawn, a merchant studies a ledger and an abacus before setting out with his caravan.",
+  "file": "m-chanakya-three-questions.webp",
+  "floor": "rgb(24 5 36)",
+  "fy": 0.515,
+  "h": 1536,
+  "w": 1024
+ },
+ "m-gita-change": {
+  "alt": "One tree stands in blossom on one side and in bare winter branches on the other.",
+  "file": "m-gita-change.webp",
+  "floor": "rgb(4 4 29)",
+  "fy": 0.525,
+  "h": 1536,
+  "w": 1024
+ },
+ "m-gita-empty-handed": {
+  "alt": "A newborn's small cradle and an old man's walking staff rest side by side in a doorway.",
+  "file": "m-gita-empty-handed.webp",
+  "floor": "rgb(6 8 33)",
+  "fy": 0.58,
+  "h": 1536,
+  "w": 1024
+ },
+ "m-gita-for-the-good": {
+  "alt": "A farmer stands even and calm before a field that is half flattened by hail and half golden with grain.",
+  "file": "m-gita-for-the-good.webp",
+  "floor": "rgb(3 4 31)",
+  "fy": 0.54,
+  "h": 1536,
+  "w": 1024
+ },
+ "m-gita-lila": {
+  "alt": "After a shared meal, one friend bows to another, asking forgiveness for a careless jest.",
+  "file": "m-gita-lila.webp",
+  "floor": "rgb(3 4 36)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
  "m-gita-no-results": {
   "alt": "A builder kneels on a new stone footbridge at dusk, checking it with a plumb line before anyone crosses.",
   "file": "m-gita-no-results.webp",
   "floor": "rgb(0 1 26)",
+  "fy": 0.555,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-13-read-the-document-yourself": {
+  "alt": "By a lamp, a man unrolls a palm-leaf document and reads it himself while others gossip outside the window.",
+  "file": "s-13-read-the-document-yourself.webp",
+  "floor": "rgb(18 2 29)",
+  "fy": 0.48,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-13-taking-good-advice-without-ego": {
+  "alt": "At a mountain pass, a young man bows his head to accept a map from an old guide.",
+  "file": "s-13-taking-good-advice-without-ego.webp",
+  "floor": "rgb(30 0 4)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-6-judge-the-proposal-not-the-proposer": {
+  "alt": "A bee visits the flower of a wild thorny bush as readily as the flowers of a garden.",
+  "file": "s-6-judge-the-proposal-not-the-proposer.webp",
+  "floor": "rgb(5 11 4)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L1-before-a-big-step": {
+  "alt": "At dawn a traveler stands at the edge of a river ford, looking at the current and the far bank.",
+  "file": "s-L1-before-a-big-step.webp",
+  "floor": "rgb(0 24 27)",
+  "fy": 0.54,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L1-torn-between-two-choices": {
+  "alt": "At a fork in the road, a traveler sits under a tree talking with two elders before he chooses his way.",
+  "file": "s-L1-torn-between-two-choices.webp",
+  "floor": "rgb(0 5 2)",
   "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L12-putting-things-off": {
+  "alt": "Water trickles through a small breach in a field's earthen bank, and a man hurries with a spade to close it now.",
+  "file": "s-L12-putting-things-off.webp",
+  "floor": "rgb(1 17 20)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L14-steady-through-a-win-or-a-loss": {
+  "alt": "A boatman keeps his small boat steady as it rides up and down over the waves.",
+  "file": "s-L14-steady-through-a-win-or-a-loss.webp",
+  "floor": "rgb(30 0 5)",
+  "fy": 0.48,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L2-afraid-of-what-people-will-say": {
+  "alt": "A woman carrying a water pot walks steadily past villagers whispering behind their hands.",
+  "file": "s-L2-afraid-of-what-people-will-say.webp",
+  "floor": "rgb(6 4 37)",
+  "fy": 0.545,
   "h": 1536,
   "w": 1024
  },
@@ -11,23 +123,887 @@
   "alt": "After a night storm, a woman ties a young sapling back to its stake in a village orchard.",
   "file": "s-L2-failed-despite-trying-my-best.webp",
   "floor": "rgb(27 0 4)",
+  "fy": 0.47,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L2-losing-heart-after-setbacks": {
+  "alt": "A man gets up from the dust after a fall on a hill road and picks up his staff, the road climbing on into sunlight.",
+  "file": "s-L2-losing-heart-after-setbacks.webp",
+  "floor": "rgb(4 13 5)",
+  "fy": 0.515,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L5-steady-work-day-after-day": {
+  "alt": "At sunrise a woman walks to the village well along a path worn deep by daily steps.",
+  "file": "s-L5-steady-work-day-after-day.webp",
+  "floor": "rgb(24 0 3)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L5-working-without-fretting-over-results": {
+  "alt": "A potter is absorbed in shaping a pot at his wheel, his back turned to a sundial.",
+  "file": "s-L5-working-without-fretting-over-results.webp",
+  "floor": "rgb(7 8 31)",
+  "fy": 0.535,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Aitareya-Brahmana-7.15-verse-3": {
+  "alt": "A lone traveler walks a road at dawn, and the golden light moves along the path with him.",
+  "file": "v-Aitareya-Brahmana-7.15-verse-3.webp",
+  "floor": "rgb(37 29 1)",
+  "fy": 0.505,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Aitareya-Brahmana-7.15-verse-4": {
+  "alt": "At sunrise a traveler strides along a long road with his staff, while another man sleeps under a roadside tree behind him.",
+  "file": "v-Aitareya-Brahmana-7.15-verse-4.webp",
+  "floor": "rgb(25 16 3)",
+  "fy": 0.505,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Atharvaveda-3.30.3": {
+  "alt": "Brothers and sisters sit together on a veranda in the evening light, talking kindly.",
+  "file": "v-Atharvaveda-3.30.3.webp",
+  "floor": "rgb(19 10 0)",
   "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-10.16": {
+  "alt": "At the edge of a deep forest well, a great lion glares down at its own reflection while a small hare watches from the grass.",
+  "file": "v-Chanakya-10.16.webp",
+  "floor": "rgb(26 4 31)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-12.22": {
+  "alt": "A clay pot fills drop by drop under a dripping rock spring.",
+  "file": "v-Chanakya-12.22.webp",
+  "floor": "rgb(20 1 28)",
+  "fy": 0.525,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-13.2": {
+  "alt": "A woman sits fully absorbed at her loom by a window in the morning, yesterday's faded flowers beside her and mist over the road ahead.",
+  "file": "v-Chanakya-13.2.webp",
+  "floor": "rgb(29 2 33)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-13.8": {
+  "alt": "At twilight a king walks unguarded among his people through a clean, orderly city where everyone is at honest work.",
+  "file": "v-Chanakya-13.8.webp",
+  "floor": "rgb(22 1 28)",
+  "fy": 0.505,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-14.15": {
+  "alt": "At twilight in a council, an elder speaks measured words to listeners seated around one lamp.",
+  "file": "v-Chanakya-14.15.webp",
+  "floor": "rgb(24 2 35)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-16.20": {
+  "alt": "At night a man stands at a locked treasury door, the key he needs hanging out of reach behind its iron bars.",
+  "file": "v-Chanakya-16.20.webp",
+  "floor": "rgb(26 4 29)",
+  "fy": 0.55,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-4.18": {
+  "alt": "At a high pass at dawn, a traveler pauses to look over the land below, a small purse in his hand, weighing the road ahead.",
+  "file": "v-Chanakya-4.18.webp",
+  "floor": "rgb(15 1 21)",
+  "fy": 0.49,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-5.19": {
+  "alt": "A great banyan stands steady on open ground under a shining sun, the wind moving through its leaves.",
+  "file": "v-Chanakya-5.19.webp",
+  "floor": "rgb(22 1 32)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Chanakya-5.9": {
+  "alt": "In a lamplit home, a woman keeps the house in order while a student practices his lessons in the courtyard.",
+  "file": "v-Chanakya-5.9.webp",
+  "floor": "rgb(21 1 27)",
+  "fy": 0.505,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-12.15": {
+  "alt": "A quiet man walks through a village at dusk, birds and deer unafraid near him and the people at ease. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-12.15.webp",
+  "floor": "rgb(13 16 37)",
+  "fy": 0.515,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-16.21": {
+  "alt": "A traveler turns away from three gates in a dark wall, one of smoke, one of fire and one of gold, toward an open field. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-16.21.webp",
+  "floor": "rgb(0 1 22)",
+  "fy": 0.48,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-16.23": {
+  "alt": "At night a traveler leaves a road lined with milestones and wanders into thorny wilderness after a flickering light. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-16.23.webp",
+  "floor": "rgb(3 3 29)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-16.24": {
+  "alt": "With a lamp, a traveler follows a path of carved milestones through a dark forest. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-16.24.webp",
+  "floor": "rgb(4 4 34)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-17.15": {
+  "alt": "Under a tree, a teacher speaks gently to a smiling child, palm-leaf books open between them. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-17.15.webp",
+  "floor": "rgb(1 2 36)",
+  "fy": 0.46,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-17.20": {
+  "alt": "At her doorstep at dusk, a woman gives a bowl of food to a wandering old man and turns back inside without waiting for thanks. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-17.20.webp",
+  "floor": "rgb(4 7 32)",
+  "fy": 0.56,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-18.22": {
+  "alt": "At night a man with a lamp peers through a tiny hole in a wall at one stone, missing the wide moonlit valley beyond. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-18.22.webp",
+  "floor": "rgb(0 0 23)",
+  "fy": 0.45,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-18.63": {
+  "alt": "At a crossroads, a teacher hands a lamp to a student, who stands free to choose his path. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-18.63.webp",
+  "floor": "rgb(1 1 21)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-2.14": {
+  "alt": "A traveler walks on along one path that passes from snow, through rain, into summer sun. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-2.14.webp",
+  "floor": "rgb(2 3 31)",
+  "fy": 0.505,
   "h": 1536,
   "w": 1024
  },
  "v-Gita-2.47": {
-  "alt": "A farmer walks a ploughed field at dusk, scattering seed without looking back at what he has sown.",
+  "alt": "A farmer walks a ploughed field at dusk, scattering seed without looking back at what he has sown. A flute with a peacock feather rests on a yellow cloth nearby.",
   "file": "v-Gita-2.47.webp",
-  "floor": "rgb(2 8 36)",
+  "floor": "rgb(11 12 49)",
+  "fy": 0.57,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-2.56": {
+  "alt": "A sage sits calm on a rock in a storm-tossed sea, waves breaking all around him. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-2.56.webp",
+  "floor": "rgb(0 0 14)",
   "fy": 0.5,
   "h": 1536,
   "w": 1024
  },
- "v-Krishna-Niti-5.91.6": {
-  "alt": "A boatman rows hard against a flooded river toward one lamp on the far bank.",
-  "file": "v-Krishna-Niti-5.91.6.webp",
-  "floor": "rgb(25 0 3)",
+ "v-Gita-2.63": {
+  "alt": "At night a single spark in dry grass has grown into a fire running across a wide plain. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-2.63.webp",
+  "floor": "rgb(0 1 24)",
+  "fy": 0.545,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-3.21": {
+  "alt": "At dusk an elder wades first across a river ford, and the villagers follow in his exact footsteps. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-3.21.webp",
+  "floor": "rgb(3 4 23)",
+  "fy": 0.49,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-3.25": {
+  "alt": "Villagers work together to raise a heavy wooden beam for a shared well-house, a calm elder working among them. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-3.25.webp",
+  "floor": "rgb(1 1 22)",
   "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-3.6": {
+  "alt": "In a hermitage, a man sits cross-legged with closed eyes as if in meditation, his face turned toward a tray of sweets and coins. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-3.6.webp",
+  "floor": "rgb(3 5 27)",
+  "fy": 0.49,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-4.34": {
+  "alt": "At dawn by a riverside hermitage, a young student kneels before an old teacher, offering a bundle of firewood and asking a question. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-4.34.webp",
+  "floor": "rgb(4 6 36)",
+  "fy": 0.535,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-5.18": {
+  "alt": "At a stone trough by the village well, a scholar, a cow, an elephant, a dog and a poor man all drink from the same water in one even light. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-5.18.webp",
+  "floor": "rgb(1 1 18)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-6.9": {
+  "alt": "At a well, a man offers water to a line of travelers of every kind: a soldier, a beggar, a merchant, a rival. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Gita-6.9.webp",
+  "floor": "rgb(2 4 25)",
+  "fy": 0.525,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Isha-Upanishad-2": {
+  "alt": "At sunrise an old man still works his garden with a hoe, the plants full grown around him and an ancient banyan behind.",
+  "file": "v-Isha-Upanishad-2.webp",
+  "floor": "rgb(28 21 1)",
+  "fy": 0.545,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Isha-Upanishad-6": {
+  "alt": "On crowded river steps at sunrise, a woman greets strangers, children and animals with the same open, unafraid gesture.",
+  "file": "v-Isha-Upanishad-6.webp",
+  "floor": "rgb(20 13 3)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-12.223.22": {
+  "alt": "In a busy market at evening, a merchant sits calmly at his stall, his scales level beside him, while others rush past. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-12.223.22.webp",
+  "floor": "rgb(26 0 3)",
+  "fy": 0.47,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-12.82.21": {
+  "alt": "In a courtyard a host serves food on banana leaves to guests of every kind, a sword laid aside in the corner. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-12.82.21.webp",
+  "floor": "rgb(26 0 5)",
+  "fy": 0.515,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-12.82.22": {
+  "alt": "In a lamplit courtyard at evening, a man stands between two angry kinsmen, his hands raised gently to calm them. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-12.82.22.webp",
+  "floor": "rgb(23 0 5)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-12.82.25": {
+  "alt": "An elder holds up a bundle of sticks tied together that will not break, a single broken stick at his feet. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-12.82.25.webp",
+  "floor": "rgb(25 0 3)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-12.82.5": {
+  "alt": "A leader carries sacks beside his workers and quietly takes half a share of their meal, bearing a man's harsh words. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-12.82.5.webp",
+  "floor": "rgb(31 0 7)",
+  "fy": 0.495,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-2.20.19": {
+  "alt": "A slender young wrestler steps into an arena before a large, confident opponent. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-2.20.19.webp",
+  "floor": "rgb(33 0 6)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.122.22": {
+  "alt": "At a fork in a mountain road, a traveler turns onto the path an old guide points out, folding away his own map. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.122.22.webp",
+  "floor": "rgb(29 0 5)",
+  "fy": 0.49,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.122.31": {
+  "alt": "In a courtyard, a young prince lowers his raised fist before his elder kinsmen. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.122.31.webp",
+  "floor": "rgb(23 0 5)",
+  "fy": 0.54,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.122.35": {
+  "alt": "A family rests in the shade of a fruiting orchard that was planted in straight, careful rows. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.122.35.webp",
+  "floor": "rgb(27 0 5)",
+  "fy": 0.465,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.138.28": {
+  "alt": "In a palace courtyard, two brothers embrace after a long quarrel while their families watch with joy. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.138.28.webp",
+  "floor": "rgb(38 0 9)",
+  "fy": 0.55,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.141.44": {
+  "alt": "At night a king walks toward a cliff edge, led on by a lantern that lights only the ground at his feet. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.141.44.webp",
+  "floor": "rgb(23 0 5)",
+  "fy": 0.47,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.29.8": {
+  "alt": "The sun rises over fields as the wind ripples the grain and the workers begin their day. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.29.8.webp",
+  "floor": "rgb(26 0 4)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.70.88": {
+  "alt": "At dawn an envoy sets out on a long road toward a distant fortress, resolute. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.70.88.webp",
+  "floor": "rgb(33 1 9)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.91.15": {
+  "alt": "A mediator walks across an open plain between two camps, carrying a white cloth toward both sides. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.91.15.webp",
+  "floor": "rgb(19 0 4)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.91.17": {
+  "alt": "An unarmed envoy walks alone into a great hall between two seated parties. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.91.17.webp",
+  "floor": "rgb(31 0 3)",
+  "fy": 0.525,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.91.6": {
+  "alt": "A boatman rows hard against a flooded river at dusk toward one lamp on the far bank, striving with all his strength. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.91.6.webp",
+  "floor": "rgb(26 0 6)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.93.13": {
+  "alt": "Two men hold opposite ends of a rope bridge steady over a deep gorge. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.93.13.webp",
+  "floor": "rgb(30 0 4)",
+  "fy": 0.44,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.93.28": {
+  "alt": "At dawn after a war, broken chariots and fallen banners lie across an empty plain on both sides, smoke drifting, crows overhead; no people. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Krishna-Niti-5.93.28.webp",
+  "floor": "rgb(33 1 5)",
+  "fy": 0.515,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Mundaka-Upanishad-3.1.6": {
+  "alt": "A straight, bright road climbs through the mountains toward a high sunlit peak, a few travelers walking on it.",
+  "file": "v-Mundaka-Upanishad-3.1.6.webp",
+  "floor": "rgb(17 11 1)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Ramayana-2.100.20": {
+  "alt": "Workers quickly dig a short channel that will carry water to a large field. A great bow leans nearby.",
+  "file": "v-Ramayana-2.100.20.webp",
+  "floor": "rgb(0 19 20)",
+  "fy": 0.56,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Ramayana-2.100.55": {
+  "alt": "In a storeroom, a treasurer weighs coins beside tall heaps of stored grain, a small basket going out at the door. A great bow leans nearby.",
+  "file": "v-Ramayana-2.100.55.webp",
+  "floor": "rgb(1 17 20)",
+  "fy": 0.58,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Ramayana-2.100.76": {
+  "alt": "In a forest camp, a young prince shares a meal on banana leaves with his friends and attendants seated around one cloth. A great bow leans nearby.",
+  "file": "v-Ramayana-2.100.76.webp",
+  "floor": "rgb(0 16 19)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Rigveda-10.117.1": {
+  "alt": "A family shares food with a hungry traveler at their door, their granary still full behind them.",
+  "file": "v-Rigveda-10.117.1.webp",
+  "floor": "rgb(17 9 1)",
+  "fy": 0.495,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Rigveda-10.117.5": {
+  "alt": "At his gate a well-to-do man hands grain to a poor traveler, a cart wheel turning on the road beside them.",
+  "file": "v-Rigveda-10.117.5.webp",
+  "floor": "rgb(17 9 0)",
+  "fy": 0.535,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Rigveda-10.191.2": {
+  "alt": "Villagers sit in a circle under a great tree around a small fire, talking together and sharing grain into baskets.",
+  "file": "v-Rigveda-10.191.2.webp",
+  "floor": "rgb(22 14 1)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Taittiriya-Upanishad-1.11.1": {
+  "alt": "At the gate of a forest school, a teacher blesses a departing student with a bundle on his shoulder, the road leading out to the world.",
+  "file": "v-Taittiriya-Upanishad-1.11.1.webp",
+  "floor": "rgb(31 21 2)",
+  "fy": 0.495,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Taittiriya-Upanishad-1.11.2": {
+  "alt": "At dawn on a village veranda, a son bows to his mother and father while a guest arriving at the gate is welcomed with water.",
+  "file": "v-Taittiriya-Upanishad-1.11.2.webp",
+  "floor": "rgb(26 17 3)",
+  "fy": 0.54,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.14.27": {
+  "alt": "At dusk on a still pond, a honeybee lingers inside a lotus that is closing for the night. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.14.27.webp",
+  "floor": "rgb(9 0 0)",
+  "fy": 0.44,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.16.42": {
+  "alt": "On a mountain road at sunset, a charioteer reins in five spirited horses. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.16.42.webp",
+  "floor": "rgb(17 2 2)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.17.21": {
+  "alt": "At one village well, a potter, a weaver, a farmer and a merchant draw water side by side in the evening light. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.17.21.webp",
+  "floor": "rgb(27 7 2)",
+  "fy": 0.545,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.17.45": {
+  "alt": "A great elephant leads its herd across a flooded river to the safety of the far bank. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.17.45.webp",
+  "floor": "rgb(18 0 0)",
+  "fy": 0.515,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.18.30": {
+  "alt": "A quiet monk walks past a heated debate in a pavilion without taking a side. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.18.30.webp",
+  "floor": "rgb(8 0 0)",
+  "fy": 0.48,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.22.25": {
+  "alt": "Several sages sit in a circle on a riverbank, each drawing a different diagram in the sand, all at peace. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.22.25.webp",
+  "floor": "rgb(18 2 1)",
+  "fy": 0.515,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.22.5": {
+  "alt": "In a lamplit pavilion, two scholars argue across an open palm-leaf manuscript, each pointing, their shadows large on the wall. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.22.5.webp",
+  "floor": "rgb(19 2 2)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.23.20": {
+  "alt": "In a lamplit room, family members turn away from one another over a single coin lying on the floor between them. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.23.20.webp",
+  "floor": "rgb(24 7 4)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.23.42": {
+  "alt": "A wandering monk walks peacefully through a village while some people jeer at him, his face calm and inward. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.23.42.webp",
+  "floor": "rgb(22 6 2)",
+  "fy": 0.525,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.23.50": {
+  "alt": "A man who has stubbed his foot on his own doorstep sits on it and laughs at himself. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.23.50.webp",
+  "floor": "rgb(17 1 0)",
+  "fy": 0.505,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.28.1": {
+  "alt": "At a village gathering, one man sits silent while others gossip, his gaze on the wide landscape. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.28.1.webp",
+  "floor": "rgb(19 2 1)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.7.37": {
+  "alt": "A field trampled by a passing herd is already sprouting green again, a steady mountain behind it. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.7.37.webp",
+  "floor": "rgb(27 8 4)",
+  "fy": 0.49,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.8.10": {
+  "alt": "A bee moves from flower to flower in a garden of blooms large and small. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.8.10.webp",
+  "floor": "rgb(25 6 3)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.8.44": {
+  "alt": "A woman sleeps peacefully on a mat by an open window at night, her lamp put out, the empty street quiet below. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.8.44.webp",
+  "floor": "rgb(28 7 3)",
+  "fy": 0.535,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.9.10": {
+  "alt": "In a quiet hut, a young woman grinds grain alone, a single bangle on her wrist and the others laid aside. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.9.10.webp",
+  "floor": "rgb(25 7 4)",
+  "fy": 0.475,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Uddhava-11.9.31": {
+  "alt": "A student walks a river path that links many small hermitages on many hills, each with its own lamp. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "v-Uddhava-11.9.31.webp",
+  "floor": "rgb(29 8 4)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.33.90": {
+  "alt": "A man walks calmly past a noisy quarrel in a village street without joining it.",
+  "file": "v-Vidura-5.33.90.webp",
+  "floor": "rgb(1 6 2)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.34.17": {
+  "alt": "A bee gathers honey from a flowering bush, leaving every flower whole.",
+  "file": "v-Vidura-5.34.17.webp",
+  "floor": "rgb(5 16 4)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.34.19": {
+  "alt": "At a river crossing, a man tests the depth with a long pole before he steps into the water.",
+  "file": "v-Vidura-5.34.19.webp",
+  "floor": "rgb(3 12 4)",
+  "fy": 0.55,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.34.28": {
+  "alt": "Villagers strengthen the walls and gate of their own small fort at evening, carrying stones and timber.",
+  "file": "v-Vidura-5.34.28.webp",
+  "floor": "rgb(2 7 3)",
+  "fy": 0.545,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.34.45": {
+  "alt": "A plainly dressed man of quiet bearing walks through a village street as people greet him warmly, while a fine carriage passes unnoticed.",
+  "file": "v-Vidura-5.34.45.webp",
+  "floor": "rgb(1 8 2)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.34.75": {
+  "alt": "New green shoots rise from the stumps of a cut forest, while in the foreground two people stand turned away from each other.",
+  "file": "v-Vidura-5.34.75.webp",
+  "floor": "rgb(2 14 3)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.35.49": {
+  "alt": "In a pillared assembly hall, the elders sit silent while one old man rises to speak.",
+  "file": "v-Vidura-5.35.49.webp",
+  "floor": "rgb(6 20 9)",
+  "fy": 0.54,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.35.57": {
+  "alt": "Under a dry sky a farming couple stores grain in a granary and thatches their roof, dark monsoon clouds gathering on the horizon.",
+  "file": "v-Vidura-5.35.57.webp",
+  "floor": "rgb(5 13 6)",
+  "fy": 0.575,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.36.12": {
+  "alt": "An old man sits silent by a still lake at evening, while on the far bank a group talks around a lamp.",
+  "file": "v-Vidura-5.36.12.webp",
+  "floor": "rgb(3 11 5)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.36.5": {
+  "alt": "In a market lane at evening, one man shouts and gestures while another stands quietly with folded hands, untroubled.",
+  "file": "v-Vidura-5.36.5.webp",
+  "floor": "rgb(0 7 1)",
+  "fy": 0.565,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.36.61": {
+  "alt": "A cluster of trees standing close together on a hillside bends as one in a fierce storm, while a lone tree on the open ridge has fallen.",
+  "file": "v-Vidura-5.36.61.webp",
+  "floor": "rgb(1 13 2)",
+  "fy": 0.545,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.37.14": {
+  "alt": "In a dark hall an old counselor speaks frankly to a young king who listens, while flatterers crowd at the far end.",
+  "file": "v-Vidura-5.37.14.webp",
+  "floor": "rgb(3 6 4)",
+  "fy": 0.495,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.37.22": {
+  "alt": "Before building a large stone well, a master builder counts materials with his workers, many hands ready.",
+  "file": "v-Vidura-5.37.22.webp",
+  "floor": "rgb(7 12 9)",
+  "fy": 0.495,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.38.33": {
+  "alt": "At a village gate, two traders clasp hands to seal an agreement while an elder looks on as witness.",
+  "file": "v-Vidura-5.38.33.webp",
+  "floor": "rgb(1 14 4)",
+  "fy": 0.55,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.39.4": {
+  "alt": "A village elder judging a dispute smiles at one man and frowns at another, though both hold out the same basket of grain.",
+  "file": "v-Vidura-5.39.4.webp",
+  "floor": "rgb(2 10 4)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.39.44": {
+  "alt": "On a steep mountain slope, a climber pulls himself up again after a fall, the summit lit by the low sun above him.",
+  "file": "v-Vidura-5.39.44.webp",
+  "floor": "rgb(0 9 4)",
+  "fy": 0.435,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.39.57": {
+  "alt": "Under one tree, two men share water from the same pot.",
+  "file": "v-Vidura-5.39.57.webp",
+  "floor": "rgb(6 16 7)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.39.58": {
+  "alt": "A cool rain falls on a fire burning through dry grass, and the flames die down into smoke.",
+  "file": "v-Vidura-5.39.58.webp",
+  "floor": "rgb(2 11 4)",
+  "fy": 0.54,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Vidura-5.40.11": {
+  "alt": "On a narrow cliff path in a storm, a man stands firm and turns away a bag of gold held out from the shadows.",
+  "file": "v-Vidura-5.40.11.webp",
+  "floor": "rgb(4 15 7)",
+  "fy": 0.455,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Yoga-Vasistha-2.6.4": {
+  "alt": "At a mountain pass at dawn, a strong young man heaves aside a boulder that had blocked the road for a waiting cart.",
+  "file": "v-Yoga-Vasistha-2.6.4.webp",
+  "floor": "rgb(25 34 43)",
+  "fy": 0.48,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-chinese-12": {
+  "alt": "A traveler sets a heavy sack of stones down by the road and walks on lighter.",
+  "file": "y-chinese-12.webp",
+  "floor": "rgb(14 3 2)",
+  "fy": 0.535,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-chinese-7": {
+  "alt": "On a windy hill, a man shakes out a pillow and its feathers scatter beyond recall.",
+  "file": "y-chinese-7.webp",
+  "floor": "rgb(19 5 2)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-chinese-8": {
+  "alt": "At a crossroads, a traveler asks a farmer the way, unashamed to admit he does not know.",
+  "file": "y-chinese-8.webp",
+  "floor": "rgb(25 11 5)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-chinese-9": {
+  "alt": "Two neighbors help each other across a stream on stepping stones.",
+  "file": "y-chinese-9.webp",
+  "floor": "rgb(17 4 2)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-english-proverbs-10": {
+  "alt": "On a riverbank, a woman mends a small tear in a boat's sail before it sets out.",
+  "file": "y-english-proverbs-10.webp",
+  "floor": "rgb(16 8 4)",
+  "fy": 0.54,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-greek-and-western-12": {
+  "alt": "At dawn a man steps into a flowing river.",
+  "file": "y-greek-and-western-12.webp",
+  "floor": "rgb(10 0 0)",
+  "fy": 0.52,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-greek-and-western-13": {
+  "alt": "A victorious general stands alone on a hill above an empty, ruined camp, his banner raised but his army gone.",
+  "file": "y-greek-and-western-13.webp",
+  "floor": "rgb(18 6 3)",
+  "fy": 0.525,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-greek-and-western-7": {
+  "alt": "At night, by the light of a lamp, a man gazes thoughtfully at his own reflection in a still pool.",
+  "file": "y-greek-and-western-7.webp",
+  "floor": "rgb(14 0 0)",
+  "fy": 0.495,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-hindi-proverbs-18": {
+  "alt": "A man sleeps under a short blanket, his legs drawn up to fit beneath it.",
+  "file": "y-hindi-proverbs-18.webp",
+  "floor": "rgb(20 6 2)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-hindi-proverbs-22": {
+  "alt": "Inside a family courtyard stands a small thatched hut, where the householder sits talking with an old critic.",
+  "file": "y-hindi-proverbs-22.webp",
+  "floor": "rgb(20 5 1)",
+  "fy": 0.51,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-india-across-communities-11": {
+  "alt": "One man points at a far mountain peak while another is already climbing the steep slope toward it.",
+  "file": "y-india-across-communities-11.webp",
+  "floor": "rgb(19 3 0)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-india-across-communities-13": {
+  "alt": "On a tailor's table in lamplight, a needle rests on cloth while a sword lies set aside.",
+  "file": "y-india-across-communities-13.webp",
+  "floor": "rgb(11 1 0)",
+  "fy": 0.49,
   "h": 1536,
   "w": 1024
  },
@@ -35,7 +1011,23 @@
   "alt": "Under a banyan at evening, an old man leans forward to listen to a young boy speaking.",
   "file": "y-india-across-communities-7.webp",
   "floor": "rgb(24 6 2)",
-  "fy": 0.5,
+  "fy": 0.55,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-india-across-communities-8": {
+  "alt": "A gatekeeper with a lamp keeps watch at a small gate at night.",
+  "file": "y-india-across-communities-8.webp",
+  "floor": "rgb(9 0 0)",
+  "fy": 0.495,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-india-across-communities-9": {
+  "alt": "A cracked clay pot that cannot be mended stands beside an old tree whose scar has healed.",
+  "file": "y-india-across-communities-9.webp",
+  "floor": "rgb(14 5 3)",
+  "fy": 0.4,
   "h": 1536,
   "w": 1024
  },
@@ -43,7 +1035,39 @@
   "alt": "On a dry, cracked plain, a man digs a new pit beside an empty clay water pot.",
   "file": "y-marathi-proverbs-17.webp",
   "floor": "rgb(27 10 5)",
+  "fy": 0.485,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-modern-essayists-8": {
+  "alt": "Under a village tree, a judge listens to two parties seated on either side of him.",
+  "file": "y-modern-essayists-8.webp",
+  "floor": "rgb(31 13 8)",
   "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-modern-essayists-9": {
+  "alt": "By lamplight, a scholar weighs a palm-leaf book on a balance scale.",
+  "file": "y-modern-essayists-9.webp",
+  "floor": "rgb(16 5 3)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-stoics-12": {
+  "alt": "Under a tree by a stream, a man holds an unopened letter and waits until evening to answer it.",
+  "file": "y-stoics-12.webp",
+  "floor": "rgb(21 8 4)",
+  "fy": 0.53,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-stoics-8": {
+  "alt": "In dim light, one man recoils from a coiled rope as if it were a snake, while another calmly picks it up.",
+  "file": "y-stoics-8.webp",
+  "floor": "rgb(18 6 5)",
+  "fy": 0.52,
   "h": 1536,
   "w": 1024
  }
