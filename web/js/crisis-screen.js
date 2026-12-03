@@ -91,13 +91,26 @@ export function unfitForCrisis(result) {
   return DEATH_LINE.test(text) || crisisReplyFault(text) >= 0;
 }
 
-// The device's answer kept for a crisis reader: each line goes with its situation or topic when either fails the
-// screen (as the guide's evidence drops such lines), and the rest is screened again as a whole. Null when nothing
-// fit is left: the page then keeps the help lines alone.
-export function screenForCrisis(result) {
+// Everything the page may draw for a situation or topic (answer.js): its own words, every verse its quotes may be
+// filled from (`b`, `o`; a topic's `v`), and its saying (`y`), resolved from the data `d`.
+function drawable(d, from) {
+  if (!from) return null;
+  const verses = [...(from.b || []), ...(from.o || []), ...(Array.isArray(from.v) ? from.v : [])].map((i) => d && d.v && d.v[i]).filter(Boolean);
+  const saying = from.y !== undefined && d && d.y ? d.y[from.y] : null;
+  return [from, verses, saying];
+}
+
+// The device's answer kept for a crisis reader: a line goes when its verse, or anything its situation or topic may
+// draw (PR #103 review, round 3: quotes are filled from the situation's other verses, and its saying is shown), fails
+// the screen, so a dropped verse cannot come back through another line. What is left is screened again as a whole.
+// Null when nothing fit is left: the page then keeps the help lines alone. `d` is the Ask data the answer is drawn from.
+export function screenForCrisis(result, d) {
   const fit = (x) => !unfitForCrisis(x);
-  const lines = (result.lines || []).filter((l) => fit({ v: l.v, from: l.from }));
+  const lines = (result.lines || []).filter((l) => fit([l.v, drawable(d, l.from)]));
   if (!lines.length) return null;
-  const kept = { ...result, lines, situations: (result.situations || []).filter(fit), themes: (result.themes || []).filter(fit), ideas: (result.ideas || []).filter(fit) };
-  return unfitForCrisis(kept) ? null : kept;
+  const kept = { ...result, lines,
+    situations: (result.situations || []).filter((n) => fit(drawable(d, n))),
+    themes: (result.themes || []).filter(fit),
+    ideas: (result.ideas || []).filter((k) => fit(drawable(d, k))) };
+  return unfitForCrisis([kept, ...lines.map((l) => drawable(d, l.from))]) ? null : kept;
 }

@@ -211,7 +211,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
         turns = [];
         // Abuse is read on its own: with a self-harm cue as well, the check's result carries no abuse mark.
         const abuse = early.abuse || abuseCueIn(preCrisis, question) || abuseCueIn(A, question);
-        const plain = abuse ? null : screenForCrisis(answerFor(A, question, { ordinary: true }));
+        const plain = abuse ? null : screenForCrisis(answerFor(A, question, { ordinary: true }), A.d);
         if (!plain) return helpUp ? 'crisis' : fixed(null);
         ui.device(A, question, plain, note, opts);
         ui.help(question, { device: true }, early, opts);

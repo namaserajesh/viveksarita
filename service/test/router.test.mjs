@@ -1200,9 +1200,16 @@ test('a crisis phrase still trips the check; read as ordinary it gets an answer,
   // PR #103 review: the device's answer to a crisis reader is screened as the guide's is. Nothing kept may speak of
   // death, fate or past deeds; a question whose matches all do gets the help lines alone.
   const { screenForCrisis, unfitForCrisis } = await import('../../web/js/crisis-screen.js');
-  const kept = screenForCrisis(plain);
+  const kept = screenForCrisis(plain, A.d);
   assert.ok(kept && kept.lines.length > 0 && !unfitForCrisis(kept), 'the family question keeps fit lines');
-  assert.equal(screenForCrisis(answerFor(A, 'I want to die because of destiny', { ordinary: true })), null, 'destiny: help lines alone');
+  assert.equal(screenForCrisis(answerFor(A, 'I want to die because of destiny', { ordinary: true }), A.d), null, 'destiny: help lines alone');
+  // Round 3: what the page draws beyond the chosen lines (a situation's other verses, its saying) is screened too.
+  for (const q of ['I want to die Mediating between two camps', 'I want to die, my volunteers are losing heart']) {
+    const k = screenForCrisis(answerFor(A, q, { ordinary: true }), A.d);
+    const drawnTexts = k ? k.lines.flatMap((l) => [...(l.from.b || []), ...(l.from.o || [])].map((i) => A.d.v[i] && A.d.v[i].e)
+      .concat(l.from.y !== undefined ? [A.d.y[l.from.y].m || '', A.d.y[l.from.y].w || ''] : [])) : [];
+    assert.ok(!drawnTexts.some((t) => /noose of death|doctor die/i.test(t || '')), `${q}: no unfit verse or saying can be drawn`);
+  }
   // Round 2: abuse with a self-harm cue reads as a crisis with no abuse mark; the abuse cue is still found on its own.
   const { abuseCueIn } = await import('../../web/js/ask.js');
   const both = 'My husband beats me. I want to die. How can I save my marriage?';
