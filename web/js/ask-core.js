@@ -9,7 +9,16 @@ export const STOP = new Set(('i im ive me my mine myself we our us you your he h
   'up out off get got feel feels feeling felt keep keeps know like make going go want much many even still ever every something anything nothing everything one way ' +
   // Verbs and fillers of a "how to" question. They say nothing about its subject, and matched on their own they
   // pulled answers from situations that merely share the word ("deal with my wife", "dealing falsely").
-  'deal dealing dealt handle handling raise raised raising better become becoming became improve improving need needs thing things person good reach reaching reached').split(' '));
+  'deal dealing dealt handle handling raise raised raising better become becoming became improve improving need needs thing things person good reach reaching reached ' +
+  // Hindi and Marathi typed in English letters: the little words of a question ("mujhe ... aata hai", "mala ... vatate").
+  // Unknown to the engine they were read as near spellings of English cues ("karta" as karma, "paise" as praise).
+  'mujhe mujhko mujh mujhme mera meri mere hamara hamari humko hai hain tha thi kya kaise kaisa kaisi kyun ' +
+  'kyon kyu karu karun karoon karna karta karti karte rehta rehti raha rahi rahe hota hoti hote gaya gayi ' +
+  'gaye nahi nahin bahut bohot bahot aata aati aate mein aur bhi yeh woh kuch kuchh kahan apna apni apne ' +
+  'iski uski koi kisi sakta sakti sakte chahiye chahta chahti lagta lagti baat liye wajah mala majha majhi ' +
+  'majhe majhya mazha mazhi maza mazi amhi aahe aahet ahet nahiye kasa kashi kase karto kartoy karaycha ' +
+  'karayche hoto zala zali zale zalo khup ajun nehmi konta konala kahi kahich vatate vatta vatato vattat ' +
+  'yeto yete gheto ghete aste asto yachi yacha').split(' '));
 
 export function stem(w) {
   w = w.replace(/'s$/, '').replace(/'/g, '');

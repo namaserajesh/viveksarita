@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Hindi and Marathi typed in English letters on the device (issue #95, item 2): `docs/ask/lexicon.tsv` carries the
+  common romanized words beside their English cues (gussa and raag beside angry, karz and karj beside debt, naukri
+  and nokri beside job) and romanized phrases for the situations they lead to; the romanized little words of a
+  question (mujhe, kaise, nahi, majha, aahe) are stop words in `web/js/ask-core.js`, so the near-spelling reading no
+  longer turns them into English cues ("karta" read as karma, "paise" as praise). Measured with each question's
+  English twin: on the 30 tuning questions, Hinglish led from the twin's situation 3 times before and 26 after,
+  romanized Marathi 2 and 26; on 24 held-out questions written blind, 1 and 5, 0 and 2, and the questions that
+  found nothing at all fell from 11 to 4 (Hinglish) and 17 to 7 (Marathi). 52 of the tuning questions join
+  `docs/ask/everyday-questions.tsv`.
 - The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
   posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
   Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place
