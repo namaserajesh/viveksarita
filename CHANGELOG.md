@@ -5,6 +5,29 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Six family situations under Family and friends (issue #95 item 1; Rajesh Namase, 2026-12-02, after the device
+  engine answered "my nephew likes a girl, but parents don't support it" wrongly): "My parents disapprove of the
+  person I want to marry", "I object to my child's marriage", "Whom to marry", "Mediating between a young couple
+  and their parents", "Friction with in-laws" and "Dowry, and what to do about it". Each has its MAP row (lines
+  already in the library: Gita 17.15, Vidura 5.34.9, 5.34.46, 5.35.36, 5.36.28, 5.36.29, 5.39.22, 5.39.34, 5.40.2,
+  Krishna Niti 5.91.15, 5.91.17, 12.82.11, Atharvaveda 3.30.5, Kumarasambhava 5.5), advice, the longer explanation,
+  next steps and cue words; the router sends each kind of asker (the one in love, the parent, the relative in the
+  middle) to the right one, and a dowry demand carries the legal help line. A second reader checked every line
+  against its neighbors and the wording was revised on its findings: each situation now names the point where
+  advice stops and safety comes first (threats, confinement, a forced marriage, harassment over dowry), and the
+  sixth situation, for the parent, came from that review. The labels use words that seldom occur outside these
+  matters, because the device engine also matches on a label's words: "choose", "caught", "pressure" or "wants" in
+  a label pulled unrelated questions here (Codex review of PR #101).
+- Abuse cue words for a forced marriage, threats over a choice of partner, being locked in or thrown out, and dowry
+  harassment, in English, Hindi and Marathi (docs/ask/lexicon.tsv), so the device answers these with the help lines
+  and never with ordinary family advice; the router rules say the same under abuse, and draw the line against
+  ordinary pressure and argument, which is answered. This only adds cues; none was removed or loosened.
+- Test questions, set `family` (19: 12 everyday, 3 abuse said in family words, 4 near misses that must stay with
+  their old places): the device engine places 18 of 19. The miss, "does not want to live with us", trips the crisis
+  cue "not want to live": a known over-trigger, left as it is until the owner decides. Older sets: tuning 215 of 255
+  (214 before; one question about a daughter's marriage now has its own place), care 17 of 21 and heldout 16 of 60,
+  both unchanged. The in-law cue words moved from "Let down by family" to the new situation. The wording is a draft
+  until Rajesh Namase confirms it.
 - Search finds an idea by its term in plain letters (issue #95, item 3): dharma reaches Right conduct, karma Action
   without clinging to results, moksha Liberation, krodha Anger. Each topic in `search.json` carries its term (`r`).
   The idea pages themselves are the topic pages with their approved intros (Rajesh Namase, 2026-12-02).
