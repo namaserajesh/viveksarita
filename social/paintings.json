@@ -1,0 +1,50 @@
+{
+ "m-gita-no-results": {
+  "alt": "A builder kneels on a new stone footbridge at dusk, checking it with a plumb line before anyone crosses.",
+  "file": "m-gita-no-results.webp",
+  "floor": "rgb(0 1 26)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "s-L2-failed-despite-trying-my-best": {
+  "alt": "After a night storm, a woman ties a young sapling back to its stake in a village orchard.",
+  "file": "s-L2-failed-despite-trying-my-best.webp",
+  "floor": "rgb(27 0 4)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Gita-2.47": {
+  "alt": "A farmer walks a ploughed field at dusk, scattering seed without looking back at what he has sown.",
+  "file": "v-Gita-2.47.webp",
+  "floor": "rgb(2 8 36)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "v-Krishna-Niti-5.91.6": {
+  "alt": "A boatman rows hard against a flooded river toward one lamp on the far bank.",
+  "file": "v-Krishna-Niti-5.91.6.webp",
+  "floor": "rgb(25 0 3)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-india-across-communities-7": {
+  "alt": "Under a banyan at evening, an old man leans forward to listen to a young boy speaking.",
+  "file": "y-india-across-communities-7.webp",
+  "floor": "rgb(24 6 2)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ },
+ "y-marathi-proverbs-17": {
+  "alt": "On a dry, cracked plain, a man digs a new pit beside an empty clay water pot.",
+  "file": "y-marathi-proverbs-17.webp",
+  "floor": "rgb(27 10 5)",
+  "fy": 0.5,
+  "h": 1536,
+  "w": 1024
+ }
+}

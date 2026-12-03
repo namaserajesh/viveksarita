@@ -5,6 +5,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- Per-post paintings for the social kit (Rajesh Namase, 2026-12-03: a pilot of six, then "New painting" for all six):
+  a post may carry its own painting, made from its line's meaning, which takes the place of its text's cover on the
+  card. `tools/make_social_paintings.py` turns masters into `social/paintings/<key>.webp` (1024 px, no metadata) and
+  records size, focus, bottom-edge color and a one-line description in `social/paintings.json`; the description joins
+  the card's alt text. A saying, which has no text and so no cover, gets a painting this way. The six pilot paintings
+  are the first entries; the kit's self-test checks every entry and that a post's own painting wins over the cover.
 - The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
   posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
   Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place
