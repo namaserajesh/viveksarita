@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- `tools/eval_ask.mjs --writer=<model id>`: one writer model for a whole AI run, priced like the default and named in
+  the results file. Used for the God-debate plan's step 4 (2026-12-03, bigq-dev, router mode, Sonnet judge): Opus
+  5.5 as writer scored useful 7.38 and 7.20 in two runs against Sonnet 6.88 the same day (understood me 7.1 and 7.3
+  against 6.6), but its answers were supported by their quoted lines in 8 of 31 against Sonnet's 18 of 45 over three
+  runs, at about 3.4 cents an answer against 1.2. The writer stays Sonnet (Rajesh Namase, 2026-12-03).
 - Six family situations under Family and friends (issue #95 item 1; Rajesh Namase, 2026-12-02, after the device
   engine answered "my nephew likes a girl, but parents don't support it" wrongly): "My parents disapprove of the
   person I want to marry", "I object to my child's marriage", "Whom to marry", "Mediating between a young couple

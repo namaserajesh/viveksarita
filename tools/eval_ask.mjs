@@ -12,6 +12,9 @@
 //   node tools/eval_ask.mjs --ai --yes-spend   runs it, only when the key file exists as well
 //   --only=a|b                                 only the questions whose text holds one of those pieces
 //   --deep=full|effort|off                     how much of the big-question treatment applies (default off)
+//   --writer=<model id>                        one writer model for every answer of this run (default: the service's
+//                                              own, MODELS.writer); it must have a row in PRICES. The results file
+//                                              name carries it
 //   --cap-usd=<n>                              stops asking once the run has spent n dollars (by the API's usage
 //                                              fields); later questions come back as `budget` and count as misses
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
@@ -109,6 +112,10 @@ if (!flag('ai')) {
 
 // The AI arm. Its cost is stated before anything is sent, and it runs only with --yes-spend and the key file.
 const { makeAsk, PRICES, MODELS, MODES } = await import(pathToFileURL(path.join(root, 'service/ask.mjs')).href);
+// --writer: try a different writer model on one run (the God-debate plan, step 4), priced like the default one.
+const writer = option('writer', '');
+const writerModel = writer || MODELS.writer;
+if (writer && !PRICES[writer]) { console.log(`--writer: no price for ${writer} in service/ask.mjs PRICES`); process.exit(1); }
 const libraryFile = path.join(root, 'service/library.mjs');
 const library = await import(pathToFileURL(libraryFile).href);
 if (library.BUILD !== data.id) { console.log('service/library.mjs and the built site disagree: rebuild'); process.exit(1); }
@@ -138,7 +145,7 @@ function estimate(perToken) {
   let total = one + rest * (n - 1), cold = one * n;
   if (mode !== 'single') {
     const input = mode === 'router' ? evidence / perToken + q : 700;
-    const w1 = usd(MODELS.writer, { write: rules, input, output: 1200 }), w = usd(MODELS.writer, { read: rules, input, output: 1200 });
+    const w1 = usd(writerModel, { write: rules, input, output: 1200 }), w = usd(writerModel, { read: rules, input, output: 1200 });
     total += w1 + w * (n - 1);
     cold += w1 * n;
   }
@@ -149,7 +156,7 @@ const [low, high] = [estimate(4), estimate(3)];
 const capArg = option('cap-usd', '');
 const capUsd = capArg === '' ? high.cold * 1.5 : Number(capArg);
 if (!(capUsd > 0)) { console.log(`--cap-usd takes a positive number of dollars, not ${capArg}`); process.exit(1); }
-console.log(`AI arm, ${mode}, ${questions.length} questions (${want}):`);
+console.log(`AI arm, ${mode}, writer ${writerModel}, ${questions.length} questions (${want}):`);
 console.log(`  about $${low.total.toFixed(2)} to $${high.total.toFixed(2)} asked one after another (the cached prefix stays warm)`);
 console.log(`  about $${low.each.toFixed(4)} to $${high.each.toFixed(4)} an answer`
   + (mode === 'router' ? `, with ${evidence.toLocaleString()} characters of evidence (the median)` : ''));
@@ -171,6 +178,7 @@ let spent = 0;
 const ask = makeAsk({
   library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,   // keeps the picker's or router's reply
   capUsd, stopShare: 1,   // the run stops once it has spent capUsd (--cap-usd, else near twice its own estimate)
+  models: writer ? { writer } : {},   // --writer, else the service's own writer
   deep: option('deep', 'off'),   // --deep=full|effort|off: how much of the big-question treatment applies (service/ask.mjs)
   budget: { spent: async () => spent, add: async (x) => { spent += x; } },
 });
@@ -218,7 +226,7 @@ if (premise.length) console.log(`  ${premise.length} premise row(s): graded only
 fs.mkdirSync(path.join(root, 'eval-results'), { recursive: true });
 // The dated file keeps every run; the locked set's is the panel's input for the release check and is never
 // studied. eval-<mode>.json stays the panel's default input and never carries the locked set.
-const dated = resultsName(want, mode, new Date(), library.BUILD, (n) => fs.existsSync(path.join(root, 'eval-results', n)));
+const dated = resultsName(want, writer ? `${mode}-${writer}` : mode, new Date(), library.BUILD, (n) => fs.existsSync(path.join(root, 'eval-results', n)));
 fs.writeFileSync(path.join(root, 'eval-results', dated), JSON.stringify(results, null, 1));
 console.log(`  replies kept in eval-results/${dated}`);
 if (!locked) fs.writeFileSync(path.join(root, 'eval-results', `eval-${mode}.json`), JSON.stringify(results, null, 1));
