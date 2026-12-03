@@ -352,7 +352,7 @@ def compose(lib, kind, rid, myth_rows=None):
         x = [f'{en}\n\n{ref}\n{url}\n\n{HASHTAGS["x"]}']
         long = f'{en}\n\n{ref}' + (f'\n({words})' if words else '') + f'\n\nRead the verse in its chapter: {url}'
         card = {'kicker': ref, 'ref': ref, 'headline': v.get('headline') or '', 'lead': en, 'sa': v['sa'], 'lang': texts.lang(v['text']),
-                'pig': texts.BY_ID[v['text']]['pig'], 'text': v['text']}
+                'pig': texts.BY_ID[v['text']]['pig'], 'text': v['text'], 'key': painting_key(kind, rid)}
         alt = (f'Card from Vivek Sarita. {ref}. Our English meaning: {en} Below it, the verse in {lang}: '
                f'{" ".join(v["sa"].split())}') + painting_alt(card)
         return _post(kind, rid, ref, url, x, long, card, alt)
@@ -367,8 +367,9 @@ def compose(lib, kind, rid, myth_rows=None):
         tail = (f'\n\nIn English: {meaning}' if _deva(a['q']) else f'\n\n{meaning}') if meaning else ''
         x = [f'{said}\n{a["w"]}{tail}\n\n{url}\n\n{HASHTAGS["x"]}']
         long = f'{said}\n{a["w"]}{tail}\n\nMore sayings from this tradition: {url}'
-        card = {'kicker': 'Saying of the week', 'lead': a['q'], 'who': a['w'], 'meaning': meaning, 'lang': a.get('g', ''), 'pig': ''}
-        alt = f'Card from Vivek Sarita. {said} {a["w"]}.' + (f' In English: {meaning}' if meaning else '')
+        card = {'kicker': 'Saying of the week', 'lead': a['q'], 'who': a['w'], 'meaning': meaning, 'lang': a.get('g', ''), 'pig': '',
+                'key': painting_key(kind, rid)}
+        alt = f'Card from Vivek Sarita. {said} {a["w"]}.' + (f' In English: {meaning}' if meaning else '') + painting_alt(card)
         return _post(kind, rid, a['w'], url, x, long, card, alt)
     if kind == 'situation':
         s = lib.nodes.get(rid)
@@ -383,7 +384,7 @@ def compose(lib, kind, rid, myth_rows=None):
         quoted = ''.join(f'\n\n{named(v["en"], v)}\n{C.reference(lib, v)}' for v in lines)
         long = f'{s["label"]}\n\n{lead}{quoted}\n\nA step to take: {step}\n\nMore lines for this situation: {url}'
         card = {'kicker': 'When you face this', 'title': s['label'], 'lead': lead, 'step': step,
-                'pig': texts.BY_ID[lines[0]['text']]['pig'] if lines else '', 'text': lines[0]['text'] if lines else ''}
+                'pig': texts.BY_ID[lines[0]['text']]['pig'] if lines else '', 'text': lines[0]['text'] if lines else '', 'key': painting_key(kind, rid)}
         alt = f'Card from Vivek Sarita. {s["label"]}. {lead} A step to take: {step}' + painting_alt(card)
         return _post(kind, rid, s['label'], url, x, long, card, alt)
     if kind == 'myth':
@@ -397,7 +398,7 @@ def compose(lib, kind, rid, myth_rows=None):
         long = (f'A common claim: “{r["claim"]}”\n\nChecked: {r["verdict"]}.\n\n{r["check"]}\n\n{scope}\n\n'
                 f'The verses cited, with our meaning of each: {url}')
         card = {'kicker': 'A common claim, checked', 'claim': r['claim'], 'verdict': r['verdict'], 'lead': r['check'], 'scope': scope,
-                'pig': texts.BY_ID[r['text']]['pig'], 'text': r['text']}
+                'pig': texts.BY_ID[r['text']]['pig'], 'text': r['text'], 'key': painting_key(kind, rid)}
         alt = f'Card from Vivek Sarita. A common claim: “{r["claim"]}” Checked: {r["verdict"]}. {r["check"]} {scope}' + painting_alt(card)
         return _post(kind, rid, r['claim'], url, x, long, card, alt)
     raise BuildError(f'unknown kind {kind}')
@@ -615,12 +616,32 @@ PORT_FOOT = 150         # the tall card: the words' box ends this far above the 
 SCRIM = 230             # height of the darkening under the header
 
 
-# The painting behind a card (design A, Rajesh Namase, 2026-12-03: the painted cover for every kind): the text's own
-# painting from docs/covers.json, drawn by tools/make_covers.py. A post's own painting, if one is ever made for it, sits
-# in social/paintings/<post id with ':' and ' ' as '-'>.webp and takes the cover's place. A saying has no text, so no
-# painting: its card is the deep ground alone.
+# The painting behind a card (design A, Rajesh Namase, 2026-12-03: the painted cover for every kind). A post's own
+# painting, made for its line's meaning (Rajesh Namase, 2026-12-03: "New painting" for all six pilot posts), comes first:
+# social/paintings/<key>.webp, recorded in social/paintings.json by tools/make_social_paintings.py. Without one, the
+# card stands on its text's cover from docs/covers.json (tools/make_covers.py); a saying has no text, so without its own
+# painting its card is the deep ground alone.
 PAINTINGS = os.path.join(SOCIAL, 'paintings')
+PAINTINGS_DATA = os.path.join(SOCIAL, 'paintings.json')
 _COVERS = None
+_OWN = None
+
+
+def painting_key(kind, rid):
+    """A post's painting key, its file name without .webp: the post id with every run of characters other than
+    letters, digits and dots as one '-' ("v:Gita 2.47" -> "v-Gita-2.47", "v:Aitareya Brahmana 7.15, verse 4" ->
+    "v-Aitareya-Brahmana-7.15-verse-4"); a myth check's id carries no kind prefix, so it gets "m-"."""
+    return re.sub(r'[^A-Za-z0-9.]+', '-', f'm:{rid}' if kind == 'myth' else rid)
+
+
+def _own_paintings():
+    global _OWN
+    if _OWN is None:
+        _OWN = {}
+        if os.path.exists(PAINTINGS_DATA):
+            with open(PAINTINGS_DATA, encoding='utf-8') as f:
+                _OWN = json.load(f)
+    return _OWN
 
 
 def _covers():
@@ -639,7 +660,11 @@ def text_name(tid):
 
 
 def painting(card):
-    """The painting a card stands on, as {file, w, h, fy, floor, alt}, or None."""
+    """The painting a card stands on, as {file, w, h, fy, floor, alt}, or None: the post's own, else its text's cover."""
+    own = _own_paintings().get(card.get('key', ''))
+    if own:
+        return {'file': os.path.join(PAINTINGS, own['file']), 'w': own['w'], 'h': own['h'], 'fy': own['fy'],
+                'floor': own['floor'], 'alt': own.get('alt', '')}
     tid = card.get('text')
     c = _covers().get(tid) if tid else None
     if not c:
@@ -1033,6 +1058,22 @@ def self_test(lib=None):
         v = lib.nodes[vid]
         if UNNAMED_DIVINE.search(named(v['en'], v)):
             expect(verse_gates(lib, v), f'{vid} reaches the pool with an unnamed divine')
+
+    # Per-post paintings: the key maps ids to file names; a post's own painting wins over its text's cover; every
+    # entry of social/paintings.json has its file, its measured fields and an alt that names the divine.
+    expect(painting_key('verse', 'v:Gita 2.47') == 'v-Gita-2.47', 'a verse painting key is wrong')
+    expect(painting_key('myth', 'gita-no-results') == 'm-gita-no-results', 'a myth painting key lacks its m- prefix')
+    expect(painting_key('verse', 'v:Aitareya Brahmana 7.15, verse 4') == 'v-Aitareya-Brahmana-7.15-verse-4', 'a painting key kept a comma or a double dash')
+    own = _own_paintings()
+    for key, row in own.items():
+        expect(os.path.exists(os.path.join(PAINTINGS, row.get('file', ''))), f'painting {key}: its WebP is missing')
+        expect(all(k in row for k in ('w', 'h', 'fy', 'floor')), f'painting {key}: run tools/make_social_paintings.py')
+        expect(row.get('alt') and not unnamed_divine(row['alt']), f'painting {key}: its alt is empty or names the divine unnamed')
+    if own:
+        key = next(iter(own))
+        expect(painting({'key': key, 'text': 'Gita'})['file'].endswith(own[key]['file']), 'a post\'s own painting lost to the cover')
+    expect(painting({'key': 'no-such-post', 'text': 'Gita'})['file'].endswith('-1024.webp'), 'a post without its own painting lost its cover')
+    expect(painting({'key': 'no-such-post', 'text': ''}) is None, 'a saying without its own painting got one')
 
     # Verse gates: every line of the pool passes; real lines that are flagged, not group_ok or unchecked fail.
     pool, _, stats = candidates(lib, 'verse', [])
