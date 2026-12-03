@@ -628,9 +628,10 @@ _OWN = None
 
 
 def painting_key(kind, rid):
-    """A post's painting key, its file name without .webp: the post id with ':' and ' ' as '-' ("v:Gita 2.47" ->
-    "v-Gita-2.47"); a myth check's id carries no kind prefix, so it gets "m-"."""
-    return re.sub(r'[: ]', '-', f'm:{rid}' if kind == 'myth' else rid)
+    """A post's painting key, its file name without .webp: the post id with every run of characters other than
+    letters, digits and dots as one '-' ("v:Gita 2.47" -> "v-Gita-2.47", "v:Aitareya Brahmana 7.15, verse 4" ->
+    "v-Aitareya-Brahmana-7.15-verse-4"); a myth check's id carries no kind prefix, so it gets "m-"."""
+    return re.sub(r'[^A-Za-z0-9.]+', '-', f'm:{rid}' if kind == 'myth' else rid)
 
 
 def _own_paintings():
@@ -1062,6 +1063,7 @@ def self_test(lib=None):
     # entry of social/paintings.json has its file, its measured fields and an alt that names the divine.
     expect(painting_key('verse', 'v:Gita 2.47') == 'v-Gita-2.47', 'a verse painting key is wrong')
     expect(painting_key('myth', 'gita-no-results') == 'm-gita-no-results', 'a myth painting key lacks its m- prefix')
+    expect(painting_key('verse', 'v:Aitareya Brahmana 7.15, verse 4') == 'v-Aitareya-Brahmana-7.15-verse-4', 'a painting key kept a comma or a double dash')
     own = _own_paintings()
     for key, row in own.items():
         expect(os.path.exists(os.path.join(PAINTINGS, row.get('file', ''))), f'painting {key}: its WebP is missing')
