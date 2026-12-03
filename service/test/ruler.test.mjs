@@ -70,7 +70,7 @@ test('the judge request: the default keeps its old shape; another judge gets exp
   await client.messages.create(R.judgeRequest({ system: 'S', user: 'U' }));
   await client.messages.create(R.judgeRequest({ model: 'claude-opus-5-5', system: 'S', user: 'U' }));
   await client.messages.create(R.judgeRequest({ model: 'claude-opus-5-5', effort: 'high', system: 'S', user: 'U' }));
-  assert.deepEqual(sent[0], { model: 'claude-sonnet-5-5', max_tokens: 700, system: 'S', messages: [{ role: 'user', content: 'U' }] });
+  assert.deepEqual(sent[0], { model: 'claude-sonnet-5-5', max_tokens: 1200, system: 'S', messages: [{ role: 'user', content: 'U' }] });
   assert.equal(sent[1].model, 'claude-opus-5-5');
   assert.deepEqual(sent[1].output_config, { effort: 'medium' });
   assert.equal(sent[2].output_config.effort, 'high');
