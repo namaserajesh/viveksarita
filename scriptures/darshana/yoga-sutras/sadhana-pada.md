@@ -98,6 +98,8 @@ EN (ours): The store of karma (the traces of past actions) is rooted in the affl
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** private counsel only: aimed at someone ill, grieving or poor, it says their suffering was earned, or that life is only pain.
+
 ## 2.13
 सति मूले तद्विपाको जात्यायुर्भोगाः ॥ १३ ॥  
 
@@ -106,13 +108,17 @@ EN (ours): While the root remains, it ripens as one's birth, one's length of lif
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** private counsel only: aimed at someone ill, grieving or poor, it says their suffering was earned, or that life is only pain.
+
 ## 2.14
 ते ह्लादपरितापफलाः पुण्यापुण्यहेतुत्वात् ॥ १४ ॥  
 
-EN (ours): These bring joy or anguish, according as they spring from merit or demerit.
+EN (ours): These bring joy or anguish, depending on whether they spring from merit or demerit.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** private counsel only: aimed at someone ill, grieving or poor, it says their suffering was earned, or that life is only pain.
 
 ## 2.15
 परिणामतापसंस्कारदुःखैर्गुणवृत्तिविरोधाच्च दुःखमेव सर्वं विवेकिनः ॥ १५ ॥  
@@ -121,6 +127,8 @@ EN (ours): To one who discerns, all is suffering, because of change, anxiety and
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** private counsel only: aimed at someone ill, grieving or poor, it says their suffering was earned, or that life is only pain.
 
 ## 2.16
 हेयं दुःखमनागतम् ॥ १६ ॥  
@@ -173,7 +181,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 2.22
 कृतार्थं प्रति नष्टमप्यनष्टं तदन्यसाधारणत्वात् ॥ २२ ॥  
 
-EN (ours): Though it ends for one whose purpose is fulfilled, it does not end altogether, because it is shared with others.
+EN (ours): Though the seen has ceased for one whose purpose is fulfilled, it has not ceased altogether, since others still share it.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, apart from punctuation and word division.
@@ -213,7 +221,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 2.27
 तस्य सप्तधा प्रान्तभूमिः प्रज्ञा ॥ २७ ॥  
 
-EN (ours): For such a one, insight rises in seven stages to the final ground.
+EN (ours): For such a one, insight at its final stage is sevenfold.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
@@ -287,7 +295,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 2.36
 सत्यप्रतिष्ठायां क्रियाफलाश्रयत्वम् ॥ ३६ ॥  
 
-EN (ours): When one is firmly established in truthfulness, actions and their fruits come to rest on that person.
+EN (ours): When one is firmly established in truthfulness, actions and their fruits come to rest on that person (the commentaries: what such a person says comes to pass).
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
@@ -403,7 +411,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 2.48
 ततो द्वंद्वानभिघातः ॥ ४८ ॥  
 
-EN (ours): Then one is no longer struck by the pairs of opposites, such as heat and cold.
+EN (ours): Then one is no longer struck by the pairs of opposites (the commentaries give heat and cold as examples).
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
@@ -416,6 +424,8 @@ EN (ours): With posture mastered, breath control is the pausing of the flow of t
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a practice of holding or controlling the breath, translated as the sutra states it. It is not medical advice: anyone with a heart, lung or blood-pressure condition, or who is pregnant, asks a doctor before trying it. Readable, never guidance.
+
 ## 2.50
 बाह्याभ्यन्तरस्तम्भवृत्तिर्देशकालसंख्याभिः परिदृष्टो दीर्घसूक्ष्मः ॥ ५० ॥  
 
@@ -424,6 +434,8 @@ EN (ours): It may be outward, inward or held still; measured by place, time and 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a practice of holding or controlling the breath, translated as the sutra states it. It is not medical advice: anyone with a heart, lung or blood-pressure condition, or who is pregnant, asks a doctor before trying it. Readable, never guidance.
+
 ## 2.51
 बाह्याभ्यन्तरविषयाक्षेपी चतुर्थः ॥ ५१ ॥  
 
@@ -431,6 +443,8 @@ EN (ours): The fourth kind leaves behind the range of outward and inward.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a practice of holding or controlling the breath, translated as the sutra states it. It is not medical advice: anyone with a heart, lung or blood-pressure condition, or who is pregnant, asks a doctor before trying it. Readable, never guidance.
 
 ## 2.52
 ततः क्षीयते प्रकाशावरणम् ॥ ५२ ॥  

@@ -5,18 +5,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
-- Patanjali's Yoga Sutras, the whole text (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must add"), ingest
-  and check only, unreleased: 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page
-  images of the sutra list in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org
-  `pys-agase-1904`), each page read twice independently. 191 sutras are print-checked and 4 witness-checked (two
-  misprints corrected, two letters cut by the scan's edge). Every sutra is compared with the Sanskrit Wikisource pages,
-  which are not used as the base because they carry the marks of a converted e-text of unrecorded origin; Mitra's
-  Bibliotheca Indica print settles where the two differ. Registered in `docs/texts.json` (`released: false`, `reading`
-  layer, no cover) with the edition `agashe-yogasutras-1904`. No meanings, indexes or guide lines yet.
-- Yoga Sutras, stage 3 (meanings), unreleased: our own one-line English for all 195 sutras, written fresh and checked
-  against the public-domain translations of Woods (1914), Vivekananda (1896) and Mitra (1883); 14 places where the
-  sutra is ambiguous or those translators differ are logged in the text's README. Sanskrit, statuses and Check lines
-  unchanged; no indexes, cautions or guide lines yet.
+- Patanjali's Yoga Sutras, the whole text, unreleased (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must
+  add"): 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page images of the sutra list
+  in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org `pys-agase-1904`), each page read twice
+  independently. 191 sutras are print-checked and 4 witness-checked: two misprints of the print corrected from both
+  witnesses (1.50, 3.24) and two letters cut by the scan's edge (1.44, 1.45). Every sutra is compared with the Sanskrit
+  Wikisource pages, which are not used as the base because they carry the marks of a converted e-text of unrecorded
+  origin; Mitra's Bibliotheca Indica print settles where the two differ. Our own one-line English on all 195 sutras,
+  checked against the public-domain translations of Woods (1914), Vivekananda (1896) and Mitra (1883), with 14 places
+  where the sutra is ambiguous or those translators differ logged in the text's README. Index A (11 rows, for groups),
+  Index B (15 rows, personal counsel) and a do-not-use list; 61 sutras carry a "Do not use in groups" line (Ishvara and
+  Om, the promised results, 2.40, the powers, karma and suffering in 2.12 to 2.15, and holding the breath in 1.34 and
+  2.49 to 2.51 with a medical note), each reason with its row in `docs/caution-labels.tsv`. A fresh-context review
+  (stage 5) followed, and its fixes are applied: 19 meanings revised (4.22 among them) and the 8
+  caution lines on 2.12 to 2.15, 1.34 and 2.49 to 2.51 added.
+  Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) with the edition
+  `agashe-yogasutras-1904`. No guide lines or MAP rows yet: promotions wait for Rajesh's approval (Rajesh Namase,
+  2026-11-21).
 - Launch on viveksarita.com, Cloudflare Pages project `viveksarita` on the Rajesh Personal account, production branch
   `live` (Rajesh Namase, 2026-12-02). The whole site is live, with AI answers on from the first day ("we have monthly
   limit to the APIs"); folders are released to search engines one at a time ("live the entire site but add

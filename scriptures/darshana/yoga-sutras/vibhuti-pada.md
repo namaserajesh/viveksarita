@@ -215,7 +215,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 3.25
 प्रवृत्त्यालोकन्यासात्सूक्ष्मव्यवहितविप्रकृष्टज्ञानम् ॥ २५ ॥  
 
-EN (ours): By casting the light of that luminous perception, knowledge comes of what is subtle, hidden or far away.
+EN (ours): By casting the light of that luminous perception (of 1.36), knowledge comes of what is subtle, hidden or far away.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
@@ -295,7 +295,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 3.33
 प्रातिभाद्वा सर्वम् ॥ ३३ ॥  
 
-EN (ours): Or from intuition (pratibha) comes knowledge of everything.
+EN (ours): Or from intuition (pratibha) comes all of this.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
@@ -451,7 +451,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 3.49
 सत्त्वपुरुषान्यताख्यातिमात्रस्य सर्वभावाधिष्ठातृत्वं सर्वज्ञातृत्वं च ॥ ४९ ॥  
 
-EN (ours): One who has only the insight into the difference between sattva and purusha gains sovereignty over all states of being and knowledge of all.
+EN (ours): One who rests wholly in the insight into the difference between sattva and purusha gains sovereignty over all states of being and knowledge of all.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
@@ -485,7 +485,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 3.53
 जातिलक्षणदेशैरन्यतानवच्छेदात्तुल्ययोस्ततः प्रतिपत्तिः ॥ ५३ ॥  
 
-EN (ours): From it comes the power to tell apart two things so alike that kind, mark and place cannot separate them.
+EN (ours): From it comes discernment between two things so alike that kind, mark and place cannot separate them.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.

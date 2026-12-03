@@ -17,9 +17,10 @@ survey the same school.
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-02, run as one job as the build rules allow. Stage 3
 (meanings) done 2026-12-03: every sutra has our one-line English (see Meanings below). Stage 4 (indexes) done
 2026-12-03: Index A and B, the do-not-use list, and a "Do not use in groups" line on 53 sutras in the pada files (see
-below). There are no MAP rows or guide lines yet: guidance promotions are approved by Rajesh (Rajesh Namase,
-2026-11-21), and the stage-4 proposal is with him. No fresh-context review yet (stage 5). The text is registered with
-`released: false`, so only a preview build shows it.
+below). Stage 5 (a fresh-context review) done 2026-12-03, and its fixes applied the same day: 19 meanings revised and
+8 more caution lines (2.12 to 2.15, and the breath sutras 1.34 and 2.49 to 2.51), 61 in all. There are no MAP rows or
+guide lines yet: guidance promotions are approved by Rajesh (Rajesh Namase, 2026-11-21), and the stage-4 proposal is
+with him. The text is registered with `released: false`, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer of `docs/texts.json` for now, so no sutra is offered as guidance before it
 has a meaning and a review. Whether the text moves to the `guide` layer, or promotes chosen sutras with `Guide: yes`,
@@ -83,7 +84,7 @@ domain everywhere, and its scan is of low resolution.
 Every sutra was compared with the Wikisource e-text: 151 agree after spelling and word division are set aside, and
 the other 44 differ by word division, punctuation or spelling only, except for four slips of the e-text (1.9, 1.30,
 1.48, 3.18), the two misprints of the print (1.50, 3.24) and seven sutras where the e-text words differently (1.33,
-2.54, 3.35, 4.17, 4.24, 4.25, 4.32). Those nine sutras, and 3.30, 4.18 and 4.34, were read in Mitra's print. Mitra
+2.54, 3.35, 4.17, 4.24, 4.25, 4.32). Those nine sutras, and 3.30 and 4.18, were read in Mitra's print. Mitra
 agrees with the base at 1.33, 4.17, 4.24, 4.25 and 4.32, where the e-text differs. At 2.54, 3.35 and 4.18 Mitra gives
 the wording of the text read with Bhoja's commentary; the base keeps the wording of the text read with Vyasa's, and
 each Check line records the variant.
@@ -110,16 +111,17 @@ numbers below are his own.
 be defended):
 
 - **1.11, असंप्रमोषः:** literally "not stealing away". Woods (p. xxx) reads "not-adding-surreptitiously" to the object;
-  Vivekananda (1.11) and Mitra (1.11, "the not letting go") read the object as not slipping away. Ours keeps the
-  literal image: the object is "not stolen away".
+  Vivekananda (1.11) and Mitra (1.11, "the not letting go") read the object as not slipping away. Ours says the
+  object "is not lost" and gives the literal image, "not stolen away", in parentheses.
 - **1.19, भवप्रत्ययः:** Woods (p. xxxi, "caused by worldly [means]") and Mitra (1.19, "the world is the cause") take
-  भव as worldly existence; Vivekananda (1.19) takes it as the cause of rebirth. Ours says "becoming (bhava), their very
-  mode of existence".
+  भव as worldly existence; Vivekananda (1.19) takes it as the cause of rebirth. Ours says the state "comes from their
+  very mode of being (bhava)".
 - **2.30, अपरिग्रहः:** Woods (p. xxxv) has "abstinence from acceptance of gifts", Vivekananda (2.30) "non-receiving";
   the word means not grasping or not taking. Ours: "not grasping at possessions".
 - **2.36, क्रियाफलाश्रयत्वम्:** Woods (p. xxxvi) has "actions and consequences depend upon him"; Vivekananda (2.36)
   reads a power to gain the fruits of work without the work. Ours stays with the words: actions and their fruits
-  "come to rest on that person".
+  "come to rest on that person", and adds the commentaries' sense in parentheses: what such a person says comes to
+  pass.
 - **2.39, जन्मकथंतासंबोधः:** Woods (p. xxxvi) has "illumination upon the conditions of birth"; Vivekananda (2.39) has
   "the memory of past life". Ours: understanding of "the how and why of one's births".
 - **2.47, अनन्त:** Woods (p. xxxvi) keeps "Ananta" as a name (the serpent of the commentaries); Vivekananda (2.47) has
@@ -142,7 +144,8 @@ be defended):
   taking धर्म as the knowable things. Ours keeps the name with a literal gloss, "cloud of dharma", and does not choose
   between the readings.
 - **4.33, क्रमः:** a dense definition of sequence; Woods (p. xli) has "the positive correlate to the moment ...
-  is a sequence". Ours is a literal rendering and may read hard; the commentaries are needed for its full sense.
+  is a sequence". Ours, "the succession of moments, grasped only at the end of a change", is a plain rendering; the
+  commentaries are needed for its full sense.
 
 ## How to use a line
 
@@ -150,13 +153,15 @@ be defended):
    the mind, but the text names Ishvara and Om (1.23 to 1.28) and rests on the Yoga school's view of the self; in a
    mixed-faith thread, use the references in `../../../sayings/` instead.
 1. Pick a line from Index A for a group, or from Index B for your own decisions; open the pada file, copy the Sanskrit
-   exactly, and give the reference and our meaning in the same message. The sutras are short: quote the whole sutra.
+   exactly, and give the reference and our meaning in the same message. The sutras are short: quote the whole sutra,
+   except where a row says otherwise.
 2. Format: `Yoga Sutras 2.33: "वितर्कबाधने प्रतिपक्षभावनम्" (when troubled by wrong thoughts, cultivate their opposites).`
 3. Hard lines apply: a line supports the point and never labels a person. 1.33 is about one's own attitude; its last
    pair (indifference toward wrongdoers) aimed at anyone calls them a wrongdoer.
 4. The powers (pada 3) and the promised results (2.35 to 2.45) are never offered as promises, and the sutras on posture
-   and breath (1.34, 2.46 to 2.55) are not medical advice: anyone with a health condition asks a doctor before holding
-   the breath.
+   and breath (1.34, 2.46 to 2.55) are not medical advice: anyone with a heart, lung or blood-pressure condition, or
+   who is pregnant, asks a doctor before holding or controlling the breath. The four on holding and controlling the
+   breath (1.34, 2.49 to 2.51) carry a caution line and are never guidance.
 
 ## Index A: for groups (each sutra print-checked; meanings are ours)
 
@@ -190,14 +195,15 @@ be defended):
 | Why I keep chasing some things and avoiding others | **2.7**, **2.8** | सुखानुशयी रागः | Attachment is what dwells on pleasure; 2.8: aversion is what dwells on pain |
 | One's own observances | **2.32** | शौचसंतोषतपःस्वाध्यायेश्वरप्रणिधानानि नियमाः | The observances are cleanliness, contentment, austerity, self-study and devotion to Ishvara |
 | Before acting on an angry or greedy thought | **2.34** | वितर्का हिंसादयः कृतकारितानुमोदिता लोभक्रोधमोहपूर्वका | Wrong thoughts such as violence, whether done, caused or approved, whether born of greed, anger or delusion, whether mild, moderate or intense, bear endless fruit in suffering and ignorance; to reflect on this is cultivating the opposite. Quote the first half; the meaning is of the whole sutra |
-| Bothered by every discomfort | **2.48** | ततो द्वंद्वानभिघातः | Then one is no longer struck by the pairs of opposites, such as heat and cold (it follows a steady posture, 2.46 and 2.47) |
+| Bothered by every discomfort | **2.48** | ततो द्वंद्वानभिघातः | Then one is no longer struck by the pairs of opposites (the commentaries give heat and cold as examples; it follows a steady posture, 2.46 and 2.47) |
 | Learning to concentrate | **3.1**, **3.2** | देशबन्धश्चित्तस्य धारणा | Concentration (dharana) is binding the mind to one place; 3.2: meditation (dhyana) is an unbroken flow of the same idea toward that object |
 | Tempted by special experiences or results in one's practice | **3.37** | ते समाधावुपसर्गा व्युत्थाने सिद्धयः | These are obstacles to samadhi; in the outgoing mind they count as powers (siddhis): the text's own warning about the powers it lists |
 
 ## Do not use in groups
 
-The pada files mark every sutra below with a "Do not use in groups" line and the reason. All stay readable in the
-Reading Room.
+The pada files mark every sutra in the rows below with a "Do not use in groups" line and the reason, 61 in all, except
+1.33: it is in Index A, carries no line, and the row is a note on how to quote it. All stay readable in the Reading
+Room.
 
 | Sutras | Why |
 |---|---|
@@ -207,15 +213,17 @@ Reading Room.
 | 3.16 to 3.21, 3.23 to 3.34, 3.36, 3.38 to 3.49 | Claims of powers (siddhis): knowledge of past and future and of former births, of other minds, of the worlds and the stars; invisibility, the strength of an elephant, the end of hunger and thirst, entering another body, moving through space, becoming minute and the rest. Never as a promise, as proof that the powers are real, or as advice on health or diet. Never guidance |
 | 3.22 | A power claim that also reads omens as foretelling one's death: said to someone ill or old it frightens. Never guidance |
 | 4.1, 4.2, 4.4, 4.5 | Powers that come from birth, herbs, mantras, austerity or samadhi (4.1: never as advice on herbs or drugs), change into another kind of being, and minds a yogi creates. Never guidance |
-| 1.33 aimed at a person | It is in Index A, but its last pair (indifference toward wrongdoers) pointed at a named person calls them one. Quote it about one's own attitude only |
-| 2.12 to 2.15 said to someone suffering | Karma ripening as one's birth, length of life and experiences (2.13, 2.14), and "to one who discerns, all is suffering" (2.15): said to someone ill, grieving or poor they say it was earned, or that life is only pain. They carry no caution line and are in no index |
+| 1.34, 2.49 to 2.51 | Breathing out and holding the breath, and breath control (pranayama) with its kinds: a practice translated as the text states it, never medical advice. Anyone with a heart, lung or blood-pressure condition, or who is pregnant, asks a doctor first. Readable, never guidance |
+| 1.33 aimed at a person | A note only: it is in Index A and carries no caution line, but its last pair (indifference toward wrongdoers) pointed at a named person calls them one. Quote it about one's own attitude only |
+| 2.12 to 2.15 said to someone suffering | The store of karma (2.12), karma ripening as one's birth, length of life and experiences (2.13, 2.14), and "to one who discerns, all is suffering" (2.15): said to someone ill, grieving or poor they say it was earned, or that life is only pain. Private counsel only; each carries a caution line, and none is in an index |
 
 Two sutras inside the range of the powers carry no caution: 3.35, on knowledge of purusha (the aim of the whole text,
 not a power), and 3.37, the text's warning that the powers are obstacles (Index B).
 
 **Guide lines.** The text is in the `reading` layer, so no sutra is offered as guidance, and none carries a `Guide:`
 line yet. Promotions with `Guide: yes` are approved by Rajesh (Rajesh Namase, 2026-11-21); a cautioned sutra above can
-never take one, except 1.23 to 1.28, whose reason (religion-specific) concerns only who may hear them.
+never take one, except 1.23 to 1.28 (religion-specific) and 2.12 to 2.15 (private counsel), whose reasons concern only
+who may hear them.
 
 ## Corrections log
 
@@ -240,8 +248,8 @@ never take one, except 1.23 to 1.28, whose reason (religion-specific) concerns o
 
 ## Not yet done
 
-- **MAP rows and `Guide: yes` lines**, once Rajesh approves the stage-4 proposal; **concept tags** (a
-  `tools/concept_review.py` pass); and the fresh-context **review** (stage 5).
+- **MAP rows and `Guide: yes` lines**, once Rajesh approves the stage-4 proposal; and **concept tags** (a
+  `tools/concept_review.py` pass).
 - **Introduction**, hand-written, before release; release is then a change of `released` to true in
   `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).

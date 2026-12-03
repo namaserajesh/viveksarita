@@ -101,7 +101,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 4.12
 अतीतानागतं स्वरूपतोऽस्त्यध्वभेदाद्धर्माणाम् ॥ १२ ॥  
 
-EN (ours): Past and future exist in their own form, because the qualities of a thing differ only in their time-phase.
+EN (ours): Past and future exist in their own form, because the qualities of a thing differ in their time-phase.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
@@ -117,7 +117,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 4.14
 परिणामैकत्वाद्वस्तुतत्त्वम् ॥ १४ ॥  
 
-EN (ours): A thing is real as one thing because its change is one.
+EN (ours): A thing is one real thing because its change is unified.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
@@ -141,7 +141,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 4.17
 तदुपरागापेक्षित्वाच्चित्तस्य वस्तु ज्ञाताज्ञातम् ॥ १७ ॥  
 
-EN (ours): An object is known or unknown according as it colors the mind or not.
+EN (ours): An object is known or unknown depending on whether it colors the mind or not.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): reads अपेक्षत्वात्; the Mitra print, printed p. 100 (archive.org `yogaaphorismspa00malwgoog` leaf n446), read once, has अपेक्षित्वात्, as the base (Mitra numbers it 4.16).
@@ -181,7 +181,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 4.22
 चितेरप्रतिसंक्रमायास्तदाकारापत्तौ स्वबुद्धिसंवेदनम् ॥ २२ ॥  
 
-EN (ours): Consciousness (chiti), which does not move from place to place, knows its own intellect when the intellect takes on its form.
+EN (ours): Consciousness (chiti), which does not pass into its objects, knows its own intellect when the intellect takes on its form.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
@@ -205,7 +205,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 4.25
 विशेषदर्शिन आत्मभावभावनानिवृत्तिः ॥ २५ ॥  
 
-EN (ours): For one who sees this distinction, brooding over the nature of one's own being comes to an end.
+EN (ours): For one who sees this distinction, speculation about the nature of one's own being comes to an end.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): reads भावनाविनिवृत्तिः; the Mitra print, printed p. 108 (archive.org `yogaaphorismspa00malwgoog` leaf n454), read once, has भावनानिवृत्तिः, as the base (Mitra numbers it 4.24).
@@ -269,7 +269,7 @@ Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra li
 ## 4.33
 क्षणप्रतियोगी परिणामापरान्तनिर्ग्राह्यः क्रमः ॥ ३३ ॥  
 
-EN (ours): Sequence is the series that answers to moments, grasped at the end of a change.
+EN (ours): Sequence is the succession of moments, grasped only at the end of a change.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
