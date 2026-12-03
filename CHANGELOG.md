@@ -58,6 +58,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   has not released a folder and nowhere it has, and no page carries an executable inline script.
 
 ### Changed
+- Crisis and abuse questions answered on this device now get the answer first and the help lines after it, as the
+  AI guide already does (Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection
+  show helpline numbers at the end"). The help lines still appear at once, before the library loads; when the library
+  has nothing for the words, or cannot load, they stay the whole reply. The crisis check itself is unchanged, so a
+  family question such as a daughter-in-law not wanting to live with the family gets its answer with the help lines
+  under it instead of the help lines alone.
 - The scriptures shelf: the short selections take a row of their own, slim covers side by side, instead of one
   cell standing nine high beside the last full texts and stretching them into tall empty bands (Rajesh Namase,
   2026-12-03: "Fix this now").

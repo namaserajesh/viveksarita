@@ -248,8 +248,10 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   const home = fs.readFileSync(js + 'home.js', 'utf8'), flow = fs.readFileSync(js + 'ask-service.js', 'utf8');
   assert.match(home, /if \(!ev\) \{ show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\); return; \}/);
   assert.match(home, /makeAsker\(\{[^}]*preCrisis,/);
-  // Kept on this device, a crisis phrase gets the help lines alone before any fetch (with the guide it is answered first).
-  assert.match(flow, /const early = answerFor\(preCrisis, question\);[\s\S]*?if \(early\.crisis && choice === 'device'\) return fixed\(null\);/);
+  // Kept on this device, a crisis phrase gets the help lines at once, before any fetch; the device's answer then follows,
+  // read as an ordinary question, with the help lines after it.
+  assert.match(flow, /const early = answerFor\(preCrisis, question\);[\s\S]*?if \(early\.crisis && choice === 'device'\) helpFirst\(\);/);
+  assert.match(flow, /answerFor\(A, question, \{ ordinary: true \}\)[\s\S]*?ui\.help\(question, \{ device: true \}, early, opts\)/);
   assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
 });
 

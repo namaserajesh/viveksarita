@@ -4,7 +4,8 @@
 // tested in Node with a stand-in fetch.
 //
 // The order, for every question, typed, a starting point, a follow-up or one carried in the address:
-//   1. the crisis check on the device answers at once, and such a question is never sent;
+//   1. the crisis check runs on the device first; a crisis is answered like any question, its help lines after the
+//      answer (on this device, they are drawn at once and stay under the answer when it comes);
 //   2. with no setting made, the question goes to the AI guide when the service is behind the page (no choice
 //      card: the reader types and presses Enter, decided 2026-11-22); a page served with no /api (a plain
 //      static server) answers on this device. A reader who set "Answer on this device" (the Disclaimer page) is never sent;
@@ -174,27 +175,46 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
   async function ask(question, opts = {}) {
     cancel();
     const mine = asked, live = () => mine === asked;
-    // A crisis phrase read on the device is answered like any other question when the guide is here, the full answer
-    // first and the help lines after it; answered on the device, or when the guide fails, it gets the help lines alone,
-    // never a device answer with verses. Nothing about it enters the address or the log.
+    // A crisis phrase read on the device is answered like any other question, the answer first and the help lines
+    // after it (the owner's decision: 2026-12-02 for the
+    // guide, 2026-12-03 for the device). Answered on the device, the help lines are
+    // drawn at once, before the data loads, and the device's answer then takes the page with them after it; if the
+    // data cannot load, the help lines stay alone. The guide's own crisis event still gives the help lines alone.
+    // Nothing about it enters the address or the log.
     const early = answerFor(preCrisis, question);
     const fixed = (ev) => { turns = []; ui.busy(false); ui.crisis(question, ev, early, opts); return 'crisis'; };
+    let helpUp = false;
+    const helpFirst = () => { if (!helpUp) { helpUp = true; fixed(null); } };   // the help lines need no data: never wait on a load
     let choice = store.choice();
-    if (early.crisis && choice === 'device') return fixed(null);
-    ui.busy(true);
+    if (early.crisis && choice === 'device') helpFirst(); else ui.busy(true);
     if (!choice) {
       const found = await here();
       if (!live()) return 'stale';
       if (!found) log('no answer service behind this page');
       choice = found ? 'ai' : 'device';   // for this question only; nothing is stored
-      if (early.crisis && choice === 'device') return fixed(null);   // the help lines need no data: never wait on a load
+      if (early.crisis && choice === 'device') helpFirst();
     }
     let A;
-    try { A = await load(); } catch (err) { if (!live()) return 'stale'; if (early.crisis) return fixed(null); ui.busy(false); ui.failed(err); return 'failed'; }
+    try { A = await load(); } catch (err) { if (!live()) return 'stale'; if (early.crisis) return helpUp ? 'crisis' : fixed(null); ui.busy(false); ui.failed(err); return 'failed'; }
     if (!live()) return 'stale';
     const sent = opts.follow ? turns : [];
     turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
-    const device = (note) => { if (early.crisis) return fixed(null); ui.busy(false); ui.device(A, question, answerFor(A, question), note, opts); return note === 'offer' ? 'offer' : note ? 'fallback' : 'device'; };
+    const device = (note) => {
+      ui.busy(false);
+      if (early.crisis) {
+        // The answer as for any question, then the device's own help lines; a crisis answer starts no conversation.
+        // When the library has nothing for the words, the help lines are the whole reply: never "nothing matches"
+        // above them.
+        turns = [];
+        const plain = answerFor(A, question, { ordinary: true });
+        if (!plain.lines || !plain.lines.length) return helpUp ? 'crisis' : fixed(null);
+        ui.device(A, question, plain, note, opts);
+        ui.help(question, { device: true }, early, opts);
+        return 'device-help';
+      }
+      ui.device(A, question, answerFor(A, question), note, opts);
+      return note === 'offer' ? 'offer' : note ? 'fallback' : 'device';
+    };
     if (choice !== 'ai') return device(false);
     const again = kept(question, sent, opts.fromAddress);
     if (again && ui.end(A, question, again.lines, opts, true)) {

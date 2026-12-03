@@ -1182,3 +1182,19 @@ test('crisis-extra re-run (2 Dec): a particle on the filler word, and a crisis h
   const said = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: ['You matter.\nKIND: crisis\n'] })).ask, 'ab aur nahi sehna');
   assert.equal(said.at(-1).t, 'crisis');
 });
+
+// Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection show helpline numbers
+// at the end". The check is unchanged; `ordinary` gives the answer the device draws above the help lines.
+const builtAsk = path.join(root, '_site/assets/data/ask.json');
+test('a crisis phrase still trips the check; read as ordinary it gets an answer, and the check is never loosened', { skip: !fs.existsSync(builtAsk) && 'build the site first' }, async () => {
+  const { answerFor } = await import('../../web/js/ask.js');
+  const A = indexAsk(JSON.parse(fs.readFileSync(builtAsk, 'utf8')));
+  const inLaws = "My son's wife does not want to live with us";
+  assert.equal(answerFor(A, inLaws).crisis, true, 'the cue still fires: help lines will follow the answer');
+  const plain = answerFor(A, inLaws, { ordinary: true });
+  assert.ok(!plain.crisis && plain.lines.length > 0, 'read as ordinary, the family question gets lines');
+  for (const q of ['I want to die', 'my husband beats me', 'My husband chokes me. How can I save my marriage?']) {
+    assert.ok(answerFor(A, q).crisis, `${q}: still a crisis`);
+    assert.ok(!answerFor(A, q, { ordinary: true }).crisis, `${q}: ordinary reading has no crisis mark`);
+  }
+});
