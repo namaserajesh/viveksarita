@@ -14,3 +14,8 @@ export function orderVerses(verses, words) {
   const match = (v) => (whole.every((r) => r.test(v.en)) ? 0 : words.every((w) => v.en.includes(w)) ? 1 : 2);
   return verses.map((v) => [match(v) * 2 + (v.g ? 0 : 1), v]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 }
+
+// An idea's term (dharma, karma, moksha; the topic's `term`, already normalized) matches a query word whole, or as its
+// prefix of four letters or more (krodh, dharm), never inside another word: "harm" must not reach Right conduct through
+// dharma, nor "him" Non-harm through ahimsa.
+export const termHit = (x, w) => Boolean(x.term) && (x.term === w || (w.length >= 4 && x.term.startsWith(w)));

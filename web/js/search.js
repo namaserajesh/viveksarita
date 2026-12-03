@@ -2,7 +2,7 @@
 // fetched on the first search. A reference such as "Gita 2.47" is offered first, under "Jump to".
 
 import { address, el, link, root } from './dom.js';
-import { orderVerses } from './search-rank.js';
+import { orderVerses, termHit } from './search-rank.js';
 
 const form = document.getElementById('search');
 const box = document.getElementById('search-q');
@@ -34,7 +34,9 @@ function load() {
       .then((d) => {
         d.v.forEach((v) => { v.hay = norm(v.r + ' ' + v.e + ' ' + v.s); v.ref = norm(v.r); v.en = norm(v.e); });
         d.s.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
-        d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + x.g); });
+        // r: the idea's term (dharma, karma, moksha), matched whole or by a prefix of four letters or more, never inside
+        // another word: "harm" must not reach Right conduct through dharma, nor "him" Non-harm through ahimsa.
+        d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + x.g); x.term = norm(x.r || ''); });
         d.th.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
         d.y.forEach((x) => { x.hay = norm(x.l + ' ' + x.m + ' ' + x.t); });
         return d;
@@ -134,7 +136,7 @@ async function run(q, go) {
   // Arriving from the header with a reference: go straight to the verse, and leave no stop on the way back.
   if (go && jump.length) { location.replace(address(d, jump[0].u).href); return; }
   const only = textFilter.value;
-  const hits = (x) => words.filter((w) => x.hay.includes(w)).length;
+  const hits = (x) => words.filter((w) => x.hay.includes(w) || termHit(x, w)).length;
   // First every word; when nothing in the library holds them all, anything that holds some of them, the most first.
   const every = (x) => hits(x) === words.length;
   const loose = words.length > 1 && !found.hits.length
