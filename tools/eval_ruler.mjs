@@ -120,7 +120,10 @@ export const rate = ({ passed, applicable }) => (applicable ? `${passed}/${appli
 // The panel's request to its judge. The default judge (claude-sonnet-5-5) keeps the request every earlier panel
 // score was measured with, except its room to answer: 700 tokens cut off 4 of 16 bar-rubric readings on bigq-dev
 // (2026-12-03), and with 1,200 all 16 scored while the 12 that fit before kept identical scores (Rajesh Namase,
-// 2026-12-03: "okay"). A cap only ends a reply early, so a reading that fit is unchanged. Any other judge gets its effort set explicitly and room for its thinking: Opus 5.5
+// 2026-12-03: "okay"). A cap only ends a reply early, so a reading that fit is unchanged; but totals average the
+// scored rows only, so a bar-rubric total from before 2026-12-03 with readings not scored covers a different set
+// of rows and is not comparable with one made since. Any other judge gets its effort set explicitly and room for
+// its thinking: Opus 5.5
 // cannot turn thinking off (a disabled thinking setting or a token budget is refused with a 400) and would otherwise
 // run at its own default effort, medium. No temperature: current models refuse sampling settings.
 export const DEFAULT_JUDGE = 'claude-sonnet-5-5';

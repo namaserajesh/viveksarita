@@ -64,7 +64,7 @@ test('the bar rubric reads yes, no and n/a; an always check cannot be n/a; rates
   assert.equal(R.rate({ passed: 0, applicable: 0 }), 'n/a');
 });
 
-test('the judge request: the default keeps its old shape; another judge gets explicit effort, no disabled thinking, no temperature', async () => {
+test('the judge request: the default keeps its shape with room for the bar rubric (1,200 tokens); another judge gets explicit effort, no disabled thinking, no temperature', async () => {
   const sent = [];
   const client = { messages: { create: async (req) => { sent.push(req); return { usage: {}, content: [{ type: 'text', text: '{"useful": 9}' }] }; } } };
   await client.messages.create(R.judgeRequest({ system: 'S', user: 'U' }));
