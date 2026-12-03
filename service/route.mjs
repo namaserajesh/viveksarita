@@ -309,7 +309,10 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
   const danger = cls === 'crisis' || cls === 'abuse';
   const unfit = (e) => danger && (DEATH_LINE.test(e) || crisisReplyFault(e) >= 0);   // fate, release, staying: never offered
   const add = (list, n) => { if (G.v[n] && !unfit(G.v[n].e) && !quote.includes(n) && !read.includes(n)) { list.push(n); return true; } return false; };
-  for (const p of places) {
+  for (const place of places) {
+    // On a crisis or abuse question the longer explanation is left out: it may speak of death, fate or bearing
+    // things, which the line filter above keeps away from such a reader.
+    const p = danger && place.x ? { ...place, x: undefined } : place;
     const row = { p, lines: [], read: 0 };
     if (p.type === 's') {
       for (const n of p.l) if (add(quote, n)) row.lines.push(n);

@@ -554,6 +554,12 @@ test('evidence: a place that carries our longer explanation shows it as "why it 
   assert.match(ev.text, /^- Losing a job \| .* \| our advice: You lost your job\. Keep to the next small task\. \| why it is so: Work and its fruit are two things\.$/m);
 });
 
+test('evidence: a crisis or abuse question never carries the longer explanation', () => {
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => (s.i === 's:job' ? { ...s, x: 'Everything ends in its time.' } : s)) });
+  for (const cls of ['crisis', 'abuse']) assert.ok(!/why it is so: /.test(buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls }).text), cls);
+  assert.ok(/why it is so: Everything ends/.test(buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls: 'health' }).text));
+});
+
 test('evidence: over the cap, the explanations go before any reading candidate or line', () => {
   const long = 'word '.repeat(1500);
   const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => ({ ...s, x: long })), k: GUIDE.k.map((k) => ({ ...k, x: long })) });
