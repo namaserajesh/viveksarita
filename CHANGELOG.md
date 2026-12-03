@@ -5,6 +5,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- CONTRIBUTING.md: steps for adding a text with your own AI agent, four stages the agent runs (bring in the text,
+  check every line, write the meanings, indexes and cautions), each with its commands and what it may never do, then
+  what the contributor does: review, correct, submit (Rajesh Namase, 2026-12-03).
 - Patanjali's Yoga Sutras, the whole text, unreleased (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must
   add"): 195 sutras in four padas in `scriptures/darshana/yoga-sutras/`, copied from the page images of the sutra list
   in the 1904 Anandashrama print (Anandashrama Sanskrit Series 47, archive.org `pys-agase-1904`), each page read twice

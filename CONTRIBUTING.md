@@ -13,6 +13,33 @@ so every change needs evidence a reader can check. The rules below keep that pro
 | Suggest a situation for the map | Open a [Suggest a situation](../../issues/new?template=3-suggest-a-situation.yml) issue |
 | Fix something yourself | Fork, edit, run the two checks below, open a pull request |
 
+## Adding a text with your AI agent
+
+A coding agent (Claude Code, Codex, Cursor or another) can do most of the work of adding a text, but no step
+trusts it: each stage runs in a fresh session with things it may never do, and its output is a lead until a
+source shows it. The stages are the ones in "Building a new text" in the [README](README.md#building-a-new-text).
+
+**Your agent**
+
+| Stage | What the agent does | Commands it runs | It may never |
+|---|---|---|---|
+| 1. Bring in the text | Registers the text in `docs/texts.json` (`released: false`) and its base edition in `docs/editions.json`, then copies the Sanskrit from a public-domain base, verse by verse, recording the source and its rights | `python3 tools/check_index.py` | Write a meaning, or "fix" a word by judgment |
+| 2. Check every line | Compares each verse with an independent witness, logs every correction with the witness that shows it, and sets each status word | `python3 tools/check_index.py`, `python3 tools/check_meter.py` | Raise a status without its evidence |
+| 3. Write the meanings | Writes our own one-line English for each verse, checked against public-domain translations | `python3 tools/check_index.py` | Change the Sanskrit, or copy a translation still in copyright |
+| 4. Indexes and cautions | Picks the lines for Index A and B, lists the verses never to quote in a group, rebuilds the graph and a preview of the site | `python3 tools/build_graph.py`, `python3 -I -B tools/build_site.py --preview`, `python3 tools/check_site.py --strict` | Edit a verse file |
+
+Every stage ends with every check at 0 problems. One stage per pull request.
+
+**You**
+
+1. **Review.** Read each verse against the page of the print or scan it came from, and each meaning against the
+   Sanskrit. You are the second read: the agent's copy is never one.
+2. **Correct.** Fix what the source shows is wrong, and log the witness for each fix in the text's corrections log (in its README).
+   Anything you cannot settle from a source goes in as `doubtful`, never as a guess.
+3. **Submit.** Open a pull request for that one stage, with the sources you used. The maintainer re-checks it
+   against the witnesses before it is merged; a text is released only after all five stages, a reviewer's pass
+   included.
+
 ## The rules every change follows
 
 1. **Evidence for every word.** A change to the Sanskrit names the source that shows the new reading:
