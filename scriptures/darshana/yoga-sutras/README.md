@@ -5,10 +5,10 @@ stored, one file per pada:
 
 | Pada | File | Sutras |
 |---|---|---|
-| 1, समाधिपादः | [`samadhi-pada.md`](samadhi-pada.md) | 51 |
-| 2, साधनपादः | [`sadhana-pada.md`](sadhana-pada.md) | 55 |
-| 3, विभूतिपादः | [`vibhuti-pada.md`](vibhuti-pada.md) | 55 |
-| 4, कैवल्यपादः | [`kaivalya-pada.md`](kaivalya-pada.md) | 34 |
+| 1, समाधिपादः | [`chapter-01.md`](chapter-01.md) | 51 |
+| 2, साधनपादः | [`chapter-02.md`](chapter-02.md) | 55 |
+| 3, विभूतिपादः | [`chapter-03.md`](chapter-03.md) | 55 |
+| 4, कैवल्यपादः | [`chapter-04.md`](chapter-04.md) | 34 |
 
 Added 2026-12-02 (Rajesh Namase, 2026-12-02: "Patanjali Yog Sutras we must add"). The book is the root text of the
 Yoga school, one of the darshanas, so it sits in `darshana/` beside the Sarvadarshanasangraha, whose last chapters
