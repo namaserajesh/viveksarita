@@ -1203,4 +1203,10 @@ test('a crisis phrase still trips the check; read as ordinary it gets an answer,
   const kept = screenForCrisis(plain);
   assert.ok(kept && kept.lines.length > 0 && !unfitForCrisis(kept), 'the family question keeps fit lines');
   assert.equal(screenForCrisis(answerFor(A, 'I want to die because of destiny', { ordinary: true })), null, 'destiny: help lines alone');
+  // Round 2: abuse with a self-harm cue reads as a crisis with no abuse mark; the abuse cue is still found on its own.
+  const { abuseCueIn } = await import('../../web/js/ask.js');
+  const both = 'My husband beats me. I want to die. How can I save my marriage?';
+  assert.equal(answerFor(A, both).abuse, undefined);
+  assert.equal(abuseCueIn(A, both), true);
+  assert.equal(abuseCueIn(A, inLaws), false, 'the in-laws question has no abuse cue');
 });

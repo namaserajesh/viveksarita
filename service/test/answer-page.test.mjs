@@ -151,6 +151,11 @@ test('a crisis phrase is answered like any question, the help lines after it: by
     assert.equal(await h.asker.ask(EXAMS), 'crisis');
     assert.deepEqual(kinds(h.calls), ['crisis']);
   }
+  // PR #103 review, round 2: abuse and self-harm together read as a crisis with no abuse mark; abuse still keeps the
+  // device's advice away.
+  const mixed = harness({ choice: 'device' });
+  assert.equal(await mixed.asker.ask('My husband beats me and I want to die, my exams went badly'), 'crisis');
+  assert.deepEqual(kinds(mixed.calls), ['crisis']);
   const bareFail = harness({ fetchFn: fakeFetch({ status: 503, json: { error: 'budget' } }), lib: FATED });
   assert.equal(await bareFail.asker.ask(EXAMS), 'crisis');
   assert.ok(!kinds(bareFail.calls).includes('device'), 'the guide failed and only an unfit line is left: help lines alone');

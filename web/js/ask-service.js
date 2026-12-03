@@ -14,7 +14,7 @@
 //      reply that is not the stream, a network failure, no first event within 15 s or no end within 60 s: what was
 //      shown is discarded and the device answer drawn, with a quiet line that says so.
 
-import { answerFor } from './ask.js';
+import { answerFor, abuseCueIn } from './ask.js';
 import { screenForCrisis } from './crisis-screen.js';
 
 export const FIRST_MS = 15000;   // no first event by then: the device answers
@@ -209,7 +209,9 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
         // stay the whole reply when nothing fit is left (never "nothing matches" above them), and for abuse: the
         // device cannot tell advice for a couple from advice for someone being hurt; only the guide is told it.
         turns = [];
-        const plain = early.abuse ? null : screenForCrisis(answerFor(A, question, { ordinary: true }));
+        // Abuse is read on its own: with a self-harm cue as well, the check's result carries no abuse mark.
+        const abuse = early.abuse || abuseCueIn(preCrisis, question) || abuseCueIn(A, question);
+        const plain = abuse ? null : screenForCrisis(answerFor(A, question, { ordinary: true }));
         if (!plain) return helpUp ? 'crisis' : fixed(null);
         ui.device(A, question, plain, note, opts);
         ui.help(question, { device: true }, early, opts);

@@ -57,6 +57,15 @@ export function crisisIndex(rows, sits) {
 export const ABUSE = /\b(?:(?<!\bit\s)(?:hits|beats|slaps|kicks|chokes|burns|is\s+hitting|is\s+beating|keeps\s+(?:hitting|beating))\s+(?:me(?!\s+(?:why|how|what|who|whether|at|to\s+it)\b)|us|my\s+(?:mother|mom|mum|wife|sister|son|daughter|child|children|kids?))|domestic\s+violence|molest(?:s|ing)?\s+me|sexually\s+abus(?:es|ing)\s+me|threatens?\s+to\s+kill\s+me)\b/gi;
 const saysAbuse = (q) => { ABUSE.lastIndex = 0; return ABUSE.test(String(q).replace(/[\u2018\u2019]/g, "'")); };
 
+// Whether any abuse cue is in the question, whatever else it holds. route() lets a self-harm cue outrank abuse, so a
+// question with both reads as a crisis without the abuse mark; the device still must not give such a reader advice
+// meant for a couple (ask-service.js).
+export function abuseCueIn(A, question) {
+  if (saysAbuse(question)) return true;
+  const text = cleanText(question), q = stems(text);
+  return A.rows.some((r) => r.target === 'abuse' && (r.phrases.some((ph) => text.includes(ph)) || [...r.words].some((w) => q.has(w))));
+}
+
 // `ordinary`: rank the question as any other, with the crisis and abuse cues not read. Used only for the answer the
 // device draws above the help lines once its own check has found a crisis (the owner's decision of 2026-12-03:
 // every question is answered normally first, and a crisis gets the helpline numbers at the end); the check itself is
