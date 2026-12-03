@@ -72,6 +72,8 @@ html:not(.js) .reader-tools { display: none; }
 .rv-check { max-width: 36rem; margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .rv-check summary { width: fit-content; cursor: pointer; }
 .rv-check p { margin-top: var(--space-1); }
+.rv-check .note-list { margin: var(--space-1) 0 0; padding-left: 1.1em; list-style: disc; }
+.rv-check .note-list li + li { margin-top: var(--space-1); }
 .rv-print { max-width: 36rem; margin-top: var(--space-1); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-3); margin-top: var(--space-2); font-size: var(--text-sm); }
 .rv-actions .copy-status { flex-basis: auto; min-height: 0; }

@@ -11,6 +11,75 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   records size, focus, bottom-edge color and a one-line description in `social/paintings.json`; the description joins
   the card's alt text. A saying, which has no text and so no cover, gets a painting this way. The six pilot paintings
   are the first entries; the kit's self-test checks every entry and that a post's own painting wins over the cover.
+- `tools/eval_ask.mjs --writer=<model id>`: one writer model for a whole AI run, priced like the default and named in
+  the results file. Used for the God-debate plan's step 4 (2026-12-03, bigq-dev, router mode, Sonnet judge): Opus
+  5.5 as writer scored useful 7.38 and 7.20 in two runs against Sonnet 6.88 in a run of the same build (understood me
+  7.13 and 7.27 against 6.63), but its answers were supported by their quoted lines in 8 of 31 against Sonnet's 9 of
+  16, at about 3.4 cents an answer against 1.2 (each run's own spend count: $0.548 and $0.555 against $0.185 for 16
+  questions). A --writer run never replaces eval-<mode>.json, the panel's default input, and single mode refuses the
+  flag. The writer stays Sonnet (Rajesh Namase, 2026-12-03).
+- Six family situations under Family and friends (issue #95 item 1; Rajesh Namase, 2026-12-02, after the device
+  engine answered "my nephew likes a girl, but parents don't support it" wrongly): "My parents disapprove of the
+  person I want to marry", "I object to my child's marriage", "Whom to marry", "Mediating between a young couple
+  and their parents", "Friction with in-laws" and "Dowry, and what to do about it". Each has its MAP row (lines
+  already in the library: Gita 17.15, Vidura 5.34.9, 5.34.46, 5.35.36, 5.36.28, 5.36.29, 5.39.22, 5.39.34, 5.40.2,
+  Krishna Niti 5.91.15, 5.91.17, 12.82.11, Atharvaveda 3.30.5, Kumarasambhava 5.5), advice, the longer explanation,
+  next steps and cue words; the router sends each kind of asker (the one in love, the parent, the relative in the
+  middle) to the right one, and a dowry demand carries the legal help line. A second reader checked every line
+  against its neighbors and the wording was revised on its findings: each situation now names the point where
+  advice stops and safety comes first (threats, confinement, a forced marriage, harassment over dowry), and the
+  sixth situation, for the parent, came from that review. The labels use words that seldom occur outside these
+  matters, because the device engine also matches on a label's words: "choose", "caught", "pressure" or "wants" in
+  a label pulled unrelated questions here (Codex review of PR #101).
+- Abuse cue words for a forced marriage, threats over a choice of partner, being locked in or thrown out, and dowry
+  harassment, in English, Hindi and Marathi (docs/ask/lexicon.tsv), so the device answers these with the help lines
+  and never with ordinary family advice; the router rules say the same under abuse, and draw the line against
+  ordinary pressure and argument, which is answered. This only adds cues; none was removed or loosened.
+- Test questions, set `family` (19: 12 everyday, 3 abuse said in family words, 4 near misses that must stay with
+  their old places): the device engine places 18 of 19. The miss, "does not want to live with us", trips the crisis
+  cue "not want to live": a known over-trigger, left as it is until the owner decides. Older sets: tuning 215 of 255
+  (214 before; one question about a daughter's marriage now has its own place), care 17 of 21 and heldout 16 of 60,
+  both unchanged. The in-law cue words moved from "Let down by family" to the new situation. The wording is a draft
+  until Rajesh Namase confirms it.
+- Search finds an idea by its term in plain letters (issue #95, item 3): dharma reaches Right conduct, karma Action
+  without clinging to results, moksha Liberation, krodha Anger. Each topic in `search.json` carries its term (`r`).
+  The idea pages themselves are the topic pages with their approved intros (Rajesh Namase, 2026-12-02).
+
+### Fixed
+- Two everyday questions led from the wrong situation on the device: "I want to take revenge" from Volunteers who
+  give time and take abuse (the words take and abuse), and "I am very ill" from Standing by someone who is ill. They
+  now lead from Before picking a fight and Facing illness (first-person phrasings only, so a relative who is ill still
+  leads from Standing by someone who is ill), and both join `docs/ask/everyday-questions.tsv` with seven neighbors.
+- Long text set out properly (Rajesh Namase, 2026-12-03: "For such longer texts throughout the site, do proper
+  formatting"). Which text teaches what (Scriptures, the wisdom map) and What each teacher says most about (Niti):
+  each text's strongest topic is a list, one text a row with its topic and count, where one sentence chained them
+  all. A text with no line fit for guidance yet is left out of the list and the heatmap: at a count of nought
+  every topic tied, and Isha and Kena listed all sixty-odd topics joined by "and". A verse's check note that names
+  three sources or more lists them one a line (80 notes), and two sources are two paragraphs; the Sources page
+  lists three witnesses or more one a line. The notes over 380 characters run together fell from 87 to 15, each
+  left one account of a single reading.
+
+### Added
+- Hindi and Marathi typed in English letters on the device (issue #95, item 2): `docs/ask/lexicon.tsv` carries the
+  common romanized words beside their English cues (gussa and raag beside angry, karz and karj beside debt, naukri
+  and nokri beside job) and romanized phrases for the situations they lead to; the romanized little words of a
+  question (mujhe, kaise, nahi, majha, aahe) are stop words in `web/js/ask-core.js`, so the near-spelling reading no
+  longer turns them into English cues ("karta" read as karma, "paise" as praise). Measured with each question's
+  English twin: on the 30 tuning questions, Hinglish led from the twin's situation 3 times before and 26 after,
+  romanized Marathi 2 and 26; on 24 held-out questions written blind, 1 and 5, 0 and 2, and the questions that
+  found nothing at all fell from 11 to 4 (Hinglish) and 17 to 7 (Marathi). 52 of the tuning questions join
+  `docs/ask/everyday-questions.tsv`.
+- Hindi and Marathi typed in English letters are answered in Devanagari, in the question's own language (Rajesh
+  Namase, 2026-12-03: "If Hindi or Marathi is detected then Devnagari proper same language reply"). `romanIndic` in
+  `web/js/ask-core.js` finds such a question by two or more of the languages' little words, one of them not also an
+  English word, or in a question of six words or fewer by one such word; the guide rule asks for Devanagari, and the service's line check allows Devanagari prose for it as it
+  already did for a question typed in Devanagari, still dropping verses, verse numbers and other scripts. On the 54
+  tuning and held-out question triples: no English question taken for Hindi or Marathi, 54 of 54 Hinglish and 54 of
+  54 romanized Marathi found. The request to the model also says it outright for such a question (a NOTE line in
+  `service/route.mjs`). Measured on the 48 romanized rows of the new `roman` eval set (its 24 English twins are set
+  `roman-en`): with the rule alone, Marathi was answered in Devanagari Marathi 24 of 24 and Hindi 18 of 24 (the rest
+  in English letters); with the note, the six Hindi misses all came back in Devanagari Hindi. 47 of 48 answered on
+  the first run, 6 of 6 on the second, none withdrawn; $0.71 in all.
 - The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
   posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
   Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place

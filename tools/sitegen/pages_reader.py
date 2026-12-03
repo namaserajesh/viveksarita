@@ -74,7 +74,7 @@ def verse_block(site, depth, v, extra):
     status = E(C.STATUS[v['status']])
     if extra.get('check'):
         open_ = ' open' if not v['guide_ok'] and not v.get('why') else ''
-        check = f'<details class="rv-check"{open_}><summary>{status}</summary><p>{C.inline(extra["check"][0].upper() + extra["check"][1:])}</p></details>'
+        check = f'<details class="rv-check"{open_}><summary>{status}</summary>{C.note_html(extra["check"])}</details>'
     else:
         check = f'<p class="rv-check">{status}</p>'
     # The print the Check line names, opened at the leaf it was read from: a plain link, nothing fetched from the

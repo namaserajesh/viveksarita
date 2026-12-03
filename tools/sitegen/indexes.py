@@ -489,7 +489,9 @@ def search(site):
               for v in lib.verses]
     situations = [{'l': s['label'], 'u': urls.situation(lib, s), 'a': lib.area_by_id[lib.theme_area[s['theme']]]['name']}
                   for s in lib.of_type('situation')]
-    topics = [{'l': t['label'], 'sa': t['sa'], 'g': t['gloss'], 'u': urls.topic(lib, t['id']), 'n': lib.topic_lines[t['id']]} for t in lib.topics]
+    # 'r': the idea's term in plain letters (dharma, karma, moksha), the word most people type for it (issue #95, item 3)
+    topics = [{'l': t['label'], 'sa': t['sa'], 'r': t['id'].removeprefix('k:'), 'g': t['gloss'], 'u': urls.topic(lib, t['id']),
+               'n': lib.topic_lines[t['id']]} for t in lib.topics]
     themes = [{'l': lib.theme_name[t], 'u': urls.theme(lib, t), 'a': lib.area_by_id[lib.theme_area[t]]['name']} for t in sorted(lib.themes)]
     sayings = [{'l': y['label'], 'm': y['meaning'], 't': y['tradition'], 'u': f'life/sayings/{slug}/'}
                for slug, group in sorted(pages_life.traditions(lib).items()) for y in group]

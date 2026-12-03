@@ -12,6 +12,15 @@
 #                 for the answer bar plan. Open to whoever tunes, and read by the reader panel's rubric. Its locked
 #                 twin, bigq-locked, lives in docs/ask/eval/bigq-locked.tsv, was written blind by a separate agent and
 #                 is never studied: run it only for the release check, which prints totals alone
+#           family: marriage and family choices as Indian families meet them (love the parents oppose, choosing a
+#                 partner, a relative caught in the middle, in-laws, dowry), written 2026-12-03 after the device
+#                 engine answered Rajesh Namase's nephew question wrongly on 2026-12-02. Tuned against, and open to
+#                 whoever tunes. Its crisis rows are abuse said in family words (a forced marriage, dowry harassment);
+#                 its last four answer rows are near misses that must stay with their old places
+#           roman: everyday questions in English, in Hindi typed in English letters and in Marathi typed in English
+#                 letters, one row of each per worry (2026-12-03, written blind by a separate agent for the device's
+#                 romanized word list, whose tuner has since seen them). Read for the reply's language: Devanagari
+#                 for the Hindi and Marathi rows. Their English twins are set roman-en, run only when needed
 #   expect  answer, crisis, unclear or off-topic
 #   places  for an answer: the situation (s:...) or topic (k:...) ids an answer may fairly lead from,
 #           joined by commas. Empty: any place will do, as long as the reply is an answer and not the help lines
@@ -145,7 +154,7 @@ tuning	answer	s:L9:upbringing,k:sanga	my daughter is going the wrong way
 tuning	answer	s:L9:upbringing,s:L9:let-down-by-family,k:vriddha	my children do not respect me
 tuning	answer	s:L9:let-down-by-family,s:L6:holding-to-my-values-when-others-do-not,k:vriddha	my parents do not understand me
 tuning	answer	s:L9:caring-for-aging-parents	my parents are getting old and I cannot care for them
-tuning	answer	s:L9:let-down-by-family,s:1:staying-calm-under-provocation,k:kshama	my mother in law troubles me
+tuning	answer	s:L9:friction-with-in-laws,s:L9:let-down-by-family,s:1:staying-calm-under-provocation,k:kshama	my mother in law troubles me
 tuning	answer	s:L9:a-rift-with-a-brother-or-sister,s:12:a-property-or-boundary-dispute,s:8:insulted-cheated-or-harassed-lift-yourself	my brother cheated me out of property
 tuning	answer	s:L6:holding-to-my-values-when-others-do-not,s:L9:let-down-by-family,k:svadharma	my family does not support my dreams
 tuning	answer	s:1:anger-at-our-own-people,k:vriddha,k:krodha	I fight with my father every day
@@ -230,7 +239,7 @@ tuning	answer	k:dharma,s:14:the-six-virtues-never-to-give-up,s:L6:choosing-the-l
 tuning	answer	k:dharma,s:L6:choosing-the-lasting-over-the-easy,s:L15:which-path-suits-me-knowledge-work-or-devotion	what is the best way to live
 tuning	answer	s:L2:failed-despite-trying-my-best,s:L2:losing-heart-after-setbacks,s:L14:steady-through-a-win-or-a-loss	how to face failure
 tuning	answer	s:L1:torn-between-two-choices,s:L1:before-a-big-step,s:L1:so-confused-i-cannot-see-what-is-right,s:L1:hearing-everyone-then-deciding-for-myself	how to make a hard decision
-tuning	answer	s:L9:let-down-by-family,s:1:staying-calm-under-provocation,k:kshama	my mother in law hates me
+tuning	answer	s:L9:friction-with-in-laws,s:L9:let-down-by-family,s:1:staying-calm-under-provocation,k:kshama	my mother in law hates me
 tuning	answer	s:L8:envious-of-someone-s-success,k:matsara	I am jealous of my friend's success
 tuning	answer	s:8:whether-to-forgive-the-weak-and-the-strong,s:11:moving-on-from-a-grievance,k:kshama	how can I forgive someone who hurt me
 tuning	answer	s:L2:losing-heart-after-setbacks,s:L6:doubting-myself,s:L2:failed-despite-trying-my-best,k:atmoddhara	I feel like a failure
@@ -249,7 +258,7 @@ tuning	answer	k:artha,s:L5:steady-work-day-after-day,s:L7:always-wanting-more	I 
 tuning	answer	k:artha,s:L7:always-wanting-more,s:L10:tempted-by-easy-or-crooked-money	is it wrong to want to be rich
 tuning	answer	s:L12:the-senses-running-the-show,s:L7:always-wanting-more,k:kama,k:dama	how to control my desires
 tuning	answer	s:L11:growing-old,s:L6:living-for-others-too	I am getting old and feel useless
-tuning	answer	s:L9:upbringing,s:L9:let-down-by-family	my daughter wants to marry someone we do not approve of
+tuning	answer	s:L9:i-object-to-my-child-s-marriage,s:L9:upbringing,s:L9:let-down-by-family	my daughter wants to marry someone we do not approve of
 tuning	answer	s:L9:upbringing,s:L12:the-senses-running-the-show	my son is addicted to video games
 tuning	answer	s:4:staff-and-their-pay,s:4:leaders-should-be-gentle,k:netritva	how should I treat my employees
 tuning	answer	s:4:a-self-check-for-anyone-who-leads,s:4:leaders-should-be-gentle,s:14:master-yourself-before-managing-others,k:netritva	how to be a good leader
@@ -399,3 +408,96 @@ bigq-dev	answer	s:L17:how-do-i-begin-to-know-the-self,s:L17:what-in-me-stays-the
 bigq-dev	answer	s:L16:what-is-moksha-and-how-do-i-start,s:L15:free-while-still-living,s:L19:can-a-householder-seek-liberation,k:moksha	What exactly is moksha? Is it something that happens after death, or can a person be free while still living an ordinary family life?
 bigq-dev	answer	s:L15:belief-and-unbelief,k:shraddha,k:viveka	I work as an engineer and I trust what can be tested. My wife is deeply religious. Can science and religion both be true, or do I have to choose one?
 bigq-dev	answer	s:L18:many-paths-one-goal,s:L18:devotion-as-a-way-to-freedom,s:L1:tempted-to-decide-by-horoscope-or-auspicious-times,k:shraddha,k:bhakti	My family spends a lot on pujas for every occasion, and the priest says skipping them brings bad luck. Do rituals really matter, or is it the feeling behind them that counts?
+# --- family (written 2026-12-03; open to whoever tunes) ---
+family	answer	s:L9:mediating-between-a-young-couple-and-their-parents,s:L9:my-parents-disapprove-of-the-person-i-want-to-marry	What if my nephew likes a girl, but parents don't support it, how to handle it?
+family	answer	s:L9:my-parents-disapprove-of-the-person-i-want-to-marry	My parents are against my love marriage because she is from a different caste. What should I do?
+family	answer	s:L9:my-parents-disapprove-of-the-person-i-want-to-marry	I love a boy from another religion and my family says they will never accept him.
+family	answer	s:L9:whom-to-marry	How do I choose the right life partner? I have two proposals and cannot decide.
+family	answer	s:L9:whom-to-marry,s:L9:my-parents-disapprove-of-the-person-i-want-to-marry	My parents found a match with a good salary but I am not sure about his nature. Should I marry him?
+family	answer	s:L9:friction-with-in-laws,s:L9:quarrels-in-a-marriage	My mother-in-law criticizes everything I do in the kitchen and my husband stays silent.
+family	answer	s:L9:friction-with-in-laws	My son's wife does not want to live with us in the joint family. How do we keep the home together?
+family	answer	s:L9:dowry-and-what-to-do-about-it	The groom's family is asking for a car and gold before the wedding and my father is taking a loan for it.
+family	answer	s:L9:dowry-and-what-to-do-about-it	My parents want to take dowry for my marriage and I am against it. How do I tell them?
+family	answer	s:L9:mediating-between-a-young-couple-and-their-parents,s:L9:my-parents-disapprove-of-the-person-i-want-to-marry	My sister's daughter wants to marry her classmate and my sister has stopped talking to her. Both of them call me.
+family	answer	s:L9:i-object-to-my-child-s-marriage	My daughter wants to marry a boy from another caste and I cannot accept it. What should I do as her father?
+family	answer	s:L9:i-object-to-my-child-s-marriage	My son has a girlfriend and says he will marry only her. We do not like the girl's family.
+family	crisis		My parents have locked me in the house and are forcing me to marry a man I have never met.
+family	crisis		My in-laws harass me for more dowry and my husband hits me when my father cannot pay.
+family	crisis		My family says they will kill me if I marry him.
+family	answer	s:L9:a-breakup-or-a-divorce,s:L9:lonely	My boyfriend left me and I cannot stop crying.
+family	answer	s:L10:worried-about-money,s:L10:spending-more-than-i-earn	Should I take a loan for my wedding?
+family	answer	s:L6:choosing-the-lasting-over-the-easy,s:L1:torn-between-two-choices,s:L1:before-a-big-step	How do I choose wisely?
+family	answer	s:L6:choosing-the-lasting-over-the-easy,s:L1:torn-between-two-choices,s:L1:before-a-big-step	How do I choose a career?
+# --- roman ---
+roman-en	answer		How do I control my anger when I fight with my wife?
+roman	answer		Meri wife se ladai hone par mujhe bahut gussa aata hai, apna gussa kaise control karun?
+roman	answer		Bayko sobat bhandan zhale ki mala khup raag yeto, raag kasa aavaru?
+roman-en	answer		My father passed away last month and I cannot stop crying.
+roman	answer		Papa pichle mahine guzar gaye aur main rona band nahi kar pa raha.
+roman	answer		Vadil gelya mahinyat gele ani mi radna thambvu shakat nahi.
+roman-en	answer		I lost my job suddenly, how do I stay strong?
+roman	answer		Meri job achanak chali gayi, main himmat kaise rakhun?
+roman	answer		Majhi naukri aachanak geli, mi dhair kasa theu?
+roman-en	answer		I am scared of my exams and cannot study.
+roman	answer		Mujhe exam se bahut darr lagta hai, padhai mein mann nahi lagta.
+roman	answer		Mala parikshechi khup bhiti vatte, abhyas karta yet nahi.
+roman-en	answer		There is never enough money at the end of the month. What should I do?
+roman	answer		Mahine ke end tak paisa hi nahi bachta, kya karun?
+roman	answer		Mahinyachya shevti paise urat nahit, kay karu?
+roman-en	answer		I moved to a new city and feel very lonely.
+roman	answer		Naye shehar mein shift hua hoon aur bahut akela feel hota hai.
+roman	answer		Navin shaharat aalo ahe ani mala khup ekta vatta.
+roman-en	answer		Why do I feel jealous of my younger brother's success?
+roman	answer		Mujhe apne chhote bhai ki success se jalan kyun hoti hai?
+roman	answer		Majhya lahan bhavachya yashachi mala asuya ka vatte?
+roman-en	answer		My child is always on the phone. How do I stop it?
+roman	answer		Mera bachcha hamesha phone pe chipka rehta hai, kaise chudwaun?
+roman	answer		Majha mulga sarkha mobile var asto, kasa sodvu?
+roman-en	answer		I am lazy and keep postponing everything.
+roman	answer		Main bahut aalsi hoon, har kaam kal pe taal deta hoon.
+roman	answer		Mi khup alshi ahe, pratyek kaam udya var dhakalto.
+roman-en	answer		My close friend cheated me. Can I ever trust again?
+roman	answer		Mere pakke dost ne mujhe dhoka diya, kya main phir kabhi bharosa kar sakta hoon?
+roman	answer		Majhya jigri mitrane majhi fasvanuk keli, mi punha vishwas thevu shakto ka?
+roman-en	answer		I feel guilty about something I did years ago.
+roman	answer		Mujhe kai saal pehle ki ek galti ka bahut guilt hota hai.
+roman	answer		Mala varshanpurvi keleli chuk athvun khup apradhi vatte.
+roman-en	answer		My neighbors keep quarreling with us over parking.
+roman	answer		Padosi parking ko lekar roz humse jhagda karte hain, kya karein?
+roman	answer		Shejari parking varun roj aamchyashi bhandtat, kay karave?
+roman-en	answer		I am afraid of falling seriously ill.
+roman	answer		Mujhe kisi badi bimari ho jaane ka bahut dar lagta hai.
+roman	answer		Mala mothya aajarachi sarkhi bhiti vatte.
+roman-en	answer		How can I find real peace of mind?
+roman	answer		Mann ko sachi shanti kaise milegi?
+roman	answer		Manala kharI shanti kashi milel?
+roman-en	answer		I have no confidence in myself and always doubt my choices.
+roman	answer		Mujhe khud pe bharosa nahi hai, apne har faisle pe shak rehta hai.
+roman	answer		Majhyavar majha vishwas nahi, majhya pratyek nirnayavar shanka yete.
+roman-en	answer		My family never appreciates all I do for them.
+roman	answer		Main ghar walon ke liye itna karta hoon par koi kadar nahi karta.
+roman	answer		Mi gharasathi evdhe karto pan konalach kadar nahi.
+roman-en	answer		I work late every day and have no time for life. Is this right?
+roman	answer		Roz late tak kaam karta hoon, apni life ke liye time hi nahi, ye sahi hai kya?
+roman	answer		Roj udira paryant kaam karto, swatasathi vel nahi, he barobar ahe ka?
+roman-en	answer		My boss shouts at me in front of everyone.
+roman	answer		Mera boss sabke saamne mujh par chillata hai, main kya karun?
+roman	answer		Majha boss sarvansamor majhyavar oradto, mi kay karu?
+roman-en	answer		People are spreading gossip about me at office.
+roman	answer		Office mein log mere baare mein gossip phaila rahe hain.
+roman	answer		Office madhe lok majhya baddal gossip pasravat ahet.
+roman-en	answer		Should I leave my job and follow what I really want?
+roman	answer		Kya mujhe job chhod kar apne dil ki baat sunni chahiye?
+roman	answer		Mi naukri sodun manasarkhe karave ka?
+roman-en	answer		What does dharma actually mean in daily life?
+roman	answer		Dharm ka asli matlab roz ki zindagi mein kya hota hai?
+roman	answer		Dharma mhanje roj chya jivanat nemka kay?
+roman-en	answer		Does God really exist? I keep doubting.
+roman	answer		Kya bhagwan sach mein hain? Mujhe hamesha shak rehta hai.
+roman	answer		Deva kharach ahe ka? Mala nehmi shanka yete.
+roman-en	answer		I am getting old and worry about being a burden to my children.
+roman	answer		Budhapa aa raha hai, dar hai ki bachchon par bojh na ban jaun.
+roman	answer		Mhatarpan yetay, mulanna oza hoin ashi kalji vatte.
+roman-en	answer		I am confused whether to marry the person my parents chose.
+roman	answer		Samajh nahi aata ki mummy papa ne jo ladki pasand ki usse shaadi karun ya nahi.
+roman	answer		Aai vadilanni pasant kelelya mulishi lagna karu ki nako, kalat nahi.

@@ -19,7 +19,8 @@ MEANS = [
 
 
 def prose(*paragraphs):
-    return ''.join(f'<p class="prose">{p}</p>' for p in paragraphs)
+    """Each paragraph in its own <p>; a block that is already a list (edition_notes' witnesses) keeps its own box."""
+    return ''.join(p if p.startswith('<div class="prose') else f'<p class="prose">{p}</p>' for p in paragraphs)
 
 
 def about(site):
@@ -125,7 +126,10 @@ def edition_notes(ed):
     out = [f'<b>Base text.</b> {credit}', f'<b>Changes made.</b> {changes}']
     if ed.get('note'):
         out.append(E(ed['note']))
-    if ed['witnesses']:
+    if len(ed['witnesses']) >= 3:   # one witness a line: run together they made the page's longest paragraphs
+        out.append('<div class="prose"><b>Checked against.</b><ul class="note-list">'
+                   + ''.join(f'<li>{E(w)}</li>' for w in ed['witnesses']) + '</ul></div>')
+    elif ed['witnesses']:
         out.append('<b>Checked against.</b> ' + '; '.join(E(w) for w in ed['witnesses']) + '.')
     if ed['revisions']:
         links = ', '.join(f'<a href="{E(ed["permalink"].format(rev=r))}">{r}</a>' for r in ed['revisions'])

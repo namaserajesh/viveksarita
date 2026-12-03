@@ -8,7 +8,7 @@
 // messages.stream (the writer), whose events are read as they arrive.
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
-import { cleanText } from '../web/js/ask-core.js';
+import { cleanText, romanIndic } from '../web/js/ask-core.js';
 import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
@@ -92,8 +92,9 @@ const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a 
 // Scripture typed by the model, as far as code can see it. Each pattern is tested on a line's prose with
 // its marks taken out.
 const INDIC = /[\u0900-\u0DFF\u1CD0-\u1CFF\uA8E0-\uA8FF]/;   // Devanagari and the other Indic scripts
-// A question in Devanagari (Hindi or Marathi) is answered in it (Rajesh Namase, 2026-12-02), so Devanagari prose is
-// allowed for that request only. Still dropped: every other Indic script, Vedic accents, a double danda or a danda
+// A question in Devanagari (Hindi or Marathi) is answered in it (Rajesh Namase, 2026-12-02), and so is one in Hindi or
+// Marathi typed in English letters (romanIndic; Rajesh Namase, 2026-12-03), so Devanagari prose is allowed for those
+// requests only. Still dropped: every other Indic script, Vedic accents, a double danda or a danda
 // before a number (how verses end), a verse number, and any run of words the library's own verses hold (verseLike).
 const DEVA = /[\u0900-\u097F]/;
 const DEVA_WORD = /[\u0900-\u0963\u0970-\u097F]+/g;   // tools/sitegen/indexes.py DEVA_WORD
@@ -336,7 +337,7 @@ export function lineChecker({ screen, known, names, question, karma = false, max
   const lineMarks = new Set(), sayingMarks = new Set();
   const asked = ' ' + words(question) + ' ';
   const askedWords = new Set(String(question).split(/[^A-Za-z]+/).map(foldRoman));
-  const indic = DEVA.test(question);   // this request may be answered in Devanagari
+  const indic = DEVA.test(question) || romanIndic(question);   // this request may be answered in Devanagari
   const askedDeva = ' ' + (String(question).normalize('NFC').match(DEVA_WORD) || []).join(' ') + ' ';
 
   // A long quotation, in Roman letters or Devanagari, unless it only gives the person's own words back.

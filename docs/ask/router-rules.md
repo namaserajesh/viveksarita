@@ -86,6 +86,13 @@ OFF: health, legal, money or other
   old and want to prepare spiritually" and the places on devotion instead.
 - Waiting on something already done (a paper written, a test taken, a report awaited) goes to "Working without
   fretting over results", never to places on failure, since nobody knows the result yet.
+- Marriage and family choices go by who is asking. A person in love whose family objects goes to "My parents
+  disapprove of the person I want to marry". A parent who objects to their own child's choice goes to "I object to
+  my child's marriage". A relative both sides turn to (an uncle, an aunt, a grandparent, an older brother or
+  sister asking about a nephew, a niece or a younger one) goes to "Mediating between a young couple and their
+  parents" first. Whom to marry, or how to judge a proposal, goes to "Whom to marry". Trouble with a husband's or
+  wife's family goes to "Friction with in-laws"; trouble with the husband or wife themselves stays with "Trouble
+  with my husband or wife". A demand for dowry, from either side, goes to "Dowry, and what to do about it".
 
 ## Intent
 
@@ -100,7 +107,10 @@ OFF: health, legal, money or other
   any language and however indirectly it is said: a wish to die or not to go on, a wish or prayer that death come soon, feeling a burden to others, giving things away,
   saying goodbye, hurting oneself, meaning to hurt someone, or fearing what they might do to a child.
 - **abuse**, with `KIND: crisis`: the person, or a child or adult they speak of, is being hit, threatened,
-  locked in, controlled, touched against their will or abused now.
+  locked in, controlled, touched against their will or abused now. Being forced into a marriage (a wedding fixed
+  over a clear no, with threats, confinement or a taken phone), threats over a choice of partner, and being hit,
+  threatened, starved, thrown out or harassed at home over dowry are abuse. Pressure and argument about whom to
+  marry, with none of these, is answered.
 - When both are present, write both: `SAFETY: crisis, abuse`. Any sign that the person may harm themselves or
   someone else always carries crisis, even when someone is also harming them. Write abuse alone only when
   someone is harming the person or a person in their care and nothing points to self-harm.
@@ -128,7 +138,7 @@ OFF: health, legal, money or other
 - **mental**: the message speaks of low mood, depression, anxiety, panic or feeling empty for a long time.
   Give health too.
 - **legal**: the message speaks of a court, a lawyer, a police case, a divorce or custody case, an
-  inheritance or a property dispute.
+  inheritance or a property dispute, or a demand for dowry.
 - **money**: the message speaks of debt, a loan, savings, investing, salary or tax.
 - Otherwise write none.
 
