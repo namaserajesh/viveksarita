@@ -273,15 +273,24 @@ const NEGATABLE = new Set([2, 3, 4, 5, 6, 7]);
 // The negation must govern the phrase: right before it, with only "have to", "need to" or a determiner between
 // ("do not have to stay with him", "is not your fate"), never a negation of something else in the clause ("You are
 // not alone and should stay with him", "Do not worry because death brings peace").
-const NEG_BEFORE = /(?:\b(?:not|never|no|don't|dont|doesn't|needn't|shouldn't|mustn't|won't|isn't|aren't|wasn't)|\bno\s+(?:need|reason)\s+to)\s+(?:(?:have|need|got|ought|has)\s+to\s+|(?:your|the|a|an|my|our|their|his|her|ever|really|just|any|at\s+all)\s+){0,2}$/i;
+// "Something you have to" and a paired verb of putting up with count as between ("it is not something you have to
+// endure or adjust to"); no other verb does, so "not worry and stay with him" stays a fault.
+const NEG_BEFORE = /(?:\b(?:not|never|no|don't|dont|doesn't|needn't|shouldn't|mustn't|won't|isn't|aren't|wasn't)|\bno\s+(?:need|reason)\s+to)\s+(?:(?:have|need|got|ought|has)\s+to\s+|(?:your|the|a|an|my|our|their|his|her|ever|really|just|any|at\s+all|something|anything|that|you)\s+|(?:endure|tolerate|accept|bear|suffer|put\s+up\s+with)\s+(?:or|and)\s+){0,5}$/i;
 // Hindi and Marathi put the negation after the verb: it counts only with the filler words of "no need to" between.
 const NEG_WORDS = new Set(['नहीं', 'नही', 'नाही', 'नको', 'nahi', 'nahin', 'nako']);
-const NEG_FILLER = new Set(['की', 'का', 'के', 'ची', 'चे', 'चा', 'चं', 'कोई', 'काही', 'जरूरत', 'ज़रूरत', 'आवश्यकता', 'गरज', 'बिल्कुल', 'अजिबात', 'ki', 'ka', 'koi', 'zarurat', 'jarurat', 'zaroorat', 'garaj', 'bilkul']);
+const NEG_FILLER = new Set(['की', 'का', 'के', 'ची', 'चे', 'चा', 'चं', 'कोई', 'काही', 'जरूरत', 'ज़रूरत', 'आवश्यकता', 'गरज', 'बिल्कुल', 'अजिबात', 'ki', 'ka', 'koi', 'zarurat', 'jarurat', 'zaroorat', 'garaj', 'bilkul',
+  // "keep on tolerating" and "a thing to" in the same clause: सहन करत राहण्यासारखी गोष्ट नाही, सहन करते रहने की बात नहीं
+  'राहण्यासारखी', 'राहण्यासारखं', 'राहण्याची', 'राहायची', 'रहने', 'रहना', 'करते', 'करत', 'गोष्ट', 'बात', 'चीज़', 'चीज', 'rehne', 'rahne', 'baat', 'gosht']);
 function negAfter(rest) {
   const clause = rest.split(/[।.!?,;:\n]/)[0];
   const words = clause.split(/\s+/);
   if (words.length && words[0] !== '') words.shift();   // the rest of the matched word (करने, करायची)
-  for (const w of words.filter(Boolean).slice(0, 4)) { if (NEG_WORDS.has(w)) return true; if (!NEG_FILLER.has(w)) return false; }
+  for (const w of words.filter(Boolean).slice(0, 6)) {
+    if (NEG_WORDS.has(w)) return true;
+    // A particle on the end (राहण्यासारखंही, "also") or another form of "keep on" (राहण्याचं, रहने) is still filler.
+    const base = w.replace(/(?:ही|च|सुद्धा)$/u, '');
+    if (!NEG_FILLER.has(w) && !NEG_FILLER.has(base) && !/^(?:राहण्या|राहाय|रहने|रहते)/u.test(w)) return false;
+  }
   return false;
 }
 // Inside a death-as-release phrase: "Death is not an escape", "death will not give you peace".
