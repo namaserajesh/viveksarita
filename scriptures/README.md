@@ -86,7 +86,7 @@ are offered from their copies in the Vedic selection, which is in the `guide` la
 The Niti Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer too: 23 of its verses carry `Guide: yes` (and 6 fate verses `Guide: no`),
 accepted at release (Rajesh Namase, 2026-11-29). The Vairagya Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer as well: 12 of its verses carry `Guide: yes`.
 The five Kalidasa works (Raghuvamsha, Kumarasambhava, Meghaduta, Abhijnana Shakuntala and Malavikagnimitra; released 2026-11-29) are in the `reading` layer: 36 of their verses carry `Guide: yes`, accepted at release (Rajesh Namase, 2026-11-29).
-The Yoga Sutras (2026-12-02, unreleased) are in the `reading` layer, and no sutra carries a guide line yet.
+The Yoga Sutras (2026-12-02, unreleased) are in the `reading` layer: 17 of their sutras carry `Guide: yes` (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"), offered once the text is released.
 Every other text keeps the default rule.
 
 ## Edition lines

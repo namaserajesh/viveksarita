@@ -129,6 +129,7 @@ EN (ours): Since the same object is seen differently by different minds, object 
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 5 (leaf n287), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 4.16
 न चैकचित्ततन्त्रं वस्तु तदप्रमाणकं तदा किं स्यात् ॥ १६ ॥  
