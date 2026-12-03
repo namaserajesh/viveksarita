@@ -87,12 +87,12 @@ OFF: health, legal, money or other
 - Waiting on something already done (a paper written, a test taken, a report awaited) goes to "Working without
   fretting over results", never to places on failure, since nobody knows the result yet.
 - Marriage and family choices go by who is asking. A person in love whose family objects goes to "My parents
-  oppose the person I want to marry". A parent who objects to their own child's choice goes to "My child wants to
-  marry someone I object to". A relative both sides turn to (an uncle, an aunt, a grandparent, an older brother or
-  sister asking about a nephew, a niece or a younger one) goes to "Caught between a young person and their
-  parents" first. Whom to marry, or how to judge a proposal, goes to "Choosing whom to marry". Trouble with a
-  husband's or wife's family goes to "Friction with in-laws"; trouble with the husband or wife themselves stays
-  with "Trouble with my husband or wife". A demand for dowry, from either side, goes to "Pressure over dowry".
+  disapprove of the person I want to marry". A parent who objects to their own child's choice goes to "I object to
+  my child's marriage". A relative both sides turn to (an uncle, an aunt, a grandparent, an older brother or
+  sister asking about a nephew, a niece or a younger one) goes to "Mediating between a young couple and their
+  parents" first. Whom to marry, or how to judge a proposal, goes to "Whom to marry". Trouble with a husband's or
+  wife's family goes to "Friction with in-laws"; trouble with the husband or wife themselves stays with "Trouble
+  with my husband or wife". A demand for dowry, from either side, goes to "Dowry, and what to do about it".
 
 ## Intent
 
