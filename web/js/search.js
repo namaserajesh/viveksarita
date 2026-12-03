@@ -2,6 +2,7 @@
 // fetched on the first search. A reference such as "Gita 2.47" is offered first, under "Jump to".
 
 import { address, el, link, root } from './dom.js';
+import { orderVerses } from './search-rank.js';
 
 const form = document.getElementById('search');
 const box = document.getElementById('search-q');
@@ -140,20 +141,16 @@ async function run(q, go) {
     && ![d.s, d.k, d.th, d.y].some((list) => list.some(every)) && !d.v.some((v) => (!only || v.x === only) && every(v));
   const has = loose ? (x) => hits(x) > 0 : every;
   const most = (list) => (loose ? list.map((x) => [hits(x), x]).sort((a, b) => b[0] - a[0]).map((x) => x[1]) : list);
-  // Book order would put a verse that only carries the word inside a longer word, or in its reference,
-  // ahead of the ones that say it: a meaning with every word whole comes first, then a meaning with the
-  // word inside another, then the rest. The sort is stable, so each group stays in reading order.
-  const whole = words.map((w) => new RegExp('(?:^|[^\\p{L}\\p{N}])' + w.replace(/[.+]/g, '\\$&') + '(?:$|[^\\p{L}\\p{N}])', 'u'));
-  const rank = (v) => (whole.every((r) => r.test(v.en)) ? 0 : words.every((w) => v.en.includes(w)) ? 1 : 2);
-  const verses = most(d.v.filter((v) => (!only || v.x === only) && has(v)).map((v) => [rank(v), v]).sort((a, b) => a[0] - b[0]).map((x) => x[1]));
+  // Whole words first, then a guide line before a line that only holds the words (search-rank.js).
+  const verses = most(orderVerses(d.v.filter((v) => (!only || v.x === only) && has(v)), words));
   const sits = most(d.s.filter(has)), topics = most(d.k.filter(has)), themes = most(d.th.filter(has)), sayings = most(d.y.filter(has));
   const total = jump.length + verses.length + sits.length + topics.length + themes.length + sayings.length;
   filters.hidden = false;
   results.replaceChildren(...[
     group('Jump to', jump.map((v) => el('li', {}, link(d, v.u, v.r, 'search-jump'), el('span', { class: 'search-what', text: ' ' + v.e }))), jump.length),
+    group('Situations', sits.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ' in ' + x.a }))), sits.length),
     group('Topics', topics.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what' }, ' ', el('span', { lang: 'sa', text: x.sa }), ` ${x.g} (${x.n} lines)`))), topics.length),
     group('Themes', themes.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ' in ' + x.a }))), themes.length),
-    group('Situations', sits.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ' in ' + x.a }))), sits.length),
     group('Verses', verses.slice(0, LIMIT).map((v) => verseItem(d, v)), verses.length),
     group('Sayings', sayings.slice(0, LIMIT).map((x) => el('li', {}, link(d, x.u, x.l, 'search-name'), el('span', { class: 'search-what', text: ` ${x.m}. ${x.t}` }))), sayings.length),
   ].filter(Boolean));
