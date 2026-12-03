@@ -548,6 +548,44 @@ test('evidence: when every line carries a caution, it is kept, tagged, with a no
   assert.match(ev.text, /^NOTE: A line marked caution rests on one source or a doubtful reading\. Present it with care/m);
 });
 
+test('evidence: a place that carries our longer explanation shows it as "why it is so"', () => {
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => (s.i === 's:job' ? { ...s, x: 'Work and its fruit are two things.' } : s)) });
+  const ev = buildEvidence(g, [g.byId.get('s:job')], 'I lost my job', { build: BUILD });
+  assert.match(ev.text, /^- Losing a job \| .* \| our advice: You lost your job\. Keep to the next small task\. \| why it is so: Work and its fruit are two things\.$/m);
+});
+
+test('evidence: over the cap, the explanations go before any reading candidate or line', () => {
+  const long = 'word '.repeat(1500);
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => ({ ...s, x: long })), k: GUIDE.k.map((k) => ({ ...k, x: long })) });
+  const places = [g.byId.get('s:job'), g.byId.get('k:duty'), g.byId.get('s:argue')];
+  const full = buildEvidence(readGuide(GUIDE), places.map((p) => readGuide(GUIDE).byId.get(p.i)), 'fear', { build: BUILD });
+  const ev = buildEvidence(g, places, 'fear', { build: BUILD });
+  assert.ok(ev.size <= EVIDENCE_LIMIT, `evidence is ${ev.size}`);
+  assert.deepEqual([...ev.known.read], [...full.known.read], 'every reading candidate and line kept');
+  assert.ok(/why it is so/.test(ev.text), 'the first place keeps its explanation while it fits');
+});
+
+test('evidence: a big question carries the deep note; an everyday one and a crisis never do', () => {
+  const p = [guide.byId.get('s:job')];
+  assert.match(buildEvidence(guide, p, 'what is life for', { build: BUILD, deep: true }).text, /^NOTE: This is a big question about meaning, the self, God or death\./m);
+  assert.ok(!/big question/.test(buildEvidence(guide, p, 'I lost my job', { build: BUILD }).text));
+  assert.ok(!/big question/.test(buildEvidence(guide, p, 'x', { build: BUILD, deep: true, cls: 'crisis' }).text));
+});
+
+test('router: a spiritual question is written at the deep effort and may keep three line marks; a practical one two', async () => {
+  const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[4]].', '', 'DO: Sit quietly today');
+  const deepClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: spiritual\nSAFETY: none', chunks: [three] });
+  const deep = await run(setup(deepClient).ask, 'what is my life for now that the job is gone');
+  assert.equal(deepClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'medium');
+  assert.match(evidenceOf(deepClient), /^NOTE: This is a big question/m);
+  assert.equal(linesOf(deep).join(' ').match(/\[\[\d+\]\]/g).length, 3);
+  const dayClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: practical\nSAFETY: none', chunks: [three] });
+  const day = await run(setup(dayClient).ask, 'I lost my job today');
+  assert.equal(dayClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'low');
+  assert.ok(!/big question/.test(evidenceOf(dayClient)));
+  assert.equal(linesOf(day).join(' ').match(/\[\[\d+\]\]/g).length, 2);
+});
+
 test('evidence: over the cap, reading candidates go first, then later lines; the lead always stays', () => {
   const long = 'word '.repeat(1500);
   const big = { ...GUIDE, v: GUIDE.v.map((v) => ({ ...v, e: long })), s: GUIDE.s.map((s) => ({ ...s, c: long })), k: GUIDE.k.map((k) => ({ ...k, c: long })) };

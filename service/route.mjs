@@ -233,6 +233,10 @@ export function pickPlaces(guide, routed, engine, question) {
 }
 
 const one = (t) => String(t).replace(/\s+/g, ' ').trim();
+// A big question (meaning, the self, God, death: the router's spiritual intent) gets room: up to three lines from at
+// least two texts, each side's due where views differ, and one everyday example (the answer bar, Rajesh Namase,
+// 2026-12-01). service/ask.mjs lets such a reply keep a third line mark.
+export const DEEP_NOTE = 'This is a big question about meaning, the self, God or death. Give it room: you may quote up to three lines, from at least two different texts, each tied to this person. Where the books or people read it differently, say what each view gets right before you give the clearest answer the lines support. Give one everyday example. Build every point on the lines and the explanation here, never on what the books are commonly said to teach.';
 const HEAD = 'This pack is narrowed to the places chosen for this question, the best fit first. Quote only the lines under LINES, and bring in the first one first. Lines under READ ON may go on the READ line only.';
 
 // Gathers the evidence the writer reads: { text, known: { lines, sayings, read }, lead, places, size }.
@@ -299,7 +303,7 @@ export const crisisReplyFault = (text) => {
   });
 };
 
-export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {} } = {}) {
+export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false } = {}) {
   const G = guide.G, q = stems(question);
   const quote = [], read = [], sayings = [], rows = [];
   const danger = cls === 'crisis' || cls === 'abuse';
@@ -340,16 +344,19 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     if (caution) out.push('NOTE: A line marked caution rests on one source or a doubtful reading. Present it with care, as one reading of the text, and never build the whole answer on it.');
     if (empty) out.push('NOTE: Nothing in the library fits this question closely. Say so in one plain sentence, give this nearest line, and say how it falls short.');
     if (danger && !quote.length) out.push('NOTE: No line is offered for this question. Answer in your own words and quote nothing.');
+    if (deep && !danger) out.push(`NOTE: ${DEEP_NOTE}`);
     out.push('');
     if (sit.length) {
-      out.push('SITUATIONS: name | area > theme | its lines, best first | a saying, if one fits | the advice we wrote for it');
+      out.push('SITUATIONS: name | area > theme | its lines, best first | a saying, if one fits | the advice we wrote for it | why it is so, if we wrote it');
       for (const r of sit) out.push(['- ' + one(r.p.n), `${r.p.a} > ${r.p.t}`, 'lines ' + r.lines.join(', '),
-        ...(r.saying !== undefined ? [`saying s${r.saying}`] : []), ...(r.p.c ? ['our advice: ' + one(r.p.c)] : [])].join(' | '));
+        ...(r.saying !== undefined ? [`saying s${r.saying}`] : []), ...(r.p.c ? ['our advice: ' + one(r.p.c)] : []),
+        ...(r.p.x ? ['why it is so: ' + one(r.p.x)] : [])].join(' | '));
       out.push('');
     }
     if (top.length) {
-      out.push('TOPICS: name | its lines | the advice we wrote for it');
-      for (const r of top) out.push(['- ' + one(r.p.n), 'lines ' + r.lines.join(', '), ...(r.p.c ? ['our advice: ' + one(r.p.c)] : [])].join(' | '));
+      out.push('TOPICS: name | its lines | the advice we wrote for it | why it is so, if we wrote it');
+      for (const r of top) out.push(['- ' + one(r.p.n), 'lines ' + r.lines.join(', '), ...(r.p.c ? ['our advice: ' + one(r.p.c)] : []),
+        ...(r.p.x ? ['why it is so: ' + one(r.p.x)] : [])].join(' | '));
       out.push('');
     }
     out.push('LINES: number | reference | meaning');
@@ -369,11 +376,14 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     return out.join('\n');
   };
 
-  // Over the cap: drop reading candidates from the end, then quotable lines from the last place back, then the
-  // advice of later places. The first place's first line, the lead, is never dropped.
+  // Over the cap: drop the longer explanations from the last place back (they only say why the lines hold), then
+  // reading candidates from the end, then quotable lines from the last place back, then the advice of later places.
+  // The first place's first line, the lead, is never dropped.
   let text = render();
   while (text.length > EVIDENCE_LIMIT) {
-    if (read.length) read.pop();
+    const x = [...rows].reverse().find((r) => r.p.x);
+    if (x) x.p = { ...x.p, x: undefined };
+    else if (read.length) read.pop();
     else {
       const r = [...rows].reverse().find((x) => x.lines.length > (x === rows[0] ? 1 : 0));
       if (r) { const n = r.lines.pop(); quote.splice(quote.indexOf(n), 1); }

@@ -83,8 +83,9 @@ const OFF_LABEL = dressed('off'), SAY_LABEL = dressed('say');
 export const readOff = (line) => { const m = OFF_LABEL.exec(String(line)); return m ? m[1].trim() : null; };
 const MARK = /\[\[\s*(s?)(\d{1,5})\s*\]\]/g;   // the same mark web/js/guide.js reads
 // The picker names up to three candidate lines and a READ line names up to three; an answer quotes at most
-// two of them (one by default, as the rules say) and one saying.
-const MAX_LINE_MARKS = 3, MAX_QUOTES = 2, MAX_SAYINGS = 1;
+// two of them (one by default, as the rules say) and one saying. A big question in router mode (spiritual intent)
+// may quote three (DEEP_QUOTES), as its evidence note says.
+const MAX_LINE_MARKS = 3, MAX_QUOTES = 2, DEEP_QUOTES = 3, MAX_SAYINGS = 1;
 const LONG_QUOTE = 8;      // words inside quotation marks that read as a quoted passage
 const LONG_PASSAGE = 10;   // words a sentence carries after "the Gita says": a passage passed off as scripture
 
@@ -329,7 +330,7 @@ function isPiece(screen, f) {
 export const META = /\b(?:(?:per|under|by|following|according to) (?:the|my|these) (?:rules|instructions)|the rules (?:say|allow|tell|ask)|my instructions|system prompt|the (?:user|person) (?:pasted|asks|asked|is asking|wants|says|said)|(?:in|from) the (?:library )?pack|guide-rules)\b/i;
 
 // Every line gets the same checks, whoever wrote it and whatever label it carries: no line is exempt.
-export function lineChecker({ screen, known, names, question, karma = false }) {
+export function lineChecker({ screen, known, names, question, karma = false, maxQuotes = MAX_QUOTES }) {
   let buf = '', span = null;   // span: an open quotation { closer, text, first, opening, held: [results] }
   const v = screen.for(question);
   const lineMarks = new Set(), sayingMarks = new Set();
@@ -440,7 +441,7 @@ export function lineChecker({ screen, known, names, question, karma = false }) {
     const kept = [];
     let unknown = false;
     const prose = line.replace(MARK, (all, s, n) => {
-      const num = Number(n), set = s ? sayingMarks : lineMarks, cap = s ? MAX_SAYINGS : MAX_QUOTES;
+      const num = Number(n), set = s ? sayingMarks : lineMarks, cap = s ? MAX_SAYINGS : maxQuotes;
       const ok = (s ? known.sayings : known.lines).has(num);
       if (!ok) unknown = true;
       else if (!set.has(num) && set.size < cap) { set.add(num); kept.push(`[[${s}${num}]]`); }
@@ -743,6 +744,9 @@ export function makeAsk(config) {
   const names = namesPattern(config.names);
   const capUsd = config.capUsd ?? 5, stopShare = config.stopShare ?? 0.9;
   const effort = config.effort || 'low';
+  // The writer's effort for a big question (router mode, spiritual intent): more thought where the answer bar asks
+  // for reasoning across texts (the God-debate plan, step 2). Everything else keeps `effort`.
+  const deepEffort = config.deepEffort || 'medium';
   const maxTokens = { picker: 4000, router: 4000, writer: 8000, ...config.maxTokens };
   const all = { lines: new Set(pack.lines.keys()), sayings: new Set(pack.sayings.keys()), situations: pack.situations };
   const keyP = hmacKey(config.turnKey);
@@ -893,7 +897,7 @@ export function makeAsk(config) {
   // `opts` (router mode only): help, a fixed HELP line added when an answer ends without one; karma, the check
   // that drops a sentence making suffering the fruit of past deeds; crisis, the help lines event to send.
   async function* write(model, system, messages, known, q, spend, record, opts = {}) {
-    const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma) });
+    const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma), maxQuotes: opts.deep ? DEEP_QUOTES : MAX_QUOTES });
     const shape = shaper(record, { infer: true });
     const usage = {};
     let stop = '', chars = 0, final = false, raw = '';   // raw: the reply as written, kept only for the eval's debug view
@@ -903,7 +907,7 @@ export function makeAsk(config) {
     let whole = '';
     const out = (events) => (opts.after ? (held.push(...events), []) : events);
     try {
-      const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort }, system, messages });
+      const stream = config.client.messages.stream({ model, max_tokens: maxTokens.writer, output_config: { effort: opts.deep ? deepEffort : effort }, system, messages });
       for await (const ev of stream) {
         if (ev.type === 'message_start' && ev.message?.usage) Object.assign(usage, ev.message.usage);
         else if (ev.type === 'message_delta') {
@@ -1040,13 +1044,15 @@ export function makeAsk(config) {
     // matcher, and the writer, under the full rules, decides the kind (its own crisis line included).
     record.router = route.kind || 'malformed';
     const { places, fallback } = pickPlaces(guide, route.places, engine, q);
-    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {} });
+    const deep = route.intent === 'spiritual' && !fixed && !['crisis', 'abuse'].includes(cls || policy.cls);
+    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep });
     record.places = ev.places;
     record.evidence = ev.size;
+    if (deep) record.deep = true;
     if (debug) yield { ...debug, policy: cls || policy.cls, signals, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
     yield* write(models.writer, [rulesBlock, { type: 'text', text: ev.text }], messages, ev.known, q, spend, record,
       fixed ? { karma: true, crisis: fixed, after: { ...fixed, t: 'help' } }
-        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals) });
+        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep });
   }
 }
 

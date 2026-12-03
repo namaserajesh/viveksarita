@@ -277,7 +277,7 @@ def main():
         module = indexes.service_module(data['assets/data/ask.json'], pack, read('docs/ask/guide-rules.md'), read('docs/ask/picker-rules.md'),
                                         indexes.sanskrit_words(lib), read('docs/ask/router-rules.md'), read(indexes.POLICY_NOTES),
                                         indexes.crisis_lines(ROOT), indexes.abuse_lines(ROOT), indexes.abuse_comfort_lines(ROOT),
-                                        deva=indexes.deva_filter(lib))
+                                        deva=indexes.deva_filter(lib), explain=indexes.explain_map(site))
     except (ValueError, BuildError) as e:
         sys.exit(f'build_site: {e}')
     if pack is None:
