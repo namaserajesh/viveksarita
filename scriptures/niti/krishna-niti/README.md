@@ -1,5 +1,7 @@
 # Krishna's counsel in the Mahabharata
 
+Shelf title in Devanagari: कृष्णनीतिः. It is our own name for this collection, formed like Vidura Niti's title; no source edition we use carries it (Rajesh Namase, 2026-12-03).
+
 Krishna's practical counsel outside the Bhagavad Gita (which is stored in `../../gita/bhagavad-gita/`), in thirteen episode
 files with the Sanskrit of every verse and our own one-line English meaning. The first build (seven files, 296 blocks)
 follows the scope set by Rajesh Namase, 2026-11-15: Krishna's practical counsel, above all on leading people who

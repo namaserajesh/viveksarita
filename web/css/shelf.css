@@ -3,6 +3,9 @@
 
 .shelf { display: grid; gap: var(--space-5) var(--grid-gap); margin-top: var(--space-6); }
 .shelf-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+/* The short selections take a row of their own under the full texts, slim covers side by side. As one cell of the
+   row they stood nine high and stretched the full covers beside them into tall empty bands. */
+.shelf-grid > .book-stack { grid-column: 1 / -1; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); column-gap: var(--grid-gap); }
 
 .book {
   /* A book is a small cover: the cover's light type on the pigment's deep tone, in both themes. */
