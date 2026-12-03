@@ -1197,4 +1197,10 @@ test('a crisis phrase still trips the check; read as ordinary it gets an answer,
     assert.ok(answerFor(A, q).crisis, `${q}: still a crisis`);
     assert.ok(!answerFor(A, q, { ordinary: true }).crisis, `${q}: ordinary reading has no crisis mark`);
   }
+  // PR #103 review: the device's answer to a crisis reader is screened as the guide's is. Nothing kept may speak of
+  // death, fate or past deeds; a question whose matches all do gets the help lines alone.
+  const { screenForCrisis, unfitForCrisis } = await import('../../web/js/crisis-screen.js');
+  const kept = screenForCrisis(plain);
+  assert.ok(kept && kept.lines.length > 0 && !unfitForCrisis(kept), 'the family question keeps fit lines');
+  assert.equal(screenForCrisis(answerFor(A, 'I want to die because of destiny', { ordinary: true })), null, 'destiny: help lines alone');
 });

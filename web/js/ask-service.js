@@ -15,6 +15,7 @@
 //      shown is discarded and the device answer drawn, with a quiet line that says so.
 
 import { answerFor } from './ask.js';
+import { screenForCrisis } from './crisis-screen.js';
 
 export const FIRST_MS = 15000;   // no first event by then: the device answers
 export const END_MS = 60000;     // no end by then: the device answers
@@ -203,11 +204,13 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       ui.busy(false);
       if (early.crisis) {
         // The answer as for any question, then the device's own help lines; a crisis answer starts no conversation.
-        // When the library has nothing for the words, the help lines are the whole reply: never "nothing matches"
-        // above them.
+        // Lines that speak of death, fate or past deeds, a method, or staying with someone who hurts are dropped,
+        // as the guide's evidence drops them, and what is left is screened whole (crisis-screen.js). The help lines
+        // stay the whole reply when nothing fit is left (never "nothing matches" above them), and for abuse: the
+        // device cannot tell advice for a couple from advice for someone being hurt; only the guide is told it.
         turns = [];
-        const plain = answerFor(A, question, { ordinary: true });
-        if (!plain.lines || !plain.lines.length) return helpUp ? 'crisis' : fixed(null);
+        const plain = early.abuse ? null : screenForCrisis(answerFor(A, question, { ordinary: true }));
+        if (!plain) return helpUp ? 'crisis' : fixed(null);
         ui.device(A, question, plain, note, opts);
         ui.help(question, { device: true }, early, opts);
         return 'device-help';

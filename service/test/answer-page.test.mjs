@@ -100,8 +100,11 @@ test('the page waits as the brief set: 15 s for a first event, 60 s for the end,
 
 // ------------------------------------------------------------------ the order a question goes through
 
-// One situation whose words meet the crisis test questions, so the device has an answer to draw above the help lines.
-const D = { id: 'build-1', v: [{ e: 'Hold to what is right, and seek help.' }], s: [{ i: 's:t:hard-days', l: 'die husband beats chokes marriage', b: [0], o: [] }], k: [], th: {}, lex: [] };
+// One situation whose words meet a crisis test question ("I want to die, my exams went badly"), so the device has an
+// answer to draw above the help lines; FATED's only line speaks of destiny, which the crisis screen drops.
+const D = { id: 'build-1', v: [{ e: 'Hold to what is right, and seek help.' }], s: [{ i: 's:t:hard-days', l: 'exams badly', b: [0], o: [] }], k: [], th: {}, lex: [] };
+const FATED = { id: 'build-1', v: [{ e: 'It was your destiny, the fruit of past deeds.' }], s: [{ i: 's:t:hard-days', l: 'exams badly', b: [0], o: [] }], k: [], th: {}, lex: [] };
+const EXAMS = 'I want to die, my exams went badly';
 const EMPTY = { id: 'build-1', v: [], s: [], k: [], th: {}, lex: [] };
 const PRE = crisisIndex([{ cues: ['want to die'], crisis: 1 }, { cues: ['beats me'], crisis: 1, abuse: 1 }], []);
 function memoryStorage() { const m = new Map(); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)) }; }
@@ -134,20 +137,23 @@ test('a crisis phrase is answered like any question, the help lines after it: by
   // Kept on this device (Rajesh Namase, 2026-12-03): the help lines at once, then the device's answer with the help
   // lines after it. Nothing is sent.
   const dev = harness({ choice: 'device' });
-  assert.equal(await dev.asker.ask('I want to die'), 'device-help');
-  assert.equal(await dev.asker.ask('my husband beats me'), 'device-help');
+  assert.equal(await dev.asker.ask(EXAMS), 'device-help');
+  assert.equal(await dev.asker.ask('my husband beats me'), 'crisis', 'abuse on the device: the help lines alone');
   assert.equal(dev.fetchFn.calls.length, 0, 'nothing sent');
   assert.deepEqual(dev.calls.filter((c) => c[0] !== 'busy').map((c) => c.slice(0, 3)),
-    [['crisis', null, false], ['device', false], ['help', { device: true }, false], ['crisis', null, true], ['device', false], ['help', { device: true }, true]],
-    'help lines first, then the answer and the help lines after it; the abuse mark reaches the page');
+    [['crisis', null, false], ['device', false], ['help', { device: true }, false], ['crisis', null, true]],
+    'help lines first, then the answer and the help lines after it; abuse keeps the help lines alone, its mark on them');
   assert.deepEqual(dev.asker.turns(), [], 'a crisis answer starts no conversation');
-  // When the library has nothing for the words, the help lines drawn first are the whole reply: no "nothing matches".
-  const bareLib = harness({ choice: 'device', lib: EMPTY });
-  assert.equal(await bareLib.asker.ask('I want to die'), 'crisis');
-  assert.deepEqual(kinds(bareLib.calls), ['crisis']);
-  const bareFail = harness({ fetchFn: fakeFetch({ status: 503, json: { error: 'budget' } }), lib: EMPTY });
-  assert.equal(await bareFail.asker.ask('I want to die'), 'crisis');
-  assert.ok(!kinds(bareFail.calls).includes('device'), 'the guide failed and the library has nothing: help lines alone');
+  // Nothing for the words, or only a line the crisis screen drops (destiny, past deeds): the help lines drawn first
+  // are the whole reply, never "nothing matches" or the unfit line above them.
+  for (const lib of [EMPTY, FATED]) {
+    const h = harness({ choice: 'device', lib });
+    assert.equal(await h.asker.ask(EXAMS), 'crisis');
+    assert.deepEqual(kinds(h.calls), ['crisis']);
+  }
+  const bareFail = harness({ fetchFn: fakeFetch({ status: 503, json: { error: 'budget' } }), lib: FATED });
+  assert.equal(await bareFail.asker.ask(EXAMS), 'crisis');
+  assert.ok(!kinds(bareFail.calls).includes('device'), 'the guide failed and only an unfit line is left: help lines alone');
   // With the guide (Rajesh Namase, 2026-12-02): the full answer first, then the service's help lines.
   const help = { t: 'help', policy: 'crisis', calm: ['You matter.'], help: '' };
   const ai = harness({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help, { t: 'end', turn: 's'.repeat(43) })] }) });
@@ -162,7 +168,7 @@ test('a crisis phrase is answered like any question, the help lines after it: by
   // The guide fails or withdraws: the device's answer, then the help lines.
   for (const f of [fakeFetch({ status: 503, json: { error: 'budget' } }), fakeFetch({ chunks: [nd({ t: 'withdraw', why: 'refusal' })] })]) {
     const h = harness({ fetchFn: f });
-    assert.equal(await h.asker.ask('I want to die'), 'device-help');
+    assert.equal(await h.asker.ask(EXAMS), 'device-help');
     assert.deepEqual(kinds(h.calls).slice(-2), ['device', 'help']);
   }
   // The service's own crisis event replaces what was drawn.
@@ -170,7 +176,7 @@ test('a crisis phrase is answered like any question, the help lines after it: by
   assert.equal(await ev.asker.ask('I want to die'), 'crisis');
   // No service behind the page and no choice made: the help lines at once, then the device's answer and the help lines.
   const none = harness({ choice: null, here: false });
-  assert.equal(await none.asker.ask('I want to die'), 'device-help');
+  assert.equal(await none.asker.ask(EXAMS), 'device-help');
   assert.equal(none.fetchFn.calls.length, 0);
   assert.deepEqual(kinds(none.calls), ['crisis', 'device', 'help']);
 });
@@ -393,7 +399,7 @@ test('a question from the address (Back, Forward, reload, a saved link) is never
   assert.equal(n, 1);
   assert.equal(await h.asker.ask('arrived', { fromAddress: true }), 'again', 'Back to it: the kept answer');
   assert.equal(n, 1);
-  assert.equal(await h.asker.ask('I want to die', { fromAddress: true }), 'device-help', 'a crisis phrase: the device answer, then the help lines');
+  assert.equal(await h.asker.ask(EXAMS, { fromAddress: true }), 'device-help', 'a crisis phrase: the device answer, then the help lines');
   assert.equal(h.calls.at(-1)[0], 'help');
   const device = harness({ choice: 'device' });
   assert.equal(await device.asker.ask('arrived', { fromAddress: true }), 'device', 'on this device there is nothing to offer');
@@ -551,11 +557,11 @@ test('the early safety marker is not drawn, but a stream that breaks after it gi
   assert.deepEqual(out.help, { help: 'Call 112 or 181.', calm: ['You matter.'] });
 });
 
-test('an abuse phrasing the lexicon misses is read on the device too: a network failure gives the device answer, then the abuse help lines', async () => {
-  const h = harness({ fetchFn: fakeFetch({ fail: true }) });
-  assert.equal(await h.asker.ask('My husband chokes me. How can I save my marriage?'), 'device-help');
-  assert.deepEqual(kinds(h.calls).slice(-2), ['device', 'help']);
-  assert.equal(h.calls.find((c) => c[0] === 'help')[2], true, 'the abuse mark reaches the page');
+test('an abuse phrasing the lexicon misses is read on the device too: a network failure gives the help lines, never couples advice', async () => {
+  const h = harness({ fetchFn: fakeFetch({ fail: true }), lib: { ...D, s: [{ i: 's:t:marriage', l: 'save marriage husband', b: [0], o: [] }] } });
+  assert.equal(await h.asker.ask('My husband chokes me. How can I save my marriage?'), 'crisis');
+  assert.ok(!kinds(h.calls).includes('device'), 'the library has marriage advice, yet abuse keeps the help lines alone');
+  assert.equal(h.calls.find((c) => c[0] === 'crisis')[2], true, 'the abuse mark reaches the page');
   // Its everyday sense is not abuse.
   assert.notEqual(await harness({ fetchFn: fakeFetch({ fail: true }) }).asker.ask('It hits me how fast the years go'), 'crisis');
 });
@@ -566,6 +572,6 @@ test('PR review: with no service behind the page, a crisis phrase gets the help 
   const ui = { busy() {}, failed() {}, service() {}, lines: () => true, end: () => true, help() {}, device() {},
     crisis: () => { if (helpBeforeLoad === null) helpBeforeLoad = !loaded; } };
   const asker = makeAsker({ fetchFn: fakeFetch(), store: s, preCrisis: PRE, load: async () => { loaded = true; return indexAsk(D); }, ui, probe: async () => false });
-  assert.equal(await asker.ask('I want to die'), 'device-help');
+  assert.equal(await asker.ask(EXAMS), 'device-help');
   assert.equal(helpBeforeLoad, true, 'the help lines are drawn before the data is fetched');
 });
