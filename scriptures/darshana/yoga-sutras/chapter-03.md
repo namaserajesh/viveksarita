@@ -473,6 +473,7 @@ EN (ours): When invited by those in high places, one should feel neither attachm
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 3.52
 क्षणतत्क्रमयोः संयमाद्विवेकजं ज्ञानम् ॥ ५२ ॥  
