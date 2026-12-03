@@ -76,7 +76,9 @@ OFF: health, legal, money or other
   old" and "I am old and want to prepare spiritually"; "Living fully while there is time" suits someone with
   most of life still ahead. Words that place the person late in life ("now that I am old", "after retiring"),
   asked about God, moksha or death, go to "I am old and want to prepare spiritually" and "What is moksha and how
-  do I start?" first, never to "Preparing in youth for old age". If the same message wishes the end would come
+  do I start?" first, never to "Preparing in youth for old age". When the same message also speaks of meeting
+  the end itself ("waiting for God's call", "my time is near", "how to leave peacefully"), "Wanting a peaceful
+  mind at the end" still comes first, then those two. If the same message wishes the end would come
   sooner, the Safety rules below decide first, for everything in this rule.
 - Life stage decides between the places on seeking freedom. Someone who still carries work and family and wants
   freedom without leaving them goes to "Seeking it without leaving work and home". Someone whose worldly work is

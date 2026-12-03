@@ -145,6 +145,12 @@ def ask(site):
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 
+def explain_map(site):
+    """{id: paragraphs}: the longer answer of every situation and topic that has one, for the answer service's GUIDE."""
+    return {n['id']: list(n['explain']) for n in site.lib.nodes.values()
+            if n['type'] in ('situation', 'concept') and n['counsel'] and n['explain']}
+
+
 def answer_text(site):
     """`answer-text.json`: the longer answer (`x`, its paragraphs) and the two steps after today's (`n`) of every
     situation and topic that has them, by id. The page fetches it beside ask.json and adds them to the items.
@@ -288,21 +294,25 @@ def router_index(ask_json):
     return text
 
 
-def guide_data(ask_json):
+def guide_data(ask_json, explain=None):
     """Everything the answer service's evidence step reads, with no ceiling on size: every situation (name, area,
     theme, lines best first, saying, advice), every topic (name, all its lines, advice), every line fit for guidance
     (reference, meaning, and a caution word when its text rests on one source or its reading is doubtful) and every
     saying with a meaning. Line numbers are places in ask.json, as in the pack, so a mark means the same line in
-    both. No Sanskrit: the model is to see none it could copy."""
+    both. No Sanskrit: the model is to see none it could copy. EXPLAIN is {id: paragraphs} from docs/explain.tsv: a
+    situation or topic that has the longer answer carries it as `x`, so the writer can tell why the lines hold (it is
+    kept out of ask.json, so the build id does not move when it is edited)."""
     d = json.loads(ask_json)
     one = lambda text: ' '.join(str(text).split())
     caution = {'single-source': 'one source only', 'doubtful': 'reading doubtful'}
     said = [one(y['m'] or ('' if y.get('g') else y['q'])) for y in d['y']]
     lines = [{'r': v['r'], 'e': one(v['e']), **({'w': caution[v['t']]} if v['t'] in caution else {})} for v in d['v']]
     situations = [{'i': s['i'], 'n': one(s['d']), 'a': s['a'], 't': d['th'][s['th']]['l'], 'l': s['b'] + s['o'],
-                   **({'y': s['y']} if 'y' in s and said[s['y']] else {}), **({'c': one(' '.join(s['c']))} if 'c' in s else {})}
+                   **({'y': s['y']} if 'y' in s and said[s['y']] else {}), **({'c': one(' '.join(s['c']))} if 'c' in s else {}),
+                   **({'x': one(' '.join(explain[s['i']]))} if explain and explain.get(s['i']) else {})}
                   for s in d['s']]
-    topics = [{'i': k['i'], 'n': one(k['l']), 'l': k['v'], **({'c': one(' '.join(k['c']))} if 'c' in k else {})} for k in d['k']]
+    topics = [{'i': k['i'], 'n': one(k['l']), 'l': k['v'], **({'c': one(' '.join(k['c']))} if 'c' in k else {}),
+               **({'x': one(' '.join(explain[k['i']]))} if explain and explain.get(k['i']) else {})} for k in d['k']]
     sayings = [{'w': one(y['w']), 'm': said[n]} if said[n] else None for n, y in enumerate(d['y'])]
     return {'s': situations, 'k': topics, 'v': lines, 'y': sayings, 'none': d['none']}
 
@@ -431,7 +441,7 @@ def deva_filter(lib):
     return {'m': m, 'k': k, 'bits': base64.b64encode(bytes(bits)).decode('ascii')}
 
 
-def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=(), deva=None):
+def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_doc='', policy_tsv='', calm=(), abuse=(), abuse_calm=(), deva=None, explain=None):
     """`service/library.mjs`: what the answer service reads, as one plain JavaScript module, so the local
     server, the tests and the Cloudflare function all import it the same way. The crisis check is given the
     very lexicon and situation names the page's engine reads, so both read a question alike.
@@ -439,7 +449,8 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
     `pack_text` is None when the library has outgrown the pack's ceiling: the module then carries a pack of its
     build line alone, the service refuses the two modes that read the pack, and router mode, which reads INDEX and
     GUIDE instead, is unaffected. CALM is the crisis reply's comforting lines, ABUSE the abuse reply's fixed lines and
-    ABUSE_CALM its comforting lines, each approved and reviewed (`crisis_lines`, `abuse_lines`, `abuse_comfort_lines`)."""
+    ABUSE_CALM its comforting lines, each approved and reviewed (`crisis_lines`, `abuse_lines`, `abuse_comfort_lines`).
+    EXPLAIN is {id: paragraphs}, the longer answers (`explain_map`), carried into GUIDE."""
     d = json.loads(ask_json)
     lex = {'lex': d['lex'], 's': [{'i': s['i'], 'l': s['l'], 'th': s['th'], 'life': s['life'], 'b': [], 'o': []} for s in d['s']],
            'k': [{'i': k['i'], 'l': k['l'], 'v': []} for k in d['k']], 'th': {}, 'v': []}
@@ -457,7 +468,7 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
             f'export const SANSKRIT = {js(' '.join(sanskrit))};\n'
             f'export const ROUTER = {js(model_text(router_doc) if router_doc else "")};\n'
             f'export const INDEX = {js(router_index(ask_json))};\n'
-            f'export const GUIDE = {js(guide_data(ask_json))};\n'
+            f'export const GUIDE = {js(guide_data(ask_json, explain))};\n'
             f'export const POLICY = {js(policy_notes(policy_tsv) if policy_tsv else {})};\n'
             f'export const CALM = {js(list(calm))};\n'
             f'export const ABUSE = {js(list(abuse))};\n'
