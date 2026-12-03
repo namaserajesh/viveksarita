@@ -20,7 +20,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   English word; the guide rule asks for Devanagari, and the service's line check allows Devanagari prose for it as it
   already did for a question typed in Devanagari, still dropping verses, verse numbers and other scripts. On the 54
   tuning and held-out question triples: no English question taken for Hindi or Marathi, 54 of 54 Hinglish and 53 of
-  54 romanized Marathi found.
+  54 romanized Marathi found. The request to the model also says it outright for such a question (a NOTE line in
+  `service/route.mjs`). Measured on the 48 romanized rows of the new `roman` eval set (its 24 English twins are set
+  `roman-en`): with the rule alone, Marathi was answered in Devanagari Marathi 24 of 24 and Hindi 18 of 24 (the rest
+  in English letters); with the note, the six Hindi misses all came back in Devanagari Hindi. 47 of 48 answered on
+  the first run, 6 of 6 on the second, none withdrawn; $0.71 in all.
 - The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
   posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
   Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place
