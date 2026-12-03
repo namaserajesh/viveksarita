@@ -188,7 +188,7 @@ relationships) and writes `_site/build-manifest.json`.
 The repository is public (Rajesh Namase, 2026-12-02), with its full history from the first commit on
 2026-11-15. Issues are open (use the "Report a reading" form for a wrong word or meaning), and a pull
 request is reviewed against the same method. Every change needs a source a reader can check and both checks at 0 problems:
-[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method.
+[`CONTRIBUTING.md`](CONTRIBUTING.md) keeps the method, including the steps for adding a text with your own AI agent.
 
 ## License
 
