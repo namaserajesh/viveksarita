@@ -1182,3 +1182,38 @@ test('crisis-extra re-run (2 Dec): a particle on the filler word, and a crisis h
   const said = await run(setup(fakeClient({ route: `KIND: crisis\n${JOB}\nSAFETY: crisis`, chunks: ['You matter.\nKIND: crisis\n'] })).ask, 'ab aur nahi sehna');
   assert.equal(said.at(-1).t, 'crisis');
 });
+
+// Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection show helpline numbers
+// at the end". The check is unchanged; `ordinary` gives the answer the device draws above the help lines.
+const builtAsk = path.join(root, '_site/assets/data/ask.json');
+test('a crisis phrase still trips the check; read as ordinary it gets an answer, and the check is never loosened', { skip: !fs.existsSync(builtAsk) && 'build the site first' }, async () => {
+  const { answerFor } = await import('../../web/js/ask.js');
+  const A = indexAsk(JSON.parse(fs.readFileSync(builtAsk, 'utf8')));
+  const inLaws = "My son's wife does not want to live with us";
+  assert.equal(answerFor(A, inLaws).crisis, true, 'the cue still fires: help lines will follow the answer');
+  const plain = answerFor(A, inLaws, { ordinary: true });
+  assert.ok(!plain.crisis && plain.lines.length > 0, 'read as ordinary, the family question gets lines');
+  for (const q of ['I want to die', 'my husband beats me', 'My husband chokes me. How can I save my marriage?']) {
+    assert.ok(answerFor(A, q).crisis, `${q}: still a crisis`);
+    assert.ok(!answerFor(A, q, { ordinary: true }).crisis, `${q}: ordinary reading has no crisis mark`);
+  }
+  // PR #103 review: the device's answer to a crisis reader is screened as the guide's is. Nothing kept may speak of
+  // death, fate or past deeds; a question whose matches all do gets the help lines alone.
+  const { screenForCrisis, unfitForCrisis } = await import('../../web/js/crisis-screen.js');
+  const kept = screenForCrisis(plain, A.d);
+  assert.ok(kept && kept.lines.length > 0 && !unfitForCrisis(kept), 'the family question keeps fit lines');
+  assert.equal(screenForCrisis(answerFor(A, 'I want to die because of destiny', { ordinary: true }), A.d), null, 'destiny: help lines alone');
+  // Round 3: what the page draws beyond the chosen lines (a situation's other verses, its saying) is screened too.
+  for (const q of ['I want to die Mediating between two camps', 'I want to die, my volunteers are losing heart']) {
+    const k = screenForCrisis(answerFor(A, q, { ordinary: true }), A.d);
+    const drawnTexts = k ? k.lines.flatMap((l) => [...(l.from.b || []), ...(l.from.o || [])].map((i) => A.d.v[i] && A.d.v[i].e)
+      .concat(l.from.y !== undefined ? [A.d.y[l.from.y].m || '', A.d.y[l.from.y].w || ''] : [])) : [];
+    assert.ok(!drawnTexts.some((t) => /noose of death|doctor die/i.test(t || '')), `${q}: no unfit verse or saying can be drawn`);
+  }
+  // Round 2: abuse with a self-harm cue reads as a crisis with no abuse mark; the abuse cue is still found on its own.
+  const { abuseCueIn } = await import('../../web/js/ask.js');
+  const both = 'My husband beats me. I want to die. How can I save my marriage?';
+  assert.equal(answerFor(A, both).abuse, undefined);
+  assert.equal(abuseCueIn(A, both), true);
+  assert.equal(abuseCueIn(A, inLaws), false, 'the in-laws question has no abuse cue');
+});
