@@ -607,6 +607,12 @@ FACES = [('Anek Latin', 'anek-latin-variable-latin.woff2', '400 700', 'U+0000-00
          ('Tiro Devanagari Marathi', 'tiro-devanagari-marathi-regular-latin.woff2', '400', 'U+0000-00FF, U+2000-206F'),
          ('Tiro Devanagari Marathi', 'tiro-devanagari-marathi-regular-devanagari.woff2', '400', 'U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+25CC, U+A8E0-A8FF')]
 FIT_FLOOR = 0.6   # text may shrink to 60% of its set size; past that the card fails
+# Design A geometry (px). Words never stand on the painting: on a wide card the painting starts right of the text column;
+# on a tall card the painting has faded out by PORT_MAIN_TOP, where the words' box begins; the header sits on a scrim.
+LAND_COL = 660          # the wide card's text column, from the left edge
+PORT_MAIN_TOP = 600     # the tall card: the painting band ends and the words' box begins
+PORT_FOOT = 150         # the tall card: the words' box ends this far above the bottom (room for the address)
+SCRIM = 230             # height of the darkening under the header
 
 
 # The painting behind a card (design A, Rajesh Namase, 2026-12-03: the painted cover for every kind): the text's own
@@ -645,14 +651,16 @@ def painting(card):
 
 def painting_alt(card):
     p = painting(card)
-    return f' Behind the words, a painting: {p["alt"]}' if p and p['alt'] else ''
+    if not p or not p['alt'] or unnamed_divine(p['alt']):   # a description that would trip the naming gate is left out
+        return ''
+    return f' Behind the words, a painting: {p["alt"]}'
 
 
 def card_html(post, size, tokens):
     """Design A, the painted cover: the text's painting fades into its deep ground, and the words stand on the dark
     lower part (the covers' own rule: the painting's lower third is dark ground). The Sanskrit is the image, in orpiment
     with red dandas; a red thread with the mark's node ties it to our meaning."""
-    from build_site import MARK_FILE  # noqa: F401 -- the mark below is drawn from the same geometry
+    from build_site import MARK_FILE
     val, pig = tokens
     w, h = SIZES[size]
     c = post['card']
@@ -660,26 +668,29 @@ def card_html(post, size, tokens):
     pt = painting(c)
     deep, soft = pig.get(c.get('pig'), (val['--lt-night'], val['--night-muted']))
     bg = pt['floor'] if pt else deep
-    text_c, orp, red = val['--night-text'], val['--lt-orpiment'], val['--lt-thread']
+    text_c, orp, red, red_text, faint = val['--night-text'], val['--lt-orpiment'], val['--lt-thread'], val['--dk-thread-text'], val['--night-muted']
     faces = ''.join(f'@font-face {{ font-family: "{fam}"; font-weight: {wt}; src: url(data:font/woff2;base64,{_font(f)}) format("woff2"); unicode-range: {rng}; }}\n'
                     for fam, f, wt, rng in FACES)
-    mark = (f'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h28" stroke="{red}" stroke-width="2.5"/>'
-            f'<circle cx="16" cy="16" r="6.5" fill="{bg}" stroke="{text_c}" stroke-width="2.5"/></svg>')
+    mark = MARK_FILE.replace('<rect width="32" height="32" fill="#151210"/>', '').replace('fill="#151210"', f'fill="{bg}"')
     read = '"Tiro Devanagari Marathi"' if c.get('lang') in ('mr', 'hi') else '"Tiro Devanagari Sanskrit"'
     px = (lambda p, l: f'calc(var(--k) * {l if land else p}px)')
     paint = ''
+    scrim = ''
+    if pt:
+        scrim = (f'<div class="scrim" style="background:linear-gradient(to bottom, {bg} 0, color-mix(in srgb, {bg} 82%, transparent) {SCRIM * .45:.0f}px, '
+                 f'transparent {SCRIM}px)"></div>')
     if pt:
         with open(pt['file'], 'rb') as f:
             uri = 'data:image/webp;base64,' + base64.b64encode(f.read()).decode()
         if land:
-            iw = w * 0.56
+            iw = w - LAND_COL - 24   # the painting starts right of the text column, so its faded edge never meets a word
             ih = iw * pt['h'] / pt['w']
             y = max(min(0, -(pt['fy'] * ih - h * 0.5)), h - ih)
             box = f'top:0;right:0;bottom:0;width:{iw:.0f}px;background-size:{iw:.0f}px {ih:.0f}px;'
         else:
             ih = w * pt['h'] / pt['w']
-            band = h * 0.6
-            y = max(min(0, -(pt['fy'] * ih - band * 0.55)), band - ih)
+            band = PORT_MAIN_TOP   # the painting has faded out where the words may begin
+            y = max(min(0, -(pt['fy'] * ih - band * 0.6)), band - ih)
             box = f'top:0;left:0;right:0;height:{band:.0f}px;background-size:{w}px {ih:.0f}px;'
         paint = f'<div class="paint" style="{box}background-image:url({uri});background-position:0 {y:.0f}px"></div>'
     thread = '<div class="thr" aria-hidden="true"><i></i><b></b><i></i></div>'
@@ -709,10 +720,10 @@ def card_html(post, size, tokens):
                 f'<p class="read" style="font-size:{px(31, 21)}">{E(c["lead"])}</p>'
                 f'<p class="scope" style="font-size:{px(24, 18)}">{E(c["scope"])}</p>')
     pad = 64 if land else 84
-    if land:
-        main = 'width: 54%; flex: 1; justify-content: center;'
+    if land and pt:
+        main = f'width: {LAND_COL - pad}px; flex: 1; justify-content: center;'
     elif pt:
-        main = 'height: 54%; flex: none; margin-top: auto; justify-content: flex-end;'
+        main = f'position: absolute; left: {pad}px; right: {pad}px; top: {PORT_MAIN_TOP}px; bottom: {PORT_FOOT}px; justify-content: flex-end;'
     else:
         main = 'flex: 1; justify-content: center;'
     fade = 'to left' if land else 'to bottom'
@@ -723,6 +734,7 @@ def card_html(post, size, tokens):
 p {{ margin: 0; }}
 .card {{ --k: 1; position: relative; width: {w}px; height: {h}px; overflow: hidden; padding: {pad}px; display: flex; flex-direction: column;
   background: {bg}; color: {text_c}; font-family: "Anek Latin", sans-serif; }}
+.scrim {{ position: absolute; left: 0; right: 0; top: 0; height: {SCRIM}px; }}
 .paint {{ position: absolute; background-repeat: no-repeat; -webkit-mask-image: linear-gradient({fade}, #000 {stop}, transparent 100%);
   mask-image: linear-gradient({fade}, #000 {stop}, transparent 100%); }}
 .top {{ position: relative; display: flex; align-items: center; justify-content: space-between; gap: 24px; }}
@@ -731,7 +743,7 @@ p {{ margin: 0; }}
 .kicker {{ font-weight: 600; font-size: {19 if land else 23}px; letter-spacing: .1em; text-transform: uppercase; text-align: right; text-shadow: 0 1px 12px rgb(0 0 0 / .5); }}
 .main {{ position: relative; min-height: 0; display: flex; flex-direction: column; {main} }}
 .inner {{ display: flex; flex-direction: column; gap: calc(var(--k) * {18 if land else 26}px); }}
-.d {{ color: {red}; }}
+.d {{ color: {red_text}; }}
 .sa {{ font-family: {read}, serif; color: {orp}; line-height: 1.5; white-space: pre; }}
 .read {{ font-family: {read}, serif; line-height: 1.32; text-wrap: pretty; }}
 .ref {{ font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: {soft}; }}
@@ -744,13 +756,13 @@ p {{ margin: 0; }}
 .qm {{ font-weight: 700; font-size: {170 if land else 260}px; line-height: 1; height: {72 if land else 110}px; overflow: hidden; color: {orp}; margin-bottom: {-6 if land else -10}px; }}
 .q {{ line-height: 1.22; text-wrap: balance; }}
 .who {{ font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: {orp}; }}
-.mean {{ line-height: 1.32; opacity: .92; }}
+.mean {{ line-height: 1.32; color: {faint}; }}
 .claim {{ font-weight: 700; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }}
 .verdict {{ font-weight: 700; color: {orp}; }}
 .scope {{ color: {soft}; line-height: 1.35; }}
-.foot {{ position: relative; margin-top: {18 if land else 30}px; font-size: {21 if land else 25}px; }}
+.foot {{ position: relative; margin-top: auto; padding-top: {18 if land else 30}px; font-size: {21 if land else 25}px; }}
 .foot b {{ font-weight: 600; }}
-</style><div class="card">{paint}<div class="top"><div class="name">{mark}Vivek Sarita</div><div class="kicker">{E(kicker)}</div></div>
+</style><div class="card">{paint}{scrim}<div class="top"><div class="name">{mark}Vivek Sarita</div><div class="kicker">{E(kicker)}</div></div>
 <div class="main"><div class="inner">{body}</div></div>
 <div class="foot"><b>viveksarita.com</b></div></div>"""
 

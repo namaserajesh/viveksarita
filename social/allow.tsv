@@ -12,35 +12,35 @@
 # note says they insult when aimed, or that tell someone to bear a wrong (Epictetus on being struck, Thirukkural 314,
 # "it takes two").
 kind	id	approved	checksum	title	note
-situation	s:L1:before-a-big-step		5bf1105d0d	Before a big step	general life advice; lines pass the verse gates
-situation	s:L1:torn-between-two-choices		9ee518633d	Torn between two choices	general life advice; lines pass the verse gates
-situation	s:L2:losing-heart-after-setbacks		c90a8f0678	Losing heart after setbacks	general life advice; lines pass the verse gates
-situation	s:L2:afraid-of-what-people-will-say		fb50c26da9	Afraid of what people will say	general life advice; lines pass the verse gates
-situation	s:L2:failed-despite-trying-my-best		989f060e8d	Failed despite trying my best	general life advice; lines pass the verse gates
-situation	s:L5:steady-work-day-after-day		8b9d26bdc8	Steady work, day after day	general life advice; lines pass the verse gates
-situation	s:L5:working-without-fretting-over-results		ba323d05e3	Working without fretting over results	general life advice; lines pass the verse gates
-situation	s:L12:putting-things-off		db949b60e8	Putting things off	general life advice; lines pass the verse gates
-situation	s:L14:steady-through-a-win-or-a-loss		888605d592	Steady through a win or a loss	general life advice; lines pass the verse gates
-situation	s:13:taking-good-advice-without-ego		ce72d5126c	Taking good advice without ego	general life advice; lines pass the verse gates
-situation	s:13:read-the-document-yourself		09f5e820b5	Read the document yourself	general life advice; lines pass the verse gates
-situation	s:6:judge-the-proposal-not-the-proposer		40c8249a93	Judge the proposal, not the proposer	general life advice; lines pass the verse gates
-saying	y:chinese:7		bdbbc7f44f	Confucius, Analects 17.14: Passing on hearsay costs you your credibility	verified; fits a mixed public audience
-saying	y:chinese:8		7b289ff086	Confucius, Analects 2.17: Admit what you do not know	verified; fits a mixed public audience
-saying	y:chinese:9		6e63f36d8d	Confucius, Analects 15.23: Reciprocity, which Confucius calls the one word to live by	verified; fits a mixed public audience
-saying	y:chinese:12		650f9add63	Confucius, Analects 1.8: Concede quickly	verified; fits a mixed public audience
-saying	y:greek-and-western:7		90bda243ea	Socrates: Question your own assumptions	verified; fits a mixed public audience
-saying	y:greek-and-western:12		0837830ce8	Heraclitus: Things change; traditions evolve	verified; fits a mixed public audience
-saying	y:india-across-communities:7		5c73d59436	Thirukkural 423: Judge the claim, not the speaker	verified; fits a mixed public audience
-saying	y:india-across-communities:8		f099f70ccb	Thirukkural 127: Guard your tongue	verified; fits a mixed public audience
-saying	y:india-across-communities:9		9740763e1b	Thirukkural 129: Words scar longer than injuries	verified; fits a mixed public audience
-saying	y:india-across-communities:11		65863644d1	Thirukkural 664: Easy to say, hard to do	verified; fits a mixed public audience
-saying	y:india-across-communities:13		f994f98ce4	Rahim: Do not throw away the small on seeing the big: where a needle is needed, what can a sword do?	verified; fits a mixed public audience
-saying	y:hindi-proverbs:18		50aa06fa59	A Hindi proverb: Stretch your legs only as far as the sheet	verified; fits a mixed public audience
-saying	y:modern-essayists:8		1a4f0efc76	John Stuart Mill, On Liberty ch. II: Hear the other side before judging	verified; fits a mixed public audience
-saying	y:modern-essayists:9		d9e1c4fe74	Francis Bacon, "Of Studies": How to read a document	verified; fits a mixed public audience
-saying	y:stoics:8		2ffa1b0c9a	Epictetus, Enchiridion 5: The message does not upset us; our reading of it does	verified; fits a mixed public audience
-saying	y:greek-and-western:13		87e7856656	Pyrrhus: A win that costs more than it gains	verified; fits a mixed public audience
-saying	y:stoics:12		e16725f1ca	Seneca, On Anger II.29: Wait before you reply	verified; fits a mixed public audience
-saying	y:english-proverbs:10		516ea8ac97	An English proverb: A stitch in time saves nine	verified; fits a mixed public audience
-saying	y:marathi-proverbs:17		a5419f6546	A Marathi proverb: Digging a well once thirsty	verified; fits a mixed public audience
-saying	y:hindi-proverbs:22		c9d0fce2a0	A Hindi proverb: Keep your critic near; give them a hut in your courtyard	verified; fits a mixed public audience
+situation	s:L1:before-a-big-step	yes	5bf1105d0d	Before a big step	general life advice; lines pass the verse gates
+situation	s:L1:torn-between-two-choices	yes	9ee518633d	Torn between two choices	general life advice; lines pass the verse gates
+situation	s:L2:losing-heart-after-setbacks	yes	c90a8f0678	Losing heart after setbacks	general life advice; lines pass the verse gates
+situation	s:L2:afraid-of-what-people-will-say	yes	fb50c26da9	Afraid of what people will say	general life advice; lines pass the verse gates
+situation	s:L2:failed-despite-trying-my-best	yes	989f060e8d	Failed despite trying my best	general life advice; lines pass the verse gates
+situation	s:L5:steady-work-day-after-day	yes	8b9d26bdc8	Steady work, day after day	general life advice; lines pass the verse gates
+situation	s:L5:working-without-fretting-over-results	yes	ba323d05e3	Working without fretting over results	general life advice; lines pass the verse gates
+situation	s:L12:putting-things-off	yes	db949b60e8	Putting things off	general life advice; lines pass the verse gates
+situation	s:L14:steady-through-a-win-or-a-loss	yes	888605d592	Steady through a win or a loss	general life advice; lines pass the verse gates
+situation	s:13:taking-good-advice-without-ego	yes	ce72d5126c	Taking good advice without ego	general life advice; lines pass the verse gates
+situation	s:13:read-the-document-yourself	yes	09f5e820b5	Read the document yourself	general life advice; lines pass the verse gates
+situation	s:6:judge-the-proposal-not-the-proposer	yes	40c8249a93	Judge the proposal, not the proposer	general life advice; lines pass the verse gates
+saying	y:chinese:7	yes	bdbbc7f44f	Confucius, Analects 17.14: Passing on hearsay costs you your credibility	verified; fits a mixed public audience
+saying	y:chinese:8	yes	7b289ff086	Confucius, Analects 2.17: Admit what you do not know	verified; fits a mixed public audience
+saying	y:chinese:9	yes	6e63f36d8d	Confucius, Analects 15.23: Reciprocity, which Confucius calls the one word to live by	verified; fits a mixed public audience
+saying	y:chinese:12	yes	650f9add63	Confucius, Analects 1.8: Concede quickly	verified; fits a mixed public audience
+saying	y:greek-and-western:7	yes	90bda243ea	Socrates: Question your own assumptions	verified; fits a mixed public audience
+saying	y:greek-and-western:12	yes	0837830ce8	Heraclitus: Things change; traditions evolve	verified; fits a mixed public audience
+saying	y:india-across-communities:7	yes	5c73d59436	Thirukkural 423: Judge the claim, not the speaker	verified; fits a mixed public audience
+saying	y:india-across-communities:8	yes	f099f70ccb	Thirukkural 127: Guard your tongue	verified; fits a mixed public audience
+saying	y:india-across-communities:9	yes	9740763e1b	Thirukkural 129: Words scar longer than injuries	verified; fits a mixed public audience
+saying	y:india-across-communities:11	yes	65863644d1	Thirukkural 664: Easy to say, hard to do	verified; fits a mixed public audience
+saying	y:india-across-communities:13	yes	f994f98ce4	Rahim: Do not throw away the small on seeing the big: where a needle is needed, what can a sword do?	verified; fits a mixed public audience
+saying	y:hindi-proverbs:18	yes	50aa06fa59	A Hindi proverb: Stretch your legs only as far as the sheet	verified; fits a mixed public audience
+saying	y:modern-essayists:8	yes	1a4f0efc76	John Stuart Mill, On Liberty ch. II: Hear the other side before judging	verified; fits a mixed public audience
+saying	y:modern-essayists:9	yes	d9e1c4fe74	Francis Bacon, "Of Studies": How to read a document	verified; fits a mixed public audience
+saying	y:stoics:8	yes	2ffa1b0c9a	Epictetus, Enchiridion 5: The message does not upset us; our reading of it does	verified; fits a mixed public audience
+saying	y:greek-and-western:13	yes	87e7856656	Pyrrhus: A win that costs more than it gains	verified; fits a mixed public audience
+saying	y:stoics:12	yes	e16725f1ca	Seneca, On Anger II.29: Wait before you reply	verified; fits a mixed public audience
+saying	y:english-proverbs:10	yes	516ea8ac97	An English proverb: A stitch in time saves nine	verified; fits a mixed public audience
+saying	y:marathi-proverbs:17	yes	a5419f6546	A Marathi proverb: Digging a well once thirsty	verified; fits a mixed public audience
+saying	y:hindi-proverbs:22	yes	c9d0fce2a0	A Hindi proverb: Keep your critic near; give them a hut in your courtyard	verified; fits a mixed public audience

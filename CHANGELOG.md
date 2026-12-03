@@ -24,10 +24,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   the Gita and the Uddhava Gita is shown as "Shree Krishna said:", "the gods" over a Sanskrit deva as "the devas", and
   any other unnamed God, gods or Lord keeps the post out. CI now also runs when only `social/` changes.
   Cards are drawn in the painted-cover design (Rajesh Namase, 2026-12-03, chosen over a manuscript-leaf and a thread
-  design): the text's own painting fades into its deep ground, the Sanskrit stands in orpiment with red dandas on the
-  painting's dark lower part, and a red thread with the mark's node ties it to our meaning; a saying, which has no text,
-  stands on the deep ground alone. The alt text describes the painting too. Text on the painting's floor measures at
-  least 12.47:1, orpiment 8.27:1 and the reference color 8.86:1; the red marks at least 3.34:1.
+  design): the text's own painting fades into the painting's floor color, and the words never stand on it (a tall card's
+  painting has faded out where the words' box begins, a wide card's painting starts right of the text column, and the
+  header sits on a darkening scrim). The Sanskrit is in orpiment with its dandas in the text red, a red thread with the
+  mark's node ties it to our meaning; a saying, which has no text, stands on the deep ground alone and uses the whole
+  width. The alt text describes the painting too, unless the description names the divine without a name. Measured
+  against the pixels under every word, for every painting, both sizes and three card kinds: 4.5:1 or more everywhere
+  (lowest 5.5:1, the header on the Raghuvamsha painting); a card that does not fit at 60% type is refused as before.
+  The 32 proposed allowlist rows (12 situations, 20 sayings) are approved (Rajesh Namase, 2026-12-03).
 - CONTRIBUTING.md: steps for adding a text with your own AI agent, four stages the agent runs (bring in the text,
   check every line, write the meanings, indexes and cautions), each with its commands and what it may never do, then
   what the contributor does: review, correct, submit (Rajesh Namase, 2026-12-03).
