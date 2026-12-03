@@ -802,7 +802,7 @@ def preview_html(m):
     empty = ''.join(f'<li>{E(KIND_NAME[e["kind"]])}: {E(e["reason"])}</li>' for e in m['empty'])
     skipped = ''.join(f'<li>{E(KIND_NAME[s["kind"]])} <code>{E(s["id"])}</code>: {E("; ".join(s["reasons"]))}</li>' for s in m['skipped'])
     pools = ''.join(f'<li>{E(KIND_NAME[k])}: {E(json.dumps(v, ensure_ascii=False))}</li>' for k, v in m['pools'].items())
-    prop = ''.join(post_block(f'P{i}', p) for i, p in enumerate(m.get('proposed', []), 1))
+    prop = ''.join(post_block(f'P{i}', p) for i, p in enumerate(m.get('proposed') or [], 1))
     return f'''<!doctype html><html lang="en"><meta charset="utf-8"><title>Social kit {E(m["week"])}</title><meta name="robots" content="noindex">
 <style>
 body {{ font: 15px/1.45 system-ui, sans-serif; margin: 0 auto; max-width: 1280px; padding: 24px; background: #f6f1e7; color: #2a211b; }}
@@ -1053,6 +1053,12 @@ def self_test(lib=None):
     expect(len(m1['posts']) == 1 and not m2['posts'] and m2['empty'], 'an exhausted pool was refilled')
     # Unapproved seed: nothing drawn, and the slot says why.
     m3 = plan_week(lib, '2027-W01', tight, proposed, [], site=None)
+    # A run without --show-proposed carries proposed = None, and its preview must still be written.
+    for none in (None, []):
+        try:
+            preview_html(dict(m1, proposed=none, rendered=False, site=SITE_URL, media=MEDIA_URL, built_from='self-test'))
+        except Exception as e:   # noqa: BLE001 -- any failure here is the finding, reported by name
+            expect(False, f'the preview fails with proposed={none!r}: {type(e).__name__}: {e}')
     expect(not m3['posts'] and m3['empty'] and 'no approved row' in m3['empty'][0]['reason'], 'an unapproved allowlist filled a slot')
 
     # The no-author check reads every string of a manifest: captions, alt text, file names and addresses.
