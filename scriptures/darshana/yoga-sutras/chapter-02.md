@@ -25,6 +25,7 @@ EN (ours): The afflictions are ignorance, the sense of "I am", attachment, avers
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.4
 अविद्या क्षेत्रमुत्तरेषां प्रसुप्ततनुविच्छिन्नोदाराणाम् ॥ ४ ॥  
@@ -41,6 +42,7 @@ EN (ours): Ignorance is taking the impermanent, the impure, the painful and what
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.6
 दृग्दर्शनशक्त्योरेकात्मतेवास्मिता ॥ ६ ॥  
@@ -57,6 +59,7 @@ EN (ours): Attachment is what dwells on pleasure.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.8
 दुःखानुशयी द्वेषः ॥ ८ ॥  
@@ -65,6 +68,7 @@ EN (ours): Aversion is what dwells on pain.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.9
 स्वरसवाही विदुषोऽपि तथा रूढोऽभिनिवेशः ॥ ९ ॥  
@@ -137,6 +141,7 @@ EN (ours): The suffering yet to come is what is to be avoided.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).
+Guide: yes
 
 ## 2.17
 द्रष्टृदृश्ययोः संयोगो हेयहेतुः ॥ १७ ॥  
@@ -249,6 +254,7 @@ EN (ours): The restraints are nonviolence, truthfulness, not stealing, continenc
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.31
 जातिदेशकालसमयानवच्छिन्नाः सार्वभौमा महाव्रतम् ॥ ३१ ॥  
@@ -257,6 +263,7 @@ EN (ours): When these are kept everywhere, unlimited by birth, place, time or ci
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.32
 शौचसंतोषतपःस्वाध्यायेश्वरप्रणिधानानि नियमाः ॥ ३२ ॥  
@@ -273,6 +280,7 @@ EN (ours): When troubled by wrong thoughts, one should cultivate their opposites
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 2 (leaf n284), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.34
 वितर्का हिंसादयः कृतकारितानुमोदिता लोभक्रोधमोहपूर्वका मृदुमध्याधिमात्रा दुःखाज्ञानानन्तफला इति प्रतिपक्षभावनम् ॥ ३४ ॥  
@@ -281,6 +289,7 @@ EN (ours): Wrong thoughts such as violence, whether done, caused or approved, wh
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed pp. 2 to 3 (leaves n284 to n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 2.35
 अहिंसाप्रतिष्ठायां तत्संनिधौ वैरत्यागः ॥ ३५ ॥  
@@ -360,7 +369,7 @@ EN (ours): From contentment comes happiness beyond compare.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
-**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
+**Do not use in groups:** private counsel only: aimed at someone with a grievance, it tells them to accept their lot.
 
 ## 2.43
 कायेन्द्रियसिद्धिरशुद्धिक्षयात्तपसः ॥ ४३ ॥  
@@ -399,6 +408,7 @@ EN (ours): Posture should be steady and comfortable.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).
+Guide: yes
 
 ## 2.47
 प्रयत्नशैथिल्यानन्तसमापत्तिभ्याम् ॥ ४७ ॥  

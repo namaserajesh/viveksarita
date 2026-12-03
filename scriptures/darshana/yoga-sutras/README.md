@@ -18,13 +18,15 @@ survey the same school.
 (meanings) done 2026-12-03: every sutra has our one-line English (see Meanings below). Stage 4 (indexes) done
 2026-12-03: Index A and B, the do-not-use list, and a "Do not use in groups" line on 53 sutras in the pada files (see
 below). Stage 5 (a fresh-context review) done 2026-12-03, and its fixes applied the same day: 19 meanings revised and
-8 more caution lines (2.12 to 2.15, and the breath sutras 1.34 and 2.49 to 2.51), 61 in all. There are no MAP rows or
-guide lines yet: guidance promotions are approved by Rajesh (Rajesh Namase, 2026-11-21), and the stage-4 proposal is
-with him. The text is registered with `released: false`, so only a preview build shows it.
+8 more caution lines (2.12 to 2.15, and the breath sutras 1.34 and 2.49 to 2.51), 61 in all. The guidance decisions
+followed on 2026-12-03 (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"): 17 sutras carry
+`Guide: yes`, 2.42 takes a private-counsel caution in place of the promised-result one, and the caution labels drafted
+in stages 4 and 5 are confirmed as written (see Guide lines below). There are no MAP rows yet. The text is registered
+with `released: false`, so only a preview build shows it.
 
-**Layer.** Registered in the `reading` layer of `docs/texts.json` for now, so no sutra is offered as guidance before it
-has a meaning and a review. Whether the text moves to the `guide` layer, or promotes chosen sutras with `Guide: yes`,
-is a decision for the curation stage.
+**Layer.** Registered in the `reading` layer of `docs/texts.json`, so a sutra is offered as guidance only when its block
+carries `Guide: yes` (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"); the other 178 stay in
+the Reading Room.
 
 ## Numbering
 
@@ -208,7 +210,8 @@ Room.
 | Sutras | Why |
 |---|---|
 | 1.23 to 1.28 | Ishvara (the Lord) and Om: religion-specific. For a group that shares the tradition only; kept out of Index A |
-| 2.35 to 2.39, 2.41 to 2.45 | Results the text promises from the restraints and observances: hostility falling away, actions and their fruits resting on the truthful, all treasures, vigor, knowledge of one's births, purity and fitness to see the self, happiness beyond compare, perfection of body and senses, communion with one's chosen deity, perfection in samadhi. Translated as stated; read as guarantees they mislead. Never guidance |
+| 2.35 to 2.39, 2.41, 2.43 to 2.45 | Results the text promises from the restraints and observances: hostility falling away, actions and their fruits resting on the truthful, all treasures, vigor, knowledge of one's births, purity and fitness to see the self, perfection of body and senses, communion with one's chosen deity, perfection in samadhi. Translated as stated; read as guarantees they mislead. Never guidance |
+| 2.42 said to someone with a grievance | "From contentment comes happiness beyond compare": aimed at someone with a grievance, it tells them to accept their lot. Private counsel only; its caution line says so (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"), and it is in no index |
 | 2.40 | A distaste for one's own body and keeping from contact with others: read alone it can feed shame about the body, and the line on contact echoes the purity rules once used to keep people apart. Never guidance |
 | 3.16 to 3.21, 3.23 to 3.34, 3.36, 3.38 to 3.49 | Claims of powers (siddhis): knowledge of past and future and of former births, of other minds, of the worlds and the stars; invisibility, the strength of an elephant, the end of hunger and thirst, entering another body, moving through space, becoming minute and the rest. Never as a promise, as proof that the powers are real, or as advice on health or diet. Never guidance |
 | 3.22 | A power claim that also reads omens as foretelling one's death: said to someone ill or old it frightens. Never guidance |
@@ -220,10 +223,22 @@ Room.
 Two sutras inside the range of the powers carry no caution: 3.35, on knowledge of purusha (the aim of the whole text,
 not a power), and 3.37, the text's warning that the powers are obstacles (Index B).
 
-**Guide lines.** The text is in the `reading` layer, so no sutra is offered as guidance, and none carries a `Guide:`
-line yet. Promotions with `Guide: yes` are approved by Rajesh (Rajesh Namase, 2026-11-21); a cautioned sutra above can
-never take one, except 1.23 to 1.28 (religion-specific) and 2.12 to 2.15 (private counsel), whose reasons concern only
-who may hear them.
+**Guide lines.** The text is in the `reading` layer, so a sutra is offered as guidance only with a `Guide: yes` line.
+`Guide: yes` stands on 17 sutras (proposed in stage 4, approved by Rajesh Namase, 2026-12-03: "Yoga Sutras guidance
+decisions - Proceed"); each is print-checked and carries no caution: 1.2 (what yoga is), 1.12 (practice and
+detachment), 1.14 (practice kept up long and without a break), 1.30 (the obstacles to any practice), 1.33 (one's own
+attitude toward the happy, the suffering, the good and wrongdoers; the note above on not aiming it at a person stands),
+2.3 (the afflictions named), 2.5 (mistaking the passing for the lasting), 2.7 and 2.8 (attachment and aversion), 2.16
+(preventing suffering before it comes), 2.30 (the five restraints), 2.31 (one rule for all), 2.33 (turning to the
+opposite thought), 2.34 (reflecting on what wrong thoughts bring; offered whole), 2.46 (a steady, comfortable posture;
+never medical advice), 3.51 (no attachment or pride when courted by the powerful) and 4.15 (one object, different
+minds). Every other sutra carries no `Guide:` line and stays in the Reading Room. A cautioned sutra above can never
+take one, except 1.23 to 1.28 (religion-specific) and 2.12 to 2.15 and 2.42 (private counsel), whose reasons concern
+only who may hear them; none of these is promoted.
+
+**Caution labels.** The rows of `docs/caution-labels.tsv` for this text's reasons (drafted in stages 4 and 5, with the
+2.42 row added on 2026-12-03) are confirmed as written (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions -
+Proceed").
 
 ## Corrections log
 
@@ -248,8 +263,8 @@ who may hear them.
 
 ## Not yet done
 
-- **MAP rows and `Guide: yes` lines**, once Rajesh approves the stage-4 proposal; and **concept tags** (a
-  `tools/concept_review.py` pass).
+- **MAP rows**, and **concept tags** (a `tools/concept_review.py` pass). The `Guide: yes` lines are done (2026-12-03,
+  above).
 - **Introduction**, hand-written, before release; release is then a change of `released` to true in
   `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).

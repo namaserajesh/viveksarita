@@ -17,6 +17,7 @@ EN (ours): Yoga is the stilling of the movements of the mind (citta, the mind as
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 1.3
 तदा द्रष्टुः स्वरूपेऽवस्थानम् ॥ ३ ॥  
@@ -97,6 +98,7 @@ EN (ours): These movements are stilled by practice and by detachment.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 1.13
 तत्र स्थितौ यत्नोऽभ्यासः ॥ १३ ॥  
@@ -113,6 +115,7 @@ EN (ours): Practice becomes firmly grounded when it is kept up for a long time, 
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
+Guide: yes
 
 ## 1.15
 दृष्टानुश्रविकविषयवितृष्णस्य वशीकारसंज्ञा वैराग्यम् ॥ १५ ॥  
@@ -253,6 +256,7 @@ EN (ours): Illness, dullness, doubt, carelessness, sloth, craving for pleasure, 
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, apart from a conversion slip of that e-text (भुउमिक for भूमिक) and a stray full stop.
+Guide: yes
 
 ## 1.31
 दुःखदौर्मनस्याङ्गमेजयत्वश्वासप्रश्वासा विक्षेपसहभुवः ॥ ३१ ॥  
@@ -277,6 +281,7 @@ EN (ours): The mind becomes clear and calm by cultivating friendliness toward th
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): reads उपेक्षणां and runs it into सुख; the Mitra print, printed p. 21 (archive.org `yogaaphorismspa00malwgoog` leaf n367), read once, has उपेक्षाणां, as the base.
+Guide: yes
 
 ## 1.34
 प्रच्छर्दनविधारणाभ्यां वा प्राणस्य ॥ ३४ ॥  
