@@ -17,7 +17,8 @@ the answer service's pack carries the site's build id, holds only lines fit for 
 by its place in ask.json; a second build equals _site byte for byte and leaves service/ as it is; the preview
 build's links resolve; a text, a guide or a draft common claim marked unreleased, or a verse headline marked draft, reaches only the preview build, and a guide cites only
 lines fit for guidance and checked, set from the library's data; and the build manifest lists
-every file with its sha256 while its audit finds no verse without a base edition and no broken relationship. It reads the built files and
+every file with its sha256 while its audit finds no verse without a base edition and no broken relationship; the
+social kit's gates hold on fixed cases and no week's manifest names anyone behind the site. It reads the built files and
 does not run the scripts. Standard library only.
 """
 import collections
@@ -47,7 +48,7 @@ from sitegen import release  # noqa: E402 -- imported after the sys.path insert 
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import WHOLE_TEXTS, BuildError, Library, read_area_guide, read_area_openings, read_topic_intros, tsv_rows  # noqa: E402 -- tools/ goes on sys.path above, so this import must follow it
+from sitegen.model import NO_AUTHOR, WHOLE_TEXTS, BuildError, Library, read_area_guide, read_area_openings, read_topic_intros, tsv_rows  # noqa: E402 -- tools/ goes on sys.path above, so this import must follow it
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -101,8 +102,8 @@ def painted_covers(out):
 
 
 # The site names no author (Rajesh Namase, 2026-11-17). No file a visitor's browser can fetch may carry the
-# owner's name or his own site's name, in a page, a data file, a stylesheet comment or a script.
-NO_AUTHOR = re.compile(r'rajesh|namase', re.I)
+# owner's name or his own site's name, in a page, a data file, a stylesheet comment or a script. The pattern,
+# NO_AUTHOR, lives in sitegen/model.py beside OFF_SITE, so the social kit (tools/make_social.py) reads the same one.
 READABLE = ('.html', '.css', '.js', '.mjs', '.json', '.xml', '.txt', '.svg', '.webmanifest')
 
 
@@ -666,6 +667,25 @@ def plans_gate(lib, pages):
         except BuildError:
             continue
         bad(f'plans gate: {what} in {plan["id"]} was accepted')
+
+
+def social_gates(lib):
+    """The social kit (tools/make_social.py): its gates on fixed cases (verse gates on real lines, the allowlist's
+    refusals, X captions refused and never cut, the no-repeat window across simulated weeks, an exhausted pool left
+    empty, a name planted in a caption, alt text, file name or address caught, PNG metadata stripped), with no browser
+    and no network; and the no-author rule on every week's manifest made on this machine (social/out/, git-ignored)."""
+    import make_social
+    for p in make_social.self_test(lib):
+        bad(f'social kit: {p}')
+    out = make_social.OUT
+    for week in sorted(os.listdir(out)) if os.path.isdir(out) else []:
+        path = os.path.join(out, week, 'manifest.json')
+        if not os.path.isfile(path):
+            continue
+        m = json.load(open(path, encoding='utf-8'))
+        shipped = [{k: p.get(k) for k in ('title', 'link', 'alt', 'channels', 'images')} for p in m['posts'] + (m.get('proposed') or [])]
+        for where, hit in make_social.behind_hits(shipped):
+            bad(f'social/out/{week}/manifest.json: {where} names someone behind the site ("{hit}")')
 
 
 def names_no_one(out):
@@ -1488,6 +1508,7 @@ def main():
     column_gates()
     guide_gates()
     sayings_gate()
+    social_gates(lib)
     plans_gate(lib, pages)
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)

@@ -61,6 +61,10 @@ def slug(text):
 # 2026-11-17), so his own lines stay off it (Rajesh Namase, 2026-11-20: "Stay off"). tools/check_site.py
 # holds the built site to the same rule.
 OFF_SITE = frozenset({'sayings/rajesh-own-lines.md'})
+# The owner's name and his own site's name, which nothing a visitor or a follower can see may carry: tools/check_site.py
+# reads every file of the built site with it, and tools/make_social.py every caption, alt text, file name and address
+# of a social post.
+NO_AUTHOR = re.compile(r'rajesh|namase', re.I)
 
 
 def on_site(node, shown):

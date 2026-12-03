@@ -5,6 +5,21 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The social kit, stage 1 (`tools/make_social.py`, plan v2 and cadence by Rajesh Namase, 2026-12-03): a week of draft
+  posts for X, a LinkedIn page and a Facebook page, made and previewed on this machine; nothing is uploaded or posted.
+  Four posts a week from `social/mix.tsv`: two verse cards, a situation thread and a saying, with a myth check in place
+  of one verse card every other week. Selection fails closed, through the site's own loaders: verses from the daily
+  round that are fine to forward, checked and uncautioned (95 of the round's 200 today); situations and sayings only
+  from rows of `social/allow.tsv` marked approved whose checksum matches their words (seeded with 12 situations and 20
+  sayings proposed for review, none approved, so none is drawn yet); approved myth checks with their check and scope.
+  Captions are assembled by code from reviewed text, X posts refused past 280 weighted characters and never cut, alt
+  text on every card, the page link on every post. Cards are drawn in Chrome with the site's fonts and colors, shrink
+  to fit down to 60% and fail past it, carry no PNG metadata and are named by content hash, with the address each will
+  have on the media host. `--mark-used` logs a reviewed week to `social/log.tsv`, which keeps an item from repeating
+  within its kind's window; a preview never writes the log. `tools/check_site.py` runs the kit's gates on fixed cases and
+  checks every local week's manifest for the owner's name; the name pattern (`NO_AUTHOR`) now lives in
+  `sitegen/model.py` beside `OFF_SITE`, and the myth check's scope sentence comes from one helper
+  (`pages_home.claim_scope`) used by the home page and the kit. `social/out/` and `.env` files are git-ignored.
 - CONTRIBUTING.md: steps for adding a text with your own AI agent, four stages the agent runs (bring in the text,
   check every line, write the meanings, indexes and cautions), each with its commands and what it may never do, then
   what the contributor does: review, correct, submit (Rajesh Namase, 2026-12-03).
