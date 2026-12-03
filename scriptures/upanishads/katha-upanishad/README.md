@@ -13,8 +13,9 @@ adhyayas of three vallis each, 119 verses, all stored, one file per valli:
 | 2.3, षष्ठी वल्ली | [`adhyaya-2-valli-3.md`](adhyaya-2-valli-3.md) | 18 |
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-03, run as one job as the build rules allow, on the
-decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: base, witnesses, numbering, check level). No
-meanings, indexes, cautions or guide lines yet: those are stages 3 to 5. The text is registered in `docs/texts.json` with
+decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: base, witnesses, numbering, check level). Stage 3
+(meanings) done 2026-12-03: every verse has our one-line English (see Meanings below). No indexes, cautions or guide
+lines yet: those are stages 4 and 5. The text is registered in `docs/texts.json` with
 `released: false`, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer, so no verse is offered as guidance until a verse is chosen for the Guide
@@ -77,6 +78,7 @@ are numbered by their place, as the witnesses number them, and each Check line s
 | Witness | *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, the Katha mantras on PDF pp. 79 to 164, page images read once | Public domain; compared, nothing copied beyond what the base holds |
 | Witness | *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, with Madhva's commentary, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the Katha on PDF pp. 72 to 151, page images read once | Public domain; Madhva's recension, whose variants are recorded and never adopted |
 | Comparison e-text | GRETIL, *Kathopanisad* (`sa_kathopaniSad`), CC BY-NC-SA | Compared by script, never stored (CONTRIBUTING rule 4) |
+| Meanings | Our own one-line English (`EN (ours)`), 2026-12-03, checked against the public-domain translations under Meanings | CC BY-SA 4.0, as the repository's meanings |
 
 Sanskrit Wikisource's Katha pages copy a restricted e-text (`../../vedic/README.md`, Sources and rights) and were not used.
 
@@ -101,6 +103,104 @@ doubtful; 2.3, 1 and 17.
 यज्ज्ञात्वा; 2.3.12 तदुपलभ्यये (a misprint); 2.3.15 एतावदनुशानम्, without हि; 2.3.18 विदध्यात्मेव. Where Roer differs in
 words, the base agrees with GRETIL, and in 1.1.22, 1.2.4, 1.2.16 and 2.3.15 with Shankara's own commentary on the page,
 except at 2.2.13, which stays `doubtful`.
+
+## Meanings
+
+Each verse carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-03 and
+then checked against three public-domain translations: F. Max Müller, *The Upanishads* part 2, Sacred Books of the East
+15 (Oxford, 1884), Katha on printed pp. 1 to 24 (archive.org `p2upanishads00mluoft`), cited below as MM; W. D. Whitney,
+"Translation of the Katha-Upanishad", *Transactions of the American Philological Association* 21 (1890), the translation
+on printed pp. 92 to 112 (archive.org `jstor-2935810`), cited as Whitney; and E. Roer, *The Taittiriya, Aitareya,
+Svetasvatara, Kena, Isa, Katha, Prasna, Mundaka and Mandukya Upanishads*, Bibliotheca Indica 15 (Calcutta, 1853), Katha on
+printed pp. 99 to 118 (archive.org `10248668bsb`), which follows Shankara's commentary and is cited as Roer. No wording is
+taken from any of them, and no translation still in copyright was consulted. Mead and Chattopadhyaya's 1896 version
+(archive.org `upanishads01meaduoft`) was looked for, but the scan's text layer is unreadable, so it was not used; the
+English part of Basu's 1911 print was likewise unreadable in its text layer.
+
+Conventions: the speaker is named in parentheses at the end of a verse where the speaker changes, as in the Vedic
+selection's copies; the refrain एतद्वै तत् is rendered "This, truly, is that" (the thing Nachiketas asked about, as the
+commentary takes it); ब्रह्मलोक is "the world of Brahman"; आत्मन् is "self" and the self is "it", as the Sanskrit's
+neuter and masculine words for it allow. Words supplied to make an English sentence are the fewest the Sanskrit needs,
+and where a commentary supplies more, they stand in parentheses (2.3.4).
+
+**The five verses also in the Vedic selection.** 1.1.21, 1.1.27, 1.2.2 and 1.3.14 keep the selection's approved English
+word for word. 1.1.20 departs from it in one point: the selection says "some say he is, and some say he is not", and
+here the line reads "some say that one still is, and some say not", which drops the gendered pronoun (the Sanskrit's
+अयम् refers to the person who has died) without changing the sense; the speaker note is shortened to match the others
+in this text. Nothing in the whole text gave a reason to change the sense of any of the five.
+
+**Where the verse is ambiguous or the reading rests on a commentator** (28 places; our line gives the plainest sense the
+words defend, and the stored text is Shankara's):
+
+- **1.1.5:** Shankara reads the first half as Nachiketas's thought that among his father's pupils he is first or middling,
+  never the worst, and the second half as a complaint about his father (MM p. 2, note, which rejects it; Roer p. 99).
+  MM and Whitney (p. 93) take it as the boy going at the head of, and among, the many who die. Ours keeps the words.
+- **1.1.6:** Roer (p. 99), after Shankara, has Nachiketas urge his father to remember how the forefathers acted, keeping
+  their word; MM and Whitney (p. 93) read it as the boy's own thought on those who died before and will die after.
+  Ours: how they "fared".
+- **1.1.7 and 1.1.8:** the speaker is not named. MM (p. 3) supposes one of Yama's attendants; Roer (p. 100, note) has
+  Shankara's "counsellors or wives" of Yama; Whitney (p. 93) a chorus. Ours: "Words spoken in Yama's house."
+- **1.1.11, मत्प्रसृष्टः:** "released by me" stands beside the father's name. MM and Roer (p. 100) read it as "through my
+  favour"; Whitney (p. 94) emends it to apply to Nachiketas. Ours: "By my leave".
+- **1.1.14, प्रजानन्:** Shankara takes the participle with the speaker ("from me, who knows the fire", MM p. 4, note, and
+  Whitney p. 95, both reading it so); MM's own line takes it with Nachiketas ("when you understand"). Ours follows
+  Shankara. गुहायाम्, "in the secret place", is the heart in Shankara's reading (Roer p. 101).
+- **1.1.16 and 1.2.3, सृङ्का:** an obscure word. MM has "chain" at 1.1.16 and "road" at 1.2.3; Roer (pp. 101, 103) has
+  "chain" and "road"; Whitney (pp. 95, 98) calls it wholly obscure and suggests "slough" at 1.2.3, since many "sink" in
+  it. Ours keeps "chain" in both, the sense of the commentary on 1.1.16.
+- **1.1.17:** "the three" and "the three works" are not named in the verse; Shankara (Roer p. 101) has mother, father and
+  teacher, and sacrifice, study and giving. ब्रह्मजज्ञ is obscure (Whitney p. 95); ours, "born of Brahman, the knowing
+  one", follows the commentary's division. MM (p. 5) and Whitney (p. 96) think 1.1.16 to 18 a later addition.
+- **1.1.27:** MM (p. 6) and Whitney (p. 97) make the middle clauses questions ("Shall we have wealth, when we have seen
+  you?"); Roer (p. 102), after Shankara, makes them statements. Ours keeps the Vedic selection's statements.
+- **1.1.28:** obscure; MM (p. 7, note) and Whitney (p. 97) both call it so. क्वधःस्थः is read as "here below"; MM notes
+  Shankara's variant क्व तदास्थः. Ours gives the drift the translators agree on.
+- **1.2.8, अनन्यप्रोक्ते:** "taught by no other" or "taught by one not other". MM (p. 9) and Whitney (p. 99): unless
+  another teaches it; Shankara (Roer p. 104): taught by a teacher who sees no difference from the self. Ours: "Unless
+  another teaches it".
+- **1.2.9, आपनेया:** "to be brought", which Shankara also reads as "to be destroyed": the understanding cannot be taken
+  away by argument (Roer p. 104, note). Ours: "is not reached by argument", with MM and Whitney.
+- **1.2.10:** the speaker is not named. MM (p. 9) and Whitney (p. 100) give it to Nachiketas; Roer (p. 104), after
+  Shankara, gives it to Death, who won his lasting place through the fire. Ours names no speaker.
+- **1.2.13, प्रवृह्य धर्म्यम्:** Shankara (Roer p. 105) and MM (p. 10): drawing the self apart from its attributes;
+  Whitney (p. 100): flinging away what concerns duty. The last quarter, "I think Nachiketas an open dwelling", Shankara
+  reads as a house whose door is open to Brahman (Roer); Whitney emends it. Ours follows Shankara.
+- **1.2.20, धातुप्रसादात्:** the base, with Shankara, has one compound, "through the calm of the senses" (MM p. 11,
+  note); Basu's print of Madhva's text reads धातुः प्रसादात्, "by the grace of the Creator" (see the recorded readings
+  above), the sense MM and Whitney (p. 101) translate. Ours gives the stored reading.
+- **1.2.21, मदामद:** Shankara divides it "rejoicing and not rejoicing" (Roer p. 106, MM p. 11); Whitney (pp. 101 to
+  102) takes it as one word, "ever excited". Ours follows Shankara.
+- **1.2.23, यमेवैष वृणुते:** who chooses whom? MM (p. 11) and Whitney (p. 102): the self chooses the seeker; Roer (p.
+  106), after Shankara: the self is won by the one who seeks it. Ours keeps the words, "won by the one it chooses".
+- **1.3.1:** "the two" are not named. Shankara (Roer p. 107): the supreme and the individual self; MM (p. 12, note):
+  the commentator's higher and lower Brahman. Ours leaves them unnamed.
+- **1.3.13, वाङ्मनसी:** Shankara reads "speech in the mind" (MM p. 13, note); MM's line and Whitney (p. 103) read
+  "speech and mind". Ours follows Shankara.
+- **1.3.14, वरान्:** "the worthy" (Shankara: excellent teachers, MM p. 13, note) or "your boons" (MM, Whitney p. 104).
+  Ours keeps the Vedic selection's "go to the worthy".
+- **2.1.5 and 2.1.12, न ततो विजुगुप्सते:** MM (pp. 15, 16): fears no more; Whitney (p. 105): feels no abhorrence; Roer (pp.
+  110 to 111), after Shankara: no longer tries to guard the self. Ours: "no longer shrinks from anything".
+- **2.1.6 and 2.1.7:** abrupt and obscure. MM (p. 15, note) supplies "knows" from 2.1.4; Whitney (p. 105) calls 2.1.6
+  nonsense without emendation; Roer (pp. 110 to 111) follows Shankara (Hiranyagarbha, and Aditi as the senses). Ours
+  stays with the words and supplies no verb.
+- **2.2.13, नित्यो नित्यानां:** the stored reading, "the eternal among the eternal", is doubtful (see its Check line and
+  the Verification table); Roer (p. 115) and MM (pp. 19 to 20) translate the witnesses' नित्योऽनित्यानां, "the eternal
+  among things that pass". Whitney (p. 109) notes both and leans to the stored one for its match with "the conscious
+  among the conscious". Our line carries "[reading uncertain]" with the other reading's sense.
+- **2.2.14, अनिर्देश्यम्:** the stored text, with its avagraha, reads "which no words can point to", as MM (p. 20) and
+  Roer (p. 115) translate; Whitney (p. 109) translates निर्देश्यम्, "definable", holding that the meter opposes the
+  negative. Roer has the wise think the bliss to be this self. The asker is not named.
+- **2.3.1:** Shankara takes the tree as the world and its root as Brahman (MM p. 21, note, and Roer p. 116); MM thinks
+  tree, root and branches together stand for Brahman. Ours keeps the image.
+- **2.3.4:** the verse breaks off; Shankara supplies "one is freed; if not" (MM p. 21, note). Ours gives the supplied
+  words in parentheses. Basu's print (Madhva's text) reads स्वर्गेषु, "in the heavens", for सर्गेषु, "in the created
+  worlds"; the base is kept.
+- **2.3.9, अभिक्लृप्तः:** uncertain; Whitney (p. 110) queries it, MM (p. 22) has "imagined", Roer (p. 117) "gets
+  manifest". Ours: "grasped".
+- **2.3.11, प्रभवाप्ययौ:** "arising and passing away", which Shankara reads as yoga's coming and going (MM p. 22, note);
+  Roer (p. 117) has "furtherance and hindrance". Ours: "yoga comes and goes".
+- **2.3.13:** Shankara (Roer p. 117) reads the two ways as the notion of existence and the self's true nature; MM (p.
+  23) reads "both" as the unseen Brahman and the seen world. Ours: "in both ways", without choosing.
 
 ## Index A, Index B and lines not to use in groups
 
@@ -137,7 +237,7 @@ None yet. Choosing lines for the Guide, with their indexes and cautions, is stag
 
 ## Not yet done
 
-- **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**
+- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
 - **2.2.13:** whether Shankara's text read नित्यो नित्यानां (the base and its commentary) or नित्योऽनित्यानां (Roer,
   Basu, GRETIL) is open; another print of Shankara's commentary (the Anandashrama edition, for one) would settle it.
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to true

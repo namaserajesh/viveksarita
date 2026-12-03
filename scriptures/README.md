@@ -28,7 +28,7 @@ never to use in a group.
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 | Upanishads | [Isha Upanishad](upanishads/isha-upanishad/README.md) | 18 (the whole text; Reading Room) | Verse number (`Isha 15`); its verses 1, 2 and 6 are also in the Vedic selection |
 | Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
-| Upanishads | [Katha Upanishad](upanishads/katha-upanishad/README.md) | 119 (the whole text; unreleased: Sanskrit only, no meanings yet) | adhyaya.valli.verse in Shankara's numbering (`Katha 1.2.2`); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14 are also in the Vedic selection |
+| Upanishads | [Katha Upanishad](upanishads/katha-upanishad/README.md) | 119 (the whole text; unreleased) | adhyaya.valli.verse in Shankara's numbering (`Katha 1.2.2`); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14 are also in the Vedic selection |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
