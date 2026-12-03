@@ -34,7 +34,7 @@ function load() {
       .then((d) => {
         d.v.forEach((v) => { v.hay = norm(v.r + ' ' + v.e + ' ' + v.s); v.ref = norm(v.r); v.en = norm(v.e); });
         d.s.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
-        d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + x.g); });
+        d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + (x.r || '') + ' ' + x.g); });   // r: dharma, karma, moksha
         d.th.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
         d.y.forEach((x) => { x.hay = norm(x.l + ' ' + x.m + ' ' + x.t); });
         return d;

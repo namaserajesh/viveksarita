@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Search finds an idea by its term in plain letters (issue #95, item 3): dharma reaches Right conduct, karma Action
+  without clinging to results, moksha Liberation, krodha Anger. Each topic in `search.json` carries its term (`r`).
+  The idea pages themselves are the topic pages with their approved intros (Rajesh Namase, 2026-12-02).
+
 ### Fixed
 - Two everyday questions led from the wrong situation on the device: "I want to take revenge" from Volunteers who
   give time and take abuse (the words take and abuse), and "I am very ill" from Standing by someone who is ill. They
