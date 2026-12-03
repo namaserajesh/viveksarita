@@ -1,0 +1,157 @@
+# Katha Upanishad, adhyaya 1, valli 3
+
+The third valli of the Katha Upanishad (तृतीया वल्ली, 17 verses), from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`), the mantras taken from among the commentary, each page image read twice independently on 2026-12-03, with the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`) read once as witnesses. Line breaks follow the print, the Vedic nasal sign is written ं, and marks the scan does not show are supplied from the witnesses, each named on its Check line (see README.md). No English yet: meanings are a later stage.
+
+## 1.3.1
+ऋतं पिबन्तौ सुकृतस्य लोके  
+गुहां प्रविष्टौ परमे परार्धे ।  
+छायातपौ ब्रह्मविदो वदन्ति  
+पञ्चाग्नयो ये च त्रिणाचिकेताः ॥ १ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 172 (leaf n190), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in ऋतं, गुहां. Witnesses: Roer's 1850 print, PDF p. 114, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 108, page image read once: agrees.
+
+## 1.3.2
+यः सेतुरीजानाना  
+मक्षरं ब्रह्म यत्परम् ।  
+अभयं तितीर्षतां पारं  
+नाचिकेतं शकेमहि ॥ २ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 173 (leaf n191), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in मक्षरं, अभयं, तितीर्षतां, पारं. Witnesses: Roer's 1850 print, PDF p. 115, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 109, page image read once: agrees in words apart from one reading (Basu: शकेमसि), and differs in spelling.
+
+## 1.3.3
+आत्मानं रथिनं विद्धि  
+शरीरं रथमेव तु ।  
+बुद्धिं तु सारथिं विद्धि  
+मनः प्रग्रहमेव च ॥ ३ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 173 to 174 (leaves n191 to n192), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in सारथिं. Witnesses: Roer's 1850 print, PDF p. 116, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 110, page image read once: agrees in words apart from one reading (Basu: रथमेव च), and differs in spelling.
+
+## 1.3.4
+इन्द्रियाणि हयानाहु-  
+र्विषयांस्तेषु गोचरान् ।  
+आत्मेन्द्रियमनोयुक्तं  
+भोक्तेत्याहुर्मनीषिणः ॥ ४ ॥  
+
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 174 (leaf n192), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 117, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 110, page image read once: agrees in words, differing in spelling only.
+
+## 1.3.5
+यस्त्वविज्ञानवान्भव-  
+त्ययुक्तेन मनसा सदा ।  
+तस्येन्द्रियाण्यवश्यानि  
+दुष्टाश्वा इव सारथेः ॥ ५ ॥  
+
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 175 (leaf n193), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 117, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees.
+
+## 1.3.6
+यस्तु विज्ञानवान्भवति  
+युक्तेन मनसा सदा ।  
+तस्येन्द्रियाणि वश्यानि  
+सदश्वा इव सारथेः ॥ ६ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 176 (leaf n194), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Witnesses: Roer's 1850 print, PDF p. 117, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees.
+
+## 1.3.7
+यस्त्वविज्ञानवान्भव-  
+त्यमनस्कः सदाशुचिः ।  
+न स तत्पदमाप्नोति  
+संसारं चाधिगच्छति ॥ ७ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 176 (leaf n194), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संसारं; visarga in सदाशुचिः. Witnesses: Roer's 1850 print, PDF p. 118, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees in words, differing in spelling only.
+
+## 1.3.8
+यस्तु विज्ञानवान्भवति  
+समनस्कः सदा शुचिः ।  
+स तु तत्पदमाप्नोति  
+यस्माद्भूयो न जायते ॥ ८ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 177 (leaf n195), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in समनस्कः. Witnesses: Roer's 1850 print, PDF p. 118, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 112, page image read once: agrees in words, differing in spelling only.
+
+## 1.3.9
+विज्ञानसारथिर्यस्तु  
+मनःप्रग्रहवान्नरः ।  
+सोऽध्वनः पारमाप्नोति  
+तद्विष्णोः परमं पदम् ॥ ९ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 177 (leaf n195), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in परमं; visarga in मनःप्रग्रहवान्नरः, सोऽध्वनः. Witnesses: Roer's 1850 print, PDF p. 119, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 112, page image read once: agrees in words, differing in spelling only.
+
+## 1.3.10
+इन्द्रियेभ्यः परा ह्यर्था  
+अर्थेभ्यश्च परं मनः ।  
+मनसस्तु परा बुद्धि-  
+र्बुद्धेरात्मा महान्परः ॥ १० ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 178 (leaf n196), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in परं; visarga in महान्परः. Witnesses: Roer's 1850 print, PDF p. 119, page image read once: agrees in words apart from one reading (Roer: मनसश्च), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 113, page image read once: agrees.
+
+## 1.3.11
+महतः परमव्यक्त-  
+मव्यक्तात्पुरुषः परः ।  
+पुरुषान्न परं किंचि-  
+त्सा काष्ठा सा परा गतिः ॥ ११ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 179 (leaf n197), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in परं, किंचि-; visarga in महतः, मव्यक्तात्पुरुषः. Witnesses: Roer's 1850 print, PDF p. 120, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 113, page image read once: agrees.
+
+## 1.3.12
+एष सर्वेषु भूतेषु  
+गूढोऽत्मा न प्रकाशते ।  
+दृश्यते त्वग्र्यया बुद्ध्या  
+सूक्ष्मया सूक्ष्मदर्शिभिः ॥ १२ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 180 (leaf n198), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Witnesses: Roer's 1850 print, PDF p. 122, page image read once: agrees in words apart from one reading (Roer: गूढोत्मा, no avagraha (unclear)), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 114, page image read once: agrees in words apart from one reading (Basu: गूढाऽत्मा), and differs in spelling.
+
+## 1.3.13
+यच्छेद्वाङ्मनसी प्राज्ञ-  
+स्तद्यच्छेज्ज्ञान आत्मनि ।  
+ज्ञानमात्मनि महति नियच्छे-  
+त्तद्यच्छेच्छान्त आत्मनि ॥ १३ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 181 (leaf n199), page image read twice independently on 2026-12-03. The reads differ at one letter: reader A read वाङ्मनसी, reader B वाङ्मनमी; a third, enlarged look shows म, a misprint: वाङ्मनसी stored, as Roer and Basu read. Witnesses: Roer's 1850 print, PDF p. 123, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 115, page image read once: agrees.
+
+## 1.3.14
+उत्तिष्ठत जाग्रत  
+प्राप्य वरान्निबोधत ।  
+क्षुरस्य धारा निशिता दुरत्यया  
+दुर्गं पथस्तत्कवयो वदन्ति ॥ १४ ॥  
+
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 182 (leaf n200), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 124, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 115, page image read once: agrees. Also in the Vedic selection as Katha Upanishad 1.3.14 (`../../vedic/upanishads.md`): the same words.
+
+## 1.3.15
+अशब्दमस्पर्शमरूपमव्ययं  
+तथारसं नित्यमगन्धवच्च यत् ।  
+अनाद्यनन्तं महतः परं ध्रुवं  
+निचाय्य तं मृत्युमुखात्प्रमुच्यते ॥ १५ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 183 (leaf n201), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in अशब्दमस्पर्शमरूपमव्ययं, तथारसं, अनाद्यनन्तं, परं, ध्रुवं, तं. Witnesses: Roer's 1850 print, PDF p. 124, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 116, page image read once: agrees in words, differing in spelling only.
+
+## 1.3.16
+नाचिकेतमुपाख्यानं  
+मृत्युप्रोक्तं सनातनम् ।  
+उक्त्वा श्रुत्वा च मेधावी  
+ब्रह्मलोके महीयते ॥ १६ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 184 to 185 (leaves n202 to n203), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in नाचिकेतमुपाख्यानं. Witnesses: Roer's 1850 print, PDF p. 125, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 117, page image read once: agrees in words, differing in spelling only.
+
+## 1.3.17
+य इमं परमं गुह्यं  
+श्रावयेद्ब्रह्मसंसदि ।  
+प्रयतः श्राद्धकाले वा  
+तदानन्त्याय कल्पते ॥  
+तदानन्त्याय कल्पत इति ॥ १७ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 185 (leaf n203), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in इमं, परमं, गुह्यं, श्रावयेद्ब्रह्मसंसदि. Witnesses: Roer's 1850 print, PDF p. 125, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 117, page image read once: agrees.

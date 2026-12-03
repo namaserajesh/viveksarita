@@ -5,6 +5,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The Katha Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03), ingest and check
+  only, unreleased: 119 verses in six vallis (29, 25, 17, 15, 15, 18) in `scriptures/upanishads/katha-upanishad/`, the
+  mantras copied from the page images of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1059`), each page
+  read twice independently, and compared with Roer's 1850 print of Shankara's text and Basu's 1911 print of Madhva's
+  text, read once. 16 verses are print-checked, 102 witness-checked (mostly anusvara and visarga marks the scan does not
+  show, supplied from the witnesses and named on each Check line; four misprints corrected) and one doubtful (2.2.13).
+  Madhva's variants are recorded, never adopted. The five verses already in the Vedic selection keep their blocks there.
+  Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) on the edition
+  `vani-vilas-sankara-works-4-1910`. No meanings, indexes or guide lines yet.
 - Six family situations under Family and friends (issue #95 item 1; Rajesh Namase, 2026-12-02, after the device
   engine answered "my nephew likes a girl, but parents don't support it" wrongly): "My parents disapprove of the
   person I want to marry", "I object to my child's marriage", "Whom to marry", "Mediating between a young couple

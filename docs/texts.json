@@ -243,6 +243,37 @@
    }
   },
   {
+   "id": "Katha",
+   "name": "Katha Upanishad",
+   "short": "Katha",
+   "nav": null,
+   "in_sentence": "the Katha Upanishad",
+   "sa": "काठकोपनिषत्",
+   "attested": "scriptures/upanishads/katha-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/katha-upanishad",
+   "url": "scriptures/katha-upanishad",
+   "pigment": "katha",
+   "icon": null,
+   "unit": "vallis",
+   "numbering": "Cited as adhyaya, valli and verse: 1.2.2 is verse 2 of the second valli of the first adhyaya, in the numbering of Shankara's text (119 verses: 29, 25 and 17 in the first adhyaya, 15, 15 and 18 in the second). Some books count the six vallis straight through, so 1.2.2 is also cited as 2.2 and 2.3.14 as 6.14; quote the Sanskrit with the number.",
+   "blurb": "The whole Katha Upanishad: the boy Nachiketas, given to Death, asks what becomes of a person after death and is taught the self.",
+   "aliases": [
+    "katha upanishad",
+    "kathopanishad",
+    "kathopanishat",
+    "kathaka",
+    "katha"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "vani-vilas-sankara-works-4-1910"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",
