@@ -5,6 +5,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- Two everyday questions led from the wrong situation on the device: "I want to take revenge" from Volunteers who
+  give time and take abuse (the words take and abuse), and "I am very ill" from Standing by someone who is ill. They
+  now lead from Before picking a fight and Facing illness, and both join `docs/ask/everyday-questions.tsv`.
 - Long text set out properly (Rajesh Namase, 2026-12-03: "For such longer texts throughout the site, do proper
   formatting"). Which text teaches what (Scriptures, the wisdom map) and What each teacher says most about (Niti):
   each text's strongest topic is a list, one text a row with its topic and count, where one sentence chained them
