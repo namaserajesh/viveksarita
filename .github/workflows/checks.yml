@@ -12,8 +12,9 @@
 # Not optimized on purpose: no matrix (one Python is enough for stdlib scripts), no schedule (the checks
 # only change when files change), no browser run (the site check reads the built files), and no artifact
 # upload (nothing deploys from CI yet; the manifest is printed in the build step and stays in the run's
-# workspace). The repo is private since 2026-11-16, so each run costs one minute of the account's 2,000 a
-# month.
+# workspace). Minutes: while the repo is private (since 2026-11-16) each run costs one minute of the account's
+# 2,000 a month; once it is public (decided by Rajesh Namase, 2026-12-02), standard runners cost no minutes, and
+# the one-job shape stays so a private fork or a return to private costs the same one minute.
 name: Checks
 
 on:

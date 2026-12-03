@@ -58,6 +58,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   has not released a folder and nowhere it has, and no page carries an executable inline script.
 
 ### Changed
+- The repository opens to the public (Rajesh Namase, 2026-12-02: public, with its full history as the record of
+  when the work began): the README carries how to contribute, and the git hooks call the public-repo guard where it
+  is installed, so a commit or push naming a newsroom site is refused.
 - Crisis and abuse questions answered on this device now get the answer first and the help lines after it, as the
   AI guide already does (Rajesh Namase, 2026-12-03: "treat all the questions normally first and for crisis detection
   show helpline numbers at the end"). The help lines still appear at once, before the library loads; when the library
