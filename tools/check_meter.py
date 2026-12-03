@@ -7,8 +7,9 @@ Idea from the GitaViswa repo review (2026-11-15); this code is our own.
 Usage: python3 tools/check_meter.py [path ...]   (default: every chapter file under scriptures/)
 Each Sanskrit line in a chapter file is one half-verse (two padas) or, in long meters, one pada.
 
-Folders in NO_METER hold verse in another language and are skipped by name (added 2026-11-20): Marathi ovi,
-as in the Dasbodh, has no fixed syllable count. Every Sanskrit text is checked exactly as before.
+Folders in NO_METER hold text with no meter to count and are skipped by name: Marathi ovi, as in the Dasbodh, has no
+fixed syllable count (added 2026-11-20), and the Yoga Sutras are prose aphorisms (added 2026-12-02). Every other
+Sanskrit text is checked exactly as before.
 Prose passages keyed with a p (`## 1.p3`) are skipped by their heading (added 2026-11-22).
 
 Known warnings in tools/known.py are keyed by text, heading and count, (registry id, heading, syllables), so a key
@@ -31,7 +32,9 @@ VIRAMA = '्'
 OK = {8, 11, 12, 13, 14, 15, 17, 19, 21,  # single pada (4-line layouts; 13 = praharshini)
       16, 22, 23, 24, 26, 28, 30, 34, 38, 42}  # two padas per line (anustubh 16, tristubh 22, jagati 24 ...)
 
-NO_METER = ('scriptures/marathi-saints/',)   # Marathi ovi: no fixed count (Dasbodh)
+# Marathi ovi: no fixed count (Dasbodh). Sutra prose: the Yoga Sutras (added 2026-12-02) are aphorisms, not verse, so no
+# syllable count applies to them.
+NO_METER = ('scriptures/marathi-saints/', 'scriptures/darshana/yoga-sutras/')
 # A prose passage numbered with a p (Sarvadarshanasangraha 1.p3, added 2026-11-22) has no meter and is skipped by its
 # heading; its verses are checked as before.
 PROSE_HEADING = re.compile(r'\.p\d+$')
@@ -109,7 +112,7 @@ def main(paths):
     skipped = [p for p in paths if any(os.path.relpath(os.path.abspath(p), root).startswith(d) for d in NO_METER)]
     paths = [p for p in paths if p not in skipped]
     if skipped:
-        print(f'{len(skipped)} file(s) skipped: not Sanskrit meter ({", ".join(NO_METER)})', file=sys.stderr)
+        print(f'{len(skipped)} file(s) skipped: no meter to count ({", ".join(NO_METER)})', file=sys.stderr)
     folders = sorted(((t['folder'], t['id']) for t in registry.load()), key=lambda f: -len(f[0]))
     lines = ((text_of(p, folders), os.path.relpath(p), ref, body) for p in paths for ref, body in verse_lines(p))
     found, seen = check(lines, KNOWN.METER)

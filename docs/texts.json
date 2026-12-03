@@ -570,6 +570,38 @@
    }
   },
   {
+   "id": "Yoga Sutras",
+   "name": "Yoga Sutras",
+   "short": "Yoga Sutras",
+   "nav": null,
+   "in_sentence": "Patanjali's Yoga Sutras",
+   "sa": "पातञ्जलयोगसूत्राणि",
+   "attested": "scriptures/darshana/yoga-sutras/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/darshana/yoga-sutras",
+   "url": "scriptures/yoga-sutras",
+   "pigment": "yogasutras",
+   "icon": null,
+   "unit": "padas",
+   "numbering": "Cited as pada and sutra: 2.46 is sutra 46 of the second pada, in the numbering of the sutra list in the 1904 Anandashrama print (51, 55, 55 and 34 sutras). Prints of the text read with Bhoja's commentary number the fourth pada one lower in places, so quote the Sanskrit with the number.",
+   "blurb": "The whole of Patanjali's Yoga Sutras: 195 sutras in four padas, the root text of the Yoga school.",
+   "aliases": [
+    "yoga sutras",
+    "yoga sutra",
+    "yogasutra",
+    "yogasutras",
+    "patanjali",
+    "ys"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "agashe-yogasutras-1904"
+   ],
+   "cover": null
+  },
+  {
    "id": "Vairagya Shataka",
    "name": "Vairagya Shataka",
    "short": "Vairagya Shataka",

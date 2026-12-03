@@ -17,6 +17,7 @@ never to use in a group.
 | Ramayana | [Ramayana selection](ramayana/README.md) | 323 (a selection) | Valmiki, vulgate kanda.sarga.verse with critical-edition cross-references |
 | Vedanta | [Yoga Vasistha](vedanta/yoga-vasistha/README.md) | 195 (a selection) | Vulgate book.sarga.verse (`Yoga Vasistha 2.6.4`; book 6 as `6.1.S.V` and `6.2.S.V`), with Moksopaya cross-references |
 | Darshana | [Sarvadarshanasangraha](darshana/sarvadarshanasangraha/README.md) | 33 blocks (chapter 1 whole: 17 verses and 15 prose passages, the materialist view as Madhava reports it; the other chapters not yet stored) | chapter.verse by order of appearance in the 1858 print (`Sarvadarshanasangraha 1.6`), prose as `1.p3` |
+| Darshana | [Yoga Sutras](darshana/yoga-sutras/README.md) | 195 (the whole text; unreleased) | pada.sutra in the 1904 Anandashrama sutra list (`Yoga Sutras 2.46`) |
 | Marathi saints | [Dasbodh](marathi-saints/dasbodh/README.md) | 100 (a pilot selection; Marathi, not Sanskrit) | dashaka.samasa.ovi as on Marathi Wikibooks (`Dasbodh 12.10.39`) |
 | Kavya | [Vairagya Shataka](kavya/vairagya-shataka/README.md) | 113 (Reading Room) | Telang 1874 numbering (`Vairagya Shataka 31`) |
 | Kavya | [Raghuvamsha](kavya/raghuvamsha/README.md) | 22 (a selection; Reading Room) | Kalidasa, canto.verse (`Raghuvamsha 17.47`): Kale 1922 for cantos 1 to 10, Pandit 1874 for canto 17 |
@@ -76,14 +77,16 @@ decides it in this order:
    - `Guide: no` keeps a line out of guidance although nothing flags it (a line that reads badly alone).
    - `Guide: yes` offers a line from a text whose registry record (`docs/texts.json`) is in the `reading` layer.
    A `Guide: yes` on a verse that a caution keeps out stops the build: settle the caution first.
-3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text but the Sarvadarshanasangraha, the Isha and Kena Upanishads and the Niti and Vairagya Shatakas) offers each verse
+3. **Otherwise the text's layer decides.** A text in the `guide` layer (every text but the Sarvadarshanasangraha, the Isha and Kena Upanishads, the Niti and Vairagya Shatakas, the five Kalidasa works and the Yoga Sutras) offers each verse
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
-Of the released texts, one verse carries a guide line: Sarvadarshanasangraha 1.6 (`Guide: yes`, 2026-11-22), the one line of that `reading`-layer text offered as guidance.
+Sarvadarshanasangraha 1.6 carries `Guide: yes` (2026-11-22), the one line of that `reading`-layer text offered as guidance.
 The whole Isha and Kena Upanishads (2026-11-22) are also in the `reading` layer, so their verses are not offered as guidance; Isha's verses 1, 2 and 6
 are offered from their copies in the Vedic selection, which is in the `guide` layer.
 The Niti Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer too: 23 of its verses carry `Guide: yes` (and 6 fate verses `Guide: no`),
 accepted at release (Rajesh Namase, 2026-11-29). The Vairagya Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer as well: 12 of its verses carry `Guide: yes`.
+The five Kalidasa works (Raghuvamsha, Kumarasambhava, Meghaduta, Abhijnana Shakuntala and Malavikagnimitra; released 2026-11-29) are in the `reading` layer: 36 of their verses carry `Guide: yes`, accepted at release (Rajesh Namase, 2026-11-29).
+The Yoga Sutras (2026-12-02, unreleased) are in the `reading` layer, and no sutra carries a guide line yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -99,7 +102,7 @@ The id must be in `docs/editions.json` and in the text's `editions` list (so the
 Upanishad passages carry the line, each resting on a public-domain print (Brihadaranyaka 4.4.5 re-based on 2026-11-16,
 21 others on 2026-11-21, and Katha 1.1.20 and 1.1.21 copied from the 1911 print on 2026-11-22; see `vedic/README.md`).
 
-Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the second Niti print check, the Ramayana, Sarvadarshanasangraha and Dasbodh print checks the Yoga Vasistha print reading and the Kalidasa selection, and later on 2026-11-29 for round 3 of the doubtful verses (the 1896 Yoga Vasistha print and the Bombay Sabha page), and 2026-12-02 for Vairagya Shataka 93 (line 4 from Kosambi's critical edition):
+Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 for the astrology and prediction passages, 2026-11-21 for the Upanishad re-base and 2026-11-22 for the Nasadiya hymn, Katha 1.1.20 and 1.1.21, the Gita print checks, the Mahabharata print check, the Chanakya print check, the Sarvadarshanasangraha lines, the whole Isha and Kena Upanishads, the Niti Shataka and the Vairagya Shataka, and 2026-11-29 for the second Niti print check, the Ramayana, Sarvadarshanasangraha and Dasbodh print checks the Yoga Vasistha print reading and the Kalidasa selection, and later on 2026-11-29 for round 3 of the doubtful verses (the 1896 Yoga Vasistha print and the Bombay Sabha page), and 2026-12-02 for Vairagya Shataka 93 (line 4 from Kosambi's critical edition) and the Yoga Sutras:
 
 | Text | witness-checked | single-source | doubtful | print-checked |
 |---|---|---|---|---|
@@ -117,6 +120,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Dasbodh pilot (2026-11-20; Marathi, Dev's print read twice, the 1915 print once) | 16 (12 corrected ovis whose second read covered only the corrected words; 3 with one letter not legible in the Dev scan; 12.9.27, 2026-11-29) | 0 | 4 (the base differs from Dev's print, or the prints differ; no third print found; see its README) | 80 (both reads of the whole ovi agree with Dev's print) |
 | Ramayana selection | 318 | 1 (3.37.22: its second line is critical edition 3.36.27cd, but no witness has it at this place) | 0 | 4 (2.100.11, 2.100.14, 6.16.8, 6.18.22: the 1873 and 1886 prints, read twice, 2026-11-29) |
 | Yoga Vasistha selection | 12 (the five passages of 2026-11-16; 5.50.16 and 6.1.57.10; 2.14.37, 5.9.27, 5.10.24, 5.64.12 and 6.1.120.20, settled from the 1896 Bombay print, read twice, 2026-11-29) | 0 | 0 | 183 (the Nirnaya Sagar page images read twice, blind, 2026-11-29) |
+| Yoga Sutras (2026-12-02; the 1904 Anandashrama sutra list read twice, unreleased) | 4 (1.50 and 3.24: a misprint corrected from two witnesses; 1.44 and 1.45: a letter cut by the scan's edge) | 0 | 0 | 191 |
 | Vairagya Shataka (2026-11-22; Telang's 1874 print read twice, then reviewed) | 13 (the reads differed; the 1899 print or the meter settles them) | 0 | 0 (93 settled 2026-12-02 from Kosambi's critical edition) | 100 |
 | Raghuvamsha selection (2026-11-29; Kale 1922 and Pandit 1874 read, then a blind second read) | 1 (1.79: a misprint corrected) | 0 | 0 | 21 |
 | Kumarasambhava selection (2026-11-29; Kale 1917, read twice, the second blind) | 3 (1.12, 5.1, 5.39: a mark the reads took differently, settled by a third look) | 0 | 0 | 9 |
