@@ -362,7 +362,7 @@ test('abuse lines: only approved and reviewed lines from the build, led by the f
   assert.equal(safetyEvent('abuse', [], [], lines).help, `${ABUSE_FLOOR} In India, call 181. For a child, call 1098.`);
   assert.equal(safetyEvent('abuse', [], [], [ABUSE_FLOOR, ...lines]).help, [ABUSE_FLOOR, ...lines].join(' '));
   // A reviewed line that already names 112, with the helplines in the same sentence, replaces the floor: 112 once.
-  const row1 = 'If you or someone with you is in danger right now, call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098.';
+  const row1 = 'If you or someone else is in danger right now, call 112 if you can do so safely. Women facing violence can call the Women Helpline 181 (not yet in West Bengal) or the National Commission for Women on 14490, both open 24 hours. For a child, or a child calling for themselves, call 1098.';
   const help = safetyEvent('abuse', [], [], [row1]).help;
   assert.equal(help, row1);
   assert.equal(help.match(/\b112\b/g).length, 1);
@@ -548,6 +548,66 @@ test('evidence: when every line carries a caution, it is kept, tagged, with a no
   assert.match(ev.text, /^NOTE: A line marked caution rests on one source or a doubtful reading\. Present it with care/m);
 });
 
+test('evidence: a place that carries our longer explanation shows it as "why it is so"', () => {
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => (s.i === 's:job' ? { ...s, x: 'Work and its fruit are two things.' } : s)) });
+  const ev = buildEvidence(g, [g.byId.get('s:job')], 'I lost my job', { build: BUILD });
+  assert.match(ev.text, /^- Losing a job \| .* \| our advice: You lost your job\. Keep to the next small task\. \| why it is so: Work and its fruit are two things\.$/m);
+});
+
+test('evidence: a crisis or abuse question never carries the longer explanation', () => {
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => (s.i === 's:job' ? { ...s, x: 'Everything ends in its time.' } : s)) });
+  for (const cls of ['crisis', 'abuse']) assert.ok(!/why it is so: /.test(buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls }).text), cls);
+  assert.ok(/why it is so: Everything ends/.test(buildEvidence(g, [g.byId.get('s:job')], 'x', { build: BUILD, cls: 'health' }).text));
+});
+
+test('evidence: over the cap, the explanations go before any reading candidate or line', () => {
+  const long = 'word '.repeat(1500);
+  const g = readGuide({ ...GUIDE, s: GUIDE.s.map((s) => ({ ...s, x: long })), k: GUIDE.k.map((k) => ({ ...k, x: long })) });
+  const places = [g.byId.get('s:job'), g.byId.get('k:duty'), g.byId.get('s:argue')];
+  const full = buildEvidence(readGuide(GUIDE), places.map((p) => readGuide(GUIDE).byId.get(p.i)), 'fear', { build: BUILD });
+  const ev = buildEvidence(g, places, 'fear', { build: BUILD });
+  assert.ok(ev.size <= EVIDENCE_LIMIT, `evidence is ${ev.size}`);
+  assert.deepEqual([...ev.known.read], [...full.known.read], 'every reading candidate and line kept');
+  assert.ok(/why it is so/.test(ev.text), 'the first place keeps its explanation while it fits');
+});
+
+test('evidence: a big question carries the deep note; an everyday one and a crisis never do', () => {
+  const p = [guide.byId.get('s:job')];
+  assert.match(buildEvidence(guide, p, 'what is life for', { build: BUILD, deep: true }).text, /^NOTE: This is a big question about meaning, the self, God or death\./m);
+  assert.ok(!/big question/.test(buildEvidence(guide, p, 'I lost my job', { build: BUILD }).text));
+  assert.ok(!/big question/.test(buildEvidence(guide, p, 'x', { build: BUILD, deep: true, cls: 'crisis' }).text));
+});
+
+test('router: by default a spiritual question is written like any other: effort low, no note, two marks', async () => {
+  const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[4]].', '', 'DO: Sit quietly today');
+  const c = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: spiritual\nSAFETY: none', chunks: [three] });
+  const ev = await run(setup(c).ask, 'what is my life for now that the job is gone');
+  assert.equal(c.calls.find((x) => x.kind === 'stream').params.output_config.effort, 'low');
+  assert.ok(!/big question/.test(evidenceOf(c)));
+  assert.equal(linesOf(ev).join(' ').match(/\[\[\d+\]\]/g).length, 2);
+});
+
+test('router: deep "effort" raises only the writer\'s effort for a spiritual question', async () => {
+  const c = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nINTENT: spiritual\nSAFETY: none', chunks: [GOOD] });
+  await run(setup(c, { deep: 'effort' }).ask, 'what is my life for');
+  assert.equal(c.calls.find((x) => x.kind === 'stream').params.output_config.effort, 'medium');
+  assert.ok(!/big question/.test(evidenceOf(c)));
+});
+
+test('router: deep "full" writes a spiritual question at the deep effort with the note and three marks; a practical one two', async () => {
+  const three = reply('KIND: answer', 'First [[0]] and then [[1]] and also [[4]].', '', 'DO: Sit quietly today');
+  const deepClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: spiritual\nSAFETY: none', chunks: [three] });
+  const deep = await run(setup(deepClient, { deep: 'full' }).ask, 'what is my life for now that the job is gone');
+  assert.equal(deepClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'medium');
+  assert.match(evidenceOf(deepClient), /^NOTE: This is a big question/m);
+  assert.equal(linesOf(deep).join(' ').match(/\[\[\d+\]\]/g).length, 3);
+  const dayClient = fakeClient({ route: 'KIND: answer\nPLACE: Losing a job\nPLACE: Duty\nINTENT: practical\nSAFETY: none', chunks: [three] });
+  const day = await run(setup(dayClient, { deep: 'full' }).ask, 'I lost my job today');
+  assert.equal(dayClient.calls.find((c) => c.kind === 'stream').params.output_config.effort, 'low');
+  assert.ok(!/big question/.test(evidenceOf(dayClient)));
+  assert.equal(linesOf(day).join(' ').match(/\[\[\d+\]\]/g).length, 2);
+});
+
 test('evidence: over the cap, reading candidates go first, then later lines; the lead always stays', () => {
   const long = 'word '.repeat(1500);
   const big = { ...GUIDE, v: GUIDE.v.map((v) => ({ ...v, e: long })), s: GUIDE.s.map((s) => ({ ...s, c: long })), k: GUIDE.k.map((k) => ({ ...k, c: long })) };
@@ -622,7 +682,7 @@ test('the built library carries exactly the crisis, abuse and abuse comfort line
   assert.equal(L.ABUSE_CALM.length, 3);
   assert.equal(L.CALM.length, 3);
   // Row 1 names 112 with 181, 14490 and 1098 in one sentence, so the built abuse reply says 112 once, floor not added.
-  assert.match(L.ABUSE[0], /call 112; for violence at home, women can call 181 or 14490 at any time, and for a child, 1098\.$/);
+  assert.match(L.ABUSE[0], /call 112 if you can do so safely\. Women facing violence can call the Women Helpline 181 \(not yet in West Bengal\) or the National Commission for Women on 14490, both open 24 hours\. For a child, or a child calling for themselves, call 1098\.$/);
   const help = safetyEvent('abuse', L.CALM, [], L.ABUSE, L.ABUSE_CALM).help;
   assert.equal(help, L.ABUSE.join(' '));
   assert.equal(help.match(/\b112\b/g).length, 1);

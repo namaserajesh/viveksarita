@@ -194,7 +194,15 @@
    "editions": [
     "basu-upanishads-1911"
    ],
-   "cover": null
+   "cover": {
+    "master": "isha",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.3,
+    "fy": 0.55,
+    "alt": "A sage seated by a still pool at sunrise, deer grazing and a far village in one even light."
+   }
   },
   {
    "id": "Kena",
@@ -224,7 +232,15 @@
    "editions": [
     "basu-upanishads-1911"
    ],
-   "cover": null
+   "cover": {
+    "master": "kena",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "Three small figures before a shining presence on a night plain, a goddess in pale gold near them."
+   }
   },
   {
    "id": "Chanakya",
@@ -312,8 +328,8 @@
    "short": "Krishna",
    "nav": "Krishna",
    "in_sentence": "Krishna Niti",
-   "sa": null,
-   "attested": null,
+   "sa": "कृष्णनीतिः",
+   "attested": "scriptures/niti/krishna-niti/README.md",
    "lang": "sa",
    "shelf": "niti",
    "folder": "scriptures/niti/krishna-niti",
@@ -374,7 +390,15 @@
    "editions": [
     "telang-bhartrihari"
    ],
-   "cover": null
+   "cover": {
+    "master": "niti-shataka",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A poet-king writing on palm leaves under a garden pavilion at dusk, people passing on the path below."
+   }
   },
   {
    "id": "Arthashastra",
@@ -530,6 +554,51 @@
    "editions": [
     "bibliotheca-indica-sarvadarshana-1858"
    ],
+   "cover": {
+    "master": "sarvadarshana",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A scholar comparing palm-leaf manuscripts by lamplight in a pillared hall of learning.",
+    "square": {
+     "master": "sarvadarshana-sq",
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   }
+  },
+  {
+   "id": "Yoga Sutras",
+   "name": "Yoga Sutras",
+   "short": "Yoga Sutras",
+   "nav": null,
+   "in_sentence": "Patanjali's Yoga Sutras",
+   "sa": "पातञ्जलयोगसूत्राणि",
+   "attested": "scriptures/darshana/yoga-sutras/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/darshana/yoga-sutras",
+   "url": "scriptures/yoga-sutras",
+   "pigment": "yogasutras",
+   "icon": null,
+   "unit": "padas",
+   "numbering": "Cited as pada and sutra: 2.46 is sutra 46 of the second pada, in the numbering of the sutra list in the 1904 Anandashrama print (51, 55, 55 and 34 sutras). Prints of the text read with Bhoja's commentary number the fourth pada one lower in places, so quote the Sanskrit with the number.",
+   "blurb": "The whole of Patanjali's Yoga Sutras: 195 sutras in four padas, the root text of the Yoga school.",
+   "aliases": [
+    "yoga sutras",
+    "yoga sutra",
+    "yogasutra",
+    "yogasutras",
+    "patanjali",
+    "ys"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "agashe-yogasutras-1904"
+   ],
    "cover": null
   },
   {
@@ -561,7 +630,15 @@
     "nsp-shatakatraya-1899",
     "kosambi-bhartrhari-1948"
    ],
-   "cover": null
+   "cover": {
+    "master": "vairagya",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "An old renunciant seated before a mountain cave at dawn, a city faint in the mist far below."
+   }
   },
   {
    "id": "Raghuvamsha",
@@ -592,7 +669,20 @@
     "kale-raghuvamsa-1922",
     "pandit-raghuvamsa-1874"
    ],
-   "cover": null
+   "cover": {
+    "master": "raghuvamsha",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A royal barge with a gold canopy on a great river at dawn, a palace city on the bank.",
+    "square": {
+     "master": "raghuvamsha-sq",
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   }
   },
   {
    "id": "Kumarasambhava",
@@ -621,7 +711,20 @@
    "editions": [
     "kale-kumarasambhava-1917"
    ],
-   "cover": null
+   "cover": {
+    "master": "kumarasambhava",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A young woman ascetic meditating before a small fire on a snowy Himalayan ledge at dawn.",
+    "square": {
+     "master": "kumarasambhava-sq",
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   }
   },
   {
    "id": "Meghaduta",
@@ -651,7 +754,20 @@
    "editions": [
     "nandargikar-meghaduta-1894"
    ],
-   "cover": null
+   "cover": {
+    "master": "meghaduta",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A lone man on a hilltop speaking to a vast monsoon cloud drifting north, cranes beside it.",
+    "square": {
+     "master": "meghaduta-sq",
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   }
   },
   {
    "id": "Shakuntala",
@@ -682,7 +798,20 @@
    "editions": [
     "nsp-shakuntala-1922"
    ],
-   "cover": null
+   "cover": {
+    "master": "shakuntala",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A young woman leaving a forest hermitage, a fawn tugging her garment, a sage watching at the gate.",
+    "square": {
+     "master": "shakuntala-sq",
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   }
   },
   {
    "id": "Malavikagnimitra",
@@ -711,7 +840,20 @@
    "editions": [
     "vani-vilas-malavikagnimitra-1908"
    ],
-   "cover": null
+   "cover": {
+    "master": "malavikagnimitra",
+    "base": 0.67,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.5,
+    "fy": 0.55,
+    "alt": "A young dancer poised in a lamplit palace hall, teachers and a royal couple watching.",
+    "square": {
+     "master": "malavikagnimitra-sq",
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   }
   }
  ]
 }

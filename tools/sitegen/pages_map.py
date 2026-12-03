@@ -88,7 +88,7 @@ def home(site):
         ('topics/', 'Topics A to Z', 'Every topic in everyday words, with its lines'),
         ('niti/', 'Niti', 'Topic by teacher for the three Niti texts'),
         ('', 'Ask', 'Type a question and watch the topics it touches light up')])
-    return page(site, path=path, title='How ideas connect: the topics and texts on one map | Wisdom Library',
+    return page(site, path=path, title='How ideas connect: the topics and texts on one map | Vivek Sarita',
                 description=f'{counts["concept"]} topics on one wheel with the threads between them, cause-and-effect ladders, '
                             'which text teaches what, and the lines two texts share.',
                 body=cover + whole + ladders + one + topics + by_text + areas + same + nxt,
@@ -106,7 +106,7 @@ def cause_and_effect(site):
         ('wisdom-map/dialogues/', 'Dialogues', 'Four conversations, step by step'),
         ('life/mind/', 'Mind', 'Where the anger ladder belongs'),
         ('wisdom-map/', 'How ideas connect', 'All graphs')])
-    return page(site, path=path, title='Cause and effect: how one thing leads to the next | Wisdom Library',
+    return page(site, path=path, title='Cause and effect: how one thing leads to the next | Vivek Sarita',
                 description=f'{len(found)} cause-and-effect passages from the Gita, the Uddhava Gita and Vidura, including the anger ladder, read one step at a time.',
                 body=cover + body + nxt, styles=('cover', 'charts'), section='wisdom-map/')
 
@@ -127,7 +127,7 @@ def dialogues(site):
         ('wisdom-map/cause-and-effect/', 'Cause and effect', 'How one thing leads to the next'),
         ('life/leadership/', 'Leadership', 'The area most of these speak to'),
         ('wisdom-map/', 'How ideas connect', 'All graphs')])
-    return page(site, path=path, title='Dialogues, step by step | Wisdom Library',
+    return page(site, path=path, title='Dialogues, step by step | Vivek Sarita',
                 description=f'{len(found)} dialogues from the Mahabharata and the Uddhava Gita, each followed step by step in Sanskrit and plain English.',
                 body=cover + body + nxt, styles=('cover', 'life'), section='wisdom-map/')
 
@@ -150,7 +150,7 @@ def passage(site, node_id):
         (step_path(lib, after), lib.nodes[after]['label'].partition(' (')[0], 'The next one'),
         (f'wisdom-map/{kind}/', kind_name, 'All of them'),
         (urls.chapter(lib.nodes[node['steps'][0]['v']]), 'Read it in its chapter', 'The first step, among its neighbors')])
-    return page(site, path=path, title=f'{name}, step by step | Wisdom Library',
+    return page(site, path=path, title=f'{name}, step by step | Vivek Sarita',
                 description=f'{name} ({span.rstrip(")")}): {len(node["steps"])} steps in Sanskrit and plain English, each linked to its verse.',
                 body=cover + body + nxt, styles=('cover', 'charts'), section='wisdom-map/')
 
@@ -182,6 +182,6 @@ def connections(site):
         ('wisdom-map/library/', 'The whole library', 'Every point on one graph, and the path between two'),
         ('life/lines/', 'Lines to live by', 'The lines the map uses as answers'),
         ('topics/', 'Topics A to Z', 'Every topic, with its lines')])
-    return page(site, path=path, title='Connection map: one point and its ties | Wisdom Library',
+    return page(site, path=path, title='Connection map: one point and its ties | Vivek Sarita',
                 description='Put a verse, topic or situation in the middle and see its ties as cards: what leads to it on the left, what follows from it on the right.',
                 body=cover + body + nxt, styles=('cover', 'verse', 'charts', 'map'), scripts=('connections',), section='wisdom-map/')

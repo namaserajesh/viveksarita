@@ -56,7 +56,7 @@ def index(site):
         ('wisdom-map/', 'How ideas connect', 'The same topics on one wheel, with the threads between them'),
         ('niti/topics/', 'Niti topics', 'What Chanakya, Vidura and Krishna each say'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=path, title='Topics A to Z: find a verse by what it is about | Wisdom Library',
+    return page(site, path=path, title='Topics A to Z: find a verse by what it is about | Vivek Sarita',
                 description=f'{len(lib.topics)} topics from anger to wealth, each in everyday words with its Sanskrit term and the verses that teach it, '
                             'plus the themes and areas of the life guide.',
                 body=cover + popular + az + nxt, styles=('cover', 'topics'), section='topics/')

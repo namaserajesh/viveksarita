@@ -11,6 +11,7 @@
 //                                              question, a miss or a per-question line, --verbose included
 //   node tools/eval_ask.mjs --ai --yes-spend   runs it, only when the key file exists as well
 //   --only=a|b                                 only the questions whose text holds one of those pieces
+//   --deep=full|effort|off                     how much of the big-question treatment applies (default off)
 //   --cap-usd=<n>                              stops asking once the run has spent n dollars (by the API's usage
 //                                              fields); later questions come back as `budget` and count as misses
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
@@ -170,6 +171,7 @@ let spent = 0;
 const ask = makeAsk({
   library, mode, client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,   // keeps the picker's or router's reply
   capUsd, stopShare: 1,   // the run stops once it has spent capUsd (--cap-usd, else near twice its own estimate)
+  deep: option('deep', 'off'),   // --deep=full|effort|off: how much of the big-question treatment applies (service/ask.mjs)
   budget: { spent: async () => spent, add: async (x) => { spent += x; } },
 });
 // The lines each place may lead from: a situation's own lines, or a topic's.

@@ -511,6 +511,25 @@
    "note": "Printed in 1858; the Digital Library of India record marks it in the public domain."
   },
   {
+   "id": "agashe-yogasutras-1904",
+   "title": "Patanjalayogasutrani, with Vyasa's commentary and Vachaspati's gloss, and with Bhoja's Rajamartanda, ed. Kashinath Shastri Agashe, Anandashrama Sanskrit Series 47, Anandashrama Press, Poona, 1904",
+   "host": "a scan on the Internet Archive (item pys-agase-1904), read from the page images",
+   "url": "https://archive.org/details/pys-agase-1904",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-02",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Patanjalayogasutrani, ed. Kashinath Shastri Agashe (Anandashrama Sanskrit Series 47, Poona, 1904); public domain, credited by choice.",
+   "witnesses": [
+    "Sanskrit Wikisource, योगसूत्रम्/पादः १ to पादः ४, revisions 75719, 31155, 31156 and 31157 (an e-text of unrecorded origin; compared by script, never stored)",
+    "The Yoga Aphorisms of Patanjali, with the commentary of Bhoja Raja, ed. and tr. Rajendralala Mitra, Bibliotheca Indica, Calcutta, issued 1881 to 1883 (archive.org yogaaphorismspa00malwgoog; public domain), read where the base and the e-text differ"
+   ],
+   "changes": "The 195 sutras of the sutra list at the end of the volume (printed pp. 1 to 5, leaves 283 to 287) transcribed from the page images on 2026-12-02, each page read twice independently. The opening om and danda, the pada headings and closing lines left out; two misprints corrected from both witnesses (1.50, 3.24). Listed in the corrections log.",
+   "log": "scriptures/darshana/yoga-sutras/README.md#corrections-log",
+   "note": "Printed in 1904; public domain as a work published before 1930."
+  },
+  {
    "id": "telang-bhartrihari",
    "title": "The Nitisataka and Vairagyasataka of Bhartrihari, with extracts from two Sanskrit commentaries, edited with notes by Kashinath Trimbak Telang (Bombay Sanskrit Series 11), 1874",
    "host": "a scan on the Internet Archive (item dli.granth.78136_202305), read from the page images",

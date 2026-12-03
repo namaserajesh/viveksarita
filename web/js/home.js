@@ -159,12 +159,12 @@ const drawGuide = guideDrawer({ body: answerBody, title: answerTitle, present,
 
 const asker = makeAsker({
   fetchFn: (url, init) => fetch(url, init), store, preCrisis, load: () => loadAsk(root), url: root + 'api/ask',
-  log: (why) => console.info('Wisdom Library: answered on this device:', why),
+  log: (why) => console.info('Vivek Sarita: answered on this device:', why),
   ui: {
     busy,
     service: (on) => syncLabel(on),   // before any question is sent, and when the service fails for the visit
     failed(err) {
-      console.error('Wisdom Library: the Ask data did not load', err);
+      console.error('Vivek Sarita: the Ask data did not load', err);
       read();
       error.textContent = 'The library did not load. Check your connection, then ask again.';
     },
@@ -388,7 +388,7 @@ if (round) {
       if (moveFocus) title.focus();   // the heading is read out, and the new verse follows it
     })
     .catch((err) => {
-      console.error('Wisdom Library: the verse for today did not load', err);
+      console.error('Vivek Sarita: the verse for today did not load', err);
       if (moveFocus && mine === shown) { if (n > 0) turn = (turn + round - 1) % round; note('That verse did not load. Check your connection, then try again.'); }   // only when the reader asked for it
     });
   show(0, false);
