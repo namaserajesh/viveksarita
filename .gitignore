@@ -8,6 +8,7 @@
 __pycache__/
 *.pyc
 _site/
+_preview/
 service/pack.txt
 service/library.mjs
 service/node_modules/

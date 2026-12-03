@@ -15,30 +15,45 @@ so every change needs evidence a reader can check. The rules below keep that pro
 
 ## Adding a text with your AI agent
 
-A coding agent (Claude Code, Codex, Cursor or another) can do most of the work of adding a text, but no step
-trusts it: each stage runs in a fresh session with things it may never do, and its output is a lead until a
-source shows it. The stages are the ones in "Building a new text" in the [README](README.md#building-a-new-text).
+A coding agent (Claude Code, Codex, Cursor or another) can do most of the work of adding a text. No step trusts
+it: each stage is its own job with things it may never do, and its output is a lead until a source shows it. The
+stages are the ones in "Building a new text" in the [README](README.md#building-a-new-text); stages 1 and 2 may
+run as one job, and 3, 4 and 5 stay separate.
 
 **Your agent**
 
-| Stage | What the agent does | Commands it runs | It may never |
-|---|---|---|---|
-| 1. Bring in the text | Registers the text in `docs/texts.json` (`released: false`) and its base edition in `docs/editions.json`, then copies the Sanskrit from a public-domain base, verse by verse, recording the source and its rights | `python3 tools/check_index.py` | Write a meaning, or "fix" a word by judgment |
-| 2. Check every line | Compares each verse with an independent witness, logs every correction with the witness that shows it, and sets each status word | `python3 tools/check_index.py`, `python3 tools/check_meter.py` | Raise a status without its evidence |
-| 3. Write the meanings | Writes our own one-line English for each verse, checked against public-domain translations | `python3 tools/check_index.py` | Change the Sanskrit, or copy a translation still in copyright |
-| 4. Indexes and cautions | Picks the lines for Index A and B, lists the verses never to quote in a group, rebuilds the graph and a preview of the site | `python3 tools/build_graph.py`, `python3 -I -B tools/build_site.py --preview`, `python3 tools/check_site.py --strict` | Edit a verse file |
+| Stage | What the agent does | It may never |
+|---|---|---|
+| 1. Bring in the text | Registers the text in `docs/texts.json` (`released: false`) and its base edition in `docs/editions.json`, then copies the Sanskrit from the base source, verse by verse, and records the source and its license | Write or change a meaning, an index or a status; "fix" a reading by judgment |
+| 2. Check every line | Compares each verse with independent witnesses, logs every correction with its witness in the text's corrections log, and sets each status word | Write meanings or indexes; correct a word no witness shows; raise a status without its evidence |
+| 3. Write the meanings | Writes our own one-line English for each verse, checked against public-domain translations | Change the Sanskrit to suit a meaning; copy a translation still in copyright |
+| 4. Indexes and cautions | Picks the lines for Index A and B, the do-not-use list and MAP rows, quoting verbatim | Edit a verse file; place a line below `witness-checked` in Index A or a group-safe row |
 
-Every stage ends with every check at 0 problems. One stage per pull request.
+After every stage, the agent runs the same checks CI runs, and each must end at 0 problems:
+
+```
+python3 -I -B tools/check_index.py
+python3 -I -B tools/check_meter.py
+python3 -I -B tools/build_graph.py
+python3 -I -B tools/build_layout.py
+python3 -I -B tools/build_site.py
+python3 -I -B tools/check_site.py --strict
+```
+
+Commit what `build_graph.py` and `build_layout.py` regenerate (`docs/graph.json`, `docs/README.md`,
+`docs/layout.json`). To see the unreleased text on the site, build a preview into its own folder:
+`python3 -I -B tools/build_site.py --preview --out _preview`.
 
 **You**
 
 1. **Review.** Read each verse against the page of the print or scan it came from, and each meaning against the
-   Sanskrit. You are the second read: the agent's copy is never one.
-2. **Correct.** Fix what the source shows is wrong, and log the witness for each fix in the text's corrections log (in its README).
-   Anything you cannot settle from a source goes in as `doubtful`, never as a guess.
-3. **Submit.** Open a pull request for that one stage, with the sources you used. The maintainer re-checks it
-   against the witnesses before it is merged; a text is released only after all five stages, a reviewer's pass
-   included.
+   Sanskrit. Your read of a printed page counts as one read; a status rises to `print-checked` only when a second,
+   independent read agrees (rule 2 below). The agent's copy counts as no read at all.
+2. **Correct.** Fix what a source shows is wrong, and log the witness for each fix in the text's corrections log
+   (in its README). A reading you cannot settle from a source stays `doubtful`.
+3. **Submit.** Open a pull request for the stage, with the sources you used. Stage 5, the review, is the
+   maintainer's: a fresh reader re-checks text, references, meanings, statuses and group safety against the
+   witnesses, reports, and the fixes come in a separate change. A text is released only after that review.
 
 ## The rules every change follows
 
