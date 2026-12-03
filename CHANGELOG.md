@@ -59,10 +59,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Changed
 - The scriptures shelf: the short selections take a row of their own, slim covers side by side, instead of one
-  cell standing nine high beside the last full texts and stretching them into tall empty bands (reader feedback,
-  2026-12-03).
+  cell standing nine high beside the last full texts and stretching them into tall empty bands (Rajesh Namase,
+  2026-12-03: "Fix this now").
 - Krishna Niti carries a Devanagari title on its cover like Vidura Niti and Chanakya Niti; it is our own name for
-  the collection, recorded in its README (Rajesh Namase, 2026-12-03).
+  the collection, recorded in its README (Rajesh Namase, 2026-12-03: "put krishnaniti - in devnagari
+  also like others", a reader's ask he passed on).
 - Home page shelf, wide screens: the short selections now run across the page, three slim covers to a row, instead of
   one column with the rest of the row empty (Rajesh Namase, 2026-12-02: "They should not be one below another when right
   side have enough space"). With eleven full texts the wide covers fill whole rows, so the stack no longer has a place beside them.
