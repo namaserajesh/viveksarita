@@ -336,14 +336,16 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     }
     rows.push(row);
   }
-  // The answer frame of the first place that has one this mode allows (places come best first). A crisis or abuse
+  // The answer frame of the lead place, the first one gathered, when it has one this mode allows. A frame is an answer
+  // to its own place's question: borrowed from a second or third place it argued past the person (measured 2026-12-03 on
+  // bigq-dev: clear answer 0 of 4 with a borrowed frame, 4 of 4 with the lead place's own). A crisis or abuse
   // question never carries one: its points may speak of death or fate, which the line filter keeps from such a reader.
   // Its lines join the quotable lines after the places' own, so the lead stays the first place's first line, and pass
   // the same filters as any line; a reading candidate it cites becomes quotable. `own`: the lines only the frame
   // brought, which leave with it. `was`: the reading candidates among them, with their old place, so a frame dropped
   // by the filters hands them back to READ ON.
   let frame = null;
-  const framedRow = danger || frames === 'off' ? undefined : rows.find((r) => r.p.f && (r.p.f.on || frames === 'all'));
+  const framedRow = danger || frames === 'off' ? undefined : rows.slice(0, 1).find((r) => r.p.f && (r.p.f.on || frames === 'all'));
   if (framedRow) {
     frame = { name: framedRow.p.n, id: framedRow.p.i, f: framedRow.p.f, points: framedRow.p.f.p.map((pt) => ({ t: pt.t, l: [...pt.l] })), own: new Set(), was: new Map() };
     for (const n of frame.points.flatMap((pt) => pt.l)) {

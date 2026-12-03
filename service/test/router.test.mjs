@@ -668,10 +668,13 @@ test('frames: a draft frame is ignored by default and used with frames "all"; an
     assert.equal(ev.text, plain.text, 'off: byte for byte the evidence without a frame');
     assert.equal(ev.frame, undefined);
   }
-  // The first place with a usable frame lends it; a later place's frame is used when the first has none.
+  // Only the lead place lends its frame: a frame borrowed from a later place answers a different question.
   const later = buildEvidence(g, [g.byId.get('k:duty'), g.byId.get('s:job')], 'fear', { build: BUILD });
-  assert.equal(later.frame, 's:job');
+  assert.equal(later.frame, undefined);
+  assert.ok(!/FRAME/.test(later.text));
   assert.equal(later.lead, 6, 'the first place still leads');
+  const first = buildEvidence(g, [g.byId.get('s:job'), g.byId.get('k:duty')], 'I lost my job', { build: BUILD });
+  assert.equal(first.frame, 's:job');
 });
 
 test('frames: a crisis or abuse question never carries a frame, approved or draft', async () => {

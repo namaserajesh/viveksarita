@@ -12,8 +12,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   `tools/sitegen/indexes.py` (`read_frames`), fails on any malformed row naming it (unknown or repeated id, `on` not yes
   or no, two or three points, one to three references per point that resolve to guidance lines as MAP.md cites them, no
   single side, no dash glyph or Devanagari), and carries the frames in `service/library.mjs` GUIDE as `f`, kept out of
-  ask.json so the build id does not move. In router mode, outside crisis and abuse, the first gathered place with a
-  usable frame adds its lines to the quotable lines after the places' own and a FRAME block to the evidence, which the
+  ask.json so the build id does not move. In router mode, outside crisis and abuse, the lead place (the first one
+  gathered), when it has a usable frame, adds its lines to the quotable lines after the places' own and a FRAME block to the evidence, which the
   writer follows in its own words; such an answer may keep three line marks at the default effort. Over the evidence
   cap, frame points go after explanations and reading candidates. New `frames` setting (`on`, `all` for drafts in
   measured runs, `off`) and `tools/eval_ask.mjs --frames=`; `docs/ask/guide-rules.md` describes the FRAME. A separate

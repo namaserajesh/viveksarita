@@ -1,7 +1,7 @@
 # Answer frames: our own outline of a good answer to a big question (God, death, karma, suffering, meaning), each
 # point tied to stored lines, which the writer follows in order, in its own words and for the person asking (plan
-# step 3, approved by Rajesh Namase, 2026-12-03: "Next lever for answer quality: proceed"). In router mode the first
-# gathered place with a usable frame lends it to the evidence as a FRAME block; its lines become quotable and the
+# step 3, approved by Rajesh Namase, 2026-12-03: "Next lever for answer quality: proceed"). In router mode the lead
+# place (the first one gathered) lends its frame to the evidence as a FRAME block, and no other place does; its lines become quotable and the
 # answer may carry three line marks. Never on a crisis or abuse question.
 # A table of its own, not columns on docs/explain.tsv: the TSV reader allows no optional column, so five more
 # columns there would touch every one of its rows.
