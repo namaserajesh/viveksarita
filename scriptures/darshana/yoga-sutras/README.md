@@ -15,9 +15,11 @@ Yoga school, one of the darshanas, so it sits in `darshana/` beside the Sarvadar
 survey the same school.
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-02, run as one job as the build rules allow. Stage 3
-(meanings) done 2026-12-03: every sutra has our one-line English (see Meanings below). There are no indexes, MAP rows,
-cautions or guide lines yet (stage 4), and no fresh-context review (stage 5). The text is registered with `released: false`, so only a
-preview build shows it.
+(meanings) done 2026-12-03: every sutra has our one-line English (see Meanings below). Stage 4 (indexes) done
+2026-12-03: Index A and B, the do-not-use list, and a "Do not use in groups" line on 53 sutras in the pada files (see
+below). There are no MAP rows or guide lines yet: guidance promotions are approved by Rajesh (Rajesh Namase,
+2026-11-21), and the stage-4 proposal is with him. No fresh-context review yet (stage 5). The text is registered with
+`released: false`, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer of `docs/texts.json` for now, so no sutra is offered as guidance before it
 has a meaning and a review. Whether the text moves to the `guide` layer, or promotes chosen sutras with `Guide: yes`,
@@ -142,9 +144,78 @@ be defended):
 - **4.33, क्रमः:** a dense definition of sequence; Woods (p. xli) has "the positive correlate to the moment ...
   is a sequence". Ours is a literal rendering and may read hard; the commentaries are needed for its full sense.
 
-## Index A, Index B and lines not to use in groups
+## How to use a line
 
-None yet. Choosing lines, with their indexes and cautions, is stage 4, after the meanings.
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). Most sutras are a method of training
+   the mind, but the text names Ishvara and Om (1.23 to 1.28) and rests on the Yoga school's view of the self; in a
+   mixed-faith thread, use the references in `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open the pada file, copy the Sanskrit
+   exactly, and give the reference and our meaning in the same message. The sutras are short: quote the whole sutra.
+2. Format: `Yoga Sutras 2.33: "वितर्कबाधने प्रतिपक्षभावनम्" (when troubled by wrong thoughts, cultivate their opposites).`
+3. Hard lines apply: a line supports the point and never labels a person. 1.33 is about one's own attitude; its last
+   pair (indifference toward wrongdoers) aimed at anyone calls them a wrongdoer.
+4. The powers (pada 3) and the promised results (2.35 to 2.45) are never offered as promises, and the sutras on posture
+   and breath (1.34, 2.46 to 2.55) are not medical advice: anyone with a health condition asks a doctor before holding
+   the breath.
+
+## Index A: for groups (each sutra print-checked; meanings are ours)
+
+| Situation in a thread | Verse | Line to quote | Our meaning |
+|---|---|---|---|
+| Yoga is more than exercise (Yoga Day, a class, a debate on what yoga is) | **1.2** | योगश्चित्तवृत्तिनिरोधः | Yoga is the stilling of the movements of the mind (citta: thought, feeling and memory) |
+| How to settle a restless mind: practice and letting go | **1.12** | अभ्यासवैराग्याभ्यां तन्निरोधः | These movements are stilled by practice and by detachment |
+| A good habit or a group effort fades after a few days | **1.14** | स तु दीर्घकालनैरन्तर्यसत्कारासेवितो दृढभूमिः | Practice becomes firmly grounded when it is kept up for a long time, without a break, and with devotion |
+| Keeping one's own calm among happy, suffering, good and difficult people (about one's own attitude; never to label anyone the wrongdoer) | **1.33** | मैत्रीकरुणामुदितोपेक्षाणां सुखदुःखपुण्यापुण्यविषयाणां भावनातश्चित्तप्रसादनम् | The mind becomes clear and calm by cultivating friendliness toward the happy, compassion toward the suffering, gladness toward the virtuous and even-minded indifference toward wrongdoers |
+| Fix it before it breaks: preventing trouble rather than reacting to it | **2.16** | हेयं दुःखमनागतम् | The suffering yet to come is what is to be avoided |
+| A code of conduct everyone can sign | **2.30** | अहिंसासत्यास्तेयब्रह्मचर्यापरिग्रहा यमाः | The restraints are nonviolence, truthfulness, not stealing, continence (brahmacharya) and not grasping at possessions |
+| One rule for all: no exceptions by birth, place, time or occasion | **2.31** | जातिदेशकालसमयानवच्छिन्नाः सार्वभौमा महाव्रतम् | When these restraints are kept everywhere, unlimited by birth, place, time or circumstance, they become the great vow |
+| Stuck in angry or resentful thoughts: turn to their opposite | **2.33** | वितर्कबाधने प्रतिपक्षभावनम् | When troubled by wrong thoughts, one should cultivate their opposites |
+| Yoga Day or a class: no strain in a posture | **2.46** | स्थिरसुखमासनम् | Posture should be steady and comfortable |
+| Courted or flattered by people in power | **3.51** | स्थान्युपनिमन्त्रणे सङ्गस्मयाकरणं पुनरनिष्टप्रसङ्गात् | When invited by those in high places, one should feel neither attachment nor pride, for the unwanted could come again (in the text the invitation tempts a yogi far along the path; the point holds for any flattery) |
+| Same facts, different readings: two people see one thing differently | **4.15** | वस्तुसाम्ये चित्तभेदात्तयोर्विभक्तः पन्थाः | Since the same object is seen differently by different minds, object and mind go separate ways (the sutra argues that the thing does not depend on any one mind) |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Verse | Line | Our meaning |
+|---|---|---|---|
+| What practice actually is | **1.13** | तत्र स्थितौ यत्नोऽभ्यासः | Practice is the effort to stay steady in that stillness |
+| Letting go of a craving | **1.15** | दृष्टानुश्रविकविषयवितृष्णस्य वशीकारसंज्ञा वैराग्यम् | Detachment (vairagya) is the self-mastery of one who no longer thirsts for objects, whether seen in this world or heard of in scripture |
+| What a long effort draws on | **1.20** | श्रद्धावीर्यस्मृतिसमाधिप्रज्ञापूर्वक इतरेषाम् | For others it (samadhi) comes through faith, energy, mindfulness, absorption and insight |
+| Half-hearted effort | **1.21**, **1.22** | तीव्रसंवेगानामासन्नः | It (samadhi) is near for those whose zeal is intense; 1.22: even among these, zeal is mild, moderate or intense |
+| Naming what gets in the way of any practice | **1.30** | व्याधिस्त्यानसंशयप्रमादालस्याविरतिभ्रान्तिदर्शनालब्धभूमिकत्वानवस्थितत्वानि चित्तविक्षेपास्तेऽन्तरायाः | Illness, dullness, doubt, carelessness, sloth, craving for pleasure, false perception, failure to reach a stage of practice and failure to hold it: these scatter the mind, and they are the obstacles |
+| Too many things at once | **1.32** | तत्प्रतिषेधार्थमेकतत्त्वाभ्यासः | To prevent them (the obstacles of 1.30), one should practice on a single principle |
+| Small daily disciplines | **2.1** | तपःस्वाध्यायेश्वरप्रणिधानानि क्रियायोगः | Austerity (tapas), self-study and devotion to Ishvara (the Lord) together make up the yoga of action (kriya yoga) |
+| What troubles the mind, named | **2.3** | अविद्यास्मितारागद्वेषाभिनिवेशाः क्लेशाः | The afflictions are ignorance, the sense of "I am", attachment, aversion and clinging to life |
+| Mistaking the passing for the lasting | **2.5** | अनित्याशुचिदुःखानात्मसु नित्यशुचिसुखात्मख्यातिरविद्या | Ignorance is taking the impermanent, the impure, the painful and what is not the self to be permanent, pure, pleasant and the self |
+| Why I keep chasing some things and avoiding others | **2.7**, **2.8** | सुखानुशयी रागः | Attachment is what dwells on pleasure; 2.8: aversion is what dwells on pain |
+| One's own observances | **2.32** | शौचसंतोषतपःस्वाध्यायेश्वरप्रणिधानानि नियमाः | The observances are cleanliness, contentment, austerity, self-study and devotion to Ishvara |
+| Before acting on an angry or greedy thought | **2.34** | वितर्का हिंसादयः कृतकारितानुमोदिता लोभक्रोधमोहपूर्वका | Wrong thoughts such as violence, whether done, caused or approved, whether born of greed, anger or delusion, whether mild, moderate or intense, bear endless fruit in suffering and ignorance; to reflect on this is cultivating the opposite. Quote the first half; the meaning is of the whole sutra |
+| Bothered by every discomfort | **2.48** | ततो द्वंद्वानभिघातः | Then one is no longer struck by the pairs of opposites, such as heat and cold (it follows a steady posture, 2.46 and 2.47) |
+| Learning to concentrate | **3.1**, **3.2** | देशबन्धश्चित्तस्य धारणा | Concentration (dharana) is binding the mind to one place; 3.2: meditation (dhyana) is an unbroken flow of the same idea toward that object |
+| Tempted by special experiences or results in one's practice | **3.37** | ते समाधावुपसर्गा व्युत्थाने सिद्धयः | These are obstacles to samadhi; in the outgoing mind they count as powers (siddhis): the text's own warning about the powers it lists |
+
+## Do not use in groups
+
+The pada files mark every sutra below with a "Do not use in groups" line and the reason. All stay readable in the
+Reading Room.
+
+| Sutras | Why |
+|---|---|
+| 1.23 to 1.28 | Ishvara (the Lord) and Om: religion-specific. For a group that shares the tradition only; kept out of Index A |
+| 2.35 to 2.39, 2.41 to 2.45 | Results the text promises from the restraints and observances: hostility falling away, actions and their fruits resting on the truthful, all treasures, vigor, knowledge of one's births, purity and fitness to see the self, happiness beyond compare, perfection of body and senses, communion with one's chosen deity, perfection in samadhi. Translated as stated; read as guarantees they mislead. Never guidance |
+| 2.40 | A distaste for one's own body and keeping from contact with others: read alone it can feed shame about the body, and the line on contact echoes the purity rules once used to keep people apart. Never guidance |
+| 3.16 to 3.21, 3.23 to 3.34, 3.36, 3.38 to 3.49 | Claims of powers (siddhis): knowledge of past and future and of former births, of other minds, of the worlds and the stars; invisibility, the strength of an elephant, the end of hunger and thirst, entering another body, moving through space, becoming minute and the rest. Never as a promise, as proof that the powers are real, or as advice on health or diet. Never guidance |
+| 3.22 | A power claim that also reads omens as foretelling one's death: said to someone ill or old it frightens. Never guidance |
+| 4.1, 4.2, 4.4, 4.5 | Powers that come from birth, herbs, mantras, austerity or samadhi (4.1: never as advice on herbs or drugs), change into another kind of being, and minds a yogi creates. Never guidance |
+| 1.33 aimed at a person | It is in Index A, but its last pair (indifference toward wrongdoers) pointed at a named person calls them one. Quote it about one's own attitude only |
+| 2.12 to 2.15 said to someone suffering | Karma ripening as one's birth, length of life and experiences (2.13, 2.14), and "to one who discerns, all is suffering" (2.15): said to someone ill, grieving or poor they say it was earned, or that life is only pain. They carry no caution line and are in no index |
+
+Two sutras inside the range of the powers carry no caution: 3.35, on knowledge of purusha (the aim of the whole text,
+not a power), and 3.37, the text's warning that the powers are obstacles (Index B).
+
+**Guide lines.** The text is in the `reading` layer, so no sutra is offered as guidance, and none carries a `Guide:`
+line yet. Promotions with `Guide: yes` are approved by Rajesh (Rajesh Namase, 2026-11-21); a cautioned sutra above can
+never take one, except 1.23 to 1.28, whose reason (religion-specific) concerns only who may hear them.
 
 ## Corrections log
 
@@ -169,7 +240,8 @@ None yet. Choosing lines, with their indexes and cautions, is stage 4, after the
 
 ## Not yet done
 
-- **Indexes, MAP rows, cautions and guide lines** (stage 4), and the fresh-context **review** (stage 5).
+- **MAP rows and `Guide: yes` lines**, once Rajesh approves the stage-4 proposal; **concept tags** (a
+  `tools/concept_review.py` pass); and the fresh-context **review** (stage 5).
 - **Introduction**, hand-written, before release; release is then a change of `released` to true in
   `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).

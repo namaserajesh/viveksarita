@@ -186,6 +186,8 @@ EN (ours): Or it comes through devotion to Ishvara (the Lord).
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** religion-specific.
+
 ## 1.24
 क्लेशकर्मविपाकाशयैरपरामृष्टः पुरुषविशेष ईश्वरः ॥ २४ ॥  
 
@@ -193,6 +195,8 @@ EN (ours): Ishvara is a special purusha, untouched by afflictions, by actions, b
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** religion-specific.
 
 ## 1.25
 तत्र निरतिशयं सर्वज्ञबीजम् ॥ २५ ॥  
@@ -202,6 +206,8 @@ EN (ours): In Ishvara the seed of all knowing reaches its utmost, with nothing b
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** religion-specific.
+
 ## 1.26
 पूर्वेषामपि गुरुः कालेनानवच्छेदात् ॥ २६ ॥  
 
@@ -209,6 +215,8 @@ EN (ours): Not limited by time, Ishvara is the teacher even of the earliest teac
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).
+
+**Do not use in groups:** religion-specific.
 
 ## 1.27
 तस्य वाचकः प्रणवः ॥ २७ ॥  
@@ -218,6 +226,8 @@ EN (ours): The word that expresses Ishvara is the sacred syllable Om (pranava).
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** religion-specific.
+
 ## 1.28
 तज्जपस्तदर्थभावनम् ॥ २८ ॥  
 
@@ -225,6 +235,8 @@ EN (ours): One should repeat it and dwell on its meaning.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 1 (leaf n283), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः १ (revision 75719, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** religion-specific.
 
 ## 1.29
 ततः प्रत्यक्चेतनाधिगमोऽप्यन्तरायाभावश्च ॥ २९ ॥  

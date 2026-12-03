@@ -10,6 +10,8 @@ EN (ours): Siddhis (powers, perfections) arise from birth, from herbs, from mant
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 4.2
 जात्यन्तरपरिणामः प्रकृत्यापूरात् ॥ २ ॥  
 
@@ -17,6 +19,8 @@ EN (ours): Change into another kind of being comes from the overflowing of prakr
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 4.3
 निमित्तमप्रयोजकं प्रकृतीनां वरणभेदस्तु ततः क्षेत्रिकवत् ॥ ३ ॥  
@@ -34,6 +38,8 @@ EN (ours): Created minds arise from the sense of "I am" alone.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 4.5
 प्रवृत्तिभेदे प्रयोजकं चित्तमेकमनेकेषाम् ॥ ५ ॥  
 
@@ -41,6 +47,8 @@ EN (ours): Though their activities differ, one mind directs the many.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ४ (revision 31157, an e-text compared, never stored): agrees, dividing words where the print joins them (a final म् or anusvara written apart before a vowel).
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 4.6
 तत्र ध्यानजमनाशयम् ॥ ६ ॥  

@@ -130,6 +130,8 @@ EN (ours): By samyama on the three kinds of change comes knowledge of past and f
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.17
 शब्दार्थप्रत्ययानामितरेतराध्यासात्संकरस्तत्प्रविभागसंयमात्सर्वभूतरुतज्ञानम् ॥ १७ ॥  
 
@@ -137,6 +139,8 @@ EN (ours): Word, meaning and idea are confused because each is mistaken for the 
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, apart from punctuation and word division.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.18
 संस्कारसाक्षात्करणात्पूर्वजातिज्ञानम् ॥ १८ ॥  
@@ -146,6 +150,8 @@ EN (ours): By direct perception of latent impressions (samskaras) comes knowledg
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): reads साक्षत्, a slip of that e-text.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.19
 प्रत्ययस्य परचित्तज्ञानम् ॥ १९ ॥  
 
@@ -153,6 +159,8 @@ EN (ours): By samyama on another's idea comes knowledge of the other's mind.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.20
 न च तत्सालम्बनं तस्याविषयीभूतत्वात् ॥ २० ॥  
@@ -162,6 +170,8 @@ EN (ours): But that knowledge does not include what the other's idea rests on, s
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.21
 कायरूपसंयमात्तद्ग्राह्यशक्तिस्तम्भे चक्षुष्प्रकाशासंप्रयोगेऽन्तर्धानम् ॥ २१ ॥  
 
@@ -169,6 +179,8 @@ EN (ours): By samyama on the form of the body, its power to be seen is held back
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed pp. 3 to 4 (leaves n285 to n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, writing चक्षुःप्रकाश with a visarga where the print sets चक्षुष्प्रकाश.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.22
 सोपक्रमं निरुपक्रमं च कर्म तत्संयमादपरान्तज्ञानमरिष्टेभ्यो वा ॥ २२ ॥  
@@ -178,6 +190,8 @@ EN (ours): Karma is either quick to bear fruit or slow; by samyama on it, or fro
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees, apart from punctuation and word division.
 
+**Do not use in groups:** a claim of a yogic power (siddhi): foreknowledge of one's own death, from karma or from omens; said to someone ill or old it frightens, and read as proof of the power it misleads. Readable, never guidance.
+
 ## 3.23
 मैत्र्यादिषु बलानि ॥ २३ ॥  
 
@@ -185,6 +199,8 @@ EN (ours): By samyama on friendliness and the other attitudes come their strengt
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.24
 बलेषु हस्तिबलादीनि ॥ २४ ॥  
@@ -194,6 +210,8 @@ EN (ours): By samyama on strengths comes strength like that of an elephant and o
 Status: witness-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Both reads have वलेषु, with व where the same sutra sets ब in हस्तिबलादीनि: a misprint. बलेषु is stored from the e-text and from the Mitra print, printed p. 73 (archive.org `yogaaphorismspa00malwgoog` leaf n419), read once, whose gloss repeats बलेषु (see the corrections log). Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.25
 प्रवृत्त्यालोकन्यासात्सूक्ष्मव्यवहितविप्रकृष्टज्ञानम् ॥ २५ ॥  
 
@@ -201,6 +219,8 @@ EN (ours): By casting the light of that luminous perception, knowledge comes of 
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.26
 भुवनज्ञानं सूर्ये संयमात् ॥ २६ ॥  
@@ -210,6 +230,8 @@ EN (ours): By samyama on the sun comes knowledge of the worlds.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.27
 चन्द्रे ताराव्यूहज्ञानम् ॥ २७ ॥  
 
@@ -217,6 +239,8 @@ EN (ours): By samyama on the moon comes knowledge of the arrangement of the star
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.28
 ध्रुवे तद्गतिज्ञानम् ॥ २८ ॥  
@@ -226,6 +250,8 @@ EN (ours): By samyama on the pole star comes knowledge of their movements.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.29
 नाभिचक्रे कायव्यूहज्ञानम् ॥ २९ ॥  
 
@@ -233,6 +259,8 @@ EN (ours): By samyama on the navel center comes knowledge of the body's structur
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.30
 कण्ठकूपे क्षुत्पिपासानिवृत्तिः ॥ ३० ॥  
@@ -242,6 +270,8 @@ EN (ours): By samyama on the pit of the throat, hunger and thirst cease.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees. The Mitra print, printed p. 75 (archive.org `yogaaphorismspa00malwgoog` leaf n421), read once: agrees; the base sets त्पि as the old ligature, which reads like तिप at a glance, and both reads resolved it on enlargement.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.31
 कूर्मनाड्यां स्थैर्यम् ॥ ३१ ॥  
 
@@ -249,6 +279,8 @@ EN (ours): By samyama on the tortoise channel (kurma nadi) comes steadiness.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.32
 मूर्धज्योतिषि सिद्धदर्शनम् ॥ ३२ ॥  
@@ -258,6 +290,8 @@ EN (ours): By samyama on the light in the crown of the head comes sight of the p
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.33
 प्रातिभाद्वा सर्वम् ॥ ३३ ॥  
 
@@ -266,6 +300,8 @@ EN (ours): Or from intuition (pratibha) comes knowledge of everything.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.34
 हृदये चित्तसंवित् ॥ ३४ ॥  
 
@@ -273,6 +309,8 @@ EN (ours): By samyama on the heart comes understanding of the mind.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.35
 सत्त्वपुरुषयोरत्यन्तासंकीर्णयोः प्रत्ययाविशेषो भोगः परार्थात्स्वार्थसंयमात्पुरुषज्ञानम् ॥ ३५ ॥  
@@ -290,6 +328,8 @@ EN (ours): From that arise intuition and higher hearing, touch, sight, taste and
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.37
 ते समाधावुपसर्गा व्युत्थाने सिद्धयः ॥ ३७ ॥  
 
@@ -306,6 +346,8 @@ EN (ours): When the causes of bondage are loosened and the mind's pathways are k
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.39
 उदानजयाज्जलपङ्ककण्टकादिष्वसङ्ग उत्क्रान्तिश्च ॥ ३९ ॥  
 
@@ -313,6 +355,8 @@ EN (ours): By mastery of udana (the upward-moving breath), one is untouched by w
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.40
 समानजयाज्ज्वलनम् ॥ ४० ॥  
@@ -322,6 +366,8 @@ EN (ours): By mastery of samana (the breath of the middle body) comes radiance.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.41
 श्रोत्राकाशयोः संबन्धसंयमाद्दिव्यं श्रोत्रम् ॥ ४१ ॥  
 
@@ -329,6 +375,8 @@ EN (ours): By samyama on the link between the ear and space (akasha) comes divin
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.42
 कायाकाशयोः संबन्धसंयमाल्लघुतूलसमापत्तेश्चाऽऽकाशगमनम् ॥ ४२ ॥  
@@ -338,6 +386,8 @@ EN (ours): By samyama on the link between the body and space, and by merging the
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.43
 बहिरकल्पिता वृत्तिर्महाविदेहा ततः प्रकाशावरणक्षयः ॥ ४३ ॥  
 
@@ -345,6 +395,8 @@ EN (ours): A movement of mind that is outside the body and not merely imagined i
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.44
 स्थूलस्वरूपसूक्ष्मान्वयार्थवत्त्वसंयमाद्भूतजयः ॥ ४४ ॥  
@@ -354,6 +406,8 @@ EN (ours): By samyama on the gross form, the essential nature, the subtle form, 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.45
 ततोऽणिमादिप्रादुर्भावः कायसंपत्तद्धर्मानभिघातश्च ॥ ४५ ॥  
 
@@ -361,6 +415,8 @@ EN (ours): From that come the power to become minute and the other powers, perfe
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.46
 रूपलावण्यबलवज्रसंहननत्वानि कायसंपत् ॥ ४६ ॥  
@@ -370,6 +426,8 @@ EN (ours): Perfection of the body is beauty, grace, strength and diamond-hard fi
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.47
 ग्रहणस्वरूपास्मितान्वयार्थवत्त्वसंयमादिन्द्रियजयः ॥ ४७ ॥  
 
@@ -377,6 +435,8 @@ EN (ours): By samyama on the senses' grasping, their essential nature, the sense
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.48
 ततो मनोजवित्वं विकरणभावः प्रधानजयश्च ॥ ४८ ॥  
@@ -386,6 +446,8 @@ EN (ours): From that come quickness like the mind's, perception without the bodi
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
+
 ## 3.49
 सत्त्वपुरुषान्यताख्यातिमात्रस्य सर्वभावाधिष्ठातृत्वं सर्वज्ञातृत्वं च ॥ ४९ ॥  
 
@@ -393,6 +455,8 @@ EN (ours): One who has only the insight into the difference between sattva and p
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 4 (leaf n286), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः ३ (revision 31156, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a claim of a yogic power (siddhi), translated as the sutra states it; read as a promise, as proof that the power is real, or as advice on health or diet, it misleads. Readable, never guidance.
 
 ## 3.50
 तद्वैराग्यादपि दोषबीजक्षये कैवल्यम् ॥ ५० ॥  

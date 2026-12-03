@@ -282,6 +282,8 @@ EN (ours): When one is firmly established in nonviolence, hostility falls away i
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
+
 ## 2.36
 सत्यप्रतिष्ठायां क्रियाफलाश्रयत्वम् ॥ ३६ ॥  
 
@@ -289,6 +291,8 @@ EN (ours): When one is firmly established in truthfulness, actions and their fru
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
 
 ## 2.37
 अस्तेयप्रतिष्ठायां सर्वरत्नोपस्थानम् ॥ ३७ ॥  
@@ -298,6 +302,8 @@ EN (ours): When one is firmly established in not stealing, all treasures come to
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
+
 ## 2.38
 ब्रह्मचर्यप्रतिष्ठायां वीर्यलाभः ॥ ३८ ॥  
 
@@ -305,6 +311,8 @@ EN (ours): When one is firmly established in continence, vigor is gained.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
 
 ## 2.39
 अपरिग्रहस्थैर्ये जन्मकथंतासंबोधः ॥ ३९ ॥  
@@ -314,6 +322,8 @@ EN (ours): When one is steady in not grasping, understanding of the how and why 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
+
 ## 2.40
 शौचात्स्वाङ्गजुगुप्सा परैरसंसर्गः ॥ ४० ॥  
 
@@ -321,6 +331,8 @@ EN (ours): From cleanliness comes a distaste for one's own body and a wish to ke
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a distaste for one's own body and keeping from contact with others: read alone it can feed shame about the body, and the line on contact echoes the purity rules once used to keep people apart. Readable, never guidance.
 
 ## 2.41
 सत्त्वशुद्धिसौमनस्यैकाग्र्येन्द्रियजयात्मदर्शनयोग्यत्वानि च ॥ ४१ ॥  
@@ -330,6 +342,8 @@ EN (ours): It also brings purity of being (sattva), cheerfulness, one-pointednes
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
+
 ## 2.42
 संतोषादनुत्तमः सुखलाभः ॥ ४२ ॥  
 
@@ -337,6 +351,8 @@ EN (ours): From contentment comes happiness beyond compare.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
 
 ## 2.43
 कायेन्द्रियसिद्धिरशुद्धिक्षयात्तपसः ॥ ४३ ॥  
@@ -346,6 +362,8 @@ EN (ours): Through austerity impurity wanes, and body and senses reach perfectio
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
+
 ## 2.44
 स्वाध्यायादिष्टदेवतासंप्रयोगः ॥ ४४ ॥  
 
@@ -354,6 +372,8 @@ EN (ours): Through self-study comes communion with one's chosen deity.
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
 
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
+
 ## 2.45
 समाधिसिद्धिरीश्वरप्रणिधानात् ॥ ४५ ॥  
 
@@ -361,6 +381,8 @@ EN (ours): Through devotion to Ishvara comes perfection in samadhi.
 
 Status: print-checked  
 Check: base: the 1904 Anandashrama print, archive.org `pys-agase-1904`, sutra list printed p. 3 (leaf n285), page image read twice independently on 2026-12-02 with matching results. Witness: Sanskrit Wikisource योगसूत्रम्/पादः २ (revision 31155, an e-text compared, never stored): agrees.
+
+**Do not use in groups:** a result the text promises from a practice, translated as the sutra states it; read as a guarantee of safety, wealth, health or attainment it misleads. Readable, never guidance.
 
 ## 2.46
 स्थिरसुखमासनम् ॥ ४६ ॥  
