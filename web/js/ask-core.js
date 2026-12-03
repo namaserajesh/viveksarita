@@ -26,7 +26,8 @@ export const STOP = new Set([...('i im ive me my mine myself we our us you your 
 // A question in Hindi or Marathi typed in English letters is answered in Devanagari, in its own language (the
 // owner's decision of 2026-12-03). It is one when it holds no
 // Devanagari and at least two different little words of those languages: ROMAN_WORDS, or a short one too common in
-// them to be chance (hai, ka, ki, ahe), one of them not also an English word. An English question with one borrowed
+// them to be chance (hai, ka, ki, ahe), one of them not also an English word; in a question of six words or fewer
+// that one is enough. An English question with one borrowed
 // word ("what is karma") stays English.
 const ROMAN_SHORT = ['hai', 'ka', 'ki', 'ke', 'ko', 'se', 'ne', 'mi', 'la', 'ahe', 'kay', 'ani', 'aani', 'tu', 'tum', 'aap', 'mhanje', 'yaar',
   // the everyday verb endings, pronouns and joining words of both languages
@@ -35,14 +36,18 @@ const ROMAN_SHORT = ['hai', 'ka', 'ki', 'ke', 'ko', 'se', 'ne', 'mi', 'la', 'ahe
   'abhi', 'phir', 'agar', 'lekin', 'magar', 'kyunki', 'kyonki', 'jaise', 'majhyat', 'majhyavar', 'majhyakadun', 'tujhe', 'tujha',
   'tumhala', 'tumcha', 'mujhse', 'usse', 'unse', 'hota', 'yetay', 'jaata', 'jaati', 'jato', 'jate'];
 const ROMAN_MARKERS = new Set([...ROMAN_WORDS, ...ROMAN_SHORT]);
+const ROMAN_SHORT_WORDS = 6;   // a question this short needs only one marker that is no English word
 // Markers that are also English words or names ("Is Kay the main one?"): they count, but never alone.
 const ROMAN_ALSO_ENGLISH = new Set(['main', 'kay', 'pe', 'ab', 'hum', 'kal', 'la', 'mi', 'ne', 'se', 'ko', 'tu', 'hu', 'ka', 'ki', 'ke',
   'asa', 'ase', 'kara', 'ashi']);
 export function romanIndic(question) {
   const text = String(question);
   if (/[\u0900-\u097F]/.test(text)) return false;
-  const found = new Set(cleanText(text).split(' ').filter((w) => ROMAN_MARKERS.has(w)));
-  return found.size >= 2 && [...found].some((w) => !ROMAN_ALSO_ENGLISH.has(w));
+  const words = cleanText(text).split(' ').filter(Boolean);
+  const found = new Set(words.filter((w) => ROMAN_MARKERS.has(w)));
+  const sure = [...found].some((w) => !ROMAN_ALSO_ENGLISH.has(w));
+  // A short question has few little words ("karj aahe", "yashanantar garv vatato"): one that is no English word is enough.
+  return sure && (found.size >= 2 || words.length <= ROMAN_SHORT_WORDS);
 }
 
 export function stem(w) {
