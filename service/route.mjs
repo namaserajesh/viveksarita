@@ -340,25 +340,30 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
   // question never carries one: its points may speak of death or fate, which the line filter keeps from such a reader.
   // Its lines join the quotable lines after the places' own, so the lead stays the first place's first line, and pass
   // the same filters as any line; a reading candidate it cites becomes quotable. `own`: the lines only the frame
-  // brought, which leave with it.
+  // brought, which leave with it. `was`: the reading candidates among them, with their old place, so a frame dropped
+  // by the filters hands them back to READ ON.
   let frame = null;
   const framedRow = danger || frames === 'off' ? undefined : rows.find((r) => r.p.f && (r.p.f.on || frames === 'all'));
   if (framedRow) {
-    frame = { name: framedRow.p.n, id: framedRow.p.i, f: framedRow.p.f, points: framedRow.p.f.p.map((pt) => ({ t: pt.t, l: [...pt.l] })), own: new Set() };
+    frame = { name: framedRow.p.n, id: framedRow.p.i, f: framedRow.p.f, points: framedRow.p.f.p.map((pt) => ({ t: pt.t, l: [...pt.l] })), own: new Set(), was: new Map() };
     for (const n of frame.points.flatMap((pt) => pt.l)) {
       if (quote.includes(n)) continue;
-      if (read.includes(n)) read.splice(read.indexOf(n), 1);
-      if (add(quote, n)) frame.own.add(n);
+      const at = read.indexOf(n);
+      if (at >= 0) read.splice(at, 1);
+      if (add(quote, n)) { frame.own.add(n); if (at >= 0) frame.was.set(n, at); }
+      else if (at >= 0) read.splice(at, 0, n);   // a line the filters keep from quoting stays where it was
     }
   }
   // A line only the frame brought leaves the quotable lines with its point, unless another point still cites it. The
-  // lead is never taken out, even when only the frame supplied it.
-  const release = (n) => {
+  // lead is never taken out, even when only the frame supplied it. `back`: a line that was a reading candidate before
+  // the frame took it returns to READ ON (never while trimming for size, which has already emptied that list).
+  const release = (n, back = true) => {
     if (!frame.own.has(n) || frame.points.some((pt) => pt.l.includes(n)) || quote[0] === n) return;
     frame.own.delete(n);
     quote.splice(quote.indexOf(n), 1);
+    if (back && frame.was.has(n) && !read.includes(n)) read.splice(Math.min(frame.was.get(n), read.length), 0, n);
   };
-  const dropFrame = () => { const own = [...frame.own]; frame.points = []; own.forEach(release); frame = null; };
+  const dropFrame = (back = true) => { const own = [...frame.own]; frame.points = []; own.forEach((n) => release(n, back)); frame = null; };
   // A line resting on one source or a doubtful reading stays out of the evidence whenever a checked line is there to
   // use, so it can never lead. Only when every line is such a line is it kept, with a note on how to present it.
   const careful = (n) => Boolean(G.v[n]?.w);
@@ -435,8 +440,8 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     else if (read.length) read.pop();
     else if (frame) {
       const last = frame.points.pop();
-      last.l.forEach(release);
-      if (frame.points.length < 2) dropFrame();
+      last.l.forEach((n) => release(n, false));
+      if (frame.points.length < 2) dropFrame(false);
     } else {
       const r = [...rows].reverse().find((x) => x.lines.length > (x === rows[0] ? 1 : 0));
       if (r) { const n = r.lines.pop(); quote.splice(quote.indexOf(n), 1); }

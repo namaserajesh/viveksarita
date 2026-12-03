@@ -707,6 +707,24 @@ test('frames: a point whose lines are all filtered out goes, and a frame left un
   assert.ok(!/careful line/.test(two.text));
 });
 
+test('frames: a reading candidate a frame took goes back to READ ON, in its old place, when the filters drop the frame', () => {
+  // The topic alone offers 8, 9 and 10 for the READ line. The frame cites 9 and the careful line 3: 3 is filtered
+  // out, the frame falls under two points and goes, and 9 must be a reading candidate again, never lost.
+  const plain = buildEvidence(guide, [guide.byId.get('k:duty')], 'how do I face my fear', { build: BUILD });
+  const g = readGuide({ ...GUIDE, f: { 'k:duty': { on: true, p: [{ t: 'Read on from here.', l: [9] }, { t: 'A point on a careful line.', l: [3] }] } } });
+  const ev = buildEvidence(g, [g.byId.get('k:duty')], 'how do I face my fear', { build: BUILD });
+  assert.equal(ev.frame, undefined);
+  assert.deepEqual([...ev.known.lines], [...plain.known.lines]);
+  assert.deepEqual([...ev.known.read].filter((n) => !ev.known.lines.has(n)), [8, 9, 10]);
+  assert.equal(ev.text, plain.text, 'byte for byte the evidence without a frame');
+  // While the frame stands, the line it took is quotable and is no longer listed twice.
+  const kept = readGuide({ ...GUIDE, f: { 'k:duty': { on: true, p: [{ t: 'Read on from here.', l: [9] }, { t: 'Ask.', l: [12] }] } } });
+  const two = buildEvidence(kept, [kept.byId.get('k:duty')], 'how do I face my fear', { build: BUILD });
+  assert.equal(two.frame, 'k:duty');
+  assert.ok(two.known.lines.has(9));
+  assert.deepEqual([...two.known.read].filter((n) => !two.known.lines.has(n)), [8, 10]);
+});
+
 test('frames: over the cap, frame points go after explanations and reading candidates; a frame under two points goes whole; the lead stays', () => {
   const words = (n) => 'word '.repeat(n).trim() + '.';
   const g0 = { ...GUIDE, s: GUIDE.s.map((s) => ({ ...s, x: words(1000) })), k: GUIDE.k.map((k) => ({ ...k, x: words(1000) })) };
