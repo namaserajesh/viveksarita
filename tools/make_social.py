@@ -351,10 +351,10 @@ def compose(lib, kind, rid, myth_rows=None):
         en = named(v['en'], v)
         x = [f'{en}\n\n{ref}\n{url}\n\n{HASHTAGS["x"]}']
         long = f'{en}\n\n{ref}' + (f'\n({words})' if words else '') + f'\n\nRead the verse in its chapter: {url}'
-        card = {'kicker': ref, 'headline': v.get('headline') or '', 'lead': en, 'sa': v['sa'], 'lang': texts.lang(v['text']),
-                'pig': texts.BY_ID[v['text']]['pig']}
+        card = {'kicker': ref, 'ref': ref, 'headline': v.get('headline') or '', 'lead': en, 'sa': v['sa'], 'lang': texts.lang(v['text']),
+                'pig': texts.BY_ID[v['text']]['pig'], 'text': v['text']}
         alt = (f'Card from Vivek Sarita. {ref}. Our English meaning: {en} Below it, the verse in {lang}: '
-               f'{" ".join(v["sa"].split())}')
+               f'{" ".join(v["sa"].split())}') + painting_alt(card)
         return _post(kind, rid, ref, url, x, long, card, alt)
     if kind == 'saying':
         y = lib.nodes.get(rid)
@@ -382,8 +382,9 @@ def compose(lib, kind, rid, myth_rows=None):
         x.append(f'A step to take: {step}\n\n{url}\n\n{HASHTAGS["x"]}')
         quoted = ''.join(f'\n\n{named(v["en"], v)}\n{C.reference(lib, v)}' for v in lines)
         long = f'{s["label"]}\n\n{lead}{quoted}\n\nA step to take: {step}\n\nMore lines for this situation: {url}'
-        card = {'kicker': 'When you face this', 'title': s['label'], 'lead': lead, 'step': step, 'pig': ''}
-        alt = f'Card from Vivek Sarita. {s["label"]}. {lead} A step to take: {step}'
+        card = {'kicker': 'When you face this', 'title': s['label'], 'lead': lead, 'step': step,
+                'pig': texts.BY_ID[lines[0]['text']]['pig'] if lines else '', 'text': lines[0]['text'] if lines else ''}
+        alt = f'Card from Vivek Sarita. {s["label"]}. {lead} A step to take: {step}' + painting_alt(card)
         return _post(kind, rid, s['label'], url, x, long, card, alt)
     if kind == 'myth':
         r = next((m for m in (myth_rows if myth_rows is not None else lib.myth_checks) if m['id'] == rid), None)
@@ -395,8 +396,9 @@ def compose(lib, kind, rid, myth_rows=None):
         x.append(f'{scope}\n\nThe verses cited, with our meaning of each: {url}\n\n{HASHTAGS["x"]}')
         long = (f'A common claim: “{r["claim"]}”\n\nChecked: {r["verdict"]}.\n\n{r["check"]}\n\n{scope}\n\n'
                 f'The verses cited, with our meaning of each: {url}')
-        card = {'kicker': 'A common claim, checked', 'claim': r['claim'], 'verdict': r['verdict'], 'lead': r['check'], 'scope': scope, 'pig': ''}
-        alt = f'Card from Vivek Sarita. A common claim: “{r["claim"]}” Checked: {r["verdict"]}. {r["check"]} {scope}'
+        card = {'kicker': 'A common claim, checked', 'claim': r['claim'], 'verdict': r['verdict'], 'lead': r['check'], 'scope': scope,
+                'pig': texts.BY_ID[r['text']]['pig'], 'text': r['text']}
+        alt = f'Card from Vivek Sarita. A common claim: “{r["claim"]}” Checked: {r["verdict"]}. {r["check"]} {scope}' + painting_alt(card)
         return _post(kind, rid, r['claim'], url, x, long, card, alt)
     raise BuildError(f'unknown kind {kind}')
 
@@ -607,67 +609,150 @@ FACES = [('Anek Latin', 'anek-latin-variable-latin.woff2', '400 700', 'U+0000-00
 FIT_FLOOR = 0.6   # text may shrink to 60% of its set size; past that the card fails
 
 
+# The painting behind a card (design A, Rajesh Namase, 2026-12-03: the painted cover for every kind): the text's own
+# painting from docs/covers.json, drawn by tools/make_covers.py. A post's own painting, if one is ever made for it, sits
+# in social/paintings/<post id with ':' and ' ' as '-'>.webp and takes the cover's place. A saying has no text, so no
+# painting: its card is the deep ground alone.
+PAINTINGS = os.path.join(SOCIAL, 'paintings')
+_COVERS = None
+
+
+def _covers():
+    global _COVERS
+    if _COVERS is None:
+        with open(os.path.join(ROOT, 'docs', 'covers.json'), encoding='utf-8') as f:
+            _COVERS = json.load(f)
+    return _COVERS
+
+
+def text_name(tid):
+    """A text's name for a card's corner: "Bhagavad Gita", "Ramayana" (the sentence form without its article or the
+    word selection)."""
+    name = texts.IN_SENTENCE[tid]
+    return (name[4:] if name.startswith('the ') else name).removesuffix(' selection')
+
+
+def painting(card):
+    """The painting a card stands on, as {file, w, h, fy, floor, alt}, or None."""
+    tid = card.get('text')
+    c = _covers().get(tid) if tid else None
+    if not c:
+        return None
+    f = next((x for x in c['files'] if x['w'] == 1024), c['files'][-1])
+    return {'file': os.path.join(ROOT, 'web', 'img', 'covers', f['file']), 'w': f['w'], 'h': f['h'], 'fy': c['fy'],
+            'floor': c['floor'], 'alt': c.get('alt', '')}
+
+
+def painting_alt(card):
+    p = painting(card)
+    return f' Behind the words, a painting: {p["alt"]}' if p and p['alt'] else ''
+
+
 def card_html(post, size, tokens):
-    from build_site import MARK_FILE
+    """Design A, the painted cover: the text's painting fades into its deep ground, and the words stand on the dark
+    lower part (the covers' own rule: the painting's lower third is dark ground). The Sanskrit is the image, in orpiment
+    with red dandas; a red thread with the mark's node ties it to our meaning."""
+    from build_site import MARK_FILE  # noqa: F401 -- the mark below is drawn from the same geometry
     val, pig = tokens
     w, h = SIZES[size]
     c = post['card']
     land = size == 'landscape'
-    bg, soft = pig.get(c.get('pig'), (val['--lt-night'], val['--night-muted']))
+    pt = painting(c)
+    deep, soft = pig.get(c.get('pig'), (val['--lt-night'], val['--night-muted']))
+    bg = pt['floor'] if pt else deep
+    text_c, orp, red = val['--night-text'], val['--lt-orpiment'], val['--lt-thread']
     faces = ''.join(f'@font-face {{ font-family: "{fam}"; font-weight: {wt}; src: url(data:font/woff2;base64,{_font(f)}) format("woff2"); unicode-range: {rng}; }}\n'
                     for fam, f, wt, rng in FACES)
-    mark = MARK_FILE.replace('<rect width="32" height="32" fill="#151210"/>', '').replace('fill="#151210"', f'fill="{bg}"')
+    mark = (f'<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h28" stroke="{red}" stroke-width="2.5"/>'
+            f'<circle cx="16" cy="16" r="6.5" fill="{bg}" stroke="{text_c}" stroke-width="2.5"/></svg>')
     read = '"Tiro Devanagari Marathi"' if c.get('lang') in ('mr', 'hi') else '"Tiro Devanagari Sanskrit"'
     px = (lambda p, l: f'calc(var(--k) * {l if land else p}px)')
+    paint = ''
+    if pt:
+        with open(pt['file'], 'rb') as f:
+            uri = 'data:image/webp;base64,' + base64.b64encode(f.read()).decode()
+        if land:
+            iw = w * 0.56
+            ih = iw * pt['h'] / pt['w']
+            y = max(min(0, -(pt['fy'] * ih - h * 0.5)), h - ih)
+            box = f'top:0;right:0;bottom:0;width:{iw:.0f}px;background-size:{iw:.0f}px {ih:.0f}px;'
+        else:
+            ih = w * pt['h'] / pt['w']
+            band = h * 0.6
+            y = max(min(0, -(pt['fy'] * ih - band * 0.55)), band - ih)
+            box = f'top:0;left:0;right:0;height:{band:.0f}px;background-size:{w}px {ih:.0f}px;'
+        paint = f'<div class="paint" style="{box}background-image:url({uri});background-position:0 {y:.0f}px"></div>'
+    thread = '<div class="thr" aria-hidden="true"><i></i><b></b><i></i></div>'
     kind = post['kind']
+    sa = lambda t: E(t).replace('॥', '<span class="d">॥</span>').replace('।', '<span class="d">।</span>')  # noqa: E731 -- one-line markup helper
     if kind == 'verse':
-        head = f'<p class="hl">{E(c["headline"])}</p>' if c['headline'] else ''
-        body = (f'<div class="txt">{head}<p class="lead" style="font-size:{px(58, 36)}">{E(c["lead"])}</p></div>'
-                f'<p class="sa" lang="{c["lang"]}" style="font-size:{px(44, 30)}">{E(c["sa"])}</p>')
-    elif kind == 'saying':
-        mean = f'<p class="sub" style="font-size:{px(36, 27)}">{E(c["meaning"])}</p>' if c['meaning'] else ''
-        lang = f' lang="{c["lang"]}"' if c['lang'] else ''
-        body = (f'<p class="lead"{lang} style="font-size:{px(66 if len(c["lead"]) < 90 else 52, 46 if len(c["lead"]) < 90 else 36)}">“{E(c["lead"])}”</p>'
-                f'<p class="who">{E(c["who"])}</p>{mean}')
+        kicker = text_name(c['text'])
+        body = (f'<p class="sa" lang="{c["lang"]}" style="font-size:{px(50, 34)}">{sa(c["sa"])}</p>{thread}'
+                f'<p class="read" style="font-size:{px(46, 31)}">{E(c["lead"])}</p>'
+                f'<p class="ref" style="font-size:{px(26, 20)}">{E(c["ref"])}</p>')
     elif kind == 'situation':
-        body = (f'<p class="title" style="font-size:{px(66, 48)}">{E(c["title"])}</p>'
-                f'<p class="sub" style="font-size:{px(38, 27)}">{E(c["lead"])}</p>'
-                f'<p class="step" style="font-size:{px(36, 26)}"><b>A step to take</b> {E(c["step"])}</p>')
+        kicker = c['kicker']
+        body = (f'<p class="title" style="font-size:{px(72, 50)}">{E(c["title"])}</p>'
+                f'<p class="read" style="font-size:{px(34, 24)}">{E(c["lead"])}</p>{thread}'
+                f'<p class="step" style="font-size:{px(34, 24)}"><span>A step to take</span>{E(c["step"])}</p>')
+    elif kind == 'saying':
+        kicker = c['kicker']
+        lang = f' lang="{c["lang"]}"' if c['lang'] else ''
+        big = 74 if len(c['lead']) < 60 else 54
+        body = (f'<p class="qm" aria-hidden="true">“</p><p class="read q"{lang} style="font-size:{px(big, int(big * .68))}">{E(c["lead"])}</p>{thread}'
+                f'<p class="who" style="font-size:{px(28, 21)}">{E(c["who"])}</p>'
+                + (f'<p class="read mean" style="font-size:{px(34, 24)}">{E(c["meaning"])}</p>' if c['meaning'] else ''))
     else:
-        body = (f'<p class="title" style="font-size:{px(50, 34)}">“{E(c["claim"])}”</p>'
-                f'<p class="verdict"><span>Checked</span> {E(c["verdict"])}</p>'
-                f'<p class="sub" style="font-size:{px(32, 23)}">{E(c["lead"])}</p>'
-                f'<p class="scope" style="font-size:{px(26, 19)}">{E(c["scope"])}</p>')
-    pad = 64 if land else 80
-    grid = 'display: flex; flex-direction: column; gap: calc(var(--k) * 30px);'
-    return f'''<!doctype html><meta charset="utf-8"><style>
+        kicker = c['kicker']
+        body = (f'<p class="claim" style="font-size:{px(50, 33)}">“{E(c["claim"])}”</p>'
+                f'<p class="verdict" style="font-size:{px(38, 27)}">{E(c["verdict"])}</p>{thread}'
+                f'<p class="read" style="font-size:{px(31, 21)}">{E(c["lead"])}</p>'
+                f'<p class="scope" style="font-size:{px(24, 18)}">{E(c["scope"])}</p>')
+    pad = 64 if land else 84
+    if land:
+        main = 'width: 54%; flex: 1; justify-content: center;'
+    elif pt:
+        main = 'height: 54%; flex: none; margin-top: auto; justify-content: flex-end;'
+    else:
+        main = 'flex: 1; justify-content: center;'
+    fade = 'to left' if land else 'to bottom'
+    stop = '40%' if land else '55%'
+    return f"""<!doctype html><meta charset="utf-8"><style>
 {faces}html, body {{ margin: 0; }}
-.card {{ --k: 1; position: relative; box-sizing: border-box; width: {w}px; height: {h}px; overflow: hidden; padding: {pad}px {pad}px {pad - 12}px;
-  display: flex; flex-direction: column; gap: {24 if land else 36}px; background: {bg}; color: {val['--night-text']}; font-family: "Anek Latin", sans-serif; }}
-.card::before {{ content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: {val['--lt-thread']}; }}
-.top {{ display: flex; align-items: center; justify-content: space-between; gap: 24px; }}
-.name {{ display: flex; align-items: center; gap: 14px; font-size: {26 if land else 30}px; font-weight: 600; letter-spacing: -0.01em; }}
-.name svg {{ width: {44 if land else 52}px; height: {44 if land else 52}px; }}
-.kicker {{ font-size: {20 if land else 24}px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {soft}; text-align: right; }}
-.main {{ flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; }}
-.inner {{ {grid} }}
+*, *::before, *::after {{ box-sizing: border-box; }}
 p {{ margin: 0; }}
-.hl {{ font-size: calc(var(--k) * {22 if land else 28}px); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: {soft}; margin-bottom: calc(var(--k) * 18px); }}
-.lead, .title {{ font-family: {read}, serif; line-height: 1.26; letter-spacing: -0.005em; text-wrap: pretty; }}
-.title {{ font-family: "Anek Latin", sans-serif; font-weight: 700; line-height: 1.04; letter-spacing: -0.03em; }}
-.sa {{ font-family: {read}, serif; color: {val['--lt-orpiment']}; line-height: 1.55; white-space: pre; }}
-.who {{ font-size: calc(var(--k) * {24 if land else 30}px); font-weight: 600; color: {soft}; }}
-.sub {{ font-family: "Tiro Devanagari Sanskrit", serif; line-height: 1.38; color: {val['--night-text']}; text-wrap: pretty; }}
-.step {{ font-family: "Tiro Devanagari Sanskrit", serif; line-height: 1.38; padding-top: calc(var(--k) * 22px); border-top: 2px solid {val['--lt-thread']}; }}
-.step b {{ display: block; font: 600 calc(var(--k) * {20 if land else 24}px)/1.2 "Anek Latin", sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: {soft}; margin-bottom: 10px; }}
-.verdict {{ font-size: calc(var(--k) * {28 if land else 36}px); font-weight: 700; color: {val['--lt-orpiment']}; }}
-.verdict span {{ font-weight: 600; font-size: 0.7em; letter-spacing: 0.08em; text-transform: uppercase; color: {soft}; margin-right: 12px; }}
+.card {{ --k: 1; position: relative; width: {w}px; height: {h}px; overflow: hidden; padding: {pad}px; display: flex; flex-direction: column;
+  background: {bg}; color: {text_c}; font-family: "Anek Latin", sans-serif; }}
+.paint {{ position: absolute; background-repeat: no-repeat; -webkit-mask-image: linear-gradient({fade}, #000 {stop}, transparent 100%);
+  mask-image: linear-gradient({fade}, #000 {stop}, transparent 100%); }}
+.top {{ position: relative; display: flex; align-items: center; justify-content: space-between; gap: 24px; }}
+.name {{ display: flex; align-items: center; gap: 14px; font-weight: 600; font-size: {28 if land else 32}px; text-shadow: 0 1px 12px rgb(0 0 0 / .45); white-space: nowrap; }}
+.name svg {{ width: {46 if land else 54}px; height: {46 if land else 54}px; }}
+.kicker {{ font-weight: 600; font-size: {19 if land else 23}px; letter-spacing: .1em; text-transform: uppercase; text-align: right; text-shadow: 0 1px 12px rgb(0 0 0 / .5); }}
+.main {{ position: relative; min-height: 0; display: flex; flex-direction: column; {main} }}
+.inner {{ display: flex; flex-direction: column; gap: calc(var(--k) * {18 if land else 26}px); }}
+.d {{ color: {red}; }}
+.sa {{ font-family: {read}, serif; color: {orp}; line-height: 1.5; white-space: pre; }}
+.read {{ font-family: {read}, serif; line-height: 1.32; text-wrap: pretty; }}
+.ref {{ font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: {soft}; }}
+.thr {{ display: flex; align-items: center; height: 18px; width: {'70%' if land else '62%'}; }}
+.thr i {{ flex: 1; height: 2px; background: {red}; }}
+.thr b {{ width: 16px; height: 16px; border-radius: 50%; border: 2.5px solid {text_c}; background: {bg}; }}
+.title {{ font-weight: 700; line-height: 1.02; letter-spacing: -.03em; text-wrap: balance; }}
+.step {{ font-family: "Tiro Devanagari Sanskrit", serif; line-height: 1.35; }}
+.step span {{ display: block; font: 600 calc(var(--k) * {18 if land else 22}px)/1.2 "Anek Latin", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: {orp}; margin-bottom: 10px; }}
+.qm {{ font-weight: 700; font-size: {170 if land else 260}px; line-height: 1; height: {72 if land else 110}px; overflow: hidden; color: {orp}; margin-bottom: {-6 if land else -10}px; }}
+.q {{ line-height: 1.22; text-wrap: balance; }}
+.who {{ font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: {orp}; }}
+.mean {{ line-height: 1.32; opacity: .92; }}
+.claim {{ font-weight: 700; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }}
+.verdict {{ font-weight: 700; color: {orp}; }}
 .scope {{ color: {soft}; line-height: 1.35; }}
-.foot {{ display: flex; justify-content: flex-end; align-items: baseline; font-size: {20 if land else 24}px; color: {soft}; border-top: 1px solid color-mix(in oklab, {val['--night-text']} 22%, transparent); padding-top: {14 if land else 18}px; }}
-.foot b {{ color: {val['--night-text']}; font-weight: 600; }}
-</style><div class="card"><div class="top"><div class="name">{mark}Vivek Sarita</div><div class="kicker">{E(c['kicker'])}</div></div>
+.foot {{ position: relative; margin-top: {18 if land else 30}px; font-size: {21 if land else 25}px; }}
+.foot b {{ font-weight: 600; }}
+</style><div class="card">{paint}<div class="top"><div class="name">{mark}Vivek Sarita</div><div class="kicker">{E(kicker)}</div></div>
 <div class="main"><div class="inner">{body}</div></div>
-<div class="foot"><b>viveksarita.com</b></div></div>'''
+<div class="foot"><b>viveksarita.com</b></div></div>"""
 
 
 FIT_JS = '''async (floor) => {

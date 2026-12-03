@@ -23,6 +23,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Posts name the divine (Rajesh Namase, 2026-12-03: "Use Shree Krishna or name instead of God"): "The Lord said:" in
   the Gita and the Uddhava Gita is shown as "Shree Krishna said:", "the gods" over a Sanskrit deva as "the devas", and
   any other unnamed God, gods or Lord keeps the post out. CI now also runs when only `social/` changes.
+  Cards are drawn in the painted-cover design (Rajesh Namase, 2026-12-03, chosen over a manuscript-leaf and a thread
+  design): the text's own painting fades into its deep ground, the Sanskrit stands in orpiment with red dandas on the
+  painting's dark lower part, and a red thread with the mark's node ties it to our meaning; a saying, which has no text,
+  stands on the deep ground alone. The alt text describes the painting too. Text on the painting's floor measures at
+  least 12.47:1, orpiment 8.27:1 and the reference color 8.86:1; the red marks at least 3.34:1.
 - CONTRIBUTING.md: steps for adding a text with your own AI agent, four stages the agent runs (bring in the text,
   check every line, write the meanings, indexes and cautions), each with its commands and what it may never do, then
   what the contributor does: review, correct, submit (Rajesh Namase, 2026-12-03).
