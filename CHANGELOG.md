@@ -58,6 +58,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   has not released a folder and nowhere it has, and no page carries an executable inline script.
 
 ### Changed
+- The reader panel's default judge has room for 1,200 tokens instead of 700: the bar rubric's longer readings were
+  cut off (4 of 16 on bigq-dev, 2026-12-03); readings that fit before score the same (Rajesh Namase, 2026-12-03).
+  A bar-rubric total from before then with readings not scored covers fewer rows and is not comparable.
 - The repository opens to the public (Rajesh Namase, 2026-12-02: public, with its full history as the record of
   when the work began): the README carries how to contribute, and the git hooks call the public-repo guard where it
   is installed, so a commit or push naming a newsroom site is refused.
