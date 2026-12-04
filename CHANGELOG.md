@@ -4,6 +4,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Fixed
+- Questions typed in Devanagari (Marathi, Hindi) reach the guide again from the home page's box (Rajesh Namase,
+  2026-12-04: "asking in Marathi/Devanagari stopped working"). The box stopped any question without English letters
+  with "Ask reads English for now", a rule written for the engine on this device; it now applies only where the answer
+  would come from this device (answers set to this device, or no guide behind the page). A probe that timed out is asked again before
+  such a question is stopped, so one slow moment does not block Devanagari for the visit. The dial's "Nothing matches"
+  line no longer shows for Devanagari.
+
 ### Changed
 - Every book card names its text in Devanagari where a source in the repo shows the title (Rajesh Namase, 2026-12-04:
   "not all the cards have Devanagari title"): new titles for the Gita, Ramayana, Isha (ईशावास्योपनिषत्, from the 1910 Vani Vilas print's heading), Kena, Arthashastra, Yoga Vasistha,

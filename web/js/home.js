@@ -46,7 +46,7 @@ const SHOWN = 3;          // the wheel lights every topic touched; the line unde
 function sayTouches(question) {
   touches.textContent = '';
   if (!lit.size) {
-    touches.textContent = stems(question).size ? 'Nothing matches those words yet. Add a few more, or pick a starting point.' : resting.touches;
+    touches.textContent = stems(question).size && /[a-z]/i.test(question) ? 'Nothing matches those words yet. Add a few more, or pick a starting point.' : resting.touches;
     return;
   }
   const hits = links.filter((a) => lit.has(a.dataset.topic))
@@ -157,12 +157,14 @@ const quiet = (cls, ...kids) => make('p', { class: cls }, ...kids);
 const drawGuide = guideDrawer({ body: answerBody, title: answerTitle, present,
   leaves: () => document.dispatchEvent(new Event('leaves')), active: () => document.activeElement });
 
+// Whether questions now go to the guide: null until the probe answers (ask-service.js reports it before any question).
+let guideOn = null;
 const asker = makeAsker({
   fetchFn: (url, init) => fetch(url, init), store, preCrisis, load: () => loadAsk(root), url: root + 'api/ask',
   log: (why) => console.info('Vivek Sarita: answered on this device:', why),
   ui: {
     busy,
-    service: (on) => syncLabel(on),   // before any question is sent, and when the service fails for the visit
+    service: (on) => { guideOn = on; syncLabel(on); },   // before any question is sent, and when the service fails for the visit
     failed(err) {
       console.error('Vivek Sarita: the Ask data did not load', err);
       read();
@@ -241,8 +243,10 @@ function show(A, question, result, moveFocus) {
 
 // A follow-up the guide offered (its NEXT items) is asked the way typed words are, and carries the earlier turns.
 let follow = false;
-form.addEventListener('submit', (e) => {
+let submits = 0;   // counts submits, so one that waited on the probe gives way to any made meanwhile
+form.addEventListener('submit', async (e) => {
   e.preventDefault();
+  const mine = ++submits;
   const carry = follow;
   follow = false;
   const question = box.value.trim();
@@ -253,13 +257,23 @@ form.addEventListener('submit', (e) => {
     return;
   }
   error.replaceChildren();
-  // Ask matches English words. A question in another script gets a straight answer about that, and a way on.
-  // A crisis phrase in Hindi or Marathi goes on to the answer and its help lines, never to this line.
-  if (!/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis) {
+  // The guide reads Hindi and Marathi in Devanagari and answers in them; the engine on this device matches English
+  // words only. So a question in another script is stopped with a straight answer and a way on only where it would
+  // be answered here: answers set to this device, or no guide behind the page. Until the probe answers it goes on,
+  // as the guide is the default. A probe that timed out or failed is not kept, so before stopping the question the
+  // probe is asked again (a clear answer is kept and costs nothing). A crisis phrase in Hindi or Marathi always goes
+  // on to the answer and its help lines.
+  const otherScript = !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis;
+  if (otherScript && guideOn === false && store.choice() !== 'device') {
+    await asker.here();
+    if (mine !== submits) return;   // the reader asked something else, or chose a starting point, while it waited
+  }
+  const deviceOnly = store.choice() === 'device' || guideOn === false;
+  if (deviceOnly && otherScript) {
     const find = document.createElement('a');
     find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
     find.textContent = 'search for these words';
-    error.append('Ask reads English for now. Write it in English, or ', find, ' (search reads Sanskrit).');
+    error.append('Answers on this device read English only. Write it in English, turn on answers from the guide, or ', find, ' (search reads Sanskrit).');
     box.setAttribute('aria-invalid', 'true');
     box.focus();
     return;
@@ -314,6 +328,7 @@ answer.addEventListener('click', (e) => {
   rest();
 });
 function rest() {
+  submits++;   // a question still waiting on the probe is dropped
   asker.cancel();   // an answer still on its way is dropped (a stream is closed), and the button goes back to rest
   clearTimeout(slow);
   button.removeAttribute('aria-busy');
