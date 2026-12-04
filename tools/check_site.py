@@ -1433,8 +1433,23 @@ def main():
             continue
         if not href.startswith('/'):
             bad(f'404.html: an address that depends on where the miss happened: {href}')
-        elif not os.path.exists(os.path.join(SITE, href.lstrip('/').partition('#')[0])):
+        elif not os.path.exists(os.path.join(SITE, href.lstrip('/').partition('#')[0].partition('?')[0])):
             bad(f'404.html: address of a missing file: {href}')
+
+    # Scripts and stylesheets carry ?v=<hash of web/js and web/css> (layout.asset_version), so a browser holding an
+    # old copy fetches the new one; every import between scripts carries the same version, or a module would load twice.
+    ver = set(re.findall(r'assets/(?:js|css)/[\w.-]+\.(?:js|css)\?v=([0-9a-f]{10})"', pages['']))
+    if len(ver) != 1:
+        bad(f'home page: scripts and stylesheets must carry one ?v= version, found {sorted(ver) or "none"}')
+    for p, html in pages.items():
+        if re.search(r'assets/(?:js|css)/[\w.-]+\.(?:js|css)"', html):
+            bad(f'{p or "home"}: a script or stylesheet address without ?v=')
+            break
+    for name in sorted(os.listdir(os.path.join(SITE, 'assets', 'js'))):
+        code = open(os.path.join(SITE, 'assets', 'js', name), encoding='utf-8').read()
+        for spec in re.findall(r"""(?:\bfrom\s*|\bimport\s*\(\s*|\bimport\s+)['"](\.\.?/[^'"]+\.js[^'"]*)['"]""", code):
+            if ver and not spec.endswith(f'?v={next(iter(ver))}'):
+                bad(f'assets/js/{name}: an import without this build\'s ?v=: {spec}')
 
     # Today's verse: one file per line of the round, each fit for guidance, each link good from the home page.
     days = os.path.join(SITE, 'assets', 'data', 'today')

@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, release, chapters, design, guides, indexes, lastmod, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
+from sitegen import audit, caution, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -247,6 +247,19 @@ def main():
                 text = f.read()
             with open(sheet, 'w', encoding='utf-8') as f:
                 f.write(without_comments(text))
+    # Every import between scripts names the same ?v= as the page's own script tags (layout.asset_version), so a module
+    # is loaded once under one address and a code change reaches browsers that hold the old files.
+    v = layout.asset_version()
+    for name in sorted(os.listdir(os.path.join(args.out, 'assets', 'js'))):
+        if name.endswith('.js'):
+            script = os.path.join(args.out, 'assets', 'js', name)
+            with open(script, encoding='utf-8') as f:
+                text = f.read()
+            versioned = re.sub(r"""(\bfrom\s*|\bimport\s*\(\s*|\bimport\s+)(['"])(\.\.?/[^'"?]+\.js)\2""",
+                               lambda m: f'{m[1]}{m[2]}{m[3]}?v={v}{m[2]}', text)
+            if versioned != text:
+                with open(script, 'w', encoding='utf-8') as f:
+                    f.write(versioned)
     write(args.out, 'assets/mark.svg', MARK_FILE)
     # Feed readers, crawlers and bookmark tools still ask the site's root for /favicon.ico: it gets the 32px mark.
     shutil.copyfile(os.path.join(ROOT, 'web', 'img', 'icon-32.png'), os.path.join(args.out, 'favicon.ico'))

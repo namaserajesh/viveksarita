@@ -18,7 +18,32 @@ ABOUT = [('about/', 'About'), ('about/editorial-standards/', 'Editorial standard
 # Sets the theme before the first paint, so a saved choice never flashes the other palette: a blocking file
 # (web/js/boot.js), not an inline script, so the Content-Security-Policy in _headers can refuse inline scripts.
 def theme_boot(up):
-    return f'<script src="{up}assets/js/boot.js"></script>'
+    return f'<script src="{up}assets/js/boot.js?v={asset_version()}"></script>'
+
+
+_VERSION = []
+
+
+def asset_version():
+    """A short hash of every file under web/js and web/css, added as ?v= to each script and stylesheet address (and,
+    by build_site.py, to each import between scripts). The host lets a browser keep CSS and JS for four hours without
+    asking again, so on 2026-12-04 a reader kept running the old home.js after a fix went live; a new address on every
+    code change makes the browser fetch the new file, while unchanged code keeps its address and stays cached."""
+    if not _VERSION:
+        import hashlib
+        import os
+        web = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'web')
+        h = hashlib.sha256()
+        for folder in ('js', 'css'):
+            for where, dirs, names in sorted(os.walk(os.path.join(web, folder))):
+                dirs.sort()
+                for name in sorted(names):
+                    path = os.path.join(where, name)
+                    h.update(os.path.relpath(path, web).encode() + b'\0')
+                    with open(path, 'rb') as f:
+                        h.update(f.read())
+        _VERSION.append(h.hexdigest()[:10])
+    return _VERSION[0]
 
 
 class Site:
@@ -241,8 +266,9 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
     # so the fade never lands on a half-drawn page. Other browsers ignore the line.
     if 'id="top"' in body:
         meta += '<link rel="expect" href="#top" blocking="render">'
-    css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css">' for name in ('tokens', 'base', 'chrome', *styles))
-    js = ''.join(f'<script type="module" src="{up}assets/js/{name}.js"></script>' for name in ('site', *scripts))
+    v = asset_version()
+    css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css?v={v}">' for name in ('tokens', 'base', 'chrome', *styles))
+    js = ''.join(f'<script type="module" src="{up}assets/js/{name}.js?v={v}"></script>' for name in ('site', *scripts))
     if site.design:
         js += design.foot(up)
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
