@@ -97,3 +97,5 @@ misprint, or a mark the two reads took differently that a third look at the page
 - **1.79:** the print's misprint corrected to प्रतिबध्नाति (confirmed by the meter, Mallinatha's gloss and the witness); logged on the verse's Check line.
 - **8.84:** the print's समुपस्थिते kept.
 - **Canto 17:** Pandit's print marks no avagraha (सोभूत् for सोऽभूत्); its spelling is kept.
+
+**Devanagari title.** रघुवंशः: printed as the title on the Devanagari title page of Kale's 1922 print (archive.org `raghuvamsaofkali00kliduoft`, leaf 0009). Page image read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

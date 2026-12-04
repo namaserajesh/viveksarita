@@ -34,14 +34,15 @@ def shelf(site, depth, text_ids, place=True, bento=False):
         up = site.up(depth)
         art = f'<div class="book-art">{covers.drawing(lib, tid)}</div>'
         if tid in stack:
+            sa = f'<span class="book-sa" lang="{texts.lang(tid)}">{E(t["sa"])}</span>' if t['sa'] else ''   # its own title too, as on the tall covers
             if p and p.get('square'):
                 pic = covers.painting(up, tid, sizes='10rem', square=True)
                 slim.append(f'<div class="book book-slim has-paint" data-pig="{t["pig"]}" style="{covers.wear(tid, square=True)}">'
-                            f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
+                            f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", sa + f'<span class="book-name">{E(name)}</span>')}</h3>'
                             f'<p class="book-count">{count}</p><div class="book-art">{pic}</div></div>')
                 continue
             slim.append(f'<div class="book book-slim" data-pig="{t["pig"]}">'
-                        f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", f'<span class="book-name">{E(name)}</span>')}</h3>'
+                        f'<h3>{site.link(depth, urls.TEXT_HOME[tid] + "/", sa + f'<span class="book-name">{E(name)}</span>')}</h3>'
                         f'<p class="book-count">{count}</p>{art}</div>')
             continue
         at = full.index(tid)

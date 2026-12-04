@@ -67,6 +67,7 @@
 .book-stack { display: grid; grid-auto-rows: 1fr; gap: var(--space-4); }
 .book-slim { --pad: var(--space-4); display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; gap: var(--space-1) var(--space-4); padding-inline: 1.25rem; }
 .book-slim .book-name { font-size: var(--text-lg); }
+.book-slim .book-sa { margin-bottom: 0; font-size: var(--text-md); }   /* a slim card names itself in one line of Devanagari, smaller than a tall cover */
 .book-slim .book-art { container-type: normal; flex: none; width: 7.5rem; height: 1.25rem; min-height: 0; margin: var(--space-2) 0 0; overflow: visible; background: none; }
 .book-slim .art { position: static; width: 100%; height: 100%; }
 
