@@ -49,6 +49,8 @@ EN (ours): That by which one sees both dreaming and waking: knowing it as the gr
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 193 (leaf n211), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in स्वप्नान्तं, जागरितान्तं, महान्तं, विभुमात्मानं. Witnesses: Roer's 1850 print, PDF p. 131, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 121, page image read once: agrees.
 
+**Do not use in groups:** private counsel only: aimed at someone grieving, "the wise do not grieve" can read as calling their grief unwise, so never to the newly bereaved.
+
 ## 2.1.5
 य इमं मध्वदं वेद  
 आत्मानं जीवमन्तिकात् ।  

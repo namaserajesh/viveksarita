@@ -264,6 +264,8 @@ EN (ours): Bodiless in bodies, steady among things unsteady, great and all-perva
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 169 (leaf n187), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in महान्तं. Witnesses: Roer's 1850 print, PDF p. 112, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 105, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** private counsel only: aimed at someone grieving, "the wise do not grieve" can read as calling their grief unwise, so never to the newly bereaved.
+
 ## 1.2.23
 नायमात्मा प्रवचनेन लभ्यो  
 न मेधया न बहुना श्रुतेन ।  

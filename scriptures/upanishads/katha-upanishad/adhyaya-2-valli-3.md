@@ -73,6 +73,8 @@ EN (ours): Knowing that the senses are separate, and that their rising and setti
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 220 (leaf n238), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in इन्द्रियाणां, पृथगुत्पद्यमानानां. Witnesses: Roer's 1850 print, PDF p. 153, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 143, page image read once: agrees.
 
+**Do not use in groups:** private counsel only: aimed at someone grieving, "the wise do not grieve" can read as calling their grief unwise, so never to the newly bereaved.
+
 ## 2.3.7
 इन्द्रियेभ्यः परं मनो  
 मनसः सत्त्वमुत्तमम् ।  
