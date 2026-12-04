@@ -79,6 +79,7 @@ are numbered by their place, as the witnesses number them, and each Check line s
 | Base text | *Works of Sri Sankaracharya* vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1059` (edition `vani-vilas-sankara-works-4-1910`), the Katha mantras on printed pp. 131 to 230 (PDF pp. 150 to 249), read from the grayscale page images (JP2, about 600 dpi) | Public domain (published 1910); the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, the Katha mantras on PDF pp. 79 to 164, page images read once | Public domain; compared, nothing copied beyond what the base holds |
 | Witness | *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, with Madhva's commentary, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the Katha on PDF pp. 72 to 151, page images read once | Public domain; Madhva's recension, whose variants are recorded and never adopted |
+| Witness (2.2.13 only) | *Kathopanishad* with Shankara's commentary and the glosses of Anandagiri and Gopalayatindra, ed. Rajwade and V. G. Apte, Anandashrama Sanskrit Series 7, Poona, 1935 reprint, archive.org `wg488`, printed pp. 103 to 104 (leaves 110 and 111), page images read twice | Compared only, nothing copied: the 1935 reprint is not treated as public domain |
 | Comparison e-text | GRETIL, *Kathopanisad* (`sa_kathopaniSad`), CC BY-NC-SA | Compared by script, never stored (CONTRIBUTING rule 4) |
 | Meanings | Our own one-line English (`EN (ours)`), 2026-12-03, checked against the public-domain translations under Meanings | CC BY-SA 4.0, as the repository's meanings |
 
@@ -89,12 +90,12 @@ Sanskrit Wikisource's Katha pages copy a restricted e-text (`../../vedic/README.
 | Status | Count |
 |---|---|
 | print-checked | 16 (both reads match letter for letter, no mark supplied, no correction) |
-| witness-checked | 102 (a supplied mark, a damaged mark the reads took differently, or a letter settled from the witnesses) |
+| witness-checked | 103 (a supplied mark, a damaged mark the reads took differently, a letter settled from the witnesses, or a recorded variant of Shankara's text with the base kept: 2.2.13) |
 | single-source | 0 |
-| doubtful | 1 (2.2.13: नित्यो नित्यानां in the base against नित्योऽनित्यानां in both witnesses and GRETIL; see its Check line) |
+| doubtful | 0 (2.2.13 settled 2026-12-04; see the corrections log) |
 
-By valli: 1.1, 3 print-checked and 26 witness-checked; 1.2, 6 and 19; 1.3, 3 and 14; 2.1, 1 and 14; 2.2, 2 and 12 with 1
-doubtful; 2.3, 1 and 17.
+By valli: 1.1, 3 print-checked and 26 witness-checked; 1.2, 6 and 19; 1.3, 3 and 14; 2.1, 1 and 14; 2.2, 2 and 13; 2.3, 1 and
+17.
 
 **Recorded readings of the witnesses, the base kept.** Roer (Shankara's text): 1.1.19 स्वर्ग्योऽयम्; 1.1.22 सुविज्ञेयम्;
 1.2.4 बहवो लोलुपन्तः; 1.2.8 अनुप्रमाणात्; 1.2.16 एतदेवाक्षरं (second line); 1.2.20 धातुः प्रसादात्; 1.2.23 वृणुते; 1.2.25
@@ -104,7 +105,7 @@ doubtful; 2.3, 1 and 17.
 1.3.3 रथमेव च; 1.3.12 गूढाऽत्मा; 2.1.1 प्रत्यागात्मानम् (a misprint); 2.2.13 नित्योऽनित्यानां; 2.3.4 स्वर्गेषु; 2.3.8
 यज्ज्ञात्वा; 2.3.12 तदुपलभ्यये (a misprint); 2.3.15 एतावदनुशानम्, without हि; 2.3.18 विदध्यात्मेव. Where Roer differs in
 words, the base agrees with GRETIL, and in 1.1.22, 1.2.4, 1.2.16 and 2.3.15 with Shankara's own commentary on the page,
-except at 2.2.13, which stays `doubtful`.
+except at 2.2.13, where both readings stand in Shankara's tradition (see the corrections log).
 
 ## Meanings
 
@@ -185,10 +186,10 @@ words defend, and the stored text is Shankara's):
 - **2.1.6 and 2.1.7:** abrupt and obscure. MM (p. 15, note) supplies "knows" from 2.1.4; Whitney (p. 105) calls 2.1.6
   nonsense without emendation; Roer (pp. 110 to 111) follows Shankara (Hiranyagarbha, and Aditi as the senses). Ours
   stays with the words and supplies no verb.
-- **2.2.13, नित्यो नित्यानां:** the stored reading, "the eternal among the eternal", is doubtful (see its Check line and
-  the Verification table); Roer (p. 115) and MM (pp. 19 to 20) translate the witnesses' नित्योऽनित्यानां, "the eternal
+- **2.2.13, नित्यो नित्यानां:** the stored reading, "the eternal among the eternal", is a manuscript reading of Shankara's text
+  (see its Check line and the corrections log); Roer (p. 115) and MM (pp. 19 to 20) translate the witnesses' नित्योऽनित्यानां, "the eternal
   among things that pass". Whitney (p. 109) notes both and leans to the stored one for its match with "the conscious
-  among the conscious". Our line carries "[reading uncertain]" with the other reading's sense.
+  among the conscious". Our line names the other reading's sense in parentheses.
 - **2.2.14, अनिर्देश्यम्:** the stored text, with its avagraha, reads "which no words can point to", as MM (p. 20) and
   Roer (p. 115) translate; Whitney (p. 109) translates निर्देश्यम्, "definable", holding that the meter opposes the
   negative. Roer has the wise think the bliss to be this self. The asker is not named.
@@ -286,7 +287,7 @@ nothing below can be offered as guidance in the meantime.
 | 2.3.16, 2.3.17 | The channel to the crown of the head by which one goes up at death to deathlessness, and drawing the self out of one's own body like a stalk from grass: practices about leaving the body. To someone in crisis they can read as an invitation; never practice advice. Never guidance |
 | 1.1.20, 1.1.21 as a verdict on whether God exists, or on whether the dead live on | Both are in Index B. 1.1.20 reports a disagreement that the Upanishad goes on to answer with its own teaching; quoted as "even the Upanishad doubts it" against a believer, or as settling the question for a doubter, they mislead and start a fight (as in the Vedic selection's list). Index B only |
 | 1.1.14, 1.2.13, 1.2.20, 1.2.21, 1.3.13 | Our line follows Shankara's reading where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.21 ("Who but I can know that god?") is also Death's boast inside the dialogue. No caution line needed |
-| 2.2.13 | Status `doubtful` (see Verification): in no index until the reading is settled. No caution line needed |
+| 2.2.13 | Settled 2026-12-04 as a recorded variant (`witness-checked`; see the corrections log); not chosen for an index, since our meaning names two readings. No caution line needed |
 
 The rest of 1.1 (1.1.1, 1.1.2, 1.1.5, 1.1.9, 1.1.11, 1.1.22, 1.1.28, 1.1.29) is the story of the boy and his boons; it
 carries no caution, but it makes sense only inside the dialogue and is in no index.
@@ -321,6 +322,15 @@ their copies there, so their blocks here are not proposed.
   Each verse is `witness-checked`, since the base differs at that letter.
 - **Kept as printed, though they look odd:** 1.1.13 भजन्त (both witnesses agree); 1.3.12 गूढोऽत्मा, with the avagraha the
   print sets; 2.3.10 विचेष्टति (Basu and GRETIL agree; Roer reads विचेष्टते).
+- **2.2.13 settled (2026-12-04):** reader A and reader B, fresh-context agents, each read the Anandashrama page images
+  (archive.org `wg488`, leaves 110 and 111, printed pp. 103 to 104) and the base's pages (leaf 230, p. 212; leaf 59, p. 40)
+  without seeing the other's work, and agree: Anandashrama prints नित्योऽनित्यानां, footnote 5 "ख. छ. झ. ञ. नित्यो नि°"
+  (both readers unsure whether the fourth siglum is ञ or ज), and its commentary opens नित्योऽविनाश्यनित्यानां विनाशिनाम्;
+  the base prints नित्यो नित्याना with no avagraha, its commentary glosses नित्यानाम् अविनाशिनाम्, and its Kena
+  pada-bhashya cites the Kathaka as 'नित्यो नित्याना चेतनश्चेतनानाम्'. The base reading is attested in Shankara's
+  manuscripts and in his own citation, so it is kept as a recorded variant: `doubtful` to `witness-checked`, and the
+  meaning's "[reading uncertain]" becomes "(many prints read: the eternal among things that pass)". The scan drops small
+  dots, so the anusvara stays supplied, as before.
 - **Page map:** 1.1.23 lies wholly on PDF p. 165, as both readers noted.
 - **Conventions applied to the print** (listed under Edition and conventions): 240 anusvara and visarga marks supplied from
   the witnesses; ꣳ written ं; verse numbers written ॥ N ॥, eleven of them missing in the print.
@@ -331,8 +341,6 @@ their copies there, so their blocks here are not proposed.
 - **Caution lines and guide lines in the verse files**, once approved: the "Do not use in groups" lines for the verses
   listed above, with their rows in `docs/caution-labels.tsv`, and any `Guide: yes` lines the owner accepts.
 - **MAP rows** and **concept tags** (a `tools/concept_review.py` pass).
-- **2.2.13:** whether Shankara's text read नित्यो नित्यानां (the base and its commentary) or नित्योऽनित्यानां (Roer,
-  Basu, GRETIL) is open; another print of Shankara's commentary (the Anandashrama edition, for one) would settle it.
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to true
   in `docs/texts.json`, together with a sentence on this copy in the `changes` of `vani-vilas-sankara-works-4-1910` in
   `docs/editions.json`, kept out until then because the public Sources page prints that field.
