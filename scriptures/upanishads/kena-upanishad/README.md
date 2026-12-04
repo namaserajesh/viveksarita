@@ -139,3 +139,5 @@ introduction (plan v2, sections 4 and 7.2).
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
 - **Madhva's readings:** whether दहरमेवापि, the च in 2.1 and इतीति in 4.4 are readings of the Madhva tradition or of
   this edition alone is open, as for the 1911 print's योगक्षेमान् in Katha 1.2.2 (`../../vedic/README.md`).
+
+**Devanagari title.** केनोपनिषत्: cut from the closing colophon of the 1911 Panini Office print, इति सामवेदीयकेनोपनिषत्समाप्ता ॥ (archive.org `isakenakathapran00basu`, leaf 0061, printed p. 45); the print's own heading is in Roman letters only. Page image read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

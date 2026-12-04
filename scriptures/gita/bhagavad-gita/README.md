@@ -193,3 +193,5 @@ differ, the stored form follows Gita Press, under the rule that the Gita Press r
 `sa_bhagavadgItA-4comm` (data entry: Gaudiya Grantha Mandira), are distributed under CC BY-NC-SA 4.0. We
 used them only to compare readings and store none of their text, so the license does not attach to our
 files; any shipped use of their text would need attribution and the non-commercial terms.
+
+**Devanagari title.** श्रीमद्भगवद्गीता: printed as the title on the title page of the 1896 Anandashrama print (Anandashrama Sanskrit Series 34, archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`, file ASS_034, leaf 0001). Page image read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

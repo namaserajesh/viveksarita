@@ -190,3 +190,5 @@ dying reader must never be handed "the dead do not return" or "no liberation".
 - **The other fifteen chapters** of the *Sarvadarshanasangraha*: not stored.
 - **Abhyankar's 1924 edition for the prose** (it was read only for the verses on pp. 13 to 14); the four former doubtful
   readings were settled on 2026-11-29 from the Anandashrama print instead.
+
+**Devanagari title.** सर्वदर्शनसंग्रहः: the heading that opens the text in the 1858 Bibliotheca Indica print, printed सर्व्वदर्शनसंग्रहः with the doubled va of its day (archive.org `in.ernet.dli.2015.553869`, leaf 0011); shown with the single va of modern spelling. Page image read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

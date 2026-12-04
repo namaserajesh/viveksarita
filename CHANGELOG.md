@@ -5,11 +5,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Every book card names its text in Devanagari where a source in the repo shows the title (Rajesh Namase, 2026-12-04:
+  "not all the cards have Devanagari title"): new titles for the Gita, Ramayana, Isha (ईशावास्योपनिषत्, from the 1910 Vani Vilas print's heading), Kena, Arthashastra, Yoga Vasistha,
+  Sarvadarshanasangraha, Raghuvamsha, Shakuntala and Malavikagnimitra, each read twice from its print's title page,
+  heading or colophon (or already attested in its README) and recorded there; the slim cards of the short selections
+  now show the title too. The Vedic selection, a collection with no printed title, stays English only.
 - Reader feedback (issue #95, Rajesh Namase, 2026-12-04: "implement UI/UX suggestions"): a line shared as a picture now
   prints viveksarita.com beside the name, so it reads as a site and not a book; in-page links scroll smoothly and a page
   eases in over 300 ms once it loads (from opacity 0.01, so the largest paint still counts), both only without a
-  reduced-motion setting; the dark theme is lighter (page oklch 16.5% to 20.5%, raised, wash, hairline, edge and the
-  cover tones lifted alike), every text pair still 4.5:1 or more and every meaningful line 3:1 or more.
+  reduced-motion setting. The dark theme keeps its grounds: the reader's "heavy black background" was said of another
+  site, and ours he called gentle (Rajesh Namase, 2026-12-04: "he referred it to the Viswarupa not our"); a lift merged
+  in PR #120 was undone before it went live.
 
 ### Changed
 - MAP: Katha Upanishad 1.2.2 (श्रेयो हि धीरोऽभि प्रेयसो वृणीते, "the wise prefers the good to the pleasant") is now the
