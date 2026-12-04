@@ -10,8 +10,6 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   CSS and JS for four hours; every script and stylesheet address, and every import between scripts, now carries
   `?v=` and a hash of web/js and web/css, so a code change gets new addresses. `check_site.py` fails a page or import
   without the build's version.
-
-### Fixed
 - Questions typed in Devanagari (Marathi, Hindi) reach the guide again from the home page's box (Rajesh Namase,
   2026-12-04: "asking in Marathi/Devanagari stopped working"). The box stopped any question without English letters
   with "Ask reads English for now", a rule written for the engine on this device; it now applies only where the answer
