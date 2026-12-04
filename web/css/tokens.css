@@ -40,19 +40,19 @@
    materials (lampblack ink, paper, vermilion for rubrics, orpiment yellow for display Sanskrit), set in OKLCH
    and checked by script for contrast and color-blind separation (docs/DESIGN.md, Tokens). */
 :root {
-  --lt-paper: oklch(96.4% 0.016 82);        --dk-paper: oklch(16.5% 0.012 60);       /* the page */
-  --lt-raised: oklch(98.9% 0.007 85);       --dk-raised: oklch(23.8% 0.014 60);      /* cards, fields, pills */
-  --lt-wash: oklch(93.4% 0.026 80);         --dk-wash: oklch(20.7% 0.018 70);        /* an alternate band, the footer: 4.2 L above the dark page */
+  --lt-paper: oklch(96.4% 0.016 82);        --dk-paper: oklch(20.5% 0.013 60);       /* the page */
+  --lt-raised: oklch(98.9% 0.007 85);       --dk-raised: oklch(27.5% 0.015 60);      /* cards, fields, pills */
+  --lt-wash: oklch(93.4% 0.026 80);         --dk-wash: oklch(24.7% 0.018 70);        /* an alternate band, the footer: 4.2 L above the dark page */
   --lt-ink: oklch(22% 0.02 55);             --dk-ink: oklch(93% 0.018 85);           /* text, headlines, solid buttons */
   --lt-ink-2: oklch(40% 0.022 58);          --dk-ink-2: oklch(79% 0.02 80);          /* secondary text */
   --lt-ink-3: oklch(48.5% 0.02 62);         --dk-ink-3: oklch(71% 0.02 76);          /* text that steps back, still 4.5:1 */
-  --lt-hair: oklch(88.5% 0.022 78);         --dk-hair: oklch(31% 0.014 60);          /* hairline dividers: decoration */
-  --lt-edge: oklch(60% 0.026 65);           --dk-edge: oklch(56% 0.02 65);           /* a boundary that must show: 3:1 */
+  --lt-hair: oklch(88.5% 0.022 78);         --dk-hair: oklch(34.5% 0.014 60);          /* hairline dividers: decoration */
+  --lt-edge: oklch(60% 0.026 65);           --dk-edge: oklch(59% 0.02 65);           /* a boundary that must show: 3:1 */
   --lt-thread: oklch(59% 0.195 33);         --dk-thread: oklch(66% 0.18 36);         /* red as a line: 3:1 */
   --lt-thread-text: oklch(49% 0.175 32);    --dk-thread-text: oklch(76% 0.145 40);    /* red as text: 4.5:1 */
   --lt-orpiment: oklch(81% 0.135 82);       --dk-orpiment: oklch(84% 0.13 85);       /* Sanskrit and focus on dark grounds */
-  --lt-night: oklch(19.5% 0.016 55);        --dk-night: oklch(12% 0.01 55);          /* a cover */
-  --lt-night-2: oklch(25% 0.017 55);        --dk-night-2: oklch(17% 0.012 55);       /* raised on a cover */
+  --lt-night: oklch(19.5% 0.016 55);        --dk-night: oklch(15.5% 0.011 55);         /* a cover */
+  --lt-night-2: oklch(25% 0.017 55);        --dk-night-2: oklch(21% 0.013 55);      /* raised on a cover */
   --night-text: oklch(93.5% 0.02 85);       --night-muted: oklch(77% 0.028 80);      /* text on a cover and on every deep tone */
   --lt-selection: oklch(87% 0.085 84);      --dk-selection: oklch(42% 0.075 80);     /* an orpiment tint: never the thread's red */
 
@@ -197,6 +197,7 @@
   --duration-fast: 150ms;
   --duration-thread: 700ms;
   --duration-tie: 220ms;          /* one answer line tying on to the thread */
+  --duration-page: 300ms;         /* a page easing in once it loads */
   --delay-step: 80ms;             /* the gap between one answer line and the next */
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
   --z-header: 20;

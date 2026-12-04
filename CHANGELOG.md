@@ -5,6 +5,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Reader feedback (issue #95, Rajesh Namase, 2026-12-04: "implement UI/UX suggestions"): a line shared as a picture now
+  prints viveksarita.com beside the name, so it reads as a site and not a book; in-page links scroll smoothly and a page
+  eases in over 300 ms once it loads (from opacity 0.01, so the largest paint still counts), both only without a
+  reduced-motion setting; the dark theme is lighter (page oklch 16.5% to 20.5%, raised, wash, hairline, edge and the
+  cover tones lifted alike), every text pair still 4.5:1 or more and every meaningful line 3:1 or more.
+
+### Changed
 - MAP: Katha Upanishad 1.2.2 (श्रेयो हि धीरोऽभि प्रेयसो वृणीते, "the wise prefers the good to the pleasant") is now the
   best line of "Choosing the lasting over the easy"; Chandogya 7.23.1 moves to Also (Rajesh Namase, 2026-12-04). Cited
   as (file), private, because `check_index.py` bars an (A) tag on any verse with a caution, and 1.2.2 carries one on its
