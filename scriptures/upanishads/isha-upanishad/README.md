@@ -118,3 +118,5 @@ introduction (plan v2, sections 4 and 7.2).
 - **Curation for the Guide:** choosing any verse beyond Isha 1, 2 and 6 for guidance, with Index A or B rows and
   cautions, as a separate step.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+
+**Devanagari title.** ईशावास्योपनिषत्: the heading that opens the text in the 1910 Vani Vilas print of Shankara's text (archive.org `wg1059`, leaf 0024, under the ॐ medallion, set ॥ ईशावास्योपनिषत् ॥). The 1911 base print heads the text in Roman letters only and names it वाजसनेयसंहितोपनिषत् in its colophon (leaf 0030), as Roer's 1850 print does. Page images read twice on 2026-12-04, both reads agreeing. The site shows it on the text's card.

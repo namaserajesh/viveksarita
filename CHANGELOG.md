@@ -6,11 +6,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Changed
 - Every book card names its text in Devanagari where a source in the repo shows the title (Rajesh Namase, 2026-12-04:
-  "not all the cards have Devanagari title"): new titles for the Gita, Ramayana, Kena, Arthashastra, Yoga Vasistha,
+  "not all the cards have Devanagari title"): new titles for the Gita, Ramayana, Isha (ईशावास्योपनिषत्, from the 1910 Vani Vilas print's heading), Kena, Arthashastra, Yoga Vasistha,
   Sarvadarshanasangraha, Raghuvamsha, Shakuntala and Malavikagnimitra, each read twice from its print's title page,
   heading or colophon (or already attested in its README) and recorded there; the slim cards of the short selections
-  now show the title too. The Isha (its 1911 print names it only as वाजसनेयसंहितोपनिषत्) and the Vedic selection (a
-  collection with no printed title) wait for a decision.
+  now show the title too. The Vedic selection, a collection with no printed title, stays English only.
 - Reader feedback (issue #95, Rajesh Namase, 2026-12-04: "implement UI/UX suggestions"): a line shared as a picture now
   prints viveksarita.com beside the name, so it reads as a site and not a book; in-page links scroll smoothly and a page
   eases in over 300 ms once it loads (from opacity 0.01, so the largest paint still counts), both only without a
