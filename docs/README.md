@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 4,445 |
-| `derived` | a fixed rule anyone can rerun | 131 |
+| `text` | the files' own structure | 4,564 |
+| `derived` | a fixed rule anyone can rerun | 158 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,105 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
@@ -23,13 +23,13 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 147 |
 | situation | 242 |
-| text | 21 |
+| text | 22 |
 | theme | 41 |
-| verse | 4,445 |
+| verse | 4,564 |
 
-**Repeated lines (derived):** 100 verse pairs share an identical half-line and 31 share a
+**Repeated lines (derived):** 119 verse pairs share an identical half-line and 39 share a
 near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
-200,000 fixed pseudo-random line pairs and 0 of 31 near pairs re-scored against the
+200,000 fixed pseudo-random line pairs and 0 of 39 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-39 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+44 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -780,11 +780,16 @@ flowchart TD
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
 | [Gita 16.21](../scriptures/gita/bhagavad-gita/chapter-16.md#L202) | [Vidura 5.33.57+2](../scriptures/niti/vidura-niti/chapter-33.md#L700) | identical |
+| [Gita 2.20](../scriptures/gita/bhagavad-gita/chapter-02.md#L172) | [Katha 1.2.18](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L204) | identical |
 | [Gita 2.47](../scriptures/gita/bhagavad-gita/chapter-02.md#L418) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | identical |
 | [Gita 6.5](../scriptures/gita/bhagavad-gita/chapter-06.md#L38) | [Vidura 5.34.62](../scriptures/niti/vidura-niti/chapter-34.md#L572) | identical |
+| [Gita 8.11](../scriptures/gita/bhagavad-gita/chapter-08.md#L92) | [Katha 1.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L165) | identical |
 | [Isha 1](../scriptures/upanishads/isha-upanishad/isha.md#L5) | [Isha Upanishad 1](../scriptures/vedic/upanishads.md#L7) | identical |
 | [Isha 2](../scriptures/upanishads/isha-upanishad/isha.md#L14) | [Isha Upanishad 2](../scriptures/vedic/upanishads.md#L17) | identical |
 | [Isha 6](../scriptures/upanishads/isha-upanishad/isha.md#L50) | [Isha Upanishad 6](../scriptures/vedic/upanishads.md#L27) | identical |
+| [Katha 1.1.27](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-1.md#L325) | [Katha Upanishad 1.1.27](../scriptures/vedic/upanishads.md#L57) | identical |
+| [Katha 1.2.2](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L16) | [Katha Upanishad 1.2.2](../scriptures/vedic/upanishads.md#L69) | identical |
+| [Katha 1.3.14](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-3.md#L156) | [Katha Upanishad 1.3.14](../scriptures/vedic/upanishads.md#L83) | identical |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | identical |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |
 | [Krishna Niti 12.82.3](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L36) | [Vidura 5.38.18](../scriptures/niti/vidura-niti/chapter-38.md#L190) | identical |

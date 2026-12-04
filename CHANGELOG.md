@@ -5,6 +5,36 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Added
+- The Katha Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03), ingest and check
+  only, unreleased: 119 verses in six vallis (29, 25, 17, 15, 15, 18) in `scriptures/upanishads/katha-upanishad/`, the
+  mantras copied from the page images of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1059`), each page
+  read twice independently, and compared with Roer's 1850 print of Shankara's text and Basu's 1911 print of Madhva's
+  text, read once. 16 verses are print-checked, 102 witness-checked (mostly anusvara and visarga marks the scan does not
+  show, supplied from the witnesses and named on each Check line; four misprints corrected) and one doubtful (2.2.13).
+  Madhva's variants are recorded, never adopted. The five verses already in the Vedic selection keep their blocks there.
+  Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) on the edition
+  `vani-vilas-sankara-works-4-1910`. Meanings and indexes followed (below); the guide lines still wait for the owner's
+  approval.
+- The Katha Upanishad's indexes (stage 4, unreleased; its meanings, stage 3, followed on 2026-12-03): Index A, 8 verses
+  fit for a group that shares the tradition, all witness-checked or better (1.1.27, 1.2.1, 1.2.2, 1.2.7, 1.2.9, 1.3.3,
+  1.3.6, 1.3.14); Index B, 14 rows on 16 verses of personal counsel (a rift with a parent, the pull of money, highs and
+  lows, the senses as horses, slipping after a good start, cravings); and a do-not-use list with a reason per verse:
+  afterlife and rebirth threats, the Nachiketa fire rite and its promised rewards, the Brahmin guest, women offered as
+  gifts, caste names in 1.2.25, the lines on the body killed and the self untouched (1.2.18, 1.2.19), and the practices
+  of leaving the body at death (2.3.16, 2.3.17), which are never for someone in crisis. Five meanings that follow
+  Shankara where translators differ stay out of Index A, and 2.2.13, doubtful, is in no index. The proposed `Guide: yes`
+  lines wait for the owner's approval. The caution lines followed on 2026-12-04: 44 verses carry a "Do not use in
+  groups" line in their valli files (21 reasons, one per verse; 20 new rows in `docs/caution-labels.tsv`), among them
+  1.1.20 and 1.1.21 (Index B) and 1.2.5 (Index B) and 2.1.2 with "private counsel only" lines.
+- The Katha Upanishad's stage 5 review, fixes applied 2026-12-04: 2.2.13 stays doubtful (the evidence gathered that
+  day shows the base's नित्यो नित्यानां is a genuine manuscript reading of Shankara's text, but no independent witness's
+  main text reads it, so which reading Shankara wrote is not settled; its meaning keeps "[reading uncertain]"), so the
+  counts stand at 16 print-checked, 102 witness-checked and 1 doubtful; one more supplied anusvara named (स्तेषां in
+  2.2.13; 241 in all); caution lines added to 1.1.28 (a very long life, never for someone ill, old or in crisis) and to
+  1.2.2 (the Vedic selection's partial caution on its last quarter, excepted for Index A in `tools/known.py`), so 46
+  verses now carry one; 1.1.6's caution reworded so it keeps the verse out of guidance; clearer meanings for 1.2.19,
+  1.3.1 and 2.1.12, and 1.1.27's speaker note restored to match the Vedic selection; 1.2.20's Check line cites
+  Shankara's commentary on the page (धातूनां प्रसादात्).
 - Per-post paintings for the social kit (Rajesh Namase, 2026-12-03: a pilot of six, then "New painting" for all six):
   a post may carry its own painting, made from its line's meaning, which takes the place of its text's cover on the
   card. `tools/make_social_paintings.py` turns masters into `social/paintings/<key>.webp` (1024 px, no metadata) and
