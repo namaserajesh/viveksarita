@@ -17,6 +17,8 @@ eval-results/
 !web/img/**/*.webp
 !web/img/**/*.png
 !web/img/**/*.jpg
+# The social kit's per-post paintings (tools/make_social_paintings.py), WebP only; their masters stay out of git.
+!social/paintings/*.webp
 
 # The social kit (tools/make_social.py): local output and any secrets for stage 2.
 social/out/

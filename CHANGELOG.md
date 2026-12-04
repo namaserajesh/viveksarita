@@ -14,6 +14,21 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Madhva's variants are recorded, never adopted. The five verses already in the Vedic selection keep their blocks there.
   Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) on the edition
   `vani-vilas-sankara-works-4-1910`. No meanings, indexes or guide lines yet.
+- Per-post paintings for the social kit (Rajesh Namase, 2026-12-03: a pilot of six, then "New painting" for all six):
+  a post may carry its own painting, made from its line's meaning, which takes the place of its text's cover on the
+  card. `tools/make_social_paintings.py` turns masters into `social/paintings/<key>.webp` (1024 px, no metadata) and
+  records size, focus, bottom-edge color and a one-line description in `social/paintings.json`; the description joins
+  the card's alt text. A saying, which has no text and so no cover, gets a painting this way. All 134 eligible posts
+  have one; Shree Krishna appears only through his signs (a flute with a peacock feather on a yellow cloth) and Rama
+  through his bow ("Symbols only is good", Rajesh Namase, 2026-12-03). The kit's self-test checks every entry and that
+  a post's own painting wins over the cover.
+- `tools/eval_ask.mjs --writer=<model id>`: one writer model for a whole AI run, priced like the default and named in
+  the results file. Used for the God-debate plan's step 4 (2026-12-03, bigq-dev, router mode, Sonnet judge): Opus
+  5.5 as writer scored useful 7.38 and 7.20 in two runs against Sonnet 6.88 in a run of the same build (understood me
+  7.13 and 7.27 against 6.63), but its answers were supported by their quoted lines in 8 of 31 against Sonnet's 9 of
+  16, at about 3.4 cents an answer against 1.2 (each run's own spend count: $0.548 and $0.555 against $0.185 for 16
+  questions). A --writer run never replaces eval-<mode>.json, the panel's default input, and single mode refuses the
+  flag. The writer stays Sonnet (Rajesh Namase, 2026-12-03).
 - Six family situations under Family and friends (issue #95 item 1; Rajesh Namase, 2026-12-02, after the device
   engine answered "my nephew likes a girl, but parents don't support it" wrongly): "My parents disapprove of the
   person I want to marry", "I object to my child's marriage", "Whom to marry", "Mediating between a young couple
