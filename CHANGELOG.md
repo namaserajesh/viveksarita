@@ -4,6 +4,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Fixed
+- Questions typed in Devanagari (Marathi, Hindi) reach the guide again from the home page's box (Rajesh Namase,
+  2026-12-04: "asking in Marathi/Devanagari stopped working"). The box stopped any question without English letters
+  with "Ask reads English for now", a rule written for the engine on this device; it now applies only where the answer
+  would come from this device (answers set to this device, or no guide behind the page). The dial's "Nothing matches"
+  line no longer shows for Devanagari.
+
 ### Changed
 - Reader feedback (issue #95, Rajesh Namase, 2026-12-04: "implement UI/UX suggestions"): a line shared as a picture now
   prints viveksarita.com beside the name, so it reads as a site and not a book; in-page links scroll smoothly and a page
