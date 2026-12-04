@@ -12,7 +12,7 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 4,564 |
 | `derived` | a fixed rule anyone can rerun | 158 |
-| `editorial` | our curated choices in MAP.md and the indexes | 1,105 |
+| `editorial` | our curated choices in MAP.md and the indexes | 1,106 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
 | Node type | Count |
@@ -192,7 +192,7 @@ flowchart LR
 flowchart LR
   F["Unsure of my purpose"]
   F --> S0["Choosing the lasting over the easy"]
-  S0 --> V0["Chandogya Upanishad 7.23.1: The vast is happiness; there is no…"]
+  S0 --> V0["Katha Upanishad 1.2.2: The good and the pleasant both come to a…"]
   class V0 private
   F --> S1["Holding to my values when others do not"]
   S1 --> V1["Taittiriya Upanishad 1.11.1: Having taught the Veda, the teacher…"]
