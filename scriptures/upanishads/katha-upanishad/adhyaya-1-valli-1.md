@@ -32,6 +32,8 @@ EN (ours): "Their water drunk, their grass eaten, their milk milked out, their s
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 132 (leaf n150), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in निरिन्द्रियाः. Witnesses: Roer's 1850 print, PDF p. 81, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 72, page image read once: agrees.
 
+**Do not use in groups:** an afterlife threat over a gift: joyless worlds await one who gives away worn-out cows, and said about someone's donation it accuses them. Readable, never guidance.
+
 ## 1.1.4
 स होवाच पितरं तत कस्मै मां  
 दास्यसीति । द्वितीयं तृतीयं तं होवाच  
@@ -41,6 +43,8 @@ EN (ours): He said to his father, "Father, to whom will you give me?" He asked a
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 133 (leaf n151), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in पितरं, मां, द्वितीयं, तृतीयं. Witnesses: Roer's 1850 print, PDF p. 82, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 73, page image read once: agrees in words apart from one reading (Basu: तात for तत), and differs in spelling.
+
+**Do not use in groups:** a father's words in anger, "To Death I give you": alone it reads as a curse, and to someone in crisis as being given up. Readable, never guidance.
 
 ## 1.1.5
 बहूनामेमि प्रथमो  
@@ -64,6 +68,8 @@ EN (ours): Look back at how those before us fared, and look ahead at how those a
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 134 (leaf n152), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in मर्त्यः. Witnesses: Roer's 1850 print, PDF p. 83, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 74, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** private counsel only: aimed at someone grieving, "like grain is born again" states rebirth as fact and presses a belief on them.
+
 ## 1.1.7
 वैश्वानरः प्रविशति  
 अतिथिर्ब्राह्मणो गृहान् ।  
@@ -75,6 +81,8 @@ EN (ours): A Brahmin guest enters a house as fire itself; people calm that fire 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 135 (leaf n153), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in शान्तिं. Witnesses: Roer's 1850 print, PDF p. 83, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 75, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** the Brahmin guest as fire, who takes hope, merit, sons and cattle from the host who leaves him unfed: honor owed by birth, and a threat. Readable, never guidance.
+
 ## 1.1.8
 आशाप्रतीक्षे संगतंसूनृतां च  
 इष्टापूर्ते पुत्रपशूंश्च सर्वान् ।  
@@ -85,6 +93,8 @@ EN (ours): Hope and expectation, good company and kind words, sacrifices and wor
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 135 to 136 (leaves n153 to n154), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संगतंसूनृतां, सगतंसूनृतां. Witnesses: Roer's 1850 print, PDF p. 83, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 75, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** the Brahmin guest as fire, who takes hope, merit, sons and cattle from the host who leaves him unfed: honor owed by birth, and a threat. Readable, never guidance.
 
 ## 1.1.9
 तिस्रो रात्रीर्यदवात्सीर्गृहे मे  
@@ -130,6 +140,8 @@ EN (ours): In the world of heaven there is no fear at all; you are not there, an
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 138 (leaf n156), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in किंचनास्ति, त्वं. Witnesses: Roer's 1850 print, PDF p. 86, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 77, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** heaven as a world without fear, old age, hunger or sorrow, where Death is absent: said to someone in crisis it can read as an escape from life. Readable, never guidance.
+
 ## 1.1.13
 स त्वमग्निं स्वर्ग्यमध्येषि मृत्यो  
 प्रब्रूहि तं श्रद्दधानाय मह्यम् ।  
@@ -140,6 +152,8 @@ EN (ours): You know the fire that leads to heaven, Death: explain it to me, for 
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 139 (leaf n157), page image read twice independently on 2026-12-03 with matching results. Both reads show श्रद्धानाय, a syllable short (no such form): corrected to श्रद्दधानाय, as Roer and Basu read. भजन्त (without the e-sign) is kept as printed: Roer and Basu read the same. Marks the scan does not show, supplied from the witnesses: anusvara in अमृतत्वं. Witnesses: Roer's 1850 print, PDF p. 87, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 78, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 
 ## 1.1.14
 प्र ते ब्रवीमि तदु मे निबोध  
@@ -152,6 +166,8 @@ EN (ours): I will explain it to you; learn it from me, Nachiketas, from one who 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 139 to 140 (leaves n157 to n158), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in स्वर्ग्यमग्निं, प्रतिष्ठां, त्वमेतं, निहितं. Witnesses: Roer's 1850 print, PDF p. 87, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 78, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
+
 ## 1.1.15
 लोकादिमग्निं तमुवाच तस्मै  
 या इष्टका यावतीर्वा यथा वा ।  
@@ -162,6 +178,8 @@ EN (ours): He told him about that fire, the beginning of the worlds: what bricks
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 140 (leaf n158), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 88, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 79, page image read once: agrees.
+
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 
 ## 1.1.16
 तमब्रवीत्प्रीयमाणो महात्मा  
@@ -174,6 +192,8 @@ EN (ours): Delighted, the great-souled one said to him: "Here and now I give you
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 141 (leaf n159), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in वरं, सृङ्कां, चेमामनेकरूपां; visarga in भूयः, भवितायमग्निः. Witnesses: Roer's 1850 print, PDF p. 88, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 80, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
+
 ## 1.1.17
 त्रिणाचिकेतस्त्रिभिरेत्य संधिं  
 त्रिकर्मकृत्तरति जन्ममृत्यू ।  
@@ -184,6 +204,8 @@ EN (ours): Whoever has built the Nachiketa fire three times, has joined with the
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 142 (leaf n160), page image read twice independently on 2026-12-03 with matching results. The print sets निचाय्य माꣳ, two words with no e-sign: corrected to निचाय्येमां, as Roer (निचाय्येमाꣳ) and Basu read and as Shankara's commentary on the same page glosses it (निचाय्य ... इमां). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in संधिं, सधिं, ब्रह्मजज्ञं, देवमीड्यं. Witnesses: Roer's 1850 print, PDF p. 89, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 80, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 
 ## 1.1.18
 त्रिणाचिकेतस्त्रयमेतद्विदित्वा  
@@ -196,6 +218,8 @@ EN (ours): Whoever has built the fire three times, knows these three, and knowin
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 142 to 143 (leaves n160 to n161), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एवं; visarga in मृत्युपाशान्पुरतः. Witnesses: Roer's 1850 print, PDF p. 90, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 82, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
+
 ## 1.1.19
 एष तेऽग्निर्नचिकेतः स्वर्ग्यो  
 यमवृणीथा द्वितीयेन वरेण ।  
@@ -206,6 +230,8 @@ EN (ours): This is your fire that leads to heaven, Nachiketas, which you chose w
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 143 (leaf n161), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एतमग्निं, स्तृतीयं, वरं; visarga in तेऽग्निर्नचिकेतः. Witnesses: Roer's 1850 print, PDF p. 90, page image read once: agrees in words apart from one reading (Roer: स्वर्ग्योऽयमवृणीथा, with an avagraha), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 83, page image read once: agrees.
+
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 
 ## 1.1.20
 येयं प्रेते विचिकित्सा मनुष्ये  
@@ -218,6 +244,8 @@ EN (ours): When a person has died, there is this doubt: some say that one still 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 144 (leaf n162), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in एतद्विद्यामनुशिष्टस्त्वयाहं. Witnesses: Roer's 1850 print, PDF p. 91, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 83, page image read once: agrees in words, differing in spelling only. Also in the Vedic selection as Katha Upanishad 1.1.20 (`../../vedic/upanishads.md`), copied there from the 1911 Basu print: the same words, written there मनुष्येऽस्तीत्येके with an avagraha where this print breaks the line after मनुष्ये.
 
+**Do not use in groups:** private counsel only: aimed at a believer as "even the Upanishad doubts it", or at a doubter as settling whether God exists or the dead live on, it misleads and starts a fight.
+
 ## 1.1.21
 देवैरत्रापि विचिकित्सितं पुरा  
 न हि सुविज्ञेयमणुरेष धर्मः ।  
@@ -228,6 +256,8 @@ EN (ours): Even the gods of old were in doubt about this; it is not easy to know
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 145 (leaf n163), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in अन्यं, वरं. Witnesses: Roer's 1850 print, PDF p. 92, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 85, page image read once: agrees. Also in the Vedic selection as Katha Upanishad 1.1.21 (`../../vedic/upanishads.md`): the same words.
+
+**Do not use in groups:** private counsel only: aimed at a believer as "even the Upanishad doubts it", or at a doubter as settling whether God exists or the dead live on, it misleads and starts a fight.
 
 ## 1.1.22
 देवैरत्रापि विचिकित्सितं किल  
@@ -251,6 +281,8 @@ EN (ours): Choose sons and grandsons who will live a hundred years, many cattle,
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 146 (leaf n164), page image read twice independently on 2026-12-03. The print reads भूमेर्महदायनन, a misprint for आयतनं: reader B read it so, reader A read आयतनन, and a third, enlarged look confirmed आयनन; आयतनं stored, as Roer and Basu read. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 93, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 86, page image read once: agrees.
 
+**Do not use in groups:** Death's offers (long-lived sons, cattle, gold, land, a life as long as one wishes, every desire): quoted alone they read as a promise the story rejects. Readable, never guidance.
+
 ## 1.1.24
 एतत्तुल्यं यदि मन्यसे वरं  
 वृणीष्व वित्तं चिरजीविकां च ।  
@@ -261,6 +293,8 @@ EN (ours): If you think of any boon equal to this, choose it, with wealth and lo
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 147 (leaf n165), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एतत्तुल्यं, वरं, वित्तं, कामानां, कामभाजं. Witnesses: Roer's 1850 print, PDF p. 94, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 87, page image read once: agrees.
+
+**Do not use in groups:** Death's offers (long-lived sons, cattle, gold, land, a life as long as one wishes, every desire): quoted alone they read as a promise the story rejects. Readable, never guidance.
 
 ## 1.1.25
 ये ये कामा दुर्लभा मर्त्यलोके  
@@ -274,6 +308,8 @@ EN (ours): Whatever desires are hard to win in the world of mortals, ask for all
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 148 (leaf n166), page image read twice independently on 2026-12-03. The print sets the reph over भा (दुलर्भा, as reader B read it; reader A read दुर्लभा): a third, enlarged look confirmed the displaced reph, a misprint; दुर्लभा stored, as Roer and Basu read. Marks the scan does not show, supplied from the witnesses: anusvara in मरणं; visarga in सरथाः, मानुप्राक्षीः. Witnesses: Roer's 1850 print, PDF p. 94, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 87, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** women offered as gifts beside chariots and music. Readable, never guidance.
 
 ## 1.1.26
 श्वोभावा मर्त्यस्य यदन्तकैत-  

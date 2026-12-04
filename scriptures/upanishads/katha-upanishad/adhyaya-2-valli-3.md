@@ -48,6 +48,8 @@ EN (ours): If one comes to know it here, before the body falls away, (one is fre
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 218 (leaf n236), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in चेदशकद्बोद्धुं; visarga in विस्रसः. Witnesses: Roer's 1850 print, PDF p. 152, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 142, page image read once: agrees in words apart from one reading (Basu: स्वर्गेषु), and differs in spelling.
 
+**Do not use in groups:** one who does not know it before the body falls away takes a body again: rebirth as a threat, and said to someone ill or old it frightens. Readable, never guidance.
+
 ## 2.3.5
 यथादर्शे तथात्मनि  
 यथा स्वप्ने तथा पितृलोके ।  
@@ -181,6 +183,8 @@ EN (ours): The heart has a hundred and one channels; one of them goes out to the
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 227 to 228 (leaves n245 to n246), page image read twice independently on 2026-12-03. The print shows विष्वड्डन्या: the dots of both ङ do not show (reader B read ड्ड, reader A ङ्ङ); विष्वङ्ङन्या stored, as Roer and Basu read. Marks the scan does not show, supplied from the witnesses: anusvara in शतं. Witnesses: Roer's 1850 print, PDF pp. 161 to 162, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 149, page image read once: agrees.
 
+**Do not use in groups:** practices about leaving the body at death (the channel to the crown of the head, drawing the self out of the body like a stalk from grass): to someone in crisis they can read as an invitation, and they are never practice advice. Readable, never guidance.
+
 ## 2.3.17
 अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा  
 सदा जनानां हृदये संनिविष्टः ।  
@@ -193,6 +197,8 @@ EN (ours): The person the size of a thumb, the inner self, dwells always in the 
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 229 (leaf n247), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in जनानां, संनिविष्टः, तं, न्मुञ्जादिवेषीकां, तं, विद्याच्छुक्रममृतं, तं; visarga in सनिविष्टः. Witnesses: Roer's 1850 print, PDF pp. 162 to 163, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 150, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** practices about leaving the body at death (the channel to the crown of the head, drawing the self out of the body like a stalk from grass): to someone in crisis they can read as an invitation, and they are never practice advice. Readable, never guidance.
 
 ## 2.3.18
 मृत्युप्रोक्तां नचिकेतोऽथ लब्ध्वा  

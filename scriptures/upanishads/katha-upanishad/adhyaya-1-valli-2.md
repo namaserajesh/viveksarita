@@ -57,6 +57,8 @@ EN (ours): Living in the midst of ignorance, yet wise in their own eyes and sure
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 155 (leaf n173), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in स्वयं, पण्डितंमन्यमानाः. Witnesses: Roer's 1850 print, PDF p. 100, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 93, page image read once: agrees.
 
+**Do not use in groups:** private counsel only: aimed at a person it calls them a fool or childish, which is an insult.
+
 ## 1.2.6
 न सांपरायः प्रतिभाति बालं  
 प्रमाद्यन्तं वित्तमोहेन मूढम् ।  
@@ -67,6 +69,8 @@ EN (ours): The passage beyond never dawns on the childish, careless and dazed by
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 156 (leaf n174), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in सांपरायः, प्रमाद्यन्तं. Witnesses: Roer's 1850 print, PDF p. 101, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 93, page image read once: agrees.
+
+**Do not use in groups:** "this world is all, there is no other": rebirth framed as Death's threat, and the doubter called childish; aimed at an unbeliever it is an insult. Readable, never guidance.
 
 ## 1.2.7
 श्रवणायापि बहुभिर्यो न लभ्यः  
@@ -167,6 +171,8 @@ EN (ours): The word that all the Vedas proclaim, that all austerities speak of, 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 163 (leaf n181), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in संग्रहेण. Witnesses: Roer's 1850 print, PDF p. 107, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 101, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** religion-specific.
+
 ## 1.2.16
 एतद्ध्येवाक्षरं ब्रह्म  
 एतद्ध्येवाक्षरं परम् ।  
@@ -177,6 +183,8 @@ EN (ours): This syllable, the imperishable, is Brahman; this syllable is the hig
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 164 (leaf n182), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एतद्ध्येवाक्षरं, एतद्ध्येवाक्षरं. Witnesses: Roer's 1850 print, PDF p. 107, page image read once: agrees in words apart from one reading (Roer: एतदेवाक्षरं in the second line), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 102, page image read once: agrees in words apart from one reading (Basu: एतदेवाक्षरं in the second line), and differs in spelling. The base reading is kept: GRETIL agrees with the base, and Shankara's commentary reads एतद्ध्येवाक्षरं परं च.
+
+**Do not use in groups:** religion-specific (Om), and a promised result, "whoever knows this syllable gains whatever they wish": read as a guarantee it misleads. Readable, never guidance.
 
 ## 1.2.17
 एतदालम्बनं श्रेष्ठ-  
@@ -189,6 +197,8 @@ EN (ours): This is the best support; this is the highest support. Knowing this s
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 164 to 165 (leaves n182 to n183), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एतदालम्बनं. Witnesses: Roer's 1850 print, PDF p. 108, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 102, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** religion-specific.
+
 ## 1.2.18
 न जायते म्रियते वा विपश्चि-  
 न्नायं कुतश्चिन्न बभूव कश्चित् ।  
@@ -200,6 +210,8 @@ EN (ours): The knower is not born and does not die; it came from nowhere and bec
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 165 (leaf n183), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in न्नायं. Witnesses: Roer's 1850 print, PDF p. 108, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 103, page image read once: agrees.
 
+**Do not use in groups:** a teaching on the self, "it is not killed when the body is killed" (as in the Gita's 2.19 and 2.20): alone it can make killing or dying seem of no account. Never to someone in crisis, ill or bereaved, and never to excuse harm. Readable, never guidance.
+
 ## 1.2.19
 हन्ता चेन्मन्यते हन्तुं  
 हतश्चेन्मन्यते हतम् ।  
@@ -210,6 +222,8 @@ EN (ours): If one who kills thinks of killing, and one who is killed thinks of b
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 166 (leaf n184), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 109, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 104, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** a teaching on the self, "it is not killed when the body is killed" (as in the Gita's 2.19 and 2.20): alone it can make killing or dying seem of no account. Never to someone in crisis, ill or bereaved, and never to excuse harm. Readable, never guidance.
 
 ## 1.2.20
 अणोरणीयान्महतो महीया-  
@@ -276,3 +290,5 @@ EN (ours): Who truly knows where it is, that for which the Brahmin and the Kshat
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 171 (leaf n189), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in क्षत्रं, मृत्युर्यस्योपसेचनं. Witnesses: Roer's 1850 print, PDF p. 114, page image read once: agrees in words apart from one reading (Roer: ओदनं), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 107, page image read once: agrees.
+
+**Do not use in groups:** the Brahmin and the Kshatriya as rice, and death as the sauce poured over it: caste names, and death as a devourer. Readable, never guidance.

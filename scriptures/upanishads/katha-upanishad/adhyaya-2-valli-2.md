@@ -47,6 +47,8 @@ EN (ours): When this embodied one, living in the body, slips away and is freed f
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 205 (leaf n223), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in विस्रंसमानस्य; visarga in देहिनः. Witnesses: Roer's 1850 print, PDF p. 140, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 131, page image read once: agrees.
 
+**Do not use in groups:** the embodied one leaving the body, and what becomes of the self at death (a womb or a stationary thing, by deeds and learning): said to the bereaved it judges the dead, and to someone ill it frightens. Readable, never guidance.
+
 ## 2.2.5
 न प्राणेन नापानेन  
 मर्त्यो जीवति कश्चन ।  
@@ -69,6 +71,8 @@ EN (ours): Now I will tell you this, Gautama: the secret, eternal Brahman, and w
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 206 to 207 (leaves n224 to n225), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in इदं, गुह्यं, मरणं. Witnesses: Roer's 1850 print, PDF pp. 141 to 142, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 132, page image read once: agrees.
 
+**Do not use in groups:** the embodied one leaving the body, and what becomes of the self at death (a womb or a stationary thing, by deeds and learning): said to the bereaved it judges the dead, and to someone ill it frightens. Readable, never guidance.
+
 ## 2.2.7
 योनिमन्ये प्रपद्यन्ते  
 शरीरत्वाय देहिनः ।  
@@ -79,6 +83,8 @@ EN (ours): Some embodied beings enter a womb to take a body; others pass into a 
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 207 (leaf n225), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in स्थाणुमन्येऽनुसंयन्ति; visarga in देहिनः. Witnesses: Roer's 1850 print, PDF p. 142, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 132, page image read once: agrees.
+
+**Do not use in groups:** the embodied one leaving the body, and what becomes of the self at death (a womb or a stationary thing, by deeds and learning): said to the bereaved it judges the dead, and to someone ill it frightens. Readable, never guidance.
 
 ## 2.2.8
 य एष सुप्तेषु जागर्ति  

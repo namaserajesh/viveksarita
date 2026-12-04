@@ -24,6 +24,8 @@ EN (ours): The childish chase outward pleasures and walk into the snare of death
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 191 (leaf n209), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in अमृतत्वं; visarga in पराचः. Witnesses: Roer's 1850 print, PDF pp. 128 to 129, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 120, page image read once: agrees.
 
+**Do not use in groups:** private counsel only: aimed at a person it calls them a fool or childish, which is an insult.
+
 ## 2.1.3
 येन रूपं रसं गन्धं  
 शब्दान्स्पर्शांश्च मैथुनान् ।  
@@ -68,6 +70,8 @@ EN (ours): The first-born of austerity, born before the waters, who entered the 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 194 (leaf n212), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in पूर्वं, गुहां, तिष्ठन्तं; visarga in यः. Witnesses: Roer's 1850 print, PDF p. 132, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 122, page image read once: agrees.
 
+**Do not use in groups:** religion-specific.
+
 ## 2.1.7
 या प्राणेन संभवति  
 अदितिर्देवतामयी ।  
@@ -79,6 +83,8 @@ EN (ours): Aditi, made of all the gods, who comes into being with the breath, wh
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 195 (leaf n213), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संभवति. Witnesses: Roer's 1850 print, PDF pp. 132 to 133, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 122, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** religion-specific.
+
 ## 2.1.8
 अरण्योर्निहितो जातवेदा  
 गर्भ इव सुभृतो गर्भिणीभिः ।  
@@ -89,6 +95,8 @@ EN (ours): Agni, knower of all that is born, hidden in the two fire sticks like 
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 195 (leaf n213), page image read twice independently on 2026-12-03 with matching results. Both reads show अरण्योर्निर्हितो, with a reph over हि (no such form): corrected to निहितो, as Roer and Basu read (Basu's gloss: निहितः). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: visarga in र्हविष्मद्भिर्मनुष्येभिरग्निः. Witnesses: Roer's 1850 print, PDF p. 133, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 123, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** religion-specific.
 
 ## 2.1.9
 यतश्चोदेति सूर्यः  
@@ -112,6 +120,8 @@ EN (ours): What is here is there, and what is there is here as well. One who see
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 197 (leaf n215), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 134, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 124, page image read once: agrees.
 
+**Do not use in groups:** one who sees difference "goes from death to death": rebirth as a threat, and aimed at someone who disagrees it condemns them. Readable, never guidance.
+
 ## 2.1.11
 मनसैवेदमाप्तव्यं  
 नेह नानास्ति किंचन ।  
@@ -122,6 +132,8 @@ EN (ours): By the mind alone is this to be reached: there is nothing here that i
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 198 (leaf n216), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in मनसैवेदमाप्तव्यं, किंचन, मृत्युं. Witnesses: Roer's 1850 print, PDF p. 135, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 125, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** one who sees difference "goes from death to death": rebirth as a threat, and aimed at someone who disagrees it condemns them. Readable, never guidance.
 
 ## 2.1.12
 अङ्गुष्ठमात्रः पुरुषो  

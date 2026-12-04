@@ -13,6 +13,8 @@ EN (ours): Two drink the truth of their own deeds in the world of good works, bo
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 172 (leaf n190), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in ऋतं, गुहां. Witnesses: Roer's 1850 print, PDF p. 114, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 108, page image read once: agrees.
 
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
+
 ## 1.3.2
 यः सेतुरीजानाना  
 मक्षरं ब्रह्म यत्परम् ।  
@@ -23,6 +25,8 @@ EN (ours): May we master the Nachiketa fire, the bridge for those who sacrifice,
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 173 (leaf n191), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in मक्षरं, अभयं, तितीर्षतां, पारं. Witnesses: Roer's 1850 print, PDF p. 115, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 109, page image read once: agrees in words apart from one reading (Basu: शकेमसि), and differs in spelling.
+
+**Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 
 ## 1.3.3
 आत्मानं रथिनं विद्धि  
@@ -79,6 +83,8 @@ EN (ours): One who lacks understanding, careless and never pure, does not reach 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 176 (leaf n194), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संसारं; visarga in सदाशुचिः. Witnesses: Roer's 1850 print, PDF p. 118, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** rebirth as a threat and purity as a test ("never pure ... goes on into the round of births"); aimed at a person it is an insult. Readable, never guidance.
+
 ## 1.3.8
 यस्तु विज्ञानवान्भवति  
 समनस्कः सदा शुचिः ।  
@@ -100,6 +106,8 @@ EN (ours): A person who has understanding for charioteer and holds the reins of 
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 177 (leaf n195), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in परमं; visarga in मनःप्रग्रहवान्नरः, सोऽध्वनः. Witnesses: Roer's 1850 print, PDF p. 119, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 112, page image read once: agrees in words, differing in spelling only.
+
+**Do not use in groups:** religion-specific.
 
 ## 1.3.10
 इन्द्रियेभ्यः परा ह्यर्था  
@@ -178,6 +186,8 @@ EN (ours): The ancient story of Nachiketas, told by Death: the wise who tell it 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 184 to 185 (leaves n202 to n203), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in नाचिकेतमुपाख्यानं. Witnesses: Roer's 1850 print, PDF p. 125, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 117, page image read once: agrees in words, differing in spelling only.
 
+**Do not use in groups:** telling or reciting the story wins honor in the world of Brahman, and before an assembly of Brahmins or at the rites for the ancestors a reward without end: ritual eligibility tied to Brahmins, and a promised reward. Readable, never guidance.
+
 ## 1.3.17
 य इमं परमं गुह्यं  
 श्रावयेद्ब्रह्मसंसदि ।  
@@ -189,3 +199,5 @@ EN (ours): Whoever, pure in mind, recites this highest secret before an assembly
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 185 (leaf n203), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in इमं, परमं, गुह्यं, श्रावयेद्ब्रह्मसंसदि. Witnesses: Roer's 1850 print, PDF p. 125, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 117, page image read once: agrees.
+
+**Do not use in groups:** telling or reciting the story wins honor in the world of Brahman, and before an assembly of Brahmins or at the rites for the ancestors a reward without end: ritual eligibility tied to Brahmins, and a promised reward. Readable, never guidance.

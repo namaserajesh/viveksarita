@@ -15,9 +15,9 @@ adhyayas of three vallis each, 119 verses, all stored, one file per valli:
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-03, run as one job as the build rules allow, on the
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: base, witnesses, numbering, check level). Stage 3
 (meanings) done 2026-12-03: every verse has our one-line English (see Meanings below). Stage 4 (indexes) done
-2026-12-04: Index A (8 verses), Index B (14 rows, 16 verses) and the do-not-use list below. The verse files carry no
-caution or guide line yet: stage 4 may not edit them, so the cautions listed below and the proposed guide lines wait for
-the owner's approval and a separate worker (see Guide lines below). Stage 5 (a fresh-context review) is next. The text
+2026-12-04: Index A (8 verses), Index B (14 rows, 16 verses) and the do-not-use list below. The caution lines for that
+list are in the verse files since 2026-12-04, written by a separate worker; the proposed guide lines still wait for the
+owner's approval (see Guide lines below). Stage 5 (a fresh-context review) is next. The text
 is registered in `docs/texts.json` with `released: false`, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer, so no verse is offered as guidance until a verse is chosen for the Guide
@@ -257,10 +257,9 @@ words defend, and the stored text is Shankara's):
 
 ## Do not use in groups
 
-These verses stay readable in the Reading Room. Their valli files carry no "Do not use in groups" line yet: stage 4 may
-not edit a verse file, so each line below is to be written into its verse block by a separate worker once approved, with
-its row in `docs/caution-labels.tsv`. Until then the text's `reading` layer keeps every verse out of guidance, so
-nothing below can be offered as guidance in the meantime.
+These verses stay readable in the Reading Room. Since 2026-12-04 each verse below carries its "Do not use in groups"
+line in its verse block, written by a separate worker after stage 4, with its row in `docs/caution-labels.tsv`; the
+text's `reading` layer also keeps every verse out of guidance until a verse is given a `Guide: yes` line.
 
 | Verses | Why |
 |---|---|
@@ -272,7 +271,7 @@ nothing below can be offered as guidance in the meantime.
 | 1.1.13 to 1.1.19, 1.3.1, 1.3.2 | The Nachiketa fire: a rite (its bricks, building it three times) with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven). Religion-specific ritual, and read as a guarantee it misleads. Never guidance |
 | 1.1.23, 1.1.24 | Death's offers (sons who live a hundred years, cattle, gold, land, a life as long as one wishes, every desire): quoted alone they read as a promise the story rejects. Never guidance |
 | 1.1.25 | Women offered as gifts beside chariots and music: speaks of women in the terms of its age. Never guidance |
-| 1.2.2, last quarter; 1.2.5 and 2.1.2 aimed at a person | A note only: 1.2.2 is in Index A and 1.2.5 in Index B, and none carries a caution line. प्रेयो मन्दो ... calls the chooser of the pleasant a fool; 1.2.5 calls others fools, blind led by the blind; 2.1.2 calls those who chase pleasures childish. Pointed at a named person, each is an insult. Quote 1.2.2 only as Index A gives it |
+| 1.2.2, last quarter; 1.2.5 and 2.1.2 aimed at a person | 1.2.2 is in Index A and carries no caution line; 1.2.5 (in Index B) and 2.1.2 carry a "private counsel only" line. प्रेयो मन्दो ... calls the chooser of the pleasant a fool; 1.2.5 calls others fools, blind led by the blind; 2.1.2 calls those who chase pleasures childish. Pointed at a named person, each is an insult. Quote 1.2.2 only as Index A gives it |
 | 1.2.6 | "This world is all, there is no other": they fall into Death's power again and again. Rebirth framed as Death's threat, and the doubter called childish; aimed at an unbeliever it is an insult. Never guidance |
 | 1.2.15 to 1.2.17 | Om, and the student's life of chastity: religion-specific. 1.2.16 ("whoever knows this syllable gains whatever they wish") is also a promised result. Readable; for a group that shares the tradition only |
 | 1.2.18, 1.2.19 | "It is not killed when the body is killed"; "this one neither kills nor is killed" (the Gita's 2.19 and 2.20 say the same). A teaching on the self; alone it can make killing or dying seem of no account. Never to someone in crisis, ill or bereaved, never to excuse harm. Never guidance |
@@ -286,7 +285,7 @@ nothing below can be offered as guidance in the meantime.
 | 2.3.4 | If one does not know it before the body falls away, one takes a body again: rebirth as a threat. Said to someone ill or old it frightens. Never guidance |
 | 2.3.16, 2.3.17 | The channel to the crown of the head by which one goes up at death to deathlessness, and drawing the self out of one's own body like a stalk from grass: practices about leaving the body. To someone in crisis they can read as an invitation; never practice advice. Never guidance |
 | 1.1.20, 1.1.21 as a verdict on whether God exists, or on whether the dead live on | Both are in Index B. 1.1.20 reports a disagreement that the Upanishad goes on to answer with its own teaching; quoted as "even the Upanishad doubts it" against a believer, or as settling the question for a doubter, they mislead and start a fight (as in the Vedic selection's list). Index B only |
-| 1.1.14, 1.2.13, 1.2.20, 1.2.21, 1.3.13 | Our line follows Shankara's reading where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.21 ("Who but I can know that god?") is also Death's boast inside the dialogue. No caution line needed |
+| 1.1.14, 1.2.13, 1.2.20, 1.2.21, 1.3.13 | Our line follows Shankara's reading where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.21 ("Who but I can know that god?") is also Death's boast inside the dialogue. No caution line needed for this (1.1.14 carries the Nachiketa fire line above) |
 | 2.2.13 | Settled 2026-12-04 as a recorded variant (`witness-checked`; see the corrections log); not chosen for an index, since our meaning names two readings. No caution line needed |
 
 The rest of 1.1 (1.1.1, 1.1.2, 1.1.5, 1.1.9, 1.1.11, 1.1.22, 1.1.28, 1.1.29) is the story of the boy and his boons; it
@@ -338,8 +337,8 @@ their copies there, so their blocks here are not proposed.
 ## Not yet done
 
 - **The fresh-context review (stage 5).**
-- **Caution lines and guide lines in the verse files**, once approved: the "Do not use in groups" lines for the verses
-  listed above, with their rows in `docs/caution-labels.tsv`, and any `Guide: yes` lines the owner accepts.
+- **Guide lines in the verse files**, once approved: any `Guide: yes` lines the owner accepts. (The caution lines are in
+  the verse files since 2026-12-04.)
 - **MAP rows** and **concept tags** (a `tools/concept_review.py` pass).
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to true
   in `docs/texts.json`, together with a sentence on this copy in the `changes` of `vani-vilas-sankara-works-4-1910` in

@@ -21,8 +21,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   afterlife and rebirth threats, the Nachiketa fire rite and its promised rewards, the Brahmin guest, women offered as
   gifts, caste names in 1.2.25, the lines on the body killed and the self untouched (1.2.18, 1.2.19), and the practices
   of leaving the body at death (2.3.16, 2.3.17), which are never for someone in crisis. Five meanings that follow
-  Shankara where translators differ stay out of Index A, and 2.2.13, doubtful, is in no index. No verse file changed:
-  the caution lines and the proposed `Guide: yes` lines wait for the owner's approval.
+  Shankara where translators differ stay out of Index A, and 2.2.13, doubtful, is in no index. The proposed `Guide: yes`
+  lines wait for the owner's approval. The caution lines followed on 2026-12-04: 44 verses carry a "Do not use in
+  groups" line in their valli files (21 reasons, one per verse; 20 new rows in `docs/caution-labels.tsv`), among them
+  1.1.20 and 1.1.21 (Index B) and 1.2.5 (Index B) and 2.1.2 with "private counsel only" lines; no Index A verse carries one.
 - Per-post paintings for the social kit (Rajesh Namase, 2026-12-03: a pilot of six, then "New painting" for all six):
   a post may carry its own painting, made from its line's meaning, which takes the place of its text's cover on the
   card. `tools/make_social_paintings.py` turns masters into `social/paintings/<key>.webp` (1024 px, no metadata) and
