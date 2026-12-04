@@ -11,6 +11,7 @@ The fourth valli of the Katha Upanishad (चतुर्थी वल्ली, 
 EN (ours): The self-existent one pierced the openings of the senses outward, so one looks outward and not at the self within. But someone wise, seeking deathlessness, turned the eyes inward and saw the inner self. (Death.)
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 189 (leaf n207), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in व्यतृणत्स्वयंभू; visarga in कश्चिद्धीरः. Witnesses: Roer's 1850 print, PDF pp. 127 to 128, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 118, page image read once: agrees in words apart from one reading (Basu: प्रत्यागात्मानम्, a misprint (its gloss: प्रत्यगात्मानं)), and differs in spelling.
 
 ## 2.1.2

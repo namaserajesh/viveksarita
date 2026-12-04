@@ -16,8 +16,8 @@ adhyayas of three vallis each, 119 verses, all stored, one file per valli:
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: base, witnesses, numbering, check level). Stage 3
 (meanings) done 2026-12-03: every verse has our one-line English (see Meanings below). Stage 4 (indexes) done
 2026-12-04: Index A (8 verses), Index B (14 rows, 16 verses) and the do-not-use list below. The caution lines for that
-list are in the verse files since 2026-12-04, written by a separate worker; the proposed guide lines still wait for the
-owner's approval (see Guide lines below). Stage 5 (a fresh-context review) done 2026-12-04, its fixes applied the same day. The text
+list are in the verse files since 2026-12-04, written by a separate worker; the 12 proposed guide lines were approved
+and added on 2026-12-04 (see Guide lines below). Stage 5 (a fresh-context review) done 2026-12-04, its fixes applied the same day. The text
 is registered in `docs/texts.json` with `released: false`, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer, so no verse is offered as guidance until a verse is chosen for the Guide
@@ -296,8 +296,8 @@ The rest of 1.1 (1.1.1, 1.1.2, 1.1.5, 1.1.9, 1.1.11, 1.1.22, 1.1.29) is the stor
 carries no caution, but it makes sense only inside the dialogue and is in no index.
 
 **Guide lines.** The text is in the `reading` layer, so a verse is offered as guidance only with a `Guide: yes` line,
-and none carries one. A list of verses proposed for `Guide: yes` went with this stage's report; the guide lines await
-the owner's approval, as the Yoga Sutras' did. The five verses also in the Vedic selection are already offered from
+and 12 carry one, approved by Rajesh Namase on 2026-12-04 ("Yes to all 12"): 1.1.26, 1.2.1, 1.2.7, 1.2.10, 1.2.12,
+1.2.23, 1.2.24, 1.3.3, 1.3.6, 2.1.1, 2.3.11, 2.3.14. They take effect when the text is released. The five verses also in the Vedic selection are already offered from
 their copies there, so their blocks here are not proposed.
 
 ## Corrections log

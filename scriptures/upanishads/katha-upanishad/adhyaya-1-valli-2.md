@@ -11,6 +11,7 @@ The second valli of the Katha Upanishad (द्वितीया वल्ल�
 EN (ours): The good is one thing and the pleasant another; both, with their different ends, bind a person. Of the two, it goes well with one who takes the good; one who chooses the pleasant falls short of the goal. (Death.)
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 152 (leaf n170), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 97, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 91, page image read once: agrees in words, differing in spelling only.
 
 ## 1.2.2
@@ -83,6 +84,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 156 (le
 EN (ours): Many never even get to hear of it, and many who hear of it do not understand it. Wonderful is one who can teach it, and skilled one who grasps it; wonderful is one who knows it, taught by the skilled.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 157 (leaf n175), page image read twice independently on 2026-12-03. The reads differ at one conjunct: reader A read विदुः, reader B विद्यु; a third, enlarged look could not settle the glyph. Roer and Basu read विद्युः, as GRETIL does: विद्युः stored. Shankara's commentary on the page glosses न विदुः. Marks the scan does not show, supplied from the witnesses: anusvara in यं. Witnesses: Roer's 1850 print, PDF p. 101, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 94, page image read once: agrees in words, differing in spelling only.
 
 ## 1.2.8
@@ -116,6 +118,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 159 (le
 EN (ours): I know that what is called treasure does not last, for what is lasting is not reached by things that pass. So the Nachiketa fire was built by me, and with things that pass I have won what lasts.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 160 (leaf n178), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in शेवधिरित्यनित्यं, ध्रुवं. Witnesses: Roer's 1850 print, PDF p. 104, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 97, page image read once: agrees in words, differing in spelling only.
 
 ## 1.2.11
@@ -138,6 +141,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 160 (le
 EN (ours): The ancient one, hard to see, gone deep within, set in the cave, dwelling in the depths: knowing that god by turning inward in yoga, the wise leave joy and sorrow behind.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 161 (leaf n179), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in तं, गूढमनुप्रविष्टं, गुहाहितं, देवं. Witnesses: Roer's 1850 print, PDF p. 105, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 99, page image read once: agrees.
 
 ## 1.2.13
@@ -269,6 +273,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 169 (le
 EN (ours): This self is not won by teaching, nor by intellect, nor by much learning. It is won by the one it chooses; to that one the self reveals its own form.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 169 (leaf n187), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 112, page image read once: agrees in words apart from one reading (Roer: वृणुते for विवृणुते), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 106, page image read once: agrees in words, differing in spelling only.
 
 ## 1.2.24
@@ -280,6 +285,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 169 (le
 EN (ours): One who has not turned from wrongdoing, who is not calm, not collected, whose mind is not at peace, cannot reach it, even by insight.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 170 (leaf n188), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 113, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 106, page image read once: agrees.
 
 ## 1.2.25

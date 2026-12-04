@@ -10,6 +10,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   as (file), private, because `check_index.py` bars an (A) tag on any verse with a caution, and 1.2.2 carries one on its
   last quarter. The proposed Katha 1.3.6 row under "The senses running the show" waits for the text's release:
   MAP citations resolve only the Vedic selection, which does not hold 1.3.6.
+- Katha Upanishad: `Guide: yes` on 12 verses (1.1.26, 1.2.1, 1.2.7, 1.2.10, 1.2.12, 1.2.23, 1.2.24, 1.3.3, 1.3.6, 2.1.1,
+  2.3.11, 2.3.14), approved by Rajesh Namase, 2026-12-04; they take effect when the text is released.
 
 ### Added
 - The Katha Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03), ingest and check

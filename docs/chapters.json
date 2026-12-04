@@ -12971,15 +12971,15 @@
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 148 to 149 (leaves n166 to n167), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Witnesses: Roer's 1850 print, PDF p. 95, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 88, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n166/mode/1up"
    },
-   "325": {
+   "326": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 149 (leaf n167), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in त्वं; visarga in वरणीयः. Witnesses: Roer's 1850 print, PDF p. 95, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 88, page image read once: agrees in words apart from one reading (Basu: जीविस्यामो, its known misprint (see the Vedic selection)), and differs in spelling. Also in the Vedic selection as Katha Upanishad 1.1.27 (`../../vedic/upanishads.md`): the same words.",
     "print_url": "https://archive.org/details/wg1059/page/n167/mode/1up"
    },
-   "336": {
+   "337": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 150 (leaf n168), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 96, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 89, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n168/mode/1up"
    },
-   "349": {
+   "350": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 151 (leaf n169), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यत्सांपराये, योऽयं. Witnesses: Roer's 1850 print, PDF p. 96, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 90, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n169/mode/1up"
    },
@@ -13021,79 +13021,83 @@
   "text": "Katha",
   "title": "Katha Upanishad, adhyaya 1, valli 2",
   "verses": {
-   "110": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 159 (leaf n177), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यां. Witnesses: Roer's 1850 print, PDF p. 103, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 96, page image read once: agrees in words, differing in spelling only.",
+    "print_url": "https://archive.org/details/wg1059/page/n177/mode/1up"
+   },
+   "112": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 160 (leaf n178), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in शेवधिरित्यनित्यं, ध्रुवं. Witnesses: Roer's 1850 print, PDF p. 104, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 97, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n178/mode/1up"
    },
-   "121": {
+   "124": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 160 (leaf n178), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in कामस्याप्तिं, प्रतिष्ठां, प्रतिष्ठां. Witnesses: Roer's 1850 print, PDF p. 104, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 98, page image read once: agrees in words apart from one reading (Basu: क्रतोरानन्त्यम्), and differs in spelling.",
     "print_url": "https://archive.org/details/wg1059/page/n178/mode/1up"
    },
-   "132": {
+   "135": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 161 (leaf n179), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in तं, गूढमनुप्रविष्टं, गुहाहितं, देवं. Witnesses: Roer's 1850 print, PDF p. 105, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 99, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n179/mode/1up"
    },
-   "143": {
+   "147": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 162 (leaf n180), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in नचिकेतसं. Witnesses: Roer's 1850 print, PDF p. 105, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 100, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n180/mode/1up"
    },
-   "154": {
+   "158": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 163 (leaf n181), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 106, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 101, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n181/mode/1up"
    },
-   "16": {
-    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 153 (leaf n171), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संपरीत्य. Witnesses: Roer's 1850 print, PDF p. 98, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 91, page image read once: agrees in words apart from one reading (Basu: योगक्षेमान् वृणीते, its known variant (see the Vedic selection)), and differs in spelling. Also in the Vedic selection as Katha Upanishad 1.2.2 (`../../vedic/upanishads.md`), based there on this same print: the same words, written there सम्परीत्य.",
-    "print_url": "https://archive.org/details/wg1059/page/n171/mode/1up"
-   },
-   "165": {
+   "169": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 163 (leaf n181), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in संग्रहेण. Witnesses: Roer's 1850 print, PDF p. 107, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 101, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n181/mode/1up"
    },
-   "178": {
+   "17": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 153 (leaf n171), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संपरीत्य. Witnesses: Roer's 1850 print, PDF p. 98, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 91, page image read once: agrees in words apart from one reading (Basu: योगक्षेमान् वृणीते, its known variant (see the Vedic selection)), and differs in spelling. Also in the Vedic selection as Katha Upanishad 1.2.2 (`../../vedic/upanishads.md`), based there on this same print: the same words, written there सम्परीत्य.",
+    "print_url": "https://archive.org/details/wg1059/page/n171/mode/1up"
+   },
+   "182": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 164 (leaf n182), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एतद्ध्येवाक्षरं, एतद्ध्येवाक्षरं. Witnesses: Roer's 1850 print, PDF p. 107, page image read once: agrees in words apart from one reading (Roer: एतदेवाक्षरं in the second line), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 102, page image read once: agrees in words apart from one reading (Basu: एतदेवाक्षरं in the second line), and differs in spelling. The base reading is kept: GRETIL agrees with the base, and Shankara's commentary reads एतद्ध्येवाक्षरं परं च.",
     "print_url": "https://archive.org/details/wg1059/page/n182/mode/1up"
    },
-   "191": {
+   "195": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 164 to 165 (leaves n182 to n183), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एतदालम्बनं. Witnesses: Roer's 1850 print, PDF p. 108, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 102, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n182/mode/1up"
    },
-   "204": {
+   "208": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 165 (leaf n183), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in न्नायं. Witnesses: Roer's 1850 print, PDF p. 108, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 103, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n183/mode/1up"
    },
-   "217": {
+   "221": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 166 (leaf n184), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 109, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 104, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n184/mode/1up"
    },
-   "230": {
+   "234": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 167 (leaf n185), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 110, page image read once: agrees in words apart from one reading (Roer: धातुः प्रसादात्), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 104, page image read once: agrees in words apart from one reading (Basu: धातुः प्रसादात्), and differs in spelling. The base reading is kept: GRETIL agrees with the base, and Shankara's commentary on the page takes the धातवः as the mind and the other organs (मनआदीनि करणानि) and reads धातूना(ं) प्रसादात्.",
     "print_url": "https://archive.org/details/wg1059/page/n185/mode/1up"
    },
-   "241": {
+   "245": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 168 (leaf n186), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in दूरं, मदामदं, देवं. Witnesses: Roer's 1850 print, PDF p. 111, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 105, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n186/mode/1up"
    },
-   "252": {
+   "256": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 169 (leaf n187), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in महान्तं. Witnesses: Roer's 1850 print, PDF p. 112, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 105, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n187/mode/1up"
    },
-   "263": {
+   "267": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 169 (leaf n187), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 112, page image read once: agrees in words apart from one reading (Roer: वृणुते for विवृणुते), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 106, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n187/mode/1up"
    },
-   "274": {
+   "279": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 170 (leaf n188), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 113, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 106, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n188/mode/1up"
    },
-   "285": {
+   "291": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 171 (leaf n189), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in क्षत्रं, मृत्युर्यस्योपसेचनं. Witnesses: Roer's 1850 print, PDF p. 114, page image read once: agrees in words apart from one reading (Roer: ओदनं), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 107, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n189/mode/1up"
    },
-   "29": {
+   "30": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 154 (leaf n172), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in त्वं, सृङ्कां. Witnesses: Roer's 1850 print, PDF p. 99, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 92, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n172/mode/1up"
    },
-   "40": {
+   "41": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 154 (leaf n172), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in विद्याभीप्सिनं, नचिकेतसं. Witnesses: Roer's 1850 print, PDF p. 99, page image read once: agrees in words apart from one reading (Roer: बहवो लोलुपन्तः), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 92, page image read once: agrees in words apart from one reading (Basu: बहवो लोलुपन्तः), and differs in spelling. The base reading is kept: GRETIL agrees with the base, and Shankara's commentary reads न अलोलुपन्त.",
     "print_url": "https://archive.org/details/wg1059/page/n172/mode/1up"
    },
@@ -13101,25 +13105,21 @@
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 152 (leaf n170), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 97, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 91, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n170/mode/1up"
    },
-   "51": {
+   "52": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 155 (leaf n173), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in स्वयं, पण्डितंमन्यमानाः. Witnesses: Roer's 1850 print, PDF p. 100, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 93, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n173/mode/1up"
    },
-   "64": {
+   "65": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 156 (leaf n174), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in सांपरायः, प्रमाद्यन्तं. Witnesses: Roer's 1850 print, PDF p. 101, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 93, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n174/mode/1up"
    },
-   "77": {
+   "78": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 157 (leaf n175), page image read twice independently on 2026-12-03. The reads differ at one conjunct: reader A read विदुः, reader B विद्यु; a third, enlarged look could not settle the glyph. Roer and Basu read विद्युः, as GRETIL does: विद्युः stored. Shankara's commentary on the page glosses न विदुः. Marks the scan does not show, supplied from the witnesses: anusvara in यं. Witnesses: Roer's 1850 print, PDF p. 101, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 94, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n175/mode/1up"
    },
-   "88": {
+   "90": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 157 (leaf n175), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in चिन्त्यमानः. Witnesses: Roer's 1850 print, PDF p. 102, page image read once: agrees in words apart from one reading (Roer: अनुप्रमाणात्), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 94, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n175/mode/1up"
-   },
-   "99": {
-    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 159 (leaf n177), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यां. Witnesses: Roer's 1850 print, PDF p. 103, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 96, page image read once: agrees in words, differing in spelling only.",
-    "print_url": "https://archive.org/details/wg1059/page/n177/mode/1up"
    }
   }
  },
@@ -13131,39 +13131,43 @@
   "text": "Katha",
   "title": "Katha Upanishad, adhyaya 1, valli 3",
   "verses": {
-   "112": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 177 (leaf n195), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in परमं; visarga in मनःप्रग्रहवान्नरः, सोऽध्वनः. Witnesses: Roer's 1850 print, PDF p. 119, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 112, page image read once: agrees in words, differing in spelling only.",
+    "print_url": "https://archive.org/details/wg1059/page/n195/mode/1up"
+   },
+   "114": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 178 (leaf n196), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in परं; visarga in महान्परः. Witnesses: Roer's 1850 print, PDF p. 119, page image read once: agrees in words apart from one reading (Roer: मनसश्च), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 113, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n196/mode/1up"
    },
-   "123": {
+   "125": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 179 (leaf n197), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in परं, किंचि-; visarga in महतः, मव्यक्तात्पुरुषः. Witnesses: Roer's 1850 print, PDF p. 120, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 113, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n197/mode/1up"
    },
-   "134": {
+   "136": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 180 (leaf n198), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Witnesses: Roer's 1850 print, PDF p. 122, page image read once: agrees in words apart from one reading (Roer: गूढोत्मा, no avagraha (unclear)), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 114, page image read once: agrees in words apart from one reading (Basu: गूढाऽत्मा), and differs in spelling.",
     "print_url": "https://archive.org/details/wg1059/page/n198/mode/1up"
    },
-   "145": {
+   "147": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 181 (leaf n199), page image read twice independently on 2026-12-03. The reads differ at one letter: reader A read वाङ्मनसी, reader B वाङ्मनमी; a third, enlarged look shows म, a misprint: वाङ्मनसी stored, as Roer and Basu read. Witnesses: Roer's 1850 print, PDF p. 123, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 115, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n199/mode/1up"
    },
-   "156": {
+   "158": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 182 (leaf n200), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 124, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 115, page image read once: agrees. Also in the Vedic selection as Katha Upanishad 1.3.14 (`../../vedic/upanishads.md`): the same words.",
     "print_url": "https://archive.org/details/wg1059/page/n200/mode/1up"
    },
-   "167": {
+   "169": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 183 (leaf n201), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in अशब्दमस्पर्शमरूपमव्ययं, तथारसं, अनाद्यनन्तं, परं, ध्रुवं, तं. Witnesses: Roer's 1850 print, PDF p. 124, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 116, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n201/mode/1up"
-   },
-   "178": {
-    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 184 to 185 (leaves n202 to n203), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in नाचिकेतमुपाख्यानं. Witnesses: Roer's 1850 print, PDF p. 125, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 117, page image read once: agrees in words, differing in spelling only.",
-    "print_url": "https://archive.org/details/wg1059/page/n202/mode/1up"
    },
    "18": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 173 (leaf n191), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in मक्षरं, अभयं, तितीर्षतां, पारं. Witnesses: Roer's 1850 print, PDF p. 115, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 109, page image read once: agrees in words apart from one reading (Basu: शकेमसि), and differs in spelling.",
     "print_url": "https://archive.org/details/wg1059/page/n191/mode/1up"
    },
-   "191": {
+   "180": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 184 to 185 (leaves n202 to n203), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in नाचिकेतमुपाख्यानं. Witnesses: Roer's 1850 print, PDF p. 125, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 117, page image read once: agrees in words, differing in spelling only.",
+    "print_url": "https://archive.org/details/wg1059/page/n202/mode/1up"
+   },
+   "193": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 185 (leaf n203), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in इमं, परमं, गुह्यं, श्रावयेद्ब्रह्मसंसदि. Witnesses: Roer's 1850 print, PDF p. 125, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 117, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n203/mode/1up"
    },
@@ -13171,7 +13175,7 @@
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 173 to 174 (leaves n191 to n192), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in सारथिं. Witnesses: Roer's 1850 print, PDF p. 116, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 110, page image read once: agrees in words apart from one reading (Basu: रथमेव च), and differs in spelling.",
     "print_url": "https://archive.org/details/wg1059/page/n191/mode/1up"
    },
-   "42": {
+   "43": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 174 (leaf n192), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 117, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 110, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n192/mode/1up"
    },
@@ -13179,24 +13183,20 @@
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 172 (leaf n190), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in ऋतं, गुहां. Witnesses: Roer's 1850 print, PDF p. 114, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 108, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n190/mode/1up"
    },
-   "53": {
+   "54": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 175 (leaf n193), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 117, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n193/mode/1up"
    },
-   "64": {
+   "65": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 176 (leaf n194), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Witnesses: Roer's 1850 print, PDF p. 117, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n194/mode/1up"
    },
-   "75": {
+   "77": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 176 (leaf n194), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संसारं; visarga in सदाशुचिः. Witnesses: Roer's 1850 print, PDF p. 118, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n194/mode/1up"
    },
-   "88": {
+   "90": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 177 (leaf n195), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in समनस्कः. Witnesses: Roer's 1850 print, PDF p. 118, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 112, page image read once: agrees in words, differing in spelling only.",
-    "print_url": "https://archive.org/details/wg1059/page/n195/mode/1up"
-   },
-   "99": {
-    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 177 (leaf n195), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in परमं; visarga in मनःप्रग्रहवान्नरः, सोऽध्वनः. Witnesses: Roer's 1850 print, PDF p. 119, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 112, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n195/mode/1up"
    }
   }
@@ -13209,43 +13209,43 @@
   "text": "Katha",
   "title": "Katha Upanishad, adhyaya 2, valli 1",
   "verses": {
-   "101": {
+   "102": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 196 (leaf n214), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in अस्तं, तं; visarga in देवाः. Witnesses: Roer's 1850 print, PDF p. 133, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 124, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n214/mode/1up"
    },
-   "112": {
+   "113": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 197 (leaf n215), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 134, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 124, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n215/mode/1up"
    },
-   "125": {
+   "126": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 198 (leaf n216), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in मनसैवेदमाप्तव्यं, किंचन, मृत्युं. Witnesses: Roer's 1850 print, PDF p. 135, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 125, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n216/mode/1up"
    },
-   "138": {
+   "139": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 198 (leaf n216), page image read twice independently on 2026-12-03 with matching results. Both reads show ईशान with no o-sign: corrected to ईशानो, as Roer and Basu read. The print sets no verse number. Witnesses: Roer's 1850 print, PDF p. 135, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 126, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n216/mode/1up"
    },
-   "149": {
+   "150": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 199 (leaf n217), page image read twice independently on 2026-12-03 with matching results. The print sets no verse number. Marks the scan does not show, supplied from the witnesses: visarga in अङ्गुष्ठमात्रः, ज्योतिरिवाधूमकः. Witnesses: Roer's 1850 print, PDF pp. 135 to 136, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 126, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n217/mode/1up"
    },
-   "16": {
-    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 191 (leaf n209), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in अमृतत्वं; visarga in पराचः. Witnesses: Roer's 1850 print, PDF pp. 128 to 129, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 120, page image read once: agrees.",
-    "print_url": "https://archive.org/details/wg1059/page/n209/mode/1up"
-   },
-   "160": {
+   "161": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 199 to 200 (leaves n217 to n218), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यथोदकं, वृष्टं, धर्मान्पृथक्पश्यं-. Witnesses: Roer's 1850 print, PDF p. 136, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 127, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n217/mode/1up"
    },
-   "171": {
+   "17": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 191 (leaf n209), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in अमृतत्वं; visarga in पराचः. Witnesses: Roer's 1850 print, PDF pp. 128 to 129, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 120, page image read once: agrees.",
+    "print_url": "https://archive.org/details/wg1059/page/n209/mode/1up"
+   },
+   "172": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 200 (leaf n218), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यथोदकं, मासिक्तं, एवं. Witnesses: Roer's 1850 print, PDF p. 137, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 127, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n218/mode/1up"
    },
-   "29": {
+   "30": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 192 (leaf n210), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in रूपं, रसं, गन्धं. Witnesses: Roer's 1850 print, PDF pp. 129 to 130, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 120, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n210/mode/1up"
    },
-   "40": {
+   "41": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 193 (leaf n211), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in स्वप्नान्तं, जागरितान्तं, महान्तं, विभुमात्मानं. Witnesses: Roer's 1850 print, PDF p. 131, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 121, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n211/mode/1up"
    },
@@ -13253,19 +13253,19 @@
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 189 (leaf n207), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in व्यतृणत्स्वयंभू; visarga in कश्चिद्धीरः. Witnesses: Roer's 1850 print, PDF pp. 127 to 128, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 118, page image read once: agrees in words apart from one reading (Basu: प्रत्यागात्मानम्, a misprint (its gloss: प्रत्यगात्मानं)), and differs in spelling.",
     "print_url": "https://archive.org/details/wg1059/page/n207/mode/1up"
    },
-   "51": {
+   "52": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 193 to 194 (leaves n211 to n212), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in इमं, मध्वदं, ईशानं. Witnesses: Roer's 1850 print, PDF pp. 131 to 132, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 121, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n211/mode/1up"
    },
-   "62": {
+   "63": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 194 (leaf n212), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in पूर्वं, गुहां, तिष्ठन्तं; visarga in यः. Witnesses: Roer's 1850 print, PDF p. 132, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 122, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n212/mode/1up"
    },
-   "75": {
+   "76": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 195 (leaf n213), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संभवति. Witnesses: Roer's 1850 print, PDF pp. 132 to 133, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 122, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n213/mode/1up"
    },
-   "88": {
+   "89": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 195 (leaf n213), page image read twice independently on 2026-12-03 with matching results. Both reads show अरण्योर्निर्हितो, with a reph over हि (no such form): corrected to निहितो, as Roer and Basu read (Basu's gloss: निहितः). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: visarga in र्हविष्मद्भिर्मनुष्येभिरग्निः. Witnesses: Roer's 1850 print, PDF p. 133, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 123, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n213/mode/1up"
    }
@@ -13357,23 +13357,23 @@
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 223 (leaf n241), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in तां. Witnesses: Roer's 1850 print, PDF p. 157, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 146, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n241/mode/1up"
    },
-   "131": {
+   "132": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 224 (leaf n242), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in प्राप्तुं, कथं. Witnesses: Roer's 1850 print, PDF pp. 157 to 158, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 146, page image read once: agrees in words apart from one reading (Basu: तदुपलभ्यये, a misprint), and differs in spelling.",
     "print_url": "https://archive.org/details/wg1059/page/n242/mode/1up"
    },
-   "142": {
+   "143": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 225 (leaf n243), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in चोभयोः. Witnesses: Roer's 1850 print, PDF p. 159, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 147, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n243/mode/1up"
    },
-   "153": {
+   "154": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 226 (leaf n244), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in श्रिताः. Witnesses: Roer's 1850 print, PDF p. 160, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 148, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n244/mode/1up"
    },
-   "164": {
+   "166": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 227 (leaf n245), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in ग्रन्थयः. Witnesses: Roer's 1850 print, PDF p. 161, page image read once: agrees in words apart from one reading (Roer: मर्त्यो मृतो and एतावदनुशासनं, without हि), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 149, page image read once: agrees in words apart from one reading (Basu: एतावदनुशानम्, without हि (its gloss: हि is left out in some texts)), and differs in spelling. The base reading is kept: GRETIL agrees with the base, and Shankara's commentary reads एतावद्धि.",
     "print_url": "https://archive.org/details/wg1059/page/n245/mode/1up"
    },
-   "175": {
+   "177": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 227 to 228 (leaves n245 to n246), page image read twice independently on 2026-12-03. The print shows विष्वड्डन्या: the dots of both ङ do not show (reader B read ड्ड, reader A ङ्ङ); विष्वङ्ङन्या stored, as Roer and Basu read. Marks the scan does not show, supplied from the witnesses: anusvara in शतं. Witnesses: Roer's 1850 print, PDF pp. 161 to 162, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 149, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n245/mode/1up"
    },
@@ -13381,11 +13381,11 @@
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 217 (leaf n235), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यदिदं, किंच, जगत्सर्वं, महद्भयं, वज्रमुद्यतं; visarga in निःसृतम्. Witnesses: Roer's 1850 print, PDF p. 151, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 141, page image read once: agrees.",
     "print_url": "https://archive.org/details/wg1059/page/n235/mode/1up"
    },
-   "188": {
+   "190": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 229 (leaf n247), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara and visarga in संनिविष्टः; anusvara in जनानां, न्मुञ्जादिवेषीकां, विद्याच्छुक्रममृतं, and in तं three times. Witnesses: Roer's 1850 print, PDF pp. 162 to 163, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 150, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n247/mode/1up"
    },
-   "203": {
+   "205": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 229 to 230 (leaves n247 to n248), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in मृत्युप्रोक्तां, रन्योऽप्येवं. Witnesses: Roer's 1850 print, PDF pp. 163 to 164, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 151, page image read once: agrees in words apart from one reading (Basu: विदध्यात्मेव), and differs in spelling.",
     "print_url": "https://archive.org/details/wg1059/page/n247/mode/1up"
    },

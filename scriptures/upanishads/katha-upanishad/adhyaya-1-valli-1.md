@@ -320,6 +320,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 148 (le
 EN (ours): These things last only until tomorrow, Ender, and they wear down the vigor of all a mortal's senses. Even a whole life is short. Keep your horses; keep your dancing and singing. (Nachiketas.)
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 148 to 149 (leaves n166 to n167), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Witnesses: Roer's 1850 print, PDF p. 95, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 88, page image read once: agrees in words, differing in spelling only.
 
 ## 1.1.27
