@@ -780,10 +780,10 @@ flowchart TD
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | identical |
 | [Chanakya 3.10](../scriptures/niti/chanakya-niti/chapter-03.md#L92) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
 | [Gita 16.21](../scriptures/gita/bhagavad-gita/chapter-16.md#L202) | [Vidura 5.33.57+2](../scriptures/niti/vidura-niti/chapter-33.md#L700) | identical |
-| [Gita 2.20](../scriptures/gita/bhagavad-gita/chapter-02.md#L172) | [Katha 1.2.18](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L202) | identical |
+| [Gita 2.20](../scriptures/gita/bhagavad-gita/chapter-02.md#L172) | [Katha 1.2.18](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L204) | identical |
 | [Gita 2.47](../scriptures/gita/bhagavad-gita/chapter-02.md#L418) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | identical |
 | [Gita 6.5](../scriptures/gita/bhagavad-gita/chapter-06.md#L38) | [Vidura 5.34.62](../scriptures/niti/vidura-niti/chapter-34.md#L572) | identical |
-| [Gita 8.11](../scriptures/gita/bhagavad-gita/chapter-08.md#L92) | [Katha 1.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L163) | identical |
+| [Gita 8.11](../scriptures/gita/bhagavad-gita/chapter-08.md#L92) | [Katha 1.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L165) | identical |
 | [Isha 1](../scriptures/upanishads/isha-upanishad/isha.md#L5) | [Isha Upanishad 1](../scriptures/vedic/upanishads.md#L7) | identical |
 | [Isha 2](../scriptures/upanishads/isha-upanishad/isha.md#L14) | [Isha Upanishad 2](../scriptures/vedic/upanishads.md#L17) | identical |
 | [Isha 6](../scriptures/upanishads/isha-upanishad/isha.md#L50) | [Isha Upanishad 6](../scriptures/vedic/upanishads.md#L27) | identical |

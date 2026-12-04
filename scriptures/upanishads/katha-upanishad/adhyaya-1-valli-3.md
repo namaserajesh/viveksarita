@@ -8,7 +8,7 @@ The third valli of the Katha Upanishad (तृतीया वल्ली, 17 v
 छायातपौ ब्रह्मविदो वदन्ति  
 पञ्चाग्नयो ये च त्रिणाचिकेताः ॥ १ ॥  
 
-EN (ours): Two drink the truth of their own deeds in the world of good works, both having entered the cave, the highest seat beyond. Those who know Brahman call them shade and sunlight, and so do those who keep the five fires and those who have built the Nachiketa fire three times.
+EN (ours): Two drink the due reward of their own deeds in the world of good works, both having entered the cave, the highest seat beyond. Those who know Brahman call them shade and sunlight, and so do those who keep the five fires and those who have built the Nachiketa fire three times.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 172 (leaf n190), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in ऋतं, गुहां. Witnesses: Roer's 1850 print, PDF p. 114, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 108, page image read once: agrees.

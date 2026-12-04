@@ -17,7 +17,7 @@ decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: base, witnes
 (meanings) done 2026-12-03: every verse has our one-line English (see Meanings below). Stage 4 (indexes) done
 2026-12-04: Index A (8 verses), Index B (14 rows, 16 verses) and the do-not-use list below. The caution lines for that
 list are in the verse files since 2026-12-04, written by a separate worker; the proposed guide lines still wait for the
-owner's approval (see Guide lines below). Stage 5 (a fresh-context review) is next. The text
+owner's approval (see Guide lines below). Stage 5 (a fresh-context review) done 2026-12-04, its fixes applied the same day. The text
 is registered in `docs/texts.json` with `released: false`, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer, so no verse is offered as guidance until a verse is chosen for the Guide
@@ -53,7 +53,7 @@ are numbered by their place, as the witnesses number them, and each Check line s
 - **Marks the scan does not show.** The base print often prints no anusvara where the grammar and every witness have one
   (सर्ववेदस for सर्ववेदसं), and often only one dot of a visarga or none. Both readers transcribed only what the page
   shows and listed each expected mark. The missing marks are supplied in the stored text: anusvara or visarga where the
-  witnesses have them (an anusvara where a witness writes ꣳ or a class nasal), 240 marks in 97 verses, each named on its
+  witnesses have them (an anusvara where a witness writes ꣳ or a class nasal), 241 marks in 97 verses, each named on its
   verse's Check line. GRETIL's e-text was used, by script, only to find the places; every supplied mark rests on Roer's
   print, which shows each one (at 2.2.14 the nasal of कथं is unclear there; Basu has it), and on Basu's, which agrees.
   Basu prints no visarga at two places where the base shows a damaged one (1.3.2 यः, 2.1.11 मृत्योः); the base is kept. A verse with a
@@ -90,11 +90,11 @@ Sanskrit Wikisource's Katha pages copy a restricted e-text (`../../vedic/README.
 | Status | Count |
 |---|---|
 | print-checked | 16 (both reads match letter for letter, no mark supplied, no correction) |
-| witness-checked | 103 (a supplied mark, a damaged mark the reads took differently, a letter settled from the witnesses, or a recorded variant of Shankara's text with the base kept: 2.2.13) |
+| witness-checked | 102 (a supplied mark, a damaged mark the reads took differently, or a letter settled from the witnesses) |
 | single-source | 0 |
-| doubtful | 0 (2.2.13 settled 2026-12-04; see the corrections log) |
+| doubtful | 1 (2.2.13: the base reads नित्यो नित्यानां, every independent witness's main text नित्योऽनित्यानां; the base reading is a genuine manuscript reading of Shankara's text, but which one he wrote is not settled; see the corrections log) |
 
-By valli: 1.1, 3 print-checked and 26 witness-checked; 1.2, 6 and 19; 1.3, 3 and 14; 2.1, 1 and 14; 2.2, 2 and 13; 2.3, 1 and
+By valli: 1.1, 3 print-checked and 26 witness-checked; 1.2, 6 and 19; 1.3, 3 and 14; 2.1, 1 and 14; 2.2, 2 and 12, with 1 doubtful (2.2.13); 2.3, 1 and
 17.
 
 **Recorded readings of the witnesses, the base kept.** Roer (Shankara's text): 1.1.19 स्वर्ग्योऽयम्; 1.1.22 सुविज्ञेयम्;
@@ -105,7 +105,7 @@ By valli: 1.1, 3 print-checked and 26 witness-checked; 1.2, 6 and 19; 1.3, 3 and
 1.3.3 रथमेव च; 1.3.12 गूढाऽत्मा; 2.1.1 प्रत्यागात्मानम् (a misprint); 2.2.13 नित्योऽनित्यानां; 2.3.4 स्वर्गेषु; 2.3.8
 यज्ज्ञात्वा; 2.3.12 तदुपलभ्यये (a misprint); 2.3.15 एतावदनुशानम्, without हि; 2.3.18 विदध्यात्मेव. Where Roer differs in
 words, the base agrees with GRETIL, and in 1.1.22, 1.2.4, 1.2.16 and 2.3.15 with Shankara's own commentary on the page,
-except at 2.2.13, where both readings stand in Shankara's tradition (see the corrections log).
+except at 2.2.13, where the base's reading is a manuscript reading of Shankara's text but no independent witness's main text has it, so the verse stays `doubtful` (see the corrections log).
 
 ## Meanings
 
@@ -127,10 +127,11 @@ neuter and masculine words for it allow. Words supplied to make an English sente
 and where a commentary supplies more, they stand in parentheses (2.3.4).
 
 **The five verses also in the Vedic selection.** 1.1.21, 1.1.27, 1.2.2 and 1.3.14 keep the selection's approved English
-word for word. 1.1.20 departs from it in one point: the selection says "some say he is, and some say he is not", and
+word for word, speaker notes included (1.1.27: "(Nachiketas refusing Death's offer of riches.)"). 1.1.20 departs from it in
+two points: the selection says "some say he is, and some say he is not", and
 here the line reads "some say that one still is, and some say not", which drops the gendered pronoun (the Sanskrit's
-अयम् refers to the person who has died) without changing the sense; the speaker note is shortened to match the others
-in this text. Nothing in the whole text gave a reason to change the sense of any of the five.
+अयम् refers to the person who has died) without changing the sense; and its speaker note, "(Nachiketas asking Death for his
+third boon.)" there, is shortened here to "(Nachiketas asking for the third boon.)". Nothing in the whole text gave a reason to change the sense of any of the five.
 
 **Where the verse is ambiguous or the reading rests on a commentator** (28 places; our line gives the plainest sense the
 words defend, and the stored text is Shankara's):
@@ -169,8 +170,9 @@ words defend, and the stored text is Shankara's):
   Whitney (p. 100): flinging away what concerns duty. The last quarter, "I think Nachiketas an open dwelling", Shankara
   reads as a house whose door is open to Brahman (Roer); Whitney emends it. Ours follows Shankara.
 - **1.2.20, धातुप्रसादात्:** the base, with Shankara, has one compound, "through the calm of the senses" (MM p. 11,
-  note); Basu's print of Madhva's text reads धातुः प्रसादात्, "by the grace of the Creator" (see the recorded readings
-  above), the sense MM and Whitney (p. 101) translate. Ours gives the stored reading.
+  note), and Shankara's commentary on the page reads धातूनां प्रसादात्; both witnesses, Roer's print of Shankara's text
+  and Basu's of Madhva's, read धातुः प्रसादात्, "by the grace of the Creator" (see the recorded readings above), the sense
+  MM and Whitney (p. 101) translate. Ours gives the stored reading.
 - **1.2.21, मदामद:** Shankara divides it "rejoicing and not rejoicing" (Roer p. 106, MM p. 11); Whitney (pp. 101 to
   102) takes it as one word, "ever excited". Ours follows Shankara.
 - **1.2.23, यमेवैष वृणुते:** who chooses whom? MM (p. 11) and Whitney (p. 102): the self chooses the seeker; Roer (p.
@@ -186,10 +188,10 @@ words defend, and the stored text is Shankara's):
 - **2.1.6 and 2.1.7:** abrupt and obscure. MM (p. 15, note) supplies "knows" from 2.1.4; Whitney (p. 105) calls 2.1.6
   nonsense without emendation; Roer (pp. 110 to 111) follows Shankara (Hiranyagarbha, and Aditi as the senses). Ours
   stays with the words and supplies no verb.
-- **2.2.13, नित्यो नित्यानां:** the stored reading, "the eternal among the eternal", is a manuscript reading of Shankara's text
-  (see its Check line and the corrections log); Roer (p. 115) and MM (pp. 19 to 20) translate the witnesses' नित्योऽनित्यानां, "the eternal
+- **2.2.13, नित्यो नित्यानां:** the stored reading, "the eternal among the eternal", is a manuscript reading of Shankara's text,
+  but which reading he wrote is not settled (see its Check line and the corrections log); Roer (p. 115) and MM (pp. 19 to 20) translate the witnesses' नित्योऽनित्यानां, "the eternal
   among things that pass". Whitney (p. 109) notes both and leans to the stored one for its match with "the conscious
-  among the conscious". Our line names the other reading's sense in parentheses.
+  among the conscious". Our line gives the stored reading and marks it "[reading uncertain]", naming the other reading's sense in the same brackets.
 - **2.2.14, अनिर्देश्यम्:** the stored text, with its avagraha, reads "which no words can point to", as MM (p. 20) and
   Roer (p. 115) translate; Whitney (p. 109) translates निर्देश्यम्, "definable", holding that the meter opposes the
   negative. Roer has the wise think the bliss to be this self. The asker is not named.
@@ -265,15 +267,17 @@ text's `reading` layer also keeps every verse out of guidance until a verse is g
 |---|---|
 | 1.1.3 | Joyless worlds await one who gives away worn-out cows: an afterlife threat over a gift. Said about someone's donation it accuses them. Never guidance |
 | 1.1.4 | "To Death I give you": a father's words in anger, inside the story. Alone it reads as a curse, and to someone in crisis as being given up. Never guidance |
-| 1.1.6 | "A mortal ripens like grain, and like grain is born again": rebirth stated as fact. Said to someone grieving it presses a belief on them. Private counsel only |
+| 1.1.6 | "A mortal ripens like grain, and like grain is born again": rebirth stated as fact. Said to someone grieving it presses a belief on them. Readable, never guidance |
 | 1.1.7, 1.1.8 | The Brahmin guest as fire, who takes hope, merit, sons and cattle from the host who leaves him unfed: honor owed by birth, and a threat. Never guidance |
 | 1.1.12 | Heaven as a world without fear, old age, hunger or sorrow, where Death is absent: said to someone in crisis it can read as an escape from life. Never guidance |
 | 1.1.13 to 1.1.19, 1.3.1, 1.3.2 | The Nachiketa fire: a rite (its bricks, building it three times) with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven). Religion-specific ritual, and read as a guarantee it misleads. Never guidance |
 | 1.1.23, 1.1.24 | Death's offers (sons who live a hundred years, cattle, gold, land, a life as long as one wishes, every desire): quoted alone they read as a promise the story rejects. Never guidance |
 | 1.1.25 | Women offered as gifts beside chariots and music: speaks of women in the terms of its age. Never guidance |
-| 1.2.2, last quarter; 1.2.5 and 2.1.2 aimed at a person | 1.2.2 is in Index A and carries no caution line; 1.2.5 (in Index B) and 2.1.2 carry a "private counsel only" line. प्रेयो मन्दो ... calls the chooser of the pleasant a fool; 1.2.5 calls others fools, blind led by the blind; 2.1.2 calls those who chase pleasures childish. Pointed at a named person, each is an insult. Quote 1.2.2 only as Index A gives it |
+| 1.1.28 | "Who would delight in a very long life?": said to someone ill, old or in crisis it reads as a life not worth going on with. Readable, never guidance |
+| 1.2.2, last quarter; 1.2.5 and 2.1.2 aimed at a person | 1.2.2 is in Index A and carries the Vedic selection's partial caution line on its last quarter (Index A quotes only the third quarter, a known exception in `tools/known.py`); 1.2.5 (in Index B) and 2.1.2 carry a "private counsel only" line. प्रेयो मन्दो ... calls the chooser of the pleasant a fool; 1.2.5 calls others fools, blind led by the blind; 2.1.2 calls those who chase pleasures childish. Pointed at a named person, each is an insult. Quote 1.2.2 only as Index A gives it |
 | 1.2.6 | "This world is all, there is no other": they fall into Death's power again and again. Rebirth framed as Death's threat, and the doubter called childish; aimed at an unbeliever it is an insult. Never guidance |
-| 1.2.15 to 1.2.17 | Om, and the student's life of chastity: religion-specific. 1.2.16 ("whoever knows this syllable gains whatever they wish") is also a promised result. Readable; for a group that shares the tradition only |
+| 1.2.15, 1.2.17 | Om, and the student's life of chastity: religion-specific. Readable; for a group that shares the tradition only |
+| 1.2.16 | Om, religion-specific, and a promised result: "whoever knows this syllable gains whatever they wish"; read as a guarantee it misleads. Readable, never guidance |
 | 1.2.18, 1.2.19 | "It is not killed when the body is killed"; "this one neither kills nor is killed" (the Gita's 2.19 and 2.20 say the same). A teaching on the self; alone it can make killing or dying seem of no account. Never to someone in crisis, ill or bereaved, never to excuse harm. Never guidance |
 | 1.2.25 | The Brahmin and the Kshatriya as rice, and death as the sauce poured over it: caste names, and death as a devourer. Never guidance |
 | 1.3.7 | "Never pure ... goes on into the round of births": rebirth as a threat and purity as a test; aimed at a person it is an insult. Never guidance |
@@ -285,10 +289,10 @@ text's `reading` layer also keeps every verse out of guidance until a verse is g
 | 2.3.4 | If one does not know it before the body falls away, one takes a body again: rebirth as a threat. Said to someone ill or old it frightens. Never guidance |
 | 2.3.16, 2.3.17 | The channel to the crown of the head by which one goes up at death to deathlessness, and drawing the self out of one's own body like a stalk from grass: practices about leaving the body. To someone in crisis they can read as an invitation; never practice advice. Never guidance |
 | 1.1.20, 1.1.21 as a verdict on whether God exists, or on whether the dead live on | Both are in Index B. 1.1.20 reports a disagreement that the Upanishad goes on to answer with its own teaching; quoted as "even the Upanishad doubts it" against a believer, or as settling the question for a doubter, they mislead and start a fight (as in the Vedic selection's list). Index B only |
-| 1.1.14, 1.2.13, 1.2.20, 1.2.21, 1.3.13 | Our line follows Shankara's reading where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.21 ("Who but I can know that god?") is also Death's boast inside the dialogue. No caution line needed for this (1.1.14 carries the Nachiketa fire line above) |
-| 2.2.13 | Settled 2026-12-04 as a recorded variant (`witness-checked`; see the corrections log); not chosen for an index, since our meaning names two readings. No caution line needed |
+| 1.1.14, 1.2.13, 1.2.20, 1.2.21, 1.3.13 | Our line follows Shankara's reading where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.3.14, which also follows Shankara ("the worthy"), is the exception: it keeps the Vedic selection's approved line and is in Index A. 1.2.21 ("Who but I can know that god?") is also Death's boast inside the dialogue. No caution line needed for this (1.1.14 carries the Nachiketa fire line above) |
+| 2.2.13 | `doubtful` (the base's नित्यो नित्यानां against every independent witness's नित्योऽनित्यानां; see the corrections log), so it is in no index; group use needs `witness-checked` or better. No caution line needed |
 
-The rest of 1.1 (1.1.1, 1.1.2, 1.1.5, 1.1.9, 1.1.11, 1.1.22, 1.1.28, 1.1.29) is the story of the boy and his boons; it
+The rest of 1.1 (1.1.1, 1.1.2, 1.1.5, 1.1.9, 1.1.11, 1.1.22, 1.1.29) is the story of the boy and his boons; it
 carries no caution, but it makes sense only inside the dialogue and is in no index.
 
 **Guide lines.** The text is in the `reading` layer, so a verse is offered as guidance only with a `Guide: yes` line,
@@ -321,22 +325,26 @@ their copies there, so their blocks here are not proposed.
   Each verse is `witness-checked`, since the base differs at that letter.
 - **Kept as printed, though they look odd:** 1.1.13 भजन्त (both witnesses agree); 1.3.12 गूढोऽत्मा, with the avagraha the
   print sets; 2.3.10 विचेष्टति (Basu and GRETIL agree; Roer reads विचेष्टते).
-- **2.2.13 settled (2026-12-04):** reader A and reader B, fresh-context agents, each read the Anandashrama page images
+- **2.2.13 evidence recorded, status stays `doubtful` (2026-12-04):** reader A and reader B, fresh-context agents, each read the Anandashrama page images
   (archive.org `wg488`, leaves 110 and 111, printed pp. 103 to 104) and the base's pages (leaf 230, p. 212; leaf 59, p. 40)
   without seeing the other's work, and agree: Anandashrama prints नित्योऽनित्यानां, footnote 5 "ख. छ. झ. ञ. नित्यो नि°"
   (both readers unsure whether the fourth siglum is ञ or ज), and its commentary opens नित्योऽविनाश्यनित्यानां विनाशिनाम्;
   the base prints नित्यो नित्याना with no avagraha, its commentary glosses नित्यानाम् अविनाशिनाम्, and its Kena
-  pada-bhashya cites the Kathaka as 'नित्यो नित्याना चेतनश्चेतनानाम्'. The base reading is attested in Shankara's
-  manuscripts and in his own citation, so it is kept as a recorded variant: `doubtful` to `witness-checked`, and the
-  meaning's "[reading uncertain]" becomes "(many prints read: the eternal among things that pass)". The scan drops small
-  dots, so the anusvara stays supplied, as before.
+  pada-bhashya cites the Kathaka as 'नित्यो नित्याना चेतनश्चेतनानाम्'. The evidence shows the base reading is a genuine
+  manuscript reading of Shankara's text and no misprint. Which reading Shankara wrote is not settled: no independent
+  witness's main text reads नित्यो नित्यानां (Roer, Basu, GRETIL and Anandashrama's main text all read नित्योऽनित्यानां),
+  Anandashrama's footnote is apparatus, and the base's gloss and its Kena citation come from the same 1910 print. So the
+  verse stays `doubtful`, and the meaning keeps "[reading uncertain; many prints read: among things that pass]". The scan
+  drops small dots, so the anusvara stays supplied, as before; the supplied anusvara of स्तेषां, missing from the Check
+  line's list, was added at the stage 5 review (241 marks in all).
 - **Page map:** 1.1.23 lies wholly on PDF p. 165, as both readers noted.
-- **Conventions applied to the print** (listed under Edition and conventions): 240 anusvara and visarga marks supplied from
+- **Conventions applied to the print** (listed under Edition and conventions): 241 anusvara and visarga marks supplied from
   the witnesses; ꣳ written ं; verse numbers written ॥ N ॥, eleven of them missing in the print.
 
 ## Not yet done
 
-- **The fresh-context review (stage 5).**
+- **2.2.13 remains open.** Only a further independent Sanskrit witness whose main text reads नित्यो नित्यानां would settle
+  it (see the corrections log).
 - **Guide lines in the verse files**, once approved: any `Guide: yes` lines the owner accepts. (The caution lines are in
   the verse files since 2026-12-04.)
 - **MAP rows** and **concept tags** (a `tools/concept_review.py` pass).

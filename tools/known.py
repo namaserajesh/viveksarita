@@ -16,6 +16,8 @@ INDEX = {
                                               'only the first two sentences, to साधुर्भवति.',
     'Katha Upanishad 1.2.2 flagged': 'its flag covers only the last quarter (मन्दः, "the fool"); Index A quotes '
                                      'only the first half, श्रेयो हि धीरोऽभि प्रेयसो वृणीते.',
+    'Katha 1.2.2 flagged': 'the whole Katha copy carries the Vedic selection\'s partial caution: its flag covers only the '
+                           'last quarter (मन्दः, "the fool"); Index A quotes only the third quarter, श्रेयो हि धीरोऽभि प्रेयसो वृणीते.',
     'Krishna Niti 5.29.25 flagged': 'its flag covers only the first half (नियोजयन्सर्ववर्णान्स्वधर्मे, class duties); '
                                     'Index A quotes only the second half, from अकामात्मा.',
     'Ramayana 3.37.2 ambiguous': 'Vibhishana repeats Maricha\'s verse word for word at 6.16.21; Index A cites '

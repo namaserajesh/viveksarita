@@ -68,7 +68,7 @@ EN (ours): Look back at how those before us fared, and look ahead at how those a
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 134 (leaf n152), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in मर्त्यः. Witnesses: Roer's 1850 print, PDF p. 83, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 74, page image read once: agrees in words, differing in spelling only.
 
-**Do not use in groups:** private counsel only: aimed at someone grieving, "like grain is born again" states rebirth as fact and presses a belief on them.
+**Do not use in groups:** "like grain is born again" states rebirth as fact; said to someone grieving it presses a belief on them. Readable, never guidance.
 
 ## 1.1.7
 वैश्वानरः प्रविशति  
@@ -92,7 +92,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 135 (le
 EN (ours): Hope and expectation, good company and kind words, sacrifices and works of merit, sons and cattle: a Brahmin guest takes all of these from the foolish person in whose house that guest stays without food.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 135 to 136 (leaves n153 to n154), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संगतंसूनृतां, सगतंसूनृतां. Witnesses: Roer's 1850 print, PDF p. 83, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 75, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 135 to 136 (leaves n153 to n154), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संगतंसूनृतां. Witnesses: Roer's 1850 print, PDF p. 83, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 75, page image read once: agrees in words, differing in spelling only.
 
 **Do not use in groups:** the Brahmin guest as fire, who takes hope, merit, sons and cattle from the host who leaves him unfed: honor owed by birth, and a threat. Readable, never guidance.
 
@@ -116,7 +116,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 136 (le
 EN (ours): That Gautama, my father, may be calm in mind and kindly toward me, his anger gone, Death; that he may know me and greet me when you send me back: this I choose as the first of the three boons. (Nachiketas.)
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 137 (leaf n155), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in शान्तसंकल्पः, त्वत्प्रसृष्टं, प्रथमं, वरं; visarga in शान्तसकल्पः. Witnesses: Roer's 1850 print, PDF p. 85, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 76, page image read once: agrees.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 137 (leaf n155), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara and visarga in शान्तसंकल्पः; anusvara in त्वत्प्रसृष्टं, प्रथमं, वरं. Witnesses: Roer's 1850 print, PDF p. 85, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 76, page image read once: agrees.
 
 ## 1.1.11
 यथा पुरस्ताद्भविता प्रतीत  
@@ -203,7 +203,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 141 (le
 EN (ours): Whoever has built the Nachiketa fire three times, has joined with the three and done the three works, crosses beyond birth and death. Knowing the god born of Brahman, the knowing one, worthy of praise, and seeing it for oneself, one comes to this peace for ever.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 142 (leaf n160), page image read twice independently on 2026-12-03 with matching results. The print sets निचाय्य माꣳ, two words with no e-sign: corrected to निचाय्येमां, as Roer (निचाय्येमाꣳ) and Basu read and as Shankara's commentary on the same page glosses it (निचाय्य ... इमां). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in संधिं, सधिं, ब्रह्मजज्ञं, देवमीड्यं. Witnesses: Roer's 1850 print, PDF p. 89, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 80, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 142 (leaf n160), page image read twice independently on 2026-12-03 with matching results. The print sets निचाय्य माꣳ, two words with no e-sign: corrected to निचाय्येमां, as Roer (निचाय्येमाꣳ) and Basu read and as Shankara's commentary on the same page glosses it (निचाय्य ... इमां). The print sets no verse number. Marks the scan does not show, supplied from the witnesses: anusvara in संधिं, ब्रह्मजज्ञं, देवमीड्यं. Witnesses: Roer's 1850 print, PDF p. 89, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 80, page image read once: agrees in words, differing in spelling only.
 
 **Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 
@@ -328,7 +328,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 148 to
 जीविष्यामो यावदीशिष्यसि त्वं  
 वरस्तु मे वरणीयः स एव ॥ २७ ॥  
 
-EN (ours): No one is satisfied by wealth. We shall have wealth, now that we have seen you, and we shall live as long as you rule; the boon I choose is that one alone.
+EN (ours): No one is satisfied by wealth. We shall have wealth, now that we have seen you, and we shall live as long as you rule; the boon I choose is that one alone. (Nachiketas refusing Death's offer of riches.)
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 149 (leaf n167), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in त्वं; visarga in वरणीयः. Witnesses: Roer's 1850 print, PDF p. 95, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 88, page image read once: agrees in words apart from one reading (Basu: जीविस्यामो, its known misprint (see the Vedic selection)), and differs in spelling. Also in the Vedic selection as Katha Upanishad 1.1.27 (`../../vedic/upanishads.md`): the same words.
@@ -343,6 +343,8 @@ EN (ours): What mortal, aging here below, who has come near the ageless immortal
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 150 (leaf n168), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 96, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 89, page image read once: agrees.
+
+**Do not use in groups:** asks who would delight in a very long life; said to someone ill, old or in crisis it reads as a life not worth going on with. Readable, never guidance.
 
 ## 1.1.29
 यस्मिन्निदं विचिकित्सन्ति मृत्यो  

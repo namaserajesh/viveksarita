@@ -24,6 +24,8 @@ EN (ours): The good and the pleasant both come to a person; the wise examines th
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 153 (leaf n171), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संपरीत्य. Witnesses: Roer's 1850 print, PDF p. 98, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 91, page image read once: agrees in words apart from one reading (Basu: योगक्षेमान् वृणीते, its known variant (see the Vedic selection)), and differs in spelling. Also in the Vedic selection as Katha Upanishad 1.2.2 (`../../vedic/upanishads.md`), based there on this same print: the same words, written there सम्परीत्य.
 
+**Do not use in groups:** the last quarter (प्रेयो मन्दो ..., "the fool") labels a person once it is aimed at anyone; quote only श्रेयो हि धीरोऽभि प्रेयसो वृणीते.
+
 ## 1.2.3
 स त्वं प्रियान्प्रियरूपांश्च कामा-  
 नभिध्यायन्नचिकेतोऽत्यस्राक्षीः ।  
@@ -218,7 +220,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 165 (le
 उभौ तौ न विजानीतो  
 नायं हन्ति न हन्यते ॥ १९ ॥  
 
-EN (ours): If one who kills thinks of killing, and one who is killed thinks of being killed, neither of them understands: this one neither kills nor is killed.
+EN (ours): If the killer thinks 'I kill', and the one killed thinks 'I am killed', neither of them understands: this one neither kills nor is killed.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 166 (leaf n184), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 109, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 104, page image read once: agrees in words, differing in spelling only.
@@ -234,7 +236,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 166 (le
 EN (ours): Smaller than the small and greater than the great, the self lies hidden in the cave of this creature. One free of willful wanting, beyond sorrow, sees the greatness of the self through the calm of the senses.
 
 Status: print-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 167 (leaf n185), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 110, page image read once: agrees in words apart from one reading (Roer: धातुः प्रसादात्), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 104, page image read once: agrees in words apart from one reading (Basu: धातुः प्रसादात्), and differs in spelling. The base reading is kept: GRETIL agrees with the base.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 167 (leaf n185), page image read twice independently on 2026-12-03 with matching results. Witnesses: Roer's 1850 print, PDF p. 110, page image read once: agrees in words apart from one reading (Roer: धातुः प्रसादात्), and differs in spelling; Basu's 1911 print (Madhva's text), PDF p. 104, page image read once: agrees in words apart from one reading (Basu: धातुः प्रसादात्), and differs in spelling. The base reading is kept: GRETIL agrees with the base, and Shankara's commentary on the page takes the धातवः as the mind and the other organs (मनआदीनि करणानि) and reads धातूना(ं) प्रसादात्.
 
 ## 1.2.21
 आसीनो दूरं व्रजति  
