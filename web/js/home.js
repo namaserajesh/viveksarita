@@ -243,7 +243,7 @@ function show(A, question, result, moveFocus) {
 
 // A follow-up the guide offered (its NEXT items) is asked the way typed words are, and carries the earlier turns.
 let follow = false;
-form.addEventListener('submit', (e) => {
+form.addEventListener('submit', async (e) => {
   e.preventDefault();
   const carry = follow;
   follow = false;
@@ -258,9 +258,13 @@ form.addEventListener('submit', (e) => {
   // The guide reads Hindi and Marathi in Devanagari and answers in them; the engine on this device matches English
   // words only. So a question in another script is stopped with a straight answer and a way on only where it would
   // be answered here: answers set to this device, or no guide behind the page. Until the probe answers it goes on,
-  // as the guide is the default. A crisis phrase in Hindi or Marathi always goes on to the answer and its help lines.
+  // as the guide is the default. A probe that timed out or failed is not kept, so before stopping the question the
+  // probe is asked again (a clear answer is kept and costs nothing). A crisis phrase in Hindi or Marathi always goes
+  // on to the answer and its help lines.
+  const otherScript = !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis;
+  if (otherScript && guideOn === false && store.choice() !== 'device') await asker.here();
   const deviceOnly = store.choice() === 'device' || guideOn === false;
-  if (deviceOnly && !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis) {
+  if (deviceOnly && otherScript) {
     const find = document.createElement('a');
     find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
     find.textContent = 'search for these words';
