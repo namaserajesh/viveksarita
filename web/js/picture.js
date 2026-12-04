@@ -129,6 +129,10 @@ async function draw(v) {
   ctx.font = face(400, 32, fonts.read);
   ctx.fillStyle = colors.muted;
   ctx.fillText('Vivek Sarita', LEFT + 72, base);
+  // The address, so whoever receives the picture can find the site (a reader took it for a page from a book).
+  ctx.textAlign = 'right';
+  ctx.fillText('viveksarita.com', SIZE - RIGHT, base);
+  ctx.textAlign = 'left';
   // The picture twice over: as a file, to share, copy or save; and as an address that holds the picture itself,
   // which an image element can show on any host.
   const blob = await new Promise((done, fail) => canvas.toBlob((b) => (b ? done(b) : fail(new Error('no picture came back'))), 'image/png'));
