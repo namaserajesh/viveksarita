@@ -243,8 +243,10 @@ function show(A, question, result, moveFocus) {
 
 // A follow-up the guide offered (its NEXT items) is asked the way typed words are, and carries the earlier turns.
 let follow = false;
+let submits = 0;   // counts submits, so one that waited on the probe gives way to any made meanwhile
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
+  const mine = ++submits;
   const carry = follow;
   follow = false;
   const question = box.value.trim();
@@ -262,7 +264,10 @@ form.addEventListener('submit', async (e) => {
   // probe is asked again (a clear answer is kept and costs nothing). A crisis phrase in Hindi or Marathi always goes
   // on to the answer and its help lines.
   const otherScript = !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis;
-  if (otherScript && guideOn === false && store.choice() !== 'device') await asker.here();
+  if (otherScript && guideOn === false && store.choice() !== 'device') {
+    await asker.here();
+    if (mine !== submits) return;   // the reader asked something else, or chose a starting point, while it waited
+  }
   const deviceOnly = store.choice() === 'device' || guideOn === false;
   if (deviceOnly && otherScript) {
     const find = document.createElement('a');
@@ -323,6 +328,7 @@ answer.addEventListener('click', (e) => {
   rest();
 });
 function rest() {
+  submits++;   // a question still waiting on the probe is dropped
   asker.cancel();   // an answer still on its way is dropped (a stream is closed), and the button goes back to rest
   clearTimeout(slow);
   button.removeAttribute('aria-busy');
