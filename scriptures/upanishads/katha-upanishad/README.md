@@ -16,12 +16,12 @@ adhyayas of three vallis each, 119 verses, all stored, one file per valli:
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: base, witnesses, numbering, check level). Stage 3
 (meanings) done 2026-12-03: every verse has our one-line English (see Meanings below). Stage 4 (indexes) done
 2026-12-04: Index A (8 verses), Index B (14 rows, 16 verses) and the do-not-use list below. The caution lines for that
-list are in the verse files since 2026-12-04, written by a separate worker; the proposed guide lines still wait for the
-owner's approval (see Guide lines below). Stage 5 (a fresh-context review) done 2026-12-04, its fixes applied the same day. The text
+list are in the verse files since 2026-12-04, written by a separate worker; the 12 proposed guide lines were approved
+and added on 2026-12-04 (see Guide lines below). Stage 5 (a fresh-context review) done 2026-12-04, its fixes applied the same day. The text
 is registered in `docs/texts.json` with `released: false`, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer, so no verse is offered as guidance until a verse is chosen for the Guide
-with a `Guide: yes` line, a separate later step.
+with a `Guide: yes` line; 12 verses carry one since 2026-12-04 (see Guide lines below).
 
 **Five verses are also in the Vedic selection.** Katha 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14 were stored in
 `../../vedic/upanishads.md` before this text existed and are cited from there by MAP.md, its indexes and the guide (as
@@ -279,6 +279,7 @@ text's `reading` layer also keeps every verse out of guidance until a verse is g
 | 1.2.15, 1.2.17 | Om, and the student's life of chastity: religion-specific. Readable; for a group that shares the tradition only |
 | 1.2.16 | Om, religion-specific, and a promised result: "whoever knows this syllable gains whatever they wish"; read as a guarantee it misleads. Readable, never guidance |
 | 1.2.18, 1.2.19 | "It is not killed when the body is killed"; "this one neither kills nor is killed" (the Gita's 2.19 and 2.20 say the same). A teaching on the self; alone it can make killing or dying seem of no account. Never to someone in crisis, ill or bereaved, never to excuse harm. Never guidance |
+| 1.2.22, 2.1.4, 2.3.6 | "The wise do not grieve": a teaching on the self, but said to someone grieving it can read as calling their grief unwise. Private counsel only, never to the newly bereaved; open to reflective questions (Rajesh Namase, 2026-12-04) |
 | 1.2.25 | The Brahmin and the Kshatriya as rice, and death as the sauce poured over it: caste names, and death as a devourer. Never guidance |
 | 1.3.7 | "Never pure ... goes on into the round of births": rebirth as a threat and purity as a test; aimed at a person it is an insult. Never guidance |
 | 1.3.9 | "That highest place of Vishnu": names one deity as the goal. Religion-specific |
@@ -296,8 +297,8 @@ The rest of 1.1 (1.1.1, 1.1.2, 1.1.5, 1.1.9, 1.1.11, 1.1.22, 1.1.29) is the stor
 carries no caution, but it makes sense only inside the dialogue and is in no index.
 
 **Guide lines.** The text is in the `reading` layer, so a verse is offered as guidance only with a `Guide: yes` line,
-and none carries one. A list of verses proposed for `Guide: yes` went with this stage's report; the guide lines await
-the owner's approval, as the Yoga Sutras' did. The five verses also in the Vedic selection are already offered from
+and 12 carry one, approved by Rajesh Namase on 2026-12-04 ("Yes to all 12"): 1.1.26, 1.2.1, 1.2.7, 1.2.10, 1.2.12,
+1.2.23, 1.2.24, 1.3.3, 1.3.6, 2.1.1, 2.3.11, 2.3.14. They take effect when the text is released. The five verses also in the Vedic selection are already offered from
 their copies there, so their blocks here are not proposed.
 
 ## Corrections log
@@ -345,9 +346,8 @@ their copies there, so their blocks here are not proposed.
 
 - **2.2.13 remains open.** Only a further independent Sanskrit witness whose main text reads नित्यो नित्यानां would settle
   it (see the corrections log).
-- **Guide lines in the verse files**, once approved: any `Guide: yes` lines the owner accepts. (The caution lines are in
-  the verse files since 2026-12-04.)
-- **MAP rows** and **concept tags** (a `tools/concept_review.py` pass).
+- **MAP rows** (1.2.2 is cited from the Vedic selection since 2026-12-04; 1.3.6 under "The senses running the show"
+  waits for this text's release) and **concept tags** (a `tools/concept_review.py` pass).
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to true
   in `docs/texts.json`, together with a sentence on this copy in the `changes` of `vani-vilas-sankara-works-4-1910` in
   `docs/editions.json`, kept out until then because the public Sources page prints that field.

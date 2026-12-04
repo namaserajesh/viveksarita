@@ -37,6 +37,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 173 (le
 EN (ours): Know the self as the rider in the chariot and the body as the chariot; know the intellect as the charioteer and the mind as the reins.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 173 to 174 (leaves n191 to n192), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in सारथिं. Witnesses: Roer's 1850 print, PDF p. 116, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 110, page image read once: agrees in words apart from one reading (Basu: रथमेव च), and differs in spelling.
 
 ## 1.3.4
@@ -70,6 +71,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 175 (le
 EN (ours): But one who has understanding, whose mind is always held firm, has senses under control, like a charioteer's good horses.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 176 (leaf n194), page image read twice independently on 2026-12-03, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Witnesses: Roer's 1850 print, PDF p. 117, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 111, page image read once: agrees.
 
 ## 1.3.7

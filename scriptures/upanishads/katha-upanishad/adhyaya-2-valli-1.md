@@ -11,6 +11,7 @@ The fourth valli of the Katha Upanishad (चतुर्थी वल्ली, 
 EN (ours): The self-existent one pierced the openings of the senses outward, so one looks outward and not at the self within. But someone wise, seeking deathlessness, turned the eyes inward and saw the inner self. (Death.)
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 189 (leaf n207), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in व्यतृणत्स्वयंभू; visarga in कश्चिद्धीरः. Witnesses: Roer's 1850 print, PDF pp. 127 to 128, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 118, page image read once: agrees in words apart from one reading (Basu: प्रत्यागात्मानम्, a misprint (its gloss: प्रत्यगात्मानं)), and differs in spelling.
 
 ## 2.1.2
@@ -47,6 +48,8 @@ EN (ours): That by which one sees both dreaming and waking: knowing it as the gr
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 193 (leaf n211), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in स्वप्नान्तं, जागरितान्तं, महान्तं, विभुमात्मानं. Witnesses: Roer's 1850 print, PDF p. 131, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 121, page image read once: agrees.
+
+**Do not use in groups:** private counsel only: aimed at someone grieving, "the wise do not grieve" can read as calling their grief unwise, so never to the newly bereaved.
 
 ## 2.1.5
 य इमं मध्वदं वेद  

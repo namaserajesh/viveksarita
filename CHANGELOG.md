@@ -4,6 +4,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- MAP: Katha Upanishad 1.2.2 (श्रेयो हि धीरोऽभि प्रेयसो वृणीते, "the wise prefers the good to the pleasant") is now the
+  best line of "Choosing the lasting over the easy"; Chandogya 7.23.1 moves to Also (Rajesh Namase, 2026-12-04). Cited
+  as (file), private, because `check_index.py` bars an (A) tag on any verse with a caution, and 1.2.2 carries one on its
+  last quarter. The proposed Katha 1.3.6 row under "The senses running the show" waits for the text's release, so
+  that MAP and the public site cite no unreleased text.
+- Katha Upanishad: a private-counsel caution on 1.2.22, 2.1.4 and 2.3.6 ("the wise do not grieve"), never to the
+  newly bereaved; they stay open to reflective questions (Rajesh Namase, 2026-12-04). Five drafted caution labels that
+  read a rebirth warning as "Violence or a threat" now read "A hard verse" (1.1.3, 1.2.6, 1.3.7, 2.1.10, 2.1.11;
+  Rajesh Namase, 2026-12-04).
+- Katha Upanishad: `Guide: yes` on 12 verses (1.1.26, 1.2.1, 1.2.7, 1.2.10, 1.2.12, 1.2.23, 1.2.24, 1.3.3, 1.3.6, 2.1.1,
+  2.3.11, 2.3.14), approved by Rajesh Namase, 2026-12-04; they take effect when the text is released.
+
 ### Added
 - The Katha Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03), ingest and check
   only, unreleased: 119 verses in six vallis (29, 25, 17, 15, 15, 18) in `scriptures/upanishads/katha-upanishad/`, the

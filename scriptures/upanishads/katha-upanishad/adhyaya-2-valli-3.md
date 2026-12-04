@@ -73,6 +73,8 @@ EN (ours): Knowing that the senses are separate, and that their rising and setti
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 220 (leaf n238), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in इन्द्रियाणां, पृथगुत्पद्यमानानां. Witnesses: Roer's 1850 print, PDF p. 153, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 143, page image read once: agrees.
 
+**Do not use in groups:** private counsel only: aimed at someone grieving, "the wise do not grieve" can read as calling their grief unwise, so never to the newly bereaved.
+
 ## 2.3.7
 इन्द्रियेभ्यः परं मनो  
 मनसः सत्त्वमुत्तमम् ।  
@@ -126,6 +128,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 222 (le
 EN (ours): This steady holding of the senses they call yoga. Then one must stay watchful, for yoga comes and goes.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 223 (leaf n241), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in तां. Witnesses: Roer's 1850 print, PDF p. 157, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 146, page image read once: agrees.
 
 ## 2.3.12
@@ -159,6 +162,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 225 (le
 EN (ours): When all the desires lodged in one's heart are let go, then the mortal becomes immortal and reaches Brahman here.
 
 Status: witness-checked  
+Guide: yes  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 226 (leaf n244), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in श्रिताः. Witnesses: Roer's 1850 print, PDF p. 160, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 148, page image read once: agrees.
 
 ## 2.3.15
