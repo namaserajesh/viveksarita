@@ -14,6 +14,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Madhva's variants are recorded, never adopted. The five verses already in the Vedic selection keep their blocks there.
   Registered in `docs/texts.json` (`released: false`, `reading` layer, no cover) on the edition
   `vani-vilas-sankara-works-4-1910`. No meanings, indexes or guide lines yet.
+- The Katha Upanishad's indexes (stage 4, unreleased; its meanings, stage 3, followed on 2026-12-03): Index A, 8 verses
+  fit for a group that shares the tradition, all witness-checked or better (1.1.27, 1.2.1, 1.2.2, 1.2.7, 1.2.9, 1.3.3,
+  1.3.6, 1.3.14); Index B, 14 rows on 16 verses of personal counsel (a rift with a parent, the pull of money, highs and
+  lows, the senses as horses, slipping after a good start, cravings); and a do-not-use list with a reason per verse:
+  afterlife and rebirth threats, the Nachiketa fire rite and its promised rewards, the Brahmin guest, women offered as
+  gifts, caste names in 1.2.25, the lines on the body killed and the self untouched (1.2.18, 1.2.19), and the practices
+  of leaving the body at death (2.3.16, 2.3.17), which are never for someone in crisis. Five meanings that follow
+  Shankara where translators differ stay out of Index A, and 2.2.13, doubtful, is in no index. No verse file changed:
+  the caution lines and the proposed `Guide: yes` lines wait for the owner's approval.
 - Per-post paintings for the social kit (Rajesh Namase, 2026-12-03: a pilot of six, then "New painting" for all six):
   a post may carry its own painting, made from its line's meaning, which takes the place of its text's cover on the
   card. `tools/make_social_paintings.py` turns masters into `social/paintings/<key>.webp` (1024 px, no metadata) and
