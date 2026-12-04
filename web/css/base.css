@@ -9,7 +9,7 @@
   /* An in-page link glides to its place, and a page eases in once it loads. The fade starts just above zero so
      the largest paint still counts at once (a fully transparent element is not a candidate for it). */
   html { scroll-behavior: smooth; }
-  main { animation: page-in var(--duration-page) ease-out; }
+  html:not(.vt-in) main { animation: page-in var(--duration-page) var(--ease-out); }
 }
 @keyframes page-in { from { opacity: 0.01; } }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; }

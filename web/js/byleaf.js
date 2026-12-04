@@ -259,7 +259,7 @@ if (verses.length && rows.length) {
     const verse = verses[Math.min(at, last - 1)];
     history.replaceState(null, '', '#' + verse.id);
     // After the browser has put back the scroll place of the step it returned to.
-    requestAnimationFrame(() => { verse.scrollIntoView(); verse.querySelector('.rv-num a')?.focus({ preventScroll: true }); });
+    requestAnimationFrame(() => { verse.scrollIntoView({ behavior: 'instant' }); verse.querySelector('.rv-num a')?.focus({ preventScroll: true }); });
   }
   dialog.addEventListener('close', () => {
     // Closed by its button or Escape: the reader's own step is taken back first, then the page lands.

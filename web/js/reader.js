@@ -15,7 +15,7 @@ function keepPlace(change) {
   const top = [...reader.querySelectorAll('.rv')].find((v) => v.getBoundingClientRect().bottom > 80);
   const before = top ? top.getBoundingClientRect().top : 0;
   change();
-  if (top) scrollBy(0, top.getBoundingClientRect().top - before);
+  if (top) scrollBy({ top: top.getBoundingClientRect().top - before, behavior: 'instant' });
 }
 radios.forEach((r) => r.addEventListener('change', () => {
   keepPlace(() => setShow(r.value));
@@ -41,7 +41,7 @@ function go() {
   const verse = document.getElementById(jump.value);
   if (!verse) return;
   // Setting an address that is already there does not scroll, so the verse is brought into view by hand.
-  if (location.hash === '#' + jump.value) verse.scrollIntoView(); else location.hash = jump.value;
+  if (location.hash === '#' + jump.value) verse.scrollIntoView({ behavior: 'instant' }); else location.hash = jump.value;
   verse.querySelector('.rv-num a').focus({ preventScroll: true });
 }
 document.getElementById('jump-go').addEventListener('click', go);
@@ -59,7 +59,7 @@ function land() {
 const arrive = () => {
   if (document.activeElement && document.activeElement !== document.body) return;
   const verse = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null;
-  if (verse?.classList.contains('rv') && scrollY > 0) verse.scrollIntoView();
+  if (verse?.classList.contains('rv') && scrollY > 0) verse.scrollIntoView({ behavior: 'instant' });
   land();
 };
 if (document.readyState === 'complete') arrive(); else addEventListener('load', arrive, { once: true });

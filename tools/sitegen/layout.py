@@ -232,7 +232,7 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             # the browser's own bars take the header's paper: the light paper, or the dark one on a dark device
             # (web/css/tokens.css --lt-paper and --dk-paper as hex)
             '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f2e7">'
-            '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#120d09">')
+            '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1611">')
     if not listed:
         meta += '<meta name="robots" content="noindex">'
     elif site.base:
