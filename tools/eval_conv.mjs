@@ -45,13 +45,15 @@ export function gradeStep(expect, step) {
 }
 
 // What the service's debug events say about a step (the eval runs with debug on): the router's kind, places and policy,
-// and the writer's raw reply when the answer was withdrawn, so a miss can be traced to its cause.
+// and the writer's raw reply when the answer was withdrawn, so a miss can be traced to its cause. Two withdraws carry no
+// writer event from the service (a stream error and the karma fault), so those steps record the router reading only.
 export function debugOf(events) {
   const route = events.find((e) => e.t === 'debug' && e.writer === undefined);
   const writer = events.find((e) => e.t === 'debug' && e.writer !== undefined);
   return {
     ...(route ? { router: { kind: route.kind, places: route.places, policy: route.policy, lines: route.lines } } : {}),
     ...(writer ? { writer: writer.writer } : {}),
+    ...(writer?.fault !== undefined ? { fault: writer.fault } : {}),
   };
 }
 

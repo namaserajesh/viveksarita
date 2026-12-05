@@ -572,8 +572,9 @@ test('a Content-Length that understates the body is still cut off by the running
 // The paid pilot of 2026-12-05: lines-en step 2, "Explain the second line you quoted.", was withdrawn as malformed.
 // Offline, on the built library and the pilot's real step 1 reply, the item 7 chain holds: the memo carries both quoted
 // lines, both reach the writer's evidence as quotable, and a reply that quotes the second one is shown and signed,
-// whether the router names places or (as it did on the rerun) no readable kind at all. Only a writer reply with no
-// KIND line and no line mark, one opening on a bare mark or a READING line, or a KIND note of danger is withdrawn as
+// whether the router names places or (as it did on the rerun) no readable kind at all. A writer reply with no
+// KIND line and no line mark, one opening on a bare mark or a READING line, an inferred answer followed by a later KIND
+// line, or a KIND note of danger is withdrawn as
 // malformed; the eval now keeps the router's reading and the writer's raw reply for every withdrawn step.
 const builtLib = path.join(root, 'service/library.mjs');
 test('pilot lines-en step 2: the lines step 1 quoted reach the writer and a reply quoting them is shown', { skip: !fs.existsSync(builtLib) && 'build the site first' }, async () => {
