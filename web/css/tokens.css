@@ -190,7 +190,7 @@
   --wrap: 77rem;
   --gutter: clamp(1.25rem, 3.4vw, 2.75rem);
   --grid-gap: 2rem;               /* the one gutter between columns: every row of columns sits on the same 12 lines */
-  --thread-pad: 2rem;             /* room the content gives up on its left for the red thread */
+  --thread-pad: 0rem;             /* room the content once gave up on its left for the vertical thread: none since that thread was removed (2026-12-05), so inner pages start at the header's own edge */
   --thread-off: 2rem;             /* how far left of the content the thread runs */
   --thread-ring-y: 1.5rem;        /* the home page's question box: from its top edge to the middle of its label ring, where
                                      the thread runs across the hero at rest and the dial's hub sits */

@@ -53,13 +53,25 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   `boot.js` and `site.js`; only transform and opacity move, everything rests fully drawn without scripts, and a reader
   who asked for less motion gets none of the movement. On the first view of a page in a visit: the home page's thread is
   drawn across the hero, pulls the question box's ring tight and reaches the dial, which turns into place; on other
-  pages the thread comes down the opening band and the title's knot is tied. With the scroll, where the browser can:
-  band and verse knots are tied as they come up, a cover's painting settles, the footer's red rule is drawn. A shelf
+  text pages the painting is set down. With the scroll, where the browser can: a cover's painting settles and the
+  footer's red rule is drawn. A shelf
   cover lifts like a book being pulled, under the pointer and under keyboard focus, and where the browser fades between
   pages it opens into the painting on its text's page. Saving a line pulls its tick tight; a verse the page jumps to
   wears a red wash that fades; today's line comes up into its card; the menu, a fold and the notice open with a short
   move. Buttons, pills, tiles and arrows answer a press and the pointer. No card fades in on scroll, by our own
   checklist. DESIGN.md's Motion row is rewritten to match.
+
+- Three scroll effects to compare (Rajesh Namase, 2026-12-05: "On scroll Mama suggested some effect, show it - the
+  effect which is not commonly used by AI, avoid AI slop"). None is the default. `?scroll=a` (ink: a Sanskrit line
+  arrives pale and soft and stands in full ink), `?scroll=b` (a wash band's ground unrolls from its middle like a long
+  leaf) or `?scroll=c` (covers and pigment cards arrive gray and take their color) chooses one for the visit and shows
+  a small chooser; `?scroll=off` turns every scroll effect off. The two not chosen, and the chooser, are to be removed
+  once one is picked.
+
+### Removed
+- The vertical red thread down the left of the inner pages, with its ring knots at headings, the dot at each verse
+  and the knot at a chapter's close (Rajesh Namase, 2026-12-05: "I think this is not required"). Inner pages now start
+  at the header's own edge. The thread across the home hero, down an answer and under the footer stays.
 
 ### Changed
 - The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and

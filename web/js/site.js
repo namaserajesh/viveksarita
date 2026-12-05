@@ -483,3 +483,20 @@ else if (deviceBox) {
   addEventListener('storage', () => { deviceBox.checked = read() === 'device'; });
   document.getElementById('device-setting').hidden = false;
 }
+
+// The scroll effect on trial (motion.css): a visit that named one in the address gets a small chooser at the foot of
+// the screen, so the effects can be compared on any page. A visit that never named one sees nothing of it.
+if (document.documentElement.dataset.scroll) {
+  const pick = document.createElement('nav');
+  pick.className = 'scroll-pick';
+  pick.setAttribute('aria-label', 'Scroll effect on trial');
+  pick.append('Scroll effect');
+  for (const [id, name] of [['a', 'Ink'], ['b', 'Unroll'], ['c', 'Pigment'], ['off', 'Off']]) {
+    const a = document.createElement('a');
+    a.href = `${location.pathname}?scroll=${id}${location.hash}`;
+    a.textContent = name;
+    if (document.documentElement.dataset.scroll === id) a.setAttribute('aria-current', 'true');
+    pick.append(a);
+  }
+  document.body.append(pick);
+}

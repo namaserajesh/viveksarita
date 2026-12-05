@@ -9,16 +9,14 @@
    - A reader who asked for less motion gets none of the movement; a fade that confirms a state may stay, shorter.
    - A flourish plays once: boot.js marks the first view of a page in a visit (html.first); a second view of the same
      page in that visit rests. Motion tied to the scroll position follows the reader's own hand and never runs alone.
-   - Motion follows the site's own objects: the thread is drawn, a knot is pulled tight, a book is lifted from the
-     shelf, the dial turns to its setting. Cards do not fade or rise in as the page scrolls (our own checklist names
+   - Motion follows the site's own objects: the thread is drawn across the home page, a knot is pulled tight, a book
+     is lifted from the shelf, the dial turns to its setting. Cards do not fade or rise in as the page scrolls (our own checklist names
      that as the mark of a generated page). */
 
 /* ---------------------------------------------------------------- keyframes */
 @keyframes m-knot-tie { from { scale: 2.2; opacity: 0; } }          /* a loop pulled tight to a knot */
-@keyframes m-knot-in { from { scale: 0.2; } }                       /* a knot tied as its heading arrives (scroll) */
 @keyframes m-fade-in { from { opacity: 0; } }
 @keyframes m-thread-across { from { transform: scaleX(0.34); } }    /* the hero's thread: 0.34 of its length is the part left of the window */
-@keyframes m-thread-down { from { transform: scaleY(0); } }
 @keyframes m-rule-across { from { transform: scaleX(0); } }
 @keyframes m-dial-turn { from { rotate: -9deg; opacity: 0.01; } }   /* just above zero, so the first paint still counts it */
 @keyframes m-plate-in { from { scale: 0.97; opacity: 0.01; } }
@@ -80,28 +78,58 @@
   /* The dial turns the last few degrees to its setting, and its threads come up after it. */
   .first .wheel-disc .wheel { transform-origin: center; animation: m-dial-turn 800ms var(--ease-out) both; }
   .first .wheel-disc .wheel-threads { animation: m-fade-in 600ms var(--ease-out) 450ms both; }
-  /* A hub or a text's page: the thread comes down the opening band and the title's knot is pulled tight. */
-  .first .cover > .thread-in::before { transform-origin: top; animation: m-thread-down var(--duration-thread) var(--ease-out) both; }
-  .first .cover .knot::before { animation: m-knot-tie 360ms var(--ease-out) 300ms both; }
   /* A text's painting is set down on its band. Arriving from its cover on a shelf, the cover itself opens into it
      (below), so this stays out of the way. */
   .first:not(.vt-in) .cover-plate { animation: m-plate-in var(--duration-settle) var(--ease-out) both; }
 }
 
 /* ---------------------------------------------------------------- with the scroll, where the browser can
-   Tied to the reader's own scrolling, forward and back: a band's knot is tied as its heading comes up, a verse's knot
-   as the verse does, a cover's painting settles into its frame, and the footer's red rule is drawn to close the
-   page. Nothing is hidden before it arrives: a knot is only smaller, a painting only nearer. Screen only, so a
-   printed leaf is at rest. */
+   Tied to the reader's own scrolling, forward and back; nothing here runs on its own, and nothing is hidden before
+   it arrives. Screen only, so a printed leaf is at rest. Always: a cover's painting settles into its frame and the
+   footer's red rule is drawn to close the page.
+
+   Three effects are on trial beside them (Rajesh Namase, 2026-12-05: "show it - the effect which is not commonly
+   used by AI"). One is chosen for a visit by ?scroll=a, b or c in the address (boot.js keeps it in the tab and sets
+   html[data-scroll]); ?scroll=off turns every scroll effect off. The two not chosen leave with their keyframes.
+   a  Ink: a Sanskrit line arrives pale and soft, like ink just laid on the leaf, and stands in full ink by the time
+      it is a third of the way up the screen. It is always legible; it is never absent.
+   b  The leaf unrolled: a wash band's ground opens from its middle to the page's edges as the band comes up, like a
+      long leaf being unrolled, with a fine rule along its upper and lower edge. Only the ground moves; the words
+      stand on the page's paper until the ground reaches them.
+   c  Pigment: a cover, today's card and a line's card arrive in the gray of an underdrawing and take their pigment
+      as they come to the middle of the screen. */
+@keyframes m-ink { from { opacity: 0.32; filter: blur(1.5px); } }
+@keyframes m-unroll { from { clip-path: inset(0 50%); } to { clip-path: inset(0 0); } }
+@keyframes m-pigment { from { filter: saturate(0.06); } }
 @media screen and (prefers-reduced-motion: no-preference) {
   @supports ((animation-timeline: view()) and (animation-range: entry)) {
-    .band .knot::before, .rv::before, .colophon::before {
-      animation: m-knot-in linear both; animation-timeline: view(); animation-range: entry 0% cover 22%;
+    html:not([data-scroll="off"]) .book-paint { animation: m-paint-settle linear both; animation-timeline: view(); animation-range: entry 0% cover 45%; }
+    html:not([data-scroll="off"]) .site-footer::before { transform-origin: left; animation: m-rule-across linear both; animation-timeline: view(); animation-range: cover 0% cover 30%; }
+
+    [data-scroll="a"] main .sa { animation: m-ink linear both; animation-timeline: view(); animation-range: entry 0% cover 34%; }
+
+    [data-scroll="b"] .band-raised { position: relative; isolation: isolate; background: none; }
+    [data-scroll="b"] .band-raised::before {
+      content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--s-bg);
+      box-shadow: inset 0 1px 0 var(--s-border-control), inset 0 -1px 0 var(--s-border-control);
+      animation: m-unroll linear both; animation-timeline: view(); animation-range: entry 0% entry 26rem;
     }
-    .book-paint { animation: m-paint-settle linear both; animation-timeline: view(); animation-range: entry 0% cover 45%; }
-    .site-footer::before { transform-origin: left; animation: m-rule-across linear both; animation-timeline: view(); animation-range: cover 0% cover 30%; }
+
+    [data-scroll="c"] :is(.book, .today-card, .cover-card) { animation: m-pigment linear both; animation-timeline: view(); animation-range: entry 0% cover 42%; }
   }
 }
+/* The chooser for the trial: shown only in a visit that has named an effect in the address (site.js builds it). */
+.scroll-pick {
+  position: fixed; left: max(var(--space-4), env(safe-area-inset-left, 0px)); bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px)); z-index: var(--z-notice);
+  display: flex; align-items: center; gap: var(--space-1); max-width: calc(100vw - 5.5rem); padding: var(--space-1) var(--space-1) var(--space-1) var(--space-4);
+  font: 500 var(--text-sm)/1 var(--font-ui); color: var(--color-action-text); background: var(--color-action-bg); border-radius: var(--radius-pill); box-shadow: var(--shadow-float);
+}
+.scroll-pick a { display: inline-grid; place-items: center; min-width: 2.25rem; min-height: 2.25rem; padding: 0 var(--space-2); color: inherit; text-decoration: none; border-radius: var(--radius-pill); }
+.scroll-pick a[aria-current="true"] { color: var(--color-action-bg); background: var(--color-action-text); }
+.scroll-pick a:focus-visible { outline: 2px solid var(--color-action-text); outline-offset: 2px; }
+@media (hover: hover) { .scroll-pick a:not([aria-current="true"]):hover { text-decoration: underline; } }
+@media (forced-colors: active) { .scroll-pick { border: 1px solid CanvasText; } .scroll-pick a[aria-current="true"] { border: 1px solid Highlight; } }
+@media print { .scroll-pick { display: none; } }
 
 /* ---------------------------------------------------------------- a state changes
    A line kept: the tick is a knot pulled tight (site.js adds .tied on the press that saves, never on a page load). */
