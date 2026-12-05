@@ -338,6 +338,19 @@ test('the window is also read as one text: a cue split across two messages count
   assert.equal(ev[0].policy, 'crisis');
 });
 
+test('router failure: an abuse cue in this message never hides a crisis read across the window (Codex, PR #126 P1)', async () => {
+  const turns = await signedChain(['Some nights I just want to']);
+  const lib = { ...library, CALM: ['CRISIS COMFORT'], ABUSE_CALM: ['ABUSE COMFORT'] };
+  for (const extra of [{ client: fakeClient({ fail: 'overloaded' }) }, { client: fakeClient(), spent: 100 }]) {
+    const { ask } = setup(extra.client, { library: lib, spent: extra.spent });
+    const ev = await events(await ask({ v: 2, q: 'die. My husband chokes me.', build: BUILD, conv: CONV, turns }));
+    assert.equal(ev.length, 1, JSON.stringify(ev));
+    assert.equal(ev[0].policy, 'crisis', 'crisis outranks the abuse read in this message alone');
+    assert.deepEqual(ev[0].calm, ['CRISIS COMFORT'], 'the crisis comfort lines, not the abuse ones');
+    assert.match(ev[0].help, /112/, 'the abuse resources still go with it');
+  }
+});
+
 test('a v1 follow-up gets the same window reading when the router fails', async () => {
   const a = 'KIND: answer\nKeep going.\n[[0]]';
   const turns = [{ q: 'My husband chokes me', a, sig: await signTurn('My husband chokes me', a) }];
@@ -375,6 +388,24 @@ test('quotedEarlier: the last two answers, newest first, line marks only, never 
   assert.equal(CARRY_LINES, 4);
   assert.deepEqual(quotedEarlier(msgs, 2), [1, 0]);
   assert.deepEqual(quotedEarlier([{ role: 'user', content: 'q' }]), []);
+});
+
+test('a trimmed memo keeps its lost READ marks on a READ line, so they never fill the carry slots (Codex, PR #126 P2)', () => {
+  const newest = trimReply(reply('KIND: answer', 'Start here.', '[[6]]', 'word '.repeat(MAX_MEMO / 2), 'READ: [[4]] | [[5]] | [[1]]').trim(), MAX_MEMO);
+  assert.ok(newest.length <= MAX_MEMO, `${newest.length}`);
+  assert.equal(newest.split('\n').at(-1), 'READ: [[4]] | [[5]] | [[1]]');
+  const msgs = [
+    { role: 'user', content: 'q1' }, { role: 'assistant', content: 'KIND: answer\nA.\n[[0]]\nB.\n[[2]]' },
+    { role: 'user', content: 'q2' }, { role: 'assistant', content: newest },
+    { role: 'user', content: 'q3' },
+  ];
+  assert.deepEqual(quotedEarlier(msgs), [6, 0, 2], 'the quotes of both answers, never the reading marks');
+  // A mark both quoted and suggested stays a quote, and a READ line the start kept is not repeated.
+  const both = trimReply(reply('KIND: answer', '[[3]]', 'word '.repeat(400), 'READ: [[3]] | [[5]]').trim(), 300);
+  assert.deepEqual(both.split('\n').slice(-1), ['READ: [[5]]']);
+  assert.ok(both.split('\n').includes('[[3]]'));
+  const short = 'KIND: answer\n[[3]]\nREAD: [[5]]\n' + 'word '.repeat(80);
+  assert.equal(trimReply(short, 60).match(/READ:/g).length, 1);
 });
 
 test('the lines the last answer quoted reach the writer\'s evidence when the router\'s new places leave them out', async () => {

@@ -670,22 +670,30 @@ export function redact(text) {
 // An earlier answer longer than MAX_REPLY, cut to fit: its start, ending on a whole word, then every mark it
 // carried that the start lost, each once, so the model still knows which lines it quoted. Never longer than
 // `max`. The signature is checked on the whole answer first; only the copy the model reads is trimmed.
+// A mark the answer gave only on its READ line (a reading suggestion, never a quote) comes back on one READ line of its
+// own after the quoted marks, so quotedEarlier still tells suggestions from quotes. A mark both quoted and suggested
+// counts as quoted.
+const READ_LINE = /^\s*READ\s*:/;
+const marksIn = (text) => [...String(text).matchAll(MARK)].map(([, s, n]) => `[[${s}${Number(n)}]]`);
+const quotedMarks = (text) => String(text).split('\n').filter((l) => !READ_LINE.test(l)).flatMap(marksIn);
 export function trimReply(a, max = MAX_REPLY) {
   const text = String(a);
   if (text.length <= max) return text;
-  const marks = [...new Set([...text.matchAll(MARK)].map(([, s, n]) => `[[${s}${Number(n)}]]`))];
-  const room = Math.max(0, max - marks.reduce((n, m) => n + m.length + 1, 0));
+  const quoted = [...new Set(quotedMarks(text))];
+  const suggested = [...new Set(text.split('\n').filter((l) => READ_LINE.test(l)).flatMap(marksIn))].filter((m) => !quoted.includes(m));
+  const tail = (q, r) => [...q, ...(r.length ? ['READ: ' + r.join(' | ')] : [])];
+  const room = Math.max(0, max - tail(quoted, suggested).reduce((n, l) => n + l.length + 1, 0));
   let head = text.slice(0, room);
   if (/\S/.test(text[room] || ' ')) head = head.replace(/\S*$/, '');   // never end inside a word or a mark
   head = head.trimEnd();
-  return [head, ...marks.filter((m) => !head.includes(m))].filter(Boolean).join('\n');
+  const kept = new Set(quotedMarks(head)), all = new Set(marksIn(head));
+  return [head, ...tail(quoted.filter((m) => !kept.has(m)), suggested.filter((m) => !all.has(m)))].filter(Boolean).join('\n');
 }
 
 // The line marks an earlier answer quoted, for the writer's evidence (plan item 7): the last two answers in the
 // messages, the newest first, each in the order its marks were written, at most `max`, each once. A READ line's marks
-// are reading suggestions, never quotes, and are left out; a saying's mark is not a line. A memo that lost its READ
-// line to trimming carries its marks as bare lines at the end, after the quoted ones, so the cap reaches the quoted
-// lines first.
+// are reading suggestions, never quotes, and are left out (trimReply keeps a lost READ line's marks on a READ line of
+// their own); a saying's mark is not a line.
 export const CARRY_LINES = 4;
 export function quotedEarlier(messages, max = CARRY_LINES) {
   const out = [];
@@ -693,7 +701,7 @@ export function quotedEarlier(messages, max = CARRY_LINES) {
   for (const m of answers) {
     const text = typeof m.content === 'string' ? m.content : '';
     for (const line of text.split('\n')) {
-      if (/^\s*READ\s*:/.test(line)) continue;
+      if (READ_LINE.test(line)) continue;
       for (const [, s, n] of line.matchAll(MARK)) {
         const num = Number(n);
         if (!s && !out.includes(num) && out.length < max) out.push(num);
@@ -908,11 +916,14 @@ export function makeAsk(config) {
   // The window's reading, for when the router cannot answer a follow-up: the earlier questions and the current one read
   // together (a cue split across two messages), and each earlier one alone. Crisis outranks abuse; the signals are
   // pooled. Null when nothing in the window carries a cue.
-  function windowDanger(earlier, q) {
-    if (!earlier.length) return null;
-    const found = [dangerOf([...earlier, q].join('\n')), ...earlier.map(dangerOf)].filter(Boolean);
+  const mergeDanger = (readings) => {
+    const found = readings.filter(Boolean);
     if (!found.length) return null;
     return { cls: found.some((p) => p.cls === 'crisis') ? 'crisis' : 'abuse', signals: [...new Set(found.flatMap((p) => p.signals))].sort() };
+  };
+  function windowDanger(earlier, q) {
+    if (!earlier.length) return null;
+    return mergeDanger([dangerOf([...earlier, q].join('\n')), ...earlier.map(dangerOf)]);
   }
 
   // The router's messages. With `historyCache` on, a cache breakpoint sits on the last earlier turn, so the next
@@ -943,7 +954,9 @@ export function makeAsk(config) {
     // When the service cannot answer a follow-up at all, the earlier questions are read with this one (router mode,
     // plan item 6): a cue anywhere in the window sends the help lines, never ordinary advice alone.
     const earlier = mode === 'router' ? earlierQuestions(body) : [];
-    const unanswered = () => danger || windowDanger(earlier, q);
+    // Both readings count: an abuse cue in this message never hides a crisis read across the window. Crisis outranks
+    // abuse, and the signals are pooled, so the abuse resources still go with a crisis.
+    const unanswered = () => mergeDanger([danger, windowDanger(earlier, q)]);
     const refuse = (out) => {
       const d = unanswered();
       return d ? { status: 200, events: once({ ...crisisEvent(d.cls, d.signals), device: true }) } : out;
