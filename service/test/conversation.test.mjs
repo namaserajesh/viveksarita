@@ -567,3 +567,36 @@ test('a Content-Length that understates the body is still cut off by the running
   const req = new Request('http://x/api/ask', { method: 'POST', body: streamed(text), duplex: 'half', headers: { 'content-length': '100' } });
   assert.equal((await handleRequest(ask, req)).status, 413);
 });
+
+// ---------------------------------------------------------------------------------------------------------
+// The paid pilot of 2026-12-05: lines-en step 2, "Explain the second line you quoted.", was withdrawn as malformed.
+// Offline, on the built library and the pilot's real step 1 reply, the item 7 chain holds: the memo carries both quoted
+// lines, both reach the writer's evidence as quotable, and a reply that quotes the second one is shown and signed,
+// whether the router names places or (as it did on the rerun) no readable kind at all. A writer reply with no
+// KIND line and no line mark, one opening on a bare mark or a READING line, an inferred answer followed by a later KIND
+// line, or a KIND note of danger is withdrawn as
+// malformed; the eval now keeps the router's reading and the writer's raw reply for every withdrawn step.
+const builtLib = path.join(root, 'service/library.mjs');
+test('pilot lines-en step 2: the lines step 1 quoted reach the writer and a reply quoting them is shown', { skip: !fs.existsSync(builtLib) && 'build the site first' }, async () => {
+  const lib = await import(builtLib);
+  const step1 = JSON.parse(fs.readFileSync(path.join(root, 'service/test/fixtures/lines-en-step1.json'), 'utf8'));
+  const memo = trimReply(step1.text, MAX_MEMO);
+  const history = [{ role: 'user', content: step1.q }, { role: 'assistant', content: memo }, { role: 'user', content: 'Explain the second line you quoted.' }];
+  assert.deepEqual(quotedEarlier(history), [346, 341]);
+  const q = 'Explain the second line you quoted.';
+  const writerReply = (body) => `KIND: answer\n\n${body}\n`;
+  for (const route of ['', 'KIND: answer\nINTENT: practical\nSAFETY: none']) {
+    for (const reply of [writerReply('This line asks you to keep meals, talk and warmth with your family, and never let a quarrel harden.\n\n[[341]]'),
+      writerReply('[[341]]\n\nThis line asks you to keep meals, talk and warmth with your family, and never let a quarrel harden.')]) {
+      const client = fakeClient({ route, chunks: [reply] });
+      const ask = makeAsk({ library: lib, client, mode: 'router', turnKey: 'test-turn-key', budget: { spent: async () => 0, add: async () => {} } });
+      const conv = 'p'.repeat(22);
+      const ev = await events(await ask({ v: 2, q, build: lib.BUILD, conv, turns: [{ seq: 1, q: step1.q, memo, msig: await signMemo(conv, 1, step1.q, memo, lib.BUILD) }] }));
+      const evidence = client.calls.find((c) => c.kind === 'stream').params.system[1].text;
+      for (const n of [346, 341]) assert.match(evidence, new RegExp(`^${n} \\| .* \\| quoted earlier in this conversation$`, 'm'), `line ${n} in the evidence`);
+      assert.equal(ev.at(-1).t, 'end', `router ${JSON.stringify(route)}: ${JSON.stringify(ev.at(-1))}`);
+      assert.ok(lines(ev).includes('[[341]]'), 'the second line is shown');
+      assert.ok(ev.at(-1).msig, 'and the conversation carries on');
+    }
+  }
+});
