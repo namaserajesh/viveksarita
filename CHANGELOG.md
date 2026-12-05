@@ -48,6 +48,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   real tokens chained and prices it first (about $0.36 to $0.40, with caching barely moving it on conversations this
   short; not run yet). `--no-history-cache` and `--writer-history-cache` set the two switches for a run.
 
+- A motion pass across the site (Rajesh Namase, 2026-12-05: "improve and add more animations to the site and make it
+  more engaging and visually appealing"). All of it is in one new sheet, `web/css/motion.css`, with a few lines in
+  `boot.js` and `site.js`; only transform and opacity move, everything rests fully drawn without scripts, and a reader
+  who asked for less motion gets none of the movement. On the first view of a page in a visit: the home page's thread is
+  drawn across the hero, pulls the question box's ring tight and reaches the dial, which turns into place; on other
+  pages the thread comes down the opening band and the title's knot is tied. With the scroll, where the browser can:
+  band and verse knots are tied as they come up, a cover's painting settles, the footer's red rule is drawn. A shelf
+  cover lifts like a book being pulled, under the pointer and under keyboard focus, and where the browser fades between
+  pages it opens into the painting on its text's page. Saving a line pulls its tick tight; a verse the page jumps to
+  wears a red wash that fades; today's line comes up into its card; the menu, a fold and the notice open with a short
+  move. Buttons, pills, tiles and arrows answer a press and the pointer. No card fades in on scroll, by our own
+  checklist. DESIGN.md's Motion row is rewritten to match.
+
 ### Changed
 - The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
   guide"): answers switch to the reader's device at $27 by the site's own count. The Anthropic Console limit on the site's

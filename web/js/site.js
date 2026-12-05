@@ -270,6 +270,9 @@ document.addEventListener('click', (e) => {
   if (status) { status.textContent = said; status.toggleAttribute('data-error', !ok); }
   if (!ok) { announce(said); return; }
   markKept();
+  // The press that saves a line pulls its tick tight like a knot (motion.css); a line found saved on a page load rests.
+  b.classList.remove('tied');
+  if (adding) { void b.offsetWidth; b.classList.add('tied'); }
   // The first time ever, a notice says where kept lines are listed. It is itself announced, so the short line is not said twice.
   let told = true;
   try { told = Boolean(localStorage.getItem('kept-told')); if (!told) localStorage.setItem('kept-told', '1'); } catch (err) { /* storage went away: say nothing more */ }
