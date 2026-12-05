@@ -106,8 +106,10 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
   first.hidden = true;
   const line = document.createElement('p');
   line.textContent = firstLine();
+  line.id = 'voice-first-' + (box.id || 'box');
   const go = document.createElement('button');
   go.type = 'button'; go.className = 'btn btn-quiet'; go.textContent = 'Start listening';
+  go.setAttribute('aria-describedby', 'voice-first-' + (box.id || 'box'));
   const no = document.createElement('button');
   no.type = 'button'; no.className = 'btn btn-text'; no.textContent = 'Not now';
   const choices = document.createElement('div');
@@ -153,6 +155,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
 
   function start() {
     if (current && current !== api) current.stop();
+    try { window.speechSynthesis?.cancel(); } catch (e) { /* nothing was being read */ }   // a verse read aloud would land in the box
     const r = new Recognition();
     r.lang = select.value;
     r.interimResults = true;      // the words show as they are heard
@@ -164,7 +167,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     r.onresult = (e) => {
       if (rec !== r) return;
       let words = '';
-      for (let i = 0; i < e.results.length; i++) words += e.results[i][0].transcript;   // by index: not every browser's list can be looped over
+      for (let i = 0; i < e.results.length; i++) words += ' ' + e.results[i][0].transcript;   // by index: not every browser's list can be looped over
       words = words.replace(/\s+/g, ' ').trim();
       if (words) heard = true;
       write(words);
@@ -191,6 +194,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
   function stopListening(abort = false) {
     if (!rec) return;
     const r = rec;
+    if (abort) r.onresult = null;   // a result still on its way must not write over typed words or a question already asked
     try { if (abort) { problem = 'aborted'; r.abort(); } else r.stop(); } catch (e) { finish(); return; }
     // A browser that never says the listening ended must not leave the button pressed.
     setTimeout(() => { if (rec === r) finish(); }, 2500);

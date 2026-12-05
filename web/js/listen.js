@@ -88,7 +88,11 @@ function stop() {
   playing = null;
   turn++;
   try { synth.cancel(); } catch (e) { /* nothing was speaking */ }
-  if (button.isConnected) { name(button, false); clearNote(button.parentElement); }
+  if (button.isConnected) {
+    if (button.parentElement.querySelector('.listen-note')?.contains(document.activeElement)) button.focus();   // the choice is about to go
+    name(button, false);
+    clearNote(button.parentElement);
+  }
 }
 
 function fail(button) {
@@ -135,7 +139,7 @@ function play(button) {
   if (voices.en) for (const s of sentences(v.en)) queue.push({ text: s, voice: voices.en, rate: 0.95 });
   if (!queue.length) { fail(button); return; }
   const id = ++turn;
-  playing = { button, id };
+  playing = { button, id, said: [] };   // the utterances stay referenced: a browser may drop one it thinks unused, and its end with it
   name(button, true);
   note(button, v, withOriginal, canOriginal);
   // A browser that never starts (its voices gone, sound refused) must not leave the button saying "Stop" for good.
@@ -155,6 +159,7 @@ function play(button) {
         fail(button);
       };
       if (i === queue.length - 1) u.onend = () => { if (playing && playing.id === id) stop(); };
+      playing.said.push(u);
       synth.speak(u);
     });
   } catch (err) {

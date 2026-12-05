@@ -24,8 +24,9 @@
 /* With the microphone in the bar, a narrow box keeps its room for the controls: the key hints give way. */
 @container askline (max-width: 30rem) { .askline:has(.voice) .ask-hint-more { display: none; } }
 @container askline (max-width: 23rem) { .askline:has(.voice) .ask-hint { display: none; } }
-/* Under an answer the box is one line: the microphone stays, its language choice waits until the box is opened. */
-.is-answered .askline:not(:has(textarea:focus)) .voice-lang { display: none; }
+/* Under an answer the box is one line: the microphone stays, and its language choice shows while focus is anywhere
+   in the box, so it never goes away as it takes focus. */
+.is-answered .askline:not(:focus-within) .voice-lang { display: none; }
 
 .voice-panel { margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .voice-panel p { max-width: 46rem; text-wrap: pretty; }
