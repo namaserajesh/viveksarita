@@ -9,9 +9,10 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { streamAnswer, makeAsker, choiceStore, addTurn, MAX_TURNS, serviceProbe, CHOICE } from '../../web/js/ask-service.js';
+import { streamAnswer, makeAsker, choiceStore, addTurn, MAX_TURNS, MAX_CONV_TURNS, serviceProbe, CHOICE, turnsFor, bodyFor, tokenOf } from '../../web/js/ask-service.js';
+import { branchOf, newThread, withStep } from '../../web/js/thread.js';
 import { crisisIndex, indexAsk } from '../../web/js/ask.js';
-import { makeAsk, handleRequest, MAX_TURNS as SERVICE_TURNS } from '../ask.mjs';
+import { makeAsk, handleRequest, MAX_TURNS as SERVICE_TURNS, MAX_CONV_TURNS as SERVICE_CONV_TURNS } from '../ask.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const enc = new TextEncoder();
@@ -115,7 +116,7 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
   const storage = memoryStorage();
   const s = choiceStore(() => storage);
   if (choice) s.choose(choice);
-  const calls = [], firsts = [], services = [];   // services: [on, requests sent before the line was told]
+  const calls = [], firsts = [], services = [], settles = [];   // services: [on, requests sent before the line was told]
   let loads = 0;
   const ui = {
     busy: (on) => calls.push(['busy', on]),
@@ -126,10 +127,11 @@ function harness({ choice = 'ai', fetchFn = fakeFetch(), endAccepts = true, firs
     device: (A, q, result, note) => calls.push(['device', note]),
     lines: (A, q, lines, opts, first) => { calls.push(['lines', lines.length]); firsts.push([q, 'lines', first]); return true; },
     end: (A, q, lines, opts, first) => { calls.push(['end', lines.length]); firsts.push([q, 'end', first]); return endAccepts; },
+    settled: (q, s) => settles.push([q, s.via, s.token]),
   };
   const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => { loads++; return indexAsk(lib); }, ui, firstMs, endMs, log,
     probe });
-  return { asker, calls, firsts, services, fetchFn, loads: () => loads };
+  return { asker, calls, firsts, services, settles, fetchFn, loads: () => loads };
 }
 const kinds = (calls) => calls.filter((c) => c[0] !== 'busy').map((c) => c[0]);
 
@@ -597,4 +599,176 @@ test('PR review: with no service behind the page, a crisis phrase gets the help 
   const asker = makeAsker({ fetchFn: fakeFetch(), store: s, preCrisis: PRE, load: async () => { loaded = true; return indexAsk(D); }, ui, probe: async () => false });
   assert.equal(await asker.ask(EXAMS), 'device-help');
   assert.equal(helpBeforeLoad, true, 'the help lines are drawn before the data is fetched');
+});
+
+// ------------------------------------------------------------------ conversations (PR B of task #213)
+
+test('the page keeps as many conversation turns as the service reads', () => {
+  assert.equal(MAX_CONV_TURNS, SERVICE_CONV_TURNS);
+});
+
+test('the probe tells a conversation service (v: 2) from an older one, and only a clear answer counts', async () => {
+  const at = (json, status = 405) => serviceProbe({ fetchFn: async () => new Response(JSON.stringify(json), { status, headers: { 'content-type': 'application/json' } }), url: 'api/ask' });
+  const v2 = at({ error: 'method', v: 2 });
+  assert.equal(await v2(), true);
+  assert.equal(v2.version(), 2);
+  const old = at({ error: 'method' });
+  assert.equal(await old(), true);
+  assert.equal(old.version(), 1, 'an older service: v1 bodies, two turns');
+  const none = at({ v: 2 }, 404);
+  assert.equal(await none(), false);
+  assert.equal(none.version(), 1);
+  assert.equal(serviceProbe({ fetchFn: async () => { throw new TypeError('offline'); }, url: 'api/ask' }).version(), 1, 'not asked yet');
+});
+
+test('the turns a follow-up sends: the newest unbroken run of one conversation, twelve at most; v1 keeps two', () => {
+  const t = (q, seq, conv = 'c1') => ({ q, a: 'a ' + q, sig: 'sig' + seq, conv, seq, memo: 'm' + seq, msig: 'x' + seq });
+  const long = Array.from({ length: 15 }, (_, i) => t('q' + (i + 1), i + 1));
+  const sent = turnsFor(long, true);
+  assert.equal(sent.length, MAX_CONV_TURNS);
+  assert.deepEqual(sent.map((x) => x.seq), [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 'the oldest are trimmed, never refused');
+  assert.deepEqual(turnsFor([t('a', 1), t('b', 2), t('c', 5)], true).map((x) => x.q), ['c'], 'a gap in the steps ends the run');
+  assert.deepEqual(turnsFor([t('a', 1, 'old'), t('b', 1), t('c', 2)], true).map((x) => x.q), ['b', 'c'], 'another conversation is never mixed in');
+  assert.deepEqual(turnsFor([t('a', 1), { q: 'old page', a: 'x', sig: 'y' }], true), [], 'a turn with no memo ends the run');
+  assert.deepEqual(turnsFor(long, false), [{ q: 'q14', a: 'a q14', sig: 'sig14' }, { q: 'q15', a: 'a q15', sig: 'sig15' }]);
+  const body = bodyFor('next', 'b1', sent, true);
+  assert.equal(body.v, 2);
+  assert.equal(body.conv, 'c1');
+  assert.deepEqual(Object.keys(body.turns[0]).sort(), ['memo', 'msig', 'q', 'seq'], 'only what the service checks: no answer text');
+  assert.deepEqual(bodyFor('first', 'b1', [], true), { v: 2, q: 'first', build: 'b1', turns: [] }, 'a new conversation carries no conv');
+  assert.deepEqual(bodyFor('first', 'b1', [], false), { q: 'first', build: 'b1', turns: [] }, 'v1 as before');
+  assert.equal(tokenOf('q', ['x'], { turn: '', help: null }), null, 'no signature, no token');
+});
+
+// The page against the real handler, as a conversation: the probe says v: 2, each answer's token is kept as home.js
+// keeps it (thread.js), and each follow-up sends the branch on screen.
+function conversation({ fetchFn } = {}) {
+  const real = service(standIn);
+  const sent = [];
+  const fetch = fetchFn || ((url, init) => { if (init.method === 'POST') sent.push(JSON.parse(init.body)); return real(url, init); });
+  const s = choiceStore(() => memoryStorage());
+  const settles = [], drawn = [];
+  const asker = makeAsker({ fetchFn: fetch, store: s, preCrisis: PRE, load: async () => indexAsk({ ...D, id: BUILD }),
+    probe: serviceProbe({ fetchFn: fetch, url: 'api/ask' }),
+    ui: { busy() {}, service() {}, lines: () => true, end: () => true, device: (A, q, r, note) => drawn.push(['device', note]), crisis: () => drawn.push(['crisis']),
+      help: (q, h) => drawn.push(['help', h]), settled: (q, st) => settles.push(st) } });
+  let thread = newThread('t1', BUILD);
+  // Asks under step `at` (0: a new conversation) and keeps the answer as step `at`, as home.js does.
+  const askAt = async (q, at) => {
+    const via = await asker.ask(q, { branch: branchOf(thread, at) });
+    const st = settles.at(-1);
+    if (st && (via === 'ai' || via === 'again' || via === 'device' || via === 'fallback')) thread = withStep(thread, at, { q, title: q, html: '<p>' + q + '</p>', token: st.token });
+    return via;
+  };
+  return { asker, sent, settles, drawn, askAt, thread: () => thread };
+}
+
+test('a conversation service gets the conversation body, and accepts every follow-up on the thread', async () => {
+  const c = conversation();
+  assert.equal(await c.askAt('I was fired today', 0), 'ai');
+  assert.deepEqual(c.sent[0], { v: 2, q: 'I was fired today', build: BUILD, turns: [] });
+  const first = c.settles[0].token;
+  assert.equal(first.seq, 1);
+  assert.match(first.conv, /\S/);
+  assert.equal(await c.askAt('How do I tell my family?', 1), 'ai', 'the signed memo passes the service check');
+  assert.equal(c.sent[1].conv, first.conv);
+  assert.deepEqual(c.sent[1].turns.map((t) => [t.seq, t.q]), [[1, 'I was fired today']]);
+  assert.equal(await c.askAt('What do I say first?', 2), 'ai');
+  assert.deepEqual(c.sent[2].turns.map((t) => t.seq), [1, 2]);
+  assert.equal(c.settles[2].token.seq, 3);
+  assert.deepEqual(c.drawn, [], 'never fell back to the device');
+});
+
+test('after Back, a new question sends only the branch on screen, never a step from the other branch (Rajesh Namase, 2026-12-05)', async () => {
+  const c = conversation();
+  await c.askAt('I was fired today', 0);
+  await c.askAt('How do I tell my family?', 1);
+  await c.askAt('What do I say first?', 2);
+  // Back to step 2, then another third question.
+  assert.equal(await c.askAt('Should I look for work first?', 2), 'ai', 'the branch is accepted');
+  const body = c.sent.at(-1);
+  assert.deepEqual(body.turns.map((t) => t.q), ['I was fired today', 'How do I tell my family?']);
+  assert.ok(!JSON.stringify(body).includes('What do I say first?'), 'the step Back left is not sent');
+  assert.deepEqual(c.thread().steps.map((s) => s.q), ['I was fired today', 'How do I tell my family?', 'Should I look for work first?']);
+  // And on from the new branch.
+  assert.equal(await c.askAt('And then?', 3), 'ai');
+  assert.deepEqual(c.sent.at(-1).turns.map((t) => t.q), ['I was fired today', 'How do I tell my family?', 'Should I look for work first?']);
+});
+
+test('the same follow-up asked twice is sent twice, each with its own earlier turns', async () => {
+  const c = conversation();
+  await c.askAt('I was fired today', 0);
+  assert.equal(await c.askAt('Why?', 1), 'ai');
+  assert.equal(await c.askAt('Why?', 2), 'ai', 'not taken for the answer before it');
+  assert.equal(c.sent.length, 3);
+  assert.deepEqual(c.sent[2].turns.map((t) => t.q), ['I was fired today', 'Why?']);
+  assert.deepEqual(c.settles.map((s) => s.token.seq), [1, 2, 3]);
+});
+
+test('a follow-up answered on the device keeps the last guide chain for the next one', async () => {
+  const real = service(standIn);
+  let failNext = false;
+  const sent = [];
+  const fetchFn = (url, init) => {
+    if (init.method === 'POST') { sent.push(JSON.parse(init.body)); if (failNext) { failNext = false; return Promise.reject(new TypeError('Failed to fetch')); } }
+    return real(url, init);
+  };
+  const c = conversation({ fetchFn });
+  await c.askAt('I was fired today', 0);
+  failNext = true;
+  assert.equal(await c.askAt('exams went badly', 1), 'fallback', 'the network failed: the device answered');
+  assert.deepEqual(c.drawn.at(-1), ['device', true]);
+  assert.equal(c.settles.at(-1).token, null, 'a device answer carries no token');
+  assert.equal(await c.askAt('What now?', 2), 'ai', 'the next follow-up is answered by the guide');
+  assert.deepEqual(sent.at(-1).turns.map((t) => [t.seq, t.q]), [[1, 'I was fired today']], 'it carries the guide\'s last answer, not the device one');
+});
+
+test('an older service (no v: 2 in its probe answer) gets v1 bodies with two turns, as the page did before', async () => {
+  const real = service(standIn);
+  const sent = [];
+  const old = (url, init) => {
+    if (init.method !== 'POST') return Promise.resolve(new Response(JSON.stringify({ error: 'method' }), { status: 405, headers: { 'content-type': 'application/json' } }));
+    sent.push(JSON.parse(init.body));
+    return real(url, init);
+  };
+  const c = conversation({ fetchFn: old });
+  for (const [q, at] of [['I was fired today', 0], ['How do I tell my family?', 1], ['What do I say first?', 2], ['And then?', 3]]) {
+    assert.equal(await c.askAt(q, at), 'ai', q);
+  }
+  assert.ok(sent.every((b) => b.v === undefined && b.conv === undefined), 'v1 bodies only');
+  assert.deepEqual(sent.map((b) => b.turns.length), [0, 1, 2, 2]);
+  assert.deepEqual(sent[3].turns.map((t) => t.q), ['How do I tell my family?', 'What do I say first?']);
+  assert.ok(sent[3].turns.every((t) => typeof t.a === 'string' && t.sig), 'the whole answer and its v1 signature');
+});
+
+test('a crisis or abuse answer is settled with no token, so the thread ends there', async () => {
+  const help = { t: 'help', policy: 'crisis', calm: ['You matter.'], help: '' };
+  const end = { t: 'end', turn: 's'.repeat(43), memo: 'm', msig: 'x', conv: 'c1', seq: 2 };   // even a stray token is not kept
+  const h = harness({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help, end)] }) });
+  assert.equal(await h.asker.ask('it all feels pointless', { branch: [] }), 'ai');
+  assert.deepEqual(h.settles, [['it all feels pointless', 'ai', null]]);
+  const c = harness({ fetchFn: fakeFetch({ chunks: [nd({ t: 'crisis', calm: ['C'], help: 'H' })] }) });
+  assert.equal(await c.asker.ask('it all feels pointless', { branch: [] }), 'crisis');
+  assert.deepEqual(c.settles, [['it all feels pointless', 'crisis', null]]);
+});
+
+test('a crisis the service could not answer (device: true) draws the device\'s screened answer with the help lines; abuse gets the help lines alone', async () => {
+  const ev = { t: 'crisis', device: true, policy: 'crisis', calm: ['Stay with us a moment.'], help: '' };
+  const h = harness({ fetchFn: fakeFetch({ chunks: [nd(ev)] }) });
+  assert.equal(await h.asker.ask('my exams went badly', { branch: [] }), 'device-help');
+  assert.deepEqual(kinds(h.calls), ['device', 'help']);
+  assert.equal(h.calls.find((c) => c[0] === 'device')[1], true, 'with the line that the guide could not answer');
+  assert.deepEqual(h.calls.find((c) => c[0] === 'help')[1], { help: '', calm: ['Stay with us a moment.'] }, 'the service\'s own help lines');
+  assert.deepEqual(h.settles, [['my exams went badly', 'device-help', null]]);
+  // Abuse resources in the event, or an abuse policy: the help lines alone, never advice for a couple.
+  for (const abuse of [{ ...ev, policy: 'abuse', help: 'Call 112.' }, { ...ev, help: 'Call 181.' }]) {
+    const a = harness({ fetchFn: fakeFetch({ chunks: [nd(abuse)] }) });
+    assert.equal(await a.asker.ask('my exams went badly', { branch: [] }), 'crisis');
+    assert.deepEqual(kinds(a.calls), ['crisis']);
+  }
+  // With nothing fit for a crisis left after the screen, the help lines alone.
+  const fated = harness({ fetchFn: fakeFetch({ chunks: [nd(ev)] }), lib: FATED });
+  assert.equal(await fated.asker.ask('my exams went badly', { branch: [] }), 'crisis');
+  // And the stream reader passes the mark through.
+  assert.deepEqual(await read({ fetchFn: fakeFetch({ chunks: [nd(ev)] }) }), { t: 'crisis', help: '', calm: ['Stay with us a moment.'], device: true, policy: 'crisis' });
 });

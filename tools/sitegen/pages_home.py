@@ -320,9 +320,27 @@ def build(site):
         # While an answer is prepared: one bar that moves on as the reply comes in; the answer is drawn once, whole.
         '<div class="ask-progress" id="ask-progress" role="progressbar" aria-label="Preparing your answer" aria-valuemin="0" '
         'aria-valuemax="100" aria-valuenow="0" hidden><span class="ask-progress-bar"></span></div></form>')
+    # The answer is a conversation (task #213): a list of exchanges, each an article headed by its question; the first
+    # is this heading and body, each follow-up adds one (home.js). Under the latest answer, a box asks a follow-up; a
+    # thread written against an earlier library build offers a new conversation instead.
     answer = ('<section class="answer" id="answer" aria-labelledby="answer-title" hidden>'
-              f'<p class="answer-top"><button class="btn btn-quiet ask-again" type="button">{BACK}Ask another question</button></p>'
-              '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div>'
+              f'<p class="answer-top"><button class="btn btn-quiet ask-again" type="button">{BACK}Start a new conversation</button></p>'
+              '<ol class="answer-thread" id="answer-thread" role="list"><li class="exchange"><article aria-labelledby="answer-title">'
+              '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></article></li></ol>'
+              '<div class="answer-follow" id="answer-follow" hidden>'
+              '<form class="ask-follow" id="ask-follow" novalidate hidden>'
+              # The way to a new conversation sits on the label's row, away from the box: under it, a reader who has just
+              # typed reached for it by habit and lost the thread (Rajesh Namase, 2026-12-05). The button under the box
+              # shows only when the box is gone (library updated, or a thread that ended).
+              '<div class="ask-follow-head"><label class="ask-follow-label" for="ask-follow-q">Ask a follow-up</label>'
+              '<button class="ask-again ask-follow-new" type="button">New conversation</button></div>'
+              '<div class="ask-follow-line"><textarea id="ask-follow-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
+              'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" aria-describedby="ask-follow-error"></textarea>'
+              f'<button class="ask-send" type="submit">{UP}<span class="vh" id="ask-follow-name">Ask</span></button></div>'
+              '<p class="ask-follow-stage" id="ask-follow-stage"></p>'
+              '<p class="ask-error" id="ask-follow-error" role="alert"></p></form>'
+              '<p class="answer-stale" id="answer-stale" hidden>The library was updated.</p>'
+              '<p class="answer-again"><button class="btn btn-quiet ask-again" type="button">Start a new conversation</button></p></div>'
               # Says once that a streamed answer is whole; the lines as they arrive are not read out one by one.
               '<p class="vh" id="answer-status" role="status"></p></section>')
     hero = (

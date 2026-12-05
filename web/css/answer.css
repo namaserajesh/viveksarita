@@ -93,7 +93,59 @@
   .answer .quote::before, .answer .answer-step::before, .answer-lines > li:has(> .leaf)::before, .answer-lines > li + li::before { border-color: CanvasText; background: Canvas; }
 }
 
+/* The conversation: the exchanges stand one under another, each a knot on the same thread, a rule between them. A
+   follow-up fades in under the one before (DESIGN.md, motion: tie-on); a thread brought back by Back, Forward or a
+   reload does not tie on again. */
+.answer-thread { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-7); }
+.answer-thread > .exchange { position: relative; scroll-margin-top: var(--space-4); }
+.answer-thread > .exchange + .exchange { padding-top: var(--space-7); border-top: 1px solid var(--s-border); }
+.answer-thread > .exchange + .exchange::before {
+  content: ""; position: absolute; left: calc(var(--tx, 0.6875rem) - var(--tp, 2.25rem) - 7px); top: calc(var(--space-7) + 0.5rem); width: 14px; height: 14px; box-sizing: border-box;
+  border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-text); box-shadow: 0 0 0 4px var(--s-bg);
+}
+.answer-thread .exchange.is-new { animation: tie-on var(--duration-tie) var(--ease-out) both; }
+.ask-flow.is-restored .answer-lines > li { animation: none; }
+/* What a follow-up's answer is, when its heading names the question instead (nothing matched, one question first). */
+.answer-kind { margin-top: var(--space-3); font: 600 var(--text-lg)/1.4 var(--font-ui); }
+
+/* Under the latest answer: the follow-up box, the same raised box as the question at the top, one line until it is
+   given more; then the way to a new conversation. */
+.answer-follow { margin-top: var(--space-7); padding-top: var(--space-5); border-top: 1px solid var(--s-border); }
+.ask-follow-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-4); }
+.ask-follow-new {
+  min-height: var(--target); padding: 0; font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted);
+  background: none; border: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; cursor: pointer;
+}
+@media (hover: hover) { .ask-follow-new:hover { color: var(--s-text); } }
+/* While the box shows, the way to a new conversation is the link on its label row, never a button under the box. */
+.answer-follow > .ask-follow:not([hidden]) ~ .answer-again { display: none; }
+.ask-follow-label { display: block; font: 600 var(--text-2xs)/1 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--s-muted); }
+.ask-follow-line {
+  display: flex; align-items: flex-end; gap: var(--space-2); margin-top: var(--space-2); padding: 0.375rem 0.375rem 0.375rem var(--space-5);
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-xl); box-shadow: var(--shadow-float); cursor: text;
+  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+}
+.ask-follow-line:has(textarea:focus-visible) { border-color: var(--s-focus); box-shadow: 0 0 0 1px var(--s-focus), var(--shadow-float); }
+.ask-follow-line textarea {
+  flex: 1; min-width: 0; min-height: var(--target); max-height: 12rem; padding: 0.5625rem 0; box-sizing: border-box;
+  font: 400 var(--text-lg)/1.45 var(--font-read); color: var(--s-text); background: transparent; border: 0; outline: 0;
+  resize: none; overflow-y: auto; field-sizing: content;
+}
+.ask-follow-line .ask-send { margin-left: 0; }
+.ask-follow-stage { min-height: 1.4em; margin-top: var(--space-2); font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
+.ask-follow-stage:empty { min-height: 0; }
+.answer-stale { font: 400 var(--text-lg)/1.5 var(--font-read); }
+.answer-follow .answer-again { margin-top: var(--space-5); }
+.answer-follow > .ask-follow[hidden] + .answer-stale[hidden] + .answer-again { margin-top: 0; }
+@media (hover: hover) { .ask-follow-line:hover:not(:has(textarea:focus-visible)) { border-color: var(--s-muted); } }
+@media (prefers-reduced-motion: reduce) { .answer-thread .exchange.is-new { animation: none; } }
+@media (forced-colors: active) {
+  .ask-follow-line { border: 1px solid CanvasText; }
+  .answer-thread > .exchange + .exchange::before { border-color: CanvasText; background: CanvasText; }
+}
+
 /* Starting points inside an answer that found nothing. */
 .answer-starts { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-4) 0 var(--space-5); }
 .answer-starts .start { gap: var(--space-2); padding-left: 0.875rem; }
 .answer-starts .ic-start { width: 1.25rem; height: 1.25rem; color: var(--s-muted); }
+@media print { .answer-follow { display: none; } }

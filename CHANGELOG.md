@@ -11,6 +11,22 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
+- Follow-up chat on the home page (the page half; Rajesh Namase, 2026-12-04: "it should remember the context of
+  previous answer"). An answer now opens a conversation: each follow-up, typed in the "Ask a follow-up" box under the
+  latest answer or picked from its suggestions, is added under the one before with its question as heading, and the
+  guide answers it knowing the last 12 exchanges. Each answer is a step in the browser's history: Back and Forward
+  show the thread as it was at that step without sending anything, and a new question after Back sends only the
+  answers on screen (Rajesh Namase, 2026-12-05). The thread is kept in this tab only, with every quoted line written
+  out, so a reload shows it again; after a library update it still shows, with "The library was updated" and a way to
+  start a new conversation in place of the box. A crisis or abuse answer is never kept and ends the thread. A follow-up
+  answered on the device says the guide will not remember it, and the next one carries on from the guide's last
+  answer. When the service cannot answer and reads danger in the conversation, the device's own screened answer comes
+  with the help lines. The page sends the conversation shape only to a service whose probe says `v: 2`; an older
+  service gets the old two-turn follow-ups. "Start a new conversation" replaces "Ask another question" and deletes the
+  kept thread. Under the latest answer it is a "New conversation" link on the follow-up label's row, never a button
+  under the box, where a reader who had just typed reached for it by habit (Rajesh Namase, 2026-12-05). Pressing Back
+  while a follow-up is on its way drops that answer. The Privacy and Disclaimer pages say what the tab keeps and what a
+  follow-up sends.
 - The answer service carries a whole conversation (follow-up chat, the service half; Rajesh Namase, 2026-12-04:
   "it should remember the context of previous answer"; plan approved 2026-12-05). Every answer now ends with a second
   token beside the old one: a memo (the answer's start and every line it quoted, at most 1,500 characters) signed with
