@@ -93,7 +93,9 @@ joined words made ordinary English ("assistant", "humanity") read as Sanskrit. A
 word ("on", "by", "until") and only when the pack cites no such number. A KIND line is read however it is
 dressed ("Kind:", "**KIND:**", "- KIND:"), and a reply whose first line says crisis gets the help lines. A refusal, any stop the model did not choose, or a crisis read anywhere in
 the reply withdraws the answer. Earlier turns of a visit are accepted only with the signature the service
-gave them. The question log keeps the question for 30 days with emails, payment ids, PAN-shaped ids and
+gave them: up to the last 12 of a conversation, each signed with its conversation id and step, so none can be
+rewritten, reordered or brought in from another conversation; a crisis or abuse answer carries no signature, so it
+ends the conversation. The question log keeps the question for 30 days with emails, payment ids, PAN-shaped ids and
 long numbers blanked, no address or identity, and never a crisis.
 
 ```

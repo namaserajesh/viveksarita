@@ -240,12 +240,16 @@ const one = (t) => String(t).replace(/\s+/g, ' ').trim();
 export const DEEP_NOTE = 'This is a big question about meaning, the self, God or death. Give it room: you may quote up to three lines, from at least two different texts, each tied to this person. Where the books or people read it differently, say what each view gets right before you give the clearest answer the lines support. Give one everyday example. Build every point on the lines and the explanation here, never on what the books are commonly said to teach.';
 const HEAD = 'This pack is narrowed to the places chosen for this question, the best fit first. Quote only the lines under LINES, and bring in the first one first. Lines under READ ON may go on the READ line only.';
 
-// Gathers the evidence the writer reads: { text, known: { lines, sayings, read }, lead, places, size }.
-// `places` are guide places in order; `notes` is library.mjs POLICY.
+// Gathers the evidence the writer reads: { text, known: { lines, sayings, read }, lead, places, size, carried }.
+// `places` are guide places in order; `notes` is library.mjs POLICY. `carry` is the line numbers the last two answers
+// of a conversation quoted (ask.mjs quotedEarlier): each is offered for quoting after the places' own lines, marked
+// as quoted earlier, through the same checks as any line (a line unfit for a crisis or abuse reader stays out, and a
+// caution line yields to a checked one). They are the first quotable lines dropped when the evidence is over its cap;
+// `carried` lists the ones kept.
 // DEATH_LINE and crisisReplyFault live in web/js/crisis-screen.js, shared with the page's own answers.
 export { crisisReplyFault };
 
-export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false } = {}) {
+export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false, carry = [] } = {}) {
   const G = guide.G, q = stems(question);
   const quote = [], read = [], sayings = [], rows = [];
   const danger = cls === 'crisis' || cls === 'abuse';
@@ -270,6 +274,16 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     }
     rows.push(row);
   }
+  // The lines quoted earlier in the conversation: one row of their own, last, so they never lead while a place has a
+  // line. One the places already offer for the READ line only is moved up to be quotable.
+  const earlier = { p: { type: 'carry' }, lines: [], read: 0 };
+  for (const n of carry) {
+    if (!Number.isInteger(n) || quote.includes(n)) continue;
+    const r = read.indexOf(n);
+    if (r >= 0) read.splice(r, 1);
+    if (add(quote, n)) earlier.lines.push(n);
+  }
+  if (earlier.lines.length) rows.push(earlier);
   // A line resting on one source or a doubtful reading stays out of the evidence whenever a checked line is there to
   // use, so it can never lead. Only when every line is such a line is it kept, with a note on how to present it.
   const careful = (n) => Boolean(G.v[n]?.w);
@@ -308,7 +322,8 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
       out.push('');
     }
     out.push('LINES: number | reference | meaning');
-    for (const n of quote) out.push([n, G.v[n].r, one(G.v[n].e), ...(G.v[n].w ? ['caution: ' + G.v[n].w] : [])].join(' | '));
+    for (const n of quote) out.push([n, G.v[n].r, one(G.v[n].e), ...(G.v[n].w ? ['caution: ' + G.v[n].w] : []),
+      ...(earlier.lines.includes(n) ? ['quoted earlier in this conversation'] : [])].join(' | '));
     out.push('');
     if (read.length) {
       out.push('READ ON, for the READ line only, never quoted: number | reference');
@@ -346,7 +361,8 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
   const kept = sayings.filter((y) => rows.some((r) => r.saying === y && r.lines.length));
   return {
     text, size: text.length, lead: quote[0],
-    places: rows.filter((r) => r.lines.length).map((r) => r.p.i),
+    places: rows.filter((r) => r.lines.length && r !== earlier).map((r) => r.p.i),
+    carried: [...earlier.lines],
     known: { lines: new Set(quote), sayings: new Set(kept), read: new Set([...quote, ...read]) },
   };
 }

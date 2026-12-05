@@ -4,6 +4,21 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- The answer service carries a whole conversation (follow-up chat, the service half; Rajesh Namase, 2026-12-04:
+  "it should remember the context of previous answer"; plan approved 2026-12-05). Every answer now ends with a second
+  token beside the old one: a memo (the answer's start and every line it quoted, at most 1,500 characters) signed with
+  a conversation id and a step number. A follow-up sends the last 12 memos; turns cannot be rewritten, reordered,
+  repeated or brought in from another conversation, and dropping the oldest still verifies, so a conversation runs
+  past 12 exchanges. Today's page keeps working unchanged (two earlier turns, as before), and the service's probe says
+  `v: 2` so the next page can tell. A crisis or abuse answer ends with no token at all. When the router cannot answer a
+  follow-up (a timeout, an outage, a spent budget), the earlier questions are read with the new one, and any danger cue
+  there sends the help lines. The lines the last two answers quoted are offered to the writer again, so "explain the
+  second line you quoted" has its source. The request body cap is 96 KB, counted as the body streams in. A history
+  cache breakpoint on the router's call is built but off until a paid run shows it saves anything.
+  `tools/eval_ask.mjs --set=conversations` runs a new set of 8 conversations in English, Hindi and Marathi with the
+  real tokens chained and prices it first (about $0.36 to $0.40; not run yet).
+
 ### Changed
 - The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
   guide"): answers switch to the reader's device at $27 by the site's own count. The Anthropic Console limit on the site's

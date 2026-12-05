@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { makeAsk, redact, handleRequest, trimReply, MAX_QUESTION, MAX_REPLY, MAX_TURNS } from '../ask.mjs';
+import { makeAsk, redact, handleRequest, trimReply, MAX_QUESTION, MAX_REPLY, MAX_TURNS, MAX_CONV_TURNS, MAX_MEMO } from '../ask.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const graphText = fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8');
@@ -486,9 +486,14 @@ test('the build counts the prompt with the caps of the service itself (tools/sit
   const caps = /^SERVICE_CAPS = \{([^}]*)\}$/m.exec(py);
   assert.ok(caps, 'indexes.py has one SERVICE_CAPS line');
   const got = Object.fromEntries([...caps[1].matchAll(/'(\w+)':\s*(\d+)/g)].map(([, k, v]) => [k, Number(v)]));
-  assert.deepEqual(got, { MAX_QUESTION, MAX_REPLY, MAX_TURNS });
-  assert.match(py, /^ASKED_MAX = SERVICE_CAPS\['MAX_QUESTION'\] \+ SERVICE_CAPS\['MAX_TURNS'\] \* \(SERVICE_CAPS\['MAX_QUESTION'\] \+ SERVICE_CAPS\['MAX_REPLY'\]\)$/m,
-    'ASKED_MAX is built from SERVICE_CAPS, never typed as a number');
+  assert.deepEqual(got, { MAX_QUESTION, MAX_REPLY, MAX_TURNS, MAX_CONV_TURNS, MAX_MEMO });
+  // The longer of the two histories counts: a legacy one (whole answers) or a conversation (memos).
+  const asked = /^ASKED_MAX = ([^\n]+\n[^\n]+)$/m.exec(py);
+  assert.ok(asked, 'indexes.py has one ASKED_MAX line');
+  assert.equal(asked[1].replace(/\s+/g, ' '), "SERVICE_CAPS['MAX_QUESTION'] + max(SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY']),"
+    + " SERVICE_CAPS['MAX_CONV_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_MEMO']))", 'ASKED_MAX is built from SERVICE_CAPS, never typed as a number');
+  assert.equal(MAX_QUESTION + Math.max(MAX_TURNS * (MAX_QUESTION + MAX_REPLY), MAX_CONV_TURNS * (MAX_QUESTION + MAX_MEMO)), 25_800,
+    'the conversation is the longer history today');
 });
 
 test('trimReply: a short answer is untouched; a long one keeps its start and its marks within the limit', () => {
