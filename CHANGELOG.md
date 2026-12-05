@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
+  guide"): answers switch to the reader's device at $27 by the site's own count. The Anthropic Console limit on the site's
+  workspace was raised to $30 the same day (it had reached $8.56 of $10).
+
 ### Fixed
 - A browser that visited in the last four hours kept running the old scripts after a release (Rajesh Namase, 2026-12-04:
   "still issue is not solved", the Devanagari fix live but his browser on the old home.js). The host lets browsers keep

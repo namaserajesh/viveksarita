@@ -709,7 +709,7 @@ export function cost(model, usage) {
 //            (the first measured baseline, reads the whole pack) or 'single'
 //   names    names no line may carry, given at start from outside the repo
 //   budget   { spent(): Promise<usd>, add(usd) }: this month's spend; capUsd, stopShare: stop at 90% of capUsd ($5 by default; the site's
-//            Function sets $10).
+//            Function sets $30).
 //            A budget.add that throws never changes an answer: the spend is lost from the count, and the
 //            Console spend limit still holds
 //   log      { put(entry) }: the thirty-day question log (the store sets the expiry). A put that throws
