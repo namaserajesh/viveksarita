@@ -68,6 +68,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a small chooser; `?scroll=off` turns every scroll effect off. The two not chosen, and the chooser, are to be removed
   once one is picked.
 
+- The week on today's card moves (Rajesh Namase, 2026-12-05: "Add effect on changing this"): the filled knot is a bead
+  on the week's thread; choosing another day slides it from the old knot to the new one, and the new knot is pulled
+  tight around it, in time with the day's line coming up. A click and a key press get the same; under reduced motion
+  the bead changes places at once.
+
 ### Removed
 - The vertical red thread down the left of the inner pages, with its ring knots at headings, the dot at each verse
   and the knot at a chapter's close (Rajesh Namase, 2026-12-05: "I think this is not required"). Inner pages now start
@@ -79,6 +84,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   workspace was raised to $30 the same day (it had reached $8.56 of $10).
 
 ### Fixed
+- On a dark page the advice box inside today's card was the page's warm near-black, which sat badly on the card's
+  pigment (Rajesh Namase, 2026-12-05: "Background vs this dark color doesn't look proper. Improve color of dark
+  box"). There it is now a deeper shade of the card's own pigment inside a hairline of that pigment's light, with the
+  cover's type, and follows whichever text the card shows; measured 11:1 or more for every line of text on the five
+  pigments the round reaches. The light page keeps the paper card.
 - A browser that visited in the last four hours kept running the old scripts after a release (Rajesh Namase, 2026-12-04:
   "still issue is not solved", the Devanagari fix live but his browser on the old home.js). The host lets browsers keep
   CSS and JS for four hours; every script and stylesheet address, and every import between scripts, now carries

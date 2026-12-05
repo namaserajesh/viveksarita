@@ -500,3 +500,35 @@ if (document.documentElement.dataset.scroll) {
   }
   document.body.append(pick);
 }
+
+// The week on today's card (home page): the filled knot is a bead on the week's thread, and it slides to the day
+// chosen (motion.css). This only watches which knot is pressed, however it came to be pressed (a click, a key), and
+// moves the bead there; the knots themselves are built and switched by the home page's own script.
+const week = document.getElementById('today-week');
+if (week) {
+  let bead = null, last = null;
+  const place = () => {
+    const list = week.querySelector('ol');
+    if (!list) return;
+    if (!bead) {
+      bead = document.createElement('li');
+      bead.className = 'week-bead';
+      bead.setAttribute('aria-hidden', 'true');
+      list.prepend(bead);   // first, so the last knot stays the list's last child and its thread still ends there
+      list.classList.add('has-bead');
+    }
+    const on = list.querySelector('.week-knot[aria-pressed="true"]');
+    bead.classList.toggle('is-away', !on);
+    if (on) bead.style.transform = `translate(${on.offsetLeft + on.offsetWidth / 2}px, ${on.offsetTop}px)`;
+    if (on && last && on !== last) {   // a new day: its knot is pulled tight as the bead lands
+      for (const knot of list.querySelectorAll('.tying')) knot.classList.remove('tying');
+      void on.offsetWidth;
+      on.classList.add('tying');
+    }
+    if (on) last = on;
+    if (!bead.classList.contains('is-live')) requestAnimationFrame(() => bead.classList.add('is-live'));   // the first placing does not travel
+  };
+  new MutationObserver(place).observe(week, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-pressed', 'hidden'] });
+  addEventListener('resize', place);
+  place();
+}

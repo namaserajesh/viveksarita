@@ -160,6 +160,26 @@
   @starting-style { .today .verse-feature { opacity: 0; } }
 }
 
+/* The week on today's card: the filled knot is a bead on the week's thread. Choosing another day slides the bead
+   along the thread from the old knot to the new one; the knot it leaves is empty at once, and the knot it reaches
+   is pulled tight around it as it lands, in time with the day's line coming up into the card. "Another verse" has
+   no day, so the bead steps away. site.js places the bead; without it the chosen knot is filled as before. A reader
+   who asked for less motion sees the bead change places at once. */
+@keyframes m-knot-tighten { from { scale: 1.5; } }
+.today-week ol { position: relative; }
+.week-bead {
+  position: absolute; left: -0.4375rem; top: 0.25rem; z-index: 2; width: 0.875rem; height: 0.875rem; list-style: none;
+  border-radius: 50%; background: var(--s-text); pointer-events: none;
+}
+.week-bead.is-away { opacity: 0; }
+.has-bead .week-knot[aria-pressed="true"]::before { background: var(--s-bg); }   /* the bead is the fill */
+@media (prefers-reduced-motion: no-preference) {
+  .week-bead.is-live { transition: transform 360ms var(--ease-in-out), opacity var(--duration-fast) var(--ease-out); }
+  .week-knot.tying::before { animation: m-knot-tighten var(--duration-move) var(--ease-out) 280ms backwards; }
+}
+@media (prefers-reduced-motion: reduce) { .week-bead.is-live { transition: opacity var(--duration-fast) var(--ease-out); } }
+@media (forced-colors: active) { .week-bead { forced-color-adjust: none; background: CanvasText; } }
+
 /* What opens: the menu comes down from the header it belongs to; a fold's contents come out from under its heading;
    the notice comes up from the foot of the screen. Closing is immediate. */
 @media (prefers-reduced-motion: no-preference) {
