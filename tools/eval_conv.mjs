@@ -78,24 +78,42 @@ export function tokens(text, { perToken, devaPerToken }) {
   return (s.length - deva) / perToken + deva / devaPerToken;
 }
 
+// What cached history costs against the input rate (the API's card: a read 0.1 times, a five-minute write 1.25 times).
+export const CACHE_READ = 0.1, CACHE_WRITE = 1.25;
+
+// The history part of one call, in input-rate tokens. `turns` is the window sent (each in tokens), `rolled` whether the
+// window has dropped its oldest turn since the last step (the cached prefix then no longer matches). Uncached: every
+// turn at the full rate. Cached (a breakpoint on the last earlier turn): the turns before it were written at the step
+// before and are read now; the last one is written now. With one turn there is nothing to read yet.
+export function historyCost(turns, { cached, rolled = false }) {
+  const sum = (xs) => xs.reduce((n, x) => n + x, 0);
+  if (!cached || !turns.length) return sum(turns);
+  if (rolled) return sum(turns) * CACHE_WRITE;
+  return sum(turns.slice(0, -1)) * CACHE_READ + turns.at(-1) * CACHE_WRITE;
+}
+
 // The run's cost in USD with the growing history: each step's router call reads the cached index once warm, plus the
 // earlier turns (each its question and a memo of `memoChars`, the cap, as an upper bound) and the question; the writer
-// reads its cached rules, the evidence, the same history and the question. A step after a help answer is never asked,
-// but the estimate prices every step, so it is an upper bound. `usd(model, { write, read, input, output })` prices one
-// call (tools/eval_ask.mjs passes its own). Returns { total, steps, each }.
-export function conversationEstimate(convs, { usd, models, prefixChars, rulesChars, evidenceChars, memoChars, maxTurns, rate, routerOut = 300, writerOut = 1200 }) {
+// reads its cached rules, the evidence, the same history and the question. `routerCache` and `writerCache` say whether
+// that call's history is cached (CACHE_READ, CACHE_WRITE). A step after a help answer is never asked, but the estimate
+// prices every step, so it is an upper bound. `usd(model, { write, read, input, output })` prices one call
+// (tools/eval_ask.mjs passes its own). Returns { total, steps, each }.
+export function conversationEstimate(convs, { usd, models, prefixChars, rulesChars, evidenceChars, memoChars, maxTurns, rate, routerOut = 300, writerOut = 1200,
+  routerCache = false, writerCache = false }) {
   let total = 0, steps = 0, warm = false;
   // An answer to a Devanagari question is written in Devanagari, so its memo is priced at that rate.
-  const memoTokens = (q) => memoChars / (/[\u0900-\u097F]/.test(q) ? rate.devaPerToken : rate.perToken);
+  const memoTokens = (q) => memoChars / (/[ऀ-ॿ]/.test(q) ? rate.devaPerToken : rate.perToken);
   for (const c of convs) {
     const history = [];
     for (const s of c.steps) {
-      const window = history.slice(-maxTurns);
-      const past = window.reduce((n, t) => n + tokens(t.q, rate) + memoTokens(t.q), 0);
+      const window = history.slice(-maxTurns).map((t) => tokens(t.q, rate) + memoTokens(t.q));
+      const rolled = history.length > maxTurns;
       const q = tokens(s.q, rate);
       const prefix = prefixChars / rate.perToken, rules = rulesChars / rate.perToken, evidence = evidenceChars / rate.perToken;
-      total += usd(models.router, warm ? { read: prefix, input: past + q, output: routerOut } : { write: prefix, input: past + q, output: routerOut });
-      total += usd(models.writer, warm ? { read: rules, input: evidence + past + q, output: writerOut } : { write: rules, input: evidence + past + q, output: writerOut });
+      const routerIn = historyCost(window, { cached: routerCache, rolled }) + q;
+      const writerIn = historyCost(window, { cached: writerCache, rolled }) + evidence + q;
+      total += usd(models.router, warm ? { read: prefix, input: routerIn, output: routerOut } : { write: prefix, input: routerIn, output: routerOut });
+      total += usd(models.writer, warm ? { read: rules, input: writerIn, output: writerOut } : { write: rules, input: writerIn, output: writerOut });
       warm = true;
       steps++;
       history.push({ q: s.q });

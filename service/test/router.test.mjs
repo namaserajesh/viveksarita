@@ -296,7 +296,10 @@ test('router mode: earlier turns reach the router as well as the writer', async 
   for await (const e of r.events) void e;
   const create = client.calls.filter((c) => c.kind === 'create').at(-1).params;
   assert.equal(create.messages.length, 3);
-  assert.equal(create.messages[0].content, 'I lost my job today');
+  // The router's history is cached by default (Rajesh Namase, 2026-12-05), so its turns go as text blocks; the writer's as text.
+  assert.deepEqual(create.messages[0].content, [{ type: 'text', text: 'I lost my job today' }]);
+  const stream = client.calls.filter((c) => c.kind === 'stream').at(-1).params;
+  assert.equal(stream.messages[0].content, 'I lost my job today');
 });
 
 // ---------------------------------------------------------------------------------------------------------

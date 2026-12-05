@@ -152,6 +152,11 @@ const QUOTES = { '"': '"', '“': '”', '«': '»', '„': '“' };   // an ope
 // The narrowed pack the writer reads opens with this, so it knows why it sees so few lines.
 // The lines follow in the picker's order, best first; the writer is told so, since the first line it quotes
 // is the one the answer leads from.
+// With the writer's history cached, the evidence travels in the last user message instead of `system`, under these
+// labels, so the model reads it as the pack the rules describe and the newest message after it as the question.
+export const EVIDENCE_LABEL = 'THE LIBRARY PACK FOR THIS QUESTION (the pack your rules describe, given here instead of after the rules; quote only from it):';
+export const QUESTION_LABEL = "THE PERSON'S NEWEST MESSAGE:";
+
 const NARROWED = 'This pack is narrowed to the lines chosen for this question, the best fit first. Quote only these, and bring in the first one first.';
 
 // ---------------------------------------------------------------------------------------------------------
@@ -779,10 +784,14 @@ export function cost(model, usage) {
 //   effort   'low' by default; tuned in phase 3. maxTokens: { picker, router, writer }
 //   debug    true only in tools/eval_ask.mjs: adds one { t: 'debug' } event with the picker's or the router's
 //            raw reply (in router mode also the places, the policy class and the evidence size)
-//   historyCache  true puts a cache breakpoint on the last earlier turn of the router's call. Off by default: the
-//            saving is not measured (measuring it needs a paid 4-turn conversation, read from its usage fields),
-//            and each breakpoint writes the history to the cache at 1.25 times the input rate, which only pays back
-//            when the next follow-up comes within five minutes. tools/eval_ask.mjs --history-cache turns it on
+//   historyCache  a cache breakpoint on the last earlier turn of the router's call, so a follow-up within five
+//            minutes reads the history from the cache. On unless set to false (Rajesh Namase, 2026-12-05: "Yes use
+//            prompt caching"). The saving is not measured yet: each breakpoint writes the new turn to the cache at
+//            1.25 times the input rate, and reads cost 0.1 times. tools/eval_ask.mjs --no-history-cache turns it off
+//   writerHistoryCache  the same for the writer, the dearer call. Off unless set to true: the writer's `system` then
+//            holds the rules alone, the evidence moves into the last user message before the new question, and the
+//            breakpoint goes on the last earlier turn. Moving the evidence out of `system` may change the answers, so
+//            it stays off until a paid run shows they hold up (tools/eval_ask.mjs --writer-history-cache)
 
 export function makeAsk(config) {
   const lib = config.library;
@@ -826,7 +835,8 @@ export function makeAsk(config) {
   const now = config.now || (() => new Date());
   const sign = async (q, reply) => b64url(await crypto.subtle.sign('HMAC', await keyP, turnBytes(lib.BUILD, q, reply)));
   const signMemo = async (conv, seq, q, memo) => b64url(await crypto.subtle.sign('HMAC', await keyP, memoBytes(lib.BUILD, conv, seq, q, memo)));
-  const historyCache = Boolean(config.historyCache);
+  const historyCache = config.historyCache !== false;
+  const writerHistoryCache = config.writerHistoryCache === true;
   // The end of a whole answer: both tokens, so the page in browsers today (v1) and the conversation page (v2) can each
   // carry it on. `ctx` is this answer's place in its conversation; it never enters the question log.
   const ending = async (q, text, ctx) => {
@@ -926,13 +936,29 @@ export function makeAsk(config) {
     return mergeDanger([dangerOf([...earlier, q].join('\n')), ...earlier.map(dangerOf)]);
   }
 
-  // The router's messages. With `historyCache` on, a cache breakpoint sits on the last earlier turn, so the next
-  // follow-up within five minutes reads the history from the cache; the writer gets none (its evidence sits in
-  // `system` before the history and changes every question, so a breakpoint there would never be read).
-  const routerMessages = (messages) => {
-    if (!historyCache || messages.length < 3) return messages;
-    const at = messages.length - 2;   // the last earlier answer, just before the new question
-    return messages.map((m, i) => (i === at ? { ...m, content: [{ type: 'text', text: m.content, cache_control: { type: 'ephemeral' } }] } : m));
+  // A history with a cache breakpoint on its last earlier turn (the answer just before the new question). Every turn
+  // is sent as a text block, so the same turn has the same shape whether or not it carries the breakpoint; the
+  // breakpoint itself is not part of what is cached. With no earlier turn there is nothing to cache and the messages
+  // go as they are. `last` replaces the final user message's content (the writer's evidence and question).
+  const cachedHistory = (messages, last) => {
+    const text = (t) => ({ type: 'text', text: t });
+    const out = messages.map((m) => ({ ...m, content: [text(m.content)] }));
+    if (messages.length >= 3) out[messages.length - 2].content[0].cache_control = { type: 'ephemeral' };
+    if (last) out[out.length - 1] = { ...out.at(-1), content: last };
+    return messages.length >= 3 || last ? out : messages;
+  };
+  // The router's messages: the history cached when `historyCache` is on (the default).
+  const routerMessages = (messages) => (historyCache && messages.length >= 3 ? cachedHistory(messages) : messages);
+  // The writer's system blocks and messages. Off (the default), byte for byte as before: the rules and the evidence in
+  // `system`, the history as plain messages. On (`writerHistoryCache`), the rules alone in `system`, the history cached,
+  // and the evidence in the final user message, labeled, before the new question.
+  const writerRequest = (evidence, messages) => {
+    if (!writerHistoryCache) return { system: [rulesBlock, { type: 'text', text: evidence }], messages };
+    const q = messages.at(-1).content;
+    return { system: [rulesBlock], messages: cachedHistory(messages, [
+      { type: 'text', text: `${EVIDENCE_LABEL}\n\n${evidence}` },
+      { type: 'text', text: `${QUESTION_LABEL}\n${q}` },
+    ]) };
   };
 
   return async function ask(body) {
@@ -1222,7 +1248,8 @@ export function makeAsk(config) {
     record.evidence = ev.size;
     if (big) record.deep = deepMode;
     if (debug) yield { ...debug, policy: cls || policy.cls, signals, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
-    yield* write(models.writer, [rulesBlock, { type: 'text', text: ev.text }], messages, ev.known, q, spend, record, ctx,
+    const req = writerRequest(ev.text, messages);
+    yield* write(models.writer, req.system, req.messages, ev.known, q, spend, record, ctx,
       fixed ? { karma: true, crisis: fixed, after: { ...fixed, t: 'help' } }
         : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep, big });
   }

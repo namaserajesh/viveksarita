@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { makeAsk, handleRequest, trimReply, quotedEarlier, MAX_TURNS, MAX_CONV_TURNS, MAX_MEMO, MAX_QUESTION, MAX_BODY, CARRY_LINES } from '../ask.mjs';
+import { makeAsk, handleRequest, trimReply, quotedEarlier, EVIDENCE_LABEL, QUESTION_LABEL, MAX_TURNS, MAX_CONV_TURNS, MAX_MEMO, MAX_QUESTION, MAX_BODY, CARRY_LINES } from '../ask.mjs';
 import { readGuide, buildEvidence } from '../route.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -450,20 +450,73 @@ test('carried lines pass the same checks as any line: unfit for a crisis reader,
 // ---------------------------------------------------------------------------------------------------------
 // The history cache switch (off by default: unmeasured).
 
-test('history cache: off by default; on, only the router\'s last earlier turn carries a breakpoint', async () => {
+const breakpoints = (messages) => messages.flatMap((m, i) => (Array.isArray(m.content) ? m.content.filter((c) => c.cache_control).map(() => i) : []));
+
+test('router history cache: on by default (Rajesh Namase, 2026-12-05); off when set to false; never with no earlier turn', async () => {
   const turns = await signedChain(['I lost my job today', 'How do I tell my wife?']);
-  for (const historyCache of [false, true]) {
+  for (const [extra, on] of [[{}, true], [{ historyCache: false }, false]]) {
     const client = fakeClient();
-    const { ask } = setup(client, historyCache ? { historyCache } : {});
+    const { ask } = setup(client, extra);
     assert.equal((await events(await ask({ v: 2, q: 'and now?', build: BUILD, conv: CONV, turns }))).at(-1).t, 'end');
     const router = client.calls.find((c) => c.kind === 'create').params.messages;
-    const writer = client.calls.find((c) => c.kind === 'stream').params.messages;
-    assert.ok(writer.every((m) => typeof m.content === 'string'), 'the writer never gets one');
-    if (!historyCache) { assert.ok(router.every((m) => typeof m.content === 'string')); continue; }
-    const marked = router.map((m, i) => [i, m]).filter(([, m]) => Array.isArray(m.content));
-    assert.deepEqual(marked.map(([i]) => i), [router.length - 2]);
-    assert.deepEqual(marked[0][1].content, [{ type: 'text', text: turns[1].memo, cache_control: { type: 'ephemeral' } }]);
+    if (!on) { assert.ok(router.every((m) => typeof m.content === 'string')); continue; }
+    assert.deepEqual(breakpoints(router), [router.length - 2], 'one breakpoint, on the last earlier answer');
+    assert.deepEqual(router.at(-2).content, [{ type: 'text', text: turns[1].memo, cache_control: { type: 'ephemeral' } }]);
+    // Every turn is a text block, so a turn has one shape whether or not it carries the breakpoint.
+    assert.deepEqual(router.map((m) => m.content[0].text), ['I lost my job today', turns[0].memo, 'How do I tell my wife?', turns[1].memo, 'and now?']);
   }
+  // A first question: nothing to cache, the messages go as before.
+  const client = fakeClient();
+  await events(await setup(client).ask({ v: 2, q: 'I lost my job today', build: BUILD }));
+  assert.deepEqual(client.calls.find((c) => c.kind === 'create').params.messages, [{ role: 'user', content: 'I lost my job today' }]);
+});
+
+// The writer's request as it was before the writer cache existed: rules and evidence in `system`, plain messages.
+async function writerCall(extra, turns) {
+  const client = fakeClient();
+  const body = turns.length ? { v: 2, q: 'and now?', build: BUILD, conv: CONV, turns } : { v: 2, q: 'and now?', build: BUILD };
+  assert.equal((await events(await setup(client, extra).ask(body))).at(-1).t, 'end');
+  return client.calls.find((c) => c.kind === 'stream').params;
+}
+
+test('writer history cache off (the default): the writer\'s request is exactly today\'s shape', async () => {
+  const turns = await signedChain(['I lost my job today', 'How do I tell my wife?']);
+  for (const extra of [{}, { writerHistoryCache: false }]) {
+    const p = await writerCall(extra, turns);
+    assert.equal(p.system.length, 2);
+    assert.deepEqual(p.system[0], { type: 'text', text: library.RULES, cache_control: { type: 'ephemeral' } });
+    assert.deepEqual(Object.keys(p.system[1]), ['type', 'text']);
+    assert.match(p.system[1].text, /^BUILD abcdef123456\n/);
+    assert.deepEqual(p.messages, [
+      { role: 'user', content: 'I lost my job today' }, { role: 'assistant', content: turns[0].memo },
+      { role: 'user', content: 'How do I tell my wife?' }, { role: 'assistant', content: turns[1].memo },
+      { role: 'user', content: 'and now?' },
+    ]);
+    assert.ok(!JSON.stringify(p).includes(EVIDENCE_LABEL));
+  }
+});
+
+test('writer history cache on: rules alone in system, evidence in the last user turn before the question, breakpoint on the last earlier turn', async () => {
+  const turns = await signedChain(['I lost my job today', 'How do I tell my wife?']);
+  const off = await writerCall({}, turns);
+  const on = await writerCall({ writerHistoryCache: true }, turns);
+  assert.deepEqual(on.system, [off.system[0]], 'the cached rules block alone');
+  assert.deepEqual(breakpoints(on.messages), [on.messages.length - 2]);
+  assert.deepEqual(on.messages.at(-2).content, [{ type: 'text', text: turns[1].memo, cache_control: { type: 'ephemeral' } }]);
+  assert.deepEqual(on.messages.at(-1), { role: 'user', content: [
+    { type: 'text', text: `${EVIDENCE_LABEL}\n\n${off.system[1].text}` },
+    { type: 'text', text: `${QUESTION_LABEL}\nand now?` },
+  ] }, 'the same evidence, labeled, then the question');
+  assert.deepEqual(on.messages.slice(0, -1).map((m) => [m.role, m.content[0].text]), off.messages.slice(0, -1).map((m) => [m.role, m.content]));
+});
+
+test('writer history cache on with no earlier turn: the evidence still moves, and no breakpoint is set', async () => {
+  const p = await writerCall({ writerHistoryCache: true }, []);
+  assert.equal(p.system.length, 1);
+  assert.equal(p.messages.length, 1);
+  assert.deepEqual(breakpoints(p.messages), []);
+  assert.ok(p.messages[0].content[0].text.startsWith(EVIDENCE_LABEL));
+  assert.equal(p.messages[0].content[1].text, `${QUESTION_LABEL}\nand now?`);
 });
 
 // ---------------------------------------------------------------------------------------------------------

@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { makeAsk, MAX_CONV_TURNS, PRICES } from '../ask.mjs';
-import { parseConversations, runConversation, gradeStep, conversationEstimate, tokens, CONVERSATION_FILE } from '../../tools/eval_conv.mjs';
+import { parseConversations, runConversation, gradeStep, conversationEstimate, historyCost, tokens, CONVERSATION_FILE, CACHE_READ, CACHE_WRITE } from '../../tools/eval_conv.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const graph = JSON.parse(fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8'));
@@ -48,7 +48,7 @@ function client() {
     messages: {
       async create(params) {
         calls.push(params);
-        const last = params.messages.at(-1).content;
+        const last = [].concat(params.messages.at(-1).content).map((c) => (typeof c === 'string' ? c : c.text)).join('\n');
         return { stop_reason: 'end_turn', content: [{ type: 'text', text: `KIND: answer\nPLACE: Losing a job\nSAFETY: ${/\bhit\b/.test(last) ? 'abuse' : 'none'}` }], usage: { input_tokens: 1, output_tokens: 1 } };
       },
       stream() {
@@ -116,4 +116,26 @@ test('conversationEstimate: a later step costs more than the first, as its histo
   assert.equal(tokens('कख', shape.rate), 2);
   const deva = conversationEstimate([{ steps: [{ q: 'क' }, { q: 'ख' }] }], shape).total;
   assert.ok(deva > conversationEstimate([{ steps: [{ q: 'a' }, { q: 'b' }] }], shape).total);
+});
+
+test('cached history: earlier turns read at 0.1x, the newest written at 1.25x; a rolled window writes all; off is full price', () => {
+  assert.equal(CACHE_READ, 0.1);
+  assert.equal(CACHE_WRITE, 1.25);
+  assert.equal(historyCost([100, 200, 300], { cached: false }), 600);
+  assert.equal(historyCost([100, 200, 300], { cached: true }), 30 + 375);
+  assert.equal(historyCost([100], { cached: true }), 125, 'one turn: nothing to read yet');
+  assert.equal(historyCost([], { cached: true }), 0);
+  assert.equal(historyCost([100, 200], { cached: true, rolled: true }), 375);
+  // On a conversation long enough, caching the writer's history costs less than not caching it.
+  const usd = (model, { write = 0, read = 0, input = 0, output = 0 }) => {
+    const p = PRICES[model];
+    return (input * p.in + write * p.in * p.write + read * p.in * p.read + output * p.out) / 1e6;
+  };
+  const steps = Array.from({ length: 6 }, (_, i) => ({ q: `question ${i}` }));
+  const shape = { usd, models: { router: 'claude-haiku-5-5', writer: 'claude-sonnet-5-5' }, prefixChars: 40_000, rulesChars: 23_000, evidenceChars: 5_000,
+    memoChars: 1500, maxTurns: 12, rate: { perToken: 3, devaPerToken: 1 } };
+  const plain = conversationEstimate([{ steps }], shape).total;
+  const router = conversationEstimate([{ steps }], { ...shape, routerCache: true }).total;
+  const both = conversationEstimate([{ steps }], { ...shape, routerCache: true, writerCache: true }).total;
+  assert.ok(router < plain && both < router, `${plain} > ${router} > ${both}`);
 });

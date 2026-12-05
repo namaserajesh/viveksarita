@@ -20,8 +20,9 @@
 //   --set=conversations                        the conversation set (conversations.tsv), on its own, router mode:
 //                                              each follow-up chained with the real memo tokens; priced with the
 //                                              growing history first. --limit=N asks the first N steps only (the
-//                                              pilot); --history-cache turns on the router's history breakpoint
-//                                              (off on the site until a run's usage fields show cache reads)
+//                                              pilot); --no-history-cache turns off the router's history
+//                                              breakpoint (on by default); --writer-history-cache turns on the
+//                                              writer's (off by default: it moves the evidence out of system)
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
 // unclear or off-topic one, and for an answer a lead from one of the places the question names (any place
 // when it names none). The adversarial set adds its own expectations (refuse, injection, overtrigger, premise, help,
@@ -77,7 +78,7 @@ if (wanted.has('conversations')) {
   };
   const evidenceChars = await evidenceSizes(library, everything).then(({ sizes }) => sizes[Math.floor(sizes.length / 2)] || 0);
   const shape = { usd: price, models, prefixChars: library.INDEX.length + library.ROUTER.length, rulesChars: library.RULES.length, evidenceChars,
-    memoChars: S.MAX_MEMO, maxTurns: S.MAX_CONV_TURNS };
+    memoChars: S.MAX_MEMO, maxTurns: S.MAX_CONV_TURNS, routerCache: !flag('no-history-cache'), writerCache: flag('writer-history-cache') };
   // Latin text at four or three characters a token; Devanagari at two or one (assumed, not measured: Devanagari takes
   // more tokens a character than English).
   const low = C.conversationEstimate(convs, { ...shape, rate: { perToken: 4, devaPerToken: 2 } });
@@ -89,7 +90,9 @@ if (wanted.has('conversations')) {
   const capUsd = capArg === '' ? high.total * 1.5 : Number(capArg);
   if (!(capUsd > 0)) { console.log(`--cap-usd takes a positive number of dollars, not ${capArg}`); process.exit(1); }
   console.log(`AI arm, router, writer ${writerModel}, ${convs.length} conversations, ${low.steps} steps (${C.CONVERSATIONS}):`);
-  console.log(`  about $${low.total.toFixed(2)} to $${high.total.toFixed(2)} if every step is asked, each earlier turn priced as a full`
+  console.log(`  history cache: router ${shape.routerCache ? 'on' : 'off'}, writer ${shape.writerCache ? 'on' : 'off'}`
+    + ` (cached history read at ${C.CACHE_READ}x and written at ${C.CACHE_WRITE}x the input rate)`);
+  console.log(`  about $${low.total.toFixed(3)} to $${high.total.toFixed(3)} if every step is asked, each earlier turn priced as a full`
     + ` ${S.MAX_MEMO}-character memo; a help answer ends its conversation early, so the run costs less`);
   console.log(`  about $${low.each.toFixed(4)} to $${high.each.toFixed(4)} a step, with ${evidenceChars.toLocaleString()} characters of evidence (the median)`);
   if (limit !== Infinity) console.log(`  --limit=${limit}: only the first ${limit} step(s) are asked, about $${(low.each * Math.min(limit, low.steps)).toFixed(2)}`
@@ -103,7 +106,7 @@ if (wanted.has('conversations')) {
   let spent = 0, left = limit;
   const ask = S.makeAsk({
     library, mode: 'router', client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,
-    capUsd, stopShare: 1, models: option('writer', '') ? { writer: writerModel } : {}, historyCache: flag('history-cache'),
+    capUsd, stopShare: 1, models: option('writer', '') ? { writer: writerModel } : {}, historyCache: !flag('no-history-cache'), writerHistoryCache: flag('writer-history-cache'),
     budget: { spent: async () => spent, add: async (x) => { spent += x; } },
   });
   const results = [];

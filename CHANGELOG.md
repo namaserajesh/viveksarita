@@ -14,10 +14,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   `v: 2` so the next page can tell. A crisis or abuse answer ends with no token at all. When the router cannot answer a
   follow-up (a timeout, an outage, a spent budget), the earlier questions are read with the new one, and any danger cue
   there sends the help lines. The lines the last two answers quoted are offered to the writer again, so "explain the
-  second line you quoted" has its source. The request body cap is 96 KB, counted as the body streams in. A history
-  cache breakpoint on the router's call is built but off until a paid run shows it saves anything.
+  second line you quoted" has its source. The request body cap is 96 KB, counted as the body streams in. The router's
+  call caches the conversation so far (Rajesh Namase, 2026-12-05: "Yes use prompt caching"); the saving is not yet
+  measured. The writer, the dearer call, can cache it too behind a switch that stays off: it moves the evidence out of
+  the system prompt into the last message, which may change the answers, so a paid run must show they hold up first.
   `tools/eval_ask.mjs --set=conversations` runs a new set of 8 conversations in English, Hindi and Marathi with the
-  real tokens chained and prices it first (about $0.36 to $0.40; not run yet).
+  real tokens chained and prices it first (about $0.36 to $0.40, with caching barely moving it on conversations this
+  short; not run yet). `--no-history-cache` and `--writer-history-cache` set the two switches for a run.
 
 ### Changed
 - The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
