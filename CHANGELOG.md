@@ -65,8 +65,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   homepage etc?"). Wherever a verse or a saying stands (today's card, hubs, topics, the wall of lines, a text's quoted
   lines, a chapter, a ladder's rungs, search results, sayings from other traditions) its original line arrives pale
   and a little soft and stands in full ink a third of the way up the screen. On by default where the browser has
-  scroll-driven animations, off under reduced motion, never inside an answer or leaf by leaf. The home page's question
-  is inked once on the first view. The two effects not chosen and the trial's switch are gone.
+  scroll-driven animations, off under reduced motion, never inside an answer or leaf by leaf. Headings and the home
+  page's question stay plain ("Keep the headings plain, ink only the verses"). The two effects not chosen and the trial's switch are gone.
 - The week on today's card moves (Rajesh Namase, 2026-12-05: "Add effect on changing this"): the filled knot is a bead
   on the week's thread; choosing another day slides it from the old knot to the new one, and the new knot is pulled
   tight around it, in time with the day's line coming up. A click and a key press get the same; under reduced motion

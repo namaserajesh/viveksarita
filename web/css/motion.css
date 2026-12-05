@@ -15,7 +15,6 @@
 
 /* ---------------------------------------------------------------- keyframes */
 @keyframes m-knot-tie { from { scale: 2.2; opacity: 0; } }          /* a loop pulled tight to a knot */
-@keyframes m-ink-once { from { opacity: 0.4; filter: blur(2px); } }   /* the home question, once; never from zero, so the first paint counts it */
 @keyframes m-fade-in { from { opacity: 0; } }
 @keyframes m-thread-across { from { transform: scaleX(0.34); } }    /* the hero's thread: 0.34 of its length is the part left of the window */
 @keyframes m-rule-across { from { transform: scaleX(0); } }
@@ -76,8 +75,6 @@
   .first .askline::before { transform-origin: left; animation: m-thread-across var(--duration-draw) var(--ease-in-out) both; }
   .first .ask-ring { animation: m-knot-tie 360ms var(--ease-out) 380ms both; }
   .first .dial-knots { animation: m-fade-in var(--duration-move) var(--ease-out) 760ms both; }
-  /* The question is the page's first line: it is laid down in ink once, the way a verse is, and then stands. */
-  .first .hero h1 { animation: m-ink-once 600ms var(--ease-out) both; }
   /* The dial turns the last few degrees to its setting, and its threads come up after it. */
   .first .wheel-disc .wheel { transform-origin: center; animation: m-dial-turn 800ms var(--ease-out) both; }
   .first .wheel-disc .wheel-threads { animation: m-fade-in 600ms var(--ease-out) 450ms both; }
@@ -96,7 +93,8 @@
    contrast once settled. That is every Sanskrit or Marathi verse line (today's card, a hub's and a topic's lines, the
    wall of lines, a text's quoted lines, a chapter), a ladder's rung, a search result's verse and a saying from another
    tradition. Never inside an answer, which has its own motion, and never in leaf by leaf, which does not scroll.
-   Headings and prose are left alone, so the page does not read as everything fading in: ink is what a verse does.
+   Headings, the home question and prose are left alone (Rajesh Namase, 2026-12-05: "Keep the headings plain, ink
+   only the verses"), so the page does not read as everything fading in: ink is what a verse does.
 
    Beside it: a cover's painting settles into its frame, and the footer's red rule is drawn to close the page. */
 @keyframes m-ink { from { opacity: 0.32; filter: blur(1.5px); } }
