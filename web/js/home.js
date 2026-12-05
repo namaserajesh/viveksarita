@@ -387,9 +387,11 @@ function show(A, question, result, moveFocus) {
 // The first `n` exchanges of a kept thread, back on the page as they were shown: Back, Forward and a reload. Nothing is
 // asked again. Focus goes to the heading of the last one shown.
 function restore(t, n, moveFocus = true) {
-  if (screen && screen.id === t.id && screen.n === n && thread === t && !answer.hidden) return;   // already on screen
+  // An answer still on its way is dropped first, even when the step asked for is the one on screen: Back pressed while
+  // a follow-up is pending must not let that answer arrive and overwrite the step returned to (Codex review, PR #130).
   submits++;   // a question still waiting on the probe is dropped
   asker.cancel();   // and an answer still on its way
+  if (screen && screen.id === t.id && screen.n === n && thread === t && !answer.hidden) { busy(false); pending = null; slot = null; return; }   // already on screen
   busy(false);
   pending = null; slot = null;
   if (!thread || thread.id !== t.id) stale = null;   // a thread from before this page loaded: its build is checked below

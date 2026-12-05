@@ -329,7 +329,11 @@ def build(site):
               '<h2 id="answer-title" tabindex="-1"></h2><div id="answer-body"></div></article></li></ol>'
               '<div class="answer-follow" id="answer-follow" hidden>'
               '<form class="ask-follow" id="ask-follow" novalidate hidden>'
-              '<label class="ask-follow-label" for="ask-follow-q">Ask a follow-up</label>'
+              # The way to a new conversation sits on the label's row, away from the box: under it, a reader who has just
+              # typed reached for it by habit and lost the thread (Rajesh Namase, 2026-12-05). The button under the box
+              # shows only when the box is gone (library updated, or a thread that ended).
+              '<div class="ask-follow-head"><label class="ask-follow-label" for="ask-follow-q">Ask a follow-up</label>'
+              '<button class="ask-again ask-follow-new" type="button">New conversation</button></div>'
               '<div class="ask-follow-line"><textarea id="ask-follow-q" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" '
               'data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" aria-describedby="ask-follow-error"></textarea>'
               f'<button class="ask-send" type="submit">{UP}<span class="vh" id="ask-follow-name">Ask</span></button></div>'
