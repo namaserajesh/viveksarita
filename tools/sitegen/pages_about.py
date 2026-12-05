@@ -367,15 +367,19 @@ def privacy(site):
         '<div><dt>Reading plans</dt><dd>When you start a reading plan, this browser stores which plan and the days you marked read, on this device only. '
         'Following a day’s link also notes that day for the open tab, so the chapter can offer to mark it; the note goes when the tab closes. '
         '“Start over” on the plan’s page clears it.</dd></div>'
-        '<div><dt>Accounts, cookies, analytics</dt><dd>None. There is nothing to sign in to, no cookie is set and no visit is counted.</dd></div>'
+        '<div><dt>Accounts and cookies</dt><dd>None. There is nothing to sign in to and no cookie is set.</dd></div>'
+        '<div><dt>Visit counts</dt><dd>Cloudflare Web Analytics counts visits to each page, so we can see which pages help. Its small script comes '
+        'from Cloudflare, the company that serves this site. Cloudflare says it sets no cookie, does not fingerprint you and does not track you '
+        'across sites. Your browser sends it the page address (without anything after ? or #), the page that linked here, how long the page took '
+        'to load and, as with any request, your browser and device type and the country your connection comes from.</dd></div>'
         '<div><dt>Fonts and pictures</dt><dd>Every file a page uses, its typefaces and pictures included, comes from this site. '
-        'No page asks another company’s server for anything.</dd></div></dl>'), ident='keeps')
+        'The visit counter above is the one thing a page asks another server for.</dd></div></dl>'), ident='keeps')
     nxt = C.where_next(site, depth, [
         ('about/', 'About', 'What this guide is'),
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
     return page(site, path=path, title='Privacy | Vivek Sarita',
-                description='What Vivek Sarita keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts, cookies or analytics.',
+                description='What Vivek Sarita keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts or cookies; visits are counted without either.',
                 body=cover + body + nxt, styles=('cover', 'life'))
 
 
