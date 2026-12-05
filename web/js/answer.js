@@ -175,7 +175,7 @@ function helpBlock(d, help, lines = d && d.cl, cls = 'answer-crisis') {
 }
 
 // The help lines after a crisis or abuse answer (the full answer first, then the helpline
-// numbers): the same block as the crisis reply, placed after the answer and before its "Ask another question".
+// numbers): the same block as the crisis reply, placed after the answer and before its "Start a new conversation".
 // `help` is { help, calm } from the service, or { device: true } for the device's own lines: an abuse phrasing the
 // abuse reply's (`al`, `acl`), any other crisis the crisis reply's (`cl`).
 export function appendHelp(ctx, body, help, early) {
@@ -195,7 +195,7 @@ export function writeCrisis(ctx, body, help, calm) {
   return crisis(body, ctx.d, help, Array.isArray(calm) ? calm : []);
 }
 
-const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Ask another question' }));
+const again = () => el('p', { class: 'answer-again' }, el('button', { class: 'btn btn-quiet ask-again', type: 'button', text: 'Start a new conversation' }));
 
 // A DO item without a leading "Today," or "This week:" (any case), its first letter then capitalized. An item that is
 // only the label keeps it, so nothing is drawn empty.

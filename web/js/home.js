@@ -5,6 +5,7 @@ import { stems, touchedTopics, wheelIndex } from './ask-core.js';
 import { answerFor, crisisIndex, loadAsk } from './ask.js';
 import { appendHelp, safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
+import { branchOf, newId, newThread, stepOf, threadStore, withStep } from './thread.js';
 import { el as make } from './dom.js';
 import { guideDrawer, privateNote } from './ask-page.js';
 import { takeIntent } from './intent.js';
@@ -72,10 +73,10 @@ const askline = box.closest('.askline');
 new ResizeObserver(() => flow.style.setProperty('--box-h', askline.offsetHeight + 'px')).observe(askline);
 // The whole box is the field: a click on its edge or beside the button puts the cursor in the question.
 box.closest('.askline').addEventListener('click', (e) => { if (e.target === e.currentTarget || e.target.closest('.ask-bar, .ask-hint') && !e.target.closest('button')) box.focus(); });
-function grow() {
+function grow(field = box) {
   if (CSS.supports('field-sizing', 'content')) return;   // the browser sizes the box itself
-  box.style.height = 'auto';
-  box.style.height = box.scrollHeight + 'px';
+  field.style.height = 'auto';
+  field.style.height = field.scrollHeight + 'px';
 }
 let typing = 0;
 function read() { lit = touched(box.value); wheel.setLit(new Set(lit.keys())); sayTouches(box.value); }
@@ -105,17 +106,47 @@ box.addEventListener('keydown', (e) => {
 // then the answer service (or the engine here in the browser, where there is no service or the reader set it). This part draws. The answer is
 // written under the question with the thread drawn down to it, and focus moves to the answer's heading, which a screen
 // reader then reads; a streamed answer says once, through the answer's status line, when it is whole.
+//
+// A conversation (task #213, plan items 1 to 4 of PR B, 2026-12-05): the answers stand one under another as a list of
+// exchanges, each an article with its own heading, and under the latest one a box asks a follow-up. The first exchange
+// is the page's own heading and body (#answer-title, #answer-body); each follow-up gets an article of its own. The
+// thread is kept in this tab (thread.js), and each answer is one step in the browser's history.
 const store = choiceStore();
+const threads = threadStore();
 const privateLine = document.getElementById('ask-private');
 const answerStatus = document.getElementById('answer-status');
+const threadList = document.getElementById('answer-thread');
+const firstItem = threadList.firstElementChild;
+const followArea = document.getElementById('answer-follow');
+const followForm = document.getElementById('ask-follow');
+const followBox = document.getElementById('ask-follow-q');
+const followButton = followForm.querySelector('button[type="submit"]');
+const followName = document.getElementById('ask-follow-name');
+const followError = document.getElementById('ask-follow-error');
+const followStage = document.getElementById('ask-follow-stage');
+const staleNote = document.getElementById('answer-stale');
 // Under the box: the "Private" line, only where answers stay on this device (ask-page.js).
 const syncLabel = privateNote({ store, privateLine, win: window });
+
+// The conversation on the page. `thread` is the one kept in this tab (null before the first answer); `shown` how many
+// of its exchanges are on screen; `stale` whether its first answer was written against another library build (true),
+// this one (false), or not yet known (null); `ended` a crisis or abuse answer closes it on screen. `pending` is the
+// question being answered: { q, at, conv, help, build }, `at` the place it takes (0 starts a conversation). `slot`
+// is where that answer is drawn, made on its first drawing; `screen` the thread and step the list shows, when it
+// shows exactly a thread's first steps.
+let thread = null, shown = 0, stale = false, ended = false, pending = null, slot = null, screen = null;
+const following = () => Boolean(pending && pending.at > 0);
+function begin(question, at) {
+  pending = { q: question, at, conv: at && thread ? thread.id : newId(), help: false, build: null };
+  slot = null;
+}
 
 let slow = 0;   // one timer for the "Asking…" state, shared by every question, so a question that was overtaken cannot set it late
 // While an answer is prepared, the line under the box names the stage and one bar moves on: reading the question,
 // finding verses (the guide is asked), writing (lines arrive). The answer is drawn once, when it is whole, so the page
 // does not redraw at every line (decided 2026-11-22: the redraws made the page blink). The bar creeps on slowly within
-// each stage so it never looks stuck, and fills when the answer is shown.
+// each stage so it never looks stuck, and fills when the answer is shown. A follow-up shows its stage under the
+// follow-up box, in its own quiet line (not a live region: the stages are not read out one by one).
 const READING = 'Reading your question.', FINDING = 'Finding verses for you.', WRITING = 'Writing your answer.';
 const STAGES = new Set([READING, FINDING, WRITING]);
 const bar = document.getElementById('ask-progress');
@@ -131,8 +162,17 @@ function busy(state) {
     clearInterval(creep); creep = 0;
     button.removeAttribute('aria-busy');
     buttonName.textContent = 'Ask';
+    followButton.removeAttribute('aria-busy');
+    followName.textContent = 'Ask';
+    followStage.textContent = '';
     if (STAGES.has(touches.textContent)) read();
     if (!bar.hidden) { progress(100); setTimeout(() => { if (!button.hasAttribute('aria-busy')) bar.hidden = true; }, 250); }
+    return;
+  }
+  if (following()) {
+    followButton.setAttribute('aria-busy', 'true');
+    const say = () => { followName.textContent = 'Asking…'; followStage.textContent = state === 'writing' ? FINDING : READING; };
+    if (followName.textContent === 'Asking…') say(); else slow = setTimeout(say, 300);
     return;
   }
   button.setAttribute('aria-busy', 'true');
@@ -147,14 +187,41 @@ function busy(state) {
 }
 // Each line of the reply moves the bar on; nothing is drawn until the reply is whole.
 function writing(lines) {
+  if (following()) { if (followButton.hasAttribute('aria-busy')) followStage.textContent = WRITING; return; }
   if (touches.textContent !== WRITING && button.hasAttribute('aria-busy')) touches.textContent = WRITING;
   const n = lines.filter((l) => l.trim()).length;
   progress(Math.min(90, 45 + n * 3), 92);
 }
 
 const quiet = (cls, ...kids) => make('p', { class: cls }, ...kids);
-// The guide's reply so far, drawn again at every line (ask-page.js).
-const drawGuide = guideDrawer({ body: answerBody, title: answerTitle, present,
+// The exchange the pending answer is drawn in: the page's own heading and body for the first, a new article for a
+// follow-up, placed after the exchanges of its branch (any shown after them, such as a crisis answer, step away).
+function target() {
+  if (slot) return slot;
+  if (!following()) {
+    trim(1);
+    slot = { li: firstItem, title: answerTitle, body: answerBody, first: true };
+  } else {
+    trim(pending.at);
+    slot = exchange(pending.at, true);
+    threadList.append(slot.li);
+  }
+  screen = null;
+  return slot;
+}
+// A follow-up's exchange, number `n` (0-based), empty.
+function exchange(n, fresh) {
+  const id = 'answer-title-' + (n + 1);
+  const title = make('h2', { id, tabindex: '-1' });
+  const body = make('div', { class: 'exchange-body' });
+  const li = make('li', { class: fresh ? 'exchange is-new' : 'exchange' }, make('article', { 'aria-labelledby': id }, title, body));
+  return { li, title, body, first: false };
+}
+// Leaves the first `n` exchanges on screen.
+function trim(n) { while (threadList.children.length > Math.max(1, n)) threadList.lastElementChild.remove(); }
+
+// The guide's reply so far, drawn again at every line (ask-page.js), into the pending exchange.
+const drawGuide = guideDrawer({ body: () => target().body, title: () => target().title, present,
   leaves: () => document.dispatchEvent(new Event('leaves')), active: () => document.activeElement });
 
 // Whether questions now go to the guide: null until the probe answers (ask-service.js reports it before any question).
@@ -168,33 +235,59 @@ const asker = makeAsker({
     failed(err) {
       console.error('Vivek Sarita: the Ask data did not load', err);
       read();
-      error.textContent = 'The library did not load. Check your connection, then ask again.';
+      (following() ? followError : error).textContent = 'The library did not load. Check your connection, then ask again.';
     },
     // The device's own check draws with the page's fixed lines; the service's event carries its own. A question the
     // service read as a crisis leaves the address, as the device's own crisis questions never enter it.
     crisis(question, ev, early, opts) {
+      if (pending) pending.help = true;
       if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);   // never kept in the address, however it came
       if (!ev) { show({ d: safetyData(data) }, question, early, opts.moveFocus); return; }
-      present(() => writeCrisis({ d: safetyData(data) }, answerBody, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
+      present((body) => writeCrisis({ d: safetyData(data) }, body, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
     },
     // A crisis or abuse answer: the help lines follow it, and the question leaves the address.
     help(question, help, early, opts) {
+      if (pending) pending.help = true;
       if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
-      appendHelp({ d: safetyData(data) }, answerBody, help, early);
+      appendHelp({ d: safetyData(data) }, target().body, help, early);
     },
     device(A, question, result, note, opts) {
+      if (pending && A && A.d) pending.build = A.d.id;
       show(A, question, result, opts.moveFocus);
       if (result.crisis) return;
+      const body = target().body;
       // A question from the address is never sent again on its own: one press asks the guide for the full answer.
-      if (note === 'offer') answerBody.prepend(quiet('answer-note', 'A short answer, worked out on this device. ', make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Get the full answer' })));
-      else if (note) answerBody.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device.'));
+      if (note === 'offer') body.prepend(quiet('answer-note', 'A short answer, worked out on this device. ', make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Get the full answer' })));
+      // A follow-up answered here stands alone: the guide does not remember it, and the next follow-up carries on from
+      // the guide's last answer (plan item 4).
+      else if (following()) body.prepend(quiet('answer-note', note ? 'The guide could not answer just now, so this short answer was worked out on this device. The guide will not remember it.'
+        : 'Worked out on this device, from this question alone. The guide will not remember it.'));
+      else if (note) body.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device.'));
     },
     lines: (A, question, lines) => { writing(lines); return false; },   // drawn once, by end()
     end(A, question, lines, opts, first) {
+      if (pending && A && A.d) pending.build = A.d.id;
       if (!drawGuide(A, question, lines, opts, first, true)) return false;
       document.dispatchEvent(new Event('leaves'));   // the quotes are whole: the site script marks the ones already kept
       answerStatus.textContent = 'The answer is complete.';
       return true;
+    },
+    // The answer is drawn: it becomes a step of the thread, kept in this tab with what the service signed for it.
+    // A crisis or abuse answer is never kept and closes the thread on screen: no follow-up box under it.
+    settled(question, { via, token }) {
+      const p = pending;
+      if (!p || !slot) return;
+      if (p.help || via === 'crisis' || via === 'device-help') { ended = true; screen = null; follow(); return; }
+      const step = { q: question, title: slot.title.textContent, html: snapshot(slot.body), token };
+      if (!p.at || !thread || thread.id !== p.conv) { thread = newThread(p.conv, p.build); stale = false; }
+      thread = withStep(thread, p.at, step);
+      shown = p.at + 1;
+      ended = false;
+      screen = { id: thread.id, n: shown };
+      threads.save(thread);
+      history.replaceState({ conv: thread.id, step: shown }, '', location.href);
+      if (p.at) { followBox.value = ''; grow(followBox); }
+      follow();
     },
   },
 });
@@ -206,15 +299,58 @@ const ask = (question, opts = {}) => asker.ask(question, { moveFocus: true, ...o
 
 answer.addEventListener('click', (e) => {
   const ai = e.target.closest('.ask-ai[data-q]');
-  if (ai) ask(ai.dataset.q);   // asked by a press, so it may be sent
+  if (ai) { begin(ai.dataset.q, 0); ask(ai.dataset.q, { branch: [] }); }   // asked by a press, so it may be sent
 });
 
-// Writes into the answer area: `draw` fills the body and returns the heading. The heading and the starting points step
-// away and the box becomes one line holding the question; the thread is drawn from the box down the answer's parts.
+// An exchange as it was drawn, for the tab's copy: its markup, every quote already written out. The way to a new
+// conversation is drawn once, under the thread, so the body's own is left out.
+function snapshot(body) {
+  const copy = body.cloneNode(true);
+  for (const n of copy.querySelectorAll('.answer-again')) n.remove();
+  return copy.innerHTML;
+}
+// A kept exchange back on the page. The markup is the page's own, written by this script into this tab's storage;
+// it is still read as inert markup, and anything that could run is dropped.
+function unpack(html) {
+  const t = document.createElement('template');
+  t.innerHTML = html;
+  for (const n of t.content.querySelectorAll('script, style, iframe, object, embed, link, meta, form')) n.remove();
+  for (const n of t.content.querySelectorAll('*')) {
+    for (const a of [...n.attributes]) if (/^on/i.test(a.name) || /^\s*javascript:/i.test(a.value)) n.removeAttribute(a.name);
+  }
+  return t.content;
+}
+
+// Under the thread: the follow-up box under the latest answer, or, after a crisis or abuse answer, nothing but the
+// way to a new conversation; a thread written against an earlier library build says so instead of taking follow-ups
+// (its signed turns would not be accepted, and an answer with no context would be worse than none). The NEXT chips
+// stay under the latest answer only, and only where a follow-up can be asked.
+function follow() {
+  const open = shown > 0 && !ended && stale === false;
+  followArea.hidden = answer.hidden;
+  followForm.hidden = !open;
+  staleNote.hidden = !(stale === true && !ended);
+  for (const n of threadList.querySelectorAll('.answer-again')) n.remove();
+  const items = [...threadList.children];
+  items.forEach((li, i) => { if (i < items.length - 1 || !open) for (const n of li.querySelectorAll('.answer-next')) n.remove(); });
+}
+
+// Writes into the answer area: `draw` fills the pending exchange's body and returns its heading. For the first
+// exchange the heading and the starting points step away and the box becomes one line holding the question; the
+// thread is drawn from the box down the answer's parts. A follow-up's exchange fades in under the one before.
 // `live`: a reply that will be drawn again as it streams, so its parts do not each tie on again at every line.
 function present(draw, { crisis = false, live = false, moveFocus = true } = {}) {
+  const s = target();
   answerStatus.textContent = '';
-  answerTitle.textContent = draw();
+  let heading = draw(s.body);
+  // A follow-up's heading names its question, so the thread reads as questions and answers. A heading that does not
+  // (nothing matched, the guide asked one question first) moves into the body as its first line. A crisis answer
+  // keeps its own heading: the question is not shown again in large type.
+  if (!s.first && !crisis && pending) {
+    const asked = '“' + (pending.q.length > 90 ? pending.q.slice(0, 87).trimEnd() + '…' : pending.q) + '”';
+    if (!heading.includes(asked)) { s.body.prepend(make('p', { class: 'answer-kind', text: heading })); heading = 'For ' + asked; }
+  }
+  s.title.textContent = heading;
   document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script marks the ones already kept
   // In a crisis the page shows the helplines and steps everything else back: no verse under them, no lit
   // topics, no prompt to type more, and the wheel and the reading band out of the way.
@@ -224,31 +360,105 @@ function present(draw, { crisis = false, live = false, moveFocus = true } = {}) 
   main.classList.add('is-answered');
   answer.hidden = false;
   flow.classList.toggle('is-live', live);
-  flow.classList.remove('is-drawn');
-  void flow.offsetWidth;            // restart the thread's drawing for a new answer
-  flow.classList.add('is-drawn');
+  flow.classList.remove('is-restored');
+  if (s.first) {
+    flow.classList.remove('is-drawn');
+    void flow.offsetWidth;            // restart the thread's drawing for a new answer
+    flow.classList.add('is-drawn');
+  }
+  followArea.hidden = false;
+  followForm.hidden = true;           // until the answer is settled
+  staleNote.hidden = true;
   if (moveFocus) {
-    form.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
-    answerTitle.focus({ preventScroll: true });
+    if (s.first) form.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
+    else s.li.scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
+    s.title.focus({ preventScroll: true });
   }
 }
 
 // The engine's answer (or the device's own crisis reply).
 function show(A, question, result, moveFocus) {
   busy(false);
-  present(() => writeAnswer({ d: A && A.d, starts }, answerBody, question, result), { crisis: Boolean(result.crisis), moveFocus });
+  present((body) => writeAnswer({ d: A && A.d, starts }, body, question, result), { crisis: Boolean(result.crisis), moveFocus });
   // When nothing matched, the answer's heading already says so: the line under the box does not say it twice.
-  if (!result.crisis && !result.lines.length) touches.textContent = '';
+  if (!result.crisis && !result.lines.length && !following()) touches.textContent = '';
 }
 
-// A follow-up the guide offered (its NEXT items) is asked the way typed words are, and carries the earlier turns.
-let follow = false;
+// The first `n` exchanges of a kept thread, back on the page as they were shown: Back, Forward and a reload. Nothing is
+// asked again. Focus goes to the heading of the last one shown.
+function restore(t, n, moveFocus = true) {
+  if (screen && screen.id === t.id && screen.n === n && thread === t && !answer.hidden) return;   // already on screen
+  submits++;   // a question still waiting on the probe is dropped
+  asker.cancel();   // and an answer still on its way
+  busy(false);
+  pending = null; slot = null;
+  if (!thread || thread.id !== t.id) stale = null;   // a thread from before this page loaded: its build is checked below
+  thread = t; shown = n; ended = false;
+  trim(1);
+  answerTitle.textContent = t.steps[0].title;
+  answerBody.replaceChildren(unpack(t.steps[0].html));
+  let last = { li: firstItem, title: answerTitle, first: true };
+  for (let i = 1; i < n; i++) {
+    const x = exchange(i, false);
+    x.title.textContent = t.steps[i].title;
+    x.body.replaceChildren(unpack(t.steps[i].html));
+    threadList.append(x.li);
+    last = x;
+  }
+  screen = { id: t.id, n };
+  error.replaceChildren(); followError.replaceChildren();
+  answerStatus.textContent = '';
+  box.value = t.steps[0].q;
+  grow();
+  read();
+  main.classList.remove('in-crisis');
+  main.classList.add('is-answered');
+  answer.hidden = false;
+  flow.classList.add('is-drawn', 'is-restored');   // the parts do not tie on again
+  flow.classList.remove('is-live');
+  document.dispatchEvent(new Event('leaves'));
+  follow();
+  if (stale === null) {
+    loadAsk(root).then((A) => { if (thread === t) { stale = A.d.id !== t.build; follow(); } })
+      .catch(() => { if (thread === t) { stale = false; follow(); } });   // a question then says the library did not load
+  }
+  if (moveFocus) {
+    if (last.first) form.scrollIntoView({ block: 'start', behavior: 'auto' });
+    else last.li.scrollIntoView({ block: 'start', behavior: 'auto' });
+    last.title.focus({ preventScroll: true });
+  }
+}
+
+// The guide reads Hindi and Marathi in Devanagari and answers in them; the engine on this device matches English
+// words only. So a question in another script is stopped with a straight answer and a way on only where it would
+// be answered here: answers set to this device, or no guide behind the page. Until the probe answers it goes on,
+// as the guide is the default. A probe that timed out or failed is not kept, so before stopping the question the
+// probe is asked again (a clear answer is kept and costs nothing). A crisis phrase in Hindi or Marathi always goes
+// on to the answer and its help lines. Resolves to false when the question was stopped (or overtaken meanwhile).
+async function fit(question, field, said, mine) {
+  const otherScript = !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis;
+  if (otherScript && guideOn === false && store.choice() !== 'device') {
+    await asker.here();
+    if (mine !== submits) return false;   // the reader asked something else, or chose a starting point, while it waited
+  }
+  const deviceOnly = store.choice() === 'device' || guideOn === false;
+  if (deviceOnly && otherScript) {
+    const find = document.createElement('a');
+    find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
+    find.textContent = 'search for these words';
+    said.append('Answers on this device read English only. Write it in English, turn on answers from the guide, or ', find, ' (search reads Sanskrit).');
+    field.setAttribute('aria-invalid', 'true');
+    field.focus();
+    return false;
+  }
+  return true;
+}
+
+// A question typed in the box at the top starts a new conversation.
 let submits = 0;   // counts submits, so one that waited on the probe gives way to any made meanwhile
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
   const mine = ++submits;
-  const carry = follow;
-  follow = false;
   const question = box.value.trim();
   if (!question) {
     error.textContent = 'Write a few words first, or choose a starting point below.';
@@ -257,27 +467,7 @@ form.addEventListener('submit', async (e) => {
     return;
   }
   error.replaceChildren();
-  // The guide reads Hindi and Marathi in Devanagari and answers in them; the engine on this device matches English
-  // words only. So a question in another script is stopped with a straight answer and a way on only where it would
-  // be answered here: answers set to this device, or no guide behind the page. Until the probe answers it goes on,
-  // as the guide is the default. A probe that timed out or failed is not kept, so before stopping the question the
-  // probe is asked again (a clear answer is kept and costs nothing). A crisis phrase in Hindi or Marathi always goes
-  // on to the answer and its help lines.
-  const otherScript = !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis;
-  if (otherScript && guideOn === false && store.choice() !== 'device') {
-    await asker.here();
-    if (mine !== submits) return;   // the reader asked something else, or chose a starting point, while it waited
-  }
-  const deviceOnly = store.choice() === 'device' || guideOn === false;
-  if (deviceOnly && otherScript) {
-    const find = document.createElement('a');
-    find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
-    find.textContent = 'search for these words';
-    error.append('Answers on this device read English only. Write it in English, turn on answers from the guide, or ', find, ' (search reads Sanskrit).');
-    box.setAttribute('aria-invalid', 'true');
-    box.focus();
-    return;
-  }
+  if (!(await fit(question, box, error, mine))) return;
   clearTimeout(typing);
   read();
   // The question is kept in the # part of the address, which a browser never sends to a server. Each new
@@ -287,7 +477,36 @@ form.addEventListener('submit', async (e) => {
   if (!answerFor(preCrisis, question).crisis) keep(question);
   else if (history.state && history.state.held) history.replaceState({ held: true }, '', HOME);
   else history.pushState({ held: true }, '', HOME);
-  ask(question, { follow: carry });
+  begin(question, 0);
+  ask(question, { branch: [] });
+});
+
+// A follow-up, typed under the latest answer or one of the guide's NEXT chips: it carries the signed answers of the
+// thread on screen (after Back, only the branch on screen), and takes the next step in the history, even when the
+// same words were asked just before.
+followForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const mine = ++submits;
+  const question = followBox.value.trim();
+  if (!question) {
+    followError.textContent = 'Write a few words first.';
+    followBox.setAttribute('aria-invalid', 'true');
+    followBox.focus();
+    return;
+  }
+  followError.replaceChildren();
+  if (!thread || !shown || ended || stale !== false) return;
+  if (!(await fit(question, followBox, followError, mine))) return;
+  if (!answerFor(preCrisis, question).crisis) history.pushState(null, '', '#q=' + encodeURIComponent(question));
+  else history.pushState({ held: true }, '', HOME);
+  begin(question, shown);
+  ask(question, { branch: branchOf(thread, shown) });
+});
+followBox.addEventListener('input', () => { grow(followBox); followError.replaceChildren(); followBox.removeAttribute('aria-invalid'); });
+followBox.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter' || e.shiftKey || e.isComposing || e.keyCode === 229) return;
+  e.preventDefault();
+  followForm.requestSubmit();
 });
 
 // The page's own address without a question, and the step that keeps a question (or the empty box) in the history.
@@ -298,13 +517,19 @@ function keep(question) {
   history[here ? 'replaceState' : 'pushState'](null, '', to);
 }
 
-// A starting point, or a follow-up under an AI answer, fills the question and asks it at once, the same path typed
-// words take. One listener for the page, because an answer that found nothing offers starting points of its own.
+// A starting point fills the question box and asks it at once, the same path typed words take; a follow-up the guide
+// offered under the latest answer is asked through the follow-up box. One listener for the page, because an answer
+// that found nothing offers starting points of its own.
 document.addEventListener('click', (e) => {
   const b = e.target.closest('.start[data-ask], .ask-next[data-q]');
   if (!b) return;
+  if (b.classList.contains('ask-next') && !followForm.hidden) {
+    followBox.value = b.dataset.q;
+    grow(followBox);
+    followForm.requestSubmit();
+    return;
+  }
   box.value = b.dataset.ask || b.dataset.q;
-  follow = b.classList.contains('ask-next');
   grow();
   form.requestSubmit();
 });
@@ -320,10 +545,13 @@ function starts() {
   return list.children.length ? list : null;
 }
 
-// "Ask another question" under an answer: the page goes back to the empty question, as one more step in the
-// history. Back from an answer does the same without adding a step.
+// "Start a new conversation" (above the answer and under the thread): the page goes back to the empty question, as
+// one more step in the history, and the conversation kept in this tab is deleted. Back from an answer to the plain
+// address shows the empty box too, but keeps the conversation for Forward.
 answer.addEventListener('click', (e) => {
   if (!e.target.closest('.ask-again')) return;
+  threads.clear();
+  thread = null;
   keep('');
   rest();
 });
@@ -331,10 +559,15 @@ function rest() {
   submits++;   // a question still waiting on the probe is dropped
   asker.cancel();   // an answer still on its way is dropped (a stream is closed), and the button goes back to rest
   clearTimeout(slow);
-  button.removeAttribute('aria-busy');
-  buttonName.textContent = 'Ask';
+  busy(false);
+  pending = null; slot = null; screen = null; shown = 0; ended = false; stale = false;
   answer.hidden = true;
-  flow.classList.remove('is-drawn', 'is-live');
+  trim(1);
+  followArea.hidden = true;
+  followBox.value = '';
+  followBox.removeAttribute('aria-invalid');
+  followError.replaceChildren();
+  flow.classList.remove('is-drawn', 'is-live', 'is-restored');
   main.classList.remove('in-crisis', 'is-answered');
   box.value = '';
   box.removeAttribute('aria-invalid');
@@ -470,6 +703,17 @@ if (linesCard) {
 }
 
 // A question carried in the address (from a starting point on another page, or a saved link) is asked on arrival.
+// A history entry of the conversation kept in this tab (Back, Forward, a reload) shows that step of it again, from
+// what was kept, and asks nothing.
+function fromHistory() {
+  const state = history.state;
+  if (state && typeof state.conv === 'string') {
+    const kept = thread && thread.id === state.conv ? thread : threads.load();
+    const n = stepOf(state, kept);
+    if (n) { restore(kept, n); return; }
+  }
+  fromAddress();
+}
 function fromAddress() {
   const m = /^#q=(.*)$/.exec(location.hash);
   // Back to the plain address while an answer shows: the empty box again. (Another # on the page, such as the
@@ -483,8 +727,9 @@ function fromAddress() {
   read();
   // A starting point followed from another page marked its question (intent.js): that one is a deliberate ask. Any other
   // question in the address (a reload, Back, Forward, a typed or shared link) is never sent on its own.
-  ask(question, { fromAddress: !takeIntent(question, () => sessionStorage) });
+  begin(question, 0);
+  ask(question, { fromAddress: !takeIntent(question, () => sessionStorage), branch: [] });
 }
-addEventListener('hashchange', fromAddress);
-addEventListener('popstate', fromAddress);
-fromAddress();
+addEventListener('hashchange', fromHistory);
+addEventListener('popstate', fromHistory);
+fromHistory();

@@ -199,20 +199,24 @@ def disclaimer(site):
         f'It is not a religious authority and does not tell you what to believe. {site.link(depth, "about/", "About")} says what this library is and how it handles hard verses.'),
         ident='not', cls='band-raised')
     sent = C.band('What is sent to write an answer', prose(
-        'Your question is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines. A follow-up you pick under an answer '
-        'also sends up to two earlier questions with the answers they got, so the guide knows what came before. With them goes only the version of the '
-        'library your page holds: no name, account or cookie, and the answer service is given the question alone, never your address.',
+        'Your question is sent to Anthropic, whose Claude model writes the answer from the library’s checked lines. A follow-up, typed in the box under '
+        'an answer or picked from its suggestions, also sends the earlier questions of the conversation with a shortened copy of each answer they got '
+        '(its opening and the verses it quoted), the last 12 at most, so the guide knows what came before. An answer worked out on your device is not '
+        'among them, and the guide does not remember it. With them goes only the version of the library your page holds: no name, account or cookie, and '
+        'the answer service is given the questions alone, never your address.',
         'Anthropic handles what is sent under its <a href="https://www.anthropic.com/legal/commercial-terms" rel="noopener">Commercial Terms</a>, which say '
         'it may not train its models on what you send. Its <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" '
         'rel="noopener">page on how long it keeps data</a> says it deletes questions and answers within 30 days. It keeps them for up to two years if its '
         'automated safety checks flag them as breaking its Usage Policy, and for longer where the law requires it.',
-        'Our own log of questions, to see where answers go wrong, is to keep each one for no more than 30 days, with nothing attached that identifies you. '
+        'Our own log of questions, to see where answers go wrong, keeps only the question being answered, never the earlier ones a follow-up carries, '
+        'for no more than 30 days, with nothing attached that identifies you. '
         'Email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name or a '
         'place, stays in it, so leave out what you would not want kept.',
         'A question about harming yourself or being hurt is sent like any other and answered by the guide, with the help lines after the answer; it is '
-        'never kept in the log or in the page address. If you keep every answer on this device, or the guide cannot answer, your device shows the help '
-        'lines alone and sends nothing. Going Back or Forward, or opening a link someone shared, never sends a question by '
-        'itself: an answer already given in this visit is shown again, or your device answers and offers the full answer on a press.'), ident='sent')
+        'never kept in the log, in the page address or in the conversation this tab keeps, and it ends the conversation: no follow-up box comes under it. '
+        'If you keep every answer on this device, or the guide cannot answer, your device shows the help lines alone and sends nothing. Going Back or '
+        'Forward, reloading the page, or opening a link someone shared never sends a question by itself: the conversation this tab keeps is shown again, '
+        'or an answer already given in this visit, or your device answers and offers the full answer on a press.'), ident='sent')
     device = C.band('Answer on this device', prose(
         'To keep your questions to yourself, keep every answer on this device. Questions are then matched in your browser to the verses and the advice '
         'written in advance, and never leave it. The setting is remembered in this browser only.')
@@ -357,7 +361,11 @@ def privacy(site):
         f'{site.link(depth, "about/disclaimer/#sent", "Disclaimer")} says exactly what is sent and to whom, how long Anthropic and our own log keep it, and how to keep '
         'every answer on this device instead.</dd></div>'
         '<div><dt>Your question</dt><dd>On this device, it is matched to verses inside your browser. Either way, it is kept in the part of the address after the # sign, '
-        'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse. Only the last question is kept.</dd></div>'
+        'which browsers do not send to any server, so a page with an answer can be bookmarked. Because the question is part of the address, a link you copy from an answer carries the question with it: copy a verse with “Copy as a quote” instead if you want to share only the verse.</dd></div>'
+        '<div id="conversation"><dt>Your conversation</dt><dd>This tab keeps the conversation, your questions and the answers as they were shown, until you close the tab or '
+        'start a new conversation, so Back, Forward and a reload show it again; no other tab or visit can read it. A follow-up sends the earlier questions and '
+        f'shortened answers to the AI guide and its model provider, Anthropic ({site.link(depth, "about/disclaimer/#sent", "what is sent")}). Our log of questions '
+        'keeps only the question being answered, with email addresses and long numbers blanked out. A question about harming yourself or being hurt is never kept in the tab.</dd></div>'
         '<div><dt>Your search</dt><dd>The same: worked out in your browser, kept after the # sign.</dd></div>'
         '<div><dt>Theme and reading choices</dt><dd>Light or dark, the reader’s text size, whether it shows the original, English or both, and how your questions are answered, are remembered on this device only.</dd></div>'
         '<div><dt>Saved lines</dt><dd>When you press Save under a verse, its address is stored in this browser so the Saved lines page can list it. '
