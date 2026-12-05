@@ -4,6 +4,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- Visits are counted with Cloudflare Web Analytics (Rajesh Namase, 2026-12-05: "Cloudflare script"): no cookie and nothing
+  that identifies a reader. The Content Security Policy allows its beacon script (static.cloudflareinsights.com) and its
+  report address (cloudflareinsights.com); the Privacy page says what it counts and that it is the one thing a page asks
+  another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
+
 ### Added
 - The answer service carries a whole conversation (follow-up chat, the service half; Rajesh Namase, 2026-12-04:
   "it should remember the context of previous answer"; plan approved 2026-12-05). Every answer now ends with a second

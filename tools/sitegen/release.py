@@ -13,9 +13,14 @@ MAX_RULES = 100     # Cloudflare Pages: at most 100 header rules
 MAX_LINE = 2000     # and 2,000 characters a line
 
 # Every response. 'unsafe-inline' for styles only: pages carry style="" attributes. Scripts come only from the site
-# itself (the theme script is web/js/boot.js); JSON data blocks in a page are not scripts and are not executed.
-CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; "
-       "font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; "
+# itself (the theme script is web/js/boot.js); JSON data blocks in a page are not scripts and are not executed. The one
+# exception is Cloudflare Web Analytics, which Cloudflare Pages adds to each page at the edge: its beacon script comes from
+# static.cloudflareinsights.com and reports to cloudflareinsights.com, with no cookie and nothing that identifies a reader
+# (Rajesh Namase, 2026-12-05: "Cloudflare script", over a count of our own).
+ANALYTICS_SCRIPT, ANALYTICS_REPORT = 'https://static.cloudflareinsights.com', 'https://cloudflareinsights.com'
+CSP = ("default-src 'self'; script-src 'self' " + ANALYTICS_SCRIPT + "; style-src 'self' 'unsafe-inline'; "
+       "img-src 'self' data: blob:; font-src 'self'; connect-src 'self' " + ANALYTICS_REPORT + "; manifest-src 'self'; "
+       "object-src 'none'; base-uri 'self'; "
        "form-action 'self'; frame-ancestors 'none'")
 SECURITY = [('Content-Security-Policy', CSP),
             ('Strict-Transport-Security', 'max-age=31536000'),

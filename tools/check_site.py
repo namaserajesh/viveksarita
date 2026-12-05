@@ -700,8 +700,9 @@ def names_no_one(out):
                 bad(f'{os.path.relpath(path, out)}: the built site names its owner ("{hit.group(0)}"); the site names no author')
 
 
-# The privacy page says no page asks another company's server for anything. A page may link out (an <a>), and may
-# name its own public address (canonical, the share card); it never loads a file from another host.
+# No built page loads a file from another host. A page may link out (an <a>), and may name its own public address
+# (canonical, the share card). The one outside script, Cloudflare Web Analytics, is added by Cloudflare Pages at the
+# edge, never written into a built page, and the privacy page names it (Rajesh Namase, 2026-12-05).
 LOADS = re.compile(r'<(?:link|script|img|source|iframe|video|audio|object|embed)\b[^>]*?\s(?:src|href|srcset|poster|data)="(https?:)?//[^"]*"[^>]*>', re.I)
 OWN_ADDRESS = re.compile(r'<link\b[^>]*\srel="(?:canonical|alternate)"', re.I)
 
