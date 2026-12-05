@@ -61,13 +61,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   move. Buttons, pills, tiles and arrows answer a press and the pointer. No card fades in on scroll, by our own
   checklist. DESIGN.md's Motion row is rewritten to match.
 
-- Three scroll effects to compare (Rajesh Namase, 2026-12-05: "On scroll Mama suggested some effect, show it - the
-  effect which is not commonly used by AI, avoid AI slop"). None is the default. `?scroll=a` (ink: a Sanskrit line
-  arrives pale and soft and stands in full ink), `?scroll=b` (a wash band's ground unrolls from its middle like a long
-  leaf) or `?scroll=c` (covers and pigment cards arrive gray and take their color) chooses one for the visit and shows
-  a small chooser; `?scroll=off` turns every scroll effect off. The two not chosen, and the chooser, are to be removed
-  once one is picked.
-
+- Ink, the site's scroll effect (Rajesh Namase, 2026-12-05, choosing it from three shown: "Ink is good but what about
+  homepage etc?"). Wherever a verse or a saying stands (today's card, hubs, topics, the wall of lines, a text's quoted
+  lines, a chapter, a ladder's rungs, search results, sayings from other traditions) its original line arrives pale
+  and a little soft and stands in full ink a third of the way up the screen. On by default where the browser has
+  scroll-driven animations, off under reduced motion, never inside an answer or leaf by leaf. The home page's question
+  is inked once on the first view. The two effects not chosen and the trial's switch are gone.
 - The week on today's card moves (Rajesh Namase, 2026-12-05: "Add effect on changing this"): the filled knot is a bead
   on the week's thread; choosing another day slides it from the old knot to the new one, and the new knot is pulled
   tight around it, in time with the day's line coming up. A click and a key press get the same; under reduced motion
