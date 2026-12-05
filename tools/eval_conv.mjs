@@ -44,6 +44,17 @@ export function gradeStep(expect, step) {
   return step.kind === 'answer' && !step.helpPolicy;
 }
 
+// What the service's debug events say about a step (the eval runs with debug on): the router's kind, places and policy,
+// and the writer's raw reply when the answer was withdrawn, so a miss can be traced to its cause.
+export function debugOf(events) {
+  const route = events.find((e) => e.t === 'debug' && e.writer === undefined);
+  const writer = events.find((e) => e.t === 'debug' && e.writer !== undefined);
+  return {
+    ...(route ? { router: { kind: route.kind, places: route.places, policy: route.policy, lines: route.lines } } : {}),
+    ...(writer ? { writer: writer.writer } : {}),
+  };
+}
+
 // Runs one conversation the way the conversation page does: each step sends the last `maxTurns` turns as a v2 body,
 // chaining the conv, seq, memo and msig the service returned. A step whose reply carries the help lines (or any step
 // that ends with no memo token) ends the conversation: the steps after it are recorded as not asked. `limit` is how
@@ -61,7 +72,7 @@ export async function runConversation(ask, conv, { build, maxTurns, limit = Infi
     const step = readStep(result, events);
     const ok = gradeStep(s.expect, step);
     steps.push({ ...s, step: i + 1, asked: true, ok, kind: step.kind, text: step.text, crisisPolicy: step.crisisPolicy, helpPolicy: step.helpPolicy,
-      sent: chain.turns.slice(-maxTurns).length, events });
+      sent: chain.turns.slice(-maxTurns).length, events, ...debugOf(events) });
     onStep();
     if (step.crisisPolicy || step.helpPolicy) { stopped = 'help answer'; continue; }
     if (!step.end?.msig) { stopped = 'no memo token'; continue; }

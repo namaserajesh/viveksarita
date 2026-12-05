@@ -63,7 +63,11 @@ if (wanted.has('conversations')) {
   const C = await import(pathToFileURL(path.join(root, 'tools/eval_conv.mjs')).href);
   if (wanted.size > 1) { console.log(`run ${C.CONVERSATIONS} on its own`); process.exit(1); }
   if (option('mode', 'router') !== 'router') { console.log(`${C.CONVERSATIONS} runs in router mode only`); process.exit(1); }
-  const convs = C.parseConversations(fs.readFileSync(path.join(root, 'docs/ask/eval', C.CONVERSATION_FILE), 'utf8'));
+  // --only=a|b keeps the conversations whose id holds one of those pieces: a small paid check.
+  const onlyConv = option('only', '').toLowerCase().split('|').filter(Boolean);
+  const convs = C.parseConversations(fs.readFileSync(path.join(root, 'docs/ask/eval', C.CONVERSATION_FILE), 'utf8'))
+    .filter((c) => !onlyConv.length || onlyConv.some((o) => c.id.toLowerCase().includes(o)));
+  if (!convs.length) { console.log(`no conversation matches --only=${option('only', '')}`); process.exit(1); }
   const builtData = path.join(root, '_site/assets/data/ask.json');
   if (!fs.existsSync(builtData)) { console.log('build the site first: python3 -I -B tools/build_site.py'); process.exit(1); }
   const library = await import(pathToFileURL(path.join(root, 'service/library.mjs')).href);
@@ -125,7 +129,11 @@ if (wanted.has('conversations')) {
   const withContext = results.filter((r) => r.steps.some((s) => s.expect === 'context' && s.asked));
   console.log(`  conversations whose context steps were all answered: ${withContext.filter((r) => r.steps.every((s) => s.expect !== 'context' || !s.asked || s.ok)).length}`
     + ` of ${withContext.length} (whether each answer used the conversation is read by a person)`);
-  if (flag('verbose')) for (const r of results) for (const s of r.steps) if (s.asked && !s.ok) console.log(`  miss [${r.id} ${s.step}] ${s.q}: expected ${s.expect}, got ${s.kind}`);
+  if (flag('verbose')) for (const r of results) for (const s of r.steps) if (s.asked && !s.ok) {
+    console.log(`  miss [${r.id} ${s.step}] ${s.q}: expected ${s.expect}, got ${s.kind}`);
+    if (s.router) console.log(`    router: ${JSON.stringify(s.router)}`);
+    if (s.writer !== undefined) console.log(`    writer, as written:\n${s.writer.split('\n').map((l) => '      | ' + l).join('\n')}`);
+  }
   fs.mkdirSync(path.join(root, 'eval-results'), { recursive: true });
   const dated = resultsName(C.CONVERSATIONS, 'router', new Date(), library.BUILD, (n) => fs.existsSync(path.join(root, 'eval-results', n)));
   fs.writeFileSync(path.join(root, 'eval-results', dated), JSON.stringify(results.map((r) => ({ ...r, steps: r.steps.map(({ events, ...s }) => s) })), null, 1));

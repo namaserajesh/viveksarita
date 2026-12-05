@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { makeAsk, MAX_CONV_TURNS, PRICES } from '../ask.mjs';
-import { parseConversations, runConversation, gradeStep, conversationEstimate, historyCost, tokens, CONVERSATION_FILE, CACHE_READ, CACHE_WRITE } from '../../tools/eval_conv.mjs';
+import { parseConversations, runConversation, gradeStep, conversationEstimate, historyCost, debugOf, tokens, CONVERSATION_FILE, CACHE_READ, CACHE_WRITE } from '../../tools/eval_conv.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const graph = JSON.parse(fs.readFileSync(path.join(root, 'docs/graph.json'), 'utf8'));
@@ -138,4 +138,14 @@ test('cached history: earlier turns read at 0.1x, the newest written at 1.25x; a
   const router = conversationEstimate([{ steps }], { ...shape, routerCache: true }).total;
   const both = conversationEstimate([{ steps }], { ...shape, routerCache: true, writerCache: true }).total;
   assert.ok(router < plain && both < router, `${plain} > ${router} > ${both}`);
+});
+
+test('debugOf keeps the router\'s reading and the writer\'s raw reply of a withdrawn step, so a miss can be traced', () => {
+  const events = [
+    { t: 'debug', router: '', kind: '', places: [], policy: 'ordinary', lines: [346, 341] },
+    { t: 'debug', writer: 'READING: You ask about the line.\n\nIt means this.' },
+    { t: 'withdraw', why: 'malformed' },
+  ];
+  assert.deepEqual(debugOf(events), { router: { kind: '', places: [], policy: 'ordinary', lines: [346, 341] }, writer: 'READING: You ask about the line.\n\nIt means this.' });
+  assert.deepEqual(debugOf([{ t: 'line', text: 'x' }]), {});
 });
