@@ -6,7 +6,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ### Changed
 - The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
-  guide"): answers switch to this device at $27 by the site's own count. The Anthropic Console limit on the site's
+  guide"): answers switch to the reader's device at $27 by the site's own count. The Anthropic Console limit on the site's
   workspace was raised to $30 the same day (it had reached $8.56 of $10).
 
 ### Fixed
