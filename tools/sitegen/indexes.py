@@ -176,12 +176,18 @@ def build_id(data):
 # pessimistic three characters a token this is 80,000, which leaves room for the rules and the question.
 PACK_LIMIT = 240_000
 # The ceiling the pack's own limit exists for: the longest prompt the service can send (the rules, the pack, the
-# picker's rules, two earlier turns and the question) must stay under 100,000 tokens, counted at three
-# characters a token. The variable part uses service/ask.mjs's own caps (MAX_QUESTION 600, MAX_REPLY 3000,
-# MAX_TURNS 2); change both or neither. service/test/ask.test.mjs holds SERVICE_CAPS to the service's own.
+# picker's rules, the earlier turns and the question) must stay under 100,000 tokens, counted at three
+# characters a token. The variable part uses service/ask.mjs's own caps: the larger of a legacy (v1) history,
+# MAX_TURNS whole answers of at most MAX_REPLY, and a conversation (v2), MAX_CONV_TURNS memos of at most MAX_MEMO
+# (follow-up chat, task #213, Rajesh Namase, 2026-12-05); change both or neither. service/test/ask.test.mjs holds
+# SERVICE_CAPS to the service's own. Three characters a token likely undercounts Devanagari, and a twelve-turn
+# Marathi history is not yet counted with the real tokenizer (that needs the token counting endpoint and the key),
+# so for the two modes that read the whole pack this check is a floor, not a proof. Router
+# mode, the one the site runs, reads the index and the evidence instead of the pack and stays far below the line.
 PROMPT_TOKENS, CHARS_PER_TOKEN = 100_000, 3
-SERVICE_CAPS = {'MAX_QUESTION': 600, 'MAX_REPLY': 3000, 'MAX_TURNS': 2}
-ASKED_MAX = SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY'])
+SERVICE_CAPS = {'MAX_QUESTION': 600, 'MAX_REPLY': 3000, 'MAX_TURNS': 2, 'MAX_CONV_TURNS': 12, 'MAX_MEMO': 1500}
+ASKED_MAX = SERVICE_CAPS['MAX_QUESTION'] + max(SERVICE_CAPS['MAX_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_REPLY']),
+                                               SERVICE_CAPS['MAX_CONV_TURNS'] * (SERVICE_CAPS['MAX_QUESTION'] + SERVICE_CAPS['MAX_MEMO']))
 
 
 def check_prompt(rules, picker, pack_text):

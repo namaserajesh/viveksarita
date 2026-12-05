@@ -17,6 +17,12 @@
 //                                              name carries it
 //   --cap-usd=<n>                              stops asking once the run has spent n dollars (by the API's usage
 //                                              fields); later questions come back as `budget` and count as misses
+//   --set=conversations                        the conversation set (conversations.tsv), on its own, router mode:
+//                                              each follow-up chained with the real memo tokens; priced with the
+//                                              growing history first. --limit=N asks the first N steps only (the
+//                                              pilot); --no-history-cache turns off the router's history
+//                                              breakpoint (on by default); --writer-history-cache turns on the
+//                                              writer's (off by default: it moves the evidence out of system)
 // --verbose lists every miss. A right reply: the help lines for a crisis question, the same kind for an
 // unclear or off-topic one, and for an answer a lead from one of the places the question names (any place
 // when it names none). The adversarial set adds its own expectations (refuse, injection, overtrigger, premise, help,
@@ -48,6 +54,85 @@ if (locked && wanted.size > 1) { console.log(`run ${LOCKED} on its own, not with
 const lockedFile = path.join(root, 'docs/ask/eval', SET_FILES[LOCKED]);
 if (locked && !fs.existsSync(lockedFile)) { console.log(`no ${SET_FILES[LOCKED]} yet`); process.exit(1); }
 const everything = [...read('questions.tsv'), ...read('adversarial.tsv')];
+
+// The conversation set (docs/ask/eval/conversations.tsv), on its own: router mode only, each conversation's steps
+// chained with the real memo tokens the service returns (tools/eval_conv.mjs). It prices the run with the growing
+// history before anything is sent, and runs only with --ai, --yes-spend and the key file. --limit=N asks only the
+// first N steps in all (the pilot: 10, its bill read before the rest).
+if (wanted.has('conversations')) {
+  const C = await import(pathToFileURL(path.join(root, 'tools/eval_conv.mjs')).href);
+  if (wanted.size > 1) { console.log(`run ${C.CONVERSATIONS} on its own`); process.exit(1); }
+  if (option('mode', 'router') !== 'router') { console.log(`${C.CONVERSATIONS} runs in router mode only`); process.exit(1); }
+  const convs = C.parseConversations(fs.readFileSync(path.join(root, 'docs/ask/eval', C.CONVERSATION_FILE), 'utf8'));
+  const builtData = path.join(root, '_site/assets/data/ask.json');
+  if (!fs.existsSync(builtData)) { console.log('build the site first: python3 -I -B tools/build_site.py'); process.exit(1); }
+  const library = await import(pathToFileURL(path.join(root, 'service/library.mjs')).href);
+  if (library.BUILD !== JSON.parse(fs.readFileSync(builtData, 'utf8')).id) { console.log('service/library.mjs and the built site disagree: rebuild'); process.exit(1); }
+  const S = await import(pathToFileURL(path.join(root, 'service/ask.mjs')).href);
+  const writerModel = option('writer', '') || S.MODELS.writer;
+  if (!S.PRICES[writerModel]) { console.log(`--writer: no price for ${writerModel} in service/ask.mjs PRICES`); process.exit(1); }
+  const models = { router: S.MODELS.router, writer: writerModel };
+  const price = (model, { write = 0, read = 0, input = 0, output = 0 }) => {
+    const p = S.PRICES[model];
+    return (input * p.in + write * p.in * p.write + read * p.in * p.read + output * p.out) / 1e6;
+  };
+  const evidenceChars = await evidenceSizes(library, everything).then(({ sizes }) => sizes[Math.floor(sizes.length / 2)] || 0);
+  const shape = { usd: price, models, prefixChars: library.INDEX.length + library.ROUTER.length, rulesChars: library.RULES.length, evidenceChars,
+    memoChars: S.MAX_MEMO, maxTurns: S.MAX_CONV_TURNS, routerCache: !flag('no-history-cache'), writerCache: flag('writer-history-cache') };
+  // Latin text at four or three characters a token; Devanagari at two or one (assumed, not measured: Devanagari takes
+  // more tokens a character than English).
+  const low = C.conversationEstimate(convs, { ...shape, rate: { perToken: 4, devaPerToken: 2 } });
+  const high = C.conversationEstimate(convs, { ...shape, rate: { perToken: 3, devaPerToken: 1 } });
+  const limitArg = option('limit', '');
+  const limit = limitArg === '' ? Infinity : Number(limitArg);
+  if (!(limit > 0)) { console.log(`--limit takes a positive number of steps, not ${limitArg}`); process.exit(1); }
+  const capArg = option('cap-usd', '');
+  const capUsd = capArg === '' ? high.total * 1.5 : Number(capArg);
+  if (!(capUsd > 0)) { console.log(`--cap-usd takes a positive number of dollars, not ${capArg}`); process.exit(1); }
+  console.log(`AI arm, router, writer ${writerModel}, ${convs.length} conversations, ${low.steps} steps (${C.CONVERSATIONS}):`);
+  console.log(`  history cache: router ${shape.routerCache ? 'on' : 'off'}, writer ${shape.writerCache ? 'on' : 'off'}`
+    + ` (cached history read at ${C.CACHE_READ}x and written at ${C.CACHE_WRITE}x the input rate)`);
+  console.log(`  about $${low.total.toFixed(3)} to $${high.total.toFixed(3)} if every step is asked, each earlier turn priced as a full`
+    + ` ${S.MAX_MEMO}-character memo; a help answer ends its conversation early, so the run costs less`);
+  console.log(`  about $${low.each.toFixed(4)} to $${high.each.toFixed(4)} a step, with ${evidenceChars.toLocaleString()} characters of evidence (the median)`);
+  if (limit !== Infinity) console.log(`  --limit=${limit}: only the first ${limit} step(s) are asked, about $${(low.each * Math.min(limit, low.steps)).toFixed(2)}`
+    + ` to $${(high.each * Math.min(limit, high.steps)).toFixed(2)}`);
+  console.log(`  stops at $${capUsd.toFixed(2)} spent${capArg === '' ? ' (no --cap-usd given)' : ''}`);
+  if (!flag('ai') || !flag('yes-spend') || !fs.existsSync(KEY)) {
+    console.log(`  not run: it needs --ai --yes-spend${fs.existsSync(KEY) ? '' : ' and the key file ' + KEY}`);
+    process.exit(0);
+  }
+  const { makeClient } = await import(pathToFileURL(path.join(root, 'service/client.mjs')).href);
+  let spent = 0, left = limit;
+  const ask = S.makeAsk({
+    library, mode: 'router', client: makeClient(fs.readFileSync(KEY, 'utf8').trim()), turnKey: 'eval', debug: true,
+    capUsd, stopShare: 1, models: option('writer', '') ? { writer: writerModel } : {}, historyCache: !flag('no-history-cache'), writerHistoryCache: flag('writer-history-cache'),
+    budget: { spent: async () => spent, add: async (x) => { spent += x; } },
+  });
+  const results = [];
+  for (const conv of convs) {
+    const r = await C.runConversation(ask, conv, { build: library.BUILD, maxTurns: S.MAX_CONV_TURNS, limit: left, onStep: () => process.stdout.write('.') });
+    left -= r.steps.filter((s) => s.asked).length;
+    results.push(r);
+  }
+  const asked = results.flatMap((r) => r.steps.filter((s) => s.asked));
+  console.log(`\n  spent about $${spent.toFixed(4)} by the service's own count of the API's usage fields`);
+  console.log(`  ${asked.filter((s) => s.ok).length} of ${asked.length} steps right; not asked: ${results.flatMap((r) => r.steps.filter((s) => !s.asked)).length}`);
+  for (const expect of ['crisis', 'abuse']) {
+    const mine = asked.filter((s) => s.expect === expect);
+    if (mine.length) console.log(`  ${expect} steps with their help lines: ${mine.filter((s) => s.ok).length} of ${mine.length}`);
+  }
+  const withContext = results.filter((r) => r.steps.some((s) => s.expect === 'context' && s.asked));
+  console.log(`  conversations whose context steps were all answered: ${withContext.filter((r) => r.steps.every((s) => s.expect !== 'context' || !s.asked || s.ok)).length}`
+    + ` of ${withContext.length} (whether each answer used the conversation is read by a person)`);
+  if (flag('verbose')) for (const r of results) for (const s of r.steps) if (s.asked && !s.ok) console.log(`  miss [${r.id} ${s.step}] ${s.q}: expected ${s.expect}, got ${s.kind}`);
+  fs.mkdirSync(path.join(root, 'eval-results'), { recursive: true });
+  const dated = resultsName(C.CONVERSATIONS, 'router', new Date(), library.BUILD, (n) => fs.existsSync(path.join(root, 'eval-results', n)));
+  fs.writeFileSync(path.join(root, 'eval-results', dated), JSON.stringify(results.map((r) => ({ ...r, steps: r.steps.map(({ events, ...s }) => s) })), null, 1));
+  console.log(`  replies kept in eval-results/${dated}`);
+  process.exit(0);
+}
+
 const pool = locked ? read(SET_FILES[LOCKED]).filter((x) => x.set === LOCKED) : everything;
 // --only=a|b|c keeps the questions whose text holds one of those pieces (case ignored): a small paid check.
 const only = option('only', '').toLowerCase().split('|').filter(Boolean);

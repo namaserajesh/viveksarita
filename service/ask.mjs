@@ -12,13 +12,21 @@ import { cleanText, romanIndic } from '../web/js/ask-core.js';
 import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
-// (rules, pack of at most 240,000 characters, two earlier turns, the question) under 100,000 tokens,
+// (rules, pack of at most 240,000 characters, the earlier turns, the question) under 100,000 tokens,
 // above which the reading model's price rises fivefold. tools/sitegen/indexes.py (check_prompt) fails the
 // build when they would not; it copies these caps, so change both or neither.
 export const MAX_QUESTION = 600;
 export const MAX_REPLY = 3000;   // one earlier answer as the model is given it again (a longer one is trimmed)
-export const MAX_TURNS = 2;      // earlier turns remembered for one visit
-export const MAX_BODY = 16_000;  // bytes of request body
+export const MAX_TURNS = 2;      // earlier turns a legacy (v1) request may carry: the page in browsers before follow-up chat
+// A conversation (v2, task #213, approved by Rajesh Namase, 2026-12-05): the page sends the last twelve answers, each as
+// its memo, the start of the answer and every line mark it carried, at most MAX_MEMO characters. A longer history is
+// never refused: the service keeps the last MAX_CONV_TURNS, which still verify (see verifiedConversation).
+export const MAX_CONV_TURNS = 12;
+export const MAX_MEMO = 1500;
+// Bytes of request body: twelve memos and questions in Devanagari (three bytes a character) come to about 80,000
+// serialized, with room for JSON's escapes. A body written with \u escapes for every Devanagari letter would not fit;
+// the page sends JSON.stringify's output, which keeps them as UTF-8.
+export const MAX_BODY = 98_304;
 
 // Models and what they cost, USD per million tokens at list price (Claude API guidance, prices cached
 // 2026-11-03). Cache reads and five-minute cache writes are multiples of the input rate. The reading
@@ -144,6 +152,11 @@ const QUOTES = { '"': '"', '“': '”', '«': '»', '„': '“' };   // an ope
 // The narrowed pack the writer reads opens with this, so it knows why it sees so few lines.
 // The lines follow in the picker's order, best first; the writer is told so, since the first line it quotes
 // is the one the answer leads from.
+// With the writer's history cached, the evidence travels in the last user message instead of `system`, under these
+// labels, so the model reads it as the pack the rules describe and the newest message after it as the question.
+export const EVIDENCE_LABEL = 'THE LIBRARY PACK FOR THIS QUESTION (the pack your rules describe, given here instead of after the rules; quote only from it):';
+export const QUESTION_LABEL = "THE PERSON'S NEWEST MESSAGE:";
+
 const NARROWED = 'This pack is narrowed to the lines chosen for this question, the best fit first. Quote only these, and bring in the first one first.';
 
 // ---------------------------------------------------------------------------------------------------------
@@ -637,6 +650,14 @@ async function hmacKey(secret) {
   return crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign', 'verify']);
 }
 const turnBytes = (build, q, a) => enc.encode(JSON.stringify([build, q, a]));
+// A conversation's memo token (v2): the build, the conversation id the service issued with the first answer, the
+// answer's step in that conversation, the question and the memo. One conversation id and consecutive steps are what
+// stop turns being reordered, repeated or brought in from another conversation; each turn is signed on its own, so
+// the oldest can be dropped and the rest still verify. Five items, so it can never be read as a v1 turn's three.
+const memoBytes = (build, conv, seq, q, memo) => enc.encode(JSON.stringify([build, conv, seq, q, memo]));
+const CONV = /^[A-Za-z0-9_-]{16,64}$/;
+const SIG = /^[A-Za-z0-9_-]{20,100}$/;
+const newConv = () => b64url(crypto.getRandomValues(new Uint8Array(16)));
 
 // ---------------------------------------------------------------------------------------------------------
 // The question log: thirty days, no address, no identity. Anything with an @ in it (an email, a payment id
@@ -654,15 +675,45 @@ export function redact(text) {
 // An earlier answer longer than MAX_REPLY, cut to fit: its start, ending on a whole word, then every mark it
 // carried that the start lost, each once, so the model still knows which lines it quoted. Never longer than
 // `max`. The signature is checked on the whole answer first; only the copy the model reads is trimmed.
+// A mark the answer gave only on its READ line (a reading suggestion, never a quote) comes back on one READ line of its
+// own after the quoted marks, so quotedEarlier still tells suggestions from quotes. A mark both quoted and suggested
+// counts as quoted.
+const READ_LINE = /^\s*READ\s*:/;
+const marksIn = (text) => [...String(text).matchAll(MARK)].map(([, s, n]) => `[[${s}${Number(n)}]]`);
+const quotedMarks = (text) => String(text).split('\n').filter((l) => !READ_LINE.test(l)).flatMap(marksIn);
 export function trimReply(a, max = MAX_REPLY) {
   const text = String(a);
   if (text.length <= max) return text;
-  const marks = [...new Set([...text.matchAll(MARK)].map(([, s, n]) => `[[${s}${Number(n)}]]`))];
-  const room = Math.max(0, max - marks.reduce((n, m) => n + m.length + 1, 0));
+  const quoted = [...new Set(quotedMarks(text))];
+  const suggested = [...new Set(text.split('\n').filter((l) => READ_LINE.test(l)).flatMap(marksIn))].filter((m) => !quoted.includes(m));
+  const tail = (q, r) => [...q, ...(r.length ? ['READ: ' + r.join(' | ')] : [])];
+  const room = Math.max(0, max - tail(quoted, suggested).reduce((n, l) => n + l.length + 1, 0));
   let head = text.slice(0, room);
   if (/\S/.test(text[room] || ' ')) head = head.replace(/\S*$/, '');   // never end inside a word or a mark
   head = head.trimEnd();
-  return [head, ...marks.filter((m) => !head.includes(m))].filter(Boolean).join('\n');
+  const kept = new Set(quotedMarks(head)), all = new Set(marksIn(head));
+  return [head, ...tail(quoted.filter((m) => !kept.has(m)), suggested.filter((m) => !all.has(m)))].filter(Boolean).join('\n');
+}
+
+// The line marks an earlier answer quoted, for the writer's evidence (plan item 7): the last two answers in the
+// messages, the newest first, each in the order its marks were written, at most `max`, each once. A READ line's marks
+// are reading suggestions, never quotes, and are left out (trimReply keeps a lost READ line's marks on a READ line of
+// their own); a saying's mark is not a line.
+export const CARRY_LINES = 4;
+export function quotedEarlier(messages, max = CARRY_LINES) {
+  const out = [];
+  const answers = messages.filter((m) => m.role === 'assistant').slice(-2).reverse();
+  for (const m of answers) {
+    const text = typeof m.content === 'string' ? m.content : '';
+    for (const line of text.split('\n')) {
+      if (READ_LINE.test(line)) continue;
+      for (const [, s, n] of line.matchAll(MARK)) {
+        const num = Number(n);
+        if (!s && !out.includes(num) && out.length < max) out.push(num);
+      }
+    }
+  }
+  return out;
 }
 
 export function cost(model, usage) {
@@ -677,7 +728,13 @@ export function cost(model, usage) {
 // ---------------------------------------------------------------------------------------------------------
 // The handler.
 //
-// makeAsk(config) returns ask(body). `body` is the parsed request: { q, build, turns: [{ q, a, sig }] }.
+// makeAsk(config) returns ask(body). `body` is the parsed request, in one of two shapes:
+//   v1 (legacy) { q, build, turns: [{ q, a, sig }] }        at most MAX_TURNS earlier turns, each the whole answer
+//   v2          { v: 2, q, build, conv, turns: [{ seq, q, memo, msig }] }
+//                                                          a conversation: one `conv`, consecutive `seq`, each turn
+//                                                          the memo of an answer; only the last MAX_CONV_TURNS are
+//                                                          read, so a longer one is never refused
+// A body that mixes the two shapes is refused as 400 `turns`.
 // ask resolves to { status, error } when nothing will be written, or { status: 200, events }, where
 // `events` is an async iterable of:
 //   { t: 'line', text }       a checked line of the reply, in the reply's own shape (KIND first)
@@ -694,12 +751,21 @@ export function cost(model, usage) {
 //                             the crisis reply's on a crisis event, the abuse reply's (ABUSE_CALM) on an abuse or
 //                             danger-note event; the page draws them first) and `help`
 //                             (the abuse resources), all written by code, never by a model
+//                             A crisis event sent because the service could not answer at all (a refused body, no
+//                             key, a spent budget, a router that failed) carries `device: true`: the page may draw
+//                             its own screened answer with the help lines, never ordinary advice alone
 //   { t: 'withdraw', why }    discard what was shown and answer on the device (refusal, cut, stop, empty,
 //                             malformed, error)
-//   { t: 'end', turn }        the answer is whole; `turn` signs it for a follow-up question. The page sends
-//                             it back as { q, a, sig }: q the question (the service signs and checks it
-//                             trimmed, so surrounding spaces do not matter), a the 'line' texts joined by
-//                             newlines and trimmed, sig the `turn` value
+//   { t: 'end', turn, memo, msig, conv, seq }
+//                             the answer is whole. `turn` signs it for a v1 follow-up: the page sends it back
+//                             as { q, a, sig }: q the question (the service signs and checks it trimmed, so
+//                             surrounding spaces do not matter), a the 'line' texts joined by newlines and
+//                             trimmed, sig the `turn` value. `memo` (the answer cut to MAX_MEMO, every mark kept)
+//                             and `msig` sign it for a v2 follow-up, sent back as { seq, q, memo, msig } under
+//                             `conv`. A first answer opens a new conversation (a fresh `conv`, `seq` 1); a v2
+//                             follow-up keeps its `conv` and takes the next `seq`.
+//                             A crisis or abuse answer (one that carries the help lines) ends with { t: 'end' }
+//                             alone: no token, so no client can carry that conversation on as ordinary advice
 //
 // config:
 //   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT, ROUTER, INDEX, GUIDE, POLICY, CALM, ABUSE, ABUSE_CALM }  as
@@ -718,6 +784,14 @@ export function cost(model, usage) {
 //   effort   'low' by default; tuned in phase 3. maxTokens: { picker, router, writer }
 //   debug    true only in tools/eval_ask.mjs: adds one { t: 'debug' } event with the picker's or the router's
 //            raw reply (in router mode also the places, the policy class and the evidence size)
+//   historyCache  a cache breakpoint on the last earlier turn of the router's call, so a follow-up within five
+//            minutes reads the history from the cache. On unless set to false (Rajesh Namase, 2026-12-05: "Yes use
+//            prompt caching"). The saving is not measured yet: each breakpoint writes the new turn to the cache at
+//            1.25 times the input rate, and reads cost 0.1 times. tools/eval_ask.mjs --no-history-cache turns it off
+//   writerHistoryCache  the same for the writer, the dearer call. Off unless set to true: the writer's `system` then
+//            holds the rules alone, the evidence moves into the last user message before the new question, and the
+//            breakpoint goes on the last earlier turn. Moving the evidence out of `system` may change the answers, so
+//            it stays off until a paid run shows they hold up (tools/eval_ask.mjs --writer-history-cache)
 
 export function makeAsk(config) {
   const lib = config.library;
@@ -760,6 +834,15 @@ export function makeAsk(config) {
   const keyP = hmacKey(config.turnKey);
   const now = config.now || (() => new Date());
   const sign = async (q, reply) => b64url(await crypto.subtle.sign('HMAC', await keyP, turnBytes(lib.BUILD, q, reply)));
+  const signMemo = async (conv, seq, q, memo) => b64url(await crypto.subtle.sign('HMAC', await keyP, memoBytes(lib.BUILD, conv, seq, q, memo)));
+  const historyCache = config.historyCache !== false;
+  const writerHistoryCache = config.writerHistoryCache === true;
+  // The end of a whole answer: both tokens, so the page in browsers today (v1) and the conversation page (v2) can each
+  // carry it on. `ctx` is this answer's place in its conversation; it never enters the question log.
+  const ending = async (q, text, ctx) => {
+    const memo = trimReply(text, MAX_MEMO);
+    return { t: 'end', turn: await sign(q, text), memo, msig: await signMemo(ctx.conv, ctx.seq, q, memo), conv: ctx.conv, seq: ctx.seq };
+  };
 
   // The cached prefix: the same bytes for every question, so a second question within five minutes reads
   // the pack from the cache. Nothing that varies (the question, the turns, a date) is ever placed in it.
@@ -774,6 +857,8 @@ export function makeAsk(config) {
   // event they were measured with.
   const crisisEvent = (cls = 'crisis', signals = []) => (mode === 'router' ? safetyEvent(cls, calm, signals, abuseLines, abuseCalm) : { t: 'crisis' });
 
+  // A v1 (legacy) history: at most MAX_TURNS turns, each the whole answer and its `turn` signature. Unchanged from
+  // before conversations, so the page in browsers keeps its size budget. Returns [{ q, a }] or null.
   async function verified(turns) {
     if (turns === undefined) return [];
     if (!Array.isArray(turns) || turns.length > MAX_TURNS) return null;
@@ -782,7 +867,7 @@ export function makeAsk(config) {
     for (const t of turns) {
       if (!t || typeof t.q !== 'string' || typeof t.a !== 'string' || typeof t.sig !== 'string') return null;
       const q = t.q.trim();
-      if (!q || q.length > MAX_QUESTION || !/^[A-Za-z0-9_-]{20,100}$/.test(t.sig)) return null;
+      if (!q || q.length > MAX_QUESTION || !SIG.test(t.sig)) return null;
       let sig;
       try { sig = unb64url(t.sig); } catch { return null; }
       if (!(await crypto.subtle.verify('HMAC', key, sig, turnBytes(lib.BUILD, q, t.a)))) return null;
@@ -790,6 +875,91 @@ export function makeAsk(config) {
     }
     return out;
   }
+
+  // A v2 history: { conv, turns: [{ seq, q, memo, msig }] }. Only the last MAX_CONV_TURNS are read (the page sends the
+  // last twelve; a longer list is trimmed, never refused). Every turn must carry the one `conv`, the steps must run
+  // one after another, and each memo must carry the service's signature over [build, conv, seq, q, memo]: so a turn
+  // cannot be reordered, repeated, dropped from the middle, brought in from another conversation or rewritten.
+  // Returns { turns: [{ q, a }], conv, seq } (seq: the step the new answer takes) or null.
+  async function verifiedConversation(body) {
+    const all = body.turns === undefined ? [] : body.turns;
+    if (!Array.isArray(all)) return null;
+    if (!all.length) return { turns: [], conv: newConv(), seq: 1 };   // nothing earlier: a new conversation
+    if (typeof body.conv !== 'string' || !CONV.test(body.conv)) return null;
+    const key = await keyP;
+    const turns = all.slice(-MAX_CONV_TURNS), out = [];
+    let last = 0;
+    for (const t of turns) {
+      if (!t || typeof t !== 'object' || 'a' in t || 'sig' in t) return null;   // a v1 turn inside a v2 body
+      if (typeof t.q !== 'string' || typeof t.memo !== 'string' || typeof t.msig !== 'string' || !Number.isSafeInteger(t.seq) || t.seq < 1) return null;
+      if (last && t.seq !== last + 1) return null;
+      last = t.seq;
+      const q = t.q.trim();
+      if (!q || q.length > MAX_QUESTION || t.memo.length > MAX_MEMO || !SIG.test(t.msig)) return null;
+      let sig;
+      try { sig = unb64url(t.msig); } catch { return null; }
+      if (!(await crypto.subtle.verify('HMAC', key, sig, memoBytes(lib.BUILD, body.conv, t.seq, q, t.memo)))) return null;
+      out.push({ q, a: t.memo });
+    }
+    return { turns: out, conv: body.conv, seq: last + 1 };
+  }
+
+  // A crisis or abuse reading of some text, or null: the device lexicon's crisis check, then code's own word checks
+  // (policyClass). The engine says whether only abuse cues matched (`abuse`), as the page's own check does: then the
+  // abuse path takes it. A self-harm cue, alone or with abuse words, is the crisis path, with the abuse resources added
+  // when code reads abuse words too.
+  function dangerOf(text) {
+    const device = answerFor(engine, text);
+    if (device.crisis) {
+      // A self-harm cue with abuse cues as well (any language the lexicon holds) still carries the abuse resources.
+      const clean = cleanText(text), abuseToo = engine.rows.some((r) => r.target === 'abuse' && r.phrases.some((ph) => clean.includes(ph)));
+      return policyClass({ kind: 'crisis', safety: device.abuse ? ['abuse'] : abuseToo ? ['crisis', 'abuse'] : ['crisis'], question: text });
+    }
+    const p = policyClass({ question: text, calm: Boolean(device.calm) });
+    return p.cls === 'crisis' || p.cls === 'abuse' ? p : null;
+  }
+  // The earlier questions of a follow-up, as sent, whether or not their turns verify: they are the person's own words
+  // and are read only for danger cues, which can only add the help lines. The last MAX_CONV_TURNS, each cut to
+  // MAX_QUESTION, so a large body costs no more to read than a real one.
+  const earlierQuestions = (body) => (Array.isArray(body.turns) ? body.turns.slice(-MAX_CONV_TURNS) : [])
+    .map((t) => (t && typeof t.q === 'string' ? t.q.trim().slice(0, MAX_QUESTION) : '')).filter(Boolean);
+  // The window's reading, for when the router cannot answer a follow-up: the earlier questions and the current one read
+  // together (a cue split across two messages), and each earlier one alone. Crisis outranks abuse; the signals are
+  // pooled. Null when nothing in the window carries a cue.
+  const mergeDanger = (readings) => {
+    const found = readings.filter(Boolean);
+    if (!found.length) return null;
+    return { cls: found.some((p) => p.cls === 'crisis') ? 'crisis' : 'abuse', signals: [...new Set(found.flatMap((p) => p.signals))].sort() };
+  };
+  function windowDanger(earlier, q) {
+    if (!earlier.length) return null;
+    return mergeDanger([dangerOf([...earlier, q].join('\n')), ...earlier.map(dangerOf)]);
+  }
+
+  // A history with a cache breakpoint on its last earlier turn (the answer just before the new question). Every turn
+  // is sent as a text block, so the same turn has the same shape whether or not it carries the breakpoint; the
+  // breakpoint itself is not part of what is cached. With no earlier turn there is nothing to cache and the messages
+  // go as they are. `last` replaces the final user message's content (the writer's evidence and question).
+  const cachedHistory = (messages, last) => {
+    const text = (t) => ({ type: 'text', text: t });
+    const out = messages.map((m) => ({ ...m, content: [text(m.content)] }));
+    if (messages.length >= 3) out[messages.length - 2].content[0].cache_control = { type: 'ephemeral' };
+    if (last) out[out.length - 1] = { ...out.at(-1), content: last };
+    return messages.length >= 3 || last ? out : messages;
+  };
+  // The router's messages: the history cached when `historyCache` is on (the default).
+  const routerMessages = (messages) => (historyCache && messages.length >= 3 ? cachedHistory(messages) : messages);
+  // The writer's system blocks and messages. Off (the default), byte for byte as before: the rules and the evidence in
+  // `system`, the history as plain messages. On (`writerHistoryCache`), the rules alone in `system`, the history cached,
+  // and the evidence in the final user message, labeled, before the new question.
+  const writerRequest = (evidence, messages) => {
+    if (!writerHistoryCache) return { system: [rulesBlock, { type: 'text', text: evidence }], messages };
+    const q = messages.at(-1).content;
+    return { system: [rulesBlock], messages: cachedHistory(messages, [
+      { type: 'text', text: `${EVIDENCE_LABEL}\n\n${evidence}` },
+      { type: 'text', text: `${QUESTION_LABEL}\n${q}` },
+    ]) };
+  };
 
   return async function ask(body) {
     if (!body || typeof body !== 'object' || typeof body.q !== 'string' || typeof body.build !== 'string') {
@@ -799,43 +969,48 @@ export function makeAsk(config) {
     if (!q) return { status: 400, error: 'bad' };
     // A crisis phrasing gets the help lines before anything else is looked at, so a direct call with any
     // build id still cannot reach the model with it. Nothing about it is logged.
-    // In router mode the policy class still picks which fixed lines go with them. The engine says whether only abuse
-    // cues matched (`abuse`), as the page's own check does: then the abuse path takes it. A self-harm cue, alone or
-    // with abuse words, is the crisis path, with the abuse resources added when code reads abuse words too.
-    const device = answerFor(engine, q);
+    // In router mode the policy class still picks which fixed lines go with them (dangerOf).
     // In router mode a crisis is answered like any other question, the full answer first and the help lines after it
     // (Rajesh Namase, 2026-12-02); the other modes keep the help lines alone. Whenever the service cannot answer
     // (an old build, a refused body, no key, a spent budget), the help lines alone are sent, never an error.
-    let danger = null;
-    if (device.crisis) {
-      let p = { cls: 'crisis', signals: [] };
-      // A self-harm cue with abuse cues as well (any language the lexicon holds) still carries the abuse resources.
-      const text = cleanText(q), abuseToo = engine.rows.some((r) => r.target === 'abuse' && r.phrases.some((ph) => text.includes(ph)));
-      if (mode === 'router') p = policyClass({ kind: 'crisis', safety: device.abuse ? ['abuse'] : abuseToo ? ['crisis', 'abuse'] : ['crisis'], question: q });
-      if (mode !== 'router') return { status: 200, events: once(crisisEvent(p.cls, p.signals)) };
-      danger = p;
-    }
+    if (mode !== 'router' && answerFor(engine, q).crisis) return { status: 200, events: once(crisisEvent()) };
     // Code's own word checks read the question too, before any refusal, so an abuse or self-harm phrasing the device
     // lexicon misses still gets the help lines when the service cannot answer, and is never logged.
-    if (!danger && mode === 'router') {
-      const p = policyClass({ question: q, calm: Boolean(device.calm) });
-      if (p.cls === 'crisis' || p.cls === 'abuse') danger = p;
-    }
-    const refuse = (out) => (danger ? { status: 200, events: once(crisisEvent(danger.cls, danger.signals)) } : out);
+    const danger = mode === 'router' ? dangerOf(q) : null;
+    // When the service cannot answer a follow-up at all, the earlier questions are read with this one (router mode,
+    // plan item 6): a cue anywhere in the window sends the help lines, never ordinary advice alone.
+    const earlier = mode === 'router' ? earlierQuestions(body) : [];
+    // Both readings count: an abuse cue in this message never hides a crisis read across the window. Crisis outranks
+    // abuse, and the signals are pooled, so the abuse resources still go with a crisis.
+    const unanswered = () => mergeDanger([danger, windowDanger(earlier, q)]);
+    const refuse = (out) => {
+      const d = unanswered();
+      return d ? { status: 200, events: once({ ...crisisEvent(d.cls, d.signals), device: true }) } : out;
+    };
     if (body.build !== lib.BUILD) return refuse({ status: 409, error: 'build' });
     if (q.length > MAX_QUESTION) return refuse({ status: 413, error: 'length' });
-    const turns = await verified(body.turns);
-    if (!turns) return refuse({ status: 400, error: 'turns' });
+    // v2 bodies carry `v: 2`; anything else with a `v` is neither shape.
+    if (body.v !== undefined && body.v !== 2) return refuse({ status: 400, error: 'turns' });
+    let history;
+    if (body.v === 2) history = await verifiedConversation(body);
+    else if (body.conv !== undefined) history = null;   // a v2 field in a v1 body
+    else {
+      const turns = await verified(body.turns);
+      // A v1 answer still opens a conversation, so the next page can carry it on as v2.
+      history = turns && { turns, conv: newConv(), seq: 1 };
+    }
+    if (!history) return refuse({ status: 400, error: 'turns' });
     if (!config.client) return refuse({ status: 503, error: 'off' });
     if ((await config.budget.spent()) >= capUsd * stopShare) return refuse({ status: 503, error: 'budget' });
 
     const messages = [];
-    for (const t of turns) messages.push({ role: 'user', content: t.q }, { role: 'assistant', content: t.a });
+    for (const t of history.turns) messages.push({ role: 'user', content: t.q }, { role: 'assistant', content: t.a });
     messages.push({ role: 'user', content: q });
-    return { status: 200, events: answer(q, messages, danger) };
+    const ctx = { conv: history.conv, seq: history.seq, unanswered };
+    return { status: 200, events: answer(q, messages, danger, ctx) };
   };
 
-  async function* answer(q, messages, danger = null) {
+  async function* answer(q, messages, danger, ctx) {
     const record = { day: now().toISOString().slice(0, 10), q: redact(q), mode, follow: messages.length > 1, kind: '', dropped: 0, usd: 0 };
     if (danger) record.crisis = true;   // never logged, as every crisis
     // The page learns at once that this is a crisis or abuse question, so a stream that breaks before the answer is whole
@@ -849,11 +1024,11 @@ export function makeAsk(config) {
     };
     try {
       if (mode === 'single') {
-        yield* write(models.single, [libraryBlock], messages, all, q, spend, record);
+        yield* write(models.single, [libraryBlock], messages, all, q, spend, record, ctx);
         return;
       }
       if (mode === 'router') {
-        yield* routed(q, messages, spend, record, danger);
+        yield* routed(q, messages, spend, record, danger, ctx);
         return;
       }
       // The picker reads the whole pack and names the lines that fit; the writer sees only those.
@@ -884,14 +1059,14 @@ export function makeAsk(config) {
       record.kind = choice.kind || 'malformed';
       if (choice.kind === 'unclear' || choice.kind === 'off-topic') {
         // A short kind needs no writer: the picker's own lines are checked and passed on.
-        yield* pass(text, q, record);
+        yield* pass(text, q, record, ctx);
         return;
       }
       if (choice.kind !== 'answer' || !choice.lines.length) { yield { t: 'withdraw', why: choice.kind ? 'empty' : 'malformed' }; return; }
       const narrowed = [`BUILD ${lib.BUILD}`, NARROWED, '', 'LINES: number | reference | meaning', ...choice.lines.map((n) => pack.lines.get(n)), '',
         ...(choice.sayings.length ? ['SAYINGS FROM OTHER TRADITIONS: number | who | meaning', ...choice.sayings.map((n) => pack.sayings.get(n)), ''] : [])].join('\n');
       const known = { lines: new Set(choice.lines), sayings: new Set(choice.sayings) };
-      yield* write(models.writer, [rulesBlock, { type: 'text', text: narrowed }], messages, known, q, spend, record);
+      yield* write(models.writer, [rulesBlock, { type: 'text', text: narrowed }], messages, known, q, spend, record, ctx);
     } finally {
       // A crisis is never logged, whichever net caught it, and however the reader left. A log that fails
       // changes nothing the reader got.
@@ -904,7 +1079,7 @@ export function makeAsk(config) {
   // Streams one written reply through the line checks and the shape.
   // `opts` (router mode only): help, a fixed HELP line added when an answer ends without one; karma, the check
   // that drops a sentence making suffering the fruit of past deeds; crisis, the help lines event to send.
-  async function* write(model, system, messages, known, q, spend, record, opts = {}) {
+  async function* write(model, system, messages, known, q, spend, record, ctx, opts = {}) {
     const check = lineChecker({ screen, known, names, question: q, karma: Boolean(opts.karma), maxQuotes: opts.deep ? DEEP_QUOTES : MAX_QUOTES });
     const shape = shaper(record, { infer: true, bare: Boolean(opts.after) });
     const usage = {};
@@ -984,13 +1159,15 @@ export function makeAsk(config) {
       record.helpAdded = true;
       yield { t: 'line', text: opts.help, added: true };   // `added`: written by code, so the eval never credits the writer
     }
-    if (opts.after) yield opts.after;
-    yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
+    // A crisis or abuse answer carries the help lines and ends with no token of either kind: the conversation stops
+    // here, and no client can carry it on as ordinary advice (plan item 2).
+    if (opts.after) { yield opts.after; yield { t: 'end' }; return; }
+    yield await ending(q, shape.shown.join('\n').trim(), ctx);
   }
 
   // The router's or the picker's short reply (unclear, off-topic): the same checks and the same shape, and nothing
   // but its KIND, ASK and OFF lines; an off-topic reply's SAY line is code's (shaper).
-  async function* pass(text, q, record) {
+  async function* pass(text, q, record, ctx) {
     const check = lineChecker({ screen, known: all, names, question: q });
     const shape = shaper(record);
     const results = [...check.push(text + '\n'), ...check.end()]
@@ -999,22 +1176,30 @@ export function makeAsk(config) {
     if (shape.crisis) { yield { t: 'crisis' }; return; }
     if (!['unclear', 'off-topic'].includes(shape.kind) || !shape.asks) { record.withdrawn = 'empty'; yield { t: 'withdraw', why: 'empty' }; return; }
     yield* events;
-    yield { t: 'end', turn: await sign(q, shape.shown.join('\n').trim()) };
+    yield await ending(q, shape.shown.join('\n').trim(), ctx);
   }
 
   // Router mode (plan v2, 5.1 and 5.3). The order of the safety layer: the on-device crisis check has already run
   // in ask(); then the router's safety signal and code's own word checks pick a policy class; crisis and abuse get
   // the help lines and fixed lines and never reach the writer; the rest reach the writer with the evidence and a
   // note for their class; every line the writer streams then passes the same checks as in the other modes.
-  async function* routed(q, messages, spend, record, danger = null) {
+  async function* routed(q, messages, spend, record, danger, ctx) {
+    // The router cannot answer (a timeout, an outage, a refusal, a cut): the help lines when the question or any earlier
+    // question in the window carries a cue (ctx.unanswered), else the page answers on the device. Never logged then.
+    const unanswered = (why) => {
+      const d = ctx.unanswered();
+      if (!d) return { t: 'withdraw', why };
+      record.crisis = true;
+      return { ...crisisEvent(d.cls, d.signals), device: true };
+    };
     let r;
     try {
       r = await config.client.messages.create({
-        model: models.router, max_tokens: maxTokens.router, output_config: { effort }, system: [indexBlock], messages,
+        model: models.router, max_tokens: maxTokens.router, output_config: { effort }, system: [indexBlock], messages: routerMessages(messages),
       });
     } catch {
       record.kind = 'error';
-      yield danger ? crisisEvent(danger.cls, danger.signals) : { t: 'withdraw', why: 'error' };
+      yield unanswered('error');
       return;
     }
     if (r.usage) await spend(models.router, r.usage);
@@ -1039,13 +1224,13 @@ export function makeAsk(config) {
     if (!DONE.has(r.stop_reason)) {
       if (debug) yield debug;
       record.kind = stopWhy(r.stop_reason);
-      yield fixed || { t: 'withdraw', why: record.kind };
+      yield fixed || unanswered(record.kind);
       return;
     }
     if ((route.kind === 'unclear' || route.kind === 'off-topic') && !fixed) {
       if (debug) yield debug;
       record.kind = route.kind;
-      yield* pass(text, q, record);
+      yield* pass(text, q, record, ctx);
       return;
     }
     // An answer, or a reply with no readable kind: the evidence still comes from the router's places and the
@@ -1054,12 +1239,17 @@ export function makeAsk(config) {
     const { places, fallback } = pickPlaces(guide, route.places, engine, q);
     const big = deepMode !== 'off' && route.intent === 'spiritual' && !fixed && !['crisis', 'abuse'].includes(cls || policy.cls);
     const deep = big && deepMode === 'full';
-    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep });
+    // The lines the last two answers quoted, so "explain the second verse you quoted" has its source even when the
+    // router's new places leave it out (plan item 7). buildEvidence puts them through the same checks as any line.
+    const carry = quotedEarlier(messages);
+    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep, carry });
+    if (carry.length) record.carried = ev.carried.length;
     record.places = ev.places;
     record.evidence = ev.size;
     if (big) record.deep = deepMode;
     if (debug) yield { ...debug, policy: cls || policy.cls, signals, situation: ev.places[0] || '', places: ev.places, fallback, evidence: ev.size, lines: [...ev.known.lines] };
-    yield* write(models.writer, [rulesBlock, { type: 'text', text: ev.text }], messages, ev.known, q, spend, record,
+    const req = writerRequest(ev.text, messages);
+    yield* write(models.writer, req.system, req.messages, ev.known, q, spend, record, ctx,
       fixed ? { karma: true, crisis: fixed, after: { ...fixed, t: 'help' } }
         : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep, big });
   }
@@ -1157,12 +1347,33 @@ async function* once(...events) { yield* events; }
 // HTTP, for both wrappers: a Request in, a Response out, the answer as one JSON object per line. The
 // handler is given the parsed body only: no address, header or cookie reaches it, so none can be logged.
 
+// The body, read as a stream with a running count, so a body with no Content-Length (or one that understates it) is
+// cut off at MAX_BODY bytes instead of read whole first. Null when it is longer.
+async function readBody(request) {
+  if (!request.body) return '';
+  const reader = request.body.getReader(), parts = [];
+  let size = 0;
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > MAX_BODY) { await reader.cancel().catch(() => {}); return null; }
+    parts.push(value);
+  }
+  const all = new Uint8Array(size);
+  let at = 0;
+  for (const p of parts) { all.set(p, at); at += p.byteLength; }
+  return new TextDecoder().decode(all);
+}
+
 export async function handleRequest(ask, request) {
   const json = (status, value) => new Response(JSON.stringify(value), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
-  if (request.method !== 'POST') return json(405, { error: 'method' });
+  // The probe's answer. `error: 'method'` is what today's page looks for (web/js/ask-service.js serviceProbe) and stays
+  // exactly so; `v: 2` tells the conversation page that this service takes v2 bodies.
+  if (request.method !== 'POST') return json(405, { error: 'method', v: 2 });
   if (Number(request.headers.get('content-length')) > MAX_BODY) return json(413, { error: 'length' });
-  const raw = await request.text();
-  if (enc.encode(raw).length > MAX_BODY) return json(413, { error: 'length' });
+  const raw = await readBody(request);
+  if (raw === null) return json(413, { error: 'length' });
   let body;
   try { body = JSON.parse(raw); } catch { return json(400, { error: 'bad' }); }
   const result = await ask(body);

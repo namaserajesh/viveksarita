@@ -514,6 +514,24 @@ test('against the real handler: a streamed answer reads whole, and its turn is a
   assert.equal(drawn.at(-1), 'DEVICE-NOTE');
 });
 
+test('today\'s page (v1, two turns) asks two follow-ups against the conversation service and both are answered', async () => {
+  const D2 = indexAsk({ ...D, id: BUILD });
+  const sent = [];
+  const real = service(standIn);
+  const fetchFn = (url, init) => { if (init.method === 'POST') sent.push(JSON.parse(init.body)); return real(url, init); };
+  const s = choiceStore(() => memoryStorage());
+  s.choose('ai');
+  const drawn = [];
+  const asker = makeAsker({ fetchFn, store: s, preCrisis: PRE, load: async () => D2,
+    ui: { busy() {}, lines: () => true, end: () => true, device: () => drawn.push('DEVICE'), crisis: () => drawn.push('CRISIS') } });
+  assert.equal(await asker.ask('I was fired today'), 'ai');
+  assert.equal(await asker.ask('How do I tell my family?', { follow: true }), 'ai');
+  assert.equal(await asker.ask('What do I say first?', { follow: true }), 'ai');
+  assert.deepEqual(drawn, [], 'never fell back to the device');
+  assert.deepEqual(sent.map((b) => (b.turns || []).length), [0, 1, 2]);
+  assert.ok(sent.every((b) => b.v === undefined && b.conv === undefined), 'the old page sends v1 bodies, unchanged');
+});
+
 test('a stream that named its help lines and then broke gives those help lines alone, never a device answer', async () => {
   const help = { t: 'help', policy: 'crisis', calm: ['You matter.'], help: 'Call 112.' };
   // Closed with no end, and held open past the time limit: the help lines alone.
