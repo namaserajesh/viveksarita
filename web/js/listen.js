@@ -1,16 +1,18 @@
-// Listen: a verse read aloud by the voices of the reader's own device (the browser's speech synthesis). The original
-// line is read with a Hindi or Marathi voice, then our meaning with an English one. The button stands beside "Copy
+// Listen: a verse read aloud by the voices of the reader's own device (the browser's speech synthesis). Our
+// meaning is read with an English voice (the original stays silent for now, see ORIGINAL_ALOUD). The button stands beside "Copy
 // as a quote", so it is on every verse that has its actions: the reader, today's verse, an answer, a theme, a topic,
 // an area and the wall of lines. Nothing is fetched by this script and nothing is recorded. A voice kept on the
 // device is preferred; where the browser offers only an online voice, the browser sends that voice's maker the
 // words of the verse, and the Privacy page says so.
 
 const synth = window.speechSynthesis;
-const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'
+const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'; read only when ORIGINAL_ALOUD
 const DEFAULT_MODE = 'both';
 // The original is not read aloud for now (2026-12-06): the voices devices offer for Hindi and Marathi drop most of a
 // Sanskrit verse (macOS Lekha ended each half-verse in about 0.2 s, measured in Brave) and do not pronounce it as it
-// is recited. Listen reads the meaning only, until recorded human recitation from a source free to use replaces it.
+// is recited. Listen reads the meaning only.
+// shortcut: the original-reading path stays behind this flag, unused; replace it with recorded recitation once a
+// source grants its use (viveksarita issue #147), or delete the path if that never comes.
 const ORIGINAL_ALOUD = false;
 const DEVANAGARI = /[ऀ-ॿ]/;
 // macOS lists these novelty voices as English: none of them should read a verse.
@@ -111,7 +113,7 @@ function fail(button) {
   live(said);
 }
 
-// One line under the buttons while a verse is read: what is being read, and the one choice there is.
+// One line under the buttons while a verse is read: what is being read (and, only when ORIGINAL_ALOUD, the choice).
 function note(button, v, withOriginal, canOriginal) {
   const row = button.parentElement;
   clearNote(row);
@@ -204,7 +206,7 @@ if (synth && typeof SpeechSynthesisUtterance === 'function') {
   const ready = () => { voices = voicesNow(); addButtons(); };
   ready();
   synth.addEventListener?.('voiceschanged', ready);
-  for (const wait of [400, 1500]) setTimeout(() => { if (!voices.en && !voices.sa && !voices.mr) ready(); }, wait);
+  for (const wait of [400, 1500]) setTimeout(() => { if (!voices.en) ready(); }, wait);
   document.addEventListener('leaves', addButtons);
   document.addEventListener('voice-start', stop);   // voice typing opened the microphone (web/js/voice.js)
   document.addEventListener('click', (e) => {
