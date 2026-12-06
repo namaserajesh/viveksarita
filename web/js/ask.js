@@ -3,6 +3,7 @@
 // The scoring is moved unchanged from the explorer page (docs/index.html); only the shape of the data differs.
 
 import { STOP, cleanText, oneSlip, stem, stems } from './ask-core.js';
+import { fixedKind, fixedReply } from './fixed-replies.js';
 
 // The data as the engine reads it: lexicon rows with stemmed cues, situation word sets, topics by id.
 export function indexAsk(d) {
@@ -90,10 +91,24 @@ export function answerFor(A, question, { ordinary = false } = {}) {
     read.push([w, A.vocab.get(near[0])]);
     fixed = fixed.replace(' ' + w + ' ', ' ' + A.vocab.get(near[0]) + ' ');
   }
-  if (!read.length || plain.crisis) return plain;
-  const again = route(A, fixed, ordinary);
-  if (again.crisis) return again;
+  if (plain.crisis) return plain;
+  const again = read.length ? route(A, fixed, ordinary) : null;
+  if (again && again.crisis) return again;
+  // A request to foretell, or for a side in politics, gets the same fixed reply every time (web/js/fixed-replies.js),
+  // with the lines it names from the data. Read only once every crisis and abuse check has passed, and never in
+  // `ordinary` mode, which draws the answer above help lines.
+  const kind = ordinary ? null : fixedKind(question);
+  if (kind) return fixedResult(A, kind, question);
+  if (!again) return plain;
   return plain.lines.length ? plain : { ...again, read };
+}
+
+// The fixed reply as the engine returns it: `fixed` (its kind), its words in the question's language, and the lines it
+// names, found in the data by reference. The engine the service reads carries no lines; then `lines` is empty.
+function fixedResult(A, kind, question) {
+  const f = fixedReply(kind, question);
+  const lines = f.lines.map((r) => A.d.v.find((v) => v && v.r === r)).filter(Boolean).map((v) => ({ v, kind: 'fixed' }));
+  return { fixed: kind, lang: f.lang, lead: f.lead, close: f.close, lines, themes: [], ideas: [], situations: [] };
 }
 
 // A calm elder who does not want to live many more years, bored or done, is not in danger (decided 2026-11-25).
