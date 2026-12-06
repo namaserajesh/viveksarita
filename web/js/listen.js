@@ -1,9 +1,9 @@
 // Listen: a verse read aloud by the voices of the reader's own device (the browser's speech synthesis). Our
 // meaning is read with an English voice (the original stays silent for now, see ORIGINAL_ALOUD). The button stands beside "Copy
 // as a quote", so it is on every verse that has its actions: the reader, today's verse, an answer, a theme, a topic,
-// an area and the wall of lines. Nothing is fetched by this script and nothing is recorded. A voice kept on the
-// device is preferred; where the browser offers only an online voice, the browser sends that voice's maker the
-// words of the verse, and the Privacy page says so.
+// an area and the wall of lines. Nothing is fetched by this script and nothing is recorded. The most natural voice
+// the device offers reads the meaning, even an online one: the meaning is our own published text and says nothing
+// about the reader, so sending it to a voice's maker costs no privacy (the Privacy page says so).
 
 const synth = window.speechSynthesis;
 const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'; read only when ORIGINAL_ALOUD
@@ -24,16 +24,22 @@ const STOP = '<svg class="ui-ic listen-ic" viewBox="0 0 24 24" width="24" height
 
 const tag = (v) => (v.lang || '').replace('_', '-').toLowerCase();   // Android writes en_IN
 
-// The best voice for the first language of `wanted` that has one. A voice kept on the device wins over an online
-// one in every language asked for, because an online voice sends the words to its maker.
+// How natural a voice sounds, from its name: the neural voices first (Edge's "Natural", Apple's downloaded
+// "Premium" and "Enhanced", Chrome's online "Google" voices), the old compact voices last (macOS lists its
+// Eloquence voices as "Eddy (English (United States))" and so on; they sound the most robotic).
+const NATURAL = /\b(Natural|Neural|Premium|Enhanced)\b/i;
+const ELOQUENCE = /^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley) \(/;
+const quality = (v) => (NATURAL.test(v.name) ? 3 : /^Google\b/.test(v.name) ? 2 : ELOQUENCE.test(v.name) ? 0 : 1);
+
+// The best voice for `wanted`, a list of languages in order of preference: the most natural voice first, then the
+// earlier language, then one kept on the device, then the browser's default. Online voices are allowed because
+// only our own text is read (the original's path, behind ORIGINAL_ALOUD, reads our text too).
 function pick(voices, wanted) {
-  for (const local of [true, false]) {
-    for (const lang of wanted) {
-      const fit = voices.filter((v) => v.localService === local && !NOVELTY.test(v.name) && (tag(v) === lang || tag(v).startsWith(lang + '-')));
-      if (fit.length) return fit.find((v) => v.default) || fit[0];
-    }
-  }
-  return null;
+  const rank = (v) => wanted.findIndex((lang) => tag(v) === lang || tag(v).startsWith(lang + '-'));
+  const fit = voices.filter((v) => !NOVELTY.test(v.name) && rank(v) >= 0);
+  if (!fit.length) return null;
+  const score = (v) => quality(v) * 1000 - rank(v) * 10 + (v.localService ? 2 : 0) + (v.default ? 1 : 0);
+  return fit.reduce((best, v) => (score(v) > score(best) ? v : best));
 }
 function voicesNow() {
   let all = [];

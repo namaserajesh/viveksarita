@@ -5,6 +5,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Listen reads the meaning with the most natural voice the browser offers (Edge's Natural voices, Chrome's Google voices, Apple's downloaded Premium and Enhanced voices) instead of the first voice kept on the device; the old compact voices come last. The Privacy page says an online voice may now be chosen for our own text.
 - A question about harming yourself or being hurt now gets the same answer page as any question, with the help lines at
   the end of the answer (Rajesh Namase, 2026-12-06: "don't treat those questions differently, just show the answers and
   at the end add helpline block"). The wheel, its lit topics, the bands under the answer and the follow-up box stay; the
