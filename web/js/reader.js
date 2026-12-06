@@ -103,8 +103,10 @@ const watch = new IntersectionObserver((entries) => {
   if (!first || first.id === here) return;
   jump.value = first.id;   // the list follows the reader, so Go starts from here
   ticks.get(here)?.classList.remove('is-here');
+  if (here) document.getElementById(here)?.classList.remove('is-here');
   here = first.id;
   ticks.get(here)?.classList.add('is-here');
+  first.classList.add('is-here');   // its ring on the thread down the verses fills (reader.css)
   // The place is noted on this device, so the shelf of texts can offer "Continue reading" next time.
   try {
     localStorage.setItem('reader-place', JSON.stringify({ u: reader.dataset.path, a: here, name: reader.dataset.name, ref: ticks.get(here)?.dataset.ref || '' }));
