@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- "At a glance" on every text's home page: its title in its own script, language, length, who speaks and for how many
+  verses, base text and license, how its verses were checked, how many lines the map uses, and its reading plan. Every
+  value is counted from the library; beside the introduction on wide screens, after it on a phone.
+
 ### Security
 - A plain request for a horoscope or a vote now waits for the router's safety read before its fixed reply. Code's
   word lists missed indirect cues such as "I don't think I can go on" after a forecast request, so such a question

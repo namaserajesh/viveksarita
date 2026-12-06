@@ -201,3 +201,28 @@
   .has-paint > .book-art { overflow: hidden; }
   .book-paint { -webkit-mask-image: none; mask-image: none; }
 }
+
+/* A text's details at a glance (tools/sitegen/textfacts.py): beside the introduction from 60rem, where it rides with the
+   reader down the prose; above nothing and below the introduction on a phone, so the text's own words come first. */
+.about-grid { display: grid; gap: var(--space-6); align-items: start; }
+.about-prose { min-width: 0; }
+.facts { min-width: 0; margin-top: var(--space-4); padding: var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--s-raised); }
+.facts-alone { max-width: 42rem; }
+.facts-title { font: 600 var(--text-sm)/1.3 var(--font-ui); letter-spacing: 0.04em; text-transform: uppercase; color: var(--s-muted); }
+.facts dl { display: grid; gap: var(--space-3); margin: var(--space-3) 0 0; }
+.facts dl > div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--s-border); }
+.facts dl > div:first-child { padding-top: 0; border-top: 0; }
+.facts dt { font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); }
+.facts dd { margin: 0; font: 400 var(--text-sm)/1.5 var(--font-ui); overflow-wrap: anywhere; }
+.facts ul { margin: 0; padding: 0; list-style: none; }
+.facts-voices li { display: flex; justify-content: space-between; gap: var(--space-3); }
+.facts-n { font-variant-numeric: tabular-nums; }
+.facts-checks li { display: grid; grid-template-columns: 4ch minmax(0, 1fr); gap: 0.5em; }
+.facts-checks .facts-n { text-align: end; }
+.facts-small { display: block; margin-top: var(--space-1); font-size: var(--text-xs); color: var(--s-muted); }
+.facts-sa { font-size: 1.15em; }
+@media (min-width: 60rem) {
+  .about-grid { grid-template-columns: minmax(0, 1fr) 20rem; }
+  .facts { position: sticky; top: calc(var(--space-4) + 4rem); }
+}
+@media (forced-colors: active) { .facts { border: 1px solid CanvasText; } }
