@@ -376,7 +376,7 @@ def privacy(site):
         'Following a day’s link also notes that day for the open tab, so the chapter can offer to mark it; the note goes when the tab closes. '
         '“Start over” on the plan’s page clears it.</dd></div>'
         # Send on WhatsApp (web/js/site.js): a link to WhatsApp's own message address; the site sends nothing.
-        '<div id="whatsapp"><dt>Send on WhatsApp</dt><dd>“Send on WhatsApp” under a verse opens WhatsApp with the verse, its meaning and a link back to it '
+        '<div id="whatsapp"><dt>Send on WhatsApp</dt><dd>“Send on WhatsApp” under a verse marked fine to forward opens WhatsApp with the verse, its meaning and a link back to it '
         'already written. This site sends nothing: you choose the person in WhatsApp and press send there, and WhatsApp handles the message as it handles any other.</dd></div>'
         '<div><dt>Accounts and cookies</dt><dd>None. There is nothing to sign in to and no cookie is set.</dd></div>'
         '<div><dt>Visit counts</dt><dd>Cloudflare Web Analytics counts visits to each page, so we can see which pages help. Its small script comes '
