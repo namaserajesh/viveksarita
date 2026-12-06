@@ -197,7 +197,15 @@ function openBook() {
     land: (at, opened, opener) => {
       const v = reading[Math.min(at, reading.length - 1)];
       const there = at !== opened && v ? list.querySelector(`[data-u="${CSS.escape(v.u)}"]`)?.closest('article')?.querySelector('a') : null;
-      (there || opener)?.focus();
+      // The last line unsaved inside the book empties the page and hides its buttons, the opener too: focus then goes
+      // to the offered line's first control, else to the page heading, never to a hidden button.
+      const shown = (x) => Boolean(x) && (x.checkVisibility ? x.checkVisibility() : x.offsetParent !== null);
+      let to = there || (shown(opener) ? opener : null);
+      if (!to) {
+        to = (start && !start.hidden && start.querySelector('a, button')) || document.querySelector('#main h1');
+        if (to && !to.matches('a, button')) to.setAttribute('tabindex', '-1');
+      }
+      to?.focus();
     },
     labels: { close: 'Close and go back to your saved lines', prev: 'The line before', next: 'The next line', place: 'Place in your book', end: 'The end of your book' },
   });
