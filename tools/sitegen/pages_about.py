@@ -372,9 +372,9 @@ def privacy(site):
         'It stays on this device; remove one line or all of them on that page.</dd></div>'
         '<div><dt>Your place in a text</dt><dd>The reader notes the chapter and verse you last read, on this device only, so the shelf of texts can offer '
         '“Continue reading”. Only the last place is kept.</dd></div>'
-        '<div><dt>Reading plans</dt><dd>When you start a reading plan, this browser stores which plan and the days you marked read, on this device only. '
-        'Following a day’s link also notes that day for the open tab, so the chapter can offer to mark it; the note goes when the tab closes. '
-        '“Start over” on the plan’s page clears it.</dd></div>'
+        '<div><dt>Reading plans and paths</dt><dd>When you start a reading plan or a reading path, this browser stores which one and the days you marked read, on this device only. '
+        'Following a plan day’s link also notes that day for the open tab, so the chapter can offer to mark it; the note goes when the tab closes. '
+        '“Start over” on the plan’s or path’s page clears it.</dd></div>'
         # Send on WhatsApp (web/js/site.js): a link to WhatsApp's own message address; the site sends nothing.
         '<div id="whatsapp"><dt>Send on WhatsApp</dt><dd>“Send on WhatsApp” under a verse opens WhatsApp with the verse, its meaning and a link back to it '
         'already written. This site sends nothing: you choose the person in WhatsApp and press send there, and WhatsApp handles the message as it handles any other.</dd></div>'

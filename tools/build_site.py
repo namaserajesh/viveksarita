@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
+from sitegen import audit, caution, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, paths, plans, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -133,6 +133,8 @@ def main():
         guides.load(lib, preview=args.preview, hold=args.hold_guide)
         # Reading plans (docs/plans.tsv): every plan is checked; those whose text this build shows are built.
         plans.load(lib)
+        # Reading paths (docs/paths.tsv): every path is checked, verse by verse, and built beside the plans.
+        paths.load(lib, {p['id'] for p in plans.read(ROOT)})
         pages = {'': pages_home.build}              # folder address -> builder
         pages['life/'] = pages_life.hub
         for a in lib.areas:

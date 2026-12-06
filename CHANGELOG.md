@@ -11,6 +11,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
+- Reading paths (Rajesh Namase, 2026-12-06: "Proceed as you said"). Short themed paths beside the whole-text reading plans,
+  each day one verse (the original and our meaning) and one step to take: five of 7 days (When anger flares, Worry and
+  fear, Through grief, Starting over after losing a job, A quarrel in the family) and The heart of the Gita in 21 days.
+  Every step is the last sentence of an existing counsel (docs/counsel.tsv), and every verse is one of that situation's
+  or topic's own lines; no new advice is written. The data lives in docs/paths.tsv, and the build stops on a verse that
+  does not exist, is unfit for guidance, wears a caution label, is not checked against a second source or a print, or is
+  not a line of its step's item. The pages sit at scriptures/plans/<path>/ and keep the plans' interaction: Start,
+  a Read box per day, Continue with the next day (on the page itself), Start over, progress on this device only. The
+  home page lists the paths with their day counts in a "Reading paths" band right after Read today, and the plans page
+  lists them above the whole texts. The Privacy page's reading plans entry now covers paths.
 - Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line that can be shared as a
   picture gains a "Send on WhatsApp" link: it opens WhatsApp with the reference in bold, the original, our meaning and
   the verse's own address, and the reader picks the person there. A plain link: the site sends nothing. The Privacy

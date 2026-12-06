@@ -331,6 +331,28 @@
 @media print { .claim-fold > summary::after { display: none; } }
 .in-crisis .home-claims { display: none; }   /* in a crisis the page steps back everything but the help lines */
 
+/* ---------------------------------------------------------------- reading paths, right after Read today
+   Each path a compact row on paper (tools/sitegen/paths.py): its name is the link over the whole row, its day count
+   at the end, and once started, how far the reader has got (web/js/plans.js). */
+.path-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3) var(--grid-gap); }
+.path-item {
+  position: relative; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-1) var(--space-3);
+  min-width: 0; min-height: var(--target); padding: 0.875rem 1.125rem;
+  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-md);
+  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+}
+.path-item a { min-width: 0; font: 600 var(--text-md)/1.3 var(--font-ui); color: var(--s-text); text-decoration: none; overflow-wrap: anywhere; }
+.path-item a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }   /* the whole row is the link */
+.path-item a:focus-visible { outline: none; }
+.path-item:has(a:focus-visible) { outline: 2px solid var(--s-focus); outline-offset: -1px; }   /* on the row's own edge: one ring */
+.path-days { flex: none; font: 400 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
+.path-item .plan-progress { flex-basis: 100%; font-size: var(--text-sm); }
+@media (hover: hover) { .path-item:hover { border-color: var(--s-border-control); box-shadow: var(--shadow-lift); } }
+@media (max-width: 63.99rem) { .path-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .path-list { grid-template-columns: minmax(0, 1fr); } }
+@media (forced-colors: active) { .path-item { border-color: CanvasText; } }
+.in-crisis .home-paths { display: none; }
+
 /* ---------------------------------------------------------------- the texts, on the night surface */
 .home-texts .band-note { color: var(--s-muted); }
 

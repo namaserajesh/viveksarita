@@ -1,6 +1,8 @@
-// Reading plans: start a plan, mark each day read, see today's day and carry on from it. Everything is kept in
-// this browser's own storage (site.js, "reading-plans") and nothing is sent anywhere. The builder writes the tools
-// hidden, so without this script the page is a plain list of days and links.
+// Reading plans and reading paths: start one, mark each day read, see the next day and carry on from it. Everything
+// is kept in this browser's own storage (site.js, "reading-plans") and nothing is sent anywhere. The builder writes the
+// tools hidden, so without this script the page is a plain list of days and links. A plan's day opens its chapter; a
+// path's day (data-kind="path", tools/sitegen/paths.py) is a verse and a step on the path's own page, so Continue goes
+// to that day there and no chapter is noted for the tab.
 
 import { announce, planDays, setPlanDays } from './site.js';
 
@@ -19,6 +21,9 @@ for (const slot of document.querySelectorAll('[data-plan-progress]')) {
 const tools = document.getElementById('plan-tools');
 if (tools) {
   const id = tools.dataset.plan, of = Number(tools.dataset.days), name = tools.dataset.name;
+  const isPath = tools.dataset.kind === 'path';
+  const word = isPath ? 'path' : 'plan';
+  const still = isPath ? 'The days below still show their verses and steps.' : 'The days below still open their readings.';
   const status = document.getElementById('plan-status');
   const start = document.getElementById('plan-start');
   const go = document.getElementById('plan-continue');
@@ -36,7 +41,7 @@ if (tools) {
   function draw() {
     const read = planDays(id, of);
     if (read === null) {
-      status.textContent = 'This browser has storage switched off, so it cannot keep your place. The days below still open their readings.';
+      status.textContent = `This browser has storage switched off, so it cannot keep your place. ${still}`;
       start.hidden = true; go.hidden = true; reset.hidden = true; other.hidden = true;
       for (const r of rows) r.querySelector('.plan-check').hidden = true;
       return;
@@ -59,12 +64,11 @@ if (tools) {
       status.textContent = 'Start, and this browser keeps your place and checks off each day you read.';
       go.hidden = true;
     } else if (!next) {
-      status.textContent = `All ${of} days read. Plan finished.`;
+      status.textContent = `All ${of} days read. ${isPath ? 'Path' : 'Plan'} finished.`;
       go.hidden = true;
     } else {
       status.textContent = `${read.length} of ${of} days read. Next: day ${next}.`;
-      const a = link(rows[next - 1]);
-      go.href = a.href;
+      go.href = isPath ? `#day-${next}` : link(rows[next - 1]).href;
       go.textContent = read.length ? `Continue with day ${next}` : 'Begin with day 1';
       go.dataset.planDay = String(next);
       go.hidden = false;
@@ -73,7 +77,7 @@ if (tools) {
 
   start.addEventListener('click', () => {
     if (!setPlanDays(id, [])) {
-      status.textContent = 'This browser refused to save, so it cannot keep your place. The days below still open their readings.';
+      status.textContent = `This browser refused to save, so it cannot keep your place. ${still}`;
       announce(status.textContent);
       return;
     }
@@ -98,13 +102,13 @@ if (tools) {
     if (!setPlanDays(id, null)) { announce('This browser refused to save the change, so your place is kept.'); return; }
     resetSure.hidden = true; resetAsk.hidden = false;
     draw();
-    announce('Your place in this plan is cleared.');
+    announce(`Your place in this ${word} is cleared.`);
     start.focus();
   });
 
   // Following a day's link notes which day it was, for this tab only, so the chapter can offer to mark it read.
   document.addEventListener('click', (e) => {
-    const a = e.target.closest('a[data-plan-day]');
+    const a = !isPath && e.target.closest('a[data-plan-day]');
     if (!a) return;
     const days = rows.map((r) => { const x = link(r); return [x.dataset.chapter, x.hash.slice(1), x.dataset.last]; });
     try {

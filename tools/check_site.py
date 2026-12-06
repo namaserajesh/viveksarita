@@ -43,7 +43,7 @@ from sitegen import guides  # noqa: E402
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
-from sitegen import plans  # noqa: E402
+from sitegen import paths, plans  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen import release  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
@@ -667,6 +667,39 @@ def plans_gate(lib, pages):
         except BuildError:
             continue
         bad(f'plans gate: {what} in {plan["id"]} was accepted')
+
+
+def paths_gate(lib, pages):
+    """Reading paths (docs/paths.tsv): each path has its page with every day once, and the paths' check refuses a verse
+    that does not exist, one unfit for guidance, one under a caution label, a verse its step's item does not give as a
+    line, a step with no counsel, and a verse or a step used twice in one path."""
+    paths.load(lib, {p['id'] for p in plans.read(lib.root)})
+    if not paths.SHOWN:
+        bad('paths gate: no reading path is shown')
+        return
+    for path in paths.SHOWN:
+        html = pages.get(paths.address(path), '')
+        found = [int(n) for n in re.findall(r'<li class="plan-day path-day" id="day-(\d+)"', html)]
+        if found != list(range(1, len(path['days']) + 1)):
+            bad(f'paths gate: {paths.address(path)} does not show days 1 to {len(path["days"])} once each')
+    real = paths.SHOWN[0]
+    unfit = next(v for v in lib.verses if not v.get('guide_ok'))
+    flagged = next(v for v in lib.verses if v.get('guide_ok') and v.get('flag'))
+    elsewhere = next(v for v in lib.verses if v.get('guide_ok') and not v.get('flag') and v['status'] in ('print-checked', 'witness-checked')
+                     and v['id'] not in paths.lines_of(lib, real['days'][0]['node']))
+    swap = lambda **kw: [dict(real['days'][0], **kw)] + [dict(d) for d in real['days'][1:]]
+    cases = (('a verse that does not exist', swap(verse='Gita 99.99')),
+             ('a verse unfit for guidance', swap(verse=unfit['id'][2:])),
+             ('a verse under a caution label', swap(verse=flagged['id'][2:])),
+             ('a verse its step does not give as a line', swap(verse=elsewhere['id'][2:])),
+             ('a step with no counsel', swap(step='k:no-such-topic')),
+             ('a verse used twice', swap(verse=real['days'][1]['verse'], step=real['days'][1]['step'])))
+    for what, ds in cases:
+        try:
+            paths.check(lib, dict(real, days=ds))
+        except BuildError:
+            continue
+        bad(f'paths gate: {what} in {real["id"]} was accepted')
 
 
 def social_gates(lib):
@@ -1526,6 +1559,7 @@ def main():
     sayings_gate()
     social_gates(lib)
     plans_gate(lib, pages)
+    paths_gate(lib, pages)
     names_no_one(SITE)
     loads_nothing_from_outside(SITE)
     for size, path in sorted(sizes, reverse=True)[:3]:
