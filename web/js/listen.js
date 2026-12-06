@@ -1,8 +1,8 @@
-// Listen: a verse read aloud by the voices of the reader's own device (the browser's speech synthesis). Our
+// Listen: a verse read aloud by the voices the reader's browser offers (its speech synthesis). Our
 // meaning is read with an English voice (the original stays silent for now, see ORIGINAL_ALOUD). The button stands beside "Copy
 // as a quote", so it is on every verse that has its actions: the reader, today's verse, an answer, a theme, a topic,
 // an area and the wall of lines. Nothing is fetched by this script and nothing is recorded. The most natural voice
-// the device offers reads the meaning, even an online one: the meaning is our own published text and says nothing
+// the browser offers reads the meaning, even an online one: the meaning is our own published text and says nothing
 // about the reader, so sending it to a voice's maker costs no privacy (the Privacy page says so).
 
 const synth = window.speechSynthesis;
@@ -29,16 +29,26 @@ const tag = (v) => (v.lang || '').replace('_', '-').toLowerCase();   // Android 
 // Eloquence voices as "Eddy (English (United States))" and so on; they sound the most robotic).
 const NATURAL = /\b(Natural|Neural|Premium|Enhanced)\b/i;
 const ELOQUENCE = /^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley) \(/;
-const quality = (v) => (NATURAL.test(v.name) ? 3 : /^Google\b/.test(v.name) ? 2 : ELOQUENCE.test(v.name) ? 0 : 1);
+// Safari may leave the suffix off a name, so the voice's id (com.apple.voice.premium..., ...eloquence...) is read too.
+const quality = (v) => {
+  const id = v.voiceURI || '';
+  if (NATURAL.test(v.name) || /\.(premium|enhanced)\./i.test(id)) return 3;
+  if (/^Google\b/.test(v.name)) return 2;
+  if (ELOQUENCE.test(v.name) || /eloquence/i.test(id)) return 0;
+  return 1;
+};
 
 // The best voice for `wanted`, a list of languages in order of preference: the most natural voice first, then the
-// earlier language, then one kept on the device, then the browser's default. Online voices are allowed because
-// only our own text is read (the original's path, behind ORIGINAL_ALOUD, reads our text too).
-function pick(voices, wanted) {
+// earlier language, then one kept on the device, then the browser's default. With `languageFirst` the language
+// order wins over naturalness (the original must be read in its own language); with `localOnly` only voices kept
+// on the device count (the fallback when an online voice fails). Online voices are allowed because only public text
+// is read: our meanings, and on the original's path the verse itself.
+function pick(voices, wanted, { languageFirst = false, localOnly = false } = {}) {
   const rank = (v) => wanted.findIndex((lang) => tag(v) === lang || tag(v).startsWith(lang + '-'));
-  const fit = voices.filter((v) => !NOVELTY.test(v.name) && rank(v) >= 0);
+  const fit = voices.filter((v) => !NOVELTY.test(v.name) && rank(v) >= 0 && (!localOnly || v.localService));
   if (!fit.length) return null;
-  const score = (v) => quality(v) * 1000 - rank(v) * 10 + (v.localService ? 2 : 0) + (v.default ? 1 : 0);
+  const score = (v) => (languageFirst ? quality(v) * 10 - rank(v) * 1000 : quality(v) * 1000 - rank(v) * 10)
+    + (v.localService ? 2 : 0) + (v.default ? 1 : 0);
   return fit.reduce((best, v) => (score(v) > score(best) ? v : best));
 }
 function voicesNow() {
@@ -46,10 +56,11 @@ function voicesNow() {
   try { all = synth.getVoices(); } catch (e) { /* no voices: the control stays away */ }
   return {
     en: pick(all, ['en-in', 'en-gb', 'en-us', 'en']),
+    enLocal: pick(all, ['en-in', 'en-gb', 'en-us', 'en'], { localOnly: true }),
     // Sanskrit has no voice of its own on most devices; a Hindi voice reads the same letters. Marathi text asks
     // for a Marathi voice first.
-    sa: pick(all, ['sa', 'hi', 'mr']),
-    mr: pick(all, ['mr', 'hi']),
+    sa: pick(all, ['sa', 'hi', 'mr'], { languageFirst: true }),
+    mr: pick(all, ['mr', 'hi'], { languageFirst: true }),
   };
 }
 
@@ -85,7 +96,7 @@ function sentences(text) {
 
 let playing = null;   // { button, id }
 let turn = 0;
-let voices = { en: null, sa: null, mr: null };
+let voices = { en: null, enLocal: null, sa: null, mr: null };
 
 const live = (text) => { const l = document.getElementById('copy-live'); if (l) { l.textContent = ''; l.textContent = text; } };
 function name(button, on) {
@@ -161,7 +172,16 @@ function play(button) {
   note(button, v, withOriginal, canOriginal);
   // A browser that never starts (its voices gone, sound refused) must not leave the button saying "Stop" for good.
   let started = false;
-  setTimeout(() => { if (!started && playing && playing.id === id) fail(button); }, 8000);
+  // An online voice that fails (no network, its service down) gives way to the best voice kept on the device, once,
+  // for the rest of the visit.
+  const fallBack = () => {
+    if (!voices.en || voices.en.localService || !voices.enLocal) return false;
+    voices.en = voices.enLocal;
+    stop();
+    play(button);
+    return true;
+  };
+  setTimeout(() => { if (!started && playing && playing.id === id && !fallBack()) fail(button); }, 8000);
   try {
     if (synth.speaking || synth.pending) synth.cancel();
     queue.forEach((part, i) => {
@@ -175,6 +195,7 @@ function play(button) {
         // Cancelled from outside (voice typing starting, another tab): the reading is over, so the button goes back to
         // Listen. Our own stop() clears `playing` before it cancels, so it never reaches here.
         if (e.error === 'interrupted' || e.error === 'canceled') { stop(); return; }
+        if (part.voice === voices.en && fallBack()) return;
         console.error('Vivek Sarita: the line could not be read aloud', e.error);
         fail(button);
       };
