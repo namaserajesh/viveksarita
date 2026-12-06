@@ -389,7 +389,7 @@ def build(site):
 
     from . import paths, stories
     story_band = stories.home_band(site)
-    body = hero + read + story_band + paths.home_band(site) + claims_band(site) + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
+    body = hero + shelf + read + story_band + paths.home_band(site) + claims_band(site) + areas + f'<script type="application/json" id="wheel-data">{data}</script>'
     return page(site, path='', title='Vivek Sarita: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
