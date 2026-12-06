@@ -13,6 +13,8 @@
 }
 @keyframes page-in { from { opacity: 0.01; } }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; }
+/* Android draws a blue box on a tapped link; the site's own press and focus states answer instead, with a faint wash of the thread's red. */
+html { -webkit-tap-highlight-color: color-mix(in oklab, var(--color-thread) 14%, transparent); }
 body {
   margin: 0;
   background: var(--color-bg);   /* the header is paper, so overscroll above it shows the same paper */
@@ -140,7 +142,7 @@ textarea, input { caret-color: var(--s-text, currentColor); }
   border: 1px solid var(--s-action-bg); border-radius: var(--radius-pill); cursor: pointer;
   transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
 }
-.btn:active, .start:active, .start-all:active, .pill:active { transform: scale(0.97); box-shadow: none; }
+.btn:active, .start:active, .start-all:active, .pill:active { transform: scale(var(--press-scale)); box-shadow: none; }
 .btn[aria-busy="true"] { cursor: progress; background: var(--s-muted); border-color: var(--s-muted); }
 .btn-quiet { background: var(--s-raised); color: var(--s-text); border-color: var(--s-border-control); font-weight: 500; }
 .icon-btn {
@@ -188,8 +190,8 @@ html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 
 /* The vertical thread down the left of an inner page, and the ring knots on it, were removed (Rajesh Namase,
    2026-12-05: "I think this is not required"). The class names stay on the markup: .thread-in is the page's inner
-   box, and .knot marks a heading that once carried a knot. The room the thread took is given back (tokens.css). */
-.thread-in { position: relative; padding-left: calc(var(--gutter) + var(--thread-pad)); }
+   box, and .knot marks a heading that once carried a knot. The room the thread took is given back. */
+.thread-in { position: relative; padding-left: var(--gutter); }
 
 /* A text's pigment beside its name. The name is always written; the color only repeats it. */
 .pig { display: inline-block; flex: none; width: 0.625rem; height: 0.625rem; border-radius: 1px; background: var(--pig); }

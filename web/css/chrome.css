@@ -261,9 +261,11 @@ body:has(.colophon) .foot-iti { display: none; }
   color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill); cursor: pointer;
 }
 .to-top-thread { fill: none; stroke: var(--s-thread-line); stroke-width: 2; }
-.to-top:active { transform: translateY(1px); }
+.to-top:active { transform: scale(var(--press-scale)); }
 /* On a phone the reader keeps its own link at this corner; the knot stands above it. */
 @media (max-width: 43.99rem) { body:has(.to-tools:not([hidden])) .to-top { bottom: calc(var(--space-4) + 3.5rem + env(safe-area-inset-bottom, 0px)); } }
+/* While the notice stands at the foot of a phone's screen (a first saved line), the knot steps up above it. */
+@media (max-width: 43.99rem) { body:has(.notice:not([hidden])) .to-top { bottom: calc(var(--space-5) + 3.75rem + env(safe-area-inset-bottom, 0px)); } }
 @media (hover: hover) { .to-top:hover { border-color: var(--s-text); } }
 @media (prefers-reduced-motion: no-preference) {
   .to-top { transition: opacity var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out), display var(--duration-fast) allow-discrete; }

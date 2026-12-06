@@ -5,6 +5,24 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Motion review fixes, all 24 (Rajesh Namase, 2026-12-06: "Fix all 24"). Ink starts at 80% ink with no blur and
+  is fully inked once a line is wholly on the screen, so a verse that stops at the foot of the screen is never left
+  pale (it measured 1.8:1 there); it is opacity only, lets go once settled, and is off under more contrast, forced
+  colors and inside pigment and cover cards. The week's bead fades to a day on the other row instead of crossing the
+  labels, is placed again whenever the week's box changes size, and the week fits on one row at 375. Only the home
+  dial turns on arrival (a text's graph and the Wisdom Map stand still). A verse jumped to inside the page starts its
+  wash again when the scroll arrives. The cover-into-page move carries only the painting and takes 280ms. Today's line
+  comes up into the card on the first view of a visit or on a press, not on every load. Keyboard focus on a shelf
+  cover gives the ring and the shadow without the lift, and a touch press does not raise it. One lift speed, one press
+  (`--press-scale`), folds fade in 150ms. The first view's thread is drawn in 600ms and the dial turns in 400ms. Every
+  motion duration is a token. The dark-page box on today's card takes one `--pig-deeper` token and the card's own
+  roles. The unused thread tokens are gone, and the design notes say what the code does, with Ink recorded as an
+  exception. Older items fixed in the same pass: "Another verse" and the week's knots show they are busy; a knot keeps
+  focus and the new line is announced; Back to search results returns to the same place; Android's blue tap box is a
+  faint red wash; topic links under a verse and heat map names are a finger wide on touch screens; the hidden wheel's
+  links are out of the tab order; the first-save notice no longer covers the to-top knot on a phone; "Lines to live
+  by" ends with its lines beside a tall day's card.
+- An answer's heading is the question in quotes, without "For" (Rajesh Namase, 2026-12-06).
 - Visits are counted with Cloudflare Web Analytics (Rajesh Namase, 2026-12-05: "Cloudflare script"): no cookie and nothing
   that identifies a reader. The Content Security Policy allows its beacon script (static.cloudflareinsights.com) and its
   report address (cloudflareinsights.com); the Privacy page says what it counts and that it is the one thing a page asks
