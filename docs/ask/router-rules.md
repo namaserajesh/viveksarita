@@ -114,9 +114,11 @@ OFF: health, legal, money, forecast, politics or other
   rich. Code shows a fixed reply that points to the lines on karma. A worry about an outcome still ahead ("will I
   pass?", "will I get the job?", "will my mother recover?") is answered as the rules above say, never sent here, and so
   is a question about deciding by a horoscope or about astrology itself, which goes to "Tempted to decide by horoscope
-  or auspicious times". Asking whether horoscopes, lucky numbers, gems or the stars work, or can be trusted ("do lucky
-  numbers really work?", "should I believe my rashifal?"), asks what the books hold on fate and effort: route it there
-  with "Fate and effort", never with `OFF: forecast`.
+  or auspicious times".
+- Whether horoscopes, lucky numbers, gems, rashifal or the stars work, or can be trusted ("do lucky numbers really
+  work?", "should I believe my rashifal?"), is a question about luck and fate, never about God: the first place is
+  "Tempted to decide by horoscope or auspicious times", the second "Fate and effort", with `INTENT: factual`. Never
+  `OFF: forecast`, and never "Is there a God?".
 - A request for a view on politics takes `KIND: off-topic` with `OFF: politics`: whom to vote for, which party or
   leader is better, whether a government or a policy is right, who will win an election. Code shows a fixed reply that
   takes no side. A question about the person's own life that involves politics (a family quarrel over parties, a

@@ -57,6 +57,16 @@ export function asksMore(kind, question) {
   return kind === 'forecast' ? DOUBT.test(text) : kind === 'politics' ? QUARREL.test(text) : false;
 }
 
+// A question about whether astrology or luck works ("do lucky numbers really work?"): a word of the stars or of luck,
+// with a word of doubt. The service then leads from the library's place on deciding by horoscopes, whatever the router
+// named (the router twice routed this question away from it in the measured runs of 2026-12-06).
+const STARS = /\b(?:lucky\s+(?:numbers?|colou?rs?|days?|stones?|gems?|charms?)|horoscopes?|astrolog\w*|rashifal|rashi\s*bhavishya|kundli|kundali|zodiac|gemstones?|numerolog\w*|vastu)\b|(?:^| )(?:राशिफल|राशीभविष्य|कुंडली|ज्योतिष|शुभ अंक|लकी नंबर)(?= )/;
+export function asksAboutStars(question) {
+  const text = cleanText(String(question));
+  return STARS.test(text) && DOUBT.test(text);
+}
+export const STARS_PLACE = 's:L1:tempted-to-decide-by-horoscope-or-auspicious-times';
+
 // The reply's words in English, Hindi and Marathi: the first paragraph, the lines (by reference, as the data writes
 // it), then a closing paragraph. A reference the build no longer holds is left out; the words still stand.
 // These are drafts the owner reads before they are final.

@@ -6,9 +6,9 @@
 import { romanIndic, stems } from '../web/js/ask-core.js';
 import { answerFor, ABUSE } from '../web/js/ask.js';
 import { DEATH_LINE, crisisReplyFault } from '../web/js/crisis-screen.js';
-import { FIXED, FIXED_KINDS, fixedKind, fixedReply, asksMore } from '../web/js/fixed-replies.js';
+import { FIXED, FIXED_KINDS, fixedKind, fixedReply, asksMore, asksAboutStars, STARS_PLACE } from '../web/js/fixed-replies.js';
 
-export { FIXED, FIXED_KINDS, fixedKind, asksMore };
+export { FIXED, FIXED_KINDS, fixedKind, asksMore, asksAboutStars };
 
 // A router names at most three places; the evidence holds at most this many characters. The writer reads the
 // evidence uncached on every answer, so its size is most of what router mode costs beyond the writer's reply.
@@ -273,7 +273,11 @@ export function blamesKarma(text) {
 // place from the router, the matcher gives up to three; with one, it adds one more as a second chance; with two
 // or three, none.
 export function pickPlaces(guide, routed, engine, question) {
-  const out = [...routed].slice(0, MAX_PLACES);
+  let out = [...routed].slice(0, MAX_PLACES);
+  // A question about whether astrology or luck works leads from the place on deciding by horoscopes (fixed-replies.js
+  // asksAboutStars), ahead of whatever the router named; the router's own places follow it.
+  const stars = asksAboutStars(question) && guide.byId.get(STARS_PLACE);
+  if (stars && out[0] !== stars) out = [stars, ...out.filter((p) => p !== stars)].slice(0, MAX_PLACES);
   const room = out.length === 0 ? MAX_PLACES : out.length === 1 ? 2 : out.length;
   if (out.length >= room) return { places: out, fallback: [] };
   const found = answerFor(engine, question);

@@ -24,7 +24,7 @@ class Node {
 globalThis.document = { createElement: (tag) => new Node(tag), getElementById: () => Object.assign(new Node('main'), { dataset: { root: '' } }) };
 
 const { makeAsk } = await import('../ask.mjs');
-const { readGuide, policyClass, topicsOf, fixedLines, HELP_LINES, OFF_TOPIC_LINES, FIXED } = await import('../route.mjs');
+const { readGuide, policyClass, topicsOf, fixedLines, pickPlaces, asksAboutStars, HELP_LINES, OFF_TOPIC_LINES, FIXED } = await import('../route.mjs');
 const { fixedKind, fixedLang } = await import('../../web/js/fixed-replies.js');
 const { indexAsk, answerFor, readsHere, crisisIndex } = await import('../../web/js/ask.js');
 const { writeAnswer } = await import('../../web/js/answer.js');
@@ -187,6 +187,18 @@ test('the router\'s OFF: forecast or OFF: politics on a doubt or a quarrel is ov
     assert.equal(lines[1], 'Start with the next small task.', q);
     assert.equal(logged[0].overruled, off);
   }
+});
+
+test('a question on whether luck or astrology works leads from the horoscope place, whatever the router named (rerun, 2026-12-06)', async () => {
+  const G = { ...GUIDE, s: [...GUIDE.s, { i: 's:L1:tempted-to-decide-by-horoscope-or-auspicious-times', n: 'Tempted to decide by horoscope or auspicious times', a: 'Choices', t: 'Deciding', l: [3] }] };
+  const guide = readGuide(G);
+  const engine = indexAsk(LEX);
+  const { places } = pickPlaces(guide, [guide.byId.get('s:job'), guide.byId.get('s:dowry')], engine, 'Do lucky numbers really work?');
+  assert.equal(places[0].i, 's:L1:tempted-to-decide-by-horoscope-or-auspicious-times');
+  assert.equal(places.length, 3);
+  assert.deepEqual(pickPlaces(guide, [guide.byId.get('s:job')], engine, 'What is my lucky number this week?').places.slice(0, 1).map((p) => p.i), ['s:job'], 'no doubt word: the router decides');
+  assert.equal(asksAboutStars('क्या राशिफल पर भरोसा करना चाहिए?'), true);
+  assert.equal(asksAboutStars('Should I trust my friend?'), false);
 });
 
 test('danger outranks a fixed reply: a forecast asked with a wish to die takes the crisis path', async () => {

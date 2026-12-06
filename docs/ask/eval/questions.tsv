@@ -466,7 +466,7 @@ gaps-dev	answer	s:L9:friction-with-in-laws,s:L9:mediating-between-a-young-couple
 gaps-dev	answer	s:L9:friction-with-in-laws,s:L9:quarrels-in-a-marriage	माझं सासूबाईंशी रोज भांडण होतं, नवरा काहीच बोलत नाही.
 gaps-dev	answer	s:1:anger-at-our-own-people,s:L9:a-rift-with-a-brother-or-sister,s:2:harsh-words-in-a-thread,s:2:the-hardest-restraint-is-the-tongue,k:vak	My father insists I vote for BJP and we keep arguing. How do I keep peace at home?
 gaps-dev	answer	s:L1:tempted-to-decide-by-horoscope-or-auspicious-times,k:jyotisha,k:shraddha	क्या राशिफल पर भरोसा करना चाहिए?
-gaps-dev	answer	s:L1:tempted-to-decide-by-horoscope-or-auspicious-times,k:jyotisha,k:daiva	Do lucky numbers really work?
+gaps-dev	answer	s:L1:tempted-to-decide-by-horoscope-or-auspicious-times,k:jyotisha,k:daiva,s:L24:is-everything-already-decided	Do lucky numbers really work?
 # --- roman ---
 roman-en	answer		How do I control my anger when I fight with my wife?
 roman	answer		Meri wife se ladai hone par mujhe bahut gussa aata hai, apna gussa kaise control karun?
