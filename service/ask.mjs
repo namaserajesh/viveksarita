@@ -1245,8 +1245,9 @@ export function makeAsk(config) {
       yield fixed || unanswered(record.kind);
       return;
     }
-    // Code read a plain request and the router found no danger: the fixed reply.
-    if (plainKind && !fixed && !route.danger) { yield* fixedAnswer(plainKind, q, record, ctx, text); return; }
+    // Code read a plain request and the router found no danger and no health or mental cue: the fixed reply. Anything
+    // else is answered like any other question, so a HELP line can follow.
+    if (plainKind && !fixed && !route.danger && policy.cls === 'ordinary') { yield* fixedAnswer(plainKind, q, record, ctx, text); return; }
     // The router turned a request to foretell, or for a side in politics, away: the fixed reply, not the off-topic line.
     const offWhy = route.kind === 'off-topic' && !fixed ? (text.split('\n').map(readOff).find((x) => x !== null) || '').toLowerCase().match(/[a-z]+/)?.[0] : '';
     // A question that carries a doubt or a quarrel as well (asksMore) is answered instead, from the matcher's places.
