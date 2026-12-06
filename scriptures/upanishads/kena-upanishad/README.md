@@ -16,7 +16,8 @@ guidance until a verse is chosen for the Guide with a `Guide: yes` line, a separ
 *Written 2026-11-22 for the text's Reading Room page. It goes live only once approved.*
 
 > The Kena Upanishad takes its name from its first word, "by whom". It belongs to the Talavakara school of the
-> Samaveda and is short: four sections, the first two in verse and the last two in prose, thirty-five verses in all.
+> Samaveda and is short: four sections, the first two in verse and the last two in prose, thirty-four verses in the
+> print followed here (Shankara's text counts thirty-five, splitting one verse in two).
 >
 > It opens with a question anyone can ask: what sets the mind thinking, the breath moving, the tongue speaking, the eye
 > and ear at work? Its answer is that what we are looking for is the ear of the ear and the mind of the mind, the

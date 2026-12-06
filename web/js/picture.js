@@ -23,13 +23,13 @@ function parts(button) {
   // The stored lines are on the page, in the nearest block that holds this verse.
   let box = row.parentElement;
   while (box && box !== document.body && !box.querySelector('.sa')) box = box.parentElement;
-  let lines = box ? [...box.querySelectorAll('.sa')].map((p) => [...p.querySelectorAll('.sa-line')].map((l) => l.textContent))
+  let lines = box ? [...box.querySelectorAll('.sa')].map((p) => [...p.querySelectorAll('.sa-line')].map((l) => l.dataset.stored ?? l.textContent))
     .find((ls) => ls.join(' ') === joined) : null;
   if (!lines) lines = joined.split(/(?<=।)\s+/);   // not found whole on the page: break after each single danda
   const wears = (box && box.querySelector('.pig[data-pig]')) || button.closest('[data-pig]');
   // The verse's language, from its own lang mark on the page: Sanskrit unless it says Marathi.
   const own = box && box.querySelector('.sa');
-  const language = own && own.lang === 'mr' ? 'Marathi' : 'Sanskrit';
+  const language = own && (own.dataset.lang || own.lang) === 'mr' ? 'Marathi' : 'Sanskrit';
   return { ref, en, lines, language, pig: wears ? getComputedStyle(wears).getPropertyValue('--pig').trim() : '' };
 }
 

@@ -158,6 +158,11 @@ def chapter(site, file):
              '<label><input type="radio" name="size" value="1" checked><span>Regular</span></label>'
              '<label><input type="radio" name="size" value="2"><span>Large</span></label>'
              '<label><input type="radio" name="size" value="3"><span>Largest</span></label></div></fieldset>'
+             # The script the verses are shown in (web/js/script.js): the stored Devanagari, or the same words in IAST,
+             # Telugu or Tamil letters, written in the browser from the stored text. The labels match SCRIPTS there.
+             '<p class="jump script-pick"><label for="script">Script</label> <select id="script">'
+             '<option value="deva">Devanagari</option><option value="latn">IAST (Latin letters)</option>'
+             '<option value="telu">Telugu</option><option value="taml">Tamil</option></select></p>'
              f'<p class="jump"><label for="jump">Go to verse</label> <select id="jump">{options}</select>'
              '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p>'
              + by_leaf_tool
