@@ -97,6 +97,7 @@
 }
 @media (pointer: coarse) {
   .rung-ref a, .heat tbody th a, .plain th a, .chart-foot a, .bars th a, .bars td a { display: inline-flex; align-items: center; min-height: var(--target); }
+  .heat tbody th a, .heat .hm a { min-width: var(--target); }   /* a short name is still a finger wide */
 }
 
 /* A square grid (text by text): the lower half repeats the upper, so it is left empty. */

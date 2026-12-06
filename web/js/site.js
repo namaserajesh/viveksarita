@@ -553,6 +553,11 @@ if (week) {
     }
     const on = list.querySelector('.week-knot[aria-pressed="true"]');
     bead.classList.toggle('is-away', !on);
+    // A day on another row (the week wraps on a narrow card or at a large text size): the bead does not slide across
+    // the labels; it fades out and comes up at the new knot (motion.css, .is-jump).
+    const jump = Boolean(on && last && on !== last && on.offsetTop !== last.offsetTop);
+    bead.classList.remove('is-jump');
+    if (jump) { void bead.offsetWidth; bead.classList.add('is-jump'); }
     if (on) bead.style.transform = `translate(${on.offsetLeft + on.offsetWidth / 2}px, ${on.offsetTop}px)`;
     if (on && last && on !== last) {   // a new day: its knot is pulled tight as the bead lands
       for (const knot of list.querySelectorAll('.tying')) knot.classList.remove('tying');
@@ -563,6 +568,25 @@ if (week) {
     if (!bead.classList.contains('is-live')) requestAnimationFrame(() => bead.classList.add('is-live'));   // the first placing does not travel
   };
   new MutationObserver(place).observe(week, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-pressed', 'hidden'] });
-  addEventListener('resize', place);
+  new ResizeObserver(() => place()).observe(week);   // a reflow (the window, the text size, the fonts arriving) moves the knots
   place();
+}
+
+// A verse the page jumps to inside itself (Go to verse, a link to a line on the same page) is reached by a smooth
+// scroll, and a long glide can outlast the wash's hold (motion.css). When the scroll ends the verse is marked
+// .arrived, which starts the wash again where the reader can see it. A page opened at a verse lands at once and
+// keeps the wash as it is.
+{
+  let timer = 0;
+  const arrive = () => {
+    clearTimeout(timer);
+    for (const v of document.querySelectorAll('.rv.arrived')) v.classList.remove('arrived');
+    let v = null;
+    try { v = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; } catch (e) { v = null; }
+    if (!v || !v.classList.contains('rv')) return;
+    const done = () => { clearTimeout(timer); removeEventListener('scrollend', done); v.classList.add('arrived'); };
+    addEventListener('scrollend', done, { once: true });
+    timer = setTimeout(done, 1500);   // a browser without scrollend, or a jump that needed no scroll
+  };
+  addEventListener('hashchange', arrive);
 }
