@@ -70,12 +70,46 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   real tokens chained and prices it first (about $0.36 to $0.40, with caching barely moving it on conversations this
   short; not run yet). `--no-history-cache` and `--writer-history-cache` set the two switches for a run.
 
+- A motion pass across the site (Rajesh Namase, 2026-12-05: "improve and add more animations to the site and make it
+  more engaging and visually appealing"). All of it is in one new sheet, `web/css/motion.css`, with a few lines in
+  `boot.js` and `site.js`; only transform and opacity move, everything rests fully drawn without scripts, and a reader
+  who asked for less motion gets none of the movement. On the first view of a page in a visit: the home page's thread is
+  drawn across the hero, pulls the question box's ring tight and reaches the dial, which turns into place; on other
+  text pages the painting is set down. With the scroll, where the browser can: a cover's painting settles and the
+  footer's red rule is drawn. A shelf
+  cover lifts like a book being pulled, under the pointer and under keyboard focus, and where the browser fades between
+  pages it opens into the painting on its text's page. Saving a line pulls its tick tight; a verse the page jumps to
+  wears a red wash that fades; today's line comes up into its card; the menu, a fold and the notice open with a short
+  move. Buttons, pills, tiles and arrows answer a press and the pointer. No card fades in on scroll, by our own
+  checklist. DESIGN.md's Motion row is rewritten to match.
+
+- Ink, the site's scroll effect (Rajesh Namase, 2026-12-05, choosing it from three shown: "Ink is good but what about
+  homepage etc?"). Wherever a verse or a saying stands (today's card, hubs, topics, the wall of lines, a text's quoted
+  lines, a chapter, a ladder's rungs, search results, sayings from other traditions) its original line arrives pale
+  and a little soft and stands in full ink a third of the way up the screen. On by default where the browser has
+  scroll-driven animations, off under reduced motion, never inside an answer or leaf by leaf. Headings and the home
+  page's question stay plain ("Keep the headings plain, ink only the verses"). The two effects not chosen and the trial's switch are gone.
+- The week on today's card moves (Rajesh Namase, 2026-12-05: "Add effect on changing this"): the filled knot is a bead
+  on the week's thread; choosing another day slides it from the old knot to the new one, and the new knot is pulled
+  tight around it, in time with the day's line coming up. A click and a key press get the same; under reduced motion
+  the bead changes places at once.
+
+### Removed
+- The vertical red thread down the left of the inner pages, with its ring knots at headings, the dot at each verse
+  and the knot at a chapter's close (Rajesh Namase, 2026-12-05: "I think this is not required"). Inner pages now start
+  at the header's own edge. The thread across the home hero, down an answer and under the footer stays.
+
 ### Changed
 - The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
   guide"): answers switch to the reader's device at $27 by the site's own count. The Anthropic Console limit on the site's
   workspace was raised to $30 the same day (it had reached $8.56 of $10).
 
 ### Fixed
+- On a dark page the advice box inside today's card was the page's warm near-black, which sat badly on the card's
+  pigment (Rajesh Namase, 2026-12-05: "Background vs this dark color doesn't look proper. Improve color of dark
+  box"). There it is now a deeper shade of the card's own pigment inside a hairline of that pigment's light, with the
+  cover's type, and follows whichever text the card shows; measured 11:1 or more for every line of text on the five
+  pigments the round reaches. The light page keeps the paper card.
 - A browser that visited in the last four hours kept running the old scripts after a release (Rajesh Namase, 2026-12-04:
   "still issue is not solved", the Devanagari fix live but his browser on the old home.js). The host lets browsers keep
   CSS and JS for four hours; every script and stylesheet address, and every import between scripts, now carries

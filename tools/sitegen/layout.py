@@ -267,7 +267,7 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
     if 'id="top"' in body:
         meta += '<link rel="expect" href="#top" blocking="render">'
     v = asset_version()
-    css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css?v={v}">' for name in ('tokens', 'base', 'chrome', 'listen', *styles))   # listen: the Listen button stands on every page that shows a verse
+    css = ''.join(f'<link rel="stylesheet" href="{up}assets/css/{name}.css?v={v}">' for name in ('tokens', 'base', 'chrome', 'listen', *styles, 'motion'))   # listen: the Listen button stands on every page that shows a verse
     js = ''.join(f'<script type="module" src="{up}assets/js/{name}.js?v={v}"></script>' for name in ('site', 'listen', *scripts))
     if site.design:
         js += design.foot(up)

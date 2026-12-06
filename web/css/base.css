@@ -186,17 +186,10 @@ html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 .btn-text[aria-busy="true"] { cursor: progress; color: var(--s-muted); }
 .start-all { color: var(--s-muted); background: transparent; border-style: dashed; border-color: var(--s-border-control); }
 
-/* The thread: one red line down the left of a page, and a knot where each part begins. */
+/* The vertical thread down the left of an inner page, and the ring knots on it, were removed (Rajesh Namase,
+   2026-12-05: "I think this is not required"). The class names stay on the markup: .thread-in is the page's inner
+   box, and .knot marks a heading that once carried a knot. The room the thread took is given back (tokens.css). */
 .thread-in { position: relative; padding-left: calc(var(--gutter) + var(--thread-pad)); }
-.thread-in::before {
-  content: ""; position: absolute; left: calc(var(--gutter) + var(--thread-pad) - var(--thread-off) + 5px); top: 0; bottom: 0; width: 2px;
-  background: var(--s-thread-line);
-}
-.knot { position: relative; }
-.knot::before {
-  content: ""; position: absolute; left: calc(-1 * var(--thread-off)); top: 0.42em; top: calc(0.5lh - 6px); width: 12px; height: 12px;
-  border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg);
-}
 
 /* A text's pigment beside its name. The name is always written; the color only repeats it. */
 .pig { display: inline-block; flex: none; width: 0.625rem; height: 0.625rem; border-radius: 1px; background: var(--pig); }
