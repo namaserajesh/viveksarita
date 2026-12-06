@@ -230,7 +230,7 @@
   },
   {
    "id": "sa-wikisource-yoga-vasistha",
-   "title": "Yoga Vasistha, a selection of 195 verses from books 1 to 6 (vulgate)",
+   "title": "Yoga Vasistha, a selection of 202 verses from books 1 to 6 (vulgate)",
    "host": "Sanskrit Wikisource",
    "url": "https://sa.wikisource.org/",
    "permalink": "https://sa.wikisource.org/w/index.php?oldid={rev}",
@@ -276,6 +276,7 @@
     116709,
     116720,
     116721,
+    116730,
     116749,
     116750,
     116751,
@@ -306,6 +307,7 @@
     119005,
     119053,
     119058,
+    119136,
     119139,
     119141,
     119686,
@@ -347,7 +349,7 @@
    "retrieved": "2026-11-16 and 2026-11-29",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "attribution": "Yoga Vasistha, a selection of 195 verses from books 1 to 6 (vulgate), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
+   "attribution": "Yoga Vasistha, a selection of 202 verses from books 1 to 6 (vulgate), from Sanskrit Wikisource, by its contributors (each revision link leads to the page and its history), under CC BY-SA 4.0.",
    "witnesses": [
     "The Yogavasistha of Valmiki, Nirnaya Sagar Press, Part I, 1937 third edition (archive.org dli.ernet.383737), base print for books 1 to 5: every stored verse read from its page image; the print wins where Wikisource differs",
     "The Yogavasistha of Valmiki, Nirnaya Sagar Press, Part II, 1911 (archive.org ksu.q2940.yogavasisthaofva0000wasu_x4h6), base print for book 6: every stored verse read from its page image",

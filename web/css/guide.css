@@ -15,3 +15,16 @@
 .guide-from h3 { font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .guide-from ul { margin-top: var(--space-2); }
 .guide-from li { padding-block: var(--space-2); border-bottom: 1px solid var(--s-border); font: 400 var(--text-md)/1.4 var(--font-ui); }
+
+/* Stories (tools/sitegen/stories.py): a guide's page shape. The opening band names the passage as a chip and, for a
+   story with a care mark, one plain line under it. The home band's card follows the card pattern: an article whose
+   heading holds the link, then the source, the teaser and one "Read the story" action. */
+.story-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2) var(--space-4); margin-top: var(--space-4); }
+.story-source { display: inline-block; font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); letter-spacing: .02em; }
+.story-care { font: 400 var(--text-md)/1.5 var(--font-ui); color: var(--s-text); }
+.story-card { max-width: 46rem; margin-top: var(--space-5); padding: var(--space-5); border: 1px solid var(--s-border); border-radius: var(--radius-lg); background: var(--s-raised); }
+.story-card h3 { margin-top: var(--space-2); font: 600 var(--text-xl)/1.25 var(--font-read); }
+.story-card h3 a { color: var(--s-text); text-decoration: none; }
+.story-card h3 a:hover, .story-card h3 a:focus-visible { text-decoration: underline; }
+.story-teaser { margin-top: var(--space-2); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
+.story-card footer { margin-top: var(--space-4); }

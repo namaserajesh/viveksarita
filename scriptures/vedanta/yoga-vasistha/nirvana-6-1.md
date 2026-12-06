@@ -2,7 +2,7 @@
 
 **Context.** Book 6 of the Yoga Vasistha (निर्वाणप्रकरणम्) is printed in two halves; this file holds verses from the first half (निर्वाणप्रकरणं पूर्वार्धम्, sargas 1 to 128): Rama's rest after the teaching, the crow Bhusunda on how he lives, Shiva on inner worship, Krishna's teaching to Arjuna, Chudala and Shikhidhvaja on giving up the mind, Shiva to Bhringisha on the three great vows, Manu to Ikshvaku, the seven stages of knowledge, and Valmiki to Bharadvaja on grief.
 
-32 verses, vulgate numbering in four parts (6.1.sarga.verse). Base print: the Nirnaya Sagar Part II of 1911, archive.org `ksu.q2940.yogavasisthaofva0000wasu_x4h6` ("the 1911 print" on the Check lines), read from the page images because its scan text garbles most aksharas; printed pages are read from the running heads, page images are the archive.org `page/nN` numbers. Second witness: Sanskrit Wikisource, योगवासिष्ठः/प्रकरणम् ६ (निर्वाणप्रकरणस्य पूर्वार्धम्)/सर्गः NNN (revisions on each Check line). Where the two differ, the print reading is stored. Read and written 2026-11-29. English: our own meanings, checked against Vihari Lala Mitra's English, vol. 3 (archive.org `yoga-vasishtha-maharamayana-vol-3`). Quote the Sanskrit with the reference; give our meaning in plain English.
+36 verses (four of them, from sarga 124, stored on 2026-12-06 for a story), vulgate numbering in four parts (6.1.sarga.verse). Base print: the Nirnaya Sagar Part II of 1911, archive.org `ksu.q2940.yogavasisthaofva0000wasu_x4h6` ("the 1911 print" on the Check lines), read from the page images because its scan text garbles most aksharas; printed pages are read from the running heads, page images are the archive.org `page/nN` numbers. Second witness: Sanskrit Wikisource, योगवासिष्ठः/प्रकरणम् ६ (निर्वाणप्रकरणस्य पूर्वार्धम्)/सर्गः NNN (revisions on each Check line). Where the two differ, the print reading is stored. Read and written 2026-11-29. English: our own meanings, checked against Vihari Lala Mitra's English, vol. 3 (archive.org `yoga-vasishtha-maharamayana-vol-3`). Quote the Sanskrit with the reference; give our meaning in plain English.
 
 ### Sarga 6.1.2
 
@@ -280,6 +280,48 @@ EN (ours): He offers no flattering praise, stays unchanged, is past the roles of
 
 Status: print-checked  
 Check: 1911 print, printed p. 1046, page image n285 (page image read): agrees, same number. Wikisource सर्गः १२२ (rev. 119058) writes निःस्तोत्रो for the print's निस्तोत्रो, a sandhi spelling; the print spelling is stored. Meaning compared with Mitra, vol. 3, ch. 122, v. 8; his "whether honoured or slighted" (the source of the Selection gist) reads पूज्यपूजाविवर्जितः loosely, and our meaning keeps to the words. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
+
+### Sarga 6.1.124
+
+## 6.1.124.29
+कस्मिंश्चित्काननाभोगे महामौनं व्यवस्थितम् ।  
+दृष्ट्वाद्भुतमिदं किंचिन्मुनिं पप्रच्छ लुब्धकः ॥ ६.१.१२४.२९ ॥  
+
+EN (ours): In the wide reach of a forest, a hunter came upon a sage sitting in deep silence. Struck by the sight, he put a question to him.
+
+Status: print-checked  
+Guide: no  
+Check: 1911 print, printed p. 1048, page image n287 (page image read): agrees, same number; a stray dot of ink sits near the first क. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 29, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
+
+## 6.1.124.32
+नास्माकमस्त्यहंकारो व्यवहारेषु यः क्षमः ।  
+सर्वाणीन्द्रियकर्माणि करोति हि सखे मनः ॥ ६.१.१२४.३२ ॥  
+
+EN (ours): We have no sense of "I", the thing that is fit for the dealings of the world. It is the mind, my friend, that does all the work of the senses. (The sage speaking to the hunter.)
+
+Status: print-checked  
+Guide: no  
+Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 32, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
+
+## 6.1.124.33
+अहंकारमयं तन्मे नूनं प्रगलितं चिरम् ।  
+जाग्रत्स्वप्नसुषुप्ताख्या दशा वेद्मि न काश्चन ॥ ६.१.१२४.३३ ॥  
+
+EN (ours): That mind, made of the sense of "I", melted away in me long ago. I know none of the states called waking, dreaming and deep sleep. (The sage speaking.)
+
+Status: print-checked  
+Guide: no  
+Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 33, pp. 659 to 660. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
+
+## 6.1.124.35
+लुब्धकोऽर्थमविज्ञाय जगामाभिमतां दिशम् ।  
+अतो वच्मि महाबाहो नास्ति तुर्येतरा दशा ॥ ६.१.१२४.३५ ॥  
+
+EN (ours): The hunter, not grasping what was meant, went off in whatever direction he pleased. That is why I tell you, mighty-armed one, that there is no state other than the fourth. (Vasistha to Rama.)
+
+Status: print-checked  
+Guide: no  
+Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number; above य of तुर्येतरा the repha and a single vowel stroke can look like ै at low zoom, and both readers read र्ये at full size. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 35, p. 660; his "without uttering a word" in verse 34 is not in the Sanskrit. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ### Sarga 6.1.126
 

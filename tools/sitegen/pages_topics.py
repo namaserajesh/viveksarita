@@ -2,7 +2,7 @@
 import collections
 from html import escape as E
 
-from . import charts, guides, pages_niti, texts, urls
+from . import charts, guides, pages_niti, stories, texts, urls
 from . import components as C
 from .layout import page
 
@@ -78,6 +78,7 @@ def topic(site, k):
     # The topic's advice in the one shape advice has everywhere: the reading, the longer answer whole (a topic
     # page holds one answer), then what to do next as the close.
     more = guides.links_line(site, depth, k, 'sit-guide')   # a released guide on this topic, if any
+    more += stories.links_line(site, depth, k, 'sit-guide')   # and a released story, if any
     plain = (C.band('In plain words', f'<div class="advice topic-advice"><p class="answer-lead">{E(node["counsel_parts"][0])}</p>'
                     f'{C.explain(node, "h3")}{C.step(node, "h3")}</div>{more}', ident='plain') if node['counsel'] else '')
     if more and not node['counsel']:

@@ -40,6 +40,7 @@ from sitegen import audit  # noqa: E402
 from sitegen import caution  # noqa: E402
 from sitegen import components as C  # noqa: E402
 from sitegen import guides  # noqa: E402
+from sitegen import stories  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen import indexes  # noqa: E402
 from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
@@ -244,6 +245,108 @@ def guides_gate(lib, public, preview, held_guides):
              ('released left blank', base.replace('released: false', 'released: ', 1).replace('released: true', 'released: ', 1), 'released is true or false')]
     with tempfile.TemporaryDirectory() as tmp:
         run_cases('guides', lambda path: guides.check(lib, guides.parse(path)), os.path.join(tmp, 'case-guide.md'), cases)
+
+
+def stories_gate(lib, public, preview):
+    """Stories (docs/stories/, tools/sitegen/stories.py; Story of the day, Rajesh Namase, 2026-12-06). From the files
+    and docs/graph.json, without the builder's own check: every card is a verse of the story's source, checked against
+    a second source or a print and under no caution label; no original is typed into the file; a claim map sits beside
+    it. An unreleased story has no page in `_site` or the public build and no file of either names its address or its
+    title; while none is released neither build has `stories/`. The home page has no story band and no daily file while
+    fewer than DAILY_MIN released stories carry no care mark (decision 4), in the preview build too. The preview build
+    has every story's page with each card's meaning and original from the library. Then the builder's refusals are run
+    on altered copies of a story, and the daily round's threshold on stand-in stories."""
+    graph = {n['id']: n for n in json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))['nodes']}
+    every = stories.read(ROOT)
+    for st in every:
+        with open(os.path.join(ROOT, st['file']), encoding='utf-8') as f:
+            if re.search(r'[\u0900-\u097f]', f.read()):
+                bad(f'stories: {st["file"]} has Devanagari typed in; a verse is set with [[reference]] from the library')
+        if not os.path.isfile(stories.claims_path(st)):
+            bad(f'stories: {st["file"]} has no claim map beside it')
+        for ref in st['verses']:
+            v = graph.get('v:' + ref)
+            if v is None or v['type'] != 'verse':
+                bad(f'stories: {st["file"]} cites {ref}, which is not a verse of the library')
+            elif not ref.startswith(st['source'] + '.') or v.get('flag') or v['status'] not in stories.CHECKED:
+                bad(f'stories: {st["file"]} cites {ref}, which a story may not quote (source {st["source"]}, caution {v.get("flag")}, {v["status"]})')
+        if stories.cards(st) != st['verses']:
+            bad(f'stories: {st["file"]} lists other verses in its header than its body sets')
+    released = [st for st in every if st['released']]
+    daily_on = len([st for st in released if not st['care']]) >= stories.DAILY_MIN
+    for out, name in ((SITE, '_site'), (public, 'the public build'), (preview, 'the preview build')):
+        home = open(os.path.join(out, 'index.html'), encoding='utf-8').read()
+        if not daily_on and ('story-today' in home or os.path.exists(os.path.join(out, 'assets', 'data', 'story-days'))):
+            bad(f'stories: {name} has a story of the day, though fewer than {stories.DAILY_MIN} released stories carry no care mark')
+        if 'story-today' in home and 'assets/css/guide.css' not in home:
+            bad(f'stories: {name} shows the story band but its home page does not load guide.css, which styles the card')
+        if name == 'the preview build':
+            continue
+        held = [st for st in every if not st['released']]
+        if not released and os.path.exists(os.path.join(out, 'stories')):
+            bad(f'stories: {name} has stories/ though no story is released')
+        marks = [f'stories/{st["slug"]}' for st in held] + [E_attr(st['title']) for st in held] + ([] if released else ['stories/'])
+        for folder, _, names in os.walk(out):
+            for fname in sorted(names):
+                if fname.endswith(TEXT_FILES):
+                    body = open(os.path.join(folder, fname), encoding='utf-8').read()
+                    hit = next((m for m in marks if m in body), None)
+                    if hit:
+                        bad(f'stories: {name}, {os.path.relpath(os.path.join(folder, fname), out)} carries "{hit}" of an unreleased story')
+        for st in released:
+            if not os.path.isfile(os.path.join(out, 'stories', st['slug'], 'index.html')):
+                bad(f'stories: {name} has no page for {st["slug"]}, which is released')
+    if every and not os.path.isfile(os.path.join(preview, 'stories', 'index.html')):
+        bad('stories: the preview build has no stories/ index')
+    for st in every:
+        page = os.path.join(preview, 'stories', st['slug'], 'index.html')
+        if not os.path.isfile(page):
+            bad(f'stories: the preview build has no page for {st["slug"]}')
+            continue
+        html = open(page, encoding='utf-8').read()
+        for ref in st['verses']:
+            v = graph.get('v:' + ref)
+            if v and C.tail(v['en']) not in html:
+                bad(f'stories: the preview page of {st["slug"]} does not set the meaning of {ref} from the library')
+            if v and C.sanskrit(v['sa'], 'sa', texts.lang(v['text'])) not in html:
+                bad(f'stories: the preview page of {st["slug"]} does not set the original of {ref} from the library')
+    # The daily round on stand-in stories: empty below the threshold, care-marked and unreleased stories never in it.
+    kept = list(stories.SHOWN)
+    try:
+        fake = lambda i, **kw: {'slug': f'stand-in-{i}', 'released': True, 'care': [], **kw}
+        stories.SHOWN[:] = [fake(i) for i in range(stories.DAILY_MIN - 1)] + [fake('care', care=['Violence or a threat']), fake('draft', released=False)]
+        if stories.daily():
+            bad(f'stories: the daily round runs with {stories.DAILY_MIN - 1} plain released stories (a care-marked and a draft one beside them)')
+        stories.SHOWN.append(fake(stories.DAILY_MIN))
+        pool = stories.daily()
+        if len(pool) != stories.DAILY_MIN or any(x['care'] or not x['released'] for x in pool):
+            bad(f'stories: the daily round at {stories.DAILY_MIN} plain released stories holds {len(pool)}, or a care-marked or draft one')
+    finally:
+        stories.SHOWN[:] = kept
+    # The builder's refusals, each on an altered copy of a story (its claim map copied beside it).
+    if not every:
+        return
+    first = every[0]
+    base = open(os.path.join(ROOT, first['file']), encoding='utf-8').read()
+    claims = open(stories.claims_path(first), encoding='utf-8').read()
+    ref = first['verses'][0]
+    other = next(v['label'] for v in lib.verses if v['text'] == graph['v:' + ref]['text'] and not v['label'].startswith(first['source'] + '.'))
+    para = next(line for line in base.split('## The story', 1)[1].split('\n') if line.strip())
+    cases = [('the story as it is', base, True),
+             ('a card from outside the source', base.replace(f'[[{ref}]]', f'[[{other}]]', 1).replace(f'verses: {ref}', f'verses: {other}', 1), "not a verse of the story's source"),
+             ('a care label not on the list', base.replace('care: none', 'care: Frightening', 1), 'is not one of'),
+             ('a sentence with no row in the claim map', base.replace(para, para + ' The forest was very old.', 1), 'has no row in the claim map'),
+             ('a closing sentence with no stop and no row', base.replace(para, para + ' The forest was very old', 1), 'has no row in the claim map'),
+             ('a dash in our words', base.replace(para, para + ' One more thing \u2014 this.', 1), 'no dash'),
+             ('a person the header does not list', base.replace(para, para + ' Krishna was not there.', 1), 'names do not list'),
+             ('a link inside the story', base.replace(para, para + ' See [this](k:mauna).', 1), 'takes no links'),
+             ('a card the header does not list', base.replace(f'verses: {ref}; ', 'verses: ', 1), 'list each [[reference]] once'),
+             ('released left blank', base.replace('released: false', 'released: ', 1).replace('released: true', 'released: ', 1), 'released is true or false')]
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, 'case-story.md')
+        with open(path[:-3] + '.claims.tsv', 'w', encoding='utf-8') as f:
+            f.write(claims)
+        run_cases('stories', lambda p: stories.check(lib, stories.parse(p)), path, cases)
 
 
 def E_attr(text):
@@ -1522,6 +1625,7 @@ def main():
         # one is built with the public address, the other is the preview build.
         named, preview, held_guides = release_flag(tmp)
         guides_gate(lib, named, preview, held_guides)
+        stories_gate(lib, named, preview)
         claims_gate(lib, named, preview)
         print('headlines: {} draft, {} approved; drafts only in the preview build'.format(*headline_gates(lib, SITE, preview)), file=sys.stderr)
         intro_gates(named, preview)

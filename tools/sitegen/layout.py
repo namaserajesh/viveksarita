@@ -184,6 +184,12 @@ def guides_item():
     return [(guides.SECTION, guides.NAME)] if guides.SHOWN else []
 
 
+def stories_item():
+    """The footer's way to the stories, only while some story is shown."""
+    from . import stories
+    return [(stories.SECTION, stories.NAME)] if stories.SHOWN else []
+
+
 def _footer(site, depth):
     lib = site.lib
     col = lambda title, items: (f'<div class="foot-col"><h2>{E(title)}</h2><ul>'
@@ -192,7 +198,7 @@ def _footer(site, depth):
     counts = lib.meta['nodes']
     return (f'<footer class="site-footer surface-page" id="site-map"><div class="wrap">'
             f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
-            f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE + plans_item() + guides_item())}{col("About", ABOUT)}</nav>'
+            f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE + plans_item() + guides_item() + stories_item())}{col("About", ABOUT)}</nav>'
             f'<div class="foot-base"><p>Vivek Sarita {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
             f'<fieldset class="seg foot-theme" id="theme"><legend>Theme</legend><div class="seg-in">'

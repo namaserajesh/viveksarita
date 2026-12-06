@@ -387,9 +387,10 @@ def build(site):
              f'<div class="band-head"><h2 class="band-title" id="texts">The texts</h2><p class="band-note">{note}</p></div>'
              f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False, bento=True)}</div></section>')
 
-    from . import paths
-    body = hero + read + paths.home_band(site) + claims_band(site) + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
+    from . import paths, stories
+    story_band = stories.home_band(site)
+    body = hero + read + story_band + paths.home_band(site) + claims_band(site) + areas + shelf + f'<script type="application/json" id="wheel-data">{data}</script>'
     return page(site, path='', title='Vivek Sarita: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
-                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home', 'voice'), scripts=('home', 'plans', 'voice') if paths.SHOWN else ('home', 'voice'), body_class='home', ask=False)
+                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home', 'voice') + (('guide',) if story_band else ()), scripts=('home', 'plans', 'voice') if paths.SHOWN else ('home', 'voice'), body_class='home', ask=False)

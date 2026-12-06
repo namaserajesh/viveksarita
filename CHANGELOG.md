@@ -36,6 +36,23 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
+- Stories, the first phase of Story of the day (Rajesh Namase, 2026-12-05: "Good idea"; the plan's nine questions
+  answered by Rajesh Namase, 2026-12-06). `tools/sitegen/stories.py` builds `stories/<slug>/` pages and a `stories/`
+  index from `docs/stories/<slug>.md`: our retelling, 2 to 4 verse cards from the story's own passage, "What it says to
+  your life", "In the library" and "Where next". Every sentence of a retelling must have a row in its claim map
+  (`<slug>.claims.tsv`, not shipped) resting on verses of the passage; cards take only lines checked against a second
+  source or a print and under no caution label. A care mark replaces age labels, with no age filter (decision 7). The
+  home band "A story for today" after "Read today" (decision 8) is built but stays out of every page until 15 released
+  stories carry no care mark, and care-marked stories never take a turn (decision 4); a hidden band leaves no markup,
+  link or data file. "A story on this" joins situations and topics, and the footer lists Stories, only while a story is
+  shown. `check_site.py` gained a stories gate (release flag, hidden band, the round's threshold on stand-in stories,
+  cards set from the library, the home page loading the card's stylesheet once the band shows, and ten refusals
+  proved on altered copies, one a closing sentence with no stop). The claim map covers every character told: text
+  after a paragraph's last stop is a sentence that needs its row too. Two drafts, unreleased, for review: "The
+  hunter and the silent sage" (Yoga Vasistha 6.1.124) and "The three princes who never were" (3.101).
+- Yoga Vasistha: seven story verses (6.1.124.29, 32, 33, 35 and 3.101.5, 32, 36), each read from the page image and
+  transcribed blind by a second reader; six `print-checked`, one `witness-checked`, all `Guide: no`. Story verses from
+  books 3 to 5 are checked against the 1896 Bombay print (Rajesh Namase, 2026-12-06).
 - Reading paths (Rajesh Namase, 2026-12-06: "Proceed as you said"). Short themed paths beside the whole-text reading plans,
   each day one verse (the original and our meaning) and one step to take: five of 7 days (When anger flares, Worry and
   fear, Through grief, Starting over after losing a job, A quarrel in the family) and The heart of the Gita in 21 days.

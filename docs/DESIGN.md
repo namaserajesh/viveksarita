@@ -323,6 +323,25 @@ detailed explanation"). A guide is one common trouble, written by hand in `docs/
 | Unreleased guides are built only in a preview build; the index, the footer's "Guides" and the "A longer read" line under a situation or a topic's advice exist only while a guide is shown | The release flag of section 4.5, mirrored: production never links to an unreleased page |
 | No byline and no person named; no medical, legal or financial advice beyond pointing to a counselor or a doctor when a weight lasts | The site names no author, and a guide is reading, not a consultation |
 
+## Stories
+
+Story of the day (Rajesh Namase, 2026-12-05: "Good idea"; the plan's nine questions answered by Rajesh Namase,
+2026-12-06). A story is an old tale retold in our own words, one per page, written by hand in `docs/stories/<slug>.md`
+with a claim map beside it and built by `tools/sitegen/stories.py`; the file rules are in that module's docstring.
+
+| Rule | Why |
+|---|---|
+| Address `stories/<slug>/`, the slug being the file's name (the short title in lowercase words); the index is `stories/`; a series later gets one slug per episode | One folder per kind of page; the slug is chosen once and never changes |
+| A story reads like a guide: the opening band on paper with the title, the teaser as its lede and the source passage as a chip; then "The story" (our retelling, 300 to 600 words, no links), "The lines it rests on" (2 to 4 verse cards), "What it says to your life" (80 to 150 words, one thing to try), "In the library" and "Where next" | A reader follows a story in a few minutes; the cards keep it tied to the checked text, and the last part turns it toward a life today |
+| A card is a verse of the story's own passage, checked against a second source or a print, under no caution label; it need not be fit for guidance (story lines carry `Guide: no`) | A story quotes what a hunter asked as readily as what a sage taught; the check standard stays the same |
+| Every sentence of the retelling is a row of its claim map (`<slug>.claims.tsv`: sentence, verses, Sanskrit support), never shipped; the builder refuses a sentence without a row and a row outside the passage | Nothing is added that the text does not say; a second reader checks the map, never the writer's verdict |
+| No age labels and no age filter; a simple care mark instead: a story under a caution label opens with "Read with care." and the label (Rajesh Namase, 2026-12-06) | One plain signal, the same labels the verses use |
+| The home page gets "A story for today" as a band of its own after "Read today" (Rajesh Namase, 2026-12-06), only once 15 released stories carry no care mark; a care-marked story never takes a turn (Rajesh Namase, 2026-12-06). Below that there is no band, no link and no daily file | A short round would repeat within two weeks, and a grief story should never meet a reader unasked on the home page |
+| The band's card is an article whose heading holds the link, then the source, the teaser and one "Read the story" action whose accessible name carries the title; the built page shows the first story of a fixed round, and the home script picks the reader's own day from one small file (`assets/data/story-days/`), as today's verse does | The card pattern of the modern-web-guidance `card` guide; without script the first story still reads |
+| A situation or topic a story speaks to gets "A story on this" under its advice, beside a guide's "A longer read"; the footer's Read column lists "Stories" while one is shown | Every story is a door back into the library and every situation a door to its story |
+| Unreleased stories are built only in a preview build; none reaches the public build or its sitemap, and `stories/` stays out of `docs/release.json` until a batch is approved | The release flag of the guides, mirrored |
+| No byline and no living person named; the story's own characters are listed in its header and only they may be named | The site names no author; the name rule still catches a stray name |
+
 ## Painted covers
 
 Rajesh Namase, 2026-11-20, after seeing a painted and a drawn shelf side by side on the real page: painted.

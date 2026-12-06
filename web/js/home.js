@@ -748,3 +748,22 @@ function fromAddress() {
 addEventListener('hashchange', fromHistory);
 addEventListener('popstate', fromHistory);
 fromHistory();
+
+// A story for today (tools/sitegen/stories.py): the band exists only once the round has its stories. The built page
+// shows the first; the reader's own date picks the day's story from one small file, as today's verse does. A failed
+// fetch leaves the built-in story, which is still a good one.
+const storyBand = document.querySelector('.story-today');
+const storyRound = storyBand ? Number(storyBand.dataset.days) : 0;
+if (storyRound) {
+  const now = new Date();
+  const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+  fetch(`${root}assets/data/story-days/${day % storyRound}.html`)
+    .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+    .then((html) => {
+      const leaf = document.createElement('template');
+      leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in card
+      const card = leaf.content.querySelector('.story-card');
+      if (card) storyBand.querySelector('.story-card').replaceWith(card);
+    })
+    .catch(() => {});
+}

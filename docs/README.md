@@ -10,7 +10,7 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 4,564 |
+| `text` | the files' own structure | 4,571 |
 | `derived` | a fixed rule anyone can rerun | 158 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,106 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
@@ -25,7 +25,7 @@ Every edge says how we know it:
 | situation | 242 |
 | text | 22 |
 | theme | 41 |
-| verse | 4,564 |
+| verse | 4,571 |
 
 **Repeated lines (derived):** 119 verse pairs share an identical half-line and 39 share a
 near-identical one (4-gram overlap of at least 0.6). Negative controls: 1 of
