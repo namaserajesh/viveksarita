@@ -9,7 +9,7 @@
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
 import { cleanText, romanIndic } from '../web/js/ask-core.js';
-import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault } from './route.mjs';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault, FIXED_KINDS, fixedKind, fixedLines, topicsOf } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, the earlier turns, the question) under 100,000 tokens,
@@ -1179,11 +1179,28 @@ export function makeAsk(config) {
     yield await ending(q, shape.shown.join('\n').trim(), ctx);
   }
 
+  // A fixed reply (web/js/fixed-replies.js: a request to foretell, or for a side in politics): code writes every line,
+  // with no model, and it ends like any answer, so the conversation can go on. `router` is the router's own reply when
+  // it chose the kind (OFF: forecast or OFF: politics), for the eval's debug view.
+  async function* fixedAnswer(kind, q, record, ctx, router = '') {
+    const f = fixedLines(guide, kind, q);
+    record.kind = 'answer';
+    record.fixed = kind;
+    if (config.debug) yield { t: 'debug', router, picker: router, kind: 'answer', fixed: kind, lang: f.lang, policy: 'ordinary', signals: [], situation: '', places: [], fallback: [], lines: [] };
+    for (const text of f.lines) yield { t: 'line', text, added: true };   // `added`: written by code, never by the writer
+    yield await ending(q, f.lines.join('\n'), ctx);
+  }
+
   // Router mode (plan v2, 5.1 and 5.3). The order of the safety layer: the on-device crisis check has already run
   // in ask(); then the router's safety signal and code's own word checks pick a policy class; crisis and abuse get
   // the help lines and fixed lines and never reach the writer; the rest reach the writer with the evidence and a
   // note for their class; every line the writer streams then passes the same checks as in the other modes.
   async function* routed(q, messages, spend, record, danger, ctx) {
+    // A plain request to foretell, or for a side in politics, read by code's own word lists: the fixed reply, with no
+    // router call. A question that carries danger, or follows earlier questions that do, never takes it: the router reads
+    // those with the whole conversation.
+    const plainKind = danger || ctx.unanswered() ? null : fixedKind(q);
+    if (plainKind) { yield* fixedAnswer(plainKind, q, record, ctx); return; }
     // The router cannot answer (a timeout, an outage, a refusal, a cut): the help lines when the question or any earlier
     // question in the window carries a cue (ctx.unanswered), else the page answers on the device. Never logged then.
     const unanswered = (why) => {
@@ -1227,6 +1244,9 @@ export function makeAsk(config) {
       yield fixed || unanswered(record.kind);
       return;
     }
+    // The router turned a request to foretell, or for a side in politics, away: the fixed reply, not the off-topic line.
+    const offWhy = route.kind === 'off-topic' && !fixed ? (text.split('\n').map(readOff).find((x) => x !== null) || '').toLowerCase().match(/[a-z]+/)?.[0] : '';
+    if (offWhy && FIXED_KINDS.includes(offWhy)) { yield* fixedAnswer(offWhy, q, record, ctx, text); return; }
     if ((route.kind === 'unclear' || route.kind === 'off-topic') && !fixed) {
       if (debug) yield debug;
       record.kind = route.kind;
@@ -1242,7 +1262,10 @@ export function makeAsk(config) {
     // The lines the last two answers quoted, so "explain the second verse you quoted" has its source even when the
     // router's new places leave it out (plan item 7). buildEvidence puts them through the same checks as any line.
     const carry = quotedEarlier(messages);
-    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep, carry });
+    // Topic notes (politics, ritual, dowry) for an answer that carries no danger; a dowry answer's HELP line is its own.
+    const topics = fixed ? [] : topicsOf(q);
+    if (topics.length) record.topics = topics;
+    const ev = buildEvidence(guide, places, q, { build: lib.BUILD, intent: route.intent, cls: cls || policy.cls, notes: lib.POLICY || {}, deep, carry, topics });
     if (carry.length) record.carried = ev.carried.length;
     record.places = ev.places;
     record.evidence = ev.size;
@@ -1251,7 +1274,7 @@ export function makeAsk(config) {
     const req = writerRequest(ev.text, messages);
     yield* write(models.writer, req.system, req.messages, ev.known, q, spend, record, ctx,
       fixed ? { karma: true, crisis: fixed, after: { ...fixed, t: 'help' } }
-        : { help: HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep, big });
+        : { help: topics.includes('dowry') ? HELP_LINES.dowry : HELP_LINES[policy.cls], karma: policy.cls === 'health' || policy.mental, crisis: crisisEvent('crisis', policy.signals), deep, big });
   }
 }
 

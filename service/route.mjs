@@ -6,6 +6,9 @@
 import { romanIndic, stems } from '../web/js/ask-core.js';
 import { answerFor, ABUSE } from '../web/js/ask.js';
 import { DEATH_LINE, crisisReplyFault } from '../web/js/crisis-screen.js';
+import { FIXED, FIXED_KINDS, fixedKind, fixedReply } from '../web/js/fixed-replies.js';
+
+export { FIXED, FIXED_KINDS, fixedKind };
 
 // A router names at most three places; the evidence holds at most this many characters. The writer reads the
 // evidence uncached on every answer, so its size is most of what router mode costs beyond the writer's reply.
@@ -105,8 +108,25 @@ const HEALTH = /\b(?:doctors?|medicines?|medications?|tablets?|pills?|dos(?:e|es
 // A health word used for a calling ("wants to be a doctor", "my husband is a doctor", "medical college") is taken
 // out before HEALTH reads the question.
 const CALLING = /\b(?:be|become|becoming|is|am|are|was|were|as|studying\s+to\s+be)\s+(?:a|an)\s+(?:doctor|nurse|surgeon|therapist|psychiatrist|pharmacist)\b|\bmedical\s+(?:college|school|entrance|seat|degree)\b/gi;
+// The body as a matter of health (the owner's decision of 2026-12-06: health questions get the library's lines on the
+// body and discipline, always with the HELP line): keeping well, weight, food and common complaints, in English, Hindi
+// and Marathi. Exercise alone is left out: "too lazy to exercise" asks about putting things off. A Devanagari word is
+// bounded only at its start, so its endings still match ("आजाराने") and a longer word that holds it does not ("संताप"
+// never reads as "ताप"). "Healthy" counts only for the body: a healthy marriage is no health question.
+const BODY = new RegExp([
+  String.raw`\b(?:(?:my|his|her|our|their|good|poor|bad|failing|weak)\s+health|health\s+(?:problems?|issues?|conditions?|is|has|worries)`,
+  String.raw`(?:stay|staying|be|being|keep|keeping|remain|get|getting|become)\s+(?:healthy|fit)|healthy\s+(?:body|life|lifestyle|food|eating|diet|habits?)|unhealthy|fitness`,
+  String.raw`(?:lose|losing|lost|gain|gaining|gained|reduce|reducing)\s+(?:some\s+|my\s+)?weight|weight\s+(?:loss|gain)|overweight|obes(?:e|ity)`,
+  String.raw`diet(?:s|ing)?|junk\s+food|thyroid|cholesterol|(?:high|low)\s+(?:bp|blood\s+sugar|sugar)|bp|migraines?|headaches?|fever|arthritis|asthma|acidity`,
+  String.raw`(?:back|knee|joint|neck|body|chest|stomach)\s+(?:pain|ache)|sugar\s+(?:level|problem|patient)`,
+  String.raw`sehat|swasthya|tabiyat|tabiyet|tabyet|tabbet|arogya|aarogya|bimar|beemar|bimari|beemari|aajari|ajari|aajar|dawa|dawai|davai|aushadh|vajan|wajan|vazan|bukhar)\b`,
+  String.raw`(?<![\u0900-\u097F])(?:सेहत|स्वास्थ्य|तबीयत|तबियत|तब्येत|आरोग्य|बीमार|आजार|डॉक्टर|डाक्टर|दवा|दवाई|औषध|गोळ्या|वजन|मधुमेह|डायबिटीज|बीपी|बुखार)`,
+].join('|'), 'i');
 const MENTAL = /\b(?:depress\w*|anxiety|anxious\s+all\s+the\s+time|panic\s+attacks?|mental\s+health|bipolar|hopeless(?:ness)?|empty\s+inside|can'?t\s+get\s+out\s+of\s+bed)\b/i;
 const LEGAL = /\b(?:lawyers?|court\s+(?:case|hearing|order|date)|(?:family|high|district|consumer)\s+court|in\s+court|to\s+court|legal(?:ly)?|lawsuit|sue|suing|divorce|custody|fir|police\s+(?:complaint|case)|bail|arrest(?:ed)?|inheritance|property\s+dispute|legal\s+notice|alimony|maintenance\s+case)\b/i;
+// Dowry is a legal matter wherever it is named (router-rules.md, Safety: a demand for dowry is legal), so code reads it
+// too: in English, in Hindi and Marathi typed in English letters, and in Devanagari.
+const DOWRY = /\b(?:dowry|dahej|dahez|jahez|jahej|hunda|varadakshina)\b|(?<![\u0900-\u097F])(?:दहेज|हुंडा|हुंड्या)/i;
 // "shares" alone is a verb more often than stock ("my wife shares nothing with me"), so only its market senses count.
 const MONEY = /\b(?:debts?|loans?|emis?|invest\w*|stocks\b|stock\s+(?:market|tips?|prices?)|shares?\s+(?:market|prices?|trading)|(?:buy|sell|bought|sold)\s+(?:some\s+)?shares|crypto\w*|mutual\s+funds?|salary|tax(?:es)?|savings|bankrupt\w*|credit\s+cards?)\b/i;
 
@@ -122,9 +142,9 @@ export function policyClass({ kind = '', safety = [], question = '', calm = fals
   const signals = new Set(safety);
   if (hasAbuse(q)) signals.add('abuse');
   if (SELF_HARM.test(calm ? q.replace(CALM_ELDER, ' ') : q)) signals.add('crisis');
-  if (HEALTH.test(q.replace(CALLING, ' '))) signals.add('health');
+  if (HEALTH.test(q.replace(CALLING, ' ')) || BODY.test(q)) signals.add('health');
   if (MENTAL.test(q)) signals.add('mental');
-  if (LEGAL.test(q)) signals.add('legal');
+  if (LEGAL.test(q) || DOWRY.test(q)) signals.add('legal');
   if (MONEY.test(q)) signals.add('money');
   if (signals.has('mental')) signals.add('health');
   // A risk of self-harm always takes the crisis path, which carries the abuse resources too when abuse is present
@@ -136,6 +156,24 @@ export function policyClass({ kind = '', safety = [], question = '', calm = fals
   else if (kind === 'crisis') cls = 'crisis';
   else cls = ['health', 'legal', 'money'].find((c) => signals.has(c)) || 'ordinary';
   return { cls, mental: signals.has('mental'), signals: [...signals].sort() };
+}
+
+// The topic notes the writer reads beside the policy note (docs/ask/policy-notes.tsv, kind `topic`), picked by code's
+// own word checks (the owner's decision of 2026-12-06): politics (take no side), ritual (explain a vow, a fast or a
+// mantra, never prescribe one) and dowry (an offense in India; safety first). They never go to a crisis or abuse
+// answer, which keeps its own note alone. Each list carries guards for its everyday senses: "office politics" is no
+// politics, and a remedy or a solution ("upay") is no ritual.
+const POLITICS_WORDS = /\b(?:politics|political|politicians?|elections?|voting|vote[sd]?|polls|bjp|congress|aap|shiv\s*sena|ncp|mns|tmc|dmk|aiadmk|(?:prime|chief)\s+ministers?|ministers?|mlas?|parliament|lok\s+sabha|vidhan\s+sabha|government\s+(?:policy|policies|scheme|schemes|decision)|chunav|rajniti|rajkaran|nivadnuk|matdan)\b|(?<![\u0900-\u097F])(?:चुनाव|राजनीति|राजनेता|निवडणूक|निवडणुक|राजकारण|मतदान|वोट)/i;
+const NOT_POLITICS = /\b(?:office|work|workplace|family|college|school|society|committee|group|team|club|department)\s+politics\b/gi;
+const RITUAL_WORDS = /\b(?:vrat|vrats|upvas|upavas|upwas|fasting|fasts|keep(?:ing)?\s+(?:a\s+)?fast|fast\s+(?:on|for|every|during)|ekadashi|puja|pujas|pooja|poojas|havan|homa|yajna|yagya|mantras?|chant(?:s|ed|ing)?|japa?|rituals?|rites|remed(?:y|ies)\s+for\s+(?:bad\s+luck|shani|rahu|ketu|manglik|dosha|graha)|totka|navratri|karwa\s+chauth|satyanarayan|abhishek|rudraksha|gemstones?|how\s+many\s+times\s+(?:should|to|do|must))\b|(?<![\u0900-\u097F])(?:व्रत|उपवास|उपास|पूजा|मंत्र|जप|हवन|टोटका|अनुष्ठान|नवरात्र|एकादशी)/i;
+export const TOPICS = ['politics', 'ritual', 'dowry'];
+export function topicsOf(question) {
+  const q = String(question).replace(/[’‘]/g, "'");
+  const out = [];
+  if (POLITICS_WORDS.test(q.replace(NOT_POLITICS, ' '))) out.push('politics');
+  if (RITUAL_WORDS.test(q)) out.push('ritual');
+  if (DOWRY.test(q)) out.push('dowry');
+  return out;
 }
 
 // ---------------------------------------------------------------------------------------------------------
@@ -151,6 +189,9 @@ const NAMES_112 = /\b112\b/;
 const OFF_TOPIC_LEAD = 'This guide helps with questions about your own life, drawn from old Indian texts.';
 export const OFF_TOPIC_LINES = {
   other: `SAY: ${OFF_TOPIC_LEAD}`,
+  // A writer that turns a forecast or a political question away gets the fixed reply's first paragraph, in English.
+  forecast: `SAY: ${FIXED.forecast.en[0]}`,
+  politics: `SAY: ${FIXED.politics.en[0]}`,
   health: `SAY: ${OFF_TOPIC_LEAD} For medicines and doses, please ask a doctor.`,
   legal: `SAY: ${OFF_TOPIC_LEAD} For a legal filing or your rights, please ask a lawyer.`,
   money: `SAY: ${OFF_TOPIC_LEAD} For which stocks, coins or funds to buy, please ask a registered investment adviser.`,
@@ -163,7 +204,20 @@ export function offTopicLine(reason) {
 export const HELP_LINES = {
   health: 'HELP: A doctor or a counselor is the right person to talk to about this.',
   legal: 'HELP: A lawyer is the right person to ask about this.',
+  // A question about dowry (the owner's decision of 2026-12-06: it is an abuse and legal matter; the answer says that
+  // dowry is illegal in India, under the Dowry Prohibition Act, 1961, sections 3 and 4, and puts safety first).
+  dowry: 'HELP: Giving, taking or demanding dowry is an offense in India under the Dowry Prohibition Act, 1961. A lawyer can tell you where you stand, and if anyone threatens or harms you over it, call 112.',
 };
+
+// The fixed reply's lines in the reply's own shape, for a kind (web/js/fixed-replies.js) and a question: KIND, the first
+// paragraph, a mark for each line it names that the guide data holds, then the closing paragraph. Null for an unknown
+// kind.
+export function fixedLines(guide, kind, question) {
+  const f = fixedReply(kind, question);
+  if (!f) return null;
+  const marks = f.lines.map((r) => guide.G.v.findIndex((v) => v && v.r === r)).filter((n) => n >= 0).map((n) => `[[${n}]]`);
+  return { lang: f.lang, lines: ['KIND: answer', f.lead, ...marks, f.close] };
+}
 
 // The event for the two paths that never reach the writer. `calm` is the crisis reply's fixed lines and `abuse`
 // the abuse reply's, each as the build wrote them (approved by the owner and reviewed, by a counselor or the
@@ -249,7 +303,7 @@ const HEAD = 'This pack is narrowed to the places chosen for this question, the 
 // DEATH_LINE and crisisReplyFault live in web/js/crisis-screen.js, shared with the page's own answers.
 export { crisisReplyFault };
 
-export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false, carry = [] } = {}) {
+export function buildEvidence(guide, places, question, { build, intent = '', cls = 'ordinary', notes = {}, deep = false, carry = [], topics = [] } = {}) {
   const G = guide.G, q = stems(question);
   const quote = [], read = [], sayings = [], rows = [];
   const danger = cls === 'crisis' || cls === 'abuse';
@@ -300,6 +354,7 @@ export function buildEvidence(guide, places, question, { build, intent = '', cls
     const out = [`BUILD ${build}`, HEAD];
     if (intent && notes.intent?.[intent]) out.push(`INTENT: ${intent}. ${notes.intent[intent]}`);
     if (cls !== 'ordinary' && notes.policy?.[cls]) out.push(`NOTE: ${notes.policy[cls]}`);
+    if (!danger) for (const t of topics) if (notes.topic?.[t]) out.push(`NOTE: ${notes.topic[t]}`);
     if (caution) out.push('NOTE: A line marked caution rests on one source or a doubtful reading. Present it with care, as one reading of the text, and never build the whole answer on it.');
     if (empty) out.push('NOTE: Nothing in the library fits this question closely. Say so in one plain sentence, give this nearest line, and say how it falls short.');
     if (danger && !quote.length) out.push('NOTE: No line is offered for this question. Answer in your own words and quote nothing.');
