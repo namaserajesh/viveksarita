@@ -367,7 +367,41 @@ function addPictures() {
     b.className = copy.className.replace('copy-quote', 'leaf-pic');
     b.textContent = 'Share as a picture';
     (row.querySelector('.keep-line, .kept-remove') || copy).after(b);
+    addSend(copy, b);
   }
+}
+
+// ------------------------------------------------------------------ a line sent on WhatsApp
+// "Send this to someone who needs it" (the owner's ask, 2026-12-05; DESIGN.md names it): one link beside the picture opens WhatsApp with
+// the line, its meaning and the way back to it, so a reader forwards the line itself and not only a screenshot of
+// it. It is a plain link to WhatsApp's own address for a message: this site sends nothing, and the reader picks the
+// person and presses send in WhatsApp. On a phone it opens the app; on a computer, WhatsApp Web.
+function sendText(copy) {
+  const q = copy.dataset.quote || '';
+  const i = q.indexOf(': "'), j = q.lastIndexOf('" (');
+  if (i < 0 || j <= i) return '';
+  const ref = q.slice(0, i), original = q.slice(i + 3, j), meaning = q.slice(j + 3).replace(/\)$/, '');
+  const u = copy.parentElement.querySelector('.keep-line, .kept-remove')?.dataset.u;
+  let link = '';
+  try { if (u) link = new URL(page(u), location.href).href; } catch (e) { /* no address: the line goes without one */ }
+  if (!/^https:/.test(link)) link = '';   // a copy opened from disk has no address worth sending
+  // WhatsApp shows *words* in bold: the reference heads the message.
+  return `*${ref}*\n${original}\n\n${meaning}` + (link ? `\n\n${link}` : '');
+}
+function addSend(copy, after) {
+  const row = copy.parentElement;
+  if (row.querySelector('.leaf-send')) return;
+  const text = sendText(copy);
+  if (!text) return;
+  const a = document.createElement('a');
+  a.className = copy.className.replace('copy-quote', 'leaf-send');
+  a.href = 'https://wa.me/?text=' + encodeURIComponent(text);
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.textContent = 'Send on WhatsApp';
+  const ref = (copy.dataset.quote || '').split(': "')[0];
+  if (ref) a.setAttribute('aria-label', `Send ${ref} on WhatsApp (opens WhatsApp)`);
+  after.after(a);
 }
 addPictures();
 document.addEventListener('leaves', addPictures);

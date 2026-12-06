@@ -293,7 +293,7 @@ html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 @media print {
   :root { --color-bg: #fff; --color-raised: #fff; --color-wash: #fff; }
   .site-header, .section-bar, .site-menu, .site-footer, .skip, .notice, .band-next, .reader-tools, .rail, .to-tools, .pager,
-  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .copy-status, .today-head button, .cover-pills, .cover-find, .cover-actions, .ask, .home-wheel,
+  .copy-quote, .keep-line, .kept-remove, .leaf-pic, .leaf-send, .copy-status, .today-head button, .cover-pills, .cover-find, .cover-actions, .ask, .home-wheel,
   .starts, .crisis, .today-week, .today-more, .verse-actions, .leaf-actions, .wall-tools, .wall-more, .jump, .ask-again, .answer-starts, .to-top, .book-foot, .card-foot, .pager-count { display: none !important; }
   .book, .answer-step, .today-card, .cover-card, .cover-book { color: #000; background: #fff !important; box-shadow: none; border: 1px solid #bbb; }
   .book-art, .cover-art { display: none; }
