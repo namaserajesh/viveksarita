@@ -108,12 +108,14 @@ const crisisOrder = (body) => byClass(body, 'answer-crisis')[0].children.map((p)
   return 'other';
 });
 
-test('the crisis reply shows the helplines alone until approved comforting lines are in the data', () => {
-  const plain = draw('KIND: crisis\nHELP: See a counselor.');
+// The help lines alone (the library's data did not load for a crisis question, so no answer can be drawn).
+const helpAlone = (d = D) => { const body = new Node('div'); const title = writeAnswer({ d }, body, 'I want to end it', { crisis: true }); return { body, title }; };
+
+test('the help lines alone show the helplines without comforting lines until approved ones are in the data', () => {
+  const plain = helpAlone();
   assert.equal(plain.title, 'Please talk to someone now');
   assert.equal(byClass(plain.body, 'answer-calm').length, 0);
-  assert.equal(byClass(plain.body, 'answer-help').length, 0, 'HELP never shows in a crisis');
-  const calm = draw('KIND: crisis', { ...D, cl: ['First approved line.', 'Second approved line.'] });
+  const calm = helpAlone({ ...D, cl: ['First approved line.', 'Second approved line.'] });
   assert.deepEqual(byClass(calm.body, 'answer-calm').map((n) => n.textContent), ['First approved line.', 'Second approved line.']);
   assert.ok(byTag(calm.body, 'a').some((a) => a.attributes.href === 'tel:14416'), 'the helplines are still in the reply');
   // India first, with the languages named and 112 for an emergency; then everywhere else. The links stay.
@@ -177,7 +179,26 @@ test('the abuse reply\'s fixed lines draw run on in one paragraph; the crisis li
   assert.deepEqual(crisisOrder(device), ['calm', 'india', 'helpline']);
   assert.equal(byClass(device, 'answer-calm')[0].textContent, 'Device line.');
   // A model's crisis reply with a HELP line of its own never fills that paragraph.
-  assert.equal(byClass(draw('KIND: crisis\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
+  assert.equal(byClass(draw('KIND: crisis\nBegin.\n[[0]]\nHELP: See a counselor.').body, 'answer-abuse').length, 0);
+});
+
+test('a reply the guide marks as a crisis is drawn as any answer, the help lines at its end (Rajesh Namase, 2026-12-06)', () => {
+  const { body, title } = draw(EVERY.replace('KIND: answer', 'KIND: crisis'), { ...D, cl: ['You matter.'] });
+  assert.equal(title, '“I was fired today”', 'headed by its question, as any answer');
+  assert.equal(byClass(body, 'quote').length, 1, 'its verse is drawn');
+  assert.equal(byClass(body, 'answer-help').length, 1, 'its HELP line shows, as in any answer');
+  const order = body.children.map((n) => n.attributes.class);
+  assert.deepEqual(order, ['answer-lines', 'answer-more answer-read-on', 'answer-more answer-next', 'answer-crisis answer-crisis-after', 'answer-again']);
+  assert.deepEqual(crisisOrder(body), ['calm', 'india', 'helpline']);
+  // The service's help lines after it replace the device's own, so the block shows once.
+  appendHelp({ d: D }, body, { help: '', calm: ['From the service.'] }, { crisis: true });
+  assert.equal(byClass(body, 'answer-crisis').length, 1);
+  assert.deepEqual(byClass(body, 'answer-calm').map((n) => n.textContent), ['From the service.']);
+  assert.equal(body.children.at(-1).attributes.class, 'answer-again');
+  // With no answer parts it draws nothing, and the device's answer stands in (ask-service.js), the help lines after it.
+  const empty = new Node('div'); empty.append('before');
+  assert.equal(writeGuide({ d: D }, empty, 'I want to die', parseGuide('KIND: crisis\nHELP: See a counselor.')), null);
+  assert.equal(empty.textContent, 'before');
 });
 
 test('the device\'s own check: an abuse phrasing draws the abuse comforting lines and the 112 line; any other crisis the crisis lines', () => {
@@ -246,12 +267,13 @@ test('the home page\'s own check draws the whole reply: abuse gives the abuse li
   // with the wheel data's fixed lines. Neither file can be loaded here against a page, so their source is read.
   const js = path.join(path.dirname(builtAsk), '../../../web/js/');
   const home = fs.readFileSync(js + 'home.js', 'utf8'), flow = fs.readFileSync(js + 'ask-service.js', 'utf8');
-  assert.match(home, /if \(!ev\) \{ show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\); return; \}/);
+  assert.match(home, /show\(\{ d: safetyData\(data\) \}, question, early, opts\.moveFocus\);/);
   assert.match(home, /makeAsker\(\{[^}]*preCrisis,/);
-  // Kept on this device, a crisis phrase gets the help lines at once, before any fetch; the device's answer then follows,
-  // read as an ordinary question, with the help lines after it.
-  assert.match(flow, /const early = answerFor\(preCrisis, question\);[\s\S]*?if \(early\.crisis && choice === 'device'\) helpFirst\(\);/);
-  assert.match(flow, /answerFor\(A, question, \{ ordinary: true \}\)[\s\S]*?ui\.help\(question, \{ device: true \}, early, opts\)/);
+  // The device's answer is read as an ordinary question, with the help lines at its end; the help lines alone only
+  // when the data did not load.
+  assert.match(flow, /const early = answerFor\(preCrisis, question\);/);
+  assert.match(flow, /answerFor\(A, question, \{ ordinary: true \}\)[\s\S]*?ui\.help\(question, help, early, opts\)/);
+  assert.match(flow, /if \(early\.crisis\) return helped\(note, \{ device: true \}\);/);
   assert.deepEqual(crisisOrder(crisis), ['calm', 'calm', 'calm', 'india', 'helpline']);
 });
 

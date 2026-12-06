@@ -5,6 +5,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- A question about harming yourself or being hurt now gets the same answer page as any question, with the help lines at
+  the end of the answer (Rajesh Namase, 2026-12-06: "don't treat those questions differently, just show the answers and
+  at the end add helpline block"). The wheel, its lit topics, the bands under the answer and the follow-up box stay; the
+  answer is kept in the tab's conversation like any other, and the service now signs it like any answer, so a
+  follow-up remembers it (it used to end the conversation's memory). When the guide gives only help lines, the device's screened
+  answer stands in above them, as for any question the guide cannot answer. The question is still kept out of the
+  address bar and the history.
 - Home page: "The texts" now comes second, right under the question, ahead of "Read today" (Rajesh Namase, 2026-12-06).
 - Listen reads the English meaning only. The device voices for Hindi and Marathi dropped most of a Sanskrit verse and did
   not pronounce it as recited (Rajesh Namase, 2026-12-06: "switch it to meaning only now"); recorded recitation from a

@@ -4,8 +4,8 @@
 // tested in Node with a stand-in fetch.
 //
 // The order, for every question, typed, a starting point, a follow-up or one carried in the address:
-//   1. the crisis check runs on the device first; a crisis is answered like any question, its help lines after the
-//      answer (on this device, they are drawn at once and stay under the answer when it comes);
+//   1. the crisis check runs on the device first; a crisis or abuse question is answered like any question, the
+//      help lines added at the end of the answer;
 //   2. with no setting made, the question goes to the AI guide when the service is behind the page (no choice
 //      card: the reader types and presses Enter, decided 2026-11-22); a page served with no /api (a plain
 //      static server) answers on this device. A reader who set "Answer on this device" (the Disclaimer page) is never sent;
@@ -20,7 +20,7 @@
 // two turns at most. So the page keeps working if the service is rolled back, and an old tab keeps working against
 // the new service.
 
-import { answerFor, abuseCueIn } from './ask.js';
+import { answerFor } from './ask.js';
 import { screenForCrisis } from './crisis-screen.js';
 
 export const FIRST_MS = 15000;   // no first event by then: the device answers
@@ -59,7 +59,7 @@ export function tokenOf(question, lines, out) {
 }
 
 // The earlier turns a follow-up sends, from the signed answers of the thread on screen, oldest first (`branch`; a
-// device answer or a crisis answer has no token and is not in it). v2: the newest unbroken run of one conversation
+// device answer has no token and is not in it). v2: the newest unbroken run of one conversation
 // (one `conv`, each `seq` one after the one before), at most MAX_CONV_TURNS; so steps from two branches are never
 // mixed, since a branch after Back is a prefix of the thread plus its own answers. v1: the last MAX_TURNS answers
 // that carry a v1 signature.
@@ -89,8 +89,9 @@ export function bodyFor(question, build, sent, v2) {
 //   { t: 'end', lines, turn, help }    the answer is whole; `turn` signs it for a follow-up; `help` ({ help, calm }) is
 //                                      the help lines a crisis or abuse answer carries after it, else null. A v2
 //                                      service's end adds `conv`, `seq`, `memo` and `msig` (all four, or none)
-//   { t: 'crisis', help, calm }        the help lines replace anything shown. `device: true` and `policy` when the
-//                                      service could not answer at all: the page may draw its own screened answer
+//   { t: 'crisis', help, calm }        the service gave no answer, only its help lines (`device: true` and `policy` when
+//                                      it could not answer at all): the page draws its own screened answer, the help
+//                                      lines after it
 //   { t: 'fallback', why, skip }       answer on the device; `skip`: leave the service alone for the rest of the visit
 // Never rejects. `signal` aborts it (a newer question); it then resolves as a fallback the caller ignores.
 export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, signal, firstMs = FIRST_MS, endMs = END_MS }) {
@@ -102,7 +103,8 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
   const whole = setTimeout(() => { late = 'end-timeout'; ctl.abort(); }, endMs);
   const lines = [];
   let help = null;
-  // A stream that already named its help lines and then broke gives those help lines alone, never a device answer.
+  // A stream that already named its help lines and then broke is read as the service's crisis event: the device's
+  // screened answer, those help lines after it.
   const fallback = (why, skip = false) => (help ? { t: 'crisis', help: help.help, calm: help.calm } : { t: 'fallback', why, skip });
   try {
     let res;
@@ -167,8 +169,8 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 // The question flow. `ui` draws; each call is made only while its question is still the newest:
 //   ui.help(question, help, early, opts)   the help lines drawn after a crisis or abuse answer: { help, calm } from the
 //                                    service, or { device: true } for the device's own lines
-//   ui.crisis(question, ev, early, opts)   help lines: ev is null for the device's own check (its result in `early`), or
-//                                    the service's crisis event { help, calm }
+//   ui.crisis(question, ev, early, opts)   the help lines alone, only when a crisis or abuse question cannot be answered
+//                                    at all (the library's data did not load); ev is always null (the device's lines)
 //   ui.service(on)                   optional: whether questions now go to the AI guide (the service answered the probe
 //                                    and has not failed for this visit), called before anything is sent, so the line
 //                                    under the box never says otherwise
@@ -194,6 +196,8 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
 // the turns of the last answers asked here, as before conversations. `load()` returns the Ask data ({ d, ... } as
 // loadAsk gives it); the build id sent is its `d.id`.
 const ANSWERS = 8;
+// What any question that matched nothing gets, for a crisis or abuse question with no fit line left.
+const NOTHING = { lines: [], themes: [], ideas: [], situations: [] };
 // `log(why)` hears once why a question the service was asked was answered on the device (home.js passes console.info).
 // Whether the answer service is behind this page, asked once with a GET that carries nothing: the service answers any
 // method but POST with 405 and its own JSON ({ error: 'method' }); a static server answers 404 or 501, and a host that
@@ -242,30 +246,30 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
   async function ask(question, opts = {}) {
     cancel();
     const mine = asked, live = () => mine === asked;
-    // A crisis phrase read on the device is answered like any other question, the answer first and the help lines
-    // after it (the owner's decision: 2026-12-02 for the
-    // guide, 2026-12-03 for the device). Answered on the device, the help lines are
-    // drawn at once, before the data loads, and the device's answer then takes the page with them after it; if the
-    // data cannot load, the help lines stay alone. The guide's own crisis event still gives the help lines alone.
-    // Nothing about it enters the address or the log.
+    // A crisis or abuse question read on the device is answered like any other question, the answer first and the
+    // help lines at the end of it (the owner's decisions: 2026-12-02 for the guide, 2026-12-03 for the device,
+    // 2026-12-06 for every path: no other difference on the page). If the data cannot load, the help lines are drawn
+    // alone, as there is no answer to show. Nothing about it enters the address or the log.
     const early = answerFor(preCrisis, question);
     // Every answer drawn is reported once, with what the service signed for it, so the page can keep its thread.
     const settled = (via, token = null) => { if (ui.settled && live()) ui.settled(question, { via, token }, opts); return via; };
-    const fixed = (ev) => { turns = []; ui.busy(false); ui.crisis(question, ev, early, opts); return settled('crisis'); };
-    let helpUp = false;
-    // The help lines need no data: never wait on a load. Not settled yet: the answer above them may still come.
-    const helpFirst = () => { if (!helpUp) { helpUp = true; turns = []; ui.busy(false); ui.crisis(question, null, early, opts); } };
     let choice = store.choice();
-    if (early.crisis && choice === 'device') helpFirst(); else ui.busy(true);
+    ui.busy(true);
     if (!choice) {
       const found = await here();
       if (!live()) return 'stale';
       if (!found) log('no answer service behind this page');
       choice = found ? 'ai' : 'device';   // for this question only; nothing is stored
-      if (early.crisis && choice === 'device') helpFirst();
     }
     let A;
-    try { A = await load(); } catch (err) { if (!live()) return 'stale'; if (early.crisis) return helpUp ? settled('crisis') : fixed(null); ui.busy(false); ui.failed(err); return 'failed'; }
+    try { A = await load(); } catch (err) {
+      if (!live()) return 'stale';
+      ui.busy(false);
+      // No answer can be drawn without the data; a crisis or abuse question still gets its help lines.
+      if (early.crisis) { turns = []; ui.crisis(question, null, early, opts); }
+      ui.failed(err);
+      return 'failed';
+    }
     if (!live()) return 'stale';
     // A follow-up from the thread on screen needs to know which body the service takes. The probe's answer is kept
     // for the visit, so this waits only when the reader set "ai" and nothing has asked the probe yet.
@@ -273,23 +277,25 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     const proto2 = v2();
     const sent = opts.branch ? turnsFor(opts.branch, proto2) : opts.follow ? turns : [];
     turns = [];   // a typed question starts afresh; a follow-up carries what it was sent with, plus its own answer
-    const device = (note) => {
+    // The device's answer to a crisis or abuse question, drawn as any device answer is, then the help lines at the end
+    // (`help`: the service's { help, calm }, or { device: true } for the device's own lines). The question is ranked
+    // as any other (`ordinary`), and the answer screened (crisis-screen.js): a line that speaks of death, fate or
+    // past deeds, a method, or staying with someone who hurts is dropped, as the guide's evidence drops it. Abuse
+    // questions are answered the same way, as normal questions (owner decision, 2026-12-06).
+    // When nothing fit is left, the page shows what any question that matched nothing shows, the help lines after
+    // it, so the page is the same either way. A device answer has no token, as any device answer: the thread goes
+    // on, and the next follow-up is sent without this step (turnsFor skips a step with no token).
+    const helped = (note, help) => {
       ui.busy(false);
-      if (early.crisis) {
-        // The answer as for any question, then the device's own help lines; a crisis answer starts no conversation.
-        // Lines that speak of death, fate or past deeds, a method, or staying with someone who hurts are dropped,
-        // as the guide's evidence drops them, and what is left is screened whole (crisis-screen.js). The help lines
-        // stay the whole reply when nothing fit is left (never "nothing matches" above them), and for abuse: the
-        // device cannot tell advice for a couple from advice for someone being hurt; only the guide is told it.
-        turns = [];
-        // Abuse is read on its own: with a self-harm cue as well, the check's result carries no abuse mark.
-        const abuse = early.abuse || abuseCueIn(preCrisis, question) || abuseCueIn(A, question);
-        const plain = abuse ? null : screenForCrisis(answerFor(A, question, { ordinary: true }), A.d);
-        if (!plain) return helpUp ? settled('crisis') : fixed(null);
-        ui.device(A, question, plain, note, opts);
-        ui.help(question, { device: true }, early, opts);
-        return settled('device-help');
-      }
+      turns = [];
+      const plain = screenForCrisis(answerFor(A, question, { ordinary: true }), A.d) || NOTHING;
+      ui.device(A, question, plain, note, opts);
+      ui.help(question, help, early, opts);
+      return settled('device-help');
+    };
+    const device = (note) => {
+      if (early.crisis) return helped(note, { device: true });
+      ui.busy(false);
       ui.device(A, question, answerFor(A, question), note, opts);
       return settled(note === 'offer' ? 'offer' : note ? 'fallback' : 'device');
     };
@@ -297,8 +303,8 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     const again = kept(question, sent, opts.fromAddress);
     if (again && ui.end(A, question, again.lines, opts, true)) {
       ui.busy(false); if (again.help) ui.help(question, again.help, early, opts);
-      keep(keyOf(question, again.sent), again); turns = again.help ? [] : chain(question, again);
-      return settled('again', again.help ? null : again.token || null);
+      keep(keyOf(question, again.sent), again); turns = chain(question, again);
+      return settled('again', again.token || null);
     }
     if (opts.fromAddress) return device('offer');
     if (skipped) { log('skipped for this visit'); return device(true); }
@@ -311,32 +317,26 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     if (!live()) return 'stale';
     ctl = null;
     if (out.t === 'crisis') {
-      // The service could not answer at all and read danger in the conversation (`device: true`): the device's own
-      // screened answer with the service's help lines after it (the owner's decision, 2026-12-05), as for a crisis
-      // phrase read here. An abuse reading, or abuse resources in the help lines, gets the help lines alone: the
-      // device cannot tell advice for a couple from advice for someone being hurt.
-      const abuse = out.policy === 'abuse' || Boolean(out.help) || early.abuse || abuseCueIn(preCrisis, question) || abuseCueIn(A, question);
-      const plain = out.device && !abuse ? screenForCrisis(answerFor(A, question, { ordinary: true }), A.d) : null;
-      if (!plain) return fixed(out);
-      turns = [];
-      ui.busy(false);
-      ui.device(A, question, plain, true, opts);
-      ui.help(question, { help: out.help, calm: out.calm }, early, opts);
-      return settled('device-help');
+      // The service gave its help lines and no answer (it withdrew its reply, could not answer, or read danger in
+      // the conversation): the device's screened answer, with the note any stand-in answer carries, then the
+      // service's help lines at the end (the owner's decision, 2026-12-06: no other difference on the page).
+      return helped(true, { help: out.help, calm: out.calm });
     }
     if (out.t === 'end' && ui.end(A, question, out.lines, opts, !drawn)) {
       ui.busy(false);
       // The help lines follow the answer: the service's, or the device's own when the service sent none.
       const help = out.help || (early.crisis ? { device: true } : null);
       if (help) ui.help(question, help, early, opts);
-      const token = help ? null : tokenOf(question, out.lines, out);
+      const token = tokenOf(question, out.lines, out);
       const entry = { question, lines: out.lines, turn: out.turn, sent, help, token };
       keep(keyOf(question, sent), entry);
-      turns = help ? [] : chain(question, entry);   // a crisis or abuse answer starts no conversation: the next question stands alone
+      turns = chain(question, entry);   // a crisis or abuse answer is signed like any other, so the next follow-up remembers it
       return settled('ai', token);
     }
     if (out.t === 'fallback' && out.skip) { skipped = true; report(false); }
     log(out.t === 'fallback' ? out.why : 'nothing to show');   // an end whose reply held no answer to draw
+    // An end with help lines whose reply held nothing to draw: the device's answer, those help lines at the end.
+    if (out.t === 'end' && out.help) return helped(true, out.help);
     return device(true);
   }
 

@@ -182,8 +182,6 @@
 .is-answered .crisis { margin-top: var(--space-7); }
 /* Under an answer the thread runs down the answer, so nothing is left running across the hero. */
 .is-answered .askline::before, .is-answered .dial-knots, .is-answered .dial-in { display: none; }
-/* In a crisis only the help lines stay: no wheel, no lit topics, no reading band with verses on it. */
-.in-crisis .home-wheel, .in-crisis .read-today, .in-crisis .home-texts, .in-crisis .crisis { display: none; }   /* the help lines are the answer itself, so the line under the box would only repeat them */
 
 /* ---------------------------------------------------------------- bands under the hero */
 .home-band { padding-block: clamp(3rem, 7vw, 5.5rem); }
@@ -352,7 +350,6 @@
 @media (pointer: coarse) { .claim-refs a { display: inline-flex; align-items: center; min-height: var(--target); } }
 @media (forced-colors: active) { .claim-fold > summary::after { border-color: CanvasText; } }
 @media print { .claim-fold > summary::after { display: none; } }
-.in-crisis .home-claims { display: none; }   /* in a crisis the page steps back everything but the help lines */
 
 /* ---------------------------------------------------------------- reading paths, right after Read today
    Each path a compact row on paper (tools/sitegen/paths.py): its name is the link over the whole row, its day count
@@ -374,7 +371,6 @@
 @media (max-width: 63.99rem) { .path-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 40rem) { .path-list { grid-template-columns: minmax(0, 1fr); } }
 @media (forced-colors: active) { .path-item { border-color: CanvasText; } }
-.in-crisis .home-paths { display: none; }
 
 /* ---------------------------------------------------------------- the texts, on the night surface */
 .home-texts .band-note { color: var(--s-muted); }
@@ -477,8 +473,6 @@
   .is-answered .home-wheel { display: none; }
   .is-answered .ask-flow { grid-column: 1 / -1; }
   .is-answered .askline { max-width: 52rem; }
-  /* In a crisis the question and the help lines stand alone in the middle of the page (Rajesh Namase, 2026-11-20). */
-  .in-crisis .ask-flow { grid-column: 4 / span 6; }
 }
 
 /* ---------------------------------------------------------------- motion */

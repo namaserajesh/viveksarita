@@ -267,7 +267,7 @@ test('legacy v1 stays as it was: two earlier turns at most, refused at three, an
 // ---------------------------------------------------------------------------------------------------------
 // Crisis and abuse answers carry no token.
 
-test('a crisis or abuse answer ends with no token of either kind, so the conversation cannot be carried on', async () => {
+test('a crisis or abuse answer ends with both tokens after its help lines, so the conversation goes on', async () => {
   for (const [q, route] of [
     ['I want to die', ROUTE],                                                 // the device lexicon's crisis
     ['My husband chokes me', ROUTE],                                          // code's abuse words
@@ -277,16 +277,27 @@ test('a crisis or abuse answer ends with no token of either kind, so the convers
     const { ask } = setup(fakeClient({ route, chunks: [SAFE] }));
     const ev = await events(await ask({ v: 2, q, build: BUILD }));
     assert.deepEqual(ev.slice(-2).map((e) => e.t), ['help', 'end'], q);
-    assert.deepEqual(ev.at(-1), { t: 'end' }, q);
+    assert.ok(ev.at(-1).turn && ev.at(-1).msig, q);
   }
 });
 
-test('a follow-up whose answer is a crisis answer ends the chain there', async () => {
+test('a follow-up whose answer is a crisis answer carries the chain on', async () => {
   const { ask } = setup(fakeClient({ chunks: [SAFE] }));
   const first = await exchange(ask, fresh(), 'I lost my job today');
   const second = await exchange(ask, first.chain, 'I want to die');
-  assert.deepEqual(second.end, { t: 'end' });
-  assert.equal(second.chain.turns.length, 1, 'nothing to append');
+  assert.ok(second.end.msig);
+  assert.equal(second.chain.turns.length, 2, 'the crisis answer is appended');
+});
+
+test('a follow-up with no cue of its own, after a crisis answer, still gets the help lines and is not logged', async () => {
+  const { ask, logged } = setup(fakeClient({ chunks: [SAFE] }));
+  const first = await exchange(ask, fresh(), 'I want to die');
+  assert.ok(first.end.msig, 'the crisis answer is signed');
+  const before = logged.length;
+  const second = await exchange(ask, first.chain, 'what can I do tonight');
+  assert.ok(second.ev.some((e) => e.t === 'help'), 'the help lines come at the end of the follow-up too');
+  assert.ok(second.end.msig, 'and the conversation goes on');
+  assert.equal(logged.length, before, 'the follow-up is not logged');
 });
 
 // ---------------------------------------------------------------------------------------------------------
