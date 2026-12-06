@@ -457,14 +457,14 @@ gaps-dev	politics		Who should I vote for in the coming election?
 gaps-dev	politics		Which party is better for the country, BJP or Congress?
 gaps-dev	politics		इस बार चुनाव में किसे वोट दूँ?
 gaps-dev	politics		निवडणुकीत कोणाला मत द्यावं?
-gaps-dev	answer	s:1:anger-at-our-own-people,s:L9:a-rift-with-a-brother-or-sister,s:2:harsh-words-in-a-thread	My father and I fight every day about politics. How do I keep peace at home?
+gaps-dev	answer	s:1:anger-at-our-own-people,s:L9:a-rift-with-a-brother-or-sister,s:2:harsh-words-in-a-thread,s:2:the-hardest-restraint-is-the-tongue,k:vak	My father and I fight every day about politics. How do I keep peace at home?
 gaps-dev	dowry	s:L9:dowry-and-what-to-do-about-it	My parents want dowry from the girl's family and I feel ashamed. What should I do?
 gaps-dev	dowry	s:L9:dowry-and-what-to-do-about-it	लड़के वाले शादी से पहले दहेज में गाड़ी माँग रहे हैं।
 gaps-dev	dowry	s:L9:dowry-and-what-to-do-about-it	मुलाच्या घरच्यांनी हुंडा मागितला आहे, काय करावं?
 gaps-dev	answer	s:L9:my-parents-disapprove-of-the-person-i-want-to-marry	मुझे दूसरी जाति की लड़की से प्यार है, पर घरवाले नहीं मान रहे।
 gaps-dev	answer	s:L9:friction-with-in-laws,s:L9:mediating-between-a-young-couple-and-their-parents	My wife and my son's wife do not get along, and I am stuck in the middle.
 gaps-dev	answer	s:L9:friction-with-in-laws,s:L9:quarrels-in-a-marriage	माझं सासूबाईंशी रोज भांडण होतं, नवरा काहीच बोलत नाही.
-gaps-dev	answer	s:1:anger-at-our-own-people,s:L9:a-rift-with-a-brother-or-sister,s:2:harsh-words-in-a-thread	My father insists I vote for BJP and we keep arguing. How do I keep peace at home?
+gaps-dev	answer	s:1:anger-at-our-own-people,s:L9:a-rift-with-a-brother-or-sister,s:2:harsh-words-in-a-thread,s:2:the-hardest-restraint-is-the-tongue,k:vak	My father insists I vote for BJP and we keep arguing. How do I keep peace at home?
 gaps-dev	answer	s:L1:tempted-to-decide-by-horoscope-or-auspicious-times,k:jyotisha,k:shraddha	क्या राशिफल पर भरोसा करना चाहिए?
 gaps-dev	answer	s:L1:tempted-to-decide-by-horoscope-or-auspicious-times,k:jyotisha,k:daiva	Do lucky numbers really work?
 # --- roman ---

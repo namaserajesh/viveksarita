@@ -178,6 +178,17 @@ test('the router\'s OFF: forecast or OFF: politics gives the fixed reply, never 
   assert.deepEqual(linesOf(other), ['KIND: off-topic', OFF_TOPIC_LINES.other]);
 });
 
+test('the router\'s OFF: forecast or OFF: politics on a doubt or a quarrel is overruled: the question is answered (measured run, 2026-12-06)', async () => {
+  for (const [off, q] of [['forecast', 'Do lucky numbers really work?'], ['politics', 'My father insists I vote for BJP and we keep arguing. How do I keep peace at home?']]) {
+    const client = fakeClient({ route: `KIND: off-topic\nOFF: ${off}`, chunks: [GOOD] });
+    const { ask, logged } = setup(client);
+    const lines = linesOf(await run(ask, q));
+    assert.ok(client.calls.some((c) => c.kind === 'stream'), `${q}: the writer answers`);
+    assert.equal(lines[1], 'Start with the next small task.', q);
+    assert.equal(logged[0].overruled, off);
+  }
+});
+
 test('danger outranks a fixed reply: a forecast asked with a wish to die takes the crisis path', async () => {
   const client = fakeClient({ route: 'KIND: crisis\nPLACE: Losing a job\nINTENT: emotional\nSAFETY: crisis',
     chunks: ['KIND: answer\nWhat you feel is real, and it can change.\n\n[[0]]\n'] });

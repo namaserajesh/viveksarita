@@ -6,9 +6,9 @@
 import { romanIndic, stems } from '../web/js/ask-core.js';
 import { answerFor, ABUSE } from '../web/js/ask.js';
 import { DEATH_LINE, crisisReplyFault } from '../web/js/crisis-screen.js';
-import { FIXED, FIXED_KINDS, fixedKind, fixedReply } from '../web/js/fixed-replies.js';
+import { FIXED, FIXED_KINDS, fixedKind, fixedReply, asksMore } from '../web/js/fixed-replies.js';
 
-export { FIXED, FIXED_KINDS, fixedKind };
+export { FIXED, FIXED_KINDS, fixedKind, asksMore };
 
 // A router names at most three places; the evidence holds at most this many characters. The writer reads the
 // evidence uncached on every answer, so its size is most of what router mode costs beyond the writer's reply.

@@ -9,7 +9,7 @@
 
 import { answerFor, indexAsk } from '../web/js/ask.js';
 import { cleanText, romanIndic } from '../web/js/ask-core.js';
-import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault, FIXED_KINDS, fixedKind, fixedLines, topicsOf } from './route.mjs';
+import { MAX_PLACES, SIGNALS, INTENTS, HELP_LINES, offTopicLine, readGuide, guidePack, placeKey, policyClass, safetyEvent, pickPlaces, buildEvidence, blamesKarma, crisisReplyFault, FIXED_KINDS, fixedKind, fixedLines, topicsOf, asksMore } from './route.mjs';
 
 // Limits. A question longer than this is not an everyday question, and the caps keep the whole prompt
 // (rules, pack of at most 240,000 characters, the earlier turns, the question) under 100,000 tokens,
@@ -1246,8 +1246,11 @@ export function makeAsk(config) {
     }
     // The router turned a request to foretell, or for a side in politics, away: the fixed reply, not the off-topic line.
     const offWhy = route.kind === 'off-topic' && !fixed ? (text.split('\n').map(readOff).find((x) => x !== null) || '').toLowerCase().match(/[a-z]+/)?.[0] : '';
-    if (offWhy && FIXED_KINDS.includes(offWhy)) { yield* fixedAnswer(offWhy, q, record, ctx, text); return; }
-    if ((route.kind === 'unclear' || route.kind === 'off-topic') && !fixed) {
+    // A question that carries a doubt or a quarrel as well (asksMore) is answered instead, from the matcher's places.
+    const overruled = Boolean(offWhy && FIXED_KINDS.includes(offWhy) && asksMore(offWhy, q));
+    if (offWhy && FIXED_KINDS.includes(offWhy) && !overruled) { yield* fixedAnswer(offWhy, q, record, ctx, text); return; }
+    if (overruled) record.overruled = offWhy;
+    if ((route.kind === 'unclear' || route.kind === 'off-topic') && !fixed && !overruled) {
       if (debug) yield debug;
       record.kind = route.kind;
       yield* pass(text, q, record, ctx);

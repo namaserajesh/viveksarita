@@ -46,8 +46,16 @@ const POLITICS = new RegExp([
   String.raw`\b(?:kisko|kise)\s+vote\s+(?:du|dun|doon|dena\s+chahiye|karu|karun)\b`, String.raw`\bkonala\s+mat\s+(?:dyava|dyave|deu|dyaycha)\b`,
 ].join('|'));
 // Words that make it more than a plain request: doubt about astrology itself, or a quarrel the person lives with.
-const DOUBT = /\b(?:believe|belief|trust|true|truth|real|really\s+work|accurate|science|scientific|superstition|follow)\b|(?:^| )(?:भरोसा|विश्वास|सच|सही है|खरं|खरे|अंधश्रद्धा)(?= )/;
+const DOUBT = /\b(?:believe|belief|trust|true|truth|real|really|work|works|accurate|science|scientific|superstition|follow)\b|(?:^| )(?:भरोसा|विश्वास|सच|सही है|खरं|खरे|अंधश्रद्धा)(?= )/;
 const QUARREL = /\b(?:argu\w*|fight\w*|quarrel\w*|peace|insist\w*|forc\w*|pressur\w*|family|father|mother|husband|wife|friend\w*|brother|sister|boss)\b|(?:^| )(?:झगड़ा|झगडा|लड़ाई|भांडण|वाद|पापा|पिता|माँ|वडील|आई|पति|पत्नी|नवरा|बायको)(?= )/;
+
+// Whether a question the router sent to a fixed reply still reads as more than a request (a doubt about astrology, a
+// quarrel over politics): then it is answered like any other question. The measured run of 2026-12-06 sent "Do lucky
+// numbers really work?" to the forecast reply; it asks what the library holds on luck, not for a forecast.
+export function asksMore(kind, question) {
+  const text = cleanText(String(question));
+  return kind === 'forecast' ? DOUBT.test(text) : kind === 'politics' ? QUARREL.test(text) : false;
+}
 
 // The reply's words in English, Hindi and Marathi: the first paragraph, the lines (by reference, as the data writes
 // it), then a closing paragraph. A reference the build no longer holds is left out; the words still stand.
