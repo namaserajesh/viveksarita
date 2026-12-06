@@ -139,15 +139,22 @@ def for_text(text_id):
 
 
 def nav_item():
-    """The way to the plans in the menu, the footer and the Scriptures bar, only while some plan is shown."""
-    return [(SECTION, NAME)] if SHOWN else []
+    """The way to the plans in the menu, the footer and the Scriptures bar, only while some plan or path is shown."""
+    from . import paths
+    return [(SECTION, NAME)] if SHOWN or paths.SHOWN else []
 
 
 def index(site):
+    from . import paths
     lib = site.lib
     depth = SECTION.count('/')
     cover = C.cover(site, depth, [('scriptures/', 'Scriptures'), (SECTION, NAME)], NAME,
-                    'A whole text, a day at a time. Each plan divides a text into short daily readings. No account, and nothing is sent anywhere.')
+                    'A day at a time: a short path through one trouble, a verse and a step each day, or a whole text in daily readings. '
+                    'No account, and nothing is sent anywhere.')
+    themed = (C.band('Reading paths', f'<ul class="tiles">{"".join(paths.tile(site, depth, p) for p in paths.SHOWN)}</ul>', ident='paths',
+                     note='One trouble at a time: each day is one verse and one step to take. '
+                          '<span data-plan-js hidden>Start a path and this browser keeps your place, on this device only.</span>')
+              if paths.SHOWN else '')
     tiles = []
     for plan in SHOWN:
         total, low, high = counts(lib, plan)
@@ -155,17 +162,17 @@ def index(site):
         tiles.append(C.tile(site, depth, path(plan), E(title(lib, plan)), E(plan['description']),
                             counts=[f'<b>{len(plan["days"])}</b> days', f'{total:,} verses', each,
                                     f'<span class="plan-progress" data-plan-progress="{E(plan["id"])}" data-days="{len(plan["days"])}" hidden></span>']))
-    listed = C.band('All plans', f'<ul class="tiles">{"".join(tiles)}</ul>', ident='all-plans',
+    listed = C.band('Whole texts', f'<ul class="tiles">{"".join(tiles)}</ul>', ident='all-plans',
                     note='Read at your own pace: a day is one sitting, whenever you have it. '
                          '<span data-plan-js hidden>Start a plan and this browser keeps your place and checks off each day you read, on this device only.</span>')
     nxt = C.where_next(site, depth, [('scriptures/', 'Scriptures', 'Every text on the shelf, to read in any order'),
                                      ('life/', 'Life areas', 'Every situation, with its advice and verses'),
                                      ('', 'Ask', 'Say what weighs on you in your own words')])
-    return page(site, path=SECTION, title=['Reading plans: a whole text, a day at a time', NAME],
-                description='Read the Bhagavad Gita and other whole texts a day at a time. Your browser keeps your place and checks off each day; '
-                            'nothing is sent anywhere.' if 'Gita' in texts.shown() else
-                            'Read a whole text a day at a time. Your browser keeps your place and checks off each day; nothing is sent anywhere.',
-                body=cover + listed + nxt, styles=('cover', 'plans'), scripts=('plans',), section='scriptures/')
+    return page(site, path=SECTION, title=['Reading plans: short paths and whole texts, a day at a time', NAME],
+                description='Short reading paths for anger, worry, grief and more, and the Bhagavad Gita and other whole texts a day at a time. '
+                            'Your browser keeps your place; nothing is sent anywhere.' if 'Gita' in texts.shown() else
+                            'Short reading paths and whole texts, a day at a time. Your browser keeps your place; nothing is sent anywhere.',
+                body=cover + themed + (listed if SHOWN else '') + nxt, styles=('cover', 'plans'), scripts=('plans',), section='scriptures/')
 
 
 def plan_page(site, pid):
@@ -213,10 +220,11 @@ def plan_page(site, pid):
 
 
 def pages(lib):
-    """The plan pages this build writes, as {folder address: builder}; none while no plan is shown."""
-    if not SHOWN:
+    """The plan and path pages this build writes, as {folder address: builder}; none while neither is shown."""
+    from . import paths
+    if not SHOWN and not paths.SHOWN:
         return {}
-    out = {SECTION: index}
+    out = {SECTION: index, **paths.pages(lib)}
     for plan in SHOWN:
         out[path(plan)] = lambda s, pid=plan['id']: plan_page(s, pid)
     return out
