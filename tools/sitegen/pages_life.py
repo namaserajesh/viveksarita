@@ -459,6 +459,13 @@ def kept(site):
                     'The lines you pressed Save on. They are stored in this browser, on this device only: no account, nothing sent anywhere.')
     body = ('<section class="band surface-page" aria-labelledby="kept-title"><div class="wrap thread-in"><h2 class="vh" id="kept-title">Your saved lines</h2>'
             '<p class="kept-status" id="kept-status" role="status">Looking for your saved lines.</p>'
+            # My book: the saved lines read leaf by leaf, drawn on one picture, or printed as a small booklet
+            # (web/js/kept.js). The script shows the row once there is a line to read.
+            '<div class="kept-book" id="kept-book" hidden><p class="kept-book-actions">'
+            '<button class="btn" type="button" id="book-read">Read as a book</button>'
+            '<button class="btn btn-quiet" type="button" id="book-picture">Share as one picture</button>'
+            '<button class="btn btn-quiet" type="button" id="book-print">Print my book</button></p>'
+            '<p class="copy-status" id="book-status"></p></div>'
             f'<div class="kept-start" id="kept-start" hidden><h3 class="sit-sub">A line to keep first</h3>'
             f'{C.leaf(site, depth, site.lib.nodes[KEPT_FIRST], small=True)}</div>'
             '<ol class="leaves leaves-small kept" id="kept"></ol>'
@@ -467,14 +474,17 @@ def kept(site):
             '<button class="btn btn-quiet" type="button" id="kept-clear-yes">Yes, remove all</button> '
             '<button class="btn btn-quiet" type="button" id="kept-clear-no">No, keep them</button></span></p>'
             '<noscript><p class="prose">Saved lines need JavaScript, because they are stored in your browser and nowhere else.</p></noscript>'
-            '</div></section>')
+            '</div></section>'
+            # The booklet the page prints: a title page, then the saved lines. Empty until the script fills it, and
+            # never shown on screen.
+            '<section class="my-book" id="my-book" aria-label="My book, as it prints"></section>')
     nxt = C.where_next(site, depth, [
         ('life/lines/', 'Lines to live by', 'The lines the guide leans on, to keep from'),
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/privacy/', 'Privacy', 'Everything the site keeps, and where')])
     return page(site, path=path, title='Saved lines | Vivek Sarita',
                 description='The verses you kept, stored in your own browser on this device only.',
-                body=cover + body + nxt, styles=('cover', 'verse', 'life'), scripts=('kept',), section='life/', listed=False)
+                body=cover + body + nxt, styles=('cover', 'verse', 'life', 'byleaf'), scripts=('kept',), section='life/', listed=False)
 
 
 def tradition_slug(y):

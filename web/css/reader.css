@@ -32,10 +32,6 @@ html:not(.js) .reader-tools { display: none; }
   .reader-tools { position: sticky; top: var(--space-2); z-index: var(--z-sticky); box-shadow: 0 calc(-1 * var(--space-2)) 0 var(--space-2) var(--s-bg), var(--shadow-lift); }
   .rv { scroll-margin-top: 9.5rem; }   /* the tools' bar stands in two rows (126px measured at 800 to 1280 wide), plus its gap */
 }
-.rv::before {   /* this verse's knot on the chapter's thread */
-  content: ""; position: absolute; left: calc(-1 * var(--thread-off) + 2px); top: calc(var(--space-6) + 0.3rem); width: 8px; height: 8px;
-  border-radius: 50%; background: var(--s-thread-line); box-shadow: 0 0 0 3px var(--s-bg);
-}
 .rv-num { font: 600 var(--text-sm)/1.4 var(--font-ui); color: var(--s-thread); }
 .rv-num a { text-decoration: none; }
 .rv:target .rv-num a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset-btn); }
@@ -69,6 +65,7 @@ html:not(.js) .reader-tools { display: none; }
 .rv-ties div { display: grid; grid-template-columns: 4.75rem minmax(0, 1fr); gap: var(--space-2); }
 .rv-ties dt { color: var(--s-muted); }
 .rv-ties dd { margin: 0; }
+@media (pointer: coarse) { .rv-ties dd a { display: inline-flex; align-items: center; min-height: var(--target); min-width: var(--target); } }   /* a one-word topic is still a finger wide */
 .rv-check { max-width: 36rem; margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .rv-check summary { width: fit-content; cursor: pointer; }
 .rv-check p { margin-top: var(--space-1); }
@@ -82,10 +79,6 @@ html:not(.js) .reader-tools { display: none; }
 /* The chapter's close, as in a manuscript: iti, "here it ends". Its knot on the thread is filled: the
    thread is tied off here. */
 .colophon { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2) var(--space-4); margin-top: var(--space-7); }
-.colophon::before {
-  content: ""; position: absolute; left: calc(-1 * var(--thread-off)); top: calc(0.5lh - 6px); width: 12px; height: 12px;
-  border: 2px solid var(--s-thread-line); border-radius: 50%; background: var(--s-thread-line);
-}
 .colophon-iti { font: 400 var(--text-3xl)/1.2 var(--font-read); color: var(--s-sanskrit); }
 .colophon-words { font: 400 var(--text-lg)/1.5 var(--font-read); color: var(--s-muted); text-wrap: pretty; }
 .colophon + .pager { margin-top: var(--space-6); }

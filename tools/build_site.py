@@ -266,8 +266,13 @@ def main():
     # Feed readers, crawlers and bookmark tools still ask the site's root for /favicon.ico: it gets the 32px mark.
     shutil.copyfile(os.path.join(ROOT, 'web', 'img', 'icon-32.png'), os.path.join(args.out, 'favicon.ico'))
     # What a phone needs to keep the site on its home screen: the name and the mark. Addresses are relative to this file.
+    # It installs as an app of its own window (install as an app, 2026-12-05): `display` standalone, and a stable `id`
+    # (the site's root), which the browser's install button and navigator.install() need. Never change the id: an
+    # installed copy is known by it.
     write(args.out, 'assets/site.webmanifest', json.dumps({
-        'name': 'Vivek Sarita', 'short_name': 'Vivek Sarita', 'start_url': '../', 'scope': '../', 'display': 'browser',
+        'id': '/', 'name': 'Vivek Sarita', 'short_name': 'Vivek Sarita', 'lang': 'en',
+        'description': 'A life guide from the Gita, the Niti texts and other old Indian wisdom.',
+        'start_url': '../', 'scope': '../', 'display': 'standalone',
         'background_color': '#f9f2e7', 'theme_color': '#f9f2e7',
         'icons': [{'src': 'img/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'img/icon-512.png', 'sizes': '512x512', 'type': 'image/png'}]},
         indent=1) + '\n')

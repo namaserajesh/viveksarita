@@ -117,6 +117,22 @@ html:not(.js) .theme-toggle { display: none; }
 .foot-ai { max-width: 65ch; margin-top: var(--space-4); font-size: var(--text-sm); color: var(--s-muted); text-wrap: pretty; }
 /* The theme: three options side by side in one frame, the chosen one filled (.seg, base.css). */
 html:not(.js) .foot-theme { display: none; }
+/* Install as an app: a quiet text button beside the theme, with one line saying how it went. */
+.foot-install { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+.foot-install[hidden] { display: none; }
+/* A daily reminder (Rajesh Namase, 2026-12-06): the same quiet text button, on a row of its own under the theme, so
+   opening it moves nothing above it. Inside: one line of what it does, the time, the button that saves the file, and
+   one line saying how it went. The summary keeps the site's chevron; the button's gap spaces it. */
+.foot-remind { flex: 1 1 100%; }
+.foot-remind > summary { width: max-content; max-width: 100%; white-space: normal; text-align: left; }
+.foot-remind > summary::before { margin-right: 0; }
+@media (hover: hover) { .foot-remind > summary:hover { text-decoration: none; } }
+.remind-in { display: grid; gap: var(--space-3); max-width: 36rem; margin-top: var(--space-3); }
+.remind-note { text-wrap: pretty; }
+.remind-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+.remind-row label { font-weight: 600; color: var(--s-text); }
+.remind-row input[type="time"] { height: var(--target); padding: 0 var(--space-3); font: 500 var(--text-md)/1 var(--font-ui); font-variant-numeric: tabular-nums; }
+.remind-status:empty { display: none; }
 /* A chapter closes with its own iti; the footer does not say it a second time one screen lower. */
 body:has(.colophon) .foot-iti { display: none; }
 
@@ -245,9 +261,11 @@ body:has(.colophon) .foot-iti { display: none; }
   color: var(--s-text); background: var(--s-bg); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill); cursor: pointer;
 }
 .to-top-thread { fill: none; stroke: var(--s-thread-line); stroke-width: 2; }
-.to-top:active { transform: translateY(1px); }
+.to-top:active { transform: scale(var(--press-scale)); }
 /* On a phone the reader keeps its own link at this corner; the knot stands above it. */
 @media (max-width: 43.99rem) { body:has(.to-tools:not([hidden])) .to-top { bottom: calc(var(--space-4) + 3.5rem + env(safe-area-inset-bottom, 0px)); } }
+/* While the notice stands at the foot of a phone's screen (a first saved line), the knot steps up above it. */
+@media (max-width: 43.99rem) { body:has(.notice:not([hidden])) .to-top { bottom: calc(var(--space-5) + 3.75rem + env(safe-area-inset-bottom, 0px)); } }
 @media (hover: hover) { .to-top:hover { border-color: var(--s-text); } }
 @media (prefers-reduced-motion: no-preference) {
   .to-top { transition: opacity var(--duration-fast) var(--ease-out), translate var(--duration-fast) var(--ease-out), display var(--duration-fast) allow-discrete; }

@@ -4,21 +4,32 @@
 // to read. The arrow keys, a swipe, the two buttons or the thread along the foot turn the leaves: the
 // leaf lifts over its top edge, as a pothi leaf does. The last leaf closes the chapter and offers the
 // next one. Every word shown is taken from the chapter page itself: nothing is fetched, nothing is changed.
+//
+// The reader itself is `pothi()`. A chapter page is one source of leaves; the reader's own saved lines
+// (My book, kept.js) are the other. Both open the same reader, with the same controls, keys and states.
 
 import { el } from './dom.js';
-
-const reader = document.querySelector('.reader');
-const verses = reader ? [...reader.querySelectorAll('.rv')] : [];
-const rows = [...document.querySelectorAll('[data-byleaf-row]')];
 
 const ARROW = (d) => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-if (verses.length && rows.length) {
-  const last = verses.length;   // one place past the last verse: the leaf that closes the chapter
+// A reader of leaves. What it reads comes from `o`:
+//   name, pig             the title in the top bar; the cloth's pigment (none: the cover's night)
+//   show()                what is shown: both, the original only, or English only
+//   count()               how many leaves there are; asked again each time the reader opens
+//   leaf(i)               { words, short, care, tools }: one leaf's words, the short name in its margin, whether
+//                         it is a hard verse, and what can be done with it (copy, save, share), set under the book
+//   end(again, close)     { words, short }: the leaf after the last one; `again` turns back to the first leaf
+//   ref(i)                the thread's spoken value on that leaf
+//   labels                { close, prev, next, place, end }: the controls' names and the thread's value at the end
+//   start()               the leaf to open on
+//   shown(i)              what to note on this device once a leaf is shown (optional)
+//   land(at, opened, opener)   where focus goes once the reader has closed
+export function pothi(o) {
+  let last = 0;   // one place past the last leaf: the leaf that closes the book
   let at = 0, opened = 0, opener = null, stepped = false;   // `stepped`: the open reader holds a step in the browser's history
 
-  const where = el('p', { class: 'byleaf-where', id: 'byleaf-title', text: reader.dataset.name || document.title });
+  const where = el('p', { class: 'byleaf-where', id: 'byleaf-title', text: o.name });
   const count = el('p', { class: 'byleaf-count' });
   // The reader's text size for the leaves: five steps, remembered on this device; 0.8 by default.
   const SIZES = [0.7, 0.8, 0.9, 1, 1.15];
@@ -27,31 +38,28 @@ if (verses.length && rows.length) {
   const smaller = el('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Smaller text', text: 'A−' });
   const larger = el('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Larger text', text: 'A+' });
   const sizer = el('div', { class: 'byleaf-size', role: 'group', 'aria-label': 'Text size' }, smaller, larger);
-  const close = el('button', { class: 'icon-btn byleaf-close', type: 'button', 'aria-label': 'Close and go back to the chapter' });
+  const close = el('button', { class: 'icon-btn byleaf-close', type: 'button', 'aria-label': o.labels.close });
   close.innerHTML = ARROW('M6 6l12 12M18 6L6 18');
   const stage = el('div', { class: 'byleaf-stage', 'aria-live': 'polite' });
   // The book: the leaves still to read lie under the open leaf, so their edges show how much is left.
   const pile = el('div', { class: 'byleaf-pile', 'aria-hidden': 'true' });
   const book = el('div', { class: 'byleaf-book' }, pile);
   stage.append(book);
-  const short = (reader.dataset.name || '').split(',')[0];
-  const prev = el('button', { class: 'byleaf-turn byleaf-prev', type: 'button', 'aria-label': 'The verse before' });
+  const prev = el('button', { class: 'byleaf-turn byleaf-prev', type: 'button', 'aria-label': o.labels.prev });
   prev.innerHTML = ARROW('M14.5 5l-7 7 7 7');
-  const next = el('button', { class: 'byleaf-turn byleaf-next', type: 'button', 'aria-label': 'The next verse', autofocus: true });
+  const next = el('button', { class: 'byleaf-turn byleaf-next', type: 'button', 'aria-label': o.labels.next, autofocus: true });
   next.innerHTML = ARROW('M9.5 5l7 7-7 7');
-  const thread = el('input', { class: 'byleaf-thread', type: 'range', min: '0', max: String(last), step: '1', value: '0', 'aria-label': 'Place in the chapter' });
+  const thread = el('input', { class: 'byleaf-thread', type: 'range', min: '0', max: '0', step: '1', value: '0', 'aria-label': o.labels.place });
   const hint = el('p', { class: 'byleaf-hint', text: 'Arrow keys or a swipe turn the leaf' });
   // What can be done with the open verse (copy, save, share) sits on the cloth under the book, never on the
   // leaf itself: a manuscript leaf carries only its words, its margins and its number.
   const tools = el('div', { class: 'byleaf-tools' });
-  const dialog = el('dialog', { class: 'byleaf surface-pig', 'aria-labelledby': 'byleaf-title', 'data-pig': reader.dataset.pig || false },
+  const dialog = el('dialog', { class: 'byleaf surface-pig', 'aria-labelledby': 'byleaf-title', 'data-pig': o.pig || false },
     el('div', { class: 'byleaf-in' },
       el('header', { class: 'byleaf-top' }, where, count, sizer, close),
       stage,
       el('footer', { class: 'byleaf-foot' }, tools, prev, el('div', { class: 'byleaf-rail' }, thread, hint), next)));
   document.body.append(dialog);
-
-  const ref = (v) => v.querySelector('.rv-num a')?.textContent || '';
 
   // A long verse steps its type down until the leaf fits the screen; the type never goes below a reading size,
   // so past that the leaf scrolls.
@@ -79,42 +87,20 @@ if (verses.length && rows.length) {
 
   // A leaf of the book: the string hole on the thread in the left margin, the words between the two ruled
   // margins, and in the right margin the book's short name and the leaf's number, as a manuscript carries them.
-  function sheet(cls, folio, ...words) {
+  function sheet(cls, folio, short, ...words) {
     return el('article', { class: 'byleaf-leaf surface-leaf' + cls },
       el('span', { class: 'byleaf-hole', 'aria-hidden': 'true' }),
       el('div', { class: 'byleaf-body' }, ...words),
       el('div', { class: 'byleaf-margin', 'aria-hidden': 'true' },
         el('span', { class: 'byleaf-short', text: short }), folio ? el('span', { class: 'byleaf-folio', text: folio }) : null));
   }
-
-  // One verse as a leaf, built from its block on the page.
-  function leafOf(v, i) {
-    const words = [];
-    const heading = v.previousElementSibling;
-    if (heading?.classList.contains('rv-section')) words.push(el('p', { class: 'byleaf-section', text: heading.textContent }));
-    words.push(el('p', { class: 'byleaf-ref', text: ref(v) }));
-    for (const part of v.querySelectorAll('.rv-sa > *')) words.push(part.cloneNode(true));
-    for (const part of v.querySelectorAll('.rv-en > *')) {
-      if (part.matches('.rv-ties, .rv-check, .rv-actions')) continue;   // the ties and the check stay on the chapter page; the actions go under the book
-      const copy = part.cloneNode(true);
-      if (part.matches('.rv-meaning')) copy.className = 'byleaf-en';
-      words.push(copy);
+  function leafAt(i) {
+    if (i === last) {
+      const end = o.end(() => show(0, -1), () => dialog.close());
+      return { leaf: sheet(' byleaf-end', '', end.short, ...end.words), actions: [] };
     }
-    return sheet(v.classList.contains('rv-care') ? ' byleaf-care' : '', String(i + 1), ...words);
-  }
-
-  // The leaf after the last verse: the chapter's own closing words, and the way on.
-  function endLeaf() {
-    const iti = reader.querySelector('.colophon-iti'), words = reader.querySelector('.colophon-words');
-    const on = reader.querySelector('.pager-next');
-    const again = el('button', { class: 'btn btn-quiet', type: 'button', text: 'Read it again' });
-    again.addEventListener('click', () => show(0, -1));
-    return sheet(' byleaf-end', '',
-      iti ? el('p', { class: 'byleaf-iti', lang: 'sa', text: iti.textContent }) : null,
-      el('p', { class: 'byleaf-en', text: words ? words.textContent : 'Here the chapter ends.' }),
-      el('p', { class: 'byleaf-on' },
-        on ? el('a', { class: 'btn', href: on.getAttribute('href'), text: 'Next: ' + (on.querySelector('.pager-name')?.textContent || 'the next chapter') }) : null,
-        again));
+    const one = o.leaf(i);
+    return { leaf: sheet(one.care ? ' byleaf-care' : '', String(i + 1), one.short, ...one.words), actions: one.tools };
   }
 
   // The edges under the open leaf: one for every few leaves still to read, at most six, none on the last.
@@ -130,29 +116,32 @@ if (verses.length && rows.length) {
   let grow = null;
   function show(i, direction) {
     at = Math.max(0, Math.min(last, i));
-    const leaf = at === last ? endLeaf() : leafOf(verses[at], at);
+    const { leaf, actions } = leafAt(at);
     const fromH = book.getBoundingClientRect().height;
     grow?.cancel();
     for (const gone of book.querySelectorAll('.byleaf-gone')) gone.remove();   // a turn still running ends at once
     const old = book.querySelector('.byleaf-leaf');
+    const lost = Boolean(old?.contains(document.activeElement) || tools.contains(document.activeElement));   // focus on a control about to go
     if (old) {
       for (const a of old.getAnimations({ subtree: true })) a.cancel();
       old.classList.remove('byleaf-over');
       old.replaceWith(leaf);
     } else book.append(leaf);
-    const src = at < last ? verses[at].querySelector('.rv-actions') : null;
-    tools.replaceChildren(...(src ? [...src.cloneNode(true).childNodes] : []));
+    tools.replaceChildren(...actions);
     stack();
     stage.scrollTop = 0;
     fit(leaf);
     count.textContent = at === last ? 'The end' : `${at + 1} of ${last}`;
     thread.value = String(at);
-    thread.setAttribute('aria-valuetext', at === last ? 'The end of the chapter' : `Verse ${ref(verses[at])}`);
+    thread.setAttribute('aria-valuetext', at === last ? o.labels.end : o.ref(at));
     thread.style.setProperty('--at', last ? at / last : 0);
     // A button that turns off while it has focus would drop focus to the page, and the keys with it: hand focus
     // first to the closing leaf's way on, or to the other button.
+    // Focus on a control that is about to go (the closing leaf's buttons after Home or "Read it again", or a tool under
+    // the book once the leaf turns) moves to the turn forward, or it would fall out of the reader and take the keys with it.
     const off = (at === last && document.activeElement === next) ? (leaf.querySelector('.byleaf-on a, .byleaf-on button') || prev)
-      : (at === 0 && document.activeElement === prev) ? next : null;
+      : (at === 0 && document.activeElement === prev) ? next
+        : lost ? (at === last ? leaf.querySelector('.byleaf-on a, .byleaf-on button') || prev : next) : null;
     prev.disabled = at === 0;
     next.disabled = at === last;
     off?.focus({ preventScroll: true });
@@ -193,12 +182,7 @@ if (verses.length && rows.length) {
   }
   function after() {
     document.dispatchEvent(new Event('leaves'));   // the site script marks a saved line and adds the picture button
-    if (at < last) {
-      // The place is noted on this device, as the chapter page notes it, so "Continue reading" comes back here.
-      try {
-        localStorage.setItem('reader-place', JSON.stringify({ u: reader.dataset.path, a: verses[at].id, name: reader.dataset.name, ref: ref(verses[at]) }));
-      } catch (e) { /* storage is off: nothing is noted */ }
-    }
+    if (at < last) o.shown?.(at);
   }
   const turn = (step) => { if (at + step >= 0 && at + step <= last) show(at + step, step); };
 
@@ -225,9 +209,80 @@ if (verses.length && rows.length) {
   });
   stage.addEventListener('pointercancel', () => { from = null; });
 
+  function open(button) {
+    last = o.count();
+    if (!last || dialog.open) return;
+    thread.max = String(last);
+    opener = button;
+    dialog.dataset.show = o.show?.() || 'both';
+    dialog.showModal();          // shown first, so the leaf can be measured against the screen
+    // The open reader is one step in the history, so Back closes it and stays on the page.
+    history.pushState({ byleaf: true }, '');
+    stepped = true;
+    opened = Math.max(0, Math.min(last - 1, o.start()));
+    show(opened, 0);
+  }
+  function land() {
+    for (const leaf of book.querySelectorAll('.byleaf-leaf')) leaf.remove();
+    pile.replaceChildren();
+    tools.replaceChildren();
+    document.dispatchEvent(new Event('leaves'));
+    o.land(at, opened, opener);
+  }
+  dialog.addEventListener('close', () => {
+    // Closed by its button or Escape: the reader's own step is taken back first, then the page lands.
+    if (stepped) { stepped = false; addEventListener('popstate', land, { once: true }); history.back(); } else land();
+  });
+  // Back while the reader is open closes it.
+  addEventListener('popstate', () => { if (stepped && dialog.open) { stepped = false; dialog.close(); } });
+
+  return { open };
+}
+
+// ------------------------------------------------------------------ a chapter, leaf by leaf
+
+const reader = document.querySelector('.reader');
+const verses = reader ? [...reader.querySelectorAll('.rv')] : [];
+const rows = [...document.querySelectorAll('[data-byleaf-row]')];
+
+if (verses.length && rows.length) {
+  const short = (reader.dataset.name || '').split(',')[0];
+  const ref = (v) => v.querySelector('.rv-num a')?.textContent || '';
+
+  // One verse as a leaf, built from its block on the page.
+  const leaf = (i) => {
+    const v = verses[i], words = [];
+    const heading = v.previousElementSibling;
+    if (heading?.classList.contains('rv-section')) words.push(el('p', { class: 'byleaf-section', text: heading.textContent }));
+    words.push(el('p', { class: 'byleaf-ref', text: ref(v) }));
+    for (const part of v.querySelectorAll('.rv-sa > *')) words.push(part.cloneNode(true));
+    for (const part of v.querySelectorAll('.rv-en > *')) {
+      if (part.matches('.rv-ties, .rv-check, .rv-actions')) continue;   // the ties and the check stay on the chapter page; the actions go under the book
+      const copy = part.cloneNode(true);
+      if (part.matches('.rv-meaning')) copy.className = 'byleaf-en';
+      words.push(copy);
+    }
+    const src = v.querySelector('.rv-actions');
+    return { words, short, care: v.classList.contains('rv-care'), tools: src ? [...src.cloneNode(true).childNodes] : [] };
+  };
+
+  // The leaf after the last verse: the chapter's own closing words, and the way on.
+  const end = (again) => {
+    const iti = reader.querySelector('.colophon-iti'), words = reader.querySelector('.colophon-words');
+    const on = reader.querySelector('.pager-next');
+    const once = el('button', { class: 'btn btn-quiet', type: 'button', text: 'Read it again' });
+    once.addEventListener('click', again);
+    return { short, words: [
+      iti ? el('p', { class: 'byleaf-iti', lang: 'sa', text: iti.textContent }) : null,
+      el('p', { class: 'byleaf-en', text: words ? words.textContent : 'Here the chapter ends.' }),
+      el('p', { class: 'byleaf-on' },
+        on ? el('a', { class: 'btn', href: on.getAttribute('href'), text: 'Next: ' + (on.querySelector('.pager-name')?.textContent || 'the next chapter') }) : null,
+        once)] };
+  };
+
   // Where to open: the verse the address names, else the verse being read on the page, else the place
   // noted on this device for this chapter, else the first verse.
-  function start() {
+  const start = () => {
     const named = location.hash.length > 1 ? verses.findIndex((v) => v.id === location.hash.slice(1)) : -1;
     if (named >= 0) return named;
     const here = reader.querySelector('.tick.is-here');
@@ -238,38 +293,32 @@ if (verses.length && rows.length) {
       if (place && place.u === reader.dataset.path) return Math.max(0, verses.findIndex((v) => v.id === place.a));
     } catch (e) { /* storage is off or holds something else: the first verse */ }
     return 0;
-  }
+  };
 
-  function open(button) {
-    opener = button;
-    dialog.dataset.show = reader.dataset.show || 'both';
-    dialog.showModal();          // shown first, so the leaf can be measured against the screen
-    // The open reader is one step in the history, so Back closes it and stays on the chapter.
-    history.pushState({ byleaf: true }, '');
-    stepped = true;
-    opened = start();
-    show(opened, 0);
-  }
+  // The place is noted on this device, as the chapter page notes it, so "Continue reading" comes back here.
+  const shown = (i) => {
+    try {
+      localStorage.setItem('reader-place', JSON.stringify({ u: reader.dataset.path, a: verses[i].id, name: reader.dataset.name, ref: ref(verses[i]) }));
+    } catch (e) { /* storage is off: nothing is noted */ }
+  };
+
   // Closing lands on the verse that was being read, with its address, so the place can be shared.
-  function land() {
-    for (const leaf of book.querySelectorAll('.byleaf-leaf')) leaf.remove();
-    pile.replaceChildren();
-    document.dispatchEvent(new Event('leaves'));
+  const land = (at, opened, opener) => {
     if (at === opened) { opener?.focus(); return; }
-    const verse = verses[Math.min(at, last - 1)];
+    const verse = verses[Math.min(at, verses.length - 1)];
     history.replaceState(null, '', '#' + verse.id);
     // After the browser has put back the scroll place of the step it returned to.
     requestAnimationFrame(() => { verse.scrollIntoView({ behavior: 'instant' }); verse.querySelector('.rv-num a')?.focus({ preventScroll: true }); });
-  }
-  dialog.addEventListener('close', () => {
-    // Closed by its button or Escape: the reader's own step is taken back first, then the page lands.
-    if (stepped) { stepped = false; addEventListener('popstate', land, { once: true }); history.back(); } else land();
+  };
+
+  const chapter = pothi({
+    name: reader.dataset.name || document.title, pig: reader.dataset.pig, show: () => reader.dataset.show,
+    count: () => verses.length, leaf, end, ref: (i) => `Verse ${ref(verses[i])}`, start, shown, land,
+    labels: { close: 'Close and go back to the chapter', prev: 'The verse before', next: 'The next verse', place: 'Place in the chapter', end: 'The end of the chapter' },
   });
-  // Back while the reader is open closes it.
-  addEventListener('popstate', () => { if (stepped && dialog.open) { stepped = false; dialog.close(); } });
 
   for (const row of rows) {
     row.hidden = false;
-    row.querySelector('[data-byleaf]')?.addEventListener('click', (e) => open(e.currentTarget));
+    row.querySelector('[data-byleaf]')?.addEventListener('click', (e) => chapter.open(e.currentTarget));
   }
 }

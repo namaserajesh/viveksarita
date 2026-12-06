@@ -5,6 +5,24 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Motion review fixes, all 24 (Rajesh Namase, 2026-12-06: "Fix all 24"). Ink starts at 80% ink with no blur and
+  is fully inked once a line is wholly on the screen, so a verse that stops at the foot of the screen is never left
+  pale (it measured 1.8:1 there); it is opacity only, lets go once settled, and is off under more contrast, forced
+  colors and inside pigment and cover cards. The week's bead fades to a day on the other row instead of crossing the
+  labels, is placed again whenever the week's box changes size, and the week fits on one row at 375. Only the home
+  dial turns on arrival (a text's graph and the Wisdom Map stand still). A verse jumped to inside the page starts its
+  wash again when the scroll arrives. The cover-into-page move carries only the painting and takes 280ms. Today's line
+  comes up into the card on the first view of a visit or on a press, not on every load. Keyboard focus on a shelf
+  cover gives the ring and the shadow without the lift, and a touch press does not raise it. One lift speed, one press
+  (`--press-scale`), folds fade in 150ms. The first view's thread is drawn in 600ms and the dial turns in 400ms. Every
+  motion duration is a token. The dark-page box on today's card takes one `--pig-deeper` token and the card's own
+  roles. The unused thread tokens are gone, and the design notes say what the code does, with Ink recorded as an
+  exception. Older items fixed in the same pass: "Another verse" and the week's knots show they are busy; a knot keeps
+  focus and the new line is announced; Back to search results returns to the same place; Android's blue tap box is a
+  faint red wash; topic links under a verse and heat map names are a finger wide on touch screens; the hidden wheel's
+  links are out of the tab order; the first-save notice no longer covers the to-top knot on a phone; "Lines to live
+  by" ends with its lines beside a tall day's card.
+- An answer's heading is the question in quotes, without "For" (Rajesh Namase, 2026-12-06).
 - Visits are counted with Cloudflare Web Analytics (Rajesh Namase, 2026-12-05: "Cloudflare script"): no cookie and nothing
   that identifies a reader. The Content Security Policy allows its beacon script (static.cloudflareinsights.com) and its
   report address (cloudflareinsights.com); the Privacy page says what it counts and that it is the one thing a page asks
@@ -21,10 +39,62 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   a Read box per day, Continue with the next day (on the page itself), Start over, progress on this device only. The
   home page lists the paths with their day counts in a "Reading paths" band right after Read today, and the plans page
   lists them above the whole texts. The Privacy page's reading plans entry now covers paths.
-- Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line that can be shared as a
+- Answer gaps from the question log of 2 to 5 December 2026 (Rajesh Namase, 2026-12-06: fix health, forecasts, vows and
+  rituals, politics and Indian family questions). Two fixed replies, written by code and never by a model, the same on
+  the page's own engine and in the answer service, in English, Hindi or Marathi to match the question
+  (`web/js/fixed-replies.js`): a request to foretell (a daily horoscope, a lucky number, "how will my day be") hears that
+  the library does not forecast, then two lines on karma (Vidura Niti 5.35.51, Bhagavad Gita 2.47); a request for a side
+  in politics (whom to vote for, which party is better) hears one decline line, then one line on fair rule (Ramayana
+  2.100.59). Code's narrow word lists answer them with no model call; the router may also send one with `OFF: forecast`
+  or `OFF: politics`. A worry about an outcome ("will I pass?"), a question about astrology itself and a family quarrel
+  over politics stay ordinary answers. Danger always outranks a fixed reply.
+- Health of the body is a health question: keeping well, weight, food and common complaints, in English, Hindi and
+  Marathi, now take the health path, so the answer carries the doctor HELP line; the router sends them to "Too much or
+  too little", "Taking my health for granted" and "Facing illness", never off-topic, and the health note lets the writer
+  speak from the lines on measure and discipline while never naming a diet, a plan or a treatment.
+- Topic notes for the writer (`docs/ask/policy-notes.tsv`, kind `topic`), picked by code's word checks: politics (take
+  no side, help with the part about the person's own life), rites (explain what a vow, a fast, a puja or a mantra means;
+  never prescribe one, a count or a remedy) and dowry (say once that giving, taking or demanding dowry is an offense
+  under the Dowry Prohibition Act, 1961; safety first). Dowry is a legal matter in code too and carries its own HELP line
+  naming the Act, a lawyer and 112. The guide's rules gained Rites, Forecasts and Politics bounds and a wider Health bound.
+- The dowry advice now says that dowry is against the law in India and that safety comes first (a draft for Rajesh
+  Namase to read). The device's word list reads health, fasts, pujas and mantras, the astrologer's word and family words
+  in Devanagari (दहेज, हुंडा, सासू, दूसरी जाति). The six family situations of 3 December stay as they were.
+- A new open eval set, `gaps-dev` (28 rows across the five kinds, in English, Hindi and Marathi, with near misses), and
+  five new expectations in the grader: body, forecast, politics, ritual and dowry. Engine arm: 27 of 28; measured, gaps-dev 26 of 28 then the two misses fixed and passing, care 21 of 21.
+- A daily reminder (Rajesh Namase, 2026-12-06: a calendar reminder in place of push notifications). "Add a daily
+  reminder" sits at the foot of every page under the theme; it opens a time field (07:00 to begin with) and "Save the
+  reminder file", which makes `vivek-sarita-daily-reminder.ics` in the browser: one event that repeats every day from
+  tomorrow at the time picked, in local time wherever the phone is, ten minutes long, with an alarm at its start and a
+  link to today's verse on the home page. It follows RFC 5545 (CRLF lines folded at 75 octets, a UID, DTSTAMP,
+  RRULE FREQ=DAILY) and is tested in `service/test/reminder.test.mjs`. Nothing is sent and nothing is stored; the
+  Privacy page has a row saying so. It shows only where script runs and a made file can be saved; a failure says so
+  and gives the time and address to add by hand.
+- My book (Rajesh Namase, 2026-12-06: "Proceed as you said"): the Saved lines page can now read, picture and print a
+  reader's saved lines. "Read as a book" opens them in the leaf by leaf reader, one line to a leaf, newest first, on the
+  cover's night, with the same controls, keys, text size, swipe and Back as a chapter; the closing leaf offers "Back to
+  your saved lines" and "Read it again", and closing lands on the line being read. "Share as one picture" draws up to
+  four lines on one tall picture (1080 wide, 1350 to 1920 high) in the single picture's look: each line tied to the
+  thread with its own knot, the texts' pigments along the top edge, the mark and the name; with more than four, a small
+  dialog of tick boxes picks which (the newest four to begin with; a fifth tick is refused with the reason). Lines
+  whose meaning carries an editor's note stay off it, as they do one at a time. "Print my book" prints a booklet: a
+  "My book" title page, then the lines two to a sheet at most, each with its reference, ink on white in either theme;
+  the browser's own print on that page gives the same booklet. Everything is drawn from the saved list and the library
+  already fetched: no new request and nothing new stored, so the Privacy page is unchanged. The row hides when nothing
+  is saved, when storage is off or when the library does not load. Leaf by leaf became one reader (`pothi()` in
+  `byleaf.js`) that both a chapter and the saved lines open; on both, focus on a button that goes with a turned leaf
+  now moves to the forward button instead of falling out of the reader.
+- Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line fine to forward that can be shared as a
   picture gains a "Send on WhatsApp" link: it opens WhatsApp with the reference in bold, the original, our meaning and
   the verse's own address, and the reader picks the person there. A plain link: the site sends nothing. The Privacy
-  page has a "Send on WhatsApp" entry.
+  page has a "Send on WhatsApp" entry. Only lines marked "Fine to forward" get the link (Rajesh Namase, 2026-12-06:
+  "Yes show only on Fine to forward lines"); the copy button carries a `data-forward` mark, and `search.json` an `f`
+  field for the saved-lines page.
+- Install as an app (Rajesh Namase, 2026-12-05: "Add this"). The manifest now has a stable `id` and opens in a window of
+  its own (`display: standalone`, was `browser`), so Chrome, Edge and Android offer to install the site. The footer
+  shows an "Install as an app" button only where the browser can install it (`navigator.install()`, else the
+  `beforeinstallprompt` event); Safari and Firefox never see it and keep their own Add to Home Screen. The browser
+  always asks the reader itself. The daily reminder waits for a decision on a push service.
 - Follow-up chat on the home page (the page half; Rajesh Namase, 2026-12-04: "it should remember the context of
   previous answer"). An answer now opens a conversation: each follow-up, typed in the "Ask a follow-up" box under the
   latest answer or picked from its suggestions, is added under the one before with its question as heading, and the
@@ -41,6 +111,26 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   under the box, where a reader who had just typed reached for it by habit (Rajesh Namase, 2026-12-05). Pressing Back
   while a follow-up is on its way drops that answer. The Privacy and Disclaimer pages say what the tab keeps and what a
   follow-up sends.
+- Voice typing in the home page's question box (Rajesh Namase, 2026-12-05: "proceed" on the ranked UX list; many
+  elders find typing Hindi or Marathi hard). A microphone button and a language choice (English, Hindi, Marathi,
+  remembered on the device) appear in the box where the browser has speech recognition: Chrome, Edge and Safari. Brave
+  and Firefox have none, so the box is unchanged there. The first press shows one line saying that the browser sends
+  the speech to its maker's speech service and that the site stores none of it, and listens only after a second press.
+  The words show in the box as they are heard; nothing is asked until the reader presses Enter or the arrow. Each state
+  is said in words: listening, check the words, nothing heard, the microphone blocked (with how to allow it), no
+  microphone, the service unreachable, the language not offered. `web/js/voice.js` exports `attachVoice(box, { bar,
+  before, after })` so a follow-up box can take the same control. The `Permissions-Policy` header now allows the
+  microphone to the site's own pages (`microphone=(self)`, was `microphone=()`), which the browser needs before it will
+  ask the reader at all. The Privacy page has a "Voice typing" entry.
+- Listen: a verse read aloud (Rajesh Namase, 2026-12-05). Every verse with its row of actions (the reader, today's
+  verse, an answer, theme, topic and area pages, the wall of lines, Saved lines, leaf by leaf) gains a Listen button,
+  shown only when the browser can speak and has a fitting voice. It reads the original with a Hindi voice (Marathi for
+  Marathi text), then the meaning with an English voice, Indian English first, and always prefers a voice kept on the
+  device over an online one. One verse at a time; a press, Escape or leaving the page stops it. "Read the meaning only"
+  and "Read the Sanskrit too" switch the original off and on, remembered on the device. `web/js/listen.js` and
+  `web/css/listen.css` load on every page (two names added in `tools/sitegen/layout.py`). The Privacy page has a
+  "Listen" entry, which says that some Chrome voices are online Google voices. How the Sanskrit sounds in a Hindi
+  voice has not been heard by a person yet; the default reads both.
 - The answer service carries a whole conversation (follow-up chat, the service half; Rajesh Namase, 2026-12-04:
   "it should remember the context of previous answer"; plan approved 2026-12-05). Every answer now ends with a second
   token beside the old one: a memo (the answer's start and every line it quoted, at most 1,500 characters) signed with
@@ -58,12 +148,46 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   real tokens chained and prices it first (about $0.36 to $0.40, with caching barely moving it on conversations this
   short; not run yet). `--no-history-cache` and `--writer-history-cache` set the two switches for a run.
 
+- A motion pass across the site (Rajesh Namase, 2026-12-05: "improve and add more animations to the site and make it
+  more engaging and visually appealing"). All of it is in one new sheet, `web/css/motion.css`, with a few lines in
+  `boot.js` and `site.js`; only transform and opacity move, everything rests fully drawn without scripts, and a reader
+  who asked for less motion gets none of the movement. On the first view of a page in a visit: the home page's thread is
+  drawn across the hero, pulls the question box's ring tight and reaches the dial, which turns into place; on other
+  text pages the painting is set down. With the scroll, where the browser can: a cover's painting settles and the
+  footer's red rule is drawn. A shelf
+  cover lifts like a book being pulled, under the pointer and under keyboard focus, and where the browser fades between
+  pages it opens into the painting on its text's page. Saving a line pulls its tick tight; a verse the page jumps to
+  wears a red wash that fades; today's line comes up into its card; the menu, a fold and the notice open with a short
+  move. Buttons, pills, tiles and arrows answer a press and the pointer. No card fades in on scroll, by our own
+  checklist. DESIGN.md's Motion row is rewritten to match.
+
+- Ink, the site's scroll effect (Rajesh Namase, 2026-12-05, choosing it from three shown: "Ink is good but what about
+  homepage etc?"). Wherever a verse or a saying stands (today's card, hubs, topics, the wall of lines, a text's quoted
+  lines, a chapter, a ladder's rungs, search results, sayings from other traditions) its original line arrives pale
+  and a little soft and stands in full ink a third of the way up the screen. On by default where the browser has
+  scroll-driven animations, off under reduced motion, never inside an answer or leaf by leaf. Headings and the home
+  page's question stay plain ("Keep the headings plain, ink only the verses"). The two effects not chosen and the trial's switch are gone.
+- The week on today's card moves (Rajesh Namase, 2026-12-05: "Add effect on changing this"): the filled knot is a bead
+  on the week's thread; choosing another day slides it from the old knot to the new one, and the new knot is pulled
+  tight around it, in time with the day's line coming up. A click and a key press get the same; under reduced motion
+  the bead changes places at once.
+
+### Removed
+- The vertical red thread down the left of the inner pages, with its ring knots at headings, the dot at each verse
+  and the knot at a chapter's close (Rajesh Namase, 2026-12-05: "I think this is not required"). Inner pages now start
+  at the header's own edge. The thread across the home hero, down an answer and under the footer stays.
+
 ### Changed
 - The guide's monthly cap is $30, up from $10 (Rajesh Namase, 2026-12-05: "increase it to 30 USD for the API and
   guide"): answers switch to the reader's device at $27 by the site's own count. The Anthropic Console limit on the site's
   workspace was raised to $30 the same day (it had reached $8.56 of $10).
 
 ### Fixed
+- On a dark page the advice box inside today's card was the page's warm near-black, which sat badly on the card's
+  pigment (Rajesh Namase, 2026-12-05: "Background vs this dark color doesn't look proper. Improve color of dark
+  box"). There it is now a deeper shade of the card's own pigment inside a hairline of that pigment's light, with the
+  cover's type, and follows whichever text the card shows; measured 11:1 or more for every line of text on the five
+  pigments the round reaches. The light page keeps the paper card.
 - A browser that visited in the last four hours kept running the old scripts after a release (Rajesh Namase, 2026-12-04:
   "still issue is not solved", the Devanagari fix live but his browser on the old home.js). The host lets browsers keep
   CSS and JS for four hours; every script and stylesheet address, and every import between scripts, now carries

@@ -73,7 +73,7 @@ test('parseGuide: labels in any order, READING missing, a legacy STEP as one DO 
 
 test('writeGuide draws DO as one course, HELP as a quiet line, READ as links without a second quote', () => {
   const { body, title } = draw(EVERY);
-  assert.equal(title, 'For “I was fired today”');
+  assert.equal(title, '“I was fired today”');
   assert.equal(byClass(body, 'quote').length, 1, 'only the body mark draws a quote card');
   assert.equal(byClass(body, 'answer-reading')[0].textContent, 'You lost your job today.');
   const course = byClass(body, 'answer-course')[0];

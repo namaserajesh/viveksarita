@@ -324,12 +324,14 @@ def guide_data(ask_json, explain=None):
 
 
 POLICY_NOTES = os.path.join('docs', 'ask', 'policy-notes.tsv')
-POLICY_KEYS = {'policy': ('crisis', 'abuse', 'health', 'legal', 'money', 'ordinary'), 'intent': ('practical', 'emotional', 'spiritual', 'factual')}
+POLICY_KEYS = {'policy': ('crisis', 'abuse', 'health', 'legal', 'money', 'ordinary'), 'intent': ('practical', 'emotional', 'spiritual', 'factual'),
+               'topic': ('politics', 'ritual', 'dowry')}
 
 
 def policy_notes(text):
     """docs/ask/policy-notes.tsv as {kind: {name: note}}: the one-line notes the writer reads in router mode for
-    the answer's policy class and the router's intent. Every class and intent the service can send must have its
+    the answer's policy class, the router's intent and the topics code's own word checks find (service/route.mjs
+    topicsOf). Every class and intent the service can send must have its
     row, so a missing one fails the build instead of reaching the writer as nothing."""
     rows = [r for r in text.split('\n') if r.strip() and not r.startswith('#')]
     if not rows or rows[0].split('\t') != ['kind', 'name', 'note']:
@@ -338,7 +340,7 @@ def policy_notes(text):
     for n, row in enumerate(rows[1:], 1):
         cells = row.split('\t')
         if len(cells) != 3 or cells[0] not in POLICY_KEYS or cells[1] not in POLICY_KEYS[cells[0]] or not cells[2].strip():
-            raise ValueError(f'{POLICY_NOTES}: line {n} under the header needs kind (policy or intent), a known name and a note')
+            raise ValueError(f'{POLICY_NOTES}: line {n} under the header needs kind (policy, intent or topic), a known name and a note')
         out[cells[0]][cells[1]] = ' '.join(cells[2].split())
     missing = [f'{k} {n}' for k, names in POLICY_KEYS.items() for n in names if n not in out[k]]
     if missing:
@@ -485,12 +487,14 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
 def search(site):
     """`search.json`: every verse, situation, topic, theme and verified saying, for the search page.
     A hard verse is included, since finding is not guidance, and is marked so the result can say so.
-    A line offered as guidance carries `g`, so the page can list it before lines that only hold the words."""
+    A line offered as guidance carries `g`, so the page can list it before lines that only hold the words; a line
+    fine to forward carries `f`."""
     from . import pages_life
     from .pages_reader import hard
     lib = site.lib
     verses = [{'r': C.reference(lib, v), 'n': v['ref'], 'x': v['text'], 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'c': int(hard(v)),
                **({'g': 1} if v.get('guide_ok') else {}),
+               **({'f': 1} if v.get('group_ok') else {}),   # fine to forward: the saved-lines page offers WhatsApp only for these
                **({'l': texts.lang(v['text'])} if texts.lang(v['text']) != 'sa' else {})}   # a language tag only when it is not Sanskrit
               for v in lib.verses]
     situations = [{'l': s['label'], 'u': urls.situation(lib, s), 'a': lib.area_by_id[lib.theme_area[s['theme']]]['name']}

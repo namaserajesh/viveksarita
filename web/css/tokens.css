@@ -190,8 +190,6 @@
   --wrap: 77rem;
   --gutter: clamp(1.25rem, 3.4vw, 2.75rem);
   --grid-gap: 2rem;               /* the one gutter between columns: every row of columns sits on the same 12 lines */
-  --thread-pad: 2rem;             /* room the content gives up on its left for the red thread */
-  --thread-off: 2rem;             /* how far left of the content the thread runs */
   --thread-ring-y: 1.5rem;        /* the home page's question box: from its top edge to the middle of its label ring, where
                                      the thread runs across the hero at rest and the dial's hub sits */
   --duration-fast: 150ms;
@@ -200,6 +198,18 @@
   --duration-page: 300ms;         /* a page easing in once it loads */
   --delay-step: 80ms;             /* the gap between one answer line and the next */
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  /* The motion system (web/css/motion.css; Rajesh Namase, 2026-12-05: "add more animations to the site and make it
+     more engaging"). A press is the shortest, a lift a little longer, a thing arriving once longer still. */
+  --duration-press: 120ms;        /* a control answering a press */
+  --duration-move: 240ms;         /* a cover lifting, a menu opening, a mark answering the pointer */
+  --duration-settle: 500ms;       /* something arriving once: the dial, a plate, today's line */
+  --duration-draw: 600ms;         /* the thread drawn once across the home page's first view */
+  --duration-turn: 400ms;         /* the home dial turning its last degrees into place on that first view */
+  --duration-knot: 360ms;         /* a loop pulled tight to a knot: the question box's ring, a kept line's tick */
+  --duration-travel: 280ms;       /* a thing moving from one place to another: a cover into its page, the week's bead */
+  --press-scale: 0.97;            /* the one press of a control: it goes down to this size and comes back */
+  --duration-mark: 2000ms;        /* the wash on a verse the page has jumped to, fading out */
+  --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);   /* a move from one place to another (a cover opening into its page) */
   --z-header: 20;
   --z-menu: 30;
   --z-sticky: 2;                  /* tools that stay in view over the page they belong to */
@@ -208,11 +218,6 @@
   --underline-offset: 0.2em;
   --underline-offset-btn: 0.3em;  /* a text button, a starting point, the verse reached: the line sits lower */
   --underline-offset-nav: 0.5em;  /* the current-page line under a navigation word */
-}
-
-/* On a phone the thread runs inside the page's own side gutter, so the content keeps its full width. */
-@media (max-width: 43.99rem) {
-  :root { --thread-pad: 0rem; --thread-off: 1rem; }
 }
 
 /* Dark mode re-points the semantic roles at the dark primitives: pages, header and footer, and covers (a shade
@@ -301,6 +306,7 @@
    card in a hub's opening band, and the opening band of a text's own pages. The cover's light type on the deep
    tone; the thread and the dandas take the paper color, since red does not carry on every pigment. */
 .surface-pig {
+  --pig-deeper: color-mix(in oklab, var(--pig-deep, var(--color-cover-bg)) 58%, black);   /* a box inside the card on the dark page (home.css) */
   --s-bg: var(--pig-deep, var(--color-cover-bg));
   --s-raised: var(--pig-deep, var(--color-cover-bg));
   --s-wash: var(--pig-deep, var(--color-cover-bg));

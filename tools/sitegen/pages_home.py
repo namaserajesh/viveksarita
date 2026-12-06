@@ -392,4 +392,4 @@ def build(site):
     return page(site, path='', title='Vivek Sarita: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
-                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home'), scripts=('home', 'plans') if paths.SHOWN else ('home',), body_class='home', ask=False)
+                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home', 'voice'), scripts=('home', 'plans', 'voice') if paths.SHOWN else ('home', 'voice'), body_class='home', ask=False)

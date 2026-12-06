@@ -1,0 +1,197 @@
+/* Motion: the site's moving parts in one place (Rajesh Namase, 2026-12-05: "improve and add more animations to
+   the site and make it more engaging and visually appealing"; 2026-12-04: "More animation - Yes add and improve UI
+   whenever possible"). Loaded last on every page, so a rule here may add to a component's own.
+
+   The rules every part keeps:
+   - Only transform (and its single properties: translate, scale, rotate) and opacity move. A shadow or a color may
+     change beside a move (a lifted cover's shadow); nothing here changes layout, and no filter is animated.
+   - Every duration is a token (tokens.css); a delay is a share of one.
+   - Everything rests fully drawn. A browser without a feature, a page without its script, and a printed page show the
+     resting state; nothing waits at opacity 0 for a script.
+   - A reader who asked for less motion gets none of the movement; a fade that confirms a state may stay, shorter.
+   - A flourish plays once: boot.js marks the first view of a page in a visit (html.first); a second view of the same
+     page in that visit rests. Motion tied to the scroll position follows the reader's own hand and never runs alone.
+   - Motion follows the site's own objects: the thread is drawn across the home page, a knot is pulled tight, a book
+     is lifted from the shelf, the dial turns to its setting. Cards do not fade or rise in as the page scrolls (our own checklist names
+     that as the mark of a generated page). */
+
+/* ---------------------------------------------------------------- keyframes */
+@keyframes m-knot-tie { from { scale: 2.2; opacity: 0; } }          /* a loop pulled tight to a knot */
+@keyframes m-fade-in { from { opacity: 0; } }
+@keyframes m-thread-across { from { transform: scaleX(0.34); } }    /* the hero's thread: 0.34 of its length is the part left of the window */
+@keyframes m-rule-across { from { transform: scaleX(0); } }
+@keyframes m-dial-turn { from { rotate: -9deg; opacity: 0.01; } }   /* just above zero, so the first paint still counts it */
+@keyframes m-plate-in { from { scale: 0.97; opacity: 0.01; } }
+@keyframes m-paint-settle { from { scale: 1.1; } }
+@keyframes m-menu-in { from { opacity: 0; translate: 0 -0.5rem; } }
+@keyframes m-notice-in { from { opacity: 0; translate: 0 0.5rem; } }
+@keyframes m-verse-mark { from, 35% { opacity: 0.16; } }       /* held while the page glides to the verse, then let go */
+@keyframes m-verse-mark-arrived { from, 35% { opacity: 0.16; } }   /* the same, started again when the glide arrives (site.js) */
+
+/* ---------------------------------------------------------------- a control answers the hand
+   A press goes down at once and comes back; a pill and a tile lift a hair under the pointer; an arrow leans the way
+   it leads. Color and edge changes keep their own 150ms (base.css). */
+@media (prefers-reduced-motion: no-preference) {
+  .btn { transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), transform var(--duration-press) var(--ease-out); }
+  .start, .start-all, .pill { transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out), transform var(--duration-press) var(--ease-out), translate var(--duration-move) var(--ease-out); }
+  .icon-btn, .to-top { transition: border-color var(--duration-fast) var(--ease-out), transform var(--duration-press) var(--ease-out), opacity var(--duration-fast) var(--ease-out), translate var(--duration-move) var(--ease-out), display var(--duration-fast) allow-discrete; }
+  .icon-btn:active { transform: scale(var(--press-scale)); }   /* the one press of a control, as .btn (base.css) */
+  .ui-ic, .tile .ui-ic, .mark-node, .ic-node, .theme-toggle svg { transition: translate var(--duration-move) var(--ease-out), scale var(--duration-move) var(--ease-out), rotate var(--duration-move) var(--ease-out), opacity var(--duration-fast) var(--ease-out), stroke var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out); }
+  .ic-node { transform-box: fill-box; transform-origin: center; }
+  .book:has(a:active), .tile:has(a:active), .next-tile:active { transition-duration: var(--duration-press); }
+  .tile:has(a:active), .next-tile:active { translate: 0 0; }   /* pressed: back down on the page */
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .start:hover, .pill:hover { translate: 0 -1px; }
+  /* The mark in the header: the knot slides a little along its thread. */
+  .brand:hover .mark-node { translate: 3px 0; }
+  /* An arrow leans the way it leads. */
+  .tile:hover h3 .ui-ic, .tile:hover h2 .ui-ic, .next-tile:hover .next-name .ui-ic, .hub-group h3 a:hover .ui-ic, .card-link:hover .ui-ic, .btn:hover > .ui-ic:last-child { translate: 3px 0; }
+  .ask-send:hover:not([aria-busy="true"]) .ui-ic { translate: 0 -2px; }
+  /* The ring on an area's mark is its knot: it draws tight under the pointer. */
+  .tile:hover .ic-node, .menu-areas a:hover .ic-node, .start:hover .ic-node { scale: 1.25; }
+  .theme-toggle:hover svg { rotate: 30deg; }
+}
+
+/* ---------------------------------------------------------------- the shelf: a book is lifted out
+   Under the pointer a cover comes up off the shelf and its painting draws a little nearer; a press sets it back
+   down. Keyboard focus keeps the focus ring and the lifted shadow without the move, so focus never shifts what it
+   marks. On a touch screen nothing lifts. The painting moves by transform here, because its scale belongs to the
+   scroll (below). */
+@media (prefers-reduced-motion: no-preference) {
+  .book { transition: translate var(--duration-move) var(--ease-out), box-shadow var(--duration-move) var(--ease-out); }
+  .book-paint { transition: transform var(--duration-settle) var(--ease-out); transform-origin: 50% 60%; }
+  .book:has(h3 a:focus-visible) { box-shadow: var(--shadow-lift); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .book:hover { translate: 0 -6px; box-shadow: var(--shadow-lift); }
+  .book:hover .book-paint { transform: scale(1.04); }
+  .book:has(a:active) { translate: 0 -1px; }
+}
+
+/* ---------------------------------------------------------------- once, on the first view of a page in a visit */
+@media (prefers-reduced-motion: no-preference) {
+  /* The home page: the thread is drawn across the hero from the left, pulls the box's ring tight as it passes, and
+     reaches the dial, whose rim knots show as it arrives. The line exists from 64rem (home.css); below that only the
+     ring is tied. */
+  .first .askline::before { transform-origin: left; animation: m-thread-across var(--duration-draw) var(--ease-in-out) both; }
+  .first .ask-ring { animation: m-knot-tie var(--duration-knot) var(--ease-out) calc(var(--duration-draw) * 0.35) both; }
+  .first .dial-knots { animation: m-fade-in var(--duration-move) var(--ease-out) calc(var(--duration-draw) * 0.7) both; }
+  /* The home dial turns the last few degrees to its setting, and its threads come up after it. Only the home dial:
+     the wheels that carry data (a text's graph, the Wisdom Map) stand still on arrival. */
+  .first .home-dial .wheel { transform-origin: center; animation: m-dial-turn var(--duration-turn) var(--ease-out) both; }
+  .first .home-dial .wheel-threads { animation: m-fade-in var(--duration-turn) var(--ease-out) calc(var(--duration-turn) * 0.5) both; }
+  /* A text's painting is set down on its band. Arriving from its cover on a shelf, the cover itself opens into it
+     (below), so this stays out of the way. */
+  .first:not(.vt-in) .cover-plate { animation: m-plate-in var(--duration-settle) var(--ease-out) both; }
+}
+
+/* ---------------------------------------------------------------- with the scroll, where the browser can
+   Tied to the reader's own scrolling, forward and back; nothing here runs on its own, and nothing is hidden before
+   it arrives. Screen only, so a printed leaf is at rest.
+
+   Ink (Rajesh Namase, 2026-12-05, choosing it from three shown: "Ink is good but what about homepage etc?"): wherever
+   a verse or a saying stands, its original line arrives a shade lighter, like ink just laid on the leaf, and stands
+   in full ink once it is wholly on the screen. It starts at 80% ink with no blur, so it is legible the whole way (a
+   line that stops at the foot of the screen is never left pale and soft), and it is not drawn for a reader who asked
+   for more contrast or uses forced colors, nor on the Sanskrit of a cover card, which only just keeps 4.5:1 at full
+   ink. Opacity only, and it lets go once settled (fill backwards), so a settled line keeps no layer of its own. That is every Sanskrit or Marathi verse line (today's card, a hub's and a topic's lines, the
+   wall of lines, a text's quoted lines, a chapter), a ladder's rung, a search result's verse and a saying from another
+   tradition. Never inside an answer, which has its own motion, and never in leaf by leaf, which does not scroll.
+   Headings, the home question and prose are left alone (Rajesh Namase, 2026-12-05: "Keep the headings plain, ink
+   only the verses"), so the page does not read as everything fading in: ink is what a verse does.
+
+   Beside it: a cover's painting settles into its frame, and the footer's red rule is drawn to close the page. */
+@keyframes m-ink { from { opacity: 0.8; } }
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @media (prefers-contrast: no-preference) and (forced-colors: none) {
+      main :is(.sa, .rung-sa, .search-sa, .saying blockquote, .quote-saying blockquote):not(.ask-flow *, #answer *, .byleaf *, .surface-pig *, .surface-cover *) {
+        animation: m-ink linear backwards; animation-timeline: view(); animation-range: entry 0% entry 100%;
+      }
+    }
+    .book-paint { animation: m-paint-settle linear backwards; animation-timeline: view(); animation-range: entry 0% cover 45%; }
+    .site-footer::before { transform-origin: left; animation: m-rule-across linear backwards; animation-timeline: view(); animation-range: cover 0% cover 30%; }
+  }
+}
+
+/* ---------------------------------------------------------------- a state changes
+   A line kept: the tick is a knot pulled tight (site.js adds .tied on the press that saves, never on a page load). */
+.keep-line[aria-pressed="true"]::before { display: inline-block; white-space: pre; }
+@media (prefers-reduced-motion: no-preference) {
+  .keep-line.tied[aria-pressed="true"]::before { animation: m-knot-tie var(--duration-knot) var(--ease-out) both; }
+}
+
+/* A verse the page has jumped to (Go to verse, a search result, a link from an answer): a wash of the thread's red
+   lies on it and fades, so the eye finds the line. It is a fade, so it stays, shorter, for a reader who asked for
+   less motion; in forced colors the underline under the number says it alone. */
+.rv:target::after {
+  content: ""; position: absolute; inset: var(--space-3) calc(-1 * var(--space-3)); border-radius: var(--radius-sm);
+  background: var(--s-thread-line); opacity: 0; pointer-events: none;
+  animation: m-verse-mark var(--duration-mark) ease-out calc(var(--duration-mark) * 0.1) backwards;
+}
+/* A jump inside the page glides there (smooth scroll), and a long glide outlasts the hold. site.js marks the verse
+   .arrived when the scroll ends, which starts the wash again from the top, so it is seen where it lands. */
+.rv.arrived:target::after { animation-name: m-verse-mark-arrived; animation-delay: 0s; }
+@media (prefers-reduced-motion: reduce) { .rv:target::after { animation-duration: calc(var(--duration-mark) * 0.35); animation-delay: 0s; } }
+@media (forced-colors: active) { .rv:target::after { display: none; } }
+@media print { .rv:target::after { display: none; } }
+
+/* Today's verse arriving on the first view of the home page in a visit, and each line a knot of the week or "Another
+   verse" brings (home.js marks the card .is-turning on that press): it comes up into the card. A later view of the
+   page shows the day's line at rest. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(.first .today, .today.is-turning) .verse-feature { transition: opacity var(--duration-settle) var(--ease-out), translate var(--duration-settle) var(--ease-out); }
+  @starting-style { :is(.first .today, .today.is-turning) .verse-feature { opacity: 0; translate: 0 0.375rem; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.first .today, .today.is-turning) .verse-feature { transition: opacity var(--duration-fast) var(--ease-out); }
+  @starting-style { :is(.first .today, .today.is-turning) .verse-feature { opacity: 0; } }
+}
+
+/* The week on today's card: the filled knot is a bead on the week's thread. Choosing another day slides the bead
+   along the thread from the old knot to the new one; the knot it leaves is empty at once, and the knot it reaches
+   is pulled tight around it as it lands, in time with the day's line coming up into the card. "Another verse" has
+   no day, so the bead steps away. site.js places the bead; without it the chosen knot is filled as before. A reader
+   who asked for less motion sees the bead change places at once. When the week wraps onto two rows and the new day
+   is on the other row, the bead does not slide across the labels: it fades out and comes up at the new knot
+   (.is-jump, site.js), and site.js places it again whenever the week's box changes size. */
+@keyframes m-knot-tighten { from { scale: 1.5; } }
+.today-week ol { position: relative; }
+.week-bead {
+  position: absolute; left: -0.4375rem; top: 0.25rem; z-index: 2; width: 0.875rem; height: 0.875rem; list-style: none;
+  border-radius: 50%; background: var(--s-text); pointer-events: none;
+}
+.week-bead.is-away { opacity: 0; }
+.has-bead .week-knot[aria-pressed="true"]::before { background: var(--s-bg); }   /* the bead is the fill */
+@media (prefers-reduced-motion: no-preference) {
+  .week-bead.is-live { transition: transform var(--duration-travel) var(--ease-in-out), opacity var(--duration-fast) var(--ease-out); }
+  .week-bead.is-live.is-jump { transition: none; animation: m-fade-in var(--duration-move) var(--ease-out); }
+  .week-knot.tying::before { animation: m-knot-tighten var(--duration-move) var(--ease-out) var(--duration-travel) backwards; }
+}
+@media (prefers-reduced-motion: reduce) { .week-bead.is-live { transition: opacity var(--duration-fast) var(--ease-out); } }
+@media (forced-colors: active) { .week-bead { forced-color-adjust: none; background: CanvasText; } }
+
+/* What opens: the menu comes down from the header it belongs to; a fold's contents come out from under its heading;
+   the notice comes up from the foot of the screen. A fold's contents fade in, short, without a slide. Closing is
+   immediate. */
+@media (prefers-reduced-motion: no-preference) {
+  .site-menu[open] { animation: m-menu-in var(--duration-move) var(--ease-out); }
+  :where(details[open]) > :where(:not(summary)) { animation: m-fade-in var(--duration-fast) var(--ease-out); }
+  .notice { animation: m-notice-in var(--duration-move) var(--ease-out); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-menu[open], .notice { animation: m-fade-in var(--duration-fast) var(--ease-out); }
+}
+
+/* ---------------------------------------------------------------- from a cover into its page
+   Where the browser fades between pages (base.css), a cover on a shelf opens into the painting on its text's page,
+   and closes back into the cover on the way back. boot.js names the painting of the one cover that leads to (or
+   from) the page, never the whole card, so its words are not carried along and shown twice; the plate is named
+   here. The move is short, so a click on the new page is not lost while it runs. The two shapes differ, so each picture fills the moving frame from its top, uncut and
+   unstretched. */
+@media (prefers-reduced-motion: no-preference) {
+  .cover-plate { view-transition-name: cover; }
+  ::view-transition-group(cover) { animation-duration: var(--duration-travel); animation-timing-function: var(--ease-in-out); }
+  ::view-transition-old(cover), ::view-transition-new(cover) { height: 100%; object-fit: cover; object-position: 50% 0; overflow: clip; border-radius: var(--radius-xl); }
+}

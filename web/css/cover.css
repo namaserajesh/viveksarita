@@ -97,7 +97,6 @@
 
 /* The not-found page: the knot at its title is a ring left open, the string hole of a leaf that is not
    there; and the band holds a search box. */
-.cover-missing .cover-title.knot::before { border-right-color: transparent; rotate: -45deg; }
 .cover-find { max-width: 40rem; margin-top: var(--space-7); }
 .cover-find label { display: block; font: 400 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
 
