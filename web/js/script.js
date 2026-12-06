@@ -116,6 +116,8 @@ export function apply(root, script) {
     if (!el.dataset.lang) el.dataset.lang = el.getAttribute('lang');
     const base = el.dataset.lang;
     el.setAttribute('lang', TAG[script] ? `${base}-${TAG[script]}` : base);
+    // Each line keeps its stored words, so a reader of the page (the picture, picture.js) can still use them.
+    for (const line of el.querySelectorAll('.sa-line')) if (line.dataset.stored === undefined) line.dataset.stored = line.textContent;
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
       if (!stored.has(node)) stored.set(node, node.data);
