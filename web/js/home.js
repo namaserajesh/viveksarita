@@ -2,7 +2,7 @@
 // reading band under them (today's verse, the place kept on this device, a few lines to live by).
 
 import { stems, touchedTopics, wheelIndex } from './ask-core.js';
-import { answerFor, crisisIndex, loadAsk } from './ask.js';
+import { answerFor, crisisIndex, loadAsk, readsHere } from './ask.js';
 import { appendHelp, safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { branchOf, newId, newThread, stepOf, threadStore, withStep } from './thread.js';
@@ -348,7 +348,7 @@ function present(draw, { crisis = false, live = false, moveFocus = true } = {}) 
   // keeps its own heading: the question is not shown again in large type.
   if (!s.first && !crisis && pending) {
     const asked = '“' + (pending.q.length > 90 ? pending.q.slice(0, 87).trimEnd() + '…' : pending.q) + '”';
-    if (!heading.includes(asked)) { s.body.prepend(make('p', { class: 'answer-kind', text: heading })); heading = 'For ' + asked; }
+    if (!heading.includes(asked)) { s.body.prepend(make('p', { class: 'answer-kind', text: heading })); heading = asked; }
   }
   s.title.textContent = heading;
   document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script marks the ones already kept
@@ -436,9 +436,11 @@ function restore(t, n, moveFocus = true) {
 // be answered here: answers set to this device, or no guide behind the page. Until the probe answers it goes on,
 // as the guide is the default. A probe that timed out or failed is not kept, so before stopping the question the
 // probe is asked again (a clear answer is kept and costs nothing). A crisis phrase in Hindi or Marathi always goes
-// on to the answer and its help lines. Resolves to false when the question was stopped (or overtaken meanwhile).
+// on to the answer and its help lines, and a request the engine answers with a fixed reply in that language (a forecast,
+// a side in politics) goes on to it (ask.js readsHere). Resolves to false when the question was stopped (or overtaken
+// meanwhile).
 async function fit(question, field, said, mine) {
-  const otherScript = !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis;
+  const otherScript = !readsHere(preCrisis, question);
   if (otherScript && guideOn === false && store.choice() !== 'device') {
     await asker.here();
     if (mine !== submits) return false;   // the reader asked something else, or chose a starting point, while it waited
@@ -609,7 +611,7 @@ if (round) {
       knot.setAttribute('aria-pressed', String(back === 0));
       knot.setAttribute('aria-label', back ? 'The verse of ' + then.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' }) : 'Today’s verse');
       knot.textContent = back ? then.toLocaleDateString(undefined, { weekday: 'short' }) : 'Today';
-      knot.addEventListener('click', () => { turn = 0; show(-back, true); });
+      knot.addEventListener('click', () => { turn = 0; show(-back, false, knot); });   // focus stays on the knot; the new line is announced
       knots.push(knot);
       const item = document.createElement('li');
       item.append(knot);
@@ -619,10 +621,18 @@ if (round) {
     week.hidden = false;
   }
   // `n` is 0 for today, a day back for a knot of the week (-1 is yesterday), a step on for "Another verse".
-  const show = (n, moveFocus, mine = ++shown) => fetch(`${root}assets/data/today/${(((day + n) % round) + round) % round}.html`)
+  // `by` is the control pressed, if any: it shows it is busy until the line arrives, and the card then marks itself
+  // .is-turning so the new line comes up into it (motion.css); the line put in place on load does not.
+  const say = (text) => { const live = document.getElementById('copy-live'); if (live) { live.textContent = ''; live.textContent = text; } };
+  const show = (n, moveFocus, by = null) => {
+    const mine = ++shown;
+    for (const b of [next, ...knots]) b.removeAttribute('aria-busy');
+    if (by) by.setAttribute('aria-busy', 'true');
+    return fetch(`${root}assets/data/today/${(((day + n) % round) + round) % round}.html`)
     .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
     .then((html) => {
       if (mine !== shown) return;   // a later press has already asked for another line
+      if (by) today.classList.add('is-turning');
       const leaf = document.createElement('template');
       leaf.innerHTML = html;   // written by the site's own build, from the same function that drew the built-in line
       const line = leaf.content.querySelector('.verse-feature');
@@ -636,13 +646,16 @@ if (round) {
       for (const knot of knots) knot.setAttribute('aria-pressed', String(n <= 0 && Number(knot.dataset.back) === -n));
       more.hidden = false;
       if (moveFocus) title.focus();   // the heading is read out, and the new verse follows it
+      else if (by) say(title.textContent + '. ' + (today.querySelector('.verse-en')?.textContent || ''));
     })
     .catch((err) => {
       console.error('Vivek Sarita: the verse for today did not load', err);
-      if (moveFocus && mine === shown) { if (n > 0) turn = (turn + round - 1) % round; note('That verse did not load. Check your connection, then try again.'); }   // only when the reader asked for it
-    });
+      if (by && mine === shown) { if (n > 0) turn = (turn + round - 1) % round; note('That verse did not load. Check your connection, then try again.'); }   // only when the reader asked for it
+    })
+    .finally(() => { if (by && mine === shown) by.removeAttribute('aria-busy'); });
+  };
   show(0, false);
-  next.addEventListener('click', () => { turn = (turn + 1) % round; show(turn, true); });
+  next.addEventListener('click', () => { turn = (turn + 1) % round; show(turn, true, next); });
 }
 
 // Continue reading: the place the reader page keeps on this device. With nothing kept (or storage off) the card

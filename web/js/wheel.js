@@ -104,7 +104,11 @@ export function initWheel(wheel, { label = 'Topics', compact: picture = '(max-wi
   // another way (the topics named under the question; the table under the map).
   const compact = matchMedia(picture);
   // `inert` exists on HTML elements only, so it goes on the box around the drawing; on the svg itself it does nothing.
-  const setCompact = () => { box.inert = compact.matches; box.setAttribute('aria-hidden', String(compact.matches)); };
+  // The topics also leave the tab order by hand, so no link in the hidden drawing ever reads as a tab stop.
+  const setCompact = () => {
+    box.inert = compact.matches; box.setAttribute('aria-hidden', String(compact.matches));
+    if (compact.matches) links.forEach((a) => { a.tabIndex = -1; }); else setCurrent(current);
+  };
   setCompact();
   compact.addEventListener('change', setCompact);
 

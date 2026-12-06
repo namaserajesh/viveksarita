@@ -857,7 +857,7 @@ test('the rules: off-topic gives a one-word OFF reason and no SAY text; the mode
   const rules = fs.readFileSync(path.join(root, 'docs/ask/router-rules.md'), 'utf8').replace(/\s+/g, ' ');
   assert.match(rules, /Write `KIND: off-topic` when the message asks for anything other than guidance on living/);
   assert.match(rules, /stock, coin or fund picks\. Under it, one OFF line gives the reason as a single word/);
-  assert.match(rules, /KIND: off-topic OFF: health, legal, money or other/);
+  assert.match(rules, /KIND: off-topic OFF: health, legal, money, forecast, politics or other/);
   assert.ok(rules.indexOf('one OFF line') < rules.indexOf('When such a message also carries'), 'the injection sentence comes after the OFF sentence');
   for (const f of ['router-rules.md', 'guide-rules.md', 'picker-rules.md']) {
     assert.doesNotMatch(fs.readFileSync(path.join(root, 'docs/ask', f), 'utf8'), /^SAY:|`SAY:`|SAY line/m, `${f} still asks for SAY text`);

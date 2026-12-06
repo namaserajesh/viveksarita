@@ -378,6 +378,10 @@ def privacy(site):
         # Send on WhatsApp (web/js/site.js): a link to WhatsApp's own message address; the site sends nothing.
         '<div id="whatsapp"><dt>Send on WhatsApp</dt><dd>“Send on WhatsApp” under a verse marked fine to forward opens WhatsApp with the verse, its meaning and a link back to it '
         'already written. This site sends nothing: you choose the person in WhatsApp and press send there, and WhatsApp handles the message as it handles any other.</dd></div>'
+        # A daily reminder (web/js/ics.js, site.js): a calendar file made in the browser; the site sends and keeps nothing.
+        '<div id="reminder"><dt>Daily reminder</dt><dd>“Add a daily reminder” at the foot of each page makes a calendar file on your device, '
+        'with the time you pick and a link to today’s verse. Nothing is sent and nothing is stored: your calendar keeps the event once you open the file, '
+        'and you change or delete it there.</dd></div>'
         # Voice typing and Listen: two rows of their own (web/js/voice.js, web/js/listen.js). The browser, not the site, talks to a speech service.
         '<div id="voice"><dt>Voice typing</dt><dd>The microphone in the question box uses your browser’s own speech recognition. While it listens, your browser sends what you say '
         'to the speech service of the company that makes it (Google in Chrome, Apple in Safari, Microsoft in Edge), which turns it into text and puts it in the box; '

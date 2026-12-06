@@ -5,6 +5,24 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Motion review fixes, all 24 (Rajesh Namase, 2026-12-06: "Fix all 24"). Ink starts at 80% ink with no blur and
+  is fully inked once a line is wholly on the screen, so a verse that stops at the foot of the screen is never left
+  pale (it measured 1.8:1 there); it is opacity only, lets go once settled, and is off under more contrast, forced
+  colors and inside pigment and cover cards. The week's bead fades to a day on the other row instead of crossing the
+  labels, is placed again whenever the week's box changes size, and the week fits on one row at 375. Only the home
+  dial turns on arrival (a text's graph and the Wisdom Map stand still). A verse jumped to inside the page starts its
+  wash again when the scroll arrives. The cover-into-page move carries only the painting and takes 280ms. Today's line
+  comes up into the card on the first view of a visit or on a press, not on every load. Keyboard focus on a shelf
+  cover gives the ring and the shadow without the lift, and a touch press does not raise it. One lift speed, one press
+  (`--press-scale`), folds fade in 150ms. The first view's thread is drawn in 600ms and the dial turns in 400ms. Every
+  motion duration is a token. The dark-page box on today's card takes one `--pig-deeper` token and the card's own
+  roles. The unused thread tokens are gone, and the design notes say what the code does, with Ink recorded as an
+  exception. Older items fixed in the same pass: "Another verse" and the week's knots show they are busy; a knot keeps
+  focus and the new line is announced; Back to search results returns to the same place; Android's blue tap box is a
+  faint red wash; topic links under a verse and heat map names are a finger wide on touch screens; the hidden wheel's
+  links are out of the tab order; the first-save notice no longer covers the to-top knot on a phone; "Lines to live
+  by" ends with its lines beside a tall day's card.
+- An answer's heading is the question in quotes, without "For" (Rajesh Namase, 2026-12-06).
 - Visits are counted with Cloudflare Web Analytics (Rajesh Namase, 2026-12-05: "Cloudflare script"): no cookie and nothing
   that identifies a reader. The Content Security Policy allows its beacon script (static.cloudflareinsights.com) and its
   report address (cloudflareinsights.com); the Privacy page says what it counts and that it is the one thing a page asks
@@ -26,6 +44,37 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Yoga Vasistha: seven story verses (6.1.124.29, 32, 33, 35 and 3.101.5, 32, 36), each read from the page image and
   transcribed blind by a second reader; six `print-checked`, one `witness-checked`, all `Guide: no`. Story verses from
   books 3 to 5 are checked against the 1896 Bombay print (Rajesh Namase, 2026-12-06).
+- Answer gaps from the question log of 2 to 5 December 2026 (Rajesh Namase, 2026-12-06: fix health, forecasts, vows and
+  rituals, politics and Indian family questions). Two fixed replies, written by code and never by a model, the same on
+  the page's own engine and in the answer service, in English, Hindi or Marathi to match the question
+  (`web/js/fixed-replies.js`): a request to foretell (a daily horoscope, a lucky number, "how will my day be") hears that
+  the library does not forecast, then two lines on karma (Vidura Niti 5.35.51, Bhagavad Gita 2.47); a request for a side
+  in politics (whom to vote for, which party is better) hears one decline line, then one line on fair rule (Ramayana
+  2.100.59). Code's narrow word lists answer them with no model call; the router may also send one with `OFF: forecast`
+  or `OFF: politics`. A worry about an outcome ("will I pass?"), a question about astrology itself and a family quarrel
+  over politics stay ordinary answers. Danger always outranks a fixed reply.
+- Health of the body is a health question: keeping well, weight, food and common complaints, in English, Hindi and
+  Marathi, now take the health path, so the answer carries the doctor HELP line; the router sends them to "Too much or
+  too little", "Taking my health for granted" and "Facing illness", never off-topic, and the health note lets the writer
+  speak from the lines on measure and discipline while never naming a diet, a plan or a treatment.
+- Topic notes for the writer (`docs/ask/policy-notes.tsv`, kind `topic`), picked by code's word checks: politics (take
+  no side, help with the part about the person's own life), rites (explain what a vow, a fast, a puja or a mantra means;
+  never prescribe one, a count or a remedy) and dowry (say once that giving, taking or demanding dowry is an offense
+  under the Dowry Prohibition Act, 1961; safety first). Dowry is a legal matter in code too and carries its own HELP line
+  naming the Act, a lawyer and 112. The guide's rules gained Rites, Forecasts and Politics bounds and a wider Health bound.
+- The dowry advice now says that dowry is against the law in India and that safety comes first (a draft for Rajesh
+  Namase to read). The device's word list reads health, fasts, pujas and mantras, the astrologer's word and family words
+  in Devanagari (दहेज, हुंडा, सासू, दूसरी जाति). The six family situations of 3 December stay as they were.
+- A new open eval set, `gaps-dev` (28 rows across the five kinds, in English, Hindi and Marathi, with near misses), and
+  five new expectations in the grader: body, forecast, politics, ritual and dowry. Engine arm: 27 of 28; measured, gaps-dev 26 of 28 then the two misses fixed and passing, care 21 of 21.
+- A daily reminder (Rajesh Namase, 2026-12-06: a calendar reminder in place of push notifications). "Add a daily
+  reminder" sits at the foot of every page under the theme; it opens a time field (07:00 to begin with) and "Save the
+  reminder file", which makes `vivek-sarita-daily-reminder.ics` in the browser: one event that repeats every day from
+  tomorrow at the time picked, in local time wherever the phone is, ten minutes long, with an alarm at its start and a
+  link to today's verse on the home page. It follows RFC 5545 (CRLF lines folded at 75 octets, a UID, DTSTAMP,
+  RRULE FREQ=DAILY) and is tested in `service/test/reminder.test.mjs`. Nothing is sent and nothing is stored; the
+  Privacy page has a row saying so. It shows only where script runs and a made file can be saved; a failure says so
+  and gives the time and address to add by hand.
 - My book (Rajesh Namase, 2026-12-06: "Proceed as you said"): the Saved lines page can now read, picture and print a
   reader's saved lines. "Read as a book" opens them in the leaf by leaf reader, one line to a leaf, newest first, on the
   cover's night, with the same controls, keys, text size, swipe and Back as a chapter; the closing leaf offers "Back to
