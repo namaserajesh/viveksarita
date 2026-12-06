@@ -130,7 +130,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
   panel.append(first, status);
   after.after(panel);
 
-  let rec = null, base = '', heard = false, problem = '', voiced = false, asked = false;
+  let rec = null, base = '', heard = false, problem = '', voiced = false;
 
   function say(text, failed = false, aloud = true) {
     first.hidden = true;
@@ -154,8 +154,10 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     if (current === api) current = null;
     mic.setAttribute('aria-pressed', 'false');
     mic.innerHTML = MIC;
-    voiced = !asked && Boolean(box.value) && (voiced || heard);
-    asked = false;
+    // Words that came through the speech service stay marked while they are in the box, even if the question is
+    // turned back (a Hindi or Marathi question with answers set to this device): the "stays on this device" line
+    // returns only once the box is emptied.
+    voiced = Boolean(box.value) && (voiced || heard);
     if (!voiced) box.form?.removeAttribute('data-voiced');
     if (!was) return;
     if (problem === 'aborted') say('', false, false);
@@ -202,7 +204,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     mic.setAttribute('aria-pressed', 'true');
     mic.innerHTML = SQUARE;
     // What is said now, and words the speech service wrote, do not stay on this device: a line that says the question
-    // does steps back (web/css/voice.css) until the box is emptied or the question is asked.
+    // does steps back (web/css/voice.css) until the box is emptied.
     box.form?.setAttribute('data-voiced', '');
     say(WORDS.opening, false, false);
   }
@@ -246,7 +248,14 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     else if (!panel.hidden) say('', false, false);
   });
   // Asking ends the listening; the question goes as it stands in the box.
-  box.form?.addEventListener('submit', () => { asked = listening(); stopListening(true); voiced = false; box.form.removeAttribute('data-voiced'); if (first.hidden) say('', false, false); });
+  box.form?.addEventListener('submit', () => { stopListening(true); if (first.hidden) say('', false, false); });
+  // "Start a new conversation" empties the boxes without an input event (home.js rest()): the microphone closes, and
+  // the emptied box drops its mark.
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.ask-again')) return;
+    stopListening(true);
+    setTimeout(() => { if (!box.value) { voiced = false; box.form?.removeAttribute("data-voiced"); } }, 0);   // after the page has emptied it
+  });
   // Escape stops it from the box or from the controls themselves (focus sits on the microphone after a press).
   const escape = (e) => { if (e.key === 'Escape' && listening()) { e.preventDefault(); e.stopPropagation(); stopListening(); } };
   box.addEventListener('keydown', escape);
