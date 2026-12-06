@@ -182,6 +182,8 @@
 .leaf-pic[aria-busy="true"] { background: var(--s-raised); cursor: progress; }
 .leaf-pic.btn-quiet[aria-busy="true"] { border-color: var(--s-border-control); }
 .leaf-pic.btn-text[aria-busy="true"] { border-color: var(--s-border); }
+/* "Send on WhatsApp" is a link (it opens WhatsApp) dressed as the buttons beside it. */
+.leaf-send { display: inline-flex; align-items: center; text-decoration: none; }
 .pic-status { min-height: 1.4em; font-size: var(--text-sm); color: var(--s-muted); }
 @media (prefers-reduced-motion: no-preference) {
   .pic { transition: opacity var(--duration-fast) var(--ease-out), scale var(--duration-fast) var(--ease-out), overlay var(--duration-fast) allow-discrete, display var(--duration-fast) allow-discrete; }
