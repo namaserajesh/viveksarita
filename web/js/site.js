@@ -499,9 +499,10 @@ else if (deviceBox) {
     addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();   // no banner of the browser's own: the footer button asks when the reader wants it
       deferred = e;
-      if (!supportsWebInstall) box.hidden = false;
+      if (!supportsWebInstall) { box.hidden = false; button.hidden = false; }
     });
-    addEventListener('appinstalled', () => { deferred = null; box.hidden = true; });
+    // Only the button goes once the outcome is known: the line beside it stays, so the reader sees what happened.
+    addEventListener('appinstalled', () => { deferred = null; button.hidden = true; });
     button.addEventListener('click', async () => {
       if (button.getAttribute('aria-disabled') === 'true') return;
       button.setAttribute('aria-disabled', 'true');   // not disabled: focus stays on the button
@@ -509,14 +510,14 @@ else if (deviceBox) {
         if (supportsWebInstall) {
           await navigator.install();   // called straight from the press, as the browser requires
           tell('Vivek Sarita is installed. Open it from your home screen or app list.');
-          box.hidden = true;
+          button.hidden = true;
         } else if (deferred) {
           const ask = deferred;
           deferred = null;   // the event answers once
           await ask.prompt();
           const { outcome } = await ask.userChoice;
-          if (outcome === 'accepted') { tell('Vivek Sarita is installed. Open it from your home screen or app list.'); box.hidden = true; }
-          else { tell('Not installed.'); box.hidden = !deferred; }   // the browser may offer again later, with a new event
+          if (outcome === 'accepted') { tell('Vivek Sarita is installed. Open it from your home screen or app list.'); button.hidden = true; }
+          else { tell('Not installed.'); button.hidden = !deferred; }   // the browser may offer again later, with a new event
         }
       } catch (err) {
         if (err && err.name === 'AbortError') tell('Not installed. The button stays here if you change your mind.');
