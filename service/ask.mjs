@@ -1196,11 +1196,12 @@ export function makeAsk(config) {
   // the help lines and fixed lines and never reach the writer; the rest reach the writer with the evidence and a
   // note for their class; every line the writer streams then passes the same checks as in the other modes.
   async function* routed(q, messages, spend, record, danger, ctx) {
-    // A plain request to foretell, or for a side in politics, read by code's own word lists: the fixed reply, with no
-    // router call. A question that carries danger, or follows earlier questions that do, never takes it: the router reads
-    // those with the whole conversation.
+    // A plain request to foretell, or for a side in politics, read by code's own word lists. Its fixed reply waits for
+    // the router's safety read: code's word lists miss indirect cues ("I don't think I can go on" after a horoscope
+    // request), so the router still reads every such question and the fixed reply goes out only when neither it nor
+    // code finds danger (security review, 2026-12-06). A question that follows earlier questions with a cue never
+    // takes it.
     const plainKind = danger || ctx.unanswered() ? null : fixedKind(q);
-    if (plainKind) { yield* fixedAnswer(plainKind, q, record, ctx); return; }
     // The router cannot answer (a timeout, an outage, a refusal, a cut): the help lines when the question or any earlier
     // question in the window carries a cue (ctx.unanswered), else the page answers on the device. Never logged then.
     const unanswered = (why) => {
@@ -1244,6 +1245,8 @@ export function makeAsk(config) {
       yield fixed || unanswered(record.kind);
       return;
     }
+    // Code read a plain request and the router found no danger: the fixed reply.
+    if (plainKind && !fixed && !route.danger) { yield* fixedAnswer(plainKind, q, record, ctx, text); return; }
     // The router turned a request to foretell, or for a side in politics, away: the fixed reply, not the off-topic line.
     const offWhy = route.kind === 'off-topic' && !fixed ? (text.split('\n').map(readOff).find((x) => x !== null) || '').toLowerCase().match(/[a-z]+/)?.[0] : '';
     // A question that carries a doubt or a quarrel as well (asksMore) is answered instead, from the matcher's places.
