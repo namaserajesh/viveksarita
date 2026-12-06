@@ -5,6 +5,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Home page: "The texts" now comes second, right under the question, ahead of "Read today" (Rajesh Namase, 2026-12-06).
 - Listen reads the English meaning only. The device voices for Hindi and Marathi dropped most of a Sanskrit verse and did
   not pronounce it as recited (Rajesh Namase, 2026-12-06: "switch it to meaning only now"); recorded recitation from a
   source free to use is planned instead.

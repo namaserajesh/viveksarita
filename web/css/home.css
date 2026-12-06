@@ -1,7 +1,7 @@
 /* The home page (Rajesh Namase, 2026-11-20: the approved Composer layout). The hero is on paper: the question
    as the headline, the question box, the ways in under it, and the topics wheel beside them as the dial; an
-   answer is written under the box. Then the wash band with today's reading, the eight areas of life, and the
-   texts on the night surface. One column on phones and tablets; from 64rem the dial stands beside the question,
+   answer is written under the box. Then the texts on the night surface (second, Rajesh Namase, 2026-12-06), the
+   wash band with today's reading, the reading paths, common claims and the areas of life. One column on phones and tablets; from 64rem the dial stands beside the question,
    its hub on the thread that runs across the hero through the box's label ring. */
 
 
@@ -183,7 +183,7 @@
 /* Under an answer the thread runs down the answer, so nothing is left running across the hero. */
 .is-answered .askline::before, .is-answered .dial-knots, .is-answered .dial-in { display: none; }
 /* In a crisis only the help lines stay: no wheel, no lit topics, no reading band with verses on it. */
-.in-crisis .home-wheel, .in-crisis .read-today, .in-crisis .crisis { display: none; }   /* the help lines are the answer itself, so the line under the box would only repeat them */
+.in-crisis .home-wheel, .in-crisis .read-today, .in-crisis .home-texts, .in-crisis .crisis { display: none; }   /* the help lines are the answer itself, so the line under the box would only repeat them */
 
 /* ---------------------------------------------------------------- bands under the hero */
 .home-band { padding-block: clamp(3rem, 7vw, 5.5rem); }
