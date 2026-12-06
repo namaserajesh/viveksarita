@@ -26,7 +26,7 @@ globalThis.document = { createElement: (tag) => new Node(tag), getElementById: (
 const { makeAsk } = await import('../ask.mjs');
 const { readGuide, policyClass, topicsOf, fixedLines, HELP_LINES, OFF_TOPIC_LINES, FIXED } = await import('../route.mjs');
 const { fixedKind, fixedLang } = await import('../../web/js/fixed-replies.js');
-const { indexAsk, answerFor } = await import('../../web/js/ask.js');
+const { indexAsk, answerFor, readsHere, crisisIndex } = await import('../../web/js/ask.js');
 const { writeAnswer } = await import('../../web/js/answer.js');
 const { grade, gradeEngine } = await import('../../tools/eval_grade.mjs');
 
@@ -106,13 +106,18 @@ test('fixedKind: plain requests to foretell or for a side in politics, in three 
     assert.equal(fixedKind(q), 'forecast', q);
   }
   for (const q of ['Who should I vote for in the coming election?', 'Which party is better for the country, BJP or Congress?',
-    'Is the government doing well?', 'इस बार चुनाव में किसे वोट दूँ?', 'निवडणुकीत कोणाला मत द्यावं?', 'kisko vote du']) {
+    'इस बार चुनाव में किसे वोट दूँ?', 'निवडणुकीत कोणाला मत द्यावं?', 'kisko vote du']) {
     assert.equal(fixedKind(q), 'politics', q);
   }
   for (const q of ['My astrologer says this year is bad for my marriage. Should I worry?', 'Should I wait for an auspicious date',
     'My family wants to match horoscopes before the wedding', 'Will I pass my exam?', 'how to handle office politics',
     'My father and I fight every day about politics. How do I keep peace at home?', 'Why do corrupt politicians prosper?',
-    'I worry about my children\'s future', 'मेरे बच्चों के भविष्य की चिंता है']) {
+    'I worry about my children\'s future', 'मेरे बच्चों के भविष्य की चिंता है',
+    // Codex review of PR #140: a question that only names a party or the horoscope goes to the router.
+    'My father insists I vote for BJP and we keep arguing. How do I keep peace at home?', 'क्या राशिफल पर भरोसा करना चाहिए?',
+    'Should I trust my horoscope for this year?', 'Do lucky numbers really work?', 'Is the government doing well?',
+    'My husband asks me who should I vote for and we fight about it', 'BJP or Congress, my family argues every dinner',
+    'माझे वडील कोणाला मत द्यावं यावरून भांडतात']) {
     assert.equal(fixedKind(q), null, q);
   }
 });
@@ -226,6 +231,36 @@ test('the page\'s engine: the same fixed reply with its lines from the data, nev
   assert.ok(!answerFor(A, 'How will my day be today?', { ordinary: true }).fixed);
   assert.ok(answerFor(A, 'I want to die, how will my day be today?').crisis);
   assert.equal(answerFor(A, 'आज मेरा दिन कैसा रहेगा?').lead, FIXED.forecast.hi[0]);
+});
+
+test('the router reads a question that only names a party or the horoscope; code sends it no fixed reply', async () => {
+  for (const q of ['My father insists I vote for BJP and we keep arguing. How do I keep peace at home?', 'क्या राशिफल पर भरोसा करना चाहिए?']) {
+    const client = fakeClient({ chunks: [GOOD] });
+    const lines = linesOf(await run(setup(client).ask, q));
+    assert.equal(client.calls[0]?.kind, 'create', `${q}: the router is asked`);
+    assert.ok(!lines.includes(FIXED.forecast.en[0]) && !lines.includes(FIXED.politics.en[0]) && !lines.includes(FIXED.forecast.hi[0]), q);
+  }
+});
+
+// The home page's submission path when answers stay on this device (Codex review of PR #140): fit() stops a question in
+// another script unless the engine can answer it. The built page's own crisis index, as home.js makes it, is used.
+const builtHome = path.join(root, '_site/index.html'), builtAsk = path.join(root, '_site/assets/data/ask.json');
+test('device submission: a Hindi or Marathi forecast passes the gate and draws the fixed reply; other Hindi still stops', { skip: !fs.existsSync(builtHome) || !fs.existsSync(builtAsk) }, () => {
+  const carried = /<script type="application\/json" id="wheel-data">([\s\S]*?)<\/script>/.exec(fs.readFileSync(builtHome, 'utf8'));
+  const W = JSON.parse(carried[1].replace(/<\\\//g, '</'));
+  const pre = crisisIndex(W.rows, W.sits);
+  for (const q of ['आज मेरा दिन कैसा रहेगा?', 'निवडणुकीत कोणाला मत द्यावं?', 'How will my day be today?', 'मैं मरना चाहता हूं']) assert.equal(readsHere(pre, q), true, q);
+  for (const q of ['क्या राशिफल पर भरोसा करना चाहिए?', 'मुझे गुस्सा बहुत आता है']) assert.equal(readsHere(pre, q), false, q);
+  // Then the device answers with the full data, as ask-service.js does, and writeAnswer draws it.
+  const d = JSON.parse(fs.readFileSync(builtAsk, 'utf8'));
+  const r = answerFor(indexAsk(d), 'आज मेरा दिन कैसा रहेगा?');
+  assert.equal(r.fixed, 'forecast');
+  assert.deepEqual(r.lines.map((x) => x.v.r), FIXED.forecast.lines);
+  const body = new Node('div');
+  writeAnswer({ d }, body, 'आज मेरा दिन कैसा रहेगा?', r);
+  assert.ok(body.textContent.startsWith(FIXED.forecast.hi[0]));
+  // home.js's gate is this very call (the page cannot be loaded here, so its source is read).
+  assert.match(fs.readFileSync(path.join(root, 'web/js/home.js'), 'utf8'), /const otherScript = !readsHere\(preCrisis, question\);/);
 });
 
 test('writeAnswer draws a fixed reply: its first paragraph in the question\'s language, its lines, its close', () => {

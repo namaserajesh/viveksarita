@@ -2,7 +2,7 @@
 // reading band under them (today's verse, the place kept on this device, a few lines to live by).
 
 import { stems, touchedTopics, wheelIndex } from './ask-core.js';
-import { answerFor, crisisIndex, loadAsk } from './ask.js';
+import { answerFor, crisisIndex, loadAsk, readsHere } from './ask.js';
 import { appendHelp, safetyData, writeAnswer, writeCrisis } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { branchOf, newId, newThread, stepOf, threadStore, withStep } from './thread.js';
@@ -436,9 +436,11 @@ function restore(t, n, moveFocus = true) {
 // be answered here: answers set to this device, or no guide behind the page. Until the probe answers it goes on,
 // as the guide is the default. A probe that timed out or failed is not kept, so before stopping the question the
 // probe is asked again (a clear answer is kept and costs nothing). A crisis phrase in Hindi or Marathi always goes
-// on to the answer and its help lines. Resolves to false when the question was stopped (or overtaken meanwhile).
+// on to the answer and its help lines, and a request the engine answers with a fixed reply in that language (a forecast,
+// a side in politics) goes on to it (ask.js readsHere). Resolves to false when the question was stopped (or overtaken
+// meanwhile).
 async function fit(question, field, said, mine) {
-  const otherScript = !/[a-z]/i.test(question) && /\p{L}/u.test(question) && !answerFor(preCrisis, question).crisis;
+  const otherScript = !readsHere(preCrisis, question);
   if (otherScript && guideOn === false && store.choice() !== 'device') {
     await asker.here();
     if (mine !== submits) return false;   // the reader asked something else, or chose a starting point, while it waited

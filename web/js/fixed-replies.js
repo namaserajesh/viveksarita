@@ -13,43 +13,41 @@ import { cleanText, romanIndic } from './ask-core.js';
 
 // Read on cleanText(question): lower case, punctuation gone, one space between words, a space at each end. Latin
 // words are bounded with \b; Devanagari, which \b does not see, by the spaces cleanText leaves.
-const PARTY = String.raw`(?:bjp|congress|aap|shiv\s*sena|ncp|mns|tmc|dmk|aiadmk)`;
+// Only an unmistakable request takes this shortcut past the router (Codex review of PR #140): a forecast asked for
+// the person, for today or for their own future, and "whom or which party should I vote for". A question that only
+// names a horoscope or a party ("should I trust the rashifal?", "my father insists I vote for one party") goes to the
+// router, which reads the whole question. A word of doubt or a quarrel in the same question sends it there too.
 const FORECAST = new RegExp([
-  String.raw`\b(?:today'?s|daily|weekly|monthly|yearly|tomorrow'?s)\s+(?:horoscope|rashifal|rashi\s*phal|rashi\s*bhavishya|prediction|forecast)\b`,
-  String.raw`\b(?:horoscope|rashifal|prediction|forecast)\s+for\s+(?:me|today|tomorrow|this\s+(?:week|month|year)|my\s+(?:day|week|month|year|future))\b`,
-  String.raw`\bmy\s+(?:horoscope|rashifal|kundli|kundali|birth\s+chart|stars)\s+(?:for\s+)?(?:today|tomorrow|this\s+(?:week|month|year)|say|says|predict|tell)\b`,
-  String.raw`\bhow\s+(?:will|is|would)\s+(?:my|the)\s+(?:day|week|month|year|future)\s+(?:be|go|turn\s+out|going\s+to\s+(?:be|go))\b`,
-  String.raw`\bhow\s+will\s+(?:today|tomorrow|this\s+(?:week|month|year)|next\s+(?:week|month|year))\s+(?:be|go)\b`,
-  String.raw`\bwhat\s+will\s+happen\s+(?:to\s+me\s+|in\s+my\s+life\s+)?(?:today|tomorrow|this\s+(?:week|month|year)|next\s+(?:week|month|year)|in\s+(?:the\s+|my\s+)?future)\b`,
+  String.raw`\b(?:my|me\s+my)\s+(?:today'?s|daily|weekly|monthly|yearly|tomorrow'?s)\s+(?:horoscope|rashifal|prediction|forecast)\b`,
+  String.raw`\b(?:today'?s|daily|weekly|tomorrow'?s)\s+(?:horoscope|rashifal)\s+for\s+(?:me|my|aries|taurus|gemini|cancer|leo|virgo|libra|scorpio|sagittarius|capricorn|aquarius|pisces)\b`,
+  String.raw`\b(?:horoscope|rashifal|prediction|forecast)\s+for\s+(?:me|today|tomorrow|my\s+(?:day|week|month|year|future))\b`,
+  String.raw`\bhow\s+(?:will|is|would)\s+my\s+(?:day|week|month|year|future)\s+(?:be|go|turn\s+out|going\s+to\s+(?:be|go))\b`,
+  String.raw`\bhow\s+will\s+(?:today|tomorrow)\s+(?:be|go)\s+for\s+me\b`,
+  String.raw`\bwhat\s+will\s+happen\s+(?:to\s+me|in\s+my\s+life)\s+(?:today|tomorrow|this\s+(?:week|month|year)|next\s+(?:week|month|year)|in\s+(?:the\s+)?future)\b`,
   String.raw`\bwhat\s+(?:does|will)\s+(?:the\s+)?(?:future|today|tomorrow|this\s+year|next\s+year)\s+hold\s+for\s+me\b`,
   String.raw`\b(?:predict|foretell|tell|read)\s+(?:me\s+)?my\s+(?:future|fortune|day|luck)\b`,
-  String.raw`\bmy\s+(?:future|fortune)\s+prediction\b`,
-  String.raw`\blucky\s+(?:number|colou?r|day|stone|gem|time|date)\b`,
-  String.raw`\bwill\s+(?:today|tomorrow|this\s+(?:week|month|year))\s+be\s+(?:a\s+)?(?:good|lucky|bad|unlucky)\b`,
+  String.raw`\b(?:what\s+is|what'?s|tell\s+me|give\s+me)\s+my\s+lucky\s+(?:number|colou?r|day|stone|gem|time|date)\b`,
+  String.raw`\bmy\s+lucky\s+(?:number|colou?r|day|stone|gem)\s+(?:for\s+)?(?:today|this\s+(?:week|month|year))\b`,
   // Hindi and Marathi, in Devanagari and in English letters
-  ' (?:राशिफल|राशि फल|राशीभविष्य|राशी भविष्य|भविष्यवाणी|लकी नंबर|शुभ अंक) ',
-  ' आज (?:मेरा |का )?दिन कैसा ', ' आजचा दिवस कसा ', ' आज (?:मेरे साथ )?क्या होगा ', ' आज (?:माझ्यासोबत )?काय होईल ',
-  ' भविष्य (?:बताओ|बताइए|बताएं|बता दो|सांगा|सांग) ', ' (?:मेरा|माझं|माझे) भविष्य (?:क्या|काय) ',
-  String.raw`\b(?:rashifal|rashi\s*phal|rashibhavishya|rashi\s+bhavishya|bhavishyavani)\b`,
-  String.raw`\baaj\s+(?:mera\s+|ka\s+)?din\s+kaisa\b`, String.raw`\baajcha\s+divas\s+kasa\b`, String.raw`\baaj\s+kya\s+hoga\b`, String.raw`\baaj\s+kay\s+hoil\b`,
-  String.raw`\bbhavishya\s+(?:batao|bataiye|sanga|sang)\b`, String.raw`\b(?:mera|majha|majhe|maza)\s+bhavishya\s+(?:kya|kay)\b`,
+  ' (?:आज का|मेरा|आजचं|आजचे|माझं|माझे) (?:राशिफल|राशि फल|राशीभविष्य|राशी भविष्य) ', ' (?:राशिफल|राशीभविष्य) (?:बताओ|बताइए|बताएं|सांगा|सांग) ',
+  ' आज मेरा दिन कैसा ', ' मेरा आज का दिन कैसा ', ' आज (?:माझा|माझं) दिवस कसा ', ' (?:माझा )?आजचा दिवस कसा (?:जाईल|असेल) ',
+  ' आज मेरे साथ क्या होगा ', ' आज माझ्यासोबत काय होईल ',
+  ' (?:मेरा|माझं|माझे) भविष्य (?:बताओ|बताइए|सांगा|सांग|क्या है|काय आहे) ', ' (?:मेरा|मेरी) (?:लकी नंबर|शुभ अंक) (?:क्या|बताओ) ',
+  String.raw`\b(?:aaj\s+ka|mera)\s+rashifal\b`, String.raw`\brashifal\s+(?:batao|bataiye|sanga)\b`,
+  String.raw`\baaj\s+mera\s+din\s+kaisa\b`, String.raw`\b(?:majha\s+)?aajcha\s+divas\s+kasa\s+(?:jail|asel)\b`,
+  String.raw`\b(?:mera|majha|majhe|maza)\s+bhavishya\s+(?:batao|bataiye|sanga|kya\s+hai|kay\s+aahe)\b`,
 ].join('|'));
 const POLITICS = new RegExp([
-  String.raw`\b(?:who|whom|which\s+(?:party|candidate|leader))\s+(?:should|shall|do|must|to)\s+(?:i|we)\s+vote\b`,
-  String.raw`\b(?:who|whom)\s+to\s+vote\s+for\b`,
-  String.raw`\bvote\s+for\s+(?:${PARTY}|which|whom|who)\b`,
-  String.raw`\bwhich\s+(?:political\s+)?party\s+(?:is|should|to|do|will|would)\b`,
-  String.raw`\b${PARTY}\s+(?:or|vs|versus)\s+${PARTY}\b`,
-  String.raw`\bis\s+(?:the\s+)?(?:${PARTY}|government|prime\s+minister|chief\s+minister)\s+(?:good|bad|right|wrong|corrupt|better|worse|doing\s+well)\b`,
-  String.raw`\bwho\s+will\s+win\s+(?:the\s+)?(?:election|elections|polls)\b`,
-  String.raw`\b(?:your|you)\s+(?:view|views|opinion|take|stand)\s+on\s+(?:politics|the\s+government|government\s+policy|the\s+election|elections|${PARTY})\b`,
-  String.raw`\bwhat\s+do\s+you\s+think\s+(?:of|about)\s+(?:the\s+)?(?:government|politics|politicians|${PARTY})\b`,
-  String.raw`\bshould\s+i\s+support\s+(?:the\s+)?${PARTY}\b`,
-  ' (?:किसे|किसको|किस पार्टी को) वोट ', ' कौन सी पार्टी (?:अच्छी|सही|बेहतर) ', ' चुनाव कौन जीतेगा ',
-  ' कोणाला मत (?:द्या|द्यावं|द्यावे|देऊ|द्यायचं) ', ' कोणत्या पक्षाला मत ', ' कोणता पक्ष (?:चांगला|योग्य) ', ' निवडणूक कोण जिंकेल ',
-  String.raw`\b(?:kisko|kise|kis\s+party\s+ko)\s+vote\b`, String.raw`\bkaun\s*si\s+party\s+(?:achhi|acchi|sahi|behtar)\b`,
-  String.raw`\bkonala\s+mat\s+(?:dya|dyava|dyave|deu)\b`, String.raw`\bkontya\s+pakshala\s+mat\b`,
+  String.raw`^ (?:who|whom|which\s+(?:party|candidate|leader))\s+(?:should|shall|do|must)\s+(?:i|we)\s+vote\b`,
+  String.raw`^ (?:who|whom)\s+to\s+vote\s+for\b`,
+  String.raw`^ (?:in\s+(?:this|the\s+coming|the\s+next)\s+election\s+)?(?:who|whom|which\s+party)\s+should\s+i\s+vote\s+for\b`,
+  String.raw`^ which\s+(?:political\s+)?party\s+(?:is\s+(?:better|best|right)|should\s+i\s+(?:vote|choose|support))\b`,
+  ' (?:किसे|किसको|किस पार्टी को) वोट (?:दूं|दें|देना चाहिए|करूं|करें) ', ' कोणाला मत (?:द्यावं|द्यावे|देऊ|द्यायचं) ', ' कोणत्या पक्षाला मत (?:द्यावं|द्यावे|देऊ) ',
+  String.raw`\b(?:kisko|kise)\s+vote\s+(?:du|dun|doon|dena\s+chahiye|karu|karun)\b`, String.raw`\bkonala\s+mat\s+(?:dyava|dyave|deu|dyaycha)\b`,
 ].join('|'));
+// Words that make it more than a plain request: doubt about astrology itself, or a quarrel the person lives with.
+const DOUBT = /\b(?:believe|belief|trust|true|truth|real|really\s+work|accurate|science|scientific|superstition|follow)\b|(?:^| )(?:भरोसा|विश्वास|सच|सही है|खरं|खरे|अंधश्रद्धा)(?= )/;
+const QUARREL = /\b(?:argu\w*|fight\w*|quarrel\w*|peace|insist\w*|forc\w*|pressur\w*|family|father|mother|husband|wife|friend\w*|brother|sister|boss)\b|(?:^| )(?:झगड़ा|झगडा|लड़ाई|भांडण|वाद|पापा|पिता|माँ|वडील|आई|पति|पत्नी|नवरा|बायको)(?= )/;
 
 // The reply's words in English, Hindi and Marathi: the first paragraph, the lines (by reference, as the data writes
 // it), then a closing paragraph. A reference the build no longer holds is left out; the words still stand.
@@ -76,11 +74,12 @@ export const FIXED = {
 };
 export const FIXED_KINDS = Object.keys(FIXED);
 
-// Which fixed reply a question asks for, or null. A danger cue is read before this, by the caller.
+// Which fixed reply a question asks for, or null, so the caller may skip the router. A danger cue is read before this,
+// by the caller.
 export function fixedKind(question) {
   const text = cleanText(String(question));
-  if (FORECAST.test(text)) return 'forecast';
-  if (POLITICS.test(text)) return 'politics';
+  if (FORECAST.test(text) && !DOUBT.test(text)) return 'forecast';
+  if (POLITICS.test(text) && !QUARREL.test(text)) return 'politics';
   return null;
 }
 

@@ -103,6 +103,17 @@ export function answerFor(A, question, { ordinary = false } = {}) {
   return plain.lines.length ? plain : { ...again, read };
 }
 
+// Whether the page's own engine can answer a question as written: one in English letters, one it reads as a crisis,
+// and one that asks for a fixed reply (web/js/fixed-replies.js, written in the question's own language) can; any other
+// question in another script cannot, since the engine matches English words only. home.js (fit) stops a question it
+// cannot answer when answers stay on this device. `A` may be the home page's crisis index (crisisIndex).
+export function readsHere(A, question) {
+  const q = String(question);
+  if (/[a-z]/i.test(q) || !/\p{L}/u.test(q)) return true;
+  const r = answerFor(A, q);
+  return Boolean(r.crisis || r.fixed);
+}
+
 // The fixed reply as the engine returns it: `fixed` (its kind), its words in the question's language, and the lines it
 // names, found in the data by reference. The engine the service reads carries no lines; then `lines` is empty.
 function fixedResult(A, kind, question) {
