@@ -59,18 +59,61 @@ function wrap(ctx, text, width) {
   return out;
 }
 
-async function draw(v) {
-  const { colors, fonts } = palette();
-  const face = (weight, size, family) => `${weight} ${size}px ${family}`;
-  // The two web fonts are asked for by their own names before anything is measured (the page has them already,
-  // unless it is still loading). Only the first name of each stack is asked for: the stand-in faces after it are
-  // fonts on the device, which some browsers refuse to load on request. The wait is short and never open-ended;
-  // if a font cannot be had, the stack's next face draws.
+const face = (weight, size, family) => `${weight} ${size}px ${family}`;
+
+// The two web fonts are asked for by their own names before anything is measured (the page has them already,
+// unless it is still loading). Only the first name of each stack is asked for: the stand-in faces after it are
+// fonts on the device, which some browsers refuse to load on request. The wait is short and never open-ended;
+// if a font cannot be had, the stack's next face draws.
+async function ready(fonts, sanskrit, en, refs) {
   const first = (stack) => stack.split(',')[0].trim();
   await Promise.race([
-    Promise.allSettled([document.fonts.load(face(400, 60, first(fonts.read)), v.lines.join(' ')), document.fonts.load(face(400, 40, first(fonts.read)), v.en),
-      document.fonts.load(face(600, 30, first(fonts.ui)), v.ref)]),
+    Promise.allSettled([document.fonts.load(face(400, 60, first(fonts.read)), sanskrit), document.fonts.load(face(400, 40, first(fonts.read)), en),
+      document.fonts.load(face(600, 30, first(fonts.ui)), refs)]),
     new Promise((done) => { setTimeout(done, 1500); })]);
+}
+
+// A line of the original, its dandas rubricated, as on the page.
+function original(ctx, line, x, y, colors) {
+  for (const piece of line.split(/( ?[।॥]+)/).filter(Boolean)) {
+    ctx.fillStyle = /[।॥]/.test(piece) ? colors.red : colors.sanskrit;
+    ctx.fillText(piece, x, y);
+    x += ctx.measureText(piece).width;
+  }
+}
+
+// The knot, where a line is tied to the thread: beside its reference.
+function knot(ctx, colors, y) {
+  ctx.beginPath();
+  ctx.arc(THREAD_X, y - 10, 11, 0, Math.PI * 2);
+  ctx.fillStyle = colors.bg; ctx.fill();
+  ctx.lineWidth = 4; ctx.strokeStyle = colors.text; ctx.stroke();
+}
+
+// The library's name under the lines: the mark, a ring on a thread, then the words; and the address at the right,
+// so whoever receives the picture can find the site (a reader took it for a page from a book).
+function signature(ctx, colors, fonts, base, width) {
+  ctx.fillStyle = colors.line; ctx.fillRect(LEFT, base - 13, 54, 3);
+  ctx.beginPath(); ctx.arc(LEFT + 27, base - 11.5, 10, 0, Math.PI * 2);
+  ctx.fillStyle = colors.bg; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = colors.text; ctx.stroke();
+  ctx.font = face(400, 32, fonts.read);
+  ctx.fillStyle = colors.muted;
+  ctx.fillText('Vivek Sarita', LEFT + 72, base);
+  ctx.textAlign = 'right';
+  ctx.fillText('viveksarita.com', width - RIGHT, base);
+  ctx.textAlign = 'left';
+}
+
+// The picture twice over: as a file, to share, copy or save; and as an address that holds the picture itself,
+// which an image element can show on any host.
+async function output(canvas) {
+  const blob = await new Promise((done, fail) => canvas.toBlob((b) => (b ? done(b) : fail(new Error('no picture came back'))), 'image/png'));
+  return { blob, shown: canvas.toDataURL('image/png') };
+}
+
+async function draw(v) {
+  const { colors, fonts } = palette();
+  await ready(fonts, v.lines.join(' '), v.en, v.ref);
   const canvas = el('canvas', { width: SIZE, height: SIZE });
   const ctx = canvas.getContext('2d');
   ctx.textBaseline = 'alphabetic';
@@ -96,11 +139,7 @@ async function draw(v) {
   ctx.fillRect(THREAD_X - 2, v.pig ? 16 : 0, 4, SIZE);                   // the thread
 
   let y = Math.max(TOP, TOP + (FOOT - TOP - height) / 2) + 30;
-  // The knot, where the line is tied to the thread: beside its reference.
-  ctx.beginPath();
-  ctx.arc(THREAD_X, y - 10, 11, 0, Math.PI * 2);
-  ctx.fillStyle = colors.bg; ctx.fill();
-  ctx.lineWidth = 4; ctx.strokeStyle = colors.text; ctx.stroke();
+  knot(ctx, colors, y);
   ctx.font = face(600, 30, fonts.ui);
   ctx.fillStyle = colors.red;
   ctx.fillText(v.ref, LEFT, y);
@@ -109,35 +148,93 @@ async function draw(v) {
   ctx.font = face(400, sa, fonts.read);
   for (const line of saLines) {
     y += sa * 1.5;
-    let x = LEFT;
-    for (const piece of line.split(/( ?[।॥]+)/).filter(Boolean)) {   // the dandas are rubricated, as on the page
-      ctx.fillStyle = /[।॥]/.test(piece) ? colors.red : colors.sanskrit;
-      ctx.fillText(piece, x, y - sa * 0.36);
-      x += ctx.measureText(piece).width;
-    }
+    original(ctx, line, LEFT, y - sa * 0.36, colors);
   }
   y += 30;
   ctx.font = face(400, en, fonts.read);
   ctx.fillStyle = colors.text;
   for (const line of enLines) { y += en * 1.42; ctx.fillText(line, LEFT, y - en * 0.36); }
 
-  // The library's name under the line: the mark, a ring on a thread, then the words.
-  const base = 1000;
-  ctx.fillStyle = colors.line; ctx.fillRect(LEFT, base - 13, 54, 3);
-  ctx.beginPath(); ctx.arc(LEFT + 27, base - 11.5, 10, 0, Math.PI * 2);
-  ctx.fillStyle = colors.bg; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = colors.text; ctx.stroke();
-  ctx.font = face(400, 32, fonts.read);
-  ctx.fillStyle = colors.muted;
-  ctx.fillText('Vivek Sarita', LEFT + 72, base);
-  // The address, so whoever receives the picture can find the site (a reader took it for a page from a book).
-  ctx.textAlign = 'right';
-  ctx.fillText('viveksarita.com', SIZE - RIGHT, base);
-  ctx.textAlign = 'left';
-  // The picture twice over: as a file, to share, copy or save; and as an address that holds the picture itself,
-  // which an image element can show on any host.
-  const blob = await new Promise((done, fail) => canvas.toBlob((b) => (b ? done(b) : fail(new Error('no picture came back'))), 'image/png'));
-  return { blob, shown: canvas.toDataURL('image/png') };
+  signature(ctx, colors, fonts, 1000, SIZE);
+  return output(canvas);
 }
+
+// ------------------------------------------------------------------ up to four lines on one tall picture
+// The same night, thread, type and name as the single picture, taller: each line tied to the one thread with its
+// own knot at its reference, in the order given, and along the top edge the pigments of the texts they come from,
+// one after another. The width stays 1080, so it reads at the same size on a phone; the height grows with the
+// lines, from 1350 (four by five) to 1920 (a phone's screen), and past that only when four long lines need it.
+const TALL_MIN = 1350, TALL_MAX = 1920, TALL_FOOT = 144, GAP = 64;
+
+// A text's pigment, resolved from the tokens by a probe that wears the text's own mark.
+function pigment(name) {
+  if (!name) return '';
+  const probe = el('span', { 'data-pig': name });
+  probe.style.cssText = 'position:absolute;visibility:hidden';
+  document.body.append(probe);
+  const color = getComputedStyle(probe).getPropertyValue('--pig').trim();
+  probe.remove();
+  return color;
+}
+
+async function drawMany(lines) {
+  const { colors, fonts } = palette();
+  await ready(fonts, lines.map((v) => v.lines.join(' ')).join(' '), lines.map((v) => v.en).join(' '), lines.map((v) => v.ref).join(' '));
+  const canvas = el('canvas', { width: SIZE, height: TALL_MIN });
+  const ctx = canvas.getContext('2d');
+  ctx.textBaseline = 'alphabetic';
+
+  // Sizes: one Sanskrit size and one meaning size for every line, so the lines read as one page. The Sanskrit steps
+  // down until its longest line fits the column (a longer one wraps), then both step down until the page fits.
+  let sa = 54, en = 34, blocks, height;
+  const measure = () => {
+    blocks = lines.map((v) => {
+      ctx.font = face(400, sa, fonts.read);
+      const saLines = v.lines.flatMap((line) => (ctx.measureText(line).width <= WIDTH ? [line] : wrap(ctx, line, WIDTH)));
+      ctx.font = face(400, en, fonts.read);
+      const enLines = wrap(ctx, v.en, WIDTH);
+      return { v, saLines, enLines, h: 30 + 26 + saLines.length * sa * 1.5 + 24 + enLines.length * en * 1.42 };
+    });
+    height = blocks.reduce((sum, b) => sum + b.h, 0) + GAP * (blocks.length - 1);
+  };
+  ctx.font = face(400, sa, fonts.read);
+  while (sa > 36 && lines.some((v) => v.lines.some((line) => ctx.measureText(line).width > WIDTH))) { sa -= 2; ctx.font = face(400, sa, fonts.read); }
+  measure();
+  while (height > TALL_MAX - TOP - TALL_FOOT && (sa > 30 || en > 26)) { sa = Math.max(30, sa - 2); en = Math.max(26, en - 1); measure(); }
+  const H = Math.ceil(Math.max(TALL_MIN, TOP + height + TALL_FOOT));
+  canvas.height = H;   // a new height clears the canvas and its settings, so drawing starts after it
+  ctx.textBaseline = 'alphabetic';
+
+  ctx.fillStyle = colors.bg;
+  ctx.fillRect(0, 0, SIZE, H);
+  // Along the top edge, the pigment of each line's text in turn; two lines from one text share one stretch.
+  const pigs = lines.map((v) => v.pig).filter((p, i, all) => p && p !== all[i - 1]);
+  pigs.forEach((p, i) => { ctx.fillStyle = p; ctx.fillRect(Math.round((SIZE * i) / pigs.length), 0, Math.ceil(SIZE / pigs.length), 16); });
+  ctx.fillStyle = colors.line;
+  ctx.fillRect(THREAD_X - 2, pigs.length ? 16 : 0, 4, H);   // the thread
+
+  let y = TOP + Math.max(0, (H - TOP - TALL_FOOT - height) / 2);
+  for (const [i, b] of blocks.entries()) {
+    if (i) y += GAP;
+    y += 30;
+    knot(ctx, colors, y);
+    ctx.font = face(600, 30, fonts.ui);
+    ctx.fillStyle = colors.red;
+    ctx.fillText(b.v.ref, LEFT, y);
+    y += 26;
+    ctx.font = face(400, sa, fonts.read);
+    for (const line of b.saLines) { y += sa * 1.5; original(ctx, line, LEFT, y - sa * 0.36, colors); }
+    y += 24;
+    ctx.font = face(400, en, fonts.read);
+    ctx.fillStyle = colors.text;
+    for (const line of b.enLines) { y += en * 1.42; ctx.fillText(line, LEFT, y - en * 0.36); }
+  }
+
+  signature(ctx, colors, fonts, H - 80, SIZE);
+  return { ...(await output(canvas)), height: H };
+}
+
+// ------------------------------------------------------------------ the dialog the picture is shown in
 
 let dialog = null;
 function frame() {
@@ -159,26 +256,27 @@ function frame() {
   return dialog;
 }
 
-export async function show(button) {
-  const v = parts(button);
-  const { blob, shown } = await draw(v);
+// Shows a drawn picture with what can be done with it. One main action: sharing where the device can share a
+// picture, saving where it cannot.
+function present({ blob, shown, height = SIZE }, { title, name, alt, shareTitle }) {
   const d = frame();
-  const name = v.ref.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.png';
   const file = new File([blob], name, { type: 'image/png' });
   const img = d.querySelector('.pic-img'), status = d.querySelector('.pic-status');
   const share = d.querySelector('.pic-share'), save = d.querySelector('.pic-save'), copy = d.querySelector('.pic-copy');
+  d.querySelector('#pic-title').textContent = title;
+  img.height = height;
+  img.classList.toggle('pic-img-tall', height !== SIZE);
   img.src = shown;
-  img.alt = `${v.ref}, in ${v.language}, with its meaning: ${v.en}`;
+  img.alt = alt;
   status.textContent = '';
   save.href = shown;
   save.download = name;
-  // One main action: sharing where the device can share a picture, saving where it cannot.
   const canShare = Boolean(navigator.canShare && navigator.canShare({ files: [file] }));
   share.hidden = !canShare;
   save.classList.toggle('btn-quiet', canShare);
   copy.hidden = !(navigator.clipboard && window.ClipboardItem);
   share.onclick = async () => {
-    try { await navigator.share({ files: [file], title: v.ref }); } catch (err) {
+    try { await navigator.share({ files: [file], title: shareTitle }); } catch (err) {
       if (err.name !== 'AbortError') status.textContent = 'Sharing did not work here. Save the picture, then share it from your pictures.';
     }
   };
@@ -188,4 +286,21 @@ export async function show(button) {
     }
   };
   d.showModal();
+}
+
+export async function show(button) {
+  const v = parts(button);
+  const name = v.ref.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.png';
+  present(await draw(v), { title: 'This line as a picture', name, alt: `${v.ref}, in ${v.language}, with its meaning: ${v.en}`, shareTitle: v.ref });
+}
+
+// My book: up to four saved lines on one picture. Each line is { ref, en, lines, language, pig }, `pig` being the
+// name of its text's pigment (search.json's pig map), in the order they are to be drawn.
+export async function showMany(list) {
+  const lines = list.slice(0, 4).map((v) => ({ ...v, pig: pigment(v.pig) }));
+  if (!lines.length) throw new Error('no lines to draw');
+  const languages = [...new Set(lines.map((v) => v.language))].join(' or ');
+  const alt = `${lines.length === 1 ? 'One saved line' : `${lines.length} saved lines`}, each in ${languages} with its meaning. `
+    + lines.map((v) => `${v.ref}: ${v.en}`).join(' ');
+  present(await drawMany(lines), { title: lines.length === 1 ? 'Your line as a picture' : 'Your lines as one picture', name: 'my-book.png', alt, shareTitle: 'My book' });
 }

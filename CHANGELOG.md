@@ -11,6 +11,20 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
+- My book (Rajesh Namase, 2026-12-06: "Proceed as you said"): the Saved lines page can now read, picture and print a
+  reader's saved lines. "Read as a book" opens them in the leaf by leaf reader, one line to a leaf, newest first, on the
+  cover's night, with the same controls, keys, text size, swipe and Back as a chapter; the closing leaf offers "Back to
+  your saved lines" and "Read it again", and closing lands on the line being read. "Share as one picture" draws up to
+  four lines on one tall picture (1080 wide, 1350 to 1920 high) in the single picture's look: each line tied to the
+  thread with its own knot, the texts' pigments along the top edge, the mark and the name; with more than four, a small
+  dialog of tick boxes picks which (the newest four to begin with; a fifth tick is refused with the reason). Lines
+  whose meaning carries an editor's note stay off it, as they do one at a time. "Print my book" prints a booklet: a
+  "My book" title page, then the lines two to a sheet at most, each with its reference, ink on white in either theme;
+  the browser's own print on that page gives the same booklet. Everything is drawn from the saved list and the library
+  already fetched: no new request and nothing new stored, so the Privacy page is unchanged. The row hides when nothing
+  is saved, when storage is off or when the library does not load. Leaf by leaf became one reader (`pothi()` in
+  `byleaf.js`) that both a chapter and the saved lines open; on both, focus on a button that goes with a turned leaf
+  now moves to the forward button instead of falling out of the reader.
 - Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line that can be shared as a
   picture gains a "Send on WhatsApp" link: it opens WhatsApp with the reference in bold, the original, our meaning and
   the verse's own address, and the reader picks the person there. A plain link: the site sends nothing. The Privacy
