@@ -44,6 +44,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Yoga Vasistha: seven story verses (6.1.124.29, 32, 33, 35 and 3.101.5, 32, 36), each read from the page image and
   transcribed blind by a second reader; six `print-checked`, one `witness-checked`, all `Guide: no`. Story verses from
   books 3 to 5 are checked against the 1896 Bombay print (Rajesh Namase, 2026-12-06).
+- Reading paths (Rajesh Namase, 2026-12-06: "Proceed as you said"). Short themed paths beside the whole-text reading plans,
+  each day one verse (the original and our meaning) and one step to take: five of 7 days (When anger flares, Worry and
+  fear, Through grief, Starting over after losing a job, A quarrel in the family) and The heart of the Gita in 21 days.
+  Every step is the last sentence of an existing counsel (docs/counsel.tsv), and every verse is one of that situation's
+  or topic's own lines; no new advice is written. The data lives in docs/paths.tsv, and the build stops on a verse that
+  does not exist, is unfit for guidance, wears a caution label, is not checked against a second source or a print, or is
+  not a line of its step's item. The pages sit at scriptures/plans/<path>/ and keep the plans' interaction: Start,
+  a Read box per day, Continue with the next day (on the page itself), Start over, progress on this device only. The
+  home page lists the paths with their day counts in a "Reading paths" band right after Read today, and the plans page
+  lists them above the whole texts. The Privacy page's reading plans entry now covers paths.
 - Answer gaps from the question log of 2 to 5 December 2026 (Rajesh Namase, 2026-12-06: fix health, forecasts, vows and
   rituals, politics and Indian family questions). Two fixed replies, written by code and never by a model, the same on
   the page's own engine and in the answer service, in English, Hindi or Marathi to match the question
