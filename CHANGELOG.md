@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- A red thread down a chapter's verses, with a ring at each verse number; the ring of the verse being read fills.
+- The picture of a line now carries its text's painting across the top, faded into the night (texts with a painting;
+  a line too long for the room under it keeps the plain picture). The painting is chosen from `assets/data/paint.json`.
+
 ### Security
 - A plain request for a horoscope or a vote now waits for the router's safety read before its fixed reply. Code's
   word lists missed indirect cues such as "I don't think I can go on" after a forecast request, so such a question

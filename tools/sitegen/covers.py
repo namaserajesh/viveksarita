@@ -177,3 +177,23 @@ def wear(text_id, *, big=False, square=False):
         q = p['square']
         return f'--fx:{q["fx"]};--fy:{q["fy"]};--pside:{q["side"]}'
     return f'--base:{p["base"]};--show:{p["show_big"] if big else p["show"]};--fy:{p["fy"]};--ptop:{p["top"]};--pfloor:{p["floor"]}'
+
+
+def picture_map(lib):
+    """For the picture of a line (web/js/picture.js): which painting goes with a reference. Each entry is the start
+    of a reference as the site cites it (the text's full name, or a headed line's whole heading), the painting's
+    larger file, and where its focus sits from the top (0 to 1). Texts without a painting are left out, and their
+    lines keep the plain picture. Sorted, so the file is the same bytes every build."""
+    import json
+    from . import texts
+    out = []
+    for t in texts.TEXTS:
+        p = paint(t['id'])
+        if not p or 't:' + t['id'] not in lib.nodes:
+            continue
+        big = p['files'][-1]['file']
+        if t['id'] in texts.HEADED:
+            out += [[v['label'], big, p['fy']] for v in lib.verses if v['text'] == t['id']]
+        else:
+            out.append([lib.nodes['t:' + t['id']]['label'] + ' ', big, p['fy']])
+    return json.dumps(sorted(out), ensure_ascii=False, separators=(',', ':')) + '\n'

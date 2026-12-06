@@ -111,9 +111,51 @@ async function output(canvas) {
   return { blob, shown: canvas.toDataURL('image/png') };
 }
 
+
+// ------------------------------------------------------------------ the text's painting, when it has one
+// The painted scene of the line's text (the covers' paintings) across the top of the picture, faded into the night
+// below it, so the picture carries the same image as the text's cover. Which painting goes with a line is read from the build's map
+// (assets/data/paint.json, covers.picture_map) by the start of its reference. A text with no painting, a map or an
+// image that will not load, or a line too long for the room left under the band: the plain picture, as before.
+const BAND = 400;            // the painting's height on the square picture
+const PAINT_TOP = BAND - 24; // the text starts just under it
+
+let paintMap = null;
+async function paintingFor(ref) {
+  try {
+    paintMap ??= fetch(new URL('../data/paint.json', import.meta.url)).then((r) => (r.ok ? r.json() : []));
+    const map = await paintMap;
+    const hit = map.filter(([start]) => ref.startsWith(start)).sort((a, b) => b[0].length - a[0].length)[0];
+    if (!hit) return null;
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = new URL('../img/covers/' + hit[1], import.meta.url).href;
+    await Promise.race([img.decode(), new Promise((_, fail) => { setTimeout(() => fail(new Error('slow')), 2500); })]);
+    return { img, fy: hit[2] };
+  } catch (e) {
+    return null;   // the plain picture
+  }
+}
+
+// The painting fills the width, cut around its focus, then a fade from clear to the night so the text below reads.
+function band(ctx, paint, bg, top) {
+  const { img, fy } = paint;
+  const scale = SIZE / img.naturalWidth, drawn = img.naturalHeight * scale;
+  const y = Math.min(0, Math.max(BAND - drawn, BAND / 2 - fy * drawn));
+  ctx.save();
+  ctx.beginPath(); ctx.rect(0, top, SIZE, BAND - top); ctx.clip();
+  ctx.drawImage(img, 0, y, SIZE, drawn);
+  ctx.restore();
+  const fade = ctx.createLinearGradient(0, BAND * 0.45, 0, BAND);
+  fade.addColorStop(0, 'rgba(0,0,0,0)');
+  fade.addColorStop(1, bg);
+  ctx.fillStyle = fade;
+  ctx.fillRect(0, top, SIZE, BAND - top);
+}
+
 async function draw(v) {
   const { colors, fonts } = palette();
-  await ready(fonts, v.lines.join(' '), v.en, v.ref);
+  const [, paint] = await Promise.all([ready(fonts, v.lines.join(' '), v.en, v.ref), paintingFor(v.ref)]);
   const canvas = el('canvas', { width: SIZE, height: SIZE });
   const ctx = canvas.getContext('2d');
   ctx.textBaseline = 'alphabetic';
@@ -130,15 +172,23 @@ async function draw(v) {
   ctx.font = face(400, sa, fonts.read);
   while (sa > 40 && v.lines.some((line) => ctx.measureText(line).width > WIDTH)) { sa -= 2; ctx.font = face(400, sa, fonts.read); }
   measure();
-  while (height > FOOT - TOP && (sa > 30 || en > 28)) { sa = Math.max(30, sa - 2); en = Math.max(28, en - 1); measure(); }
+  // With a painting the text has the room under its band; if the line will not fit there, the painting is left out.
+  let top = TOP;
+  if (paint) {
+    const keep = [sa, en];
+    while (height > FOOT - PAINT_TOP && (sa > 30 || en > 28)) { sa = Math.max(30, sa - 2); en = Math.max(28, en - 1); measure(); }
+    if (height <= FOOT - PAINT_TOP) top = PAINT_TOP; else { [sa, en] = keep; measure(); }
+  }
+  while (height > FOOT - top && (sa > 30 || en > 28)) { sa = Math.max(30, sa - 2); en = Math.max(28, en - 1); measure(); }
 
   ctx.fillStyle = colors.bg;
   ctx.fillRect(0, 0, SIZE, SIZE);
+  if (top !== TOP) band(ctx, paint, colors.bg, v.pig ? 16 : 0);      // the text's painting under its pigment
   if (v.pig) { ctx.fillStyle = v.pig; ctx.fillRect(0, 0, SIZE, 16); }   // the text wears its pigment along the top edge
   ctx.fillStyle = colors.line;
   ctx.fillRect(THREAD_X - 2, v.pig ? 16 : 0, 4, SIZE);                   // the thread
 
-  let y = Math.max(TOP, TOP + (FOOT - TOP - height) / 2) + 30;
+  let y = Math.max(top, top + (FOOT - top - height) / 2) + 30;
   knot(ctx, colors, y);
   ctx.font = face(600, 30, fonts.ui);
   ctx.fillStyle = colors.red;

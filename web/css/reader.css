@@ -172,3 +172,14 @@ html:not(.js) .reader-tools { display: none; }
 .plan-bar { scroll-margin-top: 0.5rem; }
 @media (min-width: 44rem) { .plan-bar { scroll-margin-top: 9.5rem; } }   /* clear of the tools' bar, as .rv */
 @media (forced-colors: active) { .plan-bar { border-color: CanvasText; } }
+
+/* The thread down a chapter's verses (the thread of the shared picture, asked for on 2026-12-06): one red line down the verse list, a ring on it at each verse's number, the ring of
+   the verse being read filled. Only here: the thread down every inner page stays removed (2026-12-05). */
+.rvs { position: relative; padding-left: 2rem; }
+.rvs::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0.6rem; width: 2px; background: var(--color-thread-line); }
+.rv::before { content: ""; position: absolute; left: calc(-2rem + 0.6rem + 1px - 0.4375rem); top: calc(var(--space-6) + 0.15rem);
+  box-sizing: border-box; width: 0.875rem; height: 0.875rem; border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg); }
+.rv:target::before, .rv.is-here::before { background: var(--color-thread-line); border-color: var(--color-thread-line); }
+.rvs > .rv-section::before { content: none; }
+@media (forced-colors: active) { .rvs::before { background: CanvasText; } .rv::before { border-color: CanvasText; background: Canvas; } }
+@media print { .rvs { padding-left: 0; } .rvs::before, .rv::before { display: none; } }
