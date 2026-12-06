@@ -3,7 +3,7 @@
 
 import { stems, touchedTopics, wheelIndex } from './ask-core.js';
 import { answerFor, crisisIndex, loadAsk, readsHere } from './ask.js';
-import { appendHelp, safetyData, writeAnswer, writeCrisis } from './answer.js';
+import { appendHelp, safetyData, writeAnswer } from './answer.js';
 import { choiceStore, makeAsker } from './ask-service.js';
 import { branchOf, newId, newThread, stepOf, threadStore, withStep } from './thread.js';
 import { el as make } from './dom.js';
@@ -32,8 +32,8 @@ const data = JSON.parse(document.getElementById('wheel-data').textContent);
 const wheel = initWheel(document.querySelector('.wheel'));
 const links = wheel.links;
 const resting = { touches: '' };   // at rest the line is empty and keeps its height; the privacy line above it stays
-// The crisis rule, read on the device from the lexicon this page carries: a crisis phrase is answered with the
-// help lines before anything is fetched, so it never reaches the network at all.
+// The crisis rule, read on the device from the lexicon this page carries: it decides when an answer gets the help
+// lines at its end, and keeps such a question out of the address bar and the history.
 const preCrisis = crisisIndex(data.rows, data.sits);
 
 // The same matching the Ask engine uses: a phrase cue is found in the whole sentence, a word cue by its stem.
@@ -102,7 +102,7 @@ box.addEventListener('keydown', (e) => {
   form.requestSubmit();
 });
 
-// Asking. The order lives in ask-service.js: the crisis check on the device first (such a question is never sent),
+// Asking. The order lives in ask-service.js: the crisis check on the device first (it adds the help lines at the end),
 // then the answer service (or the engine here in the browser, where there is no service or the reader set it). This part draws. The answer is
 // written under the question with the thread drawn down to it, and focus moves to the answer's heading, which a screen
 // reader then reads; a streamed answer says once, through the answer's status line, when it is whole.
@@ -130,14 +130,14 @@ const syncLabel = privateNote({ store, privateLine, win: window });
 
 // The conversation on the page. `thread` is the one kept in this tab (null before the first answer); `shown` how many
 // of its exchanges are on screen; `stale` whether its first answer was written against another library build (true),
-// this one (false), or not yet known (null); `ended` a crisis or abuse answer closes it on screen. `pending` is the
-// question being answered: { q, at, conv, help, build }, `at` the place it takes (0 starts a conversation). `slot`
+// this one (false), or not yet known (null). `pending` is the
+// question being answered: { q, at, conv, build }, `at` the place it takes (0 starts a conversation). `slot`
 // is where that answer is drawn, made on its first drawing; `screen` the thread and step the list shows, when it
 // shows exactly a thread's first steps.
-let thread = null, shown = 0, stale = false, ended = false, pending = null, slot = null, screen = null;
+let thread = null, shown = 0, stale = false, pending = null, slot = null, screen = null;
 const following = () => Boolean(pending && pending.at > 0);
 function begin(question, at) {
-  pending = { q: question, at, conv: at && thread ? thread.id : newId(), help: false, build: null };
+  pending = { q: question, at, conv: at && thread ? thread.id : newId(), build: null };
   slot = null;
 }
 
@@ -195,7 +195,7 @@ function writing(lines) {
 
 const quiet = (cls, ...kids) => make('p', { class: cls }, ...kids);
 // The exchange the pending answer is drawn in: the page's own heading and body for the first, a new article for a
-// follow-up, placed after the exchanges of its branch (any shown after them, such as a crisis answer, step away).
+// follow-up, placed after the exchanges of its branch (any shown after them step away).
 function target() {
   if (slot) return slot;
   if (!following()) {
@@ -237,24 +237,21 @@ const asker = makeAsker({
       read();
       (following() ? followError : error).textContent = 'The library did not load. Check your connection, then ask again.';
     },
-    // The device's own check draws with the page's fixed lines; the service's event carries its own. A question the
-    // service read as a crisis leaves the address, as the device's own crisis questions never enter it.
+    // A crisis or abuse question the library's data could not load for: no answer can be drawn, so the help lines,
+    // with the page's fixed lines, stand where the answer would. The question leaves the address.
     crisis(question, ev, early, opts) {
-      if (pending) pending.help = true;
       if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);   // never kept in the address, however it came
-      if (!ev) { show({ d: safetyData(data) }, question, early, opts.moveFocus); return; }
-      present((body) => writeCrisis({ d: safetyData(data) }, body, ev.help, ev.calm), { crisis: true, moveFocus: opts.moveFocus });
+      show({ d: safetyData(data) }, question, early, opts.moveFocus);
     },
-    // A crisis or abuse answer: the help lines follow it, and the question leaves the address.
+    // A crisis or abuse answer, drawn as any answer is: the help lines are added at its end, and the question leaves
+    // the address (a question the service read as a crisis may have come from it).
     help(question, help, early, opts) {
-      if (pending) pending.help = true;
       if (/^#q=/.test(location.hash)) history.replaceState({ held: true }, '', HOME);
       appendHelp({ d: safetyData(data) }, target().body, help, early);
     },
     device(A, question, result, note, opts) {
       if (pending && A && A.d) pending.build = A.d.id;
       show(A, question, result, opts.moveFocus);
-      if (result.crisis) return;
       const body = target().body;
       // A question from the address is never sent again on its own: one press asks the guide for the full answer.
       if (note === 'offer') body.prepend(quiet('answer-note', 'A short answer, worked out on this device. ', make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Get the full answer' })));
@@ -273,16 +270,15 @@ const asker = makeAsker({
       return true;
     },
     // The answer is drawn: it becomes a step of the thread, kept in this tab with what the service signed for it.
-    // A crisis or abuse answer is never kept and closes the thread on screen: no follow-up box under it.
+    // A crisis or abuse answer is a step like any other, with the follow-up box under it; the service signs no
+    // token for it (null), so the next follow-up is sent without it.
     settled(question, { via, token }) {
       const p = pending;
       if (!p || !slot) return;
-      if (p.help || via === 'crisis' || via === 'device-help') { ended = true; screen = null; follow(); return; }
       const step = { q: question, title: slot.title.textContent, html: snapshot(slot.body), token };
       if (!p.at || !thread || thread.id !== p.conv) { thread = newThread(p.conv, p.build); stale = false; }
       thread = withStep(thread, p.at, step);
       shown = p.at + 1;
-      ended = false;
       screen = { id: thread.id, n: shown };
       threads.save(thread);
       history.replaceState({ conv: thread.id, step: shown }, '', location.href);
@@ -321,15 +317,14 @@ function unpack(html) {
   return t.content;
 }
 
-// Under the thread: the follow-up box under the latest answer, or, after a crisis or abuse answer, nothing but the
-// way to a new conversation; a thread written against an earlier library build says so instead of taking follow-ups
+// Under the thread: the follow-up box under the latest answer; a thread written against an earlier library build says so instead of taking follow-ups
 // (its signed turns would not be accepted, and an answer with no context would be worse than none). The NEXT chips
 // stay under the latest answer only, and only where a follow-up can be asked.
 function follow() {
-  const open = shown > 0 && !ended && stale === false;
+  const open = shown > 0 && stale === false;
   followArea.hidden = answer.hidden;
   followForm.hidden = !open;
-  staleNote.hidden = !(stale === true && !ended);
+  staleNote.hidden = stale !== true;
   for (const n of threadList.querySelectorAll('.answer-again')) n.remove();
   const items = [...threadList.children];
   items.forEach((li, i) => { if (i < items.length - 1 || !open) for (const n of li.querySelectorAll('.answer-next')) n.remove(); });
@@ -339,24 +334,20 @@ function follow() {
 // exchange the heading and the starting points step away and the box becomes one line holding the question; the
 // thread is drawn from the box down the answer's parts. A follow-up's exchange fades in under the one before.
 // `live`: a reply that will be drawn again as it streams, so its parts do not each tie on again at every line.
-function present(draw, { crisis = false, live = false, moveFocus = true } = {}) {
+function present(draw, { live = false, moveFocus = true } = {}) {
   const s = target();
   answerStatus.textContent = '';
   let heading = draw(s.body);
   // A follow-up's heading names its question, so the thread reads as questions and answers. A heading that does not
-  // (nothing matched, the guide asked one question first) moves into the body as its first line. A crisis answer
-  // keeps its own heading: the question is not shown again in large type.
-  if (!s.first && !crisis && pending) {
+  // (nothing matched, the guide asked one question first) moves into the body as its first line.
+  if (!s.first && pending) {
     const asked = '“' + (pending.q.length > 90 ? pending.q.slice(0, 87).trimEnd() + '…' : pending.q) + '”';
     if (!heading.includes(asked)) { s.body.prepend(make('p', { class: 'answer-kind', text: heading })); heading = asked; }
   }
   s.title.textContent = heading;
   document.dispatchEvent(new Event('leaves'));   // new verses are on the page: the site script marks the ones already kept
-  // In a crisis the page shows the helplines and steps everything else back: no verse under them, no lit
-  // topics, no prompt to type more, and the wheel and the reading band out of the way.
-  main.classList.toggle('in-crisis', crisis);
-  // An answer keeps the line that names what the words touched; a crisis clears it with the lit topics.
-  if (crisis) { clearTimeout(typing); lit = new Map(); wheel.setLit(new Set()); touches.textContent = ''; }
+  // An answer keeps the line that names what the words touched, a crisis or abuse answer too: the page looks the
+  // same for every answer.
   main.classList.add('is-answered');
   answer.hidden = false;
   flow.classList.toggle('is-live', live);
@@ -376,10 +367,10 @@ function present(draw, { crisis = false, live = false, moveFocus = true } = {}) 
   }
 }
 
-// The engine's answer (or the device's own crisis reply).
+// The engine's answer (or, when the data did not load for a crisis or abuse question, the help lines alone).
 function show(A, question, result, moveFocus) {
   busy(false);
-  present((body) => writeAnswer({ d: A && A.d, starts }, body, question, result), { crisis: Boolean(result.crisis), moveFocus });
+  present((body) => writeAnswer({ d: A && A.d, starts }, body, question, result), { moveFocus });
   // When nothing matched, the answer's heading already says so: the line under the box does not say it twice.
   if (!result.crisis && !result.lines.length && !following()) touches.textContent = '';
 }
@@ -395,7 +386,7 @@ function restore(t, n, moveFocus = true) {
   busy(false);
   pending = null; slot = null;
   if (!thread || thread.id !== t.id) stale = null;   // a thread from before this page loaded: its build is checked below
-  thread = t; shown = n; ended = false;
+  thread = t; shown = n;
   trim(1);
   answerTitle.textContent = t.steps[0].title;
   answerBody.replaceChildren(unpack(t.steps[0].html));
@@ -413,7 +404,6 @@ function restore(t, n, moveFocus = true) {
   box.value = t.steps[0].q;
   grow();
   read();
-  main.classList.remove('in-crisis');
   main.classList.add('is-answered');
   answer.hidden = false;
   flow.classList.add('is-drawn', 'is-restored');   // the parts do not tie on again
@@ -499,7 +489,7 @@ followForm.addEventListener('submit', async (e) => {
     return;
   }
   followError.replaceChildren();
-  if (!thread || !shown || ended || stale !== false) return;
+  if (!thread || !shown || stale !== false) return;
   if (!(await fit(question, followBox, followError, mine))) return;
   if (!answerFor(preCrisis, question).crisis) history.pushState(null, '', '#q=' + encodeURIComponent(question));
   else history.pushState({ held: true }, '', HOME);
@@ -564,7 +554,7 @@ function rest() {
   asker.cancel();   // an answer still on its way is dropped (a stream is closed), and the button goes back to rest
   clearTimeout(slow);
   busy(false);
-  pending = null; slot = null; screen = null; shown = 0; ended = false; stale = false;
+  pending = null; slot = null; screen = null; shown = 0; stale = false;
   answer.hidden = true;
   trim(1);
   followArea.hidden = true;
@@ -572,7 +562,7 @@ function rest() {
   followBox.removeAttribute('aria-invalid');
   followError.replaceChildren();
   flow.classList.remove('is-drawn', 'is-live', 'is-restored');
-  main.classList.remove('in-crisis', 'is-answered');
+  main.classList.remove('is-answered');
   box.value = '';
   box.removeAttribute('aria-invalid');
   error.replaceChildren();

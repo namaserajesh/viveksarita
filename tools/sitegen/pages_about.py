@@ -48,7 +48,7 @@ def about(site):
         '<a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.',
         'When you ask, an AI guide writes an answer for your situation from the library’s checked lines, unless you keep every answer on this device; '
         'the verses it shows are the library’s own. '
-        'A question about harming yourself or being hurt is answered like any other, and the help lines above follow the answer; if you keep every answer on this device, or the guide cannot answer, you get the help lines alone. '
+        'A question about harming yourself or being hurt is answered like any other, and the help lines above come at the end of the answer, whether the guide or your device answers it. '
         f'The {site.link(depth, "about/disclaimer/", "Disclaimer")} says how answers are written and what is sent, and lets you keep every answer on this device.'),
         ident='limits', cls='band-raised')
     eds = texts.registry.editions()
@@ -212,9 +212,11 @@ def disclaimer(site):
         'for no more than 30 days, with nothing attached that identifies you. '
         'Email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name or a '
         'place, stays in it, so leave out what you would not want kept.',
-        'A question about harming yourself or being hurt is sent like any other and answered by the guide, with the help lines after the answer; it is '
-        'never kept in the log, in the page address or in the conversation this tab keeps, and it ends the conversation: no follow-up box comes under it. '
-        'If you keep every answer on this device, or the guide cannot answer, your device shows the help lines alone and sends nothing. Going Back or '
+        'A question about harming yourself or being hurt is sent like any other and answered by the guide, with the help lines at the end of the answer; it is '
+        'never kept in the log or in the page address. The conversation goes on as for any question, and this tab keeps it like any other answer; '
+        'the guide is not sent that answer with a follow-up. '
+        'If you keep every answer on this device, your device answers it, the help lines at the end, and sends nothing; if the guide cannot answer, '
+        'your device’s answer stands in, the help lines at the end. Going Back or '
         'Forward, reloading the page, or opening a link someone shared never sends a question by itself: the conversation this tab keeps is shown again, '
         'or an answer already given in this visit, or your device answers and offers the full answer on a press.'), ident='sent')
     device = C.band('Answer on this device', prose(
