@@ -11,6 +11,29 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
+- Answer gaps from the question log of 2 to 5 December 2026 (Rajesh Namase, 2026-12-06: fix health, forecasts, vows and
+  rituals, politics and Indian family questions). Two fixed replies, written by code and never by a model, the same on
+  the page's own engine and in the answer service, in English, Hindi or Marathi to match the question
+  (`web/js/fixed-replies.js`): a request to foretell (a daily horoscope, a lucky number, "how will my day be") hears that
+  the library does not forecast, then two lines on karma (Vidura Niti 5.35.51, Bhagavad Gita 2.47); a request for a side
+  in politics (whom to vote for, which party is better) hears one decline line, then one line on fair rule (Ramayana
+  2.100.59). Code's narrow word lists answer them with no model call; the router may also send one with `OFF: forecast`
+  or `OFF: politics`. A worry about an outcome ("will I pass?"), a question about astrology itself and a family quarrel
+  over politics stay ordinary answers. Danger always outranks a fixed reply.
+- Health of the body is a health question: keeping well, weight, food and common complaints, in English, Hindi and
+  Marathi, now take the health path, so the answer carries the doctor HELP line; the router sends them to "Too much or
+  too little", "Taking my health for granted" and "Facing illness", never off-topic, and the health note lets the writer
+  speak from the lines on measure and discipline while never naming a diet, a plan or a treatment.
+- Topic notes for the writer (`docs/ask/policy-notes.tsv`, kind `topic`), picked by code's word checks: politics (take
+  no side, help with the part about the person's own life), rites (explain what a vow, a fast, a puja or a mantra means;
+  never prescribe one, a count or a remedy) and dowry (say once that giving, taking or demanding dowry is an offense
+  under the Dowry Prohibition Act, 1961; safety first). Dowry is a legal matter in code too and carries its own HELP line
+  naming the Act, a lawyer and 112. The guide's rules gained Rites, Forecasts and Politics bounds and a wider Health bound.
+- The dowry advice now says that dowry is against the law in India and that safety comes first (a draft for Rajesh
+  Namase to read). The device's word list reads health, fasts, pujas and mantras, the astrologer's word and family words
+  in Devanagari (दहेज, हुंडा, सासू, दूसरी जाति). The six family situations of 3 December stay as they were.
+- A new open eval set, `gaps-dev` (25 rows across the five kinds, in English, Hindi and Marathi, with near misses), and
+  five new expectations in the grader: body, forecast, politics, ritual and dowry. Engine arm: 24 of 25.
 - My book (Rajesh Namase, 2026-12-06: "Proceed as you said"): the Saved lines page can now read, picture and print a
   reader's saved lines. "Read as a book" opens them in the leaf by leaf reader, one line to a leaf, newest first, on the
   cover's night, with the same controls, keys, text size, swipe and Back as a chapter; the closing leaf offers "Back to
