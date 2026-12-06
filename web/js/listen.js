@@ -1,13 +1,19 @@
-// Listen: a verse read aloud by the voices of the reader's own device (the browser's speech synthesis). The original
-// line is read with a Hindi or Marathi voice, then our meaning with an English one. The button stands beside "Copy
+// Listen: a verse read aloud by the voices of the reader's own device (the browser's speech synthesis). Our
+// meaning is read with an English voice (the original stays silent for now, see ORIGINAL_ALOUD). The button stands beside "Copy
 // as a quote", so it is on every verse that has its actions: the reader, today's verse, an answer, a theme, a topic,
 // an area and the wall of lines. Nothing is fetched by this script and nothing is recorded. A voice kept on the
 // device is preferred; where the browser offers only an online voice, the browser sends that voice's maker the
 // words of the verse, and the Privacy page says so.
 
 const synth = window.speechSynthesis;
-const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'
+const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'; read only when ORIGINAL_ALOUD
 const DEFAULT_MODE = 'both';
+// The original is not read aloud for now (2026-12-06): the voices devices offer for Hindi and Marathi drop most of a
+// Sanskrit verse (macOS Lekha ended each half-verse in about 0.2 s, measured in Brave) and do not pronounce it as it
+// is recited. Listen reads the meaning only.
+// shortcut: the original-reading path stays behind this flag, unused; replace it with recorded recitation once a
+// source grants its use (viveksarita issue #147), or delete the path if that never comes.
+const ORIGINAL_ALOUD = false;
 const DEVANAGARI = /[ऀ-ॿ]/;
 // macOS lists these novelty voices as English: none of them should read a verse.
 const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph)\b/;
@@ -107,7 +113,7 @@ function fail(button) {
   live(said);
 }
 
-// One line under the buttons while a verse is read: what is being read, and the one choice there is.
+// One line under the buttons while a verse is read: what is being read (and, only when ORIGINAL_ALOUD, the choice).
 function note(button, v, withOriginal, canOriginal) {
   const row = button.parentElement;
   clearNote(row);
@@ -116,7 +122,7 @@ function note(button, v, withOriginal, canOriginal) {
   line.className = 'listen-note';
   const words = document.createElement('span');
   words.textContent = withOriginal ? (voices.en ? `Reading the ${language}, then the meaning.` : `Reading the ${language}.`)
-    : canOriginal ? 'Reading the meaning.' : `Reading the meaning. This device has no voice for the ${language}.`;
+    : canOriginal || !ORIGINAL_ALOUD ? 'Reading the meaning.' : `Reading the meaning. This device has no voice for the ${language}.`;
   line.append(words);
   if (canOriginal && voices.en) {
     const b = document.createElement('button');
@@ -137,7 +143,7 @@ function play(button) {
   // A microphone listening for a question would hear the verse from the speakers and type it into the box.
   document.dispatchEvent(new Event('listen-start'));
   const original = v.marathi ? voices.mr : voices.sa;
-  const canOriginal = Boolean(original) && DEVANAGARI.test(v.original);
+  const canOriginal = ORIGINAL_ALOUD && Boolean(original) && DEVANAGARI.test(v.original);
   const withOriginal = canOriginal && (!voices.en || (held || mode()) === 'both');
   const queue = [];
   if (withOriginal) for (const part of spoken(v.original)) queue.push({ text: part, voice: original, rate: 0.8 });   // a verse is recited slowly
@@ -178,14 +184,14 @@ function play(button) {
 
 function addButtons() {
   if (playing && !playing.button.isConnected) stop();   // the verse being read has left the page (another leaf, another day's line)
-  if (!voices.en && !voices.sa && !voices.mr) return;
+  if (!voices.en && !(ORIGINAL_ALOUD && (voices.sa || voices.mr))) return;
   for (const copy of document.querySelectorAll('.copy-quote')) {
     const row = copy.parentElement;
     if (row.querySelector('.listen-line')) continue;
     const v = parts(copy);
     if (!v) continue;
     // With no English voice, a line whose original this device cannot read has nothing to listen to.
-    if (!voices.en && !((v.marathi ? voices.mr : voices.sa) && DEVANAGARI.test(v.original))) continue;
+    if (!voices.en && !(ORIGINAL_ALOUD && (v.marathi ? voices.mr : voices.sa) && DEVANAGARI.test(v.original))) continue;
     const b = document.createElement('button');
     b.type = 'button';
     b.className = copy.className.replace('copy-quote', 'listen-line');
@@ -200,7 +206,7 @@ if (synth && typeof SpeechSynthesisUtterance === 'function') {
   const ready = () => { voices = voicesNow(); addButtons(); };
   ready();
   synth.addEventListener?.('voiceschanged', ready);
-  for (const wait of [400, 1500]) setTimeout(() => { if (!voices.en && !voices.sa && !voices.mr) ready(); }, wait);
+  for (const wait of [400, 1500]) setTimeout(() => { if (!voices.en) ready(); }, wait);
   document.addEventListener('leaves', addButtons);
   document.addEventListener('voice-start', stop);   // voice typing opened the microphone (web/js/voice.js)
   document.addEventListener('click', (e) => {
