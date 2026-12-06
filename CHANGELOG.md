@@ -39,7 +39,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   stories carry no care mark, and care-marked stories never take a turn (decision 4); a hidden band leaves no markup,
   link or data file. "A story on this" joins situations and topics, and the footer lists Stories, only while a story is
   shown. `check_site.py` gained a stories gate (release flag, hidden band, the round's threshold on stand-in stories,
-  cards set from the library, and nine refusals proved on altered copies). Two drafts, unreleased, for review: "The
+  cards set from the library, the home page loading the card's stylesheet once the band shows, and ten refusals
+  proved on altered copies, one a closing sentence with no stop). The claim map covers every character told: text
+  after a paragraph's last stop is a sentence that needs its row too. Two drafts, unreleased, for review: "The
   hunter and the silent sage" (Yoga Vasistha 6.1.124) and "The three princes who never were" (3.101).
 - Yoga Vasistha: seven story verses (6.1.124.29, 32, 33, 35 and 3.101.5, 32, 36), each read from the page image and
   transcribed blind by a second reader; six `print-checked`, one `witness-checked`, all `Guide: no`. Story verses from

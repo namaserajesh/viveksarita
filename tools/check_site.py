@@ -278,6 +278,8 @@ def stories_gate(lib, public, preview):
         home = open(os.path.join(out, 'index.html'), encoding='utf-8').read()
         if not daily_on and ('story-today' in home or os.path.exists(os.path.join(out, 'assets', 'data', 'story-days'))):
             bad(f'stories: {name} has a story of the day, though fewer than {stories.DAILY_MIN} released stories carry no care mark')
+        if 'story-today' in home and 'assets/css/guide.css' not in home:
+            bad(f'stories: {name} shows the story band but its home page does not load guide.css, which styles the card')
         if name == 'the preview build':
             continue
         held = [st for st in every if not st['released']]
@@ -334,6 +336,7 @@ def stories_gate(lib, public, preview):
              ('a card from outside the source', base.replace(f'[[{ref}]]', f'[[{other}]]', 1).replace(f'verses: {ref}', f'verses: {other}', 1), "not a verse of the story's source"),
              ('a care label not on the list', base.replace('care: none', 'care: Frightening', 1), 'is not one of'),
              ('a sentence with no row in the claim map', base.replace(para, para + ' The forest was very old.', 1), 'has no row in the claim map'),
+             ('a closing sentence with no stop and no row', base.replace(para, para + ' The forest was very old', 1), 'has no row in the claim map'),
              ('a dash in our words', base.replace(para, para + ' One more thing \u2014 this.', 1), 'no dash'),
              ('a person the header does not list', base.replace(para, para + ' Krishna was not there.', 1), 'names do not list'),
              ('a link inside the story', base.replace(para, para + ' See [this](k:mauna).', 1), 'takes no links'),

@@ -68,7 +68,8 @@ DAILY_MIN = 15                 # released stories with no care mark before the h
 CHECKED = guides.CHECKED
 RUN = guides.RUN
 LINK, CARD = guides.LINK, guides.CARD
-SENTENCE = re.compile(r'[^.?]+[.?]+["”’)]*')
+# A sentence runs to its stop; text after the last stop is a sentence too, so the claim map covers every character told.
+SENTENCE = re.compile(r'[^.?]+(?:[.?]+["”’)]*|$)')
 
 
 # ------------------------------------------------------------------ reading the files
