@@ -485,12 +485,14 @@ def service_module(ask_json, pack_text, rules_doc, picker_doc, sanskrit, router_
 def search(site):
     """`search.json`: every verse, situation, topic, theme and verified saying, for the search page.
     A hard verse is included, since finding is not guidance, and is marked so the result can say so.
-    A line offered as guidance carries `g`, so the page can list it before lines that only hold the words."""
+    A line offered as guidance carries `g`, so the page can list it before lines that only hold the words; a line
+    fine to forward carries `f`."""
     from . import pages_life
     from .pages_reader import hard
     lib = site.lib
     verses = [{'r': C.reference(lib, v), 'n': v['ref'], 'x': v['text'], 's': v['sa'], 'e': v['en'], 'u': urls.verse(v), 'c': int(hard(v)),
                **({'g': 1} if v.get('guide_ok') else {}),
+               **({'f': 1} if v.get('group_ok') else {}),   # fine to forward: the saved-lines page offers WhatsApp only for these
                **({'l': texts.lang(v['text'])} if texts.lang(v['text']) != 'sa' else {})}   # a language tag only when it is not Sanskrit
               for v in lib.verses]
     situations = [{'l': s['label'], 'u': urls.situation(lib, s), 'a': lib.area_by_id[lib.theme_area[s['theme']]]['name']}
