@@ -378,6 +378,14 @@ def privacy(site):
         # Send on WhatsApp (web/js/site.js): a link to WhatsApp's own message address; the site sends nothing.
         '<div id="whatsapp"><dt>Send on WhatsApp</dt><dd>“Send on WhatsApp” under a verse marked fine to forward opens WhatsApp with the verse, its meaning and a link back to it '
         'already written. This site sends nothing: you choose the person in WhatsApp and press send there, and WhatsApp handles the message as it handles any other.</dd></div>'
+        # Voice typing and Listen: two rows of their own (web/js/voice.js, web/js/listen.js). The browser, not the site, talks to a speech service.
+        '<div id="voice"><dt>Voice typing</dt><dd>The microphone in the question box uses your browser’s own speech recognition. While it listens, your browser sends what you say '
+        'to the speech service of the company that makes it (Google in Chrome, Apple in Safari, Microsoft in Edge), which turns it into text and puts it in the box; '
+        'the first press says so before the microphone opens. This site never receives the sound and stores none of it. The words stay in the box until you press Enter, '
+        'and then they are a question like any typed one. Only the language you chose, and that you have seen that first line, are remembered on this device.</dd></div>'
+        '<div id="listen"><dt>Listen</dt><dd>“Listen” under a verse reads it aloud with the voices of your own device. A voice kept on the device is chosen first, and it sends nothing anywhere. '
+        'Where a browser offers only an online voice (some of the Google voices in Chrome), the browser sends the words of the verse to that voice’s maker to be spoken; '
+        'the verse is public text and says nothing about you. Your choice to hear the original line or only its meaning is remembered on this device.</dd></div>'
         '<div><dt>Accounts and cookies</dt><dd>None. There is nothing to sign in to and no cookie is set.</dd></div>'
         '<div><dt>Visit counts</dt><dd>Cloudflare Web Analytics counts visits to each page, so we can see which pages help. Its small script comes '
         'from Cloudflare, the company that serves this site. Cloudflare says it sets no cookie, does not fingerprint you and does not track you '
