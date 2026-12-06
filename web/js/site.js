@@ -357,7 +357,7 @@ for (const slot of document.querySelectorAll('[data-continue]')) {
 function addPictures() {
   for (const copy of document.querySelectorAll('.copy-quote')) {
     const row = copy.parentElement;
-    if (row.querySelector('.leaf-pic')) continue;
+    if (row.querySelector('.leaf-pic')) { addSend(copy, row.querySelector('.leaf-pic')); continue; }   // an answer kept from before the link existed
     // A fragment's meaning carries the editor's own notes (an opening "...", a remark in square brackets): right
     // on the page, beside its record, and wrong on a picture that travels alone. Such a line is copied, not pictured.
     const quote = copy.dataset.quote || '', meaning = quote.slice(quote.indexOf('" (') + 3);
@@ -378,7 +378,7 @@ function addPictures() {
 // person and presses send in WhatsApp. On a phone it opens the app; on a computer, WhatsApp Web.
 function sendText(copy) {
   const q = copy.dataset.quote || '';
-  const i = q.indexOf(': "'), j = q.lastIndexOf('" (');
+  const i = q.indexOf(': "'), j = q.indexOf('" (', i + 3);   // split as picture.js parts() splits it
   if (i < 0 || j <= i) return '';
   const ref = q.slice(0, i), original = q.slice(i + 3, j), meaning = q.slice(j + 3).replace(/\)$/, '');
   const u = copy.parentElement.querySelector('.keep-line, .kept-remove')?.dataset.u;
@@ -400,7 +400,7 @@ function addSend(copy, after) {
   a.rel = 'noopener';
   a.textContent = 'Send on WhatsApp';
   const ref = (copy.dataset.quote || '').split(': "')[0];
-  if (ref) a.setAttribute('aria-label', `Send ${ref} on WhatsApp (opens WhatsApp)`);
+  if (ref) a.setAttribute('aria-label', `Send on WhatsApp: ${ref} (opens in a new tab)`);   // the visible words first
   after.after(a);
 }
 addPictures();
