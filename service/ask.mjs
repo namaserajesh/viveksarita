@@ -764,8 +764,8 @@ export function cost(model, usage) {
 //                             and `msig` sign it for a v2 follow-up, sent back as { seq, q, memo, msig } under
 //                             `conv`. A first answer opens a new conversation (a fresh `conv`, `seq` 1); a v2
 //                             follow-up keeps its `conv` and takes the next `seq`.
-//                             A crisis or abuse answer (one that carries the help lines) ends with { t: 'end' }
-//                             alone: no token, so no client can carry that conversation on as ordinary advice
+//                             A crisis or abuse answer (one that carries the help lines) ends the same way, after
+//                             its help event, so a follow-up remembers it
 //
 // config:
 //   library  { BUILD, RULES, PICKER, PACK, ASK_LEX, SANSKRIT, ROUTER, INDEX, GUIDE, POLICY, CALM, ABUSE, ABUSE_CALM }  as
@@ -1159,9 +1159,9 @@ export function makeAsk(config) {
       record.helpAdded = true;
       yield { t: 'line', text: opts.help, added: true };   // `added`: written by code, so the eval never credits the writer
     }
-    // A crisis or abuse answer carries the help lines and ends with no token of either kind: the conversation stops
-    // here, and no client can carry it on as ordinary advice (plan item 2).
-    if (opts.after) { yield opts.after; yield { t: 'end' }; return; }
+    // A crisis or abuse answer carries the help lines, then ends like any answer, with both tokens, so a follow-up
+    // remembers it (owner decision, 2026-12-06: these are normal questions). Each follow-up is still read for danger.
+    if (opts.after) yield opts.after;
     yield await ending(q, shape.shown.join('\n').trim(), ctx);
   }
 

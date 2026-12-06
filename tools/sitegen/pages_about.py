@@ -213,8 +213,8 @@ def disclaimer(site):
         'Email addresses and long numbers (phone, account and id numbers) are blanked out before it is kept, but anything else you type, such as a name or a '
         'place, stays in it, so leave out what you would not want kept.',
         'A question about harming yourself or being hurt is sent like any other and answered by the guide, with the help lines at the end of the answer; it is '
-        'never kept in the log or in the page address. The conversation goes on as for any question, and this tab keeps it like any other answer; '
-        'the guide is not sent that answer with a follow-up. '
+        'never kept in the log or in the page address. The conversation goes on as for any question, and this tab keeps it like any other answer, '
+        'and a follow-up sends it to the guide as it sends any earlier answer. '
         'If you keep every answer on this device, your device answers it, the help lines at the end, and sends nothing; if the guide cannot answer, '
         'your device’s answer stands in, the help lines at the end. Going Back or '
         'Forward, reloading the page, or opening a link someone shared never sends a question by itself: the conversation this tab keeps is shown again, '

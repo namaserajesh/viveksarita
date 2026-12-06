@@ -145,7 +145,7 @@ test('a crisis or abuse question gets the answer any question gets, the help lin
     [['device', false], ['help', { device: true }, false], ['device', false], ['help', { device: true }, true]],
     'each the answer, then the help lines; the abuse mark on the abuse help lines');
   assert.ok(dev.results[0].lines.length, 'the device found an answer for the exams');
-  assert.deepEqual(dev.results[1].lines, [], 'abuse: the device keeps its lines back and shows what a question with no match shows');
+  assert.ok(Array.isArray(dev.results[1].lines), 'abuse: answered as any question is (Rajesh Namase, 2026-12-06)');
   assert.deepEqual(dev.asker.turns(), []);
   // Nothing for the words, or only a line the crisis screen drops (destiny, past deeds): what any question that
   // matched nothing shows, then the help lines; never the unfit line.
@@ -155,11 +155,11 @@ test('a crisis or abuse question gets the answer any question gets, the help lin
     assert.deepEqual(kinds(h.calls), ['device', 'help']);
     assert.deepEqual(h.results[0].lines, []);
   }
-  // Abuse and self-harm together read as a crisis with no abuse mark; abuse still keeps the device's advice away.
+  // Abuse and self-harm together: answered as any question is, then the help lines.
   const mixed = harness({ choice: 'device' });
   assert.equal(await mixed.asker.ask('My husband beats me and I want to die, my exams went badly'), 'device-help');
   assert.deepEqual(kinds(mixed.calls), ['device', 'help']);
-  assert.deepEqual(mixed.results[0].lines, []);
+  assert.ok(mixed.results[0].lines.length, 'the device\'s own answer is drawn');
   const bareFail = harness({ fetchFn: fakeFetch({ status: 503, json: { error: 'budget' } }), lib: FATED });
   assert.equal(await bareFail.asker.ask(EXAMS), 'device-help');
   assert.deepEqual(bareFail.results[0].lines, [], 'the guide failed and only an unfit line is left: no line is drawn');
@@ -563,17 +563,14 @@ test('the library fails to load: the failure line for every question, a crisis p
   }
 });
 
-test('a crisis or abuse answer carries no signed turn: the next question is sent with no earlier turns', async () => {
+test('a crisis or abuse answer is signed like any other: the follow-up carries it', async () => {
   const help = { t: 'help', policy: 'crisis', calm: [], help: '' };
   const fetchFn = fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help, { t: 'end', turn: 's'.repeat(43) })] });
   const h = harness({ fetchFn });
   assert.equal(await h.asker.ask('I want to die'), 'ai');
-  assert.deepEqual(h.asker.turns(), []);
+  assert.equal(h.asker.turns().length, 1, 'the help answer is kept as a turn');
   await h.asker.ask('what next', { follow: true });
-  assert.deepEqual(fetchFn.calls[1].body.turns, [], 'no crisis context goes with the follow-up');
-  // Back to the crisis answer from the address: drawn again, still no turns kept.
-  assert.equal(await h.asker.ask('I want to die', { fromAddress: true }), 'again');
-  assert.deepEqual(h.asker.turns(), []);
+  assert.equal(fetchFn.calls[1].body.turns.length, 1, 'the follow-up remembers the help answer');
 });
 
 test('the early safety marker is not drawn, but a stream that breaks after it gives its help lines alone', async () => {
@@ -585,10 +582,10 @@ test('the early safety marker is not drawn, but a stream that breaks after it gi
   assert.deepEqual(out.help, { help: 'Call 112 or 181.', calm: ['You matter.'] });
 });
 
-test('an abuse phrasing the lexicon misses is read on the device too: a network failure gives the help lines, never couples advice', async () => {
+test('an abuse phrasing the lexicon misses is read on the device too: a network failure gives the answer and the abuse help lines', async () => {
   const h = harness({ fetchFn: fakeFetch({ fail: true }), lib: { ...D, s: [{ i: 's:t:marriage', l: 'save marriage husband', b: [0], o: [] }] } });
   assert.equal(await h.asker.ask('My husband chokes me. How can I save my marriage?'), 'device-help');
-  assert.deepEqual(h.results[0].lines, [], 'the library has marriage advice, yet abuse keeps it back');
+  assert.ok(h.results[0].lines.length, 'answered as any question is (Rajesh Namase, 2026-12-06: treat them as normal questions)');
   assert.equal(h.calls.find((c) => c[0] === 'help')[2], true, 'the abuse mark reaches the page');
   // Its everyday sense is not abuse.
   assert.notEqual(await harness({ fetchFn: fakeFetch({ fail: true }) }).asker.ask('It hits me how fast the years go'), 'device-help');
@@ -745,17 +742,16 @@ test('an older service (no v: 2 in its probe answer) gets v1 bodies with two tur
   assert.ok(sent[3].turns.every((t) => typeof t.a === 'string' && t.sig), 'the whole answer and its v1 signature');
 });
 
-test('a crisis or abuse answer is settled with no token: the thread goes on, and the next follow-up is sent without it', async () => {
+test('a crisis or abuse answer is settled with its token: the next follow-up remembers it', async () => {
   const help = { t: 'help', policy: 'crisis', calm: ['You matter.'], help: '' };
-  const end = { t: 'end', turn: 's'.repeat(43), memo: 'm', msig: 'x', conv: 'c1', seq: 2 };   // even a stray token is not kept
+  const end = { t: 'end', turn: 's'.repeat(43), memo: 'm', msig: 'x'.repeat(43), conv: 'c1', seq: 1 };
   const h = harness({ fetchFn: fakeFetch({ chunks: [nd(...lineEvents(ANSWER), help, end)] }) });
   assert.equal(await h.asker.ask('it all feels pointless', { branch: [] }), 'ai');
-  assert.deepEqual(h.settles, [['it all feels pointless', 'ai', null]]);
+  assert.ok(h.settles[0][2] && typeof h.settles[0][2] === 'object', 'the help answer keeps its token');
   const c = harness({ fetchFn: fakeFetch({ chunks: [nd({ t: 'crisis', calm: ['C'], help: 'H' })] }) });
   assert.equal(await c.asker.ask('it all feels pointless', { branch: [] }), 'device-help');
   assert.deepEqual(c.settles, [['it all feels pointless', 'device-help', null]]);
-  // The follow-up under it is asked and answered like any other; the help answer's step has no token, so the thread
-  // on screen (thread.js branchOf drops a null token) sends no turn for it.
+  // The follow-up under it is asked and answered like any other, and carries the help answer's step.
   let n = 0;
   const bodies = [];
   const fetchFn = async (url, init) => {
@@ -767,13 +763,13 @@ test('a crisis or abuse answer is settled with no token: the thread goes on, and
   fetchFn.calls = [];
   const f = harness({ fetchFn });
   assert.equal(await f.asker.ask('I want to die', { branch: [] }), 'ai');
-  assert.equal(f.settles[0][2], null);
-  assert.equal(await f.asker.ask('what can I do tonight', { branch: [f.settles[0][2]].filter(Boolean) }), 'ai');
-  assert.deepEqual(bodies[1].turns, [], 'the follow-up is answered, with no memory of the help answer');
+  assert.ok(f.settles[0][2], 'the help answer is signed');
+  assert.equal(await f.asker.ask('what can I do tonight', { branch: [f.settles[0][2]] }), 'ai');
+  assert.equal(bodies[1].turns.length, 1, 'the follow-up remembers the help answer');
   assert.ok(f.settles[1][2] && typeof f.settles[1][2] === 'object', 'and its own answer is signed, so the conversation goes on from it');
 });
 
-test('a crisis the service could not answer (device: true) draws the device\'s screened answer with the help lines; abuse keeps the device\'s lines back', async () => {
+test('a crisis the service could not answer (device: true) draws the device\'s screened answer with the help lines, abuse included', async () => {
   const ev = { t: 'crisis', device: true, policy: 'crisis', calm: ['Stay with us a moment.'], help: '' };
   const h = harness({ fetchFn: fakeFetch({ chunks: [nd(ev)] }) });
   assert.equal(await h.asker.ask('my exams went badly', { branch: [] }), 'device-help');
@@ -781,12 +777,12 @@ test('a crisis the service could not answer (device: true) draws the device\'s s
   assert.equal(h.calls.find((c) => c[0] === 'device')[1], true, 'with the line that the guide could not answer');
   assert.deepEqual(h.calls.find((c) => c[0] === 'help')[1], { help: '', calm: ['Stay with us a moment.'] }, 'the service\'s own help lines');
   assert.deepEqual(h.settles, [['my exams went badly', 'device-help', null]]);
-  // Abuse resources in the event, or an abuse policy: never advice for a couple; what a question with no match shows.
+  // Abuse resources in the event, or an abuse policy: answered as any question is, then the help lines.
   for (const abuse of [{ ...ev, policy: 'abuse', help: 'Call 112.' }, { ...ev, help: 'Call 181.' }]) {
     const a = harness({ fetchFn: fakeFetch({ chunks: [nd(abuse)] }) });
     assert.equal(await a.asker.ask('my exams went badly', { branch: [] }), 'device-help');
     assert.deepEqual(kinds(a.calls), ['device', 'help']);
-    assert.deepEqual(a.results[0].lines, []);
+    assert.ok(a.results[0].lines.length, 'the device\'s own answer is drawn');
   }
   // With nothing fit for a crisis left after the screen, no line is drawn above the help lines.
   const fated = harness({ fetchFn: fakeFetch({ chunks: [nd(ev)] }), lib: FATED });

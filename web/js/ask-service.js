@@ -20,7 +20,7 @@
 // two turns at most. So the page keeps working if the service is rolled back, and an old tab keeps working against
 // the new service.
 
-import { answerFor, abuseCueIn } from './ask.js';
+import { answerFor } from './ask.js';
 import { screenForCrisis } from './crisis-screen.js';
 
 export const FIRST_MS = 15000;   // no first event by then: the device answers
@@ -59,7 +59,7 @@ export function tokenOf(question, lines, out) {
 }
 
 // The earlier turns a follow-up sends, from the signed answers of the thread on screen, oldest first (`branch`; a
-// device answer or a crisis answer has no token and is not in it). v2: the newest unbroken run of one conversation
+// device answer has no token and is not in it). v2: the newest unbroken run of one conversation
 // (one `conv`, each `seq` one after the one before), at most MAX_CONV_TURNS; so steps from two branches are never
 // mixed, since a branch after Back is a prefix of the thread plus its own answers. v1: the last MAX_TURNS answers
 // that carry a v1 signature.
@@ -281,17 +281,14 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     // (`help`: the service's { help, calm }, or { device: true } for the device's own lines). The question is ranked
     // as any other (`ordinary`), and the answer screened (crisis-screen.js): a line that speaks of death, fate or
     // past deeds, a method, or staying with someone who hurts is dropped, as the guide's evidence drops it. Abuse
-    // (read on the device, an abuse policy, or abuse resources in the service's help lines) keeps the device's lines
-    // back: the device cannot tell advice for a couple from advice for someone being hurt; only the guide is told it.
+    // questions are answered the same way, as normal questions (owner decision, 2026-12-06).
     // When nothing fit is left, the page shows what any question that matched nothing shows, the help lines after
-    // it, so the page is the same either way. Settled with no token: the thread goes on, and the next follow-up is
-    // sent without this step (turnsFor skips a step with no token).
-    const helped = (note, help, abuseToo = false) => {
+    // it, so the page is the same either way. A device answer has no token, as any device answer: the thread goes
+    // on, and the next follow-up is sent without this step (turnsFor skips a step with no token).
+    const helped = (note, help) => {
       ui.busy(false);
       turns = [];
-      // Abuse is read on its own: with a self-harm cue as well, the check's result carries no abuse mark.
-      const abuse = abuseToo || early.abuse || abuseCueIn(preCrisis, question) || abuseCueIn(A, question);
-      const plain = (!abuse && screenForCrisis(answerFor(A, question, { ordinary: true }), A.d)) || NOTHING;
+      const plain = screenForCrisis(answerFor(A, question, { ordinary: true }), A.d) || NOTHING;
       ui.device(A, question, plain, note, opts);
       ui.help(question, help, early, opts);
       return settled('device-help');
@@ -306,8 +303,8 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     const again = kept(question, sent, opts.fromAddress);
     if (again && ui.end(A, question, again.lines, opts, true)) {
       ui.busy(false); if (again.help) ui.help(question, again.help, early, opts);
-      keep(keyOf(question, again.sent), again); turns = again.help ? [] : chain(question, again);
-      return settled('again', again.help ? null : again.token || null);
+      keep(keyOf(question, again.sent), again); turns = chain(question, again);
+      return settled('again', again.token || null);
     }
     if (opts.fromAddress) return device('offer');
     if (skipped) { log('skipped for this visit'); return device(true); }
@@ -323,23 +320,23 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
       // The service gave its help lines and no answer (it withdrew its reply, could not answer, or read danger in
       // the conversation): the device's screened answer, with the note any stand-in answer carries, then the
       // service's help lines at the end (the owner's decision, 2026-12-06: no other difference on the page).
-      return helped(true, { help: out.help, calm: out.calm }, out.policy === 'abuse' || Boolean(out.help));
+      return helped(true, { help: out.help, calm: out.calm });
     }
     if (out.t === 'end' && ui.end(A, question, out.lines, opts, !drawn)) {
       ui.busy(false);
       // The help lines follow the answer: the service's, or the device's own when the service sent none.
       const help = out.help || (early.crisis ? { device: true } : null);
       if (help) ui.help(question, help, early, opts);
-      const token = help ? null : tokenOf(question, out.lines, out);
+      const token = tokenOf(question, out.lines, out);
       const entry = { question, lines: out.lines, turn: out.turn, sent, help, token };
       keep(keyOf(question, sent), entry);
-      turns = help ? [] : chain(question, entry);   // a crisis or abuse answer carries no signed turn: the next follow-up goes without it
+      turns = chain(question, entry);   // a crisis or abuse answer is signed like any other, so the next follow-up remembers it
       return settled('ai', token);
     }
     if (out.t === 'fallback' && out.skip) { skipped = true; report(false); }
     log(out.t === 'fallback' ? out.why : 'nothing to show');   // an end whose reply held no answer to draw
     // An end with help lines whose reply held nothing to draw: the device's answer, those help lines at the end.
-    if (out.t === 'end' && out.help) return helped(true, out.help, Boolean(out.help.help));
+    if (out.t === 'end' && out.help) return helped(true, out.help);
     return device(true);
   }
 
