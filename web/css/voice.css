@@ -27,6 +27,9 @@
 /* Under an answer the box is one line: the microphone stays, and its language choice shows while focus is anywhere
    in the box, so it never goes away as it takes focus. */
 .is-answered .askline:not(:focus-within) .voice-lang { display: none; }
+/* The follow-up box is one line too: the same rule, so its language pill shows once the box is in use. */
+.ask-follow-line:not(:focus-within) .voice-lang { display: none; }
+.ask-follow-line .voice { align-self: center; }
 
 .voice-panel { margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .voice-panel p { max-width: 46rem; text-wrap: pretty; }

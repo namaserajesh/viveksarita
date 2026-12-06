@@ -60,7 +60,10 @@ function parts(copy) {
 }
 
 // The original as a voice should say it: a verse number between double dandas is left out, and a danda is a pause.
-const spoken = (text) => text.replace(/॥\s*[०-९0-9][०-९0-9.:\s-]*॥/g, ' । ').replace(/[।॥]+/g, ', ').replace(/\s+/g, ' ').replace(/^[,\s]+|[,\s]+$/g, '');
+// It is spoken a half-line at a time, one utterance for each part between dandas: Chrome's online voices stop a single
+// utterance after about 15 seconds, and a whole verse recited slowly runs longer than that.
+const spoken = (text) => text.replace(/॥\s*[०-९0-9][०-९0-9.:\s-]*॥/g, ' । ').split(/[।॥\n]+/)
+  .map((part) => part.replace(/\s+/g, ' ').trim()).filter(Boolean);
 // The meaning in sentences, one utterance each: some browsers cut off a long one. An editor's opening dots and
 // square brackets are for the eye.
 function sentences(text) {
@@ -135,7 +138,7 @@ function play(button) {
   const canOriginal = Boolean(original) && DEVANAGARI.test(v.original);
   const withOriginal = canOriginal && (!voices.en || (held || mode()) === 'both');
   const queue = [];
-  if (withOriginal) queue.push({ text: spoken(v.original), voice: original, rate: 0.8 });   // a verse is recited slowly
+  if (withOriginal) for (const part of spoken(v.original)) queue.push({ text: part, voice: original, rate: 0.8 });   // a verse is recited slowly
   if (voices.en) for (const s of sentences(v.en)) queue.push({ text: s, voice: voices.en, rate: 0.95 });
   if (!queue.length) { fail(button); return; }
   const id = ++turn;

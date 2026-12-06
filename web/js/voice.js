@@ -10,8 +10,9 @@
 // Another box (a follow-up question) gets the same control with attachVoice(box, { bar, before, after }).
 
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-// Brave ships the constructor with no speech service behind it: every start ends in a network error. Firefox has none.
-export const canListen = Boolean(Recognition) && !navigator.brave;
+// Brave and Opera ship the constructor with no speech service behind it: every start ends in a network error. Firefox
+// has none. Browsers that hide their name the same way (Vivaldi) are caught by the network message, which names them.
+export const canListen = Boolean(Recognition) && !navigator.brave && !/\bOPR\//.test(navigator.userAgent || '');
 
 const LANGS = [['en-IN', 'English', 'en', 'English'], ['hi-IN', 'हिन्दी', 'hi', 'Hindi'], ['mr-IN', 'मराठी', 'mr', 'Marathi']];
 const LANG_KEY = 'voice-lang', TOLD_KEY = 'voice-told';
@@ -45,6 +46,15 @@ function service() {
   if (/Safari\//.test(ua) && /Apple/.test(navigator.vendor || '')) return 'Apple';
   return '';
 }
+// How to allow a blocked microphone, in the words of the browser in hand.
+function unblock() {
+  const ua = navigator.userAgent || '';
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1))
+    return 'The microphone is blocked for this site. Tap the "aA" or page menu beside the address, choose Website Settings, set Microphone to Allow, then press the microphone again.';
+  if (service() === 'Apple')
+    return 'The microphone is blocked for this site. In the Safari menu choose Settings for This Website, set Microphone to Allow, then press the microphone again.';
+  return 'The microphone is blocked for this site. To allow it, open the site settings from the icon beside the address at the top of the browser, set Microphone to Allow, then press the microphone again.';
+}
 function firstLine() {
   const who = service();
   return (who ? `Voice typing sends what you say to ${who}'s speech service, which turns it into text.`
@@ -53,13 +63,14 @@ function firstLine() {
 }
 
 const WORDS = {
+  opening: 'Opening the microphone…',
   listening: 'Listening. Speak now, and press the microphone again when you are done.',
   done: 'Check the words, then press Enter or the arrow to ask.',
   'no-speech': 'Nothing was heard. Press the microphone and speak again, a little closer.',
-  'not-allowed': 'The microphone is blocked for this site. To allow it, open the site settings from the icon beside the address at the top of the browser, set Microphone to Allow, then press the microphone again.',
+  'not-allowed': unblock,
   'service-not-allowed': 'Voice typing is switched off on this device. On an iPhone, iPad or Mac, turn on Dictation in Settings, then press the microphone again.',
   'audio-capture': 'No microphone was found. Connect one, or type your question.',
-  network: 'The speech service could not be reached. Check your connection, or type your question.',
+  network: 'The speech service could not be reached. Check your connection, or type your question. Some browsers, such as Vivaldi, have no speech service at all.',
   'language-not-supported': (name) => `This browser cannot listen in ${name}. Choose another language, or type your question.`,
   error: 'Voice typing stopped unexpectedly. Press the microphone to try again, or type your question.',
 };
@@ -149,7 +160,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     if (problem === 'aborted') say('', false, false);
     else if (problem) {
       const words = WORDS[problem] || WORDS.error;
-      say(typeof words === 'function' ? words(LANGS.find((l) => l[0] === select.value)[3]) : words, true);
+      say(typeof words === 'function' ? words(LANGS.find((l) => l[0] === select.value)[3]) : words, true);   // unblock() ignores the name
     } else say(heard ? WORDS.done : WORDS['no-speech'], !heard);
   }
 
@@ -173,6 +184,8 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
       write(words);
     };
     r.onerror = (e) => { if (rec === r) problem = e.error || 'error'; };
+    // "Listening" is said only once the microphone is open: before that, a permission prompt may still be on screen.
+    r.onstart = () => { if (rec === r) say(WORDS.listening); };
     r.onend = () => { if (rec === r) finish(); };
     try {
       r.start();
@@ -188,7 +201,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     // What is said now, and words the speech service wrote, do not stay on this device: a line that says the question
     // does steps back (web/css/voice.css) until the box is emptied or the question is asked.
     box.form?.setAttribute('data-voiced', '');
-    say(WORDS.listening);
+    say(WORDS.opening, false, false);
   }
 
   function stopListening(abort = false) {
@@ -231,11 +244,16 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
   });
   // Asking ends the listening; the question goes as it stands in the box.
   box.form?.addEventListener('submit', () => { asked = listening(); stopListening(true); voiced = false; box.form.removeAttribute('data-voiced'); if (first.hidden) say('', false, false); });
-  box.addEventListener('keydown', (e) => { if (e.key === 'Escape' && listening()) { e.preventDefault(); stopListening(); } });
+  // Escape stops it from the box or from the controls themselves (focus sits on the microphone after a press).
+  const escape = (e) => { if (e.key === 'Escape' && listening()) { e.preventDefault(); e.stopPropagation(); stopListening(); } };
+  box.addEventListener('keydown', escape);
+  wrap.addEventListener('keydown', escape);
   addEventListener('pagehide', () => stopListening(true));
   return api;
 }
 
-// The home page's question box.
+// The home page's question box, and the follow-up box under the latest answer (task #213).
 const question = document.getElementById('ask-q');
 if (question) attachVoice(question, { bar: question.closest('.askline')?.querySelector('.ask-bar'), before: question.closest('.askline')?.querySelector('.ask-send'), after: question.closest('.askline') });
+const followUp = document.getElementById('ask-follow-q');
+if (followUp) { const line = followUp.closest('.ask-follow-line'); attachVoice(followUp, { bar: line, before: line?.querySelector('.ask-send'), after: line }); }
