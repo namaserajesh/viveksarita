@@ -176,7 +176,7 @@ function openBook() {
       return {
         short: textOf(v), care: v.c === 1,
         words: [el('p', { class: 'byleaf-ref', text: v.r }), original(v), el('p', { class: 'byleaf-en', text: v.e })],
-        tools: [el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quoteOf(v), text: 'Copy as a quote' }),
+        tools: [el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quoteOf(v), 'data-forward': Boolean(v.f), text: 'Copy as a quote' }),
           el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'true', text: 'Saved' }),
           el('span', { class: 'copy-status' })],
       };
