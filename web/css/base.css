@@ -178,8 +178,8 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 /* Without the site script, copying and saving cannot work, so their buttons are not shown. */
 html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 /* A status line that reports a failure reads as one: a mark and bold text, as the Ask error does. */
-.copy-status[data-error] { font-weight: 600; color: var(--s-text); }
-.copy-status[data-error]::before {
+.copy-status[data-error], .remind-status[data-error] { font-weight: 600; color: var(--s-text); }
+.copy-status[data-error]::before, .remind-status[data-error]::before {
   content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
   font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
 }

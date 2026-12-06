@@ -2,6 +2,7 @@
 // verse, and links to pages a partial build has not written yet.
 
 import { markIntent } from './intent.js';
+import { reminderIcs, parseTime } from './ics.js';
 
 const menu = document.getElementById('site-menu');
 const toggles = [...document.querySelectorAll('.menu-toggle, .menu-open')];
@@ -530,6 +531,61 @@ else if (deviceBox) {
         else { tell('This browser could not install the site. Its own menu may offer Install or Add to Home Screen.'); console.error('Vivek Sarita: install failed', err); }
       } finally {
         button.removeAttribute('aria-disabled');
+      }
+    });
+  }
+}
+
+// ------------------------------------------------------------------ a daily reminder
+// The footer's "Add a daily reminder" saves a calendar file made here, on the reader's device: one event that repeats
+// every day at the time picked and opens today's verse (web/js/ics.js). Nothing is sent and nothing is stored; the
+// calendar the reader opens the file in keeps the event. Shown only where a made file can be saved.
+{
+  const box = document.getElementById('remind');
+  const field = document.getElementById('remind-time');
+  const save = document.getElementById('remind-save');
+  const said = document.getElementById('remind-status');
+  const canSave = typeof Blob === 'function' && typeof URL.createObjectURL === 'function' && 'download' in HTMLAnchorElement.prototype;
+  const tell = (text, failed = false) => {
+    if (said) { said.textContent = text; said.toggleAttribute('data-error', failed); }
+    announce(text);
+  };
+  if (box && field && save && canSave) {
+    box.hidden = false;
+    // Today's verse lives in the home page's "Read today" band; the address is the site's own, from wherever the file is made.
+    const main = document.getElementById('main');
+    const home = (main?.dataset.root || '') + (main?.hasAttribute('data-explicit') ? 'index.html' : '');
+    const today = new URL(home + '#read', location.href);
+    field.addEventListener('input', () => {   // a fixed time clears the error, quietly
+      field.removeAttribute('aria-invalid');
+      if (said?.hasAttribute('data-error')) { said.textContent = ''; said.removeAttribute('data-error'); }
+    });
+    save.addEventListener('click', () => {
+      if (!parseTime(field.value)) {
+        field.setAttribute('aria-invalid', 'true');
+        tell('Pick a time first, such as 07:00.', true);
+        field.focus();
+        return;
+      }
+      let href = null;
+      try {
+        const id = (globalThis.crypto?.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`) + '@' + (today.hostname || 'viveksarita.com');
+        const file = reminderIcs({ time: field.value, now: new Date(), url: today.href, uid: id });
+        href = URL.createObjectURL(new Blob([file], { type: 'text/calendar;charset=utf-8' }));
+        const a = document.createElement('a');
+        a.href = href;
+        a.download = 'vivek-sarita-daily-reminder.ics';
+        a.hidden = true;
+        document.body.append(a);
+        a.click();
+        a.remove();
+        tell('Reminder file saved. Open it to add it to your calendar.');
+      } catch (err) {
+        console.error('Vivek Sarita: the reminder file was not made', err);
+        tell(`This browser could not save the file. Add a daily event in your calendar yourself, at ${field.value}, with this address: ${today.href}`, true);
+      } finally {
+        // Some browsers start the download only after this press returns, so the address is let go a little later.
+        if (href) setTimeout(() => URL.revokeObjectURL(href), 30000);
       }
     });
   }
