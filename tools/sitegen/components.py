@@ -190,7 +190,9 @@ def record(site, depth, v):
 def copy_button(lib, v, cls='btn btn-quiet'):
     from . import urls
     # "Save" lists the line on the reader's own device (the Saved lines page); the site script fills in its state.
-    return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}">Copy as a quote</button>'
+    # data-forward marks a line fine to forward to a group: only such a line is offered to send on WhatsApp.
+    forward = ' data-forward' if v.get('group_ok') else ''
+    return (f'<button class="{cls} copy-quote" type="button" data-quote="{E(quote_text(lib, v))}"{forward}>Copy as a quote</button>'
             f'<button class="{cls} keep-line" type="button" data-u="{E(urls.verse(v))}" aria-pressed="false">Save</button>'
             '<span class="copy-status"></span>')
 

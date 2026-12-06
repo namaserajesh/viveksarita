@@ -11,10 +11,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
-- Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line that can be shared as a
+- Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line fine to forward that can be shared as a
   picture gains a "Send on WhatsApp" link: it opens WhatsApp with the reference in bold, the original, our meaning and
   the verse's own address, and the reader picks the person there. A plain link: the site sends nothing. The Privacy
-  page has a "Send on WhatsApp" entry.
+  page has a "Send on WhatsApp" entry. Only lines marked "Fine to forward" get the link (Rajesh Namase, 2026-12-06:
+  "Yes show only on Fine to forward lines"); the copy button carries a `data-forward` mark, and `search.json` an `f`
+  field for the saved-lines page.
 - Follow-up chat on the home page (the page half; Rajesh Namase, 2026-12-04: "it should remember the context of
   previous answer"). An answer now opens a conversation: each follow-up, typed in the "Ask a follow-up" box under the
   latest answer or picked from its suggestions, is added under the one before with its question as heading, and the

@@ -391,6 +391,9 @@ function sendText(copy) {
 function addSend(copy, after) {
   const row = copy.parentElement;
   if (row.querySelector('.leaf-send')) return;
+  // Only a line marked fine to forward (the owner's decision, 2026-12-06): one tap puts it in a family or society group,
+  // so a line kept for your own reading is pictured and copied, never offered there.
+  if (!copy.hasAttribute('data-forward')) return;
   const text = sendText(copy);
   if (!text) return;
   const a = document.createElement('a');
