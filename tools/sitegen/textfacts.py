@@ -36,20 +36,32 @@ def _speaker(mark):
     return SPEAKERS[word]
 
 
+def _next_chapter(a, b):
+    """True when file b is the chapter straight after file a (chapter-05.md, chapter-06.md): a speech may run on
+    from one to the other. Passages of a selection are named for their place and never carry a speaker over."""
+    m, n = re.search(r'chapter-(\d+)\.md$', a), re.search(r'chapter-(\d+)\.md$', b)
+    return bool(m and n and int(n.group(1)) == int(m.group(1)) + 1)
+
+
 def voices(lib, text_id):
-    """Who speaks in a text and for how many verses: a speaker mark holds until the next one. Texts with no marks
-    (Chanakya, the selections of sayings) have none."""
-    count = collections.Counter()
+    """Who speaks in a text and for how many verses, and how many verses come before any mark. A speaker mark holds
+    until the next one, and into the next chapter when the speech runs on (Uddhava Gita 11.10.1 to 34 continue
+    Krishna's speech of chapter 9). Texts with no marks (Chanakya, the selections of sayings) have none."""
+    count, unmarked, now, last = collections.Counter(), 0, None, None
     for f in chapters.files(lib, text_id):
         marks = {int(line): _speaker(v['speaker']) for line, v in chapters.data(lib)[f]['verses'].items() if v.get('speaker')}
-        if not marks:
-            continue
+        if not (last and _next_chapter(last, f)):
+            now = None
+        last = f
         for v in lib.by_file[f]:
             before = [line for line in marks if line <= v['line']]   # the latest mark at or before this verse speaks it
             if before:
-                count[marks[max(before)]] += 1
-    return count.most_common()
-
+                now = marks[max(before)]
+            if now:
+                count[now] += 1
+            elif marks or count:
+                unmarked += 1
+    return count.most_common(), (unmarked if count else 0)
 
 TOPICS_SHOWN = 8   # topics in the panel's graph, the strongest first
 
@@ -92,25 +104,28 @@ def facts(site, depth, text_id, titled=True):
         rows.append(('Title', f'<span lang="{texts.lang(text_id)}" class="facts-sa">{E(t["sa"])}</span>'))
     rows.append(('Language', E(texts.language(text_id))))
     rows.append(('Length', f'{C.count(s["verses"], "verse")} in {E(texts.parts(text_id, len(files)))}'))
-    spoken = voices(lib, text_id)
+    spoken, unmarked = voices(lib, text_id)
     if spoken:
         shown = spoken[:4]
         rest = sum(n for _, n in spoken[4:])
         items = ''.join(f'<li><span>{E(name)}</span> <span class="facts-n">{n:,}</span></li>' for name, n in shown)
         if rest:
             items += f'<li><span>{len(spoken) - 4} others</span> <span class="facts-n">{rest:,}</span></li>'
-        rows.append(('Who speaks', f'<ul class="facts-voices">{items}</ul><span class="facts-small">verses after each speaker’s mark</span>'))
+        note = 'verses after each speaker’s mark' + (f'; {unmarked:,} before any mark' if unmarked else '')
+        rows.append(('Who speaks', f'<ul class="facts-voices">{items}</ul><span class="facts-small">{note}</span>'))
     tied = topic_graph(site, depth, text_id)
     if tied:
         rows.append(('Topics', tied))
     eds = texts.registry.editions()
     mine = [eds[e] for e in texts.EDITIONS[text_id]]
-    if mine:
-        first = mine[0]
-        more = f' and {len(mine) - 1} more' if len(mine) > 1 else ''
-        host = first['host'][:1].upper() + first['host'][1:]
-        rows.append(('Base text', f'{E(host)}{more}, {E(first["license"])}. '
-                                  + site.link(depth, 'about/sources/', 'Sources')))
+    if len(mine) == 1:
+        host = mine[0]['host'][:1].upper() + mine[0]['host'][1:]
+        rows.append(('Base text', f'{E(host)}, {E(mine[0]["license"])}. ' + site.link(depth, 'about/sources/', 'Sources')))
+    elif mine:
+        # Several editions may carry different terms: each license is named with how many editions carry it.
+        terms = collections.Counter(ed['license'] for ed in mine)
+        listed = '; '.join(f'{E(lic)} ({n})' for lic, n in sorted(terms.items(), key=lambda kv: (-kv[1], kv[0])))
+        rows.append(('Base text', f'{len(mine)} editions: {listed}. ' + site.link(depth, 'about/sources/', 'Sources')))
     st = s['status']
     checked = [(st['print-checked'], 'against a print'), (st['witness-checked'], 'against a second source'),
                (st['single-source'], 'one source only'), (st['doubtful'], 'reading in doubt')]
