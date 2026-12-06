@@ -6,7 +6,7 @@ import collections
 import re
 from html import escape as E
 
-from . import chapters, components as C, plans, texts
+from . import chapters, components as C, plans, textgraph, texts, urls
 
 # A speaker mark is the stored heading line before a speech ("सञ्जय उवाच"). The word for "said" and the honorific
 # are dropped, the two spellings of a nasal are made one, and the name is given in English. A mark missing here stops
@@ -51,6 +51,35 @@ def voices(lib, text_id):
     return count.most_common()
 
 
+TOPICS_SHOWN = 8   # topics in the panel's graph, the strongest first
+
+
+def topics(lib, text_id):
+    """The topics this text's guidance lines teach, as (topic id, lines), the strongest first, then by id: the same
+    count the text's ring graph uses (textgraph.points)."""
+    per = collections.Counter(k for v in lib.verses if v['text'] == text_id and v.get('guide_ok') for k in lib.out(v['id'], 'teaches'))
+    return sorted(per.items(), key=lambda kv: (-kv[1], kv[0]))
+
+
+def topic_graph(site, depth, text_id):
+    """How the text connects with the library's topics: one bar for each topic its lines teach, as long as the count
+    of lines, each bar a link to the topic's page. The count is written beside every bar, so the length only repeats it."""
+    lib = site.lib
+    found = topics(lib, text_id)
+    if not found:
+        return ''
+    shown, most = found[:TOPICS_SHOWN], found[0][1]
+    bars = ''.join(
+        f'<li><a class="facts-bar" href="{site.href(depth, urls.topic(lib, k))}" style="--share:{n / most:.3f}">'
+        f'<span class="facts-bar-name">{E(lib.nodes[k]["label"])}</span><span class="facts-n">{n:,}</span></a></li>'
+        for k, n in shown)
+    more = f'{len(found) - len(shown)} more topics' if len(found) > len(shown) else ''
+    graph = textgraph.points(lib, text_id) is not None and textgraph.layout(textgraph.points(lib, text_id)['groups']) is not None
+    tail = ' · '.join(x for x in (more, '<a href="#connects">All its ties in one graph</a>' if graph else '') if x)
+    return (f'<ul class="facts-bars">{bars}</ul><span class="facts-small">lines fit for guidance that teach each topic'
+            + (f'</span><span class="facts-small">{tail}</span>' if tail else '</span>'))
+
+
 def facts(site, depth, text_id, titled=True):
     """The details list, as a definition list in its own aside; untitled when it is the band's whole body, and then
     named by the band's heading."""
@@ -71,6 +100,9 @@ def facts(site, depth, text_id, titled=True):
         if rest:
             items += f'<li><span>{len(spoken) - 4} others</span> <span class="facts-n">{rest:,}</span></li>'
         rows.append(('Who speaks', f'<ul class="facts-voices">{items}</ul><span class="facts-small">verses after each speaker’s mark</span>'))
+    tied = topic_graph(site, depth, text_id)
+    if tied:
+        rows.append(('Topics', tied))
     eds = texts.registry.editions()
     mine = [eds[e] for e in texts.EDITIONS[text_id]]
     if mine:
@@ -92,5 +124,5 @@ def facts(site, depth, text_id, titled=True):
         rows.append(('Reading plan', site.link(depth, plans.path(plan), f'{len(plan["days"])} days, a passage a day')))
     body = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
     if not titled:
-        return f'<aside class="facts facts-alone" aria-labelledby="about"><dl>{body}</dl></aside>'
-    return f'<aside class="facts" aria-labelledby="facts-title"><h3 class="facts-title" id="facts-title">At a glance</h3><dl>{body}</dl></aside>'
+        return f'<aside class="facts facts-alone" data-pig="{t["pig"]}" aria-labelledby="about"><dl>{body}</dl></aside>'
+    return f'<aside class="facts" data-pig="{t["pig"]}" aria-labelledby="facts-title"><h3 class="facts-title" id="facts-title">At a glance</h3><dl>{body}</dl></aside>'
