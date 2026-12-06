@@ -1,7 +1,7 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
 from html import escape as E
 
-from . import chapters, charts, covers, plans, textgraph, texts, urls
+from . import chapters, charts, covers, plans, textfacts, textgraph, texts, urls
 from . import components as C
 from .model import BuildError
 from .layout import page
@@ -100,8 +100,12 @@ def home(site, text_id):
     paras, draft = texts.introduction(text_id)
     if draft and text_id in texts.RELEASED:
         raise BuildError(f'{text_id}: its introduction is still a draft; approve it (drop "(draft ...)" from the heading) before release')
-    about = C.band('About this text', ''.join(f'<p class="prose">{C.inline(p)}</p>' for p in paras), ident='about',
-                   note='Draft introduction, waiting for approval: preview builds only.' if draft else '') if paras else ''
+    # Beside the introduction, the text's details at a glance (textfacts.py); a text with no introduction yet has the
+    # details alone.
+    prose = ''.join(f'<p class="prose">{C.inline(p)}</p>' for p in paras)
+    about = C.band('About this text', f'<div class="about-grid"><div class="about-prose">{prose}</div>{textfacts.facts(site, depth, text_id)}</div>', ident='about',
+                   note='Draft introduction, waiting for approval: preview builds only.' if draft else '') if paras else \
+        C.band('At a glance', textfacts.facts(site, depth, text_id, titled=False), ident='about')
     widest = max(len(lib.by_file[f]) for f in files)
     rows = []
     for f in files:

@@ -4,6 +4,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- Kena Upanishad introduction: thirty-four verses in the print followed (Shankara's text counts thirty-five), so it agrees
+  with the page's count (Rajesh Namase, 2026-12-06: "34").
+
 ### Added
 - Script switcher on every chapter page: show the verses in Devanagari, IAST (Latin letters), Telugu or Tamil.
   The browser writes the stored Devanagari in the chosen script (`web/js/script.js`), so nothing extra is downloaded and the
@@ -11,6 +15,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   cuts, served from the site (script ranges only, 73 KB together). Tamil follows the usual printing of
   Sanskrit with small figures for the aspirated and voiced letters. The choice is kept on the device. Tests check every
   stored verse leaves no Devanagari letter behind in IAST and Tamil.
+- "At a glance" on every text's home page: its title in its own script, language, length, who speaks and for how many
+  verses, a bar graph of the topics its lines teach (each bar links to the topic), base text and license, how its verses were checked, how many lines the map uses, and its reading plan. Every
+  value is counted from the library; beside the introduction on wide screens, after it on a phone.
 
 ### Security
 - A plain request for a horoscope or a vote now waits for the router's safety read before its fixed reply. Code's
