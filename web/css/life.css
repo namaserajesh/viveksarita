@@ -82,6 +82,51 @@ html:not(.js) .wall-tools { display: none; }
 /* A button with a sentence on it may take two lines on a very narrow screen; it never runs off it. */
 .wall-more .btn, .wall-none .btn, .kept-clear .btn { max-width: 100%; white-space: normal; padding-block: var(--space-2); line-height: 1.3; text-align: center; }
 
+/* My book: the saved lines read leaf by leaf, drawn on one picture, or printed (Read as a book is the page's one
+   main action; the other two are quiet). The row is shown by the script once there is a line to read. */
+.kept-book { margin-top: var(--space-5); }
+.kept-book-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.kept-book .btn { min-height: var(--target); max-width: 100%; white-space: normal; padding-block: var(--space-2); line-height: 1.3; text-align: center; }
+.kept-book .copy-status { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); }
+.kept-book .copy-status:empty { display: none; }
+#book-picture[aria-busy="true"] { background: var(--s-raised); cursor: progress; }
+
+/* Choosing four lines for the one picture: tick boxes, each with its reference and the start of its meaning. */
+.book-pick-lines { min-width: 0; margin: 0; padding: 0; border: 0; }
+.book-pick-lines legend { padding: 0; font-size: var(--text-md); line-height: 1.5; color: var(--s-muted); }
+.book-pick-list { display: grid; gap: var(--space-1); margin-top: var(--space-3); }
+.book-pick-line { display: flex; align-items: flex-start; gap: var(--space-3); }
+.book-pick-line input { flex: none; margin-top: 0.7rem; }
+.book-pick-line label { display: grid; gap: 2px; min-width: 0; min-height: var(--target); padding-block: var(--space-2); cursor: pointer; }
+.book-pick-ref { font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-thread); }
+.book-pick-en { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font: 400 var(--text-md)/1.45 var(--font-read); color: var(--s-text); }
+.book-pick-note, .book-pick-count { font-size: var(--text-sm); color: var(--s-muted); }
+.book-pick-count:empty { display: none; }
+
+/* The booklet My book prints: never on screen. On paper it is the whole page: a title page, then the lines, one
+   or two to a sheet, each kept whole, ink on white whatever the screen's theme. */
+.my-book { display: none; }
+@media print {
+  body:has(.my-book > *) main > :not(.my-book) { display: none !important; }
+  .my-book {
+    display: block; page: my-book; color: #000; background: #fff;
+    --s-text: #000; --s-muted: #444; --s-sanskrit: #000; --s-thread: var(--lt-thread-text); --s-thread-line: var(--lt-thread);
+  }
+  .my-book-title { display: flex; flex-direction: column; justify-content: center; min-height: 85vh; padding-left: 2.5rem; border-left: 2px solid var(--s-thread-line); break-after: page; }
+  .my-book-mark { position: relative; display: block; width: 3.5rem; height: 2px; margin-bottom: var(--space-6); background: var(--s-thread-line); }
+  .my-book-mark::after { content: ""; position: absolute; left: 50%; top: 50%; width: 1.1rem; height: 1.1rem; translate: -50% -50%; background: #fff; border: 2px solid #000; border-radius: 50%; }
+  .my-book-title h2 { font: var(--weight-display) 3.25rem/1.05 var(--font-ui); letter-spacing: var(--tracking-display); }
+  .my-book-sub { margin-top: var(--space-4); font: 400 1.25rem/1.4 var(--font-read); }
+  .my-book-site { margin-top: var(--space-2); font: 500 var(--text-md)/1.4 var(--font-ui); color: var(--s-muted); }
+  .my-book-line { padding: var(--space-6) 0 var(--space-6) 2.5rem; border-left: 2px solid var(--s-thread-line); break-inside: avoid; }
+  .my-book-line + .my-book-line { margin-top: var(--space-6); }
+  .my-book-line:nth-of-type(2n+1):not(:first-of-type) { break-before: page; margin-top: 0; }   /* at most two lines to a sheet */
+  .my-book .leaf-ref { font-size: 1.1rem; }
+  .my-book .sa { margin-top: var(--space-3); font-size: 2rem; line-height: 1.55; }
+  .my-book-en { max-width: 38rem; margin-top: var(--space-4); font: 400 1.35rem/1.55 var(--font-read); }
+}
+@page my-book { margin: 20mm 18mm; }
+
 /* Saved lines with nothing saved: one line offered to keep first. */
 .kept-start { max-width: 44rem; margin-top: var(--space-6); }
 .kept-start .sit-sub { margin-top: 0; margin-bottom: var(--space-3); }

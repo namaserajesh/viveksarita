@@ -176,6 +176,8 @@
 .pic h2 { font: 400 var(--text-xl)/1.25 var(--font-read); }
 /* The picture never takes more than about half the screen's height, so the buttons under it stay in view at large text. */
 .pic-img { display: block; justify-self: center; width: min(100%, 55dvh); height: auto; aspect-ratio: 1; background: var(--color-cover-bg); }
+/* My book's picture of several lines is taller than it is wide: it keeps its own shape inside the same bounds. */
+.pic-img.pic-img-tall { width: auto; max-width: 100%; max-height: 60dvh; aspect-ratio: auto; }
 .pic-actions { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
 .pic-actions .btn { min-height: var(--target); text-decoration: none; }
 /* While the picture is being made its button waits; it keeps its own look, since the shared busy fill is for solid buttons. */
