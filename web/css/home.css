@@ -227,7 +227,7 @@
 .pager .ui-ic { width: 1.125rem; height: 1.125rem; }
 /* The line stands in the middle of the card at a reading size, the way to all of them at its foot, so the card
    fills the height that today's card gives the column without a gap under its link. */
-.lines-card { grid-template-rows: auto 1fr auto; }
+.lines-card { grid-template-rows: auto auto auto; align-self: start; }   /* as tall as its lines: beside a tall day's card it ends with them, never with an empty foot */
 .lines-list { display: grid; align-content: center; }
 .line-item { display: grid; align-content: start; gap: var(--space-3); }
 .line-item .leaf-ref { gap: var(--space-2); font-size: var(--text-sm); }
@@ -262,6 +262,7 @@
 .week-knot::before { content: ""; position: relative; z-index: 1; width: 0.875rem; height: 0.875rem; box-sizing: border-box; background: var(--s-bg); border: 2px solid var(--s-text); border-radius: 50%; }
 .week-knot[aria-pressed="true"] { color: var(--s-text); font-weight: 600; }
 .week-knot[aria-pressed="true"]::before { background: var(--s-text); }
+.week-knot[aria-busy="true"] { cursor: progress; }   /* the day's line is on its way (home.js) */
 
 .today-card .verse-feature { display: grid; gap: 1.125rem; }
 .today-card .verse-ref { justify-self: start; font: 600 var(--text-sm)/1.3 var(--font-ui); color: var(--s-text); }
@@ -284,23 +285,23 @@
 /* On a dark page that paper card was the page's own warm near-black, which sat badly on a blue or a green card
    (Rajesh Namase, 2026-12-05: "Background vs this dark color doesn't look proper. Improve color of dark box"). There
    the box belongs to the card's pigment: a deeper shade of the same pigment (58% of the deep tone, mixed toward
-   black in OKLab), inside a hairline of the pigment's own light, with the cover's type. It follows whichever text the
-   card shows. The weakest pair, the second text on Vidura's green, is 9:1 or more. The same list twice, as the dark
-   tokens are: once for the device's setting, once for the reader's own choice. */
+   black in OKLab: --pig-deeper, set with the card's other roles in .surface-pig), inside a hairline of the pigment's
+   own light, with the cover's type: every other role is the card's own, taken back (inherit) from the paper card's
+   light-mode values. It follows whichever text the card shows. The weakest pair, the second text on Vidura's green,
+   is 9:1 or more. Written twice, as the dark tokens are: once for the device's setting, once for the reader's own
+   choice. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .today-card .verse-use {
-    --s-bg: color-mix(in oklab, var(--pig-deep, var(--color-cover-bg)) 58%, black); --s-raised: var(--s-bg);
-    --s-text: var(--color-cover-text); --s-muted: var(--pig-soft, var(--color-cover-muted)); --s-faint: var(--pig-soft, var(--color-cover-muted));
-    --s-border: color-mix(in oklab, var(--color-cover-text) 26%, transparent); --s-border-control: color-mix(in oklab, var(--color-cover-text) 60%, transparent);
-    --s-thread: var(--color-cover-text); --s-thread-line: var(--color-cover-text); --s-focus: var(--color-cover-focus); --s-selection: var(--color-cover-selection);
+    --s-bg: var(--pig-deeper); --s-raised: var(--pig-deeper);
+    --s-text: inherit; --s-muted: inherit; --s-faint: inherit; --s-border: inherit; --s-border-control: inherit;
+    --s-thread: inherit; --s-thread-line: inherit; --s-focus: inherit; --s-selection: inherit;
     box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--pig-glow, var(--color-cover-text)) 42%, transparent);
   }
 }
 :root[data-theme="dark"] .today-card .verse-use {
-  --s-bg: color-mix(in oklab, var(--pig-deep, var(--color-cover-bg)) 58%, black); --s-raised: var(--s-bg);
-  --s-text: var(--color-cover-text); --s-muted: var(--pig-soft, var(--color-cover-muted)); --s-faint: var(--pig-soft, var(--color-cover-muted));
-  --s-border: color-mix(in oklab, var(--color-cover-text) 26%, transparent); --s-border-control: color-mix(in oklab, var(--color-cover-text) 60%, transparent);
-  --s-thread: var(--color-cover-text); --s-thread-line: var(--color-cover-text); --s-focus: var(--color-cover-focus); --s-selection: var(--color-cover-selection);
+  --s-bg: var(--pig-deeper); --s-raised: var(--pig-deeper);
+  --s-text: inherit; --s-muted: inherit; --s-faint: inherit; --s-border: inherit; --s-border-control: inherit;
+  --s-thread: inherit; --s-thread-line: inherit; --s-focus: inherit; --s-selection: inherit;
   box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--pig-glow, var(--color-cover-text)) 42%, transparent);
 }
 .today-card .verse-use h4 { font: 500 var(--text-sm)/1.4 var(--font-ui); color: var(--s-muted); }
@@ -402,7 +403,9 @@
   .read-grid { grid-template-columns: minmax(0, 1fr); }
   .cont-card, .lines-card { grid-column: auto; }
   .today-head { flex-direction: column; }
-  .today-week { margin-left: -0.5rem; }
+  /* The week's seven knots need 308px; a 375 phone's card gives 295. The row borrows the card's padding on both
+     sides so the whole week fits on one row there. */
+  .today-week { margin-inline: -0.5rem; max-width: calc(100% + 1rem); }
 }
 
 /* ---------------------------------------------------------------- wide: the dial beside the question

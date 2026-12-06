@@ -12,7 +12,7 @@ function memoryStorage() {
   return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k), m };
 }
 const tok = (q, seq) => ({ q, a: 'answer to ' + q, sig: 's' + seq, conv: 'c1', seq, memo: 'm' + seq, msig: 'x' + seq });
-const step = (q, token = null, html = '<p>' + q + '</p>') => ({ q, title: 'For “' + q + '”', html, token });
+const step = (q, token = null, html = '<p>' + q + '</p>') => ({ q, title: '“' + q + '”', html, token });
 
 test('a thread is kept in this tab with its format and build; a broken or older copy reads as none', () => {
   const s = memoryStorage();

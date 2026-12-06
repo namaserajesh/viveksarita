@@ -2,6 +2,7 @@
 // verse, and links to pages a partial build has not written yet.
 
 import { markIntent } from './intent.js';
+import { reminderIcs, parseTime } from './ics.js';
 
 const menu = document.getElementById('site-menu');
 const toggles = [...document.querySelectorAll('.menu-toggle, .menu-open')];
@@ -535,6 +536,61 @@ else if (deviceBox) {
   }
 }
 
+// ------------------------------------------------------------------ a daily reminder
+// The footer's "Add a daily reminder" saves a calendar file made here, on the reader's device: one event that repeats
+// every day at the time picked and opens today's verse (web/js/ics.js). Nothing is sent and nothing is stored; the
+// calendar the reader opens the file in keeps the event. Shown only where a made file can be saved.
+{
+  const box = document.getElementById('remind');
+  const field = document.getElementById('remind-time');
+  const save = document.getElementById('remind-save');
+  const said = document.getElementById('remind-status');
+  const canSave = typeof Blob === 'function' && typeof URL.createObjectURL === 'function' && 'download' in HTMLAnchorElement.prototype;
+  const tell = (text, failed = false) => {
+    if (said) { said.textContent = text; said.toggleAttribute('data-error', failed); }
+    announce(text);
+  };
+  if (box && field && save && canSave) {
+    box.hidden = false;
+    // Today's verse lives in the home page's "Read today" band; the address is the site's own, from wherever the file is made.
+    const main = document.getElementById('main');
+    const home = (main?.dataset.root || '') + (main?.hasAttribute('data-explicit') ? 'index.html' : '');
+    const today = new URL(home + '#read', location.href);
+    field.addEventListener('input', () => {   // a fixed time clears the error, quietly
+      field.removeAttribute('aria-invalid');
+      if (said?.hasAttribute('data-error')) { said.textContent = ''; said.removeAttribute('data-error'); }
+    });
+    save.addEventListener('click', () => {
+      if (!parseTime(field.value)) {
+        field.setAttribute('aria-invalid', 'true');
+        tell('Pick a time first, such as 07:00.', true);
+        field.focus();
+        return;
+      }
+      let href = null;
+      try {
+        const id = (globalThis.crypto?.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`) + '@' + (today.hostname || 'viveksarita.com');
+        const file = reminderIcs({ time: field.value, now: new Date(), url: today.href, uid: id });
+        href = URL.createObjectURL(new Blob([file], { type: 'text/calendar;charset=utf-8' }));
+        const a = document.createElement('a');
+        a.href = href;
+        a.download = 'vivek-sarita-daily-reminder.ics';
+        a.hidden = true;
+        document.body.append(a);
+        a.click();
+        a.remove();
+        tell('Reminder file saved. Open it to add it to your calendar.');
+      } catch (err) {
+        console.error('Vivek Sarita: the reminder file was not made', err);
+        tell(`This browser could not save the file. Add a daily event in your calendar yourself, at ${field.value}, with this address: ${today.href}`, true);
+      } finally {
+        // Some browsers start the download only after this press returns, so the address is let go a little later.
+        if (href) setTimeout(() => URL.revokeObjectURL(href), 30000);
+      }
+    });
+  }
+}
+
 // The week on today's card (home page): the filled knot is a bead on the week's thread, and it slides to the day
 // chosen (motion.css). This only watches which knot is pressed, however it came to be pressed (a click, a key), and
 // moves the bead there; the knots themselves are built and switched by the home page's own script.
@@ -553,6 +609,11 @@ if (week) {
     }
     const on = list.querySelector('.week-knot[aria-pressed="true"]');
     bead.classList.toggle('is-away', !on);
+    // A day on another row (the week wraps on a narrow card or at a large text size): the bead does not slide across
+    // the labels; it fades out and comes up at the new knot (motion.css, .is-jump).
+    const jump = Boolean(on && last && on !== last && on.offsetTop !== last.offsetTop);
+    bead.classList.remove('is-jump');
+    if (jump) { void bead.offsetWidth; bead.classList.add('is-jump'); }
     if (on) bead.style.transform = `translate(${on.offsetLeft + on.offsetWidth / 2}px, ${on.offsetTop}px)`;
     if (on && last && on !== last) {   // a new day: its knot is pulled tight as the bead lands
       for (const knot of list.querySelectorAll('.tying')) knot.classList.remove('tying');
@@ -563,6 +624,25 @@ if (week) {
     if (!bead.classList.contains('is-live')) requestAnimationFrame(() => bead.classList.add('is-live'));   // the first placing does not travel
   };
   new MutationObserver(place).observe(week, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-pressed', 'hidden'] });
-  addEventListener('resize', place);
+  new ResizeObserver(() => place()).observe(week);   // a reflow (the window, the text size, the fonts arriving) moves the knots
   place();
+}
+
+// A verse the page jumps to inside itself (Go to verse, a link to a line on the same page) is reached by a smooth
+// scroll, and a long glide can outlast the wash's hold (motion.css). When the scroll ends the verse is marked
+// .arrived, which starts the wash again where the reader can see it. A page opened at a verse lands at once and
+// keeps the wash as it is.
+{
+  let timer = 0;
+  const arrive = () => {
+    clearTimeout(timer);
+    for (const v of document.querySelectorAll('.rv.arrived')) v.classList.remove('arrived');
+    let v = null;
+    try { v = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; } catch (e) { v = null; }
+    if (!v || !v.classList.contains('rv')) return;
+    const done = () => { clearTimeout(timer); removeEventListener('scrollend', done); v.classList.add('arrived'); };
+    addEventListener('scrollend', done, { once: true });
+    timer = setTimeout(done, 1500);   // a browser without scrollend, or a jump that needed no scroll
+  };
+  addEventListener('hashchange', arrive);
 }

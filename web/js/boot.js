@@ -25,8 +25,9 @@ function coverFor(url) {
 function nameCover(url, transition) {
   var book = coverFor(url);
   if (!book) return;
-  book.style.viewTransitionName = 'cover';
-  var clear = function () { book.style.viewTransitionName = ''; };
+  var art = book.querySelector('.book-art') || book;   // the painting only: the card's words stay where they are
+  art.style.viewTransitionName = 'cover';
+  var clear = function () { art.style.viewTransitionName = ''; };
   transition.finished.then(clear, clear);
   addEventListener('pageshow', clear, { once: true });   // a page kept by the browser and shown again starts unnamed
 }

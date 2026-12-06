@@ -208,8 +208,17 @@ function fromAddress(arrived) {
   if (m[2]) setHash(q);
   // Arriving with a search already made (the header box, a link, Back): focus goes to the line that says
   // how many results there are, so Tab walks the results next and not the header again.
-  run(q, Boolean(m[2])).then(() => { if (document.activeElement === document.body || arrived) status.focus({ preventScroll: true }); });
+  run(q, Boolean(m[2])).then(() => {
+    if (document.activeElement === document.body || arrived) status.focus({ preventScroll: true });
+    if (!arrived && backTo !== null) scrollTo(0, backTo);   // the results are drawn now, so the place can be found again
+  });
 }
+// Back to the results from a result: the browser puts the scroll back before the results are drawn, onto a short
+// page, so it lands near the top. The place is kept with this history entry when the reader leaves, and put back by
+// hand once the results are on the page again.
+const backTo = history.state && typeof history.state.y === 'number' ? history.state.y : null;
+if (backTo !== null && 'scrollRestoration' in history) history.scrollRestoration = 'manual';
+addEventListener('pagehide', () => { try { history.replaceState({ y: Math.round(scrollY) }, ''); } catch (e) { /* the place is not kept */ } });
 status.tabIndex = -1;
 addEventListener('hashchange', () => fromAddress(true));
 fromAddress(false);

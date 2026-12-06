@@ -242,7 +242,7 @@ export function writeGuide(ctx, body, question, g) {
       ...parts, act, help,
     ].filter(Boolean)))),
     readOn, next, again()].filter(Boolean));
-  return 'For “' + said + '”';
+  return '“' + said + '”';
 }
 
 // The fixed lines the home page carries for its own crisis check, before the Ask data is fetched (the wheel data's
@@ -264,7 +264,7 @@ export function writeAnswer(ctx, body, question, result) {
     body.replaceChildren(el('ol', { class: 'answer-lines' }, el('li', {}, el('article', { class: 'advice advice-guide' },
       el('p', { class: 'answer-lead', lang, text: result.lead }), ...result.lines.map((x, i) => quote(ctx, x.v, i, true)),
       el('p', { class: 'answer-explain', lang, text: result.close })))), again());
-    return 'For “' + said + '”';
+    return '“' + said + '”';
   }
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.
@@ -301,5 +301,5 @@ export function writeAnswer(ctx, body, question, result) {
   body.replaceChildren(...[read, list,
     more.length ? el('div', { class: 'answer-more' }, el('h3', { text: 'Not quite it? Try these' }), el('ul', {}, ...more)) : null,
     again()].filter(Boolean));
-  return lines.some(advised) ? 'For “' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
+  return lines.some(advised) ? '“' + said + '”' : COUNT[lines.length] + ' for “' + said + '”';
 }

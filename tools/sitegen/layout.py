@@ -202,7 +202,16 @@ def _footer(site, depth):
             # Install as an app: shown by site.js only where the browser can install it (navigator.install or its
             # beforeinstallprompt), so no browser ever sees a button that does nothing.
             f'<p class="foot-install" hidden><button class="btn btn-text" id="install-app" type="button">Install as an app</button>'
-            f'<span id="install-status"></span></p></div>'
+            f'<span id="install-status"></span></p>'
+            # A daily reminder: a calendar file made on the reader's device (site.js, web/js/ics.js), so it needs
+            # script and a browser that can save a made file; site.js shows it only then. A row of its own, so
+            # opening it moves nothing above it.
+            f'<details class="foot-remind" id="remind" hidden><summary class="btn btn-text">Add a daily reminder</summary>'
+            f'<div class="remind-in"><p class="remind-note" id="remind-note">One calendar event that repeats every day at this time and opens '
+            f'today’s verse. Open the saved file to add it to your calendar; change the time there whenever you like.</p>'
+            f'<p class="remind-row"><label for="remind-time">Time</label><input type="time" id="remind-time" value="07:00" required aria-describedby="remind-note">'
+            f'<button class="btn btn-quiet" id="remind-save" type="button">Save the reminder file</button></p>'
+            f'<p class="remind-status" id="remind-status"></p></div></details></div>'
             # The one line that says answers come from an AI (Anthropic's Usage Policy: disclose it in the product
             # interface; decided 2026-11-22: at the very bottom, not beside the question box or on an answer).
             f'<p class="foot-ai">Answers draw on the Gita, Vidura, Chanakya and other old Indian wisdom: an AI guide finds the lines that fit '
