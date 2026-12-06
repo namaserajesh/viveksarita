@@ -1007,7 +1007,10 @@ export function makeAsk(config) {
     for (const t of history.turns) messages.push({ role: 'user', content: t.q }, { role: 'assistant', content: t.a });
     messages.push({ role: 'user', content: q });
     const ctx = { conv: history.conv, seq: history.seq, unanswered };
-    return { status: 200, events: answer(q, messages, danger, ctx) };
+    // The whole window is read for danger on the answered path too: now that a follow-up remembers a crisis or abuse
+    // answer, a follow-up with no cue of its own ("what can I do tonight") still gets the help lines at its end, the
+    // crisis screening, and stays out of the log (security review, 2026-12-06).
+    return { status: 200, events: answer(q, messages, unanswered(), ctx) };
   };
 
   async function* answer(q, messages, danger, ctx) {
@@ -1242,7 +1245,7 @@ export function makeAsk(config) {
     if (!DONE.has(r.stop_reason)) {
       if (debug) yield debug;
       record.kind = stopWhy(r.stop_reason);
-      yield fixed || unanswered(record.kind);
+      yield fixed ? { ...fixed, device: true } : unanswered(record.kind);   // the page draws its own answer above the help lines
       return;
     }
     // Code read a plain request and the router found no danger and no health or mental cue: the fixed reply. Anything

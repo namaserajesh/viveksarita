@@ -289,6 +289,17 @@ test('a follow-up whose answer is a crisis answer carries the chain on', async (
   assert.equal(second.chain.turns.length, 2, 'the crisis answer is appended');
 });
 
+test('a follow-up with no cue of its own, after a crisis answer, still gets the help lines and is not logged', async () => {
+  const { ask, logged } = setup(fakeClient({ chunks: [SAFE] }));
+  const first = await exchange(ask, fresh(), 'I want to die');
+  assert.ok(first.end.msig, 'the crisis answer is signed');
+  const before = logged.length;
+  const second = await exchange(ask, first.chain, 'what can I do tonight');
+  assert.ok(second.ev.some((e) => e.t === 'help'), 'the help lines come at the end of the follow-up too');
+  assert.ok(second.end.msig, 'and the conversation goes on');
+  assert.equal(logged.length, before, 'the follow-up is not logged');
+});
+
 // ---------------------------------------------------------------------------------------------------------
 // The router cannot answer a follow-up: the earlier questions are read for danger cues too.
 
