@@ -56,7 +56,7 @@ function parts(copy) {
   let box = copy.parentElement;
   while (box && box !== document.body && !box.querySelector('.sa')) box = box.parentElement;
   const own = box && box.querySelector('.sa');
-  return { ref: quote.slice(0, open), original: quote.slice(open + 3, close), en: quote.slice(close + 3, -1), marathi: Boolean(own && own.lang === 'mr') };
+  return { ref: quote.slice(0, open), original: quote.slice(open + 3, close), en: quote.slice(close + 3, -1), marathi: Boolean(own && (own.dataset.lang || own.lang) === 'mr')   /* a verse shown in another script keeps its own language in data-lang */ };
 }
 
 // The original as a voice should say it: a verse number between double dandas is left out, and a danda is a pause.

@@ -4,6 +4,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- Script switcher on every chapter page: show the verses in Devanagari, IAST (Latin letters), Telugu or Tamil.
+  The browser writes the stored Devanagari in the chosen script (`web/js/script.js`), so nothing extra is downloaded and the
+  stored text is never changed; Copy, Save, Listen and the picture keep the Devanagari. Tamil follows the usual printing of
+  Sanskrit with small figures for the aspirated and voiced letters. The choice is kept on the device. Tests check every
+  stored verse leaves no Devanagari letter behind in IAST and Tamil.
+
 ### Security
 - A plain request for a horoscope or a vote now waits for the router's safety read before its fixed reply. Code's
   word lists missed indirect cues such as "I don't think I can go on" after a forecast request, so such a question

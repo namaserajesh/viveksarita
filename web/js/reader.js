@@ -1,6 +1,8 @@
 // The reader: what to show (Sanskrit, English or both), the text size, jumping to a verse, and the chapter thread
 // at the side, which marks where you are and jumps where you click.
 
+import { apply, chosen, keep } from './script.js';
+
 const reader = document.querySelector('.reader');
 
 // What to show is remembered on this device only.
@@ -33,6 +35,19 @@ sizes.forEach((r) => r.addEventListener('change', () => {
   keepPlace(() => setSize(r.value));
   try { localStorage.setItem('reader-size', r.value); } catch (e) { /* not remembered */ }
 }));
+
+// The script the verses are shown in, kept on this device. Devanagari is what the page carries, so nothing is changed
+// until another script is chosen.
+const scriptPick = document.getElementById('script');
+if (scriptPick) {
+  const script = chosen();
+  scriptPick.value = script;
+  if (script !== 'deva') apply(reader, script);
+  scriptPick.addEventListener('change', () => {
+    keepPlace(() => apply(reader, scriptPick.value));
+    keep(scriptPick.value);
+  });
+}
 
 // Go to verse: the address changes, so the place can be shared, and focus lands on the verse's number.
 // Choosing in the list changes nothing by itself (arrow keys step through it); Go, or Enter in the list, jumps.
