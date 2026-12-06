@@ -39,7 +39,7 @@ function leaf(ctx, x) {
     el('p', { class: 'leaf-ref' }, el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(ctx.d, v.u, v.r)),
     sanskrit(v.s, v.l), el('p', { class: 'leaf-en', text: v.e }), gloss(d, v), why, record,
     el('div', { class: 'leaf-actions' }, link(ctx.d, v.u, 'Read it in its chapter', 'btn btn-quiet'),
-      el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-quiet copy-quote', type: 'button', 'data-quote': quote, 'data-forward': Boolean(v.g), text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-quiet keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
@@ -56,7 +56,7 @@ function source(ctx, x, first) {
     el('p', { class: 'advice-en', text: '“' + v.e + '”' }), gloss(d, v),
     sanskrit(v.s, v.l), record,
     el('div', { class: 'leaf-actions' }, link(d, v.u, 'Read it in its chapter', 'btn btn-text'),
-      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': quote, 'data-forward': Boolean(v.g), text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       el('span', { class: 'copy-status' })));
 }
@@ -71,7 +71,7 @@ function quote(ctx, v, i, plain) {
     el('figcaption', { class: 'quote-by' }, i > 1 && !plain ? 'And ' : '', el('span', { class: 'pig', 'data-pig': d.pig[v.p], 'aria-hidden': 'true' }), link(d, v.u, v.r), plain ? '' : SAYS[Math.min(i, 2)]),
     el('blockquote', { class: 'quote-en', text: '“' + v.e + '”' }), gloss(d, v), sanskrit(v.s, v.l),
     el('div', { class: 'leaf-actions' },
-      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': copy, 'data-forward': Boolean(v.g), text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-text keep-line', type: 'button', 'data-u': v.u, 'aria-pressed': 'false', text: 'Save' }),
       link(d, d.about.checked, d.status[v.t], 'quote-record'), el('span', { class: 'copy-status' })));
 }

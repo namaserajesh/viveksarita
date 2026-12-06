@@ -11,10 +11,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
-- Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line that can be shared as a
+- Send on WhatsApp (Rajesh Namase, 2026-12-05: "Send this to someone who needs it", "Add this"). Every line fine to forward that can be shared as a
   picture gains a "Send on WhatsApp" link: it opens WhatsApp with the reference in bold, the original, our meaning and
   the verse's own address, and the reader picks the person there. A plain link: the site sends nothing. The Privacy
-  page has a "Send on WhatsApp" entry.
+  page has a "Send on WhatsApp" entry. Only lines marked "Fine to forward" get the link (Rajesh Namase, 2026-12-06:
+  "Yes show only on Fine to forward lines"); the copy button carries a `data-forward` mark, and `search.json` an `f`
+  field for the saved-lines page.
 - Install as an app (Rajesh Namase, 2026-12-05: "Add this"). The manifest now has a stable `id` and opens in a window of
   its own (`display: standalone`, was `browser`), so Chrome, Edge and Android offer to install the site. The footer
   shows an "Install as an app" button only where the browser can install it (`navigator.install()`, else the
@@ -36,6 +38,26 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   under the box, where a reader who had just typed reached for it by habit (Rajesh Namase, 2026-12-05). Pressing Back
   while a follow-up is on its way drops that answer. The Privacy and Disclaimer pages say what the tab keeps and what a
   follow-up sends.
+- Voice typing in the home page's question box (Rajesh Namase, 2026-12-05: "proceed" on the ranked UX list; many
+  elders find typing Hindi or Marathi hard). A microphone button and a language choice (English, Hindi, Marathi,
+  remembered on the device) appear in the box where the browser has speech recognition: Chrome, Edge and Safari. Brave
+  and Firefox have none, so the box is unchanged there. The first press shows one line saying that the browser sends
+  the speech to its maker's speech service and that the site stores none of it, and listens only after a second press.
+  The words show in the box as they are heard; nothing is asked until the reader presses Enter or the arrow. Each state
+  is said in words: listening, check the words, nothing heard, the microphone blocked (with how to allow it), no
+  microphone, the service unreachable, the language not offered. `web/js/voice.js` exports `attachVoice(box, { bar,
+  before, after })` so a follow-up box can take the same control. The `Permissions-Policy` header now allows the
+  microphone to the site's own pages (`microphone=(self)`, was `microphone=()`), which the browser needs before it will
+  ask the reader at all. The Privacy page has a "Voice typing" entry.
+- Listen: a verse read aloud (Rajesh Namase, 2026-12-05). Every verse with its row of actions (the reader, today's
+  verse, an answer, theme, topic and area pages, the wall of lines, Saved lines, leaf by leaf) gains a Listen button,
+  shown only when the browser can speak and has a fitting voice. It reads the original with a Hindi voice (Marathi for
+  Marathi text), then the meaning with an English voice, Indian English first, and always prefers a voice kept on the
+  device over an online one. One verse at a time; a press, Escape or leaving the page stops it. "Read the meaning only"
+  and "Read the Sanskrit too" switch the original off and on, remembered on the device. `web/js/listen.js` and
+  `web/css/listen.css` load on every page (two names added in `tools/sitegen/layout.py`). The Privacy page has a
+  "Listen" entry, which says that some Chrome voices are online Google voices. How the Sanskrit sounds in a Hindi
+  voice has not been heard by a person yet; the default reads both.
 - The answer service carries a whole conversation (follow-up chat, the service half; Rajesh Namase, 2026-12-04:
   "it should remember the context of previous answer"; plan approved 2026-12-05). Every answer now ends with a second
   token beside the old one: a memo (the answer's start and every line it quoted, at most 1,500 characters) signed with
