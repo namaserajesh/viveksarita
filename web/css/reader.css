@@ -179,7 +179,8 @@ html:not(.js) .reader-tools { display: none; }
 .rvs::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0.6rem; width: 2px; background: var(--color-thread-line); }
 .rv::before { content: ""; position: absolute; left: calc(-2rem + 0.6rem + 1px - 0.4375rem); top: calc(var(--space-6) + 0.15rem);
   box-sizing: border-box; width: 0.875rem; height: 0.875rem; border: 2px solid var(--s-text); border-radius: 50%; background: var(--s-bg); }
-.rv:target::before, .rv.is-here::before { background: var(--color-thread-line); border-color: var(--color-thread-line); }
+.rv.is-here::before { background: var(--color-thread-line); border-color: var(--color-thread-line); }
+html:not(.js) .rv:target::before { background: var(--color-thread-line); border-color: var(--color-thread-line); }   /* without the script, the verse arrived at; with it, only the verse being read */
 .rvs > .rv-section::before { content: none; }
 @media (forced-colors: active) { .rvs::before { background: CanvasText; } .rv::before { border-color: CanvasText; background: Canvas; } }
 @media print { .rvs { padding-left: 0; } .rvs::before, .rv::before { display: none; } }

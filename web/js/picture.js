@@ -122,15 +122,16 @@ const PAINT_TOP = BAND - 24; // the text starts just under it
 
 let paintMap = null;
 async function paintingFor(ref) {
+  const late = (ms) => new Promise((_, fail) => { setTimeout(() => fail(new Error('slow')), ms); });
   try {
-    paintMap ??= fetch(new URL('../data/paint.json', import.meta.url)).then((r) => (r.ok ? r.json() : []));
-    const map = await paintMap;
+    paintMap ??= fetch(new URL('../data/paint.json', import.meta.url)).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    const map = await Promise.race([paintMap, late(1500)]);   // a stalled map never holds up the plain picture
     const hit = map.filter(([start]) => ref.startsWith(start)).sort((a, b) => b[0].length - a[0].length)[0];
     if (!hit) return null;
     const img = new Image();
     img.decoding = 'async';
     img.src = new URL('../img/covers/' + hit[1], import.meta.url).href;
-    await Promise.race([img.decode(), new Promise((_, fail) => { setTimeout(() => fail(new Error('slow')), 2500); })]);
+    await Promise.race([img.decode(), late(2500)]);
     return { img, fy: hit[2] };
   } catch (e) {
     return null;   // the plain picture
