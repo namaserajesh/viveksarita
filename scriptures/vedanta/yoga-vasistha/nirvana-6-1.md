@@ -291,7 +291,7 @@ EN (ours): In the wide reach of a forest, a hunter came upon a sage sitting in d
 
 Status: print-checked  
 Guide: no  
-Check: 1911 print, printed p. 1048, page image n287 (page image read): agrees, same number; a stray dot of ink sits near the first क. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 29, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The hunter and the silent sage" (`docs/stories/`).
+Check: 1911 print, printed p. 1048, page image n287 (page image read): agrees, same number; a stray dot of ink sits near the first क. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 29, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ## 6.1.124.32
 नास्माकमस्त्यहंकारो व्यवहारेषु यः क्षमः ।  
@@ -301,7 +301,7 @@ EN (ours): We have no sense of "I", the thing that is fit for the dealings of th
 
 Status: print-checked  
 Guide: no  
-Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 32, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The hunter and the silent sage".
+Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 32, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ## 6.1.124.33
 अहंकारमयं तन्मे नूनं प्रगलितं चिरम् ।  
@@ -311,7 +311,7 @@ EN (ours): That mind, made of the sense of "I", melted away in me long ago. I kn
 
 Status: print-checked  
 Guide: no  
-Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 33, pp. 659 to 660. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The hunter and the silent sage".
+Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 33, pp. 659 to 660. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ## 6.1.124.35
 लुब्धकोऽर्थमविज्ञाय जगामाभिमतां दिशम् ।  
@@ -321,7 +321,7 @@ EN (ours): The hunter, not grasping what was meant, went off in whatever directi
 
 Status: print-checked  
 Guide: no  
-Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number; above य of तुर्येतरा the repha and a single vowel stroke can look like ै at low zoom, and both readers read र्ये at full size. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 35, p. 660; his "without uttering a word" in verse 34 is not in the Sanskrit. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The hunter and the silent sage".
+Check: 1911 print, printed p. 1049, page image n288 (page image read): agrees, same number; above य of तुर्येतरा the repha and a single vowel stroke can look like ै at low zoom, and both readers read र्ये at full size. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 35, p. 660; his "without uttering a word" in verse 34 is not in the Sanskrit. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ### Sarga 6.1.126
 

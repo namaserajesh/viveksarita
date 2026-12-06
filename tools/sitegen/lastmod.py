@@ -5,7 +5,7 @@ What a page is made from:
 - a chapter page: its source file in scriptures/;
 - a text's home: its source files and the README of their folder;
 - an About page: tools/sitegen/pages_about.py, where its words are written, and the registry and editions it lists;
-- a guide: its own file in docs/guides/; the Guides page: every file there;
+- a guide: its own file in docs/guides/; the Guides page: every file there; a story and the Stories page, the same in docs/stories/;
 - every other page: the library's data (docs/, sayings/), which its lines, situations and topics come from.
 The site's code and styles are left out on purpose: a change of layout is not a change of what a page says.
 
@@ -75,4 +75,7 @@ def sources(path, chapter_files, home_files):
     if path.startswith('guides/'):
         slug = path[len('guides/'):].strip('/')
         return [f'docs/guides/{slug}.md'] if slug else ['docs/guides/']
+    if path.startswith('stories/'):
+        slug = path[len('stories/'):].strip('/')
+        return [f'docs/stories/{slug}.md'] if slug else ['docs/stories/']
     return LIBRARY

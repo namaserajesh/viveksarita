@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Under -I Python leaves the script's own folder off the path, so the builder's modules are added by hand.
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
-from sitegen import audit, caution, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
+from sitegen import audit, caution, release, chapters, design, guides, indexes, lastmod, layout, pages_about, pages_graph, pages_home, pages_life, pages_map, pages_niti, pages_reader, pages_text, pages_topics, plans, stories, texts, urls  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen.layout import Site  # noqa: E402
 from sitegen.model import BuildError, Library  # noqa: E402
 
@@ -131,6 +131,8 @@ def main():
         caution.load(lib)
         # Guides (docs/guides/): every file is checked; the released ones are built, or all of them in a preview build.
         guides.load(lib, preview=args.preview, hold=args.hold_guide)
+        # Stories (docs/stories/): every file is checked; the released ones are built, or all of them in a preview build.
+        stories.load(lib, preview=args.preview)
         # Reading plans (docs/plans.tsv): every plan is checked; those whose text this build shows are built.
         plans.load(lib)
         pages = {'': pages_home.build}              # folder address -> builder
@@ -165,6 +167,7 @@ def main():
                 pages[chapters.path(lib, f)] = lambda s, f=f: pages_reader.chapter(s, f)
                 chapter_files[chapters.path(lib, f)] = f
         pages.update(guides.pages(lib))
+        pages.update(stories.pages(lib))
         pages.update(plans.pages(lib))
         pages['niti/'] = pages_niti.home
         pages['niti/topics/'] = pages_niti.topics
@@ -194,6 +197,7 @@ def main():
                 'assets/data/search.json': indexes.search(site),
                 'assets/data/library.json': pages_graph.data(site), '404.html': pages_about.missing(lost)}
         data.update(pages_home.days(site))
+        data.update(stories.days(site))   # empty until the round has its stories (stories.DAILY_MIN)
         data.update(pages_graph.words(site))
         if args.design:
             if base:

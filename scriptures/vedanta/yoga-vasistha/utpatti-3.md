@@ -91,7 +91,7 @@ EN (ours): in a wide and empty city, like stars that shine in water, as if in th
 
 Status: print-checked  
 Guide: no  
-Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n447, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. In व्योम्नीव the व is printed as a small open circle joined to its conjunct, worn type, read by both readers as व. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Vihari Lala Mitra, vol. 2 (archive.org `dli.bengal.10689.7196`), p. 279, Book 3, chapter 101, verse 5; his gloss on the three princes is his own and is not used. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The three princes who never were" (`docs/stories/`).
+Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n447, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. In व्योम्नीव the व is printed as a small open circle joined to its conjunct, worn type, read by both readers as व. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Vihari Lala Mitra, vol. 2 (archive.org `dli.bengal.10689.7196`), p. 279, Book 3, chapter 101, verse 5; his gloss on the three princes is his own and is not used. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ## 3.101.32
 इयं संसाररचना स्थितिमेवमुपागता ।  
@@ -101,7 +101,7 @@ EN (ours): This whole design of worldly life has come to stand in just this way,
 
 Status: witness-checked  
 Guide: no  
-Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Both readers read वालकाख्यायिकेवोग्रैः: this print writes व for ब throughout (वंधमोक्षा in verse 33 on the same leaf), so the letters agree with Sanskrit Wikisource, सर्गः १०१ (rev. 116730), बालकाख्यायिकेवोग्रैः, which settles the spelling stored here; same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 32. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The three princes who never were".
+Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Both readers read वालकाख्यायिकेवोग्रैः: this print writes व for ब throughout (वंधमोक्षा in verse 33 on the same leaf), so the letters agree with Sanskrit Wikisource, सर्गः १०१ (rev. 116730), बालकाख्यायिकेवोग्रैः, which settles the spelling stored here; same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 32. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ## 3.101.36
 राजपुत्रास्त्रयो नद्यो भविष्यन्नगरे यथा ।  
@@ -111,7 +111,7 @@ EN (ours): Like the three princes and the rivers in the city that is yet to be, 
 
 Status: print-checked  
 Guide: no  
-Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 36. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The three princes who never were".
+Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 36. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored as a story line on 2026-12-06.
 
 ### Sarga 3.110
 
