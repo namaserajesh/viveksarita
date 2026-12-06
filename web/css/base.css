@@ -160,8 +160,10 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .mark-node { fill: var(--s-bg); stroke: var(--s-text); stroke-width: 2; }
 
 /* Sanskrit, wherever it appears. Dandas are rubricated, as a scribe sets them. */
-[lang="sa"] { font-family: var(--font-read); }
-[lang="mr"] { font-family: var(--font-read-mr); }
+[lang|="sa"] { font-family: var(--font-read); }   /* |= also takes sa-Latn, sa-Telu and sa-Taml (web/js/script.js) */
+[lang|="mr"] { font-family: var(--font-read-mr); }
+[lang$="-Telu"] { font-family: "Tiro Telugu", var(--font-read); }   /* a verse shown in Telugu or Tamil letters: the Tiro cut for that script */
+[lang$="-Taml"] { font-family: "Tiro Tamil", var(--font-read); }
 .danda { color: var(--s-thread); white-space: nowrap; }
 
 /* A starting point: a pill that asks its question; and any other pill that opens a page (a topic, a place on the
