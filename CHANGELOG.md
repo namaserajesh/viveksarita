@@ -29,6 +29,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   another server for. Cloudflare Pages adds the script at the edge once Web Analytics is switched on for the project.
 
 ### Added
+- A daily reminder (Rajesh Namase, 2026-12-06: a calendar reminder in place of push notifications). "Add a daily
+  reminder" sits at the foot of every page under the theme; it opens a time field (07:00 to begin with) and "Save the
+  reminder file", which makes `vivek-sarita-daily-reminder.ics` in the browser: one event that repeats every day from
+  tomorrow at the time picked, in local time wherever the phone is, ten minutes long, with an alarm at its start and a
+  link to today's verse on the home page. It follows RFC 5545 (CRLF lines folded at 75 octets, a UID, DTSTAMP,
+  RRULE FREQ=DAILY) and is tested in `service/test/reminder.test.mjs`. Nothing is sent and nothing is stored; the
+  Privacy page has a row saying so. It shows only where script runs and a made file can be saved; a failure says so
+  and gives the time and address to add by hand.
 - My book (Rajesh Namase, 2026-12-06: "Proceed as you said"): the Saved lines page can now read, picture and print a
   reader's saved lines. "Read as a book" opens them in the leaf by leaf reader, one line to a leaf, newest first, on the
   cover's night, with the same controls, keys, text size, swipe and Back as a chapter; the closing leaf offers "Back to
