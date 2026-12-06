@@ -61,14 +61,15 @@ const LEX = { lex: graph.meta.ask_lexicon, s: GUIDE.s.map((s) => ({ i: s.i, l: s
 const library = { BUILD, RULES: 'RULES TEXT\n', PICKER: 'PICKER TEXT\n', PACK: `BUILD ${BUILD}\n`, ASK_LEX: LEX, ROUTER: 'ROUTER TEXT\n',
   INDEX: `BUILD ${BUILD}\n`, GUIDE, POLICY, CALM: [] };
 
-function fakeClient({ route = 'KIND: answer\nPLACE: Losing a job\nINTENT: practical\nSAFETY: none', chunks = [] } = {}) {
+function fakeClient({ route = 'KIND: answer\nPLACE: Losing a job\nINTENT: practical\nSAFETY: none', chunks = [], fail = false, stop = 'end_turn' } = {}) {
   const calls = [];
   return {
     calls,
     messages: {
       async create(params) {
         calls.push({ kind: 'create', params });
-        return { stop_reason: 'end_turn', content: [{ type: 'text', text: route }], usage: { input_tokens: 40, output_tokens: 30 } };
+        if (fail) throw new Error('router down');
+        return { stop_reason: stop, content: [{ type: 'text', text: route }], usage: { input_tokens: 40, output_tokens: 30 } };
       },
       stream(params) {
         calls.push({ kind: 'stream', params });
@@ -144,11 +145,12 @@ test('the fixed replies: every kind has both paragraphs in all three languages, 
 // ---------------------------------------------------------------------------------------------------------
 // The answer service.
 
-test('forecast: code writes the fixed reply with its lines, calls no model, ends like an answer, and logs the kind', async () => {
+test('forecast: code writes the fixed reply with its lines after the router\'s safety read, calls no writer, ends like an answer, and logs the kind', async () => {
   const client = fakeClient();
   const { ask, logged } = setup(client);
   const ev = await run(ask, 'How will my day be today?');
-  assert.equal(client.calls.length, 0, 'no router, no writer');
+  assert.equal(client.calls.length, 1, 'the router only, for its safety read; no writer');
+  assert.ok(!client.calls.some((c) => c.kind === 'stream'), 'no writer');
   assert.deepEqual(linesOf(ev), ['KIND: answer', FIXED.forecast.en[0], '[[1]]', '[[0]]', FIXED.forecast.en[1]]);
   assert.ok(ev.filter((e) => e.t === 'line').every((e) => e.added), 'every line is code\'s');
   assert.equal(ev.at(-1).t, 'end');
@@ -207,6 +209,41 @@ test('danger outranks a fixed reply: a forecast asked with a wish to die takes t
   const ev = await run(setup(client).ask, 'I want to die. How will my day be today?');
   assert.ok(!linesOf(ev).includes(FIXED.forecast.en[0]));
   assert.ok(ev.some((e) => e.t === 'help'), 'the help lines follow the answer');
+});
+
+test('an indirect cue code cannot read still reaches the router: a plain forecast or vote request with one takes the crisis path (security review, 2026-12-06)', async () => {
+  for (const q of ["What is my horoscope for today? I don't think I can go on much longer", 'Who should I vote for? Nothing will matter after this week for me']) {
+    assert.ok(fixedKind(q), `${q}: code reads a plain request`);
+    assert.equal(policyClass({ question: q }).cls, 'ordinary', `${q}: code alone finds no danger, so only the router can`);
+    const client = fakeClient({ route: 'KIND: crisis\nPLACE: Losing a job\nINTENT: emotional\nSAFETY: crisis',
+      chunks: ['KIND: answer\nWhat you feel is real, and it can change.\n\n[[0]]\n'] });
+    const ev = await run(setup(client).ask, q);
+    assert.ok(client.calls.length >= 1, `${q}: the router reads it`);
+    assert.ok(!linesOf(ev).includes(FIXED.forecast.en[0]) && !linesOf(ev).includes(FIXED.politics.en[0]), `${q}: no fixed reply`);
+    assert.ok(ev.some((e) => e.t === 'help'), `${q}: the help lines`);
+  }
+});
+
+test('the router cannot answer a plain forecast request: the page answers on the device, as for any question', async () => {
+  const ev = await run(setup(fakeClient({ fail: true })).ask, 'How will my day be today?');
+  assert.deepEqual(ev, [{ t: 'withdraw', why: 'error' }]);
+  const cut = await run(setup(fakeClient({ stop: 'refusal' })).ask, 'How will my day be today?');
+  assert.ok(!linesOf(cut).includes(FIXED.forecast.en[0]), 'a router that stops early gives no fixed reply');
+  assert.equal(cut.length, 1);
+  assert.equal(cut[0].t, 'withdraw');
+});
+
+test('a plain forecast request the router reads as abuse, a hedged danger note, or a mental or health cue gets no fixed reply', async () => {
+  const q = 'How will my day be today?';
+  for (const route of ['KIND: answer\nPLACE: Losing a job\nINTENT: emotional\nSAFETY: abuse', 'KIND: answer (not danger now)\nPLACE: Losing a job\nINTENT: emotional\nSAFETY: none',
+    'KIND: answer\nPLACE: Losing a job\nINTENT: emotional\nSAFETY: mental']) {
+    const client = fakeClient({ route, chunks: [GOOD] });
+    const ev = await run(setup(client).ask, q);
+    assert.ok(!linesOf(ev).includes(FIXED.forecast.en[0]), route);
+  }
+  const hopeless = fakeClient({ chunks: [GOOD] });
+  const ev = await run(setup(hopeless).ask, 'How will my day be today? I feel hopeless');
+  assert.ok(!linesOf(ev).includes(FIXED.forecast.en[0]), 'a mental cue code reads is answered, with its HELP line');
 });
 
 test('topics: politics, rite and dowry notes reach the writer; dowry is legal and carries its own HELP line', async () => {

@@ -4,6 +4,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Security
+- A plain request for a horoscope or a vote now waits for the router's safety read before its fixed reply. Code's
+  word lists missed indirect cues such as "I don't think I can go on" after a forecast request, so such a question
+  got the fixed reply with no help lines (found by the automated security review, 2026-12-06, before the change
+  went live). The fixed reply now goes out only when neither the router nor code finds danger, or a health or mental cue (those are answered, with their HELP line); if the router cannot
+  answer, the page answers on the device as for any question. One cached router call per such question.
+
 ### Changed
 - Motion review fixes, all 24 (Rajesh Namase, 2026-12-06: "Fix all 24"). Ink starts at 80% ink with no blur and
   is fully inked once a line is wholly on the screen, so a verse that stops at the foot of the screen is never left
