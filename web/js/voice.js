@@ -140,6 +140,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     if (text && aloud) announce(text);
   }
   const listening = () => current === api && rec !== null;
+  const gone = () => !box.isConnected || Boolean(box.closest('[hidden]'));
 
   function write(words) {
     const joined = (base && words ? base + ' ' : base) + words;
@@ -166,6 +167,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
 
   function start() {
     if (current && current !== api) current.stop();
+    document.dispatchEvent(new Event('voice-start'));   // Listen stops its reading and resets its button (web/js/listen.js)
     try { window.speechSynthesis?.cancel(); } catch (e) { /* nothing was being read */ }   // a verse read aloud would land in the box
     const r = new Recognition();
     r.lang = select.value;
@@ -177,6 +179,7 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
     problem = '';
     r.onresult = (e) => {
       if (rec !== r) return;
+      if (gone()) { stopListening(true); return; }   // the box was put away (a new conversation): nothing is written into it
       let words = '';
       for (let i = 0; i < e.results.length; i++) words += ' ' + e.results[i][0].transcript;   // by index: not every browser's list can be looped over
       words = words.replace(/\s+/g, ' ').trim();
@@ -249,6 +252,13 @@ export function attachVoice(box, { bar, before = null, after = bar } = {}) {
   box.addEventListener('keydown', escape);
   wrap.addEventListener('keydown', escape);
   addEventListener('pagehide', () => stopListening(true));
+  // The box can be put away without a submit or an input event: "New conversation" hides and empties the follow-up
+  // box, and Back or Forward redraws the answer. Either way the microphone closes at once.
+  addEventListener('popstate', () => stopListening(true));
+  document.addEventListener('listen-start', () => stopListening(true));   // a verse is about to be read aloud (web/js/listen.js)
+  const area = box.closest('section, form') || document.body;
+  new MutationObserver(() => { if (listening() && gone()) stopListening(true); })
+    .observe(area.closest('section') || area, { attributes: true, attributeFilter: ['hidden'], subtree: true });
   return api;
 }
 

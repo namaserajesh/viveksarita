@@ -134,6 +134,8 @@ function play(button) {
   const v = copy && parts(copy);
   if (!v) { fail(button); return; }
   stop();   // only one verse at a time
+  // A microphone listening for a question would hear the verse from the speakers and type it into the box.
+  document.dispatchEvent(new Event('listen-start'));
   const original = v.marathi ? voices.mr : voices.sa;
   const canOriginal = Boolean(original) && DEVANAGARI.test(v.original);
   const withOriginal = canOriginal && (!voices.en || (held || mode()) === 'both');
@@ -157,7 +159,10 @@ function play(button) {
       u.rate = part.rate;
       u.onstart = () => { started = true; };
       u.onerror = (e) => {
-        if (!playing || playing.id !== id || e.error === 'interrupted' || e.error === 'canceled') return;
+        if (!playing || playing.id !== id) return;
+        // Cancelled from outside (voice typing starting, another tab): the reading is over, so the button goes back to
+        // Listen. Our own stop() clears `playing` before it cancels, so it never reaches here.
+        if (e.error === 'interrupted' || e.error === 'canceled') { stop(); return; }
         console.error('Vivek Sarita: the line could not be read aloud', e.error);
         fail(button);
       };
@@ -197,6 +202,7 @@ if (synth && typeof SpeechSynthesisUtterance === 'function') {
   synth.addEventListener?.('voiceschanged', ready);
   for (const wait of [400, 1500]) setTimeout(() => { if (!voices.en && !voices.sa && !voices.mr) ready(); }, wait);
   document.addEventListener('leaves', addButtons);
+  document.addEventListener('voice-start', stop);   // voice typing opened the microphone (web/js/voice.js)
   document.addEventListener('click', (e) => {
     const opt = e.target.closest('.listen-opt');
     if (opt) {
