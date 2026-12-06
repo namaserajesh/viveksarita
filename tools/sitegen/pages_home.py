@@ -357,7 +357,7 @@ def build(site):
         f'<p class="crisis">{CRISIS}</p></div>'
         # The dial: the wheel on a disc of night, its hub on the thread that runs across the hero at the height of the
         # box's label ring. Under it, how to read it (the arrow keys named only where a keyboard is likely) and every topic as a link.
-        f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#read-title">Skip the topic dial</a>'
+        f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#texts">Skip the topic dial</a>'
         f'<div class="home-dial wheel-disc surface-cover">{wheel.box(site, 0, dial=True)}</div>'
         '<p class="wheel-note">A thread joins two topics that share lines. Type a question and the topics it touches light up, '
         'tied to the hub.<span class="wheel-keys"> Point at a topic, or tab to the dial and use the arrow keys; Page Up and Page Down move from area to area.</span></p>'
@@ -384,7 +384,7 @@ def build(site):
     note = (f'{counts["verse"]:,} verses in {counts["text"]} texts, {counts["situation"]} everyday situations, '
             f'{counts["concept"]} topics and {sum(1 for y in lib.of_type("saying") if y.get("verified"))} sayings from other traditions.')
     shelf = ('<section class="home-band surface-cover home-texts" aria-labelledby="texts"><div class="wrap">'
-             f'<div class="band-head"><h2 class="band-title" id="texts">The texts</h2><p class="band-note">{note}</p></div>'
+             f'<div class="band-head"><h2 class="band-title" id="texts" tabindex="-1">The texts</h2><p class="band-note">{note}</p></div>'
              f'{pages_text.shelf(site, 0, [t["id"] for t in texts.TEXTS], place=False, bento=True)}</div></section>')
 
     from . import paths, stories
