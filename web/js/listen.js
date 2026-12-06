@@ -8,6 +8,10 @@
 const synth = window.speechSynthesis;
 const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'
 const DEFAULT_MODE = 'both';
+// The original is not read aloud for now (2026-12-06): the voices devices offer for Hindi and Marathi drop most of a
+// Sanskrit verse (macOS Lekha ended each half-verse in about 0.2 s, measured in Brave) and do not pronounce it as it
+// is recited. Listen reads the meaning only, until recorded human recitation from a source free to use replaces it.
+const ORIGINAL_ALOUD = false;
 const DEVANAGARI = /[ऀ-ॿ]/;
 // macOS lists these novelty voices as English: none of them should read a verse.
 const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph)\b/;
@@ -116,7 +120,7 @@ function note(button, v, withOriginal, canOriginal) {
   line.className = 'listen-note';
   const words = document.createElement('span');
   words.textContent = withOriginal ? (voices.en ? `Reading the ${language}, then the meaning.` : `Reading the ${language}.`)
-    : canOriginal ? 'Reading the meaning.' : `Reading the meaning. This device has no voice for the ${language}.`;
+    : canOriginal || !ORIGINAL_ALOUD ? 'Reading the meaning.' : `Reading the meaning. This device has no voice for the ${language}.`;
   line.append(words);
   if (canOriginal && voices.en) {
     const b = document.createElement('button');
@@ -137,7 +141,7 @@ function play(button) {
   // A microphone listening for a question would hear the verse from the speakers and type it into the box.
   document.dispatchEvent(new Event('listen-start'));
   const original = v.marathi ? voices.mr : voices.sa;
-  const canOriginal = Boolean(original) && DEVANAGARI.test(v.original);
+  const canOriginal = ORIGINAL_ALOUD && Boolean(original) && DEVANAGARI.test(v.original);
   const withOriginal = canOriginal && (!voices.en || (held || mode()) === 'both');
   const queue = [];
   if (withOriginal) for (const part of spoken(v.original)) queue.push({ text: part, voice: original, rate: 0.8 });   // a verse is recited slowly
@@ -178,14 +182,14 @@ function play(button) {
 
 function addButtons() {
   if (playing && !playing.button.isConnected) stop();   // the verse being read has left the page (another leaf, another day's line)
-  if (!voices.en && !voices.sa && !voices.mr) return;
+  if (!voices.en && !(ORIGINAL_ALOUD && (voices.sa || voices.mr))) return;
   for (const copy of document.querySelectorAll('.copy-quote')) {
     const row = copy.parentElement;
     if (row.querySelector('.listen-line')) continue;
     const v = parts(copy);
     if (!v) continue;
     // With no English voice, a line whose original this device cannot read has nothing to listen to.
-    if (!voices.en && !((v.marathi ? voices.mr : voices.sa) && DEVANAGARI.test(v.original))) continue;
+    if (!voices.en && !(ORIGINAL_ALOUD && (v.marathi ? voices.mr : voices.sa) && DEVANAGARI.test(v.original))) continue;
     const b = document.createElement('button');
     b.type = 'button';
     b.className = copy.className.replace('copy-quote', 'listen-line');

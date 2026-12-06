@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- Listen reads the English meaning only. The device voices for Hindi and Marathi dropped most of a Sanskrit verse and did
+  not pronounce it as recited (Rajesh Namase, 2026-12-06: "switch it to meaning only now"); recorded recitation from a
+  source free to use is planned instead.
+
 ### Added
 - Script switcher on every chapter page: show the verses in Devanagari, IAST (Latin letters), Telugu or Tamil.
   The browser writes the stored Devanagari in the chosen script (`web/js/script.js`), so nothing extra is downloaded and the
