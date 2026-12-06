@@ -368,14 +368,14 @@ the best places to look if more candidates are wanted.
 | Moksopaya critical edition | GRETIL `sa_mokSopAya` (Slaje, Krause-Stinner and others, *Anonymus Casmiriensis: Mokṣopāya*, Historisch-kritische Gesamtausgabe 1, Wiesbaden 2011, for book 2) | CC BY-NC-SA 4.0; read to compare and for its numbers, never stored |
 | Meaning witnesses (public domain) | Vihari Lala Mitra, *The Yoga-Vasishtha Maharamayana of Valmiki*, vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha` (chapters and verses follow the vulgate numbers) | Used to check that our meanings match; none of its wording copied |
 | Base print for the selection (decided) | Books 1 to 5: the Nirnaya Sagar third edition of 1937, archive.org `dli.ernet.383737`, a recorded exception to the pre-1931 rule because no earlier Part I is readable. Book 6: the Nirnaya Sagar Part II of 1911, archive.org `ksu.q2940.yogavasisthaofva0000wasu_x4h6` (Rajesh Namase, 2026-11-22) | The Sanskrit of each chosen verse is to be read twice from these prints by separate readers |
-| Second print (public domain) | *Yogavasishtha Maharamayana* with the *Vasisthamaharamayanatatparyaprakasha*, Gopal Narayan and Co., Bombay, 1896 (Mumukshu Bhawan Varanasi collection, CC0 scan), archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`, all six books | Read for the five `doubtful` verses on 2026-11-29 (leaves n142, n688, n692, n847, n1251), each page image read twice independently; one word copied from it (6.1.120.20, see the corrections log) |
+| Second print (public domain) | *Yogavasishtha Maharamayana* with the *Vasisthamaharamayanatatparyaprakasha*, Gopal Narayan and Co., Bombay, 1896 (Mumukshu Bhawan Varanasi collection, CC0 scan), archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`, all six books | The check print for story verses from books 3 to 5 (Rajesh Namase, 2026-12-06; first used for 3.101, leaves n447 and n448). Read for the five `doubtful` verses on 2026-11-29 (leaves n142, n688, n692, n847, n1251), each page image read twice independently; one word copied from it (6.1.120.20, see the corrections log) |
 
 ## Verification
 
 | Status | Count |
 |---|---|
-| print-checked | 183 |
-| witness-checked | 12 |
+| print-checked | 189 |
+| witness-checked | 13 |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -403,6 +403,17 @@ effort wins quickly), 3.22.30 (the verse says the reverse of the gist), 5.18.10 
 5.66.32 (a lament for the body, not praise of it), 6.1.93.51 (one paradox, not two contrasting souls), 6.1.104.43
 (Mitra's free paraphrase) and 6.2.2.36 (half a sentence that ends in verse 37). Candidates to read in their place:
 1.22.12, 5.18.61, 5.20.40 and 5.18.9.
+
+**Story verses (2026-12-06).** Seven verses were stored for the first two stories of the Story of the day feature
+(`docs/stories/`, plan decisions by Rajesh Namase, 2026-12-06): 6.1.124.29, 32, 33 and 35 (the hunter and the sage) from
+the 1911 Part II, and 3.101.5, 32 and 36 (the child's tale) from the 1896 Bombay print, which is the check print for story
+verses from books 3 to 5 (Rajesh Namase, 2026-12-06). Each was copied by script from its Sanskrit Wikisource page, read
+from the page image, then transcribed blind from the page image by a separate reader; a script compared the two reads,
+and all seven agree letter for letter. Six are `print-checked`. 3.101.32 is `witness-checked`: the 1896 print writes व
+for ब throughout, so its वालका is the print's habit and Wikisource's बालका is stored. All seven carry `Guide: no`:
+they are story lines, never offered as advice. The full text of both sargas (each one sarga long) is still to come, per
+the decision that one-sarga stories go into the Reading Room in full; when it arrives, the text moves to the `reading`
+layer with `Guide: yes` on the selection verses (Rajesh Namase, 2026-12-06).
 
 `tools/check_meter.py` flags none of the stored verses.
 

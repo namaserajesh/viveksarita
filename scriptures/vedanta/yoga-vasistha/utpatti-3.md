@@ -2,7 +2,7 @@
 
 **Context.** Book 3 of the Yoga Vasistha (उत्पत्तिप्रकरणम्, on creation) has Vasistha teach Rama that the world arises in the mind: bondage and freedom, the mind's power to shape what it sees, its treatment by inquiry, work without clinging, the seven stages of knowledge and the person freed while living. The verses chosen for the selection are stored here.
 
-19 verses, vulgate numbering (book.sarga.verse). Base: the Nirnaya Sagar third edition of 1937 (ed. Pansikar, archive.org `dli.ernet.383737`), each verse read once from its page image; the item's scan text was used only to find the page and to read the commentary where a Check line cites it. Witness: the Sanskrit Wikisource page for each sarga, योगवासिष्ठः/प्रकरणम् ३ (उत्पत्तिप्रकरणम्)/सर्गः NNN (revision on each Check line). Where the two differ, the print wins and the Check line records it. Ingest, check and meanings done 2026-11-29. English: our own meanings, compared with Vihari Lala Mitra's public-domain English (vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`, and vol. 2, archive.org `dli.bengal.10689.7196`), whose chapters follow the vulgate numbers, where the Check line says so. Quote the Sanskrit with the reference; give our meaning in plain English.
+22 verses, vulgate numbering (book.sarga.verse). The three verses of sarga 101 (2026-12-06) were stored for a story and checked against the 1896 Bombay print instead, as their Check lines say. Base: the Nirnaya Sagar third edition of 1937 (ed. Pansikar, archive.org `dli.ernet.383737`), each verse read once from its page image; the item's scan text was used only to find the page and to read the commentary where a Check line cites it. Witness: the Sanskrit Wikisource page for each sarga, योगवासिष्ठः/प्रकरणम् ३ (उत्पत्तिप्रकरणम्)/सर्गः NNN (revision on each Check line). Where the two differ, the print wins and the Check line records it. Ingest, check and meanings done 2026-11-29. English: our own meanings, compared with Vihari Lala Mitra's public-domain English (vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`, and vol. 2, archive.org `dli.bengal.10689.7196`), whose chapters follow the vulgate numbers, where the Check line says so. Quote the Sanskrit with the reference; give our meaning in plain English.
 
 ### Sarga 3.1
 
@@ -80,6 +80,38 @@ EN (ours): Worries, illnesses, curses and the looks of the wicked cannot break s
 
 Status: print-checked  
 Check: Base print, printed p. 349, leaf n360, read from the page image on 2026-11-29, same number (sarga 92 ends on this page; its running head reads ९३). Sanskrit Wikisource, सर्गः ०९२ (rev. 116721): agrees. "Such a mind" is the mind of the steady seekers of verse 24, who never let go of their attention. Brahma speaking, inside a frame story. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.
+
+### Sarga 3.101
+
+## 3.101.5
+विस्तीर्णे शून्यनगरे व्योम्नीव जलतारकाः ।  
+द्वौ न जातौ तथैकस्तु गर्भ एव न संस्थितः ॥ ३.१०१.५ ॥  
+
+EN (ours): in a wide and empty city, like stars that shine in water, as if in the sky. Two of them were never born, and the third was never even conceived. (The nurse's tale; verse 4 gives the three princes and their city that does not exist.)
+
+Status: print-checked  
+Guide: no  
+Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n447, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. In व्योम्नीव the व is printed as a small open circle joined to its conjunct, worn type, read by both readers as व. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Vihari Lala Mitra, vol. 2 (archive.org `dli.bengal.10689.7196`), p. 279, Book 3, chapter 101, verse 5; his gloss on the three princes is his own and is not used. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The three princes who never were" (`docs/stories/`).
+
+## 3.101.32
+इयं संसाररचना स्थितिमेवमुपागता ।  
+बालकाख्यायिकेवोग्रैः संकल्पैर्दृढकल्पितैः ॥ ३.१०१.३२ ॥  
+
+EN (ours): This whole design of worldly life has come to stand in just this way, like the child's tale, through fierce imaginings held firmly in place.
+
+Status: witness-checked  
+Guide: no  
+Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Both readers read वालकाख्यायिकेवोग्रैः: this print writes व for ब throughout (वंधमोक्षा in verse 33 on the same leaf), so the letters agree with Sanskrit Wikisource, सर्गः १०१ (rev. 116730), बालकाख्यायिकेवोग्रैः, which settles the spelling stored here; same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 32. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The three princes who never were".
+
+## 3.101.36
+राजपुत्रास्त्रयो नद्यो भविष्यन्नगरे यथा ।  
+यथा संकल्परचना तथेयं हि जगत्स्थितिः ॥ ३.१०१.३६ ॥  
+
+EN (ours): Like the three princes and the rivers in the city that is yet to be, like a thing put together by imagining: that is how this world stands.
+
+Status: print-checked  
+Guide: no  
+Check: 1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 36. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story "The three princes who never were".
 
 ### Sarga 3.110
 

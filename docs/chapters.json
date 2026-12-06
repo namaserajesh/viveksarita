@@ -13863,7 +13863,7 @@
  "scriptures/vedanta/yoga-vasistha/nirvana-6-1.md": {
   "intro": [
    "**Context.** Book 6 of the Yoga Vasistha (निर्वाणप्रकरणम्) is printed in two halves; this file holds verses from the first half (निर्वाणप्रकरणं पूर्वार्धम्, sargas 1 to 128): Rama's rest after the teaching, the crow Bhusunda on how he lives, Shiva on inner worship, Krishna's teaching to Arjuna, Chudala and Shikhidhvaja on giving up the mind, Shiva to Bhringisha on the three great vows, Manu to Ikshvaku, the seven stages of knowledge, and Valmiki to Bharadvaja on grief.",
-   "32 verses, vulgate numbering in four parts (6.1.sarga.verse). Base print: the Nirnaya Sagar Part II of 1911, archive.org `ksu.q2940.yogavasisthaofva0000wasu_x4h6` (\"the 1911 print\" on the Check lines), read from the page images because its scan text garbles most aksharas; printed pages are read from the running heads, page images are the archive.org `page/nN` numbers. Second witness: Sanskrit Wikisource, योगवासिष्ठः/प्रकरणम् ६ (निर्वाणप्रकरणस्य पूर्वार्धम्)/सर्गः NNN (revisions on each Check line). Where the two differ, the print reading is stored. Read and written 2026-11-29. English: our own meanings, checked against Vihari Lala Mitra's English, vol. 3 (archive.org `yoga-vasishtha-maharamayana-vol-3`). Quote the Sanskrit with the reference; give our meaning in plain English."
+   "36 verses (four of them, from sarga 124, stored on 2026-12-06 for a story), vulgate numbering in four parts (6.1.sarga.verse). Base print: the Nirnaya Sagar Part II of 1911, archive.org `ksu.q2940.yogavasisthaofva0000wasu_x4h6` (\"the 1911 print\" on the Check lines), read from the page images because its scan text garbles most aksharas; printed pages are read from the running heads, page images are the archive.org `page/nN` numbers. Second witness: Sanskrit Wikisource, योगवासिष्ठः/प्रकरणम् ६ (निर्वाणप्रकरणस्य पूर्वार्धम्)/सर्गः NNN (revisions on each Check line). Where the two differ, the print reading is stored. Read and written 2026-11-29. English: our own meanings, checked against Vihari Lala Mitra's English, vol. 3 (archive.org `yoga-vasishtha-maharamayana-vol-3`). Quote the Sanskrit with the reference; give our meaning in plain English."
   ],
   "sections": [
    {
@@ -13928,10 +13928,14 @@
    },
    {
     "line": 284,
+    "title": "Sarga 6.1.124"
+   },
+   {
+    "line": 326,
     "title": "Sarga 6.1.126"
    },
    {
-    "line": 324,
+    "line": 366,
     "title": "Sarga 6.1.127"
    }
   ],
@@ -13994,24 +13998,36 @@
     "check": "1911 print, printed p. 1046, page image n285 (page image read): agrees, same number. Wikisource सर्गः १२२ (rev. 119058) writes निःस्तोत्रो for the print's निस्तोत्रो, a sandhi spelling; the print spelling is stored. Meaning compared with Mitra, vol. 3, ch. 122, v. 8; his \"whether honoured or slighted\" (the source of the Selection gist) reads पूज्यपूजाविवर्जितः loosely, and our meaning keeps to the words. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
    },
    "286": {
-    "check": "1911 print, printed p. 1051, page image n290 (page image read): agrees, same number. Wikisource सर्गः १२६ (rev. 105253): same words; Wikisource numbers two verses ११, and its second ११ (शिवं सर्वगतं शान्तं ...) is the print's 101 (page image n295). Meaning compared with Mitra, vol. 3, ch. 126, v. 11. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
+    "check": "1911 print, printed p. 1048, page image n287 (page image read): agrees, same number; a stray dot of ink sits near the first क. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 29, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story \"The hunter and the silent sage\" (`docs/stories/`)."
    },
-   "295": {
-    "check": "1911 print, printed p. 1052, page image n291 (page image read): agrees, same number. Wikisource सर्गः १२६ (rev. 105253): same words, same number. Mitra's verse not isolated in his scan text in this pass (his OCR prints two verses as \"28.\"); compared with the Selection gist, drawn from his English. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
+   "296": {
+    "check": "1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 32, p. 659. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story \"The hunter and the silent sage\"."
    },
    "306": {
-    "check": "1911 print, printed p. 1055, page image n294 (page image read): agrees, same number. Wikisource सर्गः १२६ (rev. 105253): same words, same number. Mitra's verse not isolated in his scan text in this pass (his OCR prints two verses as \"88.\"); compared with the Selection gist, drawn from his English. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
+    "check": "1911 print, printed p. 1049, page image n288 (page image read): agrees, same number. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 33, pp. 659 to 660. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story \"The hunter and the silent sage\"."
    },
    "31": {
     "check": "1911 print, printed p. 801, page image n40 (page image read): agrees, same number. Wikisource सर्गः ०१२ (rev. 330683) differs only in slips and sandhi: कुलशलाः for the print's कुलशैलाः (a dropped vowel sign; the print reading is stored) and सरस्स्विव for सरःस्विव. Mitra's verse not isolated in his scan text in this pass; compared with the Selection gist, drawn from his English. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
    },
-   "315": {
+   "316": {
+    "check": "1911 print, printed p. 1049, page image n288 (page image read): agrees, same number; above य of तुर्येतरा the repha and a single vowel stroke can look like ै at low zoom, and both readers read र्ये at full size. Wikisource सर्गः १२४ (rev. 119136): same words, same number. Meaning compared with Mitra, vol. 3, ch. 124, v. 35, p. 660; his \"without uttering a word\" in verse 34 is not in the Sanskrit. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story \"The hunter and the silent sage\"."
+   },
+   "328": {
+    "check": "1911 print, printed p. 1051, page image n290 (page image read): agrees, same number. Wikisource सर्गः १२६ (rev. 105253): same words; Wikisource numbers two verses ११, and its second ११ (शिवं सर्वगतं शान्तं ...) is the print's 101 (page image n295). Meaning compared with Mitra, vol. 3, ch. 126, v. 11. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
+   },
+   "337": {
+    "check": "1911 print, printed p. 1052, page image n291 (page image read): agrees, same number. Wikisource सर्गः १२६ (rev. 105253): same words, same number. Mitra's verse not isolated in his scan text in this pass (his OCR prints two verses as \"28.\"); compared with the Selection gist, drawn from his English. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
+   },
+   "348": {
+    "check": "1911 print, printed p. 1055, page image n294 (page image read): agrees, same number. Wikisource सर्गः १२६ (rev. 105253): same words, same number. Mitra's verse not isolated in his scan text in this pass (his OCR prints two verses as \"88.\"); compared with the Selection gist, drawn from his English. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
+   },
+   "357": {
     "check": "1911 print, printed p. 1056, page image n295 (page image read): agrees, same number. Wikisource सर्गः १२६ (rev. 105253): same words, same number. Meaning compared with Mitra, vol. 3, ch. 126, v. 97. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
    },
-   "326": {
+   "368": {
     "check": "1911 print, printed p. 1059, page image n298 (page image read): agrees, same number; the print spaces प्रज्ञा यष्टि..., Wikisource सर्गः १२७ (rev. 119139) joins it (प्रज्ञायष्टि...), spacing only; the commentary reads प्रज्ञायष्टिरेव. Meaning compared with Mitra, vol. 3, ch. 127, v. 49. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
    },
-   "335": {
+   "377": {
     "check": "1911 print, printed p. 1060, page image n299 (page image read): agrees, same number. Wikisource सर्गः १२७ (rev. 119139): same words, same number. Meaning compared with Mitra, vol. 3, ch. 127, v. 57; his \"nor sadden the clear and cheerful countenance of your soul\", the source of the Selection gist's last clause, is his rendering of the second line, which speaks of contemplating the self. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter."
    },
    "42": {
@@ -14600,7 +14616,7 @@
  "scriptures/vedanta/yoga-vasistha/utpatti-3.md": {
   "intro": [
    "**Context.** Book 3 of the Yoga Vasistha (उत्पत्तिप्रकरणम्, on creation) has Vasistha teach Rama that the world arises in the mind: bondage and freedom, the mind's power to shape what it sees, its treatment by inquiry, work without clinging, the seven stages of knowledge and the person freed while living. The verses chosen for the selection are stored here.",
-   "19 verses, vulgate numbering (book.sarga.verse). Base: the Nirnaya Sagar third edition of 1937 (ed. Pansikar, archive.org `dli.ernet.383737`), each verse read once from its page image; the item's scan text was used only to find the page and to read the commentary where a Check line cites it. Witness: the Sanskrit Wikisource page for each sarga, योगवासिष्ठः/प्रकरणम् ३ (उत्पत्तिप्रकरणम्)/सर्गः NNN (revision on each Check line). Where the two differ, the print wins and the Check line records it. Ingest, check and meanings done 2026-11-29. English: our own meanings, compared with Vihari Lala Mitra's public-domain English (vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`, and vol. 2, archive.org `dli.bengal.10689.7196`), whose chapters follow the vulgate numbers, where the Check line says so. Quote the Sanskrit with the reference; give our meaning in plain English."
+   "22 verses, vulgate numbering (book.sarga.verse). The three verses of sarga 101 (2026-12-06) were stored for a story and checked against the 1896 Bombay print instead, as their Check lines say. Base: the Nirnaya Sagar third edition of 1937 (ed. Pansikar, archive.org `dli.ernet.383737`), each verse read once from its page image; the item's scan text was used only to find the page and to read the commentary where a Check line cites it. Witness: the Sanskrit Wikisource page for each sarga, योगवासिष्ठः/प्रकरणम् ३ (उत्पत्तिप्रकरणम्)/सर्गः NNN (revision on each Check line). Where the two differ, the print wins and the Check line records it. Ingest, check and meanings done 2026-11-29. English: our own meanings, compared with Vihari Lala Mitra's public-domain English (vol. 1, 1891, archive.org `rbanms.1602.yogavasishthamah0000viha`, and vol. 2, archive.org `dli.bengal.10689.7196`), whose chapters follow the vulgate numbers, where the Check line says so. Quote the Sanskrit with the reference; give our meaning in plain English."
   ],
   "sections": [
    {
@@ -14633,38 +14649,42 @@
    },
    {
     "line": 84,
+    "title": "Sarga 3.101"
+   },
+   {
+    "line": 116,
     "title": "Sarga 3.110"
    },
    {
-    "line": 104,
+    "line": 136,
     "title": "Sarga 3.111"
    },
    {
-    "line": 115,
+    "line": 147,
     "title": "Sarga 3.112"
    },
    {
-    "line": 126,
+    "line": 158,
     "title": "Sarga 3.113"
    },
    {
-    "line": 137,
+    "line": 169,
     "title": "Sarga 3.114"
    },
    {
-    "line": 148,
+    "line": 180,
     "title": "Sarga 3.117"
    },
    {
-    "line": 159,
+    "line": 191,
     "title": "Sarga 3.118"
    },
    {
-    "line": 179,
+    "line": 211,
     "title": "Sarga 3.121"
    },
    {
-    "line": 190,
+    "line": 222,
     "title": "Sarga 3.122"
    }
   ],
@@ -14672,46 +14692,58 @@
   "title": "Yoga Vasistha, book 3 (Utpatti): a selection",
   "verses": {
    "106": {
+    "check": "1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 36. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story \"The three princes who never were\".",
+    "print_url": "https://archive.org/details/oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai/page/n448/mode/1up"
+   },
+   "118": {
+    "check": "Base print, printed p. 384, leaf n395, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११० (rev. 202014): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
+    "print_url": "https://archive.org/details/dli.ernet.383737/page/n395/mode/1up"
+   },
+   "127": {
+    "check": "Base print, printed p. 384, leaf n395, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११० (rev. 202014): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
+    "print_url": "https://archive.org/details/dli.ernet.383737/page/n395/mode/1up"
+   },
+   "138": {
     "check": "Base print, printed p. 386, leaf n397, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १११ (rev. 116749): agrees. The verse's image is a child (चित्तबालकः), not a patient; the sarga's frame is medical, opening with अस्य चित्तमहाव्याधेश्चिकित्सायां महौषधम् (the great medicine for treating this great disease, the mind), which the Selection gist borrows. Our meaning keeps the verse's own image. Mitra's English for this verse was not reread in this pass. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n397/mode/1up"
    },
-   "117": {
+   "149": {
     "check": "Base print, printed p. 389, leaf n400, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११२ (rev. 116750): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n400/mode/1up"
    },
-   "128": {
+   "160": {
     "check": "Base print, printed p. 390, leaf n401, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११३ (rev. 116751): agrees. The print's commentary (scan text, same page) reads the first words as अकर्ता अकर्तृत्वाभिमानी च मा भव (do not become one who prides himself on being a non-doer); our meaning follows it. The thought \"you are not the doer\" is the verse before (6, नासि कर्ता). Meaning compared with Vihari Lala Mitra, vol. 2, Book 3, chapter 113, verse 7, who reads the first line as \"neither think yourself the actor\"; we follow the Sanskrit and the commentary. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n401/mode/1up"
    },
-   "139": {
+   "171": {
     "check": "Base print, printed p. 396, leaf n407, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११४ (rev. 116752): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n407/mode/1up"
    },
-   "150": {
+   "182": {
     "check": "Base print, printed p. 401, leaf n412, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११७ (rev. 116755): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n412/mode/1up"
    },
-   "161": {
+   "193": {
     "check": "Base print, printed p. 402, leaf n413, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११८ (rev. 116756): agrees. The first of the seven stages of knowledge (शुभेच्छा). Meaning compared with Vihari Lala Mitra, vol. 2, Book 3, chapter 118, verse 8. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n413/mode/1up"
-   },
-   "170": {
-    "check": "Base print, printed p. 403, leaf n414, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११८ (rev. 116756): agrees. Meaning compared with Vihari Lala Mitra, vol. 2, Book 3, chapter 118, verse 18. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
-    "print_url": "https://archive.org/details/dli.ernet.383737/page/n414/mode/1up"
-   },
-   "181": {
-    "check": "Base print, printed p. 411, leaf n422, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १२१ (rev. 104365): agrees, both writing वाथवाक्षुब्धः (read as \"stirred or not\", as in verse 56, अक्षुब्धो वाथवा क्षुब्धः). Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
-    "print_url": "https://archive.org/details/dli.ernet.383737/page/n422/mode/1up"
-   },
-   "192": {
-    "check": "Base print, printed p. 413, leaf n424, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १२२ (rev. 104362): agrees. The subject, the self, is named in verse 20 (आत्मनि). Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
-    "print_url": "https://archive.org/details/dli.ernet.383737/page/n424/mode/1up"
    },
    "20": {
     "check": "Base print, printed p. 138, leaf n151, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ००४ (rev. 136798): agrees. \"That state\" (तत्ता) is the seer standing alone with nothing seen, named in verse 53 (केवलीभावम्). Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n151/mode/1up"
    },
-   "203": {
+   "202": {
+    "check": "Base print, printed p. 403, leaf n414, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११८ (rev. 116756): agrees. Meaning compared with Vihari Lala Mitra, vol. 2, Book 3, chapter 118, verse 18. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
+    "print_url": "https://archive.org/details/dli.ernet.383737/page/n414/mode/1up"
+   },
+   "213": {
+    "check": "Base print, printed p. 411, leaf n422, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १२१ (rev. 104365): agrees, both writing वाथवाक्षुब्धः (read as \"stirred or not\", as in verse 56, अक्षुब्धो वाथवा क्षुब्धः). Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
+    "print_url": "https://archive.org/details/dli.ernet.383737/page/n422/mode/1up"
+   },
+   "224": {
+    "check": "Base print, printed p. 413, leaf n424, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १२२ (rev. 104362): agrees. The subject, the self, is named in verse 20 (आत्मनि). Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
+    "print_url": "https://archive.org/details/dli.ernet.383737/page/n424/mode/1up"
+   },
+   "235": {
     "check": "Base print, printed p. 414, leaf n425, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः १२२ (rev. 104362): agrees. अरघट्ट is a water wheel worked by a rope of pots. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n425/mode/1up"
    },
@@ -14736,16 +14768,16 @@
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n360/mode/1up"
    },
    "86": {
-    "check": "Base print, printed p. 384, leaf n395, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११० (rev. 202014): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
-    "print_url": "https://archive.org/details/dli.ernet.383737/page/n395/mode/1up"
+    "check": "1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n447, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. In व्योम्नीव the व is printed as a small open circle joined to its conjunct, worn type, read by both readers as व. Sanskrit Wikisource, सर्गः १०१ (rev. 116730): same words, same number. Meaning compared with Vihari Lala Mitra, vol. 2 (archive.org `dli.bengal.10689.7196`), p. 279, Book 3, chapter 101, verse 5; his gloss on the three princes is his own and is not used. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story \"The three princes who never were\" (`docs/stories/`).",
+    "print_url": "https://archive.org/details/oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai/page/n447/mode/1up"
    },
    "9": {
     "check": "Base print, printed p. 129, leaf n142, read from the page image on 2026-11-29, same number; a small mark stands above बलाद्, and no note was read for it. Sanskrit Wikisource, सर्गः ००१ (rev. 136775): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
     "print_url": "https://archive.org/details/dli.ernet.383737/page/n142/mode/1up"
    },
-   "95": {
-    "check": "Base print, printed p. 384, leaf n395, read from the page image on 2026-11-29, same number. Sanskrit Wikisource, सर्गः ११० (rev. 202014): agrees. Mitra's English for this verse was not reread in this pass; the Selection gist made from it agrees. Second read (2026-11-29): a separate reader transcribed the page image blind, without our text, and agrees letter for letter.",
-    "print_url": "https://archive.org/details/dli.ernet.383737/page/n395/mode/1up"
+   "96": {
+    "check": "1896 Bombay print (archive.org `oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai`), leaf n448, read from the page image on 2026-12-06 (the story check print for books 3 to 5), same number; the print runs its words together and closes the verse with the bare numeral. Both readers read वालकाख्यायिकेवोग्रैः: this print writes व for ब throughout (वंधमोक्षा in verse 33 on the same leaf), so the letters agree with Sanskrit Wikisource, सर्गः १०१ (rev. 116730), बालकाख्यायिकेवोग्रैः, which settles the spelling stored here; same number. Meaning compared with Mitra, vol. 2, p. 283, Book 3, chapter 101, verse 32. Second read (2026-12-06): a separate reader transcribed the page image blind, without our text, and agrees letter for letter. Stored for the story \"The three princes who never were\".",
+    "print_url": "https://archive.org/details/oJXZ_yoga-vasishtha-maharamayana-with-tika-1896-gopala-narayana-company-mumbai/page/n448/mode/1up"
    }
   }
  },
