@@ -26,7 +26,9 @@ SECURITY = [('Content-Security-Policy', CSP),
             ('Strict-Transport-Security', 'max-age=31536000'),
             ('X-Content-Type-Options', 'nosniff'),
             ('Referrer-Policy', 'strict-origin-when-cross-origin'),
-            ('Permissions-Policy', 'camera=(), microphone=(), geolocation=()'),
+            # The microphone is allowed to the site's own pages only: the question box's voice typing (web/js/voice.js)
+            # asks the browser to listen, and a closed policy would refuse it before the reader is ever asked.
+            ('Permissions-Policy', 'camera=(), microphone=(self), geolocation=()'),
             ('X-Frame-Options', 'DENY')]
 
 

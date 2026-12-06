@@ -63,7 +63,7 @@ async function show() {
     el('p', { class: 'sa', lang: v.l || 'sa' }, ...v.s.split('\n').map((line) => el('span', { class: 'sa-line', text: line }))),
     el('p', { class: 'leaf-en', text: v.e }),
     el('div', { class: 'leaf-actions' },
-      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')', text: 'Copy as a quote' }),
+      el('button', { class: 'btn btn-text copy-quote', type: 'button', 'data-quote': v.r + ': "' + v.s.split('\n').join(' ') + '" (' + v.e + ')', 'data-forward': Boolean(v.f), text: 'Copy as a quote' }),
       el('button', { class: 'btn btn-text kept-remove', type: 'button', 'data-u': v.u, 'aria-label': 'Remove ' + v.r + ' from saved lines', text: 'Remove' }),
       el('span', { class: 'copy-status' }))))));
   status.textContent = found.length === 1 ? '1 saved line.' : `${found.length} saved lines, newest first.`;

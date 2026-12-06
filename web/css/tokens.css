@@ -190,7 +190,7 @@
   --wrap: 77rem;
   --gutter: clamp(1.25rem, 3.4vw, 2.75rem);
   --grid-gap: 2rem;               /* the one gutter between columns: every row of columns sits on the same 12 lines */
-  --thread-pad: 2rem;             /* room the content gives up on its left for the red thread */
+  --thread-pad: 0rem;             /* room the content once gave up on its left for the vertical thread: none since that thread was removed (2026-12-05), so inner pages start at the header's own edge */
   --thread-off: 2rem;             /* how far left of the content the thread runs */
   --thread-ring-y: 1.5rem;        /* the home page's question box: from its top edge to the middle of its label ring, where
                                      the thread runs across the hero at rest and the dial's hub sits */
@@ -200,6 +200,14 @@
   --duration-page: 300ms;         /* a page easing in once it loads */
   --delay-step: 80ms;             /* the gap between one answer line and the next */
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  /* The motion system (web/css/motion.css; Rajesh Namase, 2026-12-05: "add more animations to the site and make it
+     more engaging"). A press is the shortest, a lift a little longer, a thing arriving once longer still. */
+  --duration-press: 120ms;        /* a control answering a press */
+  --duration-move: 240ms;         /* a cover lifting, a menu opening, a mark answering the pointer */
+  --duration-settle: 500ms;       /* something arriving once: the dial, a plate, today's line */
+  --duration-draw: 1100ms;        /* the thread drawn once across the home page's first view */
+  --duration-mark: 2000ms;        /* the wash on a verse the page has jumped to, fading out */
+  --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);   /* a move from one place to another (a cover opening into its page) */
   --z-header: 20;
   --z-menu: 30;
   --z-sticky: 2;                  /* tools that stay in view over the page they belong to */

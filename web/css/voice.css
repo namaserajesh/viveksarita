@@ -1,0 +1,55 @@
+/* Voice typing on a question box (web/js/voice.js): the language and the microphone in the box's own bar, beside
+   the send button, and under the box the line that says where the speech goes and what the microphone is doing.
+   The controls are written by the script, so a browser without speech recognition shows the box as it was. */
+.voice { display: flex; align-items: center; gap: var(--space-2); margin-left: auto; }
+.voice + .ask-send { margin-left: 0; }
+/* The language is a small pill, so it reads as a setting of the microphone beside it and never as a second field. */
+.voice-lang { height: 2.25rem; padding-block: 0; padding-left: var(--space-3); font-size: var(--text-sm); border-radius: var(--radius-pill); }
+.voice-mic .ui-ic { width: 1.25rem; height: 1.25rem; }
+/* Listening: the sign becomes a filled square ("press to stop"), the edge takes the text color, and a soft ring
+   breathes slowly around the button. It stays on the raised fill, so it is never mistaken for the send button
+   beside it, and never wears the thread's red, which has its one meaning. The ring stands still when less motion
+   is asked for. */
+.voice-mic[aria-pressed="true"] {
+  border-color: var(--s-text); box-shadow: inset 0 0 0 1px var(--s-text), 0 0 0 4px color-mix(in oklab, var(--s-text) 18%, transparent);
+  animation: voice-breathe 1.8s ease-in-out infinite alternate;
+}
+.voice-mic .voice-stop { fill: currentColor; }
+@keyframes voice-breathe {
+  from { box-shadow: inset 0 0 0 1px var(--s-text), 0 0 0 2px color-mix(in oklab, var(--s-text) 24%, transparent); }
+  to { box-shadow: inset 0 0 0 1px var(--s-text), 0 0 0 8px color-mix(in oklab, var(--s-text) 8%, transparent); }
+}
+/* Words that came through the speech service did not stay on the device, so the line that says they do steps back. */
+.ask[data-voiced] .ask-private { display: none; }
+/* With the microphone in the bar, a narrow box keeps its room for the controls: the key hints give way. */
+@container askline (max-width: 30rem) { .askline:has(.voice) .ask-hint-more { display: none; } }
+@container askline (max-width: 23rem) { .askline:has(.voice) .ask-hint { display: none; } }
+/* Under an answer the box is one line: the microphone stays, and its language choice shows while focus is anywhere
+   in the box, so it never goes away as it takes focus. */
+.is-answered .askline:not(:focus-within) .voice-lang { display: none; }
+/* The follow-up box is one line too: the same rule, so its language pill shows once the box is in use. */
+.ask-follow-line:not(:focus-within) .voice-lang { display: none; }
+.ask-follow-line .voice { align-self: center; }
+
+.voice-panel { margin-top: var(--space-3); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
+.voice-panel p { max-width: 46rem; text-wrap: pretty; }
+.is-answered .voice-panel { padding-left: var(--tp); }   /* beside the thread, as the lines under the box are */
+.voice-first { padding: var(--space-3) var(--space-4); color: var(--s-text); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-md); }
+.voice-choices { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+.voice-choices .btn { min-height: 2.5rem; padding: 0 var(--space-4); font-size: var(--text-sm); }
+/* A failure reads as one: the ringed sign and bold text in the text color, as the Ask error does. */
+.voice-status[data-error] { font-weight: 600; color: var(--s-text); }
+.voice-status[data-error]::before {
+  content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
+  font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
+}
+@media (pointer: coarse) {
+  .voice-lang { height: var(--target); }
+  .voice-choices .btn { min-height: var(--target); }
+}
+@media (prefers-reduced-motion: reduce) { .voice-mic[aria-pressed="true"] { animation: none; } }
+@media (forced-colors: active) {
+  .voice-mic[aria-pressed="true"] { border-color: Highlight; box-shadow: none; animation: none; }
+  .voice-first { border-color: CanvasText; }
+}
+@media print { .voice, .voice-panel { display: none !important; } }

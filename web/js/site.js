@@ -270,6 +270,9 @@ document.addEventListener('click', (e) => {
   if (status) { status.textContent = said; status.toggleAttribute('data-error', !ok); }
   if (!ok) { announce(said); return; }
   markKept();
+  // The press that saves a line pulls its tick tight like a knot (motion.css); a line found saved on a page load rests.
+  b.classList.remove('tied');
+  if (adding) { void b.offsetWidth; b.classList.add('tied'); }
   // The first time ever, a notice says where kept lines are listed. It is itself announced, so the short line is not said twice.
   let told = true;
   try { told = Boolean(localStorage.getItem('kept-told')); if (!told) localStorage.setItem('kept-told', '1'); } catch (err) { /* storage went away: say nothing more */ }
@@ -391,6 +394,9 @@ function sendText(copy) {
 function addSend(copy, after) {
   const row = copy.parentElement;
   if (row.querySelector('.leaf-send')) return;
+  // Only a line marked fine to forward (the owner's decision, 2026-12-06): one tap puts it in a family or society group,
+  // so a line kept for your own reading is pictured and copied, never offered there.
+  if (!copy.hasAttribute('data-forward')) return;
   const text = sendText(copy);
   if (!text) return;
   const a = document.createElement('a');
@@ -479,4 +485,84 @@ else if (deviceBox) {
   });
   addEventListener('storage', () => { deviceBox.checked = read() === 'device'; });
   document.getElementById('device-setting').hidden = false;
+}
+
+// ------------------------------------------------------------------ install as an app
+// The footer's "Install as an app" shows only where the browser can install the site: navigator.install() where it
+// exists, else the beforeinstallprompt event Chrome and Edge fire once the site qualifies. Safari and Firefox fire
+// neither, so they never see the button; their own menus still install it (Add to Home Screen). The browser always
+// asks the reader itself: this button only opens that question.
+{
+  const box = document.querySelector('.foot-install');
+  const button = document.getElementById('install-app');
+  const said = document.getElementById('install-status');
+  const supportsWebInstall = typeof Navigator !== 'undefined' && typeof Navigator.prototype.install === 'function';
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  let deferred = null;
+  const tell = (text) => { if (said) said.textContent = text; announce(text); };
+  if (box && button && !standalone) {
+    if (supportsWebInstall) box.hidden = false;
+    addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();   // no banner of the browser's own: the footer button asks when the reader wants it
+      deferred = e;
+      if (!supportsWebInstall) { box.hidden = false; button.hidden = false; }
+    });
+    // Only the button goes once the outcome is known: the line beside it stays, so the reader sees what happened.
+    addEventListener('appinstalled', () => { deferred = null; button.hidden = true; });
+    button.addEventListener('click', async () => {
+      if (button.getAttribute('aria-disabled') === 'true') return;
+      button.setAttribute('aria-disabled', 'true');   // not disabled: focus stays on the button
+      try {
+        if (supportsWebInstall) {
+          await navigator.install();   // called straight from the press, as the browser requires
+          tell('Vivek Sarita is installed. Open it from your home screen or app list.');
+          button.hidden = true;
+        } else if (deferred) {
+          const ask = deferred;
+          deferred = null;   // the event answers once
+          await ask.prompt();
+          const { outcome } = await ask.userChoice;
+          if (outcome === 'accepted') { tell('Vivek Sarita is installed. Open it from your home screen or app list.'); button.hidden = true; }
+          else { tell('Not installed.'); button.hidden = !deferred; }   // the browser may offer again later, with a new event
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') tell('Not installed. The button stays here if you change your mind.');
+        else { tell('This browser could not install the site. Its own menu may offer Install or Add to Home Screen.'); console.error('Vivek Sarita: install failed', err); }
+      } finally {
+        button.removeAttribute('aria-disabled');
+      }
+    });
+  }
+}
+
+// The week on today's card (home page): the filled knot is a bead on the week's thread, and it slides to the day
+// chosen (motion.css). This only watches which knot is pressed, however it came to be pressed (a click, a key), and
+// moves the bead there; the knots themselves are built and switched by the home page's own script.
+const week = document.getElementById('today-week');
+if (week) {
+  let bead = null, last = null;
+  const place = () => {
+    const list = week.querySelector('ol');
+    if (!list) return;
+    if (!bead) {
+      bead = document.createElement('li');
+      bead.className = 'week-bead';
+      bead.setAttribute('aria-hidden', 'true');
+      list.prepend(bead);   // first, so the last knot stays the list's last child and its thread still ends there
+      list.classList.add('has-bead');
+    }
+    const on = list.querySelector('.week-knot[aria-pressed="true"]');
+    bead.classList.toggle('is-away', !on);
+    if (on) bead.style.transform = `translate(${on.offsetLeft + on.offsetWidth / 2}px, ${on.offsetTop}px)`;
+    if (on && last && on !== last) {   // a new day: its knot is pulled tight as the bead lands
+      for (const knot of list.querySelectorAll('.tying')) knot.classList.remove('tying');
+      void on.offsetWidth;
+      on.classList.add('tying');
+    }
+    if (on) last = on;
+    if (!bead.classList.contains('is-live')) requestAnimationFrame(() => bead.classList.add('is-live'));   // the first placing does not travel
+  };
+  new MutationObserver(place).observe(week, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-pressed', 'hidden'] });
+  addEventListener('resize', place);
+  place();
 }
