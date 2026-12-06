@@ -257,6 +257,15 @@ export function writeAnswer(ctx, body, question, result) {
   // Without the abuse comforting lines the abuse reply leads with the opening sentence, never the crisis reply's lines.
   if (result.crisis && result.abuse) return crisis(body, ctx.d, ctx.d && ctx.d.al, (ctx.d && ctx.d.acl) || []);
   if (result.crisis) return crisis(body, ctx.d);
+  // A fixed reply (web/js/fixed-replies.js): its first paragraph, the lines it names, its closing paragraph, the words
+  // in the question's language and the lines drawn as in a guide's answer.
+  if (result.fixed) {
+    const lang = result.lang === 'en' ? null : result.lang;
+    body.replaceChildren(el('ol', { class: 'answer-lines' }, el('li', {}, el('article', { class: 'advice advice-guide' },
+      el('p', { class: 'answer-lead', lang, text: result.lead }), ...result.lines.map((x, i) => quote(ctx, x.v, i, true)),
+      el('p', { class: 'answer-explain', lang, text: result.close })))), again());
+    return '“' + said + '”';
+  }
   const lines = result.lines.slice(0, 3);
   // When a misspelled word was read as a known one, say so: the reader can see why this answer came.
   const read = result.read && result.read.length
