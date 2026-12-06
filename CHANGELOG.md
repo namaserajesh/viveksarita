@@ -17,6 +17,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   page has a "Send on WhatsApp" entry. Only lines marked "Fine to forward" get the link (Rajesh Namase, 2026-12-06:
   "Yes show only on Fine to forward lines"); the copy button carries a `data-forward` mark, and `search.json` an `f`
   field for the saved-lines page.
+- Install as an app (Rajesh Namase, 2026-12-05: "Add this"). The manifest now has a stable `id` and opens in a window of
+  its own (`display: standalone`, was `browser`), so Chrome, Edge and Android offer to install the site. The footer
+  shows an "Install as an app" button only where the browser can install it (`navigator.install()`, else the
+  `beforeinstallprompt` event); Safari and Firefox never see it and keep their own Add to Home Screen. The browser
+  always asks the reader itself. The daily reminder waits for a decision on a push service.
 - Follow-up chat on the home page (the page half; Rajesh Namase, 2026-12-04: "it should remember the context of
   previous answer"). An answer now opens a conversation: each follow-up, typed in the "Ask a follow-up" box under the
   latest answer or picked from its suggestions, is added under the one before with its question as heading, and the

@@ -487,6 +487,54 @@ else if (deviceBox) {
   document.getElementById('device-setting').hidden = false;
 }
 
+// ------------------------------------------------------------------ install as an app
+// The footer's "Install as an app" shows only where the browser can install the site: navigator.install() where it
+// exists, else the beforeinstallprompt event Chrome and Edge fire once the site qualifies. Safari and Firefox fire
+// neither, so they never see the button; their own menus still install it (Add to Home Screen). The browser always
+// asks the reader itself: this button only opens that question.
+{
+  const box = document.querySelector('.foot-install');
+  const button = document.getElementById('install-app');
+  const said = document.getElementById('install-status');
+  const supportsWebInstall = typeof Navigator !== 'undefined' && typeof Navigator.prototype.install === 'function';
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  let deferred = null;
+  const tell = (text) => { if (said) said.textContent = text; announce(text); };
+  if (box && button && !standalone) {
+    if (supportsWebInstall) box.hidden = false;
+    addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();   // no banner of the browser's own: the footer button asks when the reader wants it
+      deferred = e;
+      if (!supportsWebInstall) { box.hidden = false; button.hidden = false; }
+    });
+    // Only the button goes once the outcome is known: the line beside it stays, so the reader sees what happened.
+    addEventListener('appinstalled', () => { deferred = null; button.hidden = true; });
+    button.addEventListener('click', async () => {
+      if (button.getAttribute('aria-disabled') === 'true') return;
+      button.setAttribute('aria-disabled', 'true');   // not disabled: focus stays on the button
+      try {
+        if (supportsWebInstall) {
+          await navigator.install();   // called straight from the press, as the browser requires
+          tell('Vivek Sarita is installed. Open it from your home screen or app list.');
+          button.hidden = true;
+        } else if (deferred) {
+          const ask = deferred;
+          deferred = null;   // the event answers once
+          await ask.prompt();
+          const { outcome } = await ask.userChoice;
+          if (outcome === 'accepted') { tell('Vivek Sarita is installed. Open it from your home screen or app list.'); button.hidden = true; }
+          else { tell('Not installed.'); button.hidden = !deferred; }   // the browser may offer again later, with a new event
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') tell('Not installed. The button stays here if you change your mind.');
+        else { tell('This browser could not install the site. Its own menu may offer Install or Add to Home Screen.'); console.error('Vivek Sarita: install failed', err); }
+      } finally {
+        button.removeAttribute('aria-disabled');
+      }
+    });
+  }
+}
+
 // The week on today's card (home page): the filled knot is a bead on the week's thread, and it slides to the day
 // chosen (motion.css). This only watches which knot is pressed, however it came to be pressed (a click, a key), and
 // moves the bead there; the knots themselves are built and switched by the home page's own script.
