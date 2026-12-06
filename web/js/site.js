@@ -480,3 +480,50 @@ else if (deviceBox) {
   addEventListener('storage', () => { deviceBox.checked = read() === 'device'; });
   document.getElementById('device-setting').hidden = false;
 }
+
+// ------------------------------------------------------------------ install as an app
+// The footer's "Install as an app" shows only where the browser can install the site: navigator.install() where it
+// exists, else the beforeinstallprompt event Chrome and Edge fire once the site qualifies. Safari and Firefox fire
+// neither, so they never see the button; their own menus still install it (Add to Home Screen). The browser always
+// asks the reader itself: this button only opens that question.
+{
+  const box = document.querySelector('.foot-install');
+  const button = document.getElementById('install-app');
+  const said = document.getElementById('install-status');
+  const supportsWebInstall = typeof Navigator !== 'undefined' && typeof Navigator.prototype.install === 'function';
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  let deferred = null;
+  const tell = (text) => { if (said) said.textContent = text; announce(text); };
+  if (box && button && !standalone) {
+    if (supportsWebInstall) box.hidden = false;
+    addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();   // no banner of the browser's own: the footer button asks when the reader wants it
+      deferred = e;
+      if (!supportsWebInstall) box.hidden = false;
+    });
+    addEventListener('appinstalled', () => { deferred = null; box.hidden = true; });
+    button.addEventListener('click', async () => {
+      if (button.getAttribute('aria-disabled') === 'true') return;
+      button.setAttribute('aria-disabled', 'true');   // not disabled: focus stays on the button
+      try {
+        if (supportsWebInstall) {
+          await navigator.install();   // called straight from the press, as the browser requires
+          tell('Vivek Sarita is installed. Open it from your home screen or app list.');
+          box.hidden = true;
+        } else if (deferred) {
+          const ask = deferred;
+          deferred = null;   // the event answers once
+          await ask.prompt();
+          const { outcome } = await ask.userChoice;
+          if (outcome === 'accepted') { tell('Vivek Sarita is installed. Open it from your home screen or app list.'); box.hidden = true; }
+          else { tell('Not installed.'); box.hidden = !deferred; }   // the browser may offer again later, with a new event
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') tell('Not installed. The button stays here if you change your mind.');
+        else { tell('This browser could not install the site. Its own menu may offer Install or Add to Home Screen.'); console.error('Vivek Sarita: install failed', err); }
+      } finally {
+        button.removeAttribute('aria-disabled');
+      }
+    });
+  }
+}
