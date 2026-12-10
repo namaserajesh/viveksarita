@@ -241,7 +241,7 @@ def main():
         painted = json.load(f)
     hidden = {x['file'] for tid, p in painted.items() if tid not in texts.shown()
               for x in p['files'] + p.get('square', {}).get('files', [])}
-    for folder in ('css', 'js', 'img', 'fonts'):
+    for folder in ('css', 'js', 'img', 'fonts', 'audio'):   # audio: the recorded Gita recitation (web/js/listen.js)
         shutil.copytree(os.path.join(ROOT, 'web', folder), os.path.join(args.out, 'assets', folder),
                         ignore=lambda where, names: [n for n in names if os.path.basename(where) == 'covers' and n in hidden])
     # A stylesheet's comments are notes for whoever edits it (the reason for a rule, who decided it and when).

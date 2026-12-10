@@ -21,6 +21,10 @@ const DEVANAGARI = /[ऀ-ॿ]/;
 // to load is read with its meaning only.
 const RECITED = /^Bhagavad Gita (\d{1,2})\.(\d{1,2})$/;
 const CLIP_BASE = '/assets/audio/gita/';
+// The recorded English meanings (Kokoro af_aoede, Rajesh Namase, 2026-12-10), one clip per meaning.
+// shortcut: served from this site's own assets while the R2 bucket is not set up; point MEANING_BASE at the bucket's
+// address (and allow it in the Content-Security-Policy media-src) once it exists.
+const MEANING_BASE = '/assets/audio/meaning/';
 const clipFor = (ref) => { const m = RECITED.exec(ref); return m ? `${CLIP_BASE}${Number(m[1])}.${Number(m[2])}.m4a` : null; };
 // macOS lists these novelty voices as English: none of them should read a verse.
 const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph)\b/;
@@ -103,7 +107,8 @@ function sentences(text) {
 }
 
 let playing = null;   // { button, id, said, audio }
-const clipFailed = new Set();   // clips that would not play on this visit: their verses are read with the meaning only
+const clipFailed = new Set();      // recitation clips that would not play on this visit: those verses go straight to the meaning
+const meaningFailed = new Set();   // meaning clips that would not play (none recorded yet, offline): read by the browser's voice
 let turn = 0;
 let voices = { en: null, enLocal: null, sa: null, mr: null };
 
@@ -178,7 +183,7 @@ function play(button) {
   const queue = [];
   if (withOriginal && !recorded) for (const part of spoken(v.original)) queue.push({ text: part, voice: original, rate: 0.8 });   // a verse is recited slowly
   if (voices.en) for (const s of sentences(v.en)) queue.push({ text: s, voice: voices.en, rate: 0.95 });
-  if (!queue.length && !(withOriginal && recorded)) { fail(button); return; }
+  if (!queue.length && !MEANING_BASE && !(withOriginal && recorded)) { fail(button); return; }
   const id = ++turn;
   playing = { button, id, said: [], audio: null };   // the utterances stay referenced: a browser may drop one it thinks unused, and its end with it
   name(button, true);
@@ -195,30 +200,60 @@ function play(button) {
     return true;
   };
   const current = () => playing && playing.id === id;
+  // The steps in order: the recorded recitation (a Gita verse), then the recorded meaning, which falls back to the
+  // browser's voice when it has no clip yet or fails to play.
+  const speakMeaning = () => {
+    setTimeout(() => { if (!started && current() && !fallBack()) fail(button); }, 8000);
+    speak(queue, id, button, fallBack, () => { started = true; });
+  };
+  const meaning = () => {
+    if (!current()) return;
+    started = false;
+    meaningClip(v.en).then((url) => {
+      if (!current()) return;
+      if (!url) { if (queue.length) speakMeaning(); else fail(button); return; }
+      clip(url, id, () => { started = true; }, stop, () => {
+        meaningFailed.add(url);
+        if (queue.length) speakMeaning(); else fail(button);
+      });
+    });
+  };
   if (withOriginal && recorded) {
-    // The recitation first; its end starts the meaning. A clip that fails (missing, offline) or never starts is
-    // remembered for the visit, and the verse is read again with its meaning only.
-    const audio = new Audio(v.clip);
-    playing.audio = audio;
-    const giveUp = () => {
-      if (!current()) return;
-      clipFailed.add(v.clip);
-      stop();
-      if (queue.length) play(button); else fail(button);
-    };
-    audio.addEventListener('playing', () => { started = true; }, { once: true });
-    audio.addEventListener('error', giveUp, { once: true });
-    audio.addEventListener('ended', () => {
-      if (!current()) return;
-      playing.audio = null;
-      if (queue.length) speak(queue, id, button, fallBack, () => { started = true; }); else stop();
-    }, { once: true });
-    setTimeout(() => { if (!started && current()) giveUp(); }, 8000);
-    audio.play().catch((err) => { if (current() && err.name !== 'AbortError') giveUp(); });
+    // The recitation first; a clip that fails (missing, offline) or never starts is remembered for the visit, and the
+    // meaning follows straight away.
+    clip(v.clip, id, () => { started = true; }, meaning, () => { clipFailed.add(v.clip); note(button, { ...v, clip: null }, false, false); meaning(); });
     return;
   }
-  setTimeout(() => { if (!started && current() && !fallBack()) fail(button); }, 8000);
-  speak(queue, id, button, fallBack, () => { started = true; });
+  if (withOriginal) { speakMeaning(); return; }   // the device-voice original path (ORIGINAL_ALOUD), unused
+  meaning();
+}
+
+// One recorded clip: `onEnd` when it finishes, `onFail` when it errors or has not started after 8 seconds.
+function clip(url, id, onStart, onEnd, onFail) {
+  const current = () => playing && playing.id === id;
+  const audio = new Audio(url);
+  playing.audio = audio;
+  let started = false, done = false;
+  const failOnce = () => { if (done || !current()) return; done = true; playing.audio = null; audio.pause(); onFail(); };
+  audio.addEventListener('playing', () => { started = true; onStart(); }, { once: true });
+  audio.addEventListener('error', failOnce, { once: true });
+  audio.addEventListener('ended', () => { if (done || !current()) return; done = true; playing.audio = null; onEnd(); }, { once: true });
+  setTimeout(() => { if (!started) failOnce(); }, 8000);
+  audio.play().catch((err) => { if (err.name !== 'AbortError') failOnce(); });
+}
+
+// The recorded meaning's address: its file is named by the first 16 hex digits of the SHA-256 of the meaning exactly as
+// shown (tools/recitation/meanings.py), so a meaning edited after it was recorded finds no clip and is read by the
+// browser's voice instead of playing old words. No address without the Web Crypto API (an insecure page).
+async function meaningClip(en) {
+  if (!MEANING_BASE || !window.crypto?.subtle) return null;
+  try {
+    const bytes = new TextEncoder().encode(en.normalize('NFC'));
+    const hash = await crypto.subtle.digest('SHA-256', bytes);
+    const key = [...new Uint8Array(hash)].slice(0, 8).map((b) => b.toString(16).padStart(2, '0')).join('');
+    const url = `${MEANING_BASE}${key}.m4a`;
+    return meaningFailed.has(url) ? null : url;
+  } catch (e) { return null; }
 }
 
 // The queued parts read aloud, one utterance each, by the browser's voices.
