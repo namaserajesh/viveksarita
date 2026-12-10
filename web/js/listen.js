@@ -21,7 +21,7 @@ const DEVANAGARI = /[ऀ-ॿ]/;
 // to load is read with its meaning only.
 const RECITED = /^Bhagavad Gita (\d{1,2})\.(\d{1,2})$/;
 const CLIP_BASE = '/assets/audio/gita/';
-// The recorded English meanings (Kokoro af_aoede, Rajesh Namase, 2026-12-10), one clip per meaning, served by our own
+// The recorded English meanings (Kokoro af_aoede), one clip per meaning, served by our own
 // audio site, a separate Cloudflare Pages project (allowed in the Content-Security-Policy media-src, tools/sitegen/release.py).
 const MEANING_BASE = 'https://audio.viveksarita.com/meaning/';
 const clipFor = (ref) => { const m = RECITED.exec(ref); return m ? `${CLIP_BASE}${Number(m[1])}.${Number(m[2])}.m4a` : null; };
