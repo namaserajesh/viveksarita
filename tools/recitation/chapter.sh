@@ -8,8 +8,8 @@ set -euo pipefail
 n=${1:?chapter number, two digits}; D=${2:?work dir}; shift 2
 here=$(cd "$(dirname "$0")" && pwd); repo=$(cd "$here/../.." && pwd)
 md="$repo/scriptures/gita/bhagavad-gita/chapter-$n.md"
-src=ch$n; [ "$#" -gt 0 ] && src=full-s
-python3 -I "$here/align.py" "$md" "$D/tx3/$src.json" --silences "$D/$src.pauses" "$@" > "$D/ch$n.tsv"
+src=ch$n; split=(); [ "$#" -gt 0 ] && { src=full-s; split=(--split); }   # the full run is recited fast: no group repeat
+python3 -I "$here/align.py" "$md" "$D/tx3/$src.json" --silences "$D/$src.pauses" "${split[@]}" "$@" > "$D/ch$n.tsv"
 python3 -I "$here/cut.py" "$D/ch$n.tsv" "$D/$src.ogg" "$D/clips/ch$n" >/dev/null
 python3 -I "$here/verify.py" "$md" "$D/clips/ch$n" > "$D/ch$n.verify"
 if grep -qv 'ok$' "$D/ch$n.verify"; then

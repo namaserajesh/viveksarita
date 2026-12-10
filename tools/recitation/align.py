@@ -99,21 +99,34 @@ def contains(key, text, penalize=True):
     return cover * 3 * len(key) / len(text)
 
 
-def start_score(key, S, i):
+def offset_in(key, seg):
+    """Where in segment text `seg` the key begins, as a fraction of the segment (0 when it begins at the start).
+    In a fast recitation one segment can hold the end of one verse and the start of the next."""
+    head = key[: max(4, len(key) // 3)]
+    if not seg or len(seg) <= len(head):
+        return 0.0
+    sm = difflib.SequenceMatcher(None, seg, head, autojunk=False)
+    blocks = [b for b in sm.get_matching_blocks() if b.size >= 2]
+    return blocks[0].a / len(seg) if blocks else 0.0
+
+
+def start_score(key, S, i, strict=False):
     """How well verse key `key` begins at segment i: its first half-line heard in segment i, alone or carried over into
     segment i + 1, and starting in segment i (not only in its neighbour)."""
-    if i + 1 < len(S) and contains(key[: max(4, len(key) // 3)], S[i][2], penalize=False) >= 0.6:
+    # The verse must begin in segment i: its opening clearly heard there (strict: a fast recitation, where the previous
+    # verse's last words share letters with the next one's opening and would otherwise pass).
+    if i + 1 < len(S) and contains(key[: max(4, len(key) // 3)], S[i][2], penalize=False) >= (0.85 if strict else 0.6):
         return max(contains(key, S[i][2]), contains(key, S[i][2] + S[i + 1][2]))
     return contains(key, S[i][2])
 
 
-def best_starts(keys, S, lo, hi):
+def best_starts(keys, S, lo, hi, strict=False):
     """One start segment per verse, in order, maximizing the summed start scores (a monotonic alignment, solved by
     dynamic programming). Consecutive starts are MIN_GAP segments to MAX_SPAN seconds apart: a verse is at least its
     two half-lines, each called and repeated, and no verse with its repeats runs two minutes. A verse may also be left
     unplaced (score 0), so one bad stretch of transcript does not drag its neighbours away."""
     n, m = len(keys), hi - lo
-    sc = [[start_score(k, S, lo + i) for i in range(m)] for k in keys]
+    sc = [[start_score(k, S, lo + i, strict) for i in range(m)] for k in keys]
     t = [S[lo + i][0] for i in range(m)]
     NEG = float('-inf')
     # best[v][i]: best total with verse v's start at i (i is the last placed start; v itself may be unplaced)
@@ -159,38 +172,45 @@ def snap(t, pauses):
     return min(near, key=lambda p: abs(p - t)) if near else t
 
 
-def align(vs, segs, pauses=(), start_sec=None, end_sec=None):
+def align(vs, segs, pauses=(), start_sec=None, end_sec=None, split=False):
     S = [(seconds(x['timestamps']['from']), seconds(x['timestamps']['to']), skel(x['text']), x['text']) for x in segs]
     lo = next((k for k, s in enumerate(S) if s[0] >= start_sec), 0) if start_sec is not None else 0
     hi_all = next((k for k, s in enumerate(S) if s[0] >= end_sec), len(S)) if end_sec is not None else len(S)
     keys = [skel(first_half(v)) for _, v in vs]
-    placed = best_starts(keys, S, lo, hi_all)
+    placed = best_starts(keys, S, lo, hi_all, strict=split)
     # The optimizer may pick the group's repeat of the first half-line; step back to the leader's call before it.
     floor = lo
     for k, got in enumerate(placed):
         if got is None:
             continue
         i, sc = got
-        while i - 1 > floor and S[i][0] - S[i - 1][0] < LEADER_GAP and start_score(keys[k], S, i - 1) >= sc - 0.2:
+        # (not in a fast recitation (split): it has no group repeat to step back over)
+        while not split and i - 1 > floor and S[i][0] - S[i - 1][0] < LEADER_GAP and start_score(keys[k], S, i - 1) >= sc - 0.2:
             i -= 1
         placed[k] = (i, sc)
         floor = i + 1
+    k_of = {ref: k for k, (ref, _) in enumerate(vs)}
     starts = []
     for (ref, _), got in zip(vs, placed):
         if got is None:
-            starts.append([ref, None, 0.0])
+            starts.append([ref, None, 0.0, None])
             continue
         i, sc = got
         # A speaker line just before (its own segment, within a few seconds) belongs to this verse.
         if i > 0 and SPEAKER.search(S[i - 1][3]) and len(S[i - 1][2]) < 12 and S[i][0] - S[i - 1][0] < 8:
-            i -= 1
-        starts.append([ref, i, sc])
+            starts.append([ref, i - 1, sc, S[i - 1][0]])
+            continue
+        # The verse may begin partway into its segment (the previous verse's end shares it): place the start inside.
+        # Only in a fast recitation (split): in the call-and-response chapters a segment's text before the verse is its
+        # speaker line, which belongs in the clip.
+        frac = offset_in(keys[k_of[ref]], S[i][2]) if split else 0.0
+        starts.append([ref, i, sc, S[i][0] + frac * (S[i][1] - S[i][0])])
     out = []
-    for k, (ref, i, sc) in enumerate(starts):
-        start = S[i][0] if i is not None else None
-        nxt = next((starts[q][1] for q in range(k + 1, len(starts)) if starts[q][1] is not None), None)
+    for k, (ref, i, sc, t) in enumerate(starts):
+        start = t
+        nxt = next((starts[q][3] for q in range(k + 1, len(starts)) if starts[q][1] is not None), None)
         if nxt is not None:
-            end = S[nxt][0]
+            end = nxt
         else:   # the last verse: up to the colophon ("om tat sat ... iti"), else the last segment
             tail = range((i or 0) + 1, hi_all)
             end = next((S[q][0] for q in tail if COLOPHON.search(S[q][3])), S[hi_all - 1][1])
@@ -217,11 +237,12 @@ def main():
     ap.add_argument('--silences', help='pauses from ffmpeg silencedetect: "end duration" per line')
     ap.add_argument('--start-sec', type=float, default=None, help='skip to this time (a chapter inside a full run)')
     ap.add_argument('--end-sec', type=float, default=None, help='stop at this time (a chapter inside a full run)')
+    ap.add_argument('--split', action='store_true', help='a verse may start partway into a segment (fast recitation)')
     a = ap.parse_args()
     # errors='replace': whisper can split a letter across two tokens, leaving bytes that are not UTF-8
     segs = json.load(open(a.transcript, encoding='utf-8', errors='replace'))['transcription']
     pauses = read_pauses(a.silences) if a.silences else []
-    for ref, s, e, sc, flag in align(verses(a.md), segs, pauses, a.start_sec, a.end_sec):
+    for ref, s, e, sc, flag in align(verses(a.md), segs, pauses, a.start_sec, a.end_sec, a.split):
         print(f'{ref}\t{"" if s is None else round(s, 2)}\t{"" if e is None else round(e, 2)}\t{sc:.2f}\t{flag}')
 
 

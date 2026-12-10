@@ -55,7 +55,7 @@ def main():
     rows = [l.rstrip('\n').split('\t') for l in open(a.spans, encoding='utf-8') if l.strip()]
     by = {r[0]: r for r in rows}
     pauses = A.read_pauses(a.silences) if a.silences else []
-    todo = []
+    todo = [r[0] for r in rows if not r[1]]   # verses the alignment could not place at all
     for line in open(a.verify, encoding='utf-8'):
         ref, *_, verdict = line.rstrip('\n').split('\t')
         k = order.index(ref)
@@ -65,12 +65,19 @@ def main():
             todo.append(ref)
     for ref in dict.fromkeys(todo):
         row = by.get(ref)
-        if not row or not row[1]:
+        if not row:
             continue
-        placed = float(row[1])
         k = order.index(ref)
-        prev_start = float(by[order[k - 1]][1]) if k and by[order[k - 1]][1] else placed - WINDOW
-        lo = max(prev_start + 3, placed - WINDOW)
+        prev_start = float(by[order[k - 1]][1]) if k and by[order[k - 1]][1] else None
+        if not row[1]:   # unplaced: look between the previous verse's start and the next one's
+            nxt = next((float(by[order[q]][1]) for q in range(k + 1, len(order)) if by[order[q]][1]), None)
+            if prev_start is None or nxt is None:
+                continue
+            placed = nxt
+            lo = prev_start + 3
+        else:
+            placed = float(row[1])
+            lo = max((prev_start if prev_start is not None else placed - WINDOW) + 3, placed - WINDOW)
         t = first_call(keys[ref], words(a.recording, lo, placed + 6))
         if t is None or t >= placed - 0.5:
             print(f'{ref}: start not found again (kept {placed:.1f})', file=sys.stderr)
@@ -78,6 +85,8 @@ def main():
         new = A.snap(t - PAD, pauses) if pauses and abs(A.snap(t - PAD, pauses) - (t - PAD)) < 1.0 else t - PAD
         print(f'{ref}: start {placed:.1f} -> {new:.1f}', file=sys.stderr)
         row[1] = f'{new:.2f}'
+        if not row[2]:
+            row[2] = f'{placed:.2f}'
         row[4] = 'repaired'
         if k:
             by[order[k - 1]][2] = f'{new:.2f}'

@@ -47,6 +47,10 @@ def main():
     rows = [l.rstrip('\n').split('\t') for l in open(a.spans, encoding='utf-8') if l.strip()]
     for ref, start, end, *_ in rows:
         if not start or not end:
+            for e in FORMATS.values():   # never leave an older clip of this verse behind: it would play the wrong audio
+                old = os.path.join(a.out, f'{ref}.{e[1]}')
+                if os.path.exists(old):
+                    os.remove(old)
             print(f'skip {ref}: no span')
             continue
         s, e = max(0.0, float(start) - PAD), float(end) + PAD
