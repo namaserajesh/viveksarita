@@ -158,6 +158,13 @@ def sources(site):
     for ed, name in used:
         by_license.setdefault(ed['license'], (ed, []))[1].append(name)
     held = '; '.join(f'{license_link(ed)}: {E(", ".join(names))}' for ed, names in by_license.values())
+    # The recorded Gita recitation that Listen plays (web/js/listen.js): credited by the name its makers use.
+    recitation = C.band('Recitation', prose(
+        '“Listen” under a Bhagavad Gita verse first plays the verse as recited in the parayana of Samskrita Samvadah '
+        '(<span lang="sa">संस्कृतसंवादः</span>), led by one voice with the group repeating each half-verse. We cut their recording into one clip a verse; '
+        'chapter 16 is taken from their full recitation of the Gita, because the separate file for that chapter repeats chapter 15. '
+        'The recording is on the <a href="https://archive.org/details/geeta_parayanam">Internet Archive</a>, where its makers marked it with the '
+        '<a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark</a>. Our thanks to them.'), ident='recitation')
     licence = C.band('License', prose(
         f'The texts and our English meanings: <a href="{CC_BY_SA}">CC BY-SA 4.0</a>. Each text’s base edition and the credit it asks for are listed above. '
         f'The base texts’ own terms: {held}.',
@@ -171,7 +178,7 @@ def sources(site):
         ('about/', 'About', 'What this guide is')])
     return page(site, path=path, title='Sources and editions | Vivek Sarita',
                 description='The editions behind each text of Vivek Sarita: where its text comes from, what it was checked against, and how verses are numbered.',
-                body=cover + ''.join(bands) + licence + nxt, styles=('cover', 'shelf', 'charts'))
+                body=cover + ''.join(bands) + recitation + licence + nxt, styles=('cover', 'shelf', 'charts'))
 
 
 def disclaimer(site):
@@ -389,7 +396,9 @@ def privacy(site):
         'to the speech service of the company that makes it (Google in Chrome, Apple in Safari, Microsoft in Edge), which turns it into text and puts it in the box; '
         'the first press says so before the microphone opens. This site never receives the sound and stores none of it. The words stay in the box until you press Enter, '
         'and then they are a question like any typed one. Only the language you chose, and that you have seen that first line, are remembered on this device.</dd></div>'
-        '<div id="listen"><dt>Listen</dt><dd>“Listen” under a verse reads its English meaning aloud with the most natural voice your browser offers. A voice kept on the device sends nothing anywhere. '
+        '<div id="listen"><dt>Listen</dt><dd>“Listen” under a verse reads its English meaning aloud with the most natural voice your browser offers. '
+        'For a Bhagavad Gita verse it first plays a recording of the verse recited. The meaning is a recording too, made with a computer voice and served from audio.viveksarita.com, '
+        'our own address for sound; where a meaning has no recording yet, your browser reads it instead. A voice kept on the device sends nothing anywhere. '
         'Where the most natural voice is an online one (the Google voices in Chrome, the Natural voices in Edge), the browser sends the words of the verse to that voice’s maker to be spoken; '
         'the verse is public text and says nothing about you.</dd></div>'
         '<div><dt>Accounts and cookies</dt><dd>None. There is nothing to sign in to and no cookie is set.</dd></div>'

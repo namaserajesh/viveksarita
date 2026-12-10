@@ -1,20 +1,31 @@
-// Listen: a verse read aloud by the voices the reader's browser offers (its speech synthesis). Our
-// meaning is read with an English voice (the original stays silent for now, see ORIGINAL_ALOUD). The button stands beside "Copy
-// as a quote", so it is on every verse that has its actions: the reader, today's verse, an answer, a theme, a topic,
-// an area and the wall of lines. Nothing is fetched by this script and nothing is recorded. The most natural voice
-// the browser offers reads the meaning, even an online one: the meaning is our own published text and says nothing
-// about the reader, so sending it to a voice's maker costs no privacy (the Privacy page says so).
+// Listen: a verse read aloud. A Bhagavad Gita verse first plays its recorded recitation (Samskrita Samvadah's
+// parayana, one clip per verse, served from this site); then our meaning is read with an English voice the reader's
+// browser offers (its speech synthesis). The button stands beside "Copy as a quote", so it is on every verse that has
+// its actions: the reader, today's verse, an answer, a theme, a topic, an area and the wall of lines. The only things
+// fetched are recordings: a Gita clip from this site and the meaning from our audio site; nothing is recorded. The most natural voice the browser offers reads the
+// meaning, even an online one: the meaning is our own published text and says nothing about the reader, so sending it
+// to a voice's maker costs no privacy (the Privacy page says so).
 
 const synth = window.speechSynthesis;
-const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'; read only when ORIGINAL_ALOUD
+const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'; read only where the original can be heard
 const DEFAULT_MODE = 'both';
 // The original is not read aloud for now (2026-12-06): the voices devices offer for Hindi and Marathi drop most of a
 // Sanskrit verse (macOS Lekha ended each half-verse in about 0.2 s, measured in Brave) and do not pronounce it as it
 // is recited. Listen reads the meaning only.
-// shortcut: the original-reading path stays behind this flag, unused; replace it with recorded recitation once a
-// source grants its use (viveksarita issue #147), or delete the path if that never comes.
+// The Gita now has recorded recitation (RECITED below, issue #147); every other text's original stays silent.
+// shortcut: the device-voice path for the original stays behind this flag, unused; delete it once recordings cover
+// the other texts, or if device voices never read Sanskrit well enough.
 const ORIGINAL_ALOUD = false;
 const DEVANAGARI = /[ऀ-ॿ]/;
+// The recorded recitation: one clip per Gita verse, named by chapter and verse. A verse whose clip is missing or fails
+// to load is read with its meaning only.
+const RECITED = /^Bhagavad Gita (\d{1,2})\.(\d{1,2})$/;
+// Resolved from this script's own address, so a build for a subfolder (--site-url .../library/) finds them too.
+const CLIP_BASE = new URL('../audio/gita/', import.meta.url).href;
+// The recorded English meanings (Kokoro af_aoede), one clip per meaning, served by our own
+// audio site, a separate Cloudflare Pages project (allowed in the Content-Security-Policy media-src, tools/sitegen/release.py).
+const MEANING_BASE = 'https://audio.viveksarita.com/meaning/';
+const clipFor = (ref) => { const m = RECITED.exec(ref); return m ? `${CLIP_BASE}${Number(m[1])}.${Number(m[2])}.m4a` : null; };
 // macOS lists these novelty voices as English: none of them should read a verse.
 const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph)\b/;
 const SPEAKER = '<svg class="ui-ic listen-ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">'
@@ -79,7 +90,8 @@ function parts(copy) {
   let box = copy.parentElement;
   while (box && box !== document.body && !box.querySelector('.sa')) box = box.parentElement;
   const own = box && box.querySelector('.sa');
-  return { ref: quote.slice(0, open), original: quote.slice(open + 3, close), en: quote.slice(close + 3, -1), marathi: Boolean(own && (own.dataset.lang || own.lang) === 'mr')   /* a verse shown in another script keeps its own language in data-lang */ };
+  const ref = quote.slice(0, open);
+  return { ref, clip: clipFor(ref), original: quote.slice(open + 3, close), en: quote.slice(close + 3, -1), marathi: Boolean(own && (own.dataset.lang || own.lang) === 'mr')   /* a verse shown in another script keeps its own language in data-lang */ };
 }
 
 // The original as a voice should say it: a verse number between double dandas is left out, and a danda is a pause.
@@ -94,7 +106,9 @@ function sentences(text) {
   return (clean.match(/[^.!?]+(?:[.!?]+["”’')]*\s*|$)/g) || [clean]).map((s) => s.trim()).filter(Boolean);
 }
 
-let playing = null;   // { button, id }
+let playing = null;   // { button, id, said, audio }
+const clipFailed = new Set();      // recitation clips that would not play on this visit: those verses go straight to the meaning
+const meaningFailed = new Set();   // meaning clips that would not play (none recorded yet, offline): read by the browser's voice
 let turn = 0;
 let voices = { en: null, enLocal: null, sa: null, mr: null };
 
@@ -110,9 +124,10 @@ function clearNote(row) { row.querySelector('.listen-note')?.remove(); }
 
 function stop() {
   if (!playing) return;
-  const { button } = playing;
+  const { button, audio } = playing;
   playing = null;
   turn++;
+  if (audio) { audio.pause(); audio.removeAttribute('src'); audio.load(); }   // stops the download too
   try { synth.cancel(); } catch (e) { /* nothing was speaking */ }
   if (button.isConnected) {
     if (button.parentElement.querySelector('.listen-note')?.contains(document.activeElement)) button.focus();   // the choice is about to go
@@ -138,7 +153,9 @@ function note(button, v, withOriginal, canOriginal) {
   const line = document.createElement('span');
   line.className = 'listen-note';
   const words = document.createElement('span');
-  words.textContent = withOriginal ? (voices.en ? `Reading the ${language}, then the meaning.` : `Reading the ${language}.`)
+  words.textContent = withOriginal && v.clip
+    ? (voices.en ? 'Playing the recitation by Samskrita Samvadah, then the meaning.' : 'Playing the recitation by Samskrita Samvadah.')
+    : withOriginal ? (voices.en ? `Reading the ${language}, then the meaning.` : `Reading the ${language}.`)
     : canOriginal || !ORIGINAL_ALOUD ? 'Reading the meaning.' : `Reading the meaning. This device has no voice for the ${language}.`;
   line.append(words);
   if (canOriginal && voices.en) {
@@ -146,7 +163,7 @@ function note(button, v, withOriginal, canOriginal) {
     b.type = 'button';
     b.className = 'listen-opt';
     b.dataset.mode = withOriginal ? 'meaning' : 'both';
-    b.textContent = withOriginal ? 'Read the meaning only' : `Read the ${language} too`;
+    b.textContent = withOriginal ? 'Read the meaning only' : v.clip ? 'Play the recitation too' : `Read the ${language} too`;
     line.append(' ', b);
   }
   row.append(line);
@@ -160,16 +177,19 @@ function play(button) {
   // A microphone listening for a question would hear the verse from the speakers and type it into the box.
   document.dispatchEvent(new Event('listen-start'));
   const original = v.marathi ? voices.mr : voices.sa;
-  const canOriginal = ORIGINAL_ALOUD && Boolean(original) && DEVANAGARI.test(v.original);
+  const recorded = Boolean(v.clip) && !clipFailed.has(v.clip);
+  const canOriginal = recorded || (ORIGINAL_ALOUD && Boolean(original) && DEVANAGARI.test(v.original));
   const withOriginal = canOriginal && (!voices.en || (held || mode()) === 'both');
   const queue = [];
-  if (withOriginal) for (const part of spoken(v.original)) queue.push({ text: part, voice: original, rate: 0.8 });   // a verse is recited slowly
+  if (withOriginal && !recorded) for (const part of spoken(v.original)) queue.push({ text: part, voice: original, rate: 0.8 });   // a verse is recited slowly
   if (voices.en) for (const s of sentences(v.en)) queue.push({ text: s, voice: voices.en, rate: 0.95 });
-  if (!queue.length) { fail(button); return; }
+  if (!queue.length && !MEANING_BASE && !(withOriginal && recorded)) { fail(button); return; }
   const id = ++turn;
-  playing = { button, id, said: [] };   // the utterances stay referenced: a browser may drop one it thinks unused, and its end with it
+  // The utterances stay referenced (a browser may drop one it thinks unused, and its end with it); the audio element is
+  // made here, inside the tap, and reused for every clip of this press (Safari lets only a tap-started element play).
+  playing = { button, id, said: [], audio: (withOriginal && recorded) || MEANING_BASE ? new Audio() : null };
   name(button, true);
-  note(button, v, withOriginal, canOriginal);
+  note(button, { ...v, clip: recorded ? v.clip : null }, withOriginal, canOriginal);
   // A browser that never starts (its voices gone, sound refused) must not leave the button saying "Stop" for good.
   let started = false;
   // An online voice that fails (no network, its service down) gives way to the best voice kept on the device, once,
@@ -181,7 +201,102 @@ function play(button) {
     play(button);
     return true;
   };
-  setTimeout(() => { if (!started && playing && playing.id === id && !fallBack()) fail(button); }, 8000);
+  const current = () => playing && playing.id === id;
+  // The steps in order: the recorded recitation (a Gita verse), then the recorded meaning, which falls back to the
+  // browser's voice when it has no clip yet or fails to play.
+  const speakMeaning = () => {
+    setTimeout(() => { if (!started && current() && !fallBack()) fail(button); }, 8000);
+    speak(queue, id, button, fallBack, () => { started = true; });
+  };
+  const meaning = () => {
+    if (!current()) return;
+    started = false;
+    const url = meaningClip(v.en);
+    if (!url) { if (queue.length) speakMeaning(); else fail(button); return; }
+    clip(url, id, () => { started = true; }, stop, (refused) => {
+      if (!refused) meaningFailed.add(url);   // a refusal (autoplay rules) says nothing about the clip
+      if (queue.length) speakMeaning(); else fail(button);
+    });
+  };
+  if (withOriginal && recorded) {
+    // The recitation first; a clip that fails (missing, offline) or never starts is remembered for the visit, and the
+    // meaning follows straight away.
+    clip(v.clip, id, () => { started = true; }, meaning, (refused) => {
+      if (!refused) clipFailed.add(v.clip);
+      note(button, { ...v, clip: null }, false, false);
+      meaning();
+    });
+    return;
+  }
+  if (withOriginal) { speakMeaning(); return; }   // the device-voice original path (ORIGINAL_ALOUD), unused
+  meaning();
+}
+
+// One recorded clip on the press's own audio element: `onEnd` when it finishes, `onFail(refused)` when it errors, is
+// refused (autoplay rules: refused is true) or has not started after 8 seconds. The element is made inside the tap and
+// reused for the next clip, because Safari lets an element play only once the reader's gesture has started it.
+function clip(url, id, onStart, onEnd, onFail) {
+  const current = () => playing && playing.id === id;
+  const audio = playing.audio || (playing.audio = new Audio());
+  const ctl = new AbortController();
+  let started = false, done = false;
+  const finish = () => { done = true; ctl.abort(); };
+  const failOnce = (refused = false) => { if (done || !current()) return; finish(); audio.pause(); onFail(refused); };
+  audio.addEventListener('playing', () => { started = true; onStart(); }, { once: true, signal: ctl.signal });
+  audio.addEventListener('error', () => failOnce(), { once: true, signal: ctl.signal });
+  audio.addEventListener('ended', () => { if (done || !current()) return; finish(); onEnd(); }, { once: true, signal: ctl.signal });
+  setTimeout(() => { if (!started) failOnce(); }, 8000);
+  audio.src = url;
+  audio.play().catch((err) => { if (err.name !== 'AbortError') failOnce(err.name === 'NotAllowedError'); });
+}
+
+// SHA-256 computed synchronously (FIPS 180-4): the first clip must start inside the reader's tap, and Safari refuses
+// sound started after an awaited promise such as the Web Crypto API's.
+const K256 = [0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98,
+  0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefbe4786, 0x0fc19dc6,
+  0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3,
+  0xd5a79147, 0x06ca6351, 0x14292967, 0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e,
+  0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070, 0x19a4c116,
+  0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814,
+  0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2];
+function sha256(bytes) {
+  const len = bytes.length, total = ((len + 9 + 63) >> 6) << 6;
+  const m = new Uint8Array(total);
+  m.set(bytes);
+  m[len] = 0x80;
+  const bits = len * 8;
+  for (let i = 0; i < 8; i++) m[total - 1 - i] = Math.floor(bits / 2 ** (8 * i)) & 0xff;
+  const h = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+  const w = new Uint32Array(64);
+  const rot = (x, n) => (x >>> n) | (x << (32 - n));
+  for (let o = 0; o < total; o += 64) {
+    for (let i = 0; i < 16; i++) w[i] = (m[o + 4 * i] << 24) | (m[o + 4 * i + 1] << 16) | (m[o + 4 * i + 2] << 8) | m[o + 4 * i + 3];
+    for (let i = 16; i < 64; i++) {
+      const a = w[i - 15], b = w[i - 2];
+      w[i] = (w[i - 16] + (rot(a, 7) ^ rot(a, 18) ^ (a >>> 3)) + w[i - 7] + (rot(b, 17) ^ rot(b, 19) ^ (b >>> 10))) | 0;
+    }
+    let [A, B, C, D, E, F, G, H] = h;
+    for (let i = 0; i < 64; i++) {
+      const t1 = (H + (rot(E, 6) ^ rot(E, 11) ^ rot(E, 25)) + ((E & F) ^ (~E & G)) + K256[i] + w[i]) | 0;
+      const t2 = ((rot(A, 2) ^ rot(A, 13) ^ rot(A, 22)) + ((A & B) ^ (A & C) ^ (B & C))) | 0;
+      H = G; G = F; F = E; E = (D + t1) | 0; D = C; C = B; B = A; A = (t1 + t2) | 0;
+    }
+    [A, B, C, D, E, F, G, H].forEach((x, i) => { h[i] = (h[i] + x) | 0; });
+  }
+  return h.map((x) => (x >>> 0).toString(16).padStart(8, '0')).join('');
+}
+
+// The recorded meaning's address: its file is named by the first 16 hex digits of the SHA-256 of the meaning exactly as
+// shown (tools/recitation/meanings.py), so a meaning edited after it was recorded finds no clip and is read by the
+// browser's voice instead of playing old words.
+function meaningClip(en) {
+  if (!MEANING_BASE) return null;
+  const url = `${MEANING_BASE}${sha256(new TextEncoder().encode(en.normalize('NFC'))).slice(0, 16)}.m4a`;
+  return meaningFailed.has(url) ? null : url;
+}
+
+// The queued parts read aloud, one utterance each, by the browser's voices.
+function speak(queue, id, button, fallBack, onStart) {
   try {
     if (synth.speaking || synth.pending) synth.cancel();
     queue.forEach((part, i) => {
@@ -189,7 +304,7 @@ function play(button) {
       u.voice = part.voice;
       u.lang = part.voice.lang.replace('_', '-');
       u.rate = part.rate;
-      u.onstart = () => { started = true; };
+      u.onstart = onStart;
       u.onerror = (e) => {
         if (!playing || playing.id !== id) return;
         // Cancelled from outside (voice typing starting, another tab): the reading is over, so the button goes back to
@@ -211,14 +326,13 @@ function play(button) {
 
 function addButtons() {
   if (playing && !playing.button.isConnected) stop();   // the verse being read has left the page (another leaf, another day's line)
-  if (!voices.en && !(ORIGINAL_ALOUD && (voices.sa || voices.mr))) return;
   for (const copy of document.querySelectorAll('.copy-quote')) {
     const row = copy.parentElement;
     if (row.querySelector('.listen-line')) continue;
     const v = parts(copy);
     if (!v) continue;
     // With no English voice, a line whose original this device cannot read has nothing to listen to.
-    if (!voices.en && !(ORIGINAL_ALOUD && (v.marathi ? voices.mr : voices.sa) && DEVANAGARI.test(v.original))) continue;
+    if (!voices.en && !v.clip && !(ORIGINAL_ALOUD && (v.marathi ? voices.mr : voices.sa) && DEVANAGARI.test(v.original))) continue;
     const b = document.createElement('button');
     b.type = 'button';
     b.className = copy.className.replace('copy-quote', 'listen-line');

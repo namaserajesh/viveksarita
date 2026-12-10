@@ -24,3 +24,6 @@ eval-results/
 social/out/
 .env
 .env.*
+
+# Recorded English meanings go to the R2 bucket, never git (tools/recitation/meanings.py; Rajesh Namase, 2026-12-10)
+/web/audio/meaning/
