@@ -20,7 +20,8 @@ const DEVANAGARI = /[ऀ-ॿ]/;
 // The recorded recitation: one clip per Gita verse, named by chapter and verse. A verse whose clip is missing or fails
 // to load is read with its meaning only.
 const RECITED = /^Bhagavad Gita (\d{1,2})\.(\d{1,2})$/;
-const CLIP_BASE = '/assets/audio/gita/';
+// Resolved from this script's own address, so a build for a subfolder (--site-url .../library/) finds them too.
+const CLIP_BASE = new URL('../audio/gita/', import.meta.url).href;
 // The recorded English meanings (Kokoro af_aoede), one clip per meaning, served by our own
 // audio site, a separate Cloudflare Pages project (allowed in the Content-Security-Policy media-src, tools/sitegen/release.py).
 const MEANING_BASE = 'https://audio.viveksarita.com/meaning/';
@@ -184,7 +185,9 @@ function play(button) {
   if (voices.en) for (const s of sentences(v.en)) queue.push({ text: s, voice: voices.en, rate: 0.95 });
   if (!queue.length && !MEANING_BASE && !(withOriginal && recorded)) { fail(button); return; }
   const id = ++turn;
-  playing = { button, id, said: [], audio: null };   // the utterances stay referenced: a browser may drop one it thinks unused, and its end with it
+  // The utterances stay referenced (a browser may drop one it thinks unused, and its end with it); the audio element is
+  // made here, inside the tap, and reused for every clip of this press (Safari lets only a tap-started element play).
+  playing = { button, id, said: [], audio: (withOriginal && recorded) || MEANING_BASE ? new Audio() : null };
   name(button, true);
   note(button, { ...v, clip: recorded ? v.clip : null }, withOriginal, canOriginal);
   // A browser that never starts (its voices gone, sound refused) must not leave the button saying "Stop" for good.
@@ -208,51 +211,88 @@ function play(button) {
   const meaning = () => {
     if (!current()) return;
     started = false;
-    meaningClip(v.en).then((url) => {
-      if (!current()) return;
-      if (!url) { if (queue.length) speakMeaning(); else fail(button); return; }
-      clip(url, id, () => { started = true; }, stop, () => {
-        meaningFailed.add(url);
-        if (queue.length) speakMeaning(); else fail(button);
-      });
+    const url = meaningClip(v.en);
+    if (!url) { if (queue.length) speakMeaning(); else fail(button); return; }
+    clip(url, id, () => { started = true; }, stop, (refused) => {
+      if (!refused) meaningFailed.add(url);   // a refusal (autoplay rules) says nothing about the clip
+      if (queue.length) speakMeaning(); else fail(button);
     });
   };
   if (withOriginal && recorded) {
     // The recitation first; a clip that fails (missing, offline) or never starts is remembered for the visit, and the
     // meaning follows straight away.
-    clip(v.clip, id, () => { started = true; }, meaning, () => { clipFailed.add(v.clip); note(button, { ...v, clip: null }, false, false); meaning(); });
+    clip(v.clip, id, () => { started = true; }, meaning, (refused) => {
+      if (!refused) clipFailed.add(v.clip);
+      note(button, { ...v, clip: null }, false, false);
+      meaning();
+    });
     return;
   }
   if (withOriginal) { speakMeaning(); return; }   // the device-voice original path (ORIGINAL_ALOUD), unused
   meaning();
 }
 
-// One recorded clip: `onEnd` when it finishes, `onFail` when it errors or has not started after 8 seconds.
+// One recorded clip on the press's own audio element: `onEnd` when it finishes, `onFail(refused)` when it errors, is
+// refused (autoplay rules: refused is true) or has not started after 8 seconds. The element is made inside the tap and
+// reused for the next clip, because Safari lets an element play only once the reader's gesture has started it.
 function clip(url, id, onStart, onEnd, onFail) {
   const current = () => playing && playing.id === id;
-  const audio = new Audio(url);
-  playing.audio = audio;
+  const audio = playing.audio || (playing.audio = new Audio());
+  const ctl = new AbortController();
   let started = false, done = false;
-  const failOnce = () => { if (done || !current()) return; done = true; playing.audio = null; audio.pause(); onFail(); };
-  audio.addEventListener('playing', () => { started = true; onStart(); }, { once: true });
-  audio.addEventListener('error', failOnce, { once: true });
-  audio.addEventListener('ended', () => { if (done || !current()) return; done = true; playing.audio = null; onEnd(); }, { once: true });
+  const finish = () => { done = true; ctl.abort(); };
+  const failOnce = (refused = false) => { if (done || !current()) return; finish(); audio.pause(); onFail(refused); };
+  audio.addEventListener('playing', () => { started = true; onStart(); }, { once: true, signal: ctl.signal });
+  audio.addEventListener('error', () => failOnce(), { once: true, signal: ctl.signal });
+  audio.addEventListener('ended', () => { if (done || !current()) return; finish(); onEnd(); }, { once: true, signal: ctl.signal });
   setTimeout(() => { if (!started) failOnce(); }, 8000);
-  audio.play().catch((err) => { if (err.name !== 'AbortError') failOnce(); });
+  audio.src = url;
+  audio.play().catch((err) => { if (err.name !== 'AbortError') failOnce(err.name === 'NotAllowedError'); });
+}
+
+// SHA-256 computed synchronously (FIPS 180-4): the first clip must start inside the reader's tap, and Safari refuses
+// sound started after an awaited promise such as the Web Crypto API's.
+const K256 = [0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98,
+  0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefbe4786, 0x0fc19dc6,
+  0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3,
+  0xd5a79147, 0x06ca6351, 0x14292967, 0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e,
+  0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070, 0x19a4c116,
+  0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814,
+  0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2];
+function sha256(bytes) {
+  const len = bytes.length, total = ((len + 9 + 63) >> 6) << 6;
+  const m = new Uint8Array(total);
+  m.set(bytes);
+  m[len] = 0x80;
+  const bits = len * 8;
+  for (let i = 0; i < 8; i++) m[total - 1 - i] = Math.floor(bits / 2 ** (8 * i)) & 0xff;
+  const h = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+  const w = new Uint32Array(64);
+  const rot = (x, n) => (x >>> n) | (x << (32 - n));
+  for (let o = 0; o < total; o += 64) {
+    for (let i = 0; i < 16; i++) w[i] = (m[o + 4 * i] << 24) | (m[o + 4 * i + 1] << 16) | (m[o + 4 * i + 2] << 8) | m[o + 4 * i + 3];
+    for (let i = 16; i < 64; i++) {
+      const a = w[i - 15], b = w[i - 2];
+      w[i] = (w[i - 16] + (rot(a, 7) ^ rot(a, 18) ^ (a >>> 3)) + w[i - 7] + (rot(b, 17) ^ rot(b, 19) ^ (b >>> 10))) | 0;
+    }
+    let [A, B, C, D, E, F, G, H] = h;
+    for (let i = 0; i < 64; i++) {
+      const t1 = (H + (rot(E, 6) ^ rot(E, 11) ^ rot(E, 25)) + ((E & F) ^ (~E & G)) + K256[i] + w[i]) | 0;
+      const t2 = ((rot(A, 2) ^ rot(A, 13) ^ rot(A, 22)) + ((A & B) ^ (A & C) ^ (B & C))) | 0;
+      H = G; G = F; F = E; E = (D + t1) | 0; D = C; C = B; B = A; A = (t1 + t2) | 0;
+    }
+    [A, B, C, D, E, F, G, H].forEach((x, i) => { h[i] = (h[i] + x) | 0; });
+  }
+  return h.map((x) => (x >>> 0).toString(16).padStart(8, '0')).join('');
 }
 
 // The recorded meaning's address: its file is named by the first 16 hex digits of the SHA-256 of the meaning exactly as
 // shown (tools/recitation/meanings.py), so a meaning edited after it was recorded finds no clip and is read by the
-// browser's voice instead of playing old words. No address without the Web Crypto API (an insecure page).
-async function meaningClip(en) {
-  if (!MEANING_BASE || !window.crypto?.subtle) return null;
-  try {
-    const bytes = new TextEncoder().encode(en.normalize('NFC'));
-    const hash = await crypto.subtle.digest('SHA-256', bytes);
-    const key = [...new Uint8Array(hash)].slice(0, 8).map((b) => b.toString(16).padStart(2, '0')).join('');
-    const url = `${MEANING_BASE}${key}.m4a`;
-    return meaningFailed.has(url) ? null : url;
-  } catch (e) { return null; }
+// browser's voice instead of playing old words.
+function meaningClip(en) {
+  if (!MEANING_BASE) return null;
+  const url = `${MEANING_BASE}${sha256(new TextEncoder().encode(en.normalize('NFC'))).slice(0, 16)}.m4a`;
+  return meaningFailed.has(url) ? null : url;
 }
 
 // The queued parts read aloud, one utterance each, by the browser's voices.
