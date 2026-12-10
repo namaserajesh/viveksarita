@@ -17,9 +17,12 @@ MAX_LINE = 2000     # and 2,000 characters a line
 # exception is Cloudflare Web Analytics, which Cloudflare Pages adds to each page at the edge: its beacon script comes from
 # static.cloudflareinsights.com and reports to cloudflareinsights.com, with no cookie and nothing that identifies a reader
 # (Rajesh Namase, 2026-12-05: "Cloudflare script", over a count of our own).
+# Recorded English meanings come from our own audio project, a separate Cloudflare Pages site (web/js/listen.js;
+# Rajesh Namase, 2026-12-10: "A separate Pages project for the audio seems fine").
+AUDIO_HOST = 'https://audio.viveksarita.com'
 ANALYTICS_SCRIPT, ANALYTICS_REPORT = 'https://static.cloudflareinsights.com', 'https://cloudflareinsights.com'
 CSP = ("default-src 'self'; script-src 'self' " + ANALYTICS_SCRIPT + "; style-src 'self' 'unsafe-inline'; "
-       "img-src 'self' data: blob:; font-src 'self'; connect-src 'self' " + ANALYTICS_REPORT + "; manifest-src 'self'; "
+       "img-src 'self' data: blob:; media-src 'self' " + AUDIO_HOST + "; font-src 'self'; connect-src 'self' " + ANALYTICS_REPORT + "; manifest-src 'self'; "
        "object-src 'none'; base-uri 'self'; "
        "form-action 'self'; frame-ancestors 'none'")
 SECURITY = [('Content-Security-Policy', CSP),

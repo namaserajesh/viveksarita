@@ -1,7 +1,7 @@
 """Record every verse's English meaning with a local voice, one clip per meaning, named by the meaning's text.
 
 Usage (run with a Python that has kokoro-onnx, numpy and soundfile, e.g. Video Studio's tools/tts/.venv):
-    <python> -I tools/recitation/meanings.py <out-dir> [--text Gita ...] [--limit N]
+    <python> -I tools/recitation/meanings.py <out-dir> [--text Gita ...] [--limit N] [--ref-prefix 1.]
 
 Voice: Kokoro-82M (Apache-2.0) `af_aoede` with British phonemes at speed 0.92 (Rajesh Namase, 2026-12-10: "af_aoede,
 calmer is good"). Kokoro's model files are Video Studio's (tools/tts/model/); set KOKORO_MODEL_DIR to use others.
@@ -57,12 +57,14 @@ def main():
     ap.add_argument('out')
     ap.add_argument('--text', nargs='*', help='only these texts (graph text ids, e.g. Gita Vidura)')
     ap.add_argument('--limit', type=int, default=0, help='at most this many meanings per text (a pilot)')
+    ap.add_argument('--ref-prefix', default='', help='only verses whose number starts so, e.g. "1." for a chapter')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     g = json.load(open(os.path.join(ROOT, 'docs', 'graph.json'), encoding='utf-8'))
     by = {}
     for n in g['nodes']:
-        if n.get('type') == 'verse' and n.get('en') and (not a.text or n['text'] in a.text):
+        if (n.get('type') == 'verse' and n.get('en') and (not a.text or n['text'] in a.text)
+                and str(n.get('ref', '')).startswith(a.ref_prefix)):
             by.setdefault(n['text'], {}).setdefault(key(n['en']), n['en'])   # one clip per distinct meaning
     k = Kokoro(os.path.join(MODEL, 'kokoro-v1.0.onnx'), os.path.join(MODEL, 'voices-v1.0.bin'), espeak_config=EspeakConfig(
         lib_path=os.environ.get('ESPEAK_LIB', '/opt/homebrew/opt/espeak-ng/lib/libespeak-ng.dylib'),

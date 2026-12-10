@@ -1,8 +1,8 @@
 // Listen: a verse read aloud. A Bhagavad Gita verse first plays its recorded recitation (Samskrita Samvadah's
 // parayana, one clip per verse, served from this site); then our meaning is read with an English voice the reader's
 // browser offers (its speech synthesis). The button stands beside "Copy as a quote", so it is on every verse that has
-// its actions: the reader, today's verse, an answer, a theme, a topic, an area and the wall of lines. The only thing
-// fetched is a Gita clip from this site, and nothing is recorded. The most natural voice the browser offers reads the
+// its actions: the reader, today's verse, an answer, a theme, a topic, an area and the wall of lines. The only things
+// fetched are recordings: a Gita clip from this site and the meaning from our audio site; nothing is recorded. The most natural voice the browser offers reads the
 // meaning, even an online one: the meaning is our own published text and says nothing about the reader, so sending it
 // to a voice's maker costs no privacy (the Privacy page says so).
 
@@ -21,10 +21,9 @@ const DEVANAGARI = /[ऀ-ॿ]/;
 // to load is read with its meaning only.
 const RECITED = /^Bhagavad Gita (\d{1,2})\.(\d{1,2})$/;
 const CLIP_BASE = '/assets/audio/gita/';
-// The recorded English meanings (Kokoro af_aoede, Rajesh Namase, 2026-12-10), one clip per meaning.
-// shortcut: served from this site's own assets while the R2 bucket is not set up; point MEANING_BASE at the bucket's
-// address (and allow it in the Content-Security-Policy media-src) once it exists.
-const MEANING_BASE = '/assets/audio/meaning/';
+// The recorded English meanings (Kokoro af_aoede, Rajesh Namase, 2026-12-10), one clip per meaning, served by our own
+// audio site, a separate Cloudflare Pages project (allowed in the Content-Security-Policy media-src, tools/sitegen/release.py).
+const MEANING_BASE = 'https://audio.viveksarita.com/meaning/';
 const clipFor = (ref) => { const m = RECITED.exec(ref); return m ? `${CLIP_BASE}${Number(m[1])}.${Number(m[2])}.m4a` : null; };
 // macOS lists these novelty voices as English: none of them should read a verse.
 const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph)\b/;
