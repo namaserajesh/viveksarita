@@ -39,13 +39,14 @@ the Reading Room.
 > nature.
 >
 > The first pada describes those movements and how they settle: by practice and by letting go (1.12), practice kept
-> up for a long time and without a break (1.14). It names the obstacles every practice meets, from illness and doubt
-> to sloth, and offers a way to keep one's own mind clear among happy, suffering, good and difficult people (1.33).
-> The second pada turns to method. It names the afflictions that trouble the mind, then lays out the eight limbs,
-> starting with five restraints everyone can recognize: nonviolence, truthfulness, not stealing, continence and not
-> grasping. Posture, which most people now mean by yoga, gets one line: steady and comfortable (2.46). The third pada
-> moves through concentration, meditation and absorption to a long list of powers, which the text itself calls
-> obstacles (3.37). The fourth closes on freedom, kaivalya.
+> up for a long time and without a break (1.14). It names the obstacles every practice meets, illness, doubt and
+> sloth among them, and offers a way to keep one's own mind clear among happy, suffering, good and difficult people
+> (1.33). The second pada turns to method. It names the afflictions that trouble the mind, then lays out the eight
+> limbs, starting with five restraints everyone can recognize: nonviolence, truthfulness, not stealing, continence
+> and not grasping. Posture, which most people now mean by yoga, is defined in one line: steady and comfortable
+> (2.46). The third pada moves through concentration, meditation and absorption to a long list of powers; it calls
+> some of them obstacles to samadhi (3.37) and finds freedom only in letting go even of them (3.50). The fourth pada
+> closes on kaivalya, final freedom.
 >
 > Read the first two padas first; they hold nearly every line that speaks to daily life, among them 2.33, on turning
 > a troubling thought toward its opposite. The powers, and the results the text promises from its disciplines, are
