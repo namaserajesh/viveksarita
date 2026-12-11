@@ -2,7 +2,7 @@
 cause-and-effect ladders and the dialogues."""
 from html import escape as E
 
-from . import charts, pages_graph, texts, urls, wheel
+from . import charts, pages_graph, paintings, texts, urls, wheel
 from . import components as C
 from .layout import page
 from .pages_reader import step_path
@@ -143,7 +143,7 @@ def passage(site, node_id):
     cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (f'wisdom-map/{kind}/', kind_name), (path, name)], E(name),
                     f'{E(span.rstrip(")"))}. {len(node["steps"])} steps.')
     body = (f'<section class="band surface-page" aria-labelledby="steps-title"><div class="wrap thread-in"><h2 class="vh" id="steps-title">The steps</h2>'
-            f'<div class="ladders ladders-one">{charts.ladder(site, depth, node_id, heading="h3")}</div></div></section>')
+            f'{paintings.figure(depth, "map-" + node_id[2:], "paint-lead")}<div class="ladders ladders-one">{charts.ladder(site, depth, node_id, heading="h3")}</div></div></section>')
     group = [n['id'] for n in (arcs(lib) if node['type'] == 'arc' else chains(lib)) if own_page(n)]
     after = group[(group.index(node_id) + 1) % len(group)]
     nxt = C.where_next(site, depth, [

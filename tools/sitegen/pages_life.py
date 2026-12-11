@@ -4,7 +4,7 @@ import re
 from html import escape as E
 from urllib.parse import quote
 
-from . import charts, guides, icons, stories, texts, urls
+from . import charts, guides, icons, paintings, stories, texts, urls
 from . import components as C
 from .layout import page
 from .pages_home import CRISIS
@@ -210,6 +210,9 @@ def area(site, area_id):
     onpage = (f'<nav class="cover-pills cover-onpage" aria-labelledby="onpage-title"><h2 id="onpage-title">On this page</h2><ul>'
               + ''.join(f'<li><a class="pill" href="#{ident}">{E(label)}</a></li>' for ident, label in marks) + '</ul></nav>')
 
+    # The area's painting, under its opening band, when it has one (tools/sitegen/paintings.py).
+    fig = paintings.figure(depth, 'life-' + area_id, 'paint-lead')
+    lead = f'<section class="band surface-page band-paint"><div class="wrap thread-in">{fig}</div></section>' if fig else ''
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
                     f'{E(prose_blurb(a["blurb"]))}: answers {"from " + E(books) + ", " if books else ""}in plain words, each with the verse it comes from.',
                     extra=starts + crisis + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero)
@@ -226,7 +229,7 @@ def area(site, area_id):
                 description=[f'What {books} say about {listed}, in plain words, each answer with its verse.',
                              f'What {area_books(site, area_id, 1)} say about {listed}, in plain words, each answer with its verse.',
                              f'{a["name"]}: {blurb}, answered in plain words from old Indian texts, each answer with its verse.'],
-                body=cover + questions + themes + ideas + opening + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
+                body=cover + lead + questions + themes + ideas + opening + ladders + lines + where + nxt, styles=('cover', 'verse', 'life', 'charts'), section='life/')
 
 
 SAYING_LANG = {'marathi-proverbs.md': 'mr', 'marathi-saints.md': 'mr', 'hindi-proverbs.md': 'hi', 'sanskrit-one-liners.md': 'sa'}
@@ -323,7 +326,7 @@ def theme(site, theme_id):
         more = guides.links_line(site, depth, s['id'], 'sit-guide')   # a released guide on this situation, if any
         more += stories.links_line(site, depth, s['id'], 'sit-guide')   # and a released story, if any
         sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
-                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{body}{note}{more}</div></section>')
+                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{paintings.figure(depth, paintings.key(s["id"]), "sit-paint")}{body}{note}{more}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]
     nxt = C.where_next(site, depth, [
         # An area with a single theme has no next theme: its place is taken by the way back to all the areas.

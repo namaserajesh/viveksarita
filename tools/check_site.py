@@ -108,6 +108,25 @@ def painted_covers(out):
 READABLE = ('.html', '.css', '.js', '.mjs', '.json', '.xml', '.txt', '.svg', '.webmanifest')
 
 
+def reading_paintings(out):
+    """Every painting a reading page names (docs/paintings.json, tools/make_site_paintings.py) has its file and words
+    for the picture, and every picture a built page shows from web/img/paintings/ is in the built site."""
+    path = os.path.join(ROOT, 'docs', 'paintings.json')
+    if not os.path.exists(path):
+        return
+    for key, p in json.load(open(path, encoding='utf-8')).items():
+        if not p.get('alt'):
+            bad(f'painting {key}: no words for the picture (alt)')
+        if not os.path.exists(os.path.join(ROOT, 'web', 'img', 'paintings', p['file'])):
+            bad(f'painting {key}: {p["file"]} is missing from web/img/paintings/ (run tools/make_site_paintings.py)')
+    for root, _, files in os.walk(out):
+        for name in files:
+            if name.endswith('.html'):
+                for src in re.findall(r'assets/img/paintings/([^"?]+)', open(os.path.join(root, name), encoding='utf-8').read()):
+                    if not os.path.exists(os.path.join(out, 'assets', 'img', 'paintings', src)):
+                        bad(f'{os.path.relpath(os.path.join(root, name), out)}: names a painting not in the build: {src}')
+
+
 def crisis_gates(out):
     """The safety replies' fixed lines (the crisis reply's comforting lines, the abuse reply's helplines and its
     comforting lines) reach the page and the service only approved and reviewed, and the build refuses a placeholder
@@ -1656,6 +1675,7 @@ def main():
 
     build_manifest(SITE, strict)
     painted_covers(SITE)
+    reading_paintings(SITE)
     crisis_gates(SITE)
     opening_gates()
     column_gates()
