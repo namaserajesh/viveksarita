@@ -3,7 +3,7 @@ battlefield of Kurukshetra"), read from docs/voices.tsv (Rajesh Namase, 2026-12-
 
 The speaker of a verse is the one textfacts counts: the latest speech mark in the chapter data at or before the verse
 (textfacts.verse_speakers). A row's scope is a text, a file, or a part of a file: `file@2.20` (one chapter) or
-`file@6.17.39-6.17.42` (a run of verses), for a file whose listener changes or that has no speech marks at all
+`file@6.17.39-6.17.42` (a run of verses) or `file@Katha Upanishad 1.1.20` (one verse), for a file whose listener changes or that has no speech marks at all
 (the Ramayana selection, where narration and several speakers alternate). The most specific scope wins."""
 import os
 import re
@@ -18,19 +18,19 @@ ANY = '*'
 
 def _ref(ref):
     """A verse reference as numbers, for ranges: 5.122.38+39ab is (5, 122, 38)."""
-    m = re.match(r'\d+(?:\.\d+)*', ref)
+    m = re.search(r'\d+(?:\.\d+)*', ref)
     if not m:
         raise BuildError(f'voices.tsv: cannot read the reference {ref!r}')
     return tuple(int(x) for x in m.group(0).split('.'))
 
 
 def _part(spec):
-    """A test for one part of a file: a chapter prefix (2.20) or an inclusive range (6.17.39-6.17.42)."""
+    """A test for one part of a file: a chapter (2.20), one verse named as the site writes it (Katha Upanishad 1.1.20),
+    or an inclusive range of verses (6.17.39-6.17.42)."""
     if '-' in spec:
         lo, hi = (_ref(x) for x in spec.split('-', 1))
-        return lambda r: lo <= r <= hi
-    pre = _ref(spec)
-    return lambda r: r[:len(pre)] == pre
+        return lambda r, ref: lo <= r <= hi   # only in a file that holds one text
+    return lambda r, ref: ref == spec or ref.startswith(spec + '.')   # one chapter, or one verse named in full
 
 
 def load(root):
@@ -61,7 +61,7 @@ class Voices:
         parts = self.parts.get(v['file'], ())
         r = _ref(v['ref']) if parts else None
         for test, speaker, who in parts:
-            if speaker == sp and test(r):
+            if speaker == sp and test(r, v['ref']):
                 return who
         return self.table.get((v['file'], sp)) or self.table.get((v['text'], sp))
 
