@@ -11,6 +11,23 @@ from .layout import page
 BENTO = ['book-big', 'book-m', 'book-m', 'book-m', 'book-m']
 
 
+def _tail(at, total):
+    """The classes that keep the bento's last row full (Rajesh Namase, 2026-12-11: a lone cover in the last row left an
+    empty space beside it). Wide, the covers after the first five go three to a row: one left over makes the last
+    four go four to a row (`book-w4`), two left over go half and half (`book-w2`). Medium, the covers after the
+    first go two to a row: an odd one out spans the row (`book-wide-m`)."""
+    rest, i = total - len(BENTO), at - len(BENTO)   # i: place among the covers after the first five
+    out = ''
+    if rest > 0 and i >= 0:
+        if rest % 3 == 1 and rest >= 4 and i >= rest - 4:
+            out += ' book-w4'
+        elif rest % 3 == 2 and i >= rest - 2:
+            out += ' book-w2'
+    if (total - 1) % 2 == 1 and at == total - 1 and at > 0:
+        out += ' book-wide-m'
+    return out
+
+
 def shelf(site, depth, text_ids, place=True, bento=False):
     """The texts as covers, one per text, each on its own pigment's deep tone with a drawing made from its
     own numbers (covers.py). Above it, a line the site script fills with the chapter and verse this reader
@@ -46,7 +63,7 @@ def shelf(site, depth, text_ids, place=True, bento=False):
                         f'<p class="book-count">{count}</p>{art}</div>')
             continue
         at = full.index(tid)
-        size = (' ' + (BENTO[at] if at < len(BENTO) else 'book-w')) if bento else ''
+        size = (' ' + (BENTO[at] if at < len(BENTO) else 'book-w') + _tail(at, len(full))) if bento else ''
         long = ' book-sa-long' if len(t['sa'] or '') > 12 else ''   # a long name is set smaller, never broken inside a word
         title = (f'<span class="book-sa{long}" lang="{texts.lang(tid)}">{E(t["sa"])}</span>' if t['sa'] else '') + f'<span class="book-name">{E(name)}</span>'
         # The line under the drawing that says what its marks stand for describes a picture a screen reader skips.

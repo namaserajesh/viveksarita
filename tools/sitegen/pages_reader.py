@@ -3,7 +3,7 @@ record and its ties. Hard verses are shown, as the text has them, under a cautio
 import collections
 from html import escape as E
 
-from . import caution, chapters, texts, urls
+from . import caution, chapters, paintings, texts, urls
 from . import components as C
 from .layout import page
 from .model import BuildError
@@ -92,7 +92,7 @@ def verse_block(site, depth, v, extra):
     # stop: in a chapter of 130 verses that is 130 fewer stops between a keyboard reader and the next action.
     return (f'<article class="{cls}" id="{E(anchor)}"><h3 class="rv-num"><a href="#{E(anchor)}" tabindex="-1">{E(v["ref"])}</a>{head}</h3>'
             f'<div class="rv-sa">{speaker}{C.verse_text(v)}</div>'
-            f'<div class="rv-en"><p class="rv-meaning">{E(v["en"])}</p>{caution_note(v, extra)}{links}{check}{actions}</div></article>')
+            f'<div class="rv-en"><p class="rv-meaning">{E(v["en"])}</p>{paintings.figure(depth, paintings.key(v["id"]), "rv-paint")}{caution_note(v, extra)}{links}{check}{actions}</div></article>')
 
 
 def chapter(site, file):
@@ -127,7 +127,9 @@ def chapter(site, file):
     by_leaf_tool = '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>'
     extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
-                    E(ti['name']), lede, display=f'<p class="cover-sa" lang="{lang}">{E(ti["sa"])}</p>' if ti['sa'] else '', extra=extra, pig=t['pig'])
+                    E(ti['name']), lede, display=(f'<p class="cover-sa" lang="{lang}" style="--sa:{max(len(w) for w in ti["sa"].split())}">{E(ti["sa"])}</p>'
+                             if ti['sa'] else ''), extra=extra, pig=t['pig'],
+                    art=paintings.plate(depth, paintings.chapter_key(t['pig'], file)))   # the chapter's painting, beside its title
 
     order = chapters.files(lib, text_id)
     here = order.index(file)
@@ -202,7 +204,8 @@ def chapter(site, file):
     reader = (f'<section class="reader surface-page{wide}" data-show="both" data-size="1" data-pig="{t["pig"]}" '
               f'data-path="{E(path)}" data-name="{E(place)}" aria-labelledby="text-title">'
               f'<div class="rail" aria-hidden="true"><span class="rail-label">Verses</span>{rail}</div><div class="wrap thread-in">'
-              f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}{words}<div class="rvs">{"".join(blocks)}</div>'
+              f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}{words}'
+              f'<div class="rvs">{"".join(blocks)}</div>'
               f'{colophon}<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div>'
               # On a phone the tools scroll away with the top of the chapter; this brings them back in one tap.
               '<a class="to-tools" href="#reader-tools" hidden>Verse list and text size</a></section>')

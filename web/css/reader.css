@@ -74,7 +74,7 @@ html:not(.js) .reader-tools { display: none; }
 .rv-print { max-width: 36rem; margin-top: var(--space-1); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
 .rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-3); margin-top: var(--space-2); font-size: var(--text-sm); }
 .rv-actions .copy-status { flex-basis: auto; min-height: 0; }
-.reader[data-show="sa"] .rv-meaning, .reader[data-show="en"] .rv-sa { display: none; }
+.reader[data-show="sa"] .rv-meaning, .reader[data-show="sa"] .rv-paint, .reader[data-show="en"] .rv-sa { display: none; }
 
 /* The chapter's close, as in a manuscript: iti, "here it ends". Its knot on the thread is filled: the
    thread is tied off here. */

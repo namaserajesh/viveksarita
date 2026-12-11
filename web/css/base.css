@@ -319,3 +319,14 @@ body { overflow-wrap: break-word; }
 @media (max-width: 30rem) { .text-tag { white-space: normal; } }
 /* On a narrow screen the theme control's legend takes its own line, so the three choices keep one row at large text. */
 @media (max-width: 30rem) { .seg legend { float: none; margin-bottom: var(--space-1); } }
+
+/* Paintings in reading pages (tools/sitegen/paintings.py): a landscape band cut around a painted scene, beside its
+   verse, at the head of a chapter, a Wisdom Map story or a life area, and above a situation. Its own width and height
+   are set in the markup, so nothing moves when it arrives; the dark ground shows while it loads. */
+.paint { margin: var(--space-5) 0; max-width: 36rem; }
+.paint img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-float); background: oklch(24% 0.02 250); }
+.paint-lead { max-width: 48rem; margin-block: var(--space-6); }
+.rv-paint { max-width: 28rem; margin-block: var(--space-4); }
+.sit-paint { max-width: 32rem; margin-block: var(--space-3) var(--space-5); }
+.band-paint { padding-block: var(--space-6) 0; }
+.band-paint .paint-lead { margin-block: 0; }
