@@ -5,6 +5,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Patanjali's Yoga Sutras released to the public build (Rajesh Namase, 2026-12-10: "Yoga Sutras release (#5) - Go";
+  introduction approved 2026-12-11): the introduction, seven new MAP rows and 1.12 added to "My mind will not settle"
+  (nine sutras in all), the `yogasutras` color, and the 17 `Guide: yes` sutras now offered as guidance.
 - Listen reads the meaning with the most natural voice the browser offers (Edge's Natural voices, Chrome's Google voices, Apple's downloaded Premium and Enhanced voices) instead of the first voice kept on the device; the old compact voices come last. The Privacy page says an online voice may now be chosen for our own text.
 - A question about harming yourself or being hurt now gets the same answer page as any question, with the help lines at
   the end of the answer (Rajesh Namase, 2026-12-06: "don't treat those questions differently, just show the answers and
