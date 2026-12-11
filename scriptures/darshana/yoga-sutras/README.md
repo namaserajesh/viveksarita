@@ -21,14 +21,14 @@ below). Stage 5 (a fresh-context review) done 2026-12-03, and its fixes applied 
 8 more caution lines (2.12 to 2.15, and the breath sutras 1.34 and 2.49 to 2.51), 61 in all. The guidance decisions
 followed on 2026-12-03 (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"): 17 sutras carry
 `Guide: yes`, 2.42 takes a private-counsel caution in place of the promised-result one, and the caution labels drafted
-in stages 4 and 5 are confirmed as written (see Guide lines below). MAP rows for nine sutras were added on 2026-12-11 for the release (proposed in stage 4). The text is registered
-with `released: false` until its introduction is approved, so only a preview build shows it.
+in stages 4 and 5 are confirmed as written (see Guide lines below). MAP rows for nine sutras were added on 2026-12-11 for the release (proposed in stage 4). The text was released on 2026-12-11
+(Rajesh Namase, 2026-12-10: "Yoga Sutras release (#5) - Go"; introduction approved 2026-12-11).
 
 **Layer.** Registered in the `reading` layer of `docs/texts.json`, so a sutra is offered as guidance only when its block
 carries `Guide: yes` (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"); the other 178 stay in
 the Reading Room.
 
-## Introduction (draft 2026-12-11)
+## Introduction (approved by Rajesh Namase, 2026-12-11)
 
 *Written 2026-12-11 for the text's Reading Room page. It goes live only once approved.*
 
@@ -287,7 +287,5 @@ Proceed").
 
 ## Not yet done
 
-- **Introduction:** drafted 2026-12-11 (above), awaiting approval; release is then a change of `released` to true in
-  `docs/texts.json`. MAP rows for nine sutras were added the same day.
 - **Concept tags** (a `tools/concept_review.py` pass): not a release step; several released texts carry few or none.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
