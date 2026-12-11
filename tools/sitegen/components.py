@@ -231,13 +231,15 @@ def quote(site, depth, v, i=0, quiet=False):
     """A line quoted inside an answer, the same shape the Ask answer builds in the browser: who says it,
     its meaning in plain words, the Sanskrit beside it, and what can be done with it. `i` is its place
     among the quotes, which sets the words that lead it in. Never called for a line unfit for guidance."""
-    from . import texts, urls
+    from . import texts, urls, voices
     lib = site.lib
     if not v.get('guide_ok'):
         raise ValueError(f'{v["id"]} is not fit for guidance and cannot be quoted in an answer')
     t = texts.BY_ID[v['text']]
+    said = voices.who(lib, v)   # who says it, and to whom (docs/voices.tsv); '' for a text with no speakers
+    said = f'<span class="quote-who">{E(said)}</span>' if said else ''
     return (f'<figure class="quote"><figcaption class="quote-by">{"And " if i > 1 else ""}<span class="pig" data-pig="{t["pig"]}" aria-hidden="true"></span>'
-            f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}</figcaption>'
+            f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}{SAYS[min(i, 2)]}{said}</figcaption>'
             f'<blockquote class="quote-en">“{tail(v["en"])}</blockquote>{gloss(lib, v)}{verse_text(v)}'
             # the record sits in the row of actions, ahead of the place where "Copied" is announced
             + actions(site, depth, v, quiet) + '</figure>')
@@ -281,12 +283,16 @@ def explain(node, heading='h3'):
 
 
 def explain_fold(node):
-    """The longer answer behind a disclosure, closed by default, where a page holds many answers (a theme
-    page), so the page stays one that can be scanned. A real details element: it opens without script."""
+    """The longer answer where a page holds many answers (a theme page): its first paragraph in place, so the
+    reason behind the advice is read without a click (issue #156 item A, Rajesh Namase, 2026-12-11), and the rest
+    behind a disclosure, closed by default, so the page stays one that can be scanned. A real details element:
+    it opens without script."""
     if not node['explain']:
         return ''
-    return ('<details class="longer-fold"><summary>Read the longer answer</summary>'
-            + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in node['explain']) + '</details>')
+    first, *rest = node['explain']
+    more = ('<details class="longer-fold"><summary>Read the rest of the answer</summary>'
+            + ''.join(f'<p class="answer-explain">{E(p)}</p>' for p in rest) + '</details>') if rest else ''
+    return f'<div class="answer-longer"><p class="answer-explain">{E(first)}</p>{more}</div>'
 
 
 def source(site, depth, v, first=True):

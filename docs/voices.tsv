@@ -1,0 +1,66 @@
+# Who says a quoted line, and to whom: the small line under a quote's reference (Rajesh Namase, 2026-12-11, issue #156 item B).
+# speaker: the English name tools/sitegen/textfacts.py gives a speech mark (the chapter data), or, for the Ramayana
+# selection, the name its own translation opens a speech with ("Rama said:"); * stands for a line no speech names.
+# scope: a text id, or a file, which wins over its text. who = - marks a narrator: the line falls to the scope's * row.
+# A quoted line whose text has rows here and whose speaker has none stops the build, so no quote goes unchecked.
+# Every row is checked against the passage: who speaks and who is addressed, nothing more.
+scope	speaker	who
+Gita	Krishna	Krishna to Arjuna, on the battlefield of Kurukshetra
+Gita	Arjuna	Arjuna to Krishna, on the battlefield of Kurukshetra
+Gita	Sanjaya	Sanjaya, telling the blind king Dhritarashtra what happens on the battlefield
+Gita	Dhritarashtra	King Dhritarashtra, asking Sanjaya about the battle
+Uddhava	Krishna	Krishna to his friend Uddhava, before leaving the world
+Uddhava	Uddhava	Uddhava, asking Krishna
+Uddhava	Shuka	The sage Shuka, telling the story to King Parikshit
+Uddhava	Yadu	King Yadu, asking a wandering ascetic, in a story Krishna tells Uddhava
+Uddhava	Pingala	Pingala, a courtesan who stopped waiting, in a story Krishna tells Uddhava
+Uddhava	Aila (Pururavas)	King Pururavas, after his loss, in a story Krishna tells Uddhava
+Uddhava	Sanaka and his brothers	The sage Sanaka and his brothers, asking, in a story Krishna tells Uddhava
+scriptures/gita/uddhava-gita/chapter-07.md	A brahmin	A wandering ascetic, answering King Yadu, in a story Krishna tells Uddhava
+scriptures/gita/uddhava-gita/chapter-08.md	A brahmin	A wandering ascetic, answering King Yadu, in a story Krishna tells Uddhava
+scriptures/gita/uddhava-gita/chapter-09.md	A brahmin	A wandering ascetic, answering King Yadu, in a story Krishna tells Uddhava
+scriptures/gita/uddhava-gita/chapter-23.md	A brahmin	A brahmin of Avanti, insulted and unmoved, in a story Krishna tells Uddhava
+Vidura	Vidura	Vidura to the sleepless King Dhritarashtra
+Vidura	Dhritarashtra	King Dhritarashtra, asking Vidura
+Vidura	The doorkeeper	The doorkeeper, announcing Vidura to the king
+Vidura	Virochana	Virochana, in the story of Keshini's suitors that Vidura tells
+Vidura	Sudhanva	Sudhanva, in the story of Keshini's suitors that Vidura tells
+Vidura	Prahlada	Prahlada, judging between his son and Sudhanva, in a story Vidura tells
+Vidura	Keshini	Keshini, in the story of her suitors that Vidura tells
+Vidura	The Sadhyas	The Sadhyas, asking a swan, in a story Vidura tells
+Vidura	The swan	The swan, answering the Sadhyas, in a story Vidura tells
+Krishna Niti	Vaishampayana	-
+scriptures/niti/krishna-niti/karna-8-49-truth-and-falsehood.md	Krishna	Krishna to Arjuna, after Arjuna nearly kills his brother to keep a vow
+scriptures/niti/krishna-niti/karna-8-49-truth-and-falsehood.md	Arjuna	Arjuna to Krishna
+scriptures/niti/krishna-niti/sabha-2-13-to-2-20-jarasandha.md	Krishna	Krishna to Yudhishthira, on the threat of King Jarasandha
+scriptures/niti/krishna-niti/shanti-12-223-why-narada-is-honored.md	Krishna	Krishna to King Ugrasena, on why the sage Narada is honored
+scriptures/niti/krishna-niti/shanti-12-223-why-narada-is-honored.md	Ugrasena	King Ugrasena, asking Krishna
+scriptures/niti/krishna-niti/shanti-12-223-why-narada-is-honored.md	Bhishma	Bhishma to Yudhishthira
+scriptures/niti/krishna-niti/shanti-12-223-why-narada-is-honored.md	Yudhishthira	Yudhishthira, asking Bhishma
+scriptures/niti/krishna-niti/shanti-12-46-54-55-sending-to-bhishma.md	Krishna	Krishna to Yudhishthira, after the war, on learning from Bhishma
+scriptures/niti/krishna-niti/shanti-12-82-narada.md	Krishna	Krishna to the sage Narada, on leading his quarrelsome clan, in a story Bhishma tells
+scriptures/niti/krishna-niti/shanti-12-82-narada.md	Narada	The sage Narada, answering Krishna, in a story Bhishma tells
+scriptures/niti/krishna-niti/shanti-12-82-narada.md	Bhishma	Bhishma to Yudhishthira
+scriptures/niti/krishna-niti/shanti-12-82-narada.md	Yudhishthira	Yudhishthira, asking Bhishma
+scriptures/niti/krishna-niti/stri-11-25-26-reply-to-gandhari.md	Krishna	Krishna to Gandhari, after the war
+scriptures/niti/krishna-niti/udyoga-5-122-to-duryodhana.md	*	Krishna to Duryodhana, on his peace mission
+scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md	Krishna	Krishna to Duryodhana and the Kuru elders, on his peace mission
+scriptures/niti/krishna-niti/udyoga-5-138-140-offer-to-karna.md	Krishna	Krishna to Karna, before the war
+scriptures/niti/krishna-niti/udyoga-5-29-reply-to-sanjaya.md	Krishna	Krishna to Sanjaya, the Kauravas' envoy
+scriptures/niti/krishna-niti/udyoga-5-70-71-before-the-mission.md	Krishna	Krishna to Yudhishthira, before setting out to seek peace
+scriptures/niti/krishna-niti/udyoga-5-91-to-vidura.md	Krishna	Krishna to Vidura, on why he still goes to seek peace
+scriptures/niti/krishna-niti/udyoga-5-93-assembly-speech.md	Krishna	Krishna to the Kuru assembly, on his peace mission
+scriptures/ramayana/ayodhya-2-100-kachchit.md	Rama	Rama to his brother Bharata, in the forest
+scriptures/ramayana/aranya-3-37-39-maricha.md	Maricha	Maricha to Ravana, warning him off
+scriptures/ramayana/yuddha-6-9-16-vibhishana.md	Vibhishana	Vibhishana to Ravana and his council
+scriptures/ramayana/yuddha-6-9-16-vibhishana.md	Ravana	Ravana, answering Vibhishana
+scriptures/ramayana/yuddha-6-9-16-vibhishana.md	Indrajit	Indrajit, mocking his uncle Vibhishana
+scriptures/ramayana/yuddha-6-17-18-refuge.md	Rama	Rama to Sugriva and the monkey leaders, on giving Vibhishana refuge
+scriptures/ramayana/yuddha-6-17-18-refuge.md	Sugriva	Sugriva to Rama, on Vibhishana
+scriptures/ramayana/yuddha-6-17-18-refuge.md	The counselors	Rama's counselors, advising him on Vibhishana
+scriptures/ramayana/yuddha-6-17-18-refuge.md	Angada	Angada, advising Rama on Vibhishana
+scriptures/ramayana/yuddha-6-17-18-refuge.md	Jambavan	Jambavan, advising Rama on Vibhishana
+scriptures/ramayana/yuddha-6-17-18-refuge.md	Mainda	Mainda, advising Rama on Vibhishana
+scriptures/ramayana/yuddha-6-17-18-refuge.md	Hanuman	Hanuman, advising Rama on Vibhishana
+scriptures/ramayana/yuddha-6-17-18-refuge.md	The monkeys	The monkey army, to Sugriva
+scriptures/ramayana/yuddha-6-17-18-refuge.md	Vibhishana	Vibhishana, asking Rama for refuge
