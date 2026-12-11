@@ -5,6 +5,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Paintings across the reading pages (Rajesh Namase, 2026-12-11): 154 in all, on verse, situation, chapter, life area
+  and Wisdom Map pages. A chapter's painting sits in the right side of its title band, the chapter's Sanskrit name sized
+  to fit beside it; every painting ships at 1024 px with a 720 px copy, so it stays sharp. Krishna and Rama appear in a
+  scene where it calls for them. The Yoga Sutras now have a painted cover, and the home page shelf's last row is always full.
 - Patanjali's Yoga Sutras released to the public build (Rajesh Namase, 2026-12-10: "Yoga Sutras release (#5) - Go";
   introduction approved 2026-12-11): the introduction, seven new MAP rows and 1.12 added to "My mind will not settle"
   (nine sutras in all), the `yogasutras` color, and the 17 `Guide: yes` sutras now offered as guidance.

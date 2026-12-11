@@ -586,6 +586,31 @@
   "show_big": 0.5,
   "top": "rgb(7 14 7)"
  },
+ "Yoga Sutras": {
+  "alt": "A yogi seated perfectly still under a lone tree above a mountain lake at first light, his reflection unbroken in the water.",
+  "base": 0.68,
+  "bright": 0.0307,
+  "files": [
+   {
+    "bytes": 13470,
+    "file": "yoga-sutras-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 58672,
+    "file": "yoga-sutras-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(18 24 32)",
+  "fx": 0.3,
+  "fy": 0.43,
+  "show": 0.5,
+  "show_big": 0.58,
+  "top": "rgb(27 34 43)"
+ },
  "Yoga Vasistha": {
   "alt": "A sage and a prince seated at a mountain cave at dawn.",
   "base": 0.68,

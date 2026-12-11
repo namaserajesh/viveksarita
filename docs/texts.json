@@ -630,7 +630,15 @@
    "editions": [
     "agashe-yogasutras-1904"
    ],
-   "cover": null
+   "cover": {
+    "master": "yogasutras",
+    "base": 0.68,
+    "show": 0.5,
+    "show_big": 0.58,
+    "fx": 0.3,
+    "fy": 0.43,
+    "alt": "A yogi seated perfectly still under a lone tree above a mountain lake at first light, his reflection unbroken in the water."
+   }
   },
   {
    "id": "Vairagya Shataka",

@@ -37,12 +37,29 @@ def chapter_key(pig, file):
     return f'ch-{pig}-{m.group(1) if m else stem}'
 
 
-def figure(depth, k, cls):
+def _srcset(up, p):
+    """Every size of a painting, for the browser to choose by the room it has and the screen's density."""
+    return ', '.join(f'{up}assets/img/paintings/{E(f["file"])} {f["w"]}w' for f in p.get('files') or [p])
+
+
+def figure(depth, k, cls, sizes='(min-width: 48rem) 40rem, 92vw'):
     """The painting `k` as a figure, or '' when it has none. Lazy, with its own size set so nothing moves when it
     arrives, and its alt text from the list."""
     p = all_paintings().get(k)
     if not p:
         return ''
     up = '../' * depth
-    return (f'<figure class="paint {cls}"><img src="{up}assets/img/paintings/{E(p["file"])}" width="{p["w"]}" height="{p["h"]}" '
-            f'alt="{E(p["alt"])}" loading="lazy" decoding="async"></figure>')
+    return (f'<figure class="paint {cls}"><img src="{up}assets/img/paintings/{E(p["file"])}" srcset="{_srcset(up, p)}" sizes="{sizes}" '
+            f'width="{p["w"]}" height="{p["h"]}" alt="{E(p["alt"])}" loading="lazy" decoding="async"></figure>')
+
+
+def plate(depth, k, fy=0.5):
+    """The painting `k` as the plate in a page's opening band (components.cover `art`), or '' when it has none: in
+    the empty right side of a chapter's title band (Rajesh Namase, 2026-12-11). Shown whole, unscaled (the
+    `cover-paint-band` class), so the full-width file stays sharp; loaded at once, since it is the first thing seen."""
+    p = all_paintings().get(k)
+    if not p:
+        return ''
+    up = '../' * depth
+    return (f'<img class="cover-paint cover-paint-band" src="{up}assets/img/paintings/{E(p["file"])}" srcset="{_srcset(up, p)}" '
+            f'sizes="(min-width: 64rem) 34rem, 92vw" width="{p["w"]}" height="{p["h"]}" alt="{E(p["alt"])}" style="--fy:{fy}" decoding="async">')

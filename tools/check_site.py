@@ -117,12 +117,13 @@ def reading_paintings(out):
     for key, p in json.load(open(path, encoding='utf-8')).items():
         if not p.get('alt'):
             bad(f'painting {key}: no words for the picture (alt)')
-        if not os.path.exists(os.path.join(ROOT, 'web', 'img', 'paintings', p['file'])):
-            bad(f'painting {key}: {p["file"]} is missing from web/img/paintings/ (run tools/make_site_paintings.py)')
+        for f in p.get('files') or [p]:
+            if not os.path.exists(os.path.join(ROOT, 'web', 'img', 'paintings', f['file'])):
+                bad(f'painting {key}: {f["file"]} is missing from web/img/paintings/ (run tools/make_site_paintings.py)')
     for root, _, files in os.walk(out):
         for name in files:
             if name.endswith('.html'):
-                for src in re.findall(r'assets/img/paintings/([^"?]+)', open(os.path.join(root, name), encoding='utf-8').read()):
+                for src in re.findall(r'assets/img/paintings/([^"?, ]+)', open(os.path.join(root, name), encoding='utf-8').read()):
                     if not os.path.exists(os.path.join(out, 'assets', 'img', 'paintings', src)):
                         bad(f'{os.path.relpath(os.path.join(root, name), out)}: names a painting not in the build: {src}')
 

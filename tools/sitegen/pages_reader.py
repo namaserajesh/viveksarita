@@ -127,7 +127,9 @@ def chapter(site, file):
     by_leaf_tool = '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>'
     extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
-                    E(ti['name']), lede, display=f'<p class="cover-sa" lang="{lang}">{E(ti["sa"])}</p>' if ti['sa'] else '', extra=extra, pig=t['pig'])
+                    E(ti['name']), lede, display=(f'<p class="cover-sa" lang="{lang}" style="--sa:{max(len(w) for w in ti["sa"].split())}">{E(ti["sa"])}</p>'
+                             if ti['sa'] else ''), extra=extra, pig=t['pig'],
+                    art=paintings.plate(depth, paintings.chapter_key(t['pig'], file)))   # the chapter's painting, beside its title
 
     order = chapters.files(lib, text_id)
     here = order.index(file)
@@ -202,7 +204,7 @@ def chapter(site, file):
     reader = (f'<section class="reader surface-page{wide}" data-show="both" data-size="1" data-pig="{t["pig"]}" '
               f'data-path="{E(path)}" data-name="{E(place)}" aria-labelledby="text-title">'
               f'<div class="rail" aria-hidden="true"><span class="rail-label">Verses</span>{rail}</div><div class="wrap thread-in">'
-              f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}{words}{paintings.figure(depth, paintings.chapter_key(t["pig"], file), "paint-lead")}'
+              f'<h2 class="vh" id="text-title">The text</h2>{tools}{plus}{words}'
               f'<div class="rvs">{"".join(blocks)}</div>'
               f'{colophon}<nav class="pager" aria-label="Chapters">{"".join(pager)}</nav></div>'
               # On a phone the tools scroll away with the top of the chapter; this brings them back in one tap.
