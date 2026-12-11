@@ -1,4 +1,280 @@
 {
+ "ch-gita-1": {
+  "alt": "Dusk on a wide battlefield plain between two far armies of faint spears and pennants. A war chariot with four white horses stands still in the middle; beside its wheel a warrior sits on the ground, his bow laid down on the earth, his head bowed in his hands.",
+  "file": "ch-gita-1.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-10": {
+  "alt": "A vast night sky crowded with stars over a high plain; below, tiny, a great banyan tree, a river, a mountain range and a herd of elephants, each faintly touched with gold. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-10.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-11": {
+  "alt": "A lone warrior stands small at the edge of a plain, looking up at a sky that has become an immense radiance filling the whole heavens, light upon light, his hands raised to shield his eyes. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-11.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-12": {
+  "alt": "A woman sits on her doorstep at dusk sharing her bread with a stranger and a stray dog alike, calm and kind; behind her a small lamp burns in the window. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-12.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-13": {
+  "alt": "A farmer stands at the edge of his ploughed field at dusk, looking over it; the field is laid out in neat furrows, and his long shadow falls across it.",
+  "file": "ch-gita-13.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-14": {
+  "alt": "Three lamps on a ledge: one burning bright and clear, one smoking with a restless flame, one gone dark; dusk light, a quiet room.",
+  "file": "ch-gita-14.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-15": {
+  "alt": "A great upside-down tree drawn faintly in the sky, its roots above in the clouds and its branches spreading down toward the earth; below, small, a man with an axe stands looking up at it. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-15.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-16": {
+  "alt": "Two roads part at a crossroads at dusk: one leads up toward a quiet hill shrine with a single lamp, the other down toward a city glittering with fires and noise; a lone traveler pauses at the fork.",
+  "file": "ch-gita-16.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-17": {
+  "alt": "Three offerings set out side by side on a stone slab: one simple and fresh, one heaped and showy, one spoiled and stale; a figure kneels looking at them in the morning light.",
+  "file": "ch-gita-17.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-18": {
+  "alt": "Dawn after the long night. A war chariot with four white horses stands ready on the plain, and a warrior stands in it with his bow raised, firm and resolved; the sun is rising. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-18.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-2": {
+  "alt": "Night after the battle-eve. A warrior sits on a chariot step under the stars, listening; a single small fire burns beside him; the field is quiet and wide. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-2.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-3": {
+  "alt": "Morning in a village. Many people at their work at once, small and far: a potter at his wheel, a woman drawing water, a smith at his forge, a farmer ploughing, each absorbed in the task.",
+  "file": "ch-gita-3.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-4": {
+  "alt": "An old teacher hands a lit oil lamp to a young student at a hermitage doorway at dusk; behind them a row of earlier lamps burns along the wall, each lit from the one before. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-4.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-5": {
+  "alt": "A lotus leaf floats on a dark pond at dawn; drops of water rest on it without wetting it; a lone man stands at the water's edge, still.",
+  "file": "ch-gita-5.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-6": {
+  "alt": "Before sunrise on a quiet hill. A lone person sits steady on a folded cloth on a flat rock, upright and at ease, eyes lowered; a single lamp beside him burns with an unwavering flame in a windless place.",
+  "file": "ch-gita-6.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-7": {
+  "alt": "A string of pearls lies across a dark cloth, the thread just visible running through every pearl; beside it a clear water pot and a small lamp, all set small in a large quiet field. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-7.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-8": {
+  "alt": "A dying oil lamp at a window at the last light of day; beyond the window a long road leads toward a far pale light on the horizon.",
+  "file": "ch-gita-8.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-gita-9": {
+  "alt": "An offering of one leaf, one flower, one fruit and a little water set on a plain stone in a village courtyard at dawn; a woman in a simple sari walks away, her hands folded. A flute with a peacock feather rests on a yellow cloth nearby.",
+  "file": "ch-gita-9.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-ramayana-aranya-3-37-39-maricha": {
+  "alt": "Dusk at a hermitage by the sea. An old ascetic in bark cloth stands before a towering king in a golden chariot, warning him with one raised hand; behind them, in the forest, a golden deer glints among the trees.",
+  "file": "ch-ramayana-aranya-3-37-39-maricha.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-ramayana-ayodhya-2-100-kachchit": {
+  "alt": "A forest clearing at morning: a young man in bark dress kneels with joined hands before an empty grass seat, where a great bow and a quiver rest against a tree, while courtiers and soldiers wait at the forest edge.",
+  "file": "ch-ramayana-ayodhya-2-100-kachchit.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-ramayana-yuddha-6-17-18-refuge": {
+  "alt": "A sea shore at dawn. A lone figure in plain white has crossed the water and stands with joined hands before a camp of tents and banners; a group of watchful soldiers stand between, uncertain. A great bow leans nearby.",
+  "file": "ch-ramayana-yuddha-6-17-18-refuge.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-ramayana-yuddha-6-9-16-vibhishana": {
+  "alt": "Night in a great golden palace hall by the sea. Among ranks of seated courtiers, one counselor stands alone, his hands joined, speaking up before a towering king on a high throne; the others turn away.",
+  "file": "ch-ramayana-yuddha-6-9-16-vibhishana.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-mumukshu-2": {
+  "alt": "A mountain path at dawn climbing to a small hermitage where an old sage sits by the door; a staff and a bow lie laid down on the path, the palace far below in the mist.",
+  "file": "ch-vasistha-mumukshu-2.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-mumukshu-2-6-9": {
+  "alt": "Two oxen pull against each other in a rice field, one straining forward, one held back; a farmer drives the forward one on with steady effort; dawn light.",
+  "file": "ch-vasistha-mumukshu-2-6-9.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-nirvana-6-1": {
+  "alt": "A clear dawn over an endless open plain with nothing on it but a single lamp burning on a stone, and a sky without a single cloud.",
+  "file": "ch-vasistha-nirvana-6-1.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-nirvana-6-2": {
+  "alt": "A small boat rests on the far bank of a wide calm river at sunrise, empty, its oar laid down; footprints lead up the bank into light.",
+  "file": "ch-vasistha-nirvana-6-2.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-sthiti-4": {
+  "alt": "A deep still lake at noon reflects the mountains perfectly; a lone person sits on its bank, as still as the water.",
+  "file": "ch-vasistha-sthiti-4.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-upasama-5": {
+  "alt": "Evening rain eases over a hill village; smoke rises straight from a single hut; an old man sits calmly at its door watching the clouds pass.",
+  "file": "ch-vasistha-upasama-5.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-utpatti-3": {
+  "alt": "A dreamer sleeps under a tree at night, and above him, faint in the sky, a whole city of towers, rivers and people rises like a mist from his sleep.",
+  "file": "ch-vasistha-utpatti-3.webp",
+  "h": 480,
+  "w": 720
+ },
+ "ch-vasistha-vairagya-1": {
+  "alt": "An empty palace balcony at dusk: a crown and a fine shawl set aside on the cushion, a bow leaning on the pillar, and a feast going on in the hall behind with the city and hills beyond.",
+  "file": "ch-vasistha-vairagya-1.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-career": {
+  "alt": "A potter at work in a small workshop at morning, shaping a pot on the wheel with full attention; finished pots stand in rows on shelves behind him.",
+  "file": "life-career.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-karma": {
+  "alt": "A farmer scatters seed across a ploughed field; behind him, in the next field, the same crop stands ripe and golden, ready for harvest.",
+  "file": "life-karma.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-leadership": {
+  "alt": "A village elder stands on a raised platform at dusk, speaking to a gathered crowd, one hand open in explanation; children sit at the front listening.",
+  "file": "life-leadership.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-life-and-death": {
+  "alt": "An old banyan tree stands on a river bank at dusk; one leaf falls into the water while new leaves bud on its branches; a small boat drifts downstream.",
+  "file": "life-life-and-death.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-mind": {
+  "alt": "A restless monkey leaps among the branches of a tree at dusk while below, on a rock, a person sits perfectly still, watching it calmly.",
+  "file": "life-mind.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-moksha": {
+  "alt": "A caged bird flies out of an open cage door into a wide dawn sky; the cage hangs empty in a doorway.",
+  "file": "life-moksha.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-money": {
+  "alt": "A merchant's small shop at evening: a scale with even pans, a ledger open beside a lamp, and the merchant handing a coin to a poor woman at the counter.",
+  "file": "life-money.webp",
+  "h": 480,
+  "w": 720
+ },
+ "life-relationships": {
+  "alt": "An extended family sits together on a courtyard floor at dusk sharing a meal from one platter: grandparents, parents and children; one oil lamp in the middle.",
+  "file": "life-relationships.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-a-word-to-a-wound": {
+  "alt": "Night in a pillared hall. One man has turned away with his hand pressed to his chest as if struck, while another, still mid-sentence, stands with his hand raised; an arrow lies unused on the floor between them.",
+  "file": "map-a-word-to-a-wound.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-greed-to-enmity": {
+  "alt": "In a village courtyard at dusk, a small group of brothers who once sat together now stand apart with their backs turned; a single coin lies on the ground between them.",
+  "file": "map-greed-to-enmity.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-the-anger-ladder": {
+  "alt": "A long stone stair cut into a dark cliff, rising out of mist; on the lowest step a man sits staring at something he wants, higher up a figure clenches his fists, and at the top a smoky fire burns.",
+  "file": "map-the-anger-ladder.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-the-harassed-leader": {
+  "alt": "An evening gathering under a great tree: people talk and argue all around an empty seat, where a small lamp burns beside a flute with a peacock feather on a yellow cloth.",
+  "file": "map-the-harassed-leader.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-the-insulted-mendicant": {
+  "alt": "A village street at noon. An old mendicant in a worn shawl walks on calmly with his begging bowl while a few men jeer and throw dust after him; he does not look back.",
+  "file": "map-the-insulted-mendicant.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-the-peace-mission": {
+  "alt": "An empty road between two army camps at dawn: a white cloth of truce folded on a stone in the middle of the road, with a flute and a peacock feather resting on it.",
+  "file": "map-the-peace-mission.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-the-three-gates-and-the-exit": {
+  "alt": "Three dark stone gateways stand side by side in a twilight valley; a lone traveler walks past all three toward a fourth, small, open archway with light beyond it.",
+  "file": "map-the-three-gates-and-the-exit.webp",
+  "h": 480,
+  "w": 720
+ },
+ "map-when-the-truth-is-the-wrong-act": {
+  "alt": "A forest path at dusk. A hermit stands at the fork, silent, his finger to his lips, as a frightened traveler hides behind the trees and armed hunters approach along the other path.",
+  "file": "map-when-the-truth-is-the-wrong-act.webp",
+  "h": 480,
+  "w": 720
+ },
  "s-13-read-the-document-yourself": {
   "alt": "By a lamp, a man unrolls a palm-leaf document and reads it himself while others gossip outside the window.",
   "file": "s-13-read-the-document-yourself.webp",
