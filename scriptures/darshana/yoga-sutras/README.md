@@ -21,12 +21,36 @@ below). Stage 5 (a fresh-context review) done 2026-12-03, and its fixes applied 
 8 more caution lines (2.12 to 2.15, and the breath sutras 1.34 and 2.49 to 2.51), 61 in all. The guidance decisions
 followed on 2026-12-03 (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"): 17 sutras carry
 `Guide: yes`, 2.42 takes a private-counsel caution in place of the promised-result one, and the caution labels drafted
-in stages 4 and 5 are confirmed as written (see Guide lines below). There are no MAP rows yet. The text is registered
-with `released: false`, so only a preview build shows it.
+in stages 4 and 5 are confirmed as written (see Guide lines below). MAP rows for nine sutras were added on 2026-12-11 for the release (proposed in stage 4). The text is registered
+with `released: false` until its introduction is approved, so only a preview build shows it.
 
 **Layer.** Registered in the `reading` layer of `docs/texts.json`, so a sutra is offered as guidance only when its block
 carries `Guide: yes` (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed"); the other 178 stay in
 the Reading Room.
+
+## Introduction (draft 2026-12-11)
+
+*Written 2026-12-11 for the text's Reading Room page. It goes live only once approved.*
+
+> The Yoga Sutras of Patanjali are the root text of the Yoga school, one of the six classical schools of Indian
+> thought: 195 short sutras in four padas. A sutra is a thread, a line short enough to memorize and meant to be
+> unpacked by a teacher, so most sutras run to a handful of words. The second sutra gives the whole subject: yoga is
+> the stilling of the movements of the mind. When the mind is still, the next sutra says, the seer rests in its own
+> nature.
+>
+> The first pada describes those movements and how they settle: by practice and by letting go (1.12), practice kept
+> up for a long time and without a break (1.14). It names the obstacles every practice meets, from illness and doubt
+> to sloth, and offers a way to keep one's own mind clear among happy, suffering, good and difficult people (1.33).
+> The second pada turns to method. It names the afflictions that trouble the mind, then lays out the eight limbs,
+> starting with five restraints everyone can recognize: nonviolence, truthfulness, not stealing, continence and not
+> grasping. Posture, which most people now mean by yoga, gets one line: steady and comfortable (2.46). The third pada
+> moves through concentration, meditation and absorption to a long list of powers, which the text itself calls
+> obstacles (3.37). The fourth closes on freedom, kaivalya.
+>
+> Read the first two padas first; they hold nearly every line that speaks to daily life, among them 2.33, on turning
+> a troubling thought toward its opposite. The powers, and the results the text promises from its disciplines, are
+> translated as the text states them and are no promise; the sutras on breath control are no medical advice. The
+> text names Ishvara, the Lord, and Om (1.23 to 1.28), and rests on the Yoga school's view of the self.
 
 ## Numbering
 
@@ -263,8 +287,7 @@ Proceed").
 
 ## Not yet done
 
-- **MAP rows**, and **concept tags** (a `tools/concept_review.py` pass). The `Guide: yes` lines are done (2026-12-03,
-  above).
-- **Introduction**, hand-written, before release; release is then a change of `released` to true in
-  `docs/texts.json`.
+- **Introduction:** drafted 2026-12-11 (above), awaiting approval; release is then a change of `released` to true in
+  `docs/texts.json`. MAP rows for nine sutras were added the same day.
+- **Concept tags** (a `tools/concept_review.py` pass): not a release step; several released texts carry few or none.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
