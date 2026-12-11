@@ -43,11 +43,11 @@ def _next_chapter(a, b):
     return bool(m and n and int(n.group(1)) == int(m.group(1)) + 1)
 
 
-def voices(lib, text_id):
-    """Who speaks in a text and for how many verses, and how many verses come before any mark. A speaker mark holds
-    until the next one, and into the next chapter when the speech runs on (Uddhava Gita 11.10.1 to 34 continue
-    Krishna's speech of chapter 9). Texts with no marks (Chanakya, the selections of sayings) have none."""
-    count, unmarked, now, last = collections.Counter(), 0, None, None
+def verse_speakers(lib, text_id):
+    """(verse, speaker or None) for every verse of a text, in order. A speaker mark holds until the next one, and
+    into the next chapter when the speech runs on (Uddhava Gita 11.10.1 to 34 continue Krishna's speech of chapter 9).
+    Texts with no marks (Chanakya, the selections of sayings) yield None throughout."""
+    now, last = None, None
     for f in chapters.files(lib, text_id):
         marks = {int(line): _speaker(v['speaker']) for line, v in chapters.data(lib)[f]['verses'].items() if v.get('speaker')}
         if not (last and _next_chapter(last, f)):
@@ -57,10 +57,17 @@ def voices(lib, text_id):
             before = [line for line in marks if line <= v['line']]   # the latest mark at or before this verse speaks it
             if before:
                 now = marks[max(before)]
-            if now:
-                count[now] += 1
-            elif marks or count:
-                unmarked += 1
+            yield v, now, bool(marks)
+
+
+def voices(lib, text_id):
+    """Who speaks in a text and for how many verses, and how many verses come before any mark."""
+    count, unmarked = collections.Counter(), 0
+    for v, now, marked in verse_speakers(lib, text_id):
+        if now:
+            count[now] += 1
+        elif marked or count:
+            unmarked += 1
     return count.most_common(), (unmarked if count else 0)
 
 TOPICS_SHOWN = 8   # topics in the panel's graph, the strongest first

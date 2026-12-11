@@ -310,10 +310,10 @@ def theme(site, theme_id):
             body = ('<p class="sit-none">The lines the map keeps for this situation are hard verses. They can be read in their chapters, '
                     'under a caution label, and are not offered here as guidance.</p>')
         elif s['counsel']:
-            # The same shape an answer has: the advice, the first line quoted, the longer answer (folded here,
-            # where a page holds many answers), the other lines, a saying from another tradition, and what to do
+            # The same shape an answer has: the advice, the first line quoted, the longer answer (its first paragraph
+            # shown and the rest folded here, where a page holds many answers), the other lines, a saying from another tradition, and what to do
             # next as the close.
-            quotes = [C.quote(site, depth, v, i) for i, v in enumerate(lines)]
+            quotes = [C.quote(site, depth, v, i, quiet=True) for i, v in enumerate(lines)]   # many answers on a page: the actions fold (issue #156 item C)
             body = (f'<div class="advice"><p class="answer-lead">{E(s["counsel_parts"][0])}</p>{quotes[0]}'
                     + C.explain_fold(s) + ''.join(quotes[1:])
                     + ''.join(saying_quote(site, depth, y) for y in said) + C.step(s, 'h3') + '</div>')

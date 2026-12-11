@@ -94,6 +94,7 @@
   text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: var(--underline-offset);
 }
 .longer-fold > .answer-explain:first-of-type { margin-top: var(--space-2); }
+.answer-longer > .longer-fold { margin-top: var(--space-1); }   /* the rest of a longer answer, under its first paragraph */
 /* A line quoted inside an answer: a card, its meaning first, the Sanskrit in a quiet box under it. */
 .quote {
   display: block; max-width: 42rem; margin: var(--space-5) 0 0; padding: 1.25rem 1.375rem 1rem;
@@ -104,6 +105,7 @@
 .quote-by a, .advice-from a { font-weight: 600; color: var(--s-thread); }
 .nw { white-space: nowrap; }   /* a meaning's last word keeps its closing quote mark */
 .quote-by .pig { margin-right: var(--space-1); }
+.quote-who { display: block; margin-top: var(--space-1); font-weight: 400; font-style: italic; }
 .quote-en { max-width: none; margin: var(--space-2) 0 0; font: 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
 .quote-own { color: var(--s-sanskrit); }   /* a saying in its own language: the size of a meaning, in the Sanskrit color */
 .quote-means { margin-top: var(--space-1); font: 400 var(--text-lg)/1.5 var(--font-read); }
