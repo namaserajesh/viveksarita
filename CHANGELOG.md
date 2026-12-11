@@ -5,6 +5,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Life theme pages (Rajesh Namase, 2026-12-11, issue #156 items A to C): each quoted line now says who speaks it and to
+  whom ("Krishna to Arjuna, on the battlefield of Kurukshetra"), from `docs/voices.tsv`; the longer answer shows its
+  first paragraph and folds the rest; and each quote's copy, save and share actions fold behind one control.
 - Patanjali's Yoga Sutras released to the public build (Rajesh Namase, 2026-12-10: "Yoga Sutras release (#5) - Go";
   introduction approved 2026-12-11): the introduction, seven new MAP rows and 1.12 added to "My mind will not settle"
   (nine sutras in all), the `yogasutras` color, and the 17 `Guide: yes` sutras now offered as guidance.
