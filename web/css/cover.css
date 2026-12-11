@@ -228,10 +228,10 @@
 /* A page whose first band has no heading of its own to show (search, saved lines, the wall of lines) keeps
    that band close under the opening one, so the two read as one place and not as a gap. */
 .cover:has(+ .band h2.vh:first-child) .cover-in { padding-bottom: var(--space-6); }
-/* A paper cover straight into a paper band: one gap, not two paddings stacked on the same ground (Rajesh, 2026-12-11:
+/* A paper cover straight into a paper band: one gap, not two paddings stacked on the same ground (Rajesh Namase, 2026-12-11:
    the theme pages showed a blank block between the pills and the first situation). */
-.cover.surface-page:has(+ .band.surface-page) .cover-in { padding-bottom: var(--space-5); }
-.cover.surface-page + .band.surface-page > .thread-in { padding-top: var(--space-5); }
+.cover.surface-page:has(+ .band.surface-page:where(:not(.band-raised))) .cover-in { padding-bottom: var(--space-5); }
+.cover.surface-page + .band.surface-page:where(:not(.band-raised)) > .thread-in { padding-top: var(--space-5); }
 .cover + .band:has(h2.vh:first-child) > .thread-in { padding-top: var(--space-5); }
 
 /* A text's painting in its opening band: a plate beside the title, cropped around the scene. */
