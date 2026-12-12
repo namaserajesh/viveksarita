@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- The whole Katha Upanishad released to the public build (Rajesh Namase, 2026-12-12: introduction "Go"): the
+  introduction, four new situations (highs and lows, peace while still doing wrong, always looking outward, a good
+  teacher) and seven Katha lines added to six others, the 12 `Guide: yes` verses now offered as guidance.
+- Life theme pages: the missing advice for 11 situations and the longer answer for 44, so every situation with advice
+  now has both (Rajesh Namase, 2026-12-12, E of the content upgrade).
 - A citation names a partial text the way a reader cites it, "Yoga Vasistha 2.6.4" rather than "Yoga Vasistha selection
   2.6.4"; the text's own page keeps its full title (Rajesh Namase, 2026-12-12: "fix both"). The footer's theme choice
   keeps its three options on one row at 200% text on a phone.

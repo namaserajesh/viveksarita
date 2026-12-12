@@ -28,7 +28,7 @@ never to use in a group.
 | Vedic | [Vedic selection](vedic/README.md) | 54 (a selection) | Full name and standard numbering (`Rigveda 10.191.2`, `Katha Upanishad 1.3.14`, `Vedanga Jyotisha 36`) |
 | Upanishads | [Isha Upanishad](upanishads/isha-upanishad/README.md) | 18 (the whole text; Reading Room) | Verse number (`Isha 15`); its verses 1, 2 and 6 are also in the Vedic selection |
 | Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
-| Upanishads | [Katha Upanishad](upanishads/katha-upanishad/README.md) | 119 (the whole text; unreleased) | adhyaya.valli.verse in Shankara's numbering (`Katha 1.2.2`); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14 are also in the Vedic selection |
+| Upanishads | [Katha Upanishad](upanishads/katha-upanishad/README.md) | 119 (the whole text; released 2026-12-12) | adhyaya.valli.verse in Shankara's numbering (`Katha 1.2.2`); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14 are also in the Vedic selection |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -88,7 +88,7 @@ The Niti Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer too
 accepted at release (Rajesh Namase, 2026-11-29). The Vairagya Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer as well: 12 of its verses carry `Guide: yes`.
 The five Kalidasa works (Raghuvamsha, Kumarasambhava, Meghaduta, Abhijnana Shakuntala and Malavikagnimitra; released 2026-11-29) are in the `reading` layer: 36 of their verses carry `Guide: yes`, accepted at release (Rajesh Namase, 2026-11-29).
 The Yoga Sutras (2026-12-02, released 2026-12-11) are in the `reading` layer: 17 of their sutras carry `Guide: yes` (Rajesh Namase, 2026-12-03: "Yoga Sutras guidance decisions - Proceed").
-The whole Katha Upanishad (2026-12-03, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14
+The whole Katha Upanishad (2026-12-03, released 2026-12-12) is in the `reading` layer, with 12 `Guide: yes` lines (approved 2026-12-04); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14
 are offered from their copies in the Vedic selection.
 Every other text keeps the default rule.
 
@@ -117,7 +117,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vedic selection | 32 | 0 | 0 | 22 (every Upanishad line but Katha 1.1.27 and 1.2.2, each base print read twice, 2026-11-16, 2026-11-21 and 2026-11-22) |
 | Isha Upanishad (whole text, 2026-11-22) | 1 (verse 18: the two reads of the 1911 print differ at one anusvara, settled by two other prints) | 0 | 0 | 17 (the 1911 print read twice independently) |
 | Kena Upanishad (whole text, 34 blocks, 2026-11-22) | 3 (2.1 and 3.11: a misprint of the 1911 print corrected from its gloss and the 1910 print; 4.3: the two reads differ at one vowel sign) | 0 | 0 | 31 (the 1911 print read twice independently) |
-| Katha Upanishad (whole text, 2026-12-03; the 1910 Vani Vilas print read twice, Roer's 1850 and Basu's 1911 prints once, unreleased) | 102 (an anusvara or visarga the scan does not show, supplied from the witnesses; a damaged mark the reads took differently; or a letter settled from the witnesses) | 0 | 1 (2.2.13: the base and both witnesses differ at an avagraha that changes the sense; see its README) | 16 |
+| Katha Upanishad (whole text, 2026-12-03; the 1910 Vani Vilas print read twice, Roer's 1850 and Basu's 1911 prints once, released 2026-12-12) | 102 (an anusvara or visarga the scan does not show, supplied from the witnesses; a damaged mark the reads took differently; or a letter settled from the witnesses) | 0 | 1 (2.2.13: the base and both witnesses differ at an avagraha that changes the sense; see its README) | 16 |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |
