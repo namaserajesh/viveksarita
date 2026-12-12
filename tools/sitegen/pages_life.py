@@ -392,11 +392,12 @@ def hub(site):
     # shows how the areas listed above share their topics (Rajesh Namase, 2026-12-12: "Similar to the homepage map
     # (circle)"). map.js answers the pointer and the arrow keys, as on the Wisdom Map.
     circle = C.band('How the areas connect',
-                    f'<div class="map-wheel-box wheel-disc surface-cover">{wheel.box(site, depth)}</div>'
-                    f'<p class="life-wheel-more">{site.link(depth, "wisdom-map/", "Open the Wisdom Map" + C.ARROW, cls="card-link")}</p>',
+                    f'<div class="map-wheel-box wheel-disc surface-cover">{wheel.box(site, depth)}</div>{charts.wheel_table(site, depth)}'
+                    f'<p class="ladders-more">{site.link(depth, "wisdom-map/", "Open the Wisdom Map" + C.ARROW)}</p>',
                     ident='circle',
                     note='The rim holds every topic, gathered by area of life. A thread joins two topics that share three or more '
-                         'lines. Point at a topic, or move with the arrow keys, to see which topics it is tied to.')
+                         'lines; a topic with no such tie keeps its strongest one. Point at a topic to see what it is tied to; '
+                         'the table under the circle lists the same ties.')
     where = C.band('Where each area’s lines come from', charts.area_bars(site, depth, [a['id'] for a in lib.areas]), ident='where',
                    note='A line counts once in each area where it answers a situation.')
     nxt = C.where_next(site, depth, [

@@ -252,6 +252,3 @@ html:not(.js) .wall-tools { display: none; }
 @media (pointer: coarse) { .ladders-more a { min-height: var(--target); } }
 .book-fold > summary::before { content: none; }   /* the fold carries its own chevron on the right, so the site's marker is not repeated */
 .hub-h a { text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-
-/* The topics circle on the Life page, with the way on to the Wisdom Map under it. */
-.life-wheel-more { margin-top: var(--space-4); text-align: center; }
