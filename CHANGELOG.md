@@ -4,6 +4,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Changed
+- Cloudflare Web Analytics is written into our own pages instead of being injected at the edge, so each page keeps its
+  ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
+
 ### Added
 - From the specification.website checklist (Rajesh Namase, 2026-12-12: "Yes"): the home page carries WebSite and
   Organization data, the site has an `/llms.txt` that links only to the pages in its sitemap, and the app manifest
