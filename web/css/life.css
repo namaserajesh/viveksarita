@@ -4,19 +4,36 @@
 .sit { scroll-margin-top: 1rem; }
 .sit-sub { margin-top: var(--space-7); font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .sit .band-title + .leaf { margin-top: var(--space-5); }
-/* "What the books say together" on a theme page: the paragraph and the lines it rests on at one reading measure,
-   tied close; on a wide screen the heading and its note stand left and the paragraph right, so the band fills the
-   row instead of leaving its right half empty. */
+/* "What the books say together" on a theme page: the heading and its note, then the paragraph, then the lines it
+   rests on. On a wide screen the paragraph is set in two reading columns across the row, so the band is filled
+   whatever the paragraph's length: a heading beside it left an empty block under the heading (Rajesh Namase,
+   2026-12-12: "Improve UI so that there will not be such empty awkard space"). */
 .band-across > .thread-in { padding-bottom: var(--space-7); }
 .band-across .answer-explain { margin-top: var(--space-5); }
 .band-across .advice-from { max-width: 42rem; margin-top: var(--space-3); }
 @media (min-width: 64rem) {
-  .band-across > .thread-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 42rem); grid-template-rows: auto auto 1fr auto; column-gap: calc(var(--grid-gap) * 2); }
-  .band-across .band-title { grid-column: 1; grid-row: 1; }
-  .band-across .band-note { grid-column: 1; grid-row: 2; }
-  .band-across .answer-explain { grid-column: 2; grid-row: 1 / 4; margin-top: 0; }
-  .band-across .advice-from { grid-column: 2; grid-row: 4; }
+  .band-across .answer-explain { max-width: none; columns: 2; column-gap: calc(var(--grid-gap) * 2); orphans: 3; widows: 3; }
+  .band-across .advice-from { max-width: none; margin-top: var(--space-4); }
 }
+/* "Drawn from" is a sentence: its links stay inline on a touch screen (WCAG 2.5.8 exempts a link in a sentence),
+   with the lines spaced for a thumb, instead of one 44px row per link. */
+@media (pointer: coarse) { .advice-from.drawn a { display: inline; min-height: 0; } .advice-from.drawn { line-height: 2.25; } }
+
+/* A situation: where it stands on a long page, and the way back to the list. */
+.sit-where { margin-top: var(--space-2); font: 400 var(--text-sm)/1.5 var(--font-ui); color: var(--s-muted); }
+.sit-where a { font-weight: 600; color: var(--s-text); }
+@media (pointer: coarse) { .sit-where a { display: inline-flex; align-items: center; min-height: var(--target); } }
+.sit .advice > .sit-none:first-child { margin-top: var(--space-4); }
+.sit-alias { position: absolute; }
+/* A painting stands beside the advice on wide screens, on the last four columns, so the advice starts under the
+   heading; the quoted lines, wide cards, start below it. */
+.sit > .thread-in { display: flow-root; }
+@media (min-width: 64rem) {
+  .sit-paint { float: right; width: calc((100% - 11 * var(--grid-gap)) / 12 * 4 + 3 * var(--grid-gap)); max-width: none; margin: var(--space-3) 0 var(--space-5) var(--grid-gap); }
+  .sit-paint ~ .advice > :not(.answer-lead, .sit-none) { clear: right; }
+}
+/* Phones: the knot and the thread already mark a new situation, so less blank paper between two. */
+@media (max-width: 43.99rem) { .sit > .thread-in { padding-block: var(--space-6); } }
 .saying { max-width: 40rem; margin-top: var(--space-3); }
 .saying blockquote { margin: 0; font: italic 400 var(--text-xl)/1.45 var(--font-read); text-wrap: pretty; }
 .saying figcaption { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }

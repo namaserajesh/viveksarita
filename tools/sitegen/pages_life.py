@@ -287,10 +287,25 @@ def theme(site, theme_id):
     a = lib.area_by_id[lib.theme_area[theme_id]]
     name = lib.theme_name[theme_id]
     path, depth = urls.theme(lib, theme_id), 3
-    sits = [lib.nodes[s] for s in lib.out(theme_id, 'has')]
-    jump = ''.join(f'<li><a class="pill" href="#{E(urls.situation(lib, s).split("#")[1])}">{E(s["label"])}</a></li>' for s in sits)
+    # In the order of their names, as the reader sees them (the map's own order followed hidden ids and read as
+    # random: design review 2026-12-12).
+    sits = sorted((lib.nodes[s] for s in lib.out(theme_id, 'has')), key=lambda s: s['label'].lower())
+    n = len(sits)
+    advised = sum(1 for s in sits if s['counsel'] and (lib.guidance(s['id'], 'best') or lib.guidance(s['id'], 'also')))
+    jump = ''.join(f'<li><a class="pill" href="#{E(urls.situation_anchor(s))}">{E(s["label"])}</a></li>' for s in sits)
+    # The cover says what the page holds, counted, and which books its lines come from: a visitor from search has
+    # not seen the home page (design review 2026-12-12, checks 5.1 and 5.5).
+    books = {}
+    for s in sits:
+        for v in lib.guidance(s['id'], 'best') + lib.guidance(s['id'], 'also'):
+            books[v['text']] = books.get(v['text'], 0) + 1
+    named = [texts.IN_SENTENCE[t].replace(' selection', '') for t, _ in sorted(books.items(), key=lambda kv: (-kv[1], kv[0]))[:3]]
+    named = named[0] if len(named) == 1 else ', '.join(named[:-1]) + ' and ' + named[-1] if named else ''
+    count = f'{texts.word(n).capitalize()} situation{"s" if n != 1 else ""}'
+    said = ('each answered in plain words, with the verse behind the advice' if advised == n
+            else f'{texts.word(advised)} answered in plain words, every one with the verses behind it')
     cover = C.cover(site, depth, [('life/', 'Life areas'), (urls.area(a), a['name']), (path, name)], E(name),
-                    f'{len(sits)} situations. Each has the line that answers it best, more lines beside it, and a saying from another tradition where one fits.',
+                    f'{count}, {said}' + (f', from {E(named)}.' if named else '.'),
                     extra=f'<nav class="cover-pills" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul>{jump}</ul></nav>',
                     # the cover's line: the best line of the theme's first situation that has one
                     verse=C.emblem([v for s in sits[1:] + sits[:1] for v in lib.guidance(s['id'], 'best')]))   # not the line the page opens with one screen lower
@@ -298,19 +313,28 @@ def theme(site, theme_id):
     # on (issue #156 item D). A draft reaches only a preview build, marked as a draft there.
     o = lib.theme_opening.get(theme_id)
     across = C.band('What the books say together', f'<p class="answer-explain">{E(o["text"])}</p>'
-                    f'<p class="advice-from">{rests_on(site, depth, o["verses"], "Drawn from")}</p>', ident='across', cls='band-across',
+                    f'<p class="advice-from drawn">{rests_on(site, depth, o["verses"], "Drawn from")}</p>', ident='across', cls='band-across',
                     note='Draft wording, waiting for approval: shown only in the preview build.' if o['status'] == 'draft'
-                    else 'Where the books on this page agree and where they part, in our own words.') if o else ''
+                    else 'How the books on this page see it, in our own words.') if o else ''
     sections = []
-    for s in sits:
-        ident = urls.situation(lib, s).split('#')[1]
+    for i, s in enumerate(sits, 1):
+        ident, old = urls.situation_anchor(s), urls.situation_old_anchor(s)
+        alias = f'<span class="sit-alias" id="{E(old)}"></span>' if old != ident else ''   # links shared before 2026-12-12 still land
         best, also = lib.guidance(s['id'], 'best'), lib.guidance(s['id'], 'also')
         said = [y for y in lib.out(s['id'], 'mixed') if lib.nodes[y].get('verified')]
         lines = best + also
-        note = f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] else ''
+        # Where the reader is on a long page, and the way back to the list (design review 2026-12-12, check 4.1).
+        where = (f'<p class="sit-where">{E(name)} · {i} of {n} · <a href="#jump-title">All situations</a></p>' if n > 3 else '')
+        note = f'<p class="sit-note">If you quote it to others: {E(s["note"])}.</p>' if s['note'] and lines else ''
         if not lines:
-            body = ('<p class="sit-none">The lines the map keeps for this situation are hard verses. They can be read in their chapters, '
-                    'under a caution label, and are not offered here as guidance.</p>')
+            # Only hard verses answer it: named and linked to their chapters, where each stands under its caution
+            # label, and the reader is offered a way on (a dead end before: design review 2026-12-12).
+            hard = [lib.nodes[v] for v in lib.out(s['id'], 'best') + lib.out(s['id'], 'also')]
+            refs = [site.link(depth, urls.verse(v), E(C.reference(lib, v))) for v in hard]
+            refs = refs[0] if len(refs) == 1 else ', '.join(refs[:-1]) + ' and ' + refs[-1] if refs else ''
+            body = ('<p class="sit-none">The verses on this are hard ones, so they are not offered here as advice.'
+                    + (f' You can read them in their chapters, each under its caution label: {refs}.' if refs else '') + '</p>'
+                    + f'<p class="sit-guide">Or {site.link(depth, "", "ask in your own words")}.</p>')
         elif s['counsel']:
             # The same shape an answer has: the advice, the first line quoted, the longer answer (its first paragraph
             # shown and the rest folded here, where a page holds many answers), the other lines, a saying from another tradition, and what to do
@@ -319,16 +343,15 @@ def theme(site, theme_id):
             body = (f'<div class="advice"><p class="answer-lead">{E(s["counsel_parts"][0])}</p>{quotes[0]}'
                     + C.explain_fold(s) + ''.join(quotes[1:])
                     + ''.join(saying_quote(site, depth, y) for y in said) + C.step(s, 'h3') + '</div>')
-        else:   # no advice written yet: the lines stand whole
-            body = ''.join(C.leaf(site, depth, v) for v in lines[:1])
-            if lines[1:]:
-                body += f'<h3 class="sit-sub">More lines</h3><div class="leaves leaves-small">{"".join(C.leaf(site, depth, v, small=True) for v in lines[1:])}</div>'
-            if said:
-                body += f'<h3 class="sit-sub">From another tradition</h3>{"".join(saying(lib, y) for y in said)}'
+        else:   # no advice written yet: the lines stand as an answer quotes them, and say so (design review 2026-12-12)
+            body = ('<div class="advice"><p class="sit-none">No advice in plain words yet for this one: here are the lines themselves.</p>'
+                    + ''.join(C.quote(site, depth, v, i, quiet=True) for i, v in enumerate(lines))
+                    + ''.join(saying_quote(site, depth, y) for y in said)
+                    + f'<p class="sit-guide">Or {site.link(depth, "", "ask about it in your own words")}.</p></div>')
         more = guides.links_line(site, depth, s['id'], 'sit-guide')   # a released guide on this situation, if any
         more += stories.links_line(site, depth, s['id'], 'sit-guide')   # and a released story, if any
-        sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">'
-                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{paintings.figure(depth, paintings.key(s["id"]), "sit-paint")}{body}{note}{more}</div></section>')
+        sections.append(f'<section class="band surface-page sit" id="{E(ident)}" aria-labelledby="{E(ident)}-t"><div class="wrap thread-in">{alias}'
+                        f'<h2 class="band-title knot" id="{E(ident)}-t">{E(s["label"])}</h2>{where}{paintings.figure(depth, paintings.key(s["id"]), "sit-paint")}{body}{note}{more}</div></section>')
     others = [t for t in a['themes'] if t != theme_id]
     nxt = C.where_next(site, depth, [
         # An area with a single theme has no next theme: its place is taken by the way back to all the areas.
@@ -336,11 +359,16 @@ def theme(site, theme_id):
         else ('life/', 'Life areas', 'The other areas of life'),
         (urls.area(a), a['name'], 'All themes, topics and starting points of this area'),
         ('', 'Ask', 'Say what weighs on you in your own words')])
-    some = lambda n: ', '.join(x['label'][0].lower() + x['label'][1:] for x in sits[:n])
-    tail = 'each answered in plain words, then with the verse behind the advice.'
-    return page(site, path=path, title=[f'{name}: advice and verses for {len(sits)} situations', f'{name}: {len(sits)} situations', name],
+    # A label with its own colon ("Brooding: the mind ...") gives only its head in a description, so a search result
+    # does not read "A restless mind: brooding: the mind ..." (design review 2026-12-12).
+    some = lambda k: ', '.join((x['label'].split(':')[0])[0].lower() + x['label'].split(':')[0][1:] for x in sits[:k])
+    tail = ('each answered in plain words, then with the verse behind the advice.' if advised == n
+            else 'with the verses behind them, and advice in plain words for most.')
+    # The site's name closes the title while it fits (Rajesh Namase, 2026-12-12: "Add titles similar to TechLila with
+    # middle dot then site name", "If titles are longer then we skip adding site name"): the shorter wording leads.
+    return page(site, path=path, title=[f'{name}: advice and verses', f'{name}: advice and verses for {n} situations', name],
                 description=[f'{name}: {some(3)} and more, {tail}', f'{name}: {some(2)} and more, {tail}',
-                             f'{name}: {some(1)} and more, {tail}', f'{name}: {len(sits)} situations, {tail}'],
+                             f'{name}: {some(1)} and more, {tail}', f'{name}: {n} situations, {tail}'],
                 body=cover + across + ''.join(sections) + nxt, styles=('cover', 'verse', 'life'), section='life/')
 
 

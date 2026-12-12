@@ -78,9 +78,6 @@
    card with its meaning on the left and its Sanskrit beside it; the further readings stand two to a row. */
 @media (min-width: 64rem) {
   .answer h2, .answer .answer-lead, .answer .answer-explain, .answer .counsel, .answer .answer-step, .answer .quote-saying, .answer-crisis, .answer-none { max-width: 46rem; }
-  .answer .quote:not(.quote-saying):has(> .sa) { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: var(--space-7); align-items: start; }
-  .answer .quote:not(.quote-saying):has(> .sa) > * { grid-column: 1; }
-  .answer .quote:not(.quote-saying):has(> .sa) > .sa { grid-column: 2; grid-row: 1 / span 4; align-self: center; margin-top: 0; }
   .answer-lines { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gap); }
   .answer-lines > li:first-child, .answer-lines > li:only-child, .answer-lines > li:has(> .advice:not(.advice-also)) { grid-column: 1 / -1; }
 }

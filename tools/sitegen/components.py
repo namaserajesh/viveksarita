@@ -221,10 +221,10 @@ SAYS = (' puts it this way:', ' adds:', ':')
 
 
 def tail(text):
-    """A meaning closed by its quote mark, the last word and the mark held together, so the mark never wraps
-    alone onto a line of its own (large text on a phone)."""
-    head, _, last = text.rpartition(' ')
-    return (E(head) + ' ' if head else '') + f'<span class="nw">{E(last)}”</span>'
+    """A meaning closed by its quote mark, the last word and the mark joined by a word joiner (U+2060), so the mark
+    never wraps alone onto a line of its own, while a long last word can still break at 200% text on a phone
+    (a nowrap span ran it off the screen: design review 2026-12-12)."""
+    return E(text) + '\u2060”'
 
 
 def quote(site, depth, v, i=0, quiet=False):
@@ -248,10 +248,15 @@ def quote(site, depth, v, i=0, quiet=False):
 def actions(site, depth, v, quiet=False):
     """A quoted line's record and its two actions. `quiet` (a reading band that quotes many lines) folds the
     actions behind one small control, so they do not break the prose at every quote (design review Q3)."""
-    row = ('<div class="leaf-actions">' + copy_button(site.lib, v, 'btn btn-text').replace(
-        '<span class="copy-status">', site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record') + '<span class="copy-status">')
-        + '</div>')
-    return f'<details class="quote-more"><summary>Copy, save or share</summary>{row}</details>' if quiet else row
+    record = site.link(depth, 'about/how-lines-are-checked/', E(STATUS[v['status']]), cls='quote-record')
+    if quiet:
+        # The record is how the line was checked, not something to do with it: it stands in the open under the
+        # quote, and the fold holds only the actions (design review 2026-12-12). Without the script the fold has
+        # nothing to offer, so base.css hides it.
+        return (f'<p class="quote-rec">{record}</p><details class="quote-more"><summary>Copy, save or share</summary>'
+                f'<div class="leaf-actions">{copy_button(site.lib, v, "btn btn-text")}</div></details>')
+    return ('<div class="leaf-actions">' + copy_button(site.lib, v, 'btn btn-text').replace(
+        '<span class="copy-status">', record + '<span class="copy-status">') + '</div>')
 
 
 # The course of action an answer closes on (Rajesh Namase, 2026-11-20): the step the advice ends on, then the
