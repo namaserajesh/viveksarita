@@ -60,7 +60,7 @@ export function nameOf(g, i, short = false) {
   if (!isVerse(g, i)) return g.label[i];
   const t = textOf(g, i);
   if (t.headed) return g.label[i];
-  return (short ? t.short : t.name) + ' ' + g.label[i];
+  return (short ? t.short : t.cite || t.name) + ' ' + g.label[i];   // cite: the name without "selection", as the site cites
 }
 // A shorter name for the picture: a saying by its source alone.
 export function shortName(g, i) {

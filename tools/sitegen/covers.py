@@ -181,9 +181,10 @@ def wear(text_id, *, big=False, square=False):
 
 def picture_map(lib):
     """For the picture of a line (web/js/picture.js): which painting goes with a reference. Each entry is the start
-    of a reference as the site cites it (the text's full name, or a headed line's whole heading), the painting's
+    of a reference as the site cites it (the text's name as cited, `cite_name`, or a headed line's whole heading), the painting's
     larger file, and where its focus sits from the top (0 to 1). Texts without a painting are left out, and their
     lines keep the plain picture. Sorted, so the file is the same bytes every build."""
+    from . import components as C
     import json
     from . import texts
     out = []
@@ -195,5 +196,5 @@ def picture_map(lib):
         if t['id'] in texts.HEADED:
             out += [[v['label'], big, p['fy']] for v in lib.verses if v['text'] == t['id']]
         else:
-            out.append([lib.nodes['t:' + t['id']]['label'] + ' ', big, p['fy']])
+            out.append([C.cite_name(lib, t['id']) + ' ', big, p['fy']])   # as a line's reference starts (picture.js)
     return json.dumps(sorted(out), ensure_ascii=False, separators=(',', ':')) + '\n'

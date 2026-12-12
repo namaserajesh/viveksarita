@@ -196,7 +196,7 @@ def data(site):
         # search names), and the texts cited by their own chapter count: graph.js keeps no list of texts.
         'alias': {a: t['id'].lower() for t in texts.TEXTS for a in texts.ALIASES[t['id']] if ' ' not in a},
         'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()},
-        'texts': [{'id': t['id'], 'name': lib.nodes['t:' + t['id']]['label'], 'short': t['short'], 'pig': t['pig'],
+        'texts': [{'id': t['id'], 'name': lib.nodes['t:' + t['id']]['label'], 'cite': C.cite_name(lib, t['id']), 'short': t['short'], 'pig': t['pig'],
                    'lang': texts.lang(t['id']), **({'headed': 1} if t['id'] in texts.HEADED else {})} for t in texts.TEXTS],
         'areas': [a['name'] for a in lib.areas],
         'areap': [urls.area(a) for a in lib.areas],
