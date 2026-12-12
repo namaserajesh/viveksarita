@@ -1202,9 +1202,11 @@ def release_flag(tmp):
 # (Rajesh Namase, 2026-11-20: localhost until the domain is chosen); the gate tests the mechanism, not the name.
 GATE_URL = 'https://example.org/library/'
 NOINDEX = re.compile(r'<meta name="robots" content="[^"]*\bnoindex\b')
-# Structured data the site may carry: each type only where it repeats what the page shows. Organization waits on the
-# site's name (Rajesh Namase, 2026-11-21); no type is added for a rich result alone.
+# Structured data the site may carry: each type only where it repeats what the page shows. Organization waited on the
+# site's name (Rajesh Namase, 2026-11-21); with the name chosen, the home page carries WebSite and Organization as one
+# @graph (specification.website checklist, Rajesh Namase, 2026-12-12). No type is added for a rich result alone.
 SCHEMA_TYPES = {'BreadcrumbList'}
+SITE_TYPES = ['WebSite', 'Organization']
 
 
 def _headline_rows():
@@ -1463,6 +1465,13 @@ def seo_gate(out):
                 ld = json.loads(raw)
             except ValueError:
                 flag('schema', f'{p}: structured data that is not JSON')
+                continue
+            if '@graph' in ld:
+                kinds = [x.get('@type') for x in ld['@graph']]
+                if p != '' or kinds != SITE_TYPES:
+                    flag('schema', f'{p}: a @graph of {kinds}; the home page alone carries {SITE_TYPES}')
+                elif any(x.get('url') != GATE_URL or x.get('name') != 'Vivek Sarita' for x in ld['@graph']):
+                    flag('schema', f'{p}: the site data names a different site or address than {GATE_URL}')
                 continue
             kind = ld.get('@type')
             if kind not in SCHEMA_TYPES:

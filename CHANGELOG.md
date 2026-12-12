@@ -4,6 +4,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+- From the specification.website checklist (Rajesh Namase, 2026-12-12: "Yes"): the home page carries WebSite and
+  Organization data, the site has an `/llms.txt` that links only to the pages in its sitemap, and the app manifest
+  has a maskable icon, the same emblem inside the safe zone. HSTS max-age is two years (63072000), the estate baseline.
+
 ### Changed
 - The whole Katha Upanishad released to the public build (Rajesh Namase, 2026-12-12: introduction "Go"): the
   introduction, four new situations (highs and lows, peace while still doing wrong, always looking outward, a good

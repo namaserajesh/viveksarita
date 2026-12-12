@@ -284,6 +284,40 @@ def claims_band(site):
             f'<p class="band-note">{note}</p></div><ul class="claims">{"".join(items)}</ul></div></section>')
 
 
+def site_data(site):
+    """The site itself as data for a search engine (WebSite and Organization, the home page only), once the build has
+    a public address. No search action: search engines no longer show a site search box, and no sameAs while the site
+    has no profiles elsewhere (specification.website checklist, Rajesh Namase, 2026-12-12)."""
+    if not site.base:
+        return ''
+    home = site.url('')
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebSite', '@id': home + '#website', 'url': home, 'name': 'Vivek Sarita', 'inLanguage': 'en',
+         'description': 'A life guide from the Gita, the Niti texts and other old Indian wisdom.',
+         'publisher': {'@id': home + '#organization'}},
+        {'@type': 'Organization', '@id': home + '#organization', 'name': 'Vivek Sarita', 'url': home,
+         'logo': {'@type': 'ImageObject', 'url': site.url('assets/img/icon-512.png'), 'width': 512, 'height': 512}}]}
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
+
+
+def llms_txt(site, listed):
+    """/llms.txt (llmstxt.org): the site in a few lines for a language model, linking only to pages this build lists in
+    its sitemap (specification.website checklist, Rajesh Namase, 2026-12-12)."""
+    from .layout import ABOUT, MORE, SECTIONS
+    shown = set(listed)
+    row = lambda path, name, note='': f'- [{name}]({site.url(path)})' + (f': {note}' if note else '') + '\n' if path in shown else ''
+    # A heading only over rows: the texts' folders join once docs/release.json releases them.
+    section = lambda name, rows: f'\n## {name}\n\n{rows}' if rows else ''
+    notes = {'life/': 'everyday situations, each with advice in plain words and the verses it comes from',
+             'topics/': 'every topic the verses touch, A to Z', 'wisdom-map/': 'how the ideas and the texts connect'}
+    out = ('# Vivek Sarita\n\n> A life guide from the Gita, the Niti texts and other old Indian wisdom. A reader says what weighs '
+           'on them and gets advice in plain words, then the verses it comes from, each in the original with an English meaning.\n\n'
+           '## Start here\n\n' + ''.join(row(p, n, notes.get(p, '')) for p, n in SECTIONS + MORE[:2]) +
+           section('Texts', ''.join(row(texts.HOME[t['id']] + '/', site.lib.nodes['t:' + t['id']]['label'], t['blurb']) for t in texts.TEXTS)) +
+           section('About', ''.join(row(p, n) for p, n in ABOUT)))
+    return out
+
+
 def build(site):
     lib = site.lib
     counts = lib.meta['nodes']
@@ -384,7 +418,7 @@ def build(site):
 
     from . import paths, stories
     story_band = stories.home_band(site)
-    body = hero + shelf + read + story_band + paths.home_band(site) + claims_band(site) + areas + f'<script type="application/json" id="wheel-data">{data}</script>'
+    body = hero + shelf + read + story_band + paths.home_band(site) + claims_band(site) + areas + f'<script type="application/json" id="wheel-data">{data}</script>' + site_data(site)
     return page(site, path='', title='Vivek Sarita: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
