@@ -5,7 +5,7 @@ Part of [`sayings/`](README.md): read its rules first (verified rows only, one l
 **Stage 1 of 4: copied from the prints, nothing verified yet.** Every row below was copied from the page image
 of a print published between 1899 and 1924, with its page, on 2026-12-12 (issue #167, queue item 1). No row is
 marked Verified, so none is quoted in replies or shown on the site. Stage 2 compares each row with a second,
-independent print; stage 3 writes the Meaning and Fits columns; stage 4 picks rows for MAP and adds viral fakes
+independent print and marks it Verified when that print agrees (Rajesh Namase, 2026-12-12: "Yes"); stage 3 writes the Meaning and Fits columns; stage 4 picks rows for MAP and adds viral fakes
 to [`misattributed.md`](misattributed.md). Never take a line from en.wikisource.
 
 **Sources** (public domain; scans on the Internet Archive, read from the page images, never from the OCR alone):
