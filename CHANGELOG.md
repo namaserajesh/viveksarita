@@ -5,6 +5,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- A citation names a partial text the way a reader cites it, "Yoga Vasistha 2.6.4" rather than "Yoga Vasistha selection
+  2.6.4"; the text's own page keeps its full title (Rajesh Namase, 2026-12-12: "fix both"). The footer's theme choice
+  keeps its three options on one row at 200% text on a phone.
 - Life theme pages, design review of 2026-12-12 (Rajesh Namase: "improve the UI/UX, structure of those pages"; layout C,
   the issue list confirmed). On wide screens a quoted line is a card across the row, its meaning left and its Sanskrit
   right, so a situation no longer leaves the right of the page empty; a painting stands beside the advice. "What the books

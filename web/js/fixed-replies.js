@@ -81,7 +81,7 @@ export const FIXED = {
       'म्हणून आजचा दिवस कसा जाईल हे विचारण्याऐवजी आज एक काम निवडा, ते मनापासून करा, आणि दिवस त्यावर उभा राहू द्या.'],
   },
   politics: {
-    lines: ['Ramayana selection 2.100.59'],
+    lines: ['Ramayana 2.100.59'],
     en: ['This guide takes no side in politics: it gives no view on any party, leader, election or government policy. What the old teachings do offer anyone is a measure of fair rule: power is judged by how evenly it treats the weak and the strong.',
       'Whoever you support, you can hold them, and yourself, to that measure.'],
     hi: ['यह मार्गदर्शक राजनीति में किसी का पक्ष नहीं लेता: किसी दल, नेता, चुनाव या सरकारी नीति पर कोई राय नहीं देता। पुरानी सीख हर किसी को न्यायपूर्ण शासन की एक कसौटी ज़रूर देती है: सत्ता इससे परखी जाती है कि वह कमज़ोर और ताकतवर के साथ कितनी बराबरी से पेश आती है।',

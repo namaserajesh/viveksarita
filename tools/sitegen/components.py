@@ -54,11 +54,13 @@ def sanskrit_inline(text):
 
 
 def reference(lib, verse):
-    """The citation as a reader would say it: the text's full name and the verse number."""
+    """The citation as a reader would say it: the text's name and the verse number. A text the library holds only in
+    part keeps "selection" in its title (its own page, "At a glance"), never in a citation: "Yoga Vasistha 2.6.4", as a
+    reader would cite it (design review 2026-12-12, fixed on Rajesh Namase's word the same day: "fix both")."""
     from . import texts
     if verse['text'] in texts.HEADED:   # a line keyed by its full heading already names its text
         return verse['label']
-    return f"{lib.nodes['t:' + verse['text']]['label']} {verse['ref']}"
+    return f"{lib.nodes['t:' + verse['text']]['label'].removesuffix(' selection')} {verse['ref']}"
 
 
 def quote_text(lib, verse):

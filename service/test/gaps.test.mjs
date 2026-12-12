@@ -43,7 +43,7 @@ const GUIDE = {
   v: [
     { r: 'Bhagavad Gita 2.47', e: 'Your right is to the action alone, never to its fruits.' },
     { r: 'Vidura Niti 5.35.51', e: 'Doing good, he earns a good name and reaps only good fruit.' },
-    { r: 'Ramayana selection 2.100.59', e: 'Do your ministers judge the rich and the poor without bias?' },
+    { r: 'Ramayana 2.100.59', e: 'Do your ministers judge the rich and the poor without bias?' },
     { r: 'Chanakya Niti 3.4', e: 'Learning is a friend on a journey.' },
     { r: 'Vidura Niti 5.36.28', e: 'Families lacking in conduct do not count as families.' },
     { r: 'Bhagavad Gita 4.34', e: 'Learn by asking with humility.' },
