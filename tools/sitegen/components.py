@@ -309,6 +309,16 @@ def explain_fold(node):
     return f'<div class="answer-longer"><p class="answer-explain">{E(first)}</p>{more}</div>'
 
 
+def example(node):
+    """The situation's imagined scene (docs/examples.tsv, issue #156 item F), labeled as imagined so no reader takes
+    it for a real person or a report."""
+    if not node.get('example'):
+        return ''
+    return ('<aside class="for-example" aria-label="For example, an imagined scene"><p class="for-example-h">For example</p>'
+            f'<p class="answer-explain">{E(node["example"])}</p>'
+            '<p class="for-example-note">An imagined scene, to show the idea; the people in it are not real.</p></aside>')
+
+
 def source(site, depth, v, first=True):
     """A verse as the source of the advice above it: where it is from, our meaning, then the Sanskrit in a
     quieter size, the record, and what can be done with it. Never called for a line unfit for guidance."""
