@@ -18,7 +18,7 @@ decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: base, witnes
 2026-12-04: Index A (8 verses), Index B (14 rows, 16 verses) and the do-not-use list below. The caution lines for that
 list are in the verse files since 2026-12-04, written by a separate worker; the 12 proposed guide lines were approved
 and added on 2026-12-04 (see Guide lines below). Stage 5 (a fresh-context review) done 2026-12-04, its fixes applied the same day. The text
-is registered in `docs/texts.json` with `released: false`, so only a preview build shows it.
+is registered in `docs/texts.json`; released to the public build on 2026-12-12 (Rajesh Namase, 2026-12-12: introduction "Go").
 
 **Layer.** Registered in the `reading` layer, so no verse is offered as guidance until a verse is chosen for the Guide
 with a `Guide: yes` line; 12 verses carry one since 2026-12-04 (see Guide lines below).
@@ -30,6 +30,30 @@ verses here are separate blocks with their own ids (`Katha 1.3.14`), so no citat
 The spelling differs twice: 1.1.20 is written there मनुष्येऽस्तीत्येके, as the 1911 Basu print sets it, where this print
 breaks the line after मनुष्ये and sets no avagraha; 1.2.2 is written there सम्परीत्य, here संपरीत्य. The four selection
 verses other than 1.2.2 rest on the 1911 Basu print; this whole text rests on the 1910 print, the base of 1.2.2 there.
+
+## Introduction (approved by Rajesh Namase, 2026-12-12)
+
+*Written 2026-12-12 for the text's Reading Room page. It goes live only once approved.*
+
+> The Katha Upanishad opens on a story. A father, Vajashravasa, gives away everything he owns for the reward of a
+> sacrifice, but the cows he gives are old and dry. His young son Nachiketas, troubled, keeps asking to whom he himself
+> will be given, until the father says in anger: to Death. The boy goes to Death's house and waits three nights unfed,
+> and Death, returning, offers him three boons. He asks first that his father be calm and kindly toward him again
+> (1.1.10), then for a fire rite, and last for the hardest question of all: when a person dies, some say that one still
+> is, and some say not (1.1.20).
+>
+> Death tries to buy him off with sons, cattle, gold and a life as long as he likes. The boy refuses: no one is
+> satisfied by wealth (1.1.27). The teaching that follows is Death's answer. It begins with a choice everyone meets,
+> between the good and the pleasant (1.2.1 and 1.2.2), and gives the book's best known image of self-control: the self
+> as the rider in a chariot, the body the chariot, the intellect the charioteer, the mind the reins and the senses the
+> horses (1.3.3 to 1.3.6). Then comes a call: arise, awake, go to the worthy and learn (1.3.14). The second adhyaya
+> turns inward. The senses were made to face outward, so we look outward and not at the self within (2.1.1); yoga is
+> the steady holding of the senses, and it comes and goes (2.3.11).
+>
+> Read the first adhyaya first; it holds the story and most of the lines for daily life. Death is the subject of the
+> book, and it rests on the Upanishads' own belief about the self and what follows death; its verses on rebirth, the
+> fire rite and the rewards it promises are translated as the text states them. Do not press it on someone newly
+> bereaved. One verse, 2.2.13, survives in two readings, and its page marks both.
 
 ## Numbering
 
@@ -346,9 +370,5 @@ their copies there, so their blocks here are not proposed.
 
 - **2.2.13 remains open.** Only a further independent Sanskrit witness whose main text reads नित्यो नित्यानां would settle
   it (see the corrections log).
-- **MAP rows** (1.2.2 is cited from the Vedic selection since 2026-12-04; 1.3.6 under "The senses running the show"
-  waits for this text's release) and **concept tags** (a `tools/concept_review.py` pass).
-- **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to true
-  in `docs/texts.json`, together with a sentence on this copy in the `changes` of `vani-vilas-sankara-works-4-1910` in
-  `docs/editions.json`, kept out until then because the public Sources page prints that field.
+- **Concept tags** (a `tools/concept_review.py` pass). The MAP rows were added at release (2026-12-12): 1.2.7, 1.2.12, 1.2.24 and 2.1.1 as new situations; 1.1.26, 1.2.1, 1.2.23, 1.3.3, 1.3.6, 2.3.11 and 2.3.14 under Also.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).

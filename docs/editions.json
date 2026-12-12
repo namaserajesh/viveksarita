@@ -434,7 +434,7 @@
     "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131), printed pp. 93 to 94",
     "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911, printed p. 75 (its variant recorded)"
    ],
-   "changes": "Katha 1.2.2 re-based on this print on 2026-11-21 (printed p. 153), its page image read in the re-base and again in a deeper check; the first line now joins मनुष्यमेत- / स्तौ across the line break as the print does. The 1911 print's योगक्षेमान् is recorded as a variant. Listed in the corrections log.",
+   "changes": "Katha 1.2.2 re-based on this print on 2026-11-21 (printed p. 153), its page image read in the re-base and again in a deeper check; the first line now joins मनुष्यमेत- / स्तौ across the line break as the print does. The 1911 print's योगक्षेमान् is recorded as a variant. Listed in the corrections log. Since 2026-12-12 the print is also the base of the whole Katha Upanishad (scriptures/upanishads/katha-upanishad/), its 119 mantras read twice from the page images on 2026-12-03; see that text's corrections log.",
    "log": "scriptures/vedic/README.md#corrections-log",
    "note": "Printed in 1910; public domain as a work published before 1930."
   },
