@@ -234,7 +234,7 @@ def _captions(body):
                   r'<p class="chart-cap" aria-hidden="true">\3</p>\1\2<caption class="vh">\3</caption>', body, flags=re.S)
 
 
-SUFFIX = ' | Vivek Sarita'
+SUFFIX = ' · Vivek Sarita'   # a middle dot, as TechLila sets its titles (Rajesh Namase, 2026-12-12)
 TITLE_MAX = 60   # a search result cuts a longer title
 DESC_MAX = 158   # and a longer description
 

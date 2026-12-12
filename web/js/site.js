@@ -81,6 +81,7 @@ export function note(text, href, label) {
   if (!notice) return;
   notice.hidden = false;
   noticeText.textContent = text;
+  requestAnimationFrame(() => document.documentElement.style.setProperty('--notice-h', notice.offsetHeight + 'px'));   // the back-to-top button sits above it, however many lines it takes
   announce(text);
   if (href) {
     const a = document.createElement('a');
@@ -247,12 +248,20 @@ function announce(text) {
   const live = document.getElementById('copy-live');
   if (live) { live.textContent = ''; live.textContent = text; }
 }
+// The line a button acts on, by its reference (from the copy button's quote), so a screen reader that lists the
+// page's buttons hears "Save Bhagavad Gita 2.62", not fourteen of "Save" (design review 2026-12-12).
+function refOf(b) {
+  const copy = b.classList.contains('copy-quote') ? b : b.parentElement?.querySelector('.copy-quote');
+  return copy ? (copy.dataset.quote || '').split(': "')[0] : '';
+}
 function markKept() {
   const mine = new Set(kept());
   for (const b of document.querySelectorAll('.keep-line')) {
     const on = mine.has(b.dataset.u);
     b.setAttribute('aria-pressed', String(on));
     b.textContent = on ? 'Saved' : 'Save';
+    const ref = refOf(b);
+    if (ref) b.setAttribute('aria-label', `${b.textContent} ${ref}`);   // the visible word first, then the line it saves
   }
 }
 markKept();
@@ -370,6 +379,8 @@ function addPictures() {
     b.type = 'button';
     b.className = copy.className.replace('copy-quote', 'leaf-pic');
     b.textContent = 'Share as a picture';
+    const ref = refOf(copy);
+    if (ref) { b.setAttribute('aria-label', `Share as a picture: ${ref}`); if (!copy.hasAttribute('aria-label')) copy.setAttribute('aria-label', `Copy as a quote: ${ref}`); }
     (row.querySelector('.keep-line, .kept-remove') || copy).after(b);
     addSend(copy, b);
   }

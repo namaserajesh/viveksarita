@@ -5,6 +5,21 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Life theme pages, design review of 2026-12-12 (Rajesh Namase: "improve the UI/UX, structure of those pages"; layout C,
+  the issue list confirmed). On wide screens a quoted line is a card across the row, its meaning left and its Sanskrit
+  right, so a situation no longer leaves the right of the page empty; a painting stands beside the advice. "What the books
+  say together" sets its paragraph in two reading columns across the row, under its heading. The cover counts the situations and those with
+  written advice and names the books; pills follow the situations' names; a page of more than three situations says
+  where each stands ("10 of 15") with a way back to the list. A situation without written advice says so and quotes its
+  lines as the others do; one answered only by hard verses links them to their chapters. Section addresses come from
+  the names a reader sees, the old ones kept as aliases. The check record stands outside the "Copy, save or share" fold.
+- Page titles end with "· Vivek Sarita" (Rajesh Namase, 2026-12-12: "Add titles similar to TechLila with middle dot then
+  site name", "If titles are longer then we skip adding site name"); theme pages lead with "advice and verses", so the
+  name fits on 39 of the 41.
+- Site-wide fixes from the same review: the footer reminder and a verse's last word no longer run off a phone at 200%
+  text; the night card keeps an edge on a dark page; the phone menu keeps its close button in reach; the back-to-top
+  focus ring sits on the button; the first-save notice no longer covers the back-to-top button; Save keeps its width;
+  copy, save and picture buttons name their verse for a screen reader; the fold arrow rests under reduced motion.
 - The help line box is gone from the home page and from the Mind and Life and death area pages (Rajesh Namase,
   2026-12-11: "remove this, it's not required"). An answer to a crisis or abuse question still ends with the helplines.
 - Paintings across the reading pages (Rajesh Namase, 2026-12-11): 154 in all, on verse, situation, chapter, life area

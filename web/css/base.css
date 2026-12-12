@@ -112,8 +112,8 @@ summary::-webkit-details-marker { display: none; }
 :where(summary)::before {
   content: ""; display: inline-block; flex: none; width: 0.4375rem; height: 0.4375rem; margin-right: 0.625rem; vertical-align: 0.1em;
   border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; rotate: -45deg;
-  transition: rotate var(--duration-fast) var(--ease-out);
 }
+@media (prefers-reduced-motion: no-preference) { :where(summary)::before { transition: rotate var(--duration-fast) var(--ease-out); } }
 :where(details[open] > summary)::before { rotate: 45deg; }
 /* A summary is a control: on a pointer it underlines in the thread's line, like a link (Rajesh Namase, 2026-12-02). */
 @media (hover: hover) { :where(summary):hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); } }
@@ -330,3 +330,6 @@ body { overflow-wrap: break-word; }
 .sit-paint { max-width: 32rem; margin-block: var(--space-3) var(--space-5); }
 .band-paint { padding-block: var(--space-6) 0; }
 .band-paint .paint-lead { margin-block: 0; }
+
+/* Save keeps the width of its pressed label, "Saved", so the button beside it does not jump (design review 2026-12-12). */
+.keep-line { min-width: 6rem; justify-content: center; }
