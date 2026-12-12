@@ -224,6 +224,7 @@ def main():
             data['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                    + ''.join(f'<url><loc>{X(site.url(p))}</loc>{stamp(p)}</url>\n' for p in listed) + '</urlset>\n')
             data['robots.txt'] = f'User-agent: *\nAllow: /\n\nSitemap: {site.url("sitemap.xml")}\n'
+            data['llms.txt'] = pages_home.llms_txt(site, listed)
         # What Cloudflare Pages serves with the files: security headers and the noindex of unreleased folders (_headers),
         # and the one path that runs the answer service (_routes.json), so a page is never a Function call.
         data['_headers'] = release.headers(urlsplit(base).path if base else '/', pages, indexed)[0]
@@ -278,7 +279,9 @@ def main():
         'description': 'A life guide from the Gita, the Niti texts and other old Indian wisdom.',
         'start_url': '../', 'scope': '../', 'display': 'standalone',
         'background_color': '#f9f2e7', 'theme_color': '#f9f2e7',
-        'icons': [{'src': 'img/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'img/icon-512.png', 'sizes': '512x512', 'type': 'image/png'}]},
+        'icons': [{'src': 'img/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'img/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
+                  # The same emblem inside the safe zone, for a device that crops icons to its own shape.
+                  {'src': 'img/icon-maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]},
         indent=1) + '\n')
     # The answer service's copy of the library. It sits outside the site folder: nothing in it is secret, but the
     # site serves only what a page loads.

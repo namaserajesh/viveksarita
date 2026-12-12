@@ -26,7 +26,7 @@ CSP = ("default-src 'self'; script-src 'self' " + ANALYTICS_SCRIPT + "; style-sr
        "object-src 'none'; base-uri 'self'; "
        "form-action 'self'; frame-ancestors 'none'")
 SECURITY = [('Content-Security-Policy', CSP),
-            ('Strict-Transport-Security', 'max-age=31536000'),
+            ('Strict-Transport-Security', 'max-age=63072000'),
             ('X-Content-Type-Options', 'nosniff'),
             ('Referrer-Policy', 'strict-origin-when-cross-origin'),
             # The microphone is allowed to the site's own pages only: the question box's voice typing (web/js/voice.js)
