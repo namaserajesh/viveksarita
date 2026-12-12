@@ -49,7 +49,7 @@ from sitegen import release  # noqa: E402 -- imported after the sys.path insert 
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
-from sitegen.model import NO_AUTHOR, WHOLE_TEXTS, BuildError, Library, read_area_guide, read_area_openings, read_topic_intros, tsv_rows  # noqa: E402 -- tools/ goes on sys.path above, so this import must follow it
+from sitegen.model import NO_AUTHOR, WHOLE_TEXTS, BuildError, Library, read_area_guide, read_area_openings, read_theme_openings, read_topic_intros, tsv_rows  # noqa: E402 -- tools/ goes on sys.path above, so this import must follow it
 
 SITE = os.path.join(ROOT, '_site')
 MAX_PAGE = 900_000      # bytes of HTML; the longest chapter sets the need
@@ -642,6 +642,97 @@ def intro_gates(public, preview):
     print(f'topic intros: {len(every)} rows ({len(every) - drafts} approved, {drafts} draft); {len(rows)} shown in a preview build', file=sys.stderr)
 
 
+
+def theme_opening_gates(public, preview):
+    """docs/theme-openings.tsv: the loader refuses every malformed row a theme page could write, for the right reason,
+    and accepts the real file; a draft reaches only a preview build. Then the builds: no draft's words are in `_site` or
+    in the public build of the release-flag test, every draft's words are on its theme page in the preview build, and
+    every approved row's words are on its theme page in `_site`. Run on temporary copies; the real file is only read."""
+    lib = Library(ROOT)
+    path = os.path.join(ROOT, 'docs', 'theme-openings.tsv')
+    prose = [i['text'] for a in lib.areas for i in a['guide']['ideas']]
+    by_path = {urls.theme(lib, t)[len('life/'):].strip('/'): t for t in lib.theme_name}
+    load = lambda p, preview=True, lines=lib.theme_lines, held=lib.held_verses: read_theme_openings(
+        p, lib.nodes, texts.RECORDS, by_path, lines, held, prose, preview=preview)
+    try:
+        rows = load(path)
+    except BuildError as e:
+        bad(f'theme-openings.tsv gate: the real file was refused: {e}')
+        return
+    head = 'theme\tstatus\tverses\ttext\n'
+    text = ('In a test row, the books on this page agree that anger harms the angry first. The Bhagavad Gita traces how anger '
+            'clouds memory and then judgment, and it asks for a mind that stays even under praise and blame. Vidura Niti treats '
+            'anger as a bitter drink the good swallow without letting it rule them. The test ends by saying the books part only '
+            'on how far a person can go in mastering the feeling, and on where the remedy begins.')
+    refs = 'Gita 2.63; Gita 12.19; Vidura 5.36.66'
+    row = lambda theme='mind/anger-and-calm', status='draft', refs=refs, text=text: f'{theme}\t{status}\t{refs}\t{text}\n'
+    anger = by_path['mind/anger-and-calm']
+    quoted = lib.theme_lines(anger)
+    fit = [v for v in quoted if not v.get('flag') and v['status'] in ('witness-checked', 'print-checked')]
+    unfit = next(v for v in lib.verses if not v.get('guide_ok'))
+    flagged = next(v for v in lib.verses if v.get('guide_ok') and v.get('flag'))
+    other = next(v for v in lib.verses if v.get('guide_ok') and not v.get('flag') and v['status'] in ('witness-checked', 'print-checked')
+                 and v not in quoted)
+    copied = next(i['text'] for a in lib.areas for i in a['guide']['ideas'] if len(i['text'].split('. ')[0]) > 40)
+    real = {ln.split('\t', 1)[0]: ln for ln in open(path, encoding='utf-8') if ln.strip() and not ln.startswith('#')}
+    cases = [
+        ('a plain row', head + row(), True),
+        ('an unknown theme', head + row(theme='mind/nosuch'), 'unknown theme'),
+        ('a theme twice', head + row() + row(), 'two rows'),
+        ('an unknown status', head + row(status='ready'), 'status is draft or approved'),
+        ('a verse the library lacks', head + row(refs='Gita 99.99; Vidura 5.36.66'), 'unknown verse'),
+        ('a line unfit for guidance', head + row(refs=f'{unfit["id"][2:]}; Vidura 5.36.66'), 'not a checked line fit for guidance'),
+        ('a line under a caution label', head + row(refs=f'{flagged["id"][2:]}; Vidura 5.36.66'), 'not a checked line fit for guidance'),
+        ('a line the page does not quote', head + row(refs=f'{other["id"][2:]}; Vidura 5.36.66'), 'not quoted on the theme page'),
+        ('a verse listed twice', head + row(refs='Gita 2.63; Gita 2.63'), 'listed twice'),
+        ('one verse', head + row(refs='Gita 2.63'), '2 to 7 verses'),
+        ('eight verses', head + row(refs='; '.join(v['id'][2:] for v in fit[:8])), '2 to 7 verses'),
+        ('one book for a page quoting several', head + row(refs='Gita 2.63; Gita 12.19'), 'lines of at least two'),
+        ('two sentences', head + row(text='. '.join(text.split('. ')[:2]) + '.'), 'full sentences'),
+        ('no full stop', head + row(text=text.rstrip('.')), 'ending in a full stop'),
+        ('a dash in our words', head + row(text=text.replace(', and it', ' \u2014 and it')), 'no dash'),
+        ('an exclamation mark', head + row(text=text[:-1] + '!'), 'no exclamation mark'),
+        ('a person named', head + row(text=text.replace('Vidura Niti treats', 'Arjuna hears')), 'names a person'),
+        ('a person no list holds', head + row(text=text.replace('Vidura Niti treats', 'As Gargi learns, the books treat')), 'looks like a name'),
+        ('Sanskrit typed in', head + row(text=text.replace('anger harms', 'anger (\u0915\u094d\u0930\u094b\u0927) harms')), 'plain English letters'),
+        ('a sentence already on another page', head + row(text=copied.split('. ')[0] + '. ' + text.split('. ', 1)[1]), 'already on another page'),
+        ('the error names the file line', head + '# a comment line\n' + row(theme='mind/nosuch'), 'theme-openings.tsv line 3:'),
+    ]
+    if 'mind/anger-and-calm' in real and 'money/earning-the-right-way' in real:
+        cases.append(('one opening\'s words copied into another theme', head + real['mind/anger-and-calm']
+                      + real['money/earning-the-right-way'].rsplit('\t', 1)[0] + '\t' + real['mind/anger-and-calm'].rsplit('\t', 1)[1],
+                      'already on another page'))
+    with tempfile.TemporaryDirectory() as tmp:
+        case = os.path.join(tmp, 'theme-openings.tsv')
+        run_cases('theme-openings.tsv', load, case, cases)
+        # A row resting on a text the build does not show: held back as a draft, refused once it would be shown.
+        held = {'v:Vidura 5.36.66': 'Vidura'}
+        run_cases('theme-openings.tsv', lambda p: load(p, preview=False, held=held), case,
+                  [('a draft on a held text', head + row(), True),
+                   ('an approved row on a held text', head + row(status='approved'), 'does not show')])
+        with open(case, 'w', encoding='utf-8') as f:
+            f.write(head + row())
+        if load(case, preview=False) or not load(case, preview=True):
+            bad('theme-openings.tsv gate: a draft is shown outside a preview build, or not shown in one')
+    # The builds. The public builds show approved rows only; the preview build shows every row.
+    every = {}
+    for n, cells in tsv_rows(path, ['theme', 'status', 'verses', 'text']):
+        every[cells[0]] = (cells[1], E_attr(cells[3]))
+    for where, (status, words) in sorted(every.items()):
+        if where not in by_path:
+            continue
+        page = urls.theme(lib, by_path[where]) + 'index.html'
+        for out, name in ((SITE, '_site'), (public, 'the public build')):
+            body = open(os.path.join(out, page), encoding='utf-8').read()
+            if status == 'draft' and words in body:
+                bad(f'theme openings: {name}, {page} shows the draft opening of {where}')
+            if status == 'approved' and name == '_site' and words not in body:
+                bad(f'theme openings: _site, {page} lacks the approved opening of {where}')
+        if words not in open(os.path.join(preview, page), encoding='utf-8').read():
+            bad(f'theme openings: the preview build, {page} lacks the opening of {where}')
+    drafts = sum(1 for s, _ in every.values() if s == 'draft')
+    print(f'theme openings: {len(every)} rows ({len(every) - drafts} approved, {drafts} draft); {len(rows)} shown in a preview build', file=sys.stderr)
+
 def sayings_gate():
     """The sayings page names its traditions in one sentence; the build stops when the files hold one it does not
     name. Proved with the list cut short, then restored."""
@@ -663,7 +754,7 @@ def sayings_gate():
 
 # The TSV files sitegen/model.py loads, each read by sitegen.tsv.tsv_rows with exactly its header's columns.
 LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'area-guide.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv',
-               'next.tsv', 'myth-checks.tsv', 'headlines.tsv', 'topic-intros.tsv')
+               'next.tsv', 'myth-checks.tsv', 'headlines.tsv', 'topic-intros.tsv', 'theme-openings.tsv')
 
 
 def _column_cases(lines):
@@ -1649,6 +1740,7 @@ def main():
         claims_gate(lib, named, preview)
         print('headlines: {} draft, {} approved; drafts only in the preview build'.format(*headline_gates(lib, SITE, preview)), file=sys.stderr)
         intro_gates(named, preview)
+        theme_opening_gates(named, preview)
         # With the public address given, the not-found page starts its addresses at the site's own folder.
         if 'href="/library/search/"' not in open(os.path.join(named, '404.html'), encoding='utf-8').read():
             bad('with --site-url, the not-found page does not start its addresses at the site folder')

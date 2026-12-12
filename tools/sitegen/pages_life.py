@@ -294,6 +294,13 @@ def theme(site, theme_id):
                     extra=f'<nav class="cover-pills" aria-labelledby="jump-title"><h2 id="jump-title">On this page</h2><ul>{jump}</ul></nav>',
                     # the cover's line: the best line of the theme's first situation that has one
                     verse=C.emblem([v for s in sits[1:] + sits[:1] for v in lib.guidance(s['id'], 'best')]))   # not the line the page opens with one screen lower
+    # Where the page's books agree and where they part (docs/theme-openings.tsv), in our words, with the lines it rests
+    # on (issue #156 item D). A draft reaches only a preview build, marked as a draft there.
+    o = lib.theme_opening.get(theme_id)
+    across = C.band('What the books say together', f'<p class="answer-explain">{E(o["text"])}</p>'
+                    f'<p class="advice-from">{rests_on(site, depth, o["verses"], "Drawn from")}</p>', ident='across',
+                    note='Draft wording, waiting for approval: shown only in the preview build.' if o['status'] == 'draft'
+                    else 'Where the books on this page agree and where they part, in our own words.') if o else ''
     sections = []
     for s in sits:
         ident = urls.situation(lib, s).split('#')[1]
@@ -334,7 +341,7 @@ def theme(site, theme_id):
     return page(site, path=path, title=[f'{name}: advice and verses for {len(sits)} situations', f'{name}: {len(sits)} situations', name],
                 description=[f'{name}: {some(3)} and more, {tail}', f'{name}: {some(2)} and more, {tail}',
                              f'{name}: {some(1)} and more, {tail}', f'{name}: {len(sits)} situations, {tail}'],
-                body=cover + ''.join(sections) + nxt, styles=('cover', 'verse', 'life'), section='life/')
+                body=cover + across + ''.join(sections) + nxt, styles=('cover', 'verse', 'life'), section='life/')
 
 
 def hub(site):

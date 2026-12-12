@@ -133,6 +133,7 @@ class Library:
         self._load_headlines()
         self._count_topics()
         self._load_topic_intros()
+        self._load_theme_openings()
         self._curate()
 
     # ------------------------------------------------------------ graph access
@@ -492,6 +493,28 @@ class Library:
         prose += [n.get('counsel') or '' for n in self.nodes.values()] + [' '.join(n.get('explain') or []) for n in self.nodes.values()]
         self.topic_intro = read_topic_intros(os.path.join(self.root, 'docs', 'topic-intros.tsv'), self.nodes, texts.RECORDS,
                                              self.topic_guide_lines, self.held_verses, prose, preview=texts.PREVIEW[0])
+
+    def _load_theme_openings(self):
+        """docs/theme-openings.tsv, read by read_theme_openings (below the class): a theme page's opening paragraph,
+        where the books agree and where they part (Rajesh Namase, 2026-12-11, issue #156 item D). `theme_opening` holds
+        the rows this build shows: the approved ones, and the drafts too in a preview build only."""
+        from . import texts, urls
+        prose = [i['text'] for a in self.areas for i in a['guide']['ideas']] + [a['guide']['about']['text'] for a in self.areas if a['guide']['about']]
+        prose += [q['text'] for a in self.areas for q in a['guide']['questions']]
+        prose += [n.get('counsel') or '' for n in self.nodes.values()] + [' '.join(n.get('explain') or []) for n in self.nodes.values()]
+        prose += [i['text'] for i in self.topic_intro.values()]
+        by_path = {urls.theme(self, t)[len('life/'):].strip('/'): t for t in self.theme_name}
+        self.theme_opening = read_theme_openings(os.path.join(self.root, 'docs', 'theme-openings.tsv'), self.nodes, texts.RECORDS,
+                                                 by_path, self.theme_lines, self.held_verses, prose, preview=texts.PREVIEW[0])
+
+    def theme_lines(self, theme_id):
+        """The lines a theme page quotes: the best and other lines of each of its situations, fit for guidance."""
+        out = []
+        for sid in self.out(theme_id, 'has'):
+            for v in self.guidance(sid, 'best') + self.guidance(sid, 'also'):
+                if v not in out:
+                    out.append(v)
+        return out
 
     def topic_guide_lines(self, topic_id):
         """The lines fit for guidance that teach a topic, as its page lists them."""
@@ -881,4 +904,86 @@ def read_topic_intros(path, nodes, records, guide_lines, held, prose, preview=Fa
             one(cells)
         except BuildError as e:
             raise BuildError(f'topic-intros.tsv line {line}: {e}') from None
+    return out
+
+
+# A theme page's opening (docs/theme-openings.tsv) is longer than a topic intro: where the books agree, where they part.
+OPENING_SIZE = (400, 1000, 3, 8)   # shortest, longest, fewest sentences, most sentences
+OPENING_VERSES = (2, 7)            # fewest and most lines it rests on
+
+
+def read_theme_openings(path, nodes, records, by_path, theme_lines, held, prose, preview=False):
+    """docs/theme-openings.tsv: a theme page's opening paragraph, what its books agree on and where they part, in our own
+    plain words, resting only on lines the page itself quotes. Columns: theme (its address under life/, as
+    mind/anger-and-calm), status (draft or approved: a draft is shown only in a preview build), verses (the lines it rests
+    on, as the site writes them, joined by "; "), text. The same wording rules as a topic intro: a book is named by its
+    title, no person is named, no dash, plain English letters, and no sentence repeats one on another page. Returns
+    {theme id: {'status', 'verses', 'text'}} for the rows this build shows. Raises BuildError naming the line."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    rows = tsv_rows(path, ['theme', 'status', 'verses', 'text'])
+    titles, books = _titles(records), book_words(records)
+    words = library_words(nodes, *(c for _, cells in rows for c in cells[3:]))
+    elsewhere = {x for p in prose for x in _sentences(p) if len(x) > 30}
+    seen = set()
+
+    def one(cells):
+        where, status, refs, text = (c.strip() for c in cells)
+        tid = by_path.get(where)
+        if tid is None:
+            raise BuildError(f'unknown theme {where!r}; use its address under life/, as mind/anger-and-calm')
+        if tid in seen:
+            raise BuildError(f'{where} has two rows')
+        seen.add(tid)
+        if status not in INTRO_STATUSES:
+            raise BuildError(f'{where}: status is {" or ".join(INTRO_STATUSES)}, not {status!r}')
+        shown = status == 'approved' or preview
+        lines = theme_lines(tid)
+        verses, rest_texts, held_here = [], set(), False
+        for ref in filter(None, (r.strip() for r in refs.split(';'))):
+            vid = f'v:{ref}'
+            if vid in held:
+                held_here = True
+                continue
+            v = nodes.get(vid)
+            if v is None or v['type'] != 'verse':
+                raise BuildError(f'{where}: unknown verse {ref!r}')
+            if not v.get('guide_ok') or v.get('flag') or v['status'] not in ('witness-checked', 'print-checked'):
+                raise BuildError(f'{where}: {ref} is not a checked line fit for guidance')
+            if v not in lines:
+                raise BuildError(f'{where}: {ref} is not quoted on the theme page, so the opening cannot rest on it')
+            if vid in verses:
+                raise BuildError(f'{where}: {ref} is listed twice')
+            verses.append(vid)
+            rest_texts.add(v['text'])
+        if held_here:
+            if shown:
+                raise BuildError(f'{where}: it rests on a line of a text this build does not show; release that text first')
+            return
+        few, many = OPENING_VERSES
+        if not few <= len(verses) <= many:
+            raise BuildError(f'{where}: {few} to {many} verses, joined by "; " (found {len(verses)})')
+        if len({v['text'] for v in lines}) >= 2 and len(rest_texts) < 2:
+            raise BuildError(f'{where}: its lines come from several books, so the opening rests on lines of at least two')
+        problem = plain_problem(text) or name_problem(text, titles, words, books)
+        if problem:
+            raise BuildError(f'{where}: {problem}')
+        low, high, least, most = OPENING_SIZE
+        sentences = re.split(r'(?<=[.?])\s+', text)
+        if not low <= len(text) <= high or not text.endswith('.') or not least <= len(sentences) <= most:
+            raise BuildError(f'{where}: {least} to {most} full sentences of {low} to {high} characters, ending in a full stop '
+                             f'(found {len(sentences)} sentences, {len(text)} characters)')
+        again = next((x for x in _sentences(text) if x in elsewhere), None)
+        if again:
+            raise BuildError(f'{where}: the sentence "{again[:60]}" is already on another page; every page is written for its own address')
+        elsewhere.update(x for x in _sentences(text) if len(x) > 30)
+        if shown:
+            out[tid] = {'status': status, 'verses': verses, 'text': text}
+
+    for line, cells in rows:
+        try:
+            one(cells)
+        except BuildError as e:
+            raise BuildError(f'theme-openings.tsv line {line}: {e}') from None
     return out

@@ -33,6 +33,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   with the page's count (Rajesh Namase, 2026-12-06: "34").
 
 ### Added
+- Theme openings (Rajesh Namase, 2026-12-11, issue #156 item D; style approved 2026-12-12, "Alright"): each life theme
+  page opens with a band, "What the books say together", saying in our own words where the books on that page agree and
+  where they part, with links to the lines it rests on. The wording lives in `docs/theme-openings.tsv`; three rows are
+  approved (Anger and calm, Earning the right way, Fate and effort) and the other 38 are drafts, shown only in the preview
+  build until approved. `read_theme_openings` checks every row in every build (only lines the page itself quotes, fit for
+  guidance and checked; at least two books when the page quotes several; no person named; no sentence repeated from
+  another page), and `check_site.py` proves each refusal on altered copies.
 - Script switcher on every chapter page: show the verses in Devanagari, IAST (Latin letters), Telugu or Tamil.
   The browser writes the stored Devanagari in the chosen script (`web/js/script.js`), so nothing extra is downloaded and the
   stored text is never changed; Copy, Save, Listen and the picture keep the Devanagari. Telugu and Tamil are set in the Tiro family's own
