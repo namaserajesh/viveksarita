@@ -4,7 +4,7 @@ import re
 from html import escape as E
 from urllib.parse import quote
 
-from . import charts, guides, icons, paintings, stories, texts, urls
+from . import charts, guides, icons, paintings, stories, texts, urls, wheel
 from . import components as C
 from .layout import page
 
@@ -388,6 +388,15 @@ def hub(site):
                     note=f'{len(feelings)} starting points. Each one asks its question on the home page and brings back up to three verses.')
     areas = C.band(f'The {texts.word(len(lib.areas))} areas', area_tiles(site, depth), ident='areas', cls='band-raised',
                    note='Each area gathers its themes, its topics and its lines.')
+    # The same topics circle as the home page and the Wisdom Map, here with the areas: its rim is grouped by area, so it
+    # shows how the areas listed above share their topics (Rajesh Namase, 2026-12-12: "Similar to the homepage map
+    # (circle)"). map.js answers the pointer and the arrow keys, as on the Wisdom Map.
+    circle = C.band('How the areas connect',
+                    f'<div class="map-wheel-box wheel-disc surface-cover">{wheel.box(site, depth)}</div>'
+                    f'<p class="life-wheel-more">{site.link(depth, "wisdom-map/", "Open the Wisdom Map" + C.ARROW, cls="card-link")}</p>',
+                    ident='circle',
+                    note='The rim holds every topic, gathered by area of life. A thread joins two topics that share three or more '
+                         'lines. Point at a topic, or move with the arrow keys, to see which topics it is tied to.')
     where = C.band('Where each area’s lines come from', charts.area_bars(site, depth, [a['id'] for a in lib.areas]), ident='where',
                    note='A line counts once in each area where it answers a situation.')
     nxt = C.where_next(site, depth, [
@@ -397,7 +406,7 @@ def hub(site):
     return page(site, path=path, title=f'Life: {texts.word(len(lib.areas))} areas, from {lib.areas[0]["name"]} to {lib.areas[-1]["name"]} | Vivek Sarita',
                 description=f'{len(feelings)} starting points and {len(lib.themes)} themes across {texts.word(len(lib.areas))} areas of life, '
                             'each answered in plain words, then with the verse behind the advice.',
-                body=cover + starts + areas + where + nxt, styles=('cover', 'life', 'charts'), section='life/')
+                body=cover + starts + areas + circle + where + nxt, styles=('cover', 'life', 'charts', 'wheel', 'map'), scripts=('map',), section='life/')
 
 
 def wall_order(lib):
