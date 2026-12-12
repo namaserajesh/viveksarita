@@ -318,14 +318,11 @@ body { overflow-wrap: break-word; }
 .pager { flex-wrap: wrap; max-width: 100%; }
 @media (max-width: 30rem) { .text-tag { white-space: normal; } }
 /* On a narrow screen the theme control's legend takes its own line, so the three choices keep one row at large text;
-   at 200% text on a phone (under 14rem of layout) the three share the row in equal parts with tighter padding, so
-   "Dark" no longer drops to a line of its own (design review 2026-12-12). */
+   at 200% text on a phone (under 16rem of layout) the footer's theme choice tightens its padding, so "Dark" no longer
+   drops to a line of its own (design review 2026-12-12). Only the theme choice: the reader's controls keep wrapping,
+   since their longer labels would clip. */
 @media (max-width: 30rem) { .seg legend { float: none; margin-bottom: var(--space-1); } }
-@media (max-width: 14rem) {
-  .seg-in { flex-wrap: nowrap; width: 100%; }
-  .seg-in label { flex: 1 1 0; min-width: 0; }
-  .seg-in span { min-width: 0; padding-inline: var(--space-1); }
-}
+@media (max-width: 16rem) { .foot-theme .seg-in span { min-width: 0; padding-inline: var(--space-1); } }
 
 /* Paintings in reading pages (tools/sitegen/paintings.py): a landscape band cut around a painted scene, beside its
    verse, at the head of a chapter, a Wisdom Map story or a life area, and above a situation. Its own width and height
