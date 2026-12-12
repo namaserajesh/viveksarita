@@ -298,7 +298,7 @@ def theme(site, theme_id):
     # on (issue #156 item D). A draft reaches only a preview build, marked as a draft there.
     o = lib.theme_opening.get(theme_id)
     across = C.band('What the books say together', f'<p class="answer-explain">{E(o["text"])}</p>'
-                    f'<p class="advice-from">{rests_on(site, depth, o["verses"], "Drawn from")}</p>', ident='across',
+                    f'<p class="advice-from">{rests_on(site, depth, o["verses"], "Drawn from")}</p>', ident='across', cls='band-across',
                     note='Draft wording, waiting for approval: shown only in the preview build.' if o['status'] == 'draft'
                     else 'Where the books on this page agree and where they part, in our own words.') if o else ''
     sections = []

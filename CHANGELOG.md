@@ -40,6 +40,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   build until approved. `read_theme_openings` checks every row in every build (only lines the page itself quotes, fit for
   guidance and checked; at least two books when the page quotes several; no person named; no sentence repeated from
   another page), and `check_site.py` proves each refusal on altered copies.
+  On a wide screen the band sets its heading left and the paragraph with its sources right, at one reading measure
+  (Rajesh Namase, 2026-12-12: "adjust awkward white spacing").
 - Script switcher on every chapter page: show the verses in Devanagari, IAST (Latin letters), Telugu or Tamil.
   The browser writes the stored Devanagari in the chosen script (`web/js/script.js`), so nothing extra is downloaded and the
   stored text is never changed; Copy, Save, Listen and the picture keep the Devanagari. Telugu and Tamil are set in the Tiro family's own
