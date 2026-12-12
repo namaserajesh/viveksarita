@@ -15,8 +15,6 @@ MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('lif
         ('life/kept/', 'Saved lines')]
 ABOUT = [('about/', 'About'), ('about/editorial-standards/', 'Editorial standards'), ('about/how-lines-are-checked/', 'How lines are checked'),
          ('about/sources/', 'Sources'), ('about/corrections/', 'Corrections'), ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
-# Sets the theme before the first paint, so a saved choice never flashes the other palette: a blocking file
-# (web/js/boot.js), not an inline script, so the Content-Security-Policy in _headers can refuse inline scripts.
 # Cloudflare Web Analytics, written into our own pages (Rajesh Namase, 2026-12-12, "Do the needful" on the
 # specification.website audit, item 9): Cloudflare's automatic injection rewrote every page at the edge, which dropped
 # the page's ETag, so a browser could never revalidate a page cheaply. The token is the site's public beacon id (it is in
@@ -32,6 +30,8 @@ def _analytics(site):
             f"data-cf-beacon='{{\"token\": \"{ANALYTICS_TOKEN}\"}}'></script>")
 
 
+# Sets the theme before the first paint, so a saved choice never flashes the other palette: a blocking file
+# (web/js/boot.js), not an inline script, so the Content-Security-Policy in _headers can refuse inline scripts.
 def theme_boot(up):
     return f'<script src="{up}assets/js/boot.js?v={asset_version()}"></script>'
 
