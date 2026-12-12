@@ -31,6 +31,30 @@ The spelling differs twice: 1.1.20 is written there मनुष्येऽस�
 breaks the line after मनुष्ये and sets no avagraha; 1.2.2 is written there सम्परीत्य, here संपरीत्य. The four selection
 verses other than 1.2.2 rest on the 1911 Basu print; this whole text rests on the 1910 print, the base of 1.2.2 there.
 
+## Introduction (draft 2026-12-12)
+
+*Written 2026-12-12 for the text's Reading Room page. It goes live only once approved.*
+
+> The Katha Upanishad opens on a story. A father, Vajashravasa, gives away everything he owns for the reward of a
+> sacrifice, but the cows he gives are old and dry. His young son Nachiketas, troubled, keeps asking to whom he himself
+> will be given, until the father says in anger: to Death. The boy goes to Death's house and waits three nights unfed,
+> and Death, returning, offers him three boons. He asks first that his father be calm and kindly toward him again
+> (1.1.10), then for a fire rite, and last for the hardest question of all: when a person dies, some say that one still
+> is, and some say not (1.1.20).
+>
+> Death tries to buy him off with sons, cattle, gold and a life as long as he likes. The boy refuses: no one is
+> satisfied by wealth (1.1.27). The teaching that follows is Death's answer. It begins with a choice everyone meets,
+> between the good and the pleasant (1.2.1 and 1.2.2), and gives the book's best known image of self-control: the self
+> as the rider in a chariot, the body the chariot, the intellect the charioteer, the mind the reins and the senses the
+> horses (1.3.3 to 1.3.6). Then comes a call: arise, awake, go to the worthy and learn (1.3.14). The second adhyaya
+> turns inward. The senses were made to face outward, so we look outward and not at the self within (2.1.1); yoga is
+> the steady holding of the senses, and it comes and goes (2.3.11).
+>
+> Read the first adhyaya first; it holds the story and most of the lines for daily life. Death is the subject of the
+> book, and it rests on the Upanishads' own belief about the self and what follows death; its verses on rebirth, the
+> fire rite and the rewards it promises are translated as the text states them. Do not press it on someone newly
+> bereaved. One verse, 2.2.13, survives in two readings, and its page marks both.
+
 ## Numbering
 
 Adhyaya, valli and verse (`Katha 1.2.2`), in the numbering of Shankara's text as the base print sets it: 29, 25 and 17
