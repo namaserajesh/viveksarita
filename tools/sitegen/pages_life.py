@@ -341,7 +341,7 @@ def theme(site, theme_id):
             # next as the close.
             quotes = [C.quote(site, depth, v, i, quiet=True) for i, v in enumerate(lines)]   # many answers on a page: the actions fold (issue #156 item C)
             body = (f'<div class="advice"><p class="answer-lead">{E(s["counsel_parts"][0])}</p>{quotes[0]}'
-                    + C.explain_fold(s) + ''.join(quotes[1:])
+                    + C.explain_fold(s) + C.example(s) + ''.join(quotes[1:])
                     + ''.join(saying_quote(site, depth, y) for y in said) + C.step(s, 'h3') + '</div>')
         else:   # no advice written yet: the lines stand as an answer quotes them, and say so (design review 2026-12-12)
             body = ('<div class="advice"><p class="sit-none">No advice in plain words yet for this one: here are the lines themselves.</p>'

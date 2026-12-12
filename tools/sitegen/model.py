@@ -127,6 +127,7 @@ class Library:
         self._name_situations()
         self._load_counsel()
         self._load_explain()
+        self._load_examples()
         self._load_next()
         self._load_glossary()
         self._load_myth_checks()
@@ -390,6 +391,46 @@ class Library:
             if named:
                 raise BuildError(f'explain.tsv: {sid}: names {named.group(0)}; the lines quoted beside it carry the names')
             node['explain'] = paras
+
+    EXAMPLE_SIZE = (200, 650)   # characters: a short scene, read in a breath
+
+    def _load_examples(self):
+        """docs/examples.tsv: one short imagined scene per situation, set under the longer answer on a theme page with
+        the heading "For example" (Rajesh Namase, 2026-12-12, issue #156 item F: "will be helpful to the readers to
+        understand"). Always marked as imagined, it names no one and no text, and only shows the situation and the step
+        its own lines advise. A row marked draft reaches a preview build only; approved rows reach every build."""
+        from . import texts
+        path = os.path.join(self.root, 'docs', 'examples.tsv')
+        for n in self.nodes.values():
+            if n['type'] == 'situation':
+                n['example'] = ''
+        if not os.path.exists(path):
+            return
+        seen = set()
+        for line, cells in tsv_rows(path, ['id', 'status', 'example']):
+            sid, status, text = (c.strip() for c in cells)
+            where = f'examples.tsv line {line} ({sid or "no id"})'
+            node = self.nodes.get(sid)
+            if node is None or node['type'] != 'situation':
+                raise BuildError(f'{where}: unknown situation')
+            if sid in seen:
+                raise BuildError(f'{where}: listed twice')
+            seen.add(sid)
+            if status not in ('draft', 'approved'):
+                raise BuildError(f'{where}: status is draft or approved, not {status!r}')
+            if not node['counsel']:
+                raise BuildError(f'{where}: an example illustrates the advice, and this situation has none in counsel.tsv')
+            lo, hi = self.EXAMPLE_SIZE
+            if not lo <= len(text) <= hi or not text.endswith(('.', '?')):
+                raise BuildError(f'{where}: an example is a few full sentences ({lo} to {hi} characters)')
+            problem = plain_problem(text)
+            if problem:
+                raise BuildError(f'{where}: {problem}')
+            named = NAMED.search(text)
+            if named:
+                raise BuildError(f'{where}: names {named.group(0)}; an example names no text and no speaker')
+            if status == 'approved' or texts.PREVIEW[0]:
+                node['example'] = text
 
     NEXT_MAX = 220   # characters in one step: a step is read at a glance
 

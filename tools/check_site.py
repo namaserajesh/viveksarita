@@ -753,7 +753,7 @@ def sayings_gate():
 
 
 # The TSV files sitegen/model.py loads, each read by sitegen.tsv.tsv_rows with exactly its header's columns.
-LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'area-guide.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv',
+LIBRARY_TSV = ('areas.tsv', 'area-openings.tsv', 'area-guide.tsv', 'situation-names.tsv', 'glossary.tsv', 'counsel.tsv', 'explain.tsv', 'examples.tsv',
                'next.tsv', 'myth-checks.tsv', 'headlines.tsv', 'topic-intros.tsv', 'theme-openings.tsv')
 
 
