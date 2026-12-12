@@ -248,7 +248,6 @@ body:has(.colophon) .foot-iti { display: none; }
   .site-search input { height: var(--target); font-size: max(1rem, 16px); }   /* a tablet held sideways shows the header search; under 16px it zooms the page */
   .foot-col a { min-width: var(--target); }
   /* A short number inside a sentence ("112"): the room to tap grows sideways without opening a gap in the line. */
-  .crisis a { padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); }
 }
 
 /* ---------------------------------------------------------------- back to the top

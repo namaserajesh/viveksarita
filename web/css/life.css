@@ -139,8 +139,8 @@ html:not(.js) .wall-tools { display: none; }
 
 /* ---------------------------------------------------------------- an area hub for a first-time visitor
    Design review of 2026-11-21, every finding fixed (Rajesh Namase, 2026-11-21: "fix all"). The opening band leads
-   with starting points in the visitor's own words and a way to ask in their own; a quiet help line where an area
-   can hide a crisis; then the page's own contents as pills. The book-by-book reading opens on a tap. */
+   with starting points in the visitor's own words and a way to ask in their own, then the page's own contents as
+   pills (the help line box was removed, Rajesh Namase, 2026-12-11). The book-by-book reading opens on a tap. */
 .cover-hint { max-width: 36rem; margin-top: var(--space-2); font-size: var(--text-md); line-height: 1.5; color: var(--s-muted); text-wrap: pretty; }
 .more-starts { margin-top: var(--space-3); }
 .more-starts > summary {
@@ -151,11 +151,6 @@ html:not(.js) .wall-tools { display: none; }
 .cover-own { margin-top: var(--space-4); font: 500 var(--text-md)/1.3 var(--font-ui); }
 .cover-own a { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--s-text); }
 .cover-own .ui-ic { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.8; }
-.crisis-hub {
-  max-width: 40rem; margin-top: var(--space-5); padding: var(--space-3) 1.125rem; font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted);
-  text-wrap: pretty; background: color-mix(in oklab, var(--s-raised) 60%, transparent); border: 1px solid var(--s-border); border-radius: var(--radius-md);
-}
-.crisis-hub a { color: var(--s-text); white-space: nowrap; }
 .cover-onpage .pill { font-size: var(--text-sm); }
 
 /* A question, a key idea, a book: a heading a newcomer scans for, larger than the reading under it. */
@@ -214,7 +209,6 @@ html:not(.js) .wall-tools { display: none; }
 }
 @media (forced-colors: active) {
   .rank-bar > span { background: CanvasText; }
-  .crisis-hub { border: 1px solid CanvasText; }
 }
 @media print {
   .cover-starts, .cover-onpage, .quote-more { display: none; }

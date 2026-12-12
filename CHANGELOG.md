@@ -5,6 +5,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- The help line box is gone from the home page and from the Mind and Life and death area pages (Rajesh Namase,
+  2026-12-11: "remove this, it's not required"). An answer to a crisis or abuse question still ends with the helplines.
 - Paintings across the reading pages (Rajesh Namase, 2026-12-11): 154 in all, on verse, situation, chapter, life area
   and Wisdom Map pages. A chapter's painting sits in the right side of its title band, the chapter's Sanskrit name sized
   to fit beside it; every painting ships at 1024 px with a 720 px copy, so it stays sharp. Krishna and Rama appear in a

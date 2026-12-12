@@ -7,7 +7,6 @@ from urllib.parse import quote
 from . import charts, guides, icons, paintings, stories, texts, urls
 from . import components as C
 from .layout import page
-from .pages_home import CRISIS
 
 # A cause-and-effect ladder is shown on the area it belongs to.
 AREA_LADDERS = {'mind': ['c:the-anger-ladder', 'c:the-way-back-down'], 'money': ['c:greed-to-enmity'],
@@ -57,9 +56,6 @@ def core_line(site, depth, v):
             f'{site.link(depth, urls.verse(v), E(reference(site.lib, v)))}: “{E(v["en"])}”')
 
 
-# Areas whose situations can hide a crisis (fear, a mind that will not settle, grief, illness and death) carry the
-# home page's quiet help line under their starting points, as the home page and every answer do.
-CRISIS_AREAS = {'mind', 'life-and-death'}
 STARTS_SHOWN = 4   # starting points shown at once; the rest open from "more" (a choice of more than four slows a newcomer)
 
 
@@ -105,7 +101,6 @@ def area(site, area_id):
               + (f'<details class="more-starts"><summary>{C.count(len(more), "more starting point")}</summary><ul>{"".join(pill(f) for f in more)}</ul></details>' if more else '')
               + f'<p class="cover-own">{site.link(depth, "#ask", "Or say it in your own words" + C.ARROW)}</p></nav>') if feelings else (
               f'<p class="cover-own">{site.link(depth, "#ask", "Ask in your own words" + C.ARROW)}</p>')   # an area with no starting point yet
-    crisis = f'<p class="crisis crisis-hub">{CRISIS}</p>' if area_id in CRISIS_AREAS else ''
 
     # The bands, in the order a newcomer needs them: plain questions and the themes first, then the topics, then
     # the reading book by book, the ladders, a few lines, and where to read.
@@ -215,7 +210,7 @@ def area(site, area_id):
     lead = f'<section class="band surface-page band-paint"><div class="wrap thread-in">{fig}</div></section>' if fig else ''
     cover = C.cover(site, depth, [('life/', 'Life areas'), (path, a['name'])], E(a['name']),
                     f'{E(prose_blurb(a["blurb"]))}: answers {"from " + E(books) + ", " if books else ""}in plain words, each with the verse it comes from.',
-                    extra=starts + crisis + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero)
+                    extra=starts + onpage, display=icons.area(a['id'], 'ic-area ic-cover'), verse=hero)
 
     # Where next: the theme with the most situations first (the likeliest fit for someone who just arrived).
     first = max(a['themes'], key=lambda t: (len(lib.out(t, 'has')), -a['themes'].index(t)))

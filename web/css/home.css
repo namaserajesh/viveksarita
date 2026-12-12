@@ -94,7 +94,7 @@
 @media (forced-colors: active) { .ask-progress { border: 1px solid CanvasText; } .ask-progress-bar { background: Highlight; } }
 .ask-touches-ring { display: inline-block; width: 0.625rem; height: 0.625rem; box-sizing: border-box; margin-right: 0.4375rem; vertical-align: -0.05em; border: 2px solid var(--s-thread-line); border-radius: 50%; background: var(--s-bg); }
 
-/* ---------------------------------------------------------------- ways in, and the crisis line */
+/* ---------------------------------------------------------------- ways in */
 .starts { display: grid; justify-items: center; gap: 0.875rem; max-width: 52rem; margin-top: var(--space-5); }
 .starts h2 { font: 500 var(--text-sm)/1.3 var(--font-ui); color: var(--s-muted); }
 .starts ul { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); }
@@ -102,12 +102,6 @@
 .starts .start { padding-left: 0.875rem; }
 .starts .ic-start { width: 1.25rem; height: 1.25rem; color: var(--s-muted); }
 .starts .start-all .ui-ic { width: 1rem; height: 1rem; }
-.crisis {
-  max-width: 40rem; margin-top: var(--space-6); padding: var(--space-3) 1.125rem; text-align: left;
-  font-size: var(--text-sm); line-height: 1.55; color: var(--s-muted); text-wrap: pretty;
-  background: color-mix(in oklab, var(--s-raised) 60%, transparent); border: 1px solid var(--s-border); border-radius: var(--radius-md);
-}
-.crisis a { color: var(--s-text); white-space: nowrap; }
 .noscript { max-width: 40rem; margin-top: var(--space-4); font-size: var(--text-sm); color: var(--s-muted); }
 
 /* ---------------------------------------------------------------- the dial's column
@@ -179,7 +173,6 @@
   content: ""; position: absolute; left: calc(var(--tx) - 1px); top: var(--box-h, 3.6rem); bottom: 0; width: 2px;
   background: var(--s-thread-line); transform-origin: top;
 }
-.is-answered .crisis { margin-top: var(--space-7); }
 /* Under an answer the thread runs down the answer, so nothing is left running across the hero. */
 .is-answered .askline::before, .is-answered .dial-knots, .is-answered .dial-in { display: none; }
 
@@ -389,7 +382,7 @@
   .claim-fold > summary:hover::after { border-color: var(--s-text); }
 }
 @media (pointer: coarse) {
-  .crisis a, .ask-touches a, .line-why a, .today-card .verse-more a, .today-card .verse-use h4 a, .topic-group li a { display: inline-flex; align-items: center; min-height: var(--target); }
+  .ask-touches a, .line-why a, .today-card .verse-more a, .today-card .verse-use h4 a, .topic-group li a { display: inline-flex; align-items: center; min-height: var(--target); }
   .ask-touches .sep { margin-inline-end: var(--space-3); }   /* room between one topic to tap and the next */
   .today-card .verse-ref a { min-height: var(--target); }
 }
@@ -446,7 +439,7 @@
     grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto auto auto auto 1fr; column-gap: var(--grid-gap); row-gap: 0;
   }
   .hero-main { display: contents; text-align: left; }   /* its parts inherit the alignment */
-  .hero-head, .ask-flow, .hero-in > .hero-main > noscript, .starts, .crisis { grid-column: 1 / span 5; }
+  .hero-head, .ask-flow, .hero-in > .hero-main > noscript, .starts { grid-column: 1 / span 5; }
   /* The heading's row is at least as tall as the dial reaches above the box, so the dial never rides up under the header. */
   .hero-head {
     grid-row: 1; justify-items: start; align-content: end; gap: 0.875rem;
@@ -458,7 +451,6 @@
   .hero-in > .hero-main > noscript { grid-row: 3; }
   .starts { grid-row: 4; justify-items: start; }
   .starts ul { justify-content: flex-start; }
-  .crisis { grid-row: 5; margin-top: var(--space-5); }
   .home-wheel { grid-column: 6 / span 7; grid-row: 2 / -1; align-self: start; margin-top: calc(var(--flow-gap) + var(--thread-ring-y) - var(--dial-d) / 2); }
   .home-dial { width: var(--dial-d); }
   .dial-knots, .dial-in { display: inline; }
@@ -486,7 +478,7 @@
 
 /* In forced colors fills and shadows are lost: every card, the box, the dial and the send button keep a drawn edge. */
 @media (forced-colors: active) {
-  .askline, .crisis, .home-card, .home-dial, .today-card, .today-card .verse-use { border: 1px solid CanvasText; }
+  .askline, .home-card, .home-dial, .today-card, .today-card .verse-use { border: 1px solid CanvasText; }
   .ask-send { border: 1px solid ButtonText; }
   .ask-ring, .ask-touches-ring { border-color: CanvasText; }
   .askline::before, .is-answered .ask-flow::before { background: CanvasText; }

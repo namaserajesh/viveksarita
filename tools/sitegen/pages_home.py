@@ -16,14 +16,9 @@ from .model import BuildError, tsv_rows
 STARTS = ['Afraid of failing', 'Grieving someone', 'Unable to decide', 'Unable to settle my mind', 'Burnt out', 'Worried about money']
 TODAY = 'v:Gita 2.47'   # the line the page is built with; the home script puts the day's own line in its place
 DAYS = 366              # at most one line for each day of a year before the round starts again
-# The site is read anywhere, so the line names what works anywhere first: the local emergency number and a
-# directory of free helplines by country. The Indian numbers follow.
-HELPLINES = 'https://findahelpline.com/'
-# India first, as most readers are there: Tele-MANAS 14416 (free, 24x7; PIB, 4 Apr 2025 and 6 Feb 2026) and 112
-# for an emergency (MHA ERSS), then a free helpline anywhere else.
-CRISIS = ('Thinking of harming yourself, or not safe because of abuse? In India, call <a href="tel:112">112</a> in an emergency, '
-          'or <a href="tel:14416">Tele-MANAS 14416</a> for free mental health support, 24 hours. Elsewhere, call your local '
-          f'emergency number or find a free helpline at <a href="{HELPLINES}" rel="noopener">findahelpline.com</a>.')
+# No help line box on the home page (Rajesh Namase, 2026-12-11: "remove this, it's not required", and off the Mind and
+# Life and death area pages too). The helplines stay at the end of an answer to a crisis or abuse question (answer.js
+# helpBlock; Rajesh Namase, 2026-12-02).
 LINES_SHOWN = 12        # the lines the home page's small turner steps through, the first of them shown without JavaScript
 PREVIEW = False         # build_site.py --preview sets it: draft rows of docs/myth-checks.tsv are shown only then
 VERDICT_KEY = {'Not in the text': 'absent', 'In the text, but different': 'different', 'In the text': 'present'}
@@ -354,7 +349,7 @@ def build(site):
         'start from today’s verse or an area of life below.</p></noscript>'
         f'<div class="starts"><h2 id="starts-title">Not sure how to put it? Start from one of these</h2><ul aria-labelledby="starts-title">{starts}'
         f'<li>{site.link(0, "life/", f"All {feelings} starting points" + ARROW, cls="start-all")}</li></ul></div>'
-        f'<p class="crisis">{CRISIS}</p></div>'
+        '</div>'
         # The dial: the wheel on a disc of night, its hub on the thread that runs across the hero at the height of the
         # box's label ring. Under it, how to read it (the arrow keys named only where a keyboard is likely) and every topic as a link.
         f'<div class="home-wheel" id="home-wheel"><a class="skip-inline" href="#texts">Skip the topic dial</a>'
