@@ -181,10 +181,10 @@ def wear(text_id, *, big=False, square=False):
 
 def picture_map(lib):
     """For the picture of a line (web/js/picture.js): which painting goes with a reference. Each entry is the start
-    of a reference as the site cites it (the text's full name, or a headed line's whole heading), the painting's
+    of a reference as the site cites it (the text's name as cited, `cite_name`, or a headed line's whole heading), the painting's
     larger file, and where its focus sits from the top (0 to 1). Texts without a painting are left out, and their
     lines keep the plain picture. Sorted, so the file is the same bytes every build."""
-    from . import components as C   # here, not at the top: components imports this module's neighbors
+    from . import components as C
     import json
     from . import texts
     out = []
