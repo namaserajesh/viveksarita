@@ -36,7 +36,7 @@ def home(site):
     topics = (f'<section class="band surface-page map-wheel" aria-labelledby="topics-map"><div class="wrap thread-in">'
               f'<h2 class="band-title knot" id="topics-map">What the library talks about</h2>'
               f'<p class="band-note">Each dot is a topic, sized by its lines and grouped by area of life. A thread joins two topics that '
-              f'share three or more lines. Point at a topic, or move through them with the arrow keys (Page Up and Page Down go area to area), to see what it is tied to.</p>'
+              f'share three or more lines; a topic with no such tie keeps its strongest one. Point at a topic, or move through them with the arrow keys (Page Up and Page Down go area to area), to see what it is tied to.</p>'
               f'<p class="chart-take">{take}</p>'
               f'<div class="map-wheel-box wheel-disc surface-cover">{wheel.box(site, depth)}</div>{charts.wheel_table(site, depth)}</div></section>')
 
