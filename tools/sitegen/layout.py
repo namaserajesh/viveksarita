@@ -15,21 +15,6 @@ MORE = [('life/lines/', 'Lines to live by'), ('life/sayings/', 'Sayings'), ('lif
         ('life/kept/', 'Saved lines')]
 ABOUT = [('about/', 'About'), ('about/editorial-standards/', 'Editorial standards'), ('about/how-lines-are-checked/', 'How lines are checked'),
          ('about/sources/', 'Sources'), ('about/corrections/', 'Corrections'), ('about/disclaimer/', 'Disclaimer'), ('about/privacy/', 'Privacy')]
-# Cloudflare Web Analytics, written into our own pages (Rajesh Namase, 2026-12-12, "Do the needful" on the
-# specification.website audit, item 9): Cloudflare's automatic injection rewrote every page at the edge, which dropped
-# the page's ETag, so a browser could never revalidate a page cheaply. The token is the site's public beacon id (it is in
-# every page either way); no cookie, nothing that identifies a reader. Only a build with the public address carries it,
-# so a local or preview build reports nothing. The script and report hosts are the ones release.CSP allows.
-ANALYTICS_TOKEN = 'ad6c9aad354f4d0bb32947a9f2ab8a17'
-
-
-def _analytics(site):
-    if site.base != 'https://viveksarita.com/':
-        return ''
-    return ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
-            f"data-cf-beacon='{{\"token\": \"{ANALYTICS_TOKEN}\"}}'></script>")
-
-
 # Sets the theme before the first paint, so a saved choice never flashes the other palette: a blocking file
 # (web/js/boot.js), not an inline script, so the Content-Security-Policy in _headers can refuse inline scripts.
 def theme_boot(up):
@@ -315,4 +300,4 @@ def page(site, *, path, title, description, body, styles=(), scripts=(), section
             f'<body{" class=" + chr(34) + body_class + chr(34) if body_class else ""}>'
             f'<a class="skip" href="#main">Skip to the content</a>{_header(site, depth, section, ask, search, path)}'
             f'{_bar(site, depth, section, path)}<main id="main" data-root="{up}"{" data-explicit" if site.explicit else ""}>{_captions(body)}</main>'
-            f'{_footer(site, depth)}{js}{_analytics(site)}</body></html>')
+            f'{_footer(site, depth)}{js}</body></html>')

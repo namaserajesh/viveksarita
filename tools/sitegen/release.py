@@ -14,7 +14,7 @@ MAX_LINE = 2000     # and 2,000 characters a line
 
 # Every response. 'unsafe-inline' for styles only: pages carry style="" attributes. Scripts come only from the site
 # itself (the theme script is web/js/boot.js); JSON data blocks in a page are not scripts and are not executed. The one
-# exception is Cloudflare Web Analytics, written into each page by layout._analytics: its beacon script comes from
+# exception is Cloudflare Web Analytics, which Cloudflare Pages adds to each page at the edge: its beacon script comes from
 # static.cloudflareinsights.com and reports to cloudflareinsights.com, with no cookie and nothing that identifies a reader
 # (Rajesh Namase, 2026-12-05: "Cloudflare script", over a count of our own).
 # Recorded English meanings come from our own audio project, a separate Cloudflare Pages site (web/js/listen.js;
