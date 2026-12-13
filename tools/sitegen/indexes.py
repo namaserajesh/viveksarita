@@ -519,5 +519,6 @@ def search(site):
     data = {'v': verses, 's': situations, 'k': topics, 'th': themes, 'y': sayings, 'alias': alias, 'built': sorted(site.paths),
             'pig': {t['id']: t['pig'] for t in texts.TEXTS},
             'label': {t['id']: texts.IN_SENTENCE[t['id']] for t in texts.TEXTS},   # how a sentence names each text
+            'home': {t['id']: urls.TEXT_HOME[t['id']] + '/' for t in texts.TEXTS if t['id'] in urls.TEXT_HOME},   # a text's own page, for "open the text"
             'own': {tid: c for tid, c in texts.OWN_CHAPTERS.items() if tid in texts.shown()}}   # Vidura 1.5 is Mahabharata 5.33.5
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'), sort_keys=True)

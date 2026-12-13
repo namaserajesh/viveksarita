@@ -79,8 +79,8 @@ function jumps(d, q) {
     const span = d.own && d.own[text], own = span && /^(\d+)\.(\d+)$/.exec(n);
     if (!hits.length && own && Number(own[1]) >= 1 && Number(own[1]) <= span.count) hits = find(`${span.book}.${span.first - 1 + Number(own[1])}.${own[2]}`);
     if (hits.length) return { hits };
-    // the text's own page: a verse's chapter folder, one level up when the chapter is a number
-    const home = mine.length ? mine[0].u.split('#')[0].replace(/[^/]+\/$/, (seg) => (/^\d/.test(seg) ? '' : seg)) : '';
+    // the text's own page, from the search data (a chapter folder may be a number or a name: adhyaya-1-valli-1)
+    const home = (d.home && d.home[text]) || '';
     return NUMBER.test(n) ? { hits: [], home, miss: `There is no verse ${n} in ${(d.label && d.label[text]) || text}. Check the number, or open the text and pick the chapter.` } : { hits: [] };
   }
   // A name we keep no short form for ("katha 1.3.14" for Katha Upanishad 1.3.14): the words before the number must all be in the reference.
