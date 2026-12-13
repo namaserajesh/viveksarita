@@ -13,6 +13,19 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Nachiketas waiting on the steps of Death's house at twilight while Yama, crowned and calm, receives him with a lamp,
   in the house style and the Upanishads' olive gold. It replaces the drawn cover on the home page, the Scriptures shelf
   and the text's own band; the site check holds the cover's words to its contrast floor against it.
+- "At a glance" completes #95 item 10 (Rajesh Namase, 2026-12-02): two rows, **Part of** and **Meter**. Part of says
+  where a text sits in a larger work (the Gita: Mahabharata, Bhishma Parva, chapters 25 to 42, vulgate count), from
+  `part_of` in `docs/texts.json`, which must name the file stating it (`part_of_from`); the registry stops on one
+  without the other or on a missing file. Eight texts carry it, each from its own README; the Gita's placement was read
+  on Sanskrit Wikisource 2026-12-13 and recorded in its README. Meter is counted from the stored Sanskrit with
+  `check_meter.py`'s syllable count, a half-verse ending at a danda: shloka (16 or 17 syllables) or trishtubh and
+  jagati (22 to 25; a lone quarter or a stanza stored without its middle danda counts too). It shows only when nine
+  verses in ten fall in one of the two, so prose, Marathi ovi and the shatakas' many court meters get no row; a
+  canto whose stanzas count as trishtubh or jagati (Kumarasambhava 1) gets one. The Gita scans as 646 shlokas and 55
+  in the long meters: the printed 645 and 55, with Arjuna's added question (13.0). `check_site.py` pins that count and
+  proves the registry's three refusals on altered copies.
+- `check_meter.py` counts ॐ as a syllable (Gita 17.23 and Uddhava 11.21.39 had scanned one short); the Taittiriya
+  peace chant's known count moves from 36 to 37.
 - From the specification.website checklist (Rajesh Namase, 2026-12-12: "Yes"): the home page carries WebSite and
   Organization data, the site has an `/llms.txt` that links only to the pages in its sitemap, and the app manifest
   has a maskable icon, the same emblem inside the safe zone. HSTS max-age is two years (63072000), the estate baseline.
