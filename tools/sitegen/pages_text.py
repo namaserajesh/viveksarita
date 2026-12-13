@@ -1,4 +1,5 @@
 """A text's home, the shelf of texts, and the Scriptures section's first page."""
+import re
 from html import escape as E
 
 from . import chapters, charts, covers, plans, textfacts, textgraph, texts, urls
@@ -133,7 +134,7 @@ def home(site, text_id):
         rows.append(
             f'<li class="chapter"><div class="chapter-head">{site.link(depth, chapters.path(lib, f), E(ti["short"]), cls="chapter-name")}'
             + (f' <span class="chapter-sa" lang="{lang}">{E(ti["sa"])}</span>' if ti['sa'] else '')   # an inline block: a long compound moves to the next line whole
-            + (f'<p class="chapter-place">{E(ti["place"][0].upper() + ti["place"][1:])}</p>' if ti['place'] else '') + '</div>'
+            + (f'<p class="chapter-place">{C.deva_lang(E(_curly(ti["place"][0].upper() + ti["place"][1:])))}</p>' if ti['place'] else '') + '</div>'
             f'<div class="chapter-strip">{charts.strip(lib, verses, widest)}'
             f'<p class="chapter-count">{C.count(len(verses), "verse")}' + (f', {marked} in the map' if marked else '') + '</p></div>'
             + (f'<p class="chapter-context">{C.inline(context.replace("**Context.**", "").strip())}</p>' if context else '') + '</li>')
@@ -196,6 +197,13 @@ def scriptures(site):
         ('wisdom-map/', 'How ideas connect', 'How the texts and topics connect')])
     lead = texts.joined([texts.IN_SENTENCE[t] for t in texts.SCRIPTURES] + [f'{texts.word(len(texts.NITI))} Niti texts', 'more'])
     return page(site, path=path, title=[f'Scriptures: {texts.count_word()} texts with plain English meanings', f'Scriptures: {texts.count_word()} texts in plain English'],
-                description=f'{lead[0].upper()}{lead[1:]}: {total:,} verses, '
-                            'each in its own language with a plain English meaning.',
+                description=[f'{lead[0].upper()}{lead[1:]}: {total:,} verses, '
+                             'each in its own language with a plain English meaning.',
+                             f'{texts.count_word().capitalize()} texts, {total:,} verses, each in its own language with a plain English meaning.'],
                 body=cover + books + by_text + checked + nxt, styles=('cover', 'shelf', 'charts'), section='scriptures/')
+
+
+def _curly(s):
+    """A chapter's English name is quoted in its source heading with straight quotes; the page sets curly ones, as its
+    other quotations are."""
+    return re.sub(r'"([^"]+)"', '\u201c\\1\u201d', s)

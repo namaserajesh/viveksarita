@@ -170,7 +170,7 @@ def index(site):
                                      ('', 'Ask', 'Say what weighs on you in your own words')])
     return page(site, path=SECTION, title=['Reading plans: short paths and whole texts, a day at a time', NAME],
                 description='Short reading paths for anger, worry, grief and more, and the Bhagavad Gita and other whole texts a day at a time. '
-                            'Your browser keeps your place; nothing is sent anywhere.' if 'Gita' in texts.shown() else
+                            'Your browser keeps your place.' if 'Gita' in texts.shown() else
                             'Short reading paths and whole texts, a day at a time. Your browser keeps your place; nothing is sent anywhere.',
                 body=cover + themed + (listed if SHOWN else '') + nxt, styles=('cover', 'plans'), scripts=('plans',), section='scriptures/')
 
@@ -216,7 +216,8 @@ def plan_page(site, pid):
                 description=[f'{heading}: {total:,} verses in {n} short daily readings, each in the original with a plain English meaning. '
                              'Your browser keeps your place.',
                              f'{heading}: {total:,} verses in {n} short daily readings. Your browser keeps your place.'],
-                body=cover + listed + nxt, styles=('cover', 'plans'), scripts=('plans',), section='scriptures/')
+                body=cover + listed + nxt, styles=('cover', 'plans'), scripts=('plans',), section='scriptures/',
+                ask=False)   # "Start this plan" is the page's one primary action, so the header's Ask steps aside
 
 
 def pages(lib):

@@ -314,9 +314,9 @@ def example(node):
     it for a real person or a report."""
     if not node.get('example'):
         return ''
-    return ('<aside class="for-example" aria-label="For example, an imagined scene"><p class="for-example-h">For example</p>'
+    return ('<div class="for-example" role="note" aria-label="For example, an imagined scene"><p class="for-example-h">For example</p>'
             f'<p class="answer-explain">{E(node["example"])}</p>'
-            '<p class="for-example-note">An imagined scene, to show the idea; the people in it are not real.</p></aside>')
+            '<p class="for-example-note">An imagined scene, to show the idea; the people in it are not real.</p></div>')
 
 
 def source(site, depth, v, first=True):
@@ -347,8 +347,8 @@ def leaf(site, depth, v, *, why='', small=False, meaning_first=False):
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
             # `meaning_first` (an area hub, read by newcomers): our meaning leads and the original follows in the
             # quiet box, as an answer quotes a line (design review Q2); elsewhere the original leads, as on a leaf.
-            + (f'<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}{verse_text(v, "sa sa-quiet")}' if meaning_first
-               else f'{verse_text(v)}<p class="leaf-en">{E(v["en"])}</p>{gloss(lib, v)}')
+            + (f'<p class="leaf-en">{deva_lang(E(v["en"]))}</p>{gloss(lib, v)}{verse_text(v, "sa sa-quiet")}' if meaning_first
+               else f'{verse_text(v)}<p class="leaf-en">{deva_lang(E(v["en"]))}</p>{gloss(lib, v)}')
             + (f'<p class="leaf-why">{why}</p>' if why else '') +
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">'
@@ -402,7 +402,7 @@ def note_parts(text):
 
 def note_html(text):
     """A check note for the page: one paragraph, two paragraphs, or a list when it names three sources or more."""
-    parts = [inline(x[0].upper() + x[1:]) for x in note_parts(text)]
+    parts = [deva_lang(inline(x[0].upper() + x[1:])) for x in note_parts(text)]   # a note is English; its Devanagari is marked
     if len(parts) >= 3:
         return '<ul class="note-list">' + ''.join(f'<li>{x}</li>' for x in parts) + '</ul>'
     return ''.join(f'<p>{x}</p>' for x in parts)
@@ -415,3 +415,13 @@ def inline(text):
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     s = re.sub(r'(?<!\*)\*([^*]+)\*(?!\*)', r'<i>\1</i>', s)
     return re.sub(r'`([^`]+)`', r'\1', s)
+
+
+DEVA_RUN = re.compile('[\u0900-\u097F\u1CD0-\u1CFF\uA8E0-\uA8FF]+(?:[ \u200C\u200D]+[\u0900-\u097F\u1CD0-\u1CFF\uA8E0-\uA8FF]+)*')
+
+
+def deva_lang(html, lang='sa'):
+    """Devanagari words inside English text, each run wrapped in a span that names its language, so a screen reader
+    reads them with a voice for that script and not the English one (WCAG 3.1.2). Only text between tags is touched."""
+    return ''.join(part if part.startswith('<') else DEVA_RUN.sub(lambda m: f'<span lang="{lang}">{m.group(0)}</span>', part)
+                   for part in re.split(r'(<[^>]+>)', html))

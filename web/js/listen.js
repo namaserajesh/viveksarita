@@ -153,8 +153,10 @@ function note(button, v, withOriginal, canOriginal) {
   const line = document.createElement('span');
   line.className = 'listen-note';
   const words = document.createElement('span');
+  // a recorded clip may take a few seconds to arrive: the line says it is loading until it plays (listen() swaps it)
+  if (withOriginal && v.clip) words.dataset.when = voices.en ? 'Playing the recitation by Samskrita Samvadah, then the meaning.' : 'Playing the recitation by Samskrita Samvadah.';
   words.textContent = withOriginal && v.clip
-    ? (voices.en ? 'Playing the recitation by Samskrita Samvadah, then the meaning.' : 'Playing the recitation by Samskrita Samvadah.')
+    ? 'Loading the recitation by Samskrita Samvadah…'
     : withOriginal ? (voices.en ? `Reading the ${language}, then the meaning.` : `Reading the ${language}.`)
     : canOriginal || !ORIGINAL_ALOUD ? 'Reading the meaning.' : `Reading the meaning. This device has no voice for the ${language}.`;
   line.append(words);
@@ -221,7 +223,8 @@ function play(button) {
   if (withOriginal && recorded) {
     // The recitation first; a clip that fails (missing, offline) or never starts is remembered for the visit, and the
     // meaning follows straight away.
-    clip(v.clip, id, () => { started = true; }, meaning, (refused) => {
+    const playingNow = () => { const w = button.parentElement.querySelector('.listen-note [data-when]'); if (w) { w.textContent = w.dataset.when; delete w.dataset.when; } };
+    clip(v.clip, id, () => { started = true; playingNow(); }, meaning, (refused) => {
       if (!refused) clipFailed.add(v.clip);
       note(button, { ...v, clip: null }, false, false);
       meaning();

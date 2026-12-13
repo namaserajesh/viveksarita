@@ -135,11 +135,12 @@ def home_band(site):
         f'<span class="plan-progress" data-plan-progress="{E(p["id"])}" data-days="{len(p["days"])}" hidden></span></li>'
         for p in SHOWN)
     return ('<section class="home-band surface-page home-paths" aria-labelledby="paths-title"><div class="wrap">'
-            '<div class="band-head"><div><h2 class="band-title" id="paths-title">Reading paths</h2>'
+            # the heading and its note on one row, as the other home bands have them; the way to every plan under the list
+            '<div class="band-head"><h2 class="band-title" id="paths-title">Reading paths</h2>'
             '<p class="band-note">A verse and one small step each day, for a hard week or a fresh start. '
             '<span data-plan-js hidden>Start one and this browser keeps your place, on this device only.</span></p></div>'
-            f'{site.link(0, SECTION, "All " + NAME.lower() + C.ARROW, cls="card-link")}</div>'
-            f'<ul class="path-list">{items}</ul></div></section>')
+            f'<ul class="path-list">{items}</ul>'
+            f'<p class="card-foot">{site.link(0, SECTION, "All " + NAME.lower() + C.ARROW, cls="card-link")}</p></div></section>')
 
 
 def path_page(site, pid):
@@ -184,7 +185,8 @@ def path_page(site, pid):
                 description=[f'{path["name"]}: {n} days, each with one verse in the original and in plain English, and one small step to take. '
                              'Your browser keeps your place.',
                              f'{path["name"]}: {n} days, a verse and a step each day. Your browser keeps your place.'],
-                body=cover + listed + nxt, styles=('cover', 'verse', 'plans'), scripts=('plans',), section='scriptures/')
+                body=cover + listed + nxt, styles=('cover', 'verse', 'plans'), scripts=('plans',), section='scriptures/',
+                ask=False)   # "Start this path" is the page's one primary action, so the header's Ask steps aside
 
 
 def pages(lib):

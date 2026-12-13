@@ -240,7 +240,8 @@ def disclaimer(site):
         ('about/privacy/', 'Privacy', 'What this site keeps, and where'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
     return page(site, path=path, title='Disclaimer | Vivek Sarita',
-                description='How a Vivek Sarita answer is written: verses from the library’s checked texts, with counsel written by an AI guide; what it is not, what is sent, and how to keep answers on this device.',
+                description=['How a Vivek Sarita answer is written: verses from the library’s checked texts, with counsel written by an AI guide; what it is not, what is sent, and how to keep answers on this device.',
+                             'How an answer is written from checked verses by an AI guide, what is sent, and how to keep every answer on this device.'],
                 body=cover + written + nots + sent + device + nxt, styles=('cover', 'shelf'))
 
 
@@ -413,7 +414,8 @@ def privacy(site):
         ('', 'Ask', 'Say what weighs on you in your own words'),
         ('about/how-lines-are-checked/', 'How lines are checked', 'How far each line can be trusted')])
     return page(site, path=path, title='Privacy | Vivek Sarita',
-                description='What Vivek Sarita keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts or cookies; visits are counted without either.',
+                description=['What Vivek Sarita keeps: your search stays in your browser, a question you ask goes to the AI guide that writes the answer, and there are no accounts or cookies; visits are counted without either.',
+                             'What the site keeps: search stays in your browser, a question goes to the AI guide, and there are no accounts or cookies.'],
                 body=cover + body + nxt, styles=('cover', 'life'))
 
 

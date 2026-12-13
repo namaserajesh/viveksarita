@@ -125,7 +125,7 @@ def bars(lib):
         'life/': [(f'life/{a["slug"]}/', a['name']) for a in lib.areas] + MORE[:2],
         'scriptures/': [('scriptures/', 'All books')] + texts_in('scriptures/') + plans_item(),
         'niti/': [('niti/', 'Overview')] + texts_in('niti/') + [('niti/topics/', 'Topics'), ('niti/shared-lines/', 'Shared lines')],
-        'topics/': [('topics/#popular', 'Popular')] + [(f'topics/#{L.lower()}', L) for L in pages_topics_letters(lib)],
+        'topics/': [('topics/#popular', 'Most lines')] + [(f'topics/#{L.lower()}', L) for L in pages_topics_letters(lib)],
         'wisdom-map/': [('wisdom-map/', 'All graphs'), ('wisdom-map/library/', 'The whole library'), ('wisdom-map/connections/', 'Connection map'),
                         ('wisdom-map/cause-and-effect/', 'Cause and effect'), ('wisdom-map/dialogues/', 'Dialogues')],
     }
@@ -184,7 +184,7 @@ def _header(site, depth, section, ask, search=True, path=''):
             f'<nav class="site-nav" aria-label="Sections"><ul>{"".join(nav)}</ul></nav><div class="site-tools">'
             + (f'<form class="site-search" role="search"><label class="vh" for="site-q">Search the library, or type a reference such as Gita 2.47</label>'
                f'<span class="site-search-icon">{C.SEARCH}</span>'
-               f'<input id="site-q" type="search" placeholder="Search or Gita 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false">'
+               f'<input id="site-q" type="search" placeholder="Search or 2.47" autocomplete="off" enterkeyhint="search" spellcheck="false">'
                f'<kbd class="site-search-key" aria-hidden="true">Ctrl K</kbd></form>' if search else '')
             + (f'<a class="btn btn-ask" href="{E(site.href(depth, "#ask"))}">Ask</a>' if ask else '')
             + (site.link(depth, 'search/', C.SEARCH, cls='icon-btn only-narrow', extra=' aria-label="Search"') if search else '') +
@@ -213,9 +213,9 @@ def _footer(site, depth):
     life = [(f'life/{a["slug"]}/', a['name']) for a in lib.areas]
     counts = lib.meta['nodes']
     return (f'<footer class="site-footer surface-page" id="site-map"><div class="wrap">'
-            f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, "here it ends": the word that closes every chapter of a Sanskrit text.</span></p>'
+            f'<p class="foot-iti"><span lang="sa">इति</span> <span class="foot-iti-gloss"><i>iti</i>, “here it ends”: the word that closes every chapter of a Sanskrit text.</span></p>'
             f'<nav class="foot-cols" aria-label="Site map">{col("Life areas", life)}{col("Read", SECTIONS[1:] + MORE + plans_item() + guides_item() + stories_item())}{col("About", ABOUT)}</nav>'
-            f'<div class="foot-base"><p>Vivek Sarita {E(lib.meta["library_version"])}. {counts["verse"]:,} verses in {counts["text"]} texts; '
+            f'<div class="foot-base"><p>Vivek Sarita. {counts["verse"]:,} verses in {counts["text"]} texts; '
             f'{sum(v["status"] in ("print-checked", "witness-checked") for v in lib.verses):,} are checked against a second source, and every line says how it was checked.</p>'
             f'<fieldset class="seg foot-theme" id="theme"><legend>Theme</legend><div class="seg-in">'
             f'<label><input type="radio" name="theme" value="system" checked><span>System</span></label>'
@@ -251,6 +251,7 @@ def _captions(body):
 
 
 SUFFIX = ' · Vivek Sarita'   # a middle dot, as TechLila sets its titles (Rajesh Namase, 2026-12-12)
+OLD_SUFFIX, NAME = ' | Vivek Sarita', 'Vivek Sarita'   # titles written before the middle dot still end in the bar
 TITLE_MAX = 60   # a search result cuts a longer title
 DESC_MAX = 158   # and a longer description
 
@@ -264,8 +265,11 @@ def _fit(candidates, limit):
 def _fit_title(candidates):
     """A title keeps the site's name at its end while that fits; a long one drops the name before any of its own words."""
     candidates = [candidates] if isinstance(candidates, str) else list(candidates)
-    bare = [c[:-len(SUFFIX)] if c.endswith(SUFFIX) else c for c in candidates]
+    # the name is stripped in either form, the middle dot or the older bar, so it is never written twice
+    bare = [next((c[:-len(x)] for x in (SUFFIX, OLD_SUFFIX) if c.endswith(x)), c) for c in candidates]
     for c in bare:   # fullest wording first: with the site's name if that fits, without it before any shorter wording is tried
+        if NAME in c and len(c) <= TITLE_MAX:   # a title that already names the site ("About Vivek Sarita") takes no suffix
+            return c
         if len(c + SUFFIX) <= TITLE_MAX:
             return c + SUFFIX
         if len(c) <= TITLE_MAX:

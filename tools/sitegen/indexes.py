@@ -503,6 +503,14 @@ def search(site):
     topics = [{'l': t['label'], 'sa': t['sa'], 'r': t['id'].removeprefix('k:'), 'g': t['gloss'], 'u': urls.topic(lib, t['id']),
                'n': lib.topic_lines[t['id']]} for t in lib.topics]
     themes = [{'l': lib.theme_name[t], 'u': urls.theme(lib, t), 'a': lib.area_by_id[lib.theme_area[t]]['name']} for t in sorted(lib.themes)]
+    # The Ask lexicon's one-word cues (docs/ask/lexicon.tsv) as each topic's, theme's and situation's other words, so
+    # search finds what Ask already understands: "gussa" or "krodh" for Anger, "parenting" for the family theme.
+    cue_words = {}
+    for row in lib.meta['ask_lexicon']:
+        cue_words.setdefault(row['target'], set()).update(c for c in row['cues'] if ' ' not in c.strip())
+    for item, key in [*((x, f'k:{x["r"]}') for x in topics), *zip(themes, sorted(lib.themes)), *zip(situations, (s['id'] for s in lib.of_type('situation')))]:
+        if cue_words.get(key):
+            item['w'] = ' '.join(sorted(cue_words[key]))
     sayings = [{'l': y['label'], 'm': y['meaning'], 't': y['tradition'], 'u': f'life/sayings/{slug}/'}
                for slug, group in sorted(pages_life.traditions(lib).items()) for y in group]
     # Names a reader may type before a verse number, longest first so "bhagavad gita" wins over "gita".

@@ -1403,6 +1403,9 @@ export async function handleRequest(ask, request) {
   const json = (status, value) => new Response(JSON.stringify(value), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
   // The probe's answer. `error: 'method'` is what today's page looks for (web/js/ask-service.js serviceProbe) and stays
   // exactly so; `v: 2` tells the conversation page that this service takes v2 bodies.
+  // A page asks with ?probe=1 and gets a plain 200, so a visit logs no failed request in the console (UI review
+  // 2026-12-13, #16); a bare GET still gets the 405 that pages opened before this change look for.
+  if (request.method === 'GET' && new URL(request.url).searchParams.get('probe') === '1') return json(200, { service: 'ask', v: 2 });
   if (request.method !== 'POST') return json(405, { error: 'method', v: 2 });
   if (Number(request.headers.get('content-length')) > MAX_BODY) return json(413, { error: 'length' });
   const raw = await readBody(request);

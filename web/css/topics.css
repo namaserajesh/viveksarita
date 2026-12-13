@@ -3,10 +3,10 @@
 .az { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: var(--space-6) var(--grid-gap); margin-top: var(--space-6); }
 .az-group { scroll-margin-top: 1rem; }
 .az-letter { padding-bottom: var(--space-2); font: 400 var(--text-3xl)/1 var(--font-read); border-bottom: 1px solid var(--s-border-control); }
-.az-group li { padding-block: var(--space-3); border-bottom: 1px solid var(--s-border); }
+.az-group li { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--space-2); padding-block: var(--space-3); border-bottom: 1px solid var(--s-border); }   /* a count that wraps starts at the row's edge, not indented */
 .az-name { font: 400 var(--text-xl)/1.25 var(--font-read); text-decoration: none; }
-.az-count { margin-left: var(--space-2); font-size: var(--text-sm); color: var(--s-muted); white-space: nowrap; }
-.az-what { margin-top: 2px; font-size: var(--text-sm); line-height: 1.45; color: var(--s-muted); }
+.az-count { font-size: var(--text-sm); color: var(--s-muted); white-space: nowrap; }
+.az-what { flex-basis: 100%; margin-top: 2px; font-size: var(--text-sm); line-height: 1.45; color: var(--s-muted); }
 .az-what [lang="sa"] { font-size: 1.1em; }
 .near { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 var(--grid-gap); margin-top: var(--space-4); }
 .near li { padding-block: var(--space-3); border-bottom: 1px solid var(--s-border); }
@@ -15,7 +15,7 @@
   .az-name:hover { text-decoration: underline; text-decoration-color: var(--s-thread-line); text-decoration-thickness: 2px; text-underline-offset: var(--underline-offset); }
 }
 @media (pointer: coarse) {
-  .az-name { display: inline-flex; align-items: center; min-height: var(--target); }
+  .az-name { display: inline-flex; align-items: center; min-height: var(--target); min-width: var(--target); }
 }
 
 /* What the topic's lines advise, said to the reader, ahead of the lines themselves (its look is in verse.css). */

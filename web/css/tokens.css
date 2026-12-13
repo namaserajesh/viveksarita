@@ -166,6 +166,7 @@
   --text-input-sm: 1.25rem;       /* the question box on a phone */
   /* Display roles: each large title has one size, named here, so no page sets a private one. */
   --text-title-home: clamp(2.6rem, 1.1rem + 5vw, 5.25rem);        /* the home page's question */
+  --text-title-home-wide: clamp(3rem, 1.4rem + 3.2vw, 4.25rem);   /* the same title beside the dial, from 64rem */
   --text-title-hub: clamp(2.75rem, 1.3rem + 5.4vw, 5.25rem);      /* a hub's opening title */
   --text-title-band: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem);      /* a band's heading */
   --text-title-answer: clamp(1.625rem, 1.2rem + 1.4vw, 2.25rem);  /* an answer's heading */
@@ -184,6 +185,13 @@
   --space-10: 8rem;
 
   /* Radius: one small scale, and a full pill for buttons, pills and round icon buttons. */
+  --radius-xs: 6px;               /* a tick box, a key cap, a row in an open list */
+  /* Leaf by leaf (byleaf.css): an always-light paper leaf on a dark stage, in either theme, so it keeps its own colors;
+     the dim set is the leaf at night. Texture strokes (white and black at a few percent) stay in byleaf.css. */
+  --leaf-paper-lit: oklch(94.5% 0.03 84);       --leaf-paper-under-lit: oklch(88% 0.034 80);
+  --leaf-paper-dim: oklch(86% 0.03 82);         --leaf-paper-under-dim: oklch(76% 0.032 78);
+  --leaf-thread-line: oklch(74% 0.14 40);       --leaf-thread-text-dim: oklch(44% 0.17 30);
+  --leaf-paper-edge: oklch(52% 0.07 70);        --leaf-turn-shade: oklch(22% 0.03 60);
   --radius-sm: 12px;              /* a field, a select, a small panel */
   --radius-md: 16px;              /* a card inside a card */
   --radius-lg: 22px;              /* a card, a dialog */

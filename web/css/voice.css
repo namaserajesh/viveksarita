@@ -23,7 +23,7 @@
 .ask[data-voiced] .ask-private { display: none; }
 /* With the microphone in the bar, a narrow box keeps its room for the controls: the key hints give way. */
 @container askline (max-width: 30rem) { .askline:has(.voice) .ask-hint-more { display: none; } }
-@container askline (max-width: 23rem) { .askline:has(.voice) .ask-hint { display: none; } }
+/* DESIGN: a phone keeps the Enter hint (Enter asks there too); the bar wraps where it must (home.css .ask-bar). */
 /* Under an answer the box is one line: the microphone stays, and its language choice shows while focus is anywhere
    in the box, so it never goes away as it takes focus. */
 .is-answered .askline:not(:focus-within) .voice-lang { display: none; }
@@ -44,7 +44,7 @@
   font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
 }
 @media (pointer: coarse) {
-  .voice-lang { height: var(--target); }
+  .voice-lang { height: var(--target); font-size: max(1rem, 16px); }   /* the class beats base.css's select rule, so the 16px floor is repeated here: under it a phone zooms the page on tap */
   .voice-choices .btn { min-height: var(--target); }
 }
 @media (prefers-reduced-motion: reduce) { .voice-mic[aria-pressed="true"] { animation: none; } }

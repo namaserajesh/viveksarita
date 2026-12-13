@@ -232,6 +232,18 @@ if (strip && strip.scrollWidth > strip.clientWidth) {
   const at = current.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;   // measured from the row itself, whatever it is positioned in
   strip.scrollLeft = Math.max(0, at - strip.clientWidth / 2 + current.offsetWidth / 2);
 }
+// The sliding row fades only at an edge that has more items past it, as a wide table does.
+for (const row of document.querySelectorAll('.section-bar:not(.section-bar-az) ul')) {
+  const box = row.closest('.wrap') || row.parentElement;
+  const mark = () => {
+    const wide = row.scrollWidth > row.clientWidth + 1;
+    box.classList.toggle('can-right', wide && row.scrollLeft + row.clientWidth < row.scrollWidth - 1);
+    box.classList.toggle('can-left', wide && row.scrollLeft > 1);
+  };
+  row.addEventListener('scroll', mark, { passive: true });
+  addEventListener('resize', mark);
+  mark();
+}
 
 // ------------------------------------------------------------------ kept lines and the reading place
 // Both live on this device only, in the browser's own storage; nothing is sent anywhere. With storage
@@ -261,7 +273,7 @@ function markKept() {
     b.setAttribute('aria-pressed', String(on));
     b.textContent = on ? 'Saved' : 'Save';
     const ref = refOf(b);
-    if (ref) b.setAttribute('aria-label', `${b.textContent} ${ref}`);   // the visible word first, then the line it saves
+    if (ref) b.setAttribute('aria-label', `Save ${ref}`);   // a fixed name: aria-pressed says whether it is saved, so the state is heard once
   }
 }
 markKept();

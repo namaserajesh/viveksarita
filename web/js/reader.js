@@ -99,7 +99,10 @@ let here = null;
 const seen = new Set();
 const watch = new IntersectionObserver((entries) => {
   for (const e of entries) { if (e.isIntersecting) seen.add(e.target.id); else seen.delete(e.target.id); }
-  const first = [...reader.querySelectorAll('.rv')].find((v) => seen.has(v.id));
+  // A verse reached by its address is the one being read while it is on screen, even when the end of the verse before
+  // it still shows above it; once it scrolls away, the first verse on screen is.
+  const target = location.hash.slice(1), arrived = target && seen.has(target) ? document.getElementById(target) : null;
+  const first = arrived?.classList.contains('rv') ? arrived : [...reader.querySelectorAll('.rv')].find((v) => seen.has(v.id));
   if (!first || first.id === here) return;
   jump.value = first.id;   // the list follows the reader, so Go starts from here
   ticks.get(here)?.classList.remove('is-here');
@@ -113,6 +116,8 @@ const watch = new IntersectionObserver((entries) => {
   } catch (e) { /* storage is off: nothing is noted */ }
 }, { rootMargin: '-20% 0px -60% 0px' });
 reader.querySelectorAll('.rv').forEach((v) => watch.observe(v));
+// On arrival at a verse's address the list names that verse at once, before the first scroll.
+{ const v = location.hash && document.getElementById(location.hash.slice(1)); if (v?.classList.contains('rv') && [...jump.options].some((o) => o.value === v.id)) jump.value = v.id; }
 
 // Arriving from a day of a reading plan: the plan's bar is fetched only then (planbar.js), so a chapter reached any
 // other way loads nothing more.

@@ -64,7 +64,7 @@ def home(site):
     nxt = C.where_next(site, depth, first + [
         ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line'),
         ('life/leadership/', 'Leadership', 'The area of life the Niti texts speak to most')])
-    return page(site, path=path, title=f'Niti: {who()} on living among people | Vivek Sarita',
+    return page(site, path=path, title=(f'Niti: {who()} on living among people', 'Niti: wisdom for living among people'),
                 description=f'{texts.joined(texts.IN_SENTENCE[t] for t in texts.NITI)}: {total:,} verses in Sanskrit and plain English, '
                             'with topics side by side.',
                 body=cover + books + line + chart + checked + nxt, styles=('cover', 'verse', 'shelf', 'charts'), section='niti/')
@@ -87,7 +87,7 @@ def topics(site):
         (topic_path(lib, found[0]), lib.nodes[found[0]]['label'], f'The topic the {how_many()} say most about'),
         ('topics/', 'Topics A to Z', f'Every topic, across all {texts.count_word()} texts'),
         ('niti/shared-lines/', 'Shared lines', 'Where two teachers give the same line')])
-    return page(site, path=path, title=f'Niti topics: {who()} side by side | Vivek Sarita',
+    return page(site, path=path, title=(f'Niti topics: {who()} side by side', 'Niti topics: the texts side by side'),
                 description=f'{len(found)} topics of practical conduct, each with what {who()} say about it, in Sanskrit and plain English.',
                 body=cover + body + nxt, styles=('cover', 'charts'), section='niti/')
 

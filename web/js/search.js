@@ -2,7 +2,7 @@
 // fetched on the first search. A reference such as "Gita 2.47" is offered first, under "Jump to".
 
 import { address, el, link, root } from './dom.js';
-import { orderVerses, termHit } from './search-rank.js';
+import { orderVerses, termHit, wordIn } from './search-rank.js';
 
 const form = document.getElementById('search');
 const box = document.getElementById('search-q');
@@ -11,6 +11,7 @@ const results = document.getElementById('search-results');
 const filters = document.getElementById('search-filters');
 const textFilter = document.getElementById('search-text');
 const LIMIT = 30;
+const LOOSE = 8;   // a search that matches only some of its words shows the closest few in each group, not hundreds
 const resting = [...results.childNodes].map((n) => n.cloneNode(true));   // the examples shown before any search
 
 const norm = (t) => t.toLowerCase().normalize('NFC').replace(/[’‘]/g, "'").replace(/[^\p{L}\p{M}\p{N}.+' ]+/gu, ' ').replace(/\s+/g, ' ').trim();
@@ -33,11 +34,11 @@ function load() {
       .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then((d) => {
         d.v.forEach((v) => { v.hay = norm(v.r + ' ' + v.e + ' ' + v.s); v.ref = norm(v.r); v.en = norm(v.e); });
-        d.s.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
+        d.s.forEach((x) => { x.hay = norm(x.l + ' ' + x.a + ' ' + (x.w || '')); });
         // r: the idea's term (dharma, karma, moksha), matched whole or by a prefix of four letters or more, never inside
         // another word: "harm" must not reach Right conduct through dharma, nor "him" Non-harm through ahimsa.
-        d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + x.g); x.term = norm(x.r || ''); });
-        d.th.forEach((x) => { x.hay = norm(x.l + ' ' + x.a); });
+        d.k.forEach((x) => { x.hay = norm(x.l + ' ' + x.sa + ' ' + x.g + ' ' + (x.w || '')); x.term = norm(x.r || ''); });
+        d.th.forEach((x) => { x.hay = norm(x.l + ' ' + x.a + ' ' + (x.w || '')); });
         d.y.forEach((x) => { x.hay = norm(x.l + ' ' + x.m + ' ' + x.t); });
         return d;
       })
@@ -78,7 +79,9 @@ function jumps(d, q) {
     const span = d.own && d.own[text], own = span && /^(\d+)\.(\d+)$/.exec(n);
     if (!hits.length && own && Number(own[1]) >= 1 && Number(own[1]) <= span.count) hits = find(`${span.book}.${span.first - 1 + Number(own[1])}.${own[2]}`);
     if (hits.length) return { hits };
-    return NUMBER.test(n) ? { hits: [], miss: `There is no verse ${n} in ${(d.label && d.label[text]) || text}. Check the number, or open the text and pick the chapter.` } : { hits: [] };
+    // the text's own page: a verse's chapter folder, one level up when the chapter is a number
+    const home = mine.length ? mine[0].u.split('#')[0].replace(/[^/]+\/$/, (seg) => (/^\d/.test(seg) ? '' : seg)) : '';
+    return NUMBER.test(n) ? { hits: [], home, miss: `There is no verse ${n} in ${(d.label && d.label[text]) || text}. Check the number, or open the text and pick the chapter.` } : { hits: [] };
   }
   // A name we keep no short form for ("katha 1.3.14" for Katha Upanishad 1.3.14): the words before the number must all be in the reference.
   // Only a number with a dot counts here, and every word must be a real word, so "verse 3" or "a 1.1" stay ordinary searches.
@@ -136,13 +139,16 @@ async function run(q, go) {
   // Arriving from the header with a reference: go straight to the verse, and leave no stop on the way back.
   if (go && jump.length) { location.replace(address(d, jump[0].u).href); return; }
   const only = textFilter.value;
-  const hits = (x) => words.filter((w) => x.hay.includes(w) || termHit(x, w)).length;
-  // First every word; when nothing in the library holds them all, anything that holds some of them, the most first.
+  const inHay = words.map(wordIn);
+  const hits = (x) => words.filter((w, i) => inHay[i](x.hay) || termHit(x, w)).length;
+  // First every word; when nothing in the library holds them all, what holds at least half of them, the most first,
+  // and only the closest few. A reference to a verse we do not hold is never widened to its words: the miss is the answer.
   const every = (x) => hits(x) === words.length;
-  const loose = words.length > 1 && !found.hits.length
+  const loose = words.length > 1 && !found.hits.length && !found.miss
     && ![d.s, d.k, d.th, d.y].some((list) => list.some(every)) && !d.v.some((v) => (!only || v.x === only) && every(v));
-  const has = loose ? (x) => hits(x) > 0 : every;
-  const most = (list) => (loose ? list.map((x) => [hits(x), x]).sort((a, b) => b[0] - a[0]).map((x) => x[1]) : list);
+  const half = Math.ceil(words.length / 2);
+  const has = loose ? (x) => hits(x) >= half : every;
+  const most = (list) => (loose ? list.map((x) => [hits(x), x]).sort((a, b) => b[0] - a[0]).map((x) => x[1]).slice(0, LOOSE) : list);
   // Whole words first, then a guide line before a line that only holds the words (search-rank.js).
   const verses = most(orderVerses(d.v.filter((v) => (!only || v.x === only) && has(v)), words));
   const sits = most(d.s.filter(has)), topics = most(d.k.filter(has)), themes = most(d.th.filter(has)), sayings = most(d.y.filter(has));
@@ -162,7 +168,9 @@ async function run(q, go) {
   filters.hidden = !total && !only;
   if (!total) {
     // The line above already says that nothing was found; this one says what to do.
-    results.replaceChildren(el('p', { class: 'prose', text: found.miss || (only ? 'Set Text back to All texts, or try fewer words.' : 'Try fewer words, another spelling, or a topic from Topics A to Z.') }));
+    results.replaceChildren(found.miss
+      ? el('p', { class: 'prose' }, found.miss.replace(/ Check the number, or open the text and pick the chapter\.$/, ' Check the number, or '), link(d, found.home, 'open the text'), ' and pick the chapter.')
+      : el('p', { class: 'prose', text: only ? 'Set Text back to All texts, or try fewer words.' : 'Try fewer words, another spelling, or a topic from Topics A to Z.' }));
     // A search that finds nothing still leaves a way on: the topics with the most lines, and the question box.
     if (!found.miss && !only) {
       const most = [...d.k].sort((a, b) => b.n - a.n || a.l.localeCompare(b.l)).slice(0, 8);

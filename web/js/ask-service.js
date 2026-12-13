@@ -118,6 +118,8 @@ export async function streamAnswer({ fetchFn, url, body, onLine = () => {}, sign
       // A static server with no /api (404, 405), or a service with no key: nothing will answer this visit. A spent
       // budget, a build the service does not hold, a refused body: this question only.
       const skip = res.status === 404 || res.status === 405 || res.status === 501 || (res.status === 503 && error === 'off');
+      // a tab opened before a deploy sends a build the service no longer holds: the page must be reloaded
+      if (res.status === 409 && error === 'build') return fallback('build');
       return fallback(res.status === 503 && error ? error : 'status ' + res.status, skip);
     }
     // A host that answers every address with a page (200, text/html) has no service either.
@@ -211,10 +213,11 @@ export function serviceProbe({ fetchFn, url, ms = PROBE_MS }) {
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), ms);
     try {
-      const res = await fetchFn(url, { method: 'GET', signal: ctl.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
+      // ?probe=1 gets a 200 from the service (no failed request in the console); an older service answers 405
+      const res = await fetchFn(url + (url.includes('?') ? '&' : '?') + 'probe=1', { method: 'GET', signal: ctl.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
       let said = {};
-      if (res.status === 405) { try { said = (await res.json()) || {}; } catch (e) { /* not the service's JSON */ } }
-      known = res.status === 405 && String(said.error || '') === 'method';
+      if (res.status === 405 || res.status === 200) { try { said = (await res.json()) || {}; } catch (e) { /* not the service's JSON */ } }
+      known = (res.status === 200 && said.service === 'ask') || (res.status === 405 && String(said.error || '') === 'method');
       version = known && said.v === 2 ? 2 : 1;
       return known;
     } catch (e) { return false; } finally { clearTimeout(timer); pending = null; }
@@ -337,7 +340,7 @@ export function makeAsker({ fetchFn, store, preCrisis, load, ui, url = 'api/ask'
     log(out.t === 'fallback' ? out.why : 'nothing to show');   // an end whose reply held no answer to draw
     // An end with help lines whose reply held nothing to draw: the device's answer, those help lines at the end.
     if (out.t === 'end' && out.help) return helped(true, out.help);
-    return device(true);
+    return device(out.t === 'fallback' && out.why === 'build' ? 'build' : true);
   }
 
   return { ask, cancel, turns: () => turns, skipped: () => skipped, here };
