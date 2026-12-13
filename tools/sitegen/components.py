@@ -347,8 +347,8 @@ def leaf(site, depth, v, *, why='', small=False, meaning_first=False):
             f'{site.link(depth, urls.verse(v), E(reference(lib, v)))}</p>'
             # `meaning_first` (an area hub, read by newcomers): our meaning leads and the original follows in the
             # quiet box, as an answer quotes a line (design review Q2); elsewhere the original leads, as on a leaf.
-            + (f'<p class="leaf-en">{deva_lang(E(v["en"]))}</p>{gloss(lib, v)}{verse_text(v, "sa sa-quiet")}' if meaning_first
-               else f'{verse_text(v)}<p class="leaf-en">{deva_lang(E(v["en"]))}</p>{gloss(lib, v)}')
+            + (f'<p class="leaf-en">{deva_lang(E(v["en"]), texts.lang(v["text"]))}</p>{gloss(lib, v)}{verse_text(v, "sa sa-quiet")}' if meaning_first
+               else f'{verse_text(v)}<p class="leaf-en">{deva_lang(E(v["en"]), texts.lang(v["text"]))}</p>{gloss(lib, v)}')
             + (f'<p class="leaf-why">{why}</p>' if why else '') +
             f'<p class="leaf-record">{record(site, depth, v)}</p>'
             f'<div class="leaf-actions">'
@@ -400,9 +400,10 @@ def note_parts(text):
     return [x for x in parts if x]
 
 
-def note_html(text):
-    """A check note for the page: one paragraph, two paragraphs, or a list when it names three sources or more."""
-    parts = [deva_lang(inline(x[0].upper() + x[1:])) for x in note_parts(text)]   # a note is English; its Devanagari is marked
+def note_html(text, lang='sa'):
+    """A check note for the page: one paragraph, two paragraphs, or a list when it names three sources or more.
+    `lang` is the language of the text the note is about, so its Devanagari words are marked as that language."""
+    parts = [deva_lang(inline(x[0].upper() + x[1:]), lang) for x in note_parts(text)]   # a note is English; its Devanagari is marked
     if len(parts) >= 3:
         return '<ul class="note-list">' + ''.join(f'<li>{x}</li>' for x in parts) + '</ul>'
     return ''.join(f'<p>{x}</p>' for x in parts)

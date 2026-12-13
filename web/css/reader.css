@@ -11,7 +11,7 @@ html:not(.js) .reader-tools { display: none; }
 /* Where the bar is too narrow for a choice's options on one row (a phone at large text), each option stands as its
    own pill, so a wrapped row never shows a half-rounded end. */
 .reader-tools { container: tools / inline-size; }
-@container tools (max-width: 24rem) {
+@container tools (max-width: 13.75rem) {   /* measured 2026-12-13: the joined options of "Text size" are 13.6rem wide; a phone at 100% text leaves 15.4rem or more */
   .reader-tools .seg-in { gap: var(--space-1); }
   .reader-tools .seg label + label { margin-left: 0; }
   .reader-tools .seg label span { border-radius: var(--radius-pill); }

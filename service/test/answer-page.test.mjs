@@ -285,15 +285,18 @@ test('AI answers: the question is sent with the build, drawn line by line, and t
 
 test('every fallback discards what was drawn and draws the device answer with its line', async () => {
   const cases = [
-    { chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'stop' })] },
-    { status: 409, json: { error: 'build' } }, { status: 503, json: { error: 'budget' } }, { status: 503, json: { error: 'off' } },
-    { status: 404 }, { fail: true }, { stall: true }, { chunks: [nd({ t: 'line', text: 'KIND: answer' })], hang: true },
+    // `note`: 'build' for a tab older than the library, 'retry' where a second try may work (a dropped connection, a
+    // stall, a stream that stops), true where it cannot (a withdrawn reply, a spent budget, the service off or absent)
+    { chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'stop' })], note: true },
+    { status: 409, json: { error: 'build' }, note: 'build' }, { status: 503, json: { error: 'budget' }, note: true },
+    { status: 503, json: { error: 'off' }, note: true }, { status: 404, note: true }, { status: 400, json: { error: 'bad' }, note: true },
+    { status: 429, note: 'retry' }, { status: 500, note: 'retry' }, { fail: true, note: 'retry' }, { stall: true, note: 'retry' },
+    { chunks: [nd({ t: 'line', text: 'KIND: answer' })], hang: true, note: 'retry' },
   ];
   for (const opts of cases) {
     const h = harness({ fetchFn: fakeFetch(opts), firstMs: 30, endMs: 60 });
     assert.equal(await h.asker.ask('I was fired today'), 'fallback', JSON.stringify(opts));
-    // a build the service no longer holds says so, so the page can offer a reload; every other failure is plain true
-    assert.deepEqual(h.calls.at(-1), ['device', opts.status === 409 ? 'build' : true], 'the device answer says it stood in');
+    assert.deepEqual(h.calls.at(-1), ['device', opts.note], 'the device answer says it stood in, and whether to offer another try: ' + JSON.stringify(opts));
   }
   // An answer that ends but holds nothing to show (ui.end refuses it) is answered on the device too.
   const empty = harness({ fetchFn: fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'end', turn: 'x'.repeat(30) })] }), endAccepts: false });
@@ -732,7 +735,7 @@ test('a follow-up answered on the device keeps the last guide chain for the next
   await c.askAt('I was fired today', 0);
   failNext = true;
   assert.equal(await c.askAt('exams went badly', 1), 'fallback', 'the network failed: the device answered');
-  assert.deepEqual(c.drawn.at(-1), ['device', true]);
+  assert.deepEqual(c.drawn.at(-1), ['device', 'retry'], 'a dropped connection: the page may offer another try');
   assert.equal(c.settles.at(-1).token, null, 'a device answer carries no token');
   assert.equal(await c.askAt('What now?', 2), 'ai', 'the next follow-up is answered by the guide');
   assert.deepEqual(sent.at(-1).turns.map((t) => [t.seq, t.q]), [[1, 'I was fired today']], 'it carries the guide\'s last answer, not the device one');

@@ -271,7 +271,6 @@ function markKept() {
   for (const b of document.querySelectorAll('.keep-line')) {
     const on = mine.has(b.dataset.u);
     b.setAttribute('aria-pressed', String(on));
-    b.textContent = on ? 'Saved' : 'Save';
     const ref = refOf(b);
     if (ref) b.setAttribute('aria-label', `Save ${ref}`);   // a fixed name: aria-pressed says whether it is saved, so the state is heard once
   }

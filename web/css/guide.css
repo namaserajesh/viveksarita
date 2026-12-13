@@ -25,6 +25,7 @@
 .story-card { max-width: 46rem; margin-top: var(--space-5); padding: var(--space-5); border: 1px solid var(--s-border); border-radius: var(--radius-lg); background: var(--s-raised); }
 .story-card h3 { margin-top: var(--space-2); font: 600 var(--text-xl)/1.25 var(--font-read); }
 .story-card h3 a { color: var(--s-text); text-decoration: none; }
-.story-card h3 a:hover, .story-card h3 a:focus-visible { text-decoration: underline; }
+.story-card h3 a:focus-visible { text-decoration: underline; }
+@media (hover: hover) { .story-card h3 a:hover { text-decoration: underline; } }
 .story-teaser { margin-top: var(--space-2); font: 400 var(--text-lg)/1.55 var(--font-read); text-wrap: pretty; }
 .story-card footer { margin-top: var(--space-4); }

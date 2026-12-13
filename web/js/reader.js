@@ -117,7 +117,7 @@ const watch = new IntersectionObserver((entries) => {
 }, { rootMargin: '-20% 0px -60% 0px' });
 reader.querySelectorAll('.rv').forEach((v) => watch.observe(v));
 // On arrival at a verse's address the list names that verse at once, before the first scroll.
-{ const v = location.hash && document.getElementById(location.hash.slice(1)); if (v?.classList.contains('rv') && [...jump.options].some((o) => o.value === v.id)) jump.value = v.id; }
+{ const v = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null; if (v?.classList.contains('rv') && [...jump.options].some((o) => o.value === v.id)) jump.value = v.id; }
 
 // Arriving from a day of a reading plan: the plan's bar is fetched only then (planbar.js), so a chapter reached any
 // other way loads nothing more.

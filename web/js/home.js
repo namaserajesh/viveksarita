@@ -157,10 +157,15 @@ let at = 0, cap = 0, creep = 0;
 const stopButton = make('button', { class: 'btn-text ask-stop', type: 'button', text: 'Stop', hidden: '' });
 bar.after(stopButton);
 stopButton.addEventListener('click', () => stopAsking());
+// The follow-up box has its own Stop beside its button, shown the same way.
+const followStop = make('button', { class: 'btn-text ask-stop', type: 'button', text: 'Stop', hidden: '' });
+followButton.after(followStop);
+followStop.addEventListener('click', () => stopAsking());
 function stopAsking() {
-  if (button.getAttribute('aria-busy') !== 'true') return false;
+  const asking = button.getAttribute('aria-busy') === 'true', askingFollow = followButton.getAttribute('aria-busy') === 'true';
+  if (!asking && !askingFollow) return false;
   submits++; asker.cancel(); clearTimeout(slow); busy(false); pending = null;
-  box.focus();
+  (askingFollow ? followBox : box).focus();
   return true;
 }
 function progress(value, ceiling = value) {
@@ -174,7 +179,7 @@ function busy(state) {
     clearInterval(creep); creep = 0;
     button.removeAttribute('aria-busy'); button.removeAttribute('aria-disabled'); stopButton.hidden = true;
     buttonName.textContent = 'Ask';
-    followButton.removeAttribute('aria-busy');
+    followButton.removeAttribute('aria-busy'); followButton.removeAttribute('aria-disabled'); followStop.hidden = true;
     followName.textContent = 'Ask';
     followStage.textContent = '';
     if (STAGES.has(touches.textContent)) read();
@@ -182,8 +187,8 @@ function busy(state) {
     return;
   }
   if (following()) {
-    followButton.setAttribute('aria-busy', 'true');
-    const say = () => { followName.textContent = 'Asking…'; followStage.textContent = state === 'writing' ? FINDING : READING; };
+    followButton.setAttribute('aria-busy', 'true'); followButton.setAttribute('aria-disabled', 'true');
+    const say = () => { followName.textContent = 'Asking…'; followStage.textContent = state === 'writing' ? FINDING : READING; followStop.hidden = false; };
     if (followName.textContent === 'Asking…') say(); else slow = setTimeout(say, 300);
     return;
   }
@@ -277,10 +282,15 @@ const asker = makeAsker({
         make('button', { class: 'btn-text ask-reload', type: 'button', text: 'Reload the page' }), ' for the guide’s answer.'));
       // The device reads English only: a question in Hindi or Marathi script gets no answer from it, so the page says why
       // and offers the guide again, in place of a "nothing matches" answer that names the wrong cause.
-      else if (note && !readsHere(preCrisis, question)) body.replaceChildren(quiet('answer-note answer-note-error',
-        'The guide could not answer just now, and answers on this device read English only. Ask again in a minute, write it in English, or ',
-        searchLink(question, 'search these words'), '. ', againButton(question)));
-      else if (note) body.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device. ', againButton(question)));
+      // "Ask the guide again" only where a second try may work (ask-service.js: 'retry').
+      else if (note && !readsHere(preCrisis, question)) {
+        target().title.textContent = 'The guide could not answer just now';
+        body.replaceChildren(quiet('answer-note answer-note-error',
+          note === 'retry' ? 'Answers on this device read English only. Ask again in a minute, write it in English, or '
+            : 'Answers on this device read English only. Write it in English, or ',
+          searchLink(question, 'search these words'), '.', ...(note === 'retry' ? [' ', againButton(question)] : [])));
+      }
+      else if (note) body.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device. ', ...(note === 'retry' ? [againButton(question)] : [])));
     },
     lines: (A, question, lines) => { writing(lines); return false; },   // drawn once, by end()
     end(A, question, lines, opts, first) {
@@ -522,6 +532,8 @@ followForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   const mine = ++submits;
   const question = followBox.value.trim();
+  // A second press while the same follow-up is on its way sends nothing more, as in the main box.
+  if (followButton.getAttribute('aria-busy') === 'true' && pending && pending.q === question) return;
   if (!question) {
     followError.textContent = 'Write a few words first.';
     followBox.setAttribute('aria-invalid', 'true');
@@ -538,6 +550,7 @@ followForm.addEventListener('submit', async (e) => {
 });
 followBox.addEventListener('input', () => { grow(followBox); followError.replaceChildren(); followBox.removeAttribute('aria-invalid'); });
 followBox.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && stopAsking()) { e.preventDefault(); return; }   // Escape stops a follow-up on its way
   if (e.key !== 'Enter' || e.shiftKey || e.isComposing || e.keyCode === 229) return;
   e.preventDefault();
   followForm.requestSubmit();
