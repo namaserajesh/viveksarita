@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))   # under -I the script's own folder is not on the path
 import registry  # noqa: E402
 
-VOWELS = set('अआइईउऊऋॠऌएऐओऔ')
+VOWELS = set('अआइईउऊऋॠऌएऐओऔॐ')   # ॐ is one syllable (Gita 17.23, Uddhava 11.21.39; added 2026-12-13)
 MATRAS = set('ािीुूृॄॢेैोौ')
 VIRAMA = '्'
 # Syllables per line: one pada of a long meter, or two padas of a short one.

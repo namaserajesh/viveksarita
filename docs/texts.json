@@ -17,6 +17,8 @@
    "unit": "chapters",
    "numbering": "Verse numbers follow the Gita Press, Gorakhpur count: 2.47 is chapter 2, verse 47.",
    "blurb": "Krishna and Arjuna on the battlefield: action, duty and a steady mind.",
+   "part_of": "Mahabharata, Bhishma Parva, chapters 25 to 42 (vulgate count)",
+   "part_of_from": "scriptures/gita/bhagavad-gita/README.md",
    "aliases": [
     "bhagavad gita",
     "bhagavadgita",
@@ -55,6 +57,8 @@
    "unit": "chapters",
    "numbering": "Cited as the Bhagavata Purana: 11.23.42 is book 11, chapter 23, verse 42. Numbers follow the Sanskrit Wikisource chapter pages.",
    "blurb": "Krishna’s last teaching, to his friend Uddhava: Bhagavata Purana, book 11, chapters 6 to 29.",
+   "part_of": "Bhagavata Purana, book 11: 11.6.40 to 11.29.49",
+   "part_of_from": "scriptures/gita/uddhava-gita/README.md",
    "aliases": [
     "uddhava gita",
     "uddhava",
@@ -94,6 +98,8 @@
    "unit": "episodes",
    "numbering": "Numbers are the vulgate’s book, canto and verse, as on Sanskrit Wikisource; the Baroda critical edition’s numbers are given beside them.",
    "blurb": "Episodes of counsel from Valmiki’s Ramayana.",
+   "part_of": "Valmiki Ramayana: four passages on counsel",
+   "part_of_from": "scriptures/ramayana/README.md",
    "aliases": [
     "ramayana",
     "ram"
@@ -182,6 +188,8 @@
    "unit": "parts",
    "numbering": "Verses are numbered 1 to 18, as in the Kanva text the 1911 Panini Office print gives and as in Shankara's text; the Madhyandina text (Yajurveda chapter 40) orders and words some verses differently.",
    "blurb": "The whole Isha Upanishad, eighteen verses on the Lord in all things, work without clinging, and knowledge with action.",
+   "part_of": "White Yajurveda: the last chapter of its Samhita, Kanva recension",
+   "part_of_from": "scriptures/upanishads/isha-upanishad/README.md",
    "aliases": [
     "isha upanishad",
     "ishopanishad",
@@ -221,6 +229,8 @@
    "unit": "khandas",
    "numbering": "Cited as khanda and verse: 2.4 is khanda 2, verse 4, in the numbering of Shankara's text (35 verses). The 1911 print counts 34, printing 1.3 and 1.4 as one verse (stored as one block, 1.3-4) and numbering 1.5 to 1.9 as its 4 to 8.",
    "blurb": "The whole Kena Upanishad: who moves the mind and the senses, and the gods who could not know the spirit before them.",
+   "part_of": "Samaveda: the Talavakara school",
+   "part_of_from": "scriptures/upanishads/kena-upanishad/README.md",
    "aliases": [
     "kena upanishad",
     "kenopanishad",
@@ -259,6 +269,8 @@
    "unit": "vallis",
    "numbering": "Cited as adhyaya, valli and verse: 1.2.2 is verse 2 of the second valli of the first adhyaya, in the numbering of Shankara's text (119 verses: 29, 25 and 17 in the first adhyaya, 15, 15 and 18 in the second). Some books count the six vallis straight through, so 1.2.2 is also cited as 2.2 and 2.3.14 as 6.14; quote the Sanskrit with the number.",
    "blurb": "The whole Katha Upanishad: the boy Nachiketas, given to Death, asks what becomes of a person after death and is taught the self.",
+   "part_of": "Black Yajurveda: the Katha school",
+   "part_of_from": "scriptures/upanishads/katha-upanishad/README.md",
    "aliases": [
     "katha upanishad",
     "kathopanishad",
@@ -336,6 +348,8 @@
    "numbering": "Cited by the Pune critical edition of the Mahabharata: 5.33.1 is book 5, chapter 33, verse 1. A number such as 5.33.15+2 is the second extra verse the vulgate text has after 5.33.15.",
    "plus_numbers": true,
    "blurb": "Vidura’s night-long counsel to the blind King Dhritarashtra on the eve of the war: Mahabharata 5.33 to 5.40.",
+   "part_of": "Mahabharata, Udyoga Parva, chapters 33 to 40",
+   "part_of_from": "scriptures/niti/vidura-niti/README.md",
    "aliases": [
     "vidura niti",
     "vidura",
@@ -379,6 +393,8 @@
    "numbering": "Cited by the Pune critical edition of the Mahabharata: book, chapter and verse. The Sanskrit is the vulgate text from Sanskrit Wikisource.",
    "plus_numbers": true,
    "blurb": "Krishna’s practical counsel outside the Gita, across five books of the Mahabharata.",
+   "part_of": "Mahabharata: thirteen episodes outside the Bhagavad Gita",
+   "part_of_from": "scriptures/niti/krishna-niti/README.md",
    "aliases": [
     "krishna niti",
     "krishna",

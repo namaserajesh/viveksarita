@@ -30,6 +30,8 @@ def _row(r):
            'blurb': r['blurb'], 'unit': r['unit'], 'numbering': r['numbering']}
     if r['lang'] != 'sa':
         row['lang'] = r['lang']
+    if r.get('part_of'):
+        row['part_of'] = r['part_of']
     return row
 
 

@@ -46,6 +46,7 @@ from sitegen import pages_graph  # noqa: E402
 from sitegen import pages_life  # noqa: E402
 from sitegen import paths, plans  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen import release  # noqa: E402 -- imported after the sys.path insert above, which -I needs
+from sitegen import textfacts  # noqa: E402 -- imported after the sys.path insert above, which -I needs
 from sitegen import textgraph  # noqa: E402
 from sitegen import texts  # noqa: E402
 from sitegen import urls  # noqa: E402
@@ -1042,6 +1043,36 @@ def ring_leaks(out, held):
     return found
 
 
+def text_facts_gate(lib):
+    """The two rows of "At a glance" that are not plain counts. Meter: the Gita scans as 646 shloka verses and 55 in
+    the long meters, the printed count for the 700 (645 and 55) plus Arjuna's added question (13.0), a shloka; ॐ counts
+    as a syllable (17.23). Prose (the Yoga Sutras) gets no row. Part of: a placement without the file that states it,
+    naming a file that is not there, or a path outside the repo stops the registry, proved on altered copies of
+    docs/texts.json."""
+    if textfacts.meters(lib, 'Gita') != (646, 55, 0):
+        bad(f'text facts: the Gita scans as {textfacts.meters(lib, "Gita")}, not (646, 55, 0)')
+    if textfacts.meters(lib, 'Yoga Sutras') is not None:
+        bad('text facts: the Yoga Sutras, prose aphorisms, got a meter row')
+    with open(texts.registry.PATH, encoding='utf-8') as f:
+        data = json.load(f)
+    cases = 0
+    for change, why in ((lambda t: t.pop('part_of_from'), 'part_of with no part_of_from'),
+                        (lambda t: t.update(part_of_from='scriptures/no-such-file.md'), 'part_of_from naming a missing file'),
+                        (lambda t: t.update(part_of_from='../README.md'), 'part_of_from outside the repo')):
+        copy = json.loads(json.dumps(data))
+        change(next(t for t in copy['texts'] if t.get('part_of')))
+        with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as tmp:
+            json.dump(copy, tmp)
+        try:
+            texts.registry.load(tmp.name)
+            bad(f'text facts: the registry accepted {why}')
+        except texts.registry.RegistryError:
+            cases += 1
+        finally:
+            os.unlink(tmp.name)
+    return cases
+
+
 def rings_hold_back(lib):
     """The build can hold back only the texts no advice or ladder rests on, and none of those stands on another text's
     ring, so the held build above cannot show the graph's own filter at work. This does: for every text on some ring,
@@ -1499,6 +1530,7 @@ def main():
     lib = Library(ROOT)
     caution.load(lib)
     print(f'text graph: {rings_hold_back(lib)} rings laid out again with a text held back, none shows it', file=sys.stderr)
+    print(f'text facts: Gita meter pinned, prose unscanned, {text_facts_gate(lib)} unsourced placements refused', file=sys.stderr)
     pages = built_pages(SITE)
     ids = {path: set(re.findall(r'\sid="([^"]+)"', html)) for path, html in pages.items()}
     titles, descriptions, links, soon, sizes = collections.Counter(), collections.Counter(), collections.defaultdict(set), 0, []

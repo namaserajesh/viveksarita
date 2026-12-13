@@ -43,7 +43,7 @@ METER = {
     ('Vedic', 'Taittiriya Upanishad 1.11.1', 50): _PROSE,
     ('Vedic', 'Taittiriya Upanishad 1.11.1', 47): _PROSE,
     ('Vedic', 'Taittiriya Upanishad 1.11.2', 60): _PROSE,
-    ('Vedic', 'Taittiriya Upanishad 2 (peace chant)', 36): _PROSE,
+    ('Vedic', 'Taittiriya Upanishad 2 (peace chant)', 37): _PROSE,
     ('Vedic', 'Brihadaranyaka Upanishad 5.2.3 (excerpt)', 48): _PROSE,
     ('Vedic', 'Chandogya Upanishad 1.1.10 (excerpt)', 37): _PROSE,
     ('Vedic', 'Mundaka Upanishad 1.1.4', 32): _PROSE,

@@ -28,6 +28,10 @@ A record's fields:
   plus_numbers  optional, true when some verses are numbered after a critical-edition verse with a plus (5.33.15+2):
              the reader explains such a number where it is met, and stops the build for a text without this flag
   blurb      one sentence on the shelf
+  part_of    optional: where the text sits in a larger work, in our words ('Mahabharata, Udyoga Parva, chapters 33
+             to 40'), shown in the text's "At a glance"; given only with part_of_from
+  part_of_from  the repo file whose words state part_of (its README, which names the source it rests on); the build
+             stops when one comes without the other or the file is missing, so no placement is written from memory
   aliases    names a reader may type before a verse number in search ('bg', 'gita')
   own_chapters  optional: a text that is a run of chapters inside a larger work, numbered there, and also cited by
              its own chapter count ({"book": 5, "first": 33, "count": 8}: Vidura 1.5 is Mahabharata 5.33.5)
@@ -87,6 +91,11 @@ def load(path=PATH):
             raise RegistryError(f'{where}: editions must be a list of edition ids')
         if bool(t['sa']) != bool(t['attested']):
             raise RegistryError(f'{where}: sa and attested go together')
+        if bool(t.get('part_of')) != bool(t.get('part_of_from')):
+            raise RegistryError(f'{where}: part_of and part_of_from go together')
+        if t.get('part_of_from') and (os.path.isabs(t['part_of_from']) or os.path.normpath(t['part_of_from']).startswith('..')
+                                      or not os.path.isfile(os.path.join(ROOT, t['part_of_from']))):
+            raise RegistryError(f'{where}: part_of_from {t["part_of_from"]!r} is not a file in the repo')
         for key in seen:
             if t[key] in seen[key]:
                 raise RegistryError(f'{where}: another text already uses {key} {t[key]!r}')
