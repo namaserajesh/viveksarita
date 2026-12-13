@@ -11,6 +11,7 @@ One file per tradition, so the right line for the audience is one click away. Fo
 | [english-proverbs.md](english-proverbs.md) | English proverbs |
 | [sanskrit-one-liners.md](sanskrit-one-liners.md) | Sanskrit subhashitas and Gita lines (only where the audience shares the tradition; the one exception is सत्यमेव जयते, the national motto, fit for any group, Rajesh Namase, 2026-11-15) |
 | [india-across-communities.md](india-across-communities.md) | Thirukkural, Rahim, Kabir and others revered across communities |
+| [vivekananda.md](vivekananda.md) | Swami Vivekananda, from prints of 1899 to 1924 (being built: no row verified yet) |
 | [greek-and-western.md](greek-and-western.md) | Socrates, Aristotle, Isocrates, Plutarch, Aesop |
 | [stoics.md](stoics.md) | Marcus Aurelius, Seneca, Epictetus |
 | [chinese.md](chinese.md) | Confucius, Laozi, Mencius |
