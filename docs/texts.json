@@ -271,7 +271,15 @@
    "editions": [
     "vani-vilas-sankara-works-4-1910"
    ],
-   "cover": null
+   "cover": {
+    "master": "katha",
+    "base": 0.62,
+    "show": 0.43,
+    "show_big": 0.52,
+    "fx": 0.66,
+    "fy": 0.55,
+    "alt": "A boy in white waiting on the steps of a vast stone mansion at twilight, a crowned figure with a lamp receiving him at the door."
+   }
   },
   {
    "id": "Chanakya",

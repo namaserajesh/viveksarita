@@ -152,6 +152,31 @@
   "show_big": 0.52,
   "top": "rgb(35 25 2)"
  },
+ "Katha": {
+  "alt": "A boy in white waiting on the steps of a vast stone mansion at twilight, a crowned figure with a lamp receiving him at the door.",
+  "base": 0.62,
+  "bright": 0.0511,
+  "files": [
+   {
+    "bytes": 10264,
+    "file": "katha-512.webp",
+    "h": 768,
+    "w": 512
+   },
+   {
+    "bytes": 45662,
+    "file": "katha-1024.webp",
+    "h": 1536,
+    "w": 1024
+   }
+  ],
+  "floor": "rgb(27 21 2)",
+  "fx": 0.66,
+  "fy": 0.55,
+  "show": 0.43,
+  "show_big": 0.52,
+  "top": "rgb(40 29 3)"
+ },
  "Kena": {
   "alt": "Three small figures before a shining presence on a night plain, a goddess in pale gold near them.",
   "base": 0.67,
