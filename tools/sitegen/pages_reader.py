@@ -126,9 +126,9 @@ def chapter(site, file):
                '<span class="cover-actions-note">One verse at a time, like the leaves of a manuscript.</span></p>')
     by_leaf_tool = '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>'
     # Listen to the chapter (web/js/listen.js): its verses read one after another; the script shows it once a verse on the
-    # page can be listened to. Its words change to "Stop listening" while it plays, with aria-pressed.
+    # page can be listened to. Its words change to "Stop listening" while it plays (no aria-pressed: the words say it).
     listen_tool = ('<p class="tools-byleaf tools-listen" data-listen-row hidden><button class="btn btn-quiet" type="button" '
-                   'data-listen-chapter aria-pressed="false">Listen to the chapter</button></p>')
+                   'data-listen-chapter>Listen to the chapter</button></p>')
     extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
                     E(ti['name']), lede, display=(f'<p class="cover-sa" lang="{lang}" style="--sa:{max(len(w) for w in ti["sa"].split())}">{E(ti["sa"])}</p>'

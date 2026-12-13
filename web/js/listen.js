@@ -150,7 +150,7 @@ function stop() {
 function fail(button) {
   stop();
   const said = 'This browser could not read the line aloud. Its voices may be switched off or still loading.';
-  const status = button.parentElement.querySelector('.copy-status');
+  const status = button.parentElement.querySelector(':scope > .copy-status');   // the button's own row, never a quoted verse's
   for (const s of document.querySelectorAll('.copy-status')) { s.textContent = ''; s.removeAttribute('data-error'); }
   if (status) { status.textContent = said; status.setAttribute('data-error', ''); }
   live(said);
@@ -212,8 +212,7 @@ function play(button) {
   const fallBack = () => {
     if (!voices.en || voices.en.localService || !voices.enLocal) return false;
     voices.en = voices.enLocal;
-    stop();
-    play(button);
+    keepChain(() => { stop(); play(button); });
     return true;
   };
   const current = () => playing && playing.id === id;
@@ -352,22 +351,62 @@ function verseBox(button) {
   return box;
 }
 
-// Play the chapter's verse at or after `from`, skipping one that is hidden (folded under its caution label, or left
-// off the page by "Show"); past the last verse the chapter ends.
+// Run `f` (a stop and a new play) without ending the chapter.
+function keepChain(f) {
+  if (!chain) { f(); return; }
+  chain.advancing = true;
+  try { f(); } finally { if (chain) { chain.advancing = false; if (!playing) endChain(); } }   // a play that failed at once ends it
+}
+
+// Play the chapter's verse at or after `from`, skipping one whose verse is not shown; past the last verse the
+// chapter ends.
 function advance(from) {
-  const i = chain.buttons.findIndex((b, k) => k >= from && b.isConnected && b.getClientRects().length);
+  const i = chain.buttons.findIndex((b, k) => k >= from && b.isConnected && verseBox(b)?.getClientRects().length);
   if (i < 0) { stop(); return; }
   chain.i = i;
   const button = chain.buttons[i];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   verseBox(button)?.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
-  chain.advancing = true;
-  try { play(button); } finally { if (chain) chain.advancing = false; }
+  keepChain(() => play(button));
+}
+
+// A verse with no Listen of its own (only lines fit for guidance carry the row of actions) gets a hidden one, made
+// from the verse as the page shows it, so the chapter is read whole: the same parts its own row would give.
+function helperFor(article, name) {
+  const sa = article.querySelector('.sa'), en = article.querySelector('.rv-meaning'), num = article.querySelector('.rv-num');
+  if (!en || !num) return null;
+  const row = document.createElement('span');
+  row.className = 'listen-auto';
+  const quote = document.createElement('span');
+  quote.className = 'copy-quote';
+  quote.hidden = true;
+  const ref = `${name} ${num.textContent.trim()}`;
+  const lines = sa ? [...sa.querySelectorAll('.sa-line')].map((l) => l.textContent) : [];
+  const original = lines.length ? lines.join('\n') : (sa ? sa.textContent : '');
+  quote.dataset.quote = `${ref}: "${original}" (${en.textContent.trim()})`;
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'listen-line';
+  b.hidden = true;
+  b.dataset.ref = ref;
+  name_(b);
+  row.append(b, quote);
+  en.after(row);
+  return b;
+}
+const name_ = (b) => name(b, false);
+
+// The text's name as its verses are cited ("Bhagavad Gita"), from a verse's own quote, else the page's heading.
+function textName() {
+  const q = document.querySelector('.rv .copy-quote');
+  const ref = q && parts(q)?.ref;
+  if (ref) return ref.replace(/\s+\S+$/, '');
+  return (document.querySelector('h1')?.textContent || '').split(',')[0].trim();
 }
 
 function chapterWords(control, on) {
-  control.textContent = on ? 'Stop listening' : 'Listen to the chapter';
-  control.setAttribute('aria-pressed', on ? 'true' : 'false');
+  control.textContent = on ? 'Stop listening' : 'Listen to the chapter';   // its words say its state, so no aria-pressed
+  control.toggleAttribute('data-playing', on);
 }
 function endChain() {
   const { control } = chain;
@@ -377,11 +416,14 @@ function endChain() {
 
 // The reader's verses from the first one on screen (or the one already playing), one after another.
 function playChapter(control) {
-  const buttons = [...document.querySelectorAll('.listen-line')].filter((b) => !b.closest('dialog'));   // not the leaf-by-leaf view's own
+  const name = textName();
+  const buttons = [...document.querySelectorAll('article.rv')].filter((a) => !a.closest('dialog'))   // not the leaf-by-leaf view's own
+    .map((a) => a.querySelector('.listen-line') || helperFor(a, name)).filter(Boolean);
   if (!buttons.length) { fail(control); return; }
   const shown = (b) => { const r = verseBox(b)?.getBoundingClientRect(); return r && r.bottom > 80; };
   let start = playing ? buttons.indexOf(playing.button) : -1;
   if (start < 0) start = Math.max(0, buttons.findIndex(shown));
+  stop();   // a verse already playing outside the chapter stops; the chapter starts at it
   chain = { buttons, i: start, control, audio: null, advancing: false };
   chapterWords(control, true);
   advance(start);
@@ -420,6 +462,7 @@ function playAnswer(button) {
   speak(queue, id, button, () => false, () => { started = true; });
 }
 
+let retry = 0;
 function addButtons() {
   if (playing && !playing.button.isConnected) stop();   // the verse being read has left the page (another leaf, another day's line)
   for (const copy of document.querySelectorAll('.copy-quote')) {
@@ -436,7 +479,10 @@ function addButtons() {
     name(b, false);
     copy.before(b);
   }
-  for (const article of document.querySelectorAll('article.advice:not(.advice-also)')) {
+  // A reply still streaming is drawn again with every line, so its button waits until the reply is whole.
+  const busy = document.querySelector('[aria-busy="true"]');
+  if (busy) { clearTimeout(retry); retry = setTimeout(addButtons, 700); }
+  for (const article of busy ? [] : document.querySelectorAll('article.advice:not(.advice-also)')) {
     if (article.querySelector(':scope > .listen-answer') || !answerParts(article)) continue;
     const b = document.createElement('button');
     b.type = 'button';
@@ -465,7 +511,7 @@ if (synth && typeof SpeechSynthesisUtterance === 'function') {
     if (opt) {
       const button = opt.closest('.listen-note').parentElement.querySelector('.listen-line');
       setMode(opt.dataset.mode);
-      play(button);
+      if (chain && chain.buttons[chain.i] === button) keepChain(() => play(button)); else play(button);
       button.focus();   // the choice pressed has been replaced by its opposite: focus stays on the verse's own button
       return;
     }
