@@ -52,11 +52,15 @@ test('everyday Hindi and Marathi pass when the question is Hindi or Marathi type
   const { screen } = await setup();
   assert.deepEqual(run(screen, HINDI, HINDI_ROMAN_Q).shown, [HINDI]);
   assert.deepEqual(run(screen, MARATHI, MARATHI_ROMAN_Q).shown, [MARATHI]);
+  // Two questions from the question log that were missed, so their Devanagari answers were dropped, and one in
+  // Hindi of the same shape (2026-12-13).
+  for (const q of ['mazya navryala job kadhi lagel', 'mazya bhavach pratham lagn kadhi hoil', 'beti ki naukri kab lagegi'])
+    assert.deepEqual(run(screen, MARATHI, q).shown, [MARATHI], q);
   // A short question with one little word that is no English word (Codex review of PR #110).
   for (const q of ['karj aahe', 'yashanantar garv vatato', 'gussa bahut'])
     assert.deepEqual(run(screen, MARATHI, q).shown, [MARATHI], q);
   // An English question with one borrowed word is still English: Devanagari prose is dropped.
-  for (const q of ['What is karma?', 'Is Kay the main one in my family?', 'I have tension at work', 'what is karma', 'Kay is here']) {
+  for (const q of ['What is karma?', 'Is Kay the main one in my family?', 'I have tension at work', 'what is karma', 'Kay is here', 'Kab and I fight a lot', 'is kadhi curry healthy']) {
     const r = run(screen, HINDI, q);
     assert.deepEqual(r.shown, [], q);
     assert.ok(r.dropped.includes('script'), `${q}: ${r.dropped.join()}`);

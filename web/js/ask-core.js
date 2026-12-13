@@ -11,7 +11,10 @@ export const ROMAN_WORDS = (
   'iski uski koi kisi sakta sakti sakte chahiye chahta chahti lagta lagti baat liye wajah mala majha majhi ' +
   'majhe majhya mazha mazhi maza mazi amhi aahe aahet ahet nahiye kasa kashi kase karto kartoy karaycha ' +
   'karayche hoto zala zali zale zalo khup ajun nehmi konta konala kahi kahich vatate vatta vatato vattat ' +
-  'yeto yete gheto ghete aste asto yachi yacha').split(' ');
+  'yeto yete gheto ghete aste asto yachi yacha ' +
+  // Seen in the question log of 2-5 Dec 2026, typed so and missed ("mazya navryala job kadhi lagel" was answered in
+  // Devanagari, then every line dropped as script): 'my' as mazya, 'when' and the future tense of both languages.
+  'mazya mazhya majya aaplya aplya kadhi kevha hoil lagel pahije kab hoga hogi lagega lagegi milega milegi').split(' ');
 
 // Words that carry no topic. "should" and "not" stay out of single-word matching but still count inside
 // phrase cues such as "should i" and "do not want to live", which are matched on the whole sentence.
@@ -39,7 +42,7 @@ const ROMAN_MARKERS = new Set([...ROMAN_WORDS, ...ROMAN_SHORT]);
 const ROMAN_SHORT_WORDS = 6;   // a question this short needs only one marker that is no English word
 // Markers that are also English words or names ("Is Kay the main one?"): they count, but never alone.
 const ROMAN_ALSO_ENGLISH = new Set(['main', 'kay', 'pe', 'ab', 'hum', 'kal', 'la', 'mi', 'ne', 'se', 'ko', 'tu', 'hu', 'ka', 'ki', 'ke',
-  'asa', 'ase', 'kara', 'ashi']);
+  'asa', 'ase', 'kara', 'ashi', 'kab', 'kadhi']);   // Kab, a name; kadhi, a dish
 export function romanIndic(question) {
   const text = String(question);
   if (/[\u0900-\u097F]/.test(text)) return false;

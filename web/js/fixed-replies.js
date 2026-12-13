@@ -103,8 +103,8 @@ export function fixedKind(question) {
 
 // The reply's language: Hindi or Marathi when the question is written in it, in Devanagari or in English letters,
 // else English. Marathi and Hindi share a script, so their everyday little words decide; a tie goes to Hindi.
-const MR = /(?:^| )(?:आहे|आहेत|काय|कसा|कसं|कशी|कसे|माझा|माझी|माझं|माझे|मला|आजचा|आजचं|होईल|सांगा|कोणाला|कोणत्या|द्यावं|द्यावे|करू|करावं|करावे|पाहिजे|नाही|आणि|म्हणून|aahe|ahe|kay|kasa|kashi|majha|majhi|majhe|maza|mazi|mala|aajcha|hoil|sanga|konala|kontya|karu|karava|pahije|ani|aani)(?= |$)/g;
-const HI = /(?:^| )(?:है|हैं|क्या|कैसा|कैसे|कैसी|मेरा|मेरी|मेरे|मुझे|होगा|होगी|बताओ|बताइए|किसे|किसको|चाहिए|करूं|करूँ|नहीं|और|hai|hain|kya|kaisa|kaise|kaisi|mera|meri|mere|mujhe|hoga|hogi|batao|kisko|kise|chahiye|aur)(?= |$)/g;
+const MR = /(?:^| )(?:आहे|आहेत|काय|कसा|कसं|कशी|कसे|माझा|माझी|माझं|माझे|मला|आजचा|आजचं|होईल|सांगा|कोणाला|कोणत्या|द्यावं|द्यावे|करू|करावं|करावे|पाहिजे|नाही|आणि|म्हणून|aahe|ahe|kay|kasa|kashi|majha|majhi|majhe|maza|mazi|mazya|mazhya|kadhi|kevha|lagel|mala|aajcha|hoil|sanga|konala|kontya|karu|karava|pahije|ani|aani)(?= |$)/g;
+const HI = /(?:^| )(?:है|हैं|क्या|कैसा|कैसे|कैसी|मेरा|मेरी|मेरे|मुझे|होगा|होगी|बताओ|बताइए|किसे|किसको|चाहिए|करूं|करूँ|नहीं|और|hai|hain|kya|kaisa|kaise|kaisi|mera|meri|mere|mujhe|hoga|hogi|kab|milega|milegi|lagega|lagegi|batao|kisko|kise|chahiye|aur)(?= |$)/g;
 export function fixedLang(question) {
   const text = cleanText(String(question)).trim();
   // English letters count as Hindi or Marathi only when the library's own test says so (ask-core.js romanIndic).
