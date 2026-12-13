@@ -550,10 +550,11 @@ def traditions(lib):
 
 # The sayings traditions as the sayings page names them in its opening, in one sentence.
 TRADITIONS_SAID = ('marathi-proverbs', 'hindi-proverbs', 'english-proverbs', 'sanskrit-one-liners', 'marathi-saints',
-                   'india-across-communities', 'buddhist', 'chinese', 'greek-and-western', 'stoics', 'modern-essayists')
+                   'india-across-communities', 'buddhist', 'chinese', 'greek-and-western', 'stoics', 'modern-essayists',
+                   'vivekananda')
 TRADITIONS_SAID_TEXT = ('Marathi, Hindi and English proverbs; Sanskrit one-liners; the Marathi saints; lines revered across India’s '
                         'communities, such as the Thirukkural and the couplets of the Hindi saint poets; the Buddhist canon; Chinese teachers; Greek and other '
-                        'Western writers; the Stoics; and modern essayists')
+                        'Western writers; the Stoics; modern essayists; and Swami Vivekananda')
 
 
 
