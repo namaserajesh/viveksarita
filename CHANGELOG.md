@@ -9,6 +9,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- A painted cover for the Katha Upanishad (Rajesh Namase, 2026-12-13: "Image is missing, create, add on homepage"):
+  Nachiketas waiting on the steps of Death's house at twilight while Yama, crowned and calm, receives him with a lamp,
+  in the house style and the Upanishads' olive gold. It replaces the drawn cover on the home page, the Scriptures shelf
+  and the text's own band; the site check holds the cover's words to its contrast floor against it.
 - From the specification.website checklist (Rajesh Namase, 2026-12-12: "Yes"): the home page carries WebSite and
   Organization data, the site has an `/llms.txt` that links only to the pages in its sitemap, and the app manifest
   has a maskable icon, the same emblem inside the safe zone. HSTS max-age is two years (63072000), the estate baseline.
