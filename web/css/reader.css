@@ -82,7 +82,7 @@ html:not(.js) .reader-tools { display: none; }
 .rv-check .note-list { margin: var(--space-1) 0 0; padding-left: 1.1em; list-style: disc; }
 .rv-check .note-list li + li { margin-top: var(--space-1); }
 .rv-print { max-width: 36rem; margin-top: var(--space-1); font-size: var(--text-sm); line-height: 1.5; color: var(--s-muted); }
-.rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-3); margin-top: var(--space-2); font-size: var(--text-sm); }
+.rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-3); font-size: var(--text-sm); }   /* the same gap both ways as a leaf's actions, so a wrapped row never touches the one above */
 .rv-actions .copy-status { flex-basis: auto; min-height: 0; }
 .reader[data-show="sa"] .rv-meaning, .reader[data-show="sa"] .rv-paint, .reader[data-show="en"] .rv-sa { display: none; }
 
