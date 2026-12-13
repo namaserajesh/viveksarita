@@ -576,8 +576,11 @@ function fromHash() {
 async function start() {
   try { g = await loadGraph(); } catch (err) {
     console.error('Vivek Sarita: the graph did not load', err);
-    status.textContent = 'The library did not load. Check your connection, then reload this page.';
+    const reload = el('button', { class: 'btn-text', type: 'button', text: 'Reload' });
+    reload.addEventListener('click', () => location.reload());
+    status.replaceChildren('The library did not load. Check your connection, then ', reload, '.');
     status.classList.add('is-error');
+    document.querySelector('main')?.classList.add('lib-failed');
     return;
   }
   sx = new Float32Array(g.n); sy = new Float32Array(g.n); sd = new Float32Array(g.n); ss = new Float32Array(g.n);

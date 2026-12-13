@@ -25,6 +25,9 @@ body {
   overflow-x: clip;
 }
 h1, h2, h3, p, ul, ol, figure { margin: 0; }
+/* A long word in a heading that cannot fit its line (a phone at large text) is hyphenated at a syllable before it is
+   ever cut anywhere; only words of ten letters or more, so ordinary headings wrap as they always did. */
+h1, h2, h3, .menu-area-name { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 5 5; }
 ul, ol { padding: 0; list-style: none; }
 img, svg { max-width: 100%; }
 button, input, select, textarea { font: inherit; color: inherit; }
@@ -69,7 +72,9 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
 @supports (appearance: base-select) {
   @media (pointer: fine) {
     select, select::picker(select) { appearance: base-select; }
-    select { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-right: var(--space-3); background-image: none; }
+    select { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-right: var(--space-3); background-image: none; white-space: nowrap; }
+    /* The chosen entry stays on one line and ends in an ellipsis, so at large text it never spills over its label. */
+    select > button, select selectedcontent { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
     /* The caret is the site's own chevron (the same one a fold shows), drawn from two edges. */
     select::picker-icon { content: ""; flex: none; width: 0.4375rem; height: 0.4375rem; margin: -0.1875rem 0.125rem 0; color: var(--s-muted); border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; rotate: 45deg; transition: rotate var(--duration-fast) var(--ease-out), margin var(--duration-fast) var(--ease-out); }
     select:open::picker-icon { margin-top: 0.1875rem; rotate: 225deg; }
@@ -80,7 +85,7 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
       scrollbar-width: thin; scrollbar-color: var(--s-border-control) transparent;
     }
     select option {
-      display: flex; align-items: center; gap: var(--space-2); min-height: 2.25rem; padding: 0 var(--space-3); border-radius: 8px;
+      display: flex; align-items: center; gap: var(--space-2); min-height: 2.25rem; padding: 0 var(--space-3); border-radius: var(--radius-xs);
       font-variant-numeric: tabular-nums; cursor: pointer; outline-offset: -2px;
     }
     select option::checkmark { order: 1; margin-left: auto; color: var(--s-text); }
@@ -92,7 +97,7 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
 /* A tick box: the field's edge, an ink fill when ticked, the tick in the paper color. */
 :where(input[type="checkbox"]) {
   -webkit-appearance: none; appearance: none; flex: none; display: inline-grid; place-content: center; width: 1.25rem; height: 1.25rem; margin: 0;
-  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: 6px; cursor: pointer;
+  background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-xs); cursor: pointer;
 }
 :where(input[type="checkbox"])::before {
   content: ""; width: 0.75rem; height: 0.75rem; background: var(--s-action-text); scale: 0;
@@ -171,7 +176,8 @@ textarea, input { caret-color: var(--s-text, currentColor); }
 .start, .start-all, .pill {
   display: inline-flex; align-items: center; min-height: var(--target); padding: var(--space-2) var(--space-4); text-align: left;
   font: 500 var(--text-md)/1.2 var(--font-ui); color: var(--s-text); text-decoration: none; cursor: pointer;
-  background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-pill);
+  background: var(--s-raised); border: 1px solid var(--s-border);
+  border-radius: calc(var(--target) / 2);   /* a pill on one line; a pill that wraps to more lines becomes a rounded box, never an oval that cuts its words */
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
 .start { border-color: var(--s-border-control); }   /* a starting point asks a question: its edge is the control edge on every page */
@@ -226,7 +232,7 @@ html:not(.js) :is(.copy-quote, .keep-line) { display: none; }
 @media (pointer: coarse) {
   .btn-text, .leaf-actions .btn-quiet { min-height: var(--target); }
   /* A headline that is a link, and a fold's own line, are at least a finger tall; a short link is a finger wide. */
-  .advice-about a, .ladder-name a, a.search-name, a.search-jump { display: inline-flex; align-items: center; min-height: var(--target); }
+  .advice-about a, .ladder-name a, a.search-name, a.search-jump, .facts dd > a:only-child { display: inline-flex; align-items: center; min-height: var(--target); }
   .glossary summary, .twin summary, .cover-sources summary { min-height: var(--target); display: flex; align-items: center; }
   .rv-num a, .section-bar a, .crumbs a, .brand { min-width: var(--target); }
   select { font-size: max(1rem, 16px); }   /* under 16px a phone zooms the page when the list is opened, and leaves it zoomed */

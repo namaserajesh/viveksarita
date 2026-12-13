@@ -146,5 +146,5 @@ def facts(site, depth, text_id, titled=True):
         rows.append(('Reading plan', site.link(depth, plans.path(plan), f'{len(plan["days"])} days, a passage a day')))
     body = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in rows)
     if not titled:
-        return f'<aside class="facts facts-alone" data-pig="{t["pig"]}" aria-labelledby="about"><dl>{body}</dl></aside>'
-    return f'<aside class="facts" data-pig="{t["pig"]}" aria-labelledby="facts-title"><h3 class="facts-title" id="facts-title">At a glance</h3><dl>{body}</dl></aside>'
+        return f'<div class="facts facts-alone" role="group" data-pig="{t["pig"]}" aria-labelledby="about"><dl>{body}</dl></div>'
+    return f'<div class="facts" role="group" data-pig="{t["pig"]}" aria-labelledby="facts-title"><h3 class="facts-title" id="facts-title">At a glance</h3><dl>{body}</dl></div>'   # a group inside the page's section, not a second landmark

@@ -39,11 +39,11 @@ def index(site):
     path, depth = 'topics/', 1
     cover = C.cover(site, depth, [(path, 'Topics A to Z')], 'Topics A to Z',
                     f'{len(lib.topics)} topics in everyday words, each with its Sanskrit term and every line that teaches it. '
-                    f'The {len(lib.themes)} themes and {texts.word(len(lib.areas))} areas of Life are listed under their own names too.')
+                    f'The {len(lib.themes)} themes and {texts.word(len(lib.areas))} areas of life are listed under their own names too.')
     top = sorted(lib.topics, key=lambda t: (-lib.topic_lines[t['id']], t['id']))[:POPULAR]
     tiles = ''.join(C.tile(site, depth, urls.topic(lib, t['id']), E(t['label']), E(t['gloss']), sa=t['sa'],
                            counts=[f'<b>{lib.topic_lines[t["id"]]}</b> lines']) for t in top)
-    popular = C.band('Popular', f'<ul class="tiles tiles-4">{tiles}</ul>', ident='popular-title', note=f'The {POPULAR} topics with the most lines.')
+    popular = C.band('Most lines', f'<ul class="tiles tiles-4">{tiles}</ul>', ident='popular-title', note=f'The {POPULAR} topics with the most lines.')
     popular = popular.replace('<section class="band', '<section id="popular" class="band', 1)
     groups = collections.defaultdict(list)
     for label, where, what, n in entries(lib):

@@ -13,6 +13,7 @@ from .model import BuildError, tsv_rows
 # The starting points shown on the home page, from the "What are you facing?" list in MAP.md.
 # The starting points shown on the home page, by their MAP.md label (a feeling's id is its place in the
 # map's list, which moves when a row is added).
+GLOSS_SKIP = {'help', 'helps', 'helping'}
 STARTS = ['Afraid of failing', 'Grieving someone', 'Unable to decide', 'Unable to settle my mind', 'Burnt out', 'Worried about money']
 TODAY = 'v:Gita 2.47'   # the line the page is built with; the home script puts the day's own line in its place
 DAYS = 366              # at most one line for each day of a year before the round starts again
@@ -85,7 +86,9 @@ def wheel_data(lib):
         if target in named:
             mark['named'] = 1   # its topics count as if their own names were typed (web/js/ask-core.js, touchedTopics)
         rows.append({'cues': row['cues'], 'topics': lit, **mark})
-    words = {t['id'][2:]: f"{t['label']} {t['gloss']}" for t in lib.topics}
+    # A topic lights from its name and its gloss; a gloss word that many questions carry for another reason is left out:
+    # "help" opens many questions ("help me decide") and lit Gratitude ("Remembering help received") for all of them.
+    words = {t['id'][2:]: t['label'] + ' ' + ' '.join(w for w in t['gloss'].split() if w.strip('.,;:').lower() not in GLOSS_SKIP) for t in lib.topics}
     # The situations' map labels, which the Ask engine also learns its words from: with them and the cues the
     # page reads a question for a crisis exactly as the engine does, before any data is fetched.
     sits = [s['map_label'] for s in (n for n in lib.nodes.values() if n['type'] == 'situation')]

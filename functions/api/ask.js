@@ -48,10 +48,10 @@ function build(env) {
   });
 }
 
-// Every method comes here, not only POST: the page asks with a GET whether the guide is present, and only the
-// handler's own 405 {error: 'method'} reply counts as present (web/js/ask-service.js serviceProbe). A Pages
-// Function that exported only onRequestPost would answer that GET with Pages' own 404, and the page would never
-// use the guide.
+// Every method comes here, not only POST: the page asks with a GET whether the guide is present. Today's page sends
+// GET ?probe=1 and the handler answers 200 {service: 'ask'}; a tab opened before that change sends a bare GET and
+// counts the handler's own 405 {error: 'method'} as present (web/js/ask-service.js serviceProbe). A Pages Function
+// that exported only onRequestPost would answer either GET with Pages' own 404, and the page would never use the guide.
 export async function onRequest({ request, env }) {
   ask ||= build(env);
   return handleRequest(ask, request);

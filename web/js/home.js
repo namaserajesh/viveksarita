@@ -97,6 +97,7 @@ box.addEventListener('input', () => {
 
 // Enter asks; Shift and Enter adds a line. While an input method is composing, Enter belongs to it.
 box.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && stopAsking()) { e.preventDefault(); return; }   // Escape stops a question on its way
   if (e.key !== 'Enter' || e.shiftKey || e.isComposing || e.keyCode === 229) return;
   e.preventDefault();
   form.requestSubmit();
@@ -151,6 +152,22 @@ const READING = 'Reading your question.', FINDING = 'Finding verses for you.', W
 const STAGES = new Set([READING, FINDING, WRITING]);
 const bar = document.getElementById('ask-progress');
 let at = 0, cap = 0, creep = 0;
+// A guide answer can take up to a minute: while one is on its way a quiet Stop beside the bar (and Escape in the box)
+// drops it and keeps the words in the box, to change or send again.
+const stopButton = make('button', { class: 'btn-text ask-stop', type: 'button', text: 'Stop', hidden: '' });
+bar.after(stopButton);
+stopButton.addEventListener('click', () => stopAsking());
+// The follow-up box has its own Stop beside its button, shown the same way.
+const followStop = make('button', { class: 'btn-text ask-stop', type: 'button', text: 'Stop', hidden: '' });
+followButton.after(followStop);
+followStop.addEventListener('click', () => stopAsking());
+function stopAsking() {
+  const asking = button.getAttribute('aria-busy') === 'true', askingFollow = followButton.getAttribute('aria-busy') === 'true';
+  if (!asking && !askingFollow) return false;
+  submits++; asker.cancel(); clearTimeout(slow); busy(false); pending = null;
+  (askingFollow ? followBox : box).focus();
+  return true;
+}
 function progress(value, ceiling = value) {
   at = Math.max(at, value); cap = Math.max(cap, ceiling);
   bar.style.setProperty('--at', at / 100);
@@ -160,9 +177,9 @@ function busy(state) {
   clearTimeout(slow);
   if (!state) {
     clearInterval(creep); creep = 0;
-    button.removeAttribute('aria-busy');
+    button.removeAttribute('aria-busy'); button.removeAttribute('aria-disabled'); stopButton.hidden = true;
     buttonName.textContent = 'Ask';
-    followButton.removeAttribute('aria-busy');
+    followButton.removeAttribute('aria-busy'); followButton.removeAttribute('aria-disabled'); followStop.hidden = true;
     followName.textContent = 'Ask';
     followStage.textContent = '';
     if (STAGES.has(touches.textContent)) read();
@@ -170,18 +187,19 @@ function busy(state) {
     return;
   }
   if (following()) {
-    followButton.setAttribute('aria-busy', 'true');
-    const say = () => { followName.textContent = 'Asking…'; followStage.textContent = state === 'writing' ? FINDING : READING; };
+    followButton.setAttribute('aria-busy', 'true'); followButton.setAttribute('aria-disabled', 'true');
+    const say = () => { followName.textContent = 'Asking…'; followStage.textContent = state === 'writing' ? FINDING : READING; followStop.hidden = false; };
     if (followName.textContent === 'Asking…') say(); else slow = setTimeout(say, 300);
     return;
   }
-  button.setAttribute('aria-busy', 'true');
+  button.setAttribute('aria-busy', 'true'); button.setAttribute('aria-disabled', 'true');
   // A device answer comes at once: the stage and the bar show only after a moment, so a quick answer never flashes them.
   const say = () => {
     buttonName.textContent = 'Asking…';
     if (state === 'writing') { touches.textContent = FINDING; progress(15, 45); } else { touches.textContent = READING; progress(5, 15); }
     if (bar.hidden) { at = 0; cap = 0; progress(state === 'writing' ? 15 : 5, state === 'writing' ? 45 : 15); bar.hidden = false; }
     if (!creep) creep = setInterval(() => { if (at < cap) progress(Math.min(cap, at + 1)); }, 400);
+    stopButton.hidden = false;
   };
   if (buttonName.textContent === 'Asking…') say(); else slow = setTimeout(say, 300);
 }
@@ -259,12 +277,28 @@ const asker = makeAsker({
       // the guide's last answer (plan item 4).
       else if (following()) body.prepend(quiet('answer-note', note ? 'The guide could not answer just now, so this short answer was worked out on this device. The guide will not remember it.'
         : 'Worked out on this device, from this question alone. The guide will not remember it.'));
-      else if (note) body.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device.'));
+      // A tab opened before the library was updated: only a reload brings the guide back.
+      else if (note === 'build') body.prepend(quiet('answer-note', 'The library was updated after this page opened, so this short answer was worked out on this device. ',
+        make('button', { class: 'btn-text ask-reload', type: 'button', text: 'Reload the page' }), ' for the guide’s answer.'));
+      // The device reads English only: a question in Hindi or Marathi script gets no answer from it, so the page says why
+      // and offers the guide again, in place of a "nothing matches" answer that names the wrong cause.
+      // "Ask the guide again" only where a second try may work (ask-service.js: 'retry').
+      else if (note && !readsHere(preCrisis, question)) {
+        target().title.textContent = 'The guide could not answer just now';
+        body.replaceChildren(quiet('answer-note answer-note-error',
+          note === 'retry' ? 'Answers on this device read English only. Ask again in a minute, write it in English, or '
+            : 'Answers on this device read English only. Write it in English, or ',
+          searchLink(question, 'search these words'), '.', ...(note === 'retry' ? [' ', againButton(question)] : [])));
+      }
+      else if (note) body.prepend(quiet('answer-note', 'The guide could not answer just now, so this short answer was worked out on this device. ', ...(note === 'retry' ? [againButton(question)] : [])));
     },
     lines: (A, question, lines) => { writing(lines); return false; },   // drawn once, by end()
     end(A, question, lines, opts, first) {
       if (pending && A && A.d) pending.build = A.d.id;
       if (!drawGuide(A, question, lines, opts, first, true)) return false;
+      // When the guide asked a question back, the box under it takes the reader's answer, so its label says so.
+      const followLabel = document.querySelector('.ask-follow-label');
+      if (followLabel) followLabel.textContent = target().title?.textContent === 'One question first' ? 'Your answer' : 'Ask a follow-up';
       document.dispatchEvent(new Event('leaves'));   // the quotes are whole: the site script marks the ones already kept
       answerStatus.textContent = 'The answer is complete.';
       return true;
@@ -294,6 +328,7 @@ const ask = (question, opts = {}) => asker.ask(question, { moveFocus: true, ...o
 (window.requestIdleCallback || ((f) => setTimeout(f, 200)))(() => asker.here());
 
 answer.addEventListener('click', (e) => {
+  if (e.target.closest('.ask-reload')) { location.reload(); return; }
   const ai = e.target.closest('.ask-ai[data-q]');
   if (ai) { begin(ai.dataset.q, 0); ask(ai.dataset.q, { branch: [] }); }   // asked by a press, so it may be sent
 });
@@ -437,10 +472,14 @@ async function fit(question, field, said, mine) {
   }
   const deviceOnly = store.choice() === 'device' || guideOn === false;
   if (deviceOnly && otherScript) {
-    const find = document.createElement('a');
-    find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
-    find.textContent = 'search for these words';
-    said.append('Answers on this device read English only. Write it in English, turn on answers from the guide, or ', find, ' (search reads Sanskrit).');
+    const find = searchLink(question, 'search for these words');
+    // the reader's own setting can be changed on the Disclaimer page; a guide that is off for now cannot be turned on
+    if (store.choice() === 'device') {
+      const setting = document.createElement('a');
+      setting.href = root + 'about/disclaimer/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#device';
+      setting.textContent = 'turn on answers from the guide';
+      said.append('Answers on this device read English only. Write it in English, ', setting, ', or ', find, ' (search reads Sanskrit).');
+    } else said.append('The guide is not answering right now, and answers on this device read English only. Write it in English, or ', find, ' (search reads Sanskrit).');
     field.setAttribute('aria-invalid', 'true');
     field.focus();
     return false;
@@ -448,12 +487,23 @@ async function fit(question, field, said, mine) {
   return true;
 }
 
+// A link to the search page for these words, and the button that asks the guide again for this question.
+function searchLink(question, words) {
+  const find = document.createElement('a');
+  find.href = root + 'search/' + (main.hasAttribute('data-explicit') ? 'index.html' : '') + '#q=' + encodeURIComponent(question);
+  find.textContent = words;
+  return find;
+}
+const againButton = (question) => make('button', { class: 'btn-text ask-ai', type: 'button', 'data-q': question, text: 'Ask the guide again' });
+
 // A question typed in the box at the top starts a new conversation.
 let submits = 0;   // counts submits, so one that waited on the probe gives way to any made meanwhile
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
   const mine = ++submits;
   const question = box.value.trim();
+  // A second press while the same question is on its way sends nothing more (the first may already be paid for).
+  if (button.getAttribute('aria-busy') === 'true' && pending && pending.q === question) return;
   if (!question) {
     error.textContent = 'Write a few words first, or choose a starting point below.';
     box.setAttribute('aria-invalid', 'true');
@@ -482,6 +532,8 @@ followForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   const mine = ++submits;
   const question = followBox.value.trim();
+  // A second press while the same follow-up is on its way sends nothing more, as in the main box.
+  if (followButton.getAttribute('aria-busy') === 'true' && pending && pending.q === question) return;
   if (!question) {
     followError.textContent = 'Write a few words first.';
     followBox.setAttribute('aria-invalid', 'true');
@@ -498,6 +550,7 @@ followForm.addEventListener('submit', async (e) => {
 });
 followBox.addEventListener('input', () => { grow(followBox); followError.replaceChildren(); followBox.removeAttribute('aria-invalid'); });
 followBox.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && stopAsking()) { e.preventDefault(); return; }   // Escape stops a follow-up on its way
   if (e.key !== 'Enter' || e.shiftKey || e.isComposing || e.keyCode === 229) return;
   e.preventDefault();
   followForm.requestSubmit();

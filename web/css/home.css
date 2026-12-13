@@ -29,7 +29,7 @@
    at the ring's height (--thread-ring-y), behind the box and behind the dial. */
 .ask-flow { position: relative; width: 100%; max-width: 46rem; margin-top: var(--space-6); text-align: left; }
 .askline {
-  position: relative; display: grid; cursor: text;
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr); cursor: text;   /* the column never grows past the box, so at 200% text the controls wrap instead of pushing send off-screen */
   background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-xl); box-shadow: var(--shadow-float);
   transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
@@ -46,7 +46,7 @@
 .askline textarea::placeholder { color: var(--s-muted); opacity: 1; }
 /* One ring, never two: with the keyboard in the box, the box's own edge is drawn in the focus color. */
 .askline:has(textarea:focus-visible) { border-color: var(--s-focus); box-shadow: 0 0 0 1px var(--s-focus), var(--shadow-float); }
-.ask-bar { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) 0.625rem 0.625rem var(--space-5); }
+.ask-bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding: var(--space-2) 0.625rem 0.625rem var(--space-5); }
 /* The box measures itself: where it is too narrow for every key hint on one line, the "/" hint goes first, then Shift. */
 .askline { container: askline / inline-size; }
 @container askline (max-width: 34rem) { .askline .ask-hint-slash { display: none; } }
@@ -58,7 +58,7 @@
 .ask-hint kbd {
   display: inline-grid; place-items: center; min-width: 1.5rem; height: 1.5rem; padding: 0 0.375rem;
   font: 600 var(--text-2xs)/1 var(--font-ui); color: var(--s-muted); background: var(--s-raised);
-  border: 1px solid var(--s-border-control); border-bottom-width: 2px; border-radius: calc(var(--radius-sm) / 2);
+  border: 1px solid var(--s-border-control); border-bottom-width: 2px; border-radius: var(--radius-xs);
 }
 /* The send button: round, the solid ink of the primary action, an arrow inside. Its name is in a hidden span. */
 .ask-send {
@@ -88,8 +88,9 @@
 .ask-touches { position: relative; min-height: 1.6rem; margin-top: var(--space-1); font-size: var(--text-sm); line-height: 1.6rem; color: var(--s-muted); text-wrap: pretty; }
 .ask-touches a { color: var(--s-text); font-weight: 600; }
 /* While an answer is prepared: one thin bar under the line that names the stage. */
-.ask-progress { --at: 0; position: relative; height: 4px; margin-top: var(--space-2); overflow: hidden; border-radius: 2px; background: color-mix(in oklab, var(--s-thread-line) 18%, transparent); }
-.ask-progress-bar { position: absolute; inset: 0; background: var(--s-thread-line); transform: scaleX(var(--at)); transform-origin: left; transition: transform 0.4s ease-out; }
+/* A status, so it is drawn in the text color on a hairline track: red is kept for the thread and rubrics. */
+.ask-progress { --at: 0; position: relative; height: 4px; margin-top: var(--space-2); overflow: hidden; border-radius: 2px; background: var(--s-border); }
+.ask-progress-bar { position: absolute; inset: 0; background: var(--s-text); transform: scaleX(var(--at)); transform-origin: left; transition: transform 0.4s ease-out; }
 @media (prefers-reduced-motion: reduce) { .ask-progress-bar { transition: none; } }
 @media (forced-colors: active) { .ask-progress { border: 1px solid CanvasText; } .ask-progress-bar { background: Highlight; } }
 .ask-touches-ring { display: inline-block; width: 0.625rem; height: 0.625rem; box-sizing: border-box; margin-right: 0.4375rem; vertical-align: -0.05em; border: 2px solid var(--s-thread-line); border-radius: 50%; background: var(--s-bg); }
@@ -271,7 +272,7 @@
   --s-border: var(--color-border); --s-border-control: var(--color-border-control); --s-thread: var(--color-thread); --s-thread-line: var(--color-thread-line);
   --s-focus: var(--color-focus); --s-selection: var(--color-selection);
   display: grid; gap: var(--space-2); margin-top: var(--space-1); padding: 1.125rem var(--space-5) var(--space-5); color: var(--s-text); background: var(--s-bg);
-  border-radius: var(--radius-md); box-shadow: var(--shadow-lift);
+  border-radius: var(--radius-md);   /* no resting shadow on a card inside a card (DESIGN, Depth) */
 }
 /* On a dark page that paper card was the page's own warm near-black, which sat badly on a blue or a green card
    (Rajesh Namase, 2026-12-05: "Background vs this dark color doesn't look proper. Improve color of dark box"). There
@@ -303,7 +304,7 @@
 .today-card .verse-use .counsel-step-label::before { border-color: var(--s-thread-line); }
 .today-card .verse-links li + li { margin-top: var(--space-1); }
 .today-card .verse-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
-.today-card .verse-actions .btn { padding-inline: 1.125rem; font-size: var(--text-sm); }
+.today-card .verse-actions .btn { min-height: 2.5rem; padding-inline: 1.125rem; font-size: var(--text-sm); }   /* the line-action size, as everywhere else (44px on touch below) */
 .today-card .verse-actions .ui-ic { width: 1rem; height: 1rem; }
 .today-card .verse-more { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-5); margin: 0; font-size: var(--text-xs); line-height: 1.5; color: var(--s-muted); }
 .today-card .verse-more div { display: flex; gap: var(--space-2); align-items: baseline; }
@@ -312,6 +313,8 @@
 .today-card .verse-more .sep { margin-inline: var(--space-1); color: var(--s-muted); }
 /* "Another verse" belongs to the verse above it: it sits closer than the card's own gap. */
 .today-more { margin: calc(var(--space-3) - var(--space-5)) 0 0; }
+.today-more .btn { min-height: 2.5rem; font-size: var(--text-sm); }
+@media (pointer: coarse) { .today-card .verse-actions .btn, .today-more .btn { min-height: var(--target); } }
 
 /* ---------------------------------------------------------------- common claims, checked
    Popular claims set against a text the library holds (docs/myth-checks.tsv; approved by Rajesh Namase,
@@ -319,6 +322,7 @@
    word, never a color (red is the thread's), and the fold carries its own chevron like a book of the reading. */
 .claims { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); border-bottom: 1px solid var(--s-border); }
 .claims > li { grid-column: span 6; min-width: 0; border-top: 1px solid var(--s-border); }
+.claims > li:last-child:nth-child(odd) { grid-column: 1 / -1; }   /* an odd last claim takes the whole row, so no column ends on a gap */
 .claim-fold > summary { position: relative; display: grid; gap: var(--space-1); padding: var(--space-4) 2.5rem var(--space-4) 0; min-height: var(--target); cursor: pointer; list-style: none; }
 .claim-fold > summary::-webkit-details-marker { display: none; }
 .claim-fold > summary::before { content: none; }   /* the site's marker is not repeated: the chevron is the ::after below */
@@ -445,7 +449,7 @@
     grid-row: 1; justify-items: start; align-content: end; gap: 0.875rem;
     min-height: calc(var(--dial-d) / 2 - var(--thread-ring-y) - var(--flow-gap));
   }
-  .hero h1 { font-size: clamp(3rem, 1.4rem + 3.2vw, 4.25rem); }
+  .hero h1 { font-size: var(--text-title-home-wide); }
   .ask-lede { max-width: 31rem; }
   .ask-flow { grid-row: 2; max-width: none; margin-top: var(--flow-gap); }
   .hero-in > .hero-main > noscript { grid-row: 3; }
@@ -484,3 +488,18 @@
   .askline::before, .is-answered .ask-flow::before { background: CanvasText; }
   .cont-strip .done, .cont-strip .read, .cont-strip .ring { stroke: CanvasText; }
 }
+
+/* Stop, beside the bar while a guide answer is on its way (home.js stopAsking), and a fallback that is an error. */
+.ask-stop { margin-top: var(--space-2); }
+.answer-note-error { font-weight: 600; }
+.answer-note-error::before {
+  content: "!"; display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: var(--space-2);
+  font-size: 0.85em; font-weight: 700; border: 2px solid currentColor; border-radius: 50%;
+}
+
+/* DESIGN, Daily reminder: not on the home page (today's card keeps its single step, and the Read today band's cards
+   meet at top and bottom). The footer is shared, so the home page hides it here. */
+.home .foot-remind { display: none !important; }
+/* The squint test (design review 2026-12-13, D4): at rest the dial's threads step back, so the question box, the page's
+   one action, reads first; typing still lights the threads a question touches at full strength (wheel.css). */
+.home-dial .wheel:not(.is-picking) .wheel-threads path { opacity: 0.32; }

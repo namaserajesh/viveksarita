@@ -1,6 +1,6 @@
 /* The reader: a chapter, Sanskrit and meaning side by side, each verse a small knot on the thread. */
 
-.reader > .thread-in { padding-block: var(--space-5) var(--space-8); }
+.reader > .thread-in { padding-block: var(--space-5) calc(var(--space-8) + var(--target)); }   /* room under the last verse, so the floating buttons never sit on its last line */
 /* The tools above the text, in the new control look: a raised bar with a large radius, holding the choices as
    segmented pills (.seg, base.css), "Go to verse" as a rounded field, and the quiet buttons. */
 .reader-tools {
@@ -8,6 +8,14 @@
   font-size: var(--text-sm); background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-xl);
 }
 html:not(.js) .reader-tools { display: none; }
+/* Where the bar is too narrow for a choice's options on one row (a phone at large text), each option stands as its
+   own pill, so a wrapped row never shows a half-rounded end. */
+.reader-tools { container: tools / inline-size; }
+@container tools (max-width: 13.75rem) {   /* measured 2026-12-13: the joined options of "Text size" are 13.6rem wide; a phone at 100% text leaves 15.4rem or more */
+  .reader-tools .seg-in { gap: var(--space-1); }
+  .reader-tools .seg label + label { margin-left: 0; }
+  .reader-tools .seg label span { border-radius: var(--radius-pill); }
+}
 .reader-tools .seg legend { color: var(--s-muted); }
 .reader-tools .seg span { min-width: 0; padding: 0 0.875rem; }
 .tools-next { margin-left: auto; }
@@ -25,9 +33,11 @@ html:not(.js) .reader-tools { display: none; }
 .to-tools { position: fixed; right: max(var(--space-4), env(safe-area-inset-right, 0px)); bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px)); z-index: var(--z-sticky);
   display: inline-flex; align-items: center; min-height: var(--target); padding: 0 var(--space-4); font: 500 var(--text-sm)/1 var(--font-ui); text-decoration: none;
   color: var(--s-text); background: var(--s-raised); border: 1px solid var(--s-border-control); border-radius: var(--radius-pill); box-shadow: var(--shadow-lift); }
-@media (min-width: 44rem) { .to-tools { display: none; } }
-/* From tablet width the tools ride at the top of the screen, so the display can be changed mid-chapter. */
-@media (min-width: 44rem) {
+/* From tablet width the tools ride at the top of the screen, so the display can be changed mid-chapter. A phone held
+   sideways is as wide as a tablet but short, and there the bar would cover more than half the screen: below 40rem of
+   height the tools scroll away as on a phone, and the link back to them stays. */
+@media (min-width: 44rem) and (min-height: 40rem) { .to-tools { display: none; } }
+@media (min-width: 44rem) and (min-height: 40rem) {
   /* It rides with a strip of the page's own ground above it, so the text never shows over its top edge. */
   .reader-tools { position: sticky; top: var(--space-2); z-index: var(--z-sticky); box-shadow: 0 calc(-1 * var(--space-2)) 0 var(--space-2) var(--s-bg), var(--shadow-lift); }
   .rv { scroll-margin-top: 9.5rem; }   /* the tools' bar stands in two rows (126px measured at 800 to 1280 wide), plus its gap */

@@ -18,4 +18,11 @@ export function orderVerses(verses, words) {
 // An idea's term (dharma, karma, moksha; the topic's `term`, already normalized) matches a query word whole, or as its
 // prefix of four letters or more (krodh, dharm), never inside another word: "harm" must not reach Right conduct through
 // dharma, nor "him" Non-harm through ahimsa.
+// A search word matches a word in a line whole ("son" finds "son", never "person" or "reason"), or as the start of a
+// word when it has four letters or more ("verse" finds "verses", "anger" finds "angered"). Built once per search.
+export function wordIn(w) {
+  const r = new RegExp('(?:^|[^\\p{L}\\p{M}\\p{N}])' + escape(w) + (w.length >= 4 ? '' : '(?:$|[^\\p{L}\\p{M}\\p{N}])'), 'u');
+  return (hay) => r.test(hay);
+}
+
 export const termHit = (x, w) => Boolean(x.term) && (x.term === w || (w.length >= 4 && x.term.startsWith(w)));

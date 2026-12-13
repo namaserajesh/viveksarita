@@ -69,7 +69,8 @@ test('a crisis event mid-stream replaces the lines with its help lines and calm 
 test('every way the service cannot answer falls back to the device; only a missing service is skipped for the visit', async () => {
   const cases = [
     [{ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'refusal' })] }, 'withdraw', false],
-    [{ status: 409, json: { error: 'build' } }, 'status 409', false],
+    [{ status: 409, json: { error: 'build' } }, 'build', false],   // named, so the page can offer a reload (UI review 2026-12-13)
+    [{ status: 409, json: { error: 'other' } }, 'status 409', false],
     [{ status: 503, json: { error: 'budget' } }, 'budget', false],
     [{ status: 503, json: { error: 'off' } }, 'off', true],
     [{ status: 404 }, 'status 404', true],
@@ -284,14 +285,18 @@ test('AI answers: the question is sent with the build, drawn line by line, and t
 
 test('every fallback discards what was drawn and draws the device answer with its line', async () => {
   const cases = [
-    { chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'stop' })] },
-    { status: 409, json: { error: 'build' } }, { status: 503, json: { error: 'budget' } }, { status: 503, json: { error: 'off' } },
-    { status: 404 }, { fail: true }, { stall: true }, { chunks: [nd({ t: 'line', text: 'KIND: answer' })], hang: true },
+    // `note`: 'build' for a tab older than the library, 'retry' where a second try may work (a dropped connection, a
+    // stall, a stream that stops), true where it cannot (a withdrawn reply, a spent budget, the service off or absent)
+    { chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'stop' })], note: true },
+    { status: 409, json: { error: 'build' }, note: 'build' }, { status: 503, json: { error: 'budget' }, note: true },
+    { status: 503, json: { error: 'off' }, note: true }, { status: 404, note: true }, { status: 400, json: { error: 'bad' }, note: true },
+    { status: 429, note: 'retry' }, { status: 500, note: 'retry' }, { fail: true, note: 'retry' }, { stall: true, note: 'retry' },
+    { chunks: [nd({ t: 'line', text: 'KIND: answer' })], hang: true, note: 'retry' },
   ];
   for (const opts of cases) {
     const h = harness({ fetchFn: fakeFetch(opts), firstMs: 30, endMs: 60 });
     assert.equal(await h.asker.ask('I was fired today'), 'fallback', JSON.stringify(opts));
-    assert.deepEqual(h.calls.at(-1), ['device', true], 'the device answer says it stood in');
+    assert.deepEqual(h.calls.at(-1), ['device', opts.note], 'the device answer says it stood in, and whether to offer another try: ' + JSON.stringify(opts));
   }
   // An answer that ends but holds nothing to show (ui.end refuses it) is answered on the device too.
   const empty = harness({ fetchFn: fakeFetch({ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'end', turn: 'x'.repeat(30) })] }), endAccepts: false });
@@ -438,7 +443,8 @@ test('a kept answer is reused only in its own context; from the address, the lat
 test('each answer on the device in place of the service logs its reason once, for diagnosis', async () => {
   const cases = [
     [{ chunks: [nd({ t: 'line', text: 'KIND: answer' }, { t: 'withdraw', why: 'refusal' })] }, 'withdraw'],
-    [{ status: 409, json: { error: 'build' } }, 'status 409'],
+    [{ status: 409, json: { error: 'build' } }, 'build'],   // a tab older than the deploy: named, so the page can offer a reload
+    [{ status: 409, json: { error: 'other' } }, 'status 409'],
     [{ fail: true }, 'network'],
   ];
   for (const [opts, why] of cases) {
@@ -622,6 +628,17 @@ test('the probe tells a conversation service (v: 2) from an older one, and only 
   assert.equal(serviceProbe({ fetchFn: async () => { throw new TypeError('offline'); }, url: 'api/ask' }).version(), 1, 'not asked yet');
 });
 
+test('the probe asks with ?probe=1 and takes the service\'s 200 (no failed request in the console); a page that is not the service does not count', async () => {
+  const urls = [];
+  const at = (json, status, type = 'application/json') => serviceProbe({ fetchFn: async (url) => { urls.push(url); return new Response(json === null ? '<html></html>' : JSON.stringify(json), { status, headers: { 'content-type': type } }); }, url: 'api/ask' });
+  const quiet = at({ service: 'ask', v: 2 }, 200);
+  assert.equal(await quiet(), true);
+  assert.equal(quiet.version(), 2);
+  assert.equal(urls[0], 'api/ask?probe=1');
+  assert.equal(await at(null, 200, 'text/html')(), false, 'a host that answers every address with a page');
+  assert.equal(await at({ v: 2 }, 200)(), false, 'JSON that does not name the service');
+});
+
 test('the turns a follow-up sends: the newest unbroken run of one conversation, twelve at most; v1 keeps two', () => {
   const t = (q, seq, conv = 'c1') => ({ q, a: 'a ' + q, sig: 'sig' + seq, conv, seq, memo: 'm' + seq, msig: 'x' + seq });
   const long = Array.from({ length: 15 }, (_, i) => t('q' + (i + 1), i + 1));
@@ -718,7 +735,7 @@ test('a follow-up answered on the device keeps the last guide chain for the next
   await c.askAt('I was fired today', 0);
   failNext = true;
   assert.equal(await c.askAt('exams went badly', 1), 'fallback', 'the network failed: the device answered');
-  assert.deepEqual(c.drawn.at(-1), ['device', true]);
+  assert.deepEqual(c.drawn.at(-1), ['device', 'retry'], 'a dropped connection: the page may offer another try');
   assert.equal(c.settles.at(-1).token, null, 'a device answer carries no token');
   assert.equal(await c.askAt('What now?', 2), 'ai', 'the next follow-up is answered by the guide');
   assert.deepEqual(sent.at(-1).turns.map((t) => [t.seq, t.q]), [[1, 'I was fired today']], 'it carries the guide\'s last answer, not the device one');

@@ -609,6 +609,9 @@ test('over HTTP: one JSON object a line, and refusals as JSON with their status'
   assert.equal((await handleRequest(ask, post('{not json'))).status, 400);
   assert.equal((await handleRequest(ask, post(body('x'), { 'content-length': '999999' }))).status, 413);
   assert.equal((await handleRequest(ask, new Request('http://x/api/ask'))).status, 405);
+  const probe = await handleRequest(ask, new Request('http://x/api/ask?probe=1'));   // the page's quiet probe: 200, nothing logged as failed
+  assert.equal(probe.status, 200);
+  assert.deepEqual(await probe.json(), { service: 'ask', v: 2 });
   assert.deepEqual(await (await handleRequest(ask, post({ q: 'hi', build: 'nope00000000' }))).json(), { error: 'build' });
 });
 

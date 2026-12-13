@@ -20,7 +20,10 @@
 /* ---------------------------------------------------------------- a verse on a leaf (guidance surfaces)
    A leaf is a card on the raised tier, the way the home page sets its lines: the reference, the Sanskrit, our
    meaning, why it is here, the record, and what can be done with it. Leaves stand in a grid of cards. */
-.leaves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); align-items: start; }
+.leaves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--space-4) var(--grid-gap); margin-top: var(--space-6); align-items: stretch; }
+/* Cards in one row end level: each fills its row's height, and its actions sit at its foot. */
+.leaves > .leaf, .leaves > li > .leaf { display: flex; flex-direction: column; height: 100%; }
+.leaves .leaf > .leaf-actions { margin-top: auto; padding-top: var(--space-4); }
 .leaf { max-width: 46rem; padding: 1.25rem 1.375rem 1.125rem; background: var(--s-raised); border: 1px solid var(--s-border); border-radius: var(--radius-lg); }
 .leaf-ref, .pair-ref { display: flex; align-items: center; gap: var(--space-2); font: 600 var(--text-md)/1.3 var(--font-ui); color: var(--s-thread); }
 .leaf-ref a, .pair-ref a { text-decoration: none; }
@@ -91,8 +94,7 @@
 .answer-longer .longer-title + .answer-explain { margin-top: var(--space-2); }
 .longer-fold summary {
   display: inline-flex; align-items: center; min-height: var(--target); font: 500 var(--text-md)/1.3 var(--font-ui); cursor: pointer;
-  text-decoration: underline; text-decoration-color: var(--s-border-control); text-underline-offset: var(--underline-offset);
-}
+}   /* one fold look on a page: the chevron and plain words, as "Copy, save or share" beside it */
 .longer-fold > .answer-explain:first-of-type { margin-top: var(--space-2); }
 .answer-longer > .longer-fold { margin-top: var(--space-1); }
 /* An imagined scene under the longer answer (issue #156 item F): set apart by a rule, and labeled as imagined. */

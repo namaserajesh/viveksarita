@@ -1513,6 +1513,8 @@ def main():
             bad(f'{path}: {len(re.findall(r"<h1[ >]", html))} h1 elements')
         title = re.search(r'<title>(.*?)</title>', html, re.S)
         titles[title.group(1) if title else ''] += 1
+        if title and title.group(1).count('Vivek Sarita') > 1:
+            bad(f'{path}: the title names the site twice: {title.group(1)!r}')
         description = re.search(r'<meta name="description" content="([^"]*)"', html)
         descriptions[description.group(1) if description else ''] += 1
         if not description or len(description.group(1)) < 40:

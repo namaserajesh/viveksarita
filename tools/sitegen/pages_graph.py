@@ -396,10 +396,19 @@ def still(site, depth):
     for t in texts.TEXTS:
         x, y, _ = pts['t:' + t['id']]
         rings.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="20"/>')
-    names = []
+    # A text's name stands above its ring; where it would run into a name already placed, it stands below the ring
+    # instead (the names are 50 units tall, map.css; a letter is taken as 0.56 of that wide, a little over the face's
+    # average, so the test errs toward moving a name).
+    names, placed = [], []
     for t in texts.TEXTS:
         x, y, _ = pts['t:' + t['id']]
-        names.append(f'<text x="{x:.0f}" y="{y - 40:.0f}" text-anchor="middle">{E(t["short"])}</text>')
+        w = len(t['short']) * 50 * 0.56
+        for ty in (y - 40, y + 78):
+            rect = (x - w / 2 - 8, ty - 42, x + w / 2 + 8, ty + 10)
+            if not any(rect[0] < b[2] and b[0] < rect[2] and rect[1] < b[3] and b[1] < rect[3] for b in placed):
+                break
+        placed.append(rect)
+        names.append(f'<text x="{x:.0f}" y="{ty:.0f}" text-anchor="middle">{E(t["short"])}</text>')
     return (f'<svg class="still" viewBox="{box[0]:.0f} {box[1]:.0f} {box[2]:.0f} {box[3]:.0f}" aria-hidden="true" focusable="false">'
             f'<g class="still-fields">{"".join(fields)}</g><g class="still-ties">{"".join(lines)}</g><g class="still-topics">{topics}</g>'
             f'<g class="still-texts">{"".join(rings)}</g><g class="still-names">{"".join(names)}</g></svg>')
