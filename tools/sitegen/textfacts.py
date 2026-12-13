@@ -1,8 +1,12 @@
 """A text's details at a glance, beside its introduction on the text's own page: its title in its own script, its
-language, its size, who speaks in it, the edition it comes from, how its verses were checked, how many of them the
-map gives as answers, and its reading plan. Every value is read or counted from the library; nothing is written here
-by hand except the English names of the speakers, which the chapter data carries only in Devanagari."""
+language, the larger work it belongs to, its size, the meters it is in, who speaks in it, the edition it comes from,
+how its verses were checked, how many of them the map gives as answers, and its reading plan. Every value is read or
+counted from the library; nothing is written here by hand except the English names of the speakers, which the chapter
+data carries only in Devanagari. The larger work is read from docs/texts.json, where each one names the file that
+states it."""
 import collections
+import importlib.util
+import os
 import re
 from html import escape as E
 
@@ -70,6 +74,40 @@ def voices(lib, text_id):
             unmarked += 1
     return count.most_common(), (unmarked if count else 0)
 
+# The syllable count of tools/check_meter.py, so the page and the meter check never count a line differently.
+_spec = importlib.util.spec_from_file_location('check_meter', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'check_meter.py'))
+_meter = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_meter)
+
+# Syllables between two dandas. Mostly a half-verse; a passage that stores a lone quarter, or a whole stanza with no
+# danda between its halves, gives one quarter or four.
+SHLOKA = {16, 17, 8, 32, 33}               # the shloka (anushtubh): eight a quarter, now and then one extra
+LONG = {22, 23, 24, 25, 11, 12, 44, 46, 48}   # trishtubh and jagati, the long meters of the epics: eleven or twelve a quarter
+METER_SHARE = 0.9             # the row shows only when this share of the verses falls in one of the two
+
+
+def meters(lib, text_id):
+    """(shloka verses, long-meter verses, others) counted from the stored Sanskrit, every half-verse of a verse in the
+    same meter; or None when fewer than nine verses in ten scan as one of the two. That leaves out prose, Marathi ovi
+    and the classical court meters, which a syllable count alone cannot tell apart."""
+    count = collections.Counter()
+    for v in lib.verses:
+        if v['text'] != text_id or not v.get('sa'):
+            continue
+        # A half-verse ends at a danda; a long-meter verse stores one quarter a line, so line breaks do not end one.
+        halves = [_meter.syllables(h) for h in re.split(r'[।॥|]+', v['sa']) if _meter.syllables(h)]
+        if halves and all(n in SHLOKA for n in halves):
+            count['shloka'] += 1
+        elif halves and all(n in LONG for n in halves):
+            count['long'] += 1
+        else:
+            count['other'] += 1
+    total = sum(count.values())
+    if not total or (count['shloka'] + count['long']) / total < METER_SHARE:
+        return None
+    return count['shloka'], count['long'], count['other']
+
+
 TOPICS_SHOWN = 8   # topics in the panel's graph, the strongest first
 
 
@@ -110,7 +148,16 @@ def facts(site, depth, text_id, titled=True):
     if t['sa']:
         rows.append(('Title', f'<span lang="{texts.lang(text_id)}" class="facts-sa">{E(t["sa"])}</span>'))
     rows.append(('Language', E(texts.language(text_id))))
+    if t.get('part_of'):
+        rows.append(('Part of', E(t['part_of'])))
     rows.append(('Length', f'{C.count(s["verses"], "verse")} in {E(texts.parts(text_id, len(files)))}'))
+    scanned = meters(lib, text_id)
+    if scanned:
+        shloka, long, other = scanned
+        kinds = [(shloka, 'shloka (anushtubh), eight syllables a quarter'), (long, 'trishtubh or jagati, eleven or twelve a quarter'),
+                 (other, 'other meter' if other == 1 else 'other meters')]
+        rows.append(('Meter', '<ul class="facts-checks">' + ''.join(f'<li><span class="facts-n">{n:,}</span> {w}</li>' for n, w in kinds if n)
+                     + '</ul><span class="facts-small">counted by the syllables of each half-verse</span>'))
     spoken, unmarked = voices(lib, text_id)
     if spoken:
         shown = spoken[:4]
