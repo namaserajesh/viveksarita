@@ -183,7 +183,7 @@ function note(button, v, withOriginal, canOriginal) {
 }
 
 function play(button) {
-  const copy = button.parentElement.querySelector('.copy-quote');
+  const copy = button.parentElement.querySelector('.copy-quote, .listen-quote');
   const v = copy && parts(copy);
   if (!v) { fail(button); return; }
   stop();   // only one verse at a time
@@ -373,12 +373,12 @@ function advance(from) {
 // A verse with no Listen of its own (only lines fit for guidance carry the row of actions) gets a hidden one, made
 // from the verse as the page shows it, so the chapter is read whole: the same parts its own row would give.
 function helperFor(article, name) {
-  const sa = article.querySelector('.sa'), en = article.querySelector('.rv-meaning'), num = article.querySelector('.rv-num');
+  const sa = article.querySelector('.sa'), en = article.querySelector('.rv-meaning'), num = article.querySelector('.rv-num a');   // the number only, never the verse's heading
   if (!en || !num) return null;
   const row = document.createElement('span');
   row.className = 'listen-auto';
   const quote = document.createElement('span');
-  quote.className = 'copy-quote';
+  quote.className = 'listen-quote';   // its own class: the share buttons look for copy-quote and must not find this
   quote.hidden = true;
   const ref = `${name} ${num.textContent.trim()}`;
   const lines = sa ? [...sa.querySelectorAll('.sa-line')].map((l) => l.textContent) : [];
