@@ -420,7 +420,10 @@ function playChapter(control) {
   const buttons = [...document.querySelectorAll('article.rv')].filter((a) => !a.closest('dialog'))   // not the leaf-by-leaf view's own
     .map((a) => a.querySelector('.listen-line') || helperFor(a, name)).filter(Boolean);
   if (!buttons.length) { fail(control); return; }
-  const shown = (b) => { const r = verseBox(b)?.getBoundingClientRect(); return r && r.bottom > 80; };
+  // on screen: below the tools' bar where it stands at the top (a sticky bar covers the verses under it)
+  const bar = document.querySelector('#reader-tools')?.getBoundingClientRect();
+  const top = bar && bar.top < 40 ? bar.bottom : 0;
+  const shown = (b) => { const r = verseBox(b)?.getBoundingClientRect(); return r && r.bottom > top + 40; };
   let start = playing ? buttons.indexOf(playing.button) : -1;
   if (start < 0) start = Math.max(0, buttons.findIndex(shown));
   stop();   // a verse already playing outside the chapter stops; the chapter starts at it

@@ -40,7 +40,7 @@ html:not(.js) .reader-tools { display: none; }
 @media (min-width: 44rem) and (min-height: 40rem) {
   /* It rides with a strip of the page's own ground above it, so the text never shows over its top edge. */
   .reader-tools { position: sticky; top: var(--space-2); z-index: var(--z-sticky); box-shadow: 0 calc(-1 * var(--space-2)) 0 var(--space-2) var(--s-bg), var(--shadow-lift); }
-  .rv { scroll-margin-top: 9.5rem; }   /* the tools' bar stands in two rows (126px measured at 800 to 1280 wide), plus its gap */
+  .rv { scroll-margin-top: 9.5rem; }   /* the tools' bar stands in two rows (126px measured at 1024 to 1440 wide), plus its gap */
 }
 .rv-num { font: 600 var(--text-sm)/1.4 var(--font-ui); color: var(--s-thread); }
 .rv-num a { text-decoration: none; }
@@ -195,3 +195,6 @@ html:not(.js) .rv:target::before { background: var(--color-thread-line); border-
 .rvs > .rv-section::before { content: none; }
 @media (forced-colors: active) { .rvs::before { background: CanvasText; } .rv::before { border-color: CanvasText; background: Canvas; } }
 @media print { .rvs { padding-left: 0; } .rvs::before, .rv::before { display: none; } }
+/* Below 64rem the tools' bar wraps to three rows (182px measured at 768 to 900 wide, 2026-12-13), so a verse reached by its
+   number or by Listen to the chapter stops below it, not under it. */
+@media (min-width: 44rem) and (max-width: 63.99rem) and (min-height: 40rem) { .rv { scroll-margin-top: 12.75rem; } }
