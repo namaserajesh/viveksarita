@@ -11,7 +11,10 @@ export const ROMAN_WORDS = (
   'iski uski koi kisi sakta sakti sakte chahiye chahta chahti lagta lagti baat liye wajah mala majha majhi ' +
   'majhe majhya mazha mazhi maza mazi amhi aahe aahet ahet nahiye kasa kashi kase karto kartoy karaycha ' +
   'karayche hoto zala zali zale zalo khup ajun nehmi konta konala kahi kahich vatate vatta vatato vattat ' +
-  'yeto yete gheto ghete aste asto yachi yacha').split(' ');
+  'yeto yete gheto ghete aste asto yachi yacha ' +
+  // Seen in the question log of 2-5 Dec 2026, typed so and missed ("mazya navryala job kadhi lagel" was answered in
+  // Devanagari, then every line dropped as script): 'my' as mazya, 'when' and the future tense of both languages.
+  'mazya mazhya majya aaplya aplya kadhi kevha hoil lagel pahije kab hoga hogi milega milegi').split(' ');
 
 // Words that carry no topic. "should" and "not" stay out of single-word matching but still count inside
 // phrase cues such as "should i" and "do not want to live", which are matched on the whole sentence.

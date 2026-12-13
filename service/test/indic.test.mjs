@@ -53,6 +53,9 @@ test('everyday Hindi and Marathi pass when the question is Hindi or Marathi type
   assert.deepEqual(run(screen, HINDI, HINDI_ROMAN_Q).shown, [HINDI]);
   assert.deepEqual(run(screen, MARATHI, MARATHI_ROMAN_Q).shown, [MARATHI]);
   // A short question with one little word that is no English word (Codex review of PR #110).
+  // Two from the question log that were missed, so their Devanagari answers were dropped (2026-12-13).
+  for (const q of ['mazya navryala job kadhi lagel', 'mazya bhavach pratham lagn kadhi hoil', 'beti ki naukri kab lagegi'])
+    assert.deepEqual(run(screen, MARATHI, q).shown, [MARATHI], q);
   for (const q of ['karj aahe', 'yashanantar garv vatato', 'gussa bahut'])
     assert.deepEqual(run(screen, MARATHI, q).shown, [MARATHI], q);
   // An English question with one borrowed word is still English: Devanagari prose is dropped.
