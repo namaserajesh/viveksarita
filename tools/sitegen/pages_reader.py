@@ -125,6 +125,10 @@ def chapter(site, file):
     by_leaf = ('<p class="cover-actions" data-byleaf-row hidden><button class="btn" type="button" data-byleaf>Read leaf by leaf</button>'
                '<span class="cover-actions-note">One verse at a time, like the leaves of a manuscript.</span></p>')
     by_leaf_tool = '<p class="tools-byleaf" data-byleaf-row hidden><button class="btn btn-quiet" type="button" data-byleaf>Leaf by leaf</button></p>'
+    # Listen to the chapter (web/js/listen.js): its verses read one after another; the script shows it once a verse on the
+    # page can be listened to. Its words change to "Stop listening" while it plays, with aria-pressed.
+    listen_tool = ('<p class="tools-byleaf tools-listen" data-listen-row hidden><button class="btn btn-quiet" type="button" '
+                   'data-listen-chapter aria-pressed="false">Listen to the chapter</button></p>')
     extra = by_leaf + extra
     cover = C.cover(site, depth, [(section, section_name), (urls.TEXT_HOME[text_id] + '/', text_name), (path, ti['short'])],
                     E(ti['name']), lede, display=(f'<p class="cover-sa" lang="{lang}" style="--sa:{max(len(w) for w in ti["sa"].split())}">{E(ti["sa"])}</p>'
@@ -167,7 +171,7 @@ def chapter(site, file):
              '<option value="telu">Telugu</option><option value="taml">Tamil</option></select></p>'
              f'<p class="jump"><label for="jump">Go to verse</label> <select id="jump">{options}</select>'
              '<button class="btn btn-quiet" type="button" id="jump-go">Go</button></p>'
-             + by_leaf_tool
+             + by_leaf_tool + listen_tool
              # the way on without scrolling a long chapter to its end
              + (f'<p class="tools-next">{site.link(depth, chapters.path(lib, order[here + 1]), "Next: " + E(chapters.title(lib, order[here + 1])["short"]))}</p>'
                 if here + 1 < len(order) else '') + '</div>')

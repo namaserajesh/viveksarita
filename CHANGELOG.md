@@ -9,6 +9,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- Two more ways to listen (#95 item 9, Rajesh Namase, 2026-12-02: "for the answer we show, we can give option play
+  audio"; "we can add it for reading the books we have"). **Listen to the chapter**, beside "Leaf by leaf" in a
+  chapter's tools, plays its verses one after another from the first one on screen, each as its own Listen does (a
+  Gita verse's recitation, then its meaning), the page following along; a verse folded under its caution label is
+  passed over, and Stop, Escape, another verse's Listen or leaving the page ends it. The clips reuse the audio element
+  made inside the reader's tap, as Safari requires. **Listen to the answer** heads an answer and reads its own words
+  (the advice, the longer answer, the steps and who can help; never its verses, which keep their own Listen) with
+  voices kept on the device only, because an answer comes from the reader's question and must not be sent to a voice's
+  maker; a device without such a voice gets no button. The Privacy page's Listen entry says both.
 - From the specification.website checklist (Rajesh Namase, 2026-12-12: "Yes"): the home page carries WebSite and
   Organization data, the site has an `/llms.txt` that links only to the pages in its sitemap, and the app manifest
   has a maskable icon, the same emblem inside the safe zone. HSTS max-age is two years (63072000), the estate baseline.

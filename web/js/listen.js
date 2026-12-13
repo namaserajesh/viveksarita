@@ -5,6 +5,10 @@
 // fetched are recordings: a Gita clip from this site and the meaning from our audio site; nothing is recorded. The most natural voice the browser offers reads the
 // meaning, even an online one: the meaning is our own published text and says nothing about the reader, so sending it
 // to a voice's maker costs no privacy (the Privacy page says so).
+// Two more ways in (issue #95 item 9): "Listen to the chapter" in the reader's tools plays its verses one after another,
+// each as its own Listen would; "Listen to the answer" reads an answer's own words (not its verses, which have their
+// Listen) with voices kept on the device only, because an answer comes from the reader's own question and must not be
+// sent to a voice's maker. A device with no such voice gets no button.
 
 const synth = window.speechSynthesis;
 const MODE_KEY = 'listen-mode';            // 'both' (the original, then the meaning) or 'meaning'; read only where the original can be heard
@@ -72,6 +76,9 @@ function voicesNow() {
     // for a Marathi voice first.
     sa: pick(all, ['sa', 'hi', 'mr'], { languageFirst: true }),
     mr: pick(all, ['mr', 'hi'], { languageFirst: true }),
+    // For an answer's own words: voices kept on the device only (see the note at the top).
+    hiLocal: pick(all, ['hi', 'mr'], { languageFirst: true, localOnly: true }),
+    mrLocal: pick(all, ['mr', 'hi'], { languageFirst: true, localOnly: true }),
   };
 }
 
@@ -110,19 +117,23 @@ let playing = null;   // { button, id, said, audio }
 const clipFailed = new Set();      // recitation clips that would not play on this visit: those verses go straight to the meaning
 const meaningFailed = new Set();   // meaning clips that would not play (none recorded yet, offline): read by the browser's voice
 let turn = 0;
-let voices = { en: null, enLocal: null, sa: null, mr: null };
+let voices = { en: null, enLocal: null, sa: null, mr: null, hiLocal: null, mrLocal: null };
+// Listen to the chapter: the verses' own Listen buttons in page order, the one playing, the chapter's button, and the
+// audio element made inside the reader's tap, reused for every clip after it (Safari plays only such an element).
+let chain = null;   // { buttons, i, control, audio, advancing }
 
 const live = (text) => { const l = document.getElementById('copy-live'); if (l) { l.textContent = ''; l.textContent = text; } };
 function name(button, on) {
   const ref = button.dataset.ref;
   // Fixed markup written here (a drawn sign and one of two words); the verse's own words only ever go into an attribute.
-  button.innerHTML = (on ? STOP : SPEAKER) + '<span>' + (on ? 'Stop' : 'Listen') + '</span>';
+  button.innerHTML = (on ? STOP : SPEAKER) + '<span>' + (on ? 'Stop' : (button.dataset.word || 'Listen')) + '</span>';
   button.setAttribute('aria-label', (on ? 'Stop reading ' : 'Listen to ') + ref);
   button.toggleAttribute('data-playing', on);
 }
 function clearNote(row) { row.querySelector('.listen-note')?.remove(); }
 
 function stop() {
+  if (chain && !chain.advancing) endChain();
   if (!playing) return;
   const { button, audio } = playing;
   playing = null;
@@ -189,7 +200,9 @@ function play(button) {
   const id = ++turn;
   // The utterances stay referenced (a browser may drop one it thinks unused, and its end with it); the audio element is
   // made here, inside the tap, and reused for every clip of this press (Safari lets only a tap-started element play).
-  playing = { button, id, said: [], audio: (withOriginal && recorded) || MEANING_BASE ? new Audio() : null };
+  const audio = (withOriginal && recorded) || MEANING_BASE ? (chain && chain.advancing && chain.audio) || new Audio() : null;
+  playing = { button, id, said: [], audio };
+  if (chain && chain.advancing) chain.audio = audio;
   name(button, true);
   note(button, { ...v, clip: recorded ? v.clip : null }, withOriginal, canOriginal);
   // A browser that never starts (its voices gone, sound refused) must not leave the button saying "Stop" for good.
@@ -215,7 +228,7 @@ function play(button) {
     started = false;
     const url = meaningClip(v.en);
     if (!url) { if (queue.length) speakMeaning(); else fail(button); return; }
-    clip(url, id, () => { started = true; }, stop, (refused) => {
+    clip(url, id, () => { started = true; }, done, (refused) => {
       if (!refused) meaningFailed.add(url);   // a refusal (autoplay rules) says nothing about the clip
       if (queue.length) speakMeaning(); else fail(button);
     });
@@ -317,7 +330,7 @@ function speak(queue, id, button, fallBack, onStart) {
         console.error('Vivek Sarita: the line could not be read aloud', e.error);
         fail(button);
       };
-      if (i === queue.length - 1) u.onend = () => { if (playing && playing.id === id) stop(); };
+      if (i === queue.length - 1) u.onend = () => { if (playing && playing.id === id) done(); };
       playing.said.push(u);
       synth.speak(u);
     });
@@ -325,6 +338,86 @@ function speak(queue, id, button, fallBack, onStart) {
     console.error('Vivek Sarita: the line could not be read aloud', err);
     fail(button);
   }
+}
+
+// A reading came to its own end: the chapter goes on to its next verse; anything else simply stops.
+function done() {
+  if (chain && playing && chain.buttons[chain.i] === playing.button) advance(chain.i + 1); else stop();
+}
+
+// The verse box a Listen button belongs to: the nearest element holding the verse's original.
+function verseBox(button) {
+  let box = button.parentElement;
+  while (box && box !== document.body && !box.querySelector('.sa')) box = box.parentElement;
+  return box;
+}
+
+// Play the chapter's verse at or after `from`, skipping one that is hidden (folded under its caution label, or left
+// off the page by "Show"); past the last verse the chapter ends.
+function advance(from) {
+  const i = chain.buttons.findIndex((b, k) => k >= from && b.isConnected && b.getClientRects().length);
+  if (i < 0) { stop(); return; }
+  chain.i = i;
+  const button = chain.buttons[i];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  verseBox(button)?.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+  chain.advancing = true;
+  try { play(button); } finally { if (chain) chain.advancing = false; }
+}
+
+function chapterWords(control, on) {
+  control.textContent = on ? 'Stop listening' : 'Listen to the chapter';
+  control.setAttribute('aria-pressed', on ? 'true' : 'false');
+}
+function endChain() {
+  const { control } = chain;
+  chain = null;
+  if (control.isConnected) chapterWords(control, false);
+}
+
+// The reader's verses from the first one on screen (or the one already playing), one after another.
+function playChapter(control) {
+  const buttons = [...document.querySelectorAll('.listen-line')].filter((b) => !b.closest('dialog'));   // not the leaf-by-leaf view's own
+  if (!buttons.length) { fail(control); return; }
+  const shown = (b) => { const r = verseBox(b)?.getBoundingClientRect(); return r && r.bottom > 80; };
+  let start = playing ? buttons.indexOf(playing.button) : -1;
+  if (start < 0) start = Math.max(0, buttons.findIndex(shown));
+  chain = { buttons, i: start, control, audio: null, advancing: false };
+  chapterWords(control, true);
+  advance(start);
+}
+
+// An answer's own words, in page order, each with a voice kept on the device for its language. None when a part has
+// no such voice: the answer is read whole or not at all.
+const PROSE = '.answer-reading, .answer-lead, .answer-explain, .counsel-lead, .counsel-step, .answer-course li, .answer-help';
+function answerParts(article) {
+  const out = [];
+  for (const p of article.querySelectorAll(PROSE)) {
+    if (p.closest('article.advice') !== article || p.closest('.leaf, .quote, .saying')) continue;
+    // A labeled line ("Today", "A step to take", "Who can help") pauses after its label.
+    const text = (p.matches('li, .counsel-step, .answer-help') ? [...p.childNodes].map((n) => n.textContent.trim()).filter(Boolean).join('. ')
+      : p.textContent).replace(/\s+/g, ' ').trim();
+    if (!text) continue;
+    const lang = (p.closest('[lang]')?.lang || '').toLowerCase();
+    const voice = DEVANAGARI.test(text) ? (lang.startsWith('mr') ? voices.mrLocal : voices.hiLocal) : voices.enLocal;
+    if (!voice) return null;
+    for (const s of sentences(text.replace(/।/g, '. '))) out.push({ text: s, voice, rate: 0.95 });
+  }
+  return out.length ? out : null;
+}
+
+function playAnswer(button) {
+  const article = button.closest('article.advice');
+  const queue = article && answerParts(article);
+  if (!queue) { fail(button); return; }
+  stop();
+  document.dispatchEvent(new Event('listen-start'));
+  const id = ++turn;
+  playing = { button, id, said: [], audio: null };
+  name(button, true);
+  let started = false;
+  setTimeout(() => { if (!started && playing && playing.id === id) fail(button); }, 8000);
+  speak(queue, id, button, () => false, () => { started = true; });
 }
 
 function addButtons() {
@@ -343,6 +436,20 @@ function addButtons() {
     name(b, false);
     copy.before(b);
   }
+  for (const article of document.querySelectorAll('article.advice:not(.advice-also)')) {
+    if (article.querySelector(':scope > .listen-answer') || !answerParts(article)) continue;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn-quiet listen-answer';
+    b.dataset.ref = 'the answer';
+    b.dataset.word = 'Listen to the answer';
+    name(b, false);
+    const head = article.querySelector(':scope > .advice-about');
+    if (head) head.after(b); else article.prepend(b);
+  }
+  // The chapter's button shows once a verse on the page can be listened to.
+  const row = document.querySelector('[data-listen-row]');
+  if (row && row.hidden && document.querySelector('.listen-line')) row.hidden = false;
 }
 
 if (synth && typeof SpeechSynthesisUtterance === 'function') {
@@ -362,6 +469,10 @@ if (synth && typeof SpeechSynthesisUtterance === 'function') {
       button.focus();   // the choice pressed has been replaced by its opposite: focus stays on the verse's own button
       return;
     }
+    const all = e.target.closest('[data-listen-chapter]');
+    if (all) { if (chain) stop(); else playChapter(all); return; }
+    const ans = e.target.closest('.listen-answer');
+    if (ans) { if (playing && playing.button === ans) stop(); else playAnswer(ans); return; }
     const b = e.target.closest('.listen-line');
     if (!b) return;
     if (playing && playing.button === b) stop(); else play(b);
