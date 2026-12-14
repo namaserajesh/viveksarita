@@ -12,8 +12,9 @@
    - A flourish plays once: boot.js marks the first view of a page in a visit (html.first); a second view of the same
      page in that visit rests. Motion tied to the scroll position follows the reader's own hand and never runs alone.
    - Motion follows the site's own objects: the thread is drawn across the home page, a knot is pulled tight, a book
-     is lifted from the shelf, the dial turns to its setting. Cards do not fade or rise in as the page scrolls (our own checklist names
-     that as the mark of a generated page). */
+     is lifted from the shelf, the dial turns to its setting.
+   - One exception to "nothing waits for a script": the home page's scroll reveal (below), chosen by Rajesh Namase on
+     2026-12-13. Its hidden states exist only under html.rv, which reveal.js sets for bands still below the screen. */
 
 /* ---------------------------------------------------------------- keyframes */
 @keyframes m-knot-tie { from { scale: 2.2; opacity: 0; } }          /* a loop pulled tight to a knot */
@@ -113,6 +114,50 @@
     .book-paint { animation: m-paint-settle linear backwards; animation-timeline: view(); animation-range: entry 0% cover 45%; }
     .site-footer::before { transform-origin: left; animation: m-rule-across linear backwards; animation-timeline: view(); animation-range: cover 0% cover 30%; }
   }
+}
+
+/* ---------------------------------------------------------------- scroll reveal C (the home page)
+   Rajesh Namase, 2026-12-13, choosing it from three shown in a demo (B, the site's own thread and ink; A, a studio
+   portfolio's fade and rise; C, both): "C looks better". It reverses three earlier rules for the home page's bands:
+   cards, tiles and rows may now fade and rise in as the page scrolls; a band's title moves (it rises from behind its
+   rule); and each band carries a red thread down its side. Each band below the hero arrives as the reader reaches it:
+   the thread is drawn down its side, the title rises from behind its rule as the rule is drawn, then the band's blocks
+   come up 0.18s apart (28px, A's slow soft ease-out), a shelf cover opens from a fan, and a verse's lines are laid like
+   ink, left to right, one after another. reveal.js marks only bands that start below the screen, and only on the first
+   view in a visit; everything here is screen-only and off under reduced motion. The rule and the side thread are part
+   of the page at rest (the thread from 80rem, where the margin holds it); the reveal only draws them. */
+.home-band { position: relative; }
+.home-band .band-title::after { content: ""; display: block; width: 4.5rem; height: 2px; margin-top: var(--space-3); background: var(--s-thread-line); transform-origin: left; }
+@media (min-width: 80rem) {
+  .home-band::before {
+    content: ""; position: absolute; inset-block: clamp(3rem, 7vw, 5.5rem); width: 2px; pointer-events: none;
+    inset-inline-start: max(var(--space-2), calc(50% - var(--wrap) / 2 - var(--space-5))); background: var(--s-thread-line); transform-origin: top;
+  }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .rv .rv-band::before { transform: scaleY(0); transition: transform var(--duration-reveal-thread) var(--ease-reveal); }
+  .rv .rv-band .band-title::after { transform: scaleX(0); transition: transform var(--duration-reveal-rule) var(--ease-reveal); }
+  .rv .rv-band:not(.rv-done) .rv-mask { display: block; overflow: clip; padding-bottom: 0.08em; }
+  .rv .rv-band .rv-mask > span { display: block; translate: 0 105%; transition: translate var(--duration-reveal) var(--ease-reveal) var(--reveal-step); }
+  .rv .rv-band.rv-in::before, .rv .rv-band.rv-in .band-title::after { transform: none; }
+  .rv .rv-band.rv-in .rv-mask > span { translate: none; }
+  .rv .rv-item {
+    opacity: 0; translate: 0 1.75rem;
+    transition: opacity var(--duration-reveal) var(--ease-reveal) calc(var(--rv-d, 0s) + var(--reveal-step) * 2),
+                translate var(--duration-reveal-rise) var(--ease-reveal) calc(var(--rv-d, 0s) + var(--reveal-step) * 2);
+  }
+  .rv .book.rv-item {
+    translate: calc(var(--rv-i, 0) * -55%) 1.5rem; rotate: calc(var(--rv-i, 0) * -3deg - 4deg);
+    transition: opacity var(--duration-reveal) var(--ease-reveal) calc(var(--rv-d, 0s) + var(--reveal-step)),
+                translate var(--duration-reveal-rise) var(--ease-in-out) calc(var(--rv-d, 0s) + var(--reveal-step)),
+                rotate var(--duration-reveal-rise) var(--ease-in-out) calc(var(--rv-d, 0s) + var(--reveal-step));
+  }
+  .rv .rv-item.rv-in { opacity: 1; translate: none; rotate: none; }
+  .rv .rv-item .sa-line { clip-path: inset(0 100% 0 0); transition: clip-path var(--duration-reveal) cubic-bezier(0.5, 0, 0.3, 1) calc(var(--rv-d, 0s) + var(--reveal-step) * 3 + var(--rv-l, 0s)); }
+  .rv .rv-item .sa-line:nth-child(2) { --rv-l: 0.7s; }
+  .rv .rv-item .sa-line:nth-child(3) { --rv-l: 1.4s; }
+  .rv .rv-item .sa-line:nth-child(n + 4) { --rv-l: 2.1s; }
+  .rv .rv-item.rv-in .sa-line { clip-path: inset(0 -2% 0 0); }
 }
 
 /* ---------------------------------------------------------------- a state changes
