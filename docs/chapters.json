@@ -13567,47 +13567,47 @@
  },
  "scriptures/upanishads/mandukya-upanishad/mandukya.md": {
   "intro": [
-   "The 12 mantras of the Mandukya Upanishad, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), the mantras taken from among the commentary and Gaudapada's karikas, each page image read twice independently on 2026-12-14, with the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`) read once as witnesses. Line breaks follow the print, and marks the scan does not show are supplied from the witnesses, each named on its Check line (see README.md)."
+   "The 12 mantras of the Mandukya Upanishad, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), the mantras taken from among the commentary and Gaudapada's karikas, each page image read twice independently on 2026-12-14, with the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`) read once as witnesses. Line breaks follow the print, and marks the scan does not show are supplied from the witnesses, each named on its Check line (see README.md). English: our own meanings, one line per mantra."
   ],
   "sections": [],
   "text": "Mandukya",
   "title": "Mandukya Upanishad: the whole text",
   "verses": {
-   "101": {
+   "109": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 114 (leaf 134), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in ज्ञानसन्ततिं, एवं. Witnesses: Roer's 1850 print, PDF pp. 395 and 396, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 326, page image read once: agrees."
+   },
+   "121": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 115 (leaf 135), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at a damaged mark. Marks the scan does not show, supplied from the witnesses: anusvara in एवं; the visarga of सुषुप्तस्थानः is half printed (one dot). Witnesses: Roer's 1850 print, PDF pp. 396 and 397, page images read once: agrees in words; Basu's 1911 print (Madhva's text), PDF p. 327, page image read once: agrees in words, joining मात्रामितेरपीतेर्वा and writing the Vedic nasal sign in इदꣳ."
    },
-   "110": {
+   "132": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 118 (leaf 138), page image read twice independently on 2026-12-14, the two reads differing at the unclear ङ of ओङ्कार, settled by a third, enlarged look: the base prints ओकार. Marks the scan does not show, supplied from the witnesses: visarga in अव्यवहार्यः, प्रपञ्चोपशमः; anusvara in संविशति, आत्मानं, एवं. Witnesses: Roer's 1850 print, PDF pp. 400 and 401, page image read once: reads एवमोङ्कार, संविशत्यात्मनाऽऽत्मानं and य एवं वेद twice at the end; Basu's 1911 print (Madhva's text), PDF p. 333, page image read once: reads the same three. The base's ओकार, आत्मनात्मानं and single य एवं वेद are kept as printed."
    },
-   "15": {
+   "17": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 91 (leaf 111), page image read twice independently on 2026-12-14, with matching results. Witnesses: Roer's 1850 print, PDF p. 340, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 303, page image read once: agrees in words, setting dandas after ब्रह्म twice and writing the Vedic nasal sign in सर्वꣳ."
    },
-   "23": {
+   "27": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 92 (leaf 112), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at a damaged mark. Marks the scan does not show, supplied from the witnesses: anusvara in एकोनविंशतिमुखः; the visarga of वैश्वानरः is half printed (one dot). Witnesses: Roer's 1850 print, PDF pp. 345 and 346, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 304, page image read once: agrees."
    },
-   "32": {
+   "38": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 93 and 94 (leaf 113), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at damaged marks. Marks the scan does not show, supplied from the witnesses: visarga in अन्तःप्रज्ञः, द्वितीयः, पादः; the visarga of विंशतिमुखः is half printed (one dot). Witnesses: Roer's 1850 print, PDF pp. 351 and 352, page image read once: agrees in words, dividing प्रविविक्तभुक् तैजसो; Basu's 1911 print (Madhva's text), PDF p. 305, page image read once: agrees in words, dividing प्रविविक्तभुक् तैजसो."
    },
-   "41": {
+   "49": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 94 and 95 (leaf 114), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in कामं, स्वप्नं; visarga in एकीभूतः, प्रज्ञानघनः, तृतीयः. Witnesses: Roer's 1850 print, PDF pp. 353 to 356, page images read once: reads तत्सुषुप्तं for तत्सुषुप्तम् and प्रज्ञाघन for प्रज्ञानघनः; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 306, page image read once: agrees in words, dividing ह्यानन्दभुक् चेतोमुखः."
    },
    "5": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 89 (leaf 109), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in व्याख्यानं, भूतं, त्रिकालातीतं. Witnesses: Roer's 1850 print, PDF pp. 335 and 336, page image read once: agrees in words, writing सर्वमोङ्कार where the base writes सर्वमोंकार; Basu's 1911 print (Madhva's text), PDF p. 301, page image read once: agrees in words, writing सर्वमोङ्कार and तदप्योङ्कार, and the Vedic nasal sign in इदꣳ."
    },
-   "52": {
+   "62": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 96 (leaf 116), page image read twice independently on 2026-12-14, with matching results. Witnesses: Roer's 1850 print, PDF pp. 356 and 357, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 308, page image read once: agrees."
    },
-   "61": {
+   "73": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 103 (leaf 123), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in नान्तःप्रज्ञं; anusvara in नान्तःप्रज्ञं, नबहिःप्रज्ञं, नोभयतःप्रज्ञं, नप्रज्ञानघनं, नप्रज्ञं, एकात्मप्रत्ययसारं, प्रपञ्चोपशमं, शान्तं, शिवमद्वैतं, चतुर्थं. Witnesses: Roer's 1850 print, PDF pp. 373 to 376, page images read once: reads एकात्म्यप्रत्ययसारं for एकात्मप्रत्ययसारं and नाप्रज्ञं for नाप्रज्ञम्, dividing नान्तः प्रज्ञं, न बहिः प्रज्ञं, नोभयतः प्रज्ञं, न प्रज्ञानघनं and न प्रज्ञं; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 314, page image read once: reads एकात्म्यप्रत्ययसारं for एकात्मप्रत्ययसारं and divides न बहिःप्रज्ञं, न प्रज्ञानघनं and न प्रज्ञं; otherwise agrees in words."
    },
-   "73": {
+   "87": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 113 (leaf 133), page image read twice independently on 2026-12-14, the two reads differing at the unclear ङ of ओङ्कार, settled by a third, enlarged look: the base prints ओकार. Witnesses: Roer's 1850 print, PDF p. 393, page image read once: reads सोऽयमात्माऽध्यक्षरमोङ्कारोऽधिमात्रं; Basu's 1911 print (Madhva's text), PDF p. 325, page image read once: reads सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रं; otherwise both agree in words. The base's ओकार is kept as printed."
    },
-   "82": {
+   "98": {
     "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 114 (leaf 134), page image read twice independently on 2026-12-14, the two reads differing at the misprinted मात्रासेरा, settled by a third, enlarged look and by the witnesses. Marks the scan does not show, supplied from the witnesses: anusvara in एवं; the visarga of अकारः is half printed (one dot). The base prints मात्रासेरादिमत्त्वाद्वाप्नोति, a misprint; मात्राऽऽप्तेरादिमत्त्वाद्वाऽऽप्नोति is stored, as both witnesses read. Witnesses: Roer's 1850 print, PDF p. 394, page image read once: reads मात्राऽऽप्तेरादिमत्त्वाद्वाऽऽप्नोति; Basu's 1911 print (Madhva's text), PDF p. 325, page image read once: reads the same; otherwise both agree in words."
-   },
-   "91": {
-    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 114 (leaf 134), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in ज्ञानसन्ततिं, एवं. Witnesses: Roer's 1850 print, PDF pp. 395 and 396, page image read once: agrees; Basu's 1911 print (Madhva's text), PDF p. 326, page image read once: agrees."
    }
   }
  },
