@@ -9,6 +9,10 @@ or calls a network; stage 2 (the image host and the drafts in the scheduling too
     python3 -I -B tools/make_social.py --no-render             pick and write captions only (no browser)
     python3 -I -B tools/make_social.py --week 2026-W50 --mark-used   log the week's posts once they are drafted
     python3 -I -B tools/make_social.py --self-test             the gates on fixed cases (tools/check_site.py runs it too)
+    python3 -I -B tools/make_social.py --daily                 a daily quote card for each of the next 7 days
+    python3 -I -B tools/make_social.py --daily 2026-12-15 --days 14   from a given date
+    python3 -I -B tools/make_social.py --threads               a long X thread (5 to 7 posts) for each thread row of the allowlist
+    python3 -I -B tools/make_social.py --threads --thread k:ahimsa    also a draft for an id not on the allowlist yet
 
 What a week holds is social/mix.tsv (four kinds: a verse card, a situation thread, a saying, a myth check). What may
 be drawn is decided by gates that fail closed, read through the site's own loaders (sitegen.model.Library), never from
@@ -38,6 +42,20 @@ shrinks to fit, down to a floor; a card that still overflows, or whose fonts did
 are stripped and each file is named by its content hash, so a name never points at changed pixels. The manifest
 records each image's eventual public address (MEDIA_URL plus the name). Output goes to social/out/<week>/ (git-ignored):
 manifest.json, preview.html and the images.
+
+Two more runs (issue #95 item 12: a daily quote card and X thread drafts), outside the weekly mix and its log:
+
+- --daily: one verse card a date, the line the home page shows as today's verse on that date (the same round and the
+  same day count as web/js/home.js), when it passes the verse gates; on a date whose home line fails them, the line of
+  the gated pool for that day instead, with the reason recorded. Output: social/out/daily-<first date>/.
+- --threads: a long X thread for a situation or a topic, 5 to 7 posts: the name and the advice, then one post a line
+  (our meaning, the reference and the link to the verse's anchor on its chapter page), the opening of the longer
+  answer, the course of steps, and the page link. A thread is drawn only from a `thread` row of social/allow.tsv marked
+  approved = yes whose checksum still matches every word the thread would carry; any other row, and any --thread id, is
+  drafted and marked NOT APPROVED. The item gates are the situation's, widened to a topic and to every word a thread
+  carries. Output: social/out/threads/.
+
+Nothing here posts, uploads or connects to an account: the owner posts the drafts by hand.
 """
 import argparse
 import base64
@@ -71,7 +89,7 @@ OUT = os.path.join(SOCIAL, 'out')
 SITE = os.path.join(ROOT, '_site')
 
 KINDS = ('verse', 'situation', 'saying', 'myth')
-KIND_NAME = {'verse': 'Verse card', 'situation': 'Situation thread', 'saying': 'Saying of the week', 'myth': 'Myth check'}
+KIND_NAME = {'verse': 'Verse card', 'situation': 'Situation thread', 'saying': 'Saying of the week', 'myth': 'Myth check', 'thread': 'Long thread'}
 SIZES = {'portrait': (1080, 1350), 'landscape': (1200, 675)}
 CHANNEL_SIZE = {'x': 'landscape', 'linkedin': 'portrait', 'facebook': 'portrait'}
 HASHTAGS = {'x': '#wisdom', 'linkedin': '#wisdom #philosophy', 'facebook': '#wisdom #philosophy'}
@@ -120,6 +138,7 @@ def unnamed_divine(text):
 
 MIX_COLUMNS = ['kind', 'count', 'every', 'replaces', 'window']
 ALLOW_COLUMNS = ['kind', 'id', 'approved', 'checksum', 'title', 'note']
+ALLOW_KINDS = ('situation', 'saying', 'thread')   # thread: a long X thread for a situation or a topic (--threads)
 LOG_COLUMNS = ['week', 'kind', 'id']
 
 
@@ -162,12 +181,12 @@ def read_allow(path=ALLOW):
     for line, cells in tsv_rows(path, ALLOW_COLUMNS):
         kind, rid, approved, checksum_, title, note = (c.strip() for c in cells)
         where = f'{os.path.basename(path)} line {line}'
-        if kind not in ('situation', 'saying'):
-            raise BuildError(f'{where}: the kind is situation or saying')
+        if kind not in ALLOW_KINDS:
+            raise BuildError(f'{where}: the kind is situation, saying or thread')
         if approved not in ('yes', 'no', ''):
             raise BuildError(f'{where}: approved is yes, no or empty, not {approved!r}')
-        if any(r['id'] == rid for r in out):
-            raise BuildError(f'{where}: {rid} listed twice')
+        if any(r['id'] == rid and r['kind'] == kind for r in out):   # a situation may have its weekly row and its long thread row
+            raise BuildError(f'{where}: {kind} {rid} listed twice')
         if not re.fullmatch(r'[0-9a-f]{10}', checksum_):
             raise BuildError(f'{where}: the checksum is 10 lower-case hex digits (make_social.py --show-proposed prints it)')
         out.append({'kind': kind, 'id': rid, 'approved': approved == 'yes', 'checksum': checksum_, 'title': title, 'note': note, 'line': line})
@@ -287,9 +306,132 @@ def checksum(lib, kind, rid):
     if kind == 'situation':
         lines = [[v['id'], v['en'], v['sa']] for v in situation_lines(lib, n)] if n.get('counsel') else []
         words = [n['label'], n.get('counsel') or '', lines]
+    elif kind == 'thread':
+        lines = [[v['id'], v['en'], v['sa']] for v in thread_lines(lib, n)]
+        words = [n['label'], n.get('counsel') or '', n.get('explain') or [], n.get('next') or [], lines]
     else:
         words = [n['label'], n.get('meaning') or '']
     return hashlib.sha256(json.dumps(words, ensure_ascii=False).encode('utf-8')).hexdigest()[:10]
+
+
+# ------------------------------------------------------------------ long threads (issue #95 item 12)
+
+THREAD_MIN, THREAD_MAX, THREAD_LINES = 5, 7, 3
+
+
+def thread_lines(lib, n):
+    """A long thread's lines, at most three, each passing the verse gates. A situation: its best lines, then its further
+    lines. A topic: its lines fit for guidance in the topic page's own order (a line the map uses as an answer first,
+    then the library's order of texts)."""
+    if n is None:
+        return []
+    if n.get('type') == 'situation':
+        vs = lib.guidance(n['id'], 'best') + [v for v in lib.guidance(n['id'], 'also') if v not in lib.guidance(n['id'], 'best')]
+    elif n.get('type') == 'concept':
+        shelf = {t['id']: i for i, t in enumerate(texts.TEXTS)}
+        vs = sorted((lib.nodes[v] for v in lib.into(n['id'], 'teaches') if lib.nodes[v].get('guide_ok')),
+                    key=lambda v: (v['id'] not in lib.curated, shelf[v['text']], v['file'], v['line']))
+    else:
+        return []
+    return [v for v in vs if not verse_gates(lib, v)][:THREAD_LINES]
+
+
+def thread_gates(lib, n):
+    """Why a situation or topic may not become a long thread, or []. The situation thread's gates, widened to a topic and
+    to every word a long thread carries (the longer answer and the next steps too)."""
+    if n is None or n.get('type') not in ('situation', 'concept'):
+        return ['not a situation or topic this build shows']
+    out = []
+    if n['type'] == 'situation' and n['theme'] in THEMES_OUT:
+        out.append(f'theme {lib.theme_name.get(n["theme"], n["theme"])} is never posted')
+    if not n.get('counsel'):
+        out.append('no advice in docs/counsel.tsv')
+    if len(thread_lines(lib, n)) < 2:
+        out.append('fewer than two lines pass the verse gates')
+    out += sensitive(n['label'], n.get('counsel'), ' '.join(n.get('explain') or []), ' '.join(n.get('next') or []))
+    return out
+
+
+ITEM_GATES = {'situation': situation_gates, 'saying': saying_gates, 'thread': thread_gates}
+
+
+def compose_thread(lib, rid):
+    """A long X thread, 5 to 7 posts, from reviewed text only: the name and the advice; one post a line, with our
+    meaning, its reference and the link to the verse on its chapter page; the opening of the longer answer (whole
+    sentences); the course of steps; the page link. Over seven posts, the longer answer goes first, then the third
+    line; under five, the post_gates refuse it. LinkedIn and Facebook get the same words as one text."""
+    n = lib.nodes.get(rid)
+    if n is None or n.get('type') not in ('situation', 'concept') or not n.get('counsel'):
+        return None
+    lead, step = n['counsel_parts']
+    situation = n['type'] == 'situation'
+    url = link(urls.situation(lib, n) if situation else urls.topic(lib, rid))
+    lines = thread_lines(lib, n)
+    said = [f'{named(v["en"], v)}\n\n{C.reference(lib, v)}\n{link(urls.verse(v))}' for v in lines]
+    opening = pack(sentences(lead), head=n['label'])
+    longer = pack(sentences(n['explain'][0]), head=C.LONGER)[:1] if n.get('explain') else []
+    course = [f'{when}: {text}' for when, text in zip(C.WHEN, (step, *(n.get('next') or [])))]
+    steps = pack(course, head=C.COURSE, sep='\n') if n.get('next') else [f'{C.STEP}: {step}']
+    close = [f'More on {n["label"]}: {url}\n\n{HASHTAGS["x"]}']
+
+    def build(k, with_longer):
+        return opening + said[:k] + (longer if with_longer else []) + steps + close
+
+    x = build(len(said), True)
+    if len(x) > THREAD_MAX:
+        x = build(len(said), False)
+    if len(x) > THREAD_MAX and len(said) > 2:
+        x = build(2, False)
+    used = [v for v in lines if any(link(urls.verse(v)) in t for t in x)]
+    quoted = ''.join(f'\n\n{named(v["en"], v)}\n{C.reference(lib, v)}: {link(urls.verse(v))}' for v in used)
+    long = (f'{n["label"]}\n\n{lead}{quoted}' + (f'\n\n{C.LONGER}\n{n["explain"][0]}' if n.get('explain') else '')
+            + '\n\n' + ('\n'.join([C.COURSE] + course) if n.get('next') else f'{C.STEP}: {step}') + f'\n\nMore on {n["label"]}: {url}')
+    card = {'kicker': 'When you face this' if situation else 'In plain words', 'title': n['label'], 'lead': lead, 'step': step,
+            'pig': texts.BY_ID[lines[0]['text']]['pig'] if lines else '', 'text': lines[0]['text'] if lines else '',
+            'key': painting_key('situation' if situation else 'topic', rid)}
+    alt = f'Card from Vivek Sarita. {n["label"]}. {lead} {C.STEP}: {step}' + painting_alt(card)
+    post = _post('thread', rid, n['label'], url, x, long, card, alt)
+    post['verse_links'] = [link(urls.verse(v)) for v in used]
+    return post
+
+
+def thread_post_gates(post, site=SITE):
+    """A long thread's own gates on top of post_gates: 5 to 7 posts, and every verse link on a page of the build with
+    its anchor."""
+    out = []
+    n = len(post['channels']['x']['posts'])
+    if not THREAD_MIN <= n <= THREAD_MAX:
+        out.append(f'a thread of {n} posts, outside {THREAD_MIN} to {THREAD_MAX}')
+    if len(post.get('verse_links', [])) < 2:
+        out.append('fewer than two verse posts')
+    for u in post.get('verse_links', []):
+        if site and not anchor_exists(site, u):
+            out.append(f'a verse link is not in the build: {u}')
+    return out
+
+
+# ------------------------------------------------------------------ daily quote cards (issue #95 item 12)
+
+def epoch_day(date):
+    """The day count web/js/home.js uses to pick today's verse: whole days from 1970-01-01 to the reader's own date."""
+    return (date - datetime.date(1970, 1, 1)).days
+
+
+def daily_pick(lib, date, pool=None):
+    """(the verse id for a date's card, a note or ''). The home page's line for that date (pages_home.daily, the same
+    round and day count as web/js/home.js) when it passes the verse gates; otherwise the gated pool's line for the day,
+    with the home line's reasons in the note. None when the pool is empty."""
+    round_ = pages_home.daily(lib)
+    if not round_:
+        return None, 'the daily round is empty'
+    home = round_[epoch_day(date) % len(round_)]
+    why = verse_gates(lib, lib.nodes.get(home))
+    if not why:
+        return home, ''
+    pool = candidates(lib, 'verse', [])[0] if pool is None else pool
+    if not pool:
+        return None, f'the home page\'s line {home} fails the verse gates ({"; ".join(why)}) and the pool is empty'
+    return pool[epoch_day(date) % len(pool)], f'the home page\'s line {home} is held back ({"; ".join(why)}); drawn from the gated pool instead'
 
 
 # ------------------------------------------------------------------ captions
@@ -308,12 +450,13 @@ def x_length(text):
     return n
 
 
-def pack(sentences, head='', limit=X_LIMIT):
+def pack(sentences, head='', limit=X_LIMIT, sep=' '):
     """Whole sentences into as few X posts as they fit, in order; the first post opens with `head`. A sentence that
-    alone is over the limit stays whole, so its post fails the length gate rather than being cut."""
+    alone is over the limit stays whole, so its post fails the length gate rather than being cut. `sep` joins two
+    sentences in one post (a newline for a list of steps)."""
     posts, cur = [], head
     for s in sentences:
-        joined = (cur + ('\n\n' if cur == head and head else ' ') + s) if cur else s
+        joined = (cur + ('\n\n' if cur == head and head else sep) + s) if cur else s
         if x_length(joined) <= limit:
             cur = joined
         else:
@@ -387,6 +530,8 @@ def compose(lib, kind, rid, myth_rows=None):
                 'pig': texts.BY_ID[lines[0]['text']]['pig'] if lines else '', 'text': lines[0]['text'] if lines else '', 'key': painting_key(kind, rid)}
         alt = f'Card from Vivek Sarita. {s["label"]}. {lead} A step to take: {step}' + painting_alt(card)
         return _post(kind, rid, s['label'], url, x, long, card, alt)
+    if kind == 'thread':
+        return compose_thread(lib, rid)
     if kind == 'myth':
         r = next((m for m in (myth_rows if myth_rows is not None else lib.myth_checks) if m['id'] == rid), None)
         if r is None:
@@ -499,7 +644,7 @@ def candidates(lib, kind, allow):
     fails = {}
     for r in approved:
         node = lib.nodes.get(r['id'])
-        why = situation_gates(lib, node) if kind == 'situation' else saying_gates(lib, node)
+        why = ITEM_GATES[kind](lib, node)
         if node is not None and checksum(lib, kind, r['id']) != r['checksum']:
             why.append('its words changed since approval: review the row again')
         if why:
@@ -569,12 +714,12 @@ def proposed_posts(lib, allow, site=SITE, fit=None):
         if r['approved']:
             continue
         node = lib.nodes.get(r['id'])
-        why = situation_gates(lib, node) if r['kind'] == 'situation' else saying_gates(lib, node)
+        why = ITEM_GATES[r['kind']](lib, node)
         post = compose(lib, r['kind'], r['id'])
         if post is None:
             out.append({'kind': r['kind'], 'id': r['id'], 'title': r['title'], 'approved': False, 'failed': why or ['unknown id']})
             continue
-        why += post_gates(post, site)
+        why += post_gates(post, site) + (thread_post_gates(post, site) if r['kind'] == 'thread' else [])
         if not why and fit:
             why = fit(post)
         post.update(approved=False, checksum=checksum(lib, r['kind'], r['id']), failed=why, passed=[] if why else passed(post) + post.pop('_fit', []))
@@ -726,11 +871,11 @@ def card_html(post, size, tokens):
         body = (f'<p class="sa" lang="{c["lang"]}" style="font-size:{px(50, 34)}">{sa(c["sa"])}</p>{thread}'
                 f'<p class="read" style="font-size:{px(46, 31)}">{E(c["lead"])}</p>'
                 f'<p class="ref" style="font-size:{px(26, 20)}">{E(c["ref"])}</p>')
-    elif kind == 'situation':
+    elif kind in ('situation', 'thread'):
         kicker = c['kicker']
         body = (f'<p class="title" style="font-size:{px(72, 50)}">{E(c["title"])}</p>'
                 f'<p class="read" style="font-size:{px(34, 24)}">{E(c["lead"])}</p>{thread}'
-                f'<p class="step" style="font-size:{px(34, 24)}"><span>A step to take</span>{E(c["step"])}</p>')
+                f'<p class="step" style="font-size:{px(34, 24)}"><span>{C.STEP}</span>{E(c["step"])}</p>')
     elif kind == 'saying':
         kicker = c['kicker']
         lang = f' lang="{c["lang"]}"' if c['lang'] else ''
@@ -839,7 +984,14 @@ class Drawer:
     def __init__(self):
         from playwright.sync_api import sync_playwright
         self._pw = sync_playwright().start()
-        self._browser = self._pw.chromium.launch(channel='chrome')
+        from playwright.sync_api import Error as PlaywrightError
+        try:
+            self._browser = self._pw.chromium.launch(channel='chrome')
+        except PlaywrightError as e:
+            # No installed Chrome (a Linux container): Playwright's own Chromium draws the same card, since the fonts are
+            # embedded in the card and nothing is read from the system.
+            print(f'make_social: no installed Chrome ({type(e).__name__}); drawing with Playwright\'s Chromium', file=sys.stderr)
+            self._browser = self._pw.chromium.launch()
         # One page per size, never resized: a page resized between two screenshots once gave a picture with a stale
         # strip of the previous card in it.
         self._pages = {size: self._browser.new_page(viewport={'width': w, 'height': h}) for size, (w, h) in SIZES.items()}
@@ -925,7 +1077,7 @@ def preview_html(m):
     skipped = ''.join(f'<li>{E(KIND_NAME[s["kind"]])} <code>{E(s["id"])}</code>: {E("; ".join(s["reasons"]))}</li>' for s in m['skipped'])
     pools = ''.join(f'<li>{E(KIND_NAME[k])}: {E(json.dumps(v, ensure_ascii=False))}</li>' for k, v in m['pools'].items())
     prop = ''.join(post_block(f'P{i}', p) for i, p in enumerate(m.get('proposed') or [], 1))
-    return f'''<!doctype html><html lang="en"><meta charset="utf-8"><title>Social kit {E(m["week"])}</title><meta name="robots" content="noindex">
+    return f'''<!doctype html><html lang="en"><meta charset="utf-8"><title>Social kit {E(m.get("heading") or m["week"])}</title><meta name="robots" content="noindex">
 <style>
 body {{ font: 15px/1.45 system-ui, sans-serif; margin: 0 auto; max-width: 1280px; padding: 24px; background: #f6f1e7; color: #2a211b; }}
 h1 {{ margin: 0 0 4px; }} code {{ font-size: 13px; }}
@@ -943,7 +1095,7 @@ pre {{ white-space: pre-wrap; background: #f3ede2; padding: 10px; border-radius:
 .n {{ font-size: 12px; color: #6b5d4f; margin: 2px 0 10px; text-align: right; }}
 .alt {{ font-size: 13px; color: #4a3f35; }}
 </style>
-<h1>Social kit: week {E(m["week"])}</h1>
+<h1>Social kit: {E(m.get("heading") or "week " + m["week"])}</h1>
 <p>Draft posts for review. Nothing here has been uploaded or posted. Images carry their eventual address on the media host; captions are assembled from the library's reviewed text.</p>
 <h2>Posts ({len(m["posts"])})</h2>{posts or '<p>No post passed every gate.</p>'}
 <h2>Empty slots</h2><ul>{empty or '<li>None</li>'}</ul>
@@ -988,8 +1140,15 @@ def make_week(week, render=True, show_proposed=False, out_root=OUT, site=SITE, m
         if drawer:
             drawer.close()
     out = os.path.join(out_root, week)
+    _write_run(m, out, render)
+    return m, out
+
+
+def _write_run(m, out, render):
+    """Write a run's images, manifest and preview into `out`, after the no-author check on everything it ships. The
+    folder holds only this run's files."""
     os.makedirs(out, exist_ok=True)
-    for name in os.listdir(out):   # this week's folder holds only this run's files
+    for name in os.listdir(out):
         if name.endswith(('.png', '.json', '.html')):
             os.remove(os.path.join(out, name))
     for p in m['posts'] + [p for p in (m['proposed'] or []) if 'channels' in p]:
@@ -1001,12 +1160,115 @@ def make_week(week, render=True, show_proposed=False, out_root=OUT, site=SITE, m
     if hits:
         for name in os.listdir(out):
             os.remove(os.path.join(out, name))
-        raise BuildError('the week names someone behind the site: ' + '; '.join(f'{w} ({h})' for w, h in hits[:5]))
+        raise BuildError('the run names someone behind the site: ' + '; '.join(f'{w} ({h})' for w, h in hits[:5]))
     with open(os.path.join(out, 'manifest.json'), 'w', encoding='utf-8') as f:
         json.dump(m, f, ensure_ascii=False, indent=1)
         f.write('\n')
     with open(os.path.join(out, 'preview.html'), 'w', encoding='utf-8') as f:
         f.write(preview_html(m))
+
+
+def plan_daily(lib, first, days, site=SITE, fit=None):
+    """A verse card for each of `days` dates from `first`, each passing every gate, or an empty slot with its reason.
+    Pure: writes nothing."""
+    pool = candidates(lib, 'verse', [])[0]
+    posts, skipped, empty, drawn = [], [], [], set()
+    for i in range(days):
+        date = first + datetime.timedelta(days=i)
+        vid, note = daily_pick(lib, date, pool)
+        if vid is None:
+            empty.append({'kind': 'verse', 'reason': f'{date}: {note}'})
+            continue
+        # The day's pick first; if it fails a post gate or was drawn for an earlier date of this run, the walk goes on
+        # through the gated pool from the day's own place, as a week's walk does. Nothing is relaxed to fill a date.
+        start = epoch_day(date) % len(pool)
+        for rid in [vid] + [r for r in pool[start:] + pool[:start] if r != vid]:
+            if rid in drawn:
+                continue
+            post = compose(lib, 'verse', rid)
+            why = post_gates(post, site)
+            if not why and fit:
+                why = fit(post)
+            if why:
+                skipped.append({'kind': 'verse', 'id': rid, 'reasons': [f'{date}'] + why})
+                if rid == vid:
+                    note = f'the day\'s line {vid} failed a post gate ({"; ".join(why)}); the next line of the gated pool instead'
+                continue
+            post.update(title=f'{date.isoformat()}: {post["title"]}', date=date.isoformat(), approved=True, checksum='',
+                        passed=passed(post) + post.pop('_fit', []) + ([note] if note else ['the home page\'s line for this date']))
+            posts.append(post)
+            drawn.add(rid)
+            break
+        else:
+            empty.append({'kind': 'verse', 'reason': f'{date}: no line of the gated pool passes every post gate'})
+    return {'week': f'daily-{first.isoformat()}', 'heading': f'daily quote cards from {first.isoformat()} ({days} days)',
+            'posts': posts, 'skipped': skipped, 'empty': empty, 'pools': {'verse': {'eligible': len(pool), 'daily round': len(pages_home.daily(lib))}},
+            'proposed': None}
+
+
+def make_daily(first, days, render=True, out_root=OUT, site=SITE):
+    lib = load_library()
+    stale = fresh_build(site)
+    if stale:
+        raise BuildError(stale)
+    drawer = Drawer() if render else None
+    try:
+        m = plan_daily(lib, first, days, site=site, fit=drawer.draw if drawer else None)
+    finally:
+        if drawer:
+            drawer.close()
+    out = os.path.join(out_root, m['week'])
+    _write_run(m, out, render)
+    return m, out
+
+
+def plan_threads(lib, allow, extra=(), site=SITE, fit=None):
+    """Every `thread` row of the allowlist, and each extra id: an approved row whose checksum still matches and that
+    passes every gate is a post; every other row and every extra id is drafted as a proposal, NOT APPROVED, with the
+    gates it failed. Pure: writes nothing."""
+    rows = [r for r in allow if r['kind'] == 'thread'] + [{'kind': 'thread', 'id': i, 'approved': False, 'checksum': '', 'title': '', 'note': 'from --thread'}
+                                                          for i in extra if not any(r['kind'] == 'thread' and r['id'] == i for r in allow)]
+    posts, proposed, skipped = [], [], []
+    for r in rows:
+        node = lib.nodes.get(r['id'])
+        why = thread_gates(lib, node)
+        if node is not None and r['approved'] and checksum(lib, 'thread', r['id']) != r['checksum']:
+            why.append('its words changed since approval: review the row again')
+        post = compose(lib, 'thread', r['id'])
+        if post is None:
+            (skipped if r['approved'] else proposed).append(
+                {'kind': 'thread', 'id': r['id'], 'title': r['title'] or r['id'], 'approved': False, 'failed': why or ['unknown id'], 'reasons': why or ['unknown id']})
+            continue
+        why += post_gates(post, site) + thread_post_gates(post, site)
+        if not why and fit:
+            why = fit(post)
+        sum_ = checksum(lib, 'thread', r['id'])
+        if r['approved'] and not why:
+            post.update(approved=True, checksum=sum_, passed=passed(post) + post.pop('_fit', []))
+            posts.append(post)
+            continue
+        if r['approved']:
+            skipped.append({'kind': 'thread', 'id': r['id'], 'reasons': why})
+        post.update(approved=False, checksum=sum_, failed=why, passed=[] if why else passed(post) + post.pop('_fit', []))
+        post.pop('_fit', None)
+        proposed.append(post)
+    return {'week': 'threads', 'heading': 'long X threads', 'posts': posts, 'skipped': skipped, 'empty': [],
+            'pools': {'thread': {'approved': sum(r['approved'] for r in rows), 'rows': len(rows)}}, 'proposed': proposed}
+
+
+def make_threads(extra=(), render=True, out_root=OUT, site=SITE, allow=ALLOW):
+    lib = load_library()
+    stale = fresh_build(site)
+    if stale:
+        raise BuildError(stale)
+    drawer = Drawer() if render else None
+    try:
+        m = plan_threads(lib, read_allow(allow), extra, site=site, fit=drawer.draw if drawer else None)
+    finally:
+        if drawer:
+            drawer.close()
+    out = os.path.join(out_root, 'threads')
+    _write_run(m, out, render)
     return m, out
 
 
@@ -1134,6 +1396,63 @@ def self_test(lib=None):
         best = [v for v in lib.guidance(s['id'], 'best') if not verse_gates(lib, v)]
         expect(lines[:len(best[:2])] == best[:2], f'{s["id"]}: a further line comes before a best line')
 
+    # Long threads (--threads): 5 to 7 posts, a verse post per line with its chapter link, drawn only from an approved
+    # `thread` row whose checksum matches; an excluded theme, an unknown id and a short thread are refused.
+    fit = [n for n in list(lib.of_type('situation')) + lib.topics if not thread_gates(lib, n)]
+    expect(any(n['type'] == 'situation' for n in fit) and any(n['type'] == 'concept' for n in fit), 'no situation or no topic passes the thread gates')
+    for n in fit[:60]:
+        t = compose(lib, 'thread', n['id'])
+        xs = t['channels']['x']['posts']
+        if post_gates(t, site=None) or thread_post_gates(t, site=None):
+            continue   # refused for its length: reported in the run, never cut
+        expect(THREAD_MIN <= len(xs) <= THREAD_MAX, f'{n["id"]}: a thread of {len(xs)} posts passed')
+        expect(xs[0].startswith(n['label']) and t['link'] in xs[-1], f'{n["id"]}: the thread does not open on its name or close on its page')
+        lines = thread_lines(lib, n)
+        expect(2 <= len(t['verse_links']) <= THREAD_LINES and all(not verse_gates(lib, v) for v in lines), f'{n["id"]}: its lines break the rule')
+        for u in t['verse_links']:
+            expect(sum(u in x for x in xs) == 1 and '#v' in u and u in t['channels']['linkedin']['text'], f'{n["id"]}: a verse link is missing or repeated: {u}')
+    t0 = fit[0]
+    short = compose(lib, 'thread', t0['id'])
+    short['channels']['x']['posts'] = short['channels']['x']['posts'][:THREAD_MIN - 1]
+    expect(thread_post_gates(short, site=None), 'a thread of four posts passed')
+    expect(grief is None or thread_gates(lib, grief), 'a situation from an excluded theme passes the thread gates')
+    expect(compose(lib, 'thread', 's:no-such') is None and thread_gates(lib, lib.nodes[pool[0]]), 'an unknown id or a verse became a thread')
+    yes = allow_rows([['thread', t0['id'], 'yes', checksum(lib, 'thread', t0['id']), 't', '']])
+    m_yes = plan_threads(lib, yes, site=None)
+    expect([p['id'] for p in m_yes['posts']] == [t0['id']] and not m_yes['proposed'], 'an approved thread row with its checksum is not drawn')
+    for label, rows in (('unapproved', [['thread', t0['id'], '', checksum(lib, 'thread', t0['id']), 't', '']]),
+                        ('changed', [['thread', t0['id'], 'yes', '0000000000', 't', '']])):
+        m_no = plan_threads(lib, allow_rows(rows), site=None)
+        expect(not m_no['posts'] and m_no['proposed'] and not m_no['proposed'][0]['approved'], f'a thread row that is {label} was drawn as approved')
+    m_extra = plan_threads(lib, yes, extra=[fit[1]['id']], site=None)
+    expect(len(m_extra['posts']) == 1 and [p['id'] for p in m_extra['proposed']] == [fit[1]['id']], 'an id from --thread was drawn as approved')
+    expect(checksum(lib, 'thread', t0['id']) != checksum(lib, 'situation', t0['id']), 'a thread and a situation thread share a checksum')
+    both = [['situation', s0['id'], 'yes', checksum(lib, 'situation', s0['id']), 't', ''], ['thread', s0['id'], '', checksum(lib, 'thread', s0['id']), 't', '']]
+    expect(len(allow_rows(both)) == 2, 'a situation cannot have its weekly row and its thread row')
+    try:
+        allow_rows([both[1], both[1]])
+        bad.append('the allowlist accepted the same thread row twice')
+    except BuildError:
+        pass
+    expect(pack(['a: x.', 'b: y.'], head='H', sep='\n') == ['H\n\na: x.\nb: y.'], 'pack lost its separator')
+
+    # Daily cards (--daily): the home page's own day count and round; every pick passes the verse gates.
+    expect(epoch_day(datetime.date(1970, 1, 2)) == 1 and epoch_day(datetime.date(2026, 12, 15)) == 20802, 'the day count differs from the home page')
+    round_ = pages_home.daily(lib)
+    day0, same = datetime.date(2027, 1, 1), 0
+    for i in range(60):
+        d = day0 + datetime.timedelta(days=i)
+        vid, note = daily_pick(lib, d, pool)
+        home = round_[epoch_day(d) % len(round_)]
+        expect(vid in pool and not verse_gates(lib, lib.nodes[vid]), f'{d}: the daily pick fails a verse gate')
+        expect((vid == home and not note) if home in pool else (vid != home and home in note), f'{d}: the daily pick does not follow the home page\'s line')
+        same += vid == home
+    expect(same, 'no daily pick in 60 days is the home page\'s line')
+    week7 = plan_daily(lib, day0, 7, site=None)
+    expect(len({p['id'] for p in week7['posts']}) == 7, 'one line drawn for two dates of a run')
+    expect(len(week7['posts']) == 7 and [p['date'] for p in week7['posts']] == [(day0 + datetime.timedelta(days=i)).isoformat() for i in range(7)],
+           'seven days did not make seven dated cards')
+
     # Captions: X's weighting; an over-long post is refused and kept whole.
     expect(x_length('a' * 10) == 10 and x_length('https://viveksarita.com/a/b/c/#x') == 23 and x_length('क' * 5) == 5
            and x_length('中' * 5) == 10 and x_length('“x”') == 3, 'the X length rule misreads its fixed cases')
@@ -1233,6 +1552,12 @@ def main():
     ap.add_argument('--show-proposed', action='store_true', help='also compose and draw every allowlist row not yet approved, marked NOT APPROVED')
     ap.add_argument('--mark-used', action='store_true', help="append the week's reviewed posts to social/log.tsv (after they are drafted)")
     ap.add_argument('--self-test', action='store_true', help='run the gates on fixed cases and stop')
+    ap.add_argument('--daily', nargs='?', const='tomorrow', metavar='DATE',
+                    help='a daily quote card for each date from DATE (YYYY-MM-DD; default tomorrow), outside the weekly mix')
+    ap.add_argument('--days', type=int, default=7, help='how many daily cards (default 7, at most 366)')
+    ap.add_argument('--threads', action='store_true', help="a long X thread for each thread row of social/allow.tsv")
+    ap.add_argument('--thread', action='append', default=[], metavar='ID',
+                    help='with --threads: also draft this situation or topic id (s:..., k:...), marked NOT APPROVED (repeatable)')
     args = ap.parse_args()
     try:
         if args.self_test:
@@ -1241,6 +1566,22 @@ def main():
                 print(p)
             print(f'{len(problems)} problem(s)')
             sys.exit(1 if problems else 0)
+        if args.thread and not args.threads:
+            raise BuildError('--thread goes with --threads')
+        if args.daily or args.threads:
+            if args.daily:
+                try:
+                    first = (datetime.date.today() + datetime.timedelta(days=1) if args.daily == 'tomorrow'
+                             else datetime.date.fromisoformat(args.daily))
+                except ValueError:
+                    raise BuildError(f'a date is written like 2026-12-15, not {args.daily!r}') from None
+                if not 1 <= args.days <= 366:
+                    raise BuildError('--days is 1 to 366')
+                m, out = make_daily(first, args.days, render=not args.no_render)
+            else:
+                m, out = make_threads(args.thread, render=not args.no_render)
+            report(m, out)
+            return
         week = args.week or next_week()
         week_index(week)
         if args.mark_used:
@@ -1250,6 +1591,10 @@ def main():
         m, out = make_week(week, render=not args.no_render, show_proposed=args.show_proposed)
     except BuildError as e:
         sys.exit(f'make_social: {e}')
+    report(m, out)
+
+
+def report(m, out):
     for k, v in m['pools'].items():
         print(f'pool {k}: {json.dumps(v, ensure_ascii=False)}')
     for p in m['posts']:
@@ -1260,6 +1605,9 @@ def main():
         print(f'skipped {s["kind"]} {s["id"]}: {"; ".join(s["reasons"])}')
     if m.get('proposed') is not None:
         print(f'{len(m["proposed"])} proposed row(s) shown, NOT APPROVED')
+        for p in m['proposed']:
+            print(f'proposed {p["kind"]} {p["id"]}: checksum {p.get("checksum", "")}'
+                  + (f' (failed: {"; ".join(p["failed"])})' if p.get('failed') else ''))
     print(f'preview: {os.path.relpath(os.path.join(out, "preview.html"), ROOT)}')
 
 
