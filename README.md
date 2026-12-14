@@ -150,6 +150,7 @@ python3 -I -B tools/make_social.py --week 2026-W50 --mark-used   # after draftin
 python3 -I -B tools/make_social.py --self-test           # the gates on fixed cases; check_site.py runs them too
 python3 -I -B tools/make_social.py --daily --days 7      # a daily quote card for each of the next 7 days
 python3 -I -B tools/make_social.py --threads             # a long X thread (5 to 7 posts) for each thread row of social/allow.tsv
+python3 -I -B tools/make_repo_preview.py                 # the repository's social preview, 1280x640, to social/out/
 ```
 
 Two runs stand outside the weekly mix and its log (issue #95 item 12). `--daily` draws one verse card a date: the line the

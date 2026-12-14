@@ -16,6 +16,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   its own with the link to its anchor on its chapter page. A thread counts as approved only from a `thread` row of
   `social/allow.tsv` marked yes with a matching checksum; seven rows are proposed, none approved. Nothing is posted,
   uploaded or connected to an account. Where no Chrome is installed, the cards are drawn with Playwright's Chromium.
+- `tools/make_repo_preview.py` draws a proposed social preview image for the repository (1280x640, site fonts and
+  colors, one stored and checked verse with our meaning, counts read from the library) to the git-ignored `social/out/`.
+  It changes no repository setting; the maintainer uploads the picture by hand (GitHub issue #95).
 - The Mundaka Upanishad, stage 3: our one-line English for all 64 verses, written from the Sanskrit and checked against
   Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 13 notes in its README where a verse is
   ambiguous or the line rests on Shankara's commentary. Still unreleased.
