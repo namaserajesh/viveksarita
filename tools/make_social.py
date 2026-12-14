@@ -377,12 +377,14 @@ def compose_thread(lib, rid):
     def build(k, with_longer):
         return opening + said[:k] + (longer if with_longer else []) + steps + close
 
-    x = build(len(said), True)
+    kept = len(said)
+    x = build(kept, True)
     if len(x) > THREAD_MAX:
-        x = build(len(said), False)
-    if len(x) > THREAD_MAX and len(said) > 2:
-        x = build(2, False)
-    used = [v for v in lines if any(link(urls.verse(v)) in t for t in x)]
+        x = build(kept, False)
+    if len(x) > THREAD_MAX and kept > 2:
+        kept = 2
+        x = build(kept, False)
+    used = lines[:kept]   # by count, not by looking for each link in the posts: the link to 2.4 is the start of the link to 2.47
     quoted = ''.join(f'\n\n{named(v["en"], v)}\n{C.reference(lib, v)}: {link(urls.verse(v))}' for v in used)
     long = (f'{n["label"]}\n\n{lead}{quoted}' + (f'\n\n{C.LONGER}\n{n["explain"][0]}' if n.get('explain') else '')
             + '\n\n' + ('\n'.join([C.COURSE] + course) if n.get('next') else f'{C.STEP}: {step}') + f'\n\nMore on {n["label"]}: {url}')
@@ -1181,7 +1183,7 @@ def plan_daily(lib, first, days, site=SITE, fit=None):
             continue
         # The day's pick first; if it fails a post gate or was drawn for an earlier date of this run, the walk goes on
         # through the gated pool from the day's own place, as a week's walk does. Nothing is relaxed to fill a date.
-        start = epoch_day(date) % len(pool)
+        start = epoch_day(date) % len(pool) if pool else 0
         for rid in [vid] + [r for r in pool[start:] + pool[:start] if r != vid]:
             if rid in drawn:
                 continue
@@ -1410,7 +1412,8 @@ def self_test(lib=None):
         lines = thread_lines(lib, n)
         expect(2 <= len(t['verse_links']) <= THREAD_LINES and all(not verse_gates(lib, v) for v in lines), f'{n["id"]}: its lines break the rule')
         for u in t['verse_links']:
-            expect(sum(u in x for x in xs) == 1 and '#v' in u and u in t['channels']['linkedin']['text'], f'{n["id"]}: a verse link is missing or repeated: {u}')
+            expect(sum(u in x.split() for x in xs) == 1 and '#v' in u and u in t['channels']['linkedin']['text'].split(),
+                   f'{n["id"]}: a verse link is missing or repeated: {u}')
     t0 = fit[0]
     short = compose(lib, 'thread', t0['id'])
     short['channels']['x']['posts'] = short['channels']['x']['posts'][:THREAD_MIN - 1]
@@ -1568,6 +1571,8 @@ def main():
             sys.exit(1 if problems else 0)
         if args.thread and not args.threads:
             raise BuildError('--thread goes with --threads')
+        if args.daily and args.threads:
+            raise BuildError('--daily and --threads are two runs: give one at a time')
         if args.daily or args.threads:
             if args.daily:
                 try:
