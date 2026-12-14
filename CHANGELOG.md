@@ -9,6 +9,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Mandukya Upanishad, stage 3: our one-line English for all 12 mantras, written from the Sanskrit and checked
+  against Roer's 1853 translation (no wording copied; Müller's Sacred Books of the East 15 has no Mandukya), with
+  6 notes in its README where a mantra is ambiguous or the line rests on Shankara's commentary. Still unreleased.
 - The Mandukya Upanishad, the whole text (decisions on GitHub issue #114), ingest and check only, unreleased: 12 mantras
   in `scriptures/upanishads/mandukya-upanishad/`, Gaudapada's karikas not stored, the mantras copied from the page images
   of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1060`), each page read twice independently, and compared
