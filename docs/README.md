@@ -21,7 +21,7 @@ Every edge says how we know it:
 | chain | 8 |
 | concept | 62 |
 | feeling | 33 |
-| saying | 208 |
+| saying | 268 |
 | situation | 253 |
 | text | 23 |
 | theme | 41 |
