@@ -112,6 +112,17 @@ METER = {
     ('Katha', '2.3.11', 9): 'an irregular Vedic pada of 9 syllables, the same count in the comparison e-text; the Katha\'s meter is not strictly regular',
     ('Katha', '2.3.17', 9): 'an irregular Vedic pada of 9 syllables, the same count in the comparison e-text; the Katha\'s meter is not strictly regular',
     ('Katha', '2.3.17', 10): 'an irregular Vedic pada of 10 syllables, the same count in the comparison e-text; the Katha\'s meter is not strictly regular',
+    # Mandukya Upanishad (whole text, 2026-12-14): prose mantras, the print's line breaks
+    ('Mandukya', '1', 4): _PROSE,
+    ('Mandukya', '2', 5): _PROSE,
+    ('Mandukya', '3', 3): _PROSE,
+    ('Mandukya', '4', 3): _PROSE,
+    ('Mandukya', '5', 2): _PROSE,
+    ('Mandukya', '6', 3): _PROSE,
+    ('Mandukya', '7', 18): _PROSE,
+    ('Mandukya', '7', 4): _PROSE,
+    ('Mandukya', '8', 6): _PROSE,
+    ('Mandukya', '10', 10): _PROSE,
     # Mundaka Upanishad (whole text, 2026-12-14): Vedic meter and the print's line breaks
     ('Mundaka', '1.1.4', 4): _PROSE,
     ('Mundaka', '1.1.5', 9): _PROSE,
