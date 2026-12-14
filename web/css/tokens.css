@@ -228,6 +228,7 @@
   --duration-reveal-rise: 1600ms;   /* the same block's rise, a little longer than its fade */
   --duration-reveal-thread: 1800ms; /* a band's red thread drawn down its side */
   --duration-reveal-rule: 900ms;    /* the rule under a band's title */
+  --duration-reveal-fan: 800ms;     /* a shelf cover turning straight from the fan (Rajesh Namase, 2026-12-14: "bit fast") */
   --reveal-step: 180ms;             /* between the blocks of one arrival */
   --ease-reveal: cubic-bezier(0.22, 0.61, 0.36, 1);   /* the reveal's slow, soft ease-out */
   --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);   /* a move from one place to another (a cover opening into its page) */
