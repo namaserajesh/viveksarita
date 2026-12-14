@@ -148,9 +148,9 @@
   }
   .rv .book.rv-item {
     translate: calc(var(--rv-i, 0) * -55%) 1.5rem; rotate: calc(var(--rv-i, 0) * -3deg - 4deg);
-    transition: opacity var(--duration-reveal-fan) var(--ease-reveal) calc(var(--rv-d, 0s) * 0.6),
-                translate var(--duration-reveal-fan) var(--ease-out) calc(var(--rv-d, 0s) * 0.6),
-                rotate var(--duration-reveal-fan) var(--ease-out) calc(var(--rv-d, 0s) * 0.6);
+    transition: opacity var(--duration-reveal-fan) var(--ease-reveal) calc(var(--rv-d, 0s) * 0.8),
+                translate var(--duration-reveal-fan) var(--ease-out) calc(var(--rv-d, 0s) * 0.8),
+                rotate var(--duration-reveal-fan) var(--ease-out) calc(var(--rv-d, 0s) * 0.8);
   }
   .rv .rv-item.rv-in { opacity: 1; translate: none; rotate: none; }
   .rv .rv-item .sa-line { clip-path: inset(0 100% 0 0); transition: clip-path var(--duration-reveal) cubic-bezier(0.5, 0, 0.3, 1) calc(var(--rv-d, 0s) + var(--reveal-step) * 3 + var(--rv-l, 0s)); }
