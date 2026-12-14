@@ -764,7 +764,7 @@ flowchart TD
 | [Gita 12.17](../scriptures/gita/bhagavad-gita/chapter-12.md#L135) | [Yoga Vasistha 5.18.7](../scriptures/vedanta/yoga-vasistha/upasama-5.md#L155) | near, 0.6 |
 | [Gita 2.48](../scriptures/gita/bhagavad-gita/chapter-02.md#L426) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | near, 0.816 |
 | [Gita 4.19](../scriptures/gita/bhagavad-gita/chapter-04.md#L158) | [Yoga Vasistha 6.2.169.9](../scriptures/vedanta/yoga-vasistha/nirvana-6-2.md#L221) | near, 0.757 |
-| [Gita 8.10](../scriptures/gita/bhagavad-gita/chapter-08.md#L82) | [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L68) | near, 0.692 |
+| [Gita 8.10](../scriptures/gita/bhagavad-gita/chapter-08.md#L82) | [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L82) | near, 0.692 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
@@ -790,17 +790,17 @@ flowchart TD
 | [Isha 6](../scriptures/upanishads/isha-upanishad/isha.md#L50) | [Isha Upanishad 6](../scriptures/vedic/upanishads.md#L27) | identical |
 | [Katha 1.1.27](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-1.md#L326) | [Katha Upanishad 1.1.27](../scriptures/vedic/upanishads.md#L57) | identical |
 | [Katha 1.2.2](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L17) | [Katha Upanishad 1.2.2](../scriptures/vedic/upanishads.md#L69) | identical |
-| [Katha 1.2.23](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L269) | [Mundaka 3.2.3](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L23) | identical |
-| [Katha 1.2.5](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L52) | [Mundaka 1.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-2.md#L68) | identical |
+| [Katha 1.2.23](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L269) | [Mundaka 3.2.3](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L27) | identical |
+| [Katha 1.2.5](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L52) | [Mundaka 1.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-2.md#L82) | identical |
 | [Katha 1.3.14](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-3.md#L158) | [Katha Upanishad 1.3.14](../scriptures/vedic/upanishads.md#L83) | identical |
-| [Katha 2.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L168) | [Mundaka 2.2.10](../scriptures/upanishads/mundaka-upanishad/mundaka-2-khanda-2.md#L92) | identical |
+| [Katha 2.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L168) | [Mundaka 2.2.10](../scriptures/upanishads/mundaka-upanishad/mundaka-2-khanda-2.md#L110) | identical |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | identical |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |
 | [Krishna Niti 12.82.3](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L36) | [Vidura 5.38.18](../scriptures/niti/vidura-niti/chapter-38.md#L190) | identical |
 | [Krishna Niti 5.126.48](../scriptures/niti/krishna-niti/udyoga-5-126-reply-and-counsel-to-elders.md#L393) | [Vidura 5.37.16](../scriptures/niti/vidura-niti/chapter-37.md#L165) | identical |
 | [Krishna Niti 5.141.44](../scriptures/niti/krishna-niti/udyoga-5-138-140-offer-to-karna.md#L448) | [Vidura 5.34.79](../scriptures/niti/vidura-niti/chapter-34.md#L739) | identical |
 | [Krishna Niti 5.29.49](../scriptures/niti/krishna-niti/udyoga-5-29-reply-to-sanjaya.md#L693) | [Vidura 5.37.59](../scriptures/niti/vidura-niti/chapter-37.md#L618) | identical |
-| [Mundaka 3.1.6](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-1.md#L50) | [Mundaka Upanishad 3.1.6](../scriptures/vedic/upanishads.md#L112) | identical |
+| [Mundaka 3.1.6](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-1.md#L60) | [Mundaka Upanishad 3.1.6](../scriptures/vedic/upanishads.md#L112) | identical |
 | [Niti Shataka 1](../scriptures/niti/niti-shataka/section-01.md#L5) | [Vairagya Shataka 1](../scriptures/kavya/vairagya-shataka/verses-001-010.md#L7) | identical |
 | [Niti Shataka 10](../scriptures/niti/niti-shataka/section-01.md#L108) | [Vairagya Shataka 44](../scriptures/kavya/vairagya-shataka/verses-041-050.md#L42) | identical |
 | [Niti Shataka 26](../scriptures/niti/niti-shataka/section-02.md#L130) | [Vairagya Shataka 63](../scriptures/kavya/vairagya-shataka/verses-061-070.md#L29) | identical |

@@ -9,6 +9,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Mundaka Upanishad, stage 3: our one-line English for all 64 verses, written from the Sanskrit and checked against
+  Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 13 notes in its README where a verse is
+  ambiguous or the line rests on Shankara's commentary. Still unreleased.
 - The Mundaka Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03 and 2026-12-14),
   ingest and check only, unreleased: 64 verses in six khandas (9, 13, 10, 11, 10, 11) in
   `scriptures/upanishads/mundaka-upanishad/`, the mantras copied from the page images of the 1910 Vani Vilas print of
