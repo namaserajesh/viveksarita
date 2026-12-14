@@ -294,6 +294,36 @@
    }
   },
   {
+   "id": "Mundaka",
+   "name": "Mundaka Upanishad",
+   "short": "Mundaka",
+   "nav": null,
+   "in_sentence": "the Mundaka Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/mundaka-upanishad",
+   "url": "scriptures/mundaka-upanishad",
+   "pigment": "mundaka",
+   "icon": null,
+   "unit": "khandas",
+   "numbering": "Cited as Mundaka, khanda and verse: 3.1.1 is verse 1 of the first khanda of the third Mundaka, in the numbering of Shankara's text (64 verses: 9 and 13 in the first Mundaka, 10 and 11 in the second, 10 and 11 in the third). The 1910 base print counts the two halves of 2.2.7 as verses 7 and 8, so its 2.2.9 to 2.2.12 are 2.2.8 to 2.2.11 here; quote the Sanskrit with the number.",
+   "blurb": "The whole Mundaka Upanishad: Shaunaka asks Angiras what, once known, makes everything known, and learns the higher knowledge of the imperishable.",
+   "aliases": [
+    "mundaka upanishad",
+    "mundakopanishad",
+    "mundakopanishat",
+    "mundaka"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "vani-vilas-sankara-works-5-1910"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",

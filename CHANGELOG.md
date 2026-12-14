@@ -9,6 +9,17 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Mundaka Upanishad, the whole text (decisions on GitHub issue #114, Rajesh Namase, 2026-12-03 and 2026-12-14),
+  ingest and check only, unreleased: 64 verses in six khandas (9, 13, 10, 11, 10, 11) in
+  `scriptures/upanishads/mundaka-upanishad/`, the mantras copied from the page images of the 1910 Vani Vilas print of
+  Shankara's text (archive.org `wg1060`), each page read twice independently, and compared with Roer's 1850 print of
+  Shankara's text and Basu's 1911 print of Madhva's text, read once, and for ten verses with the 1935 Anandashrama print
+  (compared only). 2 verses are print-checked, 61 witness-checked (mostly anusvara and visarga marks the scan does not
+  show, supplied from the witnesses and named on each Check line; three misprints corrected) and one doubtful (2.2.3).
+  The print counts 65 verses, taking the second half of 2.2.7 as verse 8; stored in Shankara's numbering of 64, as all
+  three witnesses print it. The three verses already in the Vedic selection keep their blocks there. Registered in
+  `docs/texts.json` (`released: false`, `reading` layer, no cover) on the new edition `vani-vilas-sankara-works-5-1910`.
+  No meanings, indexes or guide lines yet.
 - Two more ways to listen (#95 item 9, Rajesh Namase, 2026-12-02: "for the answer we show, we can give option play
   audio"; "we can add it for reading the books we have"). **Listen to the chapter**, beside "Leaf by leaf" in a
   chapter's tools, plays its verses one after another from the first one on screen, each as its own Listen does (a
