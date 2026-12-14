@@ -3,6 +3,7 @@ import collections
 import hashlib
 import json
 import os
+import re
 from html import escape as E
 
 from . import components as C
@@ -422,7 +423,9 @@ def build(site):
     from . import paths, stories
     story_band = stories.home_band(site)
     body = hero + shelf + read + story_band + paths.home_band(site) + claims_band(site) + areas + f'<script type="application/json" id="wheel-data">{data}</script>' + site_data(site)
+    # Scroll reveal C (web/js/reveal.js): a band's title rises from behind its rule, so its words sit in a clipping span.
+    body = re.sub(r'(<h2 class="band-title"[^>]*>)(.*?)(</h2>)', r'\1<span class="rv-mask"><span>\2</span></span>\3', body)
     return page(site, path='', title='Vivek Sarita: a life guide from the Gita and Niti texts',
                 description='Say what weighs on you and get advice in plain words, then the verses it comes from: the Bhagavad Gita, '
                             'Vidura, Chanakya, the Ramayana and the Upanishads.',
-                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home', 'voice') + (('guide',) if story_band else ()), scripts=('home', 'plans', 'voice') if paths.SHOWN else ('home', 'voice'), body_class='home', ask=False)
+                body=body, styles=('wheel', 'verse', 'answer', 'cover', 'shelf', 'home', 'voice') + (('guide',) if story_band else ()), scripts=('home', 'plans', 'voice', 'reveal') if paths.SHOWN else ('home', 'voice', 'reveal'), body_class='home', ask=False)

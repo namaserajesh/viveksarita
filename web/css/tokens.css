@@ -222,6 +222,15 @@
   --duration-travel: 280ms;       /* a thing moving from one place to another: a cover into its page, the week's bead */
   --press-scale: 0.97;            /* the one press of a control: it goes down to this size and comes back */
   --duration-mark: 2000ms;        /* the wash on a verse the page has jumped to, fading out */
+  /* Scroll reveal C on the home page (Rajesh Namase, 2026-12-13: "C looks better"): slower and softer than the rest,
+     because a band arriving under the reader's eye is read as it comes, not waited on. */
+  --duration-reveal: 1400ms;        /* a home band's block fading up, its title rising, a verse line being inked */
+  --duration-reveal-rise: 1600ms;   /* the same block's rise, a little longer than its fade */
+  --duration-reveal-thread: 1800ms; /* a band's red thread drawn down its side */
+  --duration-reveal-rule: 900ms;    /* the rule under a band's title */
+  --duration-reveal-fan: 1200ms;    /* a shelf cover turning straight from the fan: 1600 was too slow, 800 too fast (Rajesh Namase, 2026-12-14) */
+  --reveal-step: 180ms;             /* between the blocks of one arrival */
+  --ease-reveal: cubic-bezier(0.22, 0.61, 0.36, 1);   /* the reveal's slow, soft ease-out */
   --ease-in-out: cubic-bezier(0.45, 0, 0.25, 1);   /* a move from one place to another (a cover opening into its page) */
   --z-header: 20;
   --z-menu: 30;
