@@ -17,6 +17,13 @@
 # the one-job shape stays so a private fork or a return to private costs the same one minute.
 # social/** is a path because check_site.py runs the social kit's self-test on its tables; the weekly log commit
 # adds about one run a week.
+# Self-hosted Mac runner (Rajesh Namase, 2026-12-14: "Want to use it for the major projects where most of
+# the actions are used"; December stood at 1,937 of 2,000 minutes on 14 Dec, 586 of them this repo's): while the
+# repo is private, the owner's own pushes and pull requests run on the runner mac-local on Rajesh's Mac (self-hosted
+# minutes bill nothing); any other actor, a fork's pull request, and every run once the repo is public stay on
+# ubuntu-latest (checks-hosted). A public repo must never reach a self-hosted runner, and public repos get hosted
+# minutes free, so `github.event.repository.private` switches back with no edit. Routing as wealth-management's
+# (Second Brain standards/github-standards.md, Self-hosted runner). The Mac's python3 and node come from Homebrew.
 name: Checks
 
 on:
@@ -35,6 +42,36 @@ permissions:
 
 jobs:
   checks:
+    if: github.event.repository.private && github.actor == github.repository_owner && (github.event_name != 'pull_request' || (github.event.pull_request.user.login == github.repository_owner && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: [self-hosted, macOS]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Index, map and status checks
+        run: |
+          python3 -I -B tools/check_index.py 2>&1 | tee index.log
+          grep -q '^0 problem(s)$' index.log
+      - name: Meter check
+        run: |
+          python3 -I -B tools/check_meter.py 2>&1 | tee meter.log
+          grep -q '^0 line(s) flagged$' meter.log
+      - name: Graph is up to date
+        run: python3 -I -B tools/build_graph.py --check
+      - name: Graph layout is up to date
+        run: python3 -I -B tools/build_layout.py --check
+      - name: Build the site once (prints the content audit, writes _site/build-manifest.json)
+        run: python3 -I -B tools/build_site.py
+      - name: Check the build (links, guidance gate, manifest and audit, second build, preview, release flag)
+        run: python3 -I -B tools/check_site.py --strict
+      - name: Crisis phrasings and everyday questions, against the build
+        run: node tools/check_ask.mjs
+      - name: Answer service tests
+        run: node --test service/test/*.test.mjs
+
+  checks-hosted:
+    if: ${{ !(github.event.repository.private && github.actor == github.repository_owner && (github.event_name != 'pull_request' || (github.event.pull_request.user.login == github.repository_owner && github.event.pull_request.head.repo.full_name == github.repository))) }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
