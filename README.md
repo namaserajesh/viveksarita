@@ -148,7 +148,17 @@ python3 -I -B tools/make_social.py                       # next week; open socia
 python3 -I -B tools/make_social.py --show-proposed       # also the allowlist rows waiting for review, marked NOT APPROVED
 python3 -I -B tools/make_social.py --week 2026-W50 --mark-used   # after drafting: log the week, then commit social/log.tsv
 python3 -I -B tools/make_social.py --self-test           # the gates on fixed cases; check_site.py runs them too
+python3 -I -B tools/make_social.py --daily --days 7      # a daily quote card for each of the next 7 days
+python3 -I -B tools/make_social.py --threads             # a long X thread (5 to 7 posts) for each thread row of social/allow.tsv
 ```
+
+Two runs stand outside the weekly mix and its log (issue #95 item 12). `--daily` draws one verse card a date: the line the
+home page shows as today's verse on that date when it passes the verse gates, and otherwise the next line of the gated
+pool, with the reason in the preview. `--threads` drafts a long X thread for a situation or a topic from reviewed text
+only: its name and advice, one post a line with our meaning, the reference and the link to the verse's anchor on its
+chapter page, the opening of the longer answer, the steps, and the page link. A thread is marked APPROVED only from a
+`thread` row of `social/allow.tsv` with approved `yes` and a matching checksum; every other row, and any id given with
+`--thread`, is drafted and marked NOT APPROVED. Their output is `social/out/daily-<date>/` and `social/out/threads/`.
 
 Selection fails closed. A verse card takes a line of the home page's daily round that is fine to forward, checked and
 free of any caution. A situation or a saying is drawn only from a row of `social/allow.tsv` marked `approved` yes

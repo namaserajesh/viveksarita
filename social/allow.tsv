@@ -2,7 +2,8 @@
 # ever drawn, and only while its checksum matches the words it would be posted with (a change to a situation's advice
 # or lines, or a saying's words or meaning, stops the row until it is reviewed again). Verse cards and myth checks need
 # no row here: their gates are in the library (group_ok, checked, no caution; an approved myth check).
-# Columns: kind (situation or saying); id (the graph id); approved (yes, no, or empty for a proposal not yet reviewed);
+# Columns: kind (situation, saying, or thread: a long X thread of 5 to 7 posts for a situation or a topic, made by
+# `make_social.py --threads`, whose checksum also covers the longer answer and the next steps); id (the graph id); approved (yes, no, or empty for a proposal not yet reviewed);
 # checksum (make_social.py shows it in the preview); title (for the reader of this file); note (why it is proposed).
 # The rows below are PROPOSED by the build session of 2026-12-03 and wait for Rajesh Namase's review: see them drawn,
 # marked NOT APPROVED, with `python3 -I -B tools/make_social.py --show-proposed`.
@@ -44,3 +45,12 @@ saying	y:stoics:12	yes	e16725f1ca	Seneca, On Anger II.29: Wait before you reply	
 saying	y:english-proverbs:10	yes	516ea8ac97	An English proverb: A stitch in time saves nine	verified; fits a mixed public audience
 saying	y:marathi-proverbs:17	yes	a5419f6546	A Marathi proverb: Digging a well once thirsty	verified; fits a mixed public audience
 saying	y:hindi-proverbs:22	yes	c9d0fce2a0	A Hindi proverb: Keep your critic near; give them a hut in your courtyard	verified; fits a mixed public audience
+# Long threads PROPOSED on 2026-12-14 (issue #95 item 12), waiting for review: see them drafted, marked NOT APPROVED,
+# with `python3 -I -B tools/make_social.py --threads`.
+thread	s:L2:losing-heart-after-setbacks		6a6d4f57e2	Losing heart after setbacks	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	s:13:taking-good-advice-without-ego		e7454435e8	Taking good advice without ego	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	s:13:read-the-document-yourself		eaaa622dba	Read the document yourself	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	s:6:judge-the-proposal-not-the-proposer		62434a0443	Judge the proposal, not the proposer	situation; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	k:dhairya		0307ed22de	Patience and steadiness	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	k:satya		6d946859dd	Truth	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
+thread	k:udyama		d52e30ceea	Effort	topic; proposed 2026-12-14 (issue #95 item 12); its lines pass the verse gates
