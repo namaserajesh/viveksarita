@@ -15,8 +15,8 @@ Shankara's text, all stored, one file per khanda:
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, run as one job as the build rules allow, on the
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Vani Vilas print of Shankara's text as the
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
-"Proceed with #114"). The text is registered in `docs/texts.json` with `released: false`: no meanings, indexes, guide
-lines, introduction or cover yet.
+"Proceed with #114"). Stage 3 (meanings) done 2026-12-14: every verse has our one-line English (see Meanings below).
+The text is registered in `docs/texts.json` with `released: false`: no indexes, guide lines, introduction or cover yet.
 
 **Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
 registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
@@ -81,6 +81,7 @@ The print sets no verse number at twelve verses (1.1.3, 1.1.6, 1.2.6, 1.2.12, 1.
 | Base text | *Works of Sri Sankaracharya* vol. 5 (Mundaka, Mandukya and Aitareya with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1060` (edition `vani-vilas-sankara-works-5-1910`), the Mundaka mantras on printed pp. 9 to 80 (leaves 28 to 99), read from the page images (JP2, about 1,600 px wide) | Public domain (published 1910); the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, the Mundaka mantras on PDF pp. 267 to 330, page images read once | Public domain; compared, nothing copied beyond what the base holds |
 | Witness | *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, with Madhva's commentary, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the Mundaka on PDF pp. 220 to 293, page images read once | Public domain; Madhva's recension, whose variants are recorded and never adopted |
+| Meanings | MM and Roer, read whole from their text layers (see Meanings) | Public domain; checked against, no wording copied |
 | Witness (ten verses) | *Mundakopanishad* with Shankara's commentary, Anandagiri's gloss and Shankarananda's Dipika, Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`, file ASS_009 (the GQ scan), 1.1.2, 1.2.2, 1.2.4, 1.2.10, 2.1.6, 2.2.2, 2.2.3, 2.2.7, 3.1.10 and 3.2.11 on PDF pp. 8 to 50, page images read once | Compared only, nothing copied: the 1935 reprint is not treated as public domain |
 
 No e-text was used: GRETIL has no Mundaka file at the address its Katha file uses (checked 2026-12-14), so the places
@@ -107,6 +108,55 @@ Anandashrama records from one manuscript); 1.2.4 विश्वरुची (bo
 text): 1.1.4 वेदितव्य (a slip); 1.2.1 स्वकृतस्य (unclear on the scan); 2.2.5 अस्मिन्; 3.2.3 वृणुते in the last line;
 3.2.10 जुह्वते. Basu alone (Madhva's text): 1.2.13 without तां; 2.1.5 समिधो ऽयश्च; 2.1.10 विकरतीह; 3.1.1 सखायः; 3.2.3
 तनुं; 3.2.6 परामृतात्; 3.2.8 विमुक्ताः; 3.2.9 तरति once; 3.2.10 तदेष श्लोकः printed as an alternative to the opening.
+
+## Meanings
+
+Each verse carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-14 and
+then checked against two public-domain translations: F. Max Müller, *The Upanishads* part 2, Sacred Books of the East
+15 (Oxford, 1884), the Mundaka on printed pp. 27 to 42 (archive.org `p2upanishads00mluoft`), cited below as MM; and E.
+Roer, *The Taittiriya, Aitareya, Svetasvatara, Kena, Isa, Katha, Prasna, Mundaka and Mandukya Upanishads*, Bibliotheca
+Indica 15 (Calcutta, 1853), the Mundaka on printed pp. 150 to 164 (archive.org `10248668bsb`), which follows Shankara's
+commentary and is cited as Roer. Both were read whole from their text layers. No wording is taken from either, and no
+translation still in copyright was consulted. Both number the verses as stored here (64; MM and Roer take 2.2.7 as one
+verse).
+
+Conventions: as for the Katha Upanishad. The speaker is named in parentheses only where the selection's copy names one
+(1.1.4); "my dear" renders सोम्य; आत्मन् is "self" and the self is "it"; ब्रह्मलोक is "the world of Brahman" (the plural,
+in 3.2.6, "the worlds of Brahman") and Brahma's heaven in 1.2.6 "the world of Brahma", as the offerings call it. Where
+the Sanskrit's pronoun is masculine but refers to anyone (1.2.3, 1.2.12, 3.1.2, 3.1.10), the line says "that person",
+"the seeker" or "they".
+
+**Verses also elsewhere in the library.** 1.1.4, 1.1.5 and 3.1.6 keep the Vedic selection's approved English word for
+word, the speaker note of 1.1.4 included. Three verses are also in the Katha Upanishad and keep its English word for
+word: 1.2.8 (Katha 1.2.5, the blind led by the blind), 2.2.10 (Katha 2.2.15, "The sun does not shine there") and 3.2.3
+(Katha 1.2.23, "This self is not won by teaching"); the Sanskrit differs only in spelling or sandhi.
+
+**Where the verse is ambiguous or the line rests on Shankara's commentary** (our line gives the plainest sense the
+words defend, and the stored text is Shankara's):
+
+- **1.1.2:** परावराम्, "handed down from teacher to teacher", the first of the two senses Shankara gives (Roer's note);
+  the second is "the higher and the lower". MM has "in succession".
+- **1.1.8:** सत्यम्, "the elements", as Shankara explains it (MM's note). कर्मसु चामृतम्, "in works
+  the deathless, their fruit": Shankara takes the deathless as the lasting result of works.
+- **1.1.9:** "this Brahman" is, for Shankara, Hiranyagarbha, the first-born creator (MM's note); the line keeps the
+  Sanskrit's words.
+- **1.2.1:** त्रेतायाम्, "in the threefold Veda", the sense MM prefers in his note and close to one of Shankara's two
+  readings, the rites of the three priests of the three Vedas (Roer's note); MM's and Roer's main text have the Treta
+  age. सत्यकामाः, "you who seek their true fruit", as Shankara reads it; MM has "lovers of truth".
+- **1.2.4:** विश्वरुची, "shining every way", the stored reading; Roer's and Basu's prints read विश्वरूपी, "of every form",
+  which MM and Roer translate.
+- **1.2.7:** "the eighteen forms": Shankara counts the sixteen priests, the sacrificer and the sacrificer's wife; MM
+  doubts it. The line keeps the number without the gloss.
+- **2.1.5:** सोमात्पर्जन्यः, "from the moon, the rain cloud", as Shankara reads the five fires; MM has "rain".
+- **2.1.8:** the seven प्राणाः are the senses (the seven openings of the head), as Shankara, MM and Roer all take them.
+- **2.2.3:** the stored संदधीत (doubtful) and the witnesses' सन्धीयत and संधयीत all mean "set (the arrow) on (the bow)",
+  so the line holds for every reading.
+- **3.1.4:** नातिवादी, "talks no more of other things", Shankara's sense; MM's "not a talker only" reads it the other way.
+- **3.2.1:** पुरुषम्, "that person", the knower of the self, as Shankara takes it (MM's note), not the highest person.
+- **3.2.4:** अलिङ्गात्, "without the mark of renunciation", as Shankara reads it; MM has "without right meditation", Roer
+  "by knowledge unattended by devotion".
+- **3.2.10:** शिरोव्रत, "the vow of the head", the Atharvaveda students' rite of carrying fire on the head (MM's and Roer's
+  notes); the line keeps the name.
 
 ## Index A, Index B and lines not to use in groups
 
@@ -140,7 +190,7 @@ None yet. Choosing lines for the Guide, with their indexes and cautions, is stag
 
 ## Not yet done
 
-- **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**
+- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
 - **2.2.3:** whether Shankara's text read संदधीत (the base's commentary) or संधयीत or सन्धीयत is open; another print of
   Shankara's commentary would settle it.
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to
