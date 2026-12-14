@@ -84,6 +84,13 @@ test('control and direction characters are dropped, line breaks kept, a stated o
   assert.equal((await handleReport(big, memory(), NOW)).status, 413);
 });
 
+test('a failed count write never fails a saved report', async () => {
+  const s = memory(), put = s.put;
+  s.put = async (k, v, o) => { if (k.startsWith('count:')) throw new Error('429 too many writes'); return put(k, v, o); };
+  assert.equal((await handleReport(post(good), s, NOW)).status, 201);
+  assert.equal([...s.m.keys()].filter((k) => k.startsWith('report:')).length, 1);
+});
+
 test('the day ceiling stops the queue filling', async () => {
   const s = memory();
   await s.put('count:2026-12-14', String(LIMITS.perDay));

@@ -64,22 +64,24 @@ function frame() {
     if (send.getAttribute('aria-busy') === 'true') return;
     send.setAttribute('aria-busy', 'true');
     status.textContent = 'Sending…';
+    // The line this send is about. The reader may close the form and open another line's before the answer comes, so
+    // the answer marks only this line's button, and touches the form only while it still shows this line.
+    const sent = current;
+    const mine = () => current === sent && dialog.open;
     try {
       const r = await fetch(ENDPOINT, {
         method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ kind: form.elements.kind.value, note: note.value, website: form.elements.website.value, ref: current.ref, where: current.where, context: current.context }),
+        body: JSON.stringify({ kind: form.elements.kind.value, note: note.value, website: form.elements.website.value, ref: sent.ref, where: sent.where, context: sent.context }),
       });
-      if (r.status === 429) status.textContent = 'Many reports came in today. Please try again tomorrow.';
-      else if (!r.ok) status.textContent = 'The report did not go through. Please try again in a while.';
-      else {
-        form.reset();
-        status.textContent = '';
-        dialog.close();
-        current.button.textContent = 'Reported, thank you';
-        current.button.disabled = true;
+      if (r.ok) {
+        sent.button.textContent = 'Reported, thank you';
+        sent.button.disabled = true;
+        if (mine()) { form.reset(); status.textContent = ''; dialog.close(); }
+      } else if (mine()) {
+        status.textContent = r.status === 429 ? 'Many reports came in today. Please try again tomorrow.' : 'The report did not go through. Please try again in a while.';
       }
     } catch (err) {
-      status.textContent = 'The report did not go through. Check the connection and try again.';
+      if (mine()) status.textContent = 'The report did not go through. Check the connection and try again.';
     } finally { send.removeAttribute('aria-busy'); }
   });
   return dialog;
@@ -87,6 +89,7 @@ function frame() {
 
 function open(button) {
   const d = frame(), line = lineOf(button);
+  if (current && current.button !== button) d.querySelector('form').reset();
   current = { ...line, button };
   d.querySelector('#rp-line').textContent = line.ref ? `About ${line.ref}` : '';
   d.querySelector('.rp-status').textContent = '';

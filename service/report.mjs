@@ -71,14 +71,16 @@ export async function handleReport(request, store, now = new Date()) {
   const context = b.context === 'answer' ? 'answer' : 'verse';
 
   // A ceiling on the day's reports, so a flood cannot fill the namespace or spend the day's free writes; the
-  // per-visitor limit is Cloudflare's own rate rule on this path, so no address is ever seen here. Not atomic (KV is
-  // not): two reports at once may both pass at the ceiling, which only lets the day run a report or two over.
+  // per-visitor limit is Cloudflare's own rate rule on this path, so no address is ever seen here. The count is a
+  // rough guard, not an exact one: KV takes about one write a second to a key and serves cached reads, so two reports
+  // at once may both pass at the ceiling or one count may be lost. Its write comes after the report is saved and never
+  // fails the report, so a reader is never told a saved report failed.
   const day = now.toISOString().slice(0, 10);
   const countKey = `count:${day}`;
   const count = Number(await store.get(countKey)) || 0;
   if (count >= LIMITS.perDay) return json(429, { error: 'busy' });
   const entry = { at: now.toISOString().slice(0, 16) + 'Z', kind, where, ref, note, context };
   await store.put(`report:${day}:${crypto.randomUUID()}`, JSON.stringify(entry), { expirationTtl: KEEP_DAYS * DAY });
-  await store.put(countKey, String(count + 1), { expirationTtl: 2 * DAY });
+  try { await store.put(countKey, String(count + 1), { expirationTtl: 2 * DAY }); } catch (e) { /* the count misses one */ }
   return json(201, { ok: true });
 }
