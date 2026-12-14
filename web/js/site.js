@@ -434,6 +434,10 @@ function addSend(copy, after) {
 }
 addPictures();
 document.addEventListener('leaves', addPictures);
+// "Report a problem" at the end of the same row (report.js): fetched only where a line can be reported.
+const addReports = () => { if (document.querySelector('.copy-quote')) import('./report.js').then((m) => m.addReports()).catch(() => {}); };
+addReports();
+document.addEventListener('leaves', addReports);
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('.leaf-pic');
   if (!b) return;

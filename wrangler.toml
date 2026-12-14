@@ -16,3 +16,9 @@ ASK_MODE = "router"
 [[kv_namespaces]]
 binding = "ASK_KV"
 id = "7f0c4602d4204c24957a986219e0ce1d"   # viveksarita-ask, made 2026-12-02
+
+# The correction queue for "Report a problem" (functions/api/report.js, read with tools/reports.py). Until this binding
+# names a real namespace the Function answers 503 and no page shows the button.
+[[kv_namespaces]]
+binding = "REPORT_KV"
+id = "f43d20ad2a5645898c9172088b50ab85"   # viveksarita-reports, made 2026-12-14

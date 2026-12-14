@@ -220,6 +220,24 @@ html:not(.js) .quote-more { display: none; }   /* without the script the fold ha
   @starting-style { .pic[open] { opacity: 0; scale: 0.97; } }
 }
 
+/* ---------------------------------------------------------------- report a problem
+   The short form a line's "Report a problem" opens (web/js/report.js); it wears the picture dialog's frame. */
+.rp-in { gap: var(--space-3); }
+.rp-line { font-size: var(--text-sm); color: var(--s-muted); }
+.rp-kinds { display: grid; gap: var(--space-2); margin: 0; padding: 0; border: 0; }
+.rp-kinds legend { margin-bottom: var(--space-2); font-weight: 600; }
+.rp-kind { display: flex; align-items: center; gap: var(--space-2); min-height: var(--target); }
+.rp-kind input { accent-color: var(--s-thread-line); width: 1.15em; height: 1.15em; }
+.rp-note-label { font-weight: 600; }
+.rp textarea { width: 100%; resize: vertical; }
+.rp textarea:user-invalid { border-color: var(--s-thread-line); }
+.rp-help { font-size: var(--text-sm); color: var(--s-muted); }
+.rp-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.rp-send[aria-busy="true"] { cursor: progress; }
+/* The row's last button is the quiet one: a report is rare, the other actions are the point of the row. */
+.rp-open { color: var(--s-muted); }
+.rp-open:disabled { cursor: default; }
+
 /* Today's card keeps its drawn edges in forced colors in home.css, with the rest of the card. */
 
 /* The quiet line under a situation or a topic's advice that names a guide on it (tools/sitegen/guides.py); shown
