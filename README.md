@@ -148,6 +148,7 @@ python3 -I -B tools/make_social.py                       # next week; open socia
 python3 -I -B tools/make_social.py --show-proposed       # also the allowlist rows waiting for review, marked NOT APPROVED
 python3 -I -B tools/make_social.py --week 2026-W50 --mark-used   # after drafting: log the week, then commit social/log.tsv
 python3 -I -B tools/make_social.py --self-test           # the gates on fixed cases; check_site.py runs them too
+python3 -I -B tools/make_repo_preview.py                 # the repository's social preview, 1280x640, to social/out/
 ```
 
 Selection fails closed. A verse card takes a line of the home page's daily round that is fine to forward, checked and
