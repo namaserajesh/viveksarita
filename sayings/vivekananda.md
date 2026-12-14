@@ -9,7 +9,7 @@ the same words in the same order (Rajesh Namase, 2026-12-12: "Yes"). Where the s
 punctuation, the row keeps the first print's punctuation and its Status says what the second print has. Where the
 words differ, the row stays Not verified and its Status gives the second print's reading. On 2026-12-13 the Meaning
 and Fits columns were written in our own words for the verified rows (stage 3); the rows not verified have none,
-since their wording may still change. On 2026-12-14 a third print, RY 1908, verified four more Raja Yoga rows,
+since their wording may still change. On 2026-12-14 a third print, RY 1908, verified five more Raja Yoga rows,
 whose Meaning and Fits were written then. A printer's misprint of a word (RY 1908 "retuals" for "rituals") counts as
 agreement and the row keeps the correct spelling (Rajesh Namase, 2026-12-14: "We will correct the typos and consider as
 verified"), as punctuation does (Rajesh Namase, 2026-12-13). Stage 4 picks rows for MAP and adds viral fakes to [`misattributed.md`](misattributed.md). Never
