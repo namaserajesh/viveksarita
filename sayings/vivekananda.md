@@ -10,7 +10,9 @@ punctuation, the row keeps the first print's punctuation and its Status says wha
 words differ, the row stays Not verified and its Status gives the second print's reading. On 2026-12-13 the Meaning
 and Fits columns were written in our own words for the verified rows (stage 3); the rows not verified have none,
 since their wording may still change. On 2026-12-14 a third print, RY 1908, verified four more Raja Yoga rows,
-whose Meaning and Fits were written then. Stage 4 picks rows for MAP and adds viral fakes to [`misattributed.md`](misattributed.md). Never
+whose Meaning and Fits were written then. A printer's misprint of a word (RY 1908 "retuals" for "rituals") counts as
+agreement and the row keeps the correct spelling (Rajesh Namase, 2026-12-14: "We will correct the typos and consider as
+verified"), as punctuation does (Rajesh Namase, 2026-12-13). Stage 4 picks rows for MAP and adds viral fakes to [`misattributed.md`](misattributed.md). Never
 take a line from en.wikisource.
 
 **Sources** (public domain; scans on the Internet Archive, read from the page images, never from the OCR alone):
@@ -37,7 +39,7 @@ take a line from en.wikisource.
   from the Mayavati Memorial (revised) edition of the Complete Works, so it carries the text from before the 1923
   revision; it is set in Indian type with the aphorisms in Devanagari, so it is not from the New York plates. Read on
   2026-12-14 for the eight Raja Yoga rows RY 1923 left Not verified (Rajesh Namase, 2026-12-13: "check deeply and see
-  if we can verify"): four agree and are now Verified. Printed page numbers run 10 behind the PDF page.
+  if we can verify"): five agree (one with a printer's misprint) and are now Verified. Printed page numbers run 10 behind the PDF page.
 - **CW3 C:** *The Complete Works of Swami Vivekananda*, vol. III, Advaita Ashrama, Calcutta, a later printing with no
   year in the scan record. Item `dli.ernet.6138`. Reset in a different type, with the same page numbers as CW3 1922.
 - **CW5 1947:** *The Complete Works of Swami Vivekananda*, vol. V, Advaita Ashrama (1947 in the scan record).
@@ -58,7 +60,7 @@ the file. A page in square brackets carries no printed number and is counted fro
 | Reference | Meaning | Fits | Status (source) |
 |---|---|---|---|
 | Vivekananda: "Each soul is potentially divine." | Every person has something of the divine in them, waiting to show | Someone writes themselves off as worthless; a reminder that no one is beneath respect | **Verified** (RY 1899, p. [vii], the motto page, in capitals in the print; stage 2: agrees with RY 1923, motto page, where the same words open a longer sentence) |
-| Vivekananda: "This is the whole of religion. Doctrines, or dogmas, or rituals, or books, or temples, or forms, are but secondary details." | | | **Not verified** (stage 1: RY 1899, p. [vii], the motto page, in capitals in the print; stage 2: RY 1923, motto page, drops every "or": "Doctrines, dogmas, rituals, books, temples, and forms are but secondary details"; RY 1908, motto page, gives the same words but misprints "rituals" as "retuals", so the row waits for a decision on misprints) |
+| Vivekananda: "This is the whole of religion. Doctrines, or dogmas, or rituals, or books, or temples, or forms, are but secondary details." | What matters is reaching the divine within; creeds, rites, books and buildings only serve that | Members arguing over the right ritual or the right book; a reminder of what they are for | **Verified** (stage 1: RY 1899, p. [vii], the motto page, in capitals in the print; stage 2: RY 1923, motto page, drops every "or": "Doctrines, dogmas, rituals, books, temples, and forms are but secondary details"; RY 1908, motto page, agrees, with the printer's misprint "retuals" for "rituals", which counts as agreement) |
 | Vivekananda: "Take one thing up and do it, and see the end of it, and before you have seen the end, do not give it up." | Finish what you start before you reach for the next thing | A member who keeps starting projects and dropping them halfway | **Verified** (RY 1899, p. 70; stage 2: agrees with RY 1923, p. 71) |
 | Vivekananda: "Take up one idea. Make that one idea your life; dream of it; think of it; live on that idea." | | | **Not verified** (stage 1: RY 1899, p. 70; stage 2: RY 1923, p. 71, reads "dream of it, think of it, and live on that alone"; RY 1908, p. 55, reads "think of it; dream of it; live on that idea") |
 | Vivekananda: "Be not afraid if you are not perfect in all of these; work, and the others will come." | | | **Not verified** (stage 1: RY 1899, p. 91; "these" are chastity, non-injuring, pardoning, truth and faith, named just before; stage 2: RY 1923, p. 91, words the passage differently; RY 1908, p. 71, reads "work, they will come") |
