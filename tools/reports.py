@@ -12,7 +12,7 @@ what the reader wrote and where (service/report.mjs), and lives 180 days unless 
 
 A report is a lead, never a correction: check it against the source and the page images before changing a line, the
 way every line is checked (CONTRIBUTING.md)."""
-import argparse, csv, json, os, re, sys, urllib.parse, urllib.request
+import argparse, csv, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
 
 ACCOUNT = '0c3ac6ca33292553992152c718e5348c'   # Rajesh Personal Cloudflare account (wrangler.toml: the Pages project)
@@ -48,6 +48,18 @@ def keys(token, ns):
             return out
 
 
+def shown(text):
+    """A field as it may be printed: any control or format character (other than a line break) is written as its
+    code, so a stored note can never move the terminal's cursor or reverse a line."""
+    return ''.join(c if c == '\n' or not unicodedata.category(c).startswith('C') else f'<U+{ord(c):04X}>' for c in str(text))
+
+
+def cell(text):
+    """A field as a sheet cell: one that a spreadsheet would read as a formula gets a leading apostrophe."""
+    text = shown(text).replace('\n', ' / ')
+    return "'" + text if text[:1] in ('=', '+', '-', '@', '\t', '\r') else text
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--since', help='only reports from this day on (YYYY-MM-DD)')
@@ -70,7 +82,7 @@ def main():
     rows = []
     for k in names:
         v = json.loads(call(token, f'/accounts/{ACCOUNT}/storage/kv/namespaces/{ns}/values/{urllib.parse.quote(k, safe="")}'))
-        rows.append({'key': k, **{f: v.get(f, '') for f in ('at', 'kind', 'context', 'ref', 'where', 'note')}})
+        rows.append({'key': k, **{f: shown(v.get(f, '')) for f in ('at', 'kind', 'context', 'ref', 'where', 'note')}})
     for r in rows:
         print(f"{r['at']}  {r['kind']:<8} {r['context']:<6} {r['ref'] or '-'}  https://viveksarita.com{r['where']}")
         if r['note']:
@@ -81,7 +93,7 @@ def main():
         with open(a.tsv, 'w', newline='') as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0]) if rows else ['key', 'at', 'kind', 'context', 'ref', 'where', 'note'], delimiter='\t')
             w.writeheader()
-            w.writerows(rows)
+            w.writerows({k: cell(v) for k, v in r.items()} for r in rows)
 
 
 if __name__ == '__main__':

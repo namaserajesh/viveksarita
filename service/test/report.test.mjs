@@ -75,6 +75,15 @@ test('long notes are cut, control characters removed, an answer report is marked
   assert.equal(v.context, 'answer');
 });
 
+test('control and direction characters are dropped, line breaks kept, a stated oversize refused unread', async () => {
+  const s = memory();
+  await handleReport(post({ ...good, note: 'one\r\ntwo\u001b[2J\u202eevil\u0085' }), s, NOW);
+  const v = JSON.parse([...s.m].find(([k]) => k.startsWith('report:'))[1].v);
+  assert.equal(v.note, 'one\ntwo[2Jevil');
+  const big = new Request(ORIGIN + '/api/report', { method: 'POST', headers: { origin: ORIGIN, 'content-type': 'application/json', 'content-length': '999999' }, body: '{}' });
+  assert.equal((await handleReport(big, memory(), NOW)).status, 413);
+});
+
 test('the day ceiling stops the queue filling', async () => {
   const s = memory();
   await s.put('count:2026-12-14', String(LIMITS.perDay));

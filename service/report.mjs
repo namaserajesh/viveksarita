@@ -27,7 +27,10 @@ const json = (status, body) => new Response(JSON.stringify(body), {
 // A page of this site, with an optional anchor: "/scriptures/gita/2/#v2-47". Anything else (another site, a script,
 // a query string) is refused, so the queue only ever points at our own pages.
 const WHERE = /^\/(?:[a-z0-9-]+\/)*(?:#[a-z0-9-]{1,60})?$/;
-const clean = (s, max) => String(s ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '').trim().slice(0, max);
+// Control characters (C0 but the line break, C1) and the direction marks that reorder what an editor reads are
+// dropped, so a note prints as the reader typed it, never as terminal codes or reversed text.
+const clean = (s, max) => String(s ?? '').replace(/\r\n?/g, '\n')
+  .replace(/[\u0000-\u0009\u000b-\u001f\u007f-\u009f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, '').trim().slice(0, max);
 
 export async function handleReport(request, store, now = new Date()) {
   const url = new URL(request.url);
@@ -37,8 +40,22 @@ export async function handleReport(request, store, now = new Date()) {
   const origin = request.headers.get('origin');
   if (!origin || origin !== url.origin) return json(403, { error: 'origin' });
   if (!/^application\/json\b/i.test(request.headers.get('content-type') || '')) return json(415, { error: 'type' });
-  const text = await request.text();
-  if (text.length > LIMITS.body) return json(413, { error: 'size' });
+  // The size is checked before the body is read: by its stated length, then while reading, so an oversized or
+  // unstated body is never held in memory whole.
+  if (Number(request.headers.get('content-length')) > LIMITS.body) return json(413, { error: 'size' });
+  let text = '';
+  if (request.body) {
+    const reader = request.body.getReader(), dec = new TextDecoder();
+    let bytes = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > LIMITS.body) { await reader.cancel(); return json(413, { error: 'size' }); }
+      text += dec.decode(value, { stream: true });
+    }
+    text += dec.decode();
+  }
   let b;
   try { b = JSON.parse(text); } catch (e) { return json(400, { error: 'json' }); }
   if (!b || typeof b !== 'object' || Array.isArray(b)) return json(400, { error: 'json' });
