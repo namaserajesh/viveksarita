@@ -414,6 +414,36 @@
    "cover": null
   },
   {
+   "id": "Shvetashvatara",
+   "name": "Shvetashvatara Upanishad",
+   "short": "Shvetashvatara",
+   "nav": null,
+   "in_sentence": "the Shvetashvatara Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/shvetashvatara-upanishad",
+   "url": "scriptures/shvetashvatara-upanishad",
+   "pigment": "shvetashvatara",
+   "icon": null,
+   "unit": "chapters",
+   "numbering": "Cited as chapter and verse: 4.3 is verse 3 of chapter 4 (113 verses: 16, 17, 21, 22, 14 and 23). Quote the Sanskrit with the number.",
+   "blurb": "The whole Shvetashvatara Upanishad: what is the cause of the world, and the one God who is known by devotion and meditation.",
+   "aliases": [
+    "shvetashvatara upanishad",
+    "svetasvatara upanishad",
+    "shvetashvatara",
+    "svetasvatara"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "varma-shvetashvatara-1916"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",
