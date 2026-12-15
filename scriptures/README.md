@@ -33,7 +33,7 @@ never to use in a group.
 | Upanishads | [Mandukya Upanishad](upanishads/mandukya-upanishad/README.md) | 12 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | Mantra number (`Mandukya 7`); Gaudapada's karikas are not stored |
 | Upanishads | [Prashna Upanishad](upanishads/prashna-upanishad/README.md) | 67 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | prashna.passage in Shankara's numbering (`Prashna 3.6`) |
 | Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | valli.anuvaka (`Taittiriya 2.1`) |
-| Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit only, no meanings or indexes yet) | chapter.verse (`Shvetashvatara 4.3`) |
+| Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | chapter.verse (`Shvetashvatara 4.3`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
