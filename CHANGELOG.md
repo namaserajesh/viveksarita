@@ -5,6 +5,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Changed
+- Draft for issue #95 item 1, the five Indian family situations (parents oppose a marriage, choosing a partner,
+  an elder between a youngster and the parents, in-laws, dowry pressure): all five already stand in MAP.md theme
+  L9 with counsel, longer answers, next steps, examples and Ask matching, so no rows were added. The dowry
+  counsel now names the law: giving, taking or demanding dowry is an offense in India under the Dowry
+  Prohibition Act, 1961, with the safety step kept. The check, with every cited verse and its status, is in
+  `docs/family-situations-draft-95.md`. A draft until Rajesh Namase approves the wording.
 - Cloudflare Web Analytics is written into our own pages instead of being injected at the edge, so each page keeps its
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
@@ -230,7 +236,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Topic notes for the writer (`docs/ask/policy-notes.tsv`, kind `topic`), picked by code's word checks: politics (take
   no side, help with the part about the person's own life), rites (explain what a vow, a fast, a puja or a mantra means;
   never prescribe one, a count or a remedy) and dowry (say once that giving, taking or demanding dowry is an offense
-  under the Dowry Prohibition Act, 1961; safety first). Dowry is a legal matter in code too and carries its own HELP line
+  under the Dowry Prohibition Act, 1961, sections 3 and 4; safety first). Dowry is a legal matter in code too and carries its own HELP line
   naming the Act, a lawyer and 112. The guide's rules gained Rites, Forecasts and Politics bounds and a wider Health bound.
 - The dowry advice now says that dowry is against the law in India and that safety comes first (a draft for Rajesh
   Namase to read). The device's word list reads health, fasts, pujas and mantras, the astrologer's word and family words
