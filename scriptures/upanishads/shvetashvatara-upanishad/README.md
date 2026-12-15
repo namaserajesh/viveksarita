@@ -53,6 +53,19 @@ checked against F. Max Müller, Sacred Books of the East 15 (1884), the Shvetash
 E. Roer's 1853 translation, pp. 45 to 69. No wording copied. God, Rudra and Shiva are kept as the text names them,
 without softening; which lines suit which audience is stage 4.
 
+## Corrections log
+
+- **Ingest, two reads (2026-12-14):** reader A and reader B read every verse from the page images of the base, each
+  without seeing the other's work, and each verse was then compared with the witness, read once. The two reads match
+  letter for letter on 66 verses, differ only in spacing on 10, at a mark on 14, and at a letter on 23; each
+  difference, and how it was settled, is on that verse's Check line (counts taken from the Check lines in the review
+  of 2026-12-15).
+- **No reading was changed from the witness.** Every witness difference is recorded on its Check line with the base
+  kept.
+- **Review of 2026-12-15 (Rajesh Namase):** 1.10's closing number, on a line of its own, joined to the verse's second
+  line (the index check refused it). The reviewer compared 1.3, 3.8, 4.20 and 6.11 with the base's page images
+  (printed pp. 5, 49, 78, 106): all four agree letter for letter with the stored text.
+
 ## Not yet done
 
 - **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**

@@ -96,8 +96,7 @@ Check: base: Varma 1916, printed p. 17, page image read twice independently on 2
 ## 1.10
 
 क्षरं प्रधानममृताक्षरं हरः क्षरात्मानावीशते देव एकः ।  
-तस्याभिध्यानाद्योजनात् तत्त्वभावाद् भूयश्चान्ते विश्वमायानिवृत्तिः  
-॥१०॥  
+तस्याभिध्यानाद्योजनात् तत्त्वभावाद् भूयश्चान्ते विश्वमायानिवृत्तिः ॥१०॥  
 
 EN (ours): The perishable is the primal matter; the immortal, imperishable one is Hara. The one God rules the perishable and the self. By meditating on him, joining him, and becoming that truth, in the end all illusion ceases.
 

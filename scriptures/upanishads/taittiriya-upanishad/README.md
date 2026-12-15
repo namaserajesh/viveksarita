@@ -66,6 +66,17 @@ sense is given; the sharpest case is 1.4, where the stored प्रमा भ�
 witness reading प्र मा पाहि प्र मा पद्यस्व, which Müller follows, is recorded on the Check line for a maintainer look
 before release.
 
+## Corrections log
+
+- **Ingest, two reads (2026-12-14):** reader A and reader B read every anuvaka from the page images of the base, each
+  without seeing the other's work, and each anuvaka was then compared with the witness, read once. The two reads match
+  letter for letter on 12 anuvakas, differ only at a mark or in spacing on 15, and differ at a letter on 4; each
+  difference, and how it was settled, is on that anuvaka's Check line (counts taken from the Check lines in the review
+  of 2026-12-15).
+- **No reading was changed from the witness.** Every witness difference is recorded on its Check line with the base
+  kept. Review of 2026-12-15 (Rajesh Namase): 1.4 प्रमा भाहि stays as printed, since भाहि is a sound form (imperative
+  of भा, "shine": "shine forth to me"); the witness's प्र मा पाहि is a variant, not a correction.
+
 ## Not yet done
 
 - **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
