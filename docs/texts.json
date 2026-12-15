@@ -385,6 +385,35 @@
    "cover": null
   },
   {
+   "id": "Taittiriya",
+   "name": "Taittiriya Upanishad",
+   "short": "Taittiriya",
+   "nav": null,
+   "in_sentence": "the Taittiriya Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/taittiriya-upanishad",
+   "url": "scriptures/taittiriya-upanishad",
+   "pigment": "taittiriya",
+   "icon": null,
+   "unit": "vallis",
+   "numbering": "Cited as valli and anuvaka: 2.1 is the first anuvaka of the Brahmananda valli, in the division of Shankara's prints (31 anuvakas: 12, 9 and 10). Quote the Sanskrit with the number.",
+   "blurb": "The whole Taittiriya Upanishad: the teacher's parting instruction, the five sheaths, and Bhrigu's search for Brahman.",
+   "aliases": [
+    "taittiriya upanishad",
+    "taittiriyopanishad",
+    "taittiriya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "anandashram-taittiriya-1889"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",
