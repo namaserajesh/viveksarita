@@ -14188,6 +14188,129 @@
    }
   }
  },
+ "scriptures/upanishads/taittiriya-upanishad/taittiriya-1.md": {
+  "intro": [
+   "Anuvakas 1.1 to 1.12 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+  ],
+  "sections": [],
+  "text": "Taittiriya",
+  "title": "Taittiriya Upanishad, Shiksha valli",
+  "verses": {
+   "101": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 18-20, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: यत्रासौ, शीर्षकपाले, श्रोत्रपतिविज्ञानपतिः for base श्रोत्रपतिर्विज्ञानपतिः; otherwise agrees."
+   },
+   "119": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 20-21, page image read twice independently on 2026-12-14 (marks/spacing (A माँसं स्नावास्थि, इदँ सर्वम्, पाङ्क्तँ स्पृणोति stored, witness splits agree; B joins them and adds hook in माँसँस्नावा)). Witness: Nirnaya printed p. 21: अवान्तरदिशाः for base अवान्तरदिशः, प्राणो व्यानोऽपान order for base प्राणोऽपानो व्यान, मांसं and इदं सर्वम् anusvara spellings; otherwise agrees."
+   },
+   "133": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 22-23, page image read twice independently on 2026-12-14 (marks/spacing (A splits इदँ सर्वम् and ओँ शोमिति stored, witness agrees; B joins)). Witness: Nirnaya printed p. 21: इदं सर्वम्, ओं शोमिति, शंसन्ति anusvara spellings, अनुकृतिर्ह for base अनुकृतिह; otherwise agrees."
+   },
+   "147": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 23-24, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: ऋतं च etc. split, स्वाध्यायप्रवचने without hyphen, तपोनित्यः joined; agrees in words."
+   },
+   "165": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 25, page image read twice independently on 2026-12-14 (marks/spacing (A द्रविणँ सवर्चसम् stored, witness split agrees; B joins)). Witness: Nirnaya printed p. 22: द्रविणं सवर्चसम् anusvara spelling; otherwise agrees."
+   },
+   "175": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 26-29, page image read twice independently on 2026-12-14 (marks/spacing (A अस्माकँ सुचरितानि split stored, witness agrees; B joins)). Witness: Nirnaya printed p. 22: वेदमनूच्याचार्यो, अस्माकं, श्रेयांसो, संमर्शिनः, संविंदा spellings, नो इतराणि three times, and त्वयाऽऽसनेन न प्रश्वसितव्यम् with न for base त्वयाऽऽसनेन प्रश्वसितव्यम् (recorded, base kept, both reads agree); otherwise agrees."
+   },
+   "18": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9, page image read twice independently on 2026-12-14 (marks (B ॐँ, A ॐ; plain stored)). Witness: Nirnaya printed pp. 19-20: शिक्षाध्यायः for base शीक्षाध्यायः, संतानः for सन्तानः; otherwise agrees."
+   },
+   "206": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 30-33, page image read twice independently on 2026-12-14 (marks (B ॐँ, A ॐ; plain stored)). Witness: Nirnaya printed pp. 22-23: शं नो and शं न split for base शन्नो and शन्न, segment number before ॐ शान्तिः; otherwise agrees."
+   },
+   "26": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9-12, page image read twice independently on 2026-12-14 (letters (A अधिज्योतिष- twice, B अधिज्यौतिष-, witness confirms B, stored; B सुंवर्ग्येण, A and witness सुवर्ग्येण, stored; spacing of ँसन्धानम् settled joined)). Witness: Nirnaya printed p. 20: संहिता/संधि anusvara spellings, प्रवचनं संधानम् and प्रजननं संधानम् split, अधरा हनुः and उत्तरा हनुः split; agrees in words, including अधिज्यौतिषम् and सुवर्ग्येण."
+   },
+   "5": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 2-7, page image read twice independently on 2026-12-14 (marks (B shows candrabindu hook on final ॐ, A plain ॐ; plain stored); A also records small-type invocation ॐ तत्सद्ब्रह्मणे नमः above mantra, not stored). Witness: Nirnaya printed p. 19: prefixes ॐ and prints the whole shanti twice; otherwise agrees in words."
+   },
+   "53": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 12-15, page image read twice independently on 2026-12-14 (marks/spacing only (भूरि विश्रुवम् split as A and witness)). Witness: Nirnaya printed p. 20: कुर्वाणा चीरमात्मनः, वासांसि, अन्नपाने, यशो जने, श्रेयान् वस्यसो, निभगाहं, यथापः, and प्र मा पाहि प्र मा पद्यस्व for base प्रमा भाहि प्रमा पद्यस्व (recorded, base kept, both reads agree); otherwise agrees."
+   },
+   "78": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 15-18, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed pp. 20-21: तासामुह, सुवरित्यसौ for base सुव इत्यसौ, ताश्चतस्रश्चतस्रो for second चतस्रश्चतस्रो; otherwise agrees."
+   }
+  }
+ },
+ "scriptures/upanishads/taittiriya-upanishad/taittiriya-2.md": {
+  "intro": [
+   "Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+  ],
+  "sections": [],
+  "text": "Taittiriya",
+  "title": "Taittiriya Upanishad, Brahmananda valli",
+  "verses": {
+   "109": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read twice independently on 2026-12-14 (Base printed pp. 69-71. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव."
+   },
+   "126": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read twice independently on 2026-12-14 (Base printed pp. 72-82. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees."
+   },
+   "164": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read twice independently on 2026-12-14 (Base printed pp. 82-83. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees."
+   },
+   "22": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, page image read twice independently on 2026-12-14 (Base printed pp. 50-53. A and B differ at one letter: A सर्वे, B सर्वं; B stored, as witness reads. A placed this verse in 2.1 and the prose in 2.2; division follows base colophons.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads पृथिवीं for पृथिवीँ and अन्नं for अन्नँ (twice); otherwise agrees, including सर्वं."
+   },
+   "42": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 53-55, page image read twice independently on 2026-12-14 (Base printed pp. 53-55. A and B match in every letter (danda spacing only).). Witness: Nirnaya Sagar 1925, printed p. 23. Witness agrees in words; it separates ऋग्दक्षिणः पक्षः where base joins ऋग्दक्षिणःपक्षः."
+   },
+   "5": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 38-50, page image read twice independently on 2026-12-14 (Base printed pp. 38-49. A and B differ at two letters: A तदेषाऽभ्युका and संभृतः, B तदेषाऽभ्युक्ता and संभूतः; B stored, as witness reads. A placed the following verse in 2.1; division here follows base colophon and witness.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads ॐ for ॐँ and सर्वान् कामान् सह for सर्वान्कामान्सह; otherwise agrees, including संभूतः and तदेषाऽभ्युक्ता."
+   },
+   "59": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 55-57, page image read twice independently on 2026-12-14 (Base printed pp. 55-56. A and B differ at one letter: A बिभेति, B विभेति; A stored, as witness reads.). Witness: Nirnaya Sagar 1925, printed p. 23-24. Witness agrees, including बिभेति."
+   },
+   "74": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, page image read twice independently on 2026-12-14 (Base printed pp. 56-59. A covers only the opening verse and the first prose sentence (to आत्माऽऽनन्दमयः) and agrees there; no A read for the rest, so B alone for the remainder.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness agrees in words, including आत्माऽऽनन्दमयः."
+   },
+   "90": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read twice independently on 2026-12-14 (Base printed pp. 60-69. No A read present (read-A-part2 missing); B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees."
+   }
+  }
+ },
+ "scriptures/upanishads/taittiriya-upanishad/taittiriya-3.md": {
+  "intro": [
+   "Anuvakas 3.1 to 3.10 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+  ],
+  "sections": [],
+  "text": "Taittiriya",
+  "title": "Taittiriya Upanishad, Bhrigu valli",
+  "verses": {
+   "103": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 91, page image read twice independently on 2026-12-14 (Base printed pp. 91. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 27. Witness agrees in words; it separates महान् भवति and महान् कीर्त्या where base joins them."
+   },
+   "115": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 91-98, page image read twice independently on 2026-12-14 (Base printed pp. 91-98. A and B differ at four places: A एतद्धा, कामरूप्य, मदन्तमाश्मि, अभ्यभवा३म्; B एतद्वा, कामरुप्य, मदन्तमा३श्मि, अभ्यभवारम्. एतद्वा and कामरूप्य stored, as witness reads; मदन्तमाश्मि and अभ्यभवा३म् stored on a third enlarged look at printed p. 97 (PDF 100), where no pluta ३ stands in माश्मि and the ३ stands in अभ्यभवा३म्.). Witness: Nirnaya Sagar 1925, printed p. 27-28. Witness reads आराध्यस्मा for base अराध्यस्मा, अन्नं for अन्नँ/अन्न ँ throughout, हा ३ वु for हा३वु, अहमन्नादो २ (twice) for अहमन्नादो३ऽ, अहं श्लोककृत् for अह ँ श्लोककृत्, ऋता ३ स्य, ना ३ भायि and मा ३ वाः with the ३ separated, देवेभ्योऽमृतस्य for देवेभ्यो अमृतस्य, मदन्तमद्मि for मदन्तमाश्मि, अभ्यभवाम् for अभ्यभवा३म्, सुवर्णज्योतिः for सुवर्न ज्योतीः, and इमांल्लोकान् for इमाँल्लोकान्; otherwise agrees, including एतद्वा and कामरूप्य."
+   },
+   "18": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page image read twice independently on 2026-12-14 (Base printed pp. 87. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees."
+   },
+   "30": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page image read twice independently on 2026-12-14 (Base printed pp. 87. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees."
+   },
+   "42": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87-88, page image read twice independently on 2026-12-14 (Base printed pp. 87-88. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees."
+   },
+   "5": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 85-86, page image read twice independently on 2026-12-14 (Base printed pp. 85-86. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच and has no हरिः ॐँ before भृगुर्वै; otherwise agrees."
+   },
+   "54": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 88, page image read twice independently on 2026-12-14 (Base printed pp. 88. A and B match in every letter (B file has replacement characters in व्यजानात्; A reading stored).). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees."
+   },
+   "66": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 89, page image read twice independently on 2026-12-14 (Base printed pp. 89. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness separates व्योमन् प्रतिष्ठिता, महान् भवति and महान् कीर्त्या where base joins them; otherwise agrees."
+   },
+   "79": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90, page image read twice independently on 2026-12-14 (Base printed pp. 90. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26-27. Witness agrees in words; it separates महान् भवति and महान् कीर्त्या where base joins them."
+   },
+   "91": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90-91, page image read twice independently on 2026-12-14 (Base printed pp. 90-91. A and B match in every letter (A file has replacement characters in महान्कीर्त्या; B reading stored).). Witness: Nirnaya Sagar 1925, printed p. 27. Witness separates महान् भवति, महान् कीर्त्या and अन्नवानन्नादो भवति where base joins them; otherwise agrees."
+   }
+  }
+ },
  "scriptures/vedanta/yoga-vasistha/mumukshu-2-6-9.md": {
   "intro": [
    "**Context.** Book 2 of the Yoga Vasistha (मुमुक्षुव्यवहारप्रकरणम्) has Vasistha teaching Rama in sargas 4 to 9 that human effort (पौरुष) outweighs destiny (दैव). Five verses from sargas 6, 8 and 9 are stored here.",
