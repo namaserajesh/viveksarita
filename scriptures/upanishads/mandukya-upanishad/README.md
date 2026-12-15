@@ -127,3 +127,5 @@ None yet. Choosing lines for the Guide, with their indexes and cautions, is stag
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to
   true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+
+Gaudapada's verses on this text are stored separately as the [Mandukya Karika](../mandukya-karika/README.md), a reading text only.

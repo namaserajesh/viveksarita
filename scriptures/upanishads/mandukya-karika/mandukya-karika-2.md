@@ -1,0 +1,307 @@
+# Mandukya Karika, chapter 2: Vaitathya
+
+Verses 2.1 to 2.38 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance.
+
+## 2.1
+
+वैतथ्य सर्वभावाना स्वप्न आहुर्मनीषिण ।  
+अन्त स्थानात्तु भावाना संवृतत्वेन हेतुना ॥ १ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 122, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.2
+
+अदीर्घत्वाच्च कालस्य गत्वा देहान्न पश्यति ।  
+प्रतिबुद्धश्च वै सर्वस्तस्मिन्देशे न विद्यते ॥ २ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.3
+
+अभावश्च रथादीना श्रूयते न्यायपूर्वकम् ।  
+वैतथ्य तेन वै प्राप्त स्वप्न आहु प्रकाशितम् ॥ ३ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.4
+
+अन्त स्थानात्तु भेदाना तस्माज्जागरिने स्मृतम् ।  
+यथा तत्र तथा स्वप्ने संवृतत्वेन भिद्यते ॥ ४ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.5
+
+स्वप्नजागरिते स्थाने ह्येकमाहुर्मनीषिण ।  
+भेदानां हि समत्वेन प्रसिद्धेनैव हेतुना ॥ ५ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.6
+
+आदावन्ते च यन्नास्ति वर्तमानेऽपि तत्तथा ।  
+वितथै सदृशा सन्तोऽवितथा इव लक्षिताः ॥ ६ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.7
+
+सप्रयोजनता तेषां स्वप्ने विप्रतिपद्यते ।  
+तस्मादाद्यन्तवत्त्वेन मिथ्यैव खलु ते स्मृता ॥ ७ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.8
+
+अपूर्व स्थानिधर्मो हि यथा स्वर्गनिवासिनाम् ।  
+तानय प्रेक्षते गत्वा यथैवेह सुशिक्षितः ॥ ८ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 126, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.9
+
+स्वप्नवृत्तावपि त्वन्तश्चेतसा कल्पित त्वसत् ।  
+बहिश्चेतो गृहीत सद्दृष्ट वैतथ्यमेतयो ॥ ९ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.10
+
+जाग्रद्वृत्तावपि त्वन्तश्चेतसा कल्पिन त्वसत् ।  
+बहिश्चेतोगृहीत सद्युक्त वैतथ्यमेतयो ॥ १० ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.11
+
+उभयोरपि वैतथ्य भेदाना स्थानयोर्यदि ।  
+क एतान्बुध्यते भेदान्को वै तेषा विकल्पक ॥११॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.12
+
+कल्पयत्यात्मनात्मानमात्मा देव स्वमायया ।  
+स एव बुध्यते भेदानिति वेदान्तनिश्चयः ॥ १२ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.13
+
+विकरोत्यपरान्भावानन्तश्चित्ते व्यवस्थितान् ।  
+नियताश्च बहिश्चिच्त एव कल्पयते प्रभुः ॥ १३ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.14
+
+चित्तकाला हि येऽन्तस्तु द्वयकालाश्च ये बहि ।  
+कल्पिता एव ते सर्वे विशेषो नान्यहेतुक ॥ १४ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 129, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.15
+
+अव्यक्ता एव येऽन्तस्तु स्फुटा एव च ये बहि ।  
+कल्पिता एव ते सर्वे विशेषस्त्विन्द्रियान्तरे ॥ १५ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.16
+
+जीव कल्पयते पूर्व ततो भावान्पृथग्विधान् ।  
+बाह्यानाध्यात्मिकाश्चैव यथाविद्यस्तथास्मृति ॥ १६ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.17
+
+अनिश्चिता यथा रज्जुरन्धकारे विकल्पिता ।  
+सर्पधारादिभिर्भावैस्तद्वदात्मा विकल्पित ॥ १७ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.18
+
+निश्चिताया यथा रज्ज्वा विकल्पो विनिवर्तते ।  
+रज्जुरेवेति चाद्वैत तद्वदात्मविनिश्चयः ॥ १८ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.19
+
+प्राणादिभिरनन्तैस्तु भावैरेतैर्विकल्पित ।  
+मायैषा तस्य देवस्य ययाय मोहित स्वयम् ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.20
+
+प्राण इति प्राणविदो भूतानीति च तद्विद ।  
+गुणा इति गुणविदस्तत्त्वानीति च तद्विदः ॥ २० ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.21
+
+पादा इति पादविदो विषया इति तद्विद ।  
+लोका इति लोकविदो देवा इति च तद्विद ॥ २१ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.22
+
+वेदा इति वेदविदो यज्ञा इति च तद्विद ।  
+भोक्तेति च भोक्तृविदो भोज्यमिति च तद्विद ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.23
+
+सूक्ष्म इति सूक्ष्मविदः स्थूल इति च तद्विद ।  
+मूर्त इति मूर्तविदोऽमूर्त इति च तद्विद ॥ २३ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.24
+
+काल इति कालविदो दिश इति च तद्विदः ।  
+वादा इति वादविदो भुवनानीति तद्विद ॥ २४ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.25
+
+मन इति मनोविदो बुद्धिरिति च तद्विद ।  
+चित्तमिति चित्तविदो धर्माधर्मौ च नद्विद ॥ २५ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.26
+
+पञ्चविंशक इत्येके षड्विंश इति चापरे ।  
+एकत्रिंशक इत्याहुरनन्त इति चापरे ॥ २६ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.27
+
+लोकाँल्लोकविद प्राहुराश्रमा इति तद्विदः ।  
+स्त्रीपुनपुसक लैङ्गाः परापरमथापरे ॥ २७ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.28
+
+सृष्टिरिति सृष्टिविदो लय इति च तद्विद ।  
+स्थितिरिति स्थितिविद सर्वे चेह तु सर्वदा ॥२८॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.29
+
+य भाव दर्शयेद्यस्य त भाव स तु पश्यति ।  
+त चावति स भूत्वासौ तद्ग्रह समुपैति तम् ॥ २९ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.30
+
+एतैरेषोऽपृथग्भावै पृथगेवेति लक्षित ।  
+एव यो वेद तत्त्वेन कल्पयेत्सोऽविशङ्कित ॥ ३० ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.31
+
+स्वप्रमाये यथा दृष्टे गन्धर्वनगर यथा ।  
+तथा विश्वमिद दृष्ट वेदान्तेषु विचक्षणै ॥ ३१ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 135, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.32
+
+न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः ।  
+न मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता ॥ ३२ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 136, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.33
+
+भावैरसद्भिरेवायमद्वयेन च कल्पित ।  
+भावा अप्यद्वयेनैव तस्मादद्वयता शिवा ॥ ३३ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 138, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.34
+
+नात्मभावेन नानेद न स्वेनापि कथचन ।  
+न पृथङ् नापृथक्किंचिदिति तत्त्वविदो विदु ॥ ३४ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 139, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.35
+
+वीतरागभयक्रोधैर्मुनिभिर्वेदपारगै ।  
+निर्विकल्पो ह्यय दृष्ट प्रपञ्चोपशमोऽद्वय ॥ ३५ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 140, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.36
+
+तस्मादेव विदित्वैनमद्वैते योजयेत्स्मृतिम् ।  
+अद्वैत समनुप्राप्य जडवल्लोकमाचरेत् ॥ ३६ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.37
+
+निःस्तुतिर्निर्नमस्कारो निःस्वधाकार एव च ।  
+चलाचलनिकेतश्च यतिर्यादृच्छिको भवेत् ॥ ३७ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+
+## 2.38
+
+तत्त्वमाध्यात्मिक दृष्ट्वा तत्त्व दृष्ट्वा तु बाह्यत ।  
+तद्वीभूतस्तदारामस्तत्त्वादप्रच्युतो भवेत् ॥ ३८ ॥  
+
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 142, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
