@@ -9,6 +9,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Shvetashvatara Upanishad, stage 3: our one-line English for all 113 verses, checked against Max Müller's 1884
+  and Roer's 1853 translations. Still unreleased.
 - The Shvetashvatara Upanishad, the whole text (GitHub issue #114), ingest and check only, unreleased: 113 verses in
   six chapters, copied from the page images of Varma's 1916 print (edition registered with this change), each read
   twice independently, compared with the Nirnaya Sagar 1925 plain text read once. 52 verses print-checked, 61
