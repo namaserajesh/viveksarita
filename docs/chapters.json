@@ -14196,16 +14196,16 @@
   "text": "Shvetashvatara",
   "title": "Shvetashvatara Upanishad, chapter 1",
   "verses": {
-   "103": {
+   "102": {
     "check": "base: Varma 1916, printed p. 22, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
    },
-   "111": {
+   "110": {
     "check": "base: Varma 1916, printed p. 23, page image read twice independently on 2026-12-14 (letters (A स्वदेहमरणिं, B स्वदेहमराणिं; A and witness stored)). Witness: Nirnaya printed p. 121, carried to p. 122: agrees, including स्वदेहमरणिं."
    },
-   "119": {
+   "118": {
     "check": "base: Varma 1916, printed p. 23, page image read twice independently on 2026-12-14 (letters/marks (A दधिनीव and double avagraha, B दधनीव and avagrahas faint; दधनीव from B and witness, avagrahas from A)). Witness: Nirnaya printed p. 122: reads दधनीव and स्रोतस्स्वरणीषु and एवमात्मात्मनि without avagrahas; otherwise agrees."
    },
-   "127": {
+   "126": {
     "check": "base: Varma 1916, printed p. 24, page image read twice independently on 2026-12-14 (letters (A सर्वंव्यापिनमामात्मानं with extra मा, B सर्वव्यापिनमात्मानं; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including सर्वव्यापिनमात्मानं."
    },
    "14": {
@@ -14238,10 +14238,10 @@
    "78": {
     "check": "base: Varma 1916, printed p. 18, page image read twice independently on 2026-12-14 (spacing only (तत्त्वभावाद् split in A, joined in B; A stored)). Witness: Nirnaya printed p. 121: agrees in words (तस्याभिध्यानाद्योजनात्तत्त्वभावाद्भूयश्चान्ते joined)."
    },
-   "87": {
+   "86": {
     "check": "base: Varma 1916, printed p. 19, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
    },
-   "95": {
+   "94": {
     "check": "base: Varma 1916, printed p. 21, page image read twice independently on 2026-12-14 (marks (A double avagraha नित्यमेवाऽऽत्मसंस्थं, B avagrahas faint and not transcribed; A stored)). Witness: Nirnaya printed p. 121: reads नित्यमेवात्मसंस्थं without avagrahas; otherwise agrees."
    }
   }
