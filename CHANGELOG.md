@@ -9,6 +9,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Prashna Upanishad, the whole text (decisions on GitHub issue #114), ingest and check only, unreleased: 67 passages
+  in six prashnas (16, 13, 12, 11, 7, 8) in `scriptures/upanishads/prashna-upanishad/`, the mantras copied from the page
+  images of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1059`), each page read twice independently, and
+  compared with Roer's 1850 print of Shankara's text and Basu's 1911 print of Madhva's text, read once. 3 passages are
+  print-checked and 64 witness-checked (anusvara and visarga marks the scan does not show, supplied from the witnesses
+  and named on each Check line; eight misprints corrected from the witnesses). Registered in the reading layer,
+  `released: false`.
 - The Mandukya Upanishad, stage 3: our one-line English for all 12 mantras, written from the Sanskrit and checked
   against Roer's 1853 translation (no wording copied; Müller's Sacred Books of the East 15 has no Mandukya), with
   6 notes in its README where a mantra is ambiguous or the line rests on Shankara's commentary. Still unreleased.
