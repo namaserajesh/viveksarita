@@ -14190,400 +14190,400 @@
  },
  "scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-1.md": {
   "intro": [
-   "Verses 1.1 to 1.16 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+   "Verses 1.1 to 1.16 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse."
   ],
   "sections": [],
   "text": "Shvetashvatara",
   "title": "Shvetashvatara Upanishad, chapter 1",
   "verses": {
-   "103": {
-    "check": "base: Varma 1916, printed p. 22, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
+   "107": {
+    "check": "base: Varma 1916, printed p. 19, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
    },
-   "111": {
-    "check": "base: Varma 1916, printed p. 23, page image read twice independently on 2026-12-14 (letters (A स्वदेहमरणिं, B स्वदेहमराणिं; A and witness stored)). Witness: Nirnaya printed p. 121, carried to p. 122: agrees, including स्वदेहमरणिं."
-   },
-   "119": {
-    "check": "base: Varma 1916, printed p. 23, page image read twice independently on 2026-12-14 (letters/marks (A दधिनीव and double avagraha, B दधनीव and avagrahas faint; दधनीव from B and witness, avagrahas from A)). Witness: Nirnaya printed p. 122: reads दधनीव and स्रोतस्स्वरणीषु and एवमात्मात्मनि without avagrahas; otherwise agrees."
+   "117": {
+    "check": "base: Varma 1916, printed p. 21, page image read twice independently on 2026-12-14 (marks (A double avagraha नित्यमेवाऽऽत्मसंस्थं, B avagrahas faint and not transcribed; A stored)). Witness: Nirnaya printed p. 121: reads नित्यमेवात्मसंस्थं without avagrahas; otherwise agrees."
    },
    "127": {
+    "check": "base: Varma 1916, printed p. 22, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
+   },
+   "137": {
+    "check": "base: Varma 1916, printed p. 23, page image read twice independently on 2026-12-14 (letters (A स्वदेहमरणिं, B स्वदेहमराणिं; A and witness stored)). Witness: Nirnaya printed p. 121, carried to p. 122: agrees, including स्वदेहमरणिं."
+   },
+   "147": {
+    "check": "base: Varma 1916, printed p. 23, page image read twice independently on 2026-12-14 (letters/marks (A दधिनीव and double avagraha, B दधनीव and avagrahas faint; दधनीव from B and witness, avagrahas from A)). Witness: Nirnaya printed p. 122: reads दधनीव and स्रोतस्स्वरणीषु and एवमात्मात्मनि without avagrahas; otherwise agrees."
+   },
+   "157": {
     "check": "base: Varma 1916, printed p. 24, page image read twice independently on 2026-12-14 (letters (A सर्वंव्यापिनमामात्मानं with extra मा, B सर्वव्यापिनमात्मानं; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including सर्वव्यापिनमात्मानं."
    },
-   "14": {
+   "16": {
     "check": "base: Varma 1916, printed p. 3, page image read twice independently on 2026-12-14 (spacing only (नत्वात्मभावा- joined in A and in B note; stored joined)). Witness: Nirnaya printed p. 121: reads कालः स्वभावो and चिन्त्यम् for base कालस्वभावो and चिन्त्या; otherwise agrees."
    },
-   "22": {
+   "26": {
     "check": "base: Varma 1916, printed p. 5, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
    },
-   "30": {
+   "36": {
     "check": "base: Varma 1916, printed p. 7, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
    },
-   "38": {
-    "check": "base: Varma 1916, printed p. 11, page image read twice independently on 2026-12-14 (marks (A पञ्चस्रोतोम्बुं no avagraha, B पञ्चस्रोतोऽम्बुं; B and witness stored)). Witness: Nirnaya printed p. 121: agrees, including पञ्चस्रोतोऽम्बुं."
-   },
    "46": {
-    "check": "base: Varma 1916, printed p. 13, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words (तस्मिन्हंसो joined)."
+    "check": "base: Varma 1916, printed p. 11, page image read twice independently on 2026-12-14 (marks (A पञ्चस्रोतोम्बुं no avagraha, B पञ्चस्रोतोऽम्बुं; B and witness stored)). Witness: Nirnaya printed p. 121: agrees, including पञ्चस्रोतोऽम्बुं."
    },
    "5": {
     "check": "base: Varma 1916, printed p. 1, page image read twice independently on 2026-12-14 (letters/marks (A ॐँ and क alone, B ॐ and क्व; B and witness stored for क्व and ॐ, A and witness ॥ after वदन्ति)). Witness: Nirnaya printed p. 121: agrees in words, including क्व and plain ॐ."
    },
-   "54": {
+   "56": {
+    "check": "base: Varma 1916, printed p. 13, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words (तस्मिन्हंसो joined)."
+   },
+   "66": {
     "check": "base: Varma 1916, printed p. 14, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
    },
-   "62": {
+   "76": {
     "check": "base: Varma 1916, printed p. 16, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words (संयुक्तमेतत्क्षरमक्षरं joined)."
    },
-   "70": {
+   "86": {
     "check": "base: Varma 1916, printed p. 17, page image read twice independently on 2026-12-14 (marks (A विंदते anusvara, B विन्दते; B and witness stored)). Witness: Nirnaya printed p. 121: reads ईशानीशा- for base ईशनीशा- and विन्दते; otherwise agrees."
    },
-   "78": {
+   "96": {
     "check": "base: Varma 1916, printed p. 18, page image read twice independently on 2026-12-14 (spacing only (तत्त्वभावाद् split in A, joined in B; A stored)). Witness: Nirnaya printed p. 121: agrees in words (तस्याभिध्यानाद्योजनात्तत्त्वभावाद्भूयश्चान्ते joined)."
-   },
-   "87": {
-    "check": "base: Varma 1916, printed p. 19, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 121: agrees in words."
-   },
-   "95": {
-    "check": "base: Varma 1916, printed p. 21, page image read twice independently on 2026-12-14 (marks (A double avagraha नित्यमेवाऽऽत्मसंस्थं, B avagrahas faint and not transcribed; A stored)). Witness: Nirnaya printed p. 121: reads नित्यमेवात्मसंस्थं without avagrahas; otherwise agrees."
    }
   }
  },
  "scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-2.md": {
   "intro": [
-   "Verses 2.1 to 2.17 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+   "Verses 2.1 to 2.17 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse."
   ],
   "sections": [],
   "text": "Shvetashvatara",
   "title": "Shvetashvatara Upanishad, chapter 2",
   "verses": {
-   "101": {
-    "check": "base: Varma 1916, printed p. 39, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: agrees in words."
+   "105": {
+    "check": "base: Varma 1916, printed p. 37, page image read twice independently on 2026-12-14 (letters (A नीहारधूमार्कानलानिलानां, B नीहारधूमार्कानिलानलानां; A and witness stored)). Witness: Nirnaya printed p. 122: reads खद्योतविद्युत्स्फटिकाशनीनाम् for base खद्योतविद्युत्स्फटिकशशीनाम्; agrees on नीहारधूमार्कानलानिलानां."
    },
-   "109": {
-    "check": "base: Varma 1916, printed p. 39, page image read twice independently on 2026-12-14 (letters/marks (A भाजते and double avagraha and spaced verse number, B भ्राजते and avagrahas noted; भ्राजते from B and witness, avagrahas from A, number normalised ॥१४॥)). Witness: Nirnaya printed p. 122: reads मृद्योपलिप्तं, भ्राजते, तत्सुधातम् and तद्वात्मतत्त्वं without avagrahas; otherwise agrees."
-   },
-   "117": {
-    "check": "base: Varma 1916, printed p. 40, page image read twice independently on 2026-12-14 (marks (A double avagraha यदाऽऽत्मतत्त्वेन, B avagrahas noted not transcribed; A stored)). Witness: Nirnaya printed p. 122: reads यदात्मतत्त्वेन without avagrahas; otherwise agrees."
+   "115": {
+    "check": "base: Varma 1916, printed p. 38, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: reads पृथ्व्याप्यतेजोऽनिलखे for base पृथ्व्यप्तेजोऽनिलखे; otherwise agrees."
    },
    "125": {
-    "check": "base: Varma 1916, printed p. 41, page image read twice independently on 2026-12-14 (letters (A एषोऽह and प्रतिशोऽनु, B एषो ह and प्रदिशोऽनु; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including एषो ह and प्रदिशोऽनु."
+    "check": "base: Varma 1916, printed p. 39, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: agrees in words."
    },
-   "13": {
+   "135": {
+    "check": "base: Varma 1916, printed p. 39, page image read twice independently on 2026-12-14 (letters/marks (A भाजते and double avagraha and spaced verse number, B भ्राजते and avagrahas noted; भ्राजते from B and witness, avagrahas from A, number normalised ॥१४॥)). Witness: Nirnaya printed p. 122: reads मृद्योपलिप्तं, भ्राजते, तत्सुधातम् and तद्वात्मतत्त्वं without avagrahas; otherwise agrees."
+   },
+   "145": {
+    "check": "base: Varma 1916, printed p. 40, page image read twice independently on 2026-12-14 (marks (A double avagraha यदाऽऽत्मतत्त्वेन, B avagrahas noted not transcribed; A stored)). Witness: Nirnaya printed p. 122: reads यदात्मतत्त्वेन without avagrahas; otherwise agrees."
+   },
+   "15": {
     "check": "base: Varma 1916, printed p. 28, page image read twice independently on 2026-12-14 (letters (A शक्त्या, B शक्या; B stored, confirmed on the page image, printed p. 28; witness शकत्या recorded)). Witness: Nirnaya printed p. 122: reads सुवर्ग्याय शकत्या for base सुवर्गेयाय शक्या; otherwise agrees."
    },
-   "134": {
+   "155": {
+    "check": "base: Varma 1916, printed p. 41, page image read twice independently on 2026-12-14 (letters (A एषोऽह and प्रतिशोऽनु, B एषो ह and प्रदिशोऽनु; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including एषो ह and प्रदिशोऽनु."
+   },
+   "166": {
     "check": "base: Varma 1916, printed p. 42, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122, carried to p. 123: agrees in words (नमो नमः split)."
    },
-   "21": {
+   "25": {
     "check": "base: Varma 1916, printed p. 28, page image read twice independently on 2026-12-14 (spacing only (danda attached in A, spaced in B; A stored; both reads देवान्त्सुवर्थतो धिया, ligature unclear in A)). Witness: Nirnaya printed p. 122: reads देवान्सुवर्यतो धियां for base देवान्त्सुवर्थतो धिया; otherwise agrees."
    },
-   "29": {
+   "35": {
     "check": "base: Varma 1916, printed p. 30, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: agrees in words (वि होत्रा split)."
    },
-   "37": {
-    "check": "base: Varma 1916, printed p. 31, page image read twice independently on 2026-12-14 (spacing only (A आये joined, B आ ये split; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including आ ये split."
-   },
    "45": {
-    "check": "base: Varma 1916, printed p. 32, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: agrees in words."
+    "check": "base: Varma 1916, printed p. 31, page image read twice independently on 2026-12-14 (spacing only (A आये joined, B आ ये split; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including आ ये split."
    },
    "5": {
     "check": "base: Varma 1916, printed p. 26, page image read twice independently on 2026-12-14 (letters (A अग्नेज्योति- no repha, B अग्नेर्ज्योति-; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including अग्नेर्ज्योतिर्निचाय्य."
    },
-   "53": {
+   "55": {
+    "check": "base: Varma 1916, printed p. 32, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: agrees in words."
+   },
+   "65": {
     "check": "base: Varma 1916, printed p. 33, page image read twice independently on 2026-12-14 (letters, scan cropped (A कृणवं, B कृणव[से] supplied from Varma note on printed p. 34, which glosses कृणवसे; stored कृणवसे, से supplied; witness कृणवते recorded)). Marks supplied: से in कृणवसे (scan cropped at line end; Varma note, printed p. 34, glosses कृणवसे). Witness: Nirnaya printed p. 122: reads कृणवते for stored कृणवसे; otherwise agrees."
    },
-   "61": {
+   "75": {
     "check": "base: Varma 1916, printed p. 35, page image read twice independently on 2026-12-14 (spacing only (A ब्रह्मोडु पेन split, B ब्रह्मोडुपेन joined; B and witness stored)). Witness: Nirnaya printed p. 122: agrees, including ब्रह्मोडुपेन joined."
    },
-   "69": {
+   "85": {
     "check": "base: Varma 1916, printed p. 36, page image read twice independently on 2026-12-14 (spacing only (danda attached in A, spaced in B; A stored)). Witness: Nirnaya printed p. 122: reads स युक्तचेष्टः for base संयुक्तचेष्टः and नासिकयोच्छ्वसीत joined; otherwise agrees."
    },
-   "77": {
+   "95": {
     "check": "base: Varma 1916, printed p. 36, page image read twice independently on 2026-12-14 (spacing only (danda attached in A, spaced in B; A stored)). Witness: Nirnaya printed p. 122: agrees in words."
-   },
-   "85": {
-    "check": "base: Varma 1916, printed p. 37, page image read twice independently on 2026-12-14 (letters (A नीहारधूमार्कानलानिलानां, B नीहारधूमार्कानिलानलानां; A and witness stored)). Witness: Nirnaya printed p. 122: reads खद्योतविद्युत्स्फटिकाशनीनाम् for base खद्योतविद्युत्स्फटिकशशीनाम्; agrees on नीहारधूमार्कानलानिलानां."
-   },
-   "93": {
-    "check": "base: Varma 1916, printed p. 38, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 122: reads पृथ्व्याप्यतेजोऽनिलखे for base पृथ्व्यप्तेजोऽनिलखे; otherwise agrees."
    }
   }
  },
  "scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-3.md": {
   "intro": [
-   "Verses 3.1 to 3.21 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+   "Verses 3.1 to 3.21 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse."
   ],
   "sections": [],
   "text": "Shvetashvatara",
   "title": "Shvetashvatara Upanishad, chapter 3",
   "verses": {
-   "103": {
-    "check": "base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 (letters/spacing/marks (A हृदामनीषा and मनसाऽभिकॢप्तो, B हृदा मनीषा and मनसाभिक्लृप्तो with avagraha noted; stored हृदा मनीषा मनसाऽभिक्लृप्तो)). Witness: Nirnaya printed p. 123: reads हृदा मनीषी and मनसाभिक्लृप्तो without avagraha for base हृदा मनीषा मनसाऽभिक्लृप्तो; otherwise agrees."
+   "107": {
+    "check": "base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 (spacing only (A सभगवान् joined, B स भगवान् split; B and witness stored)). Witness: Nirnaya printed p. 123: agrees, including स भगवान् split."
    },
-   "111": {
-    "check": "base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 (marks (A avagraha वृत्वाऽत्यतिष्ठद्, B avagraha noted not transcribed; A stored)). Witness: Nirnaya printed p. 123: reads वृत्वात्यतिष्ठद् without avagraha; otherwise agrees."
-   },
-   "119": {
-    "check": "base: Varma 1916, printed p. 54, page image read twice independently on 2026-12-14 (marks/spacing (A एवेदँसर्वं joined, B एवेदं सर्वं with candrabindu noted; stored एवेदँ सर्वं as witness)). Witness: Nirnaya printed p. 123: agrees, including एवेदँ सर्वं split with candrabindu."
+   "117": {
+    "check": "base: Varma 1916, printed p. 52, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words."
    },
    "127": {
-    "check": "base: Varma 1916, printed p. 55, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (तत्सर्वतोऽक्षिशिरोमुखम् joined)."
+    "check": "base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 (letters/spacing/marks (A हृदामनीषा and मनसाऽभिकॢप्तो, B हृदा मनीषा and मनसाभिक्लृप्तो with avagraha noted; stored हृदा मनीषा मनसाऽभिक्लृप्तो)). Witness: Nirnaya printed p. 123: reads हृदा मनीषी and मनसाभिक्लृप्तो without avagraha for base हृदा मनीषा मनसाऽभिक्लृप्तो; otherwise agrees."
    },
-   "13": {
+   "137": {
+    "check": "base: Varma 1916, printed p. 53, page image read twice independently on 2026-12-14 (marks (A avagraha वृत्वाऽत्यतिष्ठद्, B avagraha noted not transcribed; A stored)). Witness: Nirnaya printed p. 123: reads वृत्वात्यतिष्ठद् without avagraha; otherwise agrees."
+   },
+   "147": {
+    "check": "base: Varma 1916, printed p. 54, page image read twice independently on 2026-12-14 (marks/spacing (A एवेदँसर्वं joined, B एवेदं सर्वं with candrabindu noted; stored एवेदँ सर्वं as witness)). Witness: Nirnaya printed p. 123: agrees, including एवेदँ सर्वं split with candrabindu."
+   },
+   "15": {
     "check": "base: Varma 1916, printed p. 44, page image read twice independently on 2026-12-14 (marks (A इमाँल्लोकान् and प्रत्यङ्जनास्तिष्ठति, B इमाल्लोकान् and प्रत्यङ्जनांस्तिष्ठति; candrabindu from A and witness, anusvara from B and witness)). Witness: Nirnaya printed p. 123: agrees, including इमाँल्लोकान् and प्रत्यङ्जनांस्तिष्ठति."
    },
-   "135": {
+   "157": {
+    "check": "base: Varma 1916, printed p. 55, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (तत्सर्वतोऽक्षिशिरोमुखम् joined)."
+   },
+   "167": {
     "check": "base: Varma 1916, printed p. 56, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words."
    },
-   "143": {
+   "177": {
     "check": "base: Varma 1916, printed p. 57, page image read twice independently on 2026-12-14 (marks (A हँसो candrabindu, B हंसो with candrabindu noted; A and witness stored)). Witness: Nirnaya printed p. 123: agrees, including हँसो with candrabindu."
    },
-   "151": {
+   "187": {
     "check": "base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words."
    },
-   "159": {
+   "197": {
     "check": "base: Varma 1916, printed p. 58, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123, carried to p. 124: agrees in words (महिमानमीशम् joined across the print hyphen)."
    },
-   "168": {
+   "208": {
     "check": "base: Varma 1916, printed p. 59, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "22": {
+   "26": {
     "check": "base: Varma 1916, printed p. 45, page image read twice independently on 2026-12-14 (spacing only (A विश्वतो मुखो, विश्वतो बाहुः split, B joined; B and witness stored)). Witness: Nirnaya printed p. 123: agrees in words (विश्वतोमुखो, विश्वतोबाहुः joined; सं पतत्रैः split)."
    },
-   "30": {
+   "36": {
     "check": "base: Varma 1916, printed p. 46, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words."
    },
-   "38": {
-    "check": "base: Varma 1916, printed p. 47, page image read twice independently on 2026-12-14 (marks (A avagraha तनूरघोराऽपापकाशिनी, B avagraha noted not transcribed; A stored)). Witness: Nirnaya printed p. 123: reads तनूरघोरा पापकाशिनी split, without avagraha; otherwise agrees."
-   },
    "46": {
-    "check": "base: Varma 1916, printed p. 48, page image read twice independently on 2026-12-14 (marks (A गिरिशंत and हिँसीः, B गिरिशन्त and हिंसीः; गिरिशन्त from B and witness, हिँसीः from A and witness)). Witness: Nirnaya printed p. 123: reads गिरिशन्त and हिँसीः; otherwise agrees."
+    "check": "base: Varma 1916, printed p. 47, page image read twice independently on 2026-12-14 (marks (A avagraha तनूरघोराऽपापकाशिनी, B avagraha noted not transcribed; A stored)). Witness: Nirnaya printed p. 123: reads तनूरघोरा पापकाशिनी split, without avagraha; otherwise agrees."
    },
    "5": {
     "check": "base: Varma 1916, printed p. 43, page image read twice independently on 2026-12-14 (marks (A सर्वाँल्लोकान् candrabindu, B सर्वाल्लोकान्; A and witness stored)). Witness: Nirnaya printed p. 123: agrees, including सर्वाँल्लोकान् with candrabindu."
    },
-   "54": {
+   "56": {
+    "check": "base: Varma 1916, printed p. 48, page image read twice independently on 2026-12-14 (marks (A गिरिशंत and हिँसीः, B गिरिशन्त and हिंसीः; गिरिशन्त from B and witness, हिँसीः from A and witness)). Witness: Nirnaya printed p. 123: reads गिरिशन्त and हिँसीः; otherwise agrees."
+   },
+   "66": {
     "check": "base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words."
    },
-   "62": {
+   "76": {
     "check": "base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words."
    },
-   "70": {
+   "86": {
     "check": "base: Varma 1916, printed p. 50, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (witness transcription has replacement characters in नाणीयो, read as printed)."
    },
-   "79": {
+   "97": {
     "check": "base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words (दुःखमेवापियन्ति joined)."
-   },
-   "87": {
-    "check": "base: Varma 1916, printed p. 51, page image read twice independently on 2026-12-14 (spacing only (A सभगवान् joined, B स भगवान् split; B and witness stored)). Witness: Nirnaya printed p. 123: agrees, including स भगवान् split."
-   },
-   "95": {
-    "check": "base: Varma 1916, printed p. 52, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words."
    }
   }
  },
  "scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-4.md": {
   "intro": [
-   "Verses 4.1 to 4.22 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+   "Verses 4.1 to 4.22 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse."
   ],
   "sections": [],
   "text": "Shvetashvatara",
   "title": "Shvetashvatara Upanishad, chapter 4",
   "verses": {
-   "102": {
-    "check": "base: Varma 1916, printed p. 73, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
+   "106": {
+    "check": "base: Varma 1916, printed p. 71, page image read twice independently on 2026-12-14 (letters/spacing (A and witness सं च, B संच; A stored; B enlarged check: print has no dandas round ११, number normalized)). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "110": {
-    "check": "base: Varma 1916, printed p. 73, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
-   },
-   "118": {
-    "check": "base: Varma 1916, printed p. 74, page image read twice independently on 2026-12-14 (marks (B enlarged check: print has no dandas round १५, A writes ॥१५॥; number normalized)). Witness: Nirnaya printed p. 124: agrees in words."
+   "116": {
+    "check": "base: Varma 1916, printed p. 72, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: reads पश्यति for base पश्यत; otherwise agrees in words."
    },
    "126": {
+    "check": "base: Varma 1916, printed p. 73, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
+   },
+   "136": {
+    "check": "base: Varma 1916, printed p. 73, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
+   },
+   "146": {
+    "check": "base: Varma 1916, printed p. 74, page image read twice independently on 2026-12-14 (marks (B enlarged check: print has no dandas round १५, A writes ॥१५॥; number normalized)). Witness: Nirnaya printed p. 124: agrees in words."
+   },
+   "156": {
     "check": "base: Varma 1916, printed p. 75, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "134": {
-    "check": "base: Varma 1916, printed p. 75, page image read twice independently on 2026-12-14 (letters (A and witness मनसाभिक्लृप्तो, B मनसाऽभिकॢप्तो; A stored)). Witness: Nirnaya printed p. 124: agrees in words."
-   },
-   "14": {
+   "16": {
     "check": "base: Varma 1916, printed p. 62, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "142": {
+   "166": {
+    "check": "base: Varma 1916, printed p. 75, page image read twice independently on 2026-12-14 (letters (A and witness मनसाभिक्लृप्तो, B मनसाऽभिकॢप्तो; A stored)). Witness: Nirnaya printed p. 124: agrees in words."
+   },
+   "176": {
     "check": "base: Varma 1916, printed p. 76, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: reads यदा तमस् split and प्रसूता for base प्रसृता; otherwise agrees in words."
    },
-   "150": {
+   "186": {
     "check": "base: Varma 1916, printed p. 77, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "158": {
+   "196": {
     "check": "base: Varma 1916, printed p. 78, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "166": {
+   "206": {
     "check": "base: Varma 1916, printed p. 78, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: reads प्रपद्यते for base प्रतिपद्यते; otherwise agrees in words."
    },
-   "174": {
+   "216": {
     "check": "base: Varma 1916, printed p. 79, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: reads भामिनो for base भामितो and सदमित्त्वा joined for base सदमि त्वा split; otherwise agrees in words."
    },
-   "22": {
+   "26": {
     "check": "base: Varma 1916, printed p. 63, page image read twice independently on 2026-12-14 (letters (A and witness वंचसि with anusvara, B वञ्चसि; A stored)). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "30": {
+   "36": {
     "check": "base: Varma 1916, printed p. 63, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "38": {
-    "check": "base: Varma 1916, printed p. 64, page image read twice independently on 2026-12-14 (letters (B and witness बहीः as printed, A बह्वीः; B stored)). Witness: Nirnaya printed p. 124: agrees in words."
-   },
    "46": {
-    "check": "base: Varma 1916, printed p. 66, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
+    "check": "base: Varma 1916, printed p. 64, page image read twice independently on 2026-12-14 (letters (B and witness बहीः as printed, A बह्वीः; B stored)). Witness: Nirnaya printed p. 124: agrees in words."
    },
    "5": {
     "check": "base: Varma 1916, printed p. 61, page image read twice independently on 2026-12-14 (spacing only (A and witness वर्णाननेका न्निहितार्थो split as printed, B joined; split stored)). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "54": {
+   "56": {
+    "check": "base: Varma 1916, printed p. 66, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
+   },
+   "66": {
     "check": "base: Varma 1916, printed p. 67, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "62": {
+   "76": {
     "check": "base: Varma 1916, printed p. 68, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "70": {
+   "86": {
     "check": "base: Varma 1916, printed p. 69, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
    },
-   "78": {
+   "96": {
     "check": "base: Varma 1916, printed p. 70, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words."
-   },
-   "86": {
-    "check": "base: Varma 1916, printed p. 71, page image read twice independently on 2026-12-14 (letters/spacing (A and witness सं च, B संच; A stored; B enlarged check: print has no dandas round ११, number normalized)). Witness: Nirnaya printed p. 124: agrees in words."
-   },
-   "94": {
-    "check": "base: Varma 1916, printed p. 72, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: reads पश्यति for base पश्यत; otherwise agrees in words."
    }
   }
  },
  "scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-5.md": {
   "intro": [
-   "Verses 5.1 to 5.14 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+   "Verses 5.1 to 5.14 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse."
   ],
   "sections": [],
   "text": "Shvetashvatara",
   "title": "Shvetashvatara Upanishad, chapter 5",
   "verses": {
-   "102": {
+   "106": {
+    "check": "base: Varma 1916, printed p. 90, page image read twice independently on 2026-12-14 (letters (A ग्रासाम्बुवृष्ट्या चात्मविवृद्धिजन्म, B ग्रासाम्बुवृष्ट्यात्मविवृद्धजन्म; witness supports no च and विवृद्धिजन्म; stored so)). Witness: Nirnaya printed p. 125: reads ग्रासांबुवृष्ट्यात्मविवृद्धिजन्म (anusvara spelling) and अभिसंपद्यते for base अभिसंप्रपद्यते; agrees that no च stands before आत्मविवृद्धि-."
+   },
+   "116": {
+    "check": "base: Varma 1916, printed p. 92, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
+   },
+   "126": {
     "check": "base: Varma 1916, printed p. 93, page image read twice independently on 2026-12-14 (marks (A notes no danda after अनेकरूपम्, B and witness have it; page image confirms danda, B stored)). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "110": {
+   "136": {
     "check": "base: Varma 1916, printed p. 93, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "13": {
+   "15": {
     "check": "base: Varma 1916, printed p. 82, page image read twice independently on 2026-12-14 (letters (B and witness ज्ञानैर्बिभर्ति, A ज्ञानैर्विभर्ति; B stored)). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "22": {
+   "26": {
     "check": "base: Varma 1916, printed p. 83, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: reads संचरति for base संहरति (and अस्मिन्क्षेत्रे joined); otherwise agrees in words."
    },
-   "30": {
+   "36": {
     "check": "base: Varma 1916, printed p. 84, page image read twice independently on 2026-12-14 (letters (A file garbled at प्रकाशयन्भ्राजते, B and witness agree; B stored)). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "38": {
-    "check": "base: Varma 1916, printed p. 84, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
-   },
    "46": {
-    "check": "base: Varma 1916, printed p. 85, page image read twice independently on 2026-12-14 (letters (A omits पूर्वं, B splits तद्वेद; page image: तद्वेदगुह्योपनिषत्सु joined and ये पूर्वं present, as witness; stored so)). Witness: Nirnaya printed p. 125: reads तद्देदगुह्योपनिषत्सु and वेदयते for base तद्वेदगुह्योपनिषत्सु and वेदते; agrees in ये पूर्वं."
+    "check": "base: Varma 1916, printed p. 84, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
    },
    "5": {
     "check": "base: Varma 1916, printed p. 81, page image read twice independently on 2026-12-14 (marks (B and witness गूढे । with danda, A omits it; page image confirms danda, B stored)). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "54": {
+   "56": {
+    "check": "base: Varma 1916, printed p. 85, page image read twice independently on 2026-12-14 (letters (A omits पूर्वं, B splits तद्वेद; page image: तद्वेदगुह्योपनिषत्सु joined and ये पूर्वं present, as witness; stored so)). Witness: Nirnaya printed p. 125: reads तद्देदगुह्योपनिषत्सु and वेदयते for base तद्वेदगुह्योपनिषत्सु and वेदते; agrees in ये पूर्वं."
+   },
+   "66": {
     "check": "base: Varma 1916, printed p. 86, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: reads न चोपभोक्ता for base स चोपभोक्ता; otherwise agrees in words."
    },
-   "62": {
+   "76": {
     "check": "base: Varma 1916, printed p. 87, page image read twice independently on 2026-12-14 (letters (A and witness आराग्रमात्रोऽप्यपरोऽपि, B आराग्रमात्रो ह्यपरोऽपि; A stored)). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "70": {
+   "86": {
     "check": "base: Varma 1916, printed p. 89, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
    },
-   "78": {
+   "96": {
     "check": "base: Varma 1916, printed p. 89, page image read twice independently on 2026-12-14 (letters (B and witness यद्यच्छरीरम्, A यच्छरीरम्; B stored; both reads रक्ष्यते)). Witness: Nirnaya printed p. 125: reads युज्यते for base रक्ष्यते; agrees in यद्यच्छरीरम्."
-   },
-   "86": {
-    "check": "base: Varma 1916, printed p. 90, page image read twice independently on 2026-12-14 (letters (A ग्रासाम्बुवृष्ट्या चात्मविवृद्धिजन्म, B ग्रासाम्बुवृष्ट्यात्मविवृद्धजन्म; witness supports no च and विवृद्धिजन्म; stored so)). Witness: Nirnaya printed p. 125: reads ग्रासांबुवृष्ट्यात्मविवृद्धिजन्म (anusvara spelling) and अभिसंपद्यते for base अभिसंप्रपद्यते; agrees that no च stands before आत्मविवृद्धि-."
-   },
-   "94": {
-    "check": "base: Varma 1916, printed p. 92, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 125: agrees in words."
    }
   }
  },
  "scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-6.md": {
   "intro": [
-   "Verses 6.1 to 6.23 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet."
+   "Verses 6.1 to 6.23 of the Shvetashvatara Upanishad, from Siddheshvar Varma Shastri's 1916 print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one line per verse."
   ],
   "sections": [],
   "text": "Shvetashvatara",
   "title": "Shvetashvatara Upanishad, chapter 6",
   "verses": {
-   "104": {
+   "108": {
+    "check": "base: Varma 1916, printed p. 106, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
+   },
+   "118": {
+    "check": "base: Varma 1916, printed p. 108, page image read twice independently on 2026-12-14 (letters (A file garbled at बीजं, B and witness agree; B stored)). Witness: Nirnaya printed p. 126: agrees in words."
+   },
+   "128": {
     "check": "base: Varma 1916, printed p. 109, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "113": {
+   "139": {
     "check": "base: Varma 1916, printed p. 111, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "122": {
-    "check": "base: Varma 1916, printed p. 112, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads हँसो with candrabindu for base हंसो; otherwise agrees in words."
-   },
-   "13": {
+   "15": {
     "check": "base: Varma 1916, printed p. 96, page image read twice independently on 2026-12-14 (letters (B and witness पृथ्व्याप्यतेजोऽनिलखानि, A पृथिव्यप्तेजोऽनिलखानि; B stored)). Witness: Nirnaya printed p. 126: reads कालकालो for base कालकारो and विवर्ततेह joined; agrees in पृथ्व्याप्यतेजोऽनिलखानि."
    },
-   "130": {
+   "150": {
+    "check": "base: Varma 1916, printed p. 112, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads हँसो with candrabindu for base हंसो; otherwise agrees in words."
+   },
+   "160": {
     "check": "base: Varma 1916, printed p. 113, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads कालकालो for base कालकारो and सर्वविद्यः for base सर्वविद् यः; otherwise agrees in words."
    },
-   "138": {
+   "170": {
     "check": "base: Varma 1916, printed p. 114, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads विद्यत ईशनाय for base विद्यते ईशनाय; otherwise agrees in words."
    },
-   "146": {
+   "180": {
     "check": "base: Varma 1916, printed p. 115, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads तँ with candrabindu for base तं; otherwise agrees in words."
    },
-   "154": {
+   "190": {
     "check": "base: Varma 1916, printed p. 115, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads निष्क्रियँ with candrabindu for base निष्क्रियं; otherwise agrees in words."
    },
-   "162": {
+   "200": {
     "check": "base: Varma 1916, printed p. 116, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words."
    },
-   "170": {
+   "210": {
     "check": "base: Varma 1916, printed p. 117, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: reads ऋषिसङ्घजुष्टम् for base ऋषिसंघजुष्टम्; otherwise agrees in words."
    },
-   "178": {
+   "220": {
     "check": "base: Varma 1916, printed p. 118, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words."
    },
-   "186": {
+   "230": {
     "check": "base: Varma 1916, printed p. 119, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words."
    },
-   "21": {
+   "25": {
     "check": "base: Varma 1916, printed p. 97, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "29": {
+   "35": {
     "check": "base: Varma 1916, printed p. 99, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "38": {
-    "check": "base: Varma 1916, printed p. 100, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
-   },
    "46": {
-    "check": "base: Varma 1916, printed p. 101, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
+    "check": "base: Varma 1916, printed p. 100, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
    "5": {
     "check": "base: Varma 1916, printed p. 95, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "54": {
+   "56": {
+    "check": "base: Varma 1916, printed p. 101, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
+   },
+   "66": {
     "check": "base: Varma 1916, printed p. 102, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "62": {
+   "76": {
     "check": "base: Varma 1916, printed p. 103, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "71": {
+   "87": {
     "check": "base: Varma 1916, printed p. 104, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
    },
-   "80": {
+   "98": {
     "check": "base: Varma 1916, printed p. 105, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: reads तूर्णनाभ for base तन्तुनाभ and स्वमावृणोति for base स्वमावृणोत्; otherwise agrees in words."
-   },
-   "88": {
-    "check": "base: Varma 1916, printed p. 106, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 126: agrees in words."
-   },
-   "96": {
-    "check": "base: Varma 1916, printed p. 108, page image read twice independently on 2026-12-14 (letters (A file garbled at बीजं, B and witness agree; B stored)). Witness: Nirnaya printed p. 126: agrees in words."
    }
   }
  },
