@@ -1,6 +1,6 @@
 # Prashna Upanishad, prashna 1
 
-The 16 passages of prashna 1 of the Prashna Upanishad, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`), the mantras taken from among the commentary, each page image read twice independently on 2026-12-14, with the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`) read once as witnesses. Line breaks follow the print, and marks the scan does not show are supplied from the witnesses, each named on its Check line (see README.md).
+The 16 passages of prashna 1 of the Prashna Upanishad, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`), the mantras taken from among the commentary, each page image read twice independently on 2026-12-14, with the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`) read once as witnesses. Line breaks follow the print, and marks the scan does not show are supplied from the witnesses, each named on its Check line (see README.md). English: our own meanings, one line per passage.
 
 ## 1.1
 
@@ -12,6 +12,8 @@ The 16 passages of prashna 1 of the Prashna Upanishad, from the 1910 Vani Vilas 
 तीति ते ह समित्पाणयो भगवन्तं पि-  
 प्पलादमुपसन्नाः ॥ १ ॥  
 
+EN (ours): Sukesha Bharadvaja, Shaibya Satyakama, Sauryayani Gargya, Kausalya Ashvalayana, Bhargava Vaidarbhi and Kabandhi Katyayana, set on Brahman, firm in Brahman and seeking the highest Brahman, came with fuel in their hands to the revered Pippalada, thinking he would tell them all this.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 238 (leaf 257), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in परं, भगवन्तं; visarga in गार्ग्यः, ब्रह्मनिष्ठाः (half printed), उपसन्नाः. Witnesses: Roer PDF 166-167: agrees in words, with prefatory ॐ नमःपरमात्मने ॥ हरिः ॐ ॥ and spellings सैर्य्यायणी, कौशल्यश्चाशूलायनो, कवन्धी, भगवन्नं; Basu PDF 161: agrees in words, opening ॐ.
 
@@ -22,6 +24,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 238 (le
 यथाकामं प्रश्नान्पृच्छत यदि विज्ञास्यामः  
 सर्वं ह वो वक्ष्याम इति ॥ २ ॥  
 
+EN (ours): The seer said to them: Live here a year more with discipline, chastity and faith, then ask your questions as you wish; if we know, we will tell you everything.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 239 (leaf 258), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in संवत्सरं, यथाकामं. Witnesses: Roer PDF 167-168: reads प्रश्नान् पृच्छथ for प्रश्नान्पृच्छत, सवत्स्यथ; Basu PDF 162: reads पृच्छथ.
 
@@ -30,6 +34,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 239 (le
 अथ कबन्धी कात्यायन उपेत्य पप्रच्छ  
 भगवन्कुतो ह वा इमाः प्रजाः प्रजायन्त  
 इति ॥ ३ ॥  
+
+EN (ours): Then Kabandhi Katyayana came forward and asked: Sir, from what are these creatures born?
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 239 (leaf 258), page image read twice independently on 2026-12-14, with matching results. Witnesses: Roer PDF 168: agrees, कवन्धी, भगवन् कुतो; Basu PDF 163: agrees.
@@ -41,6 +47,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 239 (le
 मिथुनमुत्पादयते रयिं च प्राणं चेत्येतौ  
 मे बहुधा प्रजाः करिष्यत इति ॥ ४ ॥  
 
+EN (ours): He said to him: Prajapati wanted creatures. He practised discipline, and having done so he produced a pair, matter and breath, thinking these two would make creatures for him in many ways.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 240 (leaf 259), page image read twice independently on 2026-12-14, the two reads differing as follows: letter diff settled: B चेलेतौ unclear, A and both witnesses चेत्येतौ. Marks the scan does not show, supplied from the witnesses: visarga in पतिः (half printed), प्रजाः; anusvara in रयिं, प्राणं. Witnesses: Roer PDF 169-170: reads रयिश्च प्राणश्चेत्येतौ; Basu PDF 163: agrees in words.
 
@@ -49,6 +57,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 240 (le
 आदित्यो ह वै प्राणो रयिरेव चन्द्रमा  
 रयिर्वा एतत्सर्वं यन्मूर्तं चामूर्तं च त-  
 स्मान्मूर्तिरेव रयिः ॥ ५ ॥  
+
+EN (ours): The sun is breath and the moon is matter; matter is all this, what has form and what has no form, so form itself is matter.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 241 (leaf 260), page image read twice independently on 2026-12-14, with matching results. Witnesses: Roer PDF 170-171: agrees in words, मूर्तञ्चामूर्तञ्च spelling; Basu PDF 164: agrees.
@@ -62,6 +72,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 241 (le
 प्रकाशयति तेन सर्वान्प्राणान्रश्मिषु सं-  
 निधत्ते ॥ ६ ॥  
 
+EN (ours): When the sun rises and enters the eastern quarter, it takes the eastern breaths into its rays; and when it lights the south, the west, the north, below, above, the quarters between and everything, it takes all breaths into its rays.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 241 (leaf 260), page image read twice independently on 2026-12-14, the two reads differing as follows: letter diff settled: B उदयन्गत् unclear, A and witnesses उदयन् यत्. Marks the scan does not show, supplied from the witnesses: anusvara in दिशं, दक्षिणां, संनिधत्ते (first). Witnesses: Roer PDF 171-172: reads यदुचीं for यदुदीचीं, उदयन्न्यत्; Basu PDF 165: agrees in words, उदयन्यत्.
 
@@ -69,6 +81,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 241 (le
 
 स एष वैश्वानरो विश्वरूपः प्राणो-  
 ऽग्निरुदयते । तदेतदृचाभ्युक्तम् ॥ ७ ॥  
+
+EN (ours): It rises as Vaishvanara, of every form, as breath, as fire; this is said in a verse.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 242 (leaf 261), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in विश्वरूपः. Witnesses: Roer PDF 172: reads तदेतदृचाभ्युक्तं; Basu PDF 166: agrees.
@@ -79,6 +93,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 242 (le
 परायणं ज्योतिरेकं तपन्तम् ।  
 सहस्ररश्मिः शतधा वर्तमानः  
 प्राणः प्रजानामुदयत्येष सूर्यः ॥ ८ ॥  
+
+EN (ours): They know it, of every form, golden, knowing all, the one light that warms, highest to rise to, thousand-rayed, standing in a hundred places, the breath of creatures; this sun rises.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 242-243 (leaf 261-262), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in विश्वरूपं, हरिणं, जातवेदसं, परायणं, ज्योतिरेकं; visarga in सहस्ररश्मिः, वर्तमानः, प्राणः, सूर्यः (half printed in A, absent in B). Witnesses: Roer PDF 172-173: agrees in words; Basu PDF 167: agrees.
@@ -92,6 +108,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 242-243
 ऋषयः प्रजाकामा दक्षिणं प्रतिपद्यन्ते ।  
 एष ह वै रयिर्यः पितृयाणः ॥ ९ ॥  
 
+EN (ours): The year is Prajapati, and it has two paths, the southern and the northern. Those who honour sacrifice and public works as the thing done win the world of the moon and come back again; so seers who want offspring take the southern path, and this path of the fathers is matter.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 243 (leaf 262), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in दक्षिणं (both), चोत्तरं; visarga in ऋषयः (half printed), पितृयाणः; base एत corrected to एते from both witnesses. Witnesses: Roer PDF 173-174: agrees in words, दक्षिणञ्चोत्तरञ्च spelling; Basu PDF 168: agrees in words.
 
@@ -103,6 +121,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 243 (le
 तत्परायणमेतस्मान्न पुनरावर्तन्त इत्येष  
 निरोधः । तदेष श्लोकः ॥ १० ॥  
 
+EN (ours): But those who seek the self by the northern path, with discipline, chastity, faith and knowledge, win the sun; this is the home of the breaths, the deathless, the fearless, the highest goal, and from it they do not return, for this is the end. On this there is a verse.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 244-245 (leaf 263-264), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in श्लोकः. Witnesses: Roer PDF 175-176: agrees in words, निरोधस्तदेष joined; Basu PDF 169: reads अभिजयन्त for अभिजयन्ते, निरोधस्तदेष joined.
 
@@ -113,6 +133,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 244-245
 अथेमे अन्य उ परे विचक्षणं  
 सप्तचक्रे षडर आहुरर्पितमिति ॥ ११ ॥  
 
+EN (ours): Some call it the father with five feet and twelve shapes, full of rain in the upper half of heaven; others say the wise one is set in the lower half, in a chariot with seven wheels and six spokes.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 245-246 (leaf 264-265), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in पञ्चपादं, पितरं, विचक्षणं; visarga in आहुः. Witnesses: Roer PDF 176-177: agrees in words, पुरीषिणं; Basu PDF 170: agrees.
 
@@ -121,6 +143,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 245-246
 मासो वै प्रजापतिस्तस्य कृष्णपक्ष एव  
 रयिः शुक्लः प्राणस्तस्मादेते ऋषयः शुक्ल  
 इष्टं कुर्वन्तीतर इतरस्मिन् ॥ १२ ॥  
+
+EN (ours): The month is Prajapati; its dark half is matter and its bright half is breath, so some seers make their offering in the bright half and others in the other half.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 246 (leaf 265), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in शुक्लः (first), ऋषयः (half printed); anusvara in इष्टं; base एत corrected to एते from both witnesses. Witnesses: Roer PDF 178-179: reads इष्टिं for इष्टं; Basu PDF 171: agrees in words.
@@ -132,6 +156,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 246 (le
 न्ति ये दिवा रत्या संयुज्यन्ते ब्रह्मचर्यमेव  
 तद्यद्रात्रौ रत्या संयुज्यन्ते ॥ १३ ॥  
 
+EN (ours): Day and night together are Prajapati; its day is breath and its night is matter. Those who join in love by day spill their breath; to join in love by night is chastity itself.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 247 (leaf 266), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in प्राणं, संयुज्यन्ते (both). Witnesses: Roer PDF 179-180: agrees; Basu PDF 171: agrees.
 
@@ -139,6 +165,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 247 (le
 
 अन्नं वै प्रजापतिस्ततो ह वै तद्रेतस्त-  
 स्मादिमाः प्रजाः प्रजायन्त इति ॥ १४ ॥  
+
+EN (ours): Food is Prajapati; from it comes seed, and from seed these creatures are born.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 248 (leaf 267), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in अन्नं. Witnesses: Roer PDF 180: agrees; Basu PDF 172: agrees.
@@ -150,6 +178,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 248 (le
 येषां तपो ब्रह्मचर्यं येषु सत्यं प्रतिष्ठि-  
 तम् ॥ १५ ॥  
 
+EN (ours): Those who keep this rule of Prajapati produce a pair, and theirs is this world of Brahma, theirs in whom discipline and chastity stand firm and in whom truth is established.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 248 (leaf 267), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in प्रजापतिव्रतं, सत्यं. Witnesses: Roer PDF 180-181: agrees in words, प्रतिष्ठितं; Basu PDF 172: omits वै after तद्ये ह.
 
@@ -157,6 +187,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 248 (le
 
 तेषामसौ विरजो ब्रह्मलोको न येषु  
 जिह्ममनृतं न माया चेति ॥ १६ ॥  
+
+EN (ours): Theirs is that stainless world of Brahma, theirs in whom there is nothing crooked, nothing false and no deceit.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 249 (leaf 268), page image read twice independently on 2026-12-14, the two reads differing as follows: letter diff settled: B नेषामसौ and जिह्ममन्नृत slips, A and both witnesses तेषामसौ, जिह्ममनृतं. Marks the scan does not show, supplied from the witnesses: anusvara in अनृतं. Witnesses: Roer PDF 181-182: agrees; Basu PDF 173: agrees.
