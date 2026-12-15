@@ -9,6 +9,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Mandukya Upanishad, the whole text (decisions on GitHub issue #114), ingest and check only, unreleased: 12 mantras
+  in `scriptures/upanishads/mandukya-upanishad/`, Gaudapada's karikas not stored, the mantras copied from the page images
+  of the 1910 Vani Vilas print of Shankara's text (archive.org `wg1060`), each page read twice independently, and compared
+  with Roer's 1850 print of Shankara's text and Basu's 1911 print of Madhva's text, read once. 2 mantras are
+  print-checked and 10 witness-checked (27 anusvara and visarga marks the scan does not show, supplied from the witnesses
+  and named on each Check line; one misprint, mantra 9, corrected from both witnesses). Registered in the reading layer,
+  `released: false`.
 - The social kit draws a daily quote card and drafts long X threads (#95 item 12, Rajesh Namase, 2026-12-02: "we will
   share one thread kind of thing on X, daily quote etc"). `tools/make_social.py --daily` makes one verse card a date,
   the home page's own line for that date when it passes the verse gates and otherwise the next line of the gated pool.
@@ -16,9 +23,6 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   its own with the link to its anchor on its chapter page. A thread counts as approved only from a `thread` row of
   `social/allow.tsv` marked yes with a matching checksum; seven rows are proposed, none approved. Nothing is posted,
   uploaded or connected to an account. Where no Chrome is installed, the cards are drawn with Playwright's Chromium.
-- `tools/make_repo_preview.py` draws a proposed social preview image for the repository (1280x640, site fonts and
-  colors, one stored and checked verse with our meaning, counts read from the library) to the git-ignored `social/out/`.
-  It changes no repository setting; the maintainer uploads the picture by hand (GitHub issue #95).
 - The Mundaka Upanishad, stage 3: our one-line English for all 64 verses, written from the Sanskrit and checked against
   Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 13 notes in its README where a verse is
   ambiguous or the line rests on Shankara's commentary. Still unreleased.
