@@ -12,7 +12,7 @@ Every edge says how we know it:
 |---|---|---|
 | `text` | the files' own structure | 4,714 |
 | `derived` | a fixed rule anyone can rerun | 165 |
-| `editorial` | our curated choices in MAP.md and the indexes | 1,137 |
+| `editorial` | our curated choices in MAP.md and the indexes | 1,144 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
 | Node type | Count |
