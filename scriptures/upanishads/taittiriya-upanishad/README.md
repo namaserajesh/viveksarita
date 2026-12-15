@@ -61,6 +61,17 @@ Witness variants are named on each anuvaka's Check line, the base kept: for exam
 None yet. Stage 3 writes our own English, checked against Max Müller's Sacred Books of the East 15 (1884), the
 Taittiriyaka on printed pp. 45 to 72, and Roer's 1853 translation, pp. 9 to 25, watching the anuvaka division above.
 
+## Corrections log
+
+- **Ingest, two reads (2026-12-14):** reader A and reader B read every anuvaka from the page images of the base, each
+  without seeing the other's work, and each anuvaka was then compared with the witness, read once. The two reads match
+  letter for letter on 12 anuvakas, differ only at a mark or in spacing on 15, and differ at a letter on 4; each
+  difference, and how it was settled, is on that anuvaka's Check line (counts taken from the Check lines in the review
+  of 2026-12-15).
+- **No reading was changed from the witness.** Every witness difference is recorded on its Check line with the base
+  kept. Review of 2026-12-15 (Rajesh Namase): 1.4 प्रमा भाहि stays as printed, since भाहि is a sound form (imperative
+  of भा, "shine": "shine forth to me"); the witness's प्र मा पाहि is a variant, not a correction.
+
 ## Not yet done
 
 - **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**
