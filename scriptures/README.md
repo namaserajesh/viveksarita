@@ -30,7 +30,7 @@ never to use in a group.
 | Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
 | Upanishads | [Katha Upanishad](upanishads/katha-upanishad/README.md) | 119 (the whole text; released 2026-12-12) | adhyaya.valli.verse in Shankara's numbering (`Katha 1.2.2`); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14 are also in the Vedic selection |
 | Upanishads | [Mundaka Upanishad](upanishads/mundaka-upanishad/README.md) | 64 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | mundaka.khanda.verse in Shankara's numbering (`Mundaka 3.1.6`); its verses 1.1.4, 1.1.5 and 3.1.6 are also in the Vedic selection |
-| Upanishads | [Mandukya Upanishad](upanishads/mandukya-upanishad/README.md) | 12 (the whole text; unreleased: Sanskrit only, no meanings or indexes yet) | Mantra number (`Mandukya 7`); Gaudapada's karikas are not stored |
+| Upanishads | [Mandukya Upanishad](upanishads/mandukya-upanishad/README.md) | 12 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | Mantra number (`Mandukya 7`); Gaudapada's karikas are not stored |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and

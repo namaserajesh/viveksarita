@@ -7,7 +7,8 @@ Gaudapada's karikas, which the prints interleave with the mantras, are not part 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, run as one job as the build rules allow, on the
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Vani Vilas print of Shankara's text as the
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
-the overnight run). No meanings yet (stage 3 is a separate change). The text is registered in `docs/texts.json` with
+the overnight run). Stage 3 (meanings) done 2026-12-14: every mantra has our one-line English (see Meanings below).
+The text is registered in `docs/texts.json` with
 `released: false`: no indexes, guide lines, introduction or cover yet.
 
 **Name.** The print's title leaf names it माण्डूक्योपनिषत् (सगौडपादीयकारिका ॥ माण्डूक्योपनिषत् ॥
@@ -75,9 +76,32 @@ the base's सर्वमोंकार and तदप्योंकार. Ma
 
 ## Meanings
 
-None yet. Stage 3 writes our own one-line English for each mantra, checked against a public-domain translation.
-Max Müller's Sacred Books of the East 15 has no Mandukya; Roer's 1853 translation (Bibliotheca Indica 15, printed
-pp. 167 to 170) is the usual check.
+Each mantra carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-14 and
+then checked against the public-domain translation of E. Roer, *The Taittiriya, Aitareya, Svetasvatara, Kena, Isa,
+Katha, Prasna, Mundaka and Mandukya Upanishads*, Bibliotheca Indica 15 (Calcutta, 1853), the Mandukya on printed
+pp. 167 to 170 (archive.org `10248668bsb`), read whole from its text layer. No wording is taken from it, and no
+translation still in copyright was consulted. Max Müller's Sacred Books of the East 15 has no Mandukya, so Roer is the
+only one of the two usual checks; his notes follow Shankara's commentary.
+
+Conventions: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman"; प्रज्ञा in बहिःप्रज्ञ and अन्तःप्रज्ञ is "knowing
+turned outward" and "turned inward", as Shankara reads it; पाद is "quarter"; मात्रा is "measure". Where the Sanskrit's
+pronoun is masculine but refers to anyone (mantras 9 to 12), the line says "who knows this".
+
+**Where the mantra is ambiguous or the line rests on Shankara's commentary:**
+
+- **1:** तस्योपव्याख्यानम्, "its explanation", as Roer and Shankara take it; the line keeps the Sanskrit's words.
+- **3 and 4:** the seven limbs and nineteen mouths are not listed in the mantra; Shankara lists them (the seven are
+  heaven, sun, wind, space, water, earth and fire; the nineteen are the senses, the organs of action, the five breaths
+  and the inner organs). The line keeps the numbers without the lists.
+- **5:** प्रज्ञानघन, "a mass of knowing", and चेतोमुख, "its mouth knowing", as Shankara reads them; Roer has "whose
+  knowledge is uniform alone" and "whose mouth is knowledge".
+- **7:** एकात्मप्रत्ययसार, "its essence the certainty of the one self", the stored reading; both witnesses read
+  एकात्म्यप्रत्ययसार, which Roer renders "whose only proof is the belief in the soul". प्रपञ्चोपशम, "the stilling of
+  the spread-out world", as Shankara reads it.
+- **9 to 11:** the word plays आप्ति and आदि, उत्कर्ष and उभयत्व, मिति and अपीति are kept as "from pervading or from
+  being first" and so on, as Roer gives both senses.
+- **12:** आत्मनात्मानम्, "the self by the self", the stored reading; both witnesses read आत्मनाऽऽत्मानम्, which means
+  the same.
 
 ## Index A, Index B and lines not to use in groups
 
@@ -99,7 +123,7 @@ None yet. Choosing lines for the Guide, with their indexes and cautions, is stag
 
 ## Not yet done
 
-- **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**
+- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to
   true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
