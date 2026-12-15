@@ -1,11 +1,13 @@
 # Mandukya Karika, chapter 1: Agama
 
-Verses 1.1 to 1.29 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance.
+Verses 1.1 to 1.29 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). English: our own meanings, one line per verse. This is a reading text only; it is never used for guidance.
 
 ## 1.1
 
 बहि प्रज्ञो विभुर्विश्वो ह्यन्त प्रज्ञस्तु तैजसः ।  
 घनप्रज्ञस्तथा प्राज्ञ एक एव त्रिधा स्थित ॥ १ ॥  
+
+EN (ours): Visva knows outward and pervades all, Taijasa knows inward, and Prajna knows in a dense mass; the one stands in three ways.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 97, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -15,6 +17,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 97, pag
 दक्षिणाक्षिमुखे विश्वो मनस्यन्तस्तु तैजस ।  
 आकाशे च हृदि प्राज्ञस्त्रिधा देहे व्यवस्थितः ॥ २ ॥  
 
+EN (ours): Visva is in the opening of the right eye, Taijasa within the mind, and Prajna in the space in the heart; it stands threefold in the body.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 97, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -22,6 +26,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 97, pag
 
 विश्वो हि स्थूलभुङ् नित्य तैजस प्रविचिक्तभुक् ।  
 आनन्दभुकतथा प्राज्ञस्त्रिधा भोग निबोधत ॥ ३ ॥  
+
+EN (ours): Visva always enjoys what is gross, Taijasa what is subtle and distinct, and Prajna bliss; know enjoyment as threefold.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -31,6 +37,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, pa
 स्थूल तर्पयते विश्व प्रविचिक्त तु तैजसम् ।  
 आनन्दश्च तथा प्राज्ञ त्रिधा तृप्तिं निबोधत ॥ ४ ॥  
 
+EN (ours): What is gross satisfies Visva, what is subtle Taijasa, and bliss Prajna; know satisfaction as threefold.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -38,6 +46,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, pa
 
 त्रिषु धामसु यद्भोज्य भोक्ता यश्च प्रकीर्तितः ।  
 वेदैतदुभय यस्तु स भुञ्जानो न लिप्यते ॥ ५ ॥  
+
+EN (ours): In the three abodes, what is enjoyed and the enjoyer are both declared; one who knows both is not tainted while enjoying.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -47,6 +57,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, pa
 प्रभवः सर्वभावाना सतामिति विनिश्चयः ।  
 सर्व जनयति प्राणश्चेतोंशून्‌पुरुष पृथक् ॥ ६ ॥  
 
+EN (ours): It is settled that all existing things have an origin: prana gives rise to everything, and the Person gives rise separately to the rays of consciousness.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -54,6 +66,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, pa
 
 विभूतिं प्रसव त्वन्ये मन्यन्ते सृष्टिचिन्तका ।  
 स्वप्रमायासरूपेति सृष्टिरन्यैर्विकल्पिता ॥ ७ ॥  
+
+EN (ours): Other thinkers on creation hold it to be a manifestation and an outpouring; still others imagine creation as like dream and magic.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 101, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -63,6 +77,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 101, pa
 इच्छामात्र प्रभो सृष्टिरिति सृष्टौ विनिश्चिता ।  
 कालात्प्रसूतिं भूतानां मन्यन्ते कालचिन्तका ॥ ८ ॥  
 
+EN (ours): It is settled about creation that the Lord's creation is by mere will; thinkers on time hold that beings arise from time.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 102, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -70,6 +86,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 102, pa
 
 भोगार्थ सृष्टिरित्यन्ये क्रीडार्थमिति चापरे ।  
 देवस्यैष स्वभावोऽयमाप्तकामस्य का स्पृहा ॥ ९ ॥  
+
+EN (ours): Others say creation is for enjoyment, and others for play; this is the god's own nature, for what desire can one have whose desires are fulfilled?
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 103, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -79,6 +97,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 103, pa
 निवृत्ते सर्वदु खानामीशान प्रभुरव्यय ।  
 अद्वैत सर्वभावाना देवस्तुर्यो विभुः स्मृत ॥ १० ॥  
 
+EN (ours): Withdrawn from all sorrows, the ruler and imperishable Lord, nondual among all things, the god Turya is remembered as all-pervading.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 108, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -86,6 +106,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 108, pa
 
 कार्यकारणबद्धौ ताविष्येते विश्वतैजसौ ।  
 प्राज्ञः कारणबद्धस्तु द्वौ तौ तुर्ये न सिध्यत ॥  
+
+EN (ours): Visva and Taijasa are held to be bound by effect and cause, and Prajna bound by cause; neither of the two is established in Turya.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 108, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -95,6 +117,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 108, pa
 नात्मान न पर चैव न सत्य नापि चानृतम् ।  
 प्राज्ञः किंचन सवेत्ति तुर्य तत्सर्वदृक्सदा ॥ १२ ॥  
 
+EN (ours): Prajna knows nothing at all, neither self nor other, neither true nor false; Turya is always the seer of all.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 109, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -102,6 +126,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 109, pa
 
 द्वैतस्याग्रहण तुल्यमुभयो प्राज्ञतुर्ययोः ।  
 बीजनिद्रायुतः प्राज्ञः सा च तुर्ये न विद्यते ॥ १३ ॥  
+
+EN (ours): Not grasping duality is the same for both Prajna and Turya; Prajna has seed-sleep, and that is not present in Turya.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 109, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -111,6 +137,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 109, pa
 स्वप्ननिद्रायुतावाद्यौ प्राज्ञस्त्वस्वप्ननिद्रया ।  
 न निद्रा नैव च स्वप्न तुर्ये पश्यन्ति निश्चिता ॥  
 
+EN (ours): The first two go with dream and sleep, and Prajna with sleep without dream; those who are settled see neither sleep nor dream in Turya.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 110, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -118,6 +146,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 110, pa
 
 अन्यथा गृह्णतः स्वप्नो निद्रा तत्त्वमजानतः ।  
 विपर्यासे तयोः क्षीणे तुरीय पदमश्नुते ॥ १५ ॥  
+
+EN (ours): Dream belongs to one who grasps things otherwise, and sleep to one who does not know reality; when the error of both is worn away, one attains the fourth state.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 110, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -127,6 +157,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 110, pa
 अनादिमायया सुप्तो यदा जीव प्रबुध्यते ।  
 अजमनिद्रमस्वप्नमद्वैत बुध्यते तदा ॥ १६ ॥  
 
+EN (ours): When the living being, asleep through beginningless maya, wakes up, it then knows the unborn, sleepless, dreamless, nondual.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 111, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -134,6 +166,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 111, pa
 
 प्रपञ्चो यदि विद्येत निवर्तेत न संशयः ।  
 मायामात्रमिद द्वैतमद्वैत परमार्थत ॥ १७ ॥  
+
+EN (ours): If the world existed, it would cease, of that there is no doubt; this duality is mere maya, and in ultimate truth it is nondual.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 112, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -143,6 +177,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 112, pa
 विकल्पो विनिवर्तेत कल्पितो यदि केनचित् ।  
 उपदेशादय वादो ज्ञाते द्वैत न विद्यते ॥ १८ ॥  
 
+EN (ours): An imagined distinction would cease if it had been imagined by anyone; this teaching is for instruction, and when it is known, duality does not exist.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 113, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -150,6 +186,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 113, pa
 
 विश्वस्यात्वविवक्षायामादिसामान्यमुत्कटम् ।  
 मात्रासम्प्रतिपत्तौ स्यादाप्तिसामान्यमेव च ॥ १९ ॥  
+
+EN (ours): In explaining Visva as the letter a, the likeness of beginning stands out clearly; in realizing the measure, there is also the likeness of attainment.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 116, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -159,6 +197,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 116, pa
 तैजसस्योत्वविज्ञान उत्कर्षो दृश्यते स्फुटम् ।  
 मात्रासम्प्रतिपत्तौ स्यादुभयत्व तथाविधम् ॥ २० ॥  
 
+EN (ours): In knowing Taijasa as the letter u, excellence is clearly seen; in realizing the measure, there is bothness of the same kind.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 116, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -166,6 +206,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 116, pa
 
 मकारभावे प्राज्ञस्य मानसामान्यमुत्कटम् ।  
 मात्रासम्प्रतिपत्तौ तु लयसामान्यमेव च ॥ २१ ॥  
+
+EN (ours): In Prajna as the letter m, the likeness of measure stands out clearly; in realizing the measure, there is likewise the likeness of absorption.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -175,6 +217,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, pa
 त्रिषु धामसु यस्तुल्य सामान्य वेत्ति निश्चित ।  
 स पूज्य सर्वभूतानां वन्द्यश्चैव महामुनि ॥ २२ ॥  
 
+EN (ours): One who knows firmly the common likeness, the same in the three abodes, is worthy of worship and reverence among all beings, a great sage.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -182,6 +226,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, pa
 
 अकारो नयते विश्वमुकारश्चापि तैजसम् ।  
 मकारश्च पुन प्राज्ञ नामात्रे विद्यते गति ॥ २३ ॥  
+
+EN (ours): The letter a leads to Visva, u to Taijasa, and m again to Prajna; in the measureless there is no going anywhere.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -191,6 +237,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, pa
 ओंकार पादशो विद्यात्पादा मात्रा न सशय ।  
 ओंकारं पादशो ज्ञात्वा न किंचिदपि चिन्तयेत् ॥२४॥  
 
+EN (ours): Know Om part by part, for the parts are the measures, of that there is no doubt; having known Om part by part, think of nothing else at all.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -198,6 +246,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, pa
 
 युञ्जीत प्रणवे चेत प्रणवो ब्रह्म निर्भयम् ।  
 प्रणवे नित्ययुक्तस्य न भय विद्यते क्वचित् ॥ २५ ॥  
+
+EN (ours): Join the mind to the pranava, for the pranava is fearless Brahman; for one ever joined to the pranava, there is no fear anywhere.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -207,6 +257,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, pa
 प्रणवो ह्यपर ब्रह्म प्रणवश्च पर स्मृतः ।  
 अपूर्वोऽनन्तरोऽबाह्योऽनपरः प्रणवोऽव्यय ॥ २६ ॥  
 
+EN (ours): The pranava is remembered as the lower Brahman and also as the higher; without before, without inside, without outside, and without after, the pranava is imperishable.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -214,6 +266,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, pa
 
 सर्वस्य प्रणवो ह्यादिर्मध्यमन्तस्तथैव च ।  
 एव हि प्रणव ज्ञात्वा व्यश्नुते तदनन्तरम् ॥ २७ ॥  
+
+EN (ours): The pranava is the beginning, middle, and end of everything; knowing it in this way, one reaches what comes after it at once.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 120, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -223,6 +277,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 120, pa
 प्रणव हीश्वर विद्यात्सर्वस्य हृदये स्थितम् ।  
 सर्वव्यापिनमोकारं मत्वा धीरो न शोचति ॥ २८ ॥  
 
+EN (ours): Know the pranava as the Lord seated in the heart of all; having known the all-pervading Om, the wise one does not grieve.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 120, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -230,6 +286,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 120, pa
 
 अमात्रोऽनन्तमात्रश्च द्वैतस्योपशम शिव ।  
 ओंकारो विदितो येन स मुनिर्नेतरो जनः ॥ २९ ॥  
+
+EN (ours): Measureless and of endless measure, the stilling of duality and auspicious, Om is known by the one who is a sage, and by no other person.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 121, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.

@@ -1,11 +1,13 @@
 # Mandukya Karika, chapter 2: Vaitathya
 
-Verses 2.1 to 2.38 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance.
+Verses 2.1 to 2.38 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). English: our own meanings, one line per verse. This is a reading text only; it is never used for guidance.
 
 ## 2.1
 
 वैतथ्य सर्वभावाना स्वप्न आहुर्मनीषिण ।  
 अन्त स्थानात्तु भावाना संवृतत्वेन हेतुना ॥ १ ॥  
+
+EN (ours): The wise say that all things in dream are unreal, because they are inside and because they are enclosed.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 122, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -15,6 +17,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 122, pa
 अदीर्घत्वाच्च कालस्य गत्वा देहान्न पश्यति ।  
 प्रतिबुद्धश्च वै सर्वस्तस्मिन्देशे न विद्यते ॥ २ ॥  
 
+EN (ours): Because the time is too short, one does not go out of the body and see; and on waking, no one is present in that place.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -22,6 +26,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, pa
 
 अभावश्च रथादीना श्रूयते न्यायपूर्वकम् ।  
 वैतथ्य तेन वै प्राप्त स्वप्न आहु प्रकाशितम् ॥ ३ ॥  
+
+EN (ours): The absence of chariots and the rest is heard of, with reasoning; by that, unreality is reached, and it is said to be revealed in dream.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -31,6 +37,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, pa
 अन्त स्थानात्तु भेदाना तस्माज्जागरिने स्मृतम् ।  
 यथा तत्र तथा स्वप्ने संवृतत्वेन भिद्यते ॥ ४ ॥  
 
+EN (ours): Because the differences are inside, unreality is remembered in waking too; as it is there, so in dream, and it is distinguished by being enclosed.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -38,6 +46,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, pa
 
 स्वप्नजागरिते स्थाने ह्येकमाहुर्मनीषिण ।  
 भेदानां हि समत्वेन प्रसिद्धेनैव हेतुना ॥ ५ ॥  
+
+EN (ours): The wise say the states of dream and waking are one, because the differences in them are the same, a well-known reason.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -47,6 +57,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, pa
 आदावन्ते च यन्नास्ति वर्तमानेऽपि तत्तथा ।  
 वितथै सदृशा सन्तोऽवितथा इव लक्षिताः ॥ ६ ॥  
 
+EN (ours): What does not exist at the beginning and at the end does not exist in the present either; things like the unreal are seen as though they were real.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -54,6 +66,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, pa
 
 सप्रयोजनता तेषां स्वप्ने विप्रतिपद्यते ।  
 तस्मादाद्यन्तवत्त्वेन मिथ्यैव खलु ते स्मृता ॥ ७ ॥  
+
+EN (ours): Their serving a purpose is contradicted in dream; since they have a beginning and an end, they are remembered as false indeed.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -63,6 +77,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, pa
 अपूर्व स्थानिधर्मो हि यथा स्वर्गनिवासिनाम् ।  
 तानय प्रेक्षते गत्वा यथैवेह सुशिक्षितः ॥ ८ ॥  
 
+EN (ours): It is something new, a property of that state, as with those who live in heaven; one goes and sees them, as a well-trained person does here.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 126, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -70,6 +86,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 126, pa
 
 स्वप्नवृत्तावपि त्वन्तश्चेतसा कल्पित त्वसत् ।  
 बहिश्चेतो गृहीत सद्दृष्ट वैतथ्यमेतयो ॥ ९ ॥  
+
+EN (ours): In dream too, what is imagined by the mind within is unreal, and what is grasped by the mind outside is real; the unreality of both is seen.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -79,6 +97,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, pa
 जाग्रद्वृत्तावपि त्वन्तश्चेतसा कल्पिन त्वसत् ।  
 बहिश्चेतोगृहीत सद्युक्त वैतथ्यमेतयो ॥ १० ॥  
 
+EN (ours): In waking too, what is imagined by the mind within is unreal, and what is grasped by the mind outside is real; the unreality of both is fitting.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -86,6 +106,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, pa
 
 उभयोरपि वैतथ्य भेदाना स्थानयोर्यदि ।  
 क एतान्बुध्यते भेदान्को वै तेषा विकल्पक ॥११॥  
+
+EN (ours): If there is unreality of the differences in both states, who knows these differences, and who imagines them?
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -95,6 +117,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, pa
 कल्पयत्यात्मनात्मानमात्मा देव स्वमायया ।  
 स एव बुध्यते भेदानिति वेदान्तनिश्चयः ॥ १२ ॥  
 
+EN (ours): The Self, the god, imagines the self by the self through its own maya; it is that same one who knows the differences, so the Vedanta concludes.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -102,6 +126,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, pa
 
 विकरोत्यपरान्भावानन्तश्चित्ते व्यवस्थितान् ।  
 नियताश्च बहिश्चिच्त एव कल्पयते प्रभुः ॥ १३ ॥  
+
+EN (ours): The Lord imagines the various things established in the mind within, and also the fixed things outside the mind.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -111,6 +137,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, pa
 चित्तकाला हि येऽन्तस्तु द्वयकालाश्च ये बहि ।  
 कल्पिता एव ते सर्वे विशेषो नान्यहेतुक ॥ १४ ॥  
 
+EN (ours): Things within last as long as the mind, and things outside have a double duration; all of them are imagined, and the distinction has no other cause.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 129, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -118,6 +146,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 129, pa
 
 अव्यक्ता एव येऽन्तस्तु स्फुटा एव च ये बहि ।  
 कल्पिता एव ते सर्वे विशेषस्त्विन्द्रियान्तरे ॥ १५ ॥  
+
+EN (ours): Things within are unmanifest, and things outside are clear; all of them are imagined, and the distinction lies only in the sense organ.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -127,6 +157,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, pa
 जीव कल्पयते पूर्व ततो भावान्पृथग्विधान् ।  
 बाह्यानाध्यात्मिकाश्चैव यथाविद्यस्तथास्मृति ॥ १६ ॥  
 
+EN (ours): The living being is imagined first, and then the various things, external and internal; as the knowledge is, so is the memory.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -134,6 +166,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, pa
 
 अनिश्चिता यथा रज्जुरन्धकारे विकल्पिता ।  
 सर्पधारादिभिर्भावैस्तद्वदात्मा विकल्पित ॥ १७ ॥  
+
+EN (ours): As a rope that is not known for certain is imagined in the dark as a snake, a stream of water, and the like, so the Self is imagined.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -143,6 +177,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, pa
 निश्चिताया यथा रज्ज्वा विकल्पो विनिवर्तते ।  
 रज्जुरेवेति चाद्वैत तद्वदात्मविनिश्चयः ॥ १८ ॥  
 
+EN (ours): When the rope is known for certain, the imagination ceases and there is the rope alone, nondual; so it is with the settled knowledge of the Self.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -150,6 +186,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, pa
 
 प्राणादिभिरनन्तैस्तु भावैरेतैर्विकल्पित ।  
 मायैषा तस्य देवस्य ययाय मोहित स्वयम् ॥  
+
+EN (ours): It is imagined through these endless things, beginning with prana; this is the maya of that god, by which he himself is deluded.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -159,6 +197,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, pa
 प्राण इति प्राणविदो भूतानीति च तद्विद ।  
 गुणा इति गुणविदस्तत्त्वानीति च तद्विदः ॥ २० ॥  
 
+EN (ours): Knowers of prana call it prana, knowers of beings call it beings, knowers of qualities call it qualities, and knowers of principles call it principles.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -166,6 +206,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, pa
 
 पादा इति पादविदो विषया इति तद्विद ।  
 लोका इति लोकविदो देवा इति च तद्विद ॥ २१ ॥  
+
+EN (ours): Knowers of the quarters call it the quarters, knowers of objects call it objects, knowers of worlds call it worlds, and knowers of gods call it gods.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -175,6 +217,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, pa
 वेदा इति वेदविदो यज्ञा इति च तद्विद ।  
 भोक्तेति च भोक्तृविदो भोज्यमिति च तद्विद ॥  
 
+EN (ours): Knowers of the Vedas call it the Vedas, knowers of sacrifices call it sacrifices, knowers of the enjoyer call it the enjoyer, and knowers of the enjoyed call it the enjoyed.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -182,6 +226,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, pa
 
 सूक्ष्म इति सूक्ष्मविदः स्थूल इति च तद्विद ।  
 मूर्त इति मूर्तविदोऽमूर्त इति च तद्विद ॥ २३ ॥  
+
+EN (ours): Knowers of the subtle call it subtle, knowers of the gross call it gross, knowers of the formed call it formed, and knowers of the formless call it formless.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -191,6 +237,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, pa
 काल इति कालविदो दिश इति च तद्विदः ।  
 वादा इति वादविदो भुवनानीति तद्विद ॥ २४ ॥  
 
+EN (ours): Knowers of time call it time, knowers of the directions call it the directions, knowers of doctrines call it doctrines, and knowers of worlds call it worlds.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -198,6 +246,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, pa
 
 मन इति मनोविदो बुद्धिरिति च तद्विद ।  
 चित्तमिति चित्तविदो धर्माधर्मौ च नद्विद ॥ २५ ॥  
+
+EN (ours): Knowers of mind call it mind, knowers of intellect call it intellect, knowers of thought call it thought, and knowers of right and wrong call it right and wrong.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -207,6 +257,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, pa
 पञ्चविंशक इत्येके षड्विंश इति चापरे ।  
 एकत्रिंशक इत्याहुरनन्त इति चापरे ॥ २६ ॥  
 
+EN (ours): Some call it the twenty-fifth, others the twenty-sixth, some call it the thirty-first, and others call it endless.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -214,6 +266,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, pa
 
 लोकाँल्लोकविद प्राहुराश्रमा इति तद्विदः ।  
 स्त्रीपुनपुसक लैङ्गाः परापरमथापरे ॥ २७ ॥  
+
+EN (ours): Knowers of worlds call it worlds, knowers of the stages of life call it the stages of life, the grammarians call it feminine, masculine, and neuter, and others call it higher and lower.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -223,6 +277,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, pa
 सृष्टिरिति सृष्टिविदो लय इति च तद्विद ।  
 स्थितिरिति स्थितिविद सर्वे चेह तु सर्वदा ॥२८॥  
 
+EN (ours): Knowers of creation call it creation, knowers of dissolution call it dissolution, and knowers of continuance call it continuance; all these views are always here.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -230,6 +286,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, pa
 
 य भाव दर्शयेद्यस्य त भाव स तु पश्यति ।  
 त चावति स भूत्वासौ तद्ग्रह समुपैति तम् ॥ २९ ॥  
+
+EN (ours): Whatever state one is shown, that state one sees; becoming that, it protects one, and one comes under its hold.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -239,6 +297,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, pa
 एतैरेषोऽपृथग्भावै पृथगेवेति लक्षित ।  
 एव यो वेद तत्त्वेन कल्पयेत्सोऽविशङ्कित ॥ ३० ॥  
 
+EN (ours): Though not separate from these states, he is marked out as though separate; one who knows this in truth may imagine without fear.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -246,6 +306,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, pa
 
 स्वप्रमाये यथा दृष्टे गन्धर्वनगर यथा ।  
 तथा विश्वमिद दृष्ट वेदान्तेषु विचक्षणै ॥ ३१ ॥  
+
+EN (ours): As dream and magic are seen, and as a city of the Gandharvas, so this universe is seen by the discerning in the Vedantas.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 135, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -255,6 +317,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 135, pa
 न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः ।  
 न मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता ॥ ३२ ॥  
 
+EN (ours): There is no dissolution and no origination, none bound and none striving, none seeking release and none released; this is the ultimate truth.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 136, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -262,6 +326,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 136, pa
 
 भावैरसद्भिरेवायमद्वयेन च कल्पित ।  
 भावा अप्यद्वयेनैव तस्मादद्वयता शिवा ॥ ३३ ॥  
+
+EN (ours): This is imagined by unreal things and by the nondual, and things too are imagined by the nondual alone; therefore nonduality is auspicious.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 138, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -271,6 +337,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 138, pa
 नात्मभावेन नानेद न स्वेनापि कथचन ।  
 न पृथङ् नापृथक्किंचिदिति तत्त्वविदो विदु ॥ ३४ ॥  
 
+EN (ours): This plurality is not through the Self, nor through itself, nor is anything separate or not separate; so the knowers of truth know.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 139, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -278,6 +346,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 139, pa
 
 वीतरागभयक्रोधैर्मुनिभिर्वेदपारगै ।  
 निर्विकल्पो ह्यय दृष्ट प्रपञ्चोपशमोऽद्वय ॥ ३५ ॥  
+
+EN (ours): Seen by sages free of desire, fear, and anger, who have crossed to the far shore of the Veda, this is without imagination, the stilling of the world, nondual.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 140, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -287,6 +357,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 140, pa
 तस्मादेव विदित्वैनमद्वैते योजयेत्स्मृतिम् ।  
 अद्वैत समनुप्राप्य जडवल्लोकमाचरेत् ॥ ३६ ॥  
 
+EN (ours): Knowing it in this way, fix the mind on nonduality; having attained nonduality, behave in the world like one insensible.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -295,6 +367,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, pa
 निःस्तुतिर्निर्नमस्कारो निःस्वधाकार एव च ।  
 चलाचलनिकेतश्च यतिर्यादृच्छिको भवेत् ॥ ३७ ॥  
 
+EN (ours): Without praise, without salutation, and without the svadha call, with a dwelling that moves and does not move, the ascetic should live as chance brings.
+
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
@@ -302,6 +376,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, pa
 
 तत्त्वमाध्यात्मिक दृष्ट्वा तत्त्व दृष्ट्वा तु बाह्यत ।  
 तद्वीभूतस्तदारामस्तत्त्वादप्रच्युतो भवेत् ॥ ३८ ॥  
+
+EN (ours): Having seen the truth within and having seen the truth outside, become that, delight in that, and do not fall away from the truth.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 142, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
