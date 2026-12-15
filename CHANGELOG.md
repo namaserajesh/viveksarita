@@ -9,6 +9,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Taittiriya Upanishad, the whole text (GitHub issue #114), ingest and check only, unreleased: 31 anuvakas in
+  three vallis (12, 9, 10), copied from the page images of the 1889 Anandashrama print, each read twice independently,
+  compared with the Nirnaya Sagar 1925 plain text read once. 4 anuvakas print-checked, 27 witness-checked, none
+  doubtful. Registered in the reading layer, `released: false`.
 - The Prashna Upanishad, stage 3: our one-line English for all 67 passages, written from the Sanskrit and checked
   against Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 15 notes in its README where a
   passage is ambiguous or the line rests on Shankara's commentary. Still unreleased.
