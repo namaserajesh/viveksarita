@@ -14,7 +14,7 @@ Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama prin
 अन्नात्पुरुषः । स वा एष पुरुषोऽन्नरसमयः ।  
 तस्येदमेव शिरः । अयं दक्षिणः पक्षः । अयमुत्त-  
 रः पक्षः । अयमात्मा । इदं पुच्छं प्रतिष्ठा । त-  
-दप्येष श्लोको भवति ।  
+दप्येष श्लोको भवति । इति प्रथमः खण्डः ॥ १ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 38-50, page image read twice independently on 2026-12-14 (Base printed pp. 38-49. A and B differ at two letters: A तदेषाऽभ्युका and संभृतः, B तदेषाऽभ्युक्ता and संभूतः; B stored, as witness reads. A placed the following verse in 2.1; division here follows base colophon and witness.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads ॐ for ॐँ and सर्वान् कामान् सह for सर्वान्कामान्सह; otherwise agrees, including संभूतः and तदेषाऽभ्युक्ता.
@@ -35,6 +35,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 38-50, pa
 धः। तस्य प्राण एव शिरः । व्यानो दक्षिणः प-  
 क्षः। अपान उत्तरः पक्षः । आकाश आत्मा । पृ-  
 थिवी पुच्छं प्रतिष्ठा । तदप्येष श्लोको भवति ।  
+इति द्वितीयः खण्डः ॥ २ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, page image read twice independently on 2026-12-14 (Base printed pp. 50-53. A and B differ at one letter: A सर्वे, B सर्वं; B stored, as witness reads. A placed this verse in 2.1 and the prose in 2.2; division follows base colophons.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads पृथिवीं for पृथिवीँ and अन्नं for अन्नँ (twice); otherwise agrees, including सर्वं.
@@ -52,6 +53,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, pa
 तस्य यजुरेव शिरः । ऋग्दक्षिणःपक्षः । सामोत्त-  
 रः पक्षः । आदेश आत्मा। अथर्वाङ्गिरसः पुच्छं  
 प्रतिष्ठा । तदप्येष श्लोको भवति। इति तृतीयः  
+खण्डः ॥ ३ ॥  
 
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 53-55, page image read twice independently on 2026-12-14 (Base printed pp. 53-55. A and B match in every letter (danda spacing only).). Witness: Nirnaya Sagar 1925, printed p. 23. Witness agrees in words; it separates ऋग्दक्षिणः पक्षः where base joins ऋग्दक्षिणःपक्षः.
@@ -66,7 +68,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 53-55, pa
 व । तस्य पुरुषविधताम् । अन्वयं पुरुषविधः ।  
 तस्य श्रद्धैव शिरः । ऋतं दक्षिणः पक्षः । सत्यमु-  
 त्तरः पक्षः । योग आत्मा । महः पुच्छं प्रतिष्ठा ।  
-तदप्येष श्लोको भवति ।  
+तदप्येष श्लोको भवति । इति चतुर्थः खण्डः ॥ ४ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 55-57, page image read twice independently on 2026-12-14 (Base printed pp. 55-56. A and B differ at one letter: A बिभेति, B विभेति; A stored, as witness reads.). Witness: Nirnaya Sagar 1925, printed p. 23-24. Witness agrees, including बिभेति.
@@ -82,7 +84,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 55-57, pa
 तेनैष पूर्णः । स वा एष पुरुषविध एव । तस्य पु-  
 रुषविधताम् । अन्वयं पुरुषविधः । तस्य प्रियमेव  
 शिरः । मोदो दक्षिणः पक्षः । प्रमोद उत्तरः प-  
-क्षः । आनन्द आत्मा । ब्रह्म पुच्छं प्रतिष्ठा । तद-  
+क्षः । आनन्द आत्मा । ब्रह्म पुच्छं प्रतिष्ठा । तद्-  
+प्येष श्लोको भवति । इति पञ्चमः खण्डः ॥ ५ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, page image read twice independently on 2026-12-14 (Base printed pp. 56-59. A covers only the opening verse and the first prose sentence (to आत्माऽऽनन्दमयः) and agrees there; no A read for the rest, so B alone for the remainder.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness agrees in words, including आत्माऽऽनन्दमयः.
@@ -102,6 +105,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, pa
 सच्च त्यच्चाभवत् । निरुक्तं चानिरुक्तं च । निलयनं चा-  
 निलयनं च । विज्ञानं चाविज्ञानं च । सत्यं चानृतं च  
 सत्यमभवत् । यदिदं किंच । तत्सत्यमित्याचक्षते ।  
+तदप्येष श्लोको भवति । इति षष्ठः खण्डः ॥ ६ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read twice independently on 2026-12-14 (Base printed pp. 60-69. No A read present (read-A-part2 missing); B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees.
@@ -119,6 +123,7 @@ in `ह्येवायं` (on `यं`).
 प्रतिष्ठां विन्दते । अथ सोऽभयं गतो भवति । यदा  
 ह्येवैष एतस्मिन्नुदरमन्तरं कुरुते । अथ तस्य भयं  
 भवति । तत्त्वेव भयं विदुषोऽमन्वानस्य । तदप्येष  
+श्लोको भवति । इति सप्तमः खण्डः ॥ ७ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read twice independently on 2026-12-14 (Base printed pp. 69-71. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव.
@@ -157,6 +162,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, pa
 मनोमयमात्मानमुपसंक्रामति । एतं विज्ञान-  
 मयमात्मानमुपसंक्रामति । एतमानन्दमयमा-  
 त्मानमुपसंक्रामति । तदप्येष श्लोको भवति ।  
+इत्यष्टमः खण्डः ॥ ८ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read twice independently on 2026-12-14 (Base printed pp. 72-82. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees.
@@ -168,7 +174,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, pa
 एतँ ह वाव न तपति । किमहँसाधु नाकरवम् ।  
 किमहं पापमकरवमिति । स य एवं विद्वानेते आ-  
 त्मानँ स्पृणुते । उभे ह्येवैष एते आत्मानँस्पृणुते ।  
-य एवं वेद । इत्युपनिषत् ।  
+य एवं वेद । इत्युपनिषत् । इति नवमः खण्डः ॥ ९ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read twice independently on 2026-12-14 (Base printed pp. 82-83. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees.

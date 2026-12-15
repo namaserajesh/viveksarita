@@ -13,16 +13,14 @@ Anuvakas 1.1 to 1.12 of the Taittiriya Upanishad, from the 1889 Anandashrama pri
 अवतु वक्तारम् । ॐ शान्तिः शान्तिः शान्तिः ॥१॥ ॥ १ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 2-7, page image read twice independently on 2026-12-14 (marks (B shows candrabindu hook on final ॐ, A plain ॐ; plain stored); A also records small-type invocation ॐ तत्सद्ब्रह्मणे नमः above mantra, not stored). Witness: Nirnaya printed p. 19: prefixes ॐ and prints the whole shanti twice; otherwise agrees in words.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 2-7, page image read twice independently on 2026-12-14 (marks (B shows candrabindu hook on final ॐ, A plain ॐ; plain stored); A also records small-type invocation ॐ तत्सद्ब्रह्मणे नमः above mantra, not stored). Witness: Nirnaya printed p. 19: prefixes ॐ and prints the whole shanti twice; otherwise agrees in words. The print closes the anuvaka with the bracketed pratika colophon [ सत्यं वदिष्यामि पञ्च च । ] इतिप्रथमोऽनुवाकः ।, not stored (re-read 2026-12-15, two independent reads).
 ## 1.2
 
 ॐ शीक्षां व्याख्यास्यामः । वर्णः स्वरः । मात्रा  
 बलम् । साम सन्तानः । इत्युक्तः शीक्षाध्यायः ॥१॥ ॥ २ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9, page image read twice independently on 2026-12-14 (marks (B ॐँ, A ॐ; plain stored)). Witness: Nirnaya printed pp. 19-20: शिक्षाध्यायः for base शीक्षाध्यायः, संतानः for सन्तानः; otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9, page image read twice independently on 2026-12-14 (marks (B ॐँ, A ॐ; plain stored)). Witness: Nirnaya printed pp. 19-20: शिक्षाध्यायः for base शीक्षाध्यायः, संतानः for सन्तानः; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [शीक्षां पञ्च ।] इति द्वितीयोऽनुवाकः ॥ २ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.3
 
 सह नौ यशः । सह नौ ब्रह्मवर्चसम् । अथातः  
@@ -48,8 +46,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9, page i
 द्येन सुवर्ग्येण लोकेन ॥ ४ ॥ ॥ ३ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9-12, page image read twice independently on 2026-12-14 (letters (A अधिज्योतिष- twice, B अधिज्यौतिष-, witness confirms B, stored; B सुंवर्ग्येण, A and witness सुवर्ग्येण, stored; spacing of ँसन्धानम् settled joined)). Witness: Nirnaya printed p. 20: संहिता/संधि anusvara spellings, प्रवचनं संधानम् and प्रजननं संधानम् split, अधरा हनुः and उत्तरा हनुः split; agrees in words, including अधिज्यौतिषम् and सुवर्ग्येण.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9-12, page image read twice independently on 2026-12-14 (letters (A अधिज्योतिष- twice, B अधिज्यौतिष-, witness confirms B, stored; B सुंवर्ग्येण, A and witness सुवर्ग्येण, stored; spacing of ँसन्धानम् settled joined)). Witness: Nirnaya printed p. 20: संहिता/संधि anusvara spellings, प्रवचनं संधानम् and प्रजननं संधानम् split, अधरा हनुः and उत्तरा हनुः split; agrees in words, including अधिज्यौतिषम् and सुवर्ग्येण. The print closes the anuvaka with the bracketed pratika colophon [ सन्धिराचार्यः पूर्वरूपमित्यधिप्रजं लोकेन ।] ॥ इति तृतीयोऽनुवाकः ॥३॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.4
 
 यश्छन्दसामृषभो विश्वरूपः । छन्दोभ्योऽध्य-  
@@ -73,8 +70,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 9-12, pag
 प्रतिवेशोऽसि प्रमा भाहि प्रमा पद्यस्व ॥ ३ ॥ ॥ ४ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 12-15, page image read twice independently on 2026-12-14 (marks/spacing only (भूरि विश्रुवम् split as A and witness)). Witness: Nirnaya printed p. 20: कुर्वाणा चीरमात्मनः, वासांसि, अन्नपाने, यशो जने, श्रेयान् वस्यसो, निभगाहं, यथापः, and प्र मा पाहि प्र मा पद्यस्व for base प्रमा भाहि प्रमा पद्यस्व (recorded, base kept, both reads agree); otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 12-15, page image read twice independently on 2026-12-14 (marks/spacing only (भूरि विश्रुवम् split as A and witness)). Witness: Nirnaya printed p. 20: कुर्वाणा चीरमात्मनः, वासांसि, अन्नपाने, यशो जने, श्रेयान् वस्यसो, निभगाहं, यथापः, and प्र मा पाहि प्र मा पद्यस्व for base प्रमा भाहि प्रमा पद्यस्व (recorded, base kept, both reads agree); otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ वितन्वाना शमायन्तु ब्रह्मचारिणः स्वाहा धातरायन्तु-सर्वतः स्वाहैकं च ] ॥ इति चतुर्थोऽनुवाकः ॥ ४ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.5
 
 भूर्भुवः सुवरिति वा एतास्तिस्रो व्याहृतयः ।  
@@ -96,8 +92,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 12-15, pa
 स वेद ब्रह्म । सर्वेऽस्मै देवा बलिमावहन्ति ॥ ३ ॥ ॥ ५ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 15-18, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed pp. 20-21: तासामुह, सुवरित्यसौ for base सुव इत्यसौ, ताश्चतस्रश्चतस्रो for second चतस्रश्चतस्रो; otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 15-18, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed pp. 20-21: तासामुह, सुवरित्यसौ for base सुव इत्यसौ, ताश्चतस्रश्चतस्रो for second चतस्रश्चतस्रो; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ असौ लोको यजूँषि वेद द्वे च । ] इति पञ्चमोऽनुवाकः ॥ ५ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.6
 
 स य एषोऽन्तर्हृदय आकाशः । तस्मिन्नयं पुरुषो  
@@ -114,8 +109,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 15-18, pa
 मृतम् । इति प्राचीनयोग्योपास्व ॥ २ ॥ ॥ ६ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 18-20, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: यत्रासौ, शीर्षकपाले, श्रोत्रपतिविज्ञानपतिः for base श्रोत्रपतिर्विज्ञानपतिः; otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 18-20, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: यत्रासौ, शीर्षकपाले, श्रोत्रपतिविज्ञानपतिः for base श्रोत्रपतिर्विज्ञानपतिः; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ वायावमृतमेकं च । ] इति षष्ठोऽनुवाकः ॥ ६ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.7
 
 पृथिव्यन्तरिक्षं द्यौर्दिशोऽवान्तरदिशः । अग्नि-  
@@ -128,8 +122,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 18-20, pa
 ङ्क्तेनैव पाङ्क्तँ स्पृणोतीति ॥ १ ॥ ॥ ७ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 20-21, page image read twice independently on 2026-12-14 (marks/spacing (A माँसं स्नावास्थि, इदँ सर्वम्, पाङ्क्तँ स्पृणोति stored, witness splits agree; B joins them and adds hook in माँसँस्नावा)). Witness: Nirnaya printed p. 21: अवान्तरदिशाः for base अवान्तरदिशः, प्राणो व्यानोऽपान order for base प्राणोऽपानो व्यान, मांसं and इदं सर्वम् anusvara spellings; otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 20-21, page image read twice independently on 2026-12-14 (marks/spacing (A माँसं स्नावास्थि, इदँ सर्वम्, पाङ्क्तँ स्पृणोति stored, witness splits agree; B joins them and adds hook in माँसँस्नावा)). Witness: Nirnaya printed p. 21: अवान्तरदिशाः for base अवान्तरदिशः, प्राणो व्यानोऽपान order for base प्राणोऽपानो व्यान, मांसं and इदं सर्वम् anusvara spellings; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ सर्वमेकं च । ] इति सप्तमोऽनुवाकः ॥ ७ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.8
 
 ओमिति ब्रह्म । ओमितीदँ सर्वम् । ओमित्ये-  
@@ -142,8 +135,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 20-21, pa
 ति ॥ १ ॥ ॥ ८ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 22-23, page image read twice independently on 2026-12-14 (marks/spacing (A splits इदँ सर्वम् and ओँ शोमिति stored, witness agrees; B joins)). Witness: Nirnaya printed p. 21: इदं सर्वम्, ओं शोमिति, शंसन्ति anusvara spellings, अनुकृतिर्ह for base अनुकृतिह; otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 22-23, page image read twice independently on 2026-12-14 (marks/spacing (A splits इदँ सर्वम् and ओँ शोमिति stored, witness agrees; B joins)). Witness: Nirnaya printed p. 21: इदं सर्वम्, ओं शोमिति, शंसन्ति anusvara spellings, अनुकृतिर्ह for base अनुकृतिह; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ ॐँ दश । ] इत्यष्टमोऽनुवाकः ॥ ८ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.9
 
 ऋतञ्च स्वाध्याय-प्रवचने च । सत्यञ्च स्वाध्याय-  
@@ -160,18 +152,16 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 22-23, pa
 द्गल्यः । तद्धि तपस्तद्धि तपः ॥ १ ॥ ॥ ९ ॥  
 
 Status: print-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 23-24, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: ऋतं च etc. split, स्वाध्यायप्रवचने without hyphen, तपोनित्यः joined; agrees in words.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 23-24, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 21: ऋतं च etc. split, स्वाध्यायप्रवचने without hyphen, तपोनित्यः joined; agrees in words. The print closes the anuvaka with the bracketed pratika colophon [ प्रजा च स्वाध्यायप्रवचने च षट् च । ] इति नवमोऽनुवाकः ॥ ९ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.10
 
 अहं वृक्षस्य रेरिवा । कीर्तिः पृष्ठं गिरेरिव । ऊर्ध्व-  
 पवित्रो वाजिनीव स्वमृतमस्मि । द्रविणँ सव-  
 र्चसम् । सुमेधा अमृतोक्षितः । इति त्रिशङ्को-  
-र्वेदानुवचनम् ॥ १ ॥ ॥ १९ ॥  
+र्वेदानुवचनम् ॥ १ ॥ ॥ १० ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 25, page image read twice independently on 2026-12-14 (marks/spacing (A द्रविणँ सवर्चसम् stored, witness split agrees; B joins)). Witness: Nirnaya printed p. 22: द्रविणं सवर्चसम् anusvara spelling; otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 25, page image read twice independently on 2026-12-14 (marks/spacing (A द्रविणँ सवर्चसम् stored, witness split agrees; B joins)). Witness: Nirnaya printed p. 22: द्रविणं सवर्चसम् anusvara spelling; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ अहँ षट् । ] इति दशमोऽनुवाकः ॥ १० ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.11
 
 वेदमनूच्याऽऽचार्योऽन्तेवासिनमनुशास्ति ।  
@@ -198,11 +188,10 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 25, page 
 लूक्षा धर्मकामाः स्युः । यथा ते तेषु वर्तेरन् ।  
 तथा तेषु वर्तेथाः । एष आदेशः । एष उपदेशः ।  
 एषा वेदोपनिषत् । एतदनुशासनम् । एवमुपा-  
-सितव्यम् । एवमु चैतदुपास्यम् ॥ ४ ॥ ॥ ११ ॥  
+सितव्यम् । एवमुचैतदुपास्यम् ॥ ४ ॥ ॥ ११ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 26-29, page image read twice independently on 2026-12-14 (marks/spacing (A अस्माकँ सुचरितानि split stored, witness agrees; B joins)). Witness: Nirnaya printed p. 22: वेदमनूच्याचार्यो, अस्माकं, श्रेयांसो, संमर्शिनः, संविंदा spellings, नो इतराणि three times, and त्वयाऽऽसनेन न प्रश्वसितव्यम् with न for base त्वयाऽऽसनेन प्रश्वसितव्यम् (recorded, base kept, both reads agree); otherwise agrees.
-
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 26-29, page image read twice independently on 2026-12-14 (marks/spacing (A अस्माकँ सुचरितानि split stored, witness agrees; B joins)). Witness: Nirnaya printed p. 22: वेदमनूच्याचार्यो, अस्माकं, श्रेयांसो, संमर्शिनः, संविंदा spellings, नो इतराणि three times, and त्वयाऽऽसनेन न प्रश्वसितव्यम् with न for base त्वयाऽऽसनेन प्रश्वसितव्यम् (recorded, base kept, both reads agree); otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ स्वाध्यायप्रवचनाभ्यां न प्रमदितव्यं तानि त्वयोपास्यानि स्यात्तेषु वर्तेरन् सप्त च । ] इत्येकादशोऽनुवाकः ॥ ११ ॥, not stored (re-read 2026-12-15, two independent reads).
 ## 1.12
 
 शन्नो मित्रः शं वरुणः । शन्नो भवत्वर्यमा ।  
@@ -214,4 +203,4 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 26-29, pa
 द्वक्तारम् ॐ शान्तिः शान्तिः शान्तिः ॥ १ ॥ ॥ १२ ॥  
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 30-33, page image read twice independently on 2026-12-14 (marks (B ॐँ, A ॐ; plain stored)). Witness: Nirnaya printed pp. 22-23: शं नो and शं न split for base शन्नो and शन्न, segment number before ॐ शान्तिः; otherwise agrees.
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 30-33, page image read twice independently on 2026-12-14 (marks (B ॐँ, A ॐ; plain stored)). Witness: Nirnaya printed pp. 22-23: शं नो and शं न split for base शन्नो and शन्न, segment number before ॐ शान्तिः; otherwise agrees. The print closes the anuvaka with the bracketed pratika colophon [ सत्यमवादिषं पञ्च च । ] इति द्वादशोऽनुवाकः ॥ १२ ॥, not stored (re-read 2026-12-15, two independent reads).

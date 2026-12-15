@@ -72,6 +72,14 @@ Taittiriyaka on printed pp. 45 to 72, and Roer's 1853 translation, pp. 9 to 25, 
   kept. Review of 2026-12-15 (Rajesh Namase): 1.4 प्रमा भाहि stays as printed, since भाहि is a sound form (imperative
   of भा, "shine": "shine forth to me"); the witness's प्र मा पाहि is a variant, not a correction.
 
+- **Endings restored (2026-12-15):** the review found the last printed line of most anuvakas missing. Two fresh
+  independent reads of every anuvaka ending from the base scan agreed in substance on all 31: 9 anuvakas had lost
+  real mantra words (2.5, 2.6, 2.7, 3.2, 3.3, 3.4, 3.5, 3.8, 3.9) and 22 had lost only the colophon; 13 small
+  disagreements between the reads (6 of letter or mark, 7 of danda spacing) were settled by a third look at the page
+  image. The valli 2 and 3 colophons, printed in the large type, are now stored; the valli 1 bracketed pratika
+  colophons are recorded on each Check line, not stored, as in the Katha and Kena. Also fixed: 1.10 stored
+  `॥ १९ ॥` for the print's `॥ १० ॥`, 1.11 एवमुचैतदुपास्यम् joined as printed, and 2.5 तद्- with its halant.
+
 ## Not yet done
 
 - **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**

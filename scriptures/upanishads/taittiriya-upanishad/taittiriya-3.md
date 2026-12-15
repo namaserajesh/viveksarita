@@ -11,6 +11,7 @@ Anuvakas 3.1 to 3.10 of the Taittiriya Upanishad, from the 1889 Anandashrama pri
 यन्ते । येन जातानि जीवन्ति । यत्प्रयन्त्य-  
 भिसंविशन्ति । तद्विजिज्ञासस्व । तद्ब्रह्मेति ।  
 स तपोऽतप्यत । स तपस्तप्त्वा । इति प्रथ-  
+मः खण्डः ॥ १ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 85-86, page image read twice independently on 2026-12-14 (Base printed pp. 85-86. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच and has no हरिः ॐँ before भृगुर्वै; otherwise agrees.
@@ -23,6 +24,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 85-86, pa
 ज्ञाय । पुनरेव वरुणं पितरमुपससार । अधीहि  
 भगवो ब्रह्मेति । त ँ होवाच । तपसा ब्रह्म  
 विजिज्ञासस्व । तपो ब्रह्मेति । स तपोऽतप्यत ।  
+स तपस्तप्त्वा । इति द्वितीयः खण्डः ॥ २ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page image read twice independently on 2026-12-14 (Base printed pp. 87. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.
@@ -35,6 +37,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page 
 ज्ञाय । पुनरेव वरुणं पितरमुपससार । अधीहि  
 भगवो ब्रह्मेति । त ँ होवाच । तपसा ब्रह्म  
 विजिज्ञासस्व । तपो ब्रह्मेति । स तपोऽतप्यत ।  
+स तपस्तप्त्वा । इति तृतीयः खण्डः ॥ ३ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page image read twice independently on 2026-12-14 (Base printed pp. 87. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.
@@ -47,6 +50,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page 
 ज्ञाय । पुनरेव वरुणं पितरमुपससार । अधी-  
 हि भगवो ब्रह्मेति । त ँ होवाच । तपसा  
 ब्रह्म विजिज्ञासस्व । तपो ब्रह्मेति । स तपोऽत-  
+प्यत । स तपस्तप्त्वा । इति चतुर्थः खण्डः ॥ ४ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87-88, page image read twice independently on 2026-12-14 (Base printed pp. 87-88. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.
@@ -59,6 +63,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87-88, pa
 ति । तद्विज्ञाय । पुनरेव वरुणं पितरमुपस-  
 सार । अधीहि भगवो ब्रह्मेति । त ँ होवाच ।  
 तपसा ब्रह्म विजिज्ञासस्व । तपो ब्रह्मेति । स  
+तपोऽतप्यत । स तपस्तप्त्वा । इति पञ्चमः खण्डः ॥ ५ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 88, page image read twice independently on 2026-12-14 (Base printed pp. 88. A and B match in every letter (B file has replacement characters in व्यजानात्; A reading stored).). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.
@@ -72,6 +77,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 88, page 
 व्योमन्प्रतिष्ठिता । य एवं वेद प्रतितिष्ठति ।  
 अन्नवानन्नादो भवति । महान्भवति प्रजया पशु-  
 भिर्ब्रह्मवर्चसेन । महान्कीर्त्या । इति षष्ठः  
+खण्डः ॥ ६ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 89, page image read twice independently on 2026-12-14 (Base printed pp. 89. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness separates व्योमन् प्रतिष्ठिता, महान् भवति and महान् कीर्त्या where base joins them; otherwise agrees.
@@ -84,6 +90,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 89, page 
 तम् । स य एतदन्नमन्ने प्रतिष्ठितं वेद प्रतिति-  
 ष्ठति । अन्नवानन्नादो भवति । महान्भवति प्र-  
 जया पशुभिर्ब्रह्मवर्चसेन । महान्कीर्त्या । इति  
+सप्तमः खण्डः ॥ ७ ॥  
 
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90, page image read twice independently on 2026-12-14 (Base printed pp. 90. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26-27. Witness agrees in words; it separates महान् भवति and महान् कीर्त्या where base joins them.
@@ -96,6 +103,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90, page 
 दन्नमन्ने प्रतिष्ठितम् । स य एतदन्नमन्ने प्र-  
 तिष्ठितं वेद प्रतितिष्ठति । अन्नवानन्नादो-  
 भवति । महान्भवति प्रजया पशुभिर्ब्रह्मव-  
+र्चसेन । महान्कीर्त्या । इत्यष्टमः खण्डः ॥ ८ ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90-91, page image read twice independently on 2026-12-14 (Base printed pp. 90-91. A and B match in every letter (A file has replacement characters in महान्कीर्त्या; B reading stored).). Witness: Nirnaya Sagar 1925, printed p. 27. Witness separates महान् भवति, महान् कीर्त्या and अन्नवानन्नादो भवति where base joins them; otherwise agrees.
@@ -108,6 +116,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 90-91, pa
 देतदन्नमन्ने प्रतिष्ठितम् । स य एतदन्नमन्ने प्र-  
 तिष्ठितं वेद प्रतितिष्ठति । अन्नवानन्नादो भ-  
 वति । महान्भवति प्रजया पशुभिर्ब्रह्मवर्च-  
+सेन । महान्कीर्त्या । इति नवमः खण्डः ॥ ९ ॥  
 
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 91, page image read twice independently on 2026-12-14 (Base printed pp. 91. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 27. Witness agrees in words; it separates महान् भवति and महान् कीर्त्या where base joins them.
@@ -148,7 +157,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 91, page 
 देवेभ्यो अमृतस्य ना३भायि । यो मा ददाति  
 स इदेव मा३वाः । अहमन्नमन्नमदन्तमाश्मि ।  
 अहं विश्वं भुवनमभ्यभवा३म् । सुवर्न ज्योतीः ।  
-य एवं वेद । इत्युपनिषत् ।  
+य एवं वेद । इत्युपनिषत् । इति दशमः खण्डः ॥ १० ॥  
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 91-98, page image read twice independently on 2026-12-14 (Base printed pp. 91-98. A and B differ at four places: A एतद्धा, कामरूप्य, मदन्तमाश्मि, अभ्यभवा३म्; B एतद्वा, कामरुप्य, मदन्तमा३श्मि, अभ्यभवारम्. एतद्वा and कामरूप्य stored, as witness reads; मदन्तमाश्मि and अभ्यभवा३म् stored on a third enlarged look at printed p. 97 (PDF 100), where no pluta ३ stands in माश्मि and the ३ stands in अभ्यभवा३म्.). Witness: Nirnaya Sagar 1925, printed p. 27-28. Witness reads आराध्यस्मा for base अराध्यस्मा, अन्नं for अन्नँ/अन्न ँ throughout, हा ३ वु for हा३वु, अहमन्नादो २ (twice) for अहमन्नादो३ऽ, अहं श्लोककृत् for अह ँ श्लोककृत्, ऋता ३ स्य, ना ३ भायि and मा ३ वाः with the ३ separated, देवेभ्योऽमृतस्य for देवेभ्यो अमृतस्य, मदन्तमद्मि for मदन्तमाश्मि, अभ्यभवाम् for अभ्यभवा३म्, सुवर्णज्योतिः for सुवर्न ज्योतीः, and इमांल्लोकान् for इमाँल्लोकान्; otherwise agrees, including एतद्वा and कामरूप्य.
