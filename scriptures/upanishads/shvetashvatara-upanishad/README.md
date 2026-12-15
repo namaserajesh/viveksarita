@@ -4,7 +4,7 @@ The *Shvetashvatara Upanishad*: six chapters, 113 verses (16, 17, 21, 22, 14, 23
 `shvetashvatara-1.md` to `shvetashvatara-6.md`.
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, on the decisions recorded on GitHub issue #114
-(the overnight run). No meanings yet (stage 3 is a separate change). Registered in `docs/texts.json` with
+(the overnight run). Stage 3 (meanings) done 2026-12-14. Registered in `docs/texts.json` with
 `released: false`, in the `reading` layer: no indexes, guide lines, introduction or cover yet. This is a theistic,
 largely Shaiva text; which lines suit which audience is stage 4 work, not settled here.
 
@@ -48,8 +48,10 @@ Witness variants are named on each verse's Check line, the base kept.
 
 ## Meanings
 
-None yet. Stage 3 writes our own English, checked against Max Müller's Sacred Books of the East 15 (1884), the
-Shvetashvatara on printed pp. 231 to 270, Roer's 1853 translation, pp. 45 to 69, and Varma's own 1916 translation.
+Each verse carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-14 and
+checked against F. Max Müller, Sacred Books of the East 15 (1884), the Shvetashvatara on printed pp. 231 to 270, and
+E. Roer's 1853 translation, pp. 45 to 69. No wording copied. God, Rudra and Shiva are kept as the text names them,
+without softening; which lines suit which audience is stage 4.
 
 ## Corrections log
 
@@ -66,5 +68,5 @@ Shvetashvatara on printed pp. 231 to 270, Roer's 1853 translation, pp. 45 to 69,
 
 ## Not yet done
 
-- **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**
+- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
 - **Introduction, cover and release.**
