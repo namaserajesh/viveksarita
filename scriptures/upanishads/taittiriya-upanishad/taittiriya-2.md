@@ -1,6 +1,6 @@
 # Taittiriya Upanishad, Brahmananda valli
 
-Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. Sanskrit only; no meanings yet.
+Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one paragraph per anuvaka.
 
 ## 2.1
 
@@ -15,6 +15,8 @@ Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama prin
 तस्येदमेव शिरः । अयं दक्षिणः पक्षः । अयमुत्त-  
 रः पक्षः । अयमात्मा । इदं पुच्छं प्रतिष्ठा । त-  
 दप्येष श्लोको भवति ।  
+
+EN (ours): Om. One who knows Brahman reaches the highest. On this a verse is spoken: Brahman is truth, knowledge, without end; one who knows it hidden in the cave, in the highest space, enjoys all wishes together with wise Brahman. From this self space arose; from space, air; from air, fire; from fire, water; from water, earth; from earth, plants; from plants, food; from food, the person. This person is made of the essence of food. This is the head, this the right side, this the left side, this the self, this the tail that supports. On this too there is a verse.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 38-50, page image read twice independently on 2026-12-14 (Base printed pp. 38-49. A and B differ at two letters: A तदेषाऽभ्युका and संभृतः, B तदेषाऽभ्युक्ता and संभूतः; B stored, as witness reads. A placed the following verse in 2.1; division here follows base colophon and witness.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads ॐ for ॐँ and सर्वान् कामान् सह for सर्वान्कामान्सह; otherwise agrees, including संभूतः and तदेषाऽभ्युक्ता.
@@ -36,6 +38,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 38-50, pa
 क्षः। अपान उत्तरः पक्षः । आकाश आत्मा । पृ-  
 थिवी पुच्छं प्रतिष्ठा । तदप्येष श्लोको भवति ।  
 
+EN (ours): From food beings are born, all that dwell on earth; then by food they live, and into it they go at the end. Food is the eldest of beings, so it is called the cure of all. Those who worship food as Brahman win all food. Food is the eldest of beings, so it is called the cure of all. From food beings are born; born, they grow by food; it is eaten and it eats beings, so it is called food. Different from this self made of the essence of food, within it, is another self made of breath; by that this is filled. It too has the shape of a person, shaped after the person's shape. Breath is its head, the through breath its right side, the down breath its left side, space its self, earth its tail that supports. On this too there is a verse.
+
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, page image read twice independently on 2026-12-14 (Base printed pp. 50-53. A and B differ at one letter: A सर्वे, B सर्वं; B stored, as witness reads. A placed this verse in 2.1 and the prose in 2.2; division follows base colophons.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads पृथिवीं for पृथिवीँ and अन्नं for अन्नँ (twice); otherwise agrees, including सर्वं.
 
@@ -53,6 +57,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, pa
 रः पक्षः । आदेश आत्मा। अथर्वाङ्गिरसः पुच्छं  
 प्रतिष्ठा । तदप्येष श्लोको भवति। इति तृतीयः  
 
+EN (ours): After breath the gods breathe, and people and cattle. Breath is the life of beings, so it is called the life of all. Those who worship breath as Brahman reach their full span of life. Breath is the life of beings, so it is called the life of all. This is the embodied self of the former. Different from this self made of breath, within it, is another self made of mind; by that this is filled. It too has the shape of a person, shaped after the person's shape. The Yajus is its head, the Rig its right side, the Saman its left side, the teaching its self, the Atharva and Angiras hymns its tail that supports. On this too there is a verse.
+
 Status: print-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 53-55, page image read twice independently on 2026-12-14 (Base printed pp. 53-55. A and B match in every letter (danda spacing only).). Witness: Nirnaya Sagar 1925, printed p. 23. Witness agrees in words; it separates ऋग्दक्षिणः पक्षः where base joins ऋग्दक्षिणःपक्षः.
 
@@ -67,6 +73,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 53-55, pa
 तस्य श्रद्धैव शिरः । ऋतं दक्षिणः पक्षः । सत्यमु-  
 त्तरः पक्षः । योग आत्मा । महः पुच्छं प्रतिष्ठा ।  
 तदप्येष श्लोको भवति ।  
+
+EN (ours): One who knows the bliss of Brahman, from which words turn back with the mind, not reaching it, fears nothing ever. This is the embodied self of the former. Different from this self made of mind, within it, is another self made of understanding; by that this is filled. It too has the shape of a person, shaped after the person's shape. Faith is its head, right its right side, truth its left side, discipline its self, the great its tail that supports. On this too there is a verse.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 55-57, page image read twice independently on 2026-12-14 (Base printed pp. 55-56. A and B differ at one letter: A बिभेति, B विभेति; A stored, as witness reads.). Witness: Nirnaya Sagar 1925, printed p. 23-24. Witness agrees, including बिभेति.
@@ -83,6 +91,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 55-57, pa
 रुषविधताम् । अन्वयं पुरुषविधः । तस्य प्रियमेव  
 शिरः । मोदो दक्षिणः पक्षः । प्रमोद उत्तरः प-  
 क्षः । आनन्द आत्मा । ब्रह्म पुच्छं प्रतिष्ठा । तद-  
+
+EN (ours): Understanding stretches out the sacrifice and stretches out deeds too; all the gods worship understanding as Brahman, the eldest. If one knows understanding as Brahman and does not stray from it, leaving the body's evils behind, that person enjoys all wishes. This is the embodied self of the former. Different from this self made of understanding, within it, is another self made of bliss; by that this is filled. It too has the shape of a person, shaped after the person's shape. Delight is its head, joy its right side, great joy its left side, bliss its self, Brahman its tail that supports.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, page image read twice independently on 2026-12-14 (Base printed pp. 56-59. A covers only the opening verse and the first prose sentence (to आत्माऽऽनन्दमयः) and agrees there; no A read for the rest, so B alone for the remainder.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness agrees in words, including आत्माऽऽनन्दमयः.
@@ -103,6 +113,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, pa
 निलयनं च । विज्ञानं चाविज्ञानं च । सत्यं चानृतं च  
 सत्यमभवत् । यदिदं किंच । तत्सत्यमित्याचक्षते ।  
 
+EN (ours): One who knows Brahman as not being becomes as if not being; one who knows Brahman as being, people know that person as being. This is the embodied self of the former. Now the questions that follow: does one who does not know, leaving this world, go to that world, or does one who knows, leaving this world, reach that world? It wished: may I become many, may I be born forth. It practiced austerity; having practiced austerity, it sent forth all this, whatever there is. Having sent it forth, it entered into it. Having entered, it became the formed and the formless, the defined and the undefined, the resting and the restless, understanding and not understanding, true and untrue. It became true, all this whatever there is, so they call it the True.
+
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read twice independently on 2026-12-14 (Base printed pp. 60-69. No A read present (read-A-part2 missing); B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees.
 
@@ -119,6 +131,8 @@ in `ह्येवायं` (on `यं`).
 प्रतिष्ठां विन्दते । अथ सोऽभयं गतो भवति । यदा  
 ह्येवैष एतस्मिन्नुदरमन्तरं कुरुते । अथ तस्य भयं  
 भवति । तत्त्वेव भयं विदुषोऽमन्वानस्य । तदप्येष  
+
+EN (ours): In the beginning this was non being; from it being was born. It made itself by itself, so it is called the well made. What is well made is essence, for winning essence one becomes blissful. Who could breathe out, who could breathe in, if this bliss were not in space? It alone gives bliss. When one finds a fearless resting place in this unseen, bodiless, undefined, restless one, then that person has reached fearlessness. But when one makes even a small gap in it, then fear comes. That is the fear of one who knows and does not reflect. On this too there is a verse.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read twice independently on 2026-12-14 (Base printed pp. 69-71. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव.
@@ -158,6 +172,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, pa
 मयमात्मानमुपसंक्रामति । एतमानन्दमयमा-  
 त्मानमुपसंक्रामति । तदप्येष श्लोको भवति ।  
 
+EN (ours): From fear of it the wind blows; from fear the sun rises; from fear of it fire and Indra, and death runs fifth. Now this is the reckoning of bliss. Let there be a young person, good, learned, swift, firm and strong, and let this whole earth be full of wealth for that person: that is one measure of human bliss. A hundred measures of human bliss make one measure of bliss for human gandharvas, and for a learned person not struck by desire. A hundred of those make one for divine gandharvas, and for such a learned person. A hundred of those make one for the ancestors in their long lasting world, and for such a learned person. A hundred of those make one for the gods born as gods, and for such a learned person. A hundred of those make one for the gods who reach godhood by deeds, and for such a learned person. A hundred of those make one for the gods, and for such a learned person. A hundred of those make one for Indra, and for such a learned person. A hundred of those make one for Brihaspati, and for such a learned person. A hundred of those make one for Prajapati, and for such a learned person. A hundred of those make one for Brahman, and for such a learned person. The one in the person and the one in the sun are one. One who knows this, leaving this world, passes to the self made of food, passes to the self made of breath, passes to the self made of mind, passes to the self made of understanding, passes to the self made of bliss. On this too there is a verse.
+
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read twice independently on 2026-12-14 (Base printed pp. 72-82. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees.
 
@@ -169,6 +185,8 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, pa
 किमहं पापमकरवमिति । स य एवं विद्वानेते आ-  
 त्मानँ स्पृणुते । उभे ह्येवैष एते आत्मानँस्पृणुते ।  
 य एवं वेद । इत्युपनिषत् ।  
+
+EN (ours): One who knows the bliss of Brahman, from which words turn back with the mind, not reaching it, fears nothing at all. This thought does not torment that person: why did I not do good, why did I do evil? One who knows so strengthens both selves with the self; indeed that person strengthens both these with the self, who knows so. This is the secret teaching.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read twice independently on 2026-12-14 (Base printed pp. 82-83. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees.
