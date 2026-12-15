@@ -767,7 +767,7 @@ flowchart TD
 | [Gita 8.10](../scriptures/gita/bhagavad-gita/chapter-08.md#L82) | [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L82) | near, 0.692 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
-| [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L82) | [Prashna 6.5](../scriptures/upanishads/prashna-upanishad/prashna-6.md#L49) | near, 0.667 |
+| [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L82) | [Prashna 6.5](../scriptures/upanishads/prashna-upanishad/prashna-6.md#L57) | near, 0.667 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L54) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |

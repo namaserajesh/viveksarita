@@ -14,7 +14,7 @@ The *Prashna Upanishad* of the Atharvaveda: six prashnas (questions), 67 passage
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, run as one job as the build rules allow, on the
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Vani Vilas print of Shankara's text as the
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
-the overnight run). No meanings yet (stage 3 is a separate change). The text is registered in `docs/texts.json` with
+the overnight run). Stage 3 (meanings) done 2026-12-14: every passage has our one-line English (see Meanings below). The text is registered in `docs/texts.json` with
 `released: false`: no indexes, guide lines, introduction or cover yet.
 
 **Name.** The print titles only the commentary (प्रश्नोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
@@ -81,9 +81,44 @@ different verb form (for example 1.2 पृच्छथ for पृच्छत).
 
 ## Meanings
 
-None yet. Stage 3 writes our own one-line English for each passage, checked against public-domain translations:
-Max Müller's Sacred Books of the East 15 (1884), the Prashna on printed pp. 271 to 286, and Roer's 1853 translation
-(Bibliotheca Indica 15), the Prashna on printed pp. 123 to 141.
+Each passage carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-14 and
+then checked against two public-domain translations: F. Max Müller, *The Upanishads* part 2, Sacred Books of the East
+15 (Oxford, 1884), the Prashna on printed pp. 271 to 286 (archive.org `p2upanishads00mluoft`), cited below as MM; and
+E. Roer, *The Taittiriya, Aitareya, Svetasvatara, Kena, Isa, Katha, Prasna, Mundaka and Mandukya Upanishads*,
+Bibliotheca Indica 15 (Calcutta, 1853), the Prashna on printed pp. 123 to 141 (archive.org `10248668bsb`), which
+follows Shankara's commentary and is cited as Roer. Both were read whole from their text layers. No wording is taken
+from either, and no translation still in copyright was consulted. Both number the passages as stored here (67).
+
+Conventions: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman" and ब्रह्मलोक "the world of Brahma"; प्राण is
+"breath" throughout, even in prashna 1 where it stands against रयि, "matter"; मात्रा is "measure". Where the Sanskrit's
+pronoun is masculine but refers to anyone, the line says "that person" or "they".
+
+**Where the passage is ambiguous or the line rests on Shankara's commentary** (our line gives the plainest sense the
+words defend, and the stored text is Shankara's):
+
+- **1.8:** हरिणम्, "golden", following MM; Shankara reads "rayed" or "carrying away". परायणम्, "highest to rise to",
+  is loose, as MM's rendering is.
+- **1.10:** निरोधः, "the end"; the word can mean stopping, and Shankara reads the final resting place of no return.
+- **1.11:** the five feet, twelve shapes, seven wheels and six spokes are not explained in the verse; Shankara and MM
+  supply seasons, months and divisions of time. The line keeps the numbers. MM notes the Rigveda verse (1.164.12)
+  reads उपरे विचक्षणम् where the stored text has परे विचक्षणम्.
+- **1.13:** the day and night rule is the text's own, kept plainly without softening.
+- **2.2 and 2.3:** बाणम्, "this body", following Shankara; MM objects that the word means arrow or harp and
+  Shankara's sense has no authority, though he translates "body" in the end.
+- **2.11:** व्रात्य and एकर्षि kept by name; Shankara's explanation of व्रात्य is, in MM's word, doubtful. मातरिश्व is
+  the stored irregular vocative; MM notes the variant मातरिश्वनः would change the sense.
+- **3.3:** मनोकृतेन, "by the mind's doing", the deeds that bring breath into the body, as Shankara and MM take it.
+- **3.5:** सप्तार्चिषः, "the seven flames", the eyes, ears, nostrils and mouth in Shankara and MM; the line keeps the
+  number. समान is "the even breath", from its carrying food evenly.
+- **3.6:** the channel counts are kept as stated; the arithmetic does not settle the total, as MM notes.
+- **4.2:** परे देवे मनसि, "in the highest god, the mind", as Shankara reads it.
+- **4.3 and 4.4:** the three fires are kept by name; in 4.4 Brahman is, in Roer's note, heaven.
+- **4.8:** मात्रा, "measure", the subtle element answering to each gross one, as Roer gives it.
+- **4.9:** the second sentence is the part Basu's print brackets as not in Madhva's text; the meaning follows the
+  stored text.
+- **5.3 to 5.5:** "one measure", "two measures", "three measures" kept without naming the sounds a, u and m, which
+  Shankara supplies.
+- **6.4:** कर्मलोका read as "works, and worlds", as Roer gives it, so the sixteen parts count holds.
 
 ## Index A, Index B and lines not to use in groups
 
@@ -105,7 +140,7 @@ None yet. Choosing lines for the Guide, with their indexes and cautions, is stag
 
 ## Not yet done
 
-- **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**
+- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
 - **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to
   true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
