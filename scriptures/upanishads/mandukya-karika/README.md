@@ -49,6 +49,10 @@ Every verse was checked to end where the print ends, closing number included whe
   against कार्य्यमजं यदि; 4.70 म्रियतेऽपि च against म्रियतेऽपि वा. The full variant list was kept with the
   working papers.
 
+## Meanings
+
+Each verse carries our own plain English, written fresh from the Sanskrit on 2026-12-15. Chapter 1 was checked against Basu's 1911 public domain translation; no public domain translation of chapters 2 to 4 was to hand, so those rest on the Sanskrit and the commentary tradition as printed. No wording copied. Hard verses: 1.6 (open subject), 4.77, 4.82 to 4.84, 4.90 and 4.99 need a second look before release.
+
 ## Not yet done
 
-Stage 3 meanings. No stage 4 is planned: this text is never guidance.
+No stage 4 is planned: this text is never guidance.
