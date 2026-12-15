@@ -13565,6 +13565,691 @@
    }
   }
  },
+ "scriptures/upanishads/mandukya-karika/mandukya-karika-1.md": {
+  "intro": [
+   "Verses 1.1 to 1.29 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance."
+  ],
+  "sections": [],
+  "text": "Mandukya Karika",
+  "title": "Mandukya Karika, chapter 1: Agama",
+  "verses": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 109, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "109": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 110, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "117": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 110, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "125": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 111, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "13": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 97, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "133": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 112, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "141": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 113, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "149": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 116, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "157": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 116, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "165": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "173": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "181": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 117, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "189": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "197": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "205": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "21": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "213": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 120, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "221": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 120, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "229": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 121, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "29": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "37": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "45": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 100, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 97, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 101, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "61": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 102, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "69": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 103, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "77": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 108, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "85": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 108, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "93": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 109, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   }
+  }
+ },
+ "scriptures/upanishads/mandukya-karika/mandukya-karika-2.md": {
+  "intro": [
+   "Verses 2.1 to 2.38 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance."
+  ],
+  "sections": [],
+  "text": "Mandukya Karika",
+  "title": "Mandukya Karika, chapter 2: Vaitathya",
+  "verses": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "109": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 129, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "117": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "125": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 130, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "13": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "133": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "141": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 131, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "149": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "157": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "165": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 132, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "173": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "181": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "189": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "197": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "205": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "21": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 123, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "213": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "221": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 133, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "229": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "237": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 134, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "245": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 135, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "253": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 136, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "261": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 138, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "269": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 139, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "277": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 140, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "285": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "29": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "293": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 141, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "301": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 142, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "37": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 124, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "45": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 122, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 125, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "61": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 126, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "69": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "77": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 127, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "85": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "93": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 128, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   }
+  }
+ },
+ "scriptures/upanishads/mandukya-karika/mandukya-karika-3.md": {
+  "intro": [
+   "Verses 3.1 to 3.48 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance."
+  ],
+  "sections": [],
+  "text": "Mandukya Karika",
+  "title": "Mandukya Karika, chapter 3: Advaita",
+  "verses": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 154, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "109": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 155, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "117": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 156, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "125": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 157, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "13": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 145, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "133": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 158, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "141": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 159, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "149": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 160, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "157": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "165": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "173": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "181": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 162, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "189": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 163, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "197": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 164, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "205": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 165, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "21": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 146, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "213": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 166, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "221": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 167, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "229": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 167, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "237": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "245": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "253": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "261": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 169, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "269": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 170, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "277": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 170, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "285": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 171, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "29": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 147, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "293": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 172, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "301": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 173, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "309": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 174, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "317": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 174, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "325": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 175, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "333": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 175, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "341": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 176, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "349": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 176, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "357": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 177, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "365": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 177, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "37": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 147, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "373": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 178, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "381": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 178, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "45": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 150, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 144, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 151, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "61": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 151, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "69": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 152, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "77": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 152, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "85": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 153, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "93": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 154, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   }
+  }
+ },
+ "scriptures/upanishads/mandukya-karika/mandukya-karika-4.md": {
+  "intro": [
+   "Verses 4.1 to 4.100 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance."
+  ],
+  "sections": [],
+  "text": "Mandukya Karika",
+  "title": "Mandukya Karika, chapter 4: Alatasanti",
+  "verses": {
+   "101": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 186, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "109": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 187, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "117": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 187, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "125": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "13": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 181, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "133": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "141": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "149": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 189, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "157": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 189, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "165": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 190–191, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "173": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 191, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "181": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 192, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "189": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 193, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "197": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 194, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "205": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 195, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "21": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 182, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "213": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 195, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "221": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 196, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "229": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 197, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "237": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 197, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "245": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "253": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "261": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "269": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "277": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "285": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "29": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 182, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "293": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "301": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 200, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "309": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 200–201, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "317": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 201, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "325": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 202, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "333": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 202, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "341": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 203, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "349": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 203, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "357": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 204, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "365": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "37": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "373": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "381": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "389": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 206, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "397": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 206, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "405": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "413": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "421": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "429": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 208, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "437": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 208, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "445": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 209, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "45": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "453": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 209, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "461": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 210, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "469": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 210, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "477": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 210–211, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "485": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "493": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "5": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 180, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "501": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "509": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "517": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "525": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "53": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "533": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "541": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "549": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "557": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213–214, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "565": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "573": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "581": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "589": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 215, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "597": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 215, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "605": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "61": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183–184, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "613": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "621": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 217, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "629": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 217, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "637": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 218, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "645": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 218, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "653": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "661": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "669": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 220, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "677": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 221, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "685": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 221, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "69": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 184, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "693": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 221–222, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "701": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 222, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "709": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 223, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "717": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 224, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "725": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 224, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "733": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 225, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "741": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 225, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "749": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 226, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "757": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 226, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "765": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 227, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "77": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 185, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "773": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 227, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "781": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 228, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "789": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 228, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "797": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 229, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "85": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 185, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   },
+   "93": {
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 186, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README."
+   }
+  }
+ },
  "scriptures/upanishads/mandukya-upanishad/mandukya.md": {
   "intro": [
    "The 12 mantras of the Mandukya Upanishad, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), the mantras taken from among the commentary and Gaudapada's karikas, each page image read twice independently on 2026-12-14, with the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`) read once as witnesses. Line breaks follow the print, and marks the scan does not show are supplied from the witnesses, each named on its Check line (see README.md). English: our own meanings, one line per mantra."
