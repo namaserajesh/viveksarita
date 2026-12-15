@@ -9,7 +9,7 @@ The *Taittiriya Upanishad*: three vallis, 31 anuvakas, all stored, one file per 
 | 3 Bhrigu | [`taittiriya-3.md`](taittiriya-3.md) | 10 |
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, on the decisions recorded on GitHub issue #114
-(the overnight run). No meanings yet (stage 3 is a separate change). Registered in `docs/texts.json` with
+(the overnight run). Stage 3 (meanings) done 2026-12-14. Registered in `docs/texts.json` with
 `released: false`, in the `reading` layer: no indexes, guide lines, introduction or cover yet. Passages already in
 the Vedic selection (1.11.1, 1.11.2 and the peace chant) stay there; stage 3 reuses their approved English word for
 word where the verse is the same.
@@ -58,10 +58,15 @@ Witness variants are named on each anuvaka's Check line, the base kept: for exam
 
 ## Meanings
 
-None yet. Stage 3 writes our own English, checked against Max Müller's Sacred Books of the East 15 (1884), the
-Taittiriyaka on printed pp. 45 to 72, and Roer's 1853 translation, pp. 9 to 25, watching the anuvaka division above.
+Each anuvaka carries our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-14 and checked
+against F. Max Müller, Sacred Books of the East 15 (1884), the Taittiriyaka on printed pp. 45 to 72, and E. Roer's
+1853 translation, pp. 9 to 25. No wording copied. The anuvaka division above was watched: the अन्नाद्धै verse opens
+2.2 and विज्ञानं यज्ञं opens 2.5. Where a line rests on Shankara or the translations differ, the plainest defensible
+sense is given; the sharpest case is 1.4, where the stored प्रमा भाहि प्रमा पद्यस्व is rendered as it stands and the
+witness reading प्र मा पाहि प्र मा पद्यस्व, which Müller follows, is recorded on the Check line for a maintainer look
+before release.
 
 ## Not yet done
 
-- **Meanings (stage 3), indexes and cautions (stage 4), and the fresh-context review (stage 5).**
+- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
 - **Introduction, cover and release.**
