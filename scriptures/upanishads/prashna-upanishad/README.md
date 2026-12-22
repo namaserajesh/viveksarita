@@ -113,8 +113,8 @@ sanskritdocuments.org and Sanskrit Wikisource) to find places to check; every re
 
 | Status | Count |
 |---|---|
-| print-checked | 33 (both reads of the second scan match letter for letter, and neither witness differs in words) |
-| witness-checked | 34 (the two reads match, and a witness differs in words, with the base kept; the reading is on the Check line) |
+| print-checked | 31 (both reads of the second scan match letter for letter, and neither witness differs in words) |
+| witness-checked | 36 (the two reads match, and a witness differs in words or records another recension's reading, with the base kept; the reading is on the Check line) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -188,8 +188,8 @@ words defend, and the stored text is Shankara's):
   "who lies in the town"; the town is the body, which the line adds in parentheses.
 - **5.6:** अनविप्रयुक्ताः is a double negative, which Shankara opens as "not un-separated" (printed p. 287), so the
   measures are linked yet used separately, and as such subject to death. MM also puts the separate use on the mortal
-  side. We are not sure that only one construction is possible, so the line carries a bracket: the doubt is about how
-  the words join. The Sanskrit itself is firm, and the status stays `witness-checked`.
+  side. We are not sure that only one construction is possible, and say so here and not in the line: the doubt is about
+  how the words join. The Sanskrit itself is firm, and the status stays `witness-checked`.
 - **6.4:** कर्मलोका read as "works, and worlds", as Roer gives it, so the sixteen parts count holds. The base sets the
   parts in the nominative (श्रद्धा, वायुः, आपः), as what arises from breath; the sense is the same with the witnesses'
   श्रद्धां.
@@ -231,7 +231,7 @@ words defend, and the stored text is Shankara's):
 | Situation | Passage | Line | Our meaning |
 |---|---|---|---|
 | Seeking the self with discipline, faith and knowledge (one's own resolve) | **1.10** | अथोत्तरेण तपसा ब्रह्मचर्येण श्रद्धया विद्ययात्मानमन्विष्यादित्यमभिजयन्ते | But those who seek the self by the northern path, with discipline, chastity, faith and knowledge, win the sun; this is the home of the breaths, the deathless, the fearless, the highest goal, and from it they do not return, for this is the end. On this there is a verse. Quote the first sentence only; the northern path and not returning are the text's own belief, never a promise to press on someone bereaved, ill or in crisis |
-| Wanting a truthful life, with discipline held firm | **1.15** | येषां तपो ब्रह्मचर्यं येषु सत्यं प्रतिष्ठितम् | Those who keep this rule of Prajapati produce a pair, and theirs alone is this world of Brahma, theirs in whom discipline and chastity stand firm and in whom truth is established. Quote this part only; the passage ties it to producing a pair and to the world of Brahma, so it stays private counsel. The rule of Prajapati is the one on sex by day and by night in 1.13 |
+| Wanting a truthful life, with discipline held firm | **1.15** | येषां तपो ब्रह्मचर्यं येषु सत्यं प्रतिष्ठितम् | Those who keep this rule of Prajapati produce a pair, and theirs alone is this world of Brahma, who have discipline and chastity and in whom truth is established. Quote this part only; the passage ties it to producing a pair and to the world of Brahma, so it stays private counsel. The rule of Prajapati is the one on sex by day and by night in 1.13 |
 | The senses and speech all follow the breath, as bees follow their king | **2.4** | तद्यथा मक्षिका मधुकरराजानमुत्क्रामन्तं सर्वा एवोत्क्रामन्ते तस्मिंश्च प्रतिष्ठमाने सर्वा एव प्रातिष्ठन्त | Out of pride it made as if to rise up and go out; as it went out, all the others went out, and as it settled back, all the others settled back, as bees go out when their king goes out and settle when he settles. So speech, mind, eye and ear, pleased, praise breath. Quote the bee image only; it is about breath in the body, not advice about leading people |
 | Everything held together in one place, as spokes in the hub of a wheel | **2.6** | अरा इव रथनाभौ प्राणे सर्वं प्रतिष्ठितम् | As spokes are fixed in the hub of a wheel, so everything is fixed in breath: the Rig verses, the Yajus formulas, the Saman chants, the sacrifice, the warrior order and the priestly order. Quote the first half only; the second half lists the Vedas, the sacrifice and the warrior and priestly orders |
 | Breath born from the self, spread like a shadow, coming by the mind's doing | **3.3** | आत्मन एष प्राणो जायते । यथैषा पुरुषे च्छायैतस्मिन्नेतदाततं मनोकृतेनायात्यस्मिञ्शरीरे | This breath is born from the self; as a shadow goes with a person, so this is spread over the self, and by the mind's doing it comes into this body. The whole passage; how the mind's doing works is Shankara's reading (see Meanings) |
@@ -239,7 +239,7 @@ words defend, and the stored text is Shankara's):
 | Sleep coming on: the rays gather in, as at sunset | **4.2** | यथा गार्ग्य मरीचयोऽर्कस्यास्तं गच्छतः सर्वा एतस्मिंस्तेजोमण्डल एकीभवन्ति | He said to him: Gargya, as the rays of the setting sun all become one in that circle of light, and spread out again and again as it rises, so all this becomes one in the highest god, the mind. Then this person does not hear, see, smell, taste or touch, does not speak, take, enjoy, let go or move; they say, it sleeps. Quote the sunset image only; the passage goes on to list what a sleeping person does not do. It is not medical advice about sleep |
 | Dreams replaying what was seen and heard in the day | **4.5** | यद्दृष्टं दृष्टमनुपश्यति श्रुतं श्रुतमेवार्थमनुशृणोति | Here this god enjoys its greatness in dream. What was seen, it sees again; what was heard, it hears again as the same thing; what was experienced in other places and directions, it experiences again and again. Seen and unseen, heard and unheard, experienced and not experienced, real and unreal, it sees all; it, being all, sees. Quote this part only; the passage also claims seen and unseen, real and unreal are all seen in dream |
 | Deep sleep with no dreams, and the happiness of it | **4.6** | स यदा तेजसाभिभूतो भवति । अत्रैष देवः स्वप्नान्न पश्यत्यथैतदस्मिञ्शरीरे एतत्सुखं भवति | When it is overcome by light, this god sees no dreams; then this happiness arises in this body. The whole passage; it describes deep sleep and is not a treatment for poor sleep |
-| Acts rightly done, outer, inner and middle: the knower does not waver | **5.6** | क्रियासु बाह्याभ्यन्तरमध्यमासु सम्यक्प्रयुक्तासु न कम्पते ज्ञः | The three measures, linked to one another yet used separately, are subject to death [the words can also be joined another way]; when the outer, inner and middle acts are rightly done, the knower does not waver. Quote the second half only; how the words of the first half join is uncertain (see Meanings). The three measures are the measures of Om, so it belongs to a practice within the tradition |
+| Acts rightly done, outer, inner and middle: the knower does not waver | **5.6** | क्रियासु बाह्याभ्यन्तरमध्यमासु सम्यक्प्रयुक्तासु न कम्पते ज्ञः | The three measures, linked to one another yet used separately, are subject to death; when the outer, inner and middle acts are rightly done, the knower does not waver. Quote the second half only; how the words of the first half join is uncertain (see Meanings). The three measures are the measures of Om, so it belongs to a practice within the tradition |
 | Name and form loosening, as rivers reach the sea | **6.5** | स यथेमा नद्यः स्यन्दमानाः समुद्रायणाः समुद्रं प्राप्यास्तं गच्छन्ति भिद्येते तासां नामरूपे समुद्र इत्येवं प्रोच्यते | As these flowing rivers, bound for the sea, reach the sea and vanish, their name and form broken, and are called simply the sea, so these sixteen parts of the one who sees, bound for the person, reach the person and vanish, their name and form broken, and are called simply the person. (Who knows this) becomes without parts and deathless. On this there is this verse: Quote the river image only; the passage goes on to the sixteen parts and the deathless, the text's own belief. Never press it on someone newly bereaved |
 | A teacher marking the limit of what is known | **6.7** | तान्होवाचैतावदेवाहमेतत्परं ब्रह्म वेद नातः परमस्तीति | He said to them: This far I know this highest Brahman; there is nothing beyond it. The whole passage; Pippalada says it of the highest Brahman, so it is a model of candor for one's own teaching, not a verdict to lay on another tradition |
 
@@ -294,7 +294,7 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
     and the five this README named left out 5.1 and 6.6.
 - **Witness records corrected (2026-12-22).** Two more checkers opened every cited page of Roer's and Basu's prints. Of 67
   claims each, 17 about Roer and 14 about Basu were wrong and 3 and 4 incomplete; all are rewritten on the Check lines.
-- **Statuses reset from the new evidence (2026-12-22):** 33 `print-checked` and 34 `witness-checked`, where this README
+- **Statuses reset from the new evidence (2026-12-22):** 31 `print-checked` and 36 `witness-checked`, where this README
   had 3 and 64. 1.5, which the review found marked too high on `wg1059`, where its dots are lost, is `print-checked` on
   the second scan; 3.9 goes down to `witness-checked`, since Roer reads ह वै there. The earlier Check lines gave 3, 45
   and 19 passages for the reads that matched, differed at marks and differed at a letter, not the 21, 29 and 17 this

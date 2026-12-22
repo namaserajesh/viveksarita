@@ -72,7 +72,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 285, page image read twice in
 क्रियासु बाह्याभ्यन्तरमध्यमासु  
 सम्यक्प्रयुक्तासु न कम्पते ज्ञः ॥ ६ ॥  
 
-EN (ours): The three measures, linked to one another yet used separately, are subject to death [the words can also be joined another way]; when the outer, inner and middle acts are rightly done, the knower does not waver.
+EN (ours): The three measures, linked to one another yet used separately, are subject to death; when the outer, inner and middle acts are rightly done, the knower does not waver.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 287, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 286), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 305), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 231-232: agrees in words. Basu PDF 202: reads अनुविप्रयुक्ताः in the mantra, अनविप्रयुक्ताः in its gloss, which also records मृत्युमन्तः as another reading; otherwise agrees in words.

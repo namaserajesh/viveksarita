@@ -96,8 +96,8 @@ Check: base: the 1910 Vani Vilas print, printed p. 242, page image read twice in
 
 EN (ours): (They know it,) of every form, golden, knowing all, the highest goal, the one light that warms; thousand-rayed, existing in a hundred ways, the breath of creatures, this sun rises.
 
-Status: print-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 242-243, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 241-242), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 260-261), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 172-173: agrees in words. Basu PDF 167: agrees, its gloss saying that Madhva reads another word for हरिणं.
+Status: witness-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 242-243, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 241-242), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 260-261), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 172-173: agrees in words. Basu PDF 167: agrees in the mantra; its gloss says that Madhva reads another word for हरिणं, a recorded variant of his recension, the base kept.
 
 ## 1.9
 
@@ -178,7 +178,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 248, page image read twice in
 येषां तपो ब्रह्मचर्यं येषु सत्यं प्रतिष्ठि-  
 तम् ॥ १५ ॥  
 
-EN (ours): Those who keep this rule of Prajapati produce a pair, and theirs alone is this world of Brahma, theirs in whom discipline and chastity stand firm and in whom truth is established.
+EN (ours): Those who keep this rule of Prajapati produce a pair, and theirs alone is this world of Brahma, who have discipline and chastity and in whom truth is established.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 248, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 247), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 266), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 180-181: agrees in words, प्रतिष्ठितं spelling. Basu PDF 172: omits वै after तद्ये ह (its gloss has वै); otherwise agrees.
