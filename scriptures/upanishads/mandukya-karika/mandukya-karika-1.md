@@ -77,7 +77,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 101, pa
 इच्छामात्र प्रभो सृष्टिरिति सृष्टौ विनिश्चिता ।  
 कालात्प्रसूतिं भूतानां मन्यन्ते कालचिन्तका ॥ ८ ॥  
 
-EN (ours): It is settled about creation that the Lord's creation is by mere will; thinkers on time hold that beings arise from time.
+EN (ours): Those convinced of creation hold that creation is the mere will of the Lord; thinkers on time hold that beings arise from time.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 102, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -267,7 +267,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 119, pa
 सर्वस्य प्रणवो ह्यादिर्मध्यमन्तस्तथैव च ।  
 एव हि प्रणव ज्ञात्वा व्यश्नुते तदनन्तरम् ॥ २७ ॥  
 
-EN (ours): The pranava is the beginning, middle, and end of everything; knowing it in this way, one reaches what comes after it at once.
+EN (ours): The pranava is the beginning, middle, and end of everything; knowing the pranava in this way, one attains that at once.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 120, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.

@@ -397,7 +397,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 200–2
 नास्त्यसद्धेतुकमसत्सदसद्धेतुकं तथा ।  
 सच्च सद्धेतुकं नास्ति सद्धेतुकमसत्कुतः ॥ ४० ॥  
 
-EN (ours): There is no nonexistent thing with a nonexistent cause, nor with an existent cause, and there is no existent thing with an existent cause; how could a nonexistent thing have an existent cause?
+EN (ours): There is no nonexistent thing with a nonexistent cause, and no existent thing with a nonexistent cause either; nor is there an existent thing with an existent cause. How could a nonexistent thing have an existent cause?
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 201, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -767,7 +767,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, pa
 अनिमित्तस्य चित्तस्य यानुत्पत्तिः समाद्वया ।  
 अजातस्यैव सर्वस्य चित्तदृश्यं हि तद्यतः ॥ ७७ ॥  
 
-EN (ours): The non-arising of mind without a basis is the same nonduality, since that is what is seen by mind in all that is unborn.
+EN (ours): That non-arising of mind, which has no basis, is the same nonduality for all that is unborn, since that too is seen by mind.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -817,7 +817,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 218, pa
 सुखमाव्रियते नित्यं दुःखं विव्रियते सदा ।  
 यस्य कस्य च धर्मस्य ग्रहेण भगवानसौ ॥ ८२ ॥  
 
-EN (ours): By grasping any thing at all, that blessed one has happiness always covered and suffering always uncovered.
+EN (ours): Through grasping at any thing whatever, happiness is always covered and suffering always laid bare, in the case of that blessed one.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -827,7 +827,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, pa
 अस्ति नास्त्यस्ति नास्तीति नास्ति नास्तीति वा पुनः ।  
 चलस्थिरोभयाभावैरावृणोत्येव बालिशः ॥ ८३ ॥  
 
-EN (ours): "It exists, it does not exist, it exists and does not exist," or again "it does not exist, it does not exist": the fool covers it with views of moving, still, both, and neither.
+EN (ours): "It exists, it does not exist, it exists and does not exist," or again "it does not exist, it does not exist": the fool covers it over with the changing, the fixed, both, and absence.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -897,7 +897,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 223, pa
 हेयज्ञेयाप्यपाक्यानि विज्ञेयान्यग्रयाणतः ।  
 तेषामन्यत्र विज्ञेयादुपलम्भस्त्रिषु स्मृतः ॥ ९० ॥  
 
-EN (ours): What is to be abandoned, known, attained, and made ripe are to be known from the foremost vehicle, and apart from what is to be known, perception is remembered in three of them.
+EN (ours): What is to be abandoned, known, attained, and ripened should be known first. Apart from the truly knowable, perception is taught in the case of three of them.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 224, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -987,7 +987,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 228, pa
 क्रमते न हि बुद्धस्य ज्ञानं धर्मेषु तायिनः ।  
 सर्वे धर्मास्तथा ज्ञानं नैतद्बुद्धेन भाषितम् ॥, ९९ ॥  
 
-EN (ours): The knowledge of the Buddha, the protector, does not step across among things, and all things and knowledge likewise; this was not spoken by the Buddha.
+EN (ours): The knowledge of the awakened one, the protector, does not move among things; all things are likewise, and so is knowledge. This was not spoken by the Buddha.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 228, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
