@@ -12,6 +12,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Verified, or holds a Not verified saying's words.
 
 ### Changed
+- Issue #95 item 1, the five Indian family situations (parents oppose a marriage, choosing a partner,
+  an elder between a youngster and the parents, in-laws, dowry pressure): all five already stand in MAP.md theme
+  L9 with counsel, longer answers, next steps, examples and Ask matching, so no rows were added. The dowry
+  counsel now names the law: giving, taking or demanding dowry is an offense in India under the Dowry
+  Prohibition Act, 1961, with the safety step kept. The check, with every cited verse and its status, is in
+  `docs/family-situations-draft-95.md`. Wording approved by Rajesh Namase, 2026-12-22.
 - Cloudflare Web Analytics is written into our own pages instead of being injected at the edge, so each page keeps its
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
