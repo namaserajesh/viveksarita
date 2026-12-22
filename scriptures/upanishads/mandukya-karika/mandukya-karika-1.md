@@ -237,7 +237,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 117, reread 2026-12-22 from t
 ओंकारं पादशो विद्यात्पादा मात्रा न संशयः ।  
 ओंकारं पादशो ज्ञात्वा न किंचिदपि चिन्तयेत् ॥ २४ ॥  
 
-EN (ours): Know Om quarter by quarter; the quarters are the measures, of that there is no doubt. Having known Om quarter by quarter, think of nothing else at all.
+EN (ours): Know Om quarter by quarter; the quarters are the measures, of that there is no doubt. Having known Om quarter by quarter, think of nothing (else) at all.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 119, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.

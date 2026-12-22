@@ -17,7 +17,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 144, read 2026-12-15 and chec
 अतो वक्ष्याम्यकार्पण्यमजाति समतां गतम् ।  
 यथा न जायते किंचिज्जायमानं समन्ततः ॥ २ ॥  
 
-EN (ours): So I shall set out what is not pitiable, without birth and settled in sameness, showing how nothing at all is born, even while seeming to be born on every side.
+EN (ours): So I shall set out what is not pitiable, without birth and settled in sameness, showing how nothing at all is born, even while (seeming to be) born on every side.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 145, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.

@@ -347,7 +347,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 139, reread 2026-12-22 from t
 वीतरागभयक्रोधैर्मुनिभिर्वेदपारगैः ।  
 निर्विकल्पो ह्ययं दृष्टः प्रपञ्चोपशमोऽद्वयः ॥ ३५ ॥  
 
-EN (ours): Seen by sages free of desire, fear, and anger, who have crossed to the far shore of the Veda, this is without imagination, the stilling of the spread-out world, nondual.
+EN (ours): Seen by sages free of desire, fear, and anger, who have crossed to the far shore of the Veda, this is free of imagining, the stilling of the spread-out world, nondual.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 140, reread 2026-12-22 from the second scan of the same edition (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`); two passes by one reader agreed (see README). Witness: Roer's 1850 print, read once; the main variants are listed in the README.
