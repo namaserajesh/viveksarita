@@ -16,6 +16,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- Kena Upanishad: `Guide: yes` on 1.7 and 2.3, approved by Rajesh Namase, 2026-12-22, so an answer may quote them.
 - The Prashna Upanishad, stage 3: our one-line English for all 67 passages, written from the Sanskrit and checked
   against Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 15 notes in its README where a
   passage is ambiguous or the line rests on Shankara's commentary. Still unreleased.
