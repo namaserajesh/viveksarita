@@ -130,7 +130,6 @@ For your own grief, in your own time. Never press these lines on someone newly b
 | Caught in negative thoughts | Yoga Sutras 2.33 (A): "वितर्कबाधने प्रतिपक्षभावनम्" (when troubled by wrong thoughts, cultivate their opposites) | Yoga Sutras 2.34 (B): "वितर्का हिंसादयः कृतकारितानुमोदिता लोभक्रोधमोहपूर्वका" (wrong thoughts such as violence, whether done, caused or approved, born of greed, anger or delusion, bear endless fruit in suffering; to reflect on this is cultivating the opposite) | n/a | Yes |
 | Swinging between highs and lows | Katha 1.2.12 (B): "अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति" (knowing that god by turning inward in yoga, the wise leave joy and sorrow behind) | n/a | n/a | Private |
 | Wanting peace without giving up the wrong | Katha 1.2.24 (B): "नाविरतो दुश्चरितान्नाशान्तो नासमाहितः" (one who has not turned from wrongdoing, who is not calm and not collected, cannot reach it, even by insight) | n/a | n/a | Private |
-| Dreams keep replaying the day | Prashna 4.5 (B): "यद्दृष्टं दृष्टमनुपश्यति श्रुतं श्रुतमेवार्थमनु शृणोति" (what was seen, it sees again; what was heard, it hears again: the mind in dream, replaying the day) | Prashna 4.2 (B): "यथा गार्ग्य मरीचयोऽर्कस्यास्तं गच्छतः सर्वाः एतस्मिंस्तेजोमण्डल एकीभवन्ति" (as the rays of the setting sun all become one in that circle of light, so all this becomes one in the mind in sleep) | n/a | Private |
 
 ## L5. Work and effort
 
@@ -356,7 +355,6 @@ Telling the truth is easy until it costs something. These lines help when a lie 
 | Situation | Best line | Also | For a mixed group | Group-safe? |
 |---|---|---|---|---|
 | Tempted to lie my way out | Mundaka Upanishad 3.1.6 (A): "सत्यमेव जयते नानृतं / सत्येन पन्था विततो देवयानः । / येनाक्रमन्त्यृषयो ह्याप्तकामा / यत्र तत् सत्यस्य परमं निधानम्॥" (truth alone wins, not falsehood. By truth the road of the gods is laid out, on which the sages, their wishes fulfilled, travel to where truth has its highest home) | Vidura 5.34.6 (file): "मिथ्योपेतानि कर्माणि सिध्येयुर्यानि भारत । / अनुपाय प्रयुक्तानि मा स्म तेषु मनः कृथाः॥" (do not set your heart, Bharata, on deeds that might succeed through falsehood when carried out by wrong means) | n/a | Yes |
-| I do not know, and I am tempted to bluff | Prashna 6.1 (A): "समूलो वा एष परिशुष्यति योऽनृतमभिवदति तस्मान्नार्हाम्यनृतं वक्तुम्" (who speaks untruth dries up, root and all, so I must not speak untruth; Sukesha, asked what he did not know, said so) | Mundaka Upanishad 3.1.6 (A): "सत्यमेव जयते नानृतं" (truth alone wins, not falsehood) | n/a | Yes |
 | Keeping my word | Vidura 5.38.33 (A): "अविसंवादनं दानं समयस्याव्यतिक्रमः । / आवर्तयन्ति भूतानि सम्यक्प्रणिहिता च वाक्॥" (not breaking one's word, giving, keeping to what was agreed, and well-directed speech win over all beings) | Vidura 5.38.34 (file): "अविसंवादको दक्षः कृतज्ञो मतिमानृजुः । / अपि सङ्क्षीण कोशोऽपि लभते परिवारणम्॥" (one who keeps his word, is able, grateful, intelligent and straight wins a following even when his treasury is drained) | n/a | Yes |
 
 ## L26. Hard times
