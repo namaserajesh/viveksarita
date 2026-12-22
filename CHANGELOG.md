@@ -12,6 +12,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   Verified, or holds a Not verified saying's words.
 
 ### Changed
+- Home page: the red line down the left of each section is gone (Rajesh Namase, 2026-12-22). The short rule under each
+  title and the sections' arrival stay.
 - Issue #95 item 1, the five Indian family situations (parents oppose a marriage, choosing a partner,
   an elder between a youngster and the parents, in-laws, dowry pressure): all five already stand in MAP.md theme
   L9 with counsel, longer answers, next steps, examples and Ask matching, so no rows were added. The dowry
