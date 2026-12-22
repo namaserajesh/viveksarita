@@ -7,8 +7,8 @@ Isha Upanishad as the first complete texts of the Reading Room (decision: two la
 texts and a Guide answering only from curated checked lines, Rajesh Namase, 2026-11-21; the Upanishads next in the
 content order, the same day). No verse of the Kena was stored before.
 
-**Layer and release.** The text is in the `reading` layer of `docs/texts.json`: none of its verses is offered as
-guidance until a verse is chosen for the Guide with a `Guide: yes` line, a separate later step. It is marked
+**Layer and release.** The text is in the `reading` layer of `docs/texts.json`: a verse is offered as
+guidance only with a `Guide: yes` line. Two carry one, 1.7 and 2.3 (Rajesh Namase, 2026-12-22). It is marked
 `released: true` (Rajesh Namase, 2026-11-29: "Do it"), its hand-written introduction approved (plan v2, section 7.2).
 
 ## Introduction (approved by Rajesh Namase, 2026-11-22)
@@ -104,8 +104,11 @@ tradition with the base reading kept does not lower a status. Every other differ
 
 ## Index A, Index B and lines not to use in groups
 
-None yet. Choosing lines for the Guide, with their indexes and cautions, is a separate step after this text's
-introduction (plan v2, sections 4 and 7.2).
+No indexes yet. Two verses carry `Guide: yes`, approved by Rajesh Namase on 2026-12-22 for the answer to a doubter asking
+for proof of God: 1.7 (what the eye cannot see, by which one sees the eyes) and 2.3 (known by one who does not claim to
+know it). The second line of 1.7, "not this that people worship here", is never pointed at anyone's worship; quote the
+first line alone to a believer. Choosing further lines, with indexes and cautions, is a separate step (plan v2,
+sections 4 and 7.2).
 
 ## Corrections log
 
@@ -136,7 +139,7 @@ introduction (plan v2, sections 4 and 7.2).
   (plan v2, section 7.2). Release is then a change of `released` to true in `docs/texts.json`, together with a sentence on
   this copy in the `changes` of `basu-upanishads-1911` in `docs/editions.json`, kept out until then because the public
   Sources page prints that field.
-- **Curation for the Guide:** choosing verses for guidance, with Index A or B rows and cautions, as a separate step.
+- **Curation for the Guide:** choosing verses for guidance beyond 1.7 and 2.3, with Index A or B rows and cautions, as a separate step.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
 - **Madhva's readings:** whether दहरमेवापि, the च in 2.1 and इतीति in 4.4 are readings of the Madhva tradition or of
   this edition alone is open, as for the 1911 print's योगक्षेमान् in Katha 1.2.2 (`../../vedic/README.md`).
