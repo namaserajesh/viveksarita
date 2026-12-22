@@ -1,8 +1,7 @@
-# Family situations, issue 95 item 1: draft for approval
+# Family situations, issue 95 item 1: the check behind the approved wording
 
-Status: draft. Rajesh Namase has not approved this wording yet, and nothing in this note ships
-anything by itself. It records a check of the five family situations named in issue 95 item 1
-against the rows already in the library, plus the one wording change proposed with it.
+Status: approved. Rajesh Namase approved the dowry wording on 2026-12-22. The rest of this note is
+the check behind it, as written before that.
 
 ## What was found
 
