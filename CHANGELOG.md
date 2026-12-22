@@ -10,6 +10,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   sayings files and out of the site, as they already stayed out of the sayings pages, search and Ask. The graph
   page counts the points it draws. `tools/check_site.py` now fails when library.json lists a saying that is not
   Verified, or holds a Not verified saying's words.
+- The Mandukya Karika's stage 5 review, fixes applied 2026-12-22 (still unreleased). Twelve verses of chapters 3 and 4
+  corrected from the clearer scan of the 1910 print, each read twice independently: अन्यथाभावो in 3.21, ग्रहैर्यासां in 4.84,
+  and eleven visargas the print does not have removed from ten verses of chapter 4. Our English is revised in 92 verses:
+  16 whose sense was wrong (among them 1.10, 1.29, 3.1, 3.26, 3.45, 4.37 and 4.77), the rest to stay closer to the
+  Sanskrit or to give one term one English word. The README adds the term conventions, a meanings log, the variants seen
+  in online texts and what is still open (the word division in 4.67, six spellings, a full reread). No status word moved:
+  all 215 verses stay witness-checked.
 
 ### Changed
 - Home page: the red line down the left of each section is gone (Rajesh Namase, 2026-12-22). The short rule under each

@@ -4,6 +4,12 @@ Gaudapada's verses on the Mandukya Upanishad, four chapters: Agama 29 verses, Va
 Alatasanti 100; 215 in all. A reading text only. It is never used for guidance, has no indexes, and no verse
 from it goes in a group or a counsel row. Companion to the [Mandukya Upanishad](../mandukya-upanishad/README.md).
 
+**Build status.** Stages 1 and 2 (ingest and check) done 2026-12-15, with the text corrected from a second, clearer scan
+on 2026-12-22. Stage 3 (meanings) done 2026-12-15. No stage 4 (indexes) is planned: this text is never guidance.
+Stage 5 (review by two fresh-context reviewers, one for chapters 1 to 3 and one for chapter 4) done 2026-12-22, and the
+fixes were applied the same day by a separate worker (see the corrections log). One question is left open, the word
+division in 4.67 (see Meanings). The text is registered in `docs/texts.json` with `released: false`.
+
 ## Numbering
 
 Cited by chapter and verse, restarting in each chapter, as the base print numbers them. Seventeen verses carry
@@ -21,35 +27,71 @@ edition were used. The first scan (archive.org `wg1060`) is missing printed pp. 
 2; gaps in that scan had been stored as if they were print. The second scan (archive.org
 `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`) prints the dots
 clearly. Chapters 1 and 2 were therefore reread from the second scan on 2026-12-22 and corrected from it;
-chapters 3 and 4 were checked once against it for dropped marks. Witness: the 1850 Bibliotheca Indica
+chapters 3 and 4 were checked once against it for dropped marks, and twelve of their verses were read twice more
+from it, blind, after the stage 5 review. In that scan the leaf number is the printed page plus 25. Witness: the 1850 Bibliotheca Indica
 print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`), printed pp. 330 to 598, read once.
 Basu's 1911 print has the Agama chapter only. Line breaks follow the base print. Print readings are kept
-as printed in the second scan; witness variants are recorded, not adopted. Only a Sanskrit witness changes
+as printed in the second scan, apart from the six spellings listed under Not yet done; witness variants are recorded,
+not adopted. Only a Sanskrit witness changes
 a word. Earlier claims that प्रविचिक्त (1.3, 1.4), स्वप्र- (1.7, 2.31), जागरिने (2.4) and कल्पिन (2.10) were
 print readings were wrong: they were damage and misreadings from the first scan. The print reads
 प्रविविक्त, स्वप्न-, जागरिते and कल्पितं.
 
 ## Sources and rights
 
-Both prints are public domain. No modern translation was copied. English meanings, when added, are our own,
-checked against public domain translations only.
+Both prints are public domain. No modern translation was copied. The English meanings are our own, checked against
+public domain translations only. No e-text was used for the Sanskrit. The stage 5 reviewers compared the stored text
+with three online texts, two on GRETIL and one on Sanskrit Wikisource, to find places to check; every correction rests on
+the print.
 
 ## Verification
+
+| Status | Count |
+|---|---|
+| print-checked | 0 |
+| witness-checked | 215 |
+| single-source | 0 |
+| doubtful | 0 |
 
 Chapters 1 and 2 (67 verses) were transcribed blind to the stored text from the second scan in two passes
 by one reader, the second pass in reverse order, on 2026-12-22. The two passes agreed on all 67 verses
 after enlarged crops settled 1.6 (no avagraha in चेतोंशून् पुरुषः) and 2.13 (बहिश्चित्त). Because both
 passes were by one reader, this is not the two independent fresh context reads the project asks for before
 a print reading raises a status, and no verse here is called `print-checked` on that basis. Chapters 3 and
-4 (148 verses) were checked once against the second scan for dropped anusvara and visarga. Every verse was
+4 (148 verses) were checked once against the second scan for dropped anusvara and visarga only. That check did not look
+for a mark too many or a wrong letter, and it missed twelve verses (see the corrections log): the stage 5 review found
+them, and two independent readers, neither seeing the stored text nor the other's work, then read those twelve from the
+second scan and agreed on every letter. They stay `witness-checked` like the rest. Every verse was
 compared with the Roer witness on 2026-12-15, and the variant list below was relisted against the corrected
 text on 2026-12-22; spot checks that day confirmed Roer readings at 1.28, 3.9 and 3.39. All 215 verses are
 `witness-checked`: each agrees with Roer apart from spelling conventions, sandhi, line breaks, or a
-recorded variant below with the base reading kept. A second independent read of chapters 1 and 2 is still
-owed before any status rises further.
+recorded variant below with the base reading kept. That comparison did not record the slips in those twelve verses, so
+it does not vouch for every letter, and the stage 5 reviewers did not open Roer. They compared all 215 verses with the
+online texts named above, and looked once at every verse of chapters 3 and 4 in the second scan (in chapter 4 with the
+stored text in view); in chapters 1 and 2 they looked at a sample of pages. Two independent reads of the whole text are still owed before
+any status rises further.
 
 ## Corrections log
 
+- 2026-12-22, stage 5 review, twelve verses of chapters 3 and 4. The reviewers found letters and marks that the second
+  scan does not have. Two independent readers then read the twelve verses from the page images of that scan, blind to the
+  stored text and to each other; they agree on every letter, and the text now follows them:
+  - 3.21 अन्यथाभावा to अन्यथाभावो (printed p. 161).
+  - 4.84 ग्रहैर्यांसां to ग्रहैर्यासां (p. 220).
+  - Eleven visargas the print does not have, removed from ten verses: 4.33 धर्माः मृषा to धर्मा मृषा (p. 198); 4.43 जातिदोषाः न
+    to जातिदोषा न (p. 203); 4.46 धर्माः अजाः to धर्मा अजाः (p. 205); 4.49 and 4.51 नाभासाः अन्यतोभुवः to नाभासा अन्यतोभुवः
+    (pp. 206 and 207); 4.50 निर्गताः अलातात्ते to निर्गता अलातात्ते (p. 206); 4.58 धर्माः य to धर्मा य (p. 210); 4.91 धर्माः अनादयः to
+    धर्मा अनादयः (p. 224); 4.93 आदिशान्ताः ह्यनुत्पन्नाः to आदिशान्ता ह्यनुत्पन्नाः and समाभिन्नाः अजं to समाभिन्ना अजं (p. 225); 4.98
+    मुक्ताः बुध्यन्त to मुक्ता बुध्यन्त (p. 228).
+  - A stray space in 4.49 and 4.51, निः स्पन्दान् to निःस्पन्दान्.
+- 2026-12-22, dot density counted again after those corrections, by the same method as the entry below. Chapter 3:
+  unchanged (anusvara 4.51, visarga 2.69). Chapter 4: anusvara 3.94 to 3.92, visarga 2.74 to 2.50. This supersedes the
+  chapter 4 figures below, and the entry saying that 1 verse of chapter 3 and 2 of chapter 4 needed a change in the text.
+- 2026-12-22, 4.8: the second scan seems to print मर्त्यतात् (p. 183), a slip or worn type, seen once by the stage 5
+  reviewer. The text keeps मर्त्यताम्, the same line as 3.22.
+- 2026-12-22, Check lines. 1.6, 1.12, 2.17, 2.33 and 2.38 now name the later correction from the page image, and 2.7 the
+  printer's slip. 4.8, 4.21, 4.39, 4.60, 4.70 and 4.87 now name the check against the second scan. No status moved.
+- 2026-12-22, meanings: see the log under Meanings.
 - 2026-12-22 reread of chapters 1 and 2 from the second scan, against the stored text. Chapter 1: all 29
   verses changed, 21 in marks only (anusvara, visarga or chandrabindu restored) and 8 in a letter or
   spacing (1.3, 1.4, 1.6, 1.7, 1.12, 1.19, 1.20, 1.21). Examples: 1.3 प्रविचिक्तभुक् and आनन्दभुकतथा to
@@ -87,13 +129,75 @@ owed before any status rises further.
   स्थितम् against हृदि संस्थितम्; 2.2 देहान्न against देशान्न; 2.8 यथैवेह against यदैवेह; 2.19 अनन्तैस्तु
   against अनन्तैश्च; 2.21 and 2.22 Roer has an extra च; 2.33 अद्वयेन च कल्पितः against अद्वयेन न कल्पितः;
   3.9 base has चाकाशेन where Roer has आकाशेन; 3.24 and 4.52 word order differs; 3.39 सर्वयोगिणाम् against
-  सर्व्वयोगिभिः; 4.12 कार्यमजं तव against कार्य्यमजं यदि; 4.70 म्रियतेऽपि च against म्रियतेऽपि वा. The full
-  variant list was kept with the working papers.
+  सर्व्वयोगिभिः; 4.12 कार्यमजं तव against कार्य्यमजं यदि; 4.70 म्रियतेऽपि च against म्रियतेऽपि वा. These are the main
+  variants. The full list was kept with the working papers and is not in this repository.
+- Variants of the online texts, noted at the stage 5 review on 2026-12-22, recorded not adopted (base first). In both GRETIL
+  texts: 1.1 स्थितः against स्मृतः; 1.22 यस्तुल्यं against यत्तुल्यं; 1.26 परं against परः; 2.19 ययायं मोहितः against यया
+  संमोहितः; 3.35 सुषुप्तौ against सुषुप्ते. The page images support the base in these five. In one GRETIL text: 1.12 परं
+  against परान्; 1.19 उत्कटम् against उत्कृष्टम्; 2.5 जागरिते स्थाने against जागरितस्थाने; 4.80 तदा against तथा. In Sanskrit
+  Wikisource: 4.4 द्वया, 4.23 अनादिः and जातिर्, 4.56 संसारो नोपपद्यते, 4.57 स्वभावेन, 4.58 संवृत्या, 4.73 and 4.74 परतन्त्रो,
+  4.90 अग्रयानतः, 4.99 तापिनः. The reviewer saw smaller differences, not written out here, in 4.9, 4.13, 4.18, 4.20, 4.32, 4.35,
+  4.37, 4.47, 4.48, 4.62, 4.78, 4.81 and 4.84, and found that the print supports the base reading in all of chapter 4.
 
 ## Meanings
 
-Each verse carries our own plain English, written fresh from the Sanskrit on 2026-12-15. Chapter 1 was checked against Basu's 1911 public domain translation; no public domain translation of chapters 2 to 4 was to hand, so those rest on the Sanskrit and the commentary tradition as printed. No wording copied. Hard verses: 1.6 (open subject), 4.77, 4.82 to 4.84, 4.90 and 4.99 need a second look before release.
+Each verse carries one line of our own plain English, written fresh from the Sanskrit on 2026-12-15 and revised on
+2026-12-22. Chapter 1 was checked against Basu's 1911 public domain translation; no public domain translation of chapters 2
+to 4 was to hand, so those rest on the Sanskrit and on Shankara's commentary as printed with the verses. No wording is
+copied. All 215 lines were read against the Sanskrit at the stage 5 review, the hard verses 1.6, 4.77, 4.82 to 4.84, 4.90 and
+4.99 among them.
+
+**Conventions.** Words supplied from the commentary or the context are in parentheses. A line resting on an uncertain
+reading would carry "[reading uncertain]"; none does now. Verses that repeat in the Sanskrit repeat in the English. Terms
+follow the [Mandukya Upanishad](../mandukya-upanishad/README.md) where the verse is about the same thing: पाद "quarter",
+मात्रा "measure", प्रपञ्च "the spread-out world", शिव "good", "the sound a", "knowing turned outward", and आत्मन् "self", with
+a small letter. Where one Sanskrit word has two English words, or the Upanishad's line differs, the reason is this:
+
+- **विश्व** is "Vishva", the Upanishad's Vaishvanara. In 2.31 it is the common noun, "universe".
+- **तुर्य** is the name "Turya"; तुरीय in 1.15 is "the fourth state".
+- **अद्वैत and अद्वय** are "nondual", since the verses argue about duality; the Upanishad's line has "without a second".
+- **माया** is "maya" where it is the power by which the one appears as many, and "magic" where it is a conjuror's show used
+  as a comparison (1.7, 2.31, 4.44, 4.58, 4.59, 4.69).
+- **धर्म** is "thing" in chapter 4. In 3.1 it is the seeker, as Shankara's commentary takes it (साधकः); in 2.8 "a property"; in
+  2.25, with अधर्म, "right".
+- **भाव** is "thing", but "being" in 3.20 and 3.22, whose argument chapter 4 repeats with धर्म (4.6 and 4.8).
+- **अजाति** is "no birth" as a noun and "without birth" where it describes something (3.2, 3.38); अज is "unborn".
+- **संभव** is "arising", but "birth" in 3.9, where it stands against death. In 3.25 संभूति is "origination", and "(worshipping)"
+  is supplied.
+- **लय** is "absorption" in 3.42 to 3.46, a state to rouse the mind from; "merging in" in 1.21, which explains the Upanishad's
+  mantra 11; and "dissolution" in 2.28, against creation. **समाधि** in 3.37 is kept as "samadhi", so that it is not taken for लय.
+- **विज्ञान** is "consciousness" in chapter 4. चित्त and मनस् are both "mind", but in 2.25, which names them side by side, चित्त is
+  "thought". चेतस् is "mind", but "consciousness" in 1.6.
+- **बुद्ध** is "awakened" throughout, and "the Buddha" only at the end of 4.99.
+- **कृपण** is "pitiable" (3.1, 4.94), as in Gita 2.49.
+- **परतन्त्र** (4.24, 4.73, 4.74) is "dependent", the word's Buddhist sense, which fits its pairing with "imagined"
+  (कल्पित). Shankara's commentary reads "another school's teaching".
+- **विशारद** (4.93, 4.94, 4.100) is "fearless", its ordinary sense; the commentary prefers "pure".
+- **2.20:** भूतानि is "the elements", since the list names what different schools take as first; "beings" is also possible.
+- **2.27:** लैङ्गाः is "the grammarians", our reading of the word. **3.15:** लोह is "metal"; it can also mean iron or copper.
+
+**Open: 4.67.** The print divides the words तन्मते नैव गृह्यते, "in that view ... not grasped at all". The commentary on the same
+page (printed p. 213) reads तन्मतेनैव ... गृह्यते, "grasped only through the thought of it", which is the opposite. The line
+follows the verse as spaced. Which to follow, and the status word that goes with it, is left for Rajesh Namase to decide.
+
+**Meanings log.**
+
+- 2026-12-22, before the review: 1.8, 1.27, 3.17, 3.18, 3.28, 4.40, 4.77, 4.82, 4.83, 4.90 and 4.99 corrected against the
+  Sanskrit.
+- 2026-12-22, from the stage 5 review. The sense was wrong and is corrected in 1.10, 1.29, 3.1, 3.10, 3.13, 3.26, 3.45, 4.2,
+  4.37, 4.42, 4.43, 4.64, 4.66, 4.77, 4.88 and 4.94. Made closer to the Sanskrit: 1.7, 1.17 to 1.24, 2.8, 2.13, 2.15, 2.20, 2.29,
+  2.30, 2.33, 2.35, 3.2, 3.12, 3.15, 3.22 to 3.25, 3.27, 3.30, 3.34, 3.36 to 3.38, 3.47, 4.8, 4.11, 4.12, 4.26, 4.29, 4.33, 4.35,
+  4.47, 4.72, 4.74, 4.79, 4.83, 4.84, 4.89 to 4.91 and 4.99. Changed only so that one Sanskrit term or repeated line has one
+  English form: 1.1 to 1.4, 1.11, 3.21, 3.48, 4.6, 4.7, 4.19, 4.31, 4.32, 4.61, 4.62, 4.71, 4.73 and 4.92; and "Self" to
+  "self" in chapters 2 and 3.
 
 ## Not yet done
+
+- Reread all 215 verses against the second scan, two independent reads: prakaranas 1 and 2 were only sampled at the
+  stage 5 review, and the review of prakarana 4 looked at the second scan once.
+- Six spellings where the stage 5 reviewers, looking once, saw the print differ from the stored text. The sense is the
+  same; each needs two reads before a change: 3.10 सर्व आत्म- for सर्वे आत्म-; 3.45 निःसङ्गः for निः सङ्गः; 4.1 संबुद्धस्तं for सम्बुद्धस्तं;
+  4.24 संक्लेशस्य for सङ्क्लेशस्य; 4.86 विद्वाञ्शमं for विद्वाञ्छमं; 4.96 असंक्रान्तं for असङ्क्रान्तं.
+- Decide the word division in 4.67 (see Meanings).
 
 No stage 4 is planned: this text is never guidance.
