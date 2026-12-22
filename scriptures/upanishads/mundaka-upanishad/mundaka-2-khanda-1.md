@@ -77,7 +77,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 39 (lea
 EN (ours): From it the gods are born in many kinds, the Sadhyas, humans, cattle, birds, the in-breath and the out-breath, rice and barley, austerity, faith, truth, chastity and the rule of life.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 40 (leaf n59), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in संप्रसूताः; anusvara in वयांसि, सत्यं. Witnesses: Roer's 1850 print, PDF pp. 296 and 297, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 249, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 40 (leaf n59), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara and visarga in संप्रसूताः; anusvara in वयांसि, सत्यं. Witnesses: Roer's 1850 print, PDF pp. 296 and 297, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 249, page image read once: agrees in words, differing in spelling only.
 
 ## 2.1.8
 सप्त प्राणाः प्रभवन्ति तस्मा-  
