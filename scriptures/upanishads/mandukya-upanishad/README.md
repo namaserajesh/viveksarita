@@ -9,7 +9,7 @@ decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Van
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
 the overnight run). Stage 3 (meanings) done 2026-12-14: every mantra has our one-line English (see Meanings below).
 Stage 4 (indexes) done 2026-12-15: Index A (4 mantras), Index B (4 rows, 5 mantras) and the do-not-use list below,
-with two MAP.md rows where the fit is clear. The introduction below is a draft for Rajesh Namase to approve. The text
+with two MAP.md rows where the fit is clear. The introduction below was approved by Rajesh Namase on 2026-12-22. The text
 is registered in `docs/texts.json` with `released: false`: no guide lines or cover yet.
 
 **Name.** The print's title leaf names it माण्डूक्योपनिषत् (सगौडपादीयकारिका ॥ माण्डूक्योपनिषत् ॥
@@ -18,9 +18,9 @@ is registered in `docs/texts.json` with `released: false`: no guide lines or cov
 **Layer.** Registered in the `reading` layer, so no mantra is offered as guidance until a mantra is chosen for the Guide
 with a `Guide: yes` line; none is proposed in stage 4 (see Guide lines below).
 
-## Introduction (draft for Rajesh Namase to approve)
+## Introduction (approved by Rajesh Namase, 2026-12-22)
 
-*Written 2026-12-15 for the text's Reading Room page. It goes live only once approved.*
+*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is released.*
 
 > The Mandukya Upanishad is twelve mantras with no story and no named teacher or student. It opens with a claim about
 > a sound: Om, this syllable, is all this, what has been, what is and what will be, and whatever else is beyond the
@@ -206,6 +206,6 @@ Namase to approve, in a separate change that edits the verse file.
 - **The fresh-context review (stage 5).**
 - **Caution lines and guide lines:** none in the verse file yet (see Do not use in groups above); each is a separate
   change, and guide lines need Rajesh Namase to approve them first.
-- **Introduction and release:** the introduction above is a draft for Rajesh Namase to approve; release, after the
-  stage 5 review and that approval, is then a change of `released` to true in `docs/texts.json`.
+- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release, after the
+  stage 5 review, is then a change of `released` to true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
