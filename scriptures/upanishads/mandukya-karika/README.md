@@ -60,6 +60,10 @@ owed before any status rises further.
   to कल्पितं; 2.13 बहिश्चिच्त to बहिश्चित्त; 2.17 अनिश्चिता to अनिश्चितता; 2.25 नद्विद to तद्विदः; 2.31
   स्वप्र- to स्वप्न-; 2.38 तद्वीभूतः to तत्त्वभूतः. Verse 2.2 was checked in the second scan and its
   commentary: the base print reads देहान्न, as stored; Roer's देशान्न stays a recorded variant, not adopted.
+- 2026-12-22, after that reread: three slips it left or made were found in review and corrected from the page images of the
+  second scan. 1.12 संवित्ति to संवेत्ति (printed p. 109; the commentary repeats संवेत्ति); 2.17 अनिश्चितता to अनिश्चिता
+  (printed p. 131; the commentary repeats अनिश्चिता, and the longer word breaks the meter); 2.33 भावैर सद्भिरेव to
+  भावैरसद्भिरेव (printed p. 138, one word). The two entries above that give 1.12 and 2.17 as corrected are superseded.
 - 2026-12-22 check of chapters 3 and 4 once against the second scan. Chapter 3: 1 of 48 verses changed,
   3.13 तदेव to तदेवं. Chapter 4: 2 of 100 verses changed in the text, 4.33 संवृतेस्मिन् to संवृतेऽस्मिन्
   (avagraha restored) and 4.35 समन्त्र्य to संमन्त्र्य; a stray comma before the printed number at 4.99 was

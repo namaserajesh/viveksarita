@@ -164,7 +164,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 130, reread 2026-12-22 from t
 
 ## 2.17
 
-अनिश्चितता यथा रज्जुरन्धकारे विकल्पिता ।  
+अनिश्चिता यथा रज्जुरन्धकारे विकल्पिता ।  
 सर्पधारादिभिर्भावैस्तद्वदात्मा विकल्पितः ॥ १७ ॥  
 
 EN (ours): As a rope that is not known for certain is imagined in the dark as a snake, a stream of water, and the like, so the Self is imagined.
@@ -324,7 +324,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 136, reread 2026-12-22 from t
 
 ## 2.33
 
-भावैर सद्भिरेवायमद्वयेन च कल्पितः ।  
+भावैरसद्भिरेवायमद्वयेन च कल्पितः ।  
 भावा अप्यद्वयेनैव तस्मादद्वयता शिवा ॥ ३३ ॥  
 
 EN (ours): This is imagined by unreal things and by the nondual, and things too are imagined by the nondual alone; therefore nonduality is auspicious.

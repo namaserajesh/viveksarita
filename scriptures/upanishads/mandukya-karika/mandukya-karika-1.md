@@ -115,7 +115,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 108, reread 2026-12-22 from t
 ## 1.12
 
 नात्मानं न परं चैव न सत्यं नापि चानृतम् ।  
-प्राज्ञः किंचन संवित्ति तुर्यं तत्सर्वदृक्सदा ॥ १२ ॥  
+प्राज्ञः किंचन संवेत्ति तुर्यं तत्सर्वदृक्सदा ॥ १२ ॥  
 
 EN (ours): Prajna knows nothing at all, neither self nor other, neither true nor false; Turya is always the seer of all.
 
