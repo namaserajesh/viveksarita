@@ -118,28 +118,22 @@
 
 /* ---------------------------------------------------------------- scroll reveal C (the home page)
    Rajesh Namase, 2026-12-13, choosing it from three shown in a demo (B, the site's own thread and ink; A, a studio
-   portfolio's fade and rise; C, both): "C looks better". It reverses three earlier rules for the home page's bands:
-   cards, tiles and rows may now fade and rise in as the page scrolls; a band's title moves (it rises from behind its
-   rule); and each band carries a red thread down its side. Each band below the hero arrives as the reader reaches it:
-   the thread is drawn down its side, the title rises from behind its rule as the rule is drawn, then the band's blocks
+   portfolio's fade and rise; C, both): "C looks better". It reverses two earlier rules for the home page's bands:
+   cards, tiles and rows may now fade and rise in as the page scrolls, and a band's title moves (it rises from behind
+   its rule). The red thread it drew down each band's side was removed (Rajesh Namase, 2026-12-22: "On homepage remove
+   vertical lines"). Each band below the hero arrives as the reader reaches it: the title rises from behind its rule as
+   the rule is drawn, then the band's blocks
    come up 0.18s apart (28px, A's slow soft ease-out), a shelf cover opens from a fan, and a verse's lines are laid like
    ink, left to right, one after another. reveal.js marks only bands that start below the screen, and only on the first
-   view in a visit; everything here is screen-only and off under reduced motion. The rule and the side thread are part
-   of the page at rest (the thread from 80rem, where the margin holds it); the reveal only draws them. */
+   view in a visit; everything here is screen-only and off under reduced motion. The rule is part of
+   the page at rest; the reveal only draws it. */
 .home-band { position: relative; }
 .home-band .band-title::after { content: ""; display: block; width: 4.5rem; height: 2px; margin-top: var(--space-3); background: var(--s-thread-line); transform-origin: left; }
-@media (min-width: 80rem) {
-  .home-band::before {
-    content: ""; position: absolute; inset-block: clamp(3rem, 7vw, 5.5rem); width: 2px; pointer-events: none;
-    inset-inline-start: max(var(--space-2), calc(50% - var(--wrap) / 2 - var(--space-5))); background: var(--s-thread-line); transform-origin: top;
-  }
-}
 @media screen and (prefers-reduced-motion: no-preference) {
-  .rv .rv-band::before { transform: scaleY(0); transition: transform var(--duration-reveal-thread) var(--ease-reveal); }
   .rv .rv-band .band-title::after { transform: scaleX(0); transition: transform var(--duration-reveal-rule) var(--ease-reveal); }
   .rv .rv-band:not(.rv-done) .rv-mask { display: block; overflow: clip; padding-bottom: 0.08em; }
   .rv .rv-band .rv-mask > span { display: block; translate: 0 105%; transition: translate var(--duration-reveal) var(--ease-reveal) var(--reveal-step); }
-  .rv .rv-band.rv-in::before, .rv .rv-band.rv-in .band-title::after { transform: none; }
+  .rv .rv-band.rv-in .band-title::after { transform: none; }
   .rv .rv-band.rv-in .rv-mask > span { translate: none; }
   .rv .rv-item {
     opacity: 0; translate: 0 1.75rem;
