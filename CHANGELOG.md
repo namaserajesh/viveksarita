@@ -5,6 +5,16 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- The Prashna Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). The scan it was first copied from had
+  lost many dots, so all 67 passages were read again, twice independently, from a clearer second scan of the same 1910
+  print (archive.org `dli.ernet.496569`); the two reads match on every letter. The text now follows them in 32 passages:
+  among others स्तुन्वन्ति in 2.4, संनिधत्ते in 3.4, शतमेकैकस्या in 3.6, पृथिव्यां in 3.8, आयतिं in 3.12, ओंकार in 5.1, 5.2 and 5.7,
+  अब्रवं in 6.1 and श्रद्धा in 6.4. No mark is supplied and no letter corrected from the witnesses any more; the misprints once
+  logged were regular sandhi or lost dots. Every claim about Roer's and Basu's prints was checked again on the page
+  images and every Check line rewritten. 33 passages are now print-checked and 34 witness-checked (it was 3 and 64).
+  Sixteen English lines revised (1.8, 1.9, 1.11, 1.15, 2.1, 2.2, 3.2, 3.3, 3.10, 4.3, 4.4, 5.3, 5.5, 5.6, 6.4, 6.5), with
+  their index rows; the Index B row for 5.6 now quotes its second half only. The print's missing numbers are seven, not
+  five.
 - The public graph data (`assets/data/library.json`) no longer holds a saying whose row is Not verified, in any
   tradition (#114). Only the 206 Verified sayings are points in it now; the 56 Not verified rows stay in their
   sayings files and out of the site, as they already stayed out of the sayings pages, search and Ask. The graph

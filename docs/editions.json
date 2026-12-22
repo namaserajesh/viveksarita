@@ -422,19 +422,19 @@
   {
    "id": "vani-vilas-sankara-works-4-1910",
    "title": "Works of Sri Sankaracharya, vol. 4 (Isha, Kena, Katha and Prasna with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
-   "host": "a scan on the Internet Archive (item wg1059), read from the page images",
+   "host": "two scans of the same print on the Internet Archive (item wg1059 and a clearer second one, dli.ernet.496569), read from the page images",
    "url": "https://archive.org/details/wg1059",
    "permalink": null,
    "revisions": [],
-   "retrieved": "2026-11-21",
+   "retrieved": "2026-11-21 and 2026-12-22",
    "license": "Public domain",
    "license_url": null,
    "attribution": "Works of Sri Sankaracharya, vol. 4 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
    "witnesses": [
-    "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131), printed pp. 93 to 94",
-    "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911, printed p. 75 (its variant recorded)"
+    "The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850 (archive.org in.ernet.dli.2015.345131), printed pp. 93 to 94 for Katha 1.2.2, and PDF pp. 166 to 261 for the whole Prashna",
+    "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911, printed p. 75 for Katha 1.2.2 (its variant recorded), and PDF pp. 161 to 211 for the whole Prashna (archive.org isakenakathapran00basu), Madhva's text, its variants recorded"
    ],
-   "changes": "Katha 1.2.2 re-based on this print on 2026-11-21 (printed p. 153), its page image read in the re-base and again in a deeper check; the first line now joins मनुष्यमेत- / स्तौ across the line break as the print does. The 1911 print's योगक्षेमान् is recorded as a variant. Listed in the corrections log. Since 2026-12-12 the print is also the base of the whole Katha Upanishad (scriptures/upanishads/katha-upanishad/), its 119 mantras read twice from the page images on 2026-12-03; see that text's corrections log.",
+   "changes": "Katha 1.2.2 re-based on this print on 2026-11-21 (printed p. 153), its page image read in the re-base and again in a deeper check; the first line now joins मनुष्यमेत- / स्तौ across the line break as the print does. The 1911 print's योगक्षेमान् is recorded as a variant. Listed in the corrections log. Since 2026-12-12 the print is also the base of the whole Katha Upanishad (scriptures/upanishads/katha-upanishad/), its 119 mantras read twice from the page images on 2026-12-03; see that text's corrections log. Since 2026-12-14 it is also the base of the whole Prashna Upanishad (scriptures/upanishads/prashna-upanishad/), its 67 passages on printed pp. 238 to 305. The scan first used (wg1059) has lost many dots, so on 2026-12-22 the 67 passages were read again, twice independently, from a clearer second scan of the same print (archive.org dli.ernet.496569, leaves 237 to 304); see that text's corrections log.",
    "log": "scriptures/vedic/README.md#corrections-log",
    "note": "Printed in 1910; public domain as a work published before 1930."
   },
