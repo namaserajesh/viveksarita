@@ -4,6 +4,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Fixed
+- The public graph data (`assets/data/library.json`) no longer holds a saying whose row is Not verified, in any
+  tradition (#114). Only the 206 Verified sayings are points in it now; the 56 Not verified rows stay in their
+  sayings files and out of the site, as they already stayed out of the sayings pages, search and Ask. The graph
+  page counts the points it draws. `tools/check_site.py` now fails when library.json lists a saying that is not
+  Verified, or holds a Not verified saying's words.
+
 ### Changed
 - Draft for issue #95 item 1, the five Indian family situations (parents oppose a marriage, choosing a partner,
   an elder between a youngster and the parents, in-laws, dowry pressure): all five already stand in MAP.md theme
@@ -15,6 +22,8 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- Mandukya Karika (Gaudapada), all 215 verses in four chapters, stages 1 and 2, unreleased reading text
+- Kena Upanishad: `Guide: yes` on 1.7 and 2.3, approved by Rajesh Namase, 2026-12-22, so an answer may quote them.
 - The Prashna Upanishad, stage 3: our one-line English for all 67 passages, written from the Sanskrit and checked
   against Max Müller's 1884 and Roer's 1853 translations (no wording copied), with 15 notes in its README where a
   passage is ambiguous or the line rests on Shankara's commentary. Still unreleased.
