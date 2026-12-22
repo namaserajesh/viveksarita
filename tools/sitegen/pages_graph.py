@@ -59,9 +59,27 @@ def reading(lib):
     return out
 
 
+def shown(lib, nid):
+    """Whether a point reaches the public graph data. A saying reaches it only when its row is Verified:
+    a Not verified saying, in any tradition, is never shown on the site (issue #114), so its words, meaning
+    and place stay out of library.json, as they already stay out of the sayings pages, search and Ask."""
+    n = lib.nodes[nid]
+    return n['type'] != 'saying' or bool(n.get('verified'))
+
+
 def node_order(lib):
-    rest = sorted((n for n in lib.nodes.values() if n['type'] != 'verse'), key=lambda n: (ORDER.index(n['type']), n['id']))
+    rest = sorted((n for n in lib.nodes.values() if n['type'] != 'verse' and shown(lib, n['id'])),
+                  key=lambda n: (ORDER.index(n['type']), n['id']))
     return [n['id'] for n in rest] + [v['id'] for v in reading(lib)]
+
+
+def point_counts(lib):
+    """How many points of each kind the public graph holds, so the page counts what it draws."""
+    counts = {}
+    for nid in node_order(lib):
+        kind = lib.nodes[nid]['type']
+        counts[kind] = counts.get(kind, 0) + 1
+    return counts
 
 
 def point_name(lib, nid):
@@ -79,7 +97,7 @@ def point_name(lib, nid):
 
 
 def point_path(lib, nid):
-    """The site page a point opens, or '' when the site has none (a saying not yet verified)."""
+    """The site page a point opens, or '' when the site has none. Only a Verified saying reaches here."""
     n = lib.nodes[nid]
     kind = n['type']
     if kind == 'verse':
@@ -120,7 +138,7 @@ def point_area(lib, nid):
 
 
 def edges_of(lib):
-    return ties.all_edges(lib)
+    return [(s, t, typ) for s, t, typ in ties.all_edges(lib) if shown(lib, s) and shown(lib, t)]
 
 
 def check_presets(lib):
@@ -138,8 +156,9 @@ def check_presets(lib):
 
 
 def data(site):
-    """`library.json`: every point (kind, name, place) and every tie (by type, as pairs of point numbers),
-    with the tie table, the areas and texts, and the presets. A verse's words are fetched apart (`words`)."""
+    """`library.json`: every public point (kind, name, place) and every tie between public points (by type,
+    as pairs of point numbers), with the tie table, the areas and texts, and the presets. A saying is a
+    public point only when Verified (see `shown`). A verse's words are fetched apart (`words`)."""
     lib = site.lib
     ties.check(lib)
     pos = layout(lib)['pos']
@@ -227,7 +246,7 @@ def words(site):
 # ------------------------------------------------------------------ the page
 
 def _kind_rows(lib):
-    counts = lib.meta['nodes']
+    counts = point_counts(lib)
     rows = []
     for t, name, _ in ties.KINDS:
         if t in ('chain', 'arc'):
@@ -259,7 +278,7 @@ def _group_rows(lib):
 def library(site):
     lib = site.lib
     path, depth = 'wisdom-map/library/', 2
-    counts = lib.meta['nodes']
+    counts = point_counts(lib)
     total = sum(counts.values())
     hops = check_presets(lib)
     cover = C.cover(site, depth, [('wisdom-map/', 'How ideas connect'), (path, 'The whole library')], 'The whole library',
