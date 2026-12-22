@@ -1,6 +1,6 @@
 # Taittiriya Upanishad, Brahmananda valli
 
-Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one paragraph per anuvaka.
+Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice (2026-12-14, with a second read of 2.5 from आत्माऽऽनन्दमयः onward and of 2.6 to 2.9 on 2026-12-22), compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one paragraph per anuvaka.
 
 ## 2.1
 
@@ -98,7 +98,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 55-57, pa
 EN (ours): Understanding stretches out the sacrifice and stretches out deeds too; all the gods worship understanding as Brahman, the eldest. If one knows understanding as Brahman and does not stray from it, leaving the body's evils behind, that person enjoys all wishes. This is the embodied self of the former. Different from this self made of understanding, within it, is another self made of bliss; by that this is filled. It too has the shape of a person, shaped after the person's shape. Delight is its head, joy its right side, great joy its left side, bliss its self, Brahman its tail that supports. On this too there is a verse.
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, page image read twice independently on 2026-12-14 (Base printed pp. 56-59. A covers only the opening verse and the first prose sentence (to आत्माऽऽनन्दमयः) and agrees there; no A read for the rest, so B alone for the remainder.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness agrees in words, including आत्माऽऽनन्दमयः.
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, page image read on 2026-12-14 and the remainder read again on 2026-12-22 (Base printed pp. 56-59. A covers only the opening verse and the first prose sentence (to आत्माऽऽनन्दमयः) and agrees there; B alone for the remainder at ingest. Second read of the remainder, printed pp. 58-59, on 2026-12-22 agrees with the stored text in every word, danda spacing only; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness agrees in words, including आत्माऽऽनन्दमयः.
 
 ## 2.6
 
@@ -120,7 +120,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, pa
 EN (ours): One who knows Brahman as not being becomes as if not being; one who knows Brahman as being, people know that person as being. This is the embodied self of the former. Now the questions that follow: does one who does not know, leaving this world, go to that world, or does one who knows, leaving this world, reach that world? It wished: may I become many, may I be born forth. It practiced austerity; having practiced austerity, it sent forth all this, whatever there is. Having sent it forth, it entered into it. Having entered, it became the formed and the formless, the defined and the undefined, the resting and the restless, understanding and not understanding, true and untrue. It became true, all this whatever there is, so they call it the True. On this too there is a verse.
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read twice independently on 2026-12-14 (Base printed pp. 60-69. No A read present (read-A-part2 missing); B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees.
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 60-69. No A read present at ingest (read-A-part2 missing); B alone then, checked against witness. Second read on 2026-12-22, mantra chunks on printed pp. 60, 61, 63, 64 and 67 to 69, agrees with the stored text in every word, including गच्छती३, समश्नुता ३ उ, इदँ and किंच, and no danda after सत्यं चानृतं च; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees.
 
 ## 2.7
 
@@ -128,7 +128,6 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, pa
 त । तदात्मानँ स्वयमकुरुत । तस्मात्तत्सु-  
 कृतमुच्यत इति । यद्वै तत्सुकृतम् । रसो वै  
 सः । रसँ ह्येवायं लब्ध्वाऽऽनन्दी भवति ।  
-in `ह्येवायं` (on `यं`).  
 को ह्येवान्यात्कः प्राण्यात् । यदेष आकाश आन-  
 न्दो न स्यात् । एष ह्येवाऽऽनन्दयाति । यदा ह्ये-  
 वैष एतस्मिन्नदृश्येऽनात्म्येऽनिरुक्तेऽनिलयनेऽभयं  
@@ -140,7 +139,7 @@ in `ह्येवायं` (on `यं`).
 EN (ours): In the beginning this was non being; from it being was born. It made itself by itself, so it is called the well made. What is well made is essence, for winning essence one becomes blissful. Who could breathe out, who could breathe in, if this bliss were not in space? It alone gives bliss. When one finds a fearless resting place in this unseen, bodiless, undefined, restless one, then that person has reached fearlessness. But when one makes even a small gap in it, then fear comes. That is the fear of one who knows and does not reflect. On this too there is a verse.
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read twice independently on 2026-12-14 (Base printed pp. 69-71. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव.
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 69-71. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22 agrees with the stored text in every word, including आत्मानँ, रसँ, ह्येवाऽऽनन्दयाति and तत्त्वेव; a transcriber note that stood in the Sanskrit after रसँ ह्येवायं लब्ध्वाऽऽनन्दी भवति is not in the print and was removed on 2026-12-22; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव.
 
 ## 2.8
 
@@ -181,7 +180,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, pa
 EN (ours): From fear of it the wind blows; from fear the sun rises; from fear of it fire and Indra, and death runs fifth. Now this is the reckoning of bliss. Let there be a young person, good, learned, swift, firm and strong, and let this whole earth be full of wealth for that person: that is one measure of human bliss. A hundred measures of human bliss make one measure of bliss for human gandharvas, and for a learned person not struck by desire. A hundred of those make one for divine gandharvas, and for such a learned person. A hundred of those make one for the ancestors in their long lasting world, and for such a learned person. A hundred of those make one for the gods born as gods, and for such a learned person. A hundred of those make one for the gods who reach godhood by deeds, and for such a learned person. A hundred of those make one for the gods, and for such a learned person. A hundred of those make one for Indra, and for such a learned person. A hundred of those make one for Brihaspati, and for such a learned person. A hundred of those make one for Prajapati, and for such a learned person. A hundred of those make one for Brahman, and for such a learned person. The one in the person and the one in the sun are one. One who knows this, leaving this world, passes to the self made of food, passes to the self made of breath, passes to the self made of mind, passes to the self made of understanding, passes to the self made of bliss. On this too there is a verse.
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read twice independently on 2026-12-14 (Base printed pp. 72-82. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees.
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 72-82. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22, mantra chunks on printed pp. 72 to 75, 77, 81 and 82, agrees with the stored text in every word, including भीषास्माद् at the second occurrence, मीमाँसा, इन्द्रस्याऽऽनन्दः, शतमाजानजानां, एतमन्नमयम् and एतमानन्दमयम्; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees.
 
 ## 2.9
 
@@ -195,4 +194,4 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, pa
 EN (ours): One who knows the bliss of Brahman, from which words turn back with the mind, not reaching it, fears nothing at all. This thought does not torment that person: why did I not do good, why did I do evil? One who knows so strengthens both selves with the self; indeed that person strengthens both these with the self, who knows so. This is the secret teaching.
 
 Status: witness-checked
-Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read twice independently on 2026-12-14 (Base printed pp. 82-83. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees.
+Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 82-84. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22 agrees with the stored text in every word, including एतँ, किमहँसाधु and आत्मानँस्पृणुते at the second occurrence; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees.

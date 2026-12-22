@@ -28,7 +28,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 85-86, pa
 विजिज्ञासस्व । तपो ब्रह्मेति । स तपोऽतप्यत ।  
 स तपस्तप्त्वा । इति द्वितीयः खण्डः ॥ २ ॥  
 
-EN (ours): He knew food as Brahman, for from food these beings are born, by food, born, they live, and into food they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity and knew that breath is Brahman.
+EN (ours): He knew food as Brahman, for from food these beings are born, by food, born, they live, and into food they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity; having practiced austerity.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page image read twice independently on 2026-12-14 (Base printed pp. 87. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.
@@ -43,7 +43,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page 
 विजिज्ञासस्व । तपो ब्रह्मेति । स तपोऽतप्यत ।  
 स तपस्तप्त्वा । इति तृतीयः खण्डः ॥ ३ ॥  
 
-EN (ours): He knew breath as Brahman, for from breath these beings are born, by breath, born, they live, and into breath they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity and knew that mind is Brahman.
+EN (ours): He knew breath as Brahman, for from breath these beings are born, by breath, born, they live, and into breath they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity; having practiced austerity.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page image read twice independently on 2026-12-14 (Base printed pp. 87. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.
@@ -58,7 +58,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87, page 
 ब्रह्म विजिज्ञासस्व । तपो ब्रह्मेति । स तपोऽत-  
 प्यत । स तपस्तप्त्वा । इति चतुर्थः खण्डः ॥ ४ ॥  
 
-EN (ours): He knew mind as Brahman, for from mind these beings are born, by mind, born, they live, and into mind they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity and knew that knowledge is Brahman.
+EN (ours): He knew mind as Brahman, for from mind these beings are born, by mind, born, they live, and into mind they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity; having practiced austerity.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87-88, page image read twice independently on 2026-12-14 (Base printed pp. 87-88. A and B match in every letter.). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.
@@ -73,7 +73,7 @@ Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 87-88, pa
 तपसा ब्रह्म विजिज्ञासस्व । तपो ब्रह्मेति । स  
 तपोऽतप्यत । स तपस्तप्त्वा । इति पञ्चमः खण्डः ॥ ५ ॥  
 
-EN (ours): He knew knowledge as Brahman, for from knowledge these beings are born, by knowledge, born, they live, and into knowledge they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity and knew that bliss is Brahman.
+EN (ours): He knew knowledge as Brahman, for from knowledge these beings are born, by knowledge, born, they live, and into knowledge they go and enter. Knowing this, he went again to his father Varuna: "Teach me Brahman, sir." He said to him: seek to know Brahman by austerity; austerity is Brahman. He practiced austerity; having practiced austerity.
 
 Status: witness-checked
 Check: base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 88, page image read twice independently on 2026-12-14 (Base printed pp. 88. A and B match in every letter (B file has replacement characters in व्यजानात्; A reading stored).). Witness: Nirnaya Sagar 1925, printed p. 26. Witness reads तं होवाच for base त ँ होवाच; otherwise agrees.

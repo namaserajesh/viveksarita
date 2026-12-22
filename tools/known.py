@@ -179,7 +179,6 @@ METER = {
     ('Taittiriya', '2.6', 18): _PROSE,
     ('Taittiriya', '2.6', 6): _PROSE,
     ('Taittiriya', '2.6', 18): _PROSE,
-    ('Taittiriya', '2.7', 4): _PROSE,
     ('Taittiriya', '2.7', 18): _PROSE,
     ('Taittiriya', '2.8', 18): _PROSE,
     ('Taittiriya', '2.8', 18): _PROSE,

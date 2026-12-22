@@ -28,8 +28,10 @@ the number.
 - **Base:** Anandashrama Sanskrit Series 12, Poona, 1889, ed. Vaman Shastri Islampurkar (edition
   `anandashram-taittiriya-1889`, already registered), mantra text on printed pp. 1 to 98 among Shankara's commentary.
   Only the mantra text is taken.
-- **Two reads.** Every anuvaka was read from the page images twice, independently (2026-12-14), and compared with the
-  witness below, read once.
+- **Two reads.** Every anuvaka was read from the page images twice and compared with the witness below, read once.
+  The two reads were independent on 2026-12-14 except for 2.5 from आत्माऽऽनन्दमयः onward and 2.6 to 2.9, where
+  reader A had no read at ingest; those parts were read a second time from the page images on 2026-12-22, agreeing
+  with the stored text in every word. Their status stays witness-checked.
 - **No Vedic accent marks are printed** in the base; the candrabindu hook is kept where both reads show it. Spelling
   and word division follow the print, including शीक्षा for शिक्षा and प्रमा भाहि in 1.4, where the witness reads
   differently and the base is kept and recorded.
@@ -88,15 +90,18 @@ Translation notes (moved here from the 3.10 line on 2026-12-15, updated for the 
 - **2.7:** रसः is "essence"; Müller "flavour", Roer "taste". उदरमन्तरं कुरुते is "makes even a small gap", following the commentator's reading as Müller reports it; literally it is "makes a belly, a difference", and Müller calls the explanation very doubtful. विदुषोऽमन्वानस्य is "of one who knows and does not reflect", following the stored reading; Müller reads मन्वानस्य in his text and notes the commentator's अमन्वानस्य.
 - **2.8:** आशिष्ठः is "swift" here, in the list of the young person's qualities; the word can mean most desirous or best fed, and both translations take it as swift or well disciplined. श्रोत्रियस्य चाकामहतस्य is shortened after its first full rendering to "and for such a learned person"; the Sanskrit repeats the full phrase at every step. आजानजानां देवानाम् and कर्मदेवानाम् are "gods born as gods" and "gods who reach godhood by deeds", following the commentators as Müller reports them. उपसंक्रामति is "passes to", of the five selves.
 - **2.9:** एते आत्मानँ स्पृणुते is "strengthens both selves with the self"; the construction is not clear, as Müller notes, and Roer has "considers them both as the soul". The line keeps the stored words as plainly as they allow.
-- **3.1 to 3.5:** the restored endings complete the austerity refrain and the closing sentence of each anuvaka. हरिः ॐँ opens 3.1 as stored; the witness has no हरिः ॐँ there. तपः is "austerity" throughout; Shankara takes it as reflection in 2.6, and the same word is kept there for consistency.
+- **3.1 to 3.5:** the restored endings complete the austerity refrain of each anuvaka, and the English ends there,
+  as in 3.1; what Bhrigu knows next opens the next anuvaka and is not repeated at the end of the one before. हरिः ॐँ opens 3.1 as stored; the witness has no हरिः ॐँ there. तपः is "austerity" throughout; Shankara takes it as reflection in 2.6, and the same word is kept there for consistency.
 - **3.6:** परमे व्योमन् is "in the highest space", as in 2.1; Müller adds "(in the heart)". अन्नवानन्नादः is "has food and eats food" here and in 3.7 to 3.9.
 - **3.7 to 3.9:** अन्नादम् is "eats food" of body, light and space alike, kept literal. The restored endings of 3.8 and 3.9 complete the closing refrain as printed.
 - **3.10:** reuse of the 3.10.1 excerpt sentence noted at the top. अराध्यस्मा follows the stored reading in sense ("food is ready for this guest"); the witness reads आराध्यस्मा. मुखतो, मध्यतो and अन्ततो are "first, in the middle, at the end", of the giving and the winning. क्षेमः and योगक्षेमः are "security" and "getting and keeping". परिमरः is "the death of Brahman's rivals", following the sense both translations give; the word is obscure. The chant's pluta marks (हा३वु and the rest) are not rendered, and सुवर्न ज्योतीः follows the stored reading, "shining like the sun"; the witness reads सुवर्णज्योतिः, "golden light", which Müller follows. मदन्तमाश्मि is rendered "I, food, eat the one who eats food" as stored; the witness reads मदन्तमद्मि.
 
 ## Corrections log
 
-- **Ingest, two reads (2026-12-14):** reader A and reader B read every anuvaka from the page images of the base, each
-  without seeing the other's work, and each anuvaka was then compared with the witness, read once. The two reads match
+- **Ingest, two reads (2026-12-14):** reader A and reader B read the anuvakas from the page images of the base, each
+  without seeing the other's work, except that A had no read for 2.5 from आत्माऽऽनन्दमयः onward or for 2.6 to 2.9,
+  which rested on B alone at ingest (see the second read of 2026-12-22 below). Each anuvaka was then compared with
+  the witness, read once. The two reads match
   letter for letter on 12 anuvakas, differ only at a mark or in spacing on 15, and differ at a letter on 4; each
   difference, and how it was settled, is on that anuvaka's Check line (counts taken from the Check lines in the review
   of 2026-12-15).
@@ -111,6 +116,17 @@ Translation notes (moved here from the 3.10 line on 2026-12-15, updated for the 
   image. The valli 2 and 3 colophons, printed in the large type, are now stored; the valli 1 bracketed pratika
   colophons are recorded on each Check line, not stored, as in the Katha and Kena. Also fixed: 1.10 stored
   `॥ १९ ॥` for the print's `॥ १० ॥`, 1.11 एवमुचैतदुपास्यम् joined as printed, and 2.5 तद्- with its halant.
+
+- **Second read and small fixes (2026-12-22):** the review of the endings found that 2.5 from आत्माऽऽनन्दमयः onward
+  and 2.6 to 2.9 had rested on reader B alone at ingest, while the Check lines and this README claimed two
+  independent reads for every anuvaka. Those parts were read a second time from the base page images on 2026-12-22:
+  the 2.5 remainder on printed pp. 58 to 59, and the mantra chunks of 2.6 to 2.9 on printed pp. 60 to 84, with the
+  commentary only pages in between scanned for a mantra chunk. The second read agrees with the stored text in every
+  word, danda spacing only, so no Sanskrit word was changed on its evidence and the status counts are unchanged.
+  Two fixes came with it: a transcriber note that stood in the 2.7 Sanskrit after रसँ ह्येवायं लब्ध्वाऽऽनन्दी भवति,
+  which is not in the print on printed pp. 69 to 70, was removed; and the English of 3.2 to 3.5 now ends as 3.1
+  does, at "He practiced austerity; having practiced austerity.", since the Sanskrit ends स तपस्तप्त्वा and what
+  Bhrigu knows next opens the next anuvaka.
 
 ## Not yet done
 

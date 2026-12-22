@@ -14635,23 +14635,23 @@
  },
  "scriptures/upanishads/taittiriya-upanishad/taittiriya-2.md": {
   "intro": [
-   "Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice independently on 2026-12-14, compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one paragraph per anuvaka."
+   "Anuvakas 2.1 to 2.9 of the Taittiriya Upanishad, from the 1889 Anandashrama print (see README.md), read twice (2026-12-14, with a second read of 2.5 from आत्माऽऽनन्दमयः onward and of 2.6 to 2.9 on 2026-12-22), compared with the Nirnaya Sagar 1925 plain text. English: our own meanings, one paragraph per anuvaka."
   ],
   "sections": [],
   "text": "Taittiriya",
   "title": "Taittiriya Upanishad, Brahmananda valli",
   "verses": {
    "103": {
-    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read twice independently on 2026-12-14 (Base printed pp. 60-69. No A read present (read-A-part2 missing); B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees."
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 60-69, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 60-69. No A read present at ingest (read-A-part2 missing); B alone then, checked against witness. Second read on 2026-12-22, mantra chunks on printed pp. 60, 61, 63, 64 and 67 to 69, agrees with the stored text in every word, including गच्छती३, समश्नुता ३ उ, इदँ and किंच, and no danda after सत्यं चानृतं च; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads गच्छति ३ for गच्छती३, इदं for इदँ, किं च for किंच (twice), and sets a danda after सत्यं चानृतं च where base has none; otherwise agrees."
    },
    "125": {
-    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read twice independently on 2026-12-14 (Base printed pp. 69-71. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव."
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 69-71, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 69-71. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22 agrees with the stored text in every word, including आत्मानँ, रसँ, ह्येवाऽऽनन्दयाति and तत्त्वेव; a transcriber note that stood in the Sanskrit after रसँ ह्येवायं लब्ध्वाऽऽनन्दी भवति is not in the print and was removed on 2026-12-22; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness reads आत्मानं for आत्मानँ, रसं for रसँ, ह्येवानन्दयाति for ह्येवाऽऽनन्दयाति; otherwise agrees, including तत्त्वेव."
    },
-   "145": {
-    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read twice independently on 2026-12-14 (Base printed pp. 72-82. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees."
+   "144": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 72-82, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 72-82. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22, mantra chunks on printed pp. 72 to 75, 77, 81 and 82, agrees with the stored text in every word, including भीषास्माद् at the second occurrence, मीमाँसा, इन्द्रस्याऽऽनन्दः, शतमाजानजानां, एतमन्नमयम् and एतमानन्दमयम्; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24-25. Witness reads भीषाऽस्माद् for base भीषास्माद् (second occurrence), मीमांसा for मीमाँसा, इन्द्रस्यानन्दः and शतमिन्द्रस्यानन्दाः for इन्द्रस्याऽऽनन्दः and शतमिन्द्रस्याऽऽनन्दाः, and separates शतम् आजानजानां, एतम् अन्नमयम् and एतम् आनन्दमयम् where base joins them; otherwise agrees."
    },
-   "186": {
-    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read twice independently on 2026-12-14 (Base printed pp. 82-83. No A read present; B alone, checked against witness.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees."
+   "185": {
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 82-84, page image read on 2026-12-14 and read again on 2026-12-22 (Base printed pp. 82-84. No A read present at ingest; B alone then, checked against witness. Second read on 2026-12-22 agrees with the stored text in every word, including एतँ, किमहँसाधु and आत्मानँस्पृणुते at the second occurrence; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 25. Witness reads एतं for एतँ, किमहं साधु for किमहँसाधु, आत्मानं for आत्मानँ (twice, second separated from स्पृणुते); otherwise agrees."
    },
    "24": {
     "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 50-53, page image read twice independently on 2026-12-14 (Base printed pp. 50-53. A and B differ at one letter: A सर्वे, B सर्वं; B stored, as witness reads. A placed this verse in 2.1 and the prose in 2.2; division follows base colophons.). Witness: Nirnaya Sagar 1925, printed p. 23. Witness reads पृथिवीं for पृथिवीँ and अन्नं for अन्नँ (twice); otherwise agrees, including सर्वं."
@@ -14666,7 +14666,7 @@
     "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 55-57, page image read twice independently on 2026-12-14 (Base printed pp. 55-56. A and B differ at one letter: A बिभेति, B विभेति; A stored, as witness reads.). Witness: Nirnaya Sagar 1925, printed p. 23-24. Witness agrees, including बिभेति."
    },
    "84": {
-    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, page image read twice independently on 2026-12-14 (Base printed pp. 56-59. A covers only the opening verse and the first prose sentence (to आत्माऽऽनन्दमयः) and agrees there; no A read for the rest, so B alone for the remainder.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness agrees in words, including आत्माऽऽनन्दमयः."
+    "check": "base: Anandashrama Sanskrit Series 12, Poona, 1889, printed pp. 57-59, page image read on 2026-12-14 and the remainder read again on 2026-12-22 (Base printed pp. 56-59. A covers only the opening verse and the first prose sentence (to आत्माऽऽनन्दमयः) and agrees there; B alone for the remainder at ingest. Second read of the remainder, printed pp. 58-59, on 2026-12-22 agrees with the stored text in every word, danda spacing only; status stays witness-checked.). Witness: Nirnaya Sagar 1925, printed p. 24. Witness agrees in words, including आत्माऽऽनन्दमयः."
    }
   }
  },
