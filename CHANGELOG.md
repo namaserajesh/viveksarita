@@ -5,6 +5,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- The Mandukya Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). The scan it was first copied from
+  had lost many dots, so all 12 mantras were read again, twice independently, from a clearer second scan of the same 1910
+  print; the two reads match on every letter. The text now follows them: कंचन and प्रज्ञानघन एव in 5, अदृश्यम् in 7, ओंकार in
+  8 and 12, मात्राप्तेरादिमत्त्वाद्वाप्नोति and सर्वान्कामान् in 9, संततिं in 10. No mark is supplied from the witnesses any more,
+  and the misprint once reported in mantra 9 was a misreading. Eight mantras are now print-checked and four
+  witness-checked (it was two and ten). Six English lines revised (5, 7, 8, 10, 11, 12), with their index rows. Mantras 5,
+  6, 9, 10, 11 and 12 carry "Do not use in groups" lines, with their labels in `docs/caution-labels.tsv`.
 - The public graph data (`assets/data/library.json`) no longer holds a saying whose row is Not verified, in any
   tradition (#114). Only the 206 Verified sayings are points in it now; the 56 Not verified rows stay in their
   sayings files and out of the site, as they already stayed out of the sayings pages, search and Ask. The graph
