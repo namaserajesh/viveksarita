@@ -226,7 +226,6 @@
      because a band arriving under the reader's eye is read as it comes, not waited on. */
   --duration-reveal: 1400ms;        /* a home band's block fading up, its title rising, a verse line being inked */
   --duration-reveal-rise: 1600ms;   /* the same block's rise, a little longer than its fade */
-  --duration-reveal-thread: 1800ms; /* a band's red thread drawn down its side */
   --duration-reveal-rule: 900ms;    /* the rule under a band's title */
   --duration-reveal-fan: 1200ms;    /* a shelf cover turning straight from the fan: 1600 was too slow, 800 too fast (Rajesh Namase, 2026-12-14) */
   --reveal-step: 180ms;             /* between the blocks of one arrival */

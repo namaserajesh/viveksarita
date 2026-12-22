@@ -1,7 +1,6 @@
 // Scroll reveal C on the home page (chosen on 2026-12-13 from three shown in a demo, "C looks better"; the demo
-// is the artifact named in docs/DESIGN.md, Motion). Each band below the hero arrives as the reader reaches it: its red
-// thread is drawn down its side, its title rises from behind its rule and the rule is drawn, then the band's blocks come
-// up one after another (a cover opens from a fan, a verse's lines are laid like ink).
+// is the artifact named in docs/DESIGN.md, Motion). Each band below the hero arrives as the reader reaches it: its title
+// rises from behind its rule and the rule is drawn, then the band's blocks come up one after another (a cover opens from a fan, a verse's lines are laid like ink).
 // It plays on the first view of the page in a visit only (boot.js marks it html.first), never for a reader who asked
 // for less motion, and only for bands that start below the screen, so nothing on screen at load ever hides. The hidden
 // starting states exist only under html.rv, which this script sets, so a page without it, or a browser without
@@ -28,7 +27,7 @@ function blocks(band) {
 }
 
 function start() {
-  // A band that starts below the screen draws its thread and raises its title; in every band, each block still below
+  // A band that starts below the screen raises its title; in every band, each block still below
   // the screen comes up when reached (the shelf just under the hero keeps its fan though its head is already in view).
   const below = (el) => el.getBoundingClientRect().top > innerHeight;
   const watch = [];
