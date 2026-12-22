@@ -1,6 +1,6 @@
 # Mandukya Karika, chapter 4: Alatasanti
 
-Verses 4.1 to 4.100 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). This is a reading text only; it is never used for guidance.
+Verses 4.1 to 4.100 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`; checked once 2026-12-22 against a second scan of the same edition, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`), compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. The scan history and corrections are recorded (see README.md). This is a reading text only; it is never used for guidance.
 
 ## 4.1
 
@@ -8,7 +8,7 @@ Verses 4.1 to 4.100 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas pri
 ज्ञेयाभिन्नेन सम्बुद्धस्तं वन्दे द्विपदां वरम् ॥ १ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 180, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 180, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.2
 
@@ -16,7 +16,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 180, pa
 अविवादोऽविरुद्धश्च देशितस्तं नमाम्यहम् ॥ २ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 181, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 181, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.3
 
@@ -24,7 +24,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 181, pa
 अभूतस्यापरे धीरा विवदन्तः परस्परम् ॥ ३ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 182, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 182, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.4
 
@@ -32,7 +32,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 182, pa
 विवदन्तोऽद्वया ह्येवमजातिं ख्यापयन्ति ते ॥ ४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 182, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 182, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.5
 
@@ -40,7 +40,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 182, pa
 विवदामो न तैः सार्धमविवादं निबोधत ॥ ५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 183, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.6
 
@@ -48,7 +48,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, pa
 अजातो ह्यमृतो धर्मो मर्त्यतां कथमेष्यति ॥ ६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 183, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.7
 
@@ -56,7 +56,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, pa
 प्रकृतेरन्यथाभावो न कथंचिद्भविष्यति ॥ ७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 183, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.8
 
@@ -72,7 +72,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 183–1
 प्रकृतिः सेति विज्ञेया स्वभावं न जहाति या ॥ ९ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 184, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 184, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.10
 
@@ -80,7 +80,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 184, pa
 जरामरणमिच्छन्तश्च्यवन्ते तन्मनीषया ॥ १० ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 185, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 185, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.11
 
@@ -88,7 +88,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 185, pa
 जायमानं कथमजं भिन्नं नित्यं कथं च तत् ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 185, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 185, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.12
 
@@ -96,7 +96,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 185, pa
 जायमानाद्धि वै कार्यात्कारणं ते कथं ध्रुवम् ॥ १२ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 186, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 186, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.13
 
@@ -104,7 +104,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 186, pa
 जाताच्च जायमानस्य न व्यवस्था प्रसज्यते ॥ १३ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 186, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 186, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.14
 
@@ -112,7 +112,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 186, pa
 हेतोः फलस्य चानादिः कथं तैरुपवर्ण्यते ॥ १४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 187, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 187, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.15
 
@@ -120,7 +120,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 187, pa
 तथा जन्म भवेत्तेषां पुत्राज्जन्म पितुर्यथा ॥ १५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 187, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 187, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.16
 
@@ -128,7 +128,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 187, pa
 युगपत्संभवे यस्मादसंबन्धो विषाणवत् ॥ १६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 188, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.17
 
@@ -136,7 +136,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, pa
 अप्रसिद्धः कथं हेतुः फलमुत्पादयिष्यति ॥ १७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 188, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.18
 
@@ -144,7 +144,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, pa
 कतरत्पूर्वनिष्पन्नं यस्य सिद्धिरपेक्षया ॥ १८ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 188, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.19
 
@@ -152,7 +152,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 188, pa
 एवं हि सर्वथा बुद्धैरजातिः परिदीपिता ॥ १९ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 189, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 189, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.20
 
@@ -160,7 +160,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 189, pa
 न हि साध्यसमो हेतुः सिद्धौ साध्यस्य युज्यते ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 189, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 189, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.21
 
@@ -176,7 +176,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 190–1
 सदसत्सदसद्वापि न किंचिद्वस्तु जायते ॥ २२ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 191, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 191, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.23
 
@@ -184,7 +184,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 191, pa
 आदिर्न विद्यते यस्य तस्य ह्यादिर्न विद्यते ॥ २३ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 192, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 192, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.24
 
@@ -192,7 +192,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 192, pa
 सङ्क्लेशस्योपलब्धेश्च परतन्त्रास्तिता मता ॥ २४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 193, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 193, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.25
 
@@ -200,7 +200,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 193, pa
 निमित्तस्यानिमित्तत्वमिष्यते भूतदर्शनात् ॥ २५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 194, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 194, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.26
 
@@ -208,7 +208,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 194, pa
 अभूतो हि यतश्चार्थो नार्थाभासस्ततः पृथक् ॥ २६॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 195, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 195, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.27
 
@@ -216,7 +216,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 195, pa
 अनिमित्तो विपर्यासः कथं तस्य भविष्यति ॥ २७॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 195, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 195, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.28
 
@@ -224,7 +224,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 195, pa
 तस्य पश्यन्ति ये जातिं खे वै पश्यन्ति ते पदम् ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 196, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 196, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.29
 
@@ -232,7 +232,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 196, pa
 प्रकृतेरन्यथाभावो न कथंचिद्भविष्यति ॥ २९ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 197, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 197, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.30
 
@@ -240,7 +240,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 197, pa
 अनन्तता चादिमतो मोक्षस्य न भविष्यति ॥३०॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 197, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 197, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.31
 
@@ -248,7 +248,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 197, pa
 वितथैः सदृशाः सन्तोऽवितथा इव लक्षिताः ॥३१॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 198, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.32
 
@@ -256,15 +256,15 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, pa
 तस्मादाद्यन्तवत्त्वेन मिथ्यैव खलु ते स्मृताः ॥ ३२ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 198, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.33
 
 सर्वे धर्माः मृषा स्वप्ने कायस्यान्तर्निदर्शनात् ।  
-संवृतेस्मिन्प्रदेशे वै भूतानां दर्शनं कुतः ॥ ३३ ॥  
+संवृतेऽस्मिन्प्रदेशे वै भूतानां दर्शनं कुतः ॥ ३३ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 198, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.34
 
@@ -272,15 +272,15 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, pa
 प्रतिबुद्धश्च वै सर्वस्तस्मिन्देशे न विद्यते ॥ ३४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 198, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 198, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.35
 
-मित्राद्यैः सह समन्त्र्य संबुद्धो न प्रपद्यते ।  
+मित्राद्यैः सह संमन्त्र्य संबुद्धो न प्रपद्यते ।  
 गृहीतं चापि यत्किंचित्प्रतिबुद्धो न पश्यति ॥ ३५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 199, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.36
 
@@ -288,7 +288,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, pa
 यथा कायस्तथा सर्वं चित्तदृश्यमवस्तुकम् ॥ ३६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 199, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.37
 
@@ -296,7 +296,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, pa
 तद्धेतुत्वात्तु तस्यैव सज्जागरितमिष्यते ॥ ३७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 199, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.38
 
@@ -304,7 +304,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 199, pa
 न च भूतादभूतस्य संभवोऽस्ति कथंचन ॥ ३८ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 200, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 200, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.39
 
@@ -320,7 +320,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 200–2
 सच्च सद्धेतुकं नास्ति सद्धेतुकमसत्कुतः ॥ ४० ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 201, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 201, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.41
 
@@ -328,7 +328,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 201, pa
 तथा स्वप्ने विपर्यासाद्धर्मांस्तत्रैव पश्यति ॥ ४१ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 202, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 202, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.42
 
@@ -336,7 +336,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 202, pa
 जातिस्तु देशिता बुद्धैरजातेस्त्रसतां सदा ॥ ४२ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 202, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 202, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.43
 
@@ -344,7 +344,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 202, pa
 जातिदोषाः न सेत्स्यन्ति दोषोऽप्यल्पो भविष्यति ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 203, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 203, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.44
 
@@ -352,7 +352,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 203, pa
 उपलम्भात्समाचारादस्ति वस्तु तथोच्यते ॥ ४४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 203, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 203, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.45
 
@@ -360,7 +360,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 203, pa
 अजाचलमवस्तुत्वं विज्ञानं शान्तमद्वयम् ॥ ४५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 204, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 204, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.46
 
@@ -368,7 +368,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 204, pa
 एवमेव विजानन्तो न पतन्ति विपर्यये ॥ ४६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 205, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.47
 
@@ -376,7 +376,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, pa
 ग्रहणग्राहकाभासं विज्ञानस्पन्दितं तथा ॥ ४७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 205, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.48
 
@@ -384,7 +384,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, pa
 अस्पन्दमानं विज्ञानमनाभासमजं तथा ॥ ४८ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 205, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.49
 
@@ -392,7 +392,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 205, pa
 न ततोऽन्यत्र निः स्पन्दान्नालातं प्रविशन्ति ते ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 206, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 206, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.50
 
@@ -400,7 +400,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 206, pa
 विज्ञानेऽपि तथैव स्युराभासस्याविशेषतः ॥ ५० ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 206, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 206, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.51
 
@@ -408,7 +408,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 206, pa
 न ततोऽन्यत्र निः स्पन्दान्न विज्ञानं विशन्ति ते ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 207, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.52
 
@@ -416,7 +416,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, pa
 कार्यकारणताभावाद्यतोऽचिन्त्याः सदैव ते ॥ ५२॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 207, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.53
 
@@ -424,7 +424,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, pa
 द्रव्यत्वमन्यभावो वा धर्माणां नोपपद्यते ॥ ५३ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 207, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.54
 
@@ -432,7 +432,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 207, pa
 एवं हेतुफलाजातिं प्रविशन्ति मनीषिणः ॥ ५४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 208, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 208, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.55
 
@@ -440,7 +440,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 208, pa
 क्षीणे हेतुफलावेशे नास्ति हेतुफलोद्भवः ॥ ५५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 208, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 208, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.56
 
@@ -448,7 +448,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 208, pa
 क्षीणे हेतुफलावेशे संसारं न प्रपद्यते ॥ ५६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 209, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 209, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.57
 
@@ -456,7 +456,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 209, pa
 सद्भावेन ह्यजं सर्वमुच्छेदस्तेन नास्ति वै ॥ ५७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 209, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 209, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.58
 
@@ -464,7 +464,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 209, pa
 जन्म मायोपमं तेषां सा च माया न विद्यते ॥ ५८ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 210, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 210, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.59
 
@@ -472,7 +472,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 210, pa
 नासौ नित्यो न चोच्छेदी तद्वद्धर्मेषु योजना ॥५९॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 210, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 210, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.60
 
@@ -488,7 +488,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 210–2
 तथा जाग्रद्द्वयाभासं चित्तं चलति मायया ॥ ६१ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 211, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.62
 
@@ -496,7 +496,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, pa
 अद्वयं च द्वयाभासं तथा जाग्रन्न संशयः ॥ ६२ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 211, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.63
 
@@ -504,7 +504,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, pa
 अण्डजान्स्वेदजान्वापि जीवान्पश्यति यान्सदा ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 211, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.64
 
@@ -512,7 +512,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 211, pa
 तथा तद्दृश्यमेवेदं स्वप्नदृक्चित्तमिष्यते ॥ ६४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 212, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.65
 
@@ -520,7 +520,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, pa
 अण्डजान्स्वेदजान्वापि जीवान्पश्यति यान्सदा ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 212, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.66
 
@@ -528,7 +528,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, pa
 तथा तद्दृश्यमेवेदं जाग्रतश्चित्तमिष्यते ॥ ६६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 212, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.67
 
@@ -536,7 +536,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 212, pa
 लक्षणाशून्यमुभयं तन्मते नैव गृह्यते ॥ ६७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 213, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.68
 
@@ -544,7 +544,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, pa
 तथा जीवा अमी सर्वे भवन्ति न भवन्ति च ॥६८॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 213, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.69
 
@@ -552,7 +552,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, pa
 तथा जीवा अमी सर्वे भवन्ति न भवन्ति च ॥६९॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 213, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.70
 
@@ -568,7 +568,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 213–2
 एतत्तदुत्तमं सत्यं यत्र किंचिन्न जायते ॥ ७१ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 214, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.72
 
@@ -576,7 +576,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, pa
 चित्तं निर्विषयं नित्यमसङ्गं तेन कीर्तितम् ॥ ७२ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 214, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.73
 
@@ -584,7 +584,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, pa
 परतन्त्राभिसंवृत्या स्यान्नास्ति परमार्थतः ॥ ७३ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 214, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.74
 
@@ -592,7 +592,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 214, pa
 परतन्त्राभिनिष्पत्त्या संवृत्या जायते तु सः ॥ ७४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 215, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 215, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.75
 
@@ -600,7 +600,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 215, pa
 द्वयाभावं स बुद्ध्वैव निर्निमित्तो न जायते ॥ ७५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 215, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 215, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.76
 
@@ -608,7 +608,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 215, pa
 तदा न जायते चित्तं हेत्वभावे फलं कुतः ॥ ७६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 216, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.77
 
@@ -616,7 +616,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, pa
 अजातस्यैव सर्वस्य चित्तदृश्यं हि तद्यतः ॥ ७७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 216, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.78
 
@@ -624,7 +624,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 216, pa
 वीतशोकं तथा काममभयं पदमश्नुते ॥ ७८ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 217, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 217, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.79
 
@@ -632,7 +632,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 217, pa
 वस्त्वभावं स बुद्ध्वैव निःसङ्गं विनिवर्तते ॥ ७९ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 217, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 217, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.80
 
@@ -640,7 +640,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 217, pa
 विषयः स हि बुद्धानां तत्साम्यमजमद्वयम् ॥ ८० ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 218, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 218, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.81
 
@@ -648,7 +648,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 218, pa
 सकृद्विभातो ह्येवैष धर्मो धातुस्वभावतः ॥ ८१ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 218, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 218, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.82
 
@@ -656,7 +656,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 218, pa
 यस्य कस्य च धर्मस्य ग्रहेण भगवानसौ ॥ ८२ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 219, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.83
 
@@ -664,7 +664,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, pa
 चलस्थिरोभयाभावैरावृणोत्येव बालिशः ॥ ८३ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 219, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.84
 
@@ -672,7 +672,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 219, pa
 भगवानाभिरस्पृष्टो येन दृष्टः स सर्वदृक् ॥ ८४ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 220, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 220, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.85
 
@@ -680,7 +680,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 220, pa
 अनापन्नादिमध्यान्तं किमतः परमीहते ॥ ८५ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 221, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 221, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.86
 
@@ -688,7 +688,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 221, pa
 दमः प्रकृतिदान्तत्वादेवं विद्वाञ्छमं व्रजेत् ॥ ८६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 221, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 221, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.87
 
@@ -704,7 +704,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 221–2
 ज्ञानं ज्ञेयं च विज्ञेयं सदा बुद्धैः प्रकीर्तितम् ॥ ८८ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 222, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 222, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.89
 
@@ -712,7 +712,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 222, pa
 सर्वज्ञता हि सर्वत्र भवतीह महाधियः ॥ ८९ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 223, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 223, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.90
 
@@ -720,7 +720,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 223, pa
 तेषामन्यत्र विज्ञेयादुपलम्भस्त्रिषु स्मृतः ॥ ९० ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 224, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 224, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.91
 
@@ -728,7 +728,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 224, pa
 विद्यते न हि नानात्वं तेषां क्वचन किंचन ॥ ९१ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 224, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 224, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.92
 
@@ -736,7 +736,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 224, pa
 यस्यैवं भवति क्षान्तिः सोऽमृतत्वाय कल्पते ॥९२॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 225, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 225, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.93
 
@@ -744,7 +744,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 225, pa
 सर्वे धर्माः समाभिन्नाः अजं साम्यं विशारदम् ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 225, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 225, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.94
 
@@ -752,7 +752,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 225, pa
 भेदनिम्नाः पृथग्वादास्तस्मात्ते कृपणाः स्मृताः ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 226, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 226, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.95
 
@@ -760,7 +760,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 226, pa
 ते हि लोके महाज्ञानास्तच्च लोको न गाहते ॥ ९५॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 226, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 226, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.96
 
@@ -768,7 +768,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 226, pa
 यतो न क्रमते ज्ञानमसङ्गं तेन कीर्तितम् ॥ ९६ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 227, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 227, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.97
 
@@ -776,7 +776,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 227, pa
 असङ्गता सदा नास्ति किमुतावरणच्युतिः ॥ ९७ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 227, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 227, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.98
 
@@ -784,15 +784,15 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 227, pa
 आदौ बुद्धास्तथा मुक्ताः बुध्यन्त इति नायकाः ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 228, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 228, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.99
 
 क्रमते न हि बुद्धस्य ज्ञानं धर्मेषु तायिनः ।  
-सर्वे धर्मास्तथा ज्ञानं नैतद्बुद्धेन भाषितम् ॥, ९९ ॥  
+सर्वे धर्मास्तथा ज्ञानं नैतद्बुद्धेन भाषितम् ॥ ९९ ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 228, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 228, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 4.100
 
@@ -800,4 +800,4 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 228, pa
 बुद्ध्वा पदमनानात्वं नमस्कुर्मो यथाबलम् ॥ १०० ॥  
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 229, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 229, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.

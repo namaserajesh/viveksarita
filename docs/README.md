@@ -11,7 +11,7 @@ Every edge says how we know it:
 | Basis | Meaning | Edges |
 |---|---|---|
 | `text` | the files' own structure | 4,929 |
-| `derived` | a fixed rule anyone can rerun | 181 |
+| `derived` | a fixed rule anyone can rerun | 182 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,137 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
@@ -27,8 +27,8 @@ Every edge says how we know it:
 | theme | 41 |
 | verse | 4,929 |
 
-**Repeated lines (derived):** 137 verse pairs share an identical half-line and 44 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
+**Repeated lines (derived):** 137 verse pairs share an identical half-line and 45 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 3 of
 200,000 fixed pseudo-random line pairs and 0 of 44 near pairs re-scored against the
 next verse reached the threshold.
 
