@@ -4,6 +4,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Fixed
+- The public graph data (`assets/data/library.json`) no longer holds a saying whose row is Not verified, in any
+  tradition (#114). Only the 206 Verified sayings are points in it now; the 56 Not verified rows stay in their
+  sayings files and out of the site, as they already stayed out of the sayings pages, search and Ask. The graph
+  page counts the points it draws. `tools/check_site.py` now fails when library.json lists a saying that is not
+  Verified, or holds a Not verified saying's words.
+
 ### Changed
 - Cloudflare Web Analytics is written into our own pages instead of being injected at the edge, so each page keeps its
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
