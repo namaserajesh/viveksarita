@@ -18,7 +18,8 @@ base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints 
 "Proceed with #114"). Stage 3 (meanings) done 2026-12-14: every verse has our one-line English (see Meanings below). Stage 4
 (indexes) done 2026-12-15: Index A (9 verses), Index B (14 rows, 14 verses) and the do-not-use list below, with
 MAP rows under existing situations only. No verse file was edited at stage 4, so no caution line or guide line
-was added to a verse block. The introduction below was approved by Rajesh Namase on 2026-12-22. The text is registered
+was added to a verse block. Stage 5 (a fresh-context review) done 2026-12-22, its fixes applied the same day (see the
+corrections log). The introduction below was approved by Rajesh Namase on 2026-12-22. The text is registered
 in `docs/texts.json` with `released: false`: not released, not promoted, and no cover yet.
 
 **Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
@@ -86,10 +87,16 @@ The print sets no verse number at twelve verses (1.1.3, 1.1.6, 1.2.6, 1.2.12, 1.
   (देवाना for देवानां, सबभूव for संबभूव), and often only one dot of a visarga or none. Both readers transcribed only what
   the page shows and listed each expected mark. A visarga of which one dot is printed is written ः. The missing marks
   are supplied in the stored text where the witnesses have them (an anusvara where a witness writes a class nasal or ꣳ):
-  183 marks in 59 verses, each named on its verse's Check line. Each rests on Roer's print and Basu's, which agree,
-  except three that rest on one of them because the other has a different word there (1.2.13 तां, 2.2.1 परं,
-  3.2.6 परामृताः), as their Check lines say. A verse with a supplied mark is at most `witness-checked`, since the stored
-  text then differs from what the page shows.
+  186 marks in 183 words of 59 verses, each word named on its verse's Check line. A word that lost two marks is named
+  once and counted as two marks: 2.1.7 संप्रसूताः, 2.2.1 संनिहितं and 3.2.6 संन्यासयोगाद्यतयः. Each mark rests on
+  Roer's print and Basu's, which agree, except three that rest on one of them because the other has a different word
+  there (1.2.13 तां, 2.2.1 परं, 3.2.6 परामृताः), as their Check lines say. A verse with a supplied mark is at most
+  `witness-checked`, since the stored text then differs from what the page shows.
+- **A second scan of the same print** (archive.org
+  `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`; its leaf is
+  the printed page plus 25 on the pages used here) shows many dots the first scan lost. Pages 23, 26 and 34 were read in it
+  once, 2026-12-22, for 1.2.5, 1.2.10 and 2.1.2 (see the corrections log): it prints every mark supplied in those three
+  verses. One read raises no status. The other verses have not been read against it (see Not yet done).
 - **Vedic nasal sign:** the print writes ꣳ in यजूꣳषि (2.1.6); it is written ं, the library's rule outside the Isha
   Upanishad (`../../vedic/README.md`, Numbering and editions).
 - **Spelling, word division and avagraha follow the print** (तदेतदृचाभ्युक्तम्, परमऋषिभ्यः), and so do its pausa forms
@@ -111,7 +118,7 @@ The print sets no verse number at twelve verses (1.1.3, 1.1.6, 1.2.6, 1.2.12, 1.
 | Base text | *Works of Sri Sankaracharya* vol. 5 (Mundaka, Mandukya and Aitareya with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1060` (edition `vani-vilas-sankara-works-5-1910`), the Mundaka mantras on printed pp. 9 to 80 (leaves 28 to 99), read from the page images (JP2, about 1,600 px wide) | Public domain (published 1910); the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, the Mundaka mantras on PDF pp. 267 to 330, page images read once | Public domain; compared, nothing copied beyond what the base holds |
 | Witness | *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, with Madhva's commentary, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the Mundaka on PDF pp. 220 to 293, page images read once | Public domain; Madhva's recension, whose variants are recorded and never adopted |
-| Meanings | MM and Roer, read whole from their text layers (see Meanings) | Public domain; checked against, no wording copied |
+| Meanings | MM and Roer, read whole from their text layers (see Meanings) | Public domain; checked against; a few short phrases coincide with MM's (see Meanings) |
 | Witness (ten verses) | *Mundakopanishad* with Shankara's commentary, Anandagiri's gloss and Shankarananda's Dipika, Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`, file ASS_009 (the GQ scan), 1.1.2, 1.2.2, 1.2.4, 1.2.10, 2.1.6, 2.2.2, 2.2.3, 2.2.7, 3.1.10 and 3.2.11 on PDF pp. 8 to 50, page images read once | Compared only, nothing copied: the 1935 reprint is not treated as public domain |
 
 No e-text was used: GRETIL has no Mundaka file at the address its Katha file uses (checked 2026-12-14), so the places
@@ -146,20 +153,32 @@ then checked against two public-domain translations: F. Max Müller, *The Upanis
 15 (Oxford, 1884), the Mundaka on printed pp. 27 to 42 (archive.org `p2upanishads00mluoft`), cited below as MM; and E.
 Roer, *The Taittiriya, Aitareya, Svetasvatara, Kena, Isa, Katha, Prasna, Mundaka and Mandukya Upanishads*, Bibliotheca
 Indica 15 (Calcutta, 1853), the Mundaka on printed pp. 150 to 164 (archive.org `10248668bsb`), which follows Shankara's
-commentary and is cited as Roer. Both were read whole from their text layers. No wording is taken from either, and no
-translation still in copyright was consulted. Both number the verses as stored here (64; MM and Roer take 2.2.7 as one
+commentary and is cited as Roer. Both were read whole from their text layers. The lines were written from the Sanskrit,
+but short phrases coincide with MM's: most of all 3.1.1, where MM has "cling to the same tree. One of them eats the sweet
+fruit, the other looks on without eating", and 1.2.3, which follows the order of MM's sentence. No translation still in
+copyright was consulted. Both number the verses as stored here (64; MM and Roer take 2.2.7 as one
 verse).
 
 Conventions: as for the Katha Upanishad. The speaker is named in parentheses only where the selection's copy names one
 (1.1.4); "my dear" renders सोम्य; आत्मन् is "self" and the self is "it"; ब्रह्मलोक is "the world of Brahman" (the plural,
 in 3.2.6, "the worlds of Brahman") and Brahma's heaven in 1.2.6 "the world of Brahma", as the offerings call it. Where
-the Sanskrit's pronoun is masculine but refers to anyone (1.2.3, 1.2.12, 3.1.2, 3.1.10), the line says "that person",
-"the seeker" or "they".
+the Sanskrit's pronoun is masculine but refers to anyone (1.2.3, 3.1.2, 3.1.10), the line says "that person" or "they".
+In 1.2.12 ब्राह्मणो is a noun and names a class, so the line says "a Brahmin", as in Katha 1.1.7 and 1.1.8; Shankara's
+commentary explains the word by the Brahmin's special entitlement (ब्राह्मणस्यैव विशेषतोऽधिकारः, base print p. 29). Words
+supplied from the commentary stand in parentheses: "the cave (of the heart)", "(from the cloud)", "(the body)".
 
 **Verses also elsewhere in the library.** 1.1.4, 1.1.5 and 3.1.6 keep the Vedic selection's approved English word for
-word, the speaker note of 1.1.4 included. Three verses are also in the Katha Upanishad and keep its English word for
-word: 1.2.8 (Katha 1.2.5, the blind led by the blind), 2.2.10 (Katha 2.2.15, "The sun does not shine there") and 3.2.3
-(Katha 1.2.23, "This self is not won by teaching"); the Sanskrit differs only in spelling or sandhi.
+word, the speaker note of 1.1.4 included. Two verses are also in the Katha Upanishad and keep its English word for word:
+2.2.10 (Katha 2.2.15, "The sun does not shine there") and 3.2.3 (Katha 1.2.23, "This self is not won by teaching"); the
+Sanskrit differs only in spelling or sandhi. 1.2.8 (the blind led by the blind) is the same verse as Katha 1.2.5 except
+for one word: the Mundaka has जङ्घन्यमानाः, "struck again and again", which Shankara explains as battered and sorely
+afflicted by old age, disease and many other troubles (हन्यमाना भृशं पीड्यमानाः, base print p. 25); the Katha has
+दन्द्रम्यमाणाः, "stumbling" in our line there. MM has "staggering to and fro" here.
+
+Three verses are also in the Shvetashvatara Upanishad, whose English was written separately and differs: 2.2.10
+(Shvetashvatara 6.14), 3.1.1 (4.6) and 3.1.2 (4.7). In 3.1.2 जुष्टं is "at peace" here and "worshiped" there. The word
+bears both senses, pleased or content (MM "contented") and served or worshiped; Shankara takes the second here (सेवितम्,
+served by many paths of yoga and by those who do works, base print p. 61).
 
 **Where the verse is ambiguous or the line rests on Shankara's commentary** (our line gives the plainest sense the
 words defend, and the stored text is Shankara's):
@@ -181,7 +200,11 @@ words defend, and the stored text is Shankara's):
 - **2.1.8:** the seven प्राणाः are the senses (the seven openings of the head), as Shankara, MM and Roer all take them.
 - **2.2.3:** the stored संदधीत (doubtful) and the witnesses' सन्धीयत and संधयीत all mean "set (the arrow) on (the bow)",
   so the line holds for every reading.
+- **3.1.3:** ब्रह्मयोनिम्, "the source of Brahma", the second of the two senses Shankara gives (the source of the lower
+  Brahman); the first is Brahman, itself the source (base print p. 62). MM has "who has his source in Brahman".
 - **3.1.4:** नातिवादी, "talks no more of other things", Shankara's sense; MM's "not a talker only" reads it the other way.
+- **3.1.9:** यस्मिन्, "within (the body) that breath has entered", as Shankara takes it (यस्मिन् शरीरे, base print p. 69);
+  MM has "there where breath has entered fivefold". Read with चेतसा, it could also be the mind that breath has entered.
 - **3.2.1:** पुरुषम्, "that person", the knower of the self, as Shankara takes it (MM's note), not the highest person.
 - **3.2.4:** अलिङ्गात्, "without the mark of renunciation", as Shankara reads it; MM has "without right meditation", Roer
   "by knowledge unattended by devotion".
@@ -217,7 +240,7 @@ words defend, and the stored text is Shankara's):
 | Two kinds of knowledge (a talk on learning, or on what study cannot give) | **1.1.5** | अथ परा यया तदक्षरमधिगम्यते | Of these, the lower is the Rigveda, the Yajurveda, the Samaveda and the Atharvaveda, with phonetics, ritual, grammar, etymology, meter and jyotisha (reckoning time by the sky). The higher is that by which the imperishable is reached. Quote the last line; the list before it names the lower knowledge |
 | Thanking a good teacher (Teachers' Day, Guru Purnima) | **1.2.13** | येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्मविद्याम् | To one who has come in the proper way, whose mind is calm and senses at peace, let the wise teacher truly teach the knowledge of Brahman by which one knows the imperishable, the true person. Quote the second half; the first half, on who may be taught, is never a reason to refuse a questioner (see the do-not-use list) |
 | One source, many forms (a talk on unity in diversity) | **2.1.1** | तदेतत्सत्यं यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः | This is the truth: as from a blazing fire thousands of sparks fly out, all of its own nature, so, my dear, from the imperishable many kinds of beings come forth, and to it they return. Quote the first half; the meaning is of the whole verse |
-| A blessing at a farewell, or for a hard crossing ahead | **2.2.6** | स्वस्ति वः पाराय तमसः परस्तात् | Where the channels of the body meet like spokes at a hub, within the heart, it moves, born in many ways. Meditate on the self as Om. May you cross safely to the far shore beyond darkness. Quote the last quarter only; the rest is meditation instruction (see the do-not-use list) |
+| A blessing at a farewell, or for a hard crossing ahead | **2.2.6** | स्वस्ति वः पाराय तमसः परस्तात् | Where the channels of the body meet like spokes at a hub, within (the heart), it moves, born in many ways. Meditate on the self as Om. May you cross safely to the far shore beyond darkness. Quote the last quarter only; the rest is meditation instruction (see the do-not-use list). Never to someone ill, dying or bereaved: the far shore can be read as death |
 | Doubts cleared after long study (say it of your own learning) | **2.2.8** | भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः | The knot of the heart is cut, all doubts are cleared, and one's deeds wear away, when that which is both the high and the low is seen. Quote the first half; never promise anyone that their doubts or grief will clear |
 | Light by which all else is lit (Diwali, a talk on light) | **2.2.10** | तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति | The sun does not shine there, nor the moon and stars; these lightnings do not shine, let alone this fire. As it shines, everything shines after it; by its light all this is lit. Quote the second half; it is a teaching on the self, not a claim about the sun |
 | The watcher and the eater (a talk on self-awareness) | **3.1.1** | द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोरन्यः पिप्पलं स्वाद्वत्ति अनश्नन्नन्योऽभिचाकशीति | Two birds, close companions, cling to the same tree. One of them eats the sweet fruit; the other, not eating, looks on. The whole verse |
@@ -228,15 +251,15 @@ words defend, and the stored text is Shankara's):
 | Situation | Verse | Line | Our meaning |
 |---|---|---|---|
 | Resting on rites, rewards or results that will not hold (a self-check; never at a person) | **1.2.7** | प्लवा ह्येते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म | But unsteady rafts are these sacrifices, the eighteen forms on which the lower work is said to rest. Fools who praise this as the highest good go again to old age and death. Quote the first half only; the second half calls others fools and threatens old age and death. "The eighteen forms" is not explained in the verse (see Meanings) |
-| Sure of my own learning (a self-check; never at a person) | **1.2.8** | अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः | Living in the midst of ignorance, yet wise in their own eyes and sure of their learning, fools go round and round, stumbling, like the blind led by the blind. The same verse as Katha 1.2.5. Aimed at anyone it calls them a fool |
+| Sure of my own learning (a self-check; never at a person) | **1.2.8** | अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः | Living in the midst of ignorance, yet wise in their own eyes and sure of their learning, fools go round and round, struck again and again, like the blind led by the blind. The same verse as Katha 1.2.5 except for one word (see Meanings). Aimed at anyone it calls them a fool |
 | Thinking I have arrived, and holding on | **1.2.9** | अविद्यायां बहुधा वर्तमाना वयं कृतार्था इत्यभिमन्यन्ति बालाः | Living in ignorance in many ways, the childish think, "We have reached our goal." Because those who live by rites do not understand, through their attachment, they fall, in misery, when their worlds are used up. Quote the first half; the second half judges others and their worlds |
-| Comfortable, yet something is missing; looking for a teacher | **1.2.12** | परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन | Having examined the worlds won by works, let the seeker come to dispassion: what is not made is not won by what is made. To know it, let the seeker go, fuel in hand, to a teacher learned in the Veda and grounded in Brahman. Quote the first half for the turn from rewards; the second half is the book's own rule for choosing a teacher, and its first word is rendered "the seeker" (see the do-not-use list) |
+| Comfortable, yet something is missing; looking for a teacher | **1.2.12** | परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन | Having examined the worlds won by works, let a Brahmin come to dispassion: what is not made is not won by what is made. To know it, let him go, fuel in hand, to a teacher learned in the Veda and grounded in Brahman. Quote the first half for the turn from rewards; the second half is the book's own rule for choosing a teacher. The verse names a class, a Brahmin (ब्राह्मणो): never use it to say who may seek or learn (see the do-not-use list) |
 | One aim, held steady | **2.2.2** | तद्वेद्धव्यं सोम्य विद्धि | That which is radiant and finer than the finest, in which the worlds and those who live in them rest: that is the imperishable Brahman; it is breath, speech and mind; it is the true, the deathless. It is the target to be pierced: pierce it, my dear. Quote the last line; the target is the imperishable, never a person |
 | Too many words and opinions; letting the rest go | **2.2.5** | तमेवैकं जानथ आत्मानमन्या वाचो विमुञ्चथ | In it are woven heaven, earth and the space between, and the mind with all the senses. Know that one alone as the self and let go of other words: it is the bridge to the deathless. Quote the third line; the last quarter, on the bridge to the deathless, is the book's belief |
 | Grief and helplessness, in one's own time | **3.1.2** | समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः | On that same tree a person sinks into grief, bewildered by helplessness. When they see the other, the Lord, at peace, and know its greatness, their grief is gone. Quote the first half for one's own grief. Never press the second half on someone newly bereaved, ill or in crisis, as if their grief should already be gone |
 | What a free person looks like | **3.1.4** | आत्मक्रीड आत्मरतिः | This is the life that shines forth in all beings. One who knows it is wise and talks no more of other things; at play in the self, delighting in the self, active, such a one is the best of those who know Brahman. Quote the third line; "talks no more of other things" is Shankara's reading (see Meanings), and the last line ranks knowers, so never use it to rank people |
 | The means, held daily | **3.1.5** | सत्येन लभ्यस्तपसा ह्येष आत्मा सम्यग्ज्ञानेन ब्रह्मचर्येण नित्यम् | This self is always won by truth, austerity, right knowledge and a chaste life. Within the body, made of light and pure, it is seen by seekers whose faults are gone. Quote the first half for one's own discipline; never as a test of anyone's life or faults |
-| Seeking far away what is near | **3.1.7** | दूरात्सुदूरे तदिहान्तिके च पश्यत्स्विहैव निहितं गुहायाम् | Vast, divine, beyond thought, it shines, finer than the finest; it is farther than the far and near here as well, hidden in the cave of the heart of those who see. Quote the second half |
+| Seeking far away what is near | **3.1.7** | दूरात्सुदूरे तदिहान्तिके च पश्यत्स्विहैव निहितं गुहायाम् | Vast, divine, beyond thought, it shines, finer than the finest; it is farther than the far and near here as well, hidden in the cave (of the heart) of those who see. Quote the second half |
 | More effort, more rites, and still not grasped | **3.1.8** | न चक्षुषा गृह्यते नापि वाचा नान्यैर्देवैस्तपसा कर्मणा वा | It is not grasped by the eye, nor by speech, nor by the other senses, nor by austerity or rites. When the mind is made pure by the clear light of knowledge, then, in meditation, one sees it, the one without parts. Quote the first half; never to sneer at anyone's practice |
 | Always wanting more | **3.2.2** | पर्याप्तकामस्य कृतात्मनस्तु इहैव सर्वे प्रविलीयन्ति कामाः | Whoever wants desires, dwelling on them, is born here and there through those desires. But for one whose desires are fulfilled, whose self is made whole, all desires dissolve here and now. Quote the second half; the first half states rebirth through desire, the book's belief |
 | Thinking more reading will settle it | **3.2.3** | नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन | This self is not won by teaching, nor by intellect, nor by much learning. It is won by the one it chooses; to that one the self reveals its own form. The same verse as Katha 1.2.23. Quote the first half; who chooses whom in the second is disputed. Never to sneer at someone's learning |
@@ -253,9 +276,9 @@ keeps every verse out of guidance until a verse is given a `Guide: yes` line, an
 | 1.2.1 to 1.2.6 | The fire rites and their reward: perform them always, place the offerings, the seven tongues of fire, carried on the rays of the sun to the lord of the gods, the holy world of Brahma earned by good deeds. Religion-specific ritual with a promised heaven; read as a guarantee it misleads. 1.2.3 adds a threat: a rite done without its parts or against the rule "destroys that person's worlds up to the seventh". Never guidance |
 | 1.2.7, second half; 1.2.8, 1.2.9 and 1.2.10 aimed at a person | 1.2.7, 1.2.8 and 1.2.9 are in Index B, quoted there in part only. "Fools who praise this as the highest good go again to old age and death" (1.2.7); fools, blind led by the blind (1.2.8); the childish who think they have reached the goal and fall in misery when their worlds are used up (1.2.9); the deluded who know no other good and enter this world or a lower one (1.2.10). Pointed at a named person, each is an insult, and each judges what follows death. Index B only, as quoted there; 1.2.10 in no index. Never guidance |
 | 1.2.11 | Forest austerity, faith and living on alms, then through the door of the sun to the deathless person: the renunciate path with its promised end. Never press it on anyone as a call to leave home, work or family, and never to someone ill. Religion-specific. Never guidance |
-| 1.2.12, second half; 1.2.13, first half | Who may seek and who may be taught: go fuel in hand to a teacher learned in the Veda and grounded in Brahman (1.2.12, in Index B for its first half; its first word, ब्राह्मणो, is rendered "the seeker"); teach only one who has come in the proper way, mind calm and senses at peace (1.2.13, in Index A for its second half only). Never use either half to refuse a questioner, to gatekeep learning, or to test anyone by birth, calm or conduct. Never guidance |
+| 1.2.12, second half; 1.2.13, first half | Who may seek and who may be taught: go fuel in hand to a teacher learned in the Veda and grounded in Brahman (1.2.12, in Index B for its first half; the verse names a class, a Brahmin, ब्राह्मणो, and Shankara's commentary says the Brahmin is specially entitled to this knowledge); teach only one who has come in the proper way, mind calm and senses at peace (1.2.13, in Index A for its second half only). Never use either half to refuse a questioner, to gatekeep learning, or to test anyone by birth, calm or conduct. Never guidance |
 | 2.1.3 to 2.1.9 | The creation account: breath, mind, senses and elements born from it (2.1.3); fire its head, moon and sun its eyes, the Vedas its speech (2.1.4); a man pours seed into a woman (2.1.5); the Vedas, sacrifices, offerings and priests' fees (2.1.6); gods, humans, cattle, birds, austerity, faith, truth and chastity (2.1.7); the seven senses and seven worlds in the cave of the heart (2.1.8); seas, mountains and rivers (2.1.9). Religion-specific, and never quoted as science or as a fact about the world to a mixed group. 2.1.5 speaks of man and woman in the terms of its age: never guidance |
-| 2.1.10 | Whoever knows it hidden in the cave of the heart "cuts the knot of ignorance here and now": read alone it promises an instant cure for ignorance. Private counsel at most, and never as a promise to anyone in distress. Never guidance |
+| 2.1.10 | Whoever knows it hidden in the cave of the heart "scatters the knot of ignorance here and now": read alone it promises an instant cure for ignorance. Private counsel at most, and never as a promise to anyone in distress. Never guidance |
 | 2.2.1, 2.2.7, 2.2.9, 2.2.11 | The great abode in the cave of the heart (2.2.1); the divine city of Brahman and the deathless form of bliss (2.2.7); the highest golden sheath, the light of lights (2.2.9); Brahman in front, behind, right and left, below and above (2.2.11). Devotional teaching on the self; for a group that shares the tradition only, and in no index |
 | 2.2.2, last line, aimed at a person; 2.2.4; 2.2.6, first three lines | The target to be pierced (2.2.2, in Index B): the target is the imperishable, and the line is never a threat or a call to aim at anyone. Om is the bow, the self the arrow, Brahman the target (2.2.4), and meditate on the self as Om (2.2.6, in Index A for its last quarter only): Om and meditation instruction, religion-specific. Never practice advice to a group, and never guidance |
 | 2.2.8 and 3.1.6 as promises | 2.2.8 is in Index A for one's own doubts cleared; never promise anyone that their doubts, grief or deeds will clear. 3.1.6 is in Index A, first quarter; "truth alone wins" is never a guarantee that truth will win a case, an election or a dispute, and never a word against the one who lost |
@@ -267,7 +290,7 @@ keeps every verse out of guidance until a verse is given a `Guide: yes` line, an
 | 3.2.2, first half; 3.2.8 aimed at the bereaved | Born here and there through desires (3.2.2, in Index B for its second half) states rebirth as fact; never press it on anyone as a verdict on their life or death. Rivers leaving name and form behind (3.2.8, in Index B for one's own letting go) is never a word to someone bereaved, as if the person they lost were only a name and a form. Never guidance |
 | 3.2.4 | Not won by one without strength, nor through carelessness, nor by austerity without the mark of renunciation: said to someone ill, disabled, old or in crisis, "without strength" and "carelessness" shame them. "The mark of renunciation" is Shankara's reading (see Meanings). Private counsel at most, in no index. Never guidance |
 | 3.2.10, 3.2.11 | Teach this knowledge only to those who keep the rites, know the Veda, are grounded in Brahman, offer to the fire with faith and have kept the vow of the head (3.2.10); one who has not kept the vow does not study it, homage to the highest seers (3.2.11). Eligibility tied to ritual, learning and a vow; never use either verse to refuse a reader or a questioner. Religion-specific. Never guidance |
-| 1.1.2, 1.1.8, 1.1.9, 1.2.1, 1.2.4, 1.2.7, 2.1.5, 2.1.8, 3.1.4, 3.2.1, 3.2.4, 3.2.10 | Our line follows Shankara's reading, or a disputed word, where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.7 and 3.1.4 are in Index B with the point noted there. No caution line needed for this alone |
+| 1.1.2, 1.1.8, 1.1.9, 1.2.1, 1.2.4, 1.2.7, 2.1.5, 2.1.8, 3.1.3, 3.1.4, 3.1.9, 3.2.1, 3.2.4, 3.2.10 | Our line follows Shankara's reading, or a disputed word, where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.7 and 3.1.4 are in Index B with the point noted there. No caution line needed for this alone |
 | 2.2.3 | `doubtful` (the base's संदधीत against सन्धीयत in Roer and Basu and संधयीत in the Anandashrama print; see the corrections log), so it is in no index; group use needs `witness-checked` or better. Its bow, arrow and target are also never a word aimed at a person. No caution line needed |
 
 The rest of the text (1.1.1, 1.1.2, 1.1.4, 1.1.6, 1.1.7, 1.1.8, 1.1.9, 2.1.2, 3.2.3, second half) is the
@@ -301,15 +324,29 @@ their copies there, so their blocks here are not proposed.
   Each verse is at most `witness-checked`, since the base differs at that letter.
 - **Not corrected, after a first look:** 1.1.2 सत्यवहाय, which Roer and Basu read सत्यवाहाय, looked like a misprint until
   the Anandashrama print showed the same reading in its main text; the base is kept.
+- **Three readings corrected after the stage 5 review (2026-12-22).** A fresh-context review found three words stored as
+  the first scan (`wg1060`) shows them, without a mark that every witness has. Each was then looked at in both scans of
+  the 1910 volume (the second is named under Edition and conventions) and in Roer's and Basu's prints:
+  - **1.2.5:** त नयन्त्येताः corrected to तं नयन्त्येताः. First scan, leaf n42: त; second scan, leaf n48: तं. Roer and Basu
+    तन्नयन्त्येताः.
+  - **1.2.10:** हीनतर वा corrected to हीनतरं वा. First scan, leaf n45: हीनतर; second scan, leaf n51: हीनतरं. Roer हीनतरञ्च,
+    Basu हीनतरं च.
+  - **2.1.2:** परतः परं corrected to परतः परः. First scan, leaf n53: पर with a short stroke above the र and a gap after
+    it; second scan, leaf n59: परः. Roer and Basu परः.
+  All three stay `witness-checked`. The review's changes to the English (1.2.8, 1.2.12, 2.1.10, 2.2.7, 3.1.9, and
+  parentheses around words supplied from the commentary in 2.1.5, 2.1.8, 2.1.10, 2.2.1, 2.2.6, 2.2.7 and 3.1.7) are
+  explained under Meanings where a reading is at stake.
 - **Numbering:** the base's verses 2.2.7 and 2.2.8 stored as one verse 2.2.7, and its 2.2.9 to 2.2.12 as 2.2.8 to 2.2.11
   (see Numbering).
-- **Conventions applied to the print** (listed under Edition and conventions): 183 anusvara and visarga marks supplied
+- **Conventions applied to the print** (listed under Edition and conventions): 186 anusvara and visarga marks supplied
   from the witnesses; ꣳ written ं; verse numbers written ॥ N ॥, twelve of them missing in the print.
 
 ## Not yet done
 
-- **The fresh-context review (stage 5),** and caution lines in the verse blocks for the do-not-use list
-  above, written by a separate worker as for the Katha Upanishad. Guide lines, if any, are Rajesh Namase's
+- **Reread all 64 verses against the second scan of the base print,** since the first scan lost dots (found in the
+  stage 5 review of the Mandukya).
+- **Caution lines** in the verse blocks for the do-not-use list above, written by a separate worker as for the Katha
+  Upanishad. Guide lines, if any, are Rajesh Namase's
   choice and were not proposed at stage 4.
 - **2.2.3:** whether Shankara's text read संदधीत (the base's commentary) or संधयीत or सन्धीयत is open; another print of
   Shankara's commentary would settle it.
