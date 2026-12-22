@@ -1,6 +1,6 @@
 # Mandukya Karika, chapter 3: Advaita
 
-Verses 3.1 to 3.48 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`), each page image read twice independently on 2026-12-15, compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. Marks the scan does not show are supplied from the witness, each named on its Check line (see README.md). English: our own meanings, one line per verse. This is a reading text only; it is never used for guidance.
+Verses 3.1 to 3.48 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 5, Srirangam; archive.org `wg1060`; checked once 2026-12-22 against a second scan of the same edition, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`), compared with the 1850 Bibliotheca Indica print (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`). Line breaks follow the print. The scan history and corrections are recorded (see README.md). English: our own meanings, one line per verse. This is a reading text only; it is never used for guidance.
 
 ## 3.1
 
@@ -10,7 +10,7 @@ Verses 3.1 to 3.48 of Gaudapada's Mandukya Karika, from the 1910 Vani Vilas prin
 EN (ours): The discipline resting on worship deals with Brahman as though born; since before any origination everything is unborn, that outlook is called a cramped one.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 144, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 144, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.2
 
@@ -20,7 +20,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 144, pa
 EN (ours): So I shall set out the uncramped teaching, unborn and settled in sameness, showing how nothing at all is born, even while seeming to be born on every side.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 145, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 145, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.3
 
@@ -30,7 +30,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 145, pa
 EN (ours): The Self is spoken of as like space, living beings as like the space in pots, and the body aggregates as like the pots themselves; this is the illustration given for birth.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 146, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 146, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.4
 
@@ -40,7 +40,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 146, pa
 EN (ours): When pots and the like are broken up, the space in them merges into space; in the same way living beings here merge into the Self.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 147, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 147, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.5
 
@@ -50,7 +50,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 147, pa
 EN (ours): When the space in one pot is joined with dust, smoke, and such, not all pot spaces are so joined; likewise with living beings and pleasure and the rest.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 147, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 147, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.6
 
@@ -60,7 +60,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 147, pa
 EN (ours): Forms, functions, and names do differ from case to case, but space itself has no difference; the same conclusion holds for living beings.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 150, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 150, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.7
 
@@ -70,7 +70,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 150, pa
 EN (ours): The space in a pot is neither a modification of space nor a part of it; just so, a living being is never a modification or a part of the Self.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 151, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 151, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.8
 
@@ -80,7 +80,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 151, pa
 EN (ours): As the sky looks dirty to children because of impurities, so the Self looks stained to those who do not understand, because of impurities.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 151, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 151, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.9
 
@@ -90,7 +90,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 151, pa
 EN (ours): In death, in birth, in going and coming, and in abiding in all bodies, it is not different from space.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 152, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 152, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.10
 
@@ -100,7 +100,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 152, pa
 EN (ours): All the aggregates are like things in a dream, projected by the Self's maya; there is no sound ground either for their superiority or for their complete sameness.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 152, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 152, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.11
 
@@ -110,7 +110,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 152, pa
 EN (ours): The sheaths, beginning with food, that are explained in the Taittiriya have as their Self the supreme living being, set forth as like space.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 153, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 153, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.12
 
@@ -120,17 +120,17 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 153, pa
 EN (ours): In the honey teaching, pair by pair, the supreme Brahman is revealed, just as space is revealed in the earth and in the body.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 154, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 154, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.13
 
 जीवात्मनोरनन्यत्वमभेदेन प्रशस्यते ।  
-नानात्वं निन्द्यते यच्च तदेव हि समञ्जसम् ॥ १३ ॥  
+नानात्वं निन्द्यते यच्च तदेवं हि समञ्जसम् ॥ १३ ॥  
 
 EN (ours): The non-difference of the living being and the Self is praised in terms of their not being separate, and plurality is blamed; that alone is the sound position.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 154, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 154, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.14
 
@@ -140,7 +140,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 154, pa
 EN (ours): The separateness of living being and Self that is stated as holding before creation is figurative, spoken with a view to what will be; it cannot hold in the primary sense.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 155, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 155, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.15
 
@@ -150,7 +150,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 155, pa
 EN (ours): The creation taught in other ways, through clay, iron, sparks, and the like, is a means of leading one in; there is no difference in any way.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 156, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 156, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.16
 
@@ -160,7 +160,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 156, pa
 EN (ours): There are three kinds of practitioners, of low, middling, and highest outlook; worship is taught for their sake, out of compassion.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 157, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 157, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.17
 
@@ -170,7 +170,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 157, pa
 EN (ours): Dualists, firmly settled in the arrangements of their own systems, oppose one another; this teaching is not opposed by them.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 158, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 158, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.18
 
@@ -180,7 +180,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 158, pa
 EN (ours): Nonduality is the ultimate truth, and duality is said to be a distinction within it; for them duality holds both ways, and so this teaching is not opposed by them.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 159, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 159, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.19
 
@@ -190,7 +190,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 159, pa
 EN (ours): This unborn is divided by maya, and in no other way at all; if it were divided in reality, the immortal would pass into mortality.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 160, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 160, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.20
 
@@ -200,7 +200,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 160, pa
 EN (ours): Disputants want a birth for a being that is unborn; how shall a being that is unborn and immortal pass into mortality?
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 161, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.21
 
@@ -210,7 +210,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, pa
 EN (ours): The immortal does not become mortal, nor the mortal immortal; a change in one's own nature will never happen in any way.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 161, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.22
 
@@ -220,7 +220,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, pa
 EN (ours): If a being immortal by nature were to pass into mortality, how would what is made immortal by an artificial means stand unshaken?
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 161, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.23
 
@@ -230,7 +230,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 161, pa
 EN (ours): Whether what is created is real or unreal, the scriptural statement is the same; what is settled and supported by reason will stand, and not the other.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 162, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 162, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.24
 
@@ -240,7 +240,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 162, pa
 EN (ours): From "there is no plurality here" and likewise from "Indra, by his mayas," the unborn, though never being born, is born in many ways through maya.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 163, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 163, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.25
 
@@ -250,7 +250,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 163, pa
 EN (ours): By the denial of origination, origination itself is refuted, and by "who would produce him?" a cause is refuted.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 164, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 164, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.26
 
@@ -260,7 +260,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 164, pa
 EN (ours): Because this Self, explained as "not this, not this," denies everything, the unborn shines forth by reason of its being ungraspable.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 165, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 165, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.27
 
@@ -270,7 +270,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 165, pa
 EN (ours): The birth of what exists is possible through maya, but not in reality; for one who holds that it is born in reality, what is born is already born.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 166, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 166, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.28
 
@@ -280,7 +280,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 166, pa
 EN (ours): The birth of what does not exist is through maya and is never possible in reality; a barren woman's son is born neither in reality nor through maya.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 167, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 167, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.29
 
@@ -290,7 +290,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 167, pa
 EN (ours): As the mind in dream stirs through maya, appearing as duality, so in waking the mind stirs through maya, appearing as duality.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 167, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 167, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.30
 
@@ -300,7 +300,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 167, pa
 EN (ours): The mind, nondual yet appearing as duality in dream, is beyond doubt so; likewise in waking it is nondual yet appears as duality, and of this there is no doubt.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 168, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.31
 
@@ -310,7 +310,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, pa
 EN (ours): This duality, whatever there is of moving and unmoving, is seen by the mind; when the mind becomes no-mind, duality is not perceived at all.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 168, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.32
 
@@ -320,7 +320,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, pa
 EN (ours): When, through awakening to the truth of the Self, the mind no longer imagines, it then reaches no-mind, and with nothing to grasp there is no grasping.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 168, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.33
 
@@ -330,7 +330,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 168, pa
 EN (ours): Knowledge is declared to be without imagining, unborn, and not different from what is to be known; Brahman, the knowable, is unborn and eternal, and the unborn is known by the unborn.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 169, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 169, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.34
 
@@ -340,7 +340,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 169, pa
 EN (ours): The course of the restrained mind of the wise one, free of imagining, is to be known; it is other than deep sleep and not like it.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 170, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 170, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.35
 
@@ -350,7 +350,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 170, pa
 EN (ours): In deep sleep the mind is absorbed, but the restrained mind is not absorbed; that itself is the fearless Brahman, the light of knowledge on every side.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 170, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 170, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.36
 
@@ -360,7 +360,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 170, pa
 EN (ours): Unborn, sleepless, dreamless, nameless, and formless, shining once for all and all-knowing, it admits of no figurative treatment in any way.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 171, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 171, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.37
 
@@ -370,7 +370,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 171, pa
 EN (ours): Beyond all speech and risen above all thought, utterly calm, a light shining once for all, it is absorption, unmoving and fearless.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 172, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 172, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.38
 
@@ -380,7 +380,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 172, pa
 EN (ours): Where there is no thought, there is no grasping and no letting go; then knowledge rests in the Self, unborn and settled in sameness.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 173, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 173, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.39
 
@@ -390,7 +390,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 173, pa
 EN (ours): This is called the yoga of no contact, hard for all yogis to see; yogis are afraid of it, seeing fear where there is fearlessness.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 174, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 174, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.40
 
@@ -400,7 +400,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 174, pa
 EN (ours): For all yogis, fearlessness depends on restraint of the mind, as do the ending of sorrow, awakening, and undecaying peace.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 174, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 174, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.41
 
@@ -410,7 +410,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 174, pa
 EN (ours): As the ocean might be emptied drop by drop with the tip of a kusha grass, so restraint of the mind comes about through effort without weariness.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 175, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 175, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.42
 
@@ -420,7 +420,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 175, pa
 EN (ours): By proper means restrain the mind scattered among desire and enjoyment, and also the mind well content in absorption, for absorption is like desire.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 175, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 175, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.43
 
@@ -430,7 +430,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 175, pa
 EN (ours): Remembering that all is sorrow, turn away from desire and enjoyment; remembering that all is unborn, one does not see anything born.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 176, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 176, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.44
 
@@ -440,7 +440,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 176, pa
 EN (ours): Rouse the mind when it sinks into absorption, calm it again when it is scattered, recognize it when it carries latent taint, and do not disturb it when it has reached balance.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 176, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 176, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.45
 
@@ -450,7 +450,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 176, pa
 EN (ours): Do not taste the pleasure there; be unattached through discernment, and with effort make the mind one, unmoving and not wandering out.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 177, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 177, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.46
 
@@ -460,7 +460,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 177, pa
 EN (ours): When the mind neither sinks into absorption nor is scattered again, then, unmoving and without appearance, it is Brahman accomplished.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 177, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 177, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.47
 
@@ -470,7 +470,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 177, pa
 EN (ours): They declare it the supreme happiness, resting in itself, calm, with final release, beyond words, unborn and all-knowing, to be known through the unborn knowable.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 178, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 178, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
 
 ## 3.48
 
@@ -480,4 +480,4 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 178, pa
 EN (ours): No living being is born, and its origination does not exist; this is the supreme truth, in which nothing at all is born.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 178, page image read twice independently on 2026-12-15. Witness: Roer's 1850 print, read once; variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 178, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
