@@ -167,7 +167,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 157, read 2026-12-15 and chec
 स्वसिद्धान्तव्यवस्थासु द्वैतिनो निश्चिता दृढम् ।  
 परस्परं विरुध्यन्ते तैरयं न विरुध्यते ॥ १७ ॥  
 
-EN (ours): Dualists, firmly settled in the arrangements of their own systems, oppose one another; this teaching is not opposed by them.
+EN (ours): Dualists, firmly settled in the arrangements of their own systems, oppose one another; this teaching does not conflict with them.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 158, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -177,7 +177,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 158, read 2026-12-15 and chec
 अद्वैतं परमार्थो हि द्वैतं तद्भेद उच्यते ।  
 तेषामुभयथा द्वैतं तेनायं न विरुध्यते ॥ १८ ॥  
 
-EN (ours): Nonduality is the ultimate truth, and duality is said to be a distinction within it; for them duality holds both ways, and so this teaching is not opposed by them.
+EN (ours): Nonduality is the ultimate truth, and duality is said to be a distinction within it; for them duality holds both ways, and so this teaching does not conflict with theirs.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 159, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -277,7 +277,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 166, read 2026-12-15 and chec
 असतो मायया जन्म तत्त्वतो नैव युज्यते ।  
 वन्ध्यापुत्रो न तत्त्वेन मायया वापि जायते ॥ २८ ॥  
 
-EN (ours): The birth of what does not exist is through maya and is never possible in reality; a barren woman's son is born neither in reality nor through maya.
+EN (ours): The birth of what does not exist is not possible at all, neither through maya nor in reality; a barren woman's son is born neither in reality nor through maya.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 167, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
