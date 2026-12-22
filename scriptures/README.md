@@ -35,6 +35,7 @@ never to use in a group.
 | Upanishads | [Prashna Upanishad](upanishads/prashna-upanishad/README.md) | 67 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | prashna.passage in Shankara's numbering (`Prashna 3.6`) |
 | Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | valli.anuvaka (`Taittiriya 2.1`) |
 | Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | chapter.verse (`Shvetashvatara 4.3`) |
+| Upanishads | [Aitareya Upanishad](upanishads/aitareya-upanishad/README.md) | 33 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.khanda.passage (`Aitareya 3.1.3`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -103,6 +104,7 @@ The whole Mandukya Upanishad (2026-12-14, unreleased) is in the `reading` layer,
 The whole Prashna Upanishad (2026-12-14, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Taittiriya Upanishad (2026-12-14, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Shvetashvatara Upanishad (2026-12-14, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Aitareya Upanishad (2026-12-22, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -136,6 +138,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Prashna Upanishad (whole text, 2026-12-14; the 1910 Vani Vilas print read twice, Roer's 1850 and Basu's 1911 prints once, unreleased) | 64 (an anusvara or visarga the scan does not show, supplied from the witnesses; a damaged mark the reads took differently; or a letter settled from the witnesses) | 0 | 0 | 3 |
 | Taittiriya Upanishad (whole text, 2026-12-14; the 1889 Anandashrama print read twice, the Nirnaya Sagar 1925 plain text once, unreleased) | 27 (a mark the reads took differently, or a recorded witness variant with the base kept) | 0 | 0 | 4 |
 | Shvetashvatara Upanishad (whole text, 2026-12-14; Varma's 1916 print read twice, the Nirnaya Sagar 1925 plain text once, unreleased) | 61 (a mark the reads took differently, or a recorded witness variant with the base kept) | 0 | 0 | 52 |
+| Aitareya Upanishad (whole text, 2026-12-22; the 1910 Vani Vilas print read twice from a clear scan, the Nirnaya Sagar 1925 print once, unreleased) | 8 (a recorded witness variant with the base kept) | 0 | 0 | 25 (both reads match) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |

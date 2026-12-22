@@ -473,6 +473,36 @@
    "cover": null
   },
   {
+   "id": "Aitareya",
+   "name": "Aitareya Upanishad",
+   "short": "Aitareya",
+   "nav": null,
+   "in_sentence": "the Aitareya Upanishad",
+   "sa": "ऐतरेयोपनिषत्",
+   "attested": "scriptures/upanishads/aitareya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/aitareya-upanishad",
+   "url": "scriptures/aitareya-upanishad",
+   "pigment": "aitareya",
+   "icon": null,
+   "unit": "adhyayas",
+   "numbering": "Cited as adhyaya, khanda and passage: 3.1.3 is passage 3 of the one khanda of the third adhyaya (33 passages: 4, 5 and 14 in adhyaya 1, 6 in adhyaya 2, 4 in adhyaya 3). The 1910 base print counts its khandas one to five straight through and sets no number at 1.3.10; quote the Sanskrit with the number.",
+   "blurb": "The whole Aitareya Upanishad: the self makes the worlds and enters the person, a life is told as three births, and knowing is named as Brahman.",
+   "aliases": [
+    "aitareya upanishad",
+    "aitareyopanishad",
+    "aitareyopanishat",
+    "aitareya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "vani-vilas-sankara-works-5-1910"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",

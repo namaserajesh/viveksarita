@@ -24,6 +24,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Aitareya Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 33 passages in three adhyayas
+  (`scriptures/upanishads/aitareya-upanishad/`), from the 1910 Vani Vilas print of Shankara's text, read twice
+  independently from the page images of a clear scan with matching results on every letter, and compared with the 1925
+  Nirnaya Sagar print read once. 25 passages are print-checked and 8 witness-checked (a recorded reading of the
+  witness, the base kept). Each passage has our one-line English, written from the Sanskrit. The text is in the
+  `reading` layer; its introduction is a draft, and indexes, cautions and the fresh-context review are not done.
 - The Shvetashvatara Upanishad, stage 3: our one-line English for all 113 verses, checked against Max Müller's 1884
   and Roer's 1853 translations. Still unreleased.
 - The Shvetashvatara Upanishad, the whole text (GitHub issue #114), ingest and check only, unreleased: 113 verses in
