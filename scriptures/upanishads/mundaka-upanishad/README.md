@@ -18,7 +18,7 @@ base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints 
 "Proceed with #114"). Stage 3 (meanings) done 2026-12-14: every verse has our one-line English (see Meanings below). Stage 4
 (indexes) done 2026-12-15: Index A (9 verses), Index B (14 rows, 14 verses) and the do-not-use list below, with
 MAP rows under existing situations only. No verse file was edited at stage 4, so no caution line or guide line
-was added to a verse block. The introduction below is a draft for Rajesh Namase's approval. The text is registered
+was added to a verse block. The introduction below was approved by Rajesh Namase on 2026-12-22. The text is registered
 in `docs/texts.json` with `released: false`: not released, not promoted, and no cover yet.
 
 **Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
@@ -33,10 +33,10 @@ from there by MAP.md, its indexes and the guide (as "Mundaka Upanishad 3.1.6"). 
 guide-layer copies, as with the Katha and Isha Upanishads; the verses here are separate blocks with their own ids
 (`Mundaka 3.1.6`), so no citation changes.
 
-## Introduction (draft for Rajesh Namase's approval)
+## Introduction (approved by Rajesh Namase, 2026-12-22)
 
-*Written 2026-12-15 for the text's Reading Room page. It is a draft only, not approved, and it goes live only
-once approved and the text is released.*
+*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is
+released.*
 
 > The Mundaka Upanishad begins with a question from a man who has plenty. Shaunaka, a householder of great
 > means, comes to Angiras in the proper way and asks: what is it that, once known, makes all this known
@@ -52,8 +52,8 @@ once approved and the text is released.*
 > (2.2.2); when it is seen, the knot of the heart is cut and all doubts are cleared (2.2.8). The third
 > Mundaka holds the book's best known image: two birds, close companions, cling to the same tree; one eats
 > the sweet fruit, the other, not eating, looks on (3.1.1). It also holds its best known line, that truth
-> alone wins, not falsehood (3.1.6), and it closes with rivers coming to rest in the sea, leaving name and
-> form behind (3.2.8).
+> alone wins, not falsehood (3.1.6), and near its end come rivers coming to rest in the sea, leaving
+> name and form behind (3.2.8).
 >
 > Read the first Mundaka first; it holds the question and the turn from rites and rewards to knowledge. The
 > book rests on the Upanishads' own belief about the self, rebirth and what follows death; its verses on
@@ -313,6 +313,6 @@ their copies there, so their blocks here are not proposed.
   choice and were not proposed at stage 4.
 - **2.2.3:** whether Shankara's text read संदधीत (the base's commentary) or संधयीत or सन्धीयत is open; another print of
   Shankara's commentary would settle it.
-- **Introduction and release:** the introduction above is a draft for Rajesh Namase's approval; release is
+- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release is
   then a change of `released` to true in `docs/texts.json`, and only on his word.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
