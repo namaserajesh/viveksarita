@@ -24,6 +24,18 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Shvetashvatara Upanishad, stage 3: our one-line English for all 113 verses, checked against Max Müller's 1884
+  and Roer's 1853 translations. Still unreleased.
+- The Shvetashvatara Upanishad, the whole text (GitHub issue #114), ingest and check only, unreleased: 113 verses in
+  six chapters, copied from the page images of Varma's 1916 print (edition registered with this change), each read
+  twice independently, compared with the Nirnaya Sagar 1925 plain text read once. 52 verses print-checked, 61
+  witness-checked, none doubtful. Registered in the reading layer, `released: false`.
+- The Taittiriya Upanishad, stage 3: our English for all 31 anuvakas, checked against Max Müller's 1884 and Roer's
+  1853 translations. Still unreleased.
+- The Taittiriya Upanishad, the whole text (GitHub issue #114), ingest and check only, unreleased: 31 anuvakas in
+  three vallis (12, 9, 10), copied from the page images of the 1889 Anandashrama print, each read twice independently,
+  compared with the Nirnaya Sagar 1925 plain text read once. 4 anuvakas print-checked, 27 witness-checked, none
+  doubtful. Registered in the reading layer, `released: false`.
 - Mandukya Karika (Gaudapada), all 215 verses in four chapters, stages 1 and 2, unreleased reading text
 - Kena Upanishad: `Guide: yes` on 1.7 and 2.3, approved by Rajesh Namase, 2026-12-22, so an answer may quote them.
 - The Prashna Upanishad, stage 3: our one-line English for all 67 passages, written from the Sanskrit and checked

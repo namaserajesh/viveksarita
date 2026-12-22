@@ -710,6 +710,24 @@
    "changes": "One line only: line 4 of Vairagya Shataka 93, read twice independently from the page image (leaf n239), the second read blind. Lines 1 to 3 of that verse and every other verse rest on Telang's 1874 edition.",
    "log": "scriptures/kavya/vairagya-shataka/README.md",
    "note": "Kosambi died in 1966, so the edition is in copyright in India until 2027; nothing beyond the one line is copied."
+  },
+  {
+   "id": "varma-shvetashvatara-1916",
+   "title": "Shvetashvatara Upanishad, ed. Siddheshvar Varma Shastri, Panini Office, Allahabad, 1916",
+   "host": "a scan on the Internet Archive (item in.ernet.dli.2015.282382), read from the page images",
+   "url": "https://archive.org/details/in.ernet.dli.2015.282382",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-14",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Shvetashvatara Upanishad, ed. Siddheshvar Varma Shastri (Panini Office, Allahabad, 1916); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadi Ashtottara Shata Upanishad, ed. Panshikar, Nirnaya Sagar Press, 1925, Shvetashvatara printed pp. 121 to 127"
+   ],
+   "changes": "Since 2026-12-14 the base of the whole Shvetashvatara Upanishad (scriptures/upanishads/shvetashvatara-upanishad/), its 113 verses read twice from the page images.",
+   "log": "scriptures/upanishads/shvetashvatara-upanishad/README.md",
+   "note": "Printed in 1916; public domain as a work published before 1930."
   }
  ]
 }

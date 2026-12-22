@@ -414,6 +414,65 @@
    "cover": null
   },
   {
+   "id": "Taittiriya",
+   "name": "Taittiriya Upanishad",
+   "short": "Taittiriya",
+   "nav": null,
+   "in_sentence": "the Taittiriya Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/taittiriya-upanishad",
+   "url": "scriptures/taittiriya-upanishad",
+   "pigment": "taittiriya",
+   "icon": null,
+   "unit": "vallis",
+   "numbering": "Cited as valli and anuvaka: 2.1 is the first anuvaka of the Brahmananda valli, in the division of Shankara's prints (31 anuvakas: 12, 9 and 10). Quote the Sanskrit with the number.",
+   "blurb": "The whole Taittiriya Upanishad: the teacher's parting instruction, the five sheaths, and Bhrigu's search for Brahman.",
+   "aliases": [
+    "taittiriya upanishad",
+    "taittiriyopanishad",
+    "taittiriya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "anandashram-taittiriya-1889"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Shvetashvatara",
+   "name": "Shvetashvatara Upanishad",
+   "short": "Shvetashvatara",
+   "nav": null,
+   "in_sentence": "the Shvetashvatara Upanishad",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/shvetashvatara-upanishad",
+   "url": "scriptures/shvetashvatara-upanishad",
+   "pigment": "shvetashvatara",
+   "icon": null,
+   "unit": "chapters",
+   "numbering": "Cited as chapter and verse: 4.3 is verse 3 of chapter 4 (113 verses: 16, 17, 21, 22, 14 and 23). Quote the Sanskrit with the number.",
+   "blurb": "The whole Shvetashvatara Upanishad: what is the cause of the world, and the one God who is known by devotion and meditation.",
+   "aliases": [
+    "shvetashvatara upanishad",
+    "svetasvatara upanishad",
+    "shvetashvatara",
+    "svetasvatara"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "varma-shvetashvatara-1916"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",
