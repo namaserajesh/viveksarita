@@ -236,7 +236,7 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Topic notes for the writer (`docs/ask/policy-notes.tsv`, kind `topic`), picked by code's word checks: politics (take
   no side, help with the part about the person's own life), rites (explain what a vow, a fast, a puja or a mantra means;
   never prescribe one, a count or a remedy) and dowry (say once that giving, taking or demanding dowry is an offense
-  under the Dowry Prohibition Act, 1961, sections 3 and 4; safety first). Dowry is a legal matter in code too and carries its own HELP line
+  under the Dowry Prohibition Act, 1961; safety first). Dowry is a legal matter in code too and carries its own HELP line
   naming the Act, a lawyer and 112. The guide's rules gained Rites, Forecasts and Politics bounds and a wider Health bound.
 - The dowry advice now says that dowry is against the law in India and that safety comes first (a draft for Rajesh
   Namase to read). The device's word list reads health, fasts, pujas and mantras, the astrologer's word and family words

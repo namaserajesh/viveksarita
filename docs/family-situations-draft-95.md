@@ -31,8 +31,8 @@ Each situation is a set of records that must agree with one another:
    header: it speaks to you, the situation is understood first, then one way to see it, and the
    last sentence is one step to take. It names no text and no speaker. The other five counsel
    rows run 51 to 55 words, inside the 30 to 55 word rule.
-   The dowry row runs 66 words. That row already carried a recorded exception, dated
-   2026-12-06 in the same header, because it states the law and puts safety first.
+   The dowry row runs 55 words, inside the same rule. That row already carried a recorded
+   exception, dated 2026-12-06 in the same header, because it states the law and puts safety first.
 3. One row each in docs/explain.tsv (id and explain, one to three paragraphs), docs/next.tsv
    (id and next steps) and docs/examples.tsv (id, status and example). All six ids have all
    three rows, and all six examples are marked approved. No change is proposed to them.
@@ -44,14 +44,14 @@ Each situation is a set of records that must agree with one another:
 
 The dowry counsel said dowry is against the law in India and named no law. It now reads:
 
-> A marriage is being weighed in cash, gold or a car, and it sits wrong with you. Giving,
-> taking or demanding dowry is an offense in India under the Dowry Prohibition Act, 1961, sections 3 and 4, and
-> wealth counts for little where conduct is poor. If anyone threatens or harms you over it,
-> your safety comes first: call 112. Today, tell one person in your family where you stand.
+> A marriage weighed in cash, gold or a car sits wrong with you. Giving, taking or demanding
+> dowry is an offense in India under the Dowry Prohibition Act, 1961. Wealth counts for little
+> where conduct is poor. If threatened over it, call 112: your safety comes first. Today, tell
+> one family member where you stand.
 
 Law check, 2026-12-15, against the Act text on India Code
 (https://www.indiacode.nic.in/bitstream/123456789/18459/1/dowry_prohibition_act_1961.pdf):
-section 1 gives the short title, the Dowry Prohibition Act, 1961, sections 3 and 4. Section 3 is the penalty for
+section 1 gives the short title, the Dowry Prohibition Act, 1961. Section 3 is the penalty for
 giving or taking dowry, and it covers a person who gives, takes or abets the giving or taking
 of dowry. Section 4 is the penalty for demanding dowry, directly or indirectly, from the
 parents, other relatives or guardian of a bride or bridegroom. So giving, taking or demanding
