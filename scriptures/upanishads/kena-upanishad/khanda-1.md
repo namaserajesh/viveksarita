@@ -55,6 +55,7 @@ Check: base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra
 EN (ours): What one cannot see with the eye, but by which one sees the eyes: know that alone to be Brahman, not this that people worship here.
 
 Status: print-checked  
+Guide: yes  
 Check: base: the 1911 Panini Office print, printed p. 25 (PDF p. 41), its mantra 6, page image read twice independently on 2026-11-22 with matching results; the print writes चक्षूꣳषि (written ं), and its gloss चक्षूंषि. Witness: the 1910 Vani Vilas print, printed p. 48 (PDF p. 68), page image read once: agrees.
 
 ## 1.8

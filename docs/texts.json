@@ -354,6 +354,35 @@
    "cover": null
   },
   {
+   "id": "Mandukya Karika",
+   "name": "Mandukya Karika",
+   "short": "Mandukya Karika",
+   "nav": null,
+   "in_sentence": "the Mandukya Karika",
+   "sa": null,
+   "attested": null,
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/mandukya-karika",
+   "url": "scriptures/mandukya-karika",
+   "pigment": "mandukya-karika",
+   "icon": null,
+   "unit": "verses",
+   "numbering": "Cited by chapter and verse: 3.6 is the sixth verse of the third chapter, as the 1910 base print numbers them, restarting in each chapter.",
+   "blurb": "Gaudapada's verses on the Mandukya Upanishad in four chapters: Agama, Vaitathya, Advaita and Alatasanti. A reading text only.",
+   "aliases": [
+    "mandukya karika",
+    "gaudapada karika",
+    "gaudapadiya karika"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "vani-vilas-sankara-works-5-1910"
+   ],
+   "cover": null
+  },
+  {
    "id": "Prashna",
    "name": "Prashna Upanishad",
    "short": "Prashna",

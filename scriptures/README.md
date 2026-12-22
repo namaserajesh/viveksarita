@@ -30,7 +30,8 @@ never to use in a group.
 | Upanishads | [Kena Upanishad](upanishads/kena-upanishad/README.md) | 35 in 34 blocks (the whole text; Reading Room) | khanda.verse in Shankara's numbering (`Kena 2.4`); the 1911 print's 1.3 and 1.4 are one block, `1.3-4` |
 | Upanishads | [Katha Upanishad](upanishads/katha-upanishad/README.md) | 119 (the whole text; released 2026-12-12) | adhyaya.valli.verse in Shankara's numbering (`Katha 1.2.2`); its verses 1.1.20, 1.1.21, 1.1.27, 1.2.2 and 1.3.14 are also in the Vedic selection |
 | Upanishads | [Mundaka Upanishad](upanishads/mundaka-upanishad/README.md) | 64 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | mundaka.khanda.verse in Shankara's numbering (`Mundaka 3.1.6`); its verses 1.1.4, 1.1.5 and 3.1.6 are also in the Vedic selection |
-| Upanishads | [Mandukya Upanishad](upanishads/mandukya-upanishad/README.md) | 12 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | Mantra number (`Mandukya 7`); Gaudapada's karikas are not stored |
+| Upanishads | [Mandukya Upanishad](upanishads/mandukya-upanishad/README.md) | 12 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | Mantra number (`Mandukya 7`); Gaudapada's karikas are stored separately, see below |
+| Upanishads | [Mandukya Karika](upanishads/mandukya-karika/README.md) | 215 (the whole text; unreleased: Sanskrit only, reading layer, never guidance) | Chapter and verse (`Mandukya Karika 3.6`) |
 | Upanishads | [Prashna Upanishad](upanishads/prashna-upanishad/README.md) | 67 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | prashna.passage in Shankara's numbering (`Prashna 3.6`) |
 | Upanishads | [Taittiriya Upanishad](upanishads/taittiriya-upanishad/README.md) | 31 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | valli.anuvaka (`Taittiriya 2.1`) |
 | Upanishads | [Shvetashvatara Upanishad](upanishads/shvetashvatara-upanishad/README.md) | 113 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | chapter.verse (`Shvetashvatara 4.3`) |
@@ -87,7 +88,8 @@ decides it in this order:
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
 Sarvadarshanasangraha 1.6 carries `Guide: yes` (2026-11-22), the one line of that `reading`-layer text offered as guidance.
-The whole Isha and Kena Upanishads (2026-11-22) are also in the `reading` layer, so their verses are not offered as guidance; Isha's verses 1, 2 and 6
+The whole Isha and Kena Upanishads (2026-11-22) are also in the `reading` layer. Kena 1.7 and 2.3 carry `Guide: yes`
+(Rajesh Namase, 2026-12-22); no other verse of the two is offered as guidance from its own file, but Isha's verses 1, 2 and 6
 are offered from their copies in the Vedic selection, which is in the `guide` layer.
 The Niti Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer too: 23 of its verses carry `Guide: yes` (and 6 fate verses `Guide: no`),
 accepted at release (Rajesh Namase, 2026-11-29). The Vairagya Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer as well: 12 of its verses carry `Guide: yes`.
