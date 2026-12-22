@@ -98,7 +98,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 304 (le
 ऽस्माकमविद्यायाः परं पारं तारयसीति ।  
 नमः परमऋषिभ्यो नमः परमऋषिभ्यः ॥ ८ ॥  
 
-EN (ours): They honoured him and said: You are our father, who carries us across to the far shore of our ignorance. Reverence to the highest seers, reverence to the highest seers.
+EN (ours): They honored him and said: You are our father, who carries us across to the far shore of our ignorance. Reverence to the highest seers, reverence to the highest seers.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 305 (leaf 324), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in परं, पारं; visarga in नमः (twice, half-printed both times). Witnesses: Roer PDF p. 261: agrees in words. Basu PDF p. 211: agrees in words.

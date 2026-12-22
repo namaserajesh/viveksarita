@@ -99,7 +99,7 @@ Check: GRETIL: agrees.
 भूतसूक्ष्मात्मनि मयि तन्मात्रं धारयेन्मनः ।  
 अणिमानमवाप्नोति तन्मात्रोपासको मम ॥11.15.10॥  
 
-EN (ours): One who fixes his mind on me as the subtle essence within the elements, worshipping my subtle essence, gains the power of becoming atom-small.
+EN (ours): One who fixes his mind on me as the subtle essence within the elements, worshiping my subtle essence, gains the power of becoming atom-small.
 
 Status: witness-checked  
 Check: GRETIL: agrees.

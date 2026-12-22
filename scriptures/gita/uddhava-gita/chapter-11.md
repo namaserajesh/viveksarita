@@ -322,7 +322,7 @@ Check: GRETIL: agrees.
 मल्लिङ्गमद्भक्तजन दर्शनस्पर्शनार्चनम् ।  
 परिचर्या स्तुतिः प्रह्व गुणकर्मानुकीर्तनम् ॥11.11.34॥  
 
-EN (ours): Seeing, touching and worshipping my images and my devotees, serving them, praising, bowing, and singing of my qualities and deeds;
+EN (ours): Seeing, touching and worshiping my images and my devotees, serving them, praising, bowing, and singing of my qualities and deeds;
 
 Status: witness-checked  
 Check: GRETIL: agrees.
@@ -410,7 +410,7 @@ Check: GRETIL: agrees.
 सूर्योऽग्निर्ब्राह्मणा गावो वैष्णवः खं मरुज्जलम् ।  
 भूरात्मा सर्वभूतानि भद्र पूजापदानि मे ॥11.11.42॥  
 
-EN (ours): The sun, fire, brahmins, cows, the Vaishnava, the sky, wind, water, earth, one's own self and all beings: these, good man, are the places where I am worshipped.
+EN (ours): The sun, fire, brahmins, cows, the Vaishnava, the sky, wind, water, earth, one's own self and all beings: these, good man, are the places where I am worshiped.
 
 Status: witness-checked  
 Check: GRETIL: agrees.

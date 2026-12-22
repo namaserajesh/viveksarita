@@ -213,7 +213,7 @@ Check: GRETIL: agrees.
 इष्ट्वेह देवता यज्ञैः स्वर्लोकं याति याज्ञिकः ।  
 भुञ्जीत देववत्तत्र भोगान्दिव्यान्निजार्जितान् ॥11.10.23॥  
 
-EN (ours): The sacrificer, having worshipped the gods with sacrifices here, goes to heaven and there, like a god, enjoys the divine pleasures he earned.
+EN (ours): The sacrificer, having worshiped the gods with sacrifices here, goes to heaven and there, like a god, enjoys the divine pleasures he earned.
 
 Status: witness-checked  
 Check: GRETIL: agrees.
@@ -264,7 +264,7 @@ Check: GRETIL: agrees.
 पशूनविधिनालभ्य प्रेतभूतगणान्यजन् ।  
 नरकानवशो जन्तुर्गत्वा यात्युल्बणं तमः ॥11.10.28॥  
 
-EN (ours): killing animals against the rules and worshipping ghosts and spirits, that creature goes helplessly to the hells and then to the deepest darkness.
+EN (ours): killing animals against the rules and worshiping ghosts and spirits, that creature goes helplessly to the hells and then to the deepest darkness.
 
 Status: witness-checked  
 Check: GRETIL: agrees.

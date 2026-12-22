@@ -212,7 +212,7 @@ Check: GRETIL: agrees.
 आदरः परिचर्यायां सर्वाङ्गैरभिवन्दनम् ।  
 मद्भक्तपूजाभ्यधिका सर्वभूतेषु मन्मतिः ॥11.19.21॥  
 
-EN (ours): respect for serving me, bowing down with the whole body, worshipping my devotees even more, seeing me in all beings,
+EN (ours): respect for serving me, bowing down with the whole body, worshiping my devotees even more, seeing me in all beings,
 
 Status: witness-checked  
 Check: GRETIL: agrees.
