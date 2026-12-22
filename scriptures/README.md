@@ -85,7 +85,8 @@ decides it in this order:
    that passed step 1; a text in the `reading` layer offers none until a verse is promoted with `Guide: yes`.
 
 Sarvadarshanasangraha 1.6 carries `Guide: yes` (2026-11-22), the one line of that `reading`-layer text offered as guidance.
-The whole Isha and Kena Upanishads (2026-11-22) are also in the `reading` layer, so their verses are not offered as guidance; Isha's verses 1, 2 and 6
+The whole Isha and Kena Upanishads (2026-11-22) are also in the `reading` layer. Kena 1.7 and 2.3 carry `Guide: yes`
+(Rajesh Namase, 2026-12-22); no other verse of the two is offered as guidance from its own file, but Isha's verses 1, 2 and 6
 are offered from their copies in the Vedic selection, which is in the `guide` layer.
 The Niti Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer too: 23 of its verses carry `Guide: yes` (and 6 fate verses `Guide: no`),
 accepted at release (Rajesh Namase, 2026-11-29). The Vairagya Shataka (2026-11-22, released 2026-11-29) is in the `reading` layer as well: 12 of its verses carry `Guide: yes`.
