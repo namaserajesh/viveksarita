@@ -8,14 +8,38 @@ Gaudapada's karikas, which the prints interleave with the mantras, are not part 
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Vani Vilas print of Shankara's text as the
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
 the overnight run). Stage 3 (meanings) done 2026-12-14: every mantra has our one-line English (see Meanings below).
-The text is registered in `docs/texts.json` with
-`released: false`: no indexes, guide lines, introduction or cover yet.
+Stage 4 (indexes) done 2026-12-15: Index A (4 mantras), Index B (4 rows, 5 mantras) and the do-not-use list below,
+with two MAP.md rows where the fit is clear. The introduction below was approved by Rajesh Namase on 2026-12-22. The text
+is registered in `docs/texts.json` with `released: false`: no guide lines or cover yet.
 
 **Name.** The print's title leaf names it माण्डूक्योपनिषत् (सगौडपादीयकारिका ॥ माण्डूक्योपनिषत् ॥
 श्रीमच्छङ्करभगवत्पादविरचितेन भाष्येण सहिता), read from the page image, so the registry carries that Devanagari title.
 
 **Layer.** Registered in the `reading` layer, so no mantra is offered as guidance until a mantra is chosen for the Guide
-with a `Guide: yes` line.
+with a `Guide: yes` line; none is proposed in stage 4 (see Guide lines below).
+
+## Introduction (approved by Rajesh Namase, 2026-12-22)
+
+*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is released.*
+
+> The Mandukya Upanishad is twelve mantras with no story and no named teacher or student. It opens with a claim about
+> a sound: Om, this syllable, is all this, what has been, what is and what will be, and whatever else is beyond the
+> three times (1). The next mantra makes the matching claim about the self: all this is Brahman, this self is
+> Brahman, and this self has four quarters (2).
+>
+> Three of the quarters are states everyone knows. In waking, knowing is turned outward (3); in dream, it is turned
+> inward (4); in deep sleep, the sleeper wants no desire and sees no dream, and the quarter is made of bliss (5).
+> The fourth is described mostly by what it is not: not knowing turned inward, not knowing turned outward, not
+> knowing turned both ways, not a mass of knowing, not knowing and not unknowing. It is unseen, ungraspable,
+> unthinkable and unnamed, and it is peaceful, good and without a second. That is the self; that is to be known (7).
+>
+> The second half says the same thing in the sounds of Om. The quarters are the measures a, u and m (8): waking is
+> a (9), dream is u (10), deep sleep is m (11), and the fourth is without measure. Om is the self itself, and who
+> knows this enters the self by the self (12). Read the twelve in order, in one sitting and slowly; the second half
+> is a second pass over the first. Gaudapada's karikas, which the prints set among the mantras, are not part of this
+> text and are not stored here. The results promised in mantras 9 to 11 are translated as the text states them, not
+> as a guarantee to any reader. The book rests on the Upanishads' own belief about Om and the self, so read it as
+> the teaching of its tradition.
 
 ## Numbering
 
@@ -103,9 +127,65 @@ pronoun is masculine but refers to anyone (mantras 9 to 12), the line says "who 
 - **12:** आत्मनात्मानम्, "the self by the self", the stored reading; both witnesses read आत्मनाऽऽत्मानम्, which means
   the same.
 
-## Index A, Index B and lines not to use in groups
+## How to use a line
 
-None yet. Choosing lines for the Guide, with their indexes and cautions, is stage 4.
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). Every mantra here is about Om,
+   Brahman or the self, and it rests on the Upanishads' own belief; in a mixed-faith thread, use the references in
+   `../../../sayings/` instead.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open [`mandukya.md`](mandukya.md),
+   copy the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the row
+   gives, unless the row says otherwise.
+2. Format: `Mandukya 2: "सर्वं ह्येतद्ब्रह्मायमात्मा ब्रह्म" (all this is Brahman; this self is Brahman).` The number is
+   the mantra number only, 1 to 12. Gaudapada's karikas are not stored, and Basu's division into four khandas is not
+   adopted (see Numbering), so the Sanskrit travels with the number.
+3. Hard lines apply: a line supports the point and never labels a person. The results promised in mantras 9 to 11
+   are never quoted as a promise to anyone, and mantra 10 is never used to shame a family.
+4. **This book is teaching, not advice.** Never hand a mantra about deep sleep to someone who cannot sleep, is ill or
+   is grieving as if it were health advice or comfort, and never quote mantra 12 as an instruction for a practice.
+   The mantras that read worst that way are in the do-not-use list below.
+
+## Index A: for groups (each mantra witness-checked or better; meanings are ours)
+
+| Situation in a thread | Mantra | Line to quote | Our meaning |
+|---|---|---|---|
+| A study group opening the Mandukya: what Om is said to cover | **1** | ओमित्येतदक्षरमिदं सर्वं | Om, this syllable, is all this. Its explanation: what has been, what is and what will be, all is Om; and whatever else is beyond the three times, that too is Om. Quote the opening words only, and read the whole mantra with the group |
+| Opening a study of the four quarters of the self | **2** | सर्वं ह्येतद्ब्रह्मायमात्मा ब्रह्म | All this is Brahman. This self is Brahman. This self has four quarters. Quote the first two sentences; the third sentence sets up mantras 3 to 7 |
+| A study group reaching the fourth, described by what it is not | **7** | शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते | They hold the fourth to be not knowing turned inward, not knowing turned outward, not knowing turned both ways, not a mass of knowing, not knowing, not unknowing: unseen, beyond dealing, ungraspable, without mark, unthinkable, unnamed, its essence the certainty of the one self, the stilling of the spread-out world, peaceful, good, without a second. That is the self; that is to be known. Quote the closing description only, with the whole mantra read first; the long list of negations does not stand alone |
+| How the quarters map onto the sounds a, u and m (a class on Om) | **8** | पादा मात्रा मात्राश्च पादा अकार उकारो मकार इति | This self, as to the syllable, is Om as to its measures. The quarters are the measures and the measures are the quarters: the sounds a, u and m. Quote the second sentence; it is the map that mantras 9 to 12 then walk through |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Mantra | Line | Our meaning |
+|---|---|---|---|
+| Noticing where my knowing is turned, outward in waking and inward in dream | **3**, **4** | बहिःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः स्थूलभुग्वैश्वानरः | Vaishvanara is the first quarter: its place is waking, its knowing turned outward, seven-limbed, nineteen-mouthed, enjoying gross things; 4: Taijasa is the second quarter: its place is dream, its knowing turned inward, seven-limbed, nineteen-mouthed, enjoying subtle things. The seven limbs and nineteen mouths are not listed in the mantras; Shankara lists them (see Meanings) |
+| Rest, and what deep sleep is like from inside | **5** | यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं पश्यति तत्सुषुप्तम् | Where the sleeper wants no desire and sees no dream, that is deep sleep. Prajna is the third quarter, whose place is deep sleep: become one, a mass of knowing, made of bliss, enjoying bliss, its mouth knowing. For one's own reading only; it is not sleep or health advice |
+| Feeling alone, and asking what holds everything | **6** | एष सर्वेश्वर एष सर्वज्ञ | This is the lord of all, the knower of all, the inner ruler, the womb of all; from it beings arise and into it they return. A statement of the tradition's belief, for one's own reading; never a verdict in a debate about belief |
+| What lies beyond measure, when the spread-out world is stilled | **12** | अमात्रश्चतुर्थोऽव्यवहार्यः प्रपञ्चोपशमः शिवोऽद्वैत | Without measure is the fourth: beyond dealing, the stilling of the spread-out world, good, without a second. Om is the self itself. Who knows this enters the self by the self. Quote the opening words only; the closing words are never practice advice |
+
+## Do not use in groups
+
+These mantras stay readable in the Reading Room. Stage 4 does not edit the verse file, so no mantra carries a
+"Do not use in groups" line in [`mandukya.md`](mandukya.md) yet; adding caution lines, with their rows in
+`docs/caution-labels.tsv`, is a separate change. The text's `reading` layer also keeps every mantra out of guidance
+until a mantra is given a `Guide: yes` line.
+
+| Mantras | Why |
+|---|---|
+| 9, 10, 11 | Promised results for who knows this: reaching all desires and becoming first (9), raising the stream of knowing and becoming equal to all (10), measuring all this and merging into it (11). Read as a guarantee, each misleads. Never guidance |
+| 10, second half | "No one in the family is ignorant of Brahman": said about anyone's family it shames them. Never guidance |
+| 5, as advice | Deep sleep made of bliss and enjoying bliss: handed to someone who cannot sleep, is ill or is grieving, it reads as health advice or as comfort that dismisses their state. Index B only, for one's own reading |
+| 6 | The lord of all, the knower of all, the inner ruler and the womb of all: a statement of belief. Quoted at an unbeliever, or as settling a debate about belief, it misleads and starts a fight. Index B only |
+| 12, closing words | "Who knows this enters the self by the self": quoted as an instruction it becomes practice advice the mantra does not give. Index B quotes the opening words only. Never guidance |
+| 3, 4 | The seven limbs and nineteen mouths are not listed in the mantras; the lists rest on Shankara's commentary (see Meanings). Kept out of Index A, and quoted, if at all, with that said. Index B only. No caution line needed for this |
+| 7, as a verdict | The list of negations quoted alone can be made to say that the self is nothing, or that God does not exist, neither of which the mantra says; it ends "that is the self; that is to be known". Quote it only as Index A gives it, with the whole mantra read. No caution line needed for this |
+| 1, 2, 8, outside the tradition | Om is all this, all this is Brahman, and the quarters are the measures of Om: religion-specific teaching. In a mixed-faith thread they read as a claim pressed on others; rule 0 above covers this. No caution line needed for this |
+
+Every mantra is accounted for: Index A holds 1, 2, 7 and 8; Index B holds 3, 4, 5, 6 and 12; mantras 9, 10 and 11
+are in no index, for the promised results above.
+
+**Guide lines.** The text is in the `reading` layer, so a mantra is offered as guidance only with a `Guide: yes` line,
+and none is proposed in stage 4. Choosing lines for Index A and Index B is not that choice; it stays for Rajesh
+Namase to approve, in a separate change that edits the verse file.
 
 ## Corrections log
 
@@ -123,7 +203,9 @@ None yet. Choosing lines for the Guide, with their indexes and cautions, is stag
 
 ## Not yet done
 
-- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
-- **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to
-  true in `docs/texts.json`.
+- **The fresh-context review (stage 5).**
+- **Caution lines and guide lines:** none in the verse file yet (see Do not use in groups above); each is a separate
+  change, and guide lines need Rajesh Namase to approve them first.
+- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release, after the
+  stage 5 review, is then a change of `released` to true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
