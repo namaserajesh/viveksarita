@@ -63,7 +63,7 @@ Check: GRETIL: agrees.
 ज्ञानविज्ञानयज्ञेन मामिष्ट्वात्मानमात्मनि ।  
 सर्वयज्ञपतिं मां वै संसिद्धिं मुनयोऽगमन् ॥11.19.6॥  
 
-EN (ours): Worshipping me, the self within the self, with the sacrifice of knowledge and realization, sages reached perfection in me, the lord of all sacrifices.
+EN (ours): Worshiping me, the self within the self, with the sacrifice of knowledge and realization, sages reached perfection in me, the lord of all sacrifices.
 
 Status: witness-checked  
 Check: GRETIL: agrees.
