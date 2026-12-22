@@ -64,6 +64,11 @@ owed before any status rises further.
   second scan. 1.12 संवित्ति to संवेत्ति (printed p. 109; the commentary repeats संवेत्ति); 2.17 अनिश्चितता to अनिश्चिता
   (printed p. 131; the commentary repeats अनिश्चिता, and the longer word breaks the meter); 2.33 भावैर सद्भिरेव to
   भावैरसद्भिरेव (printed p. 138, one word). The two entries above that give 1.12 and 2.17 as corrected are superseded.
+- 2026-12-22, full comparison: all 67 verses of chapters 1 and 2 were then compared word by word with the page images of
+  the second scan by a different reader, with the stored text in view (so a check, not a blind read). 65 agreed. Corrected:
+  2.38 तत्त्वभूतः to तत्त्वीभूतः (printed p. 142; the commentary repeats it, and the reread entry above is superseded), and
+  the word space in 1.6, printed चेतोंशून्पुरुषः (p. 100). 2.7 is printed तस्मदाद्यन्तवत्त्वेन (p. 125), a printer's slip:
+  the text keeps तस्मादाद्यन्तवत्त्वेन, as the commentary reads on p. 126.
 - 2026-12-22 check of chapters 3 and 4 once against the second scan. Chapter 3: 1 of 48 verses changed,
   3.13 तदेव to तदेवं. Chapter 4: 2 of 100 verses changed in the text, 4.33 संवृतेस्मिन् to संवृतेऽस्मिन्
   (avagraha restored) and 4.35 समन्त्र्य to संमन्त्र्य; a stray comma before the printed number at 4.99 was

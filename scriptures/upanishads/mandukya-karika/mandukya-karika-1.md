@@ -55,7 +55,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 100, reread 2026-12-22 from t
 ## 1.6
 
 प्रभवः सर्वभावानां सतामिति विनिश्चयः ।  
-सर्वं जनयति प्राणश्चेतोंशून् पुरुषः पृथक् ॥ ६ ॥  
+सर्वं जनयति प्राणश्चेतोंशून्पुरुषः पृथक् ॥ ६ ॥  
 
 EN (ours): It is settled that all existing things have an origin: prana gives rise to everything, and the Person gives rise separately to the rays of consciousness.
 

@@ -375,7 +375,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 141, reread 2026-12-22 from t
 ## 2.38
 
 तत्त्वमाध्यात्मिकं दृष्ट्वा तत्त्वं दृष्ट्वा तु बाह्यतः ।  
-तत्त्वभूतस्तदारामस्तत्त्वादप्रच्युतो भवेत् ॥ ३८ ॥  
+तत्त्वीभूतस्तदारामस्तत्त्वादप्रच्युतो भवेत् ॥ ३८ ॥  
 
 EN (ours): Having seen the truth within and having seen the truth outside, become that, delight in that, and do not fall away from the truth.
 
