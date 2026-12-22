@@ -16,9 +16,9 @@ decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Van
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
 the overnight run). Stage 3 (meanings) done 2026-12-14: every passage has our one-line English (see Meanings below). Stage 4 (indexes)
 done 2026-12-15: Index A (8 passages), Index B (12 rows) and the do-not-use list below, with MAP rows where the fit
-is clear, and an introduction drafted for Rajesh Namase's approval. No caution line has been written into a verse
+is clear, and an introduction approved by Rajesh Namase on 2026-12-22. No caution line has been written into a verse
 file and no passage carries a `Guide: yes` line yet. The text is registered in `docs/texts.json` with
-`released: false`: no guide lines or cover yet, and the introduction is a draft.
+`released: false`: no guide lines or cover yet.
 
 **Name.** The print titles only the commentary (प्रश्नोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
 registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
@@ -26,9 +26,9 @@ registry carries no Devanagari title for it (`sa: null`) until a print that name
 **Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
 Guide with a `Guide: yes` line.
 
-## Introduction (draft for Rajesh Namase's approval, 2026-12-15)
+## Introduction (approved by Rajesh Namase, 2026-12-22)
 
-*Written 2026-12-15 for the text's Reading Room page. It goes live only once approved.*
+*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is released.*
 
 > Six students come to the seer Pippalada with fuel in their hands, set on Brahman and seeking the highest Brahman
 > (1.1). He does not answer at once. They are to live with him a year more, with discipline, chastity and faith, and
@@ -53,8 +53,7 @@ Guide with a `Guide: yes` line.
 > teaching about breath, channels and the measures of Om, and it asks to be read slowly. The book rests on the
 > Upanishads' own belief about rebirth, the worlds won after death and what meditation on Om brings; those passages
 > are translated as the text states them, and none of them is a promise to hand to someone who is bereaved, ill or in
-> crisis. One spelling to know: the base print writes the word for Om without the nasal in 5.1, 5.2 and 5.7, where
-> both witnesses write it with the nasal, and the stored text keeps the base print.
+> crisis.
 
 ## Numbering
 
@@ -250,6 +249,6 @@ is chosen for the Guide. Index A quotes only the part its row gives where a row 
 - **Caution lines, guide lines and the fresh-context review (stage 5).** The do-not-use list is in this README; writing
   its caution lines into the verse files, and choosing any `Guide: yes` passages for Rajesh Namase's approval, are
   separate work, as they were for the Katha.
-- **Introduction and release:** the introduction above is a draft for Rajesh Namase's approval; release is then a
+- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release is then a
   change of `released` to true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
