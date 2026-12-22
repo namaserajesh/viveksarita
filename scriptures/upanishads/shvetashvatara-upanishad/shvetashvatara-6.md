@@ -202,7 +202,7 @@ Check: base: Varma 1916, printed p. 115, page image read twice independently on 
 यदा चर्मवदाकाशं वेष्टयिष्यन्ति मानवाः । तदा देवमवि-  
 ज्ञाय दुःखस्यान्तो भविष्यति ॥ २० ॥  
 
-EN (ours): When people roll up space like a skin, then, without knowing God, there will be an end of sorrow.
+EN (ours): Only when people can roll up space like a skin will there be an end of sorrow without knowing God.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 116, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 127: agrees in words.

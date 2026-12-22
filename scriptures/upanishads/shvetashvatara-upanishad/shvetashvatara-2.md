@@ -97,7 +97,7 @@ Check: base: Varma 1916, printed p. 36, page image read twice independently on 2
 समे शुचौ शर्करावह्निवालुकाविवर्जिते शब्दजलाश्रयादिभिः।  
 मनोऽनुकूले न तु चक्षुपीडने गुहानिवाताश्रयणे प्रयोजयेत् ॥१०॥  
 
-EN (ours): One should practise in a level, clean place free of pebbles, fire and sand, pleasing to the mind by sound, water and shelter, not painful to the eye, in a cave sheltered from wind.
+EN (ours): One should practice in a level, clean place free of pebbles, fire and sand, pleasing to the mind by sound, water and shelter, not painful to the eye, in a cave sheltered from wind.
 
 Status: witness-checked
 Check: base: Varma 1916, printed p. 36, page image read twice independently on 2026-12-14 (spacing only (danda attached in A, spaced in B; A stored)). Witness: Nirnaya printed p. 122: agrees in words.

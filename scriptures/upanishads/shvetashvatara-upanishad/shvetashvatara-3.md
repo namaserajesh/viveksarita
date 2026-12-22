@@ -78,7 +78,7 @@ Check: base: Varma 1916, printed p. 49, page image read twice independently on 2
 वेदाहमेतं पुरुषं महान्तमादित्यवर्णं तमसः परस्तात् ।  
 तमेव विदित्वातिमृत्युमेति नान्यः पन्था विद्यतेऽयनाय ॥८॥  
 
-EN (ours): I know this great Person, sun-coloured, beyond darkness. Knowing him alone, one passes beyond death; there is no other path to go.
+EN (ours): I know this great Person, sun-colored, beyond darkness. Knowing him alone, one passes beyond death; there is no other path to go.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 49, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 123: agrees in words.

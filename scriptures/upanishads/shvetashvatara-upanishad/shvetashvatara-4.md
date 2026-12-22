@@ -68,7 +68,7 @@ Check: base: Varma 1916, printed p. 66, page image read twice independently on 2
 समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः ।  
 जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः ॥ ७ ॥  
 
-EN (ours): On the same tree the person, sunk down, grieves in delusion, without power; when that person sees the other, the Lord, worshipped and different, and sees his greatness, grief leaves.
+EN (ours): On the same tree the person, sunk down, grieves in delusion, without power; when that person sees the other, the Lord, worshiped and different, and sees his greatness, grief leaves.
 
 Status: print-checked
 Check: base: Varma 1916, printed p. 67, page image read twice independently on 2026-12-14 (match). Witness: Nirnaya printed p. 124: agrees in words.
