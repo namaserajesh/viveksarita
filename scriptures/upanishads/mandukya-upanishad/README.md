@@ -209,3 +209,5 @@ Namase to approve, in a separate change that edits the verse file.
 - **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release, after the
   stage 5 review, is then a change of `released` to true in `docs/texts.json`.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
+
+Gaudapada's verses on this text are stored separately as the [Mandukya Karika](../mandukya-karika/README.md), a reading text only.
