@@ -1622,6 +1622,16 @@ def main():
         for v, flag in zip(reading, lg['g']):
             if (flag == '1') != bool(v['guide_ok']):
                 bad(f'library.json marks {v["id"]} as {"fit" if flag == "1" else "unfit"} for guidance, and the graph does not')
+    # library.json: a saying is a public point only when its row is Verified, in every tradition. A Not
+    # verified saying stays out whole: no point, no words, no tie to it.
+    listed = [nid for nid, kind in zip(lg['ids'], lg['k']) if kind == 'y']
+    verified = sorted(n['id'] for n in lib.of_type('saying') if n.get('verified'))
+    if sorted(listed) != verified:
+        bad(f'library.json: its sayings are not the Verified sayings ({len(listed)} listed, {len(verified)} verified)')
+    raw_library = open(os.path.join(SITE, 'assets', 'data', 'library.json'), encoding='utf-8').read()
+    for n in lib.of_type('saying'):
+        if not n.get('verified') and n['label'] in raw_library:
+            bad(f'library.json holds the words of a Not verified saying: {n["id"]}')
     # The longer answers and the next steps live in answer-text.json, never in ask.json (whose guidance content
     # names the build the answer service's pack carries); each belongs to a situation or topic that has advice.
     text = json.load(open(os.path.join(SITE, 'assets', 'data', 'answer-text.json'), encoding='utf-8'))
