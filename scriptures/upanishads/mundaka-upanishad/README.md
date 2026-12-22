@@ -15,8 +15,11 @@ Shankara's text, all stored, one file per khanda:
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-14, run as one job as the build rules allow, on the
 decisions recorded on GitHub issue #114 (Rajesh Namase, 2026-12-03: the 1910 Vani Vilas print of Shankara's text as the
 base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints as witnesses; Rajesh Namase, 2026-12-14:
-"Proceed with #114"). Stage 3 (meanings) done 2026-12-14: every verse has our one-line English (see Meanings below).
-The text is registered in `docs/texts.json` with `released: false`: no indexes, guide lines, introduction or cover yet.
+"Proceed with #114"). Stage 3 (meanings) done 2026-12-14: every verse has our one-line English (see Meanings below). Stage 4
+(indexes) done 2026-12-15: Index A (9 verses), Index B (14 rows, 14 verses) and the do-not-use list below, with
+MAP rows under existing situations only. No verse file was edited at stage 4, so no caution line or guide line
+was added to a verse block. The introduction below was approved by Rajesh Namase on 2026-12-22. The text is registered
+in `docs/texts.json` with `released: false`: not released, not promoted, and no cover yet.
 
 **Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
 registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
@@ -29,6 +32,33 @@ with a `Guide: yes` line.
 from there by MAP.md, its indexes and the guide (as "Mundaka Upanishad 3.1.6"). Those blocks stay where they are, as the
 guide-layer copies, as with the Katha and Isha Upanishads; the verses here are separate blocks with their own ids
 (`Mundaka 3.1.6`), so no citation changes.
+
+## Introduction (approved by Rajesh Namase, 2026-12-22)
+
+*Written 2026-12-15 for the text's Reading Room page. It goes live when the text is
+released.*
+
+> The Mundaka Upanishad begins with a question from a man who has plenty. Shaunaka, a householder of great
+> means, comes to Angiras in the proper way and asks: what is it that, once known, makes all this known
+> (1.1.3)? The answer divides knowledge in two. The lower knowledge is the four Vedas and the studies that
+> serve them, phonetics, ritual, grammar, etymology, meter and the reckoning of time by the sky; the higher
+> is that by which the imperishable is reached (1.1.4 and 1.1.5). The first Mundaka then turns on the rites
+> that promise a reward. They are unsteady rafts, and those who praise them as the highest good go again to
+> old age and death (1.2.7). So the seeker who has examined the worlds won by works comes to dispassion and
+> goes, fuel in hand, to a teacher learned in the Veda and grounded in Brahman (1.2.12).
+>
+> The second Mundaka gives the teaching in images. As thousands of sparks fly out of a blazing fire, so beings
+> come forth from the imperishable and return to it (2.1.1). The imperishable is the target to be pierced
+> (2.2.2); when it is seen, the knot of the heart is cut and all doubts are cleared (2.2.8). The third
+> Mundaka holds the book's best known image: two birds, close companions, cling to the same tree; one eats
+> the sweet fruit, the other, not eating, looks on (3.1.1). It also holds its best known line, that truth
+> alone wins, not falsehood (3.1.6), and near its end come rivers coming to rest in the sea, leaving
+> name and form behind (3.2.8).
+>
+> Read the first Mundaka first; it holds the question and the turn from rites and rewards to knowledge. The
+> book rests on the Upanishads' own belief about the self, rebirth and what follows death; its verses on
+> rites, heavens and the rewards they promise are translated as the text states them. Do not press it on
+> someone newly bereaved. One verse, 2.2.3, survives in more than one reading, and its page marks that.
 
 ## Numbering
 
@@ -158,9 +188,97 @@ words defend, and the stored text is Shankara's):
 - **3.2.10:** शिरोव्रत, "the vow of the head", the Atharvaveda students' rite of carrying fire on the head (MM's and Roer's
   notes); the line keeps the name.
 
-## Index A, Index B and lines not to use in groups
+## How to use a line
 
-None yet. Choosing lines for the Guide, with their indexes and cautions, is stage 4.
+0. **Only where the audience shares the tradition** (Rajesh Namase, 2026-11-09). The Mundaka teaches the
+   higher knowledge of the imperishable and rests on the Upanishads' own belief about the self, rebirth and
+   what follows death; in a mixed-faith thread, use the references in `../../../sayings/` instead. The one
+   exception already in use is 3.1.6, first quarter, "truth alone wins", India's national motto, which
+   MAP.md already gives for a mixed group.
+1. Pick a line from Index A for a group, or from Index B for your own decisions; open the khanda file, copy
+   the Sanskrit exactly, and give the reference and our meaning in the same message. Quote only the line the
+   row gives, unless the row says otherwise.
+2. Format: `Mundaka 3.1.6: "सत्यमेव जयते नानृतं" (truth alone wins, not falsehood).`
+   The three verses also in the Vedic selection (1.1.4, 1.1.5, 3.1.6) may be cited from there as
+   `Mundaka Upanishad 3.1.6`, as MAP.md does; the words are the same.
+3. Hard lines apply: a line supports the point and never labels a person. Several verses call those who
+   rest on rites and rewards fools, childish or deluded (1.2.7 to 1.2.10); never point them at anyone.
+4. **Death, rebirth and grief run through this book.** Never hand a verse about old age and death, being
+   born again, grief being gone or name and form being left behind to someone who is grieving, ill or in
+   crisis as if their loss or pain did not matter, and never as an answer to whether to go on living. The
+   verses that read worst that way are in the do-not-use list below; others carry no caution but are still
+   not for a bereaved friend.
+
+## Index A: for groups (each verse witness-checked or better; meanings are ours)
+
+| Situation in a thread | Verse | Line to quote | Our meaning |
+|---|---|---|---|
+| Opening a study session: the one question behind the rest | **1.1.3** | कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवतीति | Shaunaka, a householder of great means, came to Angiras in the proper way and asked: Sir, what is it that, once known, makes all this known? Quote the question only; the first half sets the scene |
+| Two kinds of knowledge (a talk on learning, or on what study cannot give) | **1.1.5** | अथ परा यया तदक्षरमधिगम्यते | Of these, the lower is the Rigveda, the Yajurveda, the Samaveda and the Atharvaveda, with phonetics, ritual, grammar, etymology, meter and jyotisha (reckoning time by the sky). The higher is that by which the imperishable is reached. Quote the last line; the list before it names the lower knowledge |
+| Thanking a good teacher (Teachers' Day, Guru Purnima) | **1.2.13** | येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्मविद्याम् | To one who has come in the proper way, whose mind is calm and senses at peace, let the wise teacher truly teach the knowledge of Brahman by which one knows the imperishable, the true person. Quote the second half; the first half, on who may be taught, is never a reason to refuse a questioner (see the do-not-use list) |
+| One source, many forms (a talk on unity in diversity) | **2.1.1** | तदेतत्सत्यं यथा सुदीप्तात्पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः | This is the truth: as from a blazing fire thousands of sparks fly out, all of its own nature, so, my dear, from the imperishable many kinds of beings come forth, and to it they return. Quote the first half; the meaning is of the whole verse |
+| A blessing at a farewell, or for a hard crossing ahead | **2.2.6** | स्वस्ति वः पाराय तमसः परस्तात् | Where the channels of the body meet like spokes at a hub, within the heart, it moves, born in many ways. Meditate on the self as Om. May you cross safely to the far shore beyond darkness. Quote the last quarter only; the rest is meditation instruction (see the do-not-use list) |
+| Doubts cleared after long study (say it of your own learning) | **2.2.8** | भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः | The knot of the heart is cut, all doubts are cleared, and one's deeds wear away, when that which is both the high and the low is seen. Quote the first half; never promise anyone that their doubts or grief will clear |
+| Light by which all else is lit (Diwali, a talk on light) | **2.2.10** | तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति | The sun does not shine there, nor the moon and stars; these lightnings do not shine, let alone this fire. As it shines, everything shines after it; by its light all this is lit. Quote the second half; it is a teaching on the self, not a claim about the sun |
+| The watcher and the eater (a talk on self-awareness) | **3.1.1** | द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोरन्यः पिप्पलं स्वाद्वत्ति अनश्नन्नन्योऽभिचाकशीति | Two birds, close companions, cling to the same tree. One of them eats the sweet fruit; the other, not eating, looks on. The whole verse |
+| Truth against falsehood (a false forward, a debate on honesty) | **3.1.6** | सत्यमेव जयते नानृतं | Truth alone wins, not falsehood. By truth the road of the gods is laid out, on which the sages, their wishes fulfilled, travel to where truth has its highest home. Quote the first quarter; never as a guarantee that truth will win a case, an election or a dispute, and never to blame the one who lost |
+
+## Index B: personal counsel (for one's own decisions; not for quoting at a person)
+
+| Situation | Verse | Line | Our meaning |
+|---|---|---|---|
+| Resting on rites, rewards or results that will not hold (a self-check; never at a person) | **1.2.7** | प्लवा ह्येते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म | But unsteady rafts are these sacrifices, the eighteen forms on which the lower work is said to rest. Fools who praise this as the highest good go again to old age and death. Quote the first half only; the second half calls others fools and threatens old age and death. "The eighteen forms" is not explained in the verse (see Meanings) |
+| Sure of my own learning (a self-check; never at a person) | **1.2.8** | अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः | Living in the midst of ignorance, yet wise in their own eyes and sure of their learning, fools go round and round, stumbling, like the blind led by the blind. The same verse as Katha 1.2.5. Aimed at anyone it calls them a fool |
+| Thinking I have arrived, and holding on | **1.2.9** | अविद्यायां बहुधा वर्तमाना वयं कृतार्था इत्यभिमन्यन्ति बालाः | Living in ignorance in many ways, the childish think, "We have reached our goal." Because those who live by rites do not understand, through their attachment, they fall, in misery, when their worlds are used up. Quote the first half; the second half judges others and their worlds |
+| Comfortable, yet something is missing; looking for a teacher | **1.2.12** | परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन | Having examined the worlds won by works, let the seeker come to dispassion: what is not made is not won by what is made. To know it, let the seeker go, fuel in hand, to a teacher learned in the Veda and grounded in Brahman. Quote the first half for the turn from rewards; the second half is the book's own rule for choosing a teacher, and its first word is rendered "the seeker" (see the do-not-use list) |
+| One aim, held steady | **2.2.2** | तद्वेद्धव्यं सोम्य विद्धि | That which is radiant and finer than the finest, in which the worlds and those who live in them rest: that is the imperishable Brahman; it is breath, speech and mind; it is the true, the deathless. It is the target to be pierced: pierce it, my dear. Quote the last line; the target is the imperishable, never a person |
+| Too many words and opinions; letting the rest go | **2.2.5** | तमेवैकं जानथ आत्मानमन्या वाचो विमुञ्चथ | In it are woven heaven, earth and the space between, and the mind with all the senses. Know that one alone as the self and let go of other words: it is the bridge to the deathless. Quote the third line; the last quarter, on the bridge to the deathless, is the book's belief |
+| Grief and helplessness, in one's own time | **3.1.2** | समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः | On that same tree a person sinks into grief, bewildered by helplessness. When they see the other, the Lord, at peace, and know its greatness, their grief is gone. Quote the first half for one's own grief. Never press the second half on someone newly bereaved, ill or in crisis, as if their grief should already be gone |
+| What a free person looks like | **3.1.4** | आत्मक्रीड आत्मरतिः | This is the life that shines forth in all beings. One who knows it is wise and talks no more of other things; at play in the self, delighting in the self, active, such a one is the best of those who know Brahman. Quote the third line; "talks no more of other things" is Shankara's reading (see Meanings), and the last line ranks knowers, so never use it to rank people |
+| The means, held daily | **3.1.5** | सत्येन लभ्यस्तपसा ह्येष आत्मा सम्यग्ज्ञानेन ब्रह्मचर्येण नित्यम् | This self is always won by truth, austerity, right knowledge and a chaste life. Within the body, made of light and pure, it is seen by seekers whose faults are gone. Quote the first half for one's own discipline; never as a test of anyone's life or faults |
+| Seeking far away what is near | **3.1.7** | दूरात्सुदूरे तदिहान्तिके च पश्यत्स्विहैव निहितं गुहायाम् | Vast, divine, beyond thought, it shines, finer than the finest; it is farther than the far and near here as well, hidden in the cave of the heart of those who see. Quote the second half |
+| More effort, more rites, and still not grasped | **3.1.8** | न चक्षुषा गृह्यते नापि वाचा नान्यैर्देवैस्तपसा कर्मणा वा | It is not grasped by the eye, nor by speech, nor by the other senses, nor by austerity or rites. When the mind is made pure by the clear light of knowledge, then, in meditation, one sees it, the one without parts. Quote the first half; never to sneer at anyone's practice |
+| Always wanting more | **3.2.2** | पर्याप्तकामस्य कृतात्मनस्तु इहैव सर्वे प्रविलीयन्ति कामाः | Whoever wants desires, dwelling on them, is born here and there through those desires. But for one whose desires are fulfilled, whose self is made whole, all desires dissolve here and now. Quote the second half; the first half states rebirth through desire, the book's belief |
+| Thinking more reading will settle it | **3.2.3** | नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन | This self is not won by teaching, nor by intellect, nor by much learning. It is won by the one it chooses; to that one the self reveals its own form. The same verse as Katha 1.2.23. Quote the first half; who chooses whom in the second is disputed. Never to sneer at someone's learning |
+| Loosening my hold on name and form | **3.2.8** | यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय | As flowing rivers come to rest in the sea, leaving name and form behind, so the knower, freed from name and form, goes to the divine person beyond the beyond. Quote the first half for one's own letting go. Never to someone bereaved, as if the person they lost were only a name and a form |
+
+## Do not use in groups
+
+These verses stay readable in the Reading Room. No caution line was added to any verse block at stage 4 (no
+verse file was edited), so this list is the record of the cautions for now; the text's `reading` layer also
+keeps every verse out of guidance until a verse is given a `Guide: yes` line, and none is proposed here.
+
+| Verses | Why |
+|---|---|
+| 1.2.1 to 1.2.6 | The fire rites and their reward: perform them always, place the offerings, the seven tongues of fire, carried on the rays of the sun to the lord of the gods, the holy world of Brahma earned by good deeds. Religion-specific ritual with a promised heaven; read as a guarantee it misleads. 1.2.3 adds a threat: a rite done without its parts or against the rule "destroys that person's worlds up to the seventh". Never guidance |
+| 1.2.7, second half; 1.2.8, 1.2.9 and 1.2.10 aimed at a person | 1.2.7, 1.2.8 and 1.2.9 are in Index B, quoted there in part only. "Fools who praise this as the highest good go again to old age and death" (1.2.7); fools, blind led by the blind (1.2.8); the childish who think they have reached the goal and fall in misery when their worlds are used up (1.2.9); the deluded who know no other good and enter this world or a lower one (1.2.10). Pointed at a named person, each is an insult, and each judges what follows death. Index B only, as quoted there; 1.2.10 in no index. Never guidance |
+| 1.2.11 | Forest austerity, faith and living on alms, then through the door of the sun to the deathless person: the renunciate path with its promised end. Never press it on anyone as a call to leave home, work or family, and never to someone ill. Religion-specific. Never guidance |
+| 1.2.12, second half; 1.2.13, first half | Who may seek and who may be taught: go fuel in hand to a teacher learned in the Veda and grounded in Brahman (1.2.12, in Index B for its first half; its first word, ब्राह्मणो, is rendered "the seeker"); teach only one who has come in the proper way, mind calm and senses at peace (1.2.13, in Index A for its second half only). Never use either half to refuse a questioner, to gatekeep learning, or to test anyone by birth, calm or conduct. Never guidance |
+| 2.1.3 to 2.1.9 | The creation account: breath, mind, senses and elements born from it (2.1.3); fire its head, moon and sun its eyes, the Vedas its speech (2.1.4); a man pours seed into a woman (2.1.5); the Vedas, sacrifices, offerings and priests' fees (2.1.6); gods, humans, cattle, birds, austerity, faith, truth and chastity (2.1.7); the seven senses and seven worlds in the cave of the heart (2.1.8); seas, mountains and rivers (2.1.9). Religion-specific, and never quoted as science or as a fact about the world to a mixed group. 2.1.5 speaks of man and woman in the terms of its age: never guidance |
+| 2.1.10 | Whoever knows it hidden in the cave of the heart "cuts the knot of ignorance here and now": read alone it promises an instant cure for ignorance. Private counsel at most, and never as a promise to anyone in distress. Never guidance |
+| 2.2.1, 2.2.7, 2.2.9, 2.2.11 | The great abode in the cave of the heart (2.2.1); the divine city of Brahman and the deathless form of bliss (2.2.7); the highest golden sheath, the light of lights (2.2.9); Brahman in front, behind, right and left, below and above (2.2.11). Devotional teaching on the self; for a group that shares the tradition only, and in no index |
+| 2.2.2, last line, aimed at a person; 2.2.4; 2.2.6, first three lines | The target to be pierced (2.2.2, in Index B): the target is the imperishable, and the line is never a threat or a call to aim at anyone. Om is the bow, the self the arrow, Brahman the target (2.2.4), and meditate on the self as Om (2.2.6, in Index A for its last quarter only): Om and meditation instruction, religion-specific. Never practice advice to a group, and never guidance |
+| 2.2.8 and 3.1.6 as promises | 2.2.8 is in Index A for one's own doubts cleared; never promise anyone that their doubts, grief or deeds will clear. 3.1.6 is in Index A, first quarter; "truth alone wins" is never a guarantee that truth will win a case, an election or a dispute, and never a word against the one who lost |
+| 3.1.2, second half; 3.1.3; 3.2.9 | Grief is gone when the other is seen (3.1.2, in Index B for its first half); merit and sin shaken off, the highest sameness reached (3.1.3); whoever knows the highest Brahman becomes Brahman, no one who does not know Brahman is born in that family, and such a one crosses grief and sin and becomes deathless (3.2.9). Said to someone grieving, ill or in crisis, each can read as calling their grief a failure; 3.2.9 also ties knowledge to birth in a family. Never to the newly bereaved. Never guidance |
+| 3.1.4, last line; 3.1.5, second half | "The best of those who know Brahman" (3.1.4, in Index B for its third line) ranks knowers; never use it to rank people. Seen by seekers whose faults are gone, won by a chaste life (3.1.5, in Index B for its first half): never as a test of anyone's life, sexuality or faults. Never guidance |
+| 3.1.9 | The subtle self known by the mind, breath entered fivefold, the self shining forth when the mind is pure: a teaching on breath and mind, never quoted as a claim about the body or as practice advice. Private counsel at most. Never guidance |
+| 3.1.10 | A person of pure mind wins whatever world and wishes they think of, so anyone who wants well-being should honor one who knows the self: a promised winning of wishes, and honor asked for gain. Read as a guarantee it misleads. Never guidance |
+| 3.2.1, 3.2.5, 3.2.6, 3.2.7 | Free of desire, passing beyond the seed of birth (3.2.1); seers filled with knowledge entering into the all (3.2.5); ascetics freed in the worlds of Brahman at the final end, wholly deathless (3.2.6); the fifteen parts, senses, deeds and the self made of knowledge becoming one in the highest, unchanging (3.2.7). Liberation and what follows death, stated as the book's belief; for a group that shares the tradition only, never to someone ill, old or bereaved as a promise, and in no index. Never guidance |
+| 3.2.2, first half; 3.2.8 aimed at the bereaved | Born here and there through desires (3.2.2, in Index B for its second half) states rebirth as fact; never press it on anyone as a verdict on their life or death. Rivers leaving name and form behind (3.2.8, in Index B for one's own letting go) is never a word to someone bereaved, as if the person they lost were only a name and a form. Never guidance |
+| 3.2.4 | Not won by one without strength, nor through carelessness, nor by austerity without the mark of renunciation: said to someone ill, disabled, old or in crisis, "without strength" and "carelessness" shame them. "The mark of renunciation" is Shankara's reading (see Meanings). Private counsel at most, in no index. Never guidance |
+| 3.2.10, 3.2.11 | Teach this knowledge only to those who keep the rites, know the Veda, are grounded in Brahman, offer to the fire with faith and have kept the vow of the head (3.2.10); one who has not kept the vow does not study it, homage to the highest seers (3.2.11). Eligibility tied to ritual, learning and a vow; never use either verse to refuse a reader or a questioner. Religion-specific. Never guidance |
+| 1.1.2, 1.1.8, 1.1.9, 1.2.1, 1.2.4, 1.2.7, 2.1.5, 2.1.8, 3.1.4, 3.2.1, 3.2.4, 3.2.10 | Our line follows Shankara's reading, or a disputed word, where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.7 and 3.1.4 are in Index B with the point noted there. No caution line needed for this alone |
+| 2.2.3 | `doubtful` (the base's संदधीत against सन्धीयत in Roer and Basu and संधयीत in the Anandashrama print; see the corrections log), so it is in no index; group use needs `witness-checked` or better. Its bow, arrow and target are also never a word aimed at a person. No caution line needed |
+
+The rest of the text (1.1.1, 1.1.2, 1.1.4, 1.1.6, 1.1.7, 1.1.8, 1.1.9, 2.1.2, 3.2.3, second half) is the
+lineage of the teaching and the description of the imperishable; it carries no caution beyond the rows above,
+but it makes sense only inside the teaching and is in no index, except 1.1.4 and 1.1.5, which the Vedic
+selection already offers, and 3.2.3, whose first half is in Index B.
+
+**Guide lines.** The text is in the `reading` layer, so a verse is offered as guidance only with a `Guide: yes`
+line. None was added or proposed at stage 4, since no verse file was edited and guide lines are Rajesh
+Namase's choice; the three verses also in the Vedic selection (1.1.4, 1.1.5, 3.1.6) are already offered from
+their copies there, so their blocks here are not proposed.
 
 ## Corrections log
 
@@ -190,9 +308,11 @@ None yet. Choosing lines for the Guide, with their indexes and cautions, is stag
 
 ## Not yet done
 
-- **Indexes and cautions (stage 4), and the fresh-context review (stage 5).**
+- **The fresh-context review (stage 5),** and caution lines in the verse blocks for the do-not-use list
+  above, written by a separate worker as for the Katha Upanishad. Guide lines, if any, are Rajesh Namase's
+  choice and were not proposed at stage 4.
 - **2.2.3:** whether Shankara's text read संदधीत (the base's commentary) or संधयीत or सन्धीयत is open; another print of
   Shankara's commentary would settle it.
-- **Introduction and release:** a hand-written introduction before release; release is then a change of `released` to
-  true in `docs/texts.json`.
+- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release is
+  then a change of `released` to true in `docs/texts.json`, and only on his word.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
