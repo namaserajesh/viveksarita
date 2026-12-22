@@ -817,7 +817,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 218, read 2026-12-15 and chec
 सुखमाव्रियते नित्यं दुःखं विव्रियते सदा ।  
 यस्य कस्य च धर्मस्य ग्रहेण भगवानसौ ॥ ८२ ॥  
 
-EN (ours): Through grasping at any thing whatever, happiness is always covered and suffering always laid bare, in the case of that blessed one.
+EN (ours): Through grasping at any thing whatever, that blessed one is always easily covered over, and uncovered only with difficulty.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 219, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
@@ -827,7 +827,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 219, read 2026-12-15 and chec
 अस्ति नास्त्यस्ति नास्तीति नास्ति नास्तीति वा पुनः ।  
 चलस्थिरोभयाभावैरावृणोत्येव बालिशः ॥ ८३ ॥  
 
-EN (ours): "It exists, it does not exist, it exists and does not exist," or again "it neither exists nor does not exist": the fool covers it over with the changing, the fixed, both, and the absence of both.
+EN (ours): "It exists, it does not exist, it exists and does not exist," or again "it does not exist, it does not exist": the fool covers it over with the changing, the fixed, both, and absence.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 219, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; variants are listed in the README.
