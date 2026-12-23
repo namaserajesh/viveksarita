@@ -130,7 +130,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 279 (le
 यते यस्तु सोम्य । स सर्वज्ञः सर्वो  
 भवति तदेष श्लोकः ॥ १० ॥  
 
-EN (ours): Who knows that imperishable, my dear, without shadow, without body, without colour, pure, reaches the highest imperishable itself. That person knows all and becomes all. On this there is this verse:
+EN (ours): Who knows that imperishable, my dear, without shadow, without body, without color, pure, reaches the highest imperishable itself. That person knows all and becomes all. On this there is this verse:
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 280 (leaf 299), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in अक्षरं (twice), अलोहितं. Witnesses: Roer PDF 221: agrees in words. Basu PDF 198: reads सर्वज्ञ सर्वो for स सर्वज्ञः सर्वो, with the danda after भवति; otherwise agrees in words..
