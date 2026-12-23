@@ -190,7 +190,7 @@ Notes on single lines:
   (heart and mind), 3.1.3 (the groups divided as the text divides them). The note that Shankara takes प्राण in
   1.3.4 as smell was wrong and is removed; the introduction now carries the eighth opening (1.1.4) and the end of
   the food story (1.3.10); more caution leads are listed under Not yet done.
-- **2026-12-23, outside review (Codex).** Read all 33 passages and the README against the same contract, opening Max
+- **2026-12-23, outside review.** A second reviewer, outside the team that wrote the lines, read all 33 passages and the README against the same contract, opening Max
   Müller's 1879 and Roer's 1853 translations for a wording comparison only. Applied: in 1.3.3 to 1.3.9 the general
   subject taken from the commentary now stands in parentheses, "(everyone)"; 2.1.3's first sentence reworded, because
   it matched Roer word for word; 3.1.3 "by sprouting" for "from a sprout"; the conventions now say that one number
