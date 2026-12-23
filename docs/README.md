@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 5,106 |
-| `derived` | a fixed rule anyone can rerun | 220 |
+| `text` | the files' own structure | 5,237 |
+| `derived` | a fixed rule anyone can rerun | 224 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,148 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
@@ -23,13 +23,13 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 268 |
 | situation | 253 |
-| text | 29 |
+| text | 35 |
 | theme | 41 |
-| verse | 5,106 |
+| verse | 5,237 |
 
-**Repeated lines (derived):** 147 verse pairs share an identical half-line and 73 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
-200,000 fixed pseudo-random line pairs and 3 of 68 near pairs re-scored against the
+**Repeated lines (derived):** 150 verse pairs share an identical half-line and 74 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 3 of
+200,000 fixed pseudo-random line pairs and 3 of 69 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,7 +756,7 @@ flowchart TD
 
 ## The same line in two texts
 
-55 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+59 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
@@ -765,6 +765,7 @@ flowchart TD
 | [Gita 2.48](../scriptures/gita/bhagavad-gita/chapter-02.md#L426) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | near, 0.816 |
 | [Gita 4.19](../scriptures/gita/bhagavad-gita/chapter-04.md#L158) | [Yoga Vasistha 6.2.169.9](../scriptures/vedanta/yoga-vasistha/nirvana-6-2.md#L221) | near, 0.757 |
 | [Gita 8.10](../scriptures/gita/bhagavad-gita/chapter-08.md#L82) | [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L82) | near, 0.692 |
+| [Kaivalya 11](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L106) | [Shvetashvatara 1.14](../scriptures/upanishads/shvetashvatara-upanishad/shvetashvatara-1.md#L136) | near, 0.684 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
 | [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L82) | [Prashna 6.5](../scriptures/upanishads/prashna-upanishad/prashna-6.md#L57) | near, 0.667 |
@@ -773,6 +774,7 @@ flowchart TD
 | [Taittiriya 3.10](../scriptures/upanishads/taittiriya-upanishad/taittiriya-3.md#L142) | [Taittiriya Upanishad 3.10.1](../scriptures/vedic/upanishads.md#L153) | near, 0.781 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.36.1](../scriptures/niti/vidura-niti/chapter-36.md#L5) | near, 0.622 |
+| [Amritabindu 2](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L15) | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | identical |
 | [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L54) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |
 | [Chanakya 10.2](../scriptures/niti/chanakya-niti/chapter-10.md#L14) | [Uddhava 11.18.16](../scriptures/gita/uddhava-gita/chapter-18.md#L162) | identical |
 | [Chanakya 10.7](../scriptures/niti/chanakya-niti/chapter-10.md#L61) | [Niti Shataka 13](../scriptures/niti/niti-shataka/section-01.md#L145) | identical |
@@ -789,6 +791,7 @@ flowchart TD
 | [Gita 16.21](../scriptures/gita/bhagavad-gita/chapter-16.md#L202) | [Vidura 5.33.57+2](../scriptures/niti/vidura-niti/chapter-33.md#L700) | identical |
 | [Gita 2.20](../scriptures/gita/bhagavad-gita/chapter-02.md#L172) | [Katha 1.2.18](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L208) | identical |
 | [Gita 2.47](../scriptures/gita/bhagavad-gita/chapter-02.md#L418) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | identical |
+| [Gita 6.29](../scriptures/gita/bhagavad-gita/chapter-06.md#L230) | [Kaivalya 10](../scriptures/upanishads/kaivalya-upanishad/kaivalya.md#L96) | identical |
 | [Gita 6.5](../scriptures/gita/bhagavad-gita/chapter-06.md#L38) | [Vidura 5.34.62](../scriptures/niti/vidura-niti/chapter-34.md#L572) | identical |
 | [Gita 8.11](../scriptures/gita/bhagavad-gita/chapter-08.md#L92) | [Katha 1.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L169) | identical |
 | [Isha 1](../scriptures/upanishads/isha-upanishad/isha.md#L5) | [Isha Upanishad 1](../scriptures/vedic/upanishads.md#L7) | identical |
@@ -799,6 +802,7 @@ flowchart TD
 | [Katha 1.2.23](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L269) | [Mundaka 3.2.3](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L27) | identical |
 | [Katha 1.2.5](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-2.md#L52) | [Mundaka 1.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-2.md#L82) | identical |
 | [Katha 1.3.14](../scriptures/upanishads/katha-upanishad/adhyaya-1-valli-3.md#L158) | [Katha Upanishad 1.3.14](../scriptures/vedic/upanishads.md#L83) | identical |
+| [Katha 2.1.11](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-1.md#L128) | [Niralamba 9](../scriptures/upanishads/niralamba-upanishad/niralamba.md#L95) | identical |
 | [Katha 2.2.15](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-2.md#L168) | [Mundaka 2.2.10](../scriptures/upanishads/mundaka-upanishad/mundaka-2-khanda-2.md#L110) | identical |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | identical |
 | [Krishna Niti 12.82.2](../scriptures/niti/krishna-niti/shanti-12-82-narada.md#L26) | [Vidura 5.35.5](../scriptures/niti/vidura-niti/chapter-35.md#L43) | identical |

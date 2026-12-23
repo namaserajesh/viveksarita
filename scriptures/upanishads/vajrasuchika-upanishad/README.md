@@ -1,0 +1,167 @@
+# Vajrasuchika Upanishad: the whole text
+
+The *Vajrasuchika Upanishad*: 9 numbered passages, one verse and eight of prose, all stored in one file, [`vajrasuchika.md`](vajrasuchika.md).
+
+**Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
+reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
+made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
+and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
+`docs/texts.json` with `released: false`.
+
+**Name.** Both prints head the text वज्रसूचिकोपनिषत् (the 1925 print adds ॥ ३८ ॥, its number in that book, and closes
+it इति वज्रसूच्युपनिषत्समाप्ता), so the registry's Devanagari title is वज्रसूचिकोपनिषत्.
+
+**Layer.** Registered in the `reading` layer, so no passage is offered as guidance until a passage is chosen for the
+Guide with a `Guide: yes` line.
+
+## Introduction (DRAFT, not yet approved)
+
+> The Vajrasuchika, the diamond needle, calls itself a teaching that splits ignorance open (1). It starts from the
+> four classes and the saying that the Brahmin is chief among them, and asks who a Brahmin is, offering six answers
+> (2). It rejects each. The living being is of one form through all its bodies (3). The body is made of the same five
+> elements in everyone, and no rule ties a color to a class (4). Birth fails because great seers were born of animals,
+> grass, an anthill or a jar (5). Knowledge fails because many Kshatriyas and others see the highest truth too (6).
+> Action drives all creatures alike (7), and many who are not Brahmins give gold as the righteous do (8). The text
+> then gives its own answer: a Brahmin is whoever has directly realized the self that is without a second, and so
+> lives free of desire, envy, delusion and ego; in any other way there is no being a Brahmin. It ends by telling the
+> hearer to contemplate the self as Brahman (9).
+
+## Numbering
+
+By passage number (`Vajrasuchika 9`): the 9 numbers of the base print (Adyar, 1921). The 1925 Nirnaya Sagar print
+numbers only the opening verse and runs the prose on without numbers.
+
+## Edition and conventions
+
+- **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
+  commentary, printed pp. 416 to 420. It is chosen as the base because it numbers every passage, while the 1925
+  Nirnaya Sagar print runs the prose on without numbers.
+- **The scan.** Read from archive.org `wg1243`, leaves n447 to n451 (leaf = printed page plus 31). Both readers opened
+  the title page first.
+- **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
+  separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
+  reads match on every letter and mark of all 9 passages.
+- **No mark is supplied and no letter corrected from the witness.** The stored text is the base print's throughout.
+- **Spelling, sandhi and word division follow the print.** Differences of that kind in the witness are not listed; a
+  Check line names every reading that differs in words.
+- **Line breaks** follow the print. A hyphen at a line end is the print's.
+- **Marks:** each passage ends ॥ N ॥ in Devanagari digits, as the library writes them; the print's dandas inside a
+  passage are kept.
+- **Not stored:** the peace chant, given by its first words only (आप्यायन्तु—इति शान्तिः), the editor's topic headings
+  above the passages, his footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing line.
+
+## Sources and rights
+
+| Part | Source | Rights and use |
+|---|---|---|
+| Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 416 to 420, read from the page images of archive.org `wg1243` (leaves n447 to n451) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed p. 222 (leaves n234 and n235; leaf = printed page plus 12), page images read twice independently on 2026-12-23 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
+
+No e-text was used for the text, and none was opened by the readers.
+
+## Verification
+
+| Status | Count |
+|---|---|
+| print-checked | 8 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 1 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
+| single-source | 0 |
+| doubtful | 0 |
+
+A difference of spelling, sandhi, avagraha, word division or danda in the witness does not lower a status; a likely
+misprint in either print is counted as a difference in words, the stricter reading of the rule, as in the Prashna. The
+two prints give this text in recensions that differ, so most differences are readings of another recension and not
+slips.
+
+**Passages where the witness differs in words, the base kept:** 5. Each reading is on that passage's Check line.
+
+## Meanings
+
+Each passage carries one line of our own plain English (`EN (ours)`), written fresh from the Sanskrit on 2026-12-23.
+No translation was opened while writing, and the lines have not yet been compared with a public-domain translation;
+that comparison is listed under Not yet done.
+
+Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman";
+प्राण is "breath"; पुरुष is "person"; अमृत is "deathless". Terms fixed for this text: वज्रसूची is "Vajrasuchi (the
+diamond needle)"; शास्त्र is "teaching"; देह, शरीर is "body"; कर्म is "action"; क्रिया is "deed"; धार्मिक is
+"righteous person"; धर्म, अधर्म is "right, wrong"; ऋषि, महर्षि is "seer, great seer"; प्राणिन् is "creature"; भूत is
+"being"; सत् is "being"; स्वरूप is "own nature"; सत्य is "truth"; आनन्द is "bliss"; अनन्त is "endless"; निर्विकल्प is
+"without distinctions"; अद्वितीय is "without a second"; अपरोक्ष is "directly present, directly evident"; भावयेत् is
+"one should contemplate"; अहंकार is "ego"; श्रुति, स्मृति, पुराण, इतिहास is "shruti, smriti, Purana, Itihasa";
+इत्युपनिषत् is "This is the Upanishad". Words in parentheses are supplied.
+
+Notes on single lines:
+
+- **1:** वज्रसूची is the title and is kept as a name; "(the diamond needle)" gives its sense. वज्र is both the diamond
+  and the thunderbolt, and the diamond is chosen because it goes with a needle that pierces. भेदन is "splits open".
+- **2:** ब्रह्म at the head of the compound is the Brahmin class. चोद्य is a question raised as an objection. स्मृति
+  is kept as "smriti", the remembered texts, as against the Veda. The claim that the Brahmin is chief is what the text
+  reports before it questions it; the answer comes in passage 9.
+- **3:** एकस्यापि, "even a single one", is the single living being. कर्म is "action", here the past action that brings
+  on new bodies.
+- **4:** धर्माधर्म is "right and wrong". "(in all)" is supplied. वर्ण is "color" here, where it is joined to white,
+  red, yellow and black, and "class" in passage 2; the Sanskrit uses one word for both. "other kin" gives the आदि of
+  पित्रादि.
+- **5:** जाति is "birth" throughout; in जात्यन्तरजन्तु, "creatures of other births", it reaches as far as kinds of
+  animal. "(was born)" is supplied from जातः at the end of the list. "(Brahmin)" is supplied before "birth" from the
+  question under discussion. अग्रे is read as "at the front"; it can also mean "in earlier times". The names जाम्बूक
+  and वाल्मीक are given as Jambuka and Valmiki.
+- **6:** परमार्थ is "the highest truth"; अभिज्ञ is "wise".
+- **7:** The three kinds of action are प्रारब्ध (already bearing fruit), संचित (stored up) and आगामि (still to come).
+  कर्म is "action" and क्रिया "deed". प्राणिन् is "creature".
+- **8:** धार्मिक is "the righteous person", one who does what is right; the gift of gold stands as the example of such
+  a deed.
+- **9:** The six waves (षडूर्मि) are usually counted as hunger, thirst, grief, delusion, old age and death, and the
+  six states (षड्भाव) as being born, existing, growing, changing, declining and perishing; the text gives only the
+  numbers. कल्प in अशेषकल्पाधार is read as "imagining", beside निर्विकल्प, "without distinctions"; it can also mean an
+  age of the world. भाव in the list of faults is given as "(worldly) feeling", the bracketed word being ours. आमलक is
+  the Indian gooseberry, the usual picture of what is plain to see. कृतार्थता is "having reached the goal". सत् is
+  "being", चित् "consciousness", आनन्द "bliss". "(all)" is supplied.
+
+Places the translator marked as uncertain, for the stage 5 reviewer:
+
+- 5: एतेषां जात्या विनाऽप्यग्रे ज्ञानप्रतिपादिता ऋषयो बहवः सन्ति is loose in construction. अग्रे may be "at the front"
+  or "in earlier times", and ज्ञानप्रतिपादिता may be "established by knowledge" or "who set forth knowledge". Chosen:
+  many among these stand at the front as seers established by knowledge, even without (Brahmin) birth.
+- 5: जात्यन्तरजन्तुष्वनेकजातिसंभवात् may mean that many births arise among creatures of other births, or that many
+  kinds of people were born from such creatures. The line keeps the first, literal sense.
+- 9: अशेषकल्पाधारम्: कल्प is taken as "imagining" beside निर्विकल्प; "age of the world" is also possible.
+- 9: भाव in भावमात्सर्यतृष्णा...रहितः is unusual in a list of faults; given as "(worldly) feeling", the limiting word
+  supplied by us.
+
+## Corrections log
+
+- **2026-12-23, ingest.** Two readers transcribed the 9 passages from the page images of the 1921 Adyar print, each
+  without seeing the other's work. The script comparison found no difference in any passage.
+- **2026-12-23, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared
+  by script: 1 passages differ in words (listed under Verification) and the rest only in spelling, sandhi, word
+  division and dandas.
+- **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
+  layer.
+
+## Not yet done
+
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
+  for whoever writes that list:
+  - **1:** Never quote to someone as a way of calling them ignorant: the verse says the teaching is a reproach to
+    those without knowledge.
+  - **2:** Never quote alone, and never to anyone about their caste or class: cut off from passages 3 to 9 it reads as
+    a plain claim that Brahmins rank above others, which is the claim the text goes on to question.
+  - **3:** Never quote to a person as a remark on their caste; and take care with someone in grief, since it speaks of
+    one living being passing through many bodies.
+  - **4:** Never quote to anyone about their caste, class or skin color, and never to someone in mourning or who has
+    cremated a parent: it names the Chandala as the lowest limit, lists colors by class, and speaks of burning a
+    father's body and of guilt.
+  - **5:** Never quote to anyone about their caste, their parentage or the circumstances of their birth: it lists
+    seers born of animals, of a fisherman's daughter and of Urvashi, and could be used as a taunt.
+  - **6:** Never quote to anyone about their caste or class, or to belittle a person's learning.
+  - **7:** Never quote to someone who is suffering, ill or bereaved, as if past action explained their pain, or to
+    anyone about their caste.
+  - **8:** Never quote to anyone about their caste or class, or to belittle a person's giving.
+  - **9:** Never quote to tell a person that they are, or are not, a real Brahmin: the passage defines the word by
+    realization and could be turned into an insult about someone's caste or community.
+- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+- **Meanings against a public-domain translation**, as was done for the Prashna.
+- **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
+  is ours.

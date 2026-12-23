@@ -56,6 +56,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- Six short Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Kaivalya (24 passages), Amritabindu (22), Skanda (15),
+  Vajrasuchika (9), Niralamba (40) and Sarvasara (21), 131 passages in all, in the `reading` layer. Two prints of each were
+  read from page images: the 1925 Nirnaya Sagar volume of the 108 Upanishads and the Adyar Library editions of 1920 to
+  1925. The base of each is the print that numbers its passages (Nirnaya Sagar for the three verse texts, Adyar for the
+  three prose texts); it was read twice independently and the two reads match on every letter. The other print is the
+  witness: 74 passages are print-checked and 57 witness-checked, each differing reading on its Check line. Every passage
+  has our own one-line English. New edition records `nirnaya-sagar-108-upanishads-1925` and
+  `adyar-samanya-vedanta-upanishads-1921`. Introductions are drafts; indexes, cautions and the fresh review are not done.
 - The Aitareya Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 33 passages in three adhyayas
   (`scriptures/upanishads/aitareya-upanishad/`), from the 1910 Vani Vilas print of Shankara's text, read twice
   independently from the page images of a clear scan with matching results on every letter, and compared with the 1925
