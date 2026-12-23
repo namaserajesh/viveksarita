@@ -12,6 +12,7 @@ The 78 passages of adhyaya 4 of the Chandogya Upanishad, in its 17 khandas, from
 EN (ours): Janashruti Pautrayana was a man who gave with faith, gave much and had much food cooked. Everywhere he had lodging houses built, (thinking): Everywhere people will eat my food.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 203, page image read twice independently on 2026-12-23 (leaf n12; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds ॐ before जानश्रुतिर्ह; मेऽस्यन्तीति for मेऽन्नमत्स्यन्तीति.
 
 ## 4.1.2
@@ -25,7 +26,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 203, page image read twice
 EN (ours): Then swans flew past in the night, and one swan spoke to (another) swan like this: Ho, ho there, Bhallaksha, Bhallaksha! The light of Janashruti Pautrayana is spread out, equal to the sky. Do not touch it, or it may burn you.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 204, page image read twice independently on 2026-12-23 (leaf n13; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हꣳसा, निशायामतिपेतुस्तद्धैवꣳ, हꣳसोहꣳसमभ्युवाद (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds ह before हꣳसा; हो हि for होऽयि.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 204, page image read twice independently on 2026-12-23 (leaf n13; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हꣳसा, निशायामतिपेतुस्तद्धैवꣳ, हꣳसोहꣳसमभ्युवाद (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds ह between अथ and हꣳसा; हो हि for होऽयि.
 
 ## 4.1.3
 
@@ -36,6 +38,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 204, page image read twice
 EN (ours): The other answered him: Come now, who is this man, being what he is, that you speak of him as if he were Raikva with the cart? (The first asked:) This Raikva with the cart, what is he like?
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 205, page image read twice independently on 2026-12-23 (leaf n14; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एनमेतत्सन्तꣳ, कथꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading कम्बर for कम्वर.
 
 ## 4.1.4
@@ -48,6 +51,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 205, page image read twice
 EN (ours): (He answered:) Just as the lower throws go together to the Krita throw when it has won, so whatever good the people do all goes to that man. Whoever knows what he knows, of that person (too) I have said this.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 205 and 206, page image read twice independently on 2026-12-23 (leaves n14 and n15; see README.md), the two reads agreeing on every letter. The print writes ꣳ in संयन्त्येवमेनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तदभिसमेति for तदभिसमैति.
 
 ## 4.1.5
@@ -60,7 +64,8 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 205 and 206, page image r
 EN (ours): Janashruti Pautrayana overheard this. Even as he was getting up, he said to his attendant: My good man, do you speak (of me) as if (I were) Raikva with the cart? (The attendant asked:) This Raikva with the cart, what is he like?
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed pp. 206 and 207, page image read twice independently on 2026-12-23 (leaves n15 and n16; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कथꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading यदु for तदु.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed pp. 206 and 207, page image read twice independently on 2026-12-23 (leaves n15 and n16; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कथꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading यदु ह for तदु ह.
 
 ## 4.1.6
 
@@ -72,6 +77,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 206 and 207, page image r
 EN (ours): (He answered:) Just as the lower throws go together to the Krita throw when it has won, so whatever good the people do all goes to that man. Whoever knows what he knows, of that person (too) I have said this.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 207, page image read twice independently on 2026-12-23 (leaf n16; see README.md), the two reads agreeing on every letter. The print writes ꣳ in संयन्त्येवमेनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तदभिसमेति for तदभिसमैति.
 
 ## 4.1.7
@@ -83,6 +89,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 207, page image read twice
 EN (ours): The attendant searched, and came back (saying): I did not find him. (Janashruti) said to him: My man, go to him where one searches for a Brahmin.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 208, page image read twice independently on 2026-12-23 (leaf n17; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तदेनमार्च्छेति for तदेनमर्च्छेति.
 
 ## 4.1.8
@@ -95,6 +102,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 208, page image read twice
 EN (ours): He sat down near (a man) who was scratching his itch under a cart, and said to him: Sir, are you Raikva with the cart? He acknowledged: I am indeed, man! The attendant came back (saying): I have found him.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 208, page image read twice independently on 2026-12-23 (leaf n17; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in तꣳ, इत्यहꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading कर्षमाणमुपोपविवेश for कषमाणमुपोपविवेश; क्षत्ताऽविहमिति for क्षत्ताविदमिति.
 
 ## 4.2.1
@@ -106,6 +114,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 208, page image read twice
 EN (ours): Then Janashruti Pautrayana took six hundred cows, a gold necklace and a chariot drawn by she-mules, went to him and said to him:
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 209, page image read twice independently on 2026-12-23 (leaf n18; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23: agrees in words.
 
 ## 4.2.2
@@ -117,6 +126,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 209, page image read twice
 EN (ours): Raikva, here are six hundred cows, here is a gold necklace, here is a chariot drawn by she-mules. Teach me, sir, that deity, the deity you meditate on.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 209, page image read twice independently on 2026-12-23 (leaf n18; see README.md), the two reads agreeing on every letter. The print writes ꣳ in देवताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading देवाताꣳ for देवताꣳ.
 
 ## 4.2.3
@@ -127,9 +137,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 209, page image read twice
 ष्कमश्वतरीरथं दुहितरं तदादाय प्रतिच-  
 क्रमे ॥ ३ ॥  
 
-EN (ours): The other answered him: Let the necklace and the carriage stay yours, Shudra, along with the cows! Then Janashruti Pautrayana once again took a thousand cows, a gold necklace, a chariot drawn by she-mules and his daughter, and went to him.
+EN (ours): The other answered him: Let the necklace and the carriage stay yours, Shudra, along with the cows! Then Janashruti Pautrayana went to him once again, taking a thousand cows, a gold necklace, a chariot drawn by she-mules and his daughter.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 210, page image read twice independently on 2026-12-23 (leaf n19; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.2.4
@@ -141,6 +152,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 210, page image read twice
 EN (ours): He said to him: Raikva, here are a thousand cows, here is a gold necklace, here is a chariot drawn by she-mules, here is a wife, here is the village where you live. Now do teach me, sir.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 211, page image read twice independently on 2026-12-23 (leaf n20; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in तꣳ, रैक्वेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.2.5
@@ -153,6 +165,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 211, page image read twice
 EN (ours): Raising her face, he said: You have brought these, Shudra! By this face alone you would have made me speak. These are (the villages) named Raikvaparna, in the Mahavrisha country, where he lived, (given) to him. To him he said:
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 211, page image read twice independently on 2026-12-23 (leaf n20; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उवास for उवास स.
 
 ## 4.3.1
@@ -165,6 +178,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 211, page image read twice
 EN (ours): Air indeed is the gatherer. When a fire goes out, it goes into air alone. When the sun sets, it goes into air alone. When the moon sets, it goes into air alone.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 213, page image read twice independently on 2026-12-23 (leaf n22; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.3.2
@@ -172,9 +186,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 213, page image read twice
 यदाप उच्छुष्यन्ति वायुमेवापियन्ति  
 वायुर्ह्येवैतान्सर्वान्संवृङ्क्त इत्यधिदैवतम् ॥ २ ॥  
 
-EN (ours): When water dries up, it goes into air alone, for air indeed gathers in all these. So much as regards the deities.
+EN (ours): When water dries up, it goes into air alone, for air indeed gathers in all these. So much with regard to the gods.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 214, page image read twice independently on 2026-12-23 (leaf n23; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.3.3
@@ -184,9 +199,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 214, page image read twice
 चक्षुः प्राणं श्रोत्रं प्राणं मनः प्राणो ह्ये-  
 वैतान्सर्वान्संवृङ्क्त इति ॥ ३ ॥  
 
-EN (ours): Now as regards the self. Breath indeed is the gatherer. When a person sleeps, speech goes into breath alone, sight into breath, hearing into breath, mind into breath, for breath indeed gathers in all these.
+EN (ours): Now with regard to the self. Breath indeed is the gatherer. When a person sleeps, speech goes into breath alone, sight into breath, hearing into breath, mind into breath, for breath indeed gathers in all these.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 214, page image read twice independently on 2026-12-23 (leaf n23; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राणꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.3.4
@@ -197,6 +213,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 214, page image read twice
 EN (ours): These two are the two gatherers: air among the gods, breath among the breaths.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 214, page image read twice independently on 2026-12-23 (leaf n23; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.3.5
@@ -208,6 +225,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 214, page image read twice
 EN (ours): Now once, while Shaunaka Kapeya and Abhipratarin Kakshaseni were being served (a meal), a student begged (food) of them. They gave him nothing.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 215, page image read twice independently on 2026-12-23 (leaf n24; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.3.6
@@ -221,6 +239,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 215, page image read twice
 EN (ours): He said: One god has swallowed four great ones. Who is he, the guardian of the world? Mortals do not see him, Kapeya, though he dwells in many forms, Abhipratarin. The very one this food is for, to him it has not been given.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 215, page image read twice independently on 2026-12-23 (leaf n24; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.3.7
@@ -235,6 +254,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 215, page image read twice
 EN (ours): Then Shaunaka Kapeya, turning this over in his mind, came up to him (and said): The self of the gods, the begetter of creatures, golden-toothed, the devourer, by no means unwise: great, they say, is his greatness, for he, uneaten, eats what is not food. This, student, is what we meditate on. Give him alms!
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 216, page image read twice independently on 2026-12-23 (leaf n25; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्रजानाꣳ, हिरण्यदꣳष्ट्रो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.3.8
@@ -248,6 +268,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 216, page image read twice
 EN (ours): And they gave to him. These five and the other five, being ten, are that Krita (throw). Therefore in all the directions the ten, the Krita (throw), are food itself. This is Viraj, the eater of food. By it all this is seen. All this is seen by the one who knows this, and that person becomes an eater of food, whoever knows this, whoever knows this.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 217, page image read twice independently on 2026-12-23 (leaf n26; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in कृतꣳ, तयेदꣳ, दृष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.4.1
@@ -259,6 +280,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 217, page image read twice
 EN (ours): Satyakama Jabala said to his mother Jabala: Lady, I am going to live the student's life of chastity. Of what family line am I?
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 219, page image read twice independently on 2026-12-23 (leaf n28; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading किंगोत्रोऽहमस्मीति for किंगोत्रो न्वहमस्मीति.
 
 ## 4.4.2
@@ -273,6 +295,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 219, page image read twice
 EN (ours): She said to him: I do not know this, my child, of what family line you are. In my youth, when I moved about a great deal as a serving woman, I had you. So I do not know this, of what family line you are. But Jabala is my name, and Satyakama is your name. So call yourself simply Satyakama Jabala.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 219 and 220, page image read twice independently on 2026-12-23 (leaves n28 and n29; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading त्वामलमे for त्वामलभे; ब्रुवीथा for ब्रवीथा.
 
 ## 4.4.3
@@ -284,6 +307,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 219 and 220, page image r
 EN (ours): He went to Haridrumata Gautama and said: I will live the student's life of chastity with you, sir. Let me come to you, sir, (as a student).
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 220, page image read twice independently on 2026-12-23 (leaf n29; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.4.4
@@ -300,6 +324,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 220, page image read twice
 EN (ours): He said to him: Of what family line are you, my dear? He said: I do not know this, sir, of what family line I am. I asked my mother. She answered me: In my youth, when I moved about a great deal as a serving woman, I had you. So I do not know this, of what family line you are. But Jabala is my name, and Satyakama is your name. So, sir, I am Satyakama Jabala.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 220 and 221, page image read twice independently on 2026-12-23 (leaves n29 and n30; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, मातरꣳ, सोऽहꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23: agrees in words.
 
 ## 4.4.5
@@ -315,6 +340,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 220 and 221, page image r
 EN (ours): He said to him: One who is not a Brahmin could not speak this out so. Bring the fuel stick, my dear. I will take you as my student. You did not depart from the truth. When he had taken him as his student, he set apart four hundred cows, lean and weak, and said: Go after these, my dear. Driving them off, he said: I will not come back without a thousand. He lived away for a number of years. When they had come to be a thousand,
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 221 and 222, page image read twice independently on 2026-12-23 (leaves n30 and n31; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, समिधꣳ, सहस्रꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 48, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading नासहस्रेणावर्तयेति for नासहस्रेणावर्तेयेति.
 
 ## 4.5.1
@@ -327,6 +353,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 221 and 222, page image r
 EN (ours): then the bull spoke to him: Satyakama! Yes, sir, he answered. We have reached a thousand, my dear. Bring us to the teacher's house.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 223, page image read twice independently on 2026-12-23 (leaf n32; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सहस्रꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.5.2
@@ -340,6 +367,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 223, page image read twice
 EN (ours): And let me tell you a quarter of Brahman. Tell me, sir. He said to him: The eastern direction is a part, the western direction is a part, the southern direction is a part, the northern direction is a part. This, my dear, is the quarter of Brahman with four parts, named the Shining.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 223, page image read twice independently on 2026-12-23 (leaf n32; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.5.3
@@ -350,9 +378,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 223, page image read twice
 ञ्जयति य एतमेवं विद्वांश्चतुष्कलं पादं  
 ब्रह्मणः प्रकाशवानित्युपास्ते ॥ ३ ॥  
 
-EN (ours): Whoever, knowing this so, meditates on this quarter of Brahman with four parts as the Shining, becomes shining in this world. That person wins shining worlds, whoever, knowing this so, meditates on this quarter of Brahman with four parts as the Shining.
+EN (ours): Whoever, knowing this, meditates on this quarter of Brahman with four parts as the Shining, becomes shining in this world. That person wins shining worlds, whoever, knowing this, meditates on this quarter of Brahman with four parts as the Shining.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 224, page image read twice independently on 2026-12-23 (leaf n33; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्वाꣳश्चतुष्कलं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.6.1
@@ -366,6 +395,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 224, page image read twice
 EN (ours): (The bull added:) Fire will tell you a quarter. When the next day came, he drove the cows on. Where they came to be toward evening, there he built up a fire, penned the cows, put on a fuel stick and sat down to the west of the fire, facing east.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 225, page image read twice independently on 2026-12-23 (leaf n34; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.6.2
@@ -376,6 +406,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 225, page image read twice
 EN (ours): The fire spoke to him: Satyakama! Yes, sir, he answered.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 225, page image read twice independently on 2026-12-23 (leaf n34; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.6.3
@@ -386,9 +417,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 225, page image read twice
 लैष वै सोम्य चतुष्कलः पादो ब्रह्मणो-  
 ऽनन्तवान्नाम ॥ ३ ॥  
 
-EN (ours): Let me tell you a quarter of Brahman, my dear. Tell me, sir. He said to him: The earth is a part, the space between is a part, the sky is a part, the ocean is a part. This, my dear, is the quarter of Brahman with four parts, named the Endless.
+EN (ours): Let me tell you a quarter of Brahman, my dear. Tell me, sir. He said to him: The earth is a part, the space between is a part, the sky is a part, the sea is a part. This, my dear, is the quarter of Brahman with four parts, named the Endless.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 225 and 226, page image read twice independently on 2026-12-23 (leaves n34 and n35; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.6.4
@@ -399,9 +431,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 225 and 226, page image r
 य एतमेवं विद्वांश्चतुष्कलं पादं ब्रह्मणो-  
 ऽनन्तवानित्युपास्ते ॥ ४ ॥  
 
-EN (ours): Whoever, knowing this so, meditates on this quarter of Brahman with four parts as the Endless, becomes endless in this world. That person wins endless worlds, whoever, knowing this so, meditates on this quarter of Brahman with four parts as the Endless.
+EN (ours): Whoever, knowing this, meditates on this quarter of Brahman with four parts as the Endless, becomes endless in this world. That person wins endless worlds, whoever, knowing this, meditates on this quarter of Brahman with four parts as the Endless.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 226, page image read twice independently on 2026-12-23 (leaf n35; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्वाꣳश्चतुष्कलं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.7.1
@@ -415,6 +448,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 226, page image read twice
 EN (ours): (The fire added:) A swan will tell you a quarter. When the next day came, he drove the cows on. Where they came to be toward evening, there he built up a fire, penned the cows, put on a fuel stick and sat down to the west of the fire, facing east.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 227, page image read twice independently on 2026-12-23 (leaf n36; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हꣳसस्ते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.7.2
@@ -425,6 +459,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 227, page image read twice
 EN (ours): A swan flew down to him and spoke to him: Satyakama! Yes, sir, he answered.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 227, page image read twice independently on 2026-12-23 (leaf n36; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, हꣳस (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.7.3
@@ -438,6 +473,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 227, page image read twice
 EN (ours): Let me tell you a quarter of Brahman, my dear. Tell me, sir. He said to him: Fire is a part, the sun is a part, the moon is a part, lightning is a part. This, my dear, is the quarter of Brahman with four parts, named the Luminous.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 227 and 228, page image read twice independently on 2026-12-23 (leaves n36 and n37; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.7.4
@@ -448,9 +484,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 227 and 228, page image r
 लोकाञ्जयति य एतमेवं विद्वांश्चतुष्कलं  
 पादं ब्रह्मणो ज्योतिष्मानित्युपास्ते ॥ ४ ॥  
 
-EN (ours): Whoever, knowing this so, meditates on this quarter of Brahman with four parts as the Luminous, becomes luminous in this world. That person wins luminous worlds, whoever, knowing this so, meditates on this quarter of Brahman with four parts as the Luminous.
+EN (ours): Whoever, knowing this, meditates on this quarter of Brahman with four parts as the Luminous, becomes luminous in this world. That person wins luminous worlds, whoever, knowing this, meditates on this quarter of Brahman with four parts as the Luminous.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 228, page image read twice independently on 2026-12-23 (leaf n37; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्वाꣳश्चतुष्कलं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.8.1
@@ -464,6 +501,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 228, page image read twice
 EN (ours): (The swan added:) A diver bird will tell you a quarter. When the next day came, he drove the cows on. Where they came to be toward evening, there he built up a fire, penned the cows, put on a fuel stick and sat down to the west of the fire, facing east.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 229, page image read twice independently on 2026-12-23 (leaf n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.8.2
@@ -474,7 +512,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 229, page image read twice
 EN (ours): A diver bird flew down to him and spoke to him: Satyakama! Yes, sir, he answered.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 229, page image read twice independently on 2026-12-23 (leaf n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तं for ह.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 229, page image read twice independently on 2026-12-23 (leaf n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तं प्रतिशुश्राव for ह प्रतिशुश्राव.
 
 ## 4.8.3
 
@@ -487,6 +526,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 229, page image read twice
 EN (ours): Let me tell you a quarter of Brahman, my dear. Tell me, sir. He said to him: Breath is a part, sight is a part, hearing is a part, mind is a part. This, my dear, is the quarter of Brahman with four parts, named the One with a Dwelling.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 229 and 230, page image read twice independently on 2026-12-23 (leaves n38 and n39; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 49, page image read once on 2026-12-23: agrees in words.
 
 ## 4.8.4
@@ -497,9 +537,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 229 and 230, page image r
 यति य एतमेवं विद्वांश्चतुष्कलं पादं  
 ब्रह्मण आयतनवानित्युपास्ते ॥ ४ ॥  
 
-EN (ours): Whoever, knowing this so, meditates on this quarter of Brahman with four parts as the One with a Dwelling, comes to have a dwelling in this world. That person wins worlds that have a dwelling, whoever, knowing this so, meditates on this quarter of Brahman with four parts as the One with a Dwelling.
+EN (ours): Whoever, knowing this, meditates on this quarter of Brahman with four parts as the One with a Dwelling, comes to have a dwelling in this world. That person wins worlds that have a dwelling, whoever, knowing this, meditates on this quarter of Brahman with four parts as the One with a Dwelling.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 230, page image read twice independently on 2026-12-23 (leaf n39; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्वांꣳश्चतुष्कलं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.9.1
@@ -511,6 +552,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 230, page image read twice
 EN (ours): He reached the teacher's house. The teacher spoke to him: Satyakama! Yes, sir, he answered.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 231, page image read twice independently on 2026-12-23 (leaf n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.9.2
@@ -522,6 +564,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 231, page image read twice
 EN (ours): My dear, you shine like one who knows Brahman. Who has taught you? He acknowledged: Others than human beings. But you yourself, sir, should tell me, as I wish.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 231, page image read twice independently on 2026-12-23 (leaf n40; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in भगवाꣳस्त्वेव (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading कामं for कामे.
 
 ## 4.9.3
@@ -531,9 +574,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 231, page image read twice
 तस्मै हैतदेवोवाचात्र ह न किंचन वीया-  
 येति वीयायेति ॥ ३ ॥  
 
-EN (ours): For I have heard from people like you, sir, that knowledge learned from a teacher is what reaches its best. To him he told this very thing. In it nothing was left out, nothing was left out.
+EN (ours): For I have heard from those like you, sir, that it is when learned from a teacher that knowledge reaches its best. To him he told this very thing. In it nothing was left out, nothing was left out.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 232, page image read twice independently on 2026-12-23 (leaf n41; see README.md), the two reads agreeing on every letter. The print writes ꣳ in श्रुतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading आचार्याद्ध्येव for आचार्याद्धैव; प्रापयतीति for प्रापतीति.
 
 ## 4.10.1
@@ -544,9 +588,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 232, page image read twice
 न्यानन्तेवासिनः समावर्तयंस्तं ह स्मै-  
 व न समावर्तयति ॥ १ ॥  
 
-EN (ours): Upakosala Kamalayana lived the student's life of chastity with Satyakama Jabala. For twelve years he tended his fires. (The teacher) let his other students go home, but him alone he did not let go home.
+EN (ours): Upakosala Kamalayana lived the student's life of chastity with Satyakama Jabala. For twelve years he tended that man's fires. (The teacher) let his other resident students go home, but him alone he did not let go home.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 233, page image read twice independently on 2026-12-23 (leaf n42; see README.md), the two reads agreeing on every letter. The print writes ꣳ in समावर्तयꣳस्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.10.2
@@ -556,9 +601,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 233, page image read twice
 चन्प्रब्रूह्यस्मा इति तस्मै हाप्रोच्यैव प्रवा-  
 सांचक्रे ॥ २ ॥  
 
-EN (ours): His wife said to him: The student is worn with discipline, and he has tended the fires well. Do not let the fires speak against you. Teach him. But he went away on a journey without telling him anything at all.
+EN (ours): (The teacher's) wife said to him: The student is worn with discipline, and he has tended the fires well. Do not let the fires speak against you. Teach him. But he went away on a journey without telling (the student) anything at all.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 233, page image read twice independently on 2026-12-23 (leaf n42; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading परिप्रवोचं प्रब्रूह्यस्मा for परिप्रवोचन्प्रब्रूह्यस्मा.
 
 ## 4.10.3
@@ -572,6 +618,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 233, page image read twice
 EN (ours): Out of sickness (of mind) he resolved not to eat. The teacher's wife said to him: Student, eat. Why do you not eat? He said: Many are these desires in this person, running in many directions. I am filled with sicknesses. I will not eat.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 234, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.10.4
@@ -584,6 +631,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 234, page image read twice
 EN (ours): Then the fires said together: The student is worn with discipline, and he has tended us well. Come, let us teach him. They said to him: Breath is Brahman, ka is Brahman, kha is Brahman.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 235, page image read twice independently on 2026-12-23 (leaf n44; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words (its 4.10.4 and 4.10.5).
 
 ## 4.10.5
@@ -596,6 +644,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 235, page image read twice
 EN (ours): He said: I understand that breath is Brahman, but ka and kha I do not understand. They said: What is ka (joy), that itself is kha (space); what is kha, that itself is ka. So they told him of breath and of its space.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 235, page image read twice independently on 2026-12-23 (leaf n44; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.11.1
@@ -607,6 +656,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 235, page image read twice
 EN (ours): Then the Garhapatya fire taught him: Earth, fire, food, the sun (are my forms). The person who is seen in the sun, that am I, that indeed am I.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 238, page image read twice independently on 2026-12-23 (leaf n47; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.11.2
@@ -617,9 +667,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 238, page image read twice
 वयं तं भुञ्जामोऽस्मिंश्च लोकेऽमुष्मिंश्च  
 य एतमेवं विद्वानुपास्ते ॥ २ ॥  
 
-EN (ours): Whoever, knowing this so, meditates on this, destroys evil action, comes to have a world, reaches the full span of life and lives long. That person's descendants do not perish. We take care of that person in this world and in that one, whoever, knowing this so, meditates on this.
+EN (ours): Whoever, knowing this, meditates on this, destroys evil action, comes to have a world, reaches the full span of life and lives long. That person's descendants do not perish. We take care of that person in this world and in that one, whoever, knowing this, meditates on this.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 238 and 239, page image read twice independently on 2026-12-23 (leaves n47 and n48; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भुञ्जामोऽस्मिꣳश्च, लोकेऽमुष्मिꣳश्च (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.12.1
@@ -632,6 +683,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 238 and 239, page image r
 EN (ours): Then the Anvaharyapachana fire taught him: Water, the directions, the stars, the moon (are my forms). The person who is seen in the moon, that am I, that indeed am I.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 240, page image read twice independently on 2026-12-23 (leaf n49; see README.md), the two reads agreeing on every letter. Both readers keyed हैनंमन्वाहार्य, from a dot over न in this scan; a second scan of the same print (archive.org `wg1062`, leaf n52) has no dot there, so the dot is taken as a mark on the first copy and हैनमन्वाहार्य is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.12.2
@@ -642,9 +694,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 240, page image read twice
 वयं तं भुञ्जामोऽस्मिंश्च लोकेऽमुष्मिंश्च  
 य एतमेवं विद्वानुपास्ते ॥ २ ॥  
 
-EN (ours): Whoever, knowing this so, meditates on this, destroys evil action, comes to have a world, reaches the full span of life and lives long. That person's descendants do not perish. We take care of that person in this world and in that one, whoever, knowing this so, meditates on this.
+EN (ours): Whoever, knowing this, meditates on this, destroys evil action, comes to have a world, reaches the full span of life and lives long. That person's descendants do not perish. We take care of that person in this world and in that one, whoever, knowing this, meditates on this.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 240, page image read twice independently on 2026-12-23 (leaf n49; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भुञ्जामोऽस्मिꣳश्च, लोकेऽमुष्मिꣳश्च (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.13.1
@@ -657,6 +710,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 240, page image read twice
 EN (ours): Then the Ahavaniya fire taught him: Breath, space, the sky, lightning (are my forms). The person who is seen in the lightning, that am I, that indeed am I.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 241, page image read twice independently on 2026-12-23 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 4.13.2
@@ -667,9 +721,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 241, page image read twice
 वयं तं भुञ्जामोऽस्मिंश्च लोकेऽमुष्मिं-  
 श्च य एतमेवं विद्वानुपास्ते ॥ २ ॥  
 
-EN (ours): Whoever, knowing this so, meditates on this, destroys evil action, comes to have a world, reaches the full span of life and lives long. That person's descendants do not perish. We take care of that person in this world and in that one, whoever, knowing this so, meditates on this.
+EN (ours): Whoever, knowing this, meditates on this, destroys evil action, comes to have a world, reaches the full span of life and lives long. That person's descendants do not perish. We take care of that person in this world and in that one, whoever, knowing this, meditates on this.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 241, page image read twice independently on 2026-12-23 (leaf n50; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भुञ्जामोऽस्मिꣳश्च, लोकेऽमुष्मिꣳश्च (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading सर्वंमायुरेति for सर्वमायुरेति.
 
 ## 4.14.1
@@ -682,6 +737,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 241, page image read twice
 EN (ours): They said: Upakosala, my dear, this is for you the knowledge of us and the knowledge of the self. But the teacher will tell you the way. His teacher came back. The teacher spoke to him: Upakosala!
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 242, page image read twice independently on 2026-12-23 (leaf n51; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तेऽस्माद्विद्यात्मविद्या for तेऽस्मद्विद्यात्मविद्या.
 
 ## 4.14.2
@@ -693,10 +749,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 242, page image read twice
 इतीहाग्नीनभ्यूदे किं नु सोम्य किल ते  
 ऽवोचन्निति ॥ २ ॥  
 
-EN (ours): Yes, sir, he answered. My dear, your face shines like the face of one who knows Brahman. Who has taught you? Who would teach me, sir? he said, as if hiding it. These, which now look like this, looked otherwise (before): so he spoke of the fires. What did they tell you, my dear?
+EN (ours): Yes, sir, he answered. My dear, your face shines like the face of one who knows Brahman. Who has taught you? Who would teach me, sir? he said, as if hiding it. Surely these, (now) like this, (were) otherwise (before): so he spoke here of the fires. What did they tell you, my dear?
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 242, page image read twice independently on 2026-12-23 (leaf n51; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading हा for ह.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 242, page image read twice independently on 2026-12-23 (leaf n51; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading हा प्रतिशुश्राव for ह प्रतिशुश्राव.
 
 ## 4.14.3
 
@@ -709,6 +766,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 242, page image read twice
 EN (ours): This, he acknowledged. (The teacher said:) It was the worlds, my dear, that they told you of. But I will tell you that (which you wish to hear). As water does not cling to a lotus leaf, so evil action does not cling to one who knows this. Tell me, sir. He said to him:
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 242, page image read twice independently on 2026-12-23 (leaf n51; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
 
 ## 4.15.1
@@ -718,9 +776,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 242, page image read twice
 तद्यद्यप्यस्मिन्सर्पिर्वोदकं वा सिञ्चति व-  
 र्त्मनी एव गच्छति ॥ १ ॥  
 
-EN (ours): The person who is seen in the eye, that is the self, he said. This is the deathless, the fearless; this is Brahman. So even if someone pours ghee or water into this (eye), it goes only to the two lids.
+EN (ours): The person who is seen in the eye: This is the self, he said. This is the deathless, the fearless; this is Brahman. So even if someone pours ghee or water into this (eye), it goes only to the two lids.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 244, page image read twice independently on 2026-12-23 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading सिञ्चन्ति for सिञ्चति.
 
 ## 4.15.2
@@ -732,6 +791,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 244, page image read twice
 EN (ours): They call this one Samyadvama, for to this one all lovely things come together. All lovely things come together to whoever knows this.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 245, page image read twice independently on 2026-12-23 (leaf n54; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
 
 ## 4.15.3
@@ -743,6 +803,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 245, page image read twice
 EN (ours): And this very one is Vamani, for this one leads all lovely things. Whoever knows this leads all lovely things.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 245, page image read twice independently on 2026-12-23 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
 
 ## 4.15.4
@@ -754,6 +815,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 245, page image read twice
 EN (ours): And this very one is Bhamani, for this one shines in all the worlds. Whoever knows this shines in all the worlds.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 246, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
 
 ## 4.15.5
@@ -768,9 +830,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 246, page image read twice
 प्रतिपद्यमाना इमं मानवमावर्तं नावर्त-  
 न्ते नावर्तन्ते ॥ ५ ॥  
 
-EN (ours): Now, whether people perform the funeral rites for such a person or not, they go to the flame; from the flame to the day; from the day to the fortnight of the waxing moon; from the fortnight of the waxing moon to the six months in which (the sun) goes north; from the months to the year; from the year to the sun; from the sun to the moon; from the moon to the lightning. There a person who is not human leads them to Brahman. This is the path of the gods, the path of Brahman. Those who go by it do not return to this human whirl, do not return.
+EN (ours): Now, whether people perform the funeral rites for such a person or not, they go into the flame; from the flame into the day, from the day into the fortnight of the waxing moon, from the fortnight of the waxing moon into the six months when (the sun) goes north, from the months into the year, from the year into the sun, from the sun into the moon, from the moon into the lightning. There a person who is not human leads them to Brahman. This is the path of the gods, the path of Brahman. Those who go by it do not return to this human whirl, do not return.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 246, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मासाꣳस्तान्मासेभ्यः, संवत्सरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading मासाꣳस्तान्मासेभ्य for मासाꣳस्तान्मासेभ्यः (its 4.15.5 and 4.15.6).
 
 ## 4.16.1
@@ -783,6 +846,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 246, page image read twice
 EN (ours): The one that blows here is the sacrifice. Moving, it purifies all this. Because, moving, it purifies all this, it is itself the sacrifice. Mind and speech are its two tracks.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 249, page image read twice independently on 2026-12-23 (leaf n58; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यन्निदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
 
 ## 4.16.2
@@ -795,6 +859,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 249, page image read twice
 EN (ours): One of these the Brahma priest makes ready with the mind; the other the Hotri, the Adhvaryu and the Udgatri priests make ready with speech. When the morning recitation has begun and, before its closing verse, the Brahma priest speaks out,
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 250, page image read twice independently on 2026-12-23 (leaf n59; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्करोति, होताध्वर्युरुद्गातान्यतराꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading सꣳस्कांरोति for सꣳस्करोति; व्यववदति for व्यवदति.
 
 ## 4.16.3
@@ -805,9 +870,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 250, page image read twice
 रिष्यति यज्ञं रिष्यन्तं यजमानोऽनुरि-  
 ष्यति स इष्ट्वा पापीयान्भवति ॥ ३ ॥  
 
-EN (ours): he makes ready only the one track, and the other is lost. Just as a one-footed person walking, or a chariot moving on one wheel, comes to harm, so that sacrifice comes to harm. When the sacrifice comes to harm, the sacrificer comes to harm after it. Having sacrificed, that person becomes worse off.
+EN (ours): he makes ready only the one track, and the other is lost. Just as a one-footed person walking, or a chariot moving on one wheel, comes to harm, in the same way the sacrifice of this (sacrificer) comes to harm. When the sacrifice comes to harm, the sacrificer comes to harm after it. Having sacrificed, that person becomes worse off.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 250, page image read twice independently on 2026-12-23 (leaf n59; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वर्तनीꣳ, सꣳस्करोति, यज्ञꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading दृष्ट्वा for इष्ट्वा.
 
 ## 4.16.4
@@ -819,7 +885,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 250, page image read twice
 EN (ours): But when the morning recitation has begun and the Brahma priest does not speak out before its closing verse, they make ready both tracks, and neither is lost.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 251, page image read twice independently on 2026-12-23 (leaf n60; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्कुर्वन्ति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading अथचक्राभ्या for अथ; व्यववदत्युभे for व्यवदत्युभे.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 251, page image read twice independently on 2026-12-23 (leaf n60; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्कुर्वन्ति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading अथचक्राभ्या यत्रोपाकृते for अथ यत्रोपाकृते; व्यववदत्युभे for व्यवदत्युभे.
 
 ## 4.16.5
 
@@ -828,9 +895,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 251, page image read twice
 प्रतितिष्ठति यज्ञं प्रतितिष्ठन्तं यजमानो-  
 ऽनुप्रतितिष्ठति स इष्ट्वा श्रेयान्भवति ॥ ५ ॥  
 
-EN (ours): Just as a person walking on both feet, or a chariot moving on both wheels, stands firm, so that sacrifice stands firm. When the sacrifice stands firm, the sacrificer stands firm after it. Having sacrificed, that person becomes better off.
+EN (ours): Just as a person walking on both feet, or a chariot moving on both wheels, stands firm, in the same way the sacrifice of this (sacrificer) stands firm. When the sacrifice stands firm, the sacrificer stands firm after it. Having sacrificed, that person becomes better off.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 251, page image read twice independently on 2026-12-23 (leaf n60; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 51, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.1
@@ -842,6 +910,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 251, page image read twice
 EN (ours): Prajapati brooded over the worlds. As they were brooded over, he drew out their essences: fire from the earth, air from the space between, the sun from the sky.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 252, page image read twice independently on 2026-12-23 (leaf n61; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तप्यमानानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.2
@@ -853,6 +922,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 252, page image read twice
 EN (ours): He brooded over these three deities. As they were brooded over, he drew out their essences: the Rig verses from fire, the Yajus formulas from air, the Samans from the sun.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 252, page image read twice independently on 2026-12-23 (leaf n61; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तप्यमानानाꣳ, वायोर्यजूꣳषि (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.3
@@ -864,6 +934,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 252, page image read twice
 EN (ours): He brooded over this threefold knowledge. As it was brooded over, he drew out its essences: bhuh from the Rig verses, bhuvah from the Yajus formulas, svah from the Samans.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 252 and 253, page image read twice independently on 2026-12-23 (leaves n61 and n62; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.4
@@ -872,9 +943,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 252 and 253, page image r
 जुहुयादृचामेव तद्रसेनर्चां वीर्येणर्चां य-  
 ज्ञस्य विरिष्टं संदधाति ॥ ४ ॥  
 
-EN (ours): So if harm comes from the Rig verses, one should make an offering in the Garhapatya fire (with the words): Bhuh, svaha! By the very essence of the Rig verses, by the strength of the Rig verses, one so mends the harm done to the sacrifice through the Rig verses.
+EN (ours): So if harm comes from the Rig verses, one should make an offering in the Garhapatya fire (with the words): bhuh, svaha! By the very essence of the Rig verses, by the strength of the Rig verses, one so mends the harm done to the sacrifice through the Rig verses.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 253, page image read twice independently on 2026-12-23 (leaf n62; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विरिष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading एतद्यद्ध्यृक्तो for तद्यदृक्तो.
 
 ## 4.17.5
@@ -884,10 +956,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 253, page image read twice
 जुषां वीर्येण यजुषां यज्ञस्य विरिष्टं सं-  
 दधाति ॥ ५ ॥  
 
-EN (ours): If harm comes from the Yajus formulas, one should make an offering in the southern fire (with the words): Bhuvah, svaha! By the very essence of the Yajus formulas, by the strength of the Yajus formulas, one so mends the harm done to the sacrifice through the Yajus formulas.
+EN (ours): If harm comes from the Yajus formulas, one should make an offering in the southern fire (with the words): bhuvah, svaha! By the very essence of the Yajus formulas, by the strength of the Yajus formulas, one so mends the harm done to the sacrifice through the Yajus formulas.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 253, page image read twice independently on 2026-12-23 (leaf n62; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विरिष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading अथ for स.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 253, page image read twice independently on 2026-12-23 (leaf n62; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विरिष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading अथ यदि for स यदि.
 
 ## 4.17.6
 
@@ -896,9 +969,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 253, page image read twice
 साम्नां वीर्येण साम्नां यज्ञस्य विरिष्टं  
 संदधाति ॥ ६ ॥  
 
-EN (ours): And if harm comes from the Samans, one should make an offering in the Ahavaniya fire (with the words): Svah, svaha! By the very essence of the Samans, by the strength of the Samans, one so mends the harm done to the sacrifice through the Samans.
+EN (ours): And if harm comes from the Samans, one should make an offering in the Ahavaniya fire (with the words): svah, svaha! By the very essence of the Samans, by the strength of the Samans, one so mends the harm done to the sacrifice through the Samans.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 254, page image read twice independently on 2026-12-23 (leaf n63; see README.md), the two reads agreeing on every letter. The print numbers this passage १; it is numbered 6 by its place. The print writes ꣳ in विरिष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.7
@@ -910,6 +984,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 254, page image read twice
 EN (ours): It is as one would join gold with salt, silver with gold, tin with silver, lead with tin, iron with lead, wood with iron, and wood with leather.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 254, page image read twice independently on 2026-12-23 (leaf n63; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सुवर्णꣳ, रजतꣳ, सीसꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.8
@@ -922,6 +997,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 254, page image read twice
 EN (ours): So, by the strength of these worlds, of these deities, of this threefold knowledge, one mends the harm done to the sacrifice. Healed as by medicine is the sacrifice in which there is a Brahma priest who knows this.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 254, page image read twice independently on 2026-12-23 (leaf n63; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विरिष्टꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.9
@@ -933,6 +1009,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 254, page image read twice
 EN (ours): That sacrifice slopes to the north in which there is a Brahma priest who knows this. Of the Brahma priest who knows this there is this verse: Wherever (the rite) turns back, there he goes.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 255, page image read twice independently on 2026-12-23 (leaf n64; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in भवत्येवंविदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.
 
 ## 4.17.10
@@ -942,7 +1019,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 255, page image read twice
 ंश्चर्त्विजोऽभिरक्षति तस्मादेवंविदमेव  
 ब्रह्माणं कुर्वीत नानेवंविदं नानेवंविदम् ॥ १० ॥  
 
-EN (ours): The thoughtful Brahma, alone among the priests, protects the Kurus as a mare (protects her riders). The Brahma priest who knows this protects the sacrifice, the sacrificer and all the priests. Therefore one should make only a person who knows this the Brahma priest, not one who does not know this, not one who does not know this.
+EN (ours): The thoughtful Brahma priest, alone among the priests, protects the Kurus as a mare (protects her riders). The Brahma priest who knows this protects the sacrifice, the sacrificer and all the priests. Therefore one should make only a person who knows this the Brahma priest, not one who does not know this, not one who does not know this.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 255 and 256, page image read twice independently on 2026-12-23 (leaves n64 and n65; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यजमानꣳ, सर्वाꣳश्चर्त्विजोऽभिरक्षति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 52, page image read once on 2026-12-23: agrees in words.

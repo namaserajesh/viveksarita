@@ -4,22 +4,23 @@ The *Chandogya Upanishad*: eight adhyayas, 154 khandas, 629 passages, all stored
 
 | Adhyaya | File | Khandas | Passages | Print-checked | Witness-checked |
 |---|---|---|---|---|---|
-| 1 | [`chandogya-1.md`](chandogya-1.md) | 13 | 104 | 76 | 28 |
-| 2 | [`chandogya-2.md`](chandogya-2.md) | 24 | 82 | 65 | 17 |
-| 3 | [`chandogya-3.md`](chandogya-3.md) | 19 | 95 | 70 | 25 |
+| 1 | [`chandogya-1.md`](chandogya-1.md) | 13 | 104 | 78 | 26 |
+| 2 | [`chandogya-2.md`](chandogya-2.md) | 24 | 82 | 67 | 15 |
+| 3 | [`chandogya-3.md`](chandogya-3.md) | 19 | 95 | 71 | 24 |
 | 4 | [`chandogya-4.md`](chandogya-4.md) | 17 | 78 | 51 | 27 |
 | 5 | [`chandogya-5.md`](chandogya-5.md) | 24 | 88 | 66 | 22 |
-| 6 | [`chandogya-6.md`](chandogya-6.md) | 16 | 69 | 52 | 17 |
-| 7 | [`chandogya-7.md`](chandogya-7.md) | 26 | 51 | 37 | 14 |
+| 6 | [`chandogya-6.md`](chandogya-6.md) | 16 | 69 | 54 | 15 |
+| 7 | [`chandogya-7.md`](chandogya-7.md) | 26 | 51 | 39 | 12 |
 | 8 | [`chandogya-8.md`](chandogya-8.md) | 15 | 62 | 49 | 13 |
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the Vani Vilas print of Shankara's text,
 the print already chosen for the Katha, Mundaka, Prashna and Mandukya (Rajesh Namase, 2026-12-03); that the same
 choice holds for the Chandogya is inferred from that decision and not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English, drafted adhyaya by adhyaya (see Meanings below). Stage 4 (indexes,
-MAP rows, caution lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The
-text is registered in `docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English, drafted adhyaya by adhyaya (see Meanings below). Stage 5 (a
+fresh-context review, one reviewer to an adhyaya, then one pass across the eight for terms) was done on 2026-12-23 and
+its fixes are in the files. Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below is a draft.
+The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** The 1925 Nirnaya Sagar print heads the text छान्दोग्योपनिषत् ॥ ९ ॥ (the ninth Upanishad in its book) and
 closes it इति छान्दोग्योपनिषत्संपूर्णा ॥ ९ ॥, so the registry's Devanagari title is छान्दोग्योपनिषत्. The base print,
@@ -35,8 +36,8 @@ Guide with a `Guide: yes` line. Twelve short excerpts of this Upanishad were alr
 > begins (1.1.1). The gods, fighting the demons, find that only the chief breath cannot be pierced by evil (1.2.7).
 > The Udgitha is then the sun and the breath (1.3.1, 1.5.3), and Om the fearless sound that the gods, afraid of death,
 > entered (1.4.4). A golden person is seen in the sun and in the eye (1.6.6, 1.7.5). Three men trace the chant back to
-> space (1.9.1). Ushasti, starving, eats another man's leavings and then teaches the priests their own deities
-> (1.10.3, 1.11.5). Dogs sing for food (1.12.5), and the adhyaya ends with the meaning of the chant's wordless
+> space (1.9.1). Ushasti, starving, eats another man's leftovers and then teaches the priests their own deities
+> (1.10.5, 1.11.5). Dogs sing for food (1.12.5), and the adhyaya ends with the meaning of the chant's wordless
 > syllables (1.13.1).
 >
 > The second adhyaya teaches meditation on the sung Saman, and begins by calling it good (2.1.1). It finds the chant's
@@ -46,12 +47,12 @@ Guide with a `Guide: yes` line. Twelve short excerpts of this Upanishad were alr
 > (2.21.1). The last khandas turn to ways of singing (2.22.1), the three branches of dharma and the sound Om (2.23.1
 > to 2.23.3), and the sacrificer's own world (2.24.1 to 2.24.16).
 >
-> The adhyaya opens with the sun as the honey of the gods, gathered from the Vedas (3.1.1 to 3.5.4). Five groups of
-> gods live on it, and one who knows this comes to where the sun neither rises nor sets (3.6.1 to 3.11.3). The Gayatri
-> is all that has come to be (3.12.1), and the light beyond the sky is the light within a person (3.13.7). Shandilya
-> teaches that all this is Brahman, the self within the heart (3.14.1 to 3.14.4). A prayer for a son follows (3.15.1
-> to 3.15.7), then a person's life as a sacrifice (3.16.1 to 3.17.7). Mind, space and the sun are each meditated on as
-> Brahman (3.18.1 to 3.19.4).
+> The third adhyaya opens with the sun as the honey of the gods, gathered from the Vedas (3.1.1 to 3.5.4). Five groups
+> of gods live on it, and for one who knows this the sun neither rises nor sets (3.6.1 to 3.11.3). The Gayatri is all
+> that has come to be (3.12.1), and the light beyond the sky is the light within a person (3.13.7). Shandilya teaches
+> that all this is Brahman, the self within the heart (3.14.1 to 3.14.4). A prayer for a son's long life follows
+> (3.15.1 to 3.15.7), then a person's life as a sacrifice (3.16.1 to 3.17.7). Mind, space and the sun are each
+> meditated on as Brahman (3.18.1 to 3.19.4).
 >
 > Adhyaya 4 teaches through stories. Generous Janashruti overhears swans praise Raikva, the man with the cart, and
 > seeks him out (4.1 to 4.2). Raikva teaches that air among the gods and breath in a person gather in all else (4.3).
@@ -60,26 +61,27 @@ Guide with a `Guide: yes` line. Twelve short excerpts of this Upanishad were alr
 > taught by the fires (4.10 to 4.14), then learns of the person in the eye and the path to Brahman (4.15). The close
 > concerns the silent Brahma priest who mends the sacrifice (4.16 to 4.17).
 >
-> The senses dispute which of them is best, each leaves the body in turn, and all find they cannot stay without breath
-> (5.1.6 to 5.1.12). A rite for greatness follows (5.2.4 to 5.2.8). Shvetaketu cannot answer a king's five questions,
-> so his father goes to learn (5.3.1 to 5.3.7). The king teaches five fires, from heaven to woman, through which water
-> becomes a person (5.4.1 to 5.9.1), then the two paths after death and the return to birth (5.10.1 to 5.10.8). Last,
-> six householders learn from Ashvapati that each has known only a part of the Vaishvanara self (5.11.1 to 5.18.2),
-> and that eating with this knowledge is itself the fire offering (5.19.1 to 5.24.5).
+> The breaths dispute which of them is best. Speech, sight, hearing and mind each leave the body for a year, but when
+> breath begins to go the others cannot stay (5.1.6 to 5.1.12). A rite for greatness follows (5.2.4 to 5.2.8).
+> Shvetaketu cannot answer a king's five questions, so his father goes to learn (5.3.1 to 5.3.7). The king teaches
+> five fires, from heaven to woman, through which water becomes a person (5.4.1 to 5.9.1), then the two paths after
+> death and the return to birth (5.10.1 to 5.10.8). Last, five great householders and Uddalaka learn from Ashvapati
+> that each has known only a part of the Vaishvanara self (5.11.1 to 5.18.2), and that eating with this knowledge is
+> itself the fire offering (5.19.1 to 5.24.5).
 >
 > Uddalaka Aruni teaches his son Shvetaketu, who has come home from twelve years of study proud of his learning
-> (6.1.2). He asks about the instruction by which the unheard becomes heard (6.1.3). In the beginning there was being
-> alone, one only (6.2.1); from it came heat, water and food (6.2.3, 6.2.4), and these three make up everything, the
-> person included (6.3 to 6.6). A fast shows the son that mind depends on food (6.7). Then come sleep, honey, rivers,
-> a tree, a banyan seed, salt in water, a traveler with eyes bound, a dying person and a trial by hot iron (6.8 to
-> 6.16). Nine times the father ends: you are that, Shvetaketu (first in 6.8.7).
+> (6.1.2). The father asks about the teaching by which the unheard becomes heard (6.1.3). In the beginning there was
+> being alone, one only (6.2.1); from it came heat, from heat water, and from water food (6.2.3, 6.2.4), and these
+> three make up everything, the person included (6.3 to 6.6). A fast shows the son that mind depends on food (6.7).
+> Then come sleep, honey, rivers, a tree, a banyan seed, salt in water, a traveler with eyes bound, a dying person and
+> a trial by a heated axe (6.8 to 6.16). Nine times the father ends: you are that, Shvetaketu (first in 6.8.7).
 >
-> Narada, who has learned every science, comes to Sanatkumara in sorrow because he does not know the self (7.1.1 to
-> 7.1.3). He is told that all his learning is only name, and is led up a ladder, each step greater than the last:
-> speech, mind, resolve, awareness, contemplation, understanding, strength, food, water, heat, space, memory, hope and
-> breath (7.1.4 to 7.15.4). A second chain leads from truth back to happiness, and happiness is found only in the vast
-> (7.16.1 to 7.23.1). The vast is where one sees nothing else (7.24.1); it is everywhere, it is I, it is the self
-> (7.25.1, 7.25.2). From the self all comes, and the knots are untied (7.26.1, 7.26.2).
+> Narada, who has learned a long list of sciences, comes to Sanatkumara in sorrow because he does not know the self
+> (7.1.1 to 7.1.3). He is told that all his learning is only name, and is led up a ladder, each step greater than the
+> last: speech, mind, resolve, awareness, contemplation, understanding, strength, food, water, heat, space, memory,
+> hope and breath (7.1.4 to 7.15.4). A second chain leads from truth back to happiness, and happiness is found only in
+> the vast (7.16.1 to 7.23.1). The vast is where a person sees no other thing (7.24.1); it is everywhere, it is I, it
+> is the self (7.25.1, 7.25.2). From the self all comes, and the knots are untied (7.26.1, 7.26.2).
 >
 > The adhyaya opens with the small space in the heart, as great as the space outside, where the self is, untouched by
 > age and death (8.1.1 to 8.1.5). True desires lie there covered by untruth, like buried gold walked over daily
@@ -126,6 +128,9 @@ it.
   show what both readers keyed, four are the places above where the readers differed, and one is 4.12.1. Where the
   print itself has an unexpected reading it is kept and its Check line says so: no य after स in 2.11.2, no तृप्यति and
   no इति in 5.23.2, आगच्छमाह in 6.10.2, and a nasal sign printed without its tail in 3.16.5.
+- **Edition lines.** The text's first edition in the registry is volume 6, which holds adhyayas 1 to 3. Every passage
+  of adhyayas 4 to 8 carries the line `Edition: vani-vilas-sankara-works-7-1910`, so each passage is credited to the
+  volume it was copied from.
 - **No mark is supplied and no letter corrected from the witness.** The stored text is the print's throughout,
   including its slips (see Meanings).
 - **Vedic nasal sign:** the print writes ꣳ throughout; it is written ं, the library's rule, and each Check line names
@@ -155,26 +160,28 @@ No e-text was used for the text, and none was opened by the readers.
 
 | Status | Count |
 |---|---|
-| print-checked | 466 (both reads match letter for letter, or differed by one mark settled on two scans of the print, and the witness does not differ in words) |
-| witness-checked | 163 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
+| print-checked | 475 (both reads match letter for letter, or differed by one mark settled on two scans of the print, and the witness does not differ in words) |
+| witness-checked | 154 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
 | single-source | 0 |
 | doubtful | 0 |
 
-A difference of spelling, sandhi, avagraha, word division or danda in the witness does not lower a status; a likely
-misprint in the witness is counted as a difference in words, the stricter reading of the rule, as in the Prashna. The
-comparison was made by script over each whole adhyaya, after setting aside the Vedic nasal sign, anusvara against
-class nasal, doubled consonants, avagraha and ordinary sandhi at word joins; what it set aside as sandhi was read
-through by hand. Many of the witness's differing readings are plain slips of its small type (तत्त्वममि for तत्त्वमसि
-in 6.16.3); they are recorded all the same.
+A difference of spelling, sandhi, avagraha, word division or danda in the witness does not lower a status, and neither
+does a doubled consonant that is spelling only (भिन्द्धि and भिन्धि, उपास्स्व and उपास्व) or a figure after a
+prolonged vowel. A different letter in a word does: a vowel of another length, ष for श in a name, ब for व, a visarga
+lost where no sandhi drops it, a letter missing or added. Such a reading is counted as a difference in words even
+where it is likely a slip of the witness, the stricter reading of the rule, as in the Prashna. The comparison was made
+by script over each whole adhyaya; what it set aside as sandhi or spelling was read through by hand (40 places). Many
+of the witness's differing readings are plain slips of its small type (तत्त्वममि for तत्त्वमसि in 6.16.3); they are
+recorded all the same.
 
 **Adhyaya 1, witness-checked:** 1.1.3, 1.1.5, 1.1.8, 1.2.3, 1.2.6, 1.2.7, 1.2.10, 1.2.11, 1.2.13, 1.3.5, 1.3.6, 1.3.7,
-1.4.3, 1.5.2, 1.5.4, 1.5.5, 1.6.8, 1.7.7, 1.8.3, 1.8.5, 1.8.7, 1.9.3, 1.10.4, 1.11.2, 1.12.5, 1.13.1, 1.13.2, 1.13.3.
+1.4.3, 1.5.2, 1.5.4, 1.5.5, 1.6.8, 1.7.7, 1.8.3, 1.8.5, 1.8.7, 1.9.3, 1.10.4, 1.11.2, 1.12.5, 1.13.2.
 
-**Adhyaya 2, witness-checked:** 2.1.1, 2.1.2, 2.2.1, 2.3.1, 2.9.4, 2.10.6, 2.11.2, 2.12.2, 2.13.1, 2.16.2, 2.19.2,
-2.22.5, 2.24.4, 2.24.8, 2.24.12, 2.24.13, 2.24.16.
+**Adhyaya 2, witness-checked:** 2.1.1, 2.1.2, 2.2.1, 2.9.4, 2.10.6, 2.11.2, 2.12.2, 2.13.1, 2.16.2, 2.19.2, 2.22.5,
+2.24.4, 2.24.8, 2.24.13, 2.24.16.
 
 **Adhyaya 3, witness-checked:** 3.1.1, 3.1.2, 3.2.2, 3.3.3, 3.6.3, 3.7.4, 3.9.3, 3.10.3, 3.10.4, 3.11.3, 3.12.9,
-3.13.3, 3.14.1, 3.15.1, 3.15.7, 3.16.5, 3.16.6, 3.17.2, 3.17.3, 3.17.5, 3.17.7, 3.18.2, 3.18.6, 3.19.2, 3.19.3.
+3.13.3, 3.14.1, 3.15.1, 3.15.7, 3.16.5, 3.16.6, 3.17.2, 3.17.3, 3.17.5, 3.18.2, 3.18.6, 3.19.2, 3.19.3.
 
 **Adhyaya 4, witness-checked:** 4.1.1, 4.1.2, 4.1.3, 4.1.4, 4.1.5, 4.1.6, 4.1.7, 4.1.8, 4.2.2, 4.2.5, 4.4.1, 4.4.2,
 4.4.5, 4.8.2, 4.9.2, 4.9.3, 4.10.2, 4.13.2, 4.14.1, 4.14.2, 4.15.1, 4.15.5, 4.16.2, 4.16.3, 4.16.4, 4.17.4, 4.17.5.
@@ -182,11 +189,10 @@ in 6.16.3); they are recorded all the same.
 **Adhyaya 5, witness-checked:** 5.1.1, 5.1.15, 5.2.7, 5.2.8, 5.3.1, 5.3.2, 5.3.4, 5.3.5, 5.3.6, 5.5.1, 5.10.7, 5.11.1,
 5.11.2, 5.11.4, 5.13.2, 5.17.2, 5.18.1, 5.18.2, 5.19.2, 5.22.2, 5.23.2, 5.24.1.
 
-**Adhyaya 6, witness-checked:** 6.1.1, 6.2.3, 6.3.1, 6.3.4, 6.4.7, 6.7.3, 6.7.5, 6.7.6, 6.10.1, 6.10.2, 6.12.1,
-6.12.2, 6.13.1, 6.13.2, 6.15.1, 6.16.2, 6.16.3.
+**Adhyaya 6, witness-checked:** 6.1.1, 6.2.3, 6.3.1, 6.3.4, 6.4.7, 6.7.3, 6.7.5, 6.7.6, 6.10.1, 6.10.2, 6.13.1,
+6.13.2, 6.15.1, 6.16.2, 6.16.3.
 
-**Adhyaya 7, witness-checked:** 7.1.1, 7.1.4, 7.2.1, 7.3.1, 7.4.1, 7.4.2, 7.4.3, 7.5.3, 7.6.1, 7.9.1, 7.10.2, 7.15.3,
-7.20.1, 7.26.2.
+**Adhyaya 7, witness-checked:** 7.1.1, 7.1.4, 7.2.1, 7.3.1, 7.4.1, 7.4.2, 7.4.3, 7.5.3, 7.6.1, 7.9.1, 7.10.2, 7.26.2.
 
 **Adhyaya 8, witness-checked:** 8.1.4, 8.2.8, 8.3.3, 8.5.1, 8.5.3, 8.7.4, 8.8.3, 8.10.3, 8.11.1, 8.11.2, 8.12.3,
 8.13.1, 8.14.1.
@@ -207,31 +213,49 @@ Conventions, shared with the library's other Upanishads: आत्मन् is "
 and the parts of a Saman keep their names (hinkara, prastava, udgitha, pratihara, upadrava, nidhana). Chant syllables
 are written as sounds and not translated. Words in parentheses are supplied. Because eight translators worked side by
 side, a few terms are not yet the same in every adhyaya (तेजस् is "heat" in adhyaya 6 and "brilliance" or "brightness"
-where it is a gift beside glory; भगवः is "sir"); making them one is part of the stage 5 review.
+where it is a gift beside glory; भगवः is "sir"); the stage 5 review made them one, and where a word still differs
+between two adhyayas the term list or the passage's note gives the reason.
 
 ### Adhyaya 1
 
 Terms fixed in this adhyaya: अक्षर "syllable" (the syllable Om, and the syllables of the word Udgitha); उद्गायति
-"sings aloud" (the verb behind Udgitha and Udgatri; kept apart from गायति, "sings"); आगायति, आगाता, आगान "wins by
-singing" (the prefix gives the sense of gaining something through the song); रस "essence" (one word for the whole
-chain of 1.1.2 and the name in 1.2.10); काम "desire" (kept apart from आशिस्, "wish" (1.3.8)); आपयिता; समर्धयिता "one
-who brings desires to attainment; one who brings desires to fulfillment" (two different verbs, kept apart); समृद्धि,
-समृध्यते "fulfillment, be fulfilled" (one word in 1.1.8, 1.3.8 and 1.3.12); उपव्याख्यान "further explanation" (refrain
-of 1.1.1, 1.1.10 and 1.4.1); उपनिषद् "secret teaching" (a common noun in 1.1.10 and 1.13.4); त्रयी विद्या "the
-threefold knowledge" (the three Vedas; keeps विद्या as "knowledge"); पाप्मन्, पाप "evil" (what the demons pierce with,
-and what the golden person rises above); अध्यात्मम् / अधिदैवतम् "in relation to the self / in relation to the deities"
-(a fixed pair that opens and closes sections); स्वर "sound" (one word in 1.3.2, 1.4.3 to 1.4.5 and 1.8.4; written
-svara only in 1.13.2, where it is itself a chant syllable); प्रणव "the pranava" (kept as a name, since khanda 1.5 sets
-it beside the Udgitha); अन्तरिक्ष "the space between" (kept apart from आकाश, "space"; the Aitareya lines use the same
-words); द्यौः "the sky" (kept apart from स्वर्ग, "heaven", "heavenly"); वायु "air" (kept apart from प्राण, "breath";
-as in the Aitareya); गेष्ण "joint" (Shankara's reading in 1.6.8 and 1.7.5); गति "what a thing goes back to" (the
-repeated question of khandas 1.8 and 1.9); प्रतिष्ठा, अप्रतिष्ठित "foundation, without foundation" (1.8.6 and 1.8.7
-turn on the same word); परोवरीयस् "ever higher and better" (the refrain of 1.9.2 to 1.9.4); छन्दस् "meter" (1.3.10 and
-1.4.2); स्तोम "hymn form" (the arrangement of verses in a chant of praise); स्तु "sing praise" (kept apart from गायति,
-"sings"); स्तोभ "chant syllable" (1.13.3); आर्त्विज्य "priestly office" (1.10.6 and 1.11.2 to 1.11.3); होतृ "the Hotri
-priest" (formed like the names of the other priests); उच्छिष्ट "leavings" (food or drink left from another's meal);
-भगवत् "sir" (respectful address among teachers, priests and the king, and by the dogs); अन्नवान् अन्नादः "rich in food
-and an eater of food" (formula of 1.3.7 and 1.13.4).
+"sings aloud" (the verb behind Udgitha and Udgatri; kept apart from गायति, "sings"; in 1.10.10, 1.11.6 and 1.11.7
+"sing the Udgitha", to match the verbs of the other two priests); आगायति, आगाता, आगान "wins by singing" (the prefix
+gives the sense of gaining something through the song); रस "essence" (one word for the whole chain of 1.1.2 and the
+name in 1.2.10); काम "desire" (kept apart from आशिस्, "wish" (1.3.8)); आपयिता; समर्धयिता "one who brings desires to
+attainment; one who brings desires to fulfillment" (two different verbs, kept apart); समृद्धि, समृध्यते "fulfillment,
+be fulfilled" (one word in 1.1.8, 1.3.8 and 1.3.12); उपव्याख्यान "further explanation" (refrain of 1.1.1, 1.1.10 and
+1.4.1); उपनिषद् "hidden teaching" (a common noun in 1.1.10 and 1.13.4); त्रयी विद्या "the threefold knowledge" (the
+three Vedas; keeps विद्या as "knowledge"); पाप्मन्, पाप "evil" (what the demons pierce with, and what the golden
+person rises above); अध्यात्मम् / अधिदैवतम् "with regard to the self / with regard to the gods" (a fixed pair that
+opens and closes sections; the same words in adhyayas 3 and 4); स्वर "sound" (one word in 1.3.2, 1.4.3 to 1.4.5 and
+1.8.4; written svara only in 1.13.2, where it is itself a chant syllable); प्रणव "the pranava" (kept as a name, since
+khanda 1.5 sets it beside the Udgitha); अन्तरिक्ष "the space between" (kept apart from आकाश, "space" (1.9.1); the
+Aitareya lines use the same words); द्यौः "the sky" (kept apart from स्वर्ग, "heaven"; स्वर्ग लोक is "the world of
+heaven", as in 2.22.2, 3.13.6 and 8.3.3); वायु "air" (kept apart from प्राण, "breath"; as in the Aitareya); गेष्ण
+"joint" (Shankara's reading in 1.6.8 and 1.7.5); गति "what a thing goes back to" (the repeated question of khandas 1.8
+and 1.9); प्रतिष्ठा, अप्रतिष्ठित "foundation, without foundation" (1.8.6 and 1.8.7 turn on the same word); परोवरीयस्
+"ever higher and better" (the refrain of 1.9.2 to 1.9.4); छन्दस् "meter" (1.3.10 and 1.4.2); स्तोम "hymn form" (the
+arrangement of verses in a chant of praise); स्तु "sing praise" (kept apart from गायति, "sings"); स्तोभ "chant
+syllable" (1.13.3); आर्त्विज्य "priestly office" (1.10.6 and 1.11.2 to 1.11.3); होतृ "the Hotri priest" (formed like
+the names of the other priests); उच्छिष्ट "leftovers" (food or drink left from another's meal; the same word in
+5.24.4); भगवत् "sir" (respectful address among teachers, priests and the king, and by the dogs); अन्नवान् अन्नादः
+"rich in food and an eater of food" (formula of 1.3.7 and 1.13.4); आत्मन् "self" (the self is "it"); ब्रह्म "Brahman"
+(1.7.5, where Shankara takes it as the three Vedas); प्राण, अपान, व्यान "breath, down-breath, through-breath" (मुख्यः
+प्राणः is "the chief breath"); पुरुष "person" (1.1.2, 1.6.6 and 1.7.5); देवता, देव "deity, god" (two words, kept
+apart); अमृत "deathless" (1.4.4 and 1.4.5); लोक "world" (one word throughout); उपास् "meditate on" (one word
+throughout); विद् "know" (also in the request and answer of 1.8.7 and 1.8.8; the forms that mean "find" (1.2.9,
+1.11.2) are from the other root); विज्ञा "discern" (only in 1.2.9, of smells; "understand" in the other adhyayas);
+संकल्पते "resolves on" (1.2.6; "resolve" as in adhyayas 3, 7 and 8); ऋग्वेद, यजुर्वेद, सामवेद "Rigveda, Yajurveda,
+Samaveda" (one word each; ऋच्, यजुस् and सामन् are "the Rig verse", "the Yajus formula" and "the Saman"); वाच्
+"speech" ("words" for the plural in 1.3.6 and for what the two men say in 1.8.2; written vac in 1.13.2, where it is a
+chant syllable); प्रजा "creatures; offspring" (two senses: the creatures the sun sings for (1.3.1) and a line of
+descendants (1.9.3)); ईश् "rule" ("has the power to" in 1.7.9, where it is said of winning desires by singing); एवं
+विद्वान्, य एवं वेद "knowing this, who knows this" (एवम् after a pronoun is not given a word of its own; "in this way"
+stays where एवम् says how a named thing is known (1.3.7, 1.13.4); the same in every adhyaya); अन्वायत्त "attached to"
+(1.10.9 to 1.11.9; as in 2.9.2 to 2.9.8 and 3.16.1 to 3.16.5); आप्नोति "attains" (of worlds and desires (1.7.7,
+1.7.8), as in adhyayas 7 and 8; in 1.4.4 "comes to the end of", of a verse); अपहतपाप्मन् "free of evil" (1.2.9; as in
+8.1.5, 8.4.1 and 8.7.1); विश्वेदेवाः "the All-Gods" (1.13.2; as in 2.24); अप्रमत्त "with care" (1.3.12; as in 2.22.2).
 
 - **1.1.1:** उद्गायति, "sings aloud", is the verb behind the word Udgitha. "(is this)" is supplied: the Sanskrit has
   only तस्योपव्याख्यानम्.
@@ -248,29 +272,32 @@ and an eater of food" (formula of 1.3.7 and 1.13.4).
   उद्गायति the singing. The Sanskrit names no priest. त्रयीविद्या is the knowledge of the three Vedas; Shankara takes
   it here as the rites they enjoin. The last two words, महिम्ना रसेन, are left as they stand; Shankara explains the
   greatness as the breaths of the priests and the sacrificer, and the essence as the offering.
-- **1.1.10:** उपनिषद् is "secret teaching" as a common noun here and in 1.13.4. वीर्यवत्तर is "stronger", more full of
+- **1.1.10:** उपनिषद् is "hidden teaching" as a common noun here and in 1.13.4. वीर्यवत्तर is "stronger", more full of
   power.
 - **1.2.1:** "Thinking" gives the force of इति. Shankara reads the gods and the demons as the two bents of the senses
   in every body, the one lit by scripture and the other natural and dark.
 - **1.2.2:** पाप्मन् is "evil" throughout.
+- **1.2.3:** सत्य and अनृत are "truth" and "untruth", as in 7.2.1.
 - **1.2.4:** The gerundives दर्शनीय, श्रवणीय and संकल्पनीय (1.2.4 to 1.2.6) are given alike: "what is worth" seeing,
-  hearing, intending.
-- **1.2.6:** संकल्पते is "intends": the mind forming its purpose.
+  hearing, resolving on.
+- **1.2.6:** संकल्पते is "resolves on": the mind forming its purpose; the same word as in adhyaya 7.
 - **1.2.7:** "(a clod of earth)" is supplied from Shankara (लोष्टः पांसुपिण्डः); the Sanskrit names nothing that
   strikes. आखण follows him too: rock that cannot be dug or cut.
 - **1.2.8:** "(a clod of earth)" is supplied as in 1.2.7. पाप, "evil", is here the harm wished on the knower. In the
   last sentence स एषः is taken as the knower, as Shankara takes it.
 - **1.2.9:** "(the mouth)" is supplied from Shankara, who reads the open mouth of the dying as the breath's wish for
   food. He takes the one who departs as the group of other breaths; the Sanskrit names no subject. अवित्त्वा is read
-  as he reads it, "not finding"; it could also be "not knowing".
+  as he reads it, "not finding"; it could also be "not knowing". अपहतपाप्मन् is "free of evil", as in adhyaya 8;
+  literally, with evil driven off. विजानाति is "discerns" here: it is said of smells, where "understands", its word
+  elsewhere, would not fit.
 - **1.2.10:** The name is explained by its sound: अङ्ग (limb) and रस (essence).
 - **1.2.11:** The name is explained by its parts: बृहती (the great one, here speech) and पति (lord). तेन is "and so"
   in 1.2.11 to 1.2.13.
 - **1.2.12:** The name is explained by its sound: आस्य (mouth) and अयते (goes).
 - **1.2.13:** आगायति is "wins by singing", here and in 1.2.14, 1.7.9 and 1.12.2. The print spells the name with श,
   नैमिशीय.
-- **1.2.14:** अध्यात्मम् is "in relation to the self", that is, to a person's own body and breaths; अधिदैवतम्, "in
-  relation to the deities", is its pair in 1.3.1.
+- **1.2.14:** अध्यात्मम् is "with regard to the self", that is, to a person's own body and breaths; अधिदैवतम्, "with
+  regard to the gods", is its pair in 1.3.1.
 - **1.3.1:** "(the sun)" is supplied; असौ तपति, "that one gives heat", points to it.
 - **1.3.2:** "(breath)" and "(sun)" are supplied from Shankara. स्वर is "sound", as in khanda 1.4. Shankara hears a
   word for going in it: the breath of one who dies goes and does not return, while the sun sets and comes back every
@@ -278,9 +305,10 @@ and an eater of food" (formula of 1.3.7 and 1.13.4).
 - **1.3.3:** प्राणिति as breathing out and अपानिति as breathing in follow Shankara.
 - **1.3.5:** अतः is "besides these".
 - **1.3.6:** The word उद्गीथ is divided into three sounds. Each is explained by a word it resembles: उत्तिष्ठति (rises
-  up), गिरः (words), स्थितम् (stands).
+  up), गिरः (words), स्थितम् (stands). वाचः, the plural of the word for speech, is "words" here.
 - **1.3.7:** अन्तरिक्ष is "the space between" (earth and sky); आकाश, in khanda 1.9, is "space". दोह is what is milked.
-  The same promise closes the adhyaya in 1.13.4.
+  The same promise closes the adhyaya in 1.13.4. एवम् is "in this way" here, since it says how the syllables are to be
+  known.
 - **1.3.8:** आशीःसमृद्धि: Shankara completes the phrase as "how the fulfillment of a wish comes about is now told".
   उपधावेत् is "turn to", literally run to for refuge; he explains it as holding the thing in thought. The list runs on
   to 1.3.12.
@@ -294,7 +322,8 @@ and an eater of food" (formula of 1.3.7 and 1.13.4).
 - **1.4.3:** Shankara takes the verse, the chant and the formula as the rites done with them, and स्वर, "sound", as
   the syllable Om, which 1.4.4 confirms.
 - **1.4.4:** ऋचमाप्नोति is "comes to the end of a Rig verse", literally obtains it.
-- **1.4.5:** प्रणौति, "sounds in praise", is the verb behind प्रणव, a name of Om in khanda 1.5.
+- **1.4.5:** प्रणौति, "sounds in praise", is the verb behind प्रणव, a name of Om in khanda 1.5. Shankara glosses it as
+  "praises" (स्तौति).
 - **1.5.1:** प्रणव, "the pranava", is the syllable Om as it is sounded in the rite.
 - **1.5.2:** "(son)" and "(sons)" are supplied from Shankara. "This alone" is the sun taken as one. Shankara explains
   पर्यावर्तयात् as dwelling in thought on the rays and the sun as distinct.
@@ -307,8 +336,9 @@ and an eater of food" (formula of 1.3.7 and 1.13.4).
 - **1.6.2:** अन्तरिक्ष is "the space between", as in 1.3.7.
 - **1.6.5:** परः कृष्णम् is "the deep black", literally black beyond measure.
 - **1.6.6:** आप्रणखात् is taken with Shankara, down to and including the tips of the nails.
-- **1.6.7:** कप्यास is hard. The line follows Shankara: the seat (आस) of a monkey (कपि), whose bright color is likened
-  to the lotus, and the lotus to the eyes. The name उद् is explained by उदित, "risen".
+- **1.6.7:** कप्यास is hard. The line follows Shankara: the seat (आस) of a monkey (कपि), the part it sits on. He
+  likens the lotus, very bright, to it, and the eyes to the lotus, and says that because the comparison is made at one
+  remove it is not a low one. "(as bright)" is supplied from him. The name उद् is explained by उदित, "risen".
 - **1.6.8:** गेष्णौ is "joints", as Shankara reads it (पर्वणी); the word may also mean singers. The words in
   parentheses are supplied from his commentary: the singer of the one named Ud is called Udgatri.
 - **1.7.1:** Shankara takes प्राण here as the breath in the nose.
@@ -324,15 +354,17 @@ and an eater of food" (formula of 1.3.7 and 1.13.4).
 - **1.7.9:** The question is put to the one for whom the rite is done. The repetition closes the khanda.
 - **1.8.2:** वाचम्, "speech" elsewhere, is "words" here, for what the two men say.
 - **1.8.4:** गति, literally "going", is asked in the same words to the end of 1.9.1: "what does it go back to".
-  Shankara explains it, in 1.8.5, as the ground a thing rests on (आश्रय). स्वर is "sound", as in khanda 1.4.
+  Shankara explains it here as the ground a thing rests on (आश्रय). स्वर is "sound", as in khanda 1.4.
 - **1.8.5:** "(the Saman)" is supplied from Shankara. "That world" is heaven, from which, he says, the rain comes.
 - **1.8.6:** किल with वै is "surely". विपतिष्यति is "will fall off", here and in khandas 1.10 and 1.11.
 - **1.8.7:** "(said Dalbhya)" is supplied from the order of the talk: he now asks and Shilaka Shalavatya answers.
-  "(the Saman)" is supplied as in 1.8.5. प्रतिष्ठा, "the foundation", is this earth.
+  "(the Saman)" is supplied as in 1.8.5. प्रतिष्ठा, "the foundation", is this earth. वेदानि and विद्धि are from विद्,
+  "know", as in 1.8.8.
 - **1.8.8:** "(said Shalavatya)" is supplied from the order of the talk.
 - **1.9.1:** The speaker who answers is Pravahana Jaivali. "Their" is added for English. अस्तं यन्ति is "go home", the
   words used of the setting sun.
-- **1.9.2:** परोवरीयस् is "ever higher and better" each time it comes.
+- **1.9.2:** परोवरीयस् is "ever higher and better" each time it comes. "(life)" is supplied from 1.9.3 and 1.9.4,
+  where the text names it (जीवनम्); the same words stand in 2.7.2.
 - **1.9.3:** एभ्यः is hard: it is read with Shankara as "than these", the lives people commonly live. "(Udgitha)" is
   supplied from the end of the sentence.
 - **1.9.4:** "(they will have)" is supplied: the first words finish what Atidhanvan said in 1.9.3. The repetition
@@ -341,16 +373,17 @@ and an eater of food" (formula of 1.3.7 and 1.13.4).
   came; others take it as hail. आटिकी is taken as the wife's name; Shankara explains the word as a girl who does not
   yet show the signs of womanhood. इभ्य is "a rich man"; Shankara allows a lord or an elephant rider.
 - **1.10.2:** कुल्माष is "beans", a poor food; Shankara calls them bad beans.
-- **1.10.3:** "(and said)" is supplied. उच्छिष्ट, "leavings", is what is left from another's meal and touched by it,
+- **1.10.3:** "(and said)" is supplied. उच्छिष्ट, "leftovers", is what is left from another's meal and touched by it,
   held to be impure.
-- **1.10.4:** "(the man asked)" is supplied. कामः is read with Shankara: water can be had as he wishes.
+- **1.10.4:** "(the man asked)" is supplied. कामः is read with Shankara: water can be had as he wishes. Ushasti has
+  not eaten yet (he eats in 1.10.5), so अजीविष्यम् is "I would not live", as Shankara reads it.
 - **1.10.5:** सुभिक्षा is "given good alms"; Shankara: she had already received food.
 - **1.10.7:** वितत, "spread out", is said of a sacrifice that has begun: "under way".
 - **1.10.8:** उद्गातॄन् is plural here and means the group of singing priests. The sentence runs on into 1.10.9.
-- **1.10.9:** अन्वायत्ता is "belongs to", literally attached to.
+- **1.10.9:** अन्वायत्ता is "attached to", as in 2.9.2 and 3.16.1: the deity on which that part of the chant depends.
 - **1.11.1:** भगवन्तम् is "sir", as elsewhere. The sacrificer is the king of 1.10.6.
 - **1.11.3:** "(who shall take on)" and "(he said)" are supplied: the Sanskrit has no verb in the first sentence.
-  समतिसृष्टाः is "with leave given"; that the leave is Ushasti's is understood from the talk.
+  समतिसृष्टाः is "with leave given"; that the leave is Ushasti's is supplied from Shankara (मया).
 - **1.11.4:** "(and said)" is supplied. The words quoted are those of 1.10.9.
 - **1.11.5:** प्राणमभ्युज्जिहते is "toward breath they rise up"; Shankara reads it as rising out of breath when the
   world is made, and entering it when the world ends. तथोक्तस्य मया is "once I had told you so". "This deity" stands
@@ -373,13 +406,13 @@ and an eater of food" (formula of 1.3.7 and 1.13.4).
   Saman to fill out the chant: हाउ, हाइ, अथ, इह and a long ई. They are written as sounds and not translated, though अथ
   (now) and इह (here) are also words.
 - **1.13.2:** The sounds are a long ऊ, ए, औहोयि, हिं, स्वर, या and वाक्; the vowels of u and ya are long. That svara,
-  ya and vac are stobhas here is Shankara's reading, and it makes twelve before the thirteenth of 1.13.3. The
-  Vishvedevas are "all the gods" as one group. He takes Viraj as food or as a deity.
+  ya and vac are stobhas here is Shankara's reading, and it makes twelve before the thirteenth of 1.13.3. विश्वेदेवाः,
+  "the All-Gods", are a named group of gods, as in 2.24.1. He takes Viraj as food or as a deity.
 - **1.13.3:** अनिरुक्त is "undefined", what cannot be put into words as this or that, and संचर is "shifting", its form
   not fixed; both follow Shankara. स्तोभ is "chant syllable".
 - **1.13.4:** The same promise as in 1.3.7. The repetition closes the adhyaya.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
 - 1.1.9: महिम्ना रसेन has no stated owner or link; given as "by its greatness and by its essence", taking both with
   the syllable.
@@ -389,9 +422,11 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   Shankara's sense of going in the note.
 - 1.3.8: आशीःसमृद्धिः stands without a verb; given as a heading, "Now the fulfillment of wishes", as Shankara
   completes it.
+- 1.4.4: आप्नोति may be "obtains" (learns) or "gets through"; given as "comes to the end of"; Shankara does not
+  explain it.
 - 1.5.2: पर्यावर्तयात् is "turn" with the rays as object; given as "turn to the rays", with Shankara's explanation in
   the note.
-- 1.6.7: कप्यास is disputed; followed Shankara (a monkey's seat, for its bright color).
+- 1.6.7: कप्यास is disputed; followed Shankara (a monkey's seat).
 - 1.6.8: गेष्णौ may be "joints" or "singers"; followed Shankara (joints), also in 1.7.5.
 - 1.9.3: एभ्यः may be "for them" or "than these"; followed Shankara ("than these", common lives).
 - 1.10.1: मटची (thunderbolts, or hail), आटिकी (a name, or a young girl) and इभ्य (a rich man, or an elephant rider)
@@ -410,33 +445,50 @@ only in 2.22.1, where it is the chant as a whole); सामन् "the Saman; s
 added" (The play on साम is lost without the Sanskrit word); साधु "good" (One word through khanda 1); धर्म "dharma"
 (Kept in 2.1.4 and 2.23.1; no one English word covers both); अन्तरिक्ष "the space between" (As in the Aitareya; keeps
 it apart from आकाश, space); द्यौः "the sky" (Kept apart from स्वर्ग लोक, the world of heaven); वायु "air; Vayu where
-the god is addressed or owns a chant (2.22.1, 2.24.9)" (पुरोवात, 2.3.1, is wind); अग्नि "fire; Agni where the god is
-addressed or owns a chant (2.22.1, 2.24.5)" (Same rule as वायु); पशु "animals" (The lists count goats, sheep, cows,
-horses and the person, so cattle is too narrow); पितरः "ancestors" (Literally the fathers); परोवरीयः "ever higher and
-better" (Literally higher than the high and better than the best); प्रोत "woven into" (The refrain of khandas 11 to
-21); सर्वमायुरेति ज्योग्जीवति महान्प्रजया पशुभिर्भवति महान्कीर्त्या "reaches the full span of life, lives long,
-becomes great in offspring and animals, and great in fame" (Refrain, the same words each time (2.11.2 to 2.20.2));
-तद्व्रतम् "that is the vow" (Refrain); अन्नाद "an eater of food" (Literal; one who has food and can enjoy it);
-ब्रह्मवर्चस "the radiance of sacred learning" (ब्रह्म here is the sacred word, so Brahman would mislead); त्रयी विद्या
-"the threefold knowledge" (The knowledge of the three Vedas); अन्वायत्त "attached to" (Refrain of khanda 9); अपराह्ण
-"the late afternoon" (2.9.6 sets it after a stretch that itself follows midday); अभितप् "brood over" (As in the
-Aitareya); ओंकार "the sound Om" (Kept apart from the bare Om); स्वर, ऊष्मन्, स्पर्श "vowel, sibilant, stop" (The three
-classes of sounds in 2.22.3 to 2.22.5; ऊष्मन् includes h, and स्पर्श runs from k to m); यजमान "the sacrificer" (The
-one for whom the rite is performed); सवन "pressing" (The three soma pressings of the day); विश्वे देवाः "the All-Gods"
-(A named group of gods); राज्य, वैराज्य, स्वाराज्य, साम्राज्य "kingship, wide kingship, self-rule, supreme kingship"
-(The four chanted words of 2.24.4 to 2.24.13).
+the god is addressed or owns a chant (2.22.1, 2.24.9)" (The element is air; the god keeps his name. पुरोवात, 2.3.1, is
+wind); अग्नि "fire; Agni where the god is addressed or owns a chant (2.22.1, 2.24.5)" (Same rule as वायु); पशु
+"animals" (The lists count goats, sheep, cows, horses and the person, so cattle is too narrow); पितरः "ancestors"
+(Literally the fathers); परोवरीयः "ever higher and better" (Literally higher than the high and better than the best);
+प्रोत "woven into" (The refrain of khandas 11 to 21: ten named chants, then the Saman as a whole); सर्वमायुरेति
+ज्योग्जीवति महान्प्रजया पशुभिर्भवति महान्कीर्त्या "reaches the full span of life, lives long, becomes great in
+offspring and animals, and great in fame" (Refrain, the same words each time (2.11.2 to 2.20.2)); तद्व्रतम् "that is
+the vow" (Refrain); अन्नाद "an eater of food" (Literal; one who has food and can enjoy it); ब्रह्मवर्चस "the radiance
+of sacred learning" (ब्रह्म here is the sacred word, so Brahman would mislead. ब्रह्मवर्चसी is radiant with sacred
+learning (2.12.2), as in 3.13.3); त्रयी विद्या "the threefold knowledge" (The knowledge of the three Vedas); अन्वायत्त
+"attached to" (Refrain of khanda 9); अपराह्ण "the late afternoon" (2.9.6 sets it after a stretch that itself follows
+midday); अभितप् "brood over" (As in the Aitareya); ओंकार "the sound Om" (Kept apart from the bare Om); स्वर, ऊष्मन्,
+स्पर्श "vowel, sibilant, stop" (The three classes of sounds in 2.22.3 to 2.22.5; ऊष्मन् includes h, and स्पर्श runs
+from k to m); यजमान "the sacrificer" (The one for whom the rite is performed); सवन "pressing" (The three soma
+pressings of the day); विश्वे देवाः "the All-Gods" (A named group of gods); राज्य, वैराज्य, स्वाराज्य, साम्राज्य
+"kingship, wide kingship, self-rule, supreme kingship" (The four chanted words of 2.24.4 to 2.24.13); आत्मन् "self"
+(Selves of Indra, Prajapati and Death in 2.22.3; own self in 2.10.1. Where it is only reflexive it is themselves
+(2.9.4), myself (2.22.2, 2.22.5) or himself (2.23.1)); ब्रह्म "Brahman" (In 2.23.1 and 2.24.1. In ब्रह्मवर्चस it is
+the sacred word, so that compound has its own entry); प्राण "breath" (Breaths in the plural for the powers of 2.7.1
+and 2.11.1; प्राणी, 2.11.2, is one who comes to have breath); पुरुष "person" (2.6.1, 2.9.7 and 2.18.1); देवता "deity"
+(2.20.1 and 2.20.2; kept apart from देव, god); देव "god" (2.9.5 and 2.22.2; विश्वे देवाः has its own entry); अमृतत्व
+"deathlessness" (From अमृत, deathless; 2.22.2 and 2.23.1); उपास् "meditate on" (One phrase throughout); विद् "know"
+(एवं विद्वान् is knowing this, and य एवं वेद who knows this. एवम् is in this way where it says how a named chant is
+known, as woven into something (2.11.2 to 2.21.2)); तेजस्विन् "brilliant" (तेजस् is brilliance where it is a quality
+or a gift, as in 2.14.2; it does not occur here as the element heat); लोक "world" (One word throughout; स्वर्ग लोक is
+the world of heaven); भूर्भुवः स्वः "bhuh, bhuvah, svah" (The three utterances, kept as sounds, all three in the same
+form (2.23.2)); आपः "waters; water in the phrases of 2.4.2" (One word: the plural where the kinds of water are counted
+(2.4.1), the plain singular in die in water and rich in water); अभ्र, मेघ "cloud, rain cloud" (2.15.1 sets the two
+side by side, as 5.10.6 does; मेघ is rain cloud also in 2.3.1 and 2.4.1); पर्जन्य "Parjanya" (The god of rain, named;
+2.15.1 and 2.15.2, as in adhyayas 3 and 5); स्वाहा "svaha" (The cry at an offering, kept as a sound, in small
+letters); उपमन्त्रयते "invites" (2.13.1; as in 5.8.1); अङ्गार "embers" (2.12.1; as in adhyayas 5 and 6).
 
 - **2.1.1:** The khanda plays on two senses of साम: the sung Saman, and kindness or good will. The word is kept, in
   small letters, where people use it in everyday speech; असाम, its opposite, is kept as asaman.
 - **2.1.2:** साम्ना and साधुना are glossed by the passage itself: with saman means in a good way. The subject of
-  उपागात् is not named; (that person) stands for the verb's own subject, and एनम् is him.
-- **2.1.3:** बत, a cry of feeling, is given as Ah in both halves.
+  उपागात् is not named; the words "That person" stand for the verb's own subject, and एनम् is him. (Or:) is our
+  supply.
+- **2.1.3:** बत, a cry of feeling, is given as Ah in both halves. (Or:) is our supply.
 - **2.1.4:** धर्माः is kept as dharmas, good qualities and right ways of living; the same word stands in 2.23.1. उप च
   नमेयुः is literally: and would bow down to (that person).
 - **2.2.1:** The five parts of a sung Saman keep their Sanskrit names here and throughout: hinkara (the opening hum),
   prastava (the prelude), udgitha (the main chant), pratihara (the response), nidhana (the close). अन्तरिक्ष is the
-  space between, the region between earth and sky.
-- **2.2.2:** आवृत्तेषु: in (the worlds) turned back, that is, counted downward.
+  space between, the region between earth and sky. ऊर्ध्वेषु, going upward, goes with लोकेषु, so (worlds) is supplied.
+- **2.2.2:** आवृत्तेषु, turned back, goes with लोकेषु, so (worlds) is supplied; they are counted downward.
 - **2.2.3:** कल्पन्ते with the dative: they are fit for, they fall into order for; the same word is used of the
   seasons in 2.5.2.
 - **2.3.1:** पुरोवात, the wind that runs before the rain (the word can also mean the east wind). उद्गृह्णाति,
@@ -451,11 +503,11 @@ one for whom the rite is performed); सवन "pressing" (The three soma pressi
 - **2.6.2:** भवन्ति हास्य पशवः: literally, animals are theirs.
 - **2.7.1:** परोवरीयः, higher than the high and better than the best, is given as ever higher and better. प्राणेषु, in
   the breaths, covers the powers listed: breath, speech, sight, hearing, mind.
-- **2.7.2:** (Life) is supplied from Shankara's commentary, which adds जीवनम् (leaf n259). इति तु पञ्चविधस्य closes
-  khandas 2 to 7.
-- **2.8.1:** The syllables are the first sounds of the names. The a is the long आ of आदि. The sevenfold Saman adds two
-  parts, the adi (the beginning) and the upadrava (the run toward the close); the commentary takes the adi as Om (leaf
-  n260).
+- **2.7.2:** (Life) is supplied from Shankara's commentary, which adds जीवनम् (leaf n259); the same words stand in
+  1.9.2. इति तु पञ्चविधस्य closes khandas 2 to 7.
+- **2.8.1:** The syllables are the first sounds of the names. The a is the long आ of आदि; (the sound) is our supply.
+  The sevenfold Saman adds two parts, the adi (the beginning) and the upadrava (the run toward the close); the
+  commentary takes the adi as Om (leaf n260).
 - **2.8.2:** The syllables are the first sounds of the names, as in 2.8.1.
 - **2.8.3:** दोह is the milk or yield drawn from a cow; speech is pictured as the cow.
 - **2.9.1:** समस्तेन is read as समः तेन, the same, therefore; the play is on सम, the same or equal, and साम. (Everyone
@@ -469,9 +521,11 @@ one for whom the rite is performed); सवन "pressing" (The three soma pressi
 - **2.9.6:** प्रतिहृताः, held up or held back, echoes प्रतिहार. The print joins प्रतिहृतानावपद्यन्ते; it is read as
   प्रतिहृताः न अवपद्यन्ते, as the commentary does (leaf n264). अपराह्ण is the late afternoon, here and in 2.14.1.
 - **2.9.7:** उपद्रवन्ति, they run to, echoes उपद्रव. The Sanskrit sets कक्षम् and श्वभ्रम्, thicket and hole, side by
-  side with इति and no word for or.
+  side with no word for or, so (or) is supplied. The इति after them is not carried in the line; the commentary
+  explains that they run there as to a place free of fear, भयशून्यमिति (leaf n265).
 - **2.9.8:** निदधति, they lay down, echoes निधन, which means both the close of a chant and an end or death. पितरः,
-  literally the fathers, is ancestors throughout.
+  literally the fathers, is ancestors throughout. The commentary takes तान्निदधति, people lay them down, of the rite
+  for ancestors, who are set down on darbha grass, or for whom rice balls are set out (leaf n265).
 - **2.10.1:** The syllables counted are those of the Sanskrit names: हिंकार, प्रस्ताव. आत्मसंमित, equal in measure
   within itself or to the self. तत्समम् again plays on सम and साम.
 - **2.10.2:** The verb is supplied from the commentary, which moves one syllable of प्रतिहार to आदि, making three and
@@ -481,27 +535,33 @@ one for whom the rite is performed); सवन "pressing" (The three soma pressi
 - **2.10.4:** 3 + 3 + 2 + 4 + 3 + 4 + 3 = 22, the syllables of the seven names.
 - **2.10.5:** The commentary quotes the count that makes the sun twenty-first: twelve months, five seasons, three
   worlds, and the sun (leaf n268). नाक is explained there as the place without the absence of joy, so the place of
-  joy.
+  joy. आप्नोति is reaches here and in 2.10.6, of a count that comes as far as the sun; of worlds and desires it is
+  attains (7.10.2, 8.7.1).
 - **2.10.6:** आदित्यस्य जयम् is taken as victory over the sun. The Sanskrit repeats सामोपास्ते at the end to close the
   section; the repetition is carried by the last words.
-- **2.11.1:** Khandas 11 to 21 each take one named Saman and say what it is woven into (प्रोत). The names (Gayatra,
-  Rathantara, Vamadevya and the rest) are kept.
+- **2.11.1:** Khandas 11 to 20 each take one named Saman and say what it is woven into (प्रोत); khanda 21 takes the
+  Saman as a whole. The names (Gayatra, Rathantara, Vamadevya and the rest) are kept.
 - **2.11.2:** The print has स एवम् with no य, where the later khandas have स य एवम्; (who) is supplied from the
-  commentary, which reads य (reading file, leaf n269). प्राणी भवति: becomes one who has breath. The closing list of
-  rewards recurs, in the same words, through 2.20.2.
+  commentary, which reads य (leaf n269). प्राणी भवति: becomes one who has breath; the commentary explains it as having
+  powers that are unimpaired, अविकलकरणः (leaf n269). एवम्, in this way, says how the chant is known, as woven into the
+  breaths; so in each khanda through 2.21.2. महामनाः is great in mind here, as a vow; in 6.1.2 it is proud of mind, a
+  fault. The closing list of rewards recurs, in the same words, through 2.20.2.
 - **2.12.1:** अभिमन्थति is the churning of fire from wood; (the fire sticks) is our supply. The passage gives the
   nidhana twice, उपशाम्यति and संशाम्यति.
-- **2.12.2:** ब्रह्मवर्चसिन्, one who has ब्रह्मवर्चस, the radiance of sacred learning. आचामेत् is the ritual sipping
-  of water.
+- **2.12.2:** ब्रह्मवर्चसिन्, radiant with ब्रह्मवर्चस, the radiance of sacred learning, in the same words as 3.13.3;
+  ब्रह्म in it is the sacred word, so Brahman would mislead. आचामेत् is the ritual sipping of water; the commentary
+  takes it as eating anything (leaf n270).
 - **2.13.1:** ज्ञपयते is taken in its plain sense, makes known; the commentary has तोषयति, pleases (her) (leaf n271).
-  प्रति स्त्रीम् as facing the woman follows the commentary. The words in parentheses are ours.
+  प्रति स्त्रीम् as facing the woman follows the commentary. The second सह, with, has no noun of its own, so (her) is
+  supplied. The words in parentheses are ours.
 - **2.13.2:** मिथुनी भवति: is one of a couple; the commentary says is never without a partner (leaf n272). कांचन is
   feminine, so any woman. The commentary limits the vow to a woman who comes to the man's own bed seeking union, and
   only as part of this meditation, and notes that other texts forbid it elsewhere.
-- **2.14.2:** तेजस्विन्, full of तेजस्: heat, and with it fire and brilliance.
-- **2.15.1:** Parjanya is the rain cloud and its god; the name is kept. The middle lines repeat 2.3.1.
+- **2.14.2:** तेजस्विन्, full of तेजस्: brilliant, as in 3.13.1; the word also means heat.
+- **2.15.1:** Parjanya is the god of rain; the name is kept here, in 3.13.4, 5.5.1 and 5.22.2. The middle lines repeat
+  2.3.1. अभ्र is cloud and मेघ rain cloud, as in 5.10.6.
 - **2.15.2:** विरूप, of varied form, echoes the name Vairupa.
-- **2.16.2:** विराजति, shines, echoes the name Vairaja.
+- **2.16.2:** विराजति, shines, echoes the name Vairaja. ब्रह्मवर्चस is the radiance of sacred learning, as in 2.12.2.
 - **2.17.1:** शक्वर्यः is a feminine plural, the name of a set of verses and their Saman; (verses) is our supply.
 - **2.17.2:** लोकी: one who has a world.
 - **2.18.1:** रेवत्यः, like शक्वर्यः in 2.17.1, is a feminine plural name; (verses) is our supply.
@@ -514,9 +574,11 @@ one for whom the rite is performed); सवन "pressing" (The three soma pressi
 - **2.21.3:** The five sets of three are the five lines of 2.21.1. परम् is taken as higher, with ज्यायः.
 - **2.22.1:** विनर्दि, like the lowing of a bull, and अपध्वान्त, like the sound of cracked bell metal, follow the
   commentary, as does (so one thinks) (leaves n282 and n283). The krauncha is a wading bird, a crane or curlew; the
-  name is kept.
-- **2.22.2:** आगायानि, let me win by singing. स्वधा is the offering made to ancestors; the word is kept. आत्मने is
-  reflexive, so myself (the commentary has मह्यम्, leaf n283). अप्रमत्तः, not careless, is given as with care.
+  name is kept. Agni and Vayu are gods who own a way of singing here, so their names are kept where fire and air would
+  mislead.
+- **2.22.2:** आगायानि, let me win by singing. स्वधा is the offering made to ancestors; the word is kept, and
+  (offering) is our supply. आत्मने is reflexive, so myself (the commentary has मह्यम्, leaf n283). अप्रमत्तः, not
+  careless, is given as with care.
 - **2.22.3:** That person is the singer; the commentary says the Udgatri priest (leaf n284). आत्मानः, selves, is
   explained there as limbs of the body. ऊष्माणः are the sibilants with h; स्पर्शाः, literally contacts, are the
   consonants from k to m, called stops here.
@@ -528,10 +590,10 @@ one for whom the rite is performed); सवन "pressing" (The three soma pressi
   ब्रह्मचारिन् is the student living the student's life of chastity. आत्मानम् अवसादयन्, wearing out his own self, is
   given with the reflexive.
 - **2.23.2:** अभ्यतपत् is from तप्, to heat, the root of तपस्: he warmed them as a bird warms its eggs, so brooded
-  over, as in the Aitareya. The three words name earth, the space between and heaven; they are kept as the sounds they
-  are here.
-- **2.23.3:** शङ्कु, a pin or peg, here the rib that runs through a leaf. ओंकार is the sound Om; the last sentence is
-  repeated in the Sanskrit.
+  over, as in the Aitareya. The three words name earth, the space between and the sky; they are kept as the sounds
+  they are here.
+- **2.23.3:** शङ्कु, a pin or peg, here the rib that runs through a leaf. ओंकार is the sound Om; The emphatic एव is
+  given with the word "itself"; the last sentence is repeated in the Sanskrit.
 - **2.24.1:** The sentence runs on into 2.24.2. सवन is a pressing of the soma, three in the day of the rite. विश्वे
   देवाः, a named group of gods, is the All-Gods throughout.
 - **2.24.2:** यत् in 2.24.1 is taken as since, and this is its question. तम्, it, is that world; the commentary takes
@@ -542,12 +604,14 @@ one for whom the rite is performed); सवन "pressing" (The three soma pressi
 - **2.24.4:** A sung line: the figures mark drawn-out vowels, हुम् and आ are sounds, and the word राज्याय is broken up
   by them (रा ... ज्यायो). For kingship follows the commentary, which writes the word whole and says the line is
   addressed to Agni (leaf n298). इति only closes the quotation.
-- **2.24.5:** एतास्मि is एता अस्मि, I am one who will go (leaf n298).
+- **2.24.5:** एतास्मि is एता अस्मि, I am one who will go (leaf n298). अग्नये is Agni, the god to whom the homage is
+  spoken.
 - **2.24.6:** परस्तादायुषः, beyond the span of life: the commentary says having died (leaf n298). परिघ is the bar on
-  the door of the world. Svaha is the cry made with an offering; it is kept. The words in parentheses are ours, after
-  the commentary's अहम्.
+  the door of the world. स्वाहा, svaha, is the cry made with an offering; it is kept as a sound, in small letters. The
+  words in parentheses are ours, after the commentary's अहम्.
 - **2.24.7:** The Agnidhriya is the fire of the Agnidh priest.
 - **2.24.8:** As in 2.24.4, with वैराज्याय, wide kingship, in place of राज्याय.
+- **2.24.9:** वायवे is Vayu, the god to whom the homage is spoken, so the name is kept where air would mislead.
 - **2.24.10:** See 2.24.6.
 - **2.24.11:** The Ahavaniya is the fire into which offerings are made.
 - **2.24.12:** As in 2.24.4, with स्वाराज्याय, self-rule. This is the Saman of the Adityas, as 2.24.13 says.
@@ -556,7 +620,7 @@ one for whom the rite is performed); सवन "pressing" (The three soma pressi
 - **2.24.15:** See 2.24.5 and 2.24.6. अपहत, push back, is plural here.
 - **2.24.16:** मात्रा, the measure, the true extent. The repeated य एवं वेद closes the adhyaya.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
 - 2.2.3: कल्पन्ते could also be: the worlds serve or are fit for that person. Chosen: fall into order for, the same in
   2.5.2.
@@ -588,25 +652,38 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 
 ### Adhyaya 3
 
-Terms fixed in this adhyaya: तेजस् "brilliance (3.1.3 and its repeats, 3.13.1)" (departure from the fixed "heat": here
-it is a gift beside glory and strength; तेजस्वी is "brilliant". Compare the line for 2.14.2 if the same word stands
-there); रस "essence" (the honey drawn from each Veda; also 3.5.4); यशस् "glory" (kept apart from कीर्ति); कीर्ति
-"fame" (3.13.4 and 3.18 name it beside यशस्); इन्द्रिय "vigor" (in the list of 3.1.3, beside वीर्य); वीर्य "strength"
-(the same list); अन्नाद्य "food to eat" (matches अन्नाद "an eater of food"); अभितप् "brood over" (as in Aitareya
-1.1.4); मधुनाडी "honey channel" (the passages of the comb); मधुकृत् "honey maker" (literal; the bees); आदेश, आदिष्ट
-"teaching, taught" (3.5.1, 3.18.1, 3.19.1); इतिहासपुराण "history and ancient lore" (3.4.1; the word returns in adhyaya
-7); ऋग्वेद, यजुर्वेद, सामवेद "Rig Veda, Yajur Veda, Sama Veda" (names of the collections, beside "Rig verse", "Yajus
-formula", "Saman"); आपः "waters (3.1.2 to 3.5.1 only)" (departure from "water": the refrain has the plural ताः);
-स्वाराज्य "self-rule" (3.6.4 to 3.10.4); आधिपत्य "lordship" (3.6.4 to 3.10.4); भूत "that has come to be; plural
-"beings"" ("being" is kept for सत्); पाद "foot" (3.12.5, 3.12.6, 3.18; could be "quarter"); श्री "prosperity" (3.12.9
-and 3.13.2); व्युष्टि "luster" (3.13.4); ओजस् "might" (3.13.5); महस् "greatness" (3.13.5); दिव्, द्यौः "sky" (स्वर्ग
-is "heaven"); स्वः "heaven (3.17.7); svah as an utterance (3.15)" (the verse against the sacred utterance); वायु "air;
-"wind" in 3.15.2" (there it is the calf born of the directions); अग्नि "fire; "Agni" in 3.6" (there he stands beside
-Indra, Varuna and Soma); दिशः "directions" (as in Aitareya 1.1.4); क्रतु "purpose" (as in Aitareya 3.1.2); संकल्प
-"resolve" (as in Aitareya 3.1.2); कोश "chest" (3.15); सवन "pressing" (morning, midday and third); प्रपद् "take refuge
-in" (3.15); दीक्षा "rite of consecration" (3.17.1); दक्षिणा "gift to the priests" (3.17.4); अवभृथ "closing bath"
-(3.17.5); अध्यात्मम् "with regard to the self" (3.18); अधिदैवतम् "with regard to the deities" (3.18); असत् "nonbeing"
-(3.19.1, against सत् "being"); उपनिषद् "upanishad" (3.11.3; lower case, a hidden teaching).
+Terms fixed in this adhyaya: आत्मन् "self" (the self is "it"); ब्रह्म "Brahman" (ब्रह्मा in 3.11.4 is the god Brahma);
+प्राण "breath"; पुरुष "person" ("Person" in the verse of 3.12.6); देव "god"; अमृत "deathless"; उपास् "meditate on";
+विद् "know" (विजानाति in 3.13.8, of warmth felt by touch, is also "knows"; elsewhere विज्ञा is "understand"); लोक
+"world"; आकाश "space" (अन्तरिक्ष is "the space between"); तेजस् "brilliance (3.1.3 and its repeats, 3.13.1)" (here a
+quality or a gift, beside glory and strength; "heat" is kept for the element beside water and food; तेजस्वी is
+"brilliant"); रस "essence; "taste" in सर्वरसः (3.14.2, 3.14.4)" (the honey drawn from each Veda, also 3.5.4; beside
+"scent" it is what is tasted); यशस् "glory" (kept apart from कीर्ति); कीर्ति "fame" (3.13.4 and 3.18 name it beside
+यशस्); इन्द्रिय "vigor" (in the list of 3.1.3, beside वीर्य); वीर्य "strength" (the same list); अन्नाद्य "food to eat"
+(matches अन्नाद "an eater of food"); अभितप् "brood over" (as in Aitareya 1.1.4); मधुनाडी "honey channel" (the passages
+of the comb); मधुकृत् "honey maker" (literal; the bees); आदेश, आदिष्ट "teaching, taught" (3.5.1, 3.18.1, 3.19.1);
+गुह्य "secret" (3.5.1 and 3.5.2, of the teachings (आदेशाः); kept apart from उपनिषद् "hidden teaching"); इतिहासपुराण
+"history and ancient lore" (3.4.1; the word returns in adhyaya 7); ऋग्वेद, यजुर्वेद, सामवेद "Rigveda, Yajurveda,
+Samaveda" (one word each, and so Atharvaveda in the note on 3.4.1; ऋचः is "the Rig verses", यजूंषि "the Yajus
+formulas", सामानि "the Samans"); आपः "waters (3.1.2 to 3.5.1 only)" (departure from "water": the refrain has the
+plural ताः); स्वाराज्य "self-rule" (3.6.4 to 3.10.4); आधिपत्य "lordship" (3.6.4 to 3.10.4); भूत "that has come to be;
+plural "beings"" ("being" is kept for सत्); पाद "quarter" (of Brahman, 3.12.6 and 3.18, as in 4.5 to 4.8; the word
+also means "foot"); चतुष्पदा "of four feet" (3.12.5, of the meter); श्री "prosperity" (3.12.9 and 3.13.2); व्युष्टि
+"luster" (3.13.4); ओजस् "might" (3.13.5); महस् "greatness" (3.13.5); दिव्, द्यौः "sky" (स्वर्ग is "heaven"); स्वः
+"heaven (3.17.7); svah as an utterance (3.15)" (the verse against the sacred utterance, which stands with bhuh and
+bhuvah); वायु "air; "wind" in 3.15.2" (there it is the calf born of the directions); अग्नि "fire; "Agni" in 3.6"
+(there he stands beside Indra, Varuna and Soma); दिशः "directions" (as in Aitareya 1.1.4); क्रतु "purpose" (as in
+Aitareya 3.1.2); संकल्प "resolve" (3.14.2, "whose resolve is true", as in 8.1.5; as in Aitareya 3.1.2); कोश "chest"
+(3.15); सवन "pressing" (morning, midday and third); प्रपद् "take refuge in" (3.15); दीक्षा "rite of consecration"
+(3.17.1); दक्षिणा "gift to the priests" (3.17.4); अवभृथ "closing bath" (3.17.5); अध्यात्मम् "with regard to the self"
+(3.18; the same words in adhyayas 1 and 4); अधिदैवतम् "with regard to the gods" (3.18; the same words in adhyayas 1
+and 4); असत् "non-being" (3.19.1, against सत् "being"; as in 6.2.1); उपनिषद् "hidden teaching" (a common noun in
+3.11.3); अन्वायत्त "attached to" (3.16.1, 3.16.3, 3.16.5; as in 2.9.2 to 2.9.8); य एवं वेद, एवं विद्वान् "who knows
+this, knowing this" (एवम् after a pronoun is not given a word of its own; "in this way" stays where एवम् says how a
+named thing is known (3.6.3, 3.11.3, 3.13.6, 3.15.2)); पर्जन्य "Parjanya" (the god of rain, 3.13.4; as in adhyayas 2
+and 5); मेघ "rain cloud" (3.19.2; as in 2.15.1 and 5.10.6); समुद्र "sea" (3.19.2; as in adhyayas 2, 4 and 6);
+उपव्याख्यान "further explanation" (3.19.1; the words of 1.1.1); अभ्याशः "soon" (3.19.4; as in 1.3.12, 2.1.4 and
+5.10.7).
 
 - **3.1.1:** तिरश्चीनवंश is the beam lying crosswise from which the comb hangs. अपूप is literally a cake; "honeycomb"
   follows Shankara (मध्वपूप), who pictures it hanging from the beam of the sky. पुत्राः is literally "sons"; "brood"
@@ -614,27 +691,31 @@ in" (3.15); दीक्षा "rite of consecration" (3.17.1); दक्षि�
   water that the sun has drawn up into its rays.
 - **3.1.2:** मधुनाड्यः is "honey channels"; Shankara explains them as the holes of the comb that hold the honey.
   मधुकृतः is "honey makers", that is, the bees. आपः is "waters" here, plural, because ताः points to it; elsewhere it
-  is "water". The closing words ता वा एता ऋचः are the subject of the verb in 3.1.3; English needs a full stop, so they
-  are given as a short sentence of their own.
-- **3.1.3:** "(The verses)" is supplied from the end of 3.1.2, whose sentence runs on into this passage. तेजस् is
+  is "water". The closing words ता वा एता ऋचः are the subject of the verb in 3.1.3, so the line is left open and its
+  last sentence runs on into 3.1.3.
+- **3.1.3:** The line begins with its verb: the subject, "These Rig verses", stands at the end of 3.1.2. तेजस् is
   "brilliance" in this list and in 3.13.1, because it stands among gifts such as glory and strength, where "heat"
   would mislead. रसः is "essence". The same sentence recurs in 3.2.2, 3.3.2, 3.4.2 and 3.5.2.
 - **3.1.4:** The subject is the essence of 3.1.3. अभितः is "around"; it can also mean "beside". The same sentence
   recurs in 3.2.3, 3.3.3 and 3.4.3 with another color.
-- **3.4.1:** अथर्वाङ्गिरसः are the verses of the Atharva Veda, named after the seers Atharvan and Angiras.
-  इतिहासपुराणम् is "history and ancient lore"; the pattern of the other khandas would lead one to expect the Atharva
-  Veda as the flower, and the text names this instead.
+- **3.4.1:** अथर्वाङ्गिरसः are the verses of the Atharvaveda, named after the seers Atharvan and Angiras.
+  इतिहासपुराणम् is "history and ancient lore"; the pattern of the other khandas would lead one to expect the
+  Atharvaveda as the flower, and the text names this instead.
 - **3.4.3:** परं कृष्णम् is black in the highest degree, set against the plain कृष्णम् of 3.3.3.
 - **3.5.1:** Shankara takes ब्रह्म here as the sound Om (प्रणव), because the context is of words, and the secret
   teachings (गुह्या आदेशाः) as rules and meditations to be kept hidden. The line keeps the word of the text.
 - **3.5.3:** क्षोभत इव: the इव is kept as "seems to".
-- **3.5.4:** एते, "these", are the five forms of the sun just described.
+- **3.5.4:** एते, "these", are the five forms of the sun just described. "(essences)" is supplied from the first half
+  of the passage, which has the same pattern; Shankara takes the red and the other forms as the deathless ones of the
+  deathless Vedas.
 - **3.6.1:** "(essence)" is supplied with अमृतम् from 3.5.4, here and through 3.10.3. The first is the red form of
   3.1.4, and the other four follow in order. अग्नि is "Agni" in 3.6, where he stands beside Indra, Varuna and Soma as
-  a god; elsewhere in this adhyaya it is "fire".
+  a god; elsewhere in this adhyaya it is "fire". एव is taken with the seeing, "by just seeing", here and in the
+  passages that repeat the words, with Shankara on 3.6.3 (दर्शनमात्रेण); it could also be "by seeing this very".
 - **3.6.2:** Repeated word for word in 3.7.2, 3.8.2, 3.9.2 and 3.10.2. Shankara reads the entering as resting when it
   is not the time to enjoy, and the rising as becoming eager again when the time comes; the line keeps the plain
   sense.
+- **3.6.3:** एवम् is "in this way" here, in 3.11.3, 3.13.6 and 3.15.2, since it says how a named thing is known.
 - **3.6.4:** स्वाराज्यम् is "self-rule". पर्येता is literally "will go around", and is given as "will encompass". The
   genitive वसूनाम् can mean lordship over the Vasus or the lordship that is theirs; "of" leaves both open.
 - **3.7.4:** Each period in 3.7 to 3.10 is twice the one before it, with the sun rising in a new direction each time.
@@ -645,9 +726,9 @@ in" (3.15); दीक्षा "rite of consecration" (3.17.1); दक्षि�
 - **3.11.2:** न वै तत्र is taken as a sentence of its own, as Shankara takes it: he has the verse spoken by one who
   has come from the world of Brahman and is asked whether the sun turns day and night there too. मा विराधिषि ब्रह्मणा
   is "may I not fall away from Brahman", again with Shankara (may I not fail to reach Brahman).
-- **3.11.3:** The subject of rises and sets is the sun. ब्रह्मोपनिषदम् is "upanishad of Brahman", in the sense of a
-  hidden teaching; Shankara glosses it as the secret of the Veda. सकृद्दिवा is "day once and for all"; Shankara says
-  "always day".
+- **3.11.3:** The subject of rises and sets is the sun. ब्रह्मोपनिषदम् is "hidden teaching of Brahman", उपनिषद् being
+  a common noun here; Shankara glosses it as the secret of the Veda. सकृद्दिवा is "day once and for all"; Shankara
+  says "always day".
 - **3.11.4:** ब्रह्मा in the first sentence is the god Brahma; ब्रह्म in the second is Brahman, which Shankara
   explains as the knowledge of Brahman.
 - **3.11.5:** The sentence runs on into 3.11.6. अन्तेवासिन् is a student who lives with the teacher. प्रणाय्य is
@@ -658,32 +739,36 @@ in" (3.15); दीक्षा "rite of consecration" (3.17.1); दक्षि�
 - **3.12.1:** The Sanskrit plays on the name: गायति, "sings", and त्रायते, "protects", together sound out गायत्री.
   भूतम् is "that has come to be", because "being" is kept for सत्.
 - **3.12.5:** Shankara gives the four feet as those of the meter, six syllables each, and the six kinds as speech,
-  what has come to be, earth, body, heart and breath.
+  what has come to be, earth, body, heart and breath. चतुष्पदा is "of four feet", because these are the feet of a
+  meter; पाद of Brahman is "quarter".
 - **3.12.6:** The verse is a form of Rigveda 10.90.3 (reference from memory, to be checked). "It" is, for Shankara,
-  Brahman under the name of the Gayatri; अस्य could also be "his", of the Person. पाद is "foot", here and in 3.18, and
-  could also be "quarter". "Person" has a capital because the verse names the one who is greater than all beings.
+  Brahman under the name of the Gayatri; अस्य could also be "his", of the Person. पाद is "quarter", here and in 3.18,
+  because it is said of Brahman; it is also the word for "foot", and so takes up the four feet of 3.12.5. "Person" has
+  a capital because the verse names the one who is greater than all beings.
 - **3.12.7:** The Sanskrit sentence runs on into 3.12.8, and 3.12.8 into 3.12.9; the colon marks the join.
 - **3.12.9:** अप्रवर्ति is literally "not moving forth"; the same word describes the space and the prosperity (श्री),
   so one English word is used for both.
 - **3.13.1:** देवसुषयः are "openings of the gods", the doors of the heart. तेजस् is "brilliance" here, as in 3.1.3,
   because the one who knows becomes तेजस्वी, "brilliant". प्राङ् is "eastern", and could also be "front".
-- **3.13.4:** Parjanya is the god of rain. व्युष्टि is literally "shining forth", as of dawn; "luster" follows
-  Shankara, who explains it as beauty of the body.
+- **3.13.4:** Parjanya is the god of rain; the name is kept, as in 2.15.1, 5.5.1 and 5.22.2. व्युष्टि is literally
+  "shining forth", as of dawn; "luster" follows Shankara, who explains it as beauty of the body.
 - **3.13.5:** महस् is "greatness", with Shankara (महत्त्वात्).
 - **3.13.6:** वीर is "a hero"; it can also mean a strong son.
 - **3.13.7:** विश्वतः पृष्ठेषु and सर्वतः पृष्ठेषु are literally "on the backs of all" and "on the backs of
   everything"; "above" follows Shankara (उपरि). अनुत्तमेषु is "which have none higher".
 - **3.13.8:** "It" is the light within of 3.13.7. चक्षुष्यः and श्रुतः answer दृष्टम् and श्रुतम्: the one who knows
-  is good to see, and is heard of, that is, well known.
-- **3.14.1:** तज्जलान् is a secret word found only here. The words in parentheses are from Shankara, who divides it as
-  तत् with ज (born), ल (dissolves) and अन् (breathes). क्रतु is "purpose", as in Aitareya 3.1.2; Shankara explains it
-  as firm resolve. इतः प्रेत्य, "on going on from here", is after death.
+  is good to see, and is heard of, that is, well known. विजानाति, "understands" elsewhere, is "knows" here, because
+  what is known is warmth felt by touch.
+- **3.14.1:** तज्जलान् is kept as a word. The words in parentheses are from Shankara, who divides it as तत् with ज
+  (born), ल (dissolves) and अन् (breathes). क्रतु is "purpose", as in Aitareya 3.1.2; Shankara explains it as firm
+  resolve. इतः प्रेत्य, "after going on from here", is after death.
 - **3.14.2:** The passage is a string of descriptions that lead into एष म आत्मा, "this self of mine", in 3.14.3, hence
-  the closing colon. सत्यसंकल्पः is "of true resolve": what it resolves comes true. अभ्यात्तः is "reaching through",
-  with Shankara (अभिव्याप्तः). अनादरः is literally "without regard"; "without agitation" follows Shankara (असंभ्रमः),
-  since one who has everything has nothing to be eager for.
-- **3.14.4:** अभिसंभवितास्मि is "I shall reach", and can also mean "I shall become one with". The name is said twice
-  in the text.
+  the closing colon. सत्यसंकल्पः is "whose resolve is true", as in 8.1.5: what it resolves comes true. अभ्यात्तः is
+  "reaching through", with Shankara (अभिव्याप्तः). अनादरः is literally "without regard"; "without agitation" follows
+  Shankara (असंभ्रमः), since one who has everything has nothing to be eager for.
+- **3.14.4:** अभिसंभवितास्मि is "I shall reach", and can also mean "I shall become one with". The words from यस्य
+  describe the one who holds this thought with certainty and without doubt; "(does reach it)" is supplied from
+  Shankara. The name is said twice in the text.
 - **3.15.1:** "(treasure)" is supplied from वसुधानः later in the passage.
 - **3.15.2:** The four names mean the offering ladle (जुहू), the enduring one (सहमाना), the queen (राज्ञी) and the
   prosperous one (सुभूता). वायु is "wind" here, because it is born from the directions; elsewhere it is "air".
@@ -712,36 +797,39 @@ in" (3.15); दीक्षा "rite of consecration" (3.17.1); दक्षि�
 - **3.17.5:** सोष्यति and असोष्ट are said both of a mother giving birth and of a sacrificer pressing the Soma, and the
   passage rests on that double sense, as Shankara explains; "bring forth" tries to serve for both. अवभृथ is the bath
   that ends a sacrifice.
-- **3.17.6:** अपिपास एव स बभूव is taken of Krishna, with Shankara, who explains it as free of thirst for any other
-  knowledge. He takes प्रतिपद्येत, "take up", as "recite". प्राणसंशितम् is "breath made fine" with Shankara; the words
-  could also mean "sharpened by breath". The Sanskrit does not name the one addressed as "you"; Shankara takes it as
-  the breath that is in the sun.
+- **3.17.6:** उक्त्वा and उवाच both have Ghora as their subject, so the teaching is his; the names Ghora and Krishna
+  are repeated in the line to keep the two apart. अपिपास एव स बभूव is taken of Krishna, with Shankara, who explains it
+  as free of thirst for any other knowledge. He takes प्रतिपद्येत, "take up", as "recite". प्राणसंशितम् is "breath
+  made fine" with Shankara; the words could also mean "sharpened by breath". The Sanskrit does not name the one
+  addressed as "you"; Shankara takes it as the breath that is in the sun.
 - **3.17.7:** Only the opening of the first verse is printed, आदित्प्रत्नस्य रेतसः; "(they see the light)" is supplied
   from Shankara, who explains the whole verse. The two verses are Rigveda 8.6.30 and a form of 1.50.10 (references
   from memory, to be checked). स्वः is "heaven"; Shankara takes it as "our own" (स्वम्), the light in our heart.
 - **3.18.1:** अध्यात्मम् is "with regard to the self", the person and the body; अधिदैवतम् is "with regard to the
-  deities".
-- **3.18.2:** पाद is "foot", as in 3.12.6; it could also be "quarter".
-- **3.18.3:** चतुर्थः is "the fourth" in all four passages, 3.18.3 to 3.18.6, each foot being called so in its turn,
-  that is, one of the four. तपति is "glows", and also means "gives heat".
-- **3.19.1:** असत् is "nonbeing" and सत् "being". The text sets तत्सदासीत्, "that was being", straight after असदेव,
-  and the line leaves the two side by side; Shankara says that "nonbeing" means the world before name and form were
-  unfolded, and "being" the first stir toward them. He explains समभवत् as a sprouting.
-- **3.19.2:** समेघो is printed as one word and read so: "with the clouds", describing नीहारः, "mist". जरायु and उल्ब
-  are the outer and inner coverings of an unborn creature.
+  gods".
+- **3.18.2:** पाद of Brahman is "quarter", as in 3.12.6 and in 4.5 to 4.8; the word also means "foot".
+- **3.18.3:** चतुर्थः is "the fourth" in all four passages, 3.18.3 to 3.18.6, each quarter being called so in its
+  turn, that is, one of the four. तपति is "glows", and also means "gives heat".
+- **3.19.1:** The words असदेवेदमग्र आसीत् return in 6.2.1, and "(world)" is supplied as there. उपव्याख्यानम् is
+  "further explanation", as in 1.1.1. असत् is "non-being" and सत् "being". The text sets तत्सदासीत्, "that was being",
+  straight after असदेव, and the line leaves the two side by side; Shankara says that "non-being" means the world
+  before name and form were unfolded, and "being" the first stir toward them. He explains समभवत् as a sprouting.
+- **3.19.2:** समेघो is printed as one word and read so: "with the rain clouds", describing नीहारः, "mist". जरायु and
+  उल्ब are the outer and inner coverings of an unborn creature.
 - **3.19.3:** उलूलवः are cries of joy, here "cheers"; Shankara takes the word as describing the shouts,
   "wide-sounding". प्रत्यायनम् is "returning"; Shankara takes it as the setting, or as the sun's coming back again and
   again. कामाः is "desires"; Shankara takes them as the things desired.
 - **3.19.4:** अभ्याशः is "soon", with Shankara (क्षिप्रम्). घोषाः is "shouts", as in 3.19.3; good sounds of any kind
   may be meant.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
-- 3.1.2: the last words ता वा एता ऋचः belong to the verb in 3.1.3; given as a short sentence, with "(The verses)"
-  supplied in 3.1.3.
+- 3.1.2: the last words ता वा एता ऋचः belong to the verb in 3.1.3; the line is left open and runs on into 3.1.3.
 - 3.1.2 to 3.5.1: ता अमृता आपः can be "those are the deathless waters" or "those waters are deathless"; the first was
   chosen.
 - 3.5.1: ब्रह्म is "Brahman"; Shankara takes it as the sound Om.
+- 3.6.1 and its repeats: एव is taken with the seeing ("by just seeing") with Shankara; it could go with एतत्, "this
+  very".
 - 3.10.1 and 3.10.3: ब्रह्मणा can be Brahman or Brahma; "Brahman" was chosen, from 3.5.1.
 - 3.11.2: न वै तत्र is read as its own sentence, and विराधिषि ब्रह्मणा as falling away from Brahman, both with
   Shankara.
@@ -749,39 +837,56 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   of".
 - 3.14.1: तज्जलान् is kept as a word, with Shankara's explanation in parentheses.
 - 3.14.2 and 3.14.4: अभ्यात्तः and अनादरः follow Shankara.
+- 3.14.4: यस्य स्यादद्धा न विचिकित्सास्ति has no main clause; "(does reach it)" is supplied from Shankara.
 - 3.15.3: अमुना is a placeholder for the son's name, known only from Shankara; given as "such a one".
 - 3.17.5: the double sense of सोष्यति and असोष्ट cannot be carried fully; "bring forth" was chosen and the note
   explains it. पुनरुत्पादनम् is "being brought forth again".
-- 3.17.6: who became free of thirst (taken as Krishna) and the sense of प्राणसंशितम् ("breath made fine") follow
-  Shankara.
+- 3.17.6: Ghora is taken as the one who speaks the teaching and Krishna as the one who became free of thirst; this and
+  the sense of प्राणसंशितम् ("breath made fine") follow Shankara.
 - 3.17.7: only the opening of the first verse is printed and it cannot be construed alone; the verb and object are
   supplied from Shankara. स्वः is "heaven" against Shankara's "our own".
 - 3.19.1: तत्सदासीत् directly after असदेवेदमग्र आसीत् is left as it stands: "That was being."
-- 3.19.2: समेघो, printed as one word, is read as "with the clouds", describing the mist.
+- 3.19.2: समेघो, printed as one word, is read as "with the rain clouds", describing the mist.
 - 3.19.3: प्रत्यायनम् is "returning"; Shankara also allows "setting".
 
 ### Adhyaya 4
 
 Terms fixed in this adhyaya: वायु "air" (as in the Aitareya; also what "blows" in 4.16.1); संवर्ग, संवृङ्क्ते "the
 gatherer, gathers in" (one root, one English word); अप्येति "goes into" (of fire, sun, speech and the rest passing
-into air or breath); अधिदैवतम्, अध्यात्मम् "as regards the deities, as regards the self" (the paired headings of a
-teaching); हंस "swan" (as in the library's other texts); मद्गु "diver bird" (a water bird that dives); सोम्य "my dear"
-(as in the Prashna); भगवः, भगवान्, भोः "sir" (respectful address to a teacher); भवति "lady" (respectful address to a
-woman (4.4.1)); आचार्य "teacher"; ब्रह्मचारिन् "student" (one living the student's life of chastity); गोत्र "family
-line"; क्षत्तृ "attendant" (the king's servant); कृत "the Krita throw" (the winning throw at dice); आवसथ "lodging
-house" (4.1.1 only); निष्क "gold necklace" (an ornament of gold); पाद "quarter" (of Brahman; the word also means
-foot); कला "part" (four to each quarter, sixteen in all; also "part" in the Prashna); प्रकाशवान्, अनन्तवान्,
-ज्योतिष्मान्, आयतनवान् "the Shining, the Endless, the Luminous, the One with a Dwelling" (names of the four quarters);
-प्रतिजज्ञे "acknowledged" (of an answer that admits something); समिध् "fuel stick"; गार्हपत्य, अन्वाहार्यपचन, आहवनीय,
-दक्षिणाग्नि "the Garhapatya, Anvaharyapachana, Ahavaniya and southern fires" (names of the sacred fires; the second
-and the last are the same fire); सर्वमायुरेति, ज्योग्जीवति "reaches the full span of life, lives long" (recurring
-promise); पापकृत्या, पापं कर्म "evil action"; विराज् "Viraj" (kept as a name); वाम "lovely thing" (in the names of
-4.15.2 and 4.15.3); अभय "the fearless"; ब्रह्मा (ऋत्विज्) "the Brahma priest" (the overseeing priest, 4.16 and 4.17);
-होतृ, अध्वर्यु "the Hotri priest, the Adhvaryu priest" (on the pattern of the Udgatri priest); ऋत्विज्, यजमान "priest,
-sacrificer"; वर्तनी "track" (of the sacrifice: mind and speech); रिष्यति, विरिष्ट, संदधाति "comes to harm, harm,
-mends" (संदध्यात् is "join" in 4.17.7, of metals); अभ्यतपत् "brooded over" (as in the Aitareya); रस, वीर्य "essence,
-strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuvah, svah, svaha" (sacred utterances, kept as sounds); दिश्, आदित्य,
-सूर्य, विद्युत् "direction, the sun, the sun, lightning".
+into air or breath); अधिदैवतम्, अध्यात्मम् "with regard to the gods, with regard to the self" (the paired headings of
+a teaching; the same words in adhyayas 1 and 3); हंस "swan" (as in the library's other texts); मद्गु "diver bird" (a
+water bird that dives); सोम्य "my dear" (as in the Prashna); भगवः, भगवान्, भोः "sir" (respectful address, to a teacher
+and to others); भवति "lady" (respectful address to a woman (4.4.1)); आचार्य "teacher"; ब्रह्मचारिन्, अन्तेवासिन्
+"student, resident student" (ब्रह्मचारिन् is one living the student's life of chastity; अन्तेवासिन् (4.10.1), one who
+lives with the teacher, as in 3.11.5); गोत्र "family line"; क्षत्तृ "attendant" (the king's servant); कृत "the Krita
+throw" (the winning throw at dice); आवसथ "lodging house" (4.1.1 only); निष्क "gold necklace" (an ornament of gold);
+पाद "quarter" (of Brahman; the word also means foot); कला "part" (four to each quarter, sixteen in all; also "part" in
+the Prashna); प्रकाशवान्, अनन्तवान्, ज्योतिष्मान्, आयतनवान् "the Shining, the Endless, the Luminous, the One with a
+Dwelling" (names of the four quarters); प्रतिजज्ञे "acknowledged" (of an answer that admits something); समिध् "fuel
+stick"; गार्हपत्य, अन्वाहार्यपचन, आहवनीय, दक्षिणाग्नि "the Garhapatya, Anvaharyapachana, Ahavaniya and southern fires"
+(names of the sacred fires; the second and the last are the same fire); सर्वमायुरेति, ज्योग्जीवति "reaches the full
+span of life, lives long" (recurring promise); पापकृत्या, पापं कर्म "evil action" (पापीयान् is "worse off" in 4.16.3,
+set against श्रेयान्, "better off", in 4.16.5); विराज् "Viraj" (kept as a name); वाम "lovely thing" (in the names of
+4.15.2 and 4.15.3); अभय "the fearless"; ब्रह्मा (ऋत्विज्) "the Brahma priest" (the overseeing priest, 4.16 and 4.17;
+always with "priest", so that he is not taken for the god); होतृ, अध्वर्यु "the Hotri priest, the Adhvaryu priest" (on
+the pattern of the Udgatri priest); ऋत्विज्, यजमान "priest, sacrificer"; वर्तनी "track" (of the sacrifice: mind and
+speech); रिष्यति, विरिष्ट, संदधाति "comes to harm, harm, mends" (संदध्यात् is "join" in 4.17.7, of metals); अभ्यतपत्
+"brooded over" (as in the Aitareya); रस, वीर्य "essence, strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuvah, svah,
+svaha" (the three utterances and the offering call, kept as sounds); दिश्, आदित्य, सूर्य, विद्युत् "direction, the
+sun, the sun, lightning"; आत्मन् "self" (the self is "it"; "he" only in 4.3.7, where the words describe a god;
+महात्मनः is "great ones" in 4.3.6); ब्रह्म "Brahman" (ब्रह्मा, the priest, is "the Brahma priest"); प्राण "breath"
+(प्राणाः, "breaths", for speech, sight, hearing and mind in 4.3.4); पुरुष "person" (अवरपुरुषाः is "descendants"
+(4.11.2, 4.12.2, 4.13.2)); देवता, देव "deity, god" (two words kept apart); अमृत "the deathless" (4.15.1); उपास्
+"meditate on" (of a deity, the quarters of Brahman and the fires); विद् "know" ("find" in 4.1.7 and 4.1.8, "learned"
+for विदिता in 4.9.3); विज्ञा "understand" (4.10.5); अनुशास्, प्रब्रू "teach" (अप्रोच्य in 4.10.2 is "without telling",
+since it takes in any word at all); आकाश, ख "space" (ख is kept as a sound in 4.10.4, with its sense in parentheses in
+4.10.5); अन्तरिक्ष "the space between" (between earth and sky (4.6.3, 4.17.1), kept apart from आकाश, "space"); लोक
+"world" (भुवन is also "world", in 4.3.6); ऋचः, यजूंषि, सामानि "the Rig verses, the Yajus formulas, the Samans" (4.17.2
+to 4.17.6); प्रजाः "the people, creatures" ("the people" who do good in 4.1.4 and 4.1.6; "creatures" in 4.3.7, of all
+that is begotten); अरे "man, my man" (varies with the speaker: "come now" between swans (4.1.3), "my good man" for
+अङ्गारे (4.1.5), "my man" (4.1.7), "man" (4.1.8)); एवं विद्वान्, य एवं वेद "knowing this, who knows this" (एवम् after
+a pronoun is not given a word of its own; the same in every adhyaya); अभिसंभवन्ति "go into" (4.15.5: "into" at every
+step of the path, as in 5.10.1 to 5.10.4); समुद्र "sea" (4.6.3; as in adhyayas 2, 3 and 6).
 
 - **4.1.1:** जानश्रुतिः पौत्रायणः is kept as a name; Shankara explains it as the son of Janashruta and a
   great-grandson (a son's grandson). आवसथ is "lodging house" here, a place where travelers come and stay (Shankara);
@@ -799,13 +904,14 @@ strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuv
   sense: go and speak to Raikva for me. क्षत्तृ is "attendant", the servant who waits on the king.
 - **4.1.6:** The same words as 4.1.4. Shankara says Janashruti answers here by repeating what Bhallaksha said.
 - **4.1.7:** Shankara takes the place as a lonely one, such as a forest or a river bank, and "Brahmin" as one who
-  knows Brahman.
+  knows Brahman. नाविदम् is "I did not find", from विद् in the sense "find", not "know".
 - **4.1.8:** पामन् is an itching disease of the skin. The figure ३ in अरा३ marks a drawn-out call; Shankara hears
-  disregard in it.
+  disregard in it. अविदम् is "I have found", as in 4.1.7.
 - **4.2.1:** निष्क is an ornament of gold; "necklace" fits हार in 4.2.3. The sentence runs on into 4.2.2.
 - **4.2.3:** हारेत्वा is read as Shankara reads it, a carriage (इत्वा) together with a necklace (हार). शूद्र is said
   to a king; Shankara reports that teachers derive it here from grief (शुच्), or take it as a rebuke for trying to get
-  knowledge by wealth alone, and says it is not meant of his birth.
+  knowledge by wealth alone, and says it is not meant of his birth. He also reports others who say Raikva spoke in
+  anger because the gift was small.
 - **4.2.4:** The wife is the daughter of 4.2.3, brought to be Raikva's wife (Shankara).
 - **4.2.5:** आजहार is third person in form; Shankara takes it as a polite "you have brought" (भवान्), and "these" as
   the cows. He takes मुख, "face", as the doorway by which knowledge is received, and उपोद्गृह्णन् as "knowing" it to
@@ -813,8 +919,8 @@ strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuv
   the villages where he lived. The teaching itself begins at 4.3.1.
 - **4.3.1:** संवर्ग is "the gatherer", from the same root as संवृङ्क्ते, "gathers in" (4.3.2): that which takes other
   things up into itself.
-- **4.3.3:** अध्यात्मम् is "as regards the self", the embodied person, set against अधिदैवतम्, "as regards the
-  deities", in 4.3.2.
+- **4.3.3:** अध्यात्मम् is "with regard to the self", the embodied person, set against अधिदैवतम्, "with regard to the
+  gods", in 4.3.2.
 - **4.3.4:** The "breaths" (प्राणाः) are speech, sight, hearing and mind, named in 4.3.3.
 - **4.3.5:** ब्रह्मचारिन् is "student", one living the student's life of chastity (ब्रह्मचर्य).
 - **4.3.6:** The four are those gathered in: fire, sun, moon and water by air, and speech, sight, hearing and mind by
@@ -822,7 +928,7 @@ strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuv
   Prajapati, called Ka. भुवन is "world" here, as लोक is elsewhere.
 - **4.3.7:** ब्रह्मचारिन्नेदम् is divided as Shankara divides it, ब्रह्मचारिन् आ इदम्, "this we meditate on"; he
   reports that others divide it न इदम्, "this we do not meditate on" (they meditate on the highest Brahman). अनसूरि is
-  a double negative, "not unwise".
+  a double negative, "not unwise". The self here is "he", not "it", because the words describe the one god of 4.3.6.
 - **4.3.8:** The two fives are air with fire, sun, moon and water, and breath with speech, sight, hearing and mind
   (Shankara). The Krita throw, with the four, three, two and one it contains, also makes ten. विराज् is kept as a
   name; Shankara explains it as the meter of ten syllables, which scripture calls food.
@@ -842,10 +948,14 @@ strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuv
 - **4.8.3:** आयतनवान् is "having a dwelling"; आयतन is "dwelling", as in the Aitareya.
 - **4.9.2:** मे कामे is read as Shankara reads it, "according to my wish".
 - **4.9.3:** एतदेव is the same knowledge of the sixteen parts that the bull, the fire, the swan and the diver bird had
-  told (Shankara).
-- **4.10.1:** समावर्तयति is the teacher's formal sending home of a student whose study is complete.
+  told (Shankara). विदिता is "learned" here, since the knowledge comes from a teacher; विद् is "know" elsewhere. The
+  stress of एव falls on "from a teacher". प्रापति is an unusual form; Shankara explains it as प्राप्नोति, "reaches".
+- **4.10.1:** समावर्तयति is the teacher's formal sending home of a student whose study is complete. तस्य, "that
+  man's", is the teacher's (Shankara). अन्तेवासिन् is a student who lives with the teacher, "resident student", as in
+  3.11.5.
 - **4.10.2:** तप्त is "worn with discipline", from the root of तपस्. मा परिप्रवोचन् is "let them not blame you", as
-  Shankara takes it.
+  Shankara takes it. "(The teacher's)" is from the commentary; "(the student)" stands for "him" (तस्मै). प्रब्रूहि is
+  "teach"; अप्रोच्य, from a verb of the same sense, is "without telling", as it takes in any word at all.
 - **4.10.3:** "(of mind)" is from Shankara, who explains व्याधि here as mental pain. नानात्यय is "running in many
   directions"; the line joins it with the desires, Shankara with the sicknesses.
 - **4.10.4:** क and ख are kept as sounds because the student's puzzle in 4.10.5 is about the words; there the line
@@ -863,30 +973,37 @@ strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuv
 - **4.13.2:** The same words as 4.11.2.
 - **4.14.1:** अस्मद्विद्या is the knowledge of the fires (4.11 to 4.13), and आत्मविद्या what they taught in 4.10
   (Shankara). गति is "the way", told in 4.15.5.
-- **4.14.2:** "(before)" is from the commentary: the fires seemed to tremble on seeing the teacher, and the student
-  hints in this way that it was they who taught him.
+- **4.14.2:** नूनम् is "surely", as Shankara takes it; he joins it to a supplied "they told me". "(now)" and "(were)"
+  are supplied, and "(before)" is from the commentary: the fires seemed to tremble on seeing the teacher, and the
+  student hints in this way that it was they who taught him. इह, "here", points to the fires close at hand; it is also
+  read in "as if hiding it", where the line leaves it out.
 - **4.14.3:** "This" (इदम्) stands for what the student repeated. "(which you wish to hear)" is from the commentary,
   which takes तत् as Brahman. The teaching follows in 4.15.1.
-- **4.15.1:** Shankara: if even the place is left untouched, how much more the person in it.
+- **4.15.1:** Shankara: if even the place is left untouched, how much more the person in it. The words of the
+  teaching, "This is the self", are those of 8.7.4.
 - **4.15.2:** संयद्वाम is kept as a name and explained by the passage itself: वाम, "lovely thing", and संयत्, "coming
   together".
 - **4.15.3:** वामनी is "leader of lovely things". Shankara: it brings to living beings the fruits of their good
   actions.
 - **4.15.4:** भामनी is "leader of light" (Shankara: भामानि नयति).
 - **4.15.5:** "They" are those who know this, dead; the Sanskrit moves from one person to the plural. शव्य is the rite
-  for the dead body. "(the sun)" is supplied. आवर्त is "whirl", the round of birth and death.
+  for the dead body. "(the sun)" is supplied. अभिसंभवन्ति is "go into", with "into" at every step, as in 5.10.1 and
+  5.10.2, where the same path is told; with Brahman or its world as object the verb is "reach" (3.14.4, 8.13.1). आवर्त
+  is "whirl", the round of birth and death. Shankara: this praises the knowledge; it does not say the rites should be
+  left undone.
 - **4.16.1:** The one that blows is the air (Shankara). The passage plays on यन्, "moving", and यज्ञ, "sacrifice".
 - **4.16.2:** ब्रह्मा here is a priest, the one who watches over the whole sacrifice in silence, so "the Brahma
   priest" throughout 4.16 and 4.17. The sentence runs on into 4.16.3.
 - **4.16.3:** The track made ready is speech and the one lost is mind (Shankara). यजमान is "the sacrificer", for whom
-  the rite is done.
+  the rite is done. अस्य, "of this", is the sacrificer's; "(sacrificer)" is from the commentary.
+- **4.16.5:** "(sacrificer)" is from the commentary, as in 4.16.3.
 - **4.17.1:** अभ्यतपत् is "brooded over", as in the Aitareya; it is the verb of तपस्, "discipline".
 - **4.17.3:** भूः, भुवः and स्वः are the three sacred utterances and are kept as sounds.
 - **4.17.4:** ऋचां यज्ञस्य विरिष्टम् is taken as the harm to the sacrifice that came through the Rig verses. स्वाहा is
   the call made with an offering.
 - **4.17.5:** The southern fire is the Anvaharyapachana of 4.12.1.
 - **4.17.7:** लवण is "salt"; Shankara explains it as an alkali such as borax, which softens the metal. लोह is "iron";
-  the word can also mean copper or metal in general.
+  the word can also mean copper or metal in general, and it is "copper" in 6.1.5, where it is set beside iron.
 - **4.17.8:** भेषजकृत is "made (well) by medicine"; Shankara compares a sick man treated by a skilled doctor.
 - **4.17.9:** Shankara takes the slope to the north as leading to the northern path (4.15.5). "(the rite)" is from the
   commentary: wherever the sacrifice is broken, the Brahma priest goes there to mend it.
@@ -894,7 +1011,7 @@ strength"; भूः, भुवः, स्वः, स्वाहा "bhuh, bhuv
   reads it, "thoughtful", from मनन or मौन. कुरून् is kept as the name of the people; Shankara explains it as "the
   doers" (कर्तॄन्) of the rite. "(protects her riders)" is from the commentary.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
 - 4.1.2: मा प्रधाक्षीः is second person; taken with Shankara as the light burning the swan. समं दिवा taken as "equal
   to the sky" (or "to the day").
@@ -914,7 +1031,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   the Sanskrit order and explains it only in the note.
 - 4.10.3: नानात्ययाः joined with the desires by its form; Shankara joins it with the sicknesses.
 - 4.10.5: तदाकाशम् read as "its space" (the space of breath) with Shankara; it could also be "that space".
-- 4.14.2: अपेव निह्नुते and the hint about the fires (ईदृशा अन्यादृशाः) are elliptical; "(before)" is from the
+- 4.14.2: अपेव निह्नुते and the hint about the fires (इमे नूनमीदृशा अन्यादृशाः) are elliptical, with no verb for the
+  fires; नूनम् is read as "surely" with Shankara, "(now)" and "(were)" are supplied, and "(before)" is from the
   commentary.
 - 4.17.9: यतो यत आवर्तते तत्तद्गच्छति has no stated subject; the rite and the Brahma priest are supplied from the
   commentary.
@@ -924,67 +1042,89 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 ### Adhyaya 5
 
 Terms fixed in this adhyaya: ज्येष्ठ / श्रेष्ठ "the eldest / the best" (kept apart from वसिष्ठ, "the most excellent");
-वसिष्ठ "the most excellent" (plain superlative; the commentary's senses are in the note to 5.1.2); प्रतिष्ठा "support"
-(as in the Aitareya; the verb is "stand firm"); संपद् "fulfillment" (keeps the play with "desires are fulfilled" in
-5.1.4); आयतन "dwelling" (as in the Aitareya); स्वाः "one's own people" (kin and dependents); अन "ana (breath)" (the
-bare root-name of breath in 5.2.1, kept so the wordplay shows); मन्थ "mash" (the stirred drink of herbs, curds and
-honey in 5.2.4 to 5.2.7); संपात "the remains" (ghee left dripping from the ladle; in 5.10.5 यावत्संपातम् is "as long
-as (their works) last"); स्वाहा "Svaha" (the cry at an offering, kept); भगवन् / भगवः "sir" (address to a respected
-person); कुमार "young man" (Shvetaketu is grown and has finished his studies); देवयान / पितृयाण "the way of the gods /
-the way of the ancestors" (5.3.2 and 5.10.2); क्षत्र "the Kshatriyas" (the class as a whole, 5.3.7); राजन्यबन्धु "that
-fellow of a Kshatriya" (a slighting word, 5.3.5); पर्जन्य "the rain god" (5.5.1 and 5.22.2); वायु "air" (as in the
-Aitareya); अभ्र / मेघ "cloud / rain cloud" (5.10.5 and 5.10.6 set the two apart); रेतस् "seed" (as in the Aitareya);
-गर्भ "embryo" (5.8.2 and 5.9.1); योनि "womb" (5.8.1 and 5.10.7); उपस्थ "generative organ" (as the Aitareya gives
-शिश्न); इष्टापूर्त "sacrifices, good works" (5.10.3); श्रद्धा तप इत्युपासते "devote themselves to faith and
-discipline" (उपास् with a way of life as its object; so also 5.10.3); चरण "conduct" (5.10.7); स्थान (तृतीय) "the third
-state" (5.10.8); महाशाल "great householder" (5.11.1); महाश्रोत्रिय "greatly learned in the Veda" (5.11.1); वैश्वानर
-"Vaishvanara" (kept as a name: "belonging to all people"); अध्येति "knows" (holds in mind, 5.11.2 to 5.11.6); सुतेजस्
-"the finely bright one" (name of the sky as head of the self); विश्वरूप "of every form" (name of the sun as its
-sight); पृथग्वर्त्मन् "of separate paths" (name of the air as its breath); बहुल "abundant" (name of space as its
-trunk); रयि "wealth" (name of water as its bladder); संदेह "trunk" (the middle of the body); प्रादेशमात्र "the measure
-of a span" (literal; see the note to 5.18.1); अन्नाद्य "food to eat" (5.19.2 to 5.23.2); तेजस् "brightness" (only in
-सुतेजस् and in the refrain of 5.19.2 to 5.23.2, where it is a glow; "heat" elsewhere); अग्निहोत्र "the Agnihotra" (the
-daily fire offering, kept as a name); पाप्मन् "evil" (5.10.10 and 5.24.3).
+वसिष्ठ "the most excellent" (plain superlative; the commentary's senses are in the note to 5.1.2); प्रतिष्ठा
+"foundation" (as in adhyayas 1, 3, 6 and 7; the verb प्रतितिष्ठति is "stand firm", as in 4.16.5); संपद् "fulfillment"
+(keeps the play with "desires are fulfilled" in 5.1.4); आयतन "dwelling" (as in the Aitareya); स्वाः "one's own people"
+(kin and dependents); अन "ana (breath)" (the bare root-name of breath in 5.2.1, kept so the wordplay shows); मन्थ
+"mash" (the stirred drink of herbs, curds and honey in 5.2.4 to 5.2.7); संपात "the remains" (ghee left dripping from
+the ladle; in 5.10.5 यावत्संपातम् is "as long as (their works) last"); स्वाहा "svaha" (the cry at an offering, kept as
+a sound, in small letters); भगवन् / भगवः "sir" (address to a respected person); कुमार "young man" (Shvetaketu is grown
+and has finished his studies); देवयान / पितृयाण "the way of the gods / the way of the ancestors" (5.3.2 and 5.10.2);
+क्षत्र "the Kshatriyas" (the class as a whole, 5.3.7); राजन्यबन्धु "that fellow of a Kshatriya" (a slighting word,
+5.3.5); पर्जन्य "Parjanya" (the god of rain, 5.5.1 and 5.22.2; as in adhyayas 2 and 3); वायु "air" (as in the
+Aitareya); अभ्र / मेघ "cloud / rain cloud" (5.10.5 and 5.10.6 set the two apart, as 2.15.1 does); रेतस् "seed" (as in
+the Aitareya); गर्भ "embryo" (5.8.2 and 5.9.1); योनि "womb" (5.8.1 and 5.10.7); उपस्थ "generative organ" (as the
+Aitareya gives शिश्न); इष्टापूर्त "sacrifices, good works" (5.10.3); श्रद्धा तप इत्युपासते "devote themselves to faith
+and discipline" (उपास् with a way of life as its object; so also 5.10.3); चरण "conduct" (5.10.7); स्थान (तृतीय) "the
+third state" (5.10.8); महाशाल "great householder" (5.11.1); महाश्रोत्रिय "greatly learned in the Veda" (5.11.1);
+वैश्वानर "Vaishvanara" (kept as a name: "belonging to all people"); अध्येति "knows" (holds in mind, 5.11.2 to 5.11.6);
+सुतेजस् "the one of fine brilliance" (name of the sky as head of the self); विश्वरूप "of every form" (name of the sun
+as its sight); पृथग्वर्त्मन् "of separate paths" (name of the air as its breath); बहुल "abundant" (name of space as
+its trunk); रयि "wealth" (name of water as its bladder); संदेह "trunk" (the middle of the body); प्रादेशमात्र "the
+measure of a span" (literal; see the note to 5.18.1); अन्नाद्य "food to eat" (5.19.2 to 5.23.2); तेजस् "brilliance" (a
+quality or a gift here: in सुतेजस् and in the refrain of 5.19.2 to 5.23.2; "heat" where it is the element beside water
+and food); अग्निहोत्र "the Agnihotra" (the daily fire offering, kept as a name); पाप्मन् "evil" (5.10.10 and 5.24.3);
+आत्मन् "self" (the self is "it"); ब्रह्म "Brahman" (5.10.2 and 5.11.1); प्राण "breath" (plural "the breaths" for
+speech, sight, hearing, mind and breath together); व्यान "through-breath" (5.20.1 and 5.20.2); अपान "down-breath"
+(5.21.1 and 5.21.2); समान "even breath" (5.22.1 and 5.22.2); उदान "up-breath" (5.23.1 and 5.23.2); पुरुष "person"
+("man" only in 5.7.1, where it is set against the woman of 5.8.1); देव "god" (in 5.2.7 the god is Savitar); उपास्
+"meditate on" ("devote themselves to" in 5.10.1 and 5.10.3, and "sit around" in 5.24.5; see the notes there); विद्
+"know" (अध्येति in 5.11.2 to 5.11.6 is also "knows"); ऋच् "Rig verse" (5.2.7); आकाश "space" (5.6.1, 5.10.4, 5.10.5,
+5.15.1 and 5.23.2); लोक "world" (so also पुण्यलोक, "having a world of merit", 5.10.10); भूत "being" (5.10.8, 5.18.1,
+5.24.2 and 5.24.5; "creatures" is प्रजाः in 5.3.2); बलि "gift" (5.14.1; "offering" is kept for आहुति and हुत);
+संपादयति "settle" (5.11.2 and 5.11.3, one verb for the five and for Uddalaka); अभिसंभवन्ति "go into" (5.10.1 to
+5.10.4: "into" at every step of both paths, as in 4.15.5); एवं विद्वान्, य एवं वेद "knowing this, who knows this"
+(एवम् after a pronoun is not given a word of its own; "in this way" stays where एवम् says how a named thing is known
+or meditated on (5.10.10, 5.12.2 to 5.18.1)); उच्छिष्ट "leftovers" (5.24.4; as in 1.10.3); अभ्याशः "soon" (5.10.7; as
+in 1.3.12, 2.1.4 and 3.19.4); अधिपति, आधिपत्य "lord, lordship" (5.2.6; as in 3.6.4); समित्पाणि "with fuel in hand"
+(5.11.7; as in 8.7.2).
 
 - **5.1.2:** वसिष्ठ is taken as the plain superlative, "most excellent". The commentary explains it as the one who
   best shelters others, or the richest.
-- **5.1.3:** प्रतिष्ठा "support" and प्रति तिष्ठति "stands firm" are one root in the Sanskrit; English needs two
+- **5.1.3:** प्रतिष्ठा "foundation" and प्रति तिष्ठति "stands firm" are one root in the Sanskrit; English needs two
   words.
 - **5.1.4:** संपद् "fulfillment" and सं पद्यन्ते "are fulfilled" are one root.
 - **5.1.6:** प्राणाः "the breaths" are breath, speech, sight, hearing and mind together. अहं श्रेयसि, literally "over
   (the claim) I am better".
-- **5.1.7:** पापिष्ठतरम्, a doubled superlative of "bad", is given as "at its very worst".
+- **5.1.7:** पापिष्ठतरम्, a superlative of "bad" with a comparative ending added, is given as "at its very worst".
 - **5.1.8:** ध्यायन्तः is "thinking" here, not the उपास् that the library gives as "meditate".
 - **5.1.11:** अमनसः "without mind": small children whose mind has not yet developed.
 - **5.1.12:** एधि "be" stands alone; "our lord" is supplied from the commentary (भव नः स्वामी).
-- **5.1.13:** यद् ... तद् is taken as the commentary takes it: the quality by which I am so named is yours.
-- **5.2.1:** आ श्वभ्य आ शकुनिभ्यः: everything eaten by living beings, dogs and birds included. The name अन "ana",
-  "breathing", is the root inside प्राण and the other breaths, so it is kept beside its meaning.
+- **5.1.13:** यद् ... तद् is taken as an adverb, "in whatever way ... in that way", as the commentary takes it: the
+  quality by which I am so named is yours.
+- **5.2.1:** आ श्वभ्य आ शकुनिभ्यः: everything eaten by living beings, dogs and birds included; "food" and "that of"
+  are supplied from the commentary (सर्वप्राणिनां यदन्नम्). The name अन "ana", "breathing", is the root inside प्राण
+  and the other breaths, so it is kept beside its meaning.
 - **5.2.2:** The breath is what is wrapped (परिदधति); the sipping of water before and after a meal is its clothing, as
   the commentary says. "The meal" is also from the commentary.
 - **5.2.4:** मन्थ is a stirred drink of ground herbs, here "mash". संपात, what still drips from the ladle, is "the
-  remains". स्वाहा, the word said at an offering, is kept as Svaha.
+  remains". स्वाहा, the word said at an offering, is kept as a sound, svaha, in small letters.
 - **5.2.5:** The four names are those of speech, sight, hearing and mind in 5.1.2 to 5.1.5.
 - **5.2.6:** "A little from the fire" is supplied from the commentary on प्रतिसृप्य. The commentary takes अम as a name
-  of breath, and अमा as "with" (सह): the line plays on the two.
-- **5.2.7:** The four quarters are one sentence cut in pieces: we choose that food of the god Savitri. तुरं भगस्य
+  of breath, and अमा as "with" (सह): the line plays on the two. अधिपति is "lord" and आधिपत्य "lordship", as in 3.6.4.
+- **5.2.7:** The four quarters are one sentence cut in pieces: we choose that food of the god Savitar. तुरं भगस्य
   धीमहि follows the commentary, which reads तुरं as "swiftly" and supplies स्वरूपम् "the form". अप्रसाहः "not
   overcome" means, in the commentary, not overcome by a bad dream. "In a dream" is from the next passage and the
-  commentary.
-- **5.2.8:** The repetition marks the end of the rite, as the commentary says.
+  commentary. "Quarter by quarter" is पच्छः, of the four parts of a verse; "foot by foot" would be misread here.
+  पश्चादग्नेः is "to the west of the fire", as in 4.6.1.
+- **5.2.8:** The repetition marks the end of the rite, as the commentary says. समृद्धि is "success" here, of a rite;
+  in adhyaya 1, of a desire, it is "fulfillment", which is संपद् in this adhyaya.
 - **5.3.1:** Aruneya means grandson of Aruna; his father is Uddalaka Aruni, called Gautama below.
 - **5.3.2:** अधि is "up", as the commentary takes it (ऊर्ध्वम्). The figure ३ marks a vowel drawn out in the question.
 - **5.3.3:** पुरुषवचसः follows the commentary: "having the name person". The words alone could also mean "having a
   person's voice".
+- **5.3.4:** ब्रवीत् stands without its augment in the print; its own commentary and the witness have अब्रवीत्. Kept
+  as printed; the sense is the same.
 - **5.3.5:** राजन्यबन्धु, "one who has Kshatriyas for kin", is a slighting word for the king. "So know that" is
   supplied from the commentary (तथा मां जानीहि).
 - **5.3.6:** सभाग is taken as सभागे, "when (the king) was in the assembly", the commentary's first reading; its second
   is that Gautama himself came "honored".
 - **5.3.7:** "Know this" is supplied from the commentary (तेन त्वं जानीहि). क्षत्र, the Kshatriya class, is "the
-  Kshatriyas". प्रशासन is "rule"; the commentary takes it as the right to teach this knowledge to pupils.
+  Kshatriyas". प्रशासन is "rule"; the commentary takes it as the right to teach this knowledge to students.
 - **5.4.1:** That world is heaven. The five fires of 5.4 to 5.8 are one comparison, each with its fuel, smoke, flame,
   embers and sparks.
-- **5.5.1:** पर्जन्य, Parjanya, is "the rain god" here and in 5.22.2.
+- **5.5.1:** पर्जन्य is Parjanya, the god of rain; the name is kept here and in 5.22.2, as in 2.15.1 and 3.13.4. The
+  clouds themselves have their own words, अभ्र and मेघ (5.10.6).
 - **5.7.1:** पुरुष is "man" here because it is set against the woman of 5.8.1.
 - **5.8.1:** योनि is "womb", as in 5.10.7; here it is the passage to the womb. The union of man and woman is spoken of
   as a fire offering.
@@ -992,31 +1132,41 @@ daily fire offering, kept as a name); पाप्मन् "evil" (5.10.10 and 
 - **5.9.2:** दिष्टम् "appointed" is, in the commentary, the other world set by one's deeds; "and gone" is supplied for
   that sense.
 - **5.10.1:** उपासते is "devote themselves to" here and in 5.10.3, where its object is a way of life; the commentary
-  says the word means devotion here (तात्पर्यार्थः). The sentence runs on into 5.10.2. "The sun" is supplied.
+  says the word means devotion here (तात्पर्यार्थः). The sentence runs on into 5.10.2. "The sun" is supplied. इत्थम्
+  is "in this way". अभिसंभवन्ति is "go into", as in 4.15.5; with Brahman or its world as object the verb is "reach"
+  (3.14.4, 8.13.1).
 - **5.10.3:** इष्टापूर्त is the pair "sacrifices" and "good works" for the public, such as wells and gardens. "The
-  sun" is supplied.
+  sun" is supplied. उपासते is "devote themselves to", as in 5.10.1.
 - **5.10.5:** यावत्संपातम्, "until the running out", follows the commentary: until the works that earned it are used
-  up. The sentence runs on into 5.10.6. The Sanskrit changes from "they" to one.
-- **5.10.6:** अभ्र is "cloud" and मेघ "rain cloud". तद्भूय एव भवति follows the commentary: the returning one takes the
-  form of whoever eats the food and pours out the seed.
-- **5.10.7:** अभ्याशो ह यत् is taken as "quickly", with the commentary (क्षिप्रमेव). योनि is "womb", that is, birth.
+  up. The sentence runs on into 5.10.6. The Sanskrit changes from "they" to one. The way back has another verb,
+  निवर्तन्ते, "return", and so "to" in place of "into".
+- **5.10.6:** अभ्र is "cloud" and मेघ "rain cloud". तद्भूय एव भवति is given by its plain words; the commentary
+  explains it as taking the form of the one who pours out the seed.
+- **5.10.7:** अभ्याशो ह यत् is "soon indeed", with the commentary (क्षिप्रमेव), as in 2.1.4 and 3.19.4. योनि is
+  "womb", that is, birth.
 - **5.10.8:** "Those who go" is supplied from the commentary. This answers the question of 5.3.3 about that world.
 - **5.10.9:** Lying in the teacher's bed means adultery with the teacher's wife.
-- **5.10.10:** "Them" are the five of 5.10.9. पुण्यलोकः is "of a good world".
+- **5.10.10:** "Them" are the five of 5.10.9. पुण्यलोकः is "having a world of merit", as in 2.23.1. एवम् is "in this
+  way" with the five fires, since it says how they are known.
 - **5.11.1:** महाशाल, "having a great house", is "great householder".
-- **5.11.2:** वैश्वानर, "belonging to all people", is kept as Vaishvanara. अध्येति is "knows", "holds in mind".
+- **5.11.2:** वैश्वानर, "belonging to all people", is kept as Vaishvanara. अध्येति is "knows", "holds in mind". "On a
+  teacher" is supplied from the commentary (आत्मन उपदेष्टारम्).
+- **5.11.3:** संपादयांचकार is the verb of 5.11.2, "settled"; "on a course" is supplied for the sense. The plain future
+  is "I shall not tell them quite everything"; "be able" follows the commentary (वक्तुं नोत्सहे).
 - **5.11.5:** स्वैरी and स्वैरिणी, man and woman who go as they please, are "loose man" and "loose woman".
-- **5.11.7:** Fuel in the hand is the sign of one who asks to be a pupil. उपनीय is the formal taking of a pupil.
-- **5.12.1:** Aupamanyava is Prachinashala of 5.11.1. सुतेजस् is "finely bright": तेजस् is brightness here, as the
+- **5.11.7:** Fuel in the hand is the sign of one who asks to be a student. उपनीय is the formal taking of a student.
+- **5.12.1:** Aupamanyava is Prachinashala of 5.11.1. सुतेजस् is "of fine brilliance": तेजस् is a quality here, as the
   commentary explains it (शोभनं तेजो यस्य). सुत, प्रसुत and आसुत are the pressings of soma at different rites; "soma"
   is from the commentary.
-- **5.12.2:** प्रियम् "what is dear": in the commentary, children, grandchildren and the like.
+- **5.12.2:** प्रियम् "what is dear": in the commentary, children, grandchildren and the like. एवम् is "in this way"
+  with the meditation, here and in the parallel passages through 5.18.1.
 - **5.13.1:** विश्वरूप is "of every form" both times.
 - **5.13.2:** दासीनिष्कः is taken with the commentary as a necklace together with female slaves. "To you" is from the
   commentary.
-- **5.14.1:** पृथक् "separately", that is, from many sides, echoes the name "of separate paths".
+- **5.14.1:** पृथक् "separately", that is, from many sides, echoes the name "of separate paths". बलयः is "gifts": in
+  the commentary, clothes, food and the like.
 - **5.15.2:** संदेह is the middle of the body, "the trunk".
-- **5.17.1:** प्रतिष्ठा "support" and प्रतिष्ठितः "well supported" are one root.
+- **5.17.1:** प्रतिष्ठा "foundation" and प्रतिष्ठितः "well founded" are one root.
 - **5.18.1:** प्रादेशमात्रम् is given by its plain sense, "the measure of a span"; the commentary explains it as
   measured by its regions, from the sky as its head to the earth as its feet. अभिविमानम् follows the commentary: known
   as "I", as one's inmost self; "in oneself" is supplied from it.
@@ -1025,18 +1175,19 @@ daily fire offering, kept as a name); पाप्मन् "evil" (5.10.10 and 
   rite.
 - **5.19.1:** The offering is a mouthful of one's own meal: khandas 19 to 23 treat eating as the Agnihotra, the daily
   fire offering.
-- **5.19.2:** तेजस् is "brightness" in this refrain (5.19.2 to 5.23.2), where the library elsewhere has "heat": the
-  commentary explains it as the glow of the body.
+- **5.19.2:** तेजस् is "brilliance" in this refrain (5.19.2 to 5.23.2), where it is a gift and the commentary explains
+  it as the glow of the body; it is "heat" where it is the element beside water and food.
 - **5.23.2:** The print has no तृप्यति here, unlike the four parallel passages; "that person is satisfied" is supplied
   from them.
-- **5.24.4:** आत्मनि वैश्वानरे is read as the self of the one who gives (अस्य).
+- **5.24.4:** आत्मनि वैश्वानरे is read as the self of the one who gives (अस्य). The commentary takes it otherwise: the
+  food is offered in the Vaishvanara who dwells in the Chandala's body (चण्डालदेहस्थे वैश्वानरे).
 - **5.24.5:** उपासते has its first sense here, "sit around", to match पर्युपासते; elsewhere it is "meditate on".
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
 - 5.1.2: वसिष्ठ could be "richest" or "best at sheltering" (both in the commentary); chose "the most excellent".
-- 5.1.13: यदहं वसिष्ठोऽस्मि त्वं तद्वसिष्ठोऽसि; the force of यद् and तद् is loose. Followed the commentary: "in that I
-  am ..., in that you are ...". The same in 5.1.14.
+- 5.1.13: यदहं वसिष्ठोऽस्मि त्वं तद्वसिष्ठोऽसि; the force of यद् and तद् is loose. Followed the commentary: "in
+  whatever way I am ..., in that way you are ...". The same in 5.1.14.
 - 5.2.6: अमा हि ते; followed the commentary (अमा = with).
 - 5.2.7: तुरं भगस्य धीमहि has no plain object. Followed the commentary, which reads तुरं as an adverb and supplies
   "the form". By the grammar alone it could be "may we gain the swift (gift) of Bhaga". कंसं चमसं वा: "washing out"
@@ -1048,41 +1199,57 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   reading.
 - 5.3.7: प्रशासनम् is plain "rule"; the commentary reads it as the right to teach this knowledge.
 - 5.9.2: प्रेतं दिष्टम्; followed the commentary, gone to the appointed world.
-- 5.10.6: दुर्निष्प्रपतरम् is irregular (the commentary supposes a lost त); "very hard to get out". तद्भूय एव भवति:
-  followed the commentary, "becomes that one over again".
-- 5.10.7: अभ्याशो ह यत्; followed the commentary, "quickly". It could also be "the prospect is that".
+- 5.10.6: दुर्निष्प्रपतरम् is irregular (the commentary supposes a lost त); "very hard to get out". तद्भूय एव भवति is
+  given by its plain words, "becomes that one over again"; the commentary explains it as taking the form of the one
+  who pours out the seed.
+- 5.10.7: अभ्याशो ह यत्; followed the commentary, "soon". It could also be "the prospect is that".
 - 5.10.8: the first sentence lacks a verb of going; "those who go" supplied from the commentary.
-- 5.11.2, 5.11.4, 5.11.6: संप्रति is given as "at present"; the commentary to 5.11.4 takes it as "rightly" (सम्यक्).
+- 5.11.2, 5.11.4, 5.11.6: संप्रति is given as "at present"; the commentary takes it as "rightly" (सम्यक्) in all three
+  passages; the plain sense is kept.
 - 5.13.2: दासीनिष्कः; followed the commentary, a necklace together with female slaves.
 - 5.18.1: प्रादेशमात्रम् and अभिविमानम् are both disputed; the first is given literally, the second with the
   commentary.
 - 5.23.2: the print lacks तृप्यति after तृप्तिं; the verb is supplied in parentheses.
+- 5.24.4: आत्मनि वैश्वानरे is read as the self of the one who gives (अस्य); the commentary takes it as the Vaishvanara
+  who dwells in the Chandala's body (चण्डालदेहस्थे वैश्वानरे).
 
 ### Adhyaya 6
 
 Terms fixed in this adhyaya: सोम्य "my dear" (the father's form of address, the same everywhere); भगवः, भगवान्, भोः
 "sir" (polite address by the son; भगवन्तः in 6.1.7 is "revered ones", since it is said of absent teachers); विज्ञा
 "understand" (kept apart from विद् and ज्ञा, "know", so that 6.1.3, the request विज्ञापयतु and the close विजज्ञौ show
-the same verb); आदेश "instruction" (what is taught by a teacher); वाचारम्भणं विकारो नामधेयम् "the change rests on
-speech, it is a name" (one formula in 6.1.4 to 6.1.6 and 6.4.1 to 6.4.4; follows the commentary's वागालम्बनम्); असत्
-"non-being" (the opposite of सत्, "being"); ऐक्षत "thought" (as in the Aitareya); भूत "beings" (living things; always
-plural here, where सत् is the singular "being"); प्रजाः "creatures" (kept apart from भूत); जीव आत्मन्, जीव "living
-self, the living (self)" (one term for 6.3 and 6.11); नामरूप, रूप "name and form, form" (रूप is "form" in 6.4 too,
-where it is a color); त्रिवृत् "threefold" (6.3, 6.4 and 6.8.6); अणिमन् "fineness" (one word for what rises in 6.6,
-what the seed holds in 6.12.2 and the refrain); धातु "portion" (6.5, kept apart from कला); कला "part" (6.7, the
-sixteen parts of a person); संपद् "merge" (deep sleep, death, and the end of 6.14.2 all use this verb); आयतन "resting
-place" (6.8.2, 6.8.4 and 6.8.6); प्रतिष्ठा "support" (6.8.4 and 6.8.6); शुङ्ग, मूल "sprout, root" (6.8.3 to 6.8.6);
-परा देवता "the highest deity" (6.8.6 and 6.15); अङ्ग "come" (a coaxing word, 6.12.1, 6.13.1 and 6.13.2); निभालयसे
-"perceive" (6.12.2 and 6.13.2); अनृत "untruth, untrue" (against सत्य in khanda 16); अभिसंध "intent on" (6.16.1 and
-6.16.2).
+the same verb); आदेश "teaching" (what is taught by a teacher; as in adhyayas 3 and 7); वाचारम्भणं विकारो नामधेयम् "the
+change rests on speech, it is a name" (one formula in 6.1.4 to 6.1.6 and 6.4.1 to 6.4.4; follows the commentary's
+वागालम्बनम्); असत् "non-being" (the opposite of सत्, "being"; as in 3.19.1); ऐक्षत "thought" (as in the Aitareya); भूत
+"beings" (living things; always plural here, where सत् is the singular "being"); प्रजाः "creatures" (kept apart from
+भूत; इमाः सर्वाः प्रजाः is "all these creatures" in 8.3.2 also); जीव आत्मन्, जीव "living self, the living (self)" (one
+term for 6.3 and 6.11); नामरूप, रूप "name and form, form" (रूप is "form" in 6.4 too, where it is a color); त्रिवृत्
+"threefold" (6.3, 6.4 and 6.8.6); अणिमन् "fineness" (one word for what rises in 6.6, what the seed holds in 6.12.2 and
+the refrain); धातु "portion" (6.5, kept apart from कला); कला "part" (6.7, the sixteen parts of a person); संपद्
+"merge" (deep sleep, death, and the end of 6.14.2 all use this verb); आयतन "resting place" (6.8.2, 6.8.4 and 6.8.6,
+after the tied bird that finds no place to settle; "dwelling" in adhyayas 4 and 5); प्रतिष्ठा "foundation" (6.8.4 and
+6.8.6; as in adhyayas 1, 3, 5 and 7); शुङ्ग, मूल "sprout, root" (6.8.3 to 6.8.6); परा देवता "the highest deity" (6.8.6
+and 6.15); अङ्ग "come" (a coaxing word, 6.12.1, 6.13.1 and 6.13.2); निभालयसे "perceive" (6.12.2 and 6.13.2); अनृत
+"untruth, untrue" (against सत्य in khanda 16); अभिसंध "intent on" (6.16.1 and 6.16.2); आत्मन् "self" (the self is
+"it"; in 6.16.1 and 6.16.2 आत्मानम् is the plain reflexive, "themselves"); प्राण "breath" (the same word throughout,
+6.5 to 6.8 and 6.15); पुरुष "person" ("people" only in पुरुषनाय, "leader of people" (6.8.3, 6.8.5)); देवता "deity"
+(heat, water and food are the three deities; "that deity" in 6.3 is being); तेजस् "heat" (the element beside water and
+food, everywhere in this adhyaya; never a quality here); विद्, ज्ञा "know" (विद्धि in 6.11.3 is "know" too; only न
+विवेद in 6.13.1 is "did not find", since he is feeling for the salt); ऋचः "the Rig verses" (6.7.2, beside यजूंषि, "the
+Yajus formulas", and सामानि, "the Samans"; the same three in adhyayas 3 and 4); इव "as it were, seemed" ("as it were"
+in 6.1.1 and 6.12.1; "seemed" in 6.4.6 and 6.4.7, where it goes with अभूत्, "was"); तत एव "by that very fact" (the
+same words in the pair 6.16.1 and 6.16.2); अङ्गार "ember" (6.7.3 and 6.7.5; as in adhyayas 2 and 5); महाशाल,
+महाश्रोत्रिय "great householder, greatly learned in the Veda" (6.4.5; as in 5.11.1); समुद्र "sea" (6.10.1; as in
+adhyayas 2, 3 and 4).
 
 - **6.1.1:** आरुणेय is kept as a name; the commentary explains it as the grandson of Aruna. अननूच्य is "without having
-  recited (the Veda)". ब्रह्मबन्धु is one who, as the commentary says, calls Brahmins his kin and does not himself
-  live as a Brahmin.
+  recited"; the commentary glosses it as "without studying" (अनधीत्य), and "of the Veda" is supplied. ब्रह्मबन्धु is
+  one who, as the commentary says, calls Brahmins his kin and does not himself live as a Brahmin.
 - **6.1.2:** "To a teacher" and "home" are supplied from the commentary (आचार्यम्, गृहम्). महामनाः is literally
-  "great-minded"; the commentary takes it here as one who thinks no one his equal. The father's words follow in 6.1.3.
-- **6.1.3:** आदेश is "instruction"; the commentary explains it as what can be learned only from scripture and a
-  teacher, or that by which the highest Brahman is taught.
+  "great-minded"; the commentary takes it here as one who thinks no one his equal. In 2.11.2, as a vow, it is "great
+  in mind". The father's words follow in 6.1.3.
+- **6.1.3:** आदेश is "teaching", as in 3.19.1 and 7.25.1; the commentary explains it as what can be learned only from
+  scripture and a teacher, or that by which the highest Brahman is taught.
 - **6.1.4:** वाचारम्भणं विकारो नामधेयम्: विकार is "the change", the thing made out of the clay. वाचारम्भणम् is
   literally a taking hold by speech; we follow the commentary's वागालम्बनम्, "resting on speech". The formula returns
   in 6.1.5, 6.1.6 and 6.4.1 to 6.4.4.
@@ -1090,10 +1257,11 @@ place" (6.8.2, 6.8.4 and 6.8.6); प्रतिष्ठा "support" (6.8.4 an
   लोहमणि as a lump of gold. मणि, usually a jewel or bead, is "piece".
 - **6.1.6:** कृष्णायस is literally "black metal", iron. The commentary says the nail cutter stands for a lump of iron.
 - **6.1.7:** भगवन्तः, said of his teachers, is "revered ones"; the same word said to the father is "sir".
-- **6.2.1:** सत् is "being" and असत् "non-being". इदम् is "this"; "world" is supplied.
+- **6.2.1:** सत् is "being" and असत् "non-being". इदम् is "this"; "world" is supplied. What "some say", असदेवेदमग्र
+  आसीत्, is in 3.19.1 also.
 - **6.2.2:** तु in सत्त्वेव is carried by "rather".
 - **6.2.3:** "It" is being. प्रजायेय is "let me be born forth", that is, come out in many forms. शोचति is "grieves";
-  the commentary glosses it संतप्यते, "is heated, is in anguish". The water is tears and sweat.
+  the commentary glosses it संतप्यते, "is heated, is in anguish". The water is, we take it, tears and sweat.
 - **6.2.4:** आपः is plural in Sanskrit, so water says "us". अन्नाद्य is "food to eat".
 - **6.3.1:** भूत is "beings", living things such as birds, animals and plants, as the commentary says; it is a
   different word from सत्, "being". उद्भिज्ज is what breaks up out of the ground.
@@ -1101,42 +1269,48 @@ place" (6.8.2, 6.8.4 and 6.8.6); प्रतिष्ठा "support" (6.8.4 an
   too.
 - **6.3.3:** The doubled त्रिवृतं त्रिवृतम् with एकैकाम् is "each single one threefold".
 - **6.4.1:** रूप is "form", as in "name and form"; here it is the color a thing shows. अपागात् is "has gone away".
-- **6.4.5:** "Three forms" is supplied from the commentary. The commentary takes नः as "in our family": no one among
-  us will call anything unheard. We keep the plain "to us".
+- **6.4.5:** "Three forms" is supplied from the commentary. It also allows "from these examples", fire and the rest.
+  The commentary takes नः as "in our family": no one among us will call anything unheard. We keep the plain "to us".
+  The great householders are described in the words of 5.11.1.
 - **6.4.7:** यद्वविज्ञातम् is यत् उ अविज्ञातम्, "what was not understood".
 - **6.5.1:** धातु is "portion", to keep it apart from कला, "part", in khanda 7.
 - **6.5.3:** "Heat, when eaten" (तेजोऽशितम्): the commentary explains it as oil, ghee and the like.
 - **6.5.4:** विज्ञापयतु is "make (me) understand", from the same verb as "understood" in 6.1.3. The request and the
   answer return in the same words through khanda 15.
-- **6.6.1:** अणिमन् is "fineness", and it is the word of the refrain from 6.8.7 on. सर्पिस् is usually melted butter;
-  here it is what churning brings up.
+- **6.6.1:** अणिमन् is "fineness", and it is the word of the refrain from 6.8.7 on. सर्पिस् is usually melted butter,
+  "ghee" in 4.15.1; here it is what churning brings up.
 - **6.6.4:** For heat as something eaten, see 6.5.3.
 - **6.6.5:** The same words as 6.5.4.
 - **6.7.1:** The print sets नपिबतः as one word, "of one who does not drink", and its commentary explains it so.
   Divided न पिबतः, the line would say that the breath of one who drinks will not be cut off; the advice is the same.
 - **6.7.2:** न मा प्रतिभान्ति is "they do not appear to me"; the commentary says he does not see them in his mind.
-- **6.7.3:** "Fire" is supplied from the commentary (अग्नेः). ततोऽपि is "even beyond that", which the commentary
-  explains as the size of the coal. अनुभवसि is "grasp".
+- **6.7.3:** "Fire" is supplied from the commentary (अग्नेः). ततोऽपि is "even beyond that"; "size" is supplied from
+  the commentary, which explains "that" as the size of the ember. अनुभवसि is "grasp".
 - **6.7.4:** प्रतिपेदे is "he had it, he knew it".
-- **6.7.5:** The same words as 6.7.3, turned to the opposite case.
-- **6.7.6:** "Built up" is the same verb (उपसमाधा) as the grass on the coal in 6.7.5. The last words are said twice in
-  the Sanskrit, as at the end of the adhyaya (6.16.3).
+- **6.7.5:** The same words as 6.7.3, turned to the opposite case. "Fire" and "size" are supplied from the commentary,
+  as there.
+- **6.7.6:** "Built up" is the same verb (उपसमाधा) as the grass on the ember in 6.7.5. The great fire's "built up" is
+  another word, अभ्याहित. प्राज्वाली is an unusual form; the commentary explains its long final vowel as Vedic usage,
+  in the sense "was made to blaze", and records another reading, प्राज्वालीत्, "blazed up". The last words are said
+  twice in the Sanskrit, as at the end of the adhyaya (6.16.3).
 - **6.8.1:** स्वप्नान्त is "the heart of sleep"; the commentary explains it as the middle of dream, that is, deep
   sleep, or as the true nature of sleep. The text explains स्वपिति, "sleeps", by sound, from स्व, "one's own", and
   अपीत, "gone into". संपद् is "merge" throughout.
-- **6.8.2:** बन्धन is the tie, and so the place of the tie; प्राणबन्धन is "tied to breath".
+- **6.8.2:** बन्धन is the tie, and so the place of the tie; प्राणबन्धन is "tied to breath". आयतन, "dwelling" in
+  adhyayas 4 and 5, is "resting place" here, since a tied bird looks for a place to settle; 6.8.4 and 6.8.6 take up
+  the same word.
 - **6.8.3:** अशनाया means "hunger"; the text explains it by sound as the one that leads (नाय) the food (अशन). "Body"
   is supplied from the commentary (शरीरम्).
 - **6.8.4:** आयतन is "resting place", as in 6.8.2. प्रजाः is "creatures".
 - **6.8.5:** उदन्या means "thirst"; the text explains it as the one that leads the water (उदन्). The verb आचष्टे is
-  singular here, "one calls".
+  singular here, "one calls". "Body" is supplied from the commentary, as in 6.8.3.
 - **6.8.6:** "Said already" points to 6.4.7 and khanda 5. प्रयतः is "when departing", that is, dying. The highest
   deity is being.
 - **6.8.7:** स य एषोऽणिमा ऐतदात्म्यमिदं सर्वम्: अणिमन् is "fineness", the word used for what rises from churned curds
   in 6.6.1; ऐतदात्म्यम् is "having that as its self". तत्त्वमसि is "you are that". The same words return in 6.9.4,
   6.10.3, 6.11.3, 6.12.3, 6.13.3, 6.14.3 and 6.15.3, and without the first clause and the request in 6.16.3.
 - **6.9.1:** नानात्यय, "of different courses", follows the commentary's नानादिक्क, "in different directions". The
-  sentence goes on in 6.9.2.
+  sentence goes on in 6.9.2. रस is "juice" here, its first sense; in most of the text it is "essence".
 - **6.9.2:** "Juices" is supplied from the commentary (रसाः). The commentary says this merging is in deep sleep, in
   death and at the dissolution of the world.
 - **6.9.3:** तदाभवन्ति is read तत् आभवन्ति, "that they become"; the commentary says they become it again when they
@@ -1149,12 +1323,13 @@ place" (6.8.2, 6.8.4 and 6.8.6); प्रतिष्ठा "support" (6.8.4 an
 - **6.10.3:** The refrain, as in 6.8.7.
 - **6.11.1:** "Sap" is supplied from the commentary (रसः). अनुप्रभूत is "pervaded", as the commentary explains it.
 - **6.11.2:** जीव is "the living (self)", the जीव आत्मन् of 6.11.1.
-- **6.11.3:** "Body" is supplied. विद्धि, "know", is "understand" here. The refrain is as in 6.8.7.
+- **6.11.3:** "Body" is supplied. The refrain is as in 6.8.7.
 - **6.12.1:** The speakers are supplied. अङ्ग, a coaxing word, is "come". अण्व्यः, "fine", is from the same root as
-  अणिमन्, "fineness".
+  अणिमन्, "fineness". इव is "as it were", as in 6.1.1.
 - **6.12.2:** अणिमन् is "fineness", as in the refrain.
 - **6.12.3:** The refrain, as in 6.8.7.
-- **6.13.1:** न विवेद is "he did not find it" or "did not know it". The sentence goes on in 6.13.2.
+- **6.13.1:** न विवेद is "he did not find it" or "did not know it"; we keep "find", since he is feeling for the salt
+  in the water. The sentence goes on in 6.13.2.
 - **6.13.2:** The speakers are supplied. यथा विलीनमेव is read with the end of 6.13.1; the commentary joins it to the
   father's next words. The commentary takes the first अन्त as the top of the water and the second as the bottom, and
   gives "It is there always" (तच्छश्वत्संवर्तते), said of the salt, to the son.
@@ -1162,17 +1337,20 @@ place" (6.8.2, 6.8.4 and 6.8.6); प्रतिष्ठा "support" (6.8.4 an
 - **6.14.1:** प्रध्मायीत is "would cry out", as the commentary explains it. अधराङ् is literally "downward", the south.
   The commentary makes the last words the cry itself. The sentence goes on in 6.14.2.
 - **6.14.2:** The verbs विमोक्ष्ये and संपत्स्ये are in the first person, and we keep them; the commentary reads them
-  as the third person, "is not freed" and "will merge", and takes the freeing as the fall of the body.
+  as the third person, "will not be freed" and "will merge", and takes the freeing as the fall of the body. The first
+  verb is future in the Sanskrit; "not yet freed" gives its sense.
 - **6.14.3:** The refrain, as in 6.8.7.
-- **6.15.1:** उपतापिन् is one burning with illness. The order of merging is that of 6.8.6.
+- **6.15.1:** उपतापिन् is one burning with illness. The order of merging is that of 6.8.6. उत, "also", only links this
+  example to the ones before it and is not carried.
 - **6.15.3:** The refrain, as in 6.8.7.
 - **6.16.1:** हस्तगृहीत is "held by the hand"; the commentary has "with hands bound". अनृत is "untrue" and "untruth",
-  against सत्य in 6.16.2. आत्मानम् is the plain reflexive, "themselves".
+  against सत्य in 6.16.2. आत्मानम् is the plain reflexive, "themselves". उत, "also", only links this example to the
+  ones before it and is not carried.
 - **6.16.2:** मुच्यते, "are set free", is from the same verb as "freed" in 6.14.2.
 - **6.16.3:** "So it is here" is supplied to close the comparison. The refrain is as in 6.8.7, without "that which is
   this fineness" and without the request. The close is as in 6.7.6.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
 - 6.1.4: वाचारम्भणम् can be construed in more than one way (a taking hold by speech, a beginning in speech); we follow
   the commentary's वागालम्बनम्, "rests on speech", here and in the same formula at 6.1.5, 6.1.6 and 6.4.1 to 6.4.4.
@@ -1198,23 +1376,36 @@ passage; "the blessed" only before the name in 7.26.2); नामन् "name" (
 made from मनस् (mind), kept apart from मनुते, "thinks"); चित्त, चेतयते "awareness, becomes aware" (Kept apart from
 mind, thinking and understanding; it fits अचित्त, "without awareness", in 7.5.2); ध्यान, ध्यायति "contemplation,
 contemplates" ("Meditate on" is taken by उपास्); विज्ञान, विजानाति "understanding, understands" (Kept apart from ज्ञान
-"knowledge", विद्या "knowledge" and प्रज्ञान "knowing"; "recognizes" once, in 7.13.1); बल "strength" (Step of the
-ladder); स्मर "memory" (Step of the ladder); स्मृति "remembrance" (Kept apart from स्मर (7.26.2)); आशा "hope" (Step of
-the ladder); X वाव Y भूयः "X indeed is greater than Y" (The step formula, the same each time; 7.15.1 has वै for वाव);
-यावत् X गतं तत्रास्य यथाकामचारो भवति "as far as X reaches, that person moves as they wish" (The refrain of reward, the
-same each time); मन्त्र "mantra" (Kept as the common English word); कर्माणि "works" (The rites, as things done); एकायन
-"one meeting place (7.4.2, 7.5.2); the one path (in the lists)" (In the lists it is the title of a science);
-प्रतिष्ठित, प्रतिष्ठा "founded, foundation" (The same from 7.4.2 to 7.24.2); बोद्धा "one who grasps" (Kept apart from
-विज्ञाता, "one who understands"); अतिवदति, अतिवादिन् "goes beyond in speech, one who goes beyond in speech" (The
+"knowledge" and विद्या "knowledge"; "recognizes" once, in 7.13.1, and the causative विज्ञापयति is "makes known" in
+7.2.1); बल "strength" (Step of the ladder); स्मर "memory" (Step of the ladder); स्मृति "remembrance" (Kept apart from
+स्मर (7.26.2)); आशा "hope" (Step of the ladder); X वाव Y भूयः "X indeed is greater than Y" (The step formula, the same
+each time; 7.15.1 has वै for वाव); यावत् X गतं तत्रास्य यथाकामचारो भवति "as far as X reaches, that person moves as
+they wish" (The refrain of reward, the same each time); कामचार, अकामचार "freedom to move as they wish, no freedom to
+move as they wish" (The pair in 7.25.2, in the words adhyaya 8 uses; काम by itself is "desire" (7.10.2, 7.14.2));
+मन्त्र "mantra" (Kept as the common English word); कर्माणि "works" (The rites, as things done); एकायन "one meeting
+place (7.4.2, 7.5.2); the one path (in the lists)" (In the lists it is the title of a science); प्रतिष्ठित, प्रतिष्ठा
+"founded, foundation" (The same from 7.4.2 to 7.24.2, and in the other adhyayas); बोद्धा "one who grasps" (Kept apart
+from विज्ञाता, "one who understands"); अतिवदति, अतिवादिन् "goes beyond in speech, one who goes beyond in speech" (The
 commentary: speaks beyond all from name to hope); विजिज्ञास् "seek to understand" (The wish form of "understand",
-7.16.1 to 7.23.1); मति, मनुते "thinking, thinks" (Noun and verb kept together); निष्ठा, निस्तिष्ठति "standing firm,
-stands firm" (Noun and verb kept together); कृति, करोति "action, acts" (Noun and verb kept together); सुख "happiness"
-(Kept apart from आनन्द, "joy"); भूमन् "the vast" (Of the same family as भूयः "greater"; opposed to अल्प "the small");
-महिमन् "greatness" (7.24.1 and 7.24.2); स्वराज्, अन्यराजन् "self-ruled, ruled by others" (A pair in 7.25.2); सत्त्व
-"inner being" (After the commentary (अन्तःकरण), 7.26.2); आहार "what is taken in" (Leaves room for food and for the
-commentary's wider sense, 7.26.2); आकीटपतङ्गपिपीलकम् "down to worms, winged insects and ants" (The same in 7.2.1,
-7.7.1, 7.8.1 and 7.10.1); अधर्म "adharma" (The opposite of dharma); अमुं लोकम् "(the world) beyond" (Set against this
-world).
+7.16.1 to 7.23.1; the same words in adhyaya 8); मति, मनुते "thinking, thinks" (Noun and verb kept together); निष्ठा,
+निस्तिष्ठति "standing firm, stands firm" (Noun and verb kept together); कृति, करोति "action, acts" (Noun and verb kept
+together); सुख "happiness" (Kept apart from आनन्द, "joy"); भूमन् "the vast" (Of the same family as भूयः "greater";
+opposed to अल्प "the small"); महिमन् "greatness" (7.24.1 and 7.24.2); स्वराज्, अन्यराजन् "self-ruled, ruled by others"
+(A pair in 7.25.2); सत्त्व "inner being" (After the commentary (अन्तःकरण), 7.26.2); आहार "what is taken in" (Leaves
+room for food and for the commentary's wider sense, 7.26.2); आकीटपतङ्गपिपीलकम् "down to worms, winged insects and
+ants" (The same in 7.2.1, 7.7.1, 7.8.1 and 7.10.1); अधर्म "adharma" (The opposite of dharma); अमुं लोकम् "that
+(world)" (Set against this world: "this world and that one", as in 5.1.3 and 8.8.4); आत्मन् "self" (The self is "it",
+in every passage); ब्रह्म "Brahman" (Kept as a name, in every passage); प्राण "breath" (The step of the ladder; the
+plural is "the breaths" (7.4.2, 7.10.1)); देव "god" (देवजन, a class of beings in the lists of sciences, is "the divine
+people", and दैव there is "from the gods"); अमृत "the deathless" (7.24.1, set against मर्त्य, "mortal"); उपास्
+"meditate on" (The same in every step); तेजस् "heat" (The element beside water and food (7.2.1, 7.4.2, 7.7.1, 7.11.1,
+7.11.2, 7.26.1)); तेजस्विन्, तेजस्वत् "brilliant" (A quality of the person and of the worlds, 7.11.2 only; see the
+note there); ऋग्वेद, यजुर्वेद, सामवेद, आथर्वण "Rigveda, Yajurveda, Samaveda, Atharvaveda" (One word each, the same in
+all four lists); विद् "know" (Kept apart from विज्ञा, "understand"); वायु "air" (The element, beside space); आकाश
+"space" (The element and the step of the ladder); अन्तरिक्ष "the space between" (Between earth and sky; kept apart
+from आकाश); लोक "world" (The same in every passage); आप्नोति "attains" (The same in 7.10.2 and 7.26.2, and in adhyaya
+8; अभिसिध्यति is "gains"); आदेश "teaching" (7.25.1 and 7.25.2; as in adhyayas 3 and 6); रस "taste" (7.7.1, beside
+food; as in 3.14.2); तदेष श्लोकः "On this there is this verse:" (7.26.2; the same wherever a verse is quoted).
 
 - **7.1.1:** भगवः, a respectful address, is "sir" throughout the adhyaya. The names in parentheses stand where the
   Sanskrit has only the verb or "he" (सः). The passage ends on "he said"; his answer is 7.1.2.
@@ -1222,8 +1413,9 @@ world).
   printed under the passage. It takes वेदानां वेदम् as grammar, पित्र्यम् as the rites for the ancestors, राशिम् as
   arithmetic, दैवम् as the knowledge of portents, निधिम् as the science of treasures, वाकोवाक्यम् as logic, एकायनम् as
   the science of conduct, देवविद्याम् as the explanation of Vedic words, ब्रह्मविद्याम् as the sciences that serve the
-  Veda (so not the knowledge of Brahman that Narada lacks), क्षत्रविद्याम् as archery, and देवजनविद्याम् as perfumery,
-  dance, song, music and crafts. अध्येमि is a present tense, "I learn, I have by heart".
+  Veda (so not the knowledge of Brahman that Narada lacks), क्षत्त्रविद्याम् as archery, and देवजनविद्याम् as
+  perfumery, dance, song, music and crafts. अध्येमि is a present tense, "I learn, I have by heart". आथर्वणम्, "that of
+  the Atharvans", is the Atharvaveda, here and in the other three lists.
 - **7.1.4:** The list is that of 7.1.2, here in the nominative, where पित्र्यो राशिः and दैवो निधिः can also be read
   as one item each (the reckoning for the ancestors, the treasure of the gods). The commentary's division into four is
   kept in all four lists.
@@ -1232,7 +1424,8 @@ world).
   the names in parentheses follow the sense.
 - **7.2.1:** The print has no नक्षत्रविद्याम् (the knowledge of the stars) in this list, though it stands in 7.1.2,
   7.1.4 and 7.7.1, so the English leaves it out too. हृदयज्ञम् is literally "heart-knowing"; the commentary glosses it
-  as "dear to the heart". अधर्म is kept as "adharma", what goes against dharma.
+  as "dear to the heart". अधर्म is kept as "adharma", what goes against dharma. विज्ञापयति, "makes known", is the
+  causative of the verb translated "understands" elsewhere.
 - **7.3.1:** अनुभवति, "experiences", is said of the fist and of the mind alike, so "holds" serves both. मनस्यति, the
   verb made from मनस् (mind), is "intends" here and in 7.4.1 and 7.5.1. कर्माणि is "works", the rites that the mantras
   go with. The aksha nut is the one used for dice.
@@ -1244,7 +1437,8 @@ world).
 - **7.4.3:** संक्लृप्तान् is "resolved", from the same verb as संकल्प. In each pair the first word describes the
   worlds and the second the person who gains them (ध्रुवान् ध्रुवः).
 - **7.5.1:** चित्त is "awareness", the wakeful attention that takes a thing in, to keep it apart from मनस् (mind), मति
-  (thinking) and विज्ञान (understanding). Its verb चेतयते is "becomes aware".
+  (thinking) and विज्ञान (understanding). The commentary adds the power to judge what past and future things are for.
+  Its verb चेतयते is "becomes aware".
 - **7.5.2:** नायमस्ति is literally "this one is not": present, yet counted as absent, as the commentary explains.
   एषाम् ("of these") means resolve and the rest.
 - **7.5.3:** The print has चितान्, "gathered, piled up", which the commentary explains as stored with the qualities of
@@ -1253,40 +1447,46 @@ world).
   देवमनुष्याः (the mountains, gods and human beings). देवमनुष्याः is "gods and human beings"; the commentary also
   allows "godlike human beings". ध्यानापादांशाः is "having a share in what contemplation brings", after the commentary
   (आपाद is the gaining of its fruit).
-- **7.7.1:** रस, elsewhere "essence", is "flavor" here because it stands beside food (अन्नं च रसं च).
+- **7.7.1:** रस, elsewhere "essence", is "taste" here, as in 3.14.2, because it stands beside food (अन्नं च रसं च).
 - **7.7.2:** विज्ञान is "understanding" and ज्ञान "knowledge"; the commentary takes the first as knowledge of what the
-  sacred books mean and the second as skill in other matters.
+  sacred books mean and the second as skill in other matters. Both words describe the same worlds.
 - **7.8.1:** "To the teacher" is from the commentary, which takes the serving and the coming near as a student's; it
   explains strength as the power that food gives to mind and body. बोद्धा is "one who grasps", to keep it apart from
   विज्ञाता, "one who understands". The Sanskrit repeats भवति ("becomes") with each word.
-- **7.9.1:** अन्नस्यायै is an unusual form; "when food comes" follows the commentary, which explains it as the coming
-  (आय) of food. अथवा is taken as marking the other case: the person may die, or live but without these powers.
+- **7.9.1:** अन्नस्यायै is an unusual form; "when food comes" follows the commentary, which explains the word as the
+  person to whom food comes (अन्नस्यायी, from आय, coming). अथवा is taken as marking the other case: the person may
+  die, or live but without these powers.
+- **7.9.2:** अन्नवतः and पानवतः, "having food" and "having drink", describe the same worlds.
 - **7.10.1:** प्राणाः is "the breaths", as everywhere; the commentary explains them here as living beings (प्राणिनः).
   आपः is plural in Sanskrit and "water" in English. मूर्ताः is "has taken shape", as the commentary explains.
 - **7.11.1:** तदेतत् ("this") has no verb of its own; that it means the heat again is from the commentary, which also
-  takes what heat first shows (तत्) as heat itself.
-- **7.11.2:** तेजस्वी and तेजस्वतः are kept as "full of heat" for the sake of the one word for तेजस्; they also mean
-  "bright" and "full of vigor".
-- **7.12.1:** प्रतिशृणोति is "hears in return", as the commentary explains it: one hears what the other has said.
-  आकाशमभिजायते, "is born toward space", the commentary explains by a sprout, which grows up toward space.
+  takes what heat first shows (तत्) as heat itself. अभितपति is "heats through" here, said of heat itself; of a maker
+  and the thing made, the same verb is "brood over" (2.23.2, 3.1.3, 4.17.1).
+- **7.11.2:** तेजस्वी and तेजस्वतः, "having तेजस्", are "brilliant": the word here is a quality of the person and of
+  the worlds, while तेजस् itself, the element beside water and food, stays "heat". The Sanskrit has one word for both,
+  so the reward echoes what is meditated on.
+- **7.12.1:** प्रतिशृणोति is "hears in return", as the commentary explains it: one hears what the other has said; in
+  the stories of adhyaya 4 the same verb is "answered". आकाशमभिजायते, "is born toward space", the commentary explains
+  by a sprout, which grows up toward space.
 - **7.12.2:** उरुगायवतः is "with wide room to move", as the commentary explains it.
 - **7.13.1:** कंचन is "no one" with the negative; the commentary supplies "sound" (शब्दम्): they would hear no sound
   at all. विजानाति, elsewhere "understands", is "recognizes" with sons and animals, as the commentary explains ("these
   are my sons").
 - **7.14.1:** The subject of all the verbs is स्मरः (memory); the commentary explains it as the person who remembers.
   आशा is "hope"; the commentary explains it as longing for what one does not yet have.
+- **7.14.2:** आशिषः is "wishes", as in 1.3.8.
 - **7.15.1:** The commentary explains that nothing stands outside breath: what moves, what is given and the one it is
   given to are all breath.
-- **7.15.2:** भृशमिव is "somewhat harshly"; the commentary explains it as something unfitting, such as a rude form of
-  address.
+- **7.15.2:** किंचित् is "something", the thing said, and भृशमिव is "rather harsh"; the commentary explains it as
+  something unfitting, such as a rude form of address.
 - **7.15.3:** The passage describes a cremation. समासम् and व्यतिषंदहेत् are "heap together" and "turn over and burn
   up", after the commentary (समस्य, व्यत्यस्य संदहेत्).
 - **7.15.4:** अतिवादिन् is "one who goes beyond in speech": the commentary explains it as one whose speech passes
   beyond everything from name to hope. Elsewhere the word can be a reproach, for one who talks too much or too
   proudly, and so there is something to deny.
-- **7.16.1:** विजिज्ञासितव्यम् and विजिज्ञासे, from "to understand" in the form that means wanting to, are "must seek
-  to understand" and "seek to understand" in every step from here to 7.23.1. The particles तु एव are carried by "But
-  it is ... that".
+- **7.16.1:** विजिज्ञासितव्यम् and विजिज्ञासे, from "to understand" in the form that means wanting to, are "should
+  seek to understand" and "seek to understand" in every step from here to 7.23.1. The particles तु एव are carried by
+  "But it is ... that".
 - **7.18.1:** मति is "thinking", the noun of मनुते, "thinks".
 - **7.19.1:** श्रद्धा is "faith", trust in what is taught.
 - **7.20.1:** निष्ठा is "standing firm", the noun of निस्तिष्ठति, "stands firm".
@@ -1300,13 +1500,15 @@ world).
   ask for the highest truth, it is founded on nothing at all.
 - **7.24.2:** The Sanskrit is very short: नाहमेवं ब्रवीमि ब्रवीमीति होवाच, "I do not speak so; I speak, he said". The
   commentary joins "for one thing is founded on another" to the way of speaking he rejects, and takes "I speak" as
-  leading into 7.25.1; the words in parentheses follow it.
+  leading into 7.25.1; the words in parentheses follow it. आयतनानि, "dwellings" elsewhere, is "houses" here, in a list
+  of possessions.
 - **7.25.1:** अहंकारादेश is "the teaching of it as I", the vast taught through the word "I". पश्चात् and पुरस्तात् are
   "to the west" and "to the east" because south and north follow; they also mean "behind" and "in front".
 - **7.25.2:** मिथुन is a couple, so आत्ममिथुनः is "paired with the self": the happiness of a pair, with no second
   person needed, as the commentary explains. स्वराज् is "self-ruled", set against अन्यराजानः, "ruled by others".
-- **7.26.1:** The list runs back down the ladder from breath to name. आविर्भावतिरोभावौ, "appearing and disappearing",
-  has no step of its own in the ladder.
+  कामचारः is "freedom to move as they wish" and अकामचारः its denial, which holds for every world.
+- **7.26.1:** The list runs back down the ladder from breath to name, and then adds the mantras and the works (see
+  7.4.1). आविर्भावतिरोभावौ, "appearing and disappearing", also has no step of its own.
 - **7.26.2:** आहार is "what is taken in", most simply food; the commentary explains it as what the senses take in,
   kept free of attraction, aversion and delusion. सत्त्व is "inner being", after the commentary (अन्तःकरण). स्मृति is
   "remembrance", to keep it apart from स्मर, "memory", in 7.13. "To him" is Narada, as the commentary says, and the
@@ -1314,7 +1516,7 @@ world).
   is "sir". The print spells the name सनात्कुमारः here and सनत्कुमारम् in 7.1.1. The repetition marks the end of the
   adhyaya.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
 - 7.1.2: the names of several sciences are obscure; the commentary under the passage was followed for the words in
   parentheses, and its reading of पित्र्यम्, राशिम्, दैवम्, निधिम् as four items was kept, though the genders in 7.1.4
@@ -1327,8 +1529,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   clause ("if this one knew").
 - 7.6.1: the print has a single ध्यायन्तीव for the mountains and for gods and human beings; "and so do" is supplied.
   ध्यानापादांशाः follows the commentary.
-- 7.9.1: अन्नस्यायै is irregular; "when food comes" follows the commentary, which also records the reading
-  अन्नस्यायाः.
+- 7.9.1: अन्नस्यायै is irregular; "when food comes" follows the commentary, which reads it as the person to whom food
+  comes (अन्नस्यायी) and also records the reading अन्नस्यायाः.
 - 7.11.1: तदेतत् has no verb with it; "this (heat again)" follows the commentary.
 - 7.12.1: आकाशमभिजायते is given literally, "toward space one is born", with the commentary's sprout in the note.
 - 7.14.1: memory is the grammatical subject of recites, does and wishes; translated as it stands.
@@ -1341,30 +1543,43 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 ### Adhyaya 8
 
 Terms fixed in this adhyaya: दहर "small" (the small lotus and the small space (8.1.1, 8.1.2)); अन्वेष्टव्य /
-विजिज्ञासितव्य "should be searched for / one should wish to know" (fixed pair (8.1.1, 8.1.2, 8.7.1, 8.7.3)); समाहित
-"gathered" (what is held in the space of the heart (8.1.3 to 8.1.5)); अपहतपाप्मा ... सत्यसंकल्पः "free of evil, free
-of old age, free of death, free of sorrow, free of hunger, free of thirst, whose desires are true and whose resolve is
-true" (the formula of the self, the same in 8.1.5, 8.7.1 and 8.7.3); पाप्मन्, पाप "evil" (one word for both); काम /
-संकल्प "desire / resolve" (काम is also the thing desired); कामचार "freedom to move as they wish" (8.1.6, 8.4.3, 8.5.4;
-adhyaya 7 uses the same word); पितरः "fathers (8.2.1 only)" (the list goes on to mothers, brothers and sisters;
+विजिज्ञासितव्य "should be searched for / one should seek to understand" (fixed pair (8.1.1, 8.1.2, 8.7.1, 8.7.3);
+विज्ञा is "understand", and the wish form is "seek to understand", as in adhyaya 7); समाहित "gathered" (what is held
+in the space of the heart (8.1.3 to 8.1.5)); अपहतपाप्मा ... सत्यसंकल्पः "free of evil, free of old age, free of death,
+free of sorrow, free of hunger, free of thirst, whose desires are true and whose resolve is true" (the formula of the
+self, the same in 8.1.5, 8.7.1 and 8.7.3); पाप्मन्, पाप "evil" (one word for both); काम / संकल्प "desire / resolve"
+(काम is also the thing desired; संकल्प is "resolve" throughout); कामचार "freedom to move as they wish" (8.1.6, 8.4.3,
+8.5.4; adhyaya 7 uses the same word); पितरः "fathers" (8.2.1 only; the list goes on to mothers, brothers and sisters;
 "ancestors" elsewhere); महीयते, महय्य "is exalted, to be exalted" (one root, one word (khanda 2, 8.8.4, 8.10.1));
-संपन्न "endowed with" (khanda 2 and 8.6.3); अनृत "untruth" (against सत्य, "truth"); प्रजाः "people" (8.1.5, 8.3.2,
-8.15.1); संप्रसाद / संप्रसन्न "the calm one / wholly calm" (one root, kept visible); अभिनिष्पद्यते "comes forth"
-(8.3.4, 8.4.2, 8.12.2, 8.12.3); एष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति "This is the self, he said. This is the
-deathless, the fearless; this is Brahman." (refrain, the same in 8.3.4, 8.7.4, 8.8.3, 8.10.1, 8.11.1); सेतु "causeway"
-(a bank that both holds back and can be crossed); नाडी "channel" (8.6.1 to 8.6.6); भगवः "sir" (address to the
-teacher); उपनिषद् "hidden teaching" (8.8.4, 8.8.5); स्राम "lame" (the dictionary sense; Shankara: one-eyed, or with
-running eyes or nose); भय "danger" (what Indra sees; "fearless" for अभय); भोग्य "to be enjoyed" (Indra's refrain: I
-see nothing to be enjoyed in this); एवमेवैष मघवन् ... वसापराणि "It is just so, Maghavan, he said. But this very (self)
-I will explain to you further. Live (here) another thirty-two years." (Prajapati's refrain, 8.9.3, 8.10.4, 8.11.3);
-आत्त "held" (8.12.1, 8.12.6); प्रिय / अप्रिय "the pleasant / the unpleasant" (8.10.2, 8.12.1); प्रपद्ये, प्रपदन "I
-enter, entry" (8.6.5, 8.13.1, 8.14.1); अनुविद् "find" (the self or the world of Brahman, throughout); आप्नोति,
-अवाप्नोति "obtains" (worlds and desires, 8.7.1 to 8.8.4, 8.12.6).
+संपन्न "endowed with" (khanda 2 and 8.6.3; "merged" in 6.8.1, where it stands with being); अनृत "untruth" (against
+सत्य, "truth"); प्रजाः "people; creatures; offspring" ("people" in 8.1.5, who follow orders and live on their land;
+"all these creatures" in 8.3.2, as in 6.9.2; Manu's "offspring" in 8.15.1, as in 3.11.4); संप्रसाद / संप्रसन्न "the
+calm one / wholly calm" (one root, kept visible); अभिनिष्पद्यते "comes forth" (8.3.4, 8.4.2, 8.12.2, 8.12.3); एष
+आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति "This is the self, he said. This is the deathless, the fearless; this is
+Brahman." (refrain, the same in 8.3.4, 8.7.4, 8.8.3, 8.10.1, 8.11.1); सेतु "causeway" (a bank that both holds back and
+can be crossed); नाडी "channel" (8.6.1 to 8.6.6); भगवः "sir" (address to the teacher; भगवतः in 8.7.3 is carried by it
+too); उपनिषद् "hidden teaching" (a common noun, 8.8.4 and 8.8.5; one English word for it in all eight adhyayas); स्राम
+"lame" (the dictionary sense; Shankara: one-eyed, or with running eyes or nose); भय "danger" (what Indra sees;
+"fearless" for अभय); भोग्य "to be enjoyed" (Indra's refrain: I see nothing to be enjoyed in this); एवमेवैष मघवन् ...
+वसापराणि "It is just so, Maghavan, he said. But this very (self) I will explain to you further. Live (here) another
+thirty-two years." (Prajapati's refrain, 8.9.3, 8.10.4, 8.11.3 with five years and "none other than this"); आत्त
+"held" (8.12.1, 8.12.6); प्रिय / अप्रिय "the pleasant / the unpleasant" (8.10.2, 8.12.1); प्रपद्ये, प्रपदन "I enter,
+entry" (8.6.5, 8.13.1, 8.14.1; "take refuge in" in the prayer of 3.15); अनुविद् "find" (the self or the world of
+Brahman, throughout); आप्नोति, अवाप्नोति "attains" (worlds and desires, 8.7.1 to 8.8.4, 8.12.6; as in adhyaya 7);
+आत्मन् "self" (the self is "it"; "your self" in 8.8.1 lets "oneself" be heard too); ब्रह्म "Brahman" (ब्रह्मा in
+8.15.1 is Brahma); प्राण "breath" (8.12.3); पुरुष "person" (8.7.4, 8.12.3, 8.12.4); देव "god" (दैव is "divine" in
+8.12.5); अमृत "deathless" (अमृतत्व is "deathlessness" in 8.6.6); उपास् "meditate on" (8.12.6); तेजस् "heat" (8.6.3
+only; the sun's light and heat in the channels); विद् / विज्ञा "know / understand" (विजानाति is "knows" only of a
+dream (8.6.3, 8.11.1)); वायु "air" (8.1.3, 8.12.2); आकाश "space" (8.1.1 to 8.1.3, 8.12.2, 8.12.4, 8.14.1); लोक "world"
+(throughout); अभिसंभू / अभिसंपद् "reach" (8.13.1, 8.15.1; one word for both, as in 3.14.4; of the steps of the path
+after death (4.15.5, 5.10.1) अभिसंभू is "go into"); स्वर्ग लोक "the world of heaven" (8.3.3 and 8.3.5; as in adhyayas
+1, 2 and 3); समित्पाणि "with fuel in hand" (8.7.2, 8.9.2, 8.10.3 and 8.11.2; as in 5.11.7); आचार्यकुल "the teacher's
+house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; as in 6.15.1).
 
 - **8.1.1:** ब्रह्मपुर, "the city of Brahman", is the body, and the small lotus is the heart, as 8.1.3 and 8.1.4 show.
-  दहर is "small".
+  दहर is "small". विजिज्ञासितव्यम् is "should seek to understand", as in 7.16.1.
 - **8.1.2:** The Sanskrit has only "if they should say to him" and "he should say"; the students and the teacher are
-  supplied from Shankara's commentary (under 8.1.5). The answer is 8.1.3.
+  supplied from Shankara's commentary on this passage. The answer is 8.1.3.
 - **8.1.3:** अस्य, "of this one", is taken as the person who has the body: what is theirs here and what is not.
   "(around us)" is supplied to tell the two spaces apart.
 - **8.1.4:** एतत् is the city of Brahman, the body.
@@ -1377,9 +1592,9 @@ enter, entry" (8.6.5, 8.13.1, 8.14.1); अनुविद् "find" (the self or
   in 8.10.1 and महय्य in 8.8.4.
 - **8.2.8:** वादित्र is the playing of instruments, instrumental music.
 - **8.2.10:** अन्त is "region", as in 8.1.5.
-- **8.3.1:** अनृत is "untruth"; अस्य is taken as "of one's own", one's own people.
+- **8.3.1:** अनृत is "untruth"; अस्य is taken as "of one's own", one's own people. "(again)" is Shankara's (पुनः).
 - **8.3.2:** अत्र, "there (within)", is the space in the heart, as Shankara takes it. The daily going is deep sleep
-  (compare 8.6.3).
+  (compare 8.6.3). इमाः सर्वाः प्रजाः is "all these creatures", as in 6.9.2, which speaks of the same deep sleep.
 - **8.3.3:** A play on sound: हृदि अयम्, "in the heart, this one", gives हृदयम्, "heart".
 - **8.3.4:** संप्रसाद is "the calm one", the self at rest in deep sleep; the same root gives संप्रसन्न, "wholly calm",
   in 8.6.3 and 8.11.1. "He" is the teacher of 8.1.2. The refrain returns in 8.7.4, 8.8.3, 8.10.1 and 8.11.1.
@@ -1388,37 +1603,43 @@ enter, entry" (8.6.5, 8.13.1, 8.14.1); अनुविद् "find" (the self or
 - **8.4.1:** सेतु is a raised bank of earth that both holds water back and can be walked across; "causeway" keeps both
   senses. असंभेदाय may also mean "so that they do not run together".
 - **8.4.2:** उपतापिन् is one in pain or illness. अभिनिष्पद्यते, "comes forth", is the verb of 8.3.4.
-- **8.5.1:** Khanda 5 explains the names of rites by plays on sound that English cannot carry. Here यज्ञ, "sacrifice",
-  is heard in यो ज्ञाता, "one who is a knower"; and इष्ट, "offering", in इष्ट्वा, which as a word means "having
-  sacrificed" and which we give as "having sought", following Shankara (एषणादिष्टम्). ब्रह्मचर्य is "chastity" for
-  short: the student's life of chastity.
+- **8.5.1:** Khanda 5 explains the names of rites by plays on sound that English can seldom carry. Here यज्ञ,
+  "sacrifice", is heard in यो ज्ञाता, "one who is a knower"; and इष्ट, "offering", in इष्ट्वा, "having made offering".
+  Shankara gives इष्ट्वा as "having worshipped" (पूजयित्वा) and, as a second choice, "having sought" (एषणा).
+  ब्रह्मचर्य is "chastity" for short: the student's life of chastity.
 - **8.5.2:** सत्त्रायण, a long Soma session, is heard as सत्, "being", and त्राण, "protection". सत आत्मनस्त्राणम् is
   read with Shankara as protection of the self from (that is, given by) being; it could also be "protection of the
   self that is". मौन, "silence", is heard in मनुते, "thinks"; "(on it)" follows Shankara's ध्यायति.
 - **8.5.3:** अनाशकायन, "the course of fasting", is heard as न नश्यति, "does not perish"; अरण्यायन, "the life in the
   forest", as the two seas अर and ण्य. The sky is third counting from the earth and the space between, as Shankara
   counts. Names: ऐरं मदीयम् is, in his gloss, filled with the cream of food and bringing gladness; सोमसवन pours out
-  Soma; अपराजिता is "the unconquered". "(hall)" is his मण्डप, and he takes ब्रह्मणः here as Hiranyagarbha.
+  Soma; अपराजिता is "the unconquered". "(hall)" is his मण्डप, and he takes ब्रह्मणः here as Hiranyagarbha. The
+  commentary explains a second तत् ("there") before अरश्च, as the witness reads; the base text prints one.
 - **8.6.1:** नाडी is "channel"; अणिमन् is "a fineness", a fine essence.
 - **8.6.2:** सृप्त is "slipped into", here and in 8.6.3.
-- **8.6.3:** समस्त is "wholly gathered in". तेजस् is "heat", as elsewhere; here it is the light and heat of the sun in
-  the channels. The opening words return in 8.11.1.
+- **8.6.3:** समस्त is "wholly gathered in". विजानाति is "knows" here and in 8.11.1, against "understands" elsewhere,
+  because what the sleeper lacks is any awareness of a dream. तेजस् is "heat": it is the light and heat of the sun in
+  the channels, and no personal gift. संपन्न is "endowed with" here (Shankara: pervaded by), against "merged" in
+  6.8.1, because it stands with the sun's heat. The opening words return in 8.11.1.
 - **8.6.4:** अबलिमन् is "weakness", the failing of strength before death.
-- **8.6.5:** स ओमिति वा होद्वा मीयते is obscure. Shankara hears the one who knows, who meditates on the self with Om,
-  going upward, and the one who does not know going otherwise; "(Thinking)" is from him (ध्यायन्). The print has a dot
-  over द्वा that one of our readers took for ink and the other for an anusvara; the commentary reads उद्वा, and the
-  line follows that.
+- **8.6.5:** स ओमिति वा होद्वा मीयते is obscure. Shankara gives it to the one who knows, who meditates on the self
+  with Om; "(One who knows, thinking)" is from him (विद्वान्, ध्यायन्). वा ... वा, "either ... or", is not carried in
+  the line; Shankara takes it as: upward if one knows, sideways if not. The first scan shows a dot over द्वा, which
+  one of our readers keyed as an anusvara; a second scan of the same print has no dot, and the commentary reads उद्वा,
+  so होद्वा is stored and translated.
 - **8.6.6:** मूर्धन् is "the crown of the head".
 - **8.7.1:** The formula is that of 8.1.5 and returns in 8.7.3; the last sentence returns in 8.12.6.
-- **8.7.2:** Firewood in hand (समित्पाणि) is how a student comes to a teacher.
+- **8.7.2:** Fuel in hand (समित्पाणि) is how a student comes to a teacher.
 - **8.7.3:** भगवतः, the respectful "your", is carried by "sir", which also renders भगवः from 8.7.4 on.
 - **8.7.4:** "(They asked:)" is supplied; the Sanskrit marks the change of speaker only by "sir" (भगवः).
+  सर्वेष्वन्तेषु is "within all of these"; अन्त is "region" in 8.1.5 and 8.2.10.
 - **8.8.1:** आत्मन् is both "self" and "oneself", and the whole story turns on that; "your self" is printed as two
   words to let both be heard.
 - **8.8.3:** "These two" are the reflections in the water.
 - **8.8.4:** उपनिषद् is "hidden teaching" here and in 8.8.5. In Virochana's mouth आत्मन् means the body, as Shankara
   says; the line keeps "self", since the mistake lies in that word.
-- **8.8.5:** भिक्षा is "alms"; Shankara explains it here as scents, garlands, food and the like.
+- **8.8.5:** आसुरः is masculine and names the person, "of the demons", as Shankara takes it. भिक्षा is "alms";
+  Shankara explains it here as scents, garlands, food and the like.
 - **8.9.1:** "This (self)" is the reflection taken for the self. स्राम is "lame", the dictionary sense; Shankara
   explains it as one-eyed, or as one whose eyes or nose always run. परिवृक्ण is "maimed", with a hand or foot cut off
   in his gloss. भय, "fear", is "danger" here: what there is to fear. भोग्य is "to be enjoyed".
@@ -1426,10 +1647,11 @@ enter, entry" (8.6.5, 8.13.1, 8.14.1); अनुविद् "find" (the self or
 - **8.9.3:** The refrain returns in 8.10.4 and, changed, in 8.11.3. What Prajapati said follows in 8.10.1.
 - **8.10.1:** The danger itself comes in 8.10.2. स्राम is "lame", as in 8.9.1.
 - **8.10.2:** विच्छादयन्ति is "chase", with Shankara (विद्रावयन्ति). The Sanskrit has एव, not इव, with "kill"; the
-  first "as it were" follows Shankara, who takes एव there in the sense of इव.
+  first "(as it were)" follows Shankara, who takes एव there in the sense of इव.
 - **8.10.4:** The first half repeats 8.10.2; see the note there.
-- **8.11.1:** संप्रति is "at that time"; Shankara also gives "rightly" (सम्यक्). विनाशमेवापीतः is "gone into sheer
-  destruction"; he softens एव to "as if destroyed", but the line keeps Indra's own words.
+- **8.11.1:** विजानाति is "knows" in "knows no dream", as in 8.6.3. संप्रति is "at that time"; Shankara also gives
+  "rightly" (सम्यक्). विनाशमेवापीतः is "gone into sheer destruction"; he softens एव to "as if destroyed", but the line
+  keeps Indra's own words.
 - **8.11.2:** See the note on 8.11.1.
 - **8.11.3:** Three times thirty-two years and five more make one hundred and one.
 - **8.12.1:** आत्त is "held", also in 8.12.6. प्रिय and अप्रिय are "the pleasant" and "the unpleasant".
@@ -1438,38 +1660,44 @@ enter, entry" (8.6.5, 8.13.1, 8.14.1); अनुविद् "find" (the self or
   beside it" follows his second gloss (born close to the self); his first is "born of the union of woman and man".
   प्रयोग्य is a horse or ox and आचरण a chariot or cart, as he explains them.
 - **8.12.4:** "(of the eye)" follows Shankara, who takes आकाश here as the opening marked by the dark pupil. श्रोत्र is
-  "hearing", so श्रवण is "listening" here.
+  "hearing", so श्रवण is "listening" here. "That" (सः) is the self already spoken of, as Shankara takes it.
 - **8.12.5:** "These desires" are the things desired. य एते ब्रह्मलोके, "those that are in the world of Brahman", is
   taken with the desires, as Shankara takes it.
 - **8.12.6:** The closing sentence is that of 8.7.1. The doubled ending marks the close of the story.
 - **8.13.1:** A mantra for recitation. Shankara takes "the dark" (श्याम) as the Brahman in the heart, too deep to see
   into, and "the dappled" (शबल) as the world of Brahman with its many desires. Rahu is the demon who swallows the moon
-  in an eclipse. कृतात्मन् is "a self made complete", set against अकृत, "unmade".
+  in an eclipse. कृतात्मन् is "a self made complete", set against अकृत, "unmade". अभिसंभवामि is "I reach", as in
+  3.14.4. प्रपद्ये is "I enter" here and in 8.14.1, where one goes from one thing into another; in the prayer of 3.15
+  it is "I take refuge in".
 - **8.14.1:** यदन्तरा is "that within which"; it could also be "that which is between" the two. विशाम् is "of the
   people", the people beside Brahmins and kings. अनुप्रापत्सि is "I have reached"; Shankara takes it as a wish to
   reach. The last sentence is a prayer in veiled words: Shankara takes it of the female organ, which he says destroys
   the strength and knowledge of those who resort to it, and glosses the first अदत्क as "toothless", the second as
-  "devouring", श्येत as red like a ripe jujube, and लिन्दु as "slimy". "(place)" is supplied.
-- **8.15.1:** One long Sanskrit sentence, divided here. ब्रह्मा is Brahma. "(others)" is, for Shankara, sons and
-  students. अन्यत्र तीर्थेभ्यः is "except where sacred rule allows", his gloss of तीर्थ (शास्त्रानुज्ञाविषय); others,
-  he adds, take it otherwise.
+  "devouring", श्येत as red like a ripe jujube, and लिन्दु as slimy or slippery (पिच्छल); the line has "slippery".
+  "(place)" is supplied.
+- **8.15.1:** One long Sanskrit sentence, divided here. ब्रह्मा is Brahma. The first sentence is that of 3.11.4. कुल
+  with the teacher is "house", as in 2.23.1 and 4.5.1. "(others)" is, for Shankara, sons and students. अन्यत्र
+  तीर्थेभ्यः is "except where sacred rule allows", his gloss of तीर्थ (शास्त्रानुज्ञाविषय); others, he adds, take it
+  otherwise.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain, looked at again in the stage 5 review:
 
 - 8.1.5: the comparison (यथा ह्येवेह) has no second half in the text; translated as a comparison that stands alone.
 - 8.3.4: "he said" has no named speaker; taken as the teacher of 8.1.2.
 - 8.4.1: असंभेदाय is "so that they do not break apart"; "so that they do not run together" is also possible.
-- 8.5.1: इष्ट्वा is by form "having sacrificed"; given as "having sought" with Shankara, because the wordplay needs
-  it.
+- 8.5.1: इष्ट्वा is given as "having made offering", which keeps the play on इष्ट, "offering"; Shankara gives "having
+  worshipped" (पूजयित्वा) and, as a second choice, "having sought" (एषणा).
 - 8.5.2: सत आत्मनस्त्राणम् read with Shankara as protection of the self from (given by) being; "of the self that is"
   is also possible.
 - 8.5.3: ऐरं मदीयं, two words in this print, is kept as a name, Airam Madiyam, with Shankara's gloss in the note.
-- 8.6.5: स ओमिति वा होद्वा मीयते is obscure, and the two readers differ on a dot (A होद्वा, B होद्वां). The commentary
-  on the same page (leaf n311) reads उद्वा ऊर्ध्वं वा, so होद्वा was translated: "(Thinking) Om, that person does
-  indeed go up".
+- 8.6.5: स ओमिति वा होद्वा मीयते is obscure, and वा ... वा, "either ... or", is not carried in the line. The two
+  readers differ on a dot (A होद्वा, B होद्वां); a second scan of the same print has no dot, and the commentary (leaf
+  n311) reads उद्वा ऊर्ध्वं वा, so होद्वा was translated, of the one who knows, with Shankara: "(One who knows,
+  thinking) Om, does indeed go up".
 - 8.9.1, 8.9.2, 8.10.1 to 8.10.4: स्राम is "lame" from the dictionary, against Shankara's "one-eyed" or "with running
   eyes or nose".
-- 8.10.2, 8.10.4: घ्नन्ति त्वेव has एव, not इव; "as it were" there follows Shankara. विच्छादयन्ति is "chase" with him.
+- 8.10.2, 8.10.4: घ्नन्ति त्वेव has एव, not इव; "(as it were)" there is supplied from Shankara. विच्छादयन्ति is
+  "chase" with him.
 - 8.11.1, 8.11.2: संप्रति is "at that time"; Shankara also gives "rightly".
 - 8.12.3: उपजनम् is "born beside it", Shankara's second gloss; जक्षत् is "laughing", though "eating" is as good.
 - 8.12.4: आकाशम् is taken with Shankara as the opening of the eye.
@@ -1491,13 +1719,23 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   removed from the stored text. The lead looked at 4.12.1 in both scans and at the five differing places on the first
   scan.
 - **2026-12-23, witness.** Four readers transcribed the 1925 Nirnaya Sagar print's Chandogya (printed pp. 31 to 74).
-  Compared by script over each adhyaya, 163 passages differ in words (listed under Verification) and the rest only in
+  Compared by script over each adhyaya, 154 passages differ in words (listed under Verification) and the rest only in
   spelling, sandhi, word division and dandas.
 - **2026-12-23, witness readings checked again.** Because the witness was read once and many of its differing readings
   look like slips, three further readers went back to the page images of the 1925 print for every passage with a
-  recorded difference (164 passages, the two with differing chant figures included), without seeing the base text's
+  recorded difference (154 passages, the two with differing chant figures included), without seeing the base text's
   page. All the recorded readings stand as transcribed: the slips are the print's own (प्रस्तावोन्तक्षरिमुद्गीथ in
   2.2.1, तत्त्वममि in 6.16.3). Two notes were reworded to say more exactly what the print has (3.18.6, 5.3.6).
+- **2026-12-23, outside review.** One finding, fixed: the 348 passages of adhyayas 4 to 8 had no `Edition:` line and
+  so were credited to volume 6; each now names volume 7.
+- **2026-12-23, stage 5 (fresh review).** Eight fresh reviewers, one to an adhyaya, read every passage against the
+  Sanskrit, every Status against its Check line and the notes against the files, opening Shankara's commentary in the
+  base print for the hard places. No line reversed a meaning. Statuses: nine passages had been lowered for a
+  difference that is only sandhi or a doubled consonant (1.13.1, 1.13.3, 2.3.1, 2.24.12, 3.17.7, 6.12.1, 6.12.2,
+  7.15.3, 7.20.1) and are now print-checked; the rule is written out under Verification. Check lines: stray figures in
+  the page numbers of thirteen passages removed, a note on chant figures wrongly set on 5.9.1 removed, and short or
+  repeated words in the witness's readings now named with their neighbor. English lines, notes, terms and caution
+  leads were revised adhyaya by adhyaya; the Meanings section and the caution leads below are the revised ones.
 - **2026-12-23, meanings and registration.** English lines drafted; the text registered as unreleased in the `reading`
   layer.
 
@@ -1505,230 +1743,299 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translators,
   for whoever writes that list:
-  - **1.1.6:** Never to someone hurt in a marriage or by sexual harm, or as a word about anyone's relationship: the
-    line uses the union of a couple as an image for a syllable and promises nothing about real partners.
-  - **1.1.7:** A promise attached to a meditation: never to someone whose hopes have failed, as if knowing or chanting
-    better would have brought what they wanted.
-  - **1.1.8:** A promise attached to a meditation: never to someone whose hopes have failed. Never as a word about
-    consent between people.
-  - **1.1.10:** Never to belittle someone's simple or untaught worship, or to tell someone their prayer failed for
-    want of knowledge or faith.
-  - **1.2.3:** Never to someone who has a speech difficulty or is being doubted: speech "pierced with evil" is part of
-    the story and no judgment on a speaker.
-  - **1.2.4:** Never to someone who is blind, losing sight or in treatment for the eyes: sight "pierced with evil" is
+  - **1.1.6:** Never quote to someone hurt in a marriage or by sexual harm, or as a word about anyone's relationship:
+    the line uses the union of a couple as an image for a syllable and promises nothing about real partners.
+  - **1.1.7:** Never quote to someone whose hopes have failed, as if knowing or chanting better would have brought
+    what they wanted: it is a promise attached to a meditation.
+  - **1.1.8:** Never quote to someone whose hopes have failed: it is a promise attached to a meditation. Never quote
+    as a word about consent between people.
+  - **1.1.10:** Never quote to belittle someone's simple or untaught worship, or to tell someone their prayer failed
+    for want of knowledge or faith.
+  - **1.2.2:** Never quote to someone who has lost the sense of smell or has a breathing illness: the breath "pierced
+    with evil" is part of the story and no account of an illness.
+  - **1.2.3:** Never quote to someone who has a speech difficulty or is being doubted: speech "pierced with evil" is
+    part of the story and no judgment on a speaker.
+  - **1.2.4:** Never quote to someone who is blind, losing sight or in treatment for the eyes: sight "pierced with
+    evil" is part of the story and no account of an illness.
+  - **1.2.5:** Never quote to someone who is deaf, losing hearing or hearing voices: hearing "pierced with evil" is
     part of the story and no account of an illness.
-  - **1.2.5:** Never to someone who is deaf, losing hearing or hearing voices: hearing "pierced with evil" is part of
-    the story and no account of an illness.
-  - **1.2.6:** Never to someone with a mental illness, or troubled by unwanted thoughts: the mind "pierced with evil"
-    by demons is part of the story and never an account of an illness.
-  - **1.2.8:** Never as a threat or a curse against an opponent, and never to someone who has been harmed, as if one
-    who knew the right thing would have been safe.
-  - **1.2.9:** Never to someone who is dying, or to anyone who has sat at a deathbed or is grieving: the line
+  - **1.2.6:** Never quote to someone with a mental illness, or troubled by unwanted thoughts: the mind "pierced with
+    evil" by demons is part of the story and never an account of an illness.
+  - **1.2.8:** Never quote as a threat or a curse against an opponent, and never to someone who has been harmed, as if
+    one who knew the right thing would have been safe.
+  - **1.2.9:** Never quote to someone who is dying, or to anyone who has sat at a deathbed or is grieving: the line
     describes the open mouth at death.
-  - **1.2.14:** A promise attached to a meditation: never to someone whose hopes have failed, as if better practice
-    would have brought what they wanted.
-  - **1.3.1:** Never to someone living with an anxiety illness or depression as a promise that knowing this will drive
-    it away.
-  - **1.3.3:** Never as breathing advice, least of all to someone with a lung or heart illness, a breathing difficulty
-    or panic.
-  - **1.3.4:** Never as breathing advice, least of all to someone with a lung or heart illness, a breathing difficulty
-    or panic.
-  - **1.3.5:** Never as advice to hold the breath in effort, least of all to someone with a heart or lung illness,
-    raised blood pressure or a pregnancy.
-  - **1.3.7:** A promise of food for a meditation: never to someone who is hungry or poor, and never to someone with
-    an eating disorder.
-  - **1.3.12:** A rite with a promised reward: never to someone whose prayer was not answered, as if carelessness were
-    the cause.
-  - **1.4.3:** Never to someone who is dying, bereaved or afraid of death: the image is of death watching like a
-    fisher over clear water.
-  - **1.4.4:** A promise of deathlessness and freedom from fear: never as a word for someone bereaved, gravely ill or
-    in crisis.
-  - **1.4.5:** A promise of deathlessness: never as a word for someone bereaved, gravely ill or in crisis, and never
-    where it could make death look like a gain.
-  - **1.5.2:** Never to someone childless, trying for a child, who has lost a child, or who has one child or only
-    daughters: the line ties the number of sons to a meditation.
-  - **1.5.4:** Never to someone childless, trying for a child, who has lost a child, or who has one child or only
-    daughters: the line ties the number of sons to a meditation.
-  - **1.6.6:** Never in talk about skin color or looks: the white, the black and the gold here are colors of the sun.
-  - **1.6.7:** The comparison can sound like mockery: never as a word about anyone's eyes, face or color.
-  - **1.7.6:** Never to an artist or anyone else who is struggling for money, as if a right song would have made them
-    rich.
-  - **1.7.7:** A promise of heavenly worlds: never as a word for someone bereaved, gravely ill or in crisis.
-  - **1.7.8:** A rite with a promised reward: never to someone whose hopes or prayers have failed.
-  - **1.7.9:** A rite with a promised reward: never to someone whose hopes or prayers have failed, and never to
-    support anyone who sells rites as a sure way to a wish.
-  - **1.8.6:** Never as a threat, and never to someone who has been hurt in the head or who fears a curse: the line
-    speaks of a head falling off for a wrong claim.
-  - **1.8.8:** Never as a threat, and never to someone who has been hurt in the head or who fears a curse: the line
-    speaks of a head falling off for a wrong claim.
-  - **1.9.1:** Never as a comfort to someone bereaved: "go home into space" speaks of all beings and says nothing
-    about one person's death.
-  - **1.9.2:** A promise of higher worlds: never as a word for someone bereaved, gravely ill or in crisis.
-  - **1.9.3:** Never to someone childless or who has lost a child, and never to someone whose life is hard, as if
-    their family had failed to know something: the line ties a better life to a line of descendants.
-  - **1.9.4:** A promise about the next world: never as a word for someone bereaved, gravely ill or in crisis.
-  - **1.10.1:** Never to someone living through hunger, a failed harvest or the loss of a home, as a lesson in how to
-    bear it. The commentary takes the wife as a child: never in any talk that would excuse child marriage.
-  - **1.10.2:** Never to someone who has to ask for food, as a lesson in how to bear it.
-  - **1.10.3:** Never in talk about caste or about whose food or water is clean, and never to someone who has been
-    refused or shamed over food or drink.
-  - **1.10.4:** Never in talk about caste or about whose food is clean, never to someone with an eating disorder, and
-    never to shame someone for what they ate or did in need.
-  - **1.10.5:** Never as a model of how a wife should eat after her husband or live on what he leaves.
-  - **1.10.6:** Never to someone who is hungry or out of work, as advice.
-  - **1.10.9:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
+  - **1.2.14:** Never quote to someone whose hopes have failed, as if better practice would have brought what they
+    wanted: it is a promise attached to a meditation.
+  - **1.3.1:** Never quote to someone living with an anxiety illness or depression as a promise that knowing this will
+    drive it away.
+  - **1.3.3:** Never quote as breathing advice, least of all to someone with a lung or heart illness, a breathing
+    difficulty or panic.
+  - **1.3.4:** Never quote as breathing advice, least of all to someone with a lung or heart illness, a breathing
+    difficulty or panic.
+  - **1.3.5:** Never quote as advice to hold the breath in effort, least of all to someone with a heart or lung
+    illness, raised blood pressure or a pregnancy.
+  - **1.3.7:** Never quote to someone who is hungry or poor, and never to someone with an eating disorder: it promises
+    food for a meditation.
+  - **1.3.8:** Never quote to someone whose hopes or prayers have failed: it opens a rite with a promised reward.
+  - **1.3.12:** Never quote to someone whose prayer was not answered, as if carelessness were the cause: it is a rite
+    with a promised reward.
+  - **1.4.2:** Never quote to someone who is dying, bereaved or afraid of death: it tells of gods who are afraid of
+    death and cover themselves against it.
+  - **1.4.3:** Never quote to someone who is dying, bereaved or afraid of death: the image is of death seeing the gods
+    as one sees a fish in water.
+  - **1.4.4:** Never quote as a word for someone bereaved, gravely ill or in crisis: it promises deathlessness and
+    freedom from fear.
+  - **1.4.5:** Never quote as a word for someone bereaved, gravely ill or in crisis, and never where it could make
+    death look like a gain: it promises deathlessness.
+  - **1.5.2:** Never quote to someone childless, trying for a child, who has lost a child, or who has one child or
+    only daughters: the line ties the number of sons to a meditation.
+  - **1.5.4:** Never quote to someone childless, trying for a child, who has lost a child, or who has one child or
+    only daughters: the line ties the number of sons to a meditation.
+  - **1.6.5:** Never quote in talk about skin color or looks: the white and the black here are colors of the sun.
+  - **1.6.6:** Never quote in talk about skin color or looks: the white and the black here are colors of the sun, and
+    the gold is the person seen within it.
+  - **1.6.7:** Never quote as a word about anyone's eyes, face or color: the comparison can sound like mockery.
+  - **1.7.4:** Never quote to someone losing sight or in treatment for the eyes, or in talk about eye or skin color:
+    the white and the black here only liken the eye to the verse and the chant.
+  - **1.7.6:** Never quote to an artist or anyone else who is struggling for money, as if a right song would have made
+    them rich.
+  - **1.7.7:** Never quote as a word for someone bereaved, gravely ill or in crisis: it promises heavenly worlds.
+  - **1.7.8:** Never quote to someone whose hopes or prayers have failed: it is a rite with a promised reward.
+  - **1.7.9:** Never quote to someone whose hopes or prayers have failed, and never to support anyone who sells rites
+    as a sure way to a wish: it is a rite with a promised reward.
+  - **1.8.2:** Never quote in talk about caste or about who should speak first: two men are asked to speak first and
+    are called Brahmins, which belongs to the story.
+  - **1.8.6:** Never quote as a threat, and never to someone who has been hurt in the head or who fears a curse: the
+    line speaks of a head falling off for a wrong claim.
+  - **1.8.8:** Never quote as a threat, and never to someone who has been hurt in the head or who fears a curse: the
+    line speaks of a head falling off for a wrong claim.
+  - **1.9.1:** Never quote as a comfort to someone bereaved: "go home into space" speaks of all beings and says
+    nothing about one person's death.
+  - **1.9.2:** Never quote as a word for someone bereaved, gravely ill or in crisis: it promises higher worlds.
+  - **1.9.3:** Never quote to someone childless or who has lost a child, and never to someone whose life is hard, as
+    if their family had failed to know something: the line ties a better life to a line of descendants.
+  - **1.9.4:** Never quote as a word for someone bereaved, gravely ill or in crisis: it makes a promise about the next
+    world.
+  - **1.10.1:** Never quote to someone living through hunger, a failed harvest or the loss of a home, as a lesson in
+    how to bear it. The commentary takes the wife as a child: never in any talk that would excuse child marriage.
+  - **1.10.2:** Never quote to someone who has to ask for food, as a lesson in how to bear it.
+  - **1.10.3:** Never quote in talk about caste or about whose food or water is clean, and never to someone who has
+    been refused or shamed over food or drink.
+  - **1.10.4:** Never quote in talk about caste or about whose food is clean, never to someone with an eating
+    disorder, and never to shame someone for what they ate or did in need.
+  - **1.10.5:** Never quote as a model of how a wife should eat after her husband or live on what he leaves.
+  - **1.10.6:** Never quote to someone who is hungry or out of work, as advice.
+  - **1.10.9:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
     worries about having made a mistake in worship: the line speaks of a head falling off for singing without
     knowledge.
-  - **1.10.10:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
+  - **1.10.10:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or
+    who worries about having made a mistake in worship: the line speaks of a head falling off for singing without
+    knowledge.
+  - **1.10.11:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or
+    who worries about having made a mistake in worship: the line speaks of a head falling off for singing without
+    knowledge.
+  - **1.11.4:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
     worries about having made a mistake in worship: the line speaks of a head falling off for singing without
     knowledge.
-  - **1.10.11:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
+  - **1.11.5:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
+    worries about having made a mistake in worship: the line speaks of a head falling off for singing without
+    knowledge. Never quote as a comfort to someone bereaved: it speaks of all beings and says nothing about one
+    person's death.
+  - **1.11.6:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
     worries about having made a mistake in worship: the line speaks of a head falling off for singing without
     knowledge.
-  - **1.11.4:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
+  - **1.11.7:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
     worries about having made a mistake in worship: the line speaks of a head falling off for singing without
     knowledge.
-  - **1.11.5:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
+  - **1.11.8:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
     worries about having made a mistake in worship: the line speaks of a head falling off for singing without
     knowledge.
-  - **1.11.6:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
+  - **1.11.9:** Never quote as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
     worries about having made a mistake in worship: the line speaks of a head falling off for singing without
-    knowledge.
-  - **1.11.7:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
-    worries about having made a mistake in worship: the line speaks of a head falling off for singing without
-    knowledge.
-  - **1.11.8:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
-    worries about having made a mistake in worship: the line speaks of a head falling off for singing without
-    knowledge.
-  - **1.11.9:** Never as a threat, and never to someone who has been hurt in the head, who fears a curse, or who
-    worries about having made a mistake in worship: the line speaks of a head falling off for singing without
-    knowledge. Never to someone with an eating disorder or in hunger.
-  - **1.12.2:** Never to mock someone who asks for food, and never as an insult that likens people, priests or singers
-    to dogs.
-  - **1.12.4:** Never as an insult that likens priests or worshipers to dogs.
-  - **1.12.5:** Never to someone with an eating disorder or in hunger.
-  - **1.13.4:** A promise of food for a teaching: never to someone who is hungry or poor, and never to someone with an
-    eating disorder.
-  - **2.3.2:** Never to a farmer or anyone facing drought or flood: it promises rain from a meditation, and could read
-    as blame or false hope.
-  - **2.4.2:** Never to anyone who has lost someone to drowning or a flood, or as advice about safety in water: it
-    promises that the one who meditates does not die in water.
-  - **2.8.3:** Never to anyone who is hungry, poor or struggling with eating: it promises plenty of food from a
+    knowledge. Never quote to someone with an eating disorder or in hunger.
+  - **1.12.2:** Never quote to mock someone who asks for food, and never as an insult that likens people, priests or
+    singers to dogs. Never quote to someone in hunger or with an eating disorder: the dogs say that they are truly
+    hungry.
+  - **1.12.4:** Never quote as an insult that likens priests or worshipers to dogs.
+  - **1.12.5:** Never quote to someone with an eating disorder or in hunger.
+  - **1.13.4:** Never quote to someone who is hungry or poor, and never to someone with an eating disorder: it
+    promises food for a teaching.
+  - **2.3.2:** Never quote to a farmer or anyone facing drought or flood: it promises rain from a meditation, and
+    could read as blame or false hope.
+  - **2.4.2:** Never quote to anyone who has lost someone to drowning or a flood, or as advice about safety in water:
+    it promises that the one who meditates does not die in water.
+  - **2.6.1:** Never quote as a word about any person or group: the list counts the person among the animals.
+  - **2.8.3:** Never quote to anyone who is hungry, poor or struggling with eating: it promises plenty of food from a
     meditation.
-  - **2.9.6:** Never to anyone who is pregnant or has lost a pregnancy: it says embryos are held up and do not fall,
-    which is untrue as a promise and cruel after a miscarriage.
-  - **2.9.8:** Never to the newly bereaved: it ties the dead and their being laid down to a part of a chant.
-  - **2.10.1:** Never to the dying, the seriously ill or the bereaved: it speaks of a meditation that goes beyond
-    death.
-  - **2.10.5:** Never to the bereaved, the dying or anyone thinking of ending their life: it speaks of a place free
-    from sorrow beyond the sun.
-  - **2.10.6:** Never to the dying, the seriously ill or the bereaved: it promises a victory beyond death from a
-    meditation.
-  - **2.11.2:** Never to anyone who is ill, childless or grieving a child or an early death: it promises a full life
-    and offspring to the one who knows the chant.
-  - **2.12.2:** Never to anyone who is ill, childless or grieving a child or an early death: it promises a full life
-    and offspring to the one who knows the chant.
-  - **2.13.1:** Never to be quoted as guidance to anyone: it describes sexual union as a rite, wholly from the man's
-    side.
-  - **2.13.2:** Never to anyone, and above all not on sex, consent, marriage, fidelity or infertility: it promises
-    offspring from every union and says no woman is to be turned away.
-  - **2.14.2:** Never to anyone who is ill, childless or grieving a child or an early death: it promises a full life
-    and offspring to the one who knows the chant.
-  - **2.15.2:** Never to anyone who is ill, childless or grieving a child or an early death: it promises a full life
-    and offspring to the one who knows the chant.
-  - **2.16.2:** Never to anyone who is ill, childless or grieving a child or an early death: it promises a full life
-    and offspring to the one who knows the chant.
-  - **2.17.2:** Never to anyone who is ill, childless or grieving a child or an early death: it promises a full life
-    and offspring to the one who knows the chant.
-  - **2.18.2:** Never to anyone who is ill, childless or grieving a child or an early death: it promises a full life
-    and offspring to the one who knows the chant.
-  - **2.19.2:** Never to anyone with a disability, an injury or an illness, or who is childless or bereaved: it
-    promises whole and straight limbs, long life and offspring to the one who knows the chant.
-  - **2.20.2:** Never in any talk of caste: the vow singles out Brahmins as beyond criticism. Never to anyone ill,
-    childless or bereaved: it promises a full life, offspring and the world of the deities.
-  - **2.21.4:** Not to anyone in a manic, grandiose or detached state: I am everything, with the world bringing
-    tribute, is a meditation at the end of a long teaching and no estimate of oneself.
-  - **2.22.2:** Not to the bereaved as a promise: it speaks of winning heaven for someone by singing.
-  - **2.22.4:** Never to anyone under threat or in a quarrel, or as an answer to criticism: it threatens the critic
-    with being crushed and burned.
-  - **2.23.1:** Not to a student or worker who is exhausted or being mistreated: it praises wearing oneself out in a
-    teacher's house. Not to the bereaved or dying as a promise of merit or deathlessness.
-  - **2.24.6:** Never to the dying, the bereaved or anyone thinking of ending their life: it speaks of a world to be
-    reached after this life, through a rite.
-  - **2.24.10:** Never to the dying, the bereaved or anyone thinking of ending their life: it speaks of a world to be
-    reached after this life, through a rite.
-  - **2.24.15:** Never to the dying, the bereaved or anyone thinking of ending their life: it speaks of a world to be
-    reached after this life, through a rite.
-  - **3.11.5:** Never to a daughter, a younger child or anyone refused teaching, as a reason they may not learn: the
-    passage keeps the teaching to an eldest son or a resident student.
-  - **3.11.6:** Never to someone who has asked to be taught and been refused, or who feels shut out of sacred
+  - **2.9.6:** Never quote to anyone who is pregnant or has lost a pregnancy: it says embryos are held up and do not
+    fall, which is untrue as a promise and cruel after a miscarriage.
+  - **2.9.8:** Never quote to the newly bereaved: it ties the dead and their being laid down to a part of a chant.
+  - **2.10.1:** Never quote to the dying, the seriously ill or the bereaved: it speaks of a meditation that goes
+    beyond death.
+  - **2.10.5:** Never quote to the bereaved, the dying or anyone thinking of ending their life: it speaks of a place
+    free of sorrow beyond the sun.
+  - **2.10.6:** Never quote to the dying, the seriously ill or the bereaved: it promises, from a meditation that goes
+    beyond death, a victory beyond the sun.
+  - **2.11.2:** Never quote to anyone who is ill, childless or grieving a child or an early death: it promises a full
+    life and offspring to the one who knows the chant.
+  - **2.12.2:** Never quote to anyone who is ill, childless or grieving a child or an early death: it promises a full
+    life and offspring to the one who knows the chant.
+  - **2.13.1:** Never quote as guidance to anyone: it describes sexual union as a rite, wholly from the man's side.
+  - **2.13.2:** Never quote to anyone, and above all not on sex, consent, marriage, fidelity or infertility: it
+    promises offspring from every union and says no woman is to be turned away.
+  - **2.14.2:** Never quote to anyone who is ill, childless or grieving a child or an early death: it promises a full
+    life and offspring to the one who knows the chant. Never quote to someone suffering from heat or drought: the vow
+    forbids speaking ill of the burning sun.
+  - **2.15.2:** Never quote to anyone who is ill, childless or grieving a child or an early death: it promises a full
+    life and offspring to the one who knows the chant. Never quote to someone suffering from a flood: the vow forbids
+    speaking ill of the rain.
+  - **2.16.2:** Never quote to anyone who is ill, childless or grieving a child or an early death: it promises a full
+    life and offspring to the one who knows the chant.
+  - **2.17.2:** Never quote to anyone who is ill, childless or grieving a child or an early death: it promises a full
+    life and offspring to the one who knows the chant.
+  - **2.18.1:** Never quote as a word about any person or group: the list counts the person among the animals.
+  - **2.18.2:** Never quote to anyone who is ill, childless or grieving a child or an early death: it promises a full
+    life and offspring to the one who knows the chant.
+  - **2.19.2:** Never quote to anyone with a disability, an injury or an illness, or who is childless or bereaved: it
+    promises whole and straight limbs, long life and offspring to the one who knows the chant. Never quote as diet
+    advice, or to someone with an eating disorder: it forbids a food for a year or for good.
+  - **2.20.2:** Never quote in any talk of caste: the vow singles out Brahmins as beyond criticism. Never quote to
+    anyone ill, childless or bereaved: it promises a full life, offspring and the world of the deities.
+  - **2.21.2:** Never quote to anyone in a manic, grandiose or detached state: it says that the one who knows becomes
+    everything.
+  - **2.21.4:** Never quote to anyone in a manic, grandiose or detached state: I am everything, with the world
+    bringing tribute, is a meditation at the end of a long teaching and no estimate of oneself.
+  - **2.22.2:** Never quote to the bereaved as a promise: it speaks of winning heaven for someone by singing.
+  - **2.22.3:** Never quote to anyone who stammers or has another speech difficulty: it has someone faulted for how
+    the sounds are said.
+  - **2.22.4:** Never quote to anyone under threat or in a quarrel, or as an answer to criticism: it threatens the
+    critic with being crushed and burned.
+  - **2.22.5:** Never quote to anyone who stammers or has another speech difficulty, or who is dying or bereaved: it
+    ties saying sounds rightly to keeping away from Death.
+  - **2.23.1:** Never quote to a student or worker who is exhausted or being mistreated: it praises wearing oneself
+    out in a teacher's house. Never quote to the bereaved or dying as a promise of merit or deathlessness.
+  - **2.24.2:** Never quote to belittle someone's simple or untaught worship, or to say that a rite failed for want of
+    knowledge: the commentary itself says that one who knows only the rite is not barred.
+  - **2.24.5:** Never quote to the dying, the bereaved or anyone thinking of ending their life: it speaks of going to
+    a world after this life, through a rite.
+  - **2.24.6:** Never quote to the dying, the bereaved or anyone thinking of ending their life: it speaks of a world
+    to be reached after this life, through a rite.
+  - **2.24.9:** Never quote to the dying, the bereaved or anyone thinking of ending their life: it speaks of going to
+    a world after this life, through a rite.
+  - **2.24.10:** Never quote to the dying, the bereaved or anyone thinking of ending their life: it speaks of a world
+    to be reached after this life, through a rite.
+  - **2.24.15:** Never quote to the dying, the bereaved or anyone thinking of ending their life: it speaks of a world
+    to be reached after this life, through a rite.
+  - **3.6.1:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry:
+    it says the gods neither eat nor drink.
+  - **3.7.1:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry:
+    it says the gods neither eat nor drink.
+  - **3.8.1:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry:
+    it says the gods neither eat nor drink.
+  - **3.9.1:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going hungry:
+    it says the gods neither eat nor drink.
+  - **3.10.1:** Never quote to someone with an eating disorder, or who is fasting to the point of harm or going
+    hungry: it says the gods neither eat nor drink.
+  - **3.11.4:** Never quote to a daughter, a younger child or anyone refused teaching, as a reason they may not learn:
+    it tells of the teaching handed by a father to his eldest son.
+  - **3.11.5:** Never quote to a daughter, a younger child or anyone refused teaching, as a reason they may not learn:
+    the passage keeps the teaching to an eldest son or a resident student.
+  - **3.11.6:** Never quote to someone who has asked to be taught and been refused, or who feels shut out of sacred
     learning: it says to tell no one else.
-  - **3.13.6:** Never to someone who is childless, has lost a child or has only daughters, nor to the dying or the
-    bereaved: it promises a hero born in the family and heaven to the one who knows.
-  - **3.13.8:** Never to someone who has ringing in the ears or a fever, or who is anxious about the body, as a sign
-    of anything: the passage reads the body's warmth and the sound in closed ears as signs of the inner light.
-  - **3.14.1:** Never to the dying, the bereaved or someone in despair: it says that what a person becomes after death
-    follows the purpose held in life, and can be heard as a judgment on the dead.
-  - **3.14.4:** Never to the dying or the bereaved unless they hold this faith themselves: it speaks of what is
-    reached after death and praises having no doubt.
-  - **3.15.2:** Never to anyone who has lost a child or whose child is ill: it says that the one who knows this does
-    not weep for a dead son, and can be heard as blame.
-  - **3.15.3:** Never to a parent whose child is ill or has died, as a protection that works or should have worked: it
-    is a prayer for a son's long life.
-  - **3.16.2:** Never to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who
-    says the words. It can also hurt the family of someone who died young.
-  - **3.16.3:** Never to the bereaved: it says that the breaths make everyone weep.
-  - **3.16.4:** Never to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who
-    says the words. It can also hurt the family of someone who died young.
-  - **3.16.6:** Never to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to one who
-    says the words. It can also hurt the family of someone who died young.
-  - **3.16.7:** Never to anyone who is ill, dying or bereaved: it defies illness and promises 116 years to the one who
-    knows.
-  - **3.17.1:** Never to anyone who is going hungry, or who is depressed or grieving: it calls hunger, thirst and
-    joylessness a consecration.
-  - **3.17.3:** Sexual matter: never to a child, nor to anyone who has been harmed or pressured sexually.
-  - **3.17.5:** Never to anyone who is dying, bereaved or thinking of ending their life, nor to anyone who has lost a
-    pregnancy: it speaks of birth and calls death the closing bath.
-  - **3.17.6:** Never to the dying or their family unless they ask for it: it gives words for the final hour.
-  - **3.19.2:** Never to someone who is pregnant or has lost a pregnancy: it pictures the world as the broken egg and
-    membranes of a birth.
-  - **4.1.8:** Never quote it to someone with a skin disease, or about them: the detail belongs to Raikva's story and
+  - **3.13.6:** Never quote to someone who is childless, has lost a child or has only daughters, nor to the dying or
+    the bereaved: it promises a hero born in the family and heaven to the one who knows.
+  - **3.13.8:** Never quote to someone who has ringing in the ears or a fever, who is deaf or losing hearing, or who
+    is anxious about the body, as a sign of anything: the passage reads the body's warmth and the sound in closed ears
+    as signs of the inner light.
+  - **3.14.1:** Never quote to the dying, the bereaved, someone in despair or anyone thinking of ending their life: it
+    says that what a person becomes after death follows the purpose held in life, and can be heard as a judgment on
+    the dead.
+  - **3.14.4:** Never quote to anyone thinking of ending their life, nor to the dying or the bereaved unless they hold
+    this faith themselves: it speaks of what is reached after death and praises having no doubt.
+  - **3.15.2:** Never quote to anyone who has lost a child or whose child is ill: it says that the one who knows this
+    does not weep for a dead son, and can be heard as blame.
+  - **3.15.3:** Never quote to a parent whose child is ill or has died, as a protection that works or should have
+    worked: it is a prayer for a son's long life.
+  - **3.16.1:** Never quote to someone grieving a person who died young, or who is ill: with 3.16.3 and 3.16.5 it
+    counts a full life as 116 years.
+  - **3.16.2:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to
+    one who says the words. It can also hurt the family of someone who died young.
+  - **3.16.3:** Never quote to the bereaved: it says that the breaths make everyone weep.
+  - **3.16.4:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to
+    one who says the words. It can also hurt the family of someone who died young.
+  - **3.16.5:** Never quote to someone grieving a person who died young, or who is ill: with 3.16.1 and 3.16.3 it
+    counts a full life as 116 years.
+  - **3.16.6:** Never quote to anyone who is ill or caring for the ill, nor as a treatment: it promises recovery to
+    one who says the words. It can also hurt the family of someone who died young.
+  - **3.16.7:** Never quote to anyone who is ill, dying or bereaved: it defies illness and promises 116 years to the
+    one who knows.
+  - **3.17.1:** Never quote to anyone who is going hungry, who has an eating disorder, or who is depressed or
+    grieving: it calls hunger, thirst and joylessness a consecration.
+  - **3.17.3:** Never quote to a child, nor to anyone who has been harmed or pressured sexually: it speaks of a sexual
+    matter.
+  - **3.17.5:** Never quote to anyone who is dying, bereaved or thinking of ending their life, nor to anyone who has
+    lost a pregnancy: it speaks of birth and calls death the closing bath.
+  - **3.17.6:** Never quote to anyone thinking of ending their life, nor to the dying or their family unless they ask
+    for it: it gives words for the final hour.
+  - **3.19.1:** Never quote to someone who is pregnant or has lost a pregnancy: it pictures the world as an egg that
+    breaks open.
+  - **3.19.2:** Never quote to someone who is pregnant or has lost a pregnancy: it pictures the world as the broken
+    egg and membranes of a birth.
+  - **4.1.7:** Never quote to or about anyone by caste: read alone it seems to rank people by birth, while Shankara
+    takes "Brahmin" here as one who knows Brahman.
+  - **4.1.8:** Never quote to someone with a skin disease, or about them: the detail belongs to Raikva's story and
     could read as mockery.
-  - **4.2.3:** Never quote it to or about anyone by caste: a man is called Shudra as a rebuke. Never quote it on
-    marriage or to a woman or girl: a daughter is brought along with cows as a gift.
-  - **4.2.4:** Never quote it on marriage or to a woman or girl: a daughter is offered as a wife in a list of gifts.
-  - **4.2.5:** Never quote it to or about anyone by caste, and never to a woman or girl or on marriage: a man is
-    called Shudra, and a girl given as a gift is said to have won the teaching by her face.
-  - **4.4.2:** Never quote it to someone unsure of their parentage, born outside marriage, adopted or raised by a
-    single mother, nor to such a mother: read alone it points at birth, where the story itself honors the truth told
-    (4.4.5).
-  - **4.4.4:** Never quote it to someone unsure of their parentage, born outside marriage, adopted or raised by a
-    single mother, nor to such a mother: read alone it points at birth, where the story itself honors the truth told
-    (4.4.5).
+  - **4.2.3:** Never quote to or about anyone by caste: a man is called Shudra as a rebuke. Never quote on marriage or
+    to a woman or girl: a daughter is brought along with cows as a gift.
+  - **4.2.4:** Never quote on marriage or to a woman or girl: a daughter is offered as a wife in a list of gifts.
+  - **4.2.5:** Never quote to or about anyone by caste, and never to a woman or girl or on marriage: a man is called
+    Shudra, and a girl given as a gift is said to have won the teaching by her face.
+  - **4.3.5:** Never quote to someone who is hungry or has been refused help, or to excuse a refusal: a student
+    begging food is given nothing.
+  - **4.3.6:** Never quote to someone who is hungry or has been refused help, or to excuse a refusal: it is the answer
+    of a student who begged food and was given nothing.
+  - **4.3.8:** Never quote to someone who is hungry or poor, or to someone with an eating disorder: it promises food
+    as the fruit of knowing.
+  - **4.4.1:** Never quote to someone unsure of their parentage, born outside marriage, adopted or raised by a single
+    mother, nor to such a mother: read alone it points at birth, where the story itself honors the truth told (4.4.5).
+  - **4.4.2:** Never quote to someone unsure of their parentage, born outside marriage, adopted or raised by a single
+    mother, nor to such a mother: read alone it points at birth, where the story itself honors the truth told (4.4.5).
+  - **4.4.4:** Never quote to someone unsure of their parentage, born outside marriage, adopted or raised by a single
+    mother, nor to such a mother: read alone it points at birth, where the story itself honors the truth told (4.4.5).
   - **4.4.5:** Never quote the first sentence to or about anyone by caste: it ties truthfulness to being a Brahmin.
     The words "You did not depart from the truth" are safe on their own.
-  - **4.8.4:** Never quote it to someone who has lost a home or has none: it promises a dwelling as the fruit of a
+  - **4.8.4:** Never quote to someone who has lost a home or has none: it promises a dwelling as the fruit of a
     meditation.
-  - **4.10.3:** Never quote it to someone who is ill, depressed, grieving or struggling with food: a student in
-    distress refuses to eat, and it could read as approval.
-  - **4.11.2:** Never quote it to someone ill or dying, to the bereaved, or to anyone who is childless or has lost a
+  - **4.9.3:** Never quote to belittle someone who learned alone, or to press anyone to stay with a teacher: it
+    praises what is learned from a teacher.
+  - **4.10.2:** Never quote to excuse a teacher or employer who wears someone out or ignores them: a worn-out student
+    is left untaught without a word.
+  - **4.10.3:** Never quote to someone who is ill, depressed, grieving or struggling with food: a student in distress
+    refuses to eat, and it could read as approval.
+  - **4.11.2:** Never quote to someone ill or dying, to the bereaved, or to anyone who is childless or has lost a
     child: it promises long life and unbroken descendants as the fruit of a meditation.
-  - **4.12.2:** Never quote it to someone ill or dying, to the bereaved, or to anyone who is childless or has lost a
+  - **4.12.2:** Never quote to someone ill or dying, to the bereaved, or to anyone who is childless or has lost a
     child: it promises long life and unbroken descendants as the fruit of a meditation.
-  - **4.13.2:** Never quote it to someone ill or dying, to the bereaved, or to anyone who is childless or has lost a
+  - **4.13.2:** Never quote to someone ill or dying, to the bereaved, or to anyone who is childless or has lost a
     child: it promises long life and unbroken descendants as the fruit of a meditation.
   - **4.14.3:** Never quote the lotus leaf line to excuse a wrong, or to someone harmed by one: it speaks of a person
     who knows Brahman and gives no license to do evil.
-  - **4.15.5:** Never quote it to the dying, or to the bereaved about their dead: it speaks of funeral rites as making
-    no difference, and promises the path only to those who know.
-  - **4.16.3:** Never quote it to someone who has lost a leg or walks with difficulty, nor to someone whose prayer or
+  - **4.15.1:** Never quote to someone with an eye illness or injury, or as advice on treating the eyes: pouring ghee
+    or water into the eye is an illustration.
+  - **4.15.5:** Never quote to the dying, or to the bereaved about their dead: it speaks of funeral rites as making no
+    difference, and promises the path only to those who know.
+  - **4.16.3:** Never quote to someone who has lost a leg or walks with difficulty, nor to someone whose prayer or
     rite was followed by a loss: it compares a failed rite to a one-footed walker and blames the harm on a fault in
     the rite.
-  - **4.16.5:** Never quote it to someone who cannot walk, nor as a promise that a rite will bring gain.
-  - **4.17.8:** Never quote it to someone ill, or in place of treatment: the healing is of a rite, and medicine is
-    only the comparison.
+  - **4.16.5:** Never quote to someone who cannot walk, nor as a promise that a rite will bring gain.
+  - **4.17.8:** Never quote to someone ill, or in place of treatment: the healing is of a rite, and medicine is only
+    the comparison.
+  - **5.1.3:** Never quote to someone who is blind or losing their sight: it calls sight the foundation on which one
+    stands firm.
   - **5.1.4:** Never quote to someone whose hopes have failed, as a promise that desires will be granted or as a sign
-    that they lacked knowledge.
+    that they lacked knowledge. Nor to someone who is deaf or losing their hearing: it calls hearing itself
+    fulfillment.
   - **5.1.7:** Never quote to someone who is dying, bereaved or ashamed of their body: it speaks of how a body looks
     when life leaves it.
   - **5.1.8:** Never quote to or about a person who cannot speak: it uses the disability as an illustration, in the
@@ -1757,6 +2064,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **5.2.8:** Never quote as dream reading or as a statement about women: a woman appears here only as an omen in an
     old rite with a promised reward.
   - **5.3.2:** Never quote to someone newly bereaved who asks where the dead have gone.
+  - **5.3.4:** Never quote to a student who has failed or been shamed for not knowing: a king asks here how one who
+    does not know could claim to have been taught.
   - **5.3.5:** Never quote about anyone's birth or community: the son's phrase for the king is a slur on his standing,
     spoken in anger.
   - **5.3.7:** Never quote to rank one caste above another or to argue who may rule or learn: it is a king's claim
@@ -1785,7 +2094,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **5.10.8:** Never quote to the bereaved, to someone in despair or thinking of suicide, or about anyone's birth: it
     speaks of lives that are only being born and dying, and it holds the command: die.
   - **5.10.9:** Never quote to someone living with addiction, to their family, or to anyone shunned for the company
-    they keep: it condemns them as fallen. It also weighs a killing by the caste of the one killed.
+    they keep: it condemns them as fallen. It also weighs a killing by the caste of the one killed. Never quote to
+    someone harmed by a teacher's sexual conduct, whom the words about the teacher's bed could wound.
   - **5.10.10:** Never quote as an excuse for wrongdoing or as a promise that knowledge cancels harm done to others.
   - **5.11.5:** Never quote to or about a woman regarding her conduct, or to someone living with addiction, in poverty
     or without schooling: it is a king's boast that his country has no such people.
@@ -1794,18 +2104,24 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
     dear could hurt.
   - **5.13.2:** Never quote as approval of owning people: female slaves are counted here among a man's wealth. Never
     quote to someone with blindness or failing sight, or as a threat to anyone who believes or prays differently: it
-    says a part of the body would have failed.
+    says a part of the body would have failed. Nor to the childless, whom its promise of what is dear could hurt.
   - **5.14.2:** Never quote to someone with a breathing illness, or who is dying or bereaved, or as a threat to anyone
-    who believes or prays differently: it says a part of the body would have failed.
+    who believes or prays differently: it says a part of the body would have failed. Nor to the childless, whom its
+    promise of what is dear could hurt.
   - **5.15.1:** Never quote to the childless or the poor: it treats children and wealth as the reward of a meditation.
   - **5.15.2:** Never quote to someone with a serious illness or injury of the body, or as a threat to anyone who
-    believes or prays differently: it says a part of the body would have failed.
+    believes or prays differently: it says a part of the body would have failed. Nor to the childless, whom its
+    promise of what is dear could hurt.
   - **5.16.1:** Never quote to the poor or the sick as if their state showed a lack of devotion.
   - **5.16.2:** Never quote to someone with an illness of the bladder or kidneys, or as a threat to anyone who
-    believes or prays differently: it says a part of the body would have failed.
+    believes or prays differently: it says a part of the body would have failed. Nor to the childless, whom its
+    promise of what is dear could hurt.
   - **5.17.1:** Never quote to the childless: it treats children as the reward of a meditation.
   - **5.17.2:** Never quote to someone with a disability or illness of the legs or feet, or as a threat to anyone who
-    believes or prays differently: it says a part of the body would have failed.
+    believes or prays differently: it says a part of the body would have failed. Nor to the childless, whom its
+    promise of what is dear could hurt.
+  - **5.18.1:** Never quote to belittle another person's belief or worship as partial: it is a king's correction of
+    six people who had come to ask him.
   - **5.19.2:** Never quote to someone who is hungry, childless or poor as a promise of offspring, animals or food.
   - **5.20.2:** Never quote to someone who is hungry, childless or poor as a promise of offspring, animals or food.
   - **5.21.2:** Never quote to someone who is hungry, childless or poor as a promise of offspring, animals or food.
@@ -1819,6 +2135,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
     their mother.
   - **6.1.1:** Never quote to anyone about their caste, family or lack of schooling: it measures a person by birth and
     study.
+  - **6.1.2:** Never quote to put down a student or a young person home from study: the text calls Shvetaketu proud
+    and stiff.
   - **6.2.3:** Never quote to a grieving person: it explains tears as water that comes from heat.
   - **6.2.4:** Never quote to someone who has lost a crop or a home to flood or drought.
   - **6.5.1:** Never quote to anyone about illness, diet or the body: it is an old account of digestion and gives no
@@ -1828,24 +2146,37 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **6.5.3:** Never quote to anyone about illness, diet or the body: it is an old account of digestion and gives no
     medical advice.
   - **6.5.4:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state.
+  - **6.6.2:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state.
   - **6.6.5:** Never quote to someone with a mental illness or an eating disorder as an explanation of their state.
   - **6.7.1:** Never quote to anyone who is fasting, ill, elderly, pregnant or living with an eating disorder: fifteen
     days without food is dangerous, and this is a story and no instruction.
   - **6.7.2:** Never quote to anyone who is fasting, ill, elderly, pregnant or living with an eating disorder: fifteen
     days without food is dangerous, and this is a story and no instruction.
   - **6.7.3:** Never quote to anyone who is fasting, or whose memory is failing.
+  - **6.7.4:** Never quote to anyone who is fasting, or whose memory is failing: it can sound as if a meal would bring
+    the memory back.
+  - **6.7.5:** Never quote together with the story of the fast to anyone who is fasting, ill, elderly, pregnant or
+    living with an eating disorder: fifteen days without food is dangerous (see 6.7.1).
+  - **6.7.6:** Never quote to anyone who is fasting, living with an eating disorder or a mental illness, or whose
+    memory is failing: it explains the mind by food.
   - **6.8.1:** Never quote to someone who has lost a person in their sleep, or to someone with trouble sleeping.
   - **6.8.3:** Never quote to someone who is going hungry.
   - **6.8.5:** Never quote to someone who lacks clean water, or who is not allowed to drink because of illness.
   - **6.8.6:** Never quote to someone who is dying or newly bereaved, or to their family: it lists what stops at
     death.
+  - **6.9.2:** Never quote to a newly bereaved person as comfort or as fact about the dead: the commentary applies
+    this merging to sleep, to death and to the end of the world.
   - **6.9.3:** Never quote to a bereaved person, or about any person as an insult: it speaks of creatures returning as
     animals and insects.
   - **6.10.2:** Never quote to a bereaved person, or about any person as an insult: it speaks of creatures returning
     as animals and insects.
+  - **6.11.1:** Never quote to a victim of violence, or to someone who has been injured: the tree is struck and is
+    said to stand rejoicing.
   - **6.11.2:** Never quote to someone who has lost a limb or its use, or who is dying, or to their family.
   - **6.11.3:** Never quote to someone dying, newly bereaved or thinking of ending their life: it can sound as if the
     death of the body does not matter.
+  - **6.12.2:** Never quote "Have faith" to close a question or to press someone who doubts: here it follows an
+    experiment the son has just made.
   - **6.14.1:** Never quote to someone who has been abducted, trafficked or abandoned, or about a blind person.
   - **6.14.2:** Never quote to someone thinking of ending their life, or to someone dying: the last sentence is
     explained as release when the body falls.
@@ -1854,134 +2185,163 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **6.15.2:** Never quote to someone who is dying, to their family, or to someone caring for a person who no longer
     knows them.
   - **6.16.1:** Never quote to or about anyone accused of a crime, a victim of violence or torture, or someone with
-    burns: it describes a trial by hot iron, and being burned proves nothing about guilt.
+    burns: it describes a trial by a heated axe, and being burned proves nothing about guilt.
   - **6.16.2:** Never quote to or about anyone accused of a crime, a victim of violence or torture, or someone with
-    burns: it describes a trial by hot iron, and being burned proves nothing about guilt.
+    burns: it describes a trial by a heated axe, and being burned proves nothing about guilt.
   - **6.16.3:** Never quote the first clause to or about anyone accused of a crime; see 6.16.1.
-  - **7.1.3:** Never quote it to someone in grief as a reproach, as if their sorrow showed that they do not know the
+  - **7.1.3:** Never quote to someone in grief as a reproach, as if their sorrow showed that they do not know the
     self; Narada says it of himself.
-  - **7.2.1:** Never quote it to a person who cannot speak, or to the family of one, as if nothing could be known
-    without speech.
+  - **7.2.1:** Never quote to a person who cannot speak, or to the family of one, as if nothing could be known without
+    speech.
   - **7.3.1:** Never quote the line about wishing for sons to someone who has no child, who has lost one, or who is
     pressed to bear a son: it reports a wish of its time.
-  - **7.5.2:** Never quote it about a person with dementia, a brain injury, a mental illness or an intellectual
+  - **7.5.2:** Never quote about a person with dementia, a brain injury, a mental illness or an intellectual
     disability, or to their family: it says that a person without awareness is "not there".
   - **7.6.1:** Never quote "the small are quarrelsome" at a person in a quarrel, or at someone poor or of low
     standing: the commentary takes the small as those with no wealth, learning or virtue.
   - **7.7.1:** Never quote the ladder from here to 7.9.1 to rank people by understanding, for example to someone with
     an intellectual disability.
-  - **7.8.1:** Never quote it to someone weak, ill, aged or disabled, as if they counted for less, or to someone who
-    has been bullied or beaten: it says that one strong person makes a hundred others tremble.
-  - **7.9.1:** Never quote it to someone with an eating disorder, someone who is fasting, someone too ill to eat or
-    their family, or someone who goes hungry: it speaks of ten nights without food and of losing one's powers.
-  - **7.10.1:** Never quote it to someone living through a drought, a failed harvest or a flood.
-  - **7.10.2:** Never quote it as a promise that wishes will be granted, least of all to someone ill, bereaved or in
+  - **7.8.1:** Never quote to someone weak, ill, aged or disabled, as if they counted for less, or to someone who has
+    been bullied or beaten: it says that one strong person makes a hundred others tremble.
+  - **7.9.1:** Never quote to someone with an eating disorder, someone who is fasting, someone too ill to eat or their
+    family, or someone who goes hungry: it speaks of ten nights without food and of losing one's powers.
+  - **7.9.2:** Never quote to someone who goes hungry, as a promise of food: it speaks of worlds gained by meditating
+    on food as Brahman.
+  - **7.10.1:** Never quote to someone living through a drought, a failed harvest or a flood.
+  - **7.10.2:** Never quote as a promise that wishes will be granted, least of all to someone ill, bereaved or in
     need.
-  - **7.13.1:** Never quote it to a person with dementia or memory loss, or to their family: it says that without
-    memory a person hears, thinks and understands nothing and does not know their own children.
+  - **7.13.1:** Never quote to a person with dementia or memory loss, or to their family: it says that without memory
+    a person hears, thinks and understands nothing and does not know their own children.
   - **7.14.1:** Never quote the line about wishing for sons to someone who has no child, who has lost one, or who is
     pressed to bear a son.
-  - **7.14.2:** Never quote it as a promise to someone gravely ill, bereaved or waiting for news: it says that through
-    hope every desire is fulfilled and no prayer is in vain.
-  - **7.15.1:** Never quote it to someone newly bereaved, or at a deathbed: with 7.15.3 it means that a father or
-    mother is no longer there once the breath is gone.
-  - **7.15.2:** Never quote it to someone who has quarreled with a parent or a relative, still less if that person has
-    since died, or to someone who had to speak up against an abusive elder: it calls a harsh answer a killing.
-  - **7.15.3:** Never quote it to anyone who is bereaved, is preparing a funeral or has taken part in a cremation: it
-    speaks bluntly of the burning of the bodies of parents, brothers and sisters.
-  - **7.17.1:** Never quote it to a person whose honest word is doubted because of age, illness or disability, as if
-    they could not be telling the truth.
-  - **7.19.1:** Never quote it at someone who doubts or has no religious faith, as if they could not think.
-  - **7.22.1:** Never quote it to someone who is depressed or worn down, as if they did nothing because they lacked
+  - **7.14.2:** Never quote as a promise to someone gravely ill, bereaved or waiting for news: it says that through
+    hope every desire is fulfilled and no wish is in vain.
+  - **7.15.1:** Never quote to someone newly bereaved, or at a deathbed: with 7.15.3 it means that a father or mother
+    is no longer there once the breath is gone.
+  - **7.15.2:** Never quote to someone who has quarreled with a parent or a relative, still less if that person has
+    since died, or to someone who had to speak up against an abusive elder: it calls a harsh answer a killing. Never
+    quote the word on the Brahmin to rank people by caste or to demand deference by birth: the Brahmin stands here in
+    a list with family and teacher.
+  - **7.15.3:** Never quote to anyone who is bereaved, is preparing a funeral or has taken part in a cremation: it
+    speaks bluntly of the burning of the bodies of parents, brothers and sisters. Never quote the word on the Brahmin
+    to rank people by caste or to demand deference by birth.
+  - **7.17.1:** Never quote to a person whose honest word is doubted because of age, illness or disability, as if they
+    could not be telling the truth.
+  - **7.18.1:** Never quote about someone with an intellectual disability, dementia or a brain injury: it says that
+    without thinking one does not understand.
+  - **7.19.1:** Never quote at someone who doubts or has no religious faith, as if they could not think.
+  - **7.22.1:** Never quote to someone who is depressed or worn down, as if they did nothing because they lacked
     happiness.
-  - **7.23.1:** Never quote it to belittle someone's modest life or small joys, or to someone whose life illness or
+  - **7.23.1:** Never quote to belittle someone's modest life or small joys, or to someone whose life illness or
     poverty has narrowed.
-  - **7.24.1:** Never quote it to someone who is dying or newly bereaved, as if the life they are losing were only
-    "the small".
-  - **7.24.2:** Never quote it to or about a wife, a woman or a servant, or to anyone whose people were enslaved: it
+  - **7.24.1:** Never quote to someone who is dying or newly bereaved, as if the life they are losing were only "the
+    small".
+  - **7.24.2:** Never quote to or about a wife, a woman or a servant, or to anyone whose people were enslaved: it
     lists slaves and wives among possessions, as people of its time did.
+  - **7.25.1:** Never quote "I alone am all this" to someone in a manic or psychotic state, or to feed anyone's sense
+    of being above others: the "I" here is the vast, not the person speaking.
   - **7.25.2:** Never quote the last sentences at people of another belief, or about someone who has died: they say
     that those who know it otherwise are ruled by others and have worlds that perish.
-  - **7.26.2:** Never quote it to someone who is ill, in pain, dying or bereaved, as if one who truly saw would have
-    no sickness or suffering; and never quote the line on purity to someone with an eating disorder, or to shame
-    anyone for what they eat.
-  - **8.1.4:** Never to be quoted to someone frail, dying or newly bereaved: it asks bluntly what is left when the
-    body ages and falls apart, and the answer comes only in 8.1.5.
-  - **8.1.5:** Never to be quoted to someone bereaved by violence, or to anyone thinking of ending their life: it says
-    that the killing of the body does not kill what is within, and that must not sound as if a death does not matter.
-  - **8.1.6:** Never to be quoted to someone who is dying or grieving: it speaks of what becomes of those who leave
-    without having found the self, and could be heard as a verdict on the one who died.
-  - **8.2.1:** Never to be quoted to a bereaved person: it promises that fathers rise up at a wish, and must not be
-    offered as a promise of meeting the dead again.
-  - **8.2.2:** Never to be quoted to a bereaved person: it promises that mothers rise up at a wish, and must not be
-    offered as a promise of meeting the dead again.
-  - **8.2.3:** Never to be quoted to a bereaved person: it promises that brothers rise up at a wish, and must not be
-    offered as a promise of meeting the dead again.
-  - **8.2.4:** Never to be quoted to a bereaved person: it promises that sisters rise up at a wish, and must not be
-    offered as a promise of meeting the dead again.
-  - **8.2.5:** Never to be quoted to a bereaved person: it promises that friends rise up at a wish, and must not be
-    offered as a promise of meeting the dead again.
-  - **8.2.9:** Never to be quoted to a woman, or to anyone about women: it lists women among the things a wish calls
-    up, as a reward for a man.
-  - **8.2.10:** Never to be quoted as a promise that wishing brings things about: it speaks only of the one who has
-    found the self (8.1.6), and could wound someone whose wishes have not come true.
-  - **8.3.1:** Never to be quoted to a bereaved person: it says flatly that the one who has gone is not seen here
-    again.
-  - **8.3.2:** Never to be quoted to a bereaved person: it says that those who have departed are found within, and
-    must not be offered as a promise of meeting the dead again.
-  - **8.3.4:** Never to be quoted to anyone thinking of ending their life, or at a deathbed as a promise: it speaks of
-    rising up out of the body into light.
-  - **8.4.2:** Never to be quoted to someone who is blind, injured, ill or disabled: it is not a promise of a cure,
-    and it treats such a condition as something to be left behind.
-  - **8.4.3:** Never to be quoted to press celibacy on anyone, or to a married person as a reproach: it ties this
-    world to the student's life of chastity.
-  - **8.5.1:** Never to be quoted to press celibacy on anyone, or to a married person as a reproach: it sets chastity
-    above every rite.
-  - **8.5.2:** Never to be quoted to press celibacy on anyone, or to a married person as a reproach: it sets chastity
-    above every rite.
-  - **8.5.3:** Never to be quoted to someone who fasts to excess or has an eating disorder, nor to press celibacy on
-    anyone: it praises both fasting and chastity.
-  - **8.5.4:** Never to be quoted to press celibacy on anyone, or to a married person as a reproach: it ties this
-    world to the student's life of chastity.
-  - **8.6.4:** Never to be quoted at or about a deathbed, or to anyone whose relative is dying or no longer knows them
+  - **7.26.2:** Never quote to someone who is ill, in pain, dying or bereaved, as if one who truly saw would have no
+    sickness or suffering; and never quote the line on purity to someone with an eating disorder, or to shame anyone
+    for what they eat, for their caste or community, or for whom they eat with.
+  - **8.1.4:** Never quote to someone frail, dying or newly bereaved: it asks bluntly what is left when the body ages
+    and falls apart, and the answer comes only in 8.1.5.
+  - **8.1.5:** Never quote to someone bereaved by violence, or to anyone thinking of ending their life: it says that
+    the killing of the body does not kill what is within, and that must not sound as if a death does not matter.
+  - **8.1.6:** Never quote to someone who is dying or grieving: it speaks of what becomes of those who leave without
+    having found the self, and could be heard as a verdict on the one who died.
+  - **8.2.1:** Never quote to a bereaved person: it promises that fathers rise up at a wish, and must not be offered
+    as a promise of meeting the dead again.
+  - **8.2.2:** Never quote to a bereaved person: it promises that mothers rise up at a wish, and must not be offered
+    as a promise of meeting the dead again.
+  - **8.2.3:** Never quote to a bereaved person: it promises that brothers rise up at a wish, and must not be offered
+    as a promise of meeting the dead again.
+  - **8.2.4:** Never quote to a bereaved person: it promises that sisters rise up at a wish, and must not be offered
+    as a promise of meeting the dead again.
+  - **8.2.5:** Never quote to a bereaved person: it promises that friends rise up at a wish, and must not be offered
+    as a promise of meeting the dead again.
+  - **8.2.7:** Never quote to someone who is hungry or in want, or who has an eating disorder: it says that food and
+    drink rise up at a wish.
+  - **8.2.9:** Never quote to a woman, or to anyone about women: it lists women among the things a wish calls up, as a
+    reward for a man.
+  - **8.2.10:** Never quote as a promise that wishing brings things about: it speaks only of the one who has found the
+    self (8.1.6), and could wound someone whose wishes have not come true.
+  - **8.3.1:** Never quote to a bereaved person: it says flatly that the one who has gone is not seen here again.
+  - **8.3.2:** Never quote to a bereaved person: it says that those who have departed are found within, and must not
+    be offered as a promise of meeting the dead again.
+  - **8.3.4:** Never quote to anyone thinking of ending their life, or at a deathbed as a promise: it speaks of rising
+    up out of the body into light.
+  - **8.4.1:** Never quote to excuse a wrong: it says that neither good deeds nor bad deeds cross the causeway, and
+    could be heard as if what one does to others does not matter.
+  - **8.4.2:** Never quote to someone who is blind, injured, ill or disabled: it is not a promise of a cure, and it
+    treats such a condition as something to be left behind.
+  - **8.4.3:** Never quote to press celibacy on anyone, or to a married person as a reproach: it ties this world to
+    the student's life of chastity.
+  - **8.5.1:** Never quote to press celibacy on anyone, or to a married person as a reproach: it sets chastity above
+    every rite.
+  - **8.5.2:** Never quote to press celibacy on anyone, or to a married person as a reproach: it sets chastity above
+    every rite.
+  - **8.5.3:** Never quote to someone who fasts to excess or has an eating disorder, nor to press celibacy on anyone:
+    it names fasting beside chastity as a way to the self.
+  - **8.5.4:** Never quote to press celibacy on anyone, or to a married person as a reproach: it ties this world to
+    the student's life of chastity.
+  - **8.6.3:** Never quote to someone who is depressed or longs not to wake: it says that no evil touches the one in
+    dreamless sleep, and could be heard as praise of not waking.
+  - **8.6.4:** Never quote at or about a deathbed, or to anyone whose relative is dying or no longer knows them
     (dementia, coma): it describes the family asking the dying person whether they are known.
-  - **8.6.5:** Never to be quoted at a deathbed, to a bereaved person, or to anyone thinking of ending their life: it
-    speaks of death as a way up, and of a door that is shut to those who do not know.
-  - **8.6.6:** Never to be quoted at a deathbed, to a bereaved person, or to anyone thinking of ending their life: it
-    sorts deaths by the way the person departs.
-  - **8.8.4:** Never to be quoted as advice, or as if the text taught it: worship of one's own body is Virochana's
-    mistake, and Prajapati has just said that those who hold it will be defeated.
-  - **8.8.5:** Never to be quoted to a bereaved family about how they dress or honor their dead, or to someone who
-    does not believe or does not give: it calls such people and such care demonic.
-  - **8.9.1:** Never to be quoted to or about a person who is blind, lame, disabled or has lost a limb: it uses these
+  - **8.6.5:** Never quote at a deathbed, to a bereaved person, or to anyone thinking of ending their life: it speaks
+    of death as a way up, and of a door that is shut to those who do not know.
+  - **8.6.6:** Never quote at a deathbed, to a bereaved person, or to anyone thinking of ending their life: it sorts
+    deaths by the way the person departs.
+  - **8.7.3:** Never quote to keep someone waiting on or obeying a teacher, or to press celibacy: the two live
+    thirty-two years in chastity before Prajapati asks what they want.
+  - **8.7.4:** Never quote alone as the teaching on the self: the two hearers take it of the reflection, and 8.8.4
+    says that they left without having found the self.
+  - **8.8.1:** Never quote to someone distressed about their looks or body: the dish of water is a test in the story.
+  - **8.8.2:** Never quote to someone distressed about their looks or body: the dish of water is a test in the story.
+  - **8.8.3:** Never quote alone as the teaching on the self: the two hearers take it of the reflection, and 8.8.4
+    says that they left without having found the self.
+  - **8.8.4:** Never quote as advice, or as if the text taught it: worship of one's own body is Virochana's mistake,
+    and Prajapati has just said that those who hold it will be defeated.
+  - **8.8.5:** Never quote to a bereaved family about how they dress or honor their dead, or to someone who does not
+    believe or does not give: it calls such people and such care demonic.
+  - **8.9.1:** Never quote to or about a person who is blind, lame, disabled or has lost a limb: it uses these
     conditions as examples of a flaw.
-  - **8.9.2:** Never to be quoted to or about a person who is blind, lame, disabled or has lost a limb: it uses these
+  - **8.9.2:** Never quote to or about a person who is blind, lame, disabled or has lost a limb: it uses these
     conditions as examples of a flaw.
-  - **8.10.1:** Never to be quoted to or about a person who is blind, lame, disabled or has lost a limb: it uses these
+  - **8.9.3:** Never quote to keep someone waiting on or obeying a teacher, or to press celibacy: Indra must live
+    there another thirty-two years before he is told more.
+  - **8.10.1:** Never quote to or about a person who is blind, lame, disabled or has lost a limb: it uses these
     conditions as examples of a flaw.
-  - **8.10.2:** Never to be quoted to someone bereaved by violence, or to anyone living with nightmares or trauma: it
-    speaks of being killed, chased and brought to tears in a dream.
-  - **8.10.3:** Never to be quoted to or about a person who is blind, lame, disabled or has lost a limb: it uses these
+  - **8.10.2:** Never quote to someone bereaved by violence, or to anyone living with nightmares or trauma: it speaks
+    of being killed, chased and brought to tears in a dream. Nor to or about a person who is lame or disabled: it uses
+    lameness as an example of a flaw.
+  - **8.10.3:** Never quote to or about a person who is blind, lame, disabled or has lost a limb: it uses these
     conditions as examples of a flaw.
-  - **8.10.4:** Never to be quoted to someone bereaved by violence, or to anyone living with nightmares or trauma: it
-    speaks of being killed, chased and brought to tears in a dream.
-  - **8.11.1:** Never to be quoted to someone who is grieving, afraid of death or thinking of ending their life: Indra
-    calls dreamless sleep a going into destruction.
-  - **8.11.2:** Never to be quoted to someone who is grieving, afraid of death or thinking of ending their life: Indra
-    calls dreamless sleep a going into destruction.
-  - **8.12.1:** Never to be quoted to anyone thinking of ending their life, or to someone in pain or newly bereaved:
-    it says that only one without a body is untouched by pain, and could be heard as a reason to leave the body.
-  - **8.12.3:** Never to be quoted to a woman, or to anyone about women: it lists women beside carriages among the
-    delights of the freed self. Nor to anyone thinking of ending their life or to a bereaved person: it speaks of
-    rising up out of the body and not remembering it.
-  - **8.13.1:** Never to be quoted to anyone thinking of ending their life, at a deathbed or to a bereaved person: it
-    speaks with joy of casting off the body.
-  - **8.14.1:** Never to be quoted to a woman, to anyone about women's bodies, or about pregnancy or birth: the
-    closing prayer speaks of the female organ with disgust. Its praise of Brahmins, kings and people must not be used
-    to rank anyone by birth.
-  - **8.15.1:** Never to be quoted to justify harming a person or an animal (the exception is a rule about rites), nor
-    to a bereaved person as a verdict on where the dead have gone.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line, and one pass to make the terms the same across the eight adhyayas.
+  - **8.10.4:** Never quote to someone bereaved by violence, or to anyone living with nightmares or trauma: it speaks
+    of being killed, chased and brought to tears in a dream. Nor to or about a person who is lame or disabled: it uses
+    lameness as an example of a flaw. Nor to keep someone waiting on or obeying a teacher: Indra must live there
+    another thirty-two years before he is told more.
+  - **8.11.1:** Never quote to someone who is grieving, afraid of death or thinking of ending their life: Indra calls
+    dreamless sleep a going into destruction.
+  - **8.11.2:** Never quote to someone who is grieving, afraid of death or thinking of ending their life: Indra calls
+    dreamless sleep a going into destruction.
+  - **8.11.3:** Never quote to keep someone waiting on or obeying a teacher, or to press celibacy: it counts one
+    hundred and one years of chastity before the last teaching is given.
+  - **8.12.1:** Never quote to anyone thinking of ending their life, or to someone in pain or newly bereaved: it says
+    that only one without a body is untouched by pain, and could be heard as a reason to leave the body.
+  - **8.12.3:** Never quote to a woman, or to anyone about women: it lists women beside carriages among the delights
+    of the freed self. Nor to anyone thinking of ending their life or to a bereaved person: it speaks of rising up out
+    of the body and not remembering it.
+  - **8.13.1:** Never quote to anyone thinking of ending their life, at a deathbed or to a bereaved person: it speaks
+    with joy of casting off the body.
+  - **8.14.1:** Never quote to a woman, to anyone about women's bodies, or about pregnancy or birth: the closing
+    prayer speaks of the female organ with disgust. Its praise of Brahmins, kings and people must not be used to rank
+    anyone by birth.
+  - **8.15.1:** Never quote to justify harming a person or an animal (the exception is a rule about rites), nor to a
+    bereaved person as a verdict on where the dead have gone.
+- **Terms across the eight adhyayas:** stage 5 was done adhyaya by adhyaya; one more pass should read the whole text for a term given two English words in two adhyayas.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **A second witness** of Shankara's text, to sort the recorded readings.
 - **Confirm the base print** (Rajesh Namase to decide): that the Vani Vilas print is the base for the Chandogya is inferred from his choice for the other Upanishads.

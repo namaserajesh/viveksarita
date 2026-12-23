@@ -9,9 +9,10 @@ The 69 passages of adhyaya 6 of the Chandogya Upanishad, in its 16 khandas, from
 म्यास्मत्कुलीनोऽननूच्य ब्रह्मबन्धुरिव भ-  
 वतीति ॥ १ ॥  
 
-EN (ours): There was (once) Shvetaketu Aruneya. His father said to him: Shvetaketu, live the student's life of chastity. No one of our family, my dear, goes without study of the Veda and is, as it were, a Brahmin by kinship only.
+EN (ours): There was (once) Shvetaketu Aruneya. His father said to him: Shvetaketu, live the student's life of chastity. No one of our family, my dear, goes without study (of the Veda) and is, as it were, a Brahmin by kinship only.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 335, page image read twice independently on 2026-12-23 (leaf n142; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 58, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds ॐ before श्वेतकेतुर्हारुणेय.
 
 ## 6.1.2
@@ -23,6 +24,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 335, page image read twice
 EN (ours): At twelve years of age he went (to a teacher), and at twenty-four, having studied all the Vedas, he came (home) proud of mind, thinking himself learned, and stiff. His father said to him:
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 336, page image read twice independently on 2026-12-23 (leaf n143; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in चतुर्विꣳशतिवर्षः, तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 58, page image read once on 2026-12-23: agrees in words.
 
 ## 6.1.3
@@ -33,9 +35,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 336, page image read twice
 विज्ञातमिति कथं नु भगवः स आदेशो  
 भवतीति ॥ ३ ॥  
 
-EN (ours): Shvetaketu, my dear, now that you are so proud of mind, thinking yourself learned, and stiff, did you also ask for that instruction by which the unheard becomes heard, the unthought becomes thought, and what is not understood becomes understood? (The son said:) How, sir, is that instruction?
+EN (ours): Shvetaketu, my dear, now that you are so proud of mind, thinking yourself learned, and stiff, did you also ask for that teaching by which the unheard becomes heard, the unthought becomes thought, and what is not understood becomes understood? (The son said:) How, sir, is that teaching?
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 337, page image read twice independently on 2026-12-23 (leaf n144; see README.md), the two reads agreeing on every letter. The print writes ꣳ in येनाश्रुतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 58, page image read once on 2026-12-23: agrees in words (its 6.1.2 and 6.1.3).
 
 ## 6.1.4
@@ -47,6 +50,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 337, page image read twice
 EN (ours): (The father said:) As by one lump of clay, my dear, all that is made of clay would be understood: the change rests on speech, it is a name, and the truth is only this: it is clay.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 337 and 338, page image read twice independently on 2026-12-23 (leaves n144 and n145; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विज्ञातꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 58, page image read once on 2026-12-23: agrees in words.
 
 ## 6.1.5
@@ -58,6 +62,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 337 and 338, page image r
 EN (ours): As by one piece of copper, my dear, all that is made of copper would be understood: the change rests on speech, it is a name, and the truth is only this: it is copper.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 338, page image read twice independently on 2026-12-23 (leaf n145; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विज्ञातꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 58, page image read once on 2026-12-23: agrees in words.
 
 ## 6.1.6
@@ -67,9 +72,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 338, page image read twice
 विकारो नामधेयं कृष्णायसमित्येव सत्य-  
 मेवं सोम्य स आदेशो भवतीति ॥ ६ ॥  
 
-EN (ours): As by one nail cutter, my dear, all that is made of iron would be understood: the change rests on speech, it is a name, and the truth is only this: it is iron. So, my dear, is that instruction.
+EN (ours): As by one nail cutter, my dear, all that is made of iron would be understood: the change rests on speech, it is a name, and the truth is only this: it is iron. So, my dear, is that teaching.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 339, page image read twice independently on 2026-12-23 (leaf n146; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विज्ञातꣳ, सत्यमेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 58, page image read once on 2026-12-23: agrees in words.
 
 ## 6.1.7
@@ -82,6 +88,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 339, page image read twice
 EN (ours): (The son said:) Surely those revered ones did not know this. For if they had known it, why would they not have told me? But you yourself, sir, tell it to me. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 339, page image read twice independently on 2026-12-23 (leaf n146; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भगवाꣳस्त्वेव (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.2.1
@@ -93,6 +100,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 339, page image read twice
 EN (ours): In the beginning, my dear, this (world) was being alone, one only, without a second. About this some say: In the beginning this (world) was non-being alone, one only, without a second; from that non-being, being was born.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 341, page image read twice independently on 2026-12-23 (leaf n148; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.2.2
@@ -104,6 +112,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 341, page image read twice
 EN (ours): But how, my dear, could it be so? he said. How could being be born from non-being? Rather, my dear, in the beginning this (world) was being alone, one only, without a second.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 344, page image read twice independently on 2026-12-23 (leaf n151; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सोम्यैवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.2.3
@@ -117,6 +126,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 344, page image read twice
 EN (ours): It thought: Let me be many, let me be born forth. It created heat. That heat thought: Let me be many, let me be born forth. It created water. So wherever a person grieves or sweats, it is from heat that water is then born.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 347, page image read twice independently on 2026-12-23 (leaf n154; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तद्ध्यापो for तदध्यापो.
 
 ## 6.2.4
@@ -129,6 +139,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 347, page image read twice
 EN (ours): That water thought: Let us be many, let us be born forth. It created food. So wherever it rains, there food is most plentiful: it is from water that food to eat is then born.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 349, page image read twice independently on 2026-12-23 (leaf n156; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.3.1
@@ -139,6 +150,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 349, page image read twice
 EN (ours): Of these beings there are only three seeds: what is born from an egg, what is born from the living, and what is born from a sprout.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 352, page image read twice independently on 2026-12-23 (leaf n159; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading भवन्त्यण्डजं for भवन्त्याण्डजं.
 
 ## 6.3.2
@@ -150,6 +162,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 352, page image read twice
 EN (ours): That deity thought: Come, let me enter these three deities with this living self and make name and form distinct.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 353, page image read twice independently on 2026-12-23 (leaf n160; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.3.3
@@ -162,6 +175,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 353, page image read twice
 EN (ours): (It thought:) Let me make each single one of them threefold. That deity entered these three deities with this same living self and made name and form distinct.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 355, page image read twice independently on 2026-12-23 (leaf n162; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.3.4
@@ -173,7 +187,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 355, page image read twice
 EN (ours): It made each single one of them threefold. But how these three deities, my dear, each become threefold, understand that from me.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 356, page image read twice independently on 2026-12-23 (leaf n163; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading नु for तु.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 356, page image read twice independently on 2026-12-23 (leaf n163; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading नु खलु for तु खलु.
 
 ## 6.4.1
 
@@ -185,6 +200,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 356, page image read twice
 EN (ours): The red form of fire is the form of heat, the white is that of water, the black is that of food. The firehood of fire is gone. The change rests on speech, it is a name, and the truth is only this: three forms.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 357, page image read twice independently on 2026-12-23 (leaf n164; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रोहितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.4.2
@@ -197,6 +213,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 357, page image read twice
 EN (ours): The red form of the sun is the form of heat, the white is that of water, the black is that of food. The sunhood of the sun is gone. The change rests on speech, it is a name, and the truth is only this: three forms.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 358, page image read twice independently on 2026-12-23 (leaf n165; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रोहितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.4.3
@@ -209,6 +226,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 358, page image read twice
 EN (ours): The red form of the moon is the form of heat, the white is that of water, the black is that of food. The moonhood of the moon is gone. The change rests on speech, it is a name, and the truth is only this: three forms.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 358, page image read twice independently on 2026-12-23 (leaf n165; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रोहितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.4.4
@@ -221,6 +239,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 358, page image read twice
 EN (ours): The red form of lightning is the form of heat, the white is that of water, the black is that of food. The lightninghood of lightning is gone. The change rests on speech, it is a name, and the truth is only this: three forms.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 358 and 359, page image read twice independently on 2026-12-23 (leaves n165 and n166; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रोहितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.4.5
@@ -230,9 +249,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 358 and 359, page image r
 श्चनाश्रुतममतमविज्ञातमुदाहरिष्यतीति  
 ह्येभ्यो विदांचक्रुः ॥ ५ ॥  
 
-EN (ours): It was this that the great householders and great Vedic scholars of old knew when they used to say: No one today will speak to us of anything unheard, unthought or not understood. For from these (three forms) they knew.
+EN (ours): It was knowing this that the great householders of old, greatly learned in the Veda, used to say: No one today will speak to us of anything unheard, unthought or not understood. For from these (three forms) they knew.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 360, page image read twice independently on 2026-12-23 (leaf n167; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तद्विद्वाꣳस (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.4.6
@@ -245,6 +265,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 360, page image read twice
 EN (ours): What seemed to be red, they knew: that is the form of heat. What seemed to be white, they knew: that is the form of water. What seemed to be black, they knew: that is the form of food.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 361, page image read twice independently on 2026-12-23 (leaf n168; see README.md), the two reads agreeing on every letter. The print writes ꣳ in शुक्लमिवाभूदित्यपाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23: agrees in words.
 
 ## 6.4.7
@@ -258,7 +279,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 361, page image read twice
 EN (ours): And what seemed to be not understood, they knew: that is a combination of these same deities. But how these three deities, my dear, on reaching a person, each become threefold, understand that from me.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 361, page image read twice independently on 2026-12-23 (leaf n168; see README.md), the two reads agreeing on every letter. The print writes ꣳ in देवतानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading यद्विज्ञातमिवाभूदित्येतासामेव for यद्वविज्ञातमिवाभूदित्येतासामेव; नु for तु.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 361, page image read twice independently on 2026-12-23 (leaf n168; see README.md), the two reads agreeing on every letter. The print writes ꣳ in देवतानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 59, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading यद्विज्ञातमिवाभूदित्येतासामेव for यद्वविज्ञातमिवाभूदित्येतासामेव; नु खलु for तु खलु.
 
 ## 6.5.1
 
@@ -269,6 +291,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 361, page image read twice
 EN (ours): Food, when eaten, is divided in three ways. Its coarsest portion becomes feces, its middle portion flesh, its finest portion mind.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 363, page image read twice independently on 2026-12-23 (leaf n170; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मध्यमस्तन्माꣳसं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.5.2
@@ -280,6 +303,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 363, page image read twice
 EN (ours): Water, when drunk, is divided in three ways. Its coarsest portion becomes urine, its middle portion blood, its finest portion breath.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 363 and 364, page image read twice independently on 2026-12-23 (leaves n170 and n171; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.5.3
@@ -291,6 +315,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 363 and 364, page image r
 EN (ours): Heat, when eaten, is divided in three ways. Its coarsest portion becomes bone, its middle portion marrow, its finest portion speech.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 364, page image read twice independently on 2026-12-23 (leaf n171; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.5.4
@@ -303,6 +328,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 364, page image read twice
 EN (ours): For mind, my dear, is made of food, breath is made of water, speech is made of heat. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 364, page image read twice independently on 2026-12-23 (leaf n171; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अन्नमयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.6.1
@@ -313,6 +339,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 364, page image read twice
 EN (ours): When curds are churned, my dear, the fineness in them rises upward; it becomes butter.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice independently on 2026-12-23 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.6.2
@@ -324,6 +351,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice
 EN (ours): In the same way, my dear, when food is eaten, the fineness in it rises upward; it becomes mind.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice independently on 2026-12-23 (leaf n173; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.6.3
@@ -334,6 +362,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice
 EN (ours): When water is drunk, my dear, the fineness in it rises upward; it becomes breath.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice independently on 2026-12-23 (leaf n173; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अपाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.6.4
@@ -344,6 +373,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 366, page image read twice
 EN (ours): When heat is eaten, my dear, the fineness in it rises upward; it becomes speech.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 367, page image read twice independently on 2026-12-23 (leaf n174; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.6.5
@@ -356,6 +386,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 367, page image read twice
 EN (ours): For mind, my dear, is made of food, breath is made of water, speech is made of heat. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 367, page image read twice independently on 2026-12-23 (leaf n174; see README.md), the two reads agreeing on every letter. The print writes ꣳ in अन्नमयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.7.1
@@ -367,6 +398,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 367, page image read twice
 EN (ours): A person, my dear, has sixteen parts. Do not eat for fifteen days. Drink water as you wish: breath is made of water, and the breath of one who does not drink will be cut off.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 368, page image read twice independently on 2026-12-23 (leaf n175; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.7.2
@@ -379,6 +411,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 368, page image read twice
 EN (ours): He did not eat for fifteen days. Then he came to him (and said:) What shall I say, sir? (The father said:) The Rig verses, my dear, the Yajus formulas and the Samans. He said: They do not come to me, sir.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 369, page image read twice independently on 2026-12-23 (leaf n176; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यजूꣳषि (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.7.3
@@ -390,9 +423,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 369, page image read twice
 स्यात्तयैतर्हि वेदान्नानुभवस्यशानाथ मे  
 विज्ञास्यसीति ॥ ३ ॥  
 
-EN (ours): (The father) said to him: If a single coal the size of a firefly were left over, my dear, from a great fire that had been built up, one could not burn much with it, nothing even beyond its own size. So, my dear, of your sixteen parts one part would be left over, and with that you do not now grasp the Vedas. Eat. Then you will understand from me.
+EN (ours): (The father) said to him: If a single ember the size of a firefly were left over, my dear, from a great (fire) that had been built up, one could not burn much with it, even beyond that (size). So, my dear, of your sixteen parts one part would be left over, and with that you do not now grasp the Vedas. Eat. Then you will understand from me.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 369 and 370, page image read twice independently on 2026-12-23 (leaves n176 and n177; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, दहेदेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वेदान्नानुभवत्याशानाथ for वेदान्नानुभवस्यशानाथ.
 
 ## 6.7.4
@@ -403,6 +437,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 369 and 370, page image r
 EN (ours): He ate. Then he came to him, and whatever (the father) asked him, he knew it all.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 370, page image read twice independently on 2026-12-23 (leaf n177; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.7.5
@@ -412,9 +447,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 370, page image read twice
 तं तृणैरुपसमाधाय प्राज्वलयेत्तेन ततो  
 ऽपि बहु दहेत् ॥ ५ ॥  
 
-EN (ours): (The father) said to him: If one took that single coal the size of a firefly, my dear, left over from a great (fire) that had been built up, and built it up with grass and made it blaze, one could burn much with it, even beyond its own size.
+EN (ours): (The father) said to him: If one took that single ember the size of a firefly, my dear, left over from a great (fire) that had been built up, and built it up with grass and made it blaze, one could burn much with it, even beyond that (size).
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 371, page image read twice independently on 2026-12-23 (leaf n178; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading महतोऽभ्याहतस्यैकमङ्गारं for महतोऽभ्याहितस्यैकमङ्गारं.
 
 ## 6.7.6
@@ -429,6 +465,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 371, page image read twice
 EN (ours): So, my dear, of your sixteen parts one part was left over. Built up with food, it blazed up, and with it you now grasp the Vedas. For mind, my dear, is made of food, breath is made of water, speech is made of heat. This he understood from him, yes, he understood.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 371, page image read twice independently on 2026-12-23 (leaf n178; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एवꣳ, वेदाननुभवस्यन्नमयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading प्राज्वलीत्तयैतर्हि for प्राज्वाली तयैतर्हि.
 
 ## 6.8.1
@@ -443,6 +480,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 371, page image read twice
 EN (ours): Uddalaka Aruni said to his son Shvetaketu: Understand from me, my dear, the heart of sleep. When it is said of a person here: sleeps (svapiti), then, my dear, that person has merged with being, has gone into their own (sva). That is why people say of that person: sleeps (svapiti), for that person has gone into their own.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 373, page image read twice independently on 2026-12-23 (leaf n180; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तस्मादेनꣳ, स्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.8.2
@@ -457,6 +495,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 373, page image read twice
 EN (ours): As a bird tied by a string flies in direction after direction and, finding no resting place elsewhere, settles at the very place it is tied, in the same way, my dear, the mind flies in direction after direction and, finding no resting place elsewhere, settles at breath itself; for the mind, my dear, is tied to breath.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 376, page image read twice independently on 2026-12-23 (leaf n183; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राणबन्धनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 60, page image read once on 2026-12-23: agrees in words.
 
 ## 6.8.3
@@ -471,6 +510,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 376, page image read twice
 EN (ours): Understand from me, my dear, hunger and thirst. When it is said of a person here: is hungry, it is water that leads away what was eaten. As people speak of a leader of cows, a leader of horses, a leader of people, so they call water the leader of food (ashanaya). In this, my dear, understand this (body) as a sprout that has come up: it will not be without a root.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 377, page image read twice independently on 2026-12-23 (leaf n184; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तत्रैतच्छुङ्गमुत्पतितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.8.4
@@ -482,9 +522,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 377, page image read twice
 च्छ सन्मूलाः सोम्येमाः सर्वाः प्रजाः  
 सदायतनाः सत्प्रतिष्ठाः ॥ ४ ॥  
 
-EN (ours): Where could its root be other than in food? In the same way, my dear, with food as the sprout, seek water as the root. With water as the sprout, my dear, seek heat as the root. With heat as the sprout, my dear, seek being as the root. All these creatures, my dear, have being as their root, being as their resting place, being as their support.
+EN (ours): Where could its root be other than in food? In the same way, my dear, with food as the sprout, seek water as the root. With water as the sprout, my dear, seek heat as the root. With heat as the sprout, my dear, seek being as the root. All these creatures, my dear, have being as their root, being as their resting place, being as their foundation.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 379, page image read twice independently on 2026-12-23 (leaf n186; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मूलꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.8.5
@@ -496,9 +537,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 379, page image read twice
 सोम्य विजानीहि नेदममूलं भविष्य-  
 तीति ॥ ५ ॥  
 
-EN (ours): Now, when it is said of a person here: is thirsty, it is heat that leads away what was drunk. As people speak of a leader of cows, a leader of horses, a leader of people, so they call heat the leader of water (udanya). In this, my dear, understand just this as a sprout that has come up: it will not be without a root.
+EN (ours): Now, when it is said of a person here: is thirsty, it is heat that leads away what was drunk. As people speak of a leader of cows, a leader of horses, a leader of people, so they call heat the leader of water (udanya). In this, my dear, understand just this (body) as a sprout that has come up: it will not be without a root.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 380 and 381, page image read twice independently on 2026-12-23 (leaves n187 and n188; see README.md), the two reads agreeing on every letter. The print writes ꣳ in शुङ्गमुत्पतितꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.8.6
@@ -514,9 +556,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 380 and 381, page image r
 प्राणे प्राणस्तेजसि तेजः परस्यां देवता-  
 याम् ॥ ६ ॥  
 
-EN (ours): Where could its root be other than in water? With water as the sprout, my dear, seek heat as the root. With heat as the sprout, my dear, seek being as the root. All these creatures, my dear, have being as their root, being as their resting place, being as their support. But how these three deities, my dear, on reaching a person, each become threefold has been said already. When this person departs, my dear, speech merges in mind, mind in breath, breath in heat, heat in the highest deity.
+EN (ours): Where could its root be other than in water? With water as the sprout, my dear, seek heat as the root. With heat as the sprout, my dear, seek being as the root. All these creatures, my dear, have being as their root, being as their resting place, being as their foundation. But how these three deities, my dear, on reaching a person, each become threefold has been said already. When this person departs, my dear, speech merges in mind, mind in breath, breath in heat, heat in the highest deity.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 382, page image read twice independently on 2026-12-23 (leaf n189; see README.md), the two reads agreeing on every letter. The print writes ꣳ in मूलꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.8.7
@@ -529,6 +572,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 382, page image read twice
 EN (ours): That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 384, page image read twice independently on 2026-12-23 (leaf n191; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.9.1
@@ -540,6 +584,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 384, page image read twice
 EN (ours): As bees, my dear, make honey by gathering the juices of trees that stand in different directions, and bring the juice to oneness,
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 386, page image read twice independently on 2026-12-23 (leaf n193; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वृक्षाणाꣳ, रसान्समवहारमेकताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.9.2
@@ -553,6 +598,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 386, page image read twice
 EN (ours): and as those (juices) there have no way to tell: I am the juice of that tree, I am the juice of that tree; in the same way, my dear, all these creatures, having merged in being, do not know: We merge in being.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 386, page image read twice independently on 2026-12-23 (leaf n193; see README.md), the two reads agreeing on every letter. The print numbers this passage १; it is numbered 2 by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.9.3
@@ -565,6 +611,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 386, page image read twice
 EN (ours): Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 387, page image read twice independently on 2026-12-23 (leaf n194; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सिꣳहो, दꣳशो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.9.4
@@ -577,6 +624,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 387, page image read twice
 EN (ours): That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 388, page image read twice independently on 2026-12-23 (leaf n195; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.10.1
@@ -589,7 +637,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 388, page image read twice
 EN (ours): These rivers, my dear, flow, the eastern ones toward the east, the western ones toward the west. From the sea they go into the sea itself; it becomes just the sea. As they there do not know: I am this one, I am this one,
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 389, page image read twice independently on 2026-12-23 (leaf n196; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading समुद्र for स समुद्र; विदुरियमहमस्मीति for विदुरियमहमस्मीयमहमस्मीति.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 389, page image read twice independently on 2026-12-23 (leaf n196; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading समुद्र एव for स समुद्र एव; विदुरियमहमस्मीति for विदुरियमहमस्मीयमहमस्मीति.
 
 ## 6.10.2
 
@@ -602,6 +651,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 389, page image read twice
 EN (ours): in the same way, my dear, all these creatures, having come from being, do not know: We come from being. Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 389 and 390, page image read twice independently on 2026-12-23 (leaves n196 and n197; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सिꣳहो, दꣳशो (written ं). The print reads आगच्छमाह, where the commentary has आगच्छामहे; kept as printed (so also in a second scan, archive.org `wg1062`, leaf n201). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading आगत्य for आगम्य; आगच्छामह for आगच्छमाह.
 
 ## 6.10.3
@@ -614,6 +664,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 389 and 390, page image r
 EN (ours): That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 390, page image read twice independently on 2026-12-23 (leaf n197; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.11.1
@@ -627,6 +678,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 390, page image read twice
 EN (ours): If someone struck this great tree at the root, my dear, it would drip (sap), still living. If someone struck it in the middle, it would drip (sap), still living. If someone struck it at the top, it would drip (sap), still living. Pervaded by the living self, it stands drinking deep and rejoicing.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 391, page image read twice independently on 2026-12-23 (leaf n198; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 61, page image read once on 2026-12-23: agrees in words.
 
 ## 6.11.2
@@ -639,6 +691,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 391, page image read twice
 EN (ours): When the living (self) leaves one branch of it, that (branch) dries up. When it leaves a second, that dries up. When it leaves a third, that dries up. When it leaves the whole, the whole dries up.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 391 and 392, page image read twice independently on 2026-12-23 (leaves n198 and n199; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदेकाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
 ## 6.11.3
@@ -650,9 +703,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 391 and 392, page image r
 श्वेतकेतो इति भूय एव मा भगवान्वि-  
 ज्ञापयत्विति तथा सोम्येति होवाच ॥ ३ ॥  
 
-EN (ours): Understand it in the same way, my dear, he said: when the living (self) has left it, this (body) does indeed die; the living (self) does not die. That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
+EN (ours): Know it in the same way, my dear, he said: when the living (self) has left it, this (body) does indeed die; the living (self) does not die. That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 392 and 393, page image read twice independently on 2026-12-23 (leaves n199 and n200; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words (its 6.11.2 and 6.11.3).
 
 ## 6.12.1
@@ -663,10 +717,11 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 392 and 393, page image r
 सामङ्गैकां भिन्द्धीति भिन्ना भगव इति  
 किमत्र पश्यसीति न किंचन भगव इति ॥ १ ॥  
 
-EN (ours): (The father said:) Bring a banyan fruit from here. (The son:) Here it is, sir. (The father:) Break it. (The son:) It is broken, sir. (The father:) What do you see in it? (The son:) These seeds, sir, very fine ones. (The father:) Come, break one of them. (The son:) It is broken, sir. (The father:) What do you see in it? (The son:) Nothing at all, sir.
+EN (ours): (The father said:) Bring a banyan fruit from here. (The son:) Here it is, sir. (The father:) Break it. (The son:) It is broken, sir. (The father:) What do you see in it? (The son:) These seeds, sir, fine ones, as it were. (The father:) Come, break one of them. (The son:) It is broken, sir. (The father:) What do you see in it? (The son:) Nothing at all, sir.
 
-Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 394, page image read twice independently on 2026-12-23 (leaf n201; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading भिन्धीति for भिन्द्धीति; भिन्धीति for भिन्द्धीति.
+Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 394, page image read twice independently on 2026-12-23 (leaf n201; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
 ## 6.12.2
 
@@ -677,8 +732,9 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 394, page image read twice
 
 EN (ours): (The father) said to him: This fineness, my dear, that you do not perceive, from this very fineness, my dear, this great banyan stands as it does. Have faith, my dear.
 
-Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 394, page image read twice independently on 2026-12-23 (leaf n201; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading महान्न्यग्रोधस्तिष्ठति for महान्यग्रोधस्तिष्ठति (its 6.12.2 and 6.12.3).
+Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 394, page image read twice independently on 2026-12-23 (leaf n201; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words (its 6.12.2 and 6.12.3).
 
 ## 6.12.3
 
@@ -690,6 +746,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 394, page image read twice
 EN (ours): That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 395, page image read twice independently on 2026-12-23 (leaf n202; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
 ## 6.13.1
@@ -702,6 +759,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 395, page image read twice
 EN (ours): (The father said:) Put this salt in water, and then come to me in the morning. He did so. (The father) said to him: The salt that you put in the water last night, come, bring it here. He felt for it and did not find it,
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 396, page image read twice independently on 2026-12-23 (leaf n203; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading लवणमुदकेऽबाधा for लवणमुदकेऽवाधा.
 
 ## 6.13.2
@@ -717,6 +775,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 396, page image read twice
 EN (ours): since it was dissolved. (The father said:) Come, sip from the edge of it. How is it? (The son:) Salt. (The father:) Sip from the middle. How is it? (The son:) Salt. (The father:) Sip from the (other) edge. How is it? (The son:) Salt. (The father:) Throw it away, and then come to me. He did so, (and said:) It is there always. (The father) said to him: Being is indeed here, my dear, and you do not perceive it; it is indeed right here.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 396 and 397, page image read twice independently on 2026-12-23 (leaves n203 and n204; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading लवणमित्यभिप्राश्यैनदथ for लवणमित्यभिप्रास्यैतदथ.
 
 ## 6.13.3
@@ -729,6 +788,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 396 and 397, page image r
 EN (ours): That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 398, page image read twice independently on 2026-12-23 (leaf n205; see README.md), the two reads agreeing on every letter. The print numbers this passage ६; it is numbered 3 by its place. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
 ## 6.14.1
@@ -742,6 +802,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 398, page image read twice
 EN (ours): As someone might bring a person away from Gandhara with eyes bound, my dear, and then leave that person in a place without people; and as that person would cry out there toward the east or the north or the south or the west, brought with eyes bound, left with eyes bound;
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 399, page image read twice independently on 2026-12-23 (leaf n206; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
 ## 6.14.2
@@ -756,6 +817,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 399, page image read twice
 EN (ours): and as someone might untie that person's bandage and say: Gandhara is in this direction, go in this direction; and that person, asking from village to village, learned and wise, would reach Gandhara itself: in the same way a person here who has a teacher knows. For that person the delay is only so long as (this): I am not yet freed; then I shall merge.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 399, page image read twice independently on 2026-12-23 (leaf n206; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
 ## 6.14.3
@@ -768,6 +830,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 399, page image read twice
 EN (ours): That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 403, page image read twice independently on 2026-12-23 (leaf n210; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23: agrees in words.
 
 ## 6.15.1
@@ -781,6 +844,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 403, page image read twice
 EN (ours): Relatives sit around a person who is ill, my dear, (asking:) Do you know me? Do you know me? As long as that person's speech has not merged in mind, mind in breath, breath in heat, heat in the highest deity, that person knows (them).
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 404, page image read twice independently on 2026-12-23 (leaf n211; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 62, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading परस्य for परस्यां.
 
 ## 6.15.2
@@ -792,6 +856,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 404, page image read twice
 EN (ours): Then, when that person's speech has merged in mind, mind in breath, breath in heat, heat in the highest deity, that person does not know (them).
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 404, page image read twice independently on 2026-12-23 (leaf n211; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
 ## 6.15.3
@@ -804,6 +869,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 404, page image read twice
 EN (ours): That which is this fineness: all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. (The son said:) Sir, make me understand still more. (The father) said: So be it, my dear.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 405, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एषोऽणिमैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
 ## 6.16.1
@@ -815,9 +881,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 405, page image read twice
 त्मानमन्तर्धाय परशुं तप्तं प्रतिगृह्णाति  
 स दह्यतेऽथ हन्यते ॥ १ ॥  
 
-EN (ours): People bring a person held by the hand, my dear, (saying:) This one has taken something, has committed a theft; heat the axe for this one. If that person is the doer of it, by that very act they make themselves untrue. Intent on untruth, covering themselves with untruth, they take hold of the heated axe. They are burned, and then they are killed.
+EN (ours): People bring a person held by the hand, my dear, (saying:) This one has taken something, has committed a theft; heat the axe for this one. If that person is the doer of it, by that very fact they make themselves untrue. Intent on untruth, covering themselves with untruth, they take hold of the heated axe. They are burned, and then they are killed.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 406, page image read twice independently on 2026-12-23 (leaf n213; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुरुषꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
 ## 6.16.2
@@ -830,6 +897,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 406, page image read twice
 EN (ours): But if that person is not the doer of it, by that very fact they make themselves true. Intent on truth, covering themselves with truth, they take hold of the heated axe. They are not burned, and then they are set free.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 407, page image read twice independently on 2026-12-23 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तस्याः कर्ता for तस्याकर्ता.
 
 ## 6.16.3
@@ -842,4 +910,5 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 407, page image read twice
 EN (ours): As that person would not be burned there, (so it is here): all this has that as its self. That is the truth. That is the self. You are that, Shvetaketu. This he understood from him, yes, he understood.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 407 and 408, page image read twice independently on 2026-12-23 (leaves n214 and n215; see README.md), the two reads agreeing on every letter. The print writes ꣳ in नादाह्येतैतदात्म्यमिदꣳ, तत्सत्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तत्त्वममि for तत्त्वमसि.

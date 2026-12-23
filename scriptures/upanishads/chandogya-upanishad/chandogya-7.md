@@ -12,6 +12,7 @@ The 51 passages of adhyaya 7 of the Chandogya Upanishad, in its 26 khandas, from
 EN (ours): Teach me, sir: with these words Narada came to Sanatkumara (as a student). (Sanatkumara) said to him: Come to me with what you (already) know; then I will tell you what is beyond that. (Narada) said:
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 416, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. The print writes ꣳ in नारदस्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds ॐ before अधीहि (its 7.1.1 and 7.1.2).
 
 ## 7.1.2
@@ -23,9 +24,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 416, page image read twice
 भूतविद्यां क्षत्त्रविद्यां नक्षत्रविद्यां सर्प-  
 देवजनविद्यामेतद्भगवोऽध्येमि ॥ २ ॥  
 
-EN (ours): Sir, I have learned the Rigveda, the Yajurveda, the Samaveda, the Atharvana as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. This, sir, is what I have learned.
+EN (ours): Sir, I have learned the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. This, sir, is what I have learned.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 416 and 417, page image read twice independently on 2026-12-23 (leaves n222 and n223; see README.md), the two reads differing in one mark. The print writes ꣳ in यजुर्वेदꣳ, पित्र्यꣳ, नक्षत्रविद्याꣳ (written ं). One reader keyed क्षत्रविद्यां and the other क्षत्त्रविद्यां; the page image and a second scan of the same print (archive.org `wg1062`, leaf n229) show the conjunct त्त्र, beside the plain त्र of नक्षत्रविद्यां in the same line, so क्षत्त्रविद्यां is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
 ## 7.1.3
@@ -37,9 +39,10 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 416 and 417, page image r
 यत्विति तं होवाच यद्वै किंचैतदध्य-  
 गीष्ठा नामैवैतत् ॥ ३ ॥  
 
-EN (ours): Sir, such as I am, I know only the mantras; I do not know the self. For I have heard from those like you, sir, that one who knows the self crosses over sorrow. And I, sir, am in sorrow. Take me across, sir, to the far shore of sorrow. (Sanatkumara) said to him: Whatever it is that you have learned here, all of it is only name.
+EN (ours): Sir, such as I am, I know only the mantras; I do not know the self. For I have heard from those like you, sir, that one who knows the self crosses over sorrow. And I, sir, am in sorrow. Take me across, sir, to the far shore of sorrow. (Sanatkumara) said to him: Whatever this is that you have learned, it is only name.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 417 and 418, page image read twice independently on 2026-12-23 (leaves n223 and n224; see README.md), the two reads agreeing on every letter. The print writes ꣳ in नात्मविच्छ्रुतꣳ, तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
 ## 7.1.4
@@ -51,10 +54,11 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 417 and 418, page image r
 भूतविद्या क्षत्त्रविद्या नक्षत्रविद्या सर्प-  
 देवजनविद्या नामैवैतन्नामोपास्स्वेति ॥ ४ ॥  
 
-EN (ours): Name indeed is the Rigveda, the Yajurveda, the Samaveda, the Atharvana as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. All this is only name. Meditate on name.
+EN (ours): Name indeed is the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. This is only name. Meditate on name.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed pp. 419 and 420, page image read twice independently on 2026-12-23 (leaves n225 and n226; see README.md), the two reads differing in one mark. One reader keyed क्षत्रविद्या and the other क्षत्त्रविद्या; the page image and a second scan of the same print (archive.org `wg1062`, leaf n232) show the conjunct त्त्र, so क्षत्त्रविद्या is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading सर्वदेवजनविद्या for सर्पदेवजनविद्या; नामैवैतन्नामोपास्वेति for नामैवैतन्नामोपास्स्वेति.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed pp. 419 and 420, page image read twice independently on 2026-12-23 (leaves n225 and n226; see README.md), the two reads differing in one mark. One reader keyed क्षत्रविद्या and the other क्षत्त्रविद्या; the page image and a second scan of the same print (archive.org `wg1062`, leaf n232) show the conjunct त्त्र, so क्षत्त्रविद्या is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading सर्वदेवजनविद्या for सर्पदेवजनविद्या.
 
 ## 7.1.5
 
@@ -67,6 +71,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 419 and 420, page image r
 EN (ours): Whoever meditates on name as Brahman: as far as name reaches, that person moves as they wish, whoever meditates on name as Brahman. (Narada asked:) Sir, is there anything greater than name? (Sanatkumara said:) There is indeed something greater than name. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 420, page image read twice independently on 2026-12-23 (leaf n226; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 63, page image read once on 2026-12-23: agrees in words.
 
 ## 7.2.1
@@ -87,10 +92,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 420, page image read twice
 साधु न हृदयज्ञो नाहृदयज्ञो वागेवैत-  
 त्सर्वं विज्ञापयति वाचमुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Speech indeed is greater than name. It is speech that makes known the Rigveda, the Yajurveda, the Samaveda, the Atharvana as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not. If there were no speech, neither dharma nor adharma would be made known, neither truth nor untruth, neither good nor bad, neither what pleases the heart nor what does not. Speech alone makes all this known. Meditate on speech.
+EN (ours): Speech indeed is greater than name. It is speech that makes known the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not. If there were no speech, neither dharma nor adharma would be made known, neither truth nor untruth, neither good nor bad, neither what pleases the heart nor what does not. Speech alone makes all this known. Meditate on speech.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 421, page image read twice independently on 2026-12-23 (leaf n227; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यजुर्वेदꣳ, पित्र्यꣳ, क्षत्रविद्याꣳ, देवाꣳश्च, मनुष्याꣳश्च, पशूꣳश्च, वयाꣳसि (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 63 and 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds नक्षत्रविद्याꣳ before सर्पदेवजनविद्यां; तृणवनस्पतीञ्छ्वापदान्याकीटपतङ्गपिपीलकं for तृणवनस्पतीञ्श्वापदान्याकीटपतङ्गपिपीलकं; व्यज्ञापिष्यन्न for व्यज्ञापयिष्यन्न; वाचमुपास्वेति for वाचमुपास्स्वेति.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 421, page image read twice independently on 2026-12-23 (leaf n227; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यजुर्वेदꣳ, पित्र्यꣳ, क्षत्रविद्याꣳ, देवाꣳश्च, मनुष्याꣳश्च, पशूꣳश्च, वयाꣳसि (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 63 and 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds नक्षत्रविद्याꣳ before सर्पदेवजनविद्यां; व्यज्ञापिष्यन्न for व्यज्ञापयिष्यन्न.
 
 ## 7.2.2
 
@@ -103,6 +109,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 421, page image read twice
 EN (ours): Whoever meditates on speech as Brahman: as far as speech reaches, that person moves as they wish, whoever meditates on speech as Brahman. (Narada asked:) Sir, is there anything greater than speech? (Sanatkumara said:) There is indeed something greater than speech. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 422, page image read twice independently on 2026-12-23 (leaf n228; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23: agrees in words.
 
 ## 7.3.1
@@ -117,10 +124,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 422, page image read twice
 मनो हि लोको मनो हि ब्रह्म मन उपा-  
 स्स्वेति ॥ १ ॥  
 
-EN (ours): Mind indeed is greater than speech. As a closed fist holds two amalaka fruits, or two jujubes, or two aksha nuts, so mind holds speech and name. When with the mind a person intends: Let me recite the mantras, then that person recites them. (When a person intends:) Let me do the works, then that person does them. (When a person intends:) Let me wish for sons and animals, then that person wishes for them. (When a person intends:) Let me wish for this world and the one beyond, then that person wishes for them. For mind is the self, mind is the world, mind is Brahman. Meditate on mind.
+EN (ours): Mind indeed is greater than speech. As a closed fist holds two amalaka fruits, or two jujubes, or two aksha nuts, so mind holds speech and name. When with the mind a person intends: Let me recite the mantras, then that person recites them. (When a person intends:) Let me do the works, then that person does them. (When a person intends:) Let me wish for sons and animals, then that person wishes for them. (When a person intends:) Let me wish for this world and that one, then that person wishes for them. For mind is the self, mind is the world, mind is Brahman. Meditate on mind.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 423, page image read twice independently on 2026-12-23 (leaf n229; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुत्राꣳश्च, पशूꣳश्चेच्छेयेत्यथेच्छत (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading कुर्वीतेत्यथ for कुर्वीयेत्यथ; उपास्वेति for उपास्स्वेति.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 423, page image read twice independently on 2026-12-23 (leaf n229; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुत्राꣳश्च, पशूꣳश्चेच्छेयेत्यथेच्छत (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading कुर्वीतेत्यथ for कुर्वीयेत्यथ.
 
 ## 7.3.2
 
@@ -133,6 +141,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 423, page image read twice
 EN (ours): Whoever meditates on mind as Brahman: as far as mind reaches, that person moves as they wish, whoever meditates on mind as Brahman. (Narada asked:) Sir, is there anything greater than mind? (Sanatkumara said:) There is indeed something greater than mind. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 424, page image read twice independently on 2026-12-23 (leaf n230; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23: agrees in words.
 
 ## 7.4.1
@@ -145,6 +154,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 424, page image read twice
 EN (ours): Resolve indeed is greater than mind. When a person resolves, then that person intends, then sends forth speech, and sends it forth in name. In name the mantras become one, and in the mantras the works.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 425, page image read twice independently on 2026-12-23 (leaf n231; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading मनस्यथ for मनस्यत्यथ.
 
 ## 7.4.2
@@ -162,10 +172,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 425, page image read twice
 सर्वं संकल्पते स एष संकल्पः संकल्प-  
 मुपास्स्वेति ॥ २ ॥  
 
-EN (ours): All these have resolve as their one meeting place, have resolve as their self, and are founded on resolve. Sky and earth resolved; air and space resolved; water and heat resolved. Because they resolved, rain resolves; because rain resolves, food resolves; because food resolves, the breaths resolve; because the breaths resolve, the mantras resolve; because the mantras resolve, the works resolve; because the works resolve, the world resolves; because the world resolves, all resolves. Such is resolve. Meditate on resolve.
+EN (ours): These indeed have resolve as their one meeting place, have resolve as their self, and are founded on resolve. Sky and earth resolved; air and space resolved; water and heat resolved. Because they resolved, rain resolves; because rain resolves, food resolves; because food resolves, the breaths resolve; because the breaths resolve, the mantras resolve; because the mantras resolve, the works resolve; because the works resolve, the world resolves; because the world resolves, all resolves. Such is resolve. Meditate on resolve.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 426, page image read twice independently on 2026-12-23 (leaf n232; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तेषाꣳ, वर्षꣳ, अन्नꣳ, प्राणानाꣳ, मन्त्राणाꣳ, कर्मणाꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading समकल्पन्तामापश्च for समकल्पन्तापश्च; संकल्पमुपास्वेति for संकल्पमुपास्स्वेति.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 426, page image read twice independently on 2026-12-23 (leaf n232; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तेषाꣳ, वर्षꣳ, अन्नꣳ, प्राणानाꣳ, मन्त्राणाꣳ, कर्मणाꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading समकल्पन्तामापश्च for समकल्पन्तापश्च.
 
 ## 7.4.3
 
@@ -181,6 +192,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 426, page image read twice
 EN (ours): Whoever meditates on resolve as Brahman gains worlds that are resolved: firm worlds, being firm; founded worlds, being founded; untroubled worlds, being untroubled; as far as resolve reaches, that person moves as they wish, whoever meditates on resolve as Brahman. (Narada asked:) Sir, is there anything greater than resolve? (Sanatkumara said:) There is indeed something greater than resolve. (Narada said:) Sir, tell me that.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 427 and 428, page image read twice independently on 2026-12-23 (leaves n233 and n234; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading क्लृप्तान्वै for संक्लृप्तान्वै.
 
 ## 7.5.1
@@ -193,6 +205,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 427 and 428, page image r
 EN (ours): Awareness indeed is greater than resolve. When a person becomes aware, then that person resolves, then intends, then sends forth speech, and sends it forth in name. In name the mantras become one, and in the mantras the works.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 429, page image read twice independently on 2026-12-23 (leaf n235; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 64, page image read once on 2026-12-23: agrees in words.
 
 ## 7.5.2
@@ -206,9 +219,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 429, page image read twice
 ह्येवैषामेकायनं चित्तमात्मा चित्तं प्रति-  
 ष्ठा चित्तमुपास्स्वेति ॥ २ ॥  
 
-EN (ours): All these have awareness as their one meeting place, have awareness as their self, and are founded on awareness. So even if a person knows much but is without awareness, people say of that person: This one is not there, whatever this one knows; for if this one really knew, this one would not be so without awareness. But if a person knows little and has awareness, people want to listen even to that one. For awareness is the one meeting place of these, awareness is their self, awareness is their foundation. Meditate on awareness.
+EN (ours): These indeed have awareness as their one meeting place, have awareness as their self, and are founded on awareness. So even if a person knows much but is without awareness, people say of that person: This one is not there, whatever this one knows; for if this one really knew, this one would not be so without awareness. But if a person knows little and has awareness, people want to listen even to that one. For awareness is the one meeting place of these, awareness is their self, awareness is their foundation. Meditate on awareness.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 429, page image read twice independently on 2026-12-23 (leaf n235; see README.md), the two reads agreeing on every letter. The print writes ꣳ in चित्तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 64 and 65, page image read once on 2026-12-23: agrees in words.
 
 ## 7.5.3
@@ -224,6 +238,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 429, page image read twice
 EN (ours): Whoever meditates on awareness as Brahman gains worlds that are gathered up: firm worlds, being firm; founded worlds, being founded; untroubled worlds, being untroubled; as far as awareness reaches, that person moves as they wish, whoever meditates on awareness as Brahman. (Narada asked:) Sir, is there anything greater than awareness? (Sanatkumara said:) There is indeed something greater than awareness. (Narada said:) Sir, tell me that.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 430, page image read twice independently on 2026-12-23 (leaf n236; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading चित्तान्वै for चितान्वै.
 
 ## 7.6.1
@@ -237,10 +252,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 430, page image read twice
 उपवादिनस्तेऽथ ये प्रभवो ध्यानापादां-  
 शा इवैव ते भवन्ति ध्यानमुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Contemplation indeed is greater than awareness. The earth contemplates, as it were; the space between contemplates, as it were; the sky contemplates, as it were; water contemplates, as it were; the mountains contemplate, as it were, (and so do) gods and human beings. So those who reach greatness among human beings here have, as it were, a share in what contemplation brings. The small are quarrelsome, tale-bearers and backbiters; but the masterful have, as it were, a share in what contemplation brings. Meditate on contemplation.
+EN (ours): Contemplation indeed is greater than awareness. The earth contemplates, as it were; the space between contemplates, as it were; the sky contemplates, as it were; water contemplates, as it were; the mountains contemplate, as it were, (and so do) gods and human beings. So those who reach greatness among human beings here have, as it were, a share in what contemplation brings. But the small are quarrelsome, tale-bearers and backbiters; and the masterful have, as it were, a share in what contemplation brings. Meditate on contemplation.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 431, page image read twice independently on 2026-12-23 (leaf n237; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in ध्यानापादाꣳशा (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds ध्यायन्तीव before देवमनुष्यास्तस्माद्य.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 431, page image read twice independently on 2026-12-23 (leaf n237; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in ध्यानापादाꣳशा (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds ध्यायन्तीव between पर्वता and देवमनुष्यास्तस्माद्य.
 
 ## 7.6.2
 
@@ -253,6 +269,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 431, page image read twice
 EN (ours): Whoever meditates on contemplation as Brahman: as far as contemplation reaches, that person moves as they wish, whoever meditates on contemplation as Brahman. (Narada asked:) Sir, is there anything greater than contemplation? (Sanatkumara said:) There is indeed something greater than contemplation. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 431, page image read twice independently on 2026-12-23 (leaf n237; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23: agrees in words.
 
 ## 7.7.1
@@ -272,9 +289,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 431, page image read twice
 चेमं च लोकममुं च विज्ञानेनैव विजाना-  
 ति विज्ञानमुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Understanding indeed is greater than contemplation. It is by understanding that a person understands the Rigveda, the Yajurveda, the Samaveda, the Atharvana as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not; food and flavor; this world and the one beyond: by understanding alone a person understands them. Meditate on understanding.
+EN (ours): Understanding indeed is greater than contemplation. It is by understanding that a person understands the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not; food and taste; this world and that one: by understanding alone a person understands them. Meditate on understanding.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 433, page image read twice independently on 2026-12-23 (leaf n239; see README.md), the two reads differing in one mark. The print writes ꣳ in यजुर्वेदꣳ, पित्र्यꣳ, नक्षत्रविद्याꣳ, देवाꣳश्च, मनुष्याꣳश्च, पशूꣳश्च, वयाꣳसि (written ं). One reader keyed क्षत्रविद्यां and the other क्षत्त्रविद्यां; the page image and a second scan of the same print (archive.org `wg1062`, leaf n245) show the conjunct त्त्र, so क्षत्त्रविद्यां is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23: agrees in words.
 
 ## 7.7.2
@@ -287,9 +305,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 433, page image read twice
 नाद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवी-  
 त्विति ॥ २ ॥  
 
-EN (ours): Whoever meditates on understanding as Brahman gains worlds that have understanding and worlds that have knowledge; as far as understanding reaches, that person moves as they wish, whoever meditates on understanding as Brahman. (Narada asked:) Sir, is there anything greater than understanding? (Sanatkumara said:) There is indeed something greater than understanding. (Narada said:) Sir, tell me that.
+EN (ours): Whoever meditates on understanding as Brahman gains worlds that have understanding and knowledge; as far as understanding reaches, that person moves as they wish, whoever meditates on understanding as Brahman. (Narada asked:) Sir, is there anything greater than understanding? (Sanatkumara said:) There is indeed something greater than understanding. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 434, page image read twice independently on 2026-12-23 (leaf n240; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23: agrees in words.
 
 ## 7.8.1
@@ -310,6 +329,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 434, page image read twice
 EN (ours): Strength indeed is greater than understanding. One strong person makes even a hundred people of understanding tremble. When a person becomes strong, that person becomes one who rises; rising, one who serves; serving, one who comes near (to the teacher); coming near, one who sees, one who hears, one who thinks, one who grasps, one who acts, one who understands. By strength the earth stands, by strength the space between, by strength the sky, by strength the mountains, by strength gods and human beings, by strength animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; by strength the world stands. Meditate on strength.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 435, page image read twice independently on 2026-12-23 (leaf n241; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वयाꣳसि (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23: agrees in words.
 
 ## 7.8.2
@@ -323,6 +343,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 435, page image read twice
 EN (ours): Whoever meditates on strength as Brahman: as far as strength reaches, that person moves as they wish, whoever meditates on strength as Brahman. (Narada asked:) Sir, is there anything greater than strength? (Sanatkumara said:) There is indeed something greater than strength. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 435, page image read twice independently on 2026-12-23 (leaf n241; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 65, page image read once on 2026-12-23: agrees in words.
 
 ## 7.9.1
@@ -337,6 +358,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 435, page image read twice
 EN (ours): Food indeed is greater than strength. So if a person does not eat for ten nights, then even if that person lives, that person becomes one who does not see, does not hear, does not think, does not grasp, does not act, does not understand. But when food comes, that person becomes one who sees, one who hears, one who thinks, one who grasps, one who acts, one who understands. Meditate on food.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 437, page image read twice independently on 2026-12-23 (leaf n243; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading भवत्यथाऽन्नस्याये for भवत्यथान्नस्यायै.
 
 ## 7.9.2
@@ -348,9 +370,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 437, page image read twice
 इत्यन्नाद्वाव भूयोऽस्तीति तन्मे भगवा-  
 न्ब्रवीत्विति ॥ २ ॥  
 
-EN (ours): Whoever meditates on food as Brahman gains worlds that have food and worlds that have drink; as far as food reaches, that person moves as they wish, whoever meditates on food as Brahman. (Narada asked:) Sir, is there anything greater than food? (Sanatkumara said:) There is indeed something greater than food. (Narada said:) Sir, tell me that.
+EN (ours): Whoever meditates on food as Brahman gains worlds that have food and drink; as far as food reaches, that person moves as they wish, whoever meditates on food as Brahman. (Narada asked:) Sir, is there anything greater than food? (Sanatkumara said:) There is indeed something greater than food. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 438, page image read twice independently on 2026-12-23 (leaf n244; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23: agrees in words.
 
 ## 7.10.1
@@ -368,6 +391,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 438, page image read twice
 EN (ours): Water indeed is greater than food. So when there is no good rain, the breaths are troubled, (thinking): Food will be scarcer. And when there is good rain, the breaths are glad, (thinking): Food will be plentiful. It is water alone that has taken these shapes: this earth, the space between, the sky, the mountains, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants. It is water alone that has taken these shapes. Meditate on water.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 439, page image read twice independently on 2026-12-23 (leaf n245; see README.md), the two reads agreeing on every letter. The print writes ꣳ in वयाꣳसि (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23: agrees in words.
 
 ## 7.10.2
@@ -379,10 +403,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 439, page image read twice
 द्भ्यो वाव भूयोऽस्तीति तन्मे भगवान्ब्र-  
 वीत्विति ॥ २ ॥  
 
-EN (ours): Whoever meditates on water as Brahman obtains all desires and becomes content; as far as water reaches, that person moves as they wish, whoever meditates on water as Brahman. (Narada asked:) Sir, is there anything greater than water? (Sanatkumara said:) There is indeed something greater than water. (Narada said:) Sir, tell me that.
+EN (ours): Whoever meditates on water as Brahman attains all desires and becomes content; as far as water reaches, that person moves as they wish, whoever meditates on water as Brahman. (Narada asked:) Sir, is there anything greater than water? (Sanatkumara said:) There is indeed something greater than water. (Narada said:) Sir, tell me that.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 440, page image read twice independently on 2026-12-23 (leaf n246; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वान्कामाꣳस्तृप्तिमान्भवति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वा for वाव.
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 440, page image read twice independently on 2026-12-23 (leaf n246; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सर्वान्कामाꣳस्तृप्तिमान्भवति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वा भूयोऽस्तीति for वाव भूयोऽस्तीति.
 
 ## 7.11.1
 
@@ -395,9 +420,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 440, page image read twice
 वर्षिष्यति वा इति तेज एव तत्पूर्वं दर्श-  
 यित्वाथापः सृजते तेज उपास्स्वेति ॥ १ ॥  
 
-EN (ours): Heat indeed is greater than water. It takes hold of the air and heats space through. Then people say: It is burning, it is scorching, it will surely rain. Heat itself shows this first, and then creates water. It is this (heat again) when, with lightning going up and lightning going across, peals of thunder roll. So people say: There is lightning, there is thunder, it will surely rain. Heat itself shows this first, and then creates water. Meditate on heat.
+EN (ours): Heat indeed is greater than water. It takes hold of the air and heats space through. Then people say: It is burning, it is scorching, it will surely rain. Heat itself shows this first, and then creates water. It is this (heat again) when, with lightning going up and lightning going across, peals of thunder roll. So people say: It flashes, it thunders, it will surely rain. Heat itself shows this first, and then creates water. Meditate on heat.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 441, page image read twice independently on 2026-12-23 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23: agrees in words.
 
 ## 7.11.2
@@ -410,9 +436,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 441, page image read twice
 तेजसो वाव भूयोऽस्तीति तन्मे भगवा-  
 न्ब्रवीत्विति ॥ २ ॥  
 
-EN (ours): Whoever meditates on heat as Brahman becomes full of heat and gains worlds that are full of heat, shining, with their darkness driven off; as far as heat reaches, that person moves as they wish, whoever meditates on heat as Brahman. (Narada asked:) Sir, is there anything greater than heat? (Sanatkumara said:) There is indeed something greater than heat. (Narada said:) Sir, tell me that.
+EN (ours): Whoever meditates on heat as Brahman becomes brilliant and gains worlds that are brilliant, shining, with their darkness driven off; as far as heat reaches, that person moves as they wish, whoever meditates on heat as Brahman. (Narada asked:) Sir, is there anything greater than heat? (Sanatkumara said:) There is indeed something greater than heat. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 442, page image read twice independently on 2026-12-23 (leaf n248; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23: agrees in words.
 
 ## 7.12.1
@@ -427,6 +454,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 442, page image read twice
 EN (ours): Space indeed is greater than heat. In space are both the sun and the moon, lightning, the stars and fire. Through space a person calls, through space a person hears, through space a person hears in return. In space a person delights, in space a person does not delight. In space one is born, and toward space one is born. Meditate on space.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 443, page image read twice independently on 2026-12-23 (leaf n249; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23: agrees in words.
 
 ## 7.12.2
@@ -442,6 +470,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 443, page image read twice
 EN (ours): Whoever meditates on space as Brahman gains worlds that are full of space and full of light, uncrowded, with wide room to move; as far as space reaches, that person moves as they wish, whoever meditates on space as Brahman. (Narada asked:) Sir, is there anything greater than space? (Sanatkumara said:) There is indeed something greater than space. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 444, page image read twice independently on 2026-12-23 (leaf n250; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23: agrees in words.
 
 ## 7.13.1
@@ -456,6 +485,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 444, page image read twice
 EN (ours): Memory indeed is greater than space. So even if many people sat (together), if they did not remember they would hear no one, they would not think, they would not understand. But when they did remember, then they would hear, then they would think, then they would understand. It is by memory that a person recognizes sons, by memory animals. Meditate on memory.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 445, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 66, page image read once on 2026-12-23: agrees in words.
 
 ## 7.13.2
@@ -469,6 +499,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 445, page image read twice
 EN (ours): Whoever meditates on memory as Brahman: as far as memory reaches, that person moves as they wish, whoever meditates on memory as Brahman. (Narada asked:) Sir, is there anything greater than memory? (Sanatkumara said:) There is indeed something greater than memory. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 445, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 66 and 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.14.1
@@ -478,9 +509,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 445, page image read twice
 पशूंश्चेच्छत इमं च लोकममुं चेच्छत  
 आशामुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Hope indeed is greater than memory. Kindled by hope, memory recites the mantras, does the works, wishes for sons and animals, wishes for this world and the one beyond. Meditate on hope.
+EN (ours): Hope indeed is greater than memory. Kindled by hope, memory recites the mantras, does the works, wishes for sons and animals, wishes for this world and that one. Meditate on hope.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 447, page image read twice independently on 2026-12-23 (leaf n253; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पुत्राꣳश्च, पशूꣳश्चेच्छत (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.14.2
@@ -493,9 +525,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 447, page image read twice
 वाव भूयोऽस्तीति तन्मे भगवान्ब्रवी-  
 त्विति ॥ २ ॥  
 
-EN (ours): Whoever meditates on hope as Brahman has all desires fulfilled through hope, and that person's prayers are not in vain; as far as hope reaches, that person moves as they wish, whoever meditates on hope as Brahman. (Narada asked:) Sir, is there anything greater than hope? (Sanatkumara said:) There is indeed something greater than hope. (Narada said:) Sir, tell me that.
+EN (ours): Whoever meditates on hope as Brahman has all desires fulfilled through hope, and that person's wishes are not in vain; as far as hope reaches, that person moves as they wish, whoever meditates on hope as Brahman. (Narada asked:) Sir, is there anything greater than hope? (Sanatkumara said:) There is indeed something greater than hope. (Narada said:) Sir, tell me that.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 448, page image read twice independently on 2026-12-23 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.15.1
@@ -507,9 +540,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 448, page image read twice
 पिता प्राणो माता प्राणो भ्राता प्राणः  
 स्वसा प्राण आचार्यः प्राणो ब्राह्मणः ॥ १ ॥  
 
-EN (ours): Breath indeed is greater than hope. As the spokes are fixed in the hub, so all is fixed in this breath. Breath moves by breath; breath gives breath, it gives to breath. Breath is father, breath is mother, breath is brother, breath is sister, breath is teacher, breath is Brahmin.
+EN (ours): Breath indeed is greater than hope. As the spokes are fixed in the hub, so all is fixed in this breath. Breath moves by breath; breath gives breath, it gives to breath. Breath is the father, breath is the mother, breath is the brother, breath is the sister, breath is the teacher, breath is the Brahmin.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 449, page image read twice independently on 2026-12-23 (leaf n255; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.15.2
@@ -522,9 +556,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 449, page image read twice
 मस्याचार्यहा वै त्वमसि ब्राह्मणहा वै  
 त्वमसीति ॥ २ ॥  
 
-EN (ours): If a person answers a father or a mother or a brother or a sister or a teacher or a Brahmin somewhat harshly, people say to that person: Shame on you! You are a killer of your father, you are a killer of your mother, you are a killer of your brother, you are a killer of your sister, you are a killer of your teacher, you are a killer of a Brahmin.
+EN (ours): If a person says something rather harsh in answer to a father or a mother or a brother or a sister or a teacher or a Brahmin, people say to that person: Shame on you! You are a killer of your father, you are a killer of your mother, you are a killer of your brother, you are a killer of your sister, you are a killer of your teacher, you are a killer of a Brahmin.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed pp. 450 and 451, page image read twice independently on 2026-12-23 (leaves n256 and n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.15.3
@@ -535,10 +570,11 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 450 and 451, page image r
 न स्वसृहासीति नाचार्यहासीति न ब्रा-  
 ह्मणहासीति ॥ ३ ॥  
 
-EN (ours): But once the breath has gone out of them, even if a person were to heap them together with a stake, turn them over and burn them up, people would not say: You are a killer of your father; nor: You are a killer of your mother; nor: You are a killer of your brother; nor: You are a killer of your sister; nor: You are a killer of your teacher; nor: You are a killer of a Brahmin.
+EN (ours): But once the breath has departed from them, even if a person were to heap them together with a stake, turn them over and burn them up, people would certainly not say to that person: You are a killer of your father; nor: You are a killer of your mother; nor: You are a killer of your brother; nor: You are a killer of your sister; nor: You are a killer of your teacher; nor: You are a killer of a Brahmin.
 
-Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 451, page image read twice independently on 2026-12-23 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading यद्यप्येनानुत्क्रान्तप्राणान् शूलेन for यद्यप्येनानुत्क्रान्तप्राणाञ्छूलेन.
+Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 451, page image read twice independently on 2026-12-23 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.15.4
 
@@ -550,6 +586,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 451, page image read twice
 EN (ours): For it is breath that is all these. One who sees this, thinks this and understands this becomes one who goes beyond in speech. If people say to that person: You go beyond in speech, that person should say: I do go beyond in speech, and should not deny it.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 452, page image read twice independently on 2026-12-23 (leaf n258; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.16.1
@@ -559,9 +596,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 452, page image read twice
 सत्यं त्वेव विजिज्ञासितव्यमिति सत्यं  
 भगवो विजिज्ञास इति ॥ १ ॥  
 
-EN (ours): But that person truly goes beyond in speech who goes beyond in speech by truth. (Narada said:) Sir, may I go beyond in speech by truth. (Sanatkumara said:) But it is truth that one must seek to understand. (Narada said:) Sir, I seek to understand truth.
+EN (ours): But that person truly goes beyond in speech who goes beyond in speech by truth. (Narada said:) Sir, may I go beyond in speech by truth. (Sanatkumara said:) But it is truth that one should seek to understand. (Narada said:) Sir, I seek to understand truth.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 453, page image read twice independently on 2026-12-23 (leaf n259; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.17.1
@@ -571,9 +609,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 453, page image read twice
 वदति विज्ञानं त्वेव विजिज्ञासितव्यमि-  
 ति विज्ञानं भगवो विजिज्ञास इति ॥ १ ॥  
 
-EN (ours): When a person understands, then that person speaks the truth. One who does not understand does not speak the truth; only one who understands speaks the truth. But it is understanding that one must seek to understand. (Narada said:) Sir, I seek to understand understanding.
+EN (ours): When a person understands, then that person speaks the truth. One who does not understand does not speak the truth; only one who understands speaks the truth. But it is understanding that one should seek to understand. (Narada said:) Sir, I seek to understand understanding.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 454, page image read twice independently on 2026-12-23 (leaf n260; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.18.1
@@ -583,9 +622,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 454, page image read twice
 विजिज्ञासितव्येति मतिं भगवो विजि-  
 ज्ञास इति ॥ १ ॥  
 
-EN (ours): When a person thinks, then that person understands. Without thinking, one does not understand; only by thinking does one understand. But it is thinking that one must seek to understand. (Narada said:) Sir, I seek to understand thinking.
+EN (ours): When a person thinks, then that person understands. Without thinking, one does not understand; only by thinking does one understand. But it is thinking that one should seek to understand. (Narada said:) Sir, I seek to understand thinking.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 455, page image read twice independently on 2026-12-23 (leaf n261; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.19.1
@@ -595,9 +635,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 455, page image read twice
 जिज्ञासितव्येति श्रद्धां भगवो विजिज्ञा-  
 स इति ॥ १ ॥  
 
-EN (ours): When a person has faith, then that person thinks. One who has no faith does not think; only one who has faith thinks. But it is faith that one must seek to understand. (Narada said:) Sir, I seek to understand faith.
+EN (ours): When a person has faith, then that person thinks. One who has no faith does not think; only one who has faith thinks. But it is faith that one should seek to understand. (Narada said:) Sir, I seek to understand faith.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 456, page image read twice independently on 2026-12-23 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 67, page image read once on 2026-12-23: agrees in words.
 
 ## 7.20.1
@@ -607,10 +648,11 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 456, page image read twice
 निष्ठा त्वेव विजिज्ञासितव्येति निष्ठां  
 भगवो विजिज्ञास इति ॥ १ ॥  
 
-EN (ours): When a person stands firm, then that person has faith. One who does not stand firm does not have faith; only one who stands firm has faith. But it is standing firm that one must seek to understand. (Narada said:) Sir, I seek to understand standing firm.
+EN (ours): When a person stands firm, then that person has faith. One who does not stand firm does not have faith; only one who stands firm has faith. But it is standing firm that one should seek to understand. (Narada said:) Sir, I seek to understand standing firm.
 
-Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 7, printed p. 456, page image read twice independently on 2026-12-23 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading नानिस्तिष्ठञ्श्रद्दधाति for नानिस्तिष्ठञ्छ्रद्दधाति.
+Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
+Check: base: the Vani Vilas print, vol. 7, printed p. 456, page image read twice independently on 2026-12-23 (leaf n262; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.21.1
 
@@ -619,9 +661,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 456, page image read twice
 व विजिज्ञासितव्येति कृतिं भगवो वि-  
 जिज्ञास इति ॥ १ ॥  
 
-EN (ours): When a person acts, then that person stands firm. Without acting, one does not stand firm; only by acting does one stand firm. But it is action that one must seek to understand. (Narada said:) Sir, I seek to understand action.
+EN (ours): When a person acts, then that person stands firm. Without acting, one does not stand firm; only by acting does one stand firm. But it is action that one should seek to understand. (Narada said:) Sir, I seek to understand action.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 457, page image read twice independently on 2026-12-23 (leaf n263; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.22.1
@@ -631,9 +674,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 457, page image read twice
 रोति सुखं त्वेव विजिज्ञासितव्यमिति  
 सुखं भगवो विजिज्ञास इति ॥ १ ॥  
 
-EN (ours): When a person gains happiness, then that person acts. One does not act on gaining unhappiness; only on gaining happiness does one act. But it is happiness that one must seek to understand. (Narada said:) Sir, I seek to understand happiness.
+EN (ours): When a person gains happiness, then that person acts. One does not act on gaining unhappiness; only on gaining happiness does one act. But it is happiness that one should seek to understand. (Narada said:) Sir, I seek to understand happiness.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 457, page image read twice independently on 2026-12-23 (leaf n263; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.23.1
@@ -642,9 +686,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 457, page image read twice
 भूमैव सुखं भूमा त्वेव विजिज्ञासितव्य  
 इति भूमानं भगवो विजिज्ञास इति ॥ १ ॥  
 
-EN (ours): What is vast, that is happiness. There is no happiness in the small. The vast alone is happiness. But it is the vast that one must seek to understand. (Narada said:) Sir, I seek to understand the vast.
+EN (ours): What is vast, that is happiness. There is no happiness in the small. The vast alone is happiness. But it is the vast that one should seek to understand. (Narada said:) Sir, I seek to understand the vast.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 458, page image read twice independently on 2026-12-23 (leaf n264; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.24.1
@@ -656,9 +701,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 458, page image read twice
 स भगवः कस्मिन्प्रतिष्ठित इति स्वे म-  
 हिम्नि यदि वा न महिम्नीति ॥ १ ॥  
 
-EN (ours): Where one sees nothing else, hears nothing else, understands nothing else, that is the vast. But where one sees something else, hears something else, understands something else, that is the small. What is vast is the deathless; what is small is mortal. (Narada said:) Sir, on what is it founded? (Sanatkumara said:) On its own greatness; or else, not on greatness.
+EN (ours): Where a person sees no other thing, hears no other thing, understands no other thing, that is the vast. But where a person sees another thing, hears another thing, understands another thing, that is the small. What is vast is the deathless; what is small is mortal. (Narada said:) Sir, on what is it founded? (Sanatkumara said:) On its own greatness; or else, not on greatness.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 459, page image read twice independently on 2026-12-23 (leaf n265; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तन्मर्त्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.24.2
@@ -671,6 +717,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 459, page image read twice
 EN (ours): Here people call cows and horses greatness, elephants and gold, slaves and wives, fields and houses. I do not speak of it in that way. I speak (in this way), he said; for (in that way) one thing is founded on another.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 461, page image read twice independently on 2026-12-23 (leaf n267; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.25.1
@@ -685,6 +732,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 461, page image read twice
 EN (ours): It alone is below, it is above, it is to the west, it is to the east, it is to the south, it is to the north; it alone is all this. Next comes the teaching of it as I: I alone am below, I am above, I am to the west, I am to the east, I am to the south, I am to the north; I alone am all this.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 462, page image read twice independently on 2026-12-23 (leaf n268; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एवेदꣳ, दक्षिणतोऽहमुत्तरतोऽहमेवेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.25.2
@@ -700,9 +748,10 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 462, page image read twice
 क्षय्यलोका भवन्ति तेषां सर्वेषु लोके-  
 ष्वकामचारो भवति ॥ २ ॥  
 
-EN (ours): Next comes the teaching of it as the self: the self alone is below, the self is above, the self is to the west, the self is to the east, the self is to the south, the self is to the north; the self alone is all this. One who sees this, thinks this and understands this, who delights in the self, plays with the self, is paired with the self and has joy in the self, becomes self-ruled. In all the worlds that person moves as they wish. But those who know it otherwise than this are ruled by others, and their worlds perish. In all the worlds they do not move as they wish.
+EN (ours): Next comes the teaching of it as the self: the self alone is below, the self is above, the self is to the west, the self is to the east, the self is to the south, the self is to the north; the self alone is all this. One who sees this, thinks this and understands this, who delights in the self, plays with the self, is paired with the self and has joy in the self, becomes self-ruled. That person has freedom to move as they wish in all the worlds. But those who know it otherwise than this are ruled by others, and their worlds perish. They have no freedom to move as they wish in any of the worlds.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 463, page image read twice independently on 2026-12-23 (leaf n269; see README.md), the two reads agreeing on every letter. The print writes ꣳ in आत्मैवेदꣳ, तेषाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.26.1
@@ -721,6 +770,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 463, page image read twice
 EN (ours): For a person who sees this, thinks this and understands this, breath comes from the self, hope from the self, memory from the self, space from the self, heat from the self, water from the self, appearing and disappearing from the self, food from the self, strength from the self, understanding from the self, contemplation from the self, awareness from the self, resolve from the self, mind from the self, speech from the self, name from the self, the mantras from the self, the works from the self; all this comes from the self alone.
 
 Status: print-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 465, page image read twice independently on 2026-12-23 (leaf n271; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एवेदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 68, page image read once on 2026-12-23: agrees in words.
 
 ## 7.26.2
@@ -738,7 +788,8 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 465, page image read twice
 स्कन्द इत्याचक्षते तं स्कन्द इत्याच-  
 क्षते ॥ २ ॥  
 
-EN (ours): On this there is a verse: One who sees does not see death, nor sickness, nor suffering. One who sees sees all, and attains all in every way. That one is onefold, is threefold, fivefold, sevenfold and ninefold, and again is called elevenfold, and a hundred and ten and one, and twenty thousand. When what is taken in is pure, one's inner being is pure. When the inner being is pure, remembrance is firm. When remembrance is gained, all knots are untied. To him, his stains rubbed away, the blessed Sanatkumara shows the far shore of darkness. They call him Skanda; they call him Skanda.
+EN (ours): On this there is this verse: One who sees does not see death, nor sickness, nor suffering. One who sees sees all, and attains all in every way. That one is onefold, is threefold, fivefold, sevenfold and ninefold, and again is called elevenfold, and a hundred and ten and one, and twenty thousand. When what is taken in is pure, one's inner being is pure. When the inner being is pure, remembrance is firm. When remembrance is gained, all knots are untied. To him, his stains rubbed away, the blessed Sanatkumara shows the far shore of darkness. They call him Skanda; they call him Skanda.
 
 Status: witness-checked  
+Edition: vani-vilas-sankara-works-7-1910  
 Check: base: the Vani Vilas print, vol. 7, printed p. 466, page image read twice independently on 2026-12-23 (leaf n272; see README.md), the two reads agreeing on every letter. The print writes ꣳ in दुःखताꣳ, सर्वꣳ, विꣳशतिराहारशुद्धौ, भगवान्सनात्कुमारस्तꣳ, तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 68 and 69, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading पुनश्चैकादश for पुनश्चैकादशः; भगवान् सनत्कुमारस्तꣳ for भगवान्सनात्कुमारस्तꣳ.

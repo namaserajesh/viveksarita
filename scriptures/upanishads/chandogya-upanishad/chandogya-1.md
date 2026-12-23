@@ -72,7 +72,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 14, page image read twice 
 आपयिता ह वै कामानां भवति य  
 एतदेवं विद्वानक्षरमुद्गीथमुपास्ते ॥ ७ ॥  
 
-EN (ours): One who, knowing this in this way, meditates on the syllable as the Udgitha becomes one who brings desires to attainment.
+EN (ours): One who, knowing this, meditates on the syllable as the Udgitha becomes one who brings desires to attainment.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 15, page image read twice independently on 2026-12-23 (leaf n181; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 31, page image read once on 2026-12-23: agrees in words.
@@ -84,7 +84,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 15, page image read twice 
 नुज्ञा समर्धयिता ह वै कामानां भवति  
 य एतदेवं विद्वानक्षरमुद्गीथमुपास्ते ॥ ८ ॥  
 
-EN (ours): This is also the syllable of assent, for whenever one assents to anything, one says just Om. And assent is itself fulfillment. One who, knowing this in this way, meditates on the syllable as the Udgitha becomes one who brings desires to fulfillment.
+EN (ours): This is indeed the syllable of assent, for whenever one assents to anything, one says just Om. And assent is itself fulfillment. One who, knowing this, meditates on the syllable as the Udgitha becomes one who brings desires to fulfillment.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 15, page image read twice independently on 2026-12-23 (leaf n181; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 31, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तदाहैषा for तदाहैषो.
@@ -108,7 +108,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 16, page image read twice 
 वीर्यवत्तरं भवतीति खल्वेतस्यैवाक्षरस्यो-  
 पव्याख्यानं भवति ॥ १० ॥  
 
-EN (ours): By it both act, the one who knows this in this way and the one who does not. But knowledge and ignorance are different. Only what one does with knowledge, with faith, with the secret teaching, becomes stronger. This indeed is the further explanation of this very syllable.
+EN (ours): By it both act, the one who knows this and the one who does not. But knowledge and ignorance are different. Only what one does with knowledge, with faith, with the hidden teaching, becomes stronger. This indeed is the further explanation of this very syllable.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 17, page image read twice independently on 2026-12-23 (leaf n183; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 31, page image read once on 2026-12-23: agrees in words.
@@ -143,7 +143,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 20, page image read twice 
 वदति सत्यं चानृतं च पाप्मना ह्येषा  
 विद्धा ॥ ३ ॥  
 
-EN (ours): Then they meditated on speech as the Udgitha. The demons pierced it with evil. So with it one speaks both, the true and the untrue, for it is pierced with evil.
+EN (ours): Then they meditated on speech as the Udgitha. The demons pierced it with evil. So with it one speaks both, truth and untruth, for it is pierced with evil.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 22, page image read twice independently on 2026-12-23 (leaf n188; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ताꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 31 and 32, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading ह्येष विद्धः for ह्येषा विद्धा.
@@ -179,7 +179,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 22, page image read twice 
 संकल्पते संकल्पनीयं चासंकल्पनीयं च  
 पाप्मना ह्येतद्विद्धम् ॥ ६ ॥  
 
-EN (ours): Then they meditated on the mind as the Udgitha. The demons pierced it with evil. So with it one intends both, what is worth intending and what is not worth intending, for it is pierced with evil.
+EN (ours): Then they meditated on the mind as the Udgitha. The demons pierced it with evil. So with it one resolves on both, what is worth resolving on and what is not worth resolving on, for it is pierced with evil.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 22 and 23, page image read twice independently on 2026-12-23 (leaves n188 and n189; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विविधुस्तस्मात्तेनोभयꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading संकल्पयते for संकल्पते.
@@ -194,7 +194,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 22 and 23, page image rea
 EN (ours): Then they meditated on the chief breath itself as the Udgitha. The demons, on striking it, were shattered, just as (a clod of earth) would be shattered on striking hard rock.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 23, page image read twice independently on 2026-12-23 (leaf n189; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, विध्वꣳसेतैवम् (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading विध्वꣳसेत् एवं for विध्वꣳसेतैवम् (its 1.2.7 and 1.2.8).
+Check: base: the Vani Vilas print, vol. 6, printed p. 23, page image read twice independently on 2026-12-23 (leaf n189; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ, विध्वꣳसेतैवम् (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading विध्वꣳसेत् for विध्वꣳसेत, and setting the एवम् that follows at the head of its next passage (its 1.2.7 and 1.2.8).
 
 ## 1.2.8
 
@@ -216,7 +216,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 24, page image read twice 
 तोऽवित्त्वोत्क्रामति व्याददात्येवान्तत इ-  
 ति ॥ ९ ॥  
 
-EN (ours): With this (breath) one discerns neither the fragrant nor the foul, for evil has been driven from it. By what one eats with it and drinks with it, it protects the other breaths. Not finding this very (breath) at the end, one departs; at the end one does open (the mouth) wide.
+EN (ours): With this (breath) one discerns neither the fragrant nor the foul, for it is free of evil. By what one eats with it and drinks with it, it protects the other breaths. Not finding this very (breath) at the end, one departs; at the end one does open (the mouth) wide.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 25, page image read twice independently on 2026-12-23 (leaf n191; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23: agrees in words.
@@ -269,7 +269,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 27 and 28, page image rea
 तदेवं विद्वानक्षरमुद्गीथमुपास्त इत्यध्या-  
 त्मम् ॥ १४ ॥  
 
-EN (ours): One who, knowing this in this way, meditates on the syllable as the Udgitha becomes one who wins desires by singing. So much in relation to the self.
+EN (ours): One who, knowing this, meditates on the syllable as the Udgitha becomes one who wins desires by singing. So much with regard to the self.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 28, page image read twice independently on 2026-12-23 (leaf n194; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23: agrees in words.
@@ -282,7 +282,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 28, page image read twice 
 ह वै भयस्य तमसो भवति य एवं  
 वेद ॥ १ ॥  
 
-EN (ours): Now in relation to the deities. One should meditate on the one that gives heat there (the sun) as the Udgitha. Rising, it sings aloud for living creatures. Rising, it drives away darkness and fear. One who knows this becomes one who drives away fear and darkness.
+EN (ours): Now with regard to the gods. One should meditate on the one that gives heat there (the sun) as the Udgitha. Rising, it sings aloud for creatures. Rising, it drives away darkness and fear. Whoever knows this becomes one who drives away fear and darkness.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 29, page image read twice independently on 2026-12-23 (leaf n195; see README.md), the two reads agreeing on every letter. The print writes ꣳ in उद्यꣳस्तमो (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23: agrees in words.
@@ -346,7 +346,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 32, page image read twice 
 EN (ours): Now one should meditate on the syllables of the Udgitha: ud, gi, tha. Ud is breath itself, for by breath one rises up. Gi is speech, for words are called giras. Tha is food, for on food all this stands.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 33, page image read twice independently on 2026-12-23 (leaf n199; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading lacks अथ.
+Check: base: the Vani Vilas print, vol. 6, printed p. 33, page image read twice independently on 2026-12-23 (leaf n199; see README.md), the two reads agreeing on every letter. The print writes ꣳ in हीदꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 32, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading lacks अथ before खलूद्गीथाक्षराण्युपासीतोद्गीथ.
 
 ## 1.3.7
 
@@ -357,7 +357,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 33, page image read twice 
 एतान्येवं विद्वानुद्गीथाक्षराण्युपास्त उ-  
 द्गीथ इति ॥ ७ ॥  
 
-EN (ours): Ud is the sky itself, gi the space between, tha the earth. Ud is the sun itself, gi the air, tha fire. Ud is the Sama Veda itself, gi the Yajur Veda, tha the Rig Veda. Speech yields its milk, the milk that is speech's own, for one who, knowing these syllables of the Udgitha in this way, meditates on them as ud, gi, tha; that person becomes rich in food and an eater of food.
+EN (ours): Ud is the sky itself, gi the space between, tha the earth. Ud is the sun itself, gi the air, tha fire. Ud is the Samaveda itself, gi the Yajurveda, tha the Rigveda. Speech yields its milk, the milk that is speech's own, for one who, knowing these syllables of the Udgitha in this way, meditates on them as ud, gi, tha; that person becomes rich in food and an eater of food.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 33 and 34, page image read twice independently on 2026-12-23 (leaves n199 and n200; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एवोद्वायुर्गीरग्निस्थꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 32 and 33, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading यमादित्य for थमादित्य.
@@ -412,7 +412,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 36, page image read twice 
 मः समृध्येत यत्कामः स्तुवीतेति यत्का-  
 मः स्तुवीतेति ॥ १२ ॥  
 
-EN (ours): At the end one should come to one's own self and sing praise, holding the desire in mind, without carelessness. Soon indeed the desire will be fulfilled for that person, the desire with which they sing praise, the desire with which they sing praise.
+EN (ours): At the end one should come to one's own self and sing praise, holding the desire in mind, with care. Soon indeed the desire will be fulfilled for that person, the desire with which they sing praise, the desire with which they sing praise.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 36, page image read twice independently on 2026-12-23 (leaf n202; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
@@ -468,7 +468,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 39, page image read twice 
 वाक्षरं स्वरममृतमभयं प्रविशति तत्प्र-  
 विश्य यदमृता देवास्तदमृतो भवति ॥ ५ ॥  
 
-EN (ours): One who, knowing this in this way, sounds the syllable in praise enters this very syllable, the sound, the deathless, the fearless. Having entered it, that person becomes deathless as the gods are deathless.
+EN (ours): One who, knowing this, sounds the syllable in praise enters this very syllable, the sound, the deathless, the fearless. Having entered it, that person becomes deathless as the gods are deathless.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 39, page image read twice independently on 2026-12-23 (leaf n205; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in प्रणौत्येतदेवाक्षरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
@@ -491,7 +491,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 41, page image read twice 
 रश्मींस्त्वं पर्यावर्तयाद्बहवो वै ते भवि-  
 ष्यन्तीत्यधिदैवतम् ॥ २ ॥  
 
-EN (ours): It was this alone that I sang to, and so you are my only (son): so Kaushitaki spoke to his son. Turn to the rays, and you will have many (sons). So much in relation to the deities.
+EN (ours): It was this alone that I sang to, and so you are my only (son): so Kaushitaki spoke to his son. Turn to the rays, and you will have many (sons). So much with regard to the gods.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 41 and 42, page image read twice independently on 2026-12-23 (leaves n207 and n208; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रश्मीꣳस्त्वं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading एवाहमभ्यागासिषं for एवाहमभ्यगासिषं.
@@ -501,7 +501,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 41 and 42, page image rea
 अथाध्यात्मं य एवायं मुख्यः प्राणस्त-  
 मुद्गीथमुपासीतोमिति ह्येष स्वरन्नेति ॥ ३ ॥  
 
-EN (ours): Now in relation to the self. One should meditate on the chief breath itself as the Udgitha, for it goes along sounding Om.
+EN (ours): Now with regard to the self. One should meditate on the chief breath itself as the Udgitha, for it goes along sounding Om.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 42, page image read twice independently on 2026-12-23 (leaf n208; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
@@ -535,7 +535,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 43, page image read twice 
 ध्यूढं साम तस्मादृच्यध्यूढं साम गी-  
 यत इयमेव साग्निरमस्तत्साम ॥ १ ॥  
 
-EN (ours): This (earth) itself is the Rig verse, fire is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. This (earth) itself is sa, fire is ama: that is the Saman.
+EN (ours): This (earth) itself is the Rig verse, fire is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. This (earth) itself is sa, fire is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 45, page image read twice independently on 2026-12-23 (leaf n211; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
@@ -547,7 +547,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 45, page image read twice 
 ढं साम गीयतेऽन्तरिक्षमेव सा वायु-  
 रमस्तत्साम ॥ २ ॥  
 
-EN (ours): The space between itself is the Rig verse, air is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. The space between itself is sa, air is ama: that is the Saman.
+EN (ours): The space between itself is the Rig verse, air is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. The space between itself is sa, air is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
@@ -558,7 +558,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice 
 च्यध्यूढं साम तस्मादृच्यध्यूढं साम  
 गीयते द्यौरेव सादित्योऽमस्तत्साम ॥ ३ ॥  
 
-EN (ours): The sky itself is the Rig verse, the sun is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. The sky itself is sa, the sun is ama: that is the Saman.
+EN (ours): The sky itself is the Rig verse, the sun is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. The sky itself is sa, the sun is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
@@ -570,7 +570,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice 
 साम गीयते नक्षत्राण्येव सा चन्द्रमा  
 अमस्तत्साम ॥ ४ ॥  
 
-EN (ours): The stars themselves are the Rig verse, the moon is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. The stars themselves are sa, the moon is ama: that is the Saman.
+EN (ours): The stars themselves are the Rig verse, the moon is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. The stars themselves are sa, the moon is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads differing in one mark. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). In the first नक्षत्राण्येव the print sets a cast of त्र that looks like त्न, and one reader keyed त्न; the same cast stands for त्र elsewhere in the print (6.8.6, 7.1.2), and the second नक्षत्राण्येव of this passage has the ordinary one, so त्र is stored. Witness: the 1925 Nirnaya Sagar print, printed p. 33, page image read once on 2026-12-23: agrees in words.
@@ -582,7 +582,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice 
 तस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं  
 साम गीयते ॥ ५ ॥  
 
-EN (ours): Now the white light of the sun is itself the Rig verse, and the blue, the deep black, is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse.
+EN (ours): Now the white light of the sun is itself the Rig verse, and the blue, the deep black, is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 46, page image read twice independently on 2026-12-23 (leaf n212; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 33 and 34, page image read once on 2026-12-23: agrees in words.
@@ -607,7 +607,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 47, page image read twice 
 प्मभ्य उदित उदेति ह वै सर्वेभ्यः पाप्म-  
 भ्यो य एवं वेद ॥ ७ ॥  
 
-EN (ours): His two eyes are like a lotus (bright) as a monkey's seat. His name is Ud. He has risen above all evils. One who knows this rises above all evils indeed.
+EN (ours): His two eyes are like a lotus (as bright) as a monkey's seat. His name is Ud. He has risen above all evils. Whoever knows this rises above all evils indeed.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 48, page image read twice independently on 2026-12-23 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -619,7 +619,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 48, page image read twice 
 ये चामुष्मात्पराञ्चो लोकास्तेषां चेष्टे देव-  
 कामानां चेत्यधिदैवतम् ॥ ८ ॥  
 
-EN (ours): The Rig verse and the Saman are his two joints. So (he is) the Udgitha, and so too the Udgatri priest (has that name), for he is the singer of this one. He rules the worlds that lie beyond that (sun), and the desires of the gods. So much in relation to the deities.
+EN (ours): The Rig verse and the Saman are his two joints. So (he is) the Udgitha, and so too the Udgatri priest (has that name), for he is the singer of this one. He rules the worlds that lie beyond that (sun), and the desires of the gods. So much with regard to the gods.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 48 and 49, page image read twice independently on 2026-12-23 (leaves n214 and n215; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तस्मादुद्गीथस्तस्मात्त्वेवोद्गीतैतस्य for तस्मादुद्गीथस्तस्मात्त्वेवोद्गातैतस्य; चामुष्मात्प्राञ्चो for चामुष्मात्पराञ्चो.
@@ -631,7 +631,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 48 and 49, page image rea
 ध्यूढं साम गीयते । वागेव सा प्राणो-  
 ऽमस्तत्साम ॥ १ ॥  
 
-EN (ours): Now in relation to the self. Speech itself is the Rig verse, breath is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. Speech itself is sa, breath is ama: that is the Saman.
+EN (ours): Now with regard to the self. Speech itself is the Rig verse, breath is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. Speech itself is sa, breath is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice independently on 2026-12-23 (leaf n216; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -642,7 +642,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice 
 च्यध्यूढं साम तस्मादृच्यध्यूढं साम  
 गीयते । चक्षुरेव सात्मामस्तत्साम ॥ २ ॥  
 
-EN (ours): Sight itself is the Rig verse, the self is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. Sight itself is sa, the self is ama: that is the Saman.
+EN (ours): Sight itself is the Rig verse, the self is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. Sight itself is sa, the self is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice independently on 2026-12-23 (leaf n216; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -653,7 +653,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice 
 च्यध्यूढं साम तस्मादृच्यध्यूढं साम  
 गीयते । श्रोत्रमेव सा मनोऽमस्तत्साम ॥ ३ ॥  
 
-EN (ours): Hearing itself is the Rig verse, the mind is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. Hearing itself is sa, the mind is ama: that is the Saman.
+EN (ours): Hearing itself is the Rig verse, the mind is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. Hearing itself is sa, the mind is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice independently on 2026-12-23 (leaf n216; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -667,7 +667,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 50, page image read twice 
 सैव साथ यन्नीलं परः कृष्णं तदमस्त-  
 त्साम ॥ ४ ॥  
 
-EN (ours): Now the white light of the eye is itself the Rig verse, and the blue, the deep black, is the Saman. This Saman rests upon that Rig verse. So the Saman is sung resting upon the Rig verse. Now the white light of the eye is itself sa, and the blue, the deep black, is ama: that is the Saman.
+EN (ours): Now the white light of the eye is itself the Rig verse, and the blue, the deep black, is the Saman. This Saman rests upon this Rig verse. So the Saman is sung resting upon the Rig verse. Now the white light of the eye is itself sa, and the blue, the deep black, is ama: that is the Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 51, page image read twice independently on 2026-12-23 (leaf n217; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तदेतदेतस्यामृच्यध्यूढꣳ, तस्मादृच्यध्यूढꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -703,7 +703,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 52, page image read twice 
 मुष्मात्पराञ्चो लोकास्तांश्चाप्नोति देव-  
 कामांश्च ॥ ७ ॥  
 
-EN (ours): Now one who, knowing this in this way, sings a Saman sings of both. Through that one (in the sun) that person wins the worlds that lie beyond it, and the desires of the gods.
+EN (ours): Now one who, knowing this, sings a Saman sings of both. Through that one (in the sun) that person attains the worlds that lie beyond it, and the desires of the gods.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 53, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकास्ताꣳश्चाप्नोति, देवकामाꣳश्च (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading देवकामास्ताꣳश्च for देवकामाꣳश्च.
@@ -714,7 +714,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 53, page image read twice 
 स्तांश्चाप्नोति मनुष्यकामांश्च तस्मादु  
 हैवंविदुद्गाता ब्रूयात् ॥ ८ ॥  
 
-EN (ours): And through this one (in the eye) that person wins the worlds that lie below it, and the desires of human beings. So an Udgatri priest who knows this should say:
+EN (ours): And through this one (in the eye) that person attains the worlds that lie below it, and the desires of human beings. So an Udgatri priest who knows this should say:
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 53, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकास्ताꣳश्चाप्नोति, मनुष्यकामाꣳश्च (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -725,7 +725,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 53, page image read twice 
 गानस्येष्टे य एवं विद्वान्साम गायति  
 साम गायति ॥ ९ ॥  
 
-EN (ours): What desire shall I win for you by singing? For that person indeed has the power to win desires by singing, the one who, knowing this in this way, sings a Saman, sings a Saman.
+EN (ours): What desire shall I win for you by singing? For that person indeed has the power to win desires by singing, the one who, knowing this, sings a Saman, sings a Saman.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 53 and 54, page image read twice independently on 2026-12-23 (leaves n219 and n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23: agrees in words.
@@ -762,7 +762,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 56, page image read twice 
 EN (ours): Shilaka Shalavatya said to Chaikitayana Dalbhya: Come, let me question you. Question me, he said.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 56, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वा for त्वा.
+Check: base: the Vani Vilas print, vol. 6, printed p. 56, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 34, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वा पृच्छानीति for त्वा पृच्छानीति.
 
 ## 1.8.4
 
@@ -784,7 +784,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 57, page image read twice 
 कं सामाभिसंस्थापयामः स्वर्गसंस्तावं  
 हि सामेति ॥ ५ ॥  
 
-EN (ours): What does water go back to? To that world, he said. What does that world go back to? One should not carry (the Saman) beyond the heavenly world, he said. We settle the Saman in the heavenly world, for the Saman is praised as heaven.
+EN (ours): What does water go back to? To that world, he said. What does that world go back to? One should not carry (the Saman) beyond the world of heaven, he said. We settle the Saman in the world of heaven, for the Saman is praised as heaven.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 57 and 58, page image read twice independently on 2026-12-23 (leaves n223 and n224; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकꣳ, स्वर्गसꣳस्तावꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 34 and 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading सामाभिसंस्थापयाम for सामाभिसंस्थापयामः.
@@ -811,10 +811,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 58, page image read twice 
 ंस्थापयामः प्रतिष्ठासंस्तावं हि सा-  
 मेति ॥ ७ ॥  
 
-EN (ours): Come, let me learn this from you, sir, (said Dalbhya). Learn it, he said. What does that world go back to? To this world, he said. What does this world go back to? One should not carry (the Saman) beyond the world that is the foundation, he said. We settle the Saman in the world that is the foundation, for the Saman is praised as the foundation.
+EN (ours): Come, let me know this from you, sir, (said Dalbhya). Know it, he said. What does that world go back to? To this world, he said. What does this world go back to? One should not carry (the Saman) beyond the world that is the foundation, he said. We settle the Saman in the world that is the foundation, for the Saman is praised as the foundation.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 59, page image read twice independently on 2026-12-23 (leaf n225; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकꣳ, सामाभिसꣳस्थापयामः, प्रतिष्ठासꣳस्तावꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वधं for वयं.
+Check: base: the Vani Vilas print, vol. 6, printed p. 59, page image read twice independently on 2026-12-23 (leaf n225; see README.md), the two reads agreeing on every letter. The print writes ꣳ in लोकꣳ, सामाभिसꣳस्थापयामः, प्रतिष्ठासꣳस्तावꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading वधं लोकꣳ for वयं लोकꣳ.
 
 ## 1.8.8
 
@@ -824,7 +824,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 59, page image read twice 
 पतेदिति हन्ताहमेतद्भगवत्तो वेदानीति  
 विद्धीति होवाच ॥ ८ ॥  
 
-EN (ours): Pravahana Jaivali said to him: Your Saman, Shalavatya, surely has an end. If someone were to say now: Your head will fall off, your head would fall off. Come, let me learn this from you, sir, (said Shalavatya). Learn it, he said.
+EN (ours): Pravahana Jaivali said to him: Your Saman, Shalavatya, surely has an end. If someone were to say now: Your head will fall off, your head would fall off. Come, let me know this from you, sir, (said Shalavatya). Know it, he said.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 60, page image read twice independently on 2026-12-23 (leaf n226; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -849,7 +849,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 61, page image read twice 
 सो ह लोकाञ्जयति य एतदेवं विद्वान्प-  
 रोवरीयांसमुद्गीथमुपास्ते ॥ २ ॥  
 
-EN (ours): This is the Udgitha, ever higher and better; it is without end. What is ever higher and better comes to one who, knowing this in this way, meditates on the Udgitha as ever higher and better, and that person wins worlds ever higher and better.
+EN (ours): This is the Udgitha, ever higher and better; it is without end. An ever higher and better (life) comes to one who, knowing this, meditates on the Udgitha as ever higher and better, and that person wins worlds ever higher and better.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 62, page image read twice independently on 2026-12-23 (leaf n228; see README.md), the two reads agreeing on every letter. The print writes ꣳ in विद्वान्परोवरीयाꣳसमुद्गीथमुपास्ते (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -873,7 +873,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 62, page image read twice 
 स्मिँल्लोके जीवनं भवति तथामुष्मिँल्लोके  
 लोक इति लोके लोक इति ॥ ४ ॥  
 
-EN (ours): And so too in that world (they will have) a world. One who, knowing this in this way, meditates on it has a life in this world that is ever higher and better indeed, and so too in that world a world, a world in the world.
+EN (ours): And so too in that world (they will have) a world. One who, knowing this, meditates on it has a life in this world that is ever higher and better indeed, and so too in that world a world, a world in the world.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 63, page image read twice independently on 2026-12-23 (leaf n229; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -906,7 +906,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 64, page image read twice 
 प्रददौ हन्तानुपानमित्युच्छिष्टं वै मे पी-  
 तं स्यादिति होवाच ॥ ३ ॥  
 
-EN (ours): Give me some of these, he said. The man gave them to him (and said): Here, something to drink with them. He said: Then I would be drinking leavings.
+EN (ours): Give me some of these, he said. The man gave them to him (and said): Here, something to drink with them. He said: Then I would be drinking leftovers.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 65, page image read twice independently on 2026-12-23 (leaf n231; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पीतꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -917,10 +917,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 65, page image read twice 
 जीविष्यमिमानखादन्निति होवाच का-  
 मो म उदपानमिति ॥ ४ ॥  
 
-EN (ours): Are these not leavings too? (the man asked). He said: I would not have lived if I had not eaten these. Drinking water I can have at will.
+EN (ours): Are these not leftovers too? (the man asked). He said: I would not live if I did not eat these. Drinking water I can have at will.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 65, page image read twice independently on 2026-12-23 (leaf n231; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading स्विदेतेऽप्युच्छिष्टामो for स्विदेतेऽप्युच्छिष्टा; अजीविष्यमिमां न खादन्निति for अजीविष्यमिमानखादन्निति; काम for कामो म.
+Check: base: the Vani Vilas print, vol. 6, printed p. 65, page image read twice independently on 2026-12-23 (leaf n231; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading स्विदेतेऽप्युच्छिष्टामो for स्विदेतेऽप्युच्छिष्टा; अजीविष्यमिमां न खादन्निति for अजीविष्यमिमानखादन्निति; काम उदपानमिति for कामो म उदपानमिति (the मो the witness has after उच्छिष्टा, named above, looks like these letters displaced).
 
 ## 1.10.5
 
@@ -972,7 +972,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 67, page image read twice 
 तां चेदविद्वान्प्रस्तोष्यसि मूर्धा ते विप-  
 तिष्यतीति ॥ ९ ॥  
 
-EN (ours): Prastotri priest, if you sing the prastava without knowing the deity that belongs to the prastava, your head will fall off.
+EN (ours): Prastotri priest, if you sing the prastava without knowing the deity attached to the prastava, your head will fall off.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 68, page image read twice independently on 2026-12-23 (leaf n234; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -983,7 +983,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 68, page image read twice 
 द्गीथमन्वायत्ता तां चेदविद्वानुद्गास्यसि  
 मूर्धा ते विपतिष्यतीति ॥ १० ॥  
 
-EN (ours): In just the same way he said to the Udgatri priest: Udgatri priest, if you sing the Udgitha without knowing the deity that belongs to the Udgitha, your head will fall off.
+EN (ours): In just the same way he said to the Udgatri priest: Udgatri priest, if you sing the Udgitha without knowing the deity attached to the Udgitha, your head will fall off.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 68 and 69, page image read twice independently on 2026-12-23 (leaves n234 and n235; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 35, page image read once on 2026-12-23: agrees in words.
@@ -995,7 +995,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 68 and 69, page image rea
 न्प्रतिहरिष्यसि मूर्धा ते विपतिष्यतीति  
 ते ह समारतास्तूष्णीमासांचक्रिरे ॥ ११ ॥  
 
-EN (ours): In just the same way he said to the Pratihartri priest: Pratihartri priest, if you sing the pratihara without knowing the deity that belongs to the pratihara, your head will fall off. They stopped and sat in silence.
+EN (ours): In just the same way he said to the Pratihartri priest: Pratihartri priest, if you sing the pratihara without knowing the deity attached to the pratihara, your head will fall off. They stopped and sat in silence.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 69, page image read twice independently on 2026-12-23 (leaf n235; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 35 and 36, page image read once on 2026-12-23: agrees in words.
@@ -1029,7 +1029,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 70, page image read twice 
 यावत्त्वेभ्यो धनं दद्यास्तावन्मम दद्या  
 इति तथेति ह यजमान उवाच ॥ ३ ॥  
 
-EN (ours): But it is you indeed, sir, (who shall take on) all the priestly offices for me. So be it, (he said). Then let these same men sing the praise, with my leave. But you should give me as much wealth as you give them. So be it, said the sacrificer.
+EN (ours): But it is you indeed, sir, (who shall take on) all the priestly offices for me. So be it, (he said). Then let these same men sing the praise, with (my) leave. But you should give me as much wealth as you give them. So be it, said the sacrificer.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 70 and 71, page image read twice independently on 2026-12-23 (leaves n236 and n237; see README.md), the two reads agreeing on every letter. The print writes ꣳ in भगवाꣳस्त्वेव (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1041,7 +1041,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 70 and 71, page image rea
 न्प्रस्तोष्यसि मूर्धा ते विपतिष्यतीति मा  
 भगवानवोचत्कतमा सा देवतेति ॥ ४ ॥  
 
-EN (ours): Then the Prastotri priest came up to him (and said): You said to me, sir: Prastotri priest, if you sing the prastava without knowing the deity that belongs to the prastava, your head will fall off. Which is that deity?
+EN (ours): Then the Prastotri priest came up to him (and said): You said to me, sir: Prastotri priest, if you sing the prastava without knowing the deity attached to the prastava, your head will fall off. Which is that deity?
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 71, page image read twice independently on 2026-12-23 (leaf n237; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1054,7 +1054,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 71, page image read twice 
 न्वायत्ता तां चेदविद्वान्प्रास्तोष्यो मूर्धा  
 ते व्यपतिष्यत्तथोक्तस्य मयेति ॥ ५ ॥  
 
-EN (ours): Breath, he said. All these beings enter into breath itself, and toward breath they rise up. This is the deity that belongs to the prastava. If you had sung the prastava without knowing this deity, your head would have fallen off, once I had told you so.
+EN (ours): Breath, he said. All these beings enter into breath itself, and toward breath they rise up. This is the deity attached to the prastava. If you had sung the prastava without knowing this deity, your head would have fallen off, once I had told you so.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 71 and 72, page image read twice independently on 2026-12-23 (leaves n237 and n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1066,7 +1066,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 71 and 72, page image rea
 मूर्धा ते विपतिष्यतीति मा भगवानवो-  
 चत्कतमा सा देवतेति ॥ ६ ॥  
 
-EN (ours): Then the Udgatri priest came up to him (and said): You said to me, sir: Udgatri priest, if you sing the Udgitha without knowing the deity that belongs to the Udgitha, your head will fall off. Which is that deity?
+EN (ours): Then the Udgatri priest came up to him (and said): You said to me, sir: Udgatri priest, if you sing the Udgitha without knowing the deity attached to the Udgitha, your head will fall off. Which is that deity?
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 72, page image read twice independently on 2026-12-23 (leaf n238; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1079,7 +1079,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 72, page image read twice 
 नुदगास्यो मूर्धा ते व्यपतिष्यत्तथोक्तस्य  
 मयेति ॥ ७ ॥  
 
-EN (ours): The sun, he said. All these beings sing of the sun when it is high. This is the deity that belongs to the Udgitha. If you had sung the Udgitha without knowing this deity, your head would have fallen off, once I had told you so.
+EN (ours): The sun, he said. All these beings sing of the sun when it is high. This is the deity attached to the Udgitha. If you had sung the Udgitha without knowing this deity, your head would have fallen off, once I had told you so.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 73, page image read twice independently on 2026-12-23 (leaf n239; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1091,7 +1091,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 73, page image read twice 
 न्प्रतिहरिष्यसि मूर्धा ते विपतिष्यतीति  
 मा भगवानवोचत्कतमा सा देवतेति ॥ ८ ॥  
 
-EN (ours): Then the Pratihartri priest came up to him (and said): You said to me, sir: Pratihartri priest, if you sing the pratihara without knowing the deity that belongs to the pratihara, your head will fall off. Which is that deity?
+EN (ours): Then the Pratihartri priest came up to him (and said): You said to me, sir: Pratihartri priest, if you sing the pratihara without knowing the deity attached to the pratihara, your head will fall off. Which is that deity?
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 73, page image read twice independently on 2026-12-23 (leaf n239; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1104,7 +1104,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 73, page image read twice 
 चेदविद्वान्प्रत्यहरिष्यो मूर्धा ते व्यपति-  
 ष्यत्तथोक्तस्य मयेति तथोक्तस्य मयेति ॥ ९ ॥  
 
-EN (ours): Food, he said. All these beings live only by taking food to themselves. This is the deity that belongs to the pratihara. If you had sung the pratihara without knowing this deity, your head would have fallen off, once I had told you so, once I had told you so.
+EN (ours): Food, he said. All these beings live only by taking food to themselves. This is the deity attached to the pratihara. If you had sung the pratihara without knowing this deity, your head would have fallen off, once I had told you so, once I had told you so.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed pp. 73 and 74, page image read twice independently on 2026-12-23 (leaves n239 and n240; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
@@ -1159,7 +1159,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 77, page image read twice 
 प्रजापतिः सविता२न्नमिहा२हरदन्नपते३-  
 ऽन्नमिहा२हरा२हरो३मिति ॥ ५ ॥  
 
-EN (ours): Om, may we eat; Om, may we drink; Om. May the god Varuna, Prajapati, Savitri fetch food here. Lord of food, fetch food here, do fetch it. Om.
+EN (ours): Om, may we eat; Om, may we drink; Om. May the god Varuna, Prajapati, Savitar fetch food here. Lord of food, fetch food here, do fetch it. Om.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 77, page image read twice independently on 2026-12-23 (leaf n243; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading ओ३मदा३मो३पिबा३मो३देवो for ओ३मदा३मों३ पिबा३मों३ देवो. Its figures after the prolonged vowels differ (३३३३३३२२२३ against the base's ३३३३३२२३२२३).
@@ -1172,8 +1172,8 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 77, page image read twice 
 
 EN (ours): This world indeed is the syllable hau, the air is the syllable hai, the moon is the syllable atha, the self is the syllable iha, fire is the syllable i.
 
-Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 78, page image read twice independently on 2026-12-23 (leaf n244; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading अथकार for अथकारः.
+Status: print-checked  
+Check: base: the Vani Vilas print, vol. 6, printed p. 78, page image read twice independently on 2026-12-23 (leaf n244; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
 
 ## 1.13.2
 
@@ -1181,7 +1181,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 78, page image read twice 
 देवा औहोयिकारः प्रजापतिर्हिंकारः प्रा-  
 णः स्वरोऽन्नं या वाग्विराट् ॥ २ ॥  
 
-EN (ours): The sun is the syllable u, the call is the syllable e, the Vishvedevas are the syllable auhoyi, Prajapati is the syllable hin, breath is (the syllable) svara, food is (the syllable) ya, Viraj is (the syllable) vac.
+EN (ours): The sun is the syllable u, the call is the syllable e, the All-Gods are the syllable auhoyi, Prajapati is the syllable hin, breath is (the syllable) svara, food is (the syllable) ya, Viraj is (the syllable) vac.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 79, page image read twice independently on 2026-12-23 (leaf n245; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading औहोइकारः for औहोयिकारः.
@@ -1193,8 +1193,8 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 79, page image read twice 
 
 EN (ours): The thirteenth chant syllable is the undefined one, the shifting one, the syllable hum.
 
-Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 79, page image read twice independently on 2026-12-23 (leaf n245; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading अनिरुक्तस्त्रयोदशस्तोभः for अनिरुक्तस्त्रयोदशः स्तोभः.
+Status: print-checked  
+Check: base: the Vani Vilas print, vol. 6, printed p. 79, page image read twice independently on 2026-12-23 (leaf n245; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 36, page image read once on 2026-12-23: agrees in words.
 
 ## 1.13.4
 
@@ -1202,7 +1202,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 79, page image read twice 
 ऽन्नवानन्नादो भवति य एतामेवं साम्ना-  
 मुपनिषदं वेदोपनिषदं वेदेति ॥ ४ ॥  
 
-EN (ours): Speech yields its milk, the milk that is speech's own, for one who knows this secret teaching of the Samans in this way, who knows the secret teaching; that person becomes rich in food and an eater of food.
+EN (ours): Speech yields its milk, the milk that is speech's own, for one who knows this hidden teaching of the Samans in this way, who knows the hidden teaching; that person becomes rich in food and an eater of food.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 80, page image read twice independently on 2026-12-23 (leaf n246; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एतामेवꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed pp. 36 and 37, page image read once on 2026-12-23: agrees in words.

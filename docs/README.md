@@ -761,8 +761,8 @@ flowchart TD
 | Verse | Also in | Match |
 |---|---|---|
 | [Chanakya 5.9](../scriptures/niti/chanakya-niti/chapter-05.md#L85) | [Vidura 5.34.37](../scriptures/niti/vidura-niti/chapter-34.md#L341) | near, 0.727 |
-| [Chandogya 7.1.4](../scriptures/upanishads/chandogya-upanishad/chandogya-7.md#L45) | [Mundaka 1.1.5](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-1.md#L47) | near, 0.633 |
-| [Chandogya 8.6.6](../scriptures/upanishads/chandogya-upanishad/chandogya-8.md#L417) | [Katha 2.3.16](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-3.md#L179) | near, 0.793 |
+| [Chandogya 7.1.4](../scriptures/upanishads/chandogya-upanishad/chandogya-7.md#L48) | [Mundaka 1.1.5](../scriptures/upanishads/mundaka-upanishad/mundaka-1-khanda-1.md#L47) | near, 0.633 |
+| [Chandogya 8.6.6](../scriptures/upanishads/chandogya-upanishad/chandogya-8.md#L450) | [Katha 2.3.16](../scriptures/upanishads/katha-upanishad/adhyaya-2-valli-3.md#L179) | near, 0.793 |
 | [Gita 12.17](../scriptures/gita/bhagavad-gita/chapter-12.md#L135) | [Yoga Vasistha 5.18.7](../scriptures/vedanta/yoga-vasistha/upasama-5.md#L155) | near, 0.6 |
 | [Gita 2.48](../scriptures/gita/bhagavad-gita/chapter-02.md#L426) | [Yoga Vasistha 6.1.54.26](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L150) | near, 0.816 |
 | [Gita 4.19](../scriptures/gita/bhagavad-gita/chapter-04.md#L158) | [Yoga Vasistha 6.2.169.9](../scriptures/vedanta/yoga-vasistha/nirvana-6-2.md#L221) | near, 0.757 |

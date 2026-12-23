@@ -20,10 +20,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 139, page image read twice
 ग्वेद एव पुष्पं ता अमृता आपस्ता वा  
 एता ऋचः ॥ २ ॥  
 
-EN (ours): Its eastern rays are its eastern honey channels. The Rig verses themselves are the honey makers, the Rig Veda itself is the flower, and those are the deathless waters. These, then, are the Rig verses.
+EN (ours): Its eastern rays are its eastern honey channels. The Rig verses themselves are the honey makers, the Rigveda itself is the flower, and those are the deathless waters. These Rig verses
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 140, page image read twice independently on 2026-12-23 (leaf n304; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading मधुनाड्य for मधुनाड्यः; एष for एव.
+Check: base: the Vani Vilas print, vol. 6, printed p. 140, page image read twice independently on 2026-12-23 (leaf n304; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading एष मधुकृत for एव मधुकृत.
 
 ## 3.1.3
 
@@ -31,7 +31,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 140, page image read twice
 शस्तेज इन्द्रियं वीर्यमन्नाद्यं रसोऽजा-  
 यत ॥ ३ ॥  
 
-EN (ours): (The verses) brooded over this Rig Veda. When it was brooded over, its essence was born as glory, brilliance, vigor, strength and food to eat.
+EN (ours): brooded over this Rigveda. When it was brooded over, its essence was born as glory, brilliance, vigor, strength and food to eat.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 141, page image read twice independently on 2026-12-23 (leaf n305; see README.md), the two reads agreeing on every letter. The print writes ꣳ in एतमृग्वेदमभ्यतपꣳस्तस्याभितप्तस्य, वीर्यमन्नाद्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
@@ -52,7 +52,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 142, page image read twice
 स्य दक्षिणा मधुनाड्यो यजूंष्येव मधुकृ-  
 तो यजुर्वेद एव पुष्पं ता अमृता आपः ॥ १ ॥  
 
-EN (ours): Now its southern rays are its southern honey channels. The Yajus formulas themselves are the honey makers, the Yajur Veda itself is the flower, and those are the deathless waters.
+EN (ours): Now its southern rays are its southern honey channels. The Yajus formulas themselves are the honey makers, the Yajurveda itself is the flower, and those are the deathless waters.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 143, page image read twice independently on 2026-12-23 (leaf n307; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. The print writes ꣳ in यजूꣳष्येव (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
@@ -63,7 +63,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 143, page image read twice
 मभ्यतपंस्तस्याभितप्तस्य यशस्तेज इ-  
 न्द्रियं वीर्यमन्नाद्यं रसोऽजायत ॥ २ ॥  
 
-EN (ours): These Yajus formulas brooded over this Yajur Veda. When it was brooded over, its essence was born as glory, brilliance, vigor, strength and food to eat.
+EN (ours): These Yajus formulas brooded over this Yajurveda. When it was brooded over, its essence was born as glory, brilliance, vigor, strength and food to eat.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 143, page image read twice independently on 2026-12-23 (leaf n307; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यजूꣳष्येतं, यजुर्वेदमभ्यतपꣳस्तस्याभितप्तस्य, वीर्यमन्नाद्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading यजुर्वेदमभ्यतपत्तस्याभितप्तस्य for यजुर्वेदमभ्यतपꣳस्तस्याभितप्तस्य.
@@ -84,7 +84,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 143, page image read twice
 प्रतीच्यो मधुनाड्यः सामान्येव मधुकृतः  
 सामवेद एव पुष्पं ता अमृता आपः ॥ १ ॥  
 
-EN (ours): Now its western rays are its western honey channels. The Samans themselves are the honey makers, the Sama Veda itself is the flower, and those are the deathless waters.
+EN (ours): Now its western rays are its western honey channels. The Samans themselves are the honey makers, the Samaveda itself is the flower, and those are the deathless waters.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 144, page image read twice independently on 2026-12-23 (leaf n308; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
@@ -95,7 +95,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 144, page image read twice
 दमभ्यतपंस्तस्याभितप्तस्य यशस्तेज इ-  
 न्द्रियं वीर्यमन्नाद्यं रसोऽजायत ॥ २ ॥  
 
-EN (ours): These Samans brooded over this Sama Veda. When it was brooded over, its essence was born as glory, brilliance, vigor, strength and food to eat.
+EN (ours): These Samans brooded over this Samaveda. When it was brooded over, its essence was born as glory, brilliance, vigor, strength and food to eat.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 144, page image read twice independently on 2026-12-23 (leaf n308; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सामान्येतꣳ, सामवेदमभ्यतपꣳस्तस्याभितप्तस्य, वीर्यमन्नाद्यꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
@@ -108,7 +108,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 144, page image read twice
 EN (ours): It flowed out and settled around the sun. That is what this black form of the sun is.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 144, page image read twice independently on 2026-12-23 (leaf n308; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कृष्णꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds परं before कृष्णꣳ.
+Check: base: the Vani Vilas print, vol. 6, printed p. 144, page image read twice independently on 2026-12-23 (leaf n308; see README.md), the two reads agreeing on every letter. The print writes ꣳ in कृष्णꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds परं between एतद्यदेतदादित्यस्य and कृष्णꣳ.
 
 ## 3.4.1
 
@@ -181,10 +181,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 146, page image read twice
 तानाममृतानि वेदा ह्यमृतास्तेषामेतान्य-  
 मृतानि ॥ ४ ॥  
 
-EN (ours): These are the essences of the essences: for the Vedas are essences, and these are their essences. These are the deathless of the deathless: for the Vedas are deathless, and these are what is deathless in them.
+EN (ours): These are the essences of the essences: for the Vedas are essences, and these are their essences. These are the deathless of the deathless: for the Vedas are deathless, and these are their deathless (essences).
 
 Status: print-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 146, 1 and 147, page image read twice independently on 2026-12-23 (leaves n310 and n311; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रसानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 146 and 147, page image read twice independently on 2026-12-23 (leaves n310 and n311; see README.md), the two reads agreeing on every letter. The print writes ꣳ in रसानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23: agrees in words.
 
 ## 3.6.1
 
@@ -217,7 +217,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 149, page image read twice
 EN (ours): Whoever knows this deathless (essence) in this way becomes one of the Vasus themselves, and with Agni himself as mouth is satisfied by just seeing this deathless (essence). That person enters this very form, and from this form rises.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 149, page image read twice independently on 2026-12-23 (leaf n313; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds य before एतदेव.
+Check: base: the Vani Vilas print, vol. 6, printed p. 149, page image read twice independently on 2026-12-23 (leaf n313; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 42, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading adds य between स and एतदेव.
 
 ## 3.6.4
 
@@ -437,7 +437,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 156, page image read twice
 सकृद्दिवा हैवास्मै भवति य एतामेवं ब्र-  
 ह्मोपनिषदं वेद ॥ ३ ॥  
 
-EN (ours): For the one who knows this upanishad of Brahman in this way, it neither rises nor sets. For that person it is day once and for all.
+EN (ours): For the one who knows this hidden teaching of Brahman in this way, it neither rises nor sets. For that person it is day once and for all.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 157, page image read twice independently on 2026-12-23 (leaf n321; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 43, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading एतामेव for एतामेवं.
@@ -523,7 +523,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 161, page image read twice
 सैषा चतुष्पदा षड्विधा गायत्री तदे-  
 तदृचाभ्यनूक्तम् ॥ ५ ॥  
 
-EN (ours): This is the Gayatri of four feet and six kinds. A Rig verse too declares it:
+EN (ours): This is the Gayatri of four feet and six kinds. A Rig verse declares it:
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 162, page image read twice independently on 2026-12-23 (leaf n326; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -534,7 +534,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 162, page image read twice
 पूरुषः । पादोऽस्य सर्वा भूतानि त्रिपाद-  
 स्यामृतं दिवीति ॥ ६ ॥  
 
-EN (ours): Such is its greatness, and the Person is greater than that. All beings are one foot of it; its three feet are the deathless in the sky.
+EN (ours): Such is its greatness, and the Person is greater than that. All beings are one quarter of it; its three quarters are the deathless in the sky.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 162, page image read twice independently on 2026-12-23 (leaf n326; see README.md), the two reads agreeing on every letter. The print writes ꣳ in ज्यायाꣳश्च (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -566,7 +566,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 163, page image read twice
 शस्तदेतत्पूर्णमप्रवर्ति पूर्णामप्रवर्तिनीं  
 श्रियं लभते य एवं वेद ॥ ९ ॥  
 
-EN (ours): it is the same as this space within the heart. That is full and unchanging. Whoever knows this in this way gains prosperity that is full and unchanging.
+EN (ours): it is the same as this space within the heart. That is full and unchanging. Whoever knows this gains prosperity that is full and unchanging.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 163, page image read twice independently on 2026-12-23 (leaf n327; see README.md), the two reads agreeing on every letter. The print writes ꣳ in पूर्णामप्रवर्तिनीꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading पूर्णमप्रवर्तिनीꣳ for पूर्णामप्रवर्तिनीꣳ.
@@ -578,7 +578,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 163, page image read twice
 क्षुः स आदित्यस्तदेतत्तेजोऽन्नाद्यमित्युपा-  
 सीत तेजस्व्यन्नादो भवति य एवं वेद ॥ १ ॥  
 
-EN (ours): This heart has five openings of the gods. Its eastern opening is the breath; that is sight; that is the sun. One should meditate on it as brilliance and as food to eat. Whoever knows this in this way becomes brilliant and an eater of food.
+EN (ours): This heart has five openings of the gods. Its eastern opening is the breath; that is sight; that is the sun. One should meditate on it as brilliance and as food to eat. Whoever knows this becomes brilliant and an eater of food.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 165, page image read twice independently on 2026-12-23 (leaf n329; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -590,7 +590,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 165, page image read twice
 श्चेत्युपासीत श्रीमान्यशस्वी भवति य  
 एवं वेद ॥ २ ॥  
 
-EN (ours): Now its southern opening is the through-breath; that is hearing; that is the moon. One should meditate on it as prosperity and as glory. Whoever knows this in this way becomes prosperous and glorious.
+EN (ours): Now its southern opening is the through-breath; that is hearing; that is the moon. One should meditate on it as prosperity and as glory. Whoever knows this becomes prosperous and glorious.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 166, page image read twice independently on 2026-12-23 (leaf n330; see README.md), the two reads agreeing on every letter. The print writes ꣳ in व्यानस्तच्छ्रोत्रꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -602,7 +602,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 166, page image read twice
 मित्युपासीत ब्रह्मवर्चस्यन्नादो भवति य  
 एवं वेद ॥ ३ ॥  
 
-EN (ours): Now its western opening is the down-breath; that is speech; that is fire. One should meditate on it as the radiance of sacred learning and as food to eat. Whoever knows this in this way becomes radiant with sacred learning and an eater of food.
+EN (ours): Now its western opening is the down-breath; that is speech; that is fire. One should meditate on it as the radiance of sacred learning and as food to eat. Whoever knows this becomes radiant with sacred learning and an eater of food.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 167, page image read twice independently on 2026-12-23 (leaf n331; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading ब्रह्मवर्चस्व्यन्नादो for ब्रह्मवर्चस्यन्नादो.
@@ -614,7 +614,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 167, page image read twice
 श्चेत्युपासीत कीर्तिमान्व्युष्टिमान्भवति  
 य एवं वेद ॥ ४ ॥  
 
-EN (ours): Now its northern opening is the even breath; that is mind; that is Parjanya. One should meditate on it as fame and as luster. Whoever knows this in this way becomes famous and lustrous.
+EN (ours): Now its northern opening is the even breath; that is mind; that is Parjanya. One should meditate on it as fame and as luster. Whoever knows this becomes famous and lustrous.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 167, page image read twice independently on 2026-12-23 (leaf n331; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -626,7 +626,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 167, page image read twice
 पासीतौजस्वी महस्वान्भवति य एवं  
 वेद ॥ ५ ॥  
 
-EN (ours): Now its upper opening is the up-breath; that is air; that is space. One should meditate on it as might and as greatness. Whoever knows this in this way becomes mighty and great.
+EN (ours): Now its upper opening is the up-breath; that is air; that is space. One should meditate on it as might and as greatness. Whoever knows this becomes mighty and great.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 168, page image read twice independently on 2026-12-23 (leaf n332; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
@@ -643,7 +643,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 168, page image read twice
 EN (ours): These five persons of Brahman are the doorkeepers of the world of heaven. Whoever knows these five persons of Brahman in this way as the doorkeepers of the world of heaven, in that person's family a hero is born. That person reaches the world of heaven, who knows these five persons of Brahman in this way as the doorkeepers of the world of heaven.
 
 Status: print-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 168, 1, 3 and 169, page image read twice independently on 2026-12-23 (leaves n332 and n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 168 and 169, page image read twice independently on 2026-12-23 (leaves n332 and n333; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
 
 ## 3.13.7
 
@@ -655,7 +655,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 168, 1, 3 and 169, page i
 EN (ours): Now the light that shines beyond this sky, above all, above everything, in the highest worlds, which have none higher, is the same as this light here within a person.
 
 Status: print-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 169, 1 and 170, page image read twice independently on 2026-12-23 (leaves n333 and n334; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 169 and 170, page image read twice independently on 2026-12-23 (leaves n333 and n334; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words.
 
 ## 3.13.8
 
@@ -666,7 +666,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 169, 1 and 170, page imag
 च श्रुतं चेत्युपासीत चक्षुष्यः श्रुतो भवति  
 य एवं वेद य एवं वेद ॥ ८ ॥  
 
-EN (ours): This is the seeing of it: when, by touch, one knows the warmth in this body. This is the hearing of it: when, on covering the ears, one hears something like a rumble, like a roar, like (the sound) of a blazing fire. One should meditate on it as the seen and the heard. Whoever knows this in this way becomes good to look at and heard of, whoever knows this in this way.
+EN (ours): This is the seeing of it: when, by touch, one knows the warmth in this body. This is the hearing of it: when, on covering the ears, one hears something like a rumble, like a roar, like (the sound) of a blazing fire. One should meditate on it as the seen and the heard. Whoever knows this becomes good to look at and heard of, whoever knows this.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 171, page image read twice independently on 2026-12-23 (leaf n335; see README.md), the two reads agreeing on every letter. The print writes ꣳ in सꣳस्पर्शेनोष्णिमानं (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 44, page image read once on 2026-12-23: agrees in words (its 3.13.7 and 3.13.8).
@@ -678,10 +678,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 171, page image read twice
 यथाक्रतुरस्मिँल्लोके पुरुषो भवति तथेतः  
 प्रेत्य भवति स क्रतुं कुर्वीत ॥ १ ॥  
 
-EN (ours): All this is truly Brahman. Calm, one should meditate on it as tajjalan (that from which all is born, into which it dissolves, in which it breathes). Now a person is truly made of purpose. As a person's purpose is in this world, so does that person become on going on from here. Let one form one's purpose.
+EN (ours): All this is truly Brahman. Calm, one should meditate on it as tajjalan (that from which all is born, into which it dissolves, in which it breathes). Now a person is truly made of purpose. As a person's purpose is in this world, so does that person become after going on from here. Let one form one's purpose.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 173, page image read twice independently on 2026-12-23 (leaf n337; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उपसीताथ for उपासीत अथ.
+Check: base: the Vani Vilas print, vol. 6, printed p. 173, page image read twice independently on 2026-12-23 (leaf n337; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उपसीत (joined with the next word as उपसीताथ) for उपासीत.
 
 ## 3.14.2
 
@@ -690,7 +690,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 173, page image read twice
 सर्वगन्धः सर्वरसः सर्वमिदमभ्यात्तोऽवा-  
 क्यनादरः ॥ २ ॥  
 
-EN (ours): Made of mind, with breath for its body and light for its form, of true resolve, with space for its self, having all action, all desire, all scent, all taste, reaching through all this, without speech, without agitation:
+EN (ours): Made of mind, with breath for its body and light for its form, whose resolve is true, with space for its self, having all action, all desire, all scent, all taste, reaching through all this, without speech, without agitation:
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 174, page image read twice independently on 2026-12-23 (leaf n338; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
@@ -706,7 +706,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 174, page image read twice
 EN (ours): this self of mine within the heart is smaller than a grain of rice, or of barley, or a mustard seed, or a grain of millet, or the kernel of a grain of millet. This self of mine within the heart is greater than the earth, greater than the space between, greater than the sky, greater than these worlds.
 
 Status: print-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 176, 1, 3 and 177, page image read twice independently on 2026-12-23 (leaves n340 and n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 176 and 177, page image read twice independently on 2026-12-23 (leaves n340 and n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
 
 ## 3.14.4
 
@@ -717,7 +717,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 176, 1, 3 and 177, page i
 विचिकित्सास्तीति ह स्माह शाण्डिल्यः  
 शाण्डिल्यः ॥ ४ ॥  
 
-EN (ours): Having all action, all desire, all scent, all taste, reaching through all this, without speech, without agitation: this is my self within the heart, this is Brahman. On going on from here I shall reach it. One who is certain of this has no doubt. So said Shandilya, Shandilya.
+EN (ours): Having all action, all desire, all scent, all taste, reaching through all this, without speech, without agitation: this is my self within the heart, this is Brahman. On going from here I shall reach it: one who has this certainty, and has no doubt, (does reach it). So said Shandilya, Shandilya.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 177, page image read twice independently on 2026-12-23 (leaf n341; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
@@ -729,7 +729,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 177, page image read twice
 रं बिलं स एष कोशो वसुधानस्तस्मि-  
 न्विश्वमिदं श्रितम् ॥ १ ॥  
 
-EN (ours): The (treasure) chest, with the space between for its hollow and the earth for its base, does not decay. The directions are its corners, the sky is its opening above. This chest holds treasure, and in it all this rests.
+EN (ours): The (treasure) chest, with the space between for its hollow and the earth for its base, does not decay, for the directions are its corners and the sky is its opening above. This chest holds treasure, and in it all this rests.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 179, page image read twice independently on 2026-12-23 (leaf n343; see README.md), the two reads agreeing on every letter. The print writes ꣳ in बिलꣳ, वसुधानस्तस्मिन्विश्वमिदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading भूमिर्बुध्नो for भूमिबुध्नो.
@@ -799,7 +799,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 182, page image read twice
 प्रपद्ये यजुर्वेदं प्रपद्ये सामवेदं प्रपद्य इत्येव  
 तदवोचं तदवोचम् ॥ ७ ॥  
 
-EN (ours): Then when I said: I take refuge in svah, what I said was just this: I take refuge in the Rig Veda, I take refuge in the Yajur Veda, I take refuge in the Sama Veda. That is what I said.
+EN (ours): Then when I said: I take refuge in svah, what I said was just this: I take refuge in the Rigveda, I take refuge in the Yajurveda, I take refuge in the Samaveda. That is what I said.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 182, page image read twice independently on 2026-12-23 (leaf n346; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदवोचꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading इत्येतदवोचं for इत्येव तदवोचं.
@@ -812,7 +812,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 182, page image read twice
 सवोऽन्वायत्ताः प्राणा वाव वसव एते  
 हीदं सर्वं वासयन्ति ॥ १ ॥  
 
-EN (ours): A person is truly a sacrifice. That person's (first) twenty-four years are the morning pressing. The Gayatri has twenty-four syllables, and the morning pressing goes with the Gayatri. The Vasus are joined to this (part) of it. The breaths are the Vasus, for they make all this dwell.
+EN (ours): A person is truly a sacrifice. That person's (first) twenty-four years are the morning pressing. The Gayatri has twenty-four syllables, and the morning pressing goes with the Gayatri. The Vasus are attached to this (part) of it. The breaths are the Vasus, for they make all this dwell.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 183, page image read twice independently on 2026-12-23 (leaf n347; see README.md), the two reads agreeing on every letter. The print writes ꣳ in चतुर्विꣳशति, चतुर्विꣳशत्यक्षरा, हीदꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 45, page image read once on 2026-12-23: agrees in words.
@@ -838,7 +838,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 184, page image read twice
 दस्य रुद्रा अन्वायत्ताः प्राणा वाव रुद्रा  
 एते हीदं सर्वं रोदयन्ति ॥ ३ ॥  
 
-EN (ours): Now the (next) forty-four years are the midday pressing. The Trishtubh has forty-four syllables, and the midday pressing goes with the Trishtubh. The Rudras are joined to this (part) of it. The breaths are the Rudras, for they make all this weep.
+EN (ours): Now the (next) forty-four years are the midday pressing. The Trishtubh has forty-four syllables, and the midday pressing goes with the Trishtubh. The Rudras are attached to this (part) of it. The breaths are the Rudras, for they make all this weep.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 185, page image read twice independently on 2026-12-23 (leaf n349; see README.md), the two reads agreeing on every letter. The print writes ꣳ in चतुश्चत्वारिꣳशद्वर्षाणि, तन्माध्यंदिनꣳ, चतुश्चत्वारिꣳशदक्षरा, माध्यंदिनꣳ, हीदꣳ, सर्वꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
@@ -854,7 +854,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 185, page image read twice
 EN (ours): If anything should afflict that person at this age, let that person say: Breaths, Rudras, carry this midday pressing of mine on into the third pressing. May I, the sacrifice, not be cut off in the midst of the breaths, the Rudras. Then that person rises up from it and is free of illness.
 
 Status: print-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 185, 1, 2 and 186, page image read twice independently on 2026-12-23 (leaves n349 and n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माध्यंदिनꣳ, प्राणानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 185 and 186, page image read twice independently on 2026-12-23 (leaves n349 and n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in माध्यंदिनꣳ, प्राणानाꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
 
 ## 3.16.5
 
@@ -864,7 +864,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 185, 1, 2 and 186, page i
 न्वायत्ताः प्राणा वावादित्या एते हीदं  
 सर्वमाददते ॥ ५ ॥  
 
-EN (ours): Now the (next) forty-eight years are the third pressing. The Jagati has forty-eight syllables, and the third pressing goes with the Jagati. The Adityas are joined to this (part) of it. The breaths are the Adityas, for they take up all this.
+EN (ours): Now the (next) forty-eight years are the third pressing. The Jagati has forty-eight syllables, and the third pressing goes with the Jagati. The Adityas are attached to this (part) of it. The breaths are the Adityas, for they take up all this.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 186, page image read twice independently on 2026-12-23 (leaf n350; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यान्यष्टाचत्वारिꣳशद्वर्षाणि, तत्तृतीयसवनमष्टाचत्वारिꣳशदक्षरा, हीदꣳ (written ं). The nasal sign after हीद is printed without its tail (so also in a second scan, archive.org `wg1061`, leaf n368); by its place and size it is the ꣳ sign. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तृतीयसवनमष्टाचत्वारिꣳशदक्षरा for तत्तृतीयसवनमष्टाचत्वारिꣳशदक्षरा.
@@ -890,7 +890,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 186, page image read twice
 मजीवत्प्र ह षोडशं वर्षशतं जीवति य  
 एवं वेद ॥ ७ ॥  
 
-EN (ours): It was knowing this that Mahidasa Aitareya used to say: Why do you afflict me like this, (illness), when I shall not die of it? He lived a hundred and sixteen years. Whoever knows this in this way lives on for a hundred and sixteen years.
+EN (ours): It was knowing this that Mahidasa Aitareya used to say: Why do you afflict me like this, (illness), when I shall not die of it? He lived a hundred and sixteen years. Whoever knows this lives on for a hundred and sixteen years.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 187, page image read twice independently on 2026-12-23 (leaf n351; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
@@ -953,7 +953,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 189, page image read twice
 मस्यच्युतमसि प्राणसंशितमसीति त-  
 त्रैते द्वे ऋचौ भवतः ॥ ६ ॥  
 
-EN (ours): Ghora Angirasa told this to Krishna, the son of Devaki, who became quite free of thirst, and he said: At the final hour one should take up these three: You are the unperishing. You are the unfallen. You are breath made fine. On this there are these two Rig verses:
+EN (ours): Ghora Angirasa told this to Krishna, the son of Devaki, and Krishna became quite free of thirst. Ghora said: At the final hour one should take up these three: You are the unperishing. You are the unfallen. You are breath made fine. On this there are these two Rig verses:
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 189, page image read twice independently on 2026-12-23 (leaf n353; see README.md), the two reads agreeing on every letter. The print writes ꣳ in प्राणसꣳशितमसीति (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
@@ -967,8 +967,8 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 189, page image read twice
 
 EN (ours): Then (they see the light) of the ancient seed. Up out of the darkness, seeing the higher light, seeing the higher heaven, we have come to the sun, god among the gods, the highest light, the highest light.
 
-Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 190, page image read twice independently on 2026-12-23 (leaf n354; see README.md), the two reads agreeing on every letter. The print writes ꣳ in उत्तरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading रेतस for रेतसः.
+Status: print-checked  
+Check: base: the Vani Vilas print, vol. 6, printed p. 190, page image read twice independently on 2026-12-23 (leaf n354; see README.md), the two reads agreeing on every letter. The print writes ꣳ in उत्तरꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
 
 ## 3.18.1
 
@@ -976,7 +976,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 190, page image read twice
 दैवतमाकाशो ब्रह्मेत्युभयमादिष्टं भवत्य-  
 ध्यात्मं चाधिदैवतं च ॥ १ ॥  
 
-EN (ours): One should meditate on mind as Brahman: this is with regard to the self. Now with regard to the deities: space is Brahman. So both are taught, with regard to the self and with regard to the deities.
+EN (ours): One should meditate on mind as Brahman: this is with regard to the self. Now with regard to the gods: space is Brahman. So both are taught, with regard to the self and with regard to the gods.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 192, page image read twice independently on 2026-12-23 (leaf n356; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
@@ -989,10 +989,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 192, page image read twice
 पादो दिशः पाद इत्युभयमेवादिष्टं भव-  
 त्यध्यात्मं चैवाधिदैवतं च ॥ २ ॥  
 
-EN (ours): This Brahman has four feet. Speech is a foot, breath is a foot, sight is a foot, hearing is a foot: this is with regard to the self. Now with regard to the deities: fire is a foot, air is a foot, the sun is a foot, the directions are a foot. So both indeed are taught, with regard to the self and with regard to the deities.
+EN (ours): This Brahman has four quarters. Speech is a quarter, breath is a quarter, sight is a quarter, hearing is a quarter: this is with regard to the self. Now with regard to the gods: fire is a quarter, air is a quarter, the sun is a quarter, the directions are a quarter. So both indeed are taught, with regard to the self and with regard to the gods.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 192, 1, 3 and 193, page image read twice independently on 2026-12-23 (leaves n356 and n357; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तदेतच्चतुप्पाद्ब्रह्म for तदेतच्चतुष्पाद्ब्रह्म.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 192 and 193, page image read twice independently on 2026-12-23 (leaves n356 and n357; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading तदेतच्चतुप्पाद्ब्रह्म for तदेतच्चतुष्पाद्ब्रह्म.
 
 ## 3.18.3
 
@@ -1001,10 +1001,10 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 192, 1, 3 and 193, page i
 तपति च कीर्त्या यशसा ब्रह्मवर्चसेन य  
 एवं वेद ॥ ३ ॥  
 
-EN (ours): Speech itself is the fourth foot of Brahman. It shines and glows with fire as its light. Whoever knows this in this way shines and glows with fame, with glory, with the radiance of sacred learning.
+EN (ours): Speech itself is the fourth quarter of Brahman. It shines and glows with fire as its light. Whoever knows this shines and glows with fame, with glory, with the radiance of sacred learning.
 
 Status: print-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 193, 1, 2 and 194, page image read twice independently on 2026-12-23 (leaves n357 and n358; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 193 and 194, page image read twice independently on 2026-12-23 (leaves n357 and n358; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
 
 ## 3.18.4
 
@@ -1013,7 +1013,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 193, 1, 2 and 194, page i
 च तपति च कीर्त्या यशसा ब्रह्मवर्चसेन  
 य एवं वेद ॥ ४ ॥  
 
-EN (ours): Breath itself is the fourth foot of Brahman. It shines and glows with air as its light. Whoever knows this in this way shines and glows with fame, with glory, with the radiance of sacred learning.
+EN (ours): Breath itself is the fourth quarter of Brahman. It shines and glows with air as its light. Whoever knows this shines and glows with fame, with glory, with the radiance of sacred learning.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 194, page image read twice independently on 2026-12-23 (leaf n358; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
@@ -1025,7 +1025,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 194, page image read twice
 ति च तपति च कीर्त्या यशसा ब्रह्मवर्च-  
 सेन य एवं वेद ॥ ५ ॥  
 
-EN (ours): Sight itself is the fourth foot of Brahman. It shines and glows with the sun as its light. Whoever knows this in this way shines and glows with fame, with glory, with the radiance of sacred learning.
+EN (ours): Sight itself is the fourth quarter of Brahman. It shines and glows with the sun as its light. Whoever knows this shines and glows with fame, with glory, with the radiance of sacred learning.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 194, page image read twice independently on 2026-12-23 (leaf n358; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23: agrees in words.
@@ -1037,10 +1037,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 194, page image read twice
 च तपति च कीर्त्या यशसा ब्रह्मवर्चसेन  
 य एवं वेद य एवं वेद ॥ ६ ॥  
 
-EN (ours): Hearing itself is the fourth foot of Brahman. It shines and glows with the directions as its light. Whoever knows this in this way shines and glows with fame, with glory, with the radiance of sacred learning, whoever knows this in this way.
+EN (ours): Hearing itself is the fourth quarter of Brahman. It shines and glows with the directions as its light. Whoever knows this shines and glows with fame, with glory, with the radiance of sacred learning, whoever knows this.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed pp. 194, 1 and 195, page image read twice independently on 2026-12-23 (leaves n358 and n359; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading has य एवं वेद once at the end, where the base repeats it.
+Check: base: the Vani Vilas print, vol. 6, printed pp. 194 and 195, page image read twice independently on 2026-12-23 (leaves n358 and n359; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 46, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading has य एवं वेद once at the end, where the base repeats it.
 
 ## 3.19.1
 
@@ -1050,7 +1050,7 @@ Check: base: the Vani Vilas print, vol. 6, printed pp. 194, 1 and 195, page imag
 मात्रामशयत तन्निरभिद्यत ते आण्डक-  
 पाले रजतं च सुवर्णं चाभवताम् ॥ १ ॥  
 
-EN (ours): The sun is Brahman: this is the teaching. Here is its explanation. In the beginning this was nonbeing alone. That was being. It came to be. It turned into an egg. It lay for the measure of a year. It broke open. The two halves of the eggshell became silver and gold.
+EN (ours): The sun is Brahman: this is the teaching. Its further explanation (is this). In the beginning this (world) was non-being alone. That was being. It came to be. It turned into an egg. It lay for the measure of a year. It broke open. The two halves of the eggshell became silver and gold.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 196, page image read twice independently on 2026-12-23 (leaf n360; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23: agrees in words.
@@ -1062,7 +1062,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 196, page image read twice
 नीहारो या धमनयस्ता नद्यो यद्वास्तेय-  
 मुदकं स समुद्रः ॥ २ ॥  
 
-EN (ours): The silver one is this earth, the golden one is the sky. The outer membrane is the mountains, the inner membrane is the mist with the clouds, the veins are the rivers, the water of the bladder is the ocean.
+EN (ours): The silver one is this earth, the golden one is the sky. The outer membrane is the mountains, the inner membrane is the mist with the rain clouds, the veins are the rivers, the water of the bladder is the sea.
 
 Status: witness-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 198, page image read twice independently on 2026-12-23 (leaf n362; see README.md), the two reads agreeing on every letter. The print writes ꣳ in तद्यद्रजतꣳ, यत्सुवर्णꣳ, यदुल्बꣳ, यद्वास्तेयमुदकꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading धनसनयस्ता for धमनयस्ता.
@@ -1076,10 +1076,10 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 198, page image read twice
 वोऽनूत्तिष्ठन्ति सर्वाणि च भूतानि सर्वे  
 च कामाः ॥ ३ ॥  
 
-EN (ours): And what was born then is that sun. As it was being born, shouts and cheers rose up after it, and all beings, and all desires. Therefore at its rising and at its returning, shouts and cheers rise up after it, and all beings, and all desires.
+EN (ours): And what was born is that sun. As it was being born, shouts and cheers rose up after it, and all beings, and all desires. Therefore at its rising and at its returning, shouts and cheers rise up after it, and all beings, and all desires.
 
 Status: witness-checked  
-Check: base: the Vani Vilas print, vol. 6, printed p. 198, page image read twice independently on 2026-12-23 (leaf n362; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उलूलवोऽनूदतिष्ठन्त सर्वाणि for उलूलवोऽनूदतिष्ठन्सर्वाणि; adds च before सर्वे; चैव for च.
+Check: base: the Vani Vilas print, vol. 6, printed p. 198, page image read twice independently on 2026-12-23 (leaf n362; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23 and its differing words checked again on the page: differs in words, reading उलूलवोऽनूदतिष्ठन्त सर्वाणि for उलूलवोऽनूदतिष्ठन्सर्वाणि; adds च between भूतानि and सर्वे; चैव कामाः for च कामाः.
 
 ## 3.19.4
 
@@ -1087,7 +1087,7 @@ Check: base: the Vani Vilas print, vol. 6, printed p. 198, page image read twice
 स्तेऽभ्याशो ह यदेनं साधवो घोषा आ  
 च गच्छेयुरुप च निम्रेडेरन्निम्रेडेरन् ॥ ४ ॥  
 
-EN (ours): Whoever knows it in this way and meditates on the sun as Brahman, to that person good shouts will soon come and bring delight, bring delight.
+EN (ours): Whoever, knowing this, meditates on the sun as Brahman, soon indeed will good shouts come to that person and bring delight, bring delight.
 
 Status: print-checked  
 Check: base: the Vani Vilas print, vol. 6, printed p. 199, page image read twice independently on 2026-12-23 (leaf n363; see README.md), the two reads agreeing on every letter. The print writes ꣳ in यदेनꣳ (written ं). Witness: the 1925 Nirnaya Sagar print, printed p. 47, page image read once on 2026-12-23: agrees in words.
