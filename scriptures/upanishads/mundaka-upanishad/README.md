@@ -45,7 +45,7 @@ released.*
 > serve them, phonetics, ritual, grammar, etymology, meter and the reckoning of time by the sky; the higher
 > is that by which the imperishable is reached (1.1.4 and 1.1.5). The first Mundaka then turns on the rites
 > that promise a reward. They are unsteady rafts, and those who praise them as the highest good go again to
-> old age and death (1.2.7). So the seeker who has examined the worlds won by works comes to dispassion and
+> old age and death (1.2.7). So a Brahmin who has examined the worlds won by works comes to dispassion and
 > goes, fuel in hand, to a teacher learned in the Veda and grounded in Brahman (1.2.12).
 >
 > The second Mundaka gives the teaching in images. As thousands of sparks fly out of a blazing fire, so beings
@@ -59,7 +59,8 @@ released.*
 > Read the first Mundaka first; it holds the question and the turn from rites and rewards to knowledge. The
 > book rests on the Upanishads' own belief about the self, rebirth and what follows death; its verses on
 > rites, heavens and the rewards they promise are translated as the text states them. Do not press it on
-> someone newly bereaved. One verse, 2.2.3, survives in more than one reading, and its page marks that.
+> someone newly bereaved. One verse, 2.2.3, is marked doubtful because the prints disagree on one of its
+> words, and its page says so.
 
 ## Numbering
 
