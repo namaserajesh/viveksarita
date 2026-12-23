@@ -441,11 +441,11 @@
   {
    "id": "vani-vilas-sankara-works-5-1910",
    "title": "Works of Sri Sankaracharya, vol. 5 (Mundaka, Mandukya and Aitareya with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
-   "host": "a scan on the Internet Archive (item wg1060), read from the page images",
+   "host": "two scans of the same print on the Internet Archive (item wg1060 and a clearer second one), read from the page images",
    "url": "https://archive.org/details/wg1060",
    "permalink": null,
    "revisions": [],
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-14 and 2026-12-22",
    "license": "Public domain",
    "license_url": null,
    "attribution": "Works of Sri Sankaracharya, vol. 5 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
@@ -454,7 +454,7 @@
     "Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads, ed. B. D. Basu, Panini Office, Allahabad, 1911 (archive.org isakenakathapran00basu), Madhva's text, its variants recorded",
     "Mundakopanishad with Shankara's commentary, Anandashrama Sanskrit Series 9, Poona, 1935 reprint (archive.org Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series, file ASS_009); compared only, nothing copied (ten verses of the Mundaka)"
    ],
-   "changes": "Since 2026-12-14 the base of the whole Mundaka Upanishad (scriptures/upanishads/mundaka-upanishad/), its mantras read twice from the page images; see that text's corrections log.",
+   "changes": "Since 2026-12-14 the base of the whole Mundaka Upanishad (scriptures/upanishads/mundaka-upanishad/), its mantras read twice from the page images; see that text's corrections log. Also the base of the whole Mandukya Upanishad (scriptures/upanishads/mandukya-upanishad/, 12 mantras) and of the Mandukya Karika (scriptures/upanishads/mandukya-karika/, 215 verses), each with its own corrections log. The scan first used (wg1060) has lost many dots and lacks printed pp. 150 and 151, so on 2026-12-22 the 12 mantras were read again, twice independently, from a clearer second scan of the same print (archive.org WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-), and chapters 1 and 2 of the Karika were reread from it, with chapters 3 and 4 checked once.",
    "log": "scriptures/upanishads/mundaka-upanishad/README.md#corrections-log",
    "note": "Printed in 1910; public domain as a work published before 1930."
   },
