@@ -7,8 +7,8 @@ from it goes in a group or a counsel row. Companion to the [Mandukya Upanishad](
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-15, with the text corrected from a second, clearer scan
 on 2026-12-22. Stage 3 (meanings) done 2026-12-15. No stage 4 (indexes) is planned: this text is never guidance.
 Stage 5 (review by two fresh-context reviewers, one for chapters 1 to 3 and one for chapter 4) done 2026-12-22, and the
-fixes were applied the same day by a separate worker (see the corrections log). One question is left open, the word
-division in 4.67 (see Meanings). The text is registered in `docs/texts.json` with `released: false`.
+fixes were applied the same day by a separate worker (see the corrections log). The word division in 4.67 was
+settled on 2026-12-23 (see Meanings). The text is registered in `docs/texts.json` with `released: false`.
 
 ## Numbering
 
@@ -176,9 +176,13 @@ a small letter. Where one Sanskrit word has two English words, or the Upanishad'
 - **2.20:** भूतानि is "the elements", since the list names what different schools take as first; "beings" is also possible.
 - **2.27:** लैङ्गाः is "the grammarians", our reading of the word. **3.15:** लोह is "metal"; it can also mean iron or copper.
 
-**Open: 4.67.** The print divides the words तन्मते नैव गृह्यते, "in that view ... not grasped at all". The commentary on the same
-page (printed p. 213) reads तन्मतेनैव ... गृह्यते, "grasped only through the thought of it", which is the opposite. The line
-follows the verse as spaced. Which to follow, and the status word that goes with it, is left for Rajesh Namase to decide.
+**4.67.** Both prints (Vani Vilas, p. 213; Roer, p. 567) set a space in the last quarter, तन्मते नैव गृह्यते, which read as
+spaced would say "in that view ... not grasped at all". It is one phrase, तन्मतेन एव, "only through the thought of the
+other": Shankara glosses it तच्चित्ततयैव and adds that a pot is not grasped apart from the thought of a pot, nor that
+thought apart from the pot, and Anandagiri quotes the words as तन्मतेनेति. The "not grasped" reading also contradicts the
+verse's own first line, which says the two are seen by each other. The verse is stored joined, तन्मतेनैव, and the line
+follows it (decided 2026-12-23 after reading both printed pages; spacing is not a difference in words, so the status
+word does not move).
 
 **Meanings log.**
 
@@ -198,6 +202,5 @@ follows the verse as spaced. Which to follow, and the status word that goes with
 - Six spellings where the stage 5 reviewers, looking once, saw the print differ from the stored text. The sense is the
   same; each needs two reads before a change: 3.10 सर्व आत्म- for सर्वे आत्म-; 3.45 निःसङ्गः for निः सङ्गः; 4.1 संबुद्धस्तं for सम्बुद्धस्तं;
   4.24 संक्लेशस्य for सङ्क्लेशस्य; 4.86 विद्वाञ्शमं for विद्वाञ्छमं; 4.96 असंक्रान्तं for असङ्क्रान्तं.
-- Decide the word division in 4.67 (see Meanings).
 
 No stage 4 is planned: this text is never guidance.

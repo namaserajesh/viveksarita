@@ -665,12 +665,12 @@ Check: base: the 1910 Vani Vilas print, printed p. 212, read 2026-12-15 and chec
 ## 4.67
 
 उभे ह्यन्योन्यदृश्ये ते किं तदस्तीति चोच्यते ।  
-लक्षणाशून्यमुभयं तन्मते नैव गृह्यते ॥ ६७ ॥  
+लक्षणाशून्यमुभयं तन्मतेनैव गृह्यते ॥ ६७ ॥  
 
-EN (ours): Both are seen by each other, so what is said to exist there; in that view both, empty of marks, are not grasped at all.
+EN (ours): Both are seen by each other, and it is asked: what is it that exists? Both are empty of marks, and each is grasped only through the thought of the other.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, printed p. 213, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README.
+Check: base: the 1910 Vani Vilas print, printed p. 213, read 2026-12-15 and checked once 2026-12-22 against the second scan of the same edition for dropped marks. Witness: Roer's 1850 print, read once; the main variants are listed in the README. Both prints set a space in तन्मते नैव; the words are joined here, as Shankara's gloss तच्चित्ततयैव and Anandagiri's lemma तन्मतेनेति (Roer, p. 567) read them: see the README.
 
 ## 4.68
 
