@@ -35,7 +35,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice in
 वयत्येषां लोकानां संतत्या एवं संतता  
 हीमे लोकास्तदस्य द्वितीयं जन्म ॥ ३ ॥  
 
-EN (ours): She who nourishes is to be nourished. The woman carries him as the unborn child. He (the father) nourishes the child before the birth and after it. In nourishing the child before the birth and after it, he nourishes his own self, so that these worlds continue; for this is how these worlds continue. That is its second birth.
+EN (ours): She who nourishes is to be nourished. The woman carries him as the unborn child. He (the father) nourishes the child from the very first, from the birth onward. In nourishing the child from the birth onward, he nourishes his own self, so that these worlds continue; for this is how these worlds continue. That is its second birth.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice independently on 2026-12-22 from the clear scan (leaf n305; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, spelling सन्तत्या and सन्तता with the class nasal and joining अधिभावयति.
@@ -47,7 +47,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice in
 कृतकृत्यो वयोगतः प्रैति स इतः प्रय-  
 न्नेव पुनर्जायते तदस्य तृतीयं जन्म ॥ ४ ॥  
 
-EN (ours): This self of his (the son) is put in his place for the doing of good works. Then this other self of his (the father), its work done and its years run out, departs. Leaving here, it is born again. That is its third birth.
+EN (ours): This self of his (the son) is put in his place for the doing of good works. Then this other self of his (the father), its work done and its years run out, departs. In the very act of leaving here, it is born again. That is its third birth.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed pp. 281 and 282, page image read twice independently on 2026-12-22 from the clear scan (leaves n306 and n307; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, joining प्रतिधीयतेऽथास्याऽयम् with avagrahas.
@@ -60,7 +60,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 281 and 282, page image read
 दीयमिति गर्भ एवैतच्छयानो वामदेव  
 एवमुवाच ॥ ५ ॥  
 
-EN (ours): The seer has said this: While still in the womb I came to know all the births of these gods. A hundred strongholds of iron held me down; then like a hawk I flew out with speed. Vamadeva said this while still lying in the womb.
+EN (ours): The seer has said this: While still in the womb I came to know all the births of these gods. A hundred strongholds of iron guarded me below; (then, like) a hawk, I flew out with speed. Vamadeva said this while still lying in the womb.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 283, page image read twice independently on 2026-12-22 from the clear scan (leaf n308; see README.md), the two reads agreeing on every letter. A faint speck over सी of आयसीररक्षन्नधः was noted by one reader and left out. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, joining गर्भेनु.

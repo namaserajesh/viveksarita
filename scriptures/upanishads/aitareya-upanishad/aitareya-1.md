@@ -31,7 +31,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 251, page image read twice in
 सृजा इति । सोऽद्भ्य एव पुरुषं समुद्धृ-  
 त्यामूर्छयत् ॥ ३ ॥  
 
-EN (ours): It thought: Here are the worlds; let me create guardians of the worlds. It drew a person up out of the waters and gave it shape.
+EN (ours): It thought: Here are the worlds; let me create guardians of the worlds. From the waters themselves it drew up a person and gave it shape.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 252, page image read twice independently on 2026-12-22 from the clear scan (leaf n277; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 28, page image read once on 2026-12-22: agrees in words, spelling समुद्धृत्यामूर्च्छयत्.
@@ -114,7 +114,7 @@ Check: base: the 1910 Vani Vilas print, printed pp. 257 and 258, page image read
 विर्गृह्यते भागिन्यावेवास्यामशनायापि-  
 पासे भवतः ॥ ५ ॥  
 
-EN (ours): Hunger and thirst said to it: Find a place for the two of us as well. It said to them: I give you a share among these very deities; I make you partners with them. So, to whatever deity an offering is made, hunger and thirst have a share in it.
+EN (ours): Hunger and thirst said to it: Find (a dwelling) for the two of us. It said to them: I give you a share among these very deities; I make you sharers with them. So, to whatever deity an offering is made, hunger and thirst are sharers with that deity.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 258, page image read twice independently on 2026-12-22 from the clear scan (leaf n283; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: reads अशनापिपासे for अशनायापिपासे, both times; otherwise agrees in words.
@@ -238,7 +238,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice in
 ध्यातं यद्यपानेनाभ्यपानितं यदि शिश्नेन  
 विसृष्टमथ कोऽहमिति ॥ ११ ॥  
 
-EN (ours): It thought: How could this be without me? It thought: By which way shall I enter? It thought: If speaking is done by speech, breathing by breath, seeing by sight, hearing by hearing, touching by the skin, thinking by the mind, taking in by the down-breath and emitting by the generative organ, then who am I?
+EN (ours): It thought: How could this be without me? It thought: By which (of the two ways) shall I enter? It thought: If speaking is done by speech, breathing by breath, seeing by sight, hearing by hearing, touching by the skin, thinking by the mind, taking in by the down-breath and emitting by the generative organ, then who am I?
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 263, page image read twice independently on 2026-12-22 from the clear scan (leaf n288; see README.md), the two reads agreeing on every letter. A small dot over the ति of the second इति was taken by both readers, separately, as a paper speck and left out. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing वाचाऽभिव्याहृतं with an avagraha.
@@ -251,7 +251,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 263, page image read twice in
 स्वप्ना अयमावसथोऽयमावसथोऽयमाव-  
 सथ इति ॥ १२ ॥  
 
-EN (ours): It split open this very parting (at the crown of the head) and entered by that door. This door is called the cleft; it is the place of delight. It has three dwellings and three dreams: this is a dwelling, this is a dwelling, this is a dwelling.
+EN (ours): It split open this very parting (at the crown of the head) and entered by that door. This door is called the cleft; it is the place of delight. (The self that entered) has three dwellings and three dreams: this is a dwelling, this is a dwelling, this is a dwelling.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 265, page image read twice independently on 2026-12-22 from the clear scan (leaf n290; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing नान्दनं and running on into तस्य.
