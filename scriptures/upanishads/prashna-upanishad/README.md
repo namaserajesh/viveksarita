@@ -44,7 +44,8 @@ Guide with a `Guide: yes` line.
 > The answers move from the world to the person. Creatures come from a pair, matter and breath, the moon and the sun
 > (1.4 and 1.5), and the year, the month and the day and night are read the same way. Breath is then praised as the
 > greatest of the powers in the body: when it makes as if to leave, speech, mind, eye and ear follow, as bees follow
-> their king (2.4). Breath divides five ways and stands in the heart, where the channels run (3.5 and 3.6). In sleep
+> their king (2.4). Breath divides five ways through the body (3.5), and the self is in the heart, where the
+> channels run (3.6). In sleep
 > the senses gather into the mind as the rays of the setting sun gather into its circle of light (4.2), dreams replay
 > what was seen and heard (4.5), and everything comes to rest in the highest self as birds come to rest in the tree
 > where they roost (4.7). Om is taken measure by measure (5.3 to 5.6). Last, the sixteen parts of a person reach the
