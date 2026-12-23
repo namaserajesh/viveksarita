@@ -33,8 +33,8 @@ with a `Guide: yes` line; none is proposed in stage 4 (see Guide lines below).
 > Three of the quarters are states everyone knows. In waking, knowing is turned outward (3); in dream, it is turned
 > inward (4); in deep sleep, the sleeper wants no desire and sees no dream, and the quarter is made of bliss (5).
 > The fourth is described mostly by what it is not: not knowing turned inward, not knowing turned outward, not
-> knowing turned both ways, not a mass of knowing, not knowing and not unknowing. It is unseen, ungraspable,
-> unthinkable and unnamed, and it is peaceful, good and without a second. That is the self; that is to be known (7).
+> knowing turned both ways, not a mass of knowing, not knowing and not unknowing. It is not to be seen, ungraspable,
+> unthinkable and unnameable, and it is peaceful, good and without a second. That is the self; that is to be known (7).
 >
 > The second half says the same thing in the sounds of Om. The quarters are the measures a, u and m (8): waking is
 > a (9), dream is u (10), deep sleep is m (11), and the fourth is without measure. Om is the self itself, and who
