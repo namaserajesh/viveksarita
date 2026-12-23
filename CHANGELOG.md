@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- Three Check lines on released texts now record what the prints have (approved by Rajesh Namase, 2026-12-23); no stored
+  Sanskrit, English or status changes. Kena 3.9 and 4.2 said the witness "agrees" where it has another form of the same
+  verb (आददीय for आददीयं, पस्पर्शुः for पस्पृशुः). Katha 1.1.18 did not say that the base print's मृत्पुपाशान् is a misprint
+  corrected to मृत्युपाशान् from both witnesses. Found on 2026-12-22 by reading the three released Upanishads again from a
+  clearer scan.
 - The Mundaka Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). Three words had lost a dot in the
   scan they were read from and are corrected from a second scan of the same 1910 print, with Roer's and Basu's prints
   agreeing: 1.2.5 तं, 1.2.10 हीनतरं, 2.1.2 परः. Five English lines revised (1.2.8 "struck again and again", 1.2.12 "a

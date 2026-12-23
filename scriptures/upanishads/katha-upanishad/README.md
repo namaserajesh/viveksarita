@@ -348,6 +348,10 @@ their copies there, so their blocks here are not proposed.
   - **2.1.8:** अरण्योर्निर्हितो, with a reph over हि, corrected to निहितो (Basu's gloss: निहितः).
   - **2.1.12:** ईशान, with no o-sign, corrected to ईशानो.
   Each verse is `witness-checked`, since the base differs at that letter.
+- **A fifth misprint, recorded 2026-12-23:** in **1.1.18** the print has मृत्पुपाशान् (त्पु for त्यु; seen again on the page
+  image of printed p. 143). Both readers keyed मृत्युपाशान्, the word both witnesses print, and it stays stored; a fresh
+  reading from a clearer scan on 2026-12-22 showed that the Check line did not record the correction, and now it does.
+  The verse was and is `witness-checked`.
 - **Kept as printed, though they look odd:** 1.1.13 भजन्त (both witnesses agree); 1.3.12 गूढोऽत्मा, with the avagraha the
   print sets; 2.3.10 विचेष्टति (Basu and GRETIL agree; Roer reads विचेष्टते).
 - **2.2.13 evidence recorded, status stays `doubtful` (2026-12-04):** reader A and reader B, fresh-context agents, each read the Anandashrama page images
