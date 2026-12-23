@@ -5,6 +5,20 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- The Mundaka Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). Three words had lost a dot in the
+  scan they were read from and are corrected from a second scan of the same 1910 print, with Roer's and Basu's prints
+  agreeing: 1.2.5 तं, 1.2.10 हीनतरं, 2.1.2 परः. Five English lines revised (1.2.8 "struck again and again", 1.2.12 "a
+  Brahmin" for "the seeker", 2.1.10 "scatters", 2.2.7, 3.1.9), words supplied from the commentary put in parentheses,
+  and 1.2.12 changed to match in `MAP.md`. The README adds a caution on 2.2.6 (never to someone ill, dying or bereaved),
+  the Shvetashvatara parallels, notes on 3.1.3 and 3.1.9, and the count of supplied marks (186 in 183 words); the
+  edition record names the Anandashrama print as compared only.
+- The Mandukya Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). The scan it was first copied from
+  had lost many dots, so all 12 mantras were read again, twice independently, from a clearer second scan of the same 1910
+  print; the two reads match on every letter. The text now follows them: कंचन and प्रज्ञानघन एव in 5, अदृश्यम् in 7, ओंकार in
+  8 and 12, मात्राप्तेरादिमत्त्वाद्वाप्नोति and सर्वान्कामान् in 9, संततिं in 10. No mark is supplied from the witnesses any more,
+  and the misprint once reported in mantra 9 was a misreading. Eight mantras are now print-checked and four
+  witness-checked (it was two and ten). Six English lines revised (5, 7, 8, 10, 11, 12), with their index rows. Mantras 5,
+  6, 9, 10, 11 and 12 carry "Do not use in groups" lines, with their labels in `docs/caution-labels.tsv`.
 - The Prashna Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). The scan it was first copied from had
   lost many dots, so all 67 passages were read again, twice independently, from a clearer second scan of the same 1910
   print (archive.org `dli.ernet.496569`); the two reads match on every letter. The text now follows them in 32 passages:
@@ -20,6 +34,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   sayings files and out of the site, as they already stayed out of the sayings pages, search and Ask. The graph
   page counts the points it draws. `tools/check_site.py` now fails when library.json lists a saying that is not
   Verified, or holds a Not verified saying's words.
+- The Mandukya Karika's stage 5 review, fixes applied 2026-12-22 (still unreleased). Twelve verses of chapters 3 and 4
+  corrected from the clearer scan of the 1910 print, each read twice independently: अन्यथाभावो in 3.21, ग्रहैर्यासां in 4.84,
+  and eleven visargas the print does not have removed from ten verses of chapter 4. Our English is revised in 92 verses:
+  16 whose sense was wrong (among them 1.10, 1.29, 3.1, 3.26, 3.45, 4.37 and 4.77), the rest to stay closer to the
+  Sanskrit or to give one term one English word. The README adds the term conventions, a meanings log, the variants seen
+  in online texts and what is still open (six spellings, a full reread). The word division in 4.67 was settled on
+  2026-12-23 from Shankara's and Anandagiri's glosses: तन्मतेनैव, "only through the thought of the other". No status word moved:
+  all 215 verses stay witness-checked.
 
 ### Changed
 - Home page: the red line down the left of each section is gone (Rajesh Namase, 2026-12-22). The short rule under each
