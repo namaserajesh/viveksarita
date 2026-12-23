@@ -5,6 +5,13 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- The Mundaka Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). Three words had lost a dot in the
+  scan they were read from and are corrected from a second scan of the same 1910 print, with Roer's and Basu's prints
+  agreeing: 1.2.5 तं, 1.2.10 हीनतरं, 2.1.2 परः. Five English lines revised (1.2.8 "struck again and again", 1.2.12 "a
+  Brahmin" for "the seeker", 2.1.10 "scatters", 2.2.7, 3.1.9), words supplied from the commentary put in parentheses,
+  and 1.2.12 changed to match in `MAP.md`. The README adds a caution on 2.2.6 (never to someone ill, dying or bereaved),
+  the Shvetashvatara parallels, notes on 3.1.3 and 3.1.9, and the count of supplied marks (186 in 183 words); the
+  edition record names the Anandashrama print as compared only.
 - The Mandukya Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). The scan it was first copied from
   had lost many dots, so all 12 mantras were read again, twice independently, from a clearer second scan of the same 1910
   print; the two reads match on every letter. The text now follows them: कंचन and प्रज्ञानघन एव in 5, अदृश्यम् in 7, ओंकार in

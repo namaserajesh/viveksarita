@@ -49,13 +49,13 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 22 (lea
 ## 1.2.5
 एतेषु यश्चरते भ्राजमानेषु  
 यथाकालं चाहुतयो ह्याददायन् ।  
-त नयन्त्येताः सूर्यस्य रश्मयो  
+तं नयन्त्येताः सूर्यस्य रश्मयो  
 यत्र देवानां पतिरेकोऽधिवासः ॥ ५ ॥  
 
 EN (ours): One who performs the rites while these flames shine, the offerings made at the right times, is carried by those offerings, as rays of the sun, to where the one lord of the gods lives.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 23 (leaf n42), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यथाकालं, देवानां; visarga in नयन्त्येताः. Witnesses: Roer's 1850 print, PDF pp. 281 and 282, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 232, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 23 (leaf n42), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in यथाकालं, तं, देवानां; visarga in नयन्त्येताः. Witnesses: Roer's 1850 print, PDF pp. 281 and 282, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 232, page image read once: agrees in words, differing in spelling only. Corrected after the stage 5 review, 2026-12-22: त, as the scan the reads used shows it, was stored until then. A second scan of the same 1910 volume (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`, leaf n48, page image read once) prints तं and the other three marks; Roer and Basu print तन्नयन्त्येताः, the same word joined by sandhi.
 
 ## 1.2.6
 एह्येहीति तमाहुतयः सुवर्चसः  
@@ -85,7 +85,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 24 (lea
 जङ्घन्यमानाः परियन्ति मूढा  
 अन्धेनैव नीयमाना यथान्धाः ॥ ८ ॥  
 
-EN (ours): Living in the midst of ignorance, yet wise in their own eyes and sure of their learning, fools go round and round, stumbling, like the blind led by the blind.
+EN (ours): Living in the midst of ignorance, yet wise in their own eyes and sure of their learning, fools go round and round, struck again and again, like the blind led by the blind.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 25 (leaf n44), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in वर्तमानाः, पण्डितंमन्यमानाः, जङ्घन्यमानाः, यथान्धाः; anusvara in स्वयं. Witnesses: Roer's 1850 print, PDF p. 283, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 237, page image read once: agrees.
@@ -105,12 +105,12 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 25 (lea
 इष्टापूर्तं मन्यमाना वरिष्ठं  
 नान्यच्छ्रेयो वेदयन्ते प्रमूढाः ।  
 नाकस्य पृष्ठे ते सुकृतेऽनुभूत्वे-  
-मं लोकं हीनतर वा विशन्ति ॥ १० ॥  
+मं लोकं हीनतरं वा विशन्ति ॥ १० ॥  
 
 EN (ours): Taking sacrifice and charitable works for the best, the deluded know no other good. Having enjoyed the height of heaven won by good deeds, they enter this world, or a lower one.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 26 (leaf n45), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in वरिष्ठं, मं, लोकं. Witnesses: Roer's 1850 print, PDF pp. 284 and 285, page image read once: reads हीनतरं च for हीनतरं वा; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 238, page image read once: reads हीनतरं च for हीनतरं वा; otherwise agrees in words. Where Roer and Basu read हीनतरं च, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 19, page image read once, agrees with the base: हीनतरं वा.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 26 (leaf n45), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: anusvara in वरिष्ठं, मं, लोकं, हीनतरं. Witnesses: Roer's 1850 print, PDF pp. 284 and 285, page image read once: reads हीनतरं च for हीनतरं वा; otherwise agrees in words; Basu's 1911 print (Madhva's text), PDF p. 238, page image read once: reads हीनतरं च for हीनतरं वा; otherwise agrees in words. Where Roer and Basu read हीनतरं च, the Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 19, page image read once, agrees with the base: हीनतरं वा. Corrected after the stage 5 review, 2026-12-22: हीनतर, as the scan the reads used shows it, was stored until then. A second scan of the same 1910 volume (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`, leaf n51, page image read once) prints हीनतरं वा and the other three marks; Roer (हीनतरञ्च) and Basu (हीनतरं च) have the anusvara too.
 
 ## 1.2.11
 तपःश्रद्धे ये ह्युपवसन्त्यरण्ये  
@@ -129,7 +129,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 26 (lea
 तद्विज्ञानार्थं स गुरुमेवाभिगच्छे-  
 त्समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम् ॥  
 
-EN (ours): Having examined the worlds won by works, let the seeker come to dispassion: what is not made is not won by what is made. To know it, let the seeker go, fuel in hand, to a teacher learned in the Veda and grounded in Brahman.
+EN (ours): Having examined the worlds won by works, let a Brahmin come to dispassion: what is not made is not won by what is made. To know it, let him go, fuel in hand, to a teacher learned in the Veda and grounded in Brahman.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 28 (leaf n47), page image read twice independently on 2026-12-14 with matching results. The print sets no verse number; numbered by place, as the witnesses number it. Marks the scan does not show, supplied from the witnesses: anusvara in तद्विज्ञानार्थं, श्रोत्रियं. Witnesses: Roer's 1850 print, PDF pp. 286 to 288, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 239, page image read once: agrees.

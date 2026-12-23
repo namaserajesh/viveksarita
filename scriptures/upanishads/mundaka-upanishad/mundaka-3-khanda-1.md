@@ -74,7 +74,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 65 and
 दूरात्सुदूरे तदिहान्तिके च  
 पश्यत्स्विहैव निहितं गुहायाम् ॥ ७ ॥  
 
-EN (ours): Vast, divine, beyond thought, it shines, finer than the finest; it is farther than the far and near here as well, hidden in the cave of the heart of those who see.
+EN (ours): Vast, divine, beyond thought, it shines, finer than the finest; it is farther than the far and near here as well, hidden in the cave (of the heart) of those who see.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 66 (leaf n85), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in तद्दिव्यमचिन्त्यरूपं, तत्सूक्ष्मतरं, निहितं. Witnesses: Roer's 1850 print, PDF pp. 318 and 319, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 272, page image read once: agrees in words, differing in spelling only.
@@ -96,7 +96,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 67 (lea
 प्राणैश्चित्तं सर्वमोतं प्रजानां  
 यस्मिन्विशुद्धे विभवत्येष आत्मा ॥ ९ ॥  
 
-EN (ours): This subtle self is to be known by the mind, into which breath has entered fivefold. All the thinking of creatures is woven through with the senses; when it is made pure, this self shines forth.
+EN (ours): This subtle self is to be known by the mind, within (the body) that breath has entered fivefold. All the thinking of creatures is woven through with the senses; when it is made pure, this self shines forth.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 68 (leaf n87), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संविवेश, सर्वमोतं. Witnesses: Roer's 1850 print, PDF pp. 319 and 320, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 275, page image read once: agrees in words, differing in spelling only.

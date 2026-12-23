@@ -47,7 +47,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 239 (le
 मिथुनमुत्पादयते रयिं च प्राणं चेत्येतौ  
 मे बहुधा प्रजाः करिष्यत इति ॥ ४ ॥  
 
-EN (ours): He said to him: Prajapati wanted creatures. He practised discipline, and having done so he produced a pair, matter and breath, thinking these two would make creatures for him in many ways.
+EN (ours): He said to him: Prajapati wanted creatures. He practiced discipline, and having done so he produced a pair, matter and breath, thinking these two would make creatures for him in many ways.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 240 (leaf 259), page image read twice independently on 2026-12-14, the two reads differing as follows: letter diff settled: B चेलेतौ unclear, A and both witnesses चेत्येतौ. Marks the scan does not show, supplied from the witnesses: visarga in पतिः (half printed), प्रजाः; anusvara in रयिं, प्राणं. Witnesses: Roer PDF 169-170: reads रयिश्च प्राणश्चेत्येतौ; Basu PDF 163: agrees in words.
@@ -108,7 +108,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 242-243
 ऋषयः प्रजाकामा दक्षिणं प्रतिपद्यन्ते ।  
 एष ह वै रयिर्यः पितृयाणः ॥ ९ ॥  
 
-EN (ours): The year is Prajapati, and it has two paths, the southern and the northern. Those who honour sacrifice and public works as the thing done win the world of the moon and come back again; so seers who want offspring take the southern path, and this path of the fathers is matter.
+EN (ours): The year is Prajapati, and it has two paths, the southern and the northern. Those who honor sacrifice and public works as the thing done win the world of the moon and come back again; so seers who want offspring take the southern path, and this path of the fathers is matter.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 243 (leaf 262), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in दक्षिणं (both), चोत्तरं; visarga in ऋषयः (half printed), पितृयाणः; base एत corrected to एते from both witnesses. Witnesses: Roer PDF 173-174: agrees in words, दक्षिणञ्चोत्तरञ्च spelling; Basu PDF 168: agrees in words.

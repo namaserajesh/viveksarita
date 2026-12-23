@@ -17,12 +17,12 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 33 (lea
 दिव्यो ह्यमूर्तः पुरुषः  
 सबाह्याभ्यन्तरो ह्यजः ।  
 अप्राणो ह्यमनाः शुभ्रो  
-ह्यक्षरात्परतः परं ॥ २ ॥  
+ह्यक्षरात्परतः परः ॥ २ ॥  
 
 EN (ours): Shining and formless is that person, outside and within, unborn, without breath and without mind, pure, higher than the high imperishable.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 34 (leaf n53), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: visarga in ह्यजः. Witnesses: Roer's 1850 print, PDF pp. 291 and 292, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 244, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 34 (leaf n53), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at a damaged mark (a visarga or anusvara of which one dot or none is printed). Marks the scan does not show, supplied from the witnesses: visarga in ह्यजः, परः. Witnesses: Roer's 1850 print, PDF pp. 291 and 292, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 244, page image read once: agrees in words, differing in spelling only. Corrected after the stage 5 review, 2026-12-22: परं was stored until then. The scan the reads used shows पर with a short stroke above the र, taken for an anusvara, and a gap where a visarga would stand. A second scan of the same 1910 volume (archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`, leaf n59, page image read once) prints परः and ह्यजः, as Roer and Basu do, and Shankara's commentary takes the word with the person (परो निरुपाधिकः पुरुष, Roer's print, PDF p. 292).
 
 ## 2.1.3
 एतस्माज्जायते प्राणो  
@@ -52,7 +52,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 37 (lea
 पुमान्रेतः सिञ्चति योषितायां  
 बह्वीः प्रजाः पुरुषात्संप्रसूताः ॥ ५ ॥  
 
-EN (ours): From it comes fire, whose fuel is the sun; from the moon, the rain cloud; from the cloud, plants on the earth; a man pours seed into a woman: so many creatures are born from that person.
+EN (ours): From it comes fire, whose fuel is the sun; from the moon, the rain cloud; (from the cloud) plants on the earth; a man pours seed into a woman: so many creatures are born from that person.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 38 (leaf n57), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in सूर्यः. Witnesses: Roer's 1850 print, PDF p. 295, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 247, page image read once: reads समिधो ऽयश्च for समिधो यस्य; otherwise agrees in words.
@@ -77,7 +77,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 39 (lea
 EN (ours): From it the gods are born in many kinds, the Sadhyas, humans, cattle, birds, the in-breath and the out-breath, rice and barley, austerity, faith, truth, chastity and the rule of life.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 40 (leaf n59), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in संप्रसूताः; anusvara in वयांसि, सत्यं. Witnesses: Roer's 1850 print, PDF pp. 296 and 297, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 249, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 40 (leaf n59), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara and visarga in संप्रसूताः; anusvara in वयांसि, सत्यं. Witnesses: Roer's 1850 print, PDF pp. 296 and 297, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 249, page image read once: agrees in words, differing in spelling only.
 
 ## 2.1.8
 सप्त प्राणाः प्रभवन्ति तस्मा-  
@@ -85,7 +85,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 40 (lea
 सप्तेमे लोका येषु चरन्ति प्राणा  
 गुहाशया निहिताः सप्त सप्त ॥ ८ ॥  
 
-EN (ours): From it come the seven senses, the seven flames, the seven fuels, the seven offerings, and these seven worlds in which the senses move, set seven by seven in the cave of the heart.
+EN (ours): From it come the seven senses, the seven flames, the seven fuels, the seven offerings, and these seven worlds in which the senses move, set seven by seven in the cave (of the heart).
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 41 (leaf n60), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: visarga in त्सप्तार्चिषः, निहिताः. Witnesses: Roer's 1850 print, PDF pp. 297 and 298, page image read once: agrees in words, differing in spelling only (सप्त इमे, without sandhi); Basu's 1911 print (Madhva's text), PDF p. 250, page image read once: agrees in words, differing in spelling only (सप्त इमे, without sandhi).
@@ -99,7 +99,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 41 (lea
 EN (ours): From it come all the seas and the mountains, from it flow rivers of every kind, from it come all plants and the sap by which the inner self stands among the elements.
 
 Status: print-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 41 and 42 (leaves n60), page image read twice independently on 2026-12-14 with matching results. Witnesses: Roer's 1850 print, PDF p. 298, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 251, page image read once: agrees.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 41 and 42 (leaves n60 and n61), page image read twice independently on 2026-12-14 with matching results. Witnesses: Roer's 1850 print, PDF p. 298, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 251, page image read once: agrees.
 
 ## 2.1.10
 पुरुष एवेदं विश्वं कर्म  
@@ -107,7 +107,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 41 and
 एतद्यो वेद निहितं गुहायां  
 सोऽविद्याग्रन्थिं विकिरतीह सोम्य ॥  
 
-EN (ours): The person alone is all this: work, austerity, Brahman, the highest deathless. Whoever knows it hidden in the cave of the heart cuts the knot of ignorance here and now, my dear.
+EN (ours): The person alone is all this: work, austerity, Brahman, the highest deathless. Whoever knows it hidden in the cave (of the heart) scatters the knot of ignorance here and now, my dear.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 42 (leaf n61), page image read twice independently on 2026-12-14 with matching results. The print sets no verse number; numbered by place, as the witnesses number it. Marks the scan does not show, supplied from the witnesses: anusvara in एवेदं, विश्वं, निहितं, गुहायां, सोऽविद्याग्रन्थिं. Witnesses: Roer's 1850 print, PDF pp. 298 and 299, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 251, page image read once: reads विकरतीह for विकिरतीह; otherwise agrees in words.
