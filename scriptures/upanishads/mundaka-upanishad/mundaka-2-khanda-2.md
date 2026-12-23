@@ -8,7 +8,7 @@ The second khanda of the second Mundaka of the Mundaka Upanishad (द्वि�
 एजत्प्राणन्निमिषच्च यदेतज्जानथ सदसद्वरेण्यं  
 परं विज्ञानाद्यद्वरिष्ठं प्रजानाम् ॥ १ ॥  
 
-EN (ours): Shining and near, moving in the cave of the heart, is the great abode; in it is set all that moves, breathes and blinks. Know it as what is and what is not, the most to be desired, beyond the knowing of creatures, the highest.
+EN (ours): Shining and near, moving in the cave (of the heart), is the great abode; in it is set all that moves, breathes and blinks. Know it as what is and what is not, the most to be desired, beyond the knowing of creatures, the highest.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 44 (leaf n63), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संनिहितं, गुहाचरं, सदसद्वरेण्यं, परं. Witnesses: Roer's 1850 print, PDF pp. 299 and 300, page image read once: agrees in words, differing in spelling only, but prints पर without the anusvara; Basu's 1911 print (Madhva's text), PDF p. 254, page image read once: agrees in words, differing in spelling only. Supplied from one witness: the anusvara of परं from Basu's print alone, since Roer's prints पर.
@@ -65,7 +65,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 48 (lea
 ओमित्येवं ध्यायथ आत्मानं  
 स्वस्ति वः पाराय तमसः परस्तात् ॥ ६ ॥  
 
-EN (ours): Where the channels of the body meet like spokes at a hub, within the heart, it moves, born in many ways. Meditate on the self as Om. May you cross safely to the far shore beyond darkness.
+EN (ours): Where the channels of the body meet like spokes at a hub, within (the heart), it moves, born in many ways. Meditate on the self as Om. May you cross safely to the far shore beyond darkness.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 49 (leaf n68), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in संहता, ओमित्येवं, आत्मानं; visarga in तमसः. Witnesses: Roer's 1850 print, PDF pp. 304 and 305, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 258, page image read once: agrees in words, differing in spelling only.
@@ -80,7 +80,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed p. 49 (lea
 तद्विज्ञानेन परिपश्यन्ति धीरा  
 आनन्दरूपममृतं यद्विभाति ॥ ७ ॥  
 
-EN (ours): The one who knows all and understands all, whose greatness fills the earth, is set in the space within the divine city of Brahman, the heart. Made of mind, guiding breath and body, it rests in food, close to the heart. By knowing it, the wise see shining forth that deathless form of bliss.
+EN (ours): The one who knows all and understands all, whose greatness this is on earth, is set in the space within the divine city of Brahman (the heart). Made of mind, guiding breath and body, it rests in food, close to the heart. By knowing it, the wise see shining forth that deathless form of bliss.
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 49 to 51 (leaves n68 to n70), page image read twice independently on 2026-12-14 with matching results. The print reads व्योमन्यात्मा, a letter short of the locative व्योम्नि; व्योम्न्यात्मा stored, as Roer and Basu read. Marks the scan does not show, supplied from the witnesses: visarga in यः, प्रतिष्ठितः, मनोमयः; anusvara in हृदयं, संनिधाय, आनन्दरूपममृतं. Witnesses: Roer's 1850 print, PDF pp. 305 to 307, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 259, page image read once: agrees. The print numbers this verse 7 and 8, setting ॥ ७ ॥ after its fourth line and ॥ ८ ॥ at its end; it is one verse in Shankara's numbering, as Roer and Basu print it (Basu: "MANTRA 7 (continued.)"), and both marks are written ॥ ७ ॥ here. The Anandashrama print of Shankara's text (Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org file ASS_009, compared only, nothing copied), PDF p. 33, page image read once: one verse, with व्योम्न्यात्मा, as stored.
@@ -94,7 +94,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 49 to 
 EN (ours): The knot of the heart is cut, all doubts are cleared, and one's deeds wear away, when that which is both the high and the low is seen.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 51 and 52 (leaves n70), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in सर्वसंशयाः. Witnesses: Roer's 1850 print, PDF p. 307, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 260, page image read once: agrees. The print numbers this verse 9; numbered here as Shankara's text and both witnesses number it, since the print counts the two halves of 2.2.7 as verses 7 and 8.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1060`, printed pp. 51 and 52 (leaves n70 and n71), page image read twice independently on 2026-12-14 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in सर्वसंशयाः. Witnesses: Roer's 1850 print, PDF p. 307, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 260, page image read once: agrees. The print numbers this verse 9; numbered here as Shankara's text and both witnesses number it, since the print counts the two halves of 2.2.7 as verses 7 and 8.
 
 ## 2.2.9
 हिरण्मये परे कोशे  

@@ -74,7 +74,7 @@ Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not ch
 गुणाः सर्वत्र पूज्यन्ते न महत्योऽपि सम्पदः ।  
 पूर्णेन्दुः किं तथा वन्द्यो निष्कलङ्को यथा कृशः ॥16.7॥  
 
-EN (ours): Virtues are honored everywhere, while great riches are not; is the full moon worshipped the way the slender, spotless crescent is?
+EN (ours): Virtues are honored everywhere, while great riches are not; is the full moon worshiped the way the slender, spotless crescent is?
 
 Status: single-source  
 Check: second Wikisource copy: none (it stops at chapter 15); 1905 print: not checked.

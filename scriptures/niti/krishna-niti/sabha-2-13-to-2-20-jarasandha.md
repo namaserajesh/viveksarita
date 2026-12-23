@@ -369,7 +369,7 @@ Check: the base wording differs from the critical edition in at least one line; 
 अभिषिक्तः स राजन्यैः सहस्रैरुत चाष्टभिः ।  
 महादेवं महात्मानमुमापतिमरिन्दम ॥2.13.63ab॥  
 
-EN (ours): For King Jarasandha, who means to make a sacrifice of the lords of the earth and was consecrated by eight thousand princes, (worshipped) the great-souled Mahadeva, Uma's lord, tamer of foes,
+EN (ours): For King Jarasandha, who means to make a sacrifice of the lords of the earth and was consecrated by eight thousand princes, (worshiped) the great-souled Mahadeva, Uma's lord, tamer of foes,
 
 Status: single-source  
 Check: the other lines show small differences from the critical edition (spelling, one word or an ending); lines 2 and 3 of this block are not in the critical edition (in the CE apparatus); the base marks line 2 with quote marks as an added passage.
