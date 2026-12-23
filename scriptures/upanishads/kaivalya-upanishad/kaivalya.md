@@ -8,7 +8,7 @@ The 24 passages of the Kaivalya Upanishad, from the 1925 Nirnaya Sagar print (se
 अधीहि भगवन्ब्रह्मविद्यां वरिष्ठां सदा सद्भिः सेव्यमानां निगूढाम् ।  
 यथाऽचिरात्सर्वपापं व्यपोह्य परात्परं पुरुषं याति विद्वान् ॥ १ ॥  
 
-EN (ours): Om. Then Ashvalayana went up to the blessed Parameshthin and said: Teach, blessed one, the knowledge of Brahman, the best, always pursued by the good, deeply hidden, by which one who knows soon puts away all evil and goes to the person higher than the high.
+EN (ours): Om. Then Ashvalayana went up to the blessed Parameshthin and said: Teach, blessed one, the knowledge of Brahman, the best, always pursued by the good, deeply hidden, so that one who knows soon puts away all evil and goes to the person higher than the high.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 46, page image read once on 2026-12-23: differs in words, reading परमेष्ठिनं परिसमेत्योवाच for परमेष्ठिनमुपसमेत्योवाच; ययाऽचिरात् सर्वपापं for यथाऽचिरात्सर्वपापं; पुरुषमुपैति for पुरुषं याति.
@@ -47,7 +47,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 विविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरःशरीरः ।  
 अन्त्याश्रमस्थः सकलेन्द्रियाणि निरुध्य भक्त्या स्वगुरुं प्रणम्य ॥ ५ ॥  
 
-EN (ours): And in a lonely place, seated at ease, clean, with neck, head and body in line, in the last stage of life, (the sage) holds back all the senses and bows with devotion to the sage's own teacher.
+EN (ours): And in a lonely place, seated at ease, clean, with neck, head and body in line, in the last stage of life (the renouncer's), (the sage) holds back all the senses and bows with devotion to the sage's own teacher.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 49, page image read once on 2026-12-23: differs in words, reading अत्याश्रमस्थः for अन्त्याश्रमस्थः.
@@ -68,7 +68,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 उमासहायं परमेश्वरं प्रभुं त्रिलोचनं नीलकण्ठं प्रशान्तम् ।  
 ध्यात्वा मुनिर्गच्छति भूतयोनिं समस्तसाक्षिं तमसः परस्तात् ॥ ७ ॥  
 
-EN (ours): Having meditated on that, the one without beginning, middle or end, all-pervading, consciousness and bliss, formless, wonderful, the companion of Uma, the highest Lord, the master, three-eyed, blue-throated, at peace, the sage goes to the source of beings, the witness of all, beyond darkness.
+EN (ours): Having meditated on him, the one without beginning, middle or end, all-pervading, consciousness and bliss, formless, wonderful, the companion of Uma, the highest Lord, the master, three-eyed, blue-throated, at peace, the sage goes to the source of beings, the witness of all, beyond darkness.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 49, page image read once on 2026-12-23: differs in words, reading तदादिमध्यान्तविहीनमेकं for तमादिमध्यान्तविहीनमेकं.
@@ -81,7 +81,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 EN (ours): He is Brahma, he is Shiva, he is Indra, he is the imperishable, the highest, the self-ruler. He himself is Vishnu, he is breath, he is time (and) fire, he is the moon.
 
 Status: print-checked  
-Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaves n140 and n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
+Check: base: the 1925 Nirnaya Sagar print, printed pp. 128 and 129, page image read twice independently on 2026-12-23 (leaves n140 and n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 50, page image read once on 2026-12-23: agrees in words.
 
 ## 9
 
@@ -120,8 +120,8 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 
 EN (ours): That very one, its self wholly deluded by maya, takes on a body and does everything. Through the varied enjoyments of women, food, drink and the rest, that very one, awake, comes to full satisfaction.
 
-Status: witness-checked  
-Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: differs in words, reading स्त्र्यन्नपानादिविचित्रभोगैः for स्त्रियन्नपानादिविचित्रभोगैः.
+Status: print-checked  
+Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: agrees in words (it joins स्त्र्यन्नपानादि where the base has स्त्रियन्नपानादि).
 
 ## 13
 
@@ -139,17 +139,17 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 पुरत्रये क्रीडति यश्च जीवस्ततः सुजातं सकलं विचित्रम् ॥  
 आधारमानन्दमखण्डबोधं यस्मिँल्लयं याति पुरत्रयं च ॥ १४ ॥  
 
-EN (ours): And again, through its tie to the actions of another birth, that same living being sleeps, (or is) awake. The living being that plays in the three cities: from that, everything varied was well born. (It is) the support, bliss, unbroken awareness, in which the three cities too go to dissolution.
+EN (ours): And again, through its tie to the actions of another birth, that same living being sleeps (and then is) awake. The living being that plays in the three cities: from that, everything varied was well born. (It is) the support, bliss, unbroken awareness, in which the three cities too go to dissolution.
 
 Status: witness-checked  
-Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: differs in words, reading स्वपिति for स्वपति; जीवस्ततस्तु जातं for जीवस्ततः सुजातं; यस्मिन् लयं for यस्मिँल्लयं.
+Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: differs in words, reading स्वपिति for स्वपति; जीवस्ततस्तु जातं for जीवस्ततः सुजातं.
 
 ## 15
 
 एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च ।  
 खं वायुर्ज्योतिरापश्च पृथ्वी विश्वस्य धारिणी ॥ १५ ॥  
 
-EN (ours): From this is born breath, mind and all the senses; space, air, light, the waters, and the earth, the holder of the universe.
+EN (ours): From this are born breath, mind and all the senses; space, air, light, the waters, and the earth, the holder of the universe.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed p. 52, page image read once on 2026-12-23: differs in words, reading वायुर्ज्योतिरापः पृथिवी for वायुर्ज्योतिरापश्च पृथ्वी.
@@ -232,7 +232,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 EN (ours): For me there is no earth, no waters, and no fire; there is no air for me, and no space. In this way (one) knows the form of the highest self, lying in the cave, without parts, without a second,
 
 Status: witness-checked  
-Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed pp. 55 and 56, page image read once on 2026-12-23: differs in words, reading मम for न च.
+Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed pp. 55 and 56, page image read once on 2026-12-23: differs in words, reading मम वह्निरस्ति for न च वह्निरस्ति.
 
 ## 24
 
@@ -241,7 +241,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice
 अनेन ज्ञानमाप्नोति संसारार्णवनाशनम् ।  
 तस्मादेवं विदित्वैनं कैवल्यं पदमश्नुते कैवल्यं पदमश्नुत इति ॥ २४ ॥  
 
-EN (ours): (and) reaches the witness of all, free of being and non-being, the pure form of the highest self. Whoever studies the Shatarudriya is purified by fire, is purified by air, is purified by the self, is purified of drinking liquor, is purified of killing a Brahmin, is purified of stealing gold, is purified of what should and should not be done. Therefore, (thinking): let me take shelter in Avimukta, one in a stage of life should recite it always, or once. By this one gains the knowledge that destroys the ocean of samsara. Therefore, knowing it in this way, one reaches the place of aloneness, reaches the place of aloneness.
+EN (ours): (and) reaches the witness of all, free of being and non-being, the pure form of the highest self. Whoever studies the Shatarudriya is purified by fire, is purified by air, is purified by the self, is purified of drinking liquor, is purified of killing a Brahmin, is purified of stealing gold, is purified of (faults in) what should and should not be done. Therefore, (with the thought): let (this one) be sheltered in Avimukta, one in a stage of life should recite (it) always, or once. By this one gains the knowledge that destroys the ocean of samsara. Therefore, knowing it in this way, one reaches the place of aloneness, reaches the place of aloneness.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 129, page image read twice independently on 2026-12-23 (leaf n141; see README.md), the two reads agreeing on every letter. Witness: the 1925 Adyar print, printed pp. 56 and 57, page image read once on 2026-12-23: has a shorter list in another order (सोऽग्निपूतो भवति स्वर्णस्तेयात् पूतो भवति सुरापानात् पूतो भवति ब्रह्महत्यात् पूतो भवति कृत्याकृत्यात् पूतो भवति, with no वायुपूतो and no आत्मपूतो), reads भवत्यत्याश्रमी for भवत्वित्याश्रमी, and reads फलमश्नुते for पदमश्नुते both times.
