@@ -687,6 +687,39 @@
    "cover": null
   },
   {
+   "id": "Chandogya",
+   "name": "Chandogya Upanishad",
+   "short": "Chandogya",
+   "nav": null,
+   "in_sentence": "the Chandogya Upanishad",
+   "sa": "छान्दोग्योपनिषत्",
+   "attested": "scriptures/upanishads/chandogya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/chandogya-upanishad",
+   "url": "scriptures/chandogya-upanishad",
+   "pigment": "chandogya",
+   "icon": null,
+   "unit": "adhyayas",
+   "numbering": "Cited as adhyaya, khanda and passage: 6.8.7 is passage 7 of khanda 8 of the sixth adhyaya (629 passages in 154 khandas: 104, 82, 95, 78, 88, 69, 51, 62 by adhyaya), as the Vani Vilas print of Shankara's text divides it. Other prints divide a few khandas differently; quote the Sanskrit with the number.",
+   "blurb": "The whole Chandogya Upanishad: Om and the chant, Satyakama and Raikva, the five fires, \"you are that\", Narada and Sanatkumara, and the self in the heart.",
+   "aliases": [
+    "chandogya upanishad",
+    "chhandogya upanishad",
+    "chandogyopanishad",
+    "chandogyopanishat",
+    "chandogya",
+    "chhandogya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "vani-vilas-sankara-works-6-1910",
+    "vani-vilas-sankara-works-7-1910"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",

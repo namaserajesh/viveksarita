@@ -42,6 +42,7 @@ never to use in a group.
 | Upanishads | [Vajrasuchika Upanishad](upanishads/vajrasuchika-upanishad/README.md) | 9 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Vajrasuchika 9`) |
 | Upanishads | [Niralamba Upanishad](upanishads/niralamba-upanishad/README.md) | 40 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Niralamba 16`) |
 | Upanishads | [Sarvasara Upanishad](upanishads/sarvasara-upanishad/README.md) | 21 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | passage number (`Sarvasara 8`) |
+| Upanishads | [Chandogya Upanishad](upanishads/chandogya-upanishad/README.md) | 629 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.khanda.passage (`Chandogya 6.8.7`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -112,6 +113,7 @@ The whole Taittiriya Upanishad (2026-12-14, unreleased) is in the `reading` laye
 The whole Shvetashvatara Upanishad (2026-12-14, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Aitareya Upanishad (2026-12-22, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Kaivalya, Amritabindu, Skanda, Vajrasuchika, Niralamba and Sarvasara Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Chandogya Upanishad (2026-12-23, unreleased) is in the `reading` layer, with no `Guide: yes` lines yet; the Vedic selection keeps its twelve Chandogya excerpts.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -152,6 +154,7 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Vajrasuchika Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 1 (a recorded witness variant with the base kept) | 0 | 0 | 8 (both reads match) |
 | Niralamba Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 13 (a recorded witness variant with the base kept) | 0 | 0 | 27 (both reads match) |
 | Sarvasara Upanishad (whole text, 2026-12-23; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 10 (a recorded witness variant with the base kept) | 0 | 0 | 11 (both reads match) |
+| Chandogya Upanishad (whole text, 2026-12-23; the Vani Vilas print read twice, the Nirnaya Sagar 1925 print once, unreleased) | 163 (a recorded witness variant with the base kept) | 0 | 0 | 466 (both reads match) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |

@@ -8,8 +8,9 @@ Usage: python3 tools/check_meter.py [path ...]   (default: every chapter file un
 Each Sanskrit line in a chapter file is one half-verse (two padas) or, in long meters, one pada.
 
 Folders in NO_METER hold text with no meter to count and are skipped by name: Marathi ovi, as in the Dasbodh, has no
-fixed syllable count (added 2026-11-20), and the Yoga Sutras are prose aphorisms (added 2026-12-02). Every other
-Sanskrit text is checked exactly as before.
+fixed syllable count (added 2026-11-20), the Yoga Sutras are prose aphorisms (added 2026-12-02), and the Chandogya
+Upanishad is prose stored in the print's own line breaks, 629 passages with a handful of quoted verses among them
+(added 2026-12-23). Every other Sanskrit text is checked exactly as before.
 Prose passages keyed with a p (`## 1.p3`) are skipped by their heading (added 2026-11-22).
 
 Known warnings in tools/known.py are keyed by text, heading and count, (registry id, heading, syllables), so a key
@@ -33,8 +34,10 @@ OK = {8, 11, 12, 13, 14, 15, 17, 19, 21,  # single pada (4-line layouts; 13 = pr
       16, 22, 23, 24, 26, 28, 30, 34, 38, 42}  # two padas per line (anustubh 16, tristubh 22, jagati 24 ...)
 
 # Marathi ovi: no fixed count (Dasbodh). Sutra prose: the Yoga Sutras (added 2026-12-02) are aphorisms, not verse, so no
-# syllable count applies to them.
-NO_METER = ('scriptures/marathi-saints/', 'scriptures/darshana/yoga-sutras/')
+# syllable count applies to them. The Chandogya Upanishad (added 2026-12-23) is prose throughout, kept in the print's
+# line breaks; listing its 384 short lines one by one in known.py would hide nothing more and tell the reader less.
+NO_METER = ('scriptures/marathi-saints/', 'scriptures/darshana/yoga-sutras/',
+            'scriptures/upanishads/chandogya-upanishad/')
 # A prose passage numbered with a p (Sarvadarshanasangraha 1.p3, added 2026-11-22) has no meter and is skipped by its
 # heading; its verses are checked as before.
 PROSE_HEADING = re.compile(r'\.p\d+$')
