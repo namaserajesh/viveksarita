@@ -27,9 +27,9 @@ Every edge says how we know it:
 | theme | 41 |
 | verse | 5,106 |
 
-**Repeated lines (derived):** 146 verse pairs share an identical half-line and 74 share a
+**Repeated lines (derived):** 147 verse pairs share an identical half-line and 73 share a
 near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
-200,000 fixed pseudo-random line pairs and 3 of 69 near pairs re-scored against the
+200,000 fixed pseudo-random line pairs and 3 of 68 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);

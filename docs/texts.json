@@ -338,7 +338,7 @@
    "pigment": "mandukya",
    "icon": null,
    "unit": "mantras",
-   "numbering": "Cited by mantra number: 7 is the seventh of the 12 mantras, as the 1910 base print and both witnesses number them. Gaudapada's karikas are not stored; Basu's print divides the mantras into four khandas and numbers the karikas in, so quote the Sanskrit with the number.",
+   "numbering": "Cited by mantra number: 7 is the seventh of the 12 mantras, as the 1910 base print and both witnesses number them. Gaudapada's karikas are stored separately as the Mandukya Karika; Basu's print divides the mantras into four khandas and numbers the karikas in, so quote the Sanskrit with the number.",
    "blurb": "The whole Mandukya Upanishad: twelve mantras on Om and the four quarters of the self, waking, dream, deep sleep and the fourth.",
    "aliases": [
     "mandukya upanishad",
@@ -397,7 +397,7 @@
    "pigment": "prashna",
    "icon": null,
    "unit": "prashnas",
-   "numbering": "Cited as prashna and passage: 3.6 is passage 6 of the third prashna, in the numbering of Shankara's text (67 passages: 16, 13, 12, 11, 7 and 8). The 1910 base print sets no number at 3.9, 3.12, 4.9, 5.7 and 6.8; quote the Sanskrit with the number.",
+   "numbering": "Cited as prashna and passage: 3.6 is passage 6 of the third prashna, in the numbering of Shankara's text (67 passages: 16, 13, 12, 11, 7 and 8). The 1910 base print sets no number at 3.9, 3.12, 4.9, 5.1, 5.7, 6.6 and 6.8; quote the Sanskrit with the number.",
    "blurb": "The whole Prashna Upanishad: six students ask Pippalada six questions, on creation, the breath, deep sleep, Om and the sixteen parts of a person.",
    "aliases": [
     "prashna upanishad",

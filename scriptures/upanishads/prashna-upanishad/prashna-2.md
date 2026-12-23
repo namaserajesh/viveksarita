@@ -1,6 +1,6 @@
 # Prashna Upanishad, prashna 2
 
-The 13 passages of prashna 2 of the Prashna Upanishad, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam; archive.org `wg1059`), the mantras taken from among the commentary, each page image read twice independently on 2026-12-14, with the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`) read once as witnesses. Line breaks follow the print, and marks the scan does not show are supplied from the witnesses, each named on its Check line (see README.md). English: our own meanings, one line per passage.
+The 13 passages of prashna 2 of the Prashna Upanishad, from the 1910 Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya* vol. 4, Srirangam), the mantras taken from among the commentary. Every passage was read twice independently on 2026-12-22 from the clearer second scan of that print (archive.org `dli.ernet.496569`); the scan first used, on 2026-12-14 (archive.org `wg1059`), had lost many dots, and the text here follows the second scan. Witnesses, their page images read on 2026-12-14 and checked again on 2026-12-22: the 1850 Bibliotheca Indica print of Shankara's text (ed. E. Roer, Calcutta; archive.org `in.ernet.dli.2015.345131`) and the 1911 Panini Office print of Madhva's text (ed. B. D. Basu, Allahabad; archive.org `isakenakathapran00basu`). Line breaks follow the print, and the Vedic nasal sign ꣳ is written ं (see README.md). English: our own meanings, one line per passage.
 
 ## 2.1
 
@@ -9,10 +9,10 @@ The 13 passages of prashna 2 of the Prashna Upanishad, from the 1910 Vani Vilas 
 तर एतत्प्रकाशयन्ते कः पुनरेषां वरिष्ठ  
 इति ॥ १ ॥  
 
-EN (ours): Then Bhargava Vaidarbhi asked him: Sir, how many gods uphold a creature, how many light this up, and who among them is the greatest?
+EN (ours): Then Bhargava Vaidarbhi asked him: Sir, how many gods uphold a creature, which of them light this up, and who among them is the greatest?
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 251 (leaf 270), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in हैनं, प्रजां, एषां; visarga in वैदर्भिः (half printed), देवाः, कः (half printed). Witnesses: Roer PDF 182-183: agrees in words, भगवन्, कतर एतत् divided; Basu PDF 174: agrees.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 251, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 250), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 269), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 182-183: agrees in words. Basu PDF 174: agrees.
 
 ## 2.2
 
@@ -21,10 +21,10 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 251 (le
 श्रोत्रं च । ते प्रकाश्याभिवदन्ति वयमेत-  
 द्बाणमवष्टभ्य विधारयामः ॥ २ ॥  
 
-EN (ours): He said to him: Space is that god, and wind, fire, water, earth, speech, mind, eye and ear; having shown their power they boast, each saying, We hold this body up and keep it standing.
+EN (ours): He said to him: Space is that god, and wind, fire, water, earth, speech, mind, eye and ear; having shown (their power) they boast: We hold this body up and keep it standing.
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 251-252 (leaf 270-271), page image read twice independently on 2026-12-14, the two reads differing as follows: letter diff settled: B द्धाणम् unclear, A and both witnesses द्बाणम्. Marks the scan does not show, supplied from the witnesses: visarga in आपः, चक्षुः, विधारयामः (half printed). Witnesses: Roer PDF 183-184: agrees in words, होवाचाकाशो joined, श्रोत्रञ्च; Basu PDF 174: agrees in words, होवाचाकाशो joined.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 251-252, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 250-251), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 269-270), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Both read the small conjunct द्बा with ब. Witnesses, page images checked again on 2026-12-22: Roer PDF 183-184: agrees in words, होवाचाकाशो joined, श्रोत्रञ्च spelling. Basu PDF 174: agrees in words, होवाचाकाशो joined.
 
 ## 2.3
 
@@ -35,8 +35,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 251-252
 
 EN (ours): Breath, the greatest, said to them: Do not fall into delusion; I alone, dividing myself five ways, hold this body up and keep it standing. They did not believe it.
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 252 (leaf 271), page image read twice independently on 2026-12-14, the two reads differing as follows: letter diff settled: A मोहमापपद्यथ with doubled प, B and both witnesses मोहमापद्यथ; B द्धाणम् as 2.2. Marks the scan does not show, supplied from the witnesses: visarga in वरिष्ठः, बभूवुः; anusvara in आत्मानं. Witnesses: Roer PDF 184-185: ends at विधारयामीति, तेऽश्रद्दधाना बभूवुः opening 2.4, reads तान् वरिष्ठः, मा मोहमापद्यथाऽहम् divided; Basu PDF 175: ends at विधारयामीति, तेऽश्रद्दधाना बभूवुः opening 2.4.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 252, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 251), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 270), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Both read the small conjunct द्बा with ब. Witnesses, page images checked again on 2026-12-22: Roer PDF 184-185: agrees in words, but ends the passage at विधारयामीति, so that तेऽश्रद्दधाना बभूवुः opens 2.4. Basu PDF 175: agrees in words, with the same division as Roer.
 
 ## 2.4
 
@@ -45,18 +45,18 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 252 (le
 स्मिंश्च प्रतिष्ठमाने सर्व एव प्रातिष्ठन्ते ।  
 तद्यथा मक्षिका मधुकरराजानमुत्क्रामन्तं  
 सर्वा एवोत्क्रामन्ते तस्मिंश्च प्रतिष्ठ-  
-माने सर्वा एव प्रातिष्ठन्त एवं वाङ्मनः  
-चक्षुः श्रोत्रं च ते प्रीताः प्राणं स्तुवन्-  
+माने सर्वा एव प्रातिष्ठन्त एवं वाङ्मन-  
+श्चक्षुः श्रोत्रं च ते प्रीताः प्राणं स्तुन्व-  
 न्ति ॥ ४ ॥  
 
 EN (ours): Out of pride it made as if to rise up and go out; as it went out, all the others went out, and as it settled back, all the others settled back, as bees go out when their king goes out and settle when he settles. So speech, mind, eye and ear, pleased, praise breath.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 253 (leaf 272), page image read twice independently on 2026-12-14, the two reads differing as follows: letter diff settled: A स्तुन्चन्ति unclear, B and both witnesses स्तुवन्ति. Marks the scan does not show, supplied from the witnesses: anusvara in उत्क्रामन्तं, एवं, प्राणं; visarga in वाङ्मनः, चक्षुः, प्रीताः. Witnesses: Roer PDF 185: reads उत्क्रमत for उत्क्रामत, प्रातिष्ठन्ते and प्रातिष्ठन्त as base, श्रोत्रञ्च; Basu PDF 176: reads उत्क्रमत, प्रतिष्ठन्ते for प्रातिष्ठन्ते, एवमस्मिंश्च for तस्मिंश्च (second), प्रतिष्ठ त unclear.
+Check: base: the 1910 Vani Vilas print, printed p. 253, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 252), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 271), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: वाङ्मनश्चक्षुः for वाङ्मनः चक्षुः, and स्तुन्वन्ति for स्तुवन्-/न्ति. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. The print writes the Vedic nasal sign in तस्मिꣳश्च (twice), written ं here. Witnesses, page images checked again on 2026-12-22: Roer PDF 185: reads उत्क्रमत for उत्क्रामत; otherwise agrees in words, including स्तुन्वन्ति and वाङ्मनश्चक्षुः. Basu PDF 176: reads उत्क्रमत for उत्क्रामत, प्रतिष्ठन्ते for प्रातिष्ठन्ते, एवमस्मिंश्च for the second तस्मिंश्च, and प्रतिष्ठ त (a letter dropped) for प्रातिष्ठन्त; has वाङ्मनश्चक्षुः and स्तुन्वन्ति as the base does (स्तुवन्ति in its gloss). Both witnesses open the passage with तेऽश्रद्दधाना बभूवुः (see 2.3).
 
 ## 2.5
 
-एषोऽग्निस्तपत्येष सूर्यः  
+एषोऽग्निस्तपत्येष सूर्य  
 एष पर्जन्यो मघवानेष वायुः ।  
 एष पृथिवी रयिर्देवः  
 सदसच्चामृतं च यत् ॥ ५ ॥  
@@ -64,7 +64,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 253 (le
 EN (ours): It burns as fire, it is the sun, it is the rain cloud, the mighty one, the wind; it is earth and matter and god, what is and what is not, and the deathless.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 254 (leaf 273), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in सूर्यः, वायुः, देवः (half printed in A, absent in B); anusvara in अमृतं. Witnesses: Roer PDF 186: सूर्य, वायुरेष without visarga, अमृतञ्च; Basu PDF 177: सूर्य, वायुरेष without visarga, देवः.
+Check: base: the 1910 Vani Vilas print, printed p. 254, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 253), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 272), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: सूर्य एष, without visarga, for सूर्यः एष. The other marks supplied from the witnesses on 2026-12-14 are printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 186: agrees in words, वायुरेष joined, सदसच्चामृतञ्च spelling. Basu PDF 177: reads सदासच्चामृतं for सदसच्चामृतं, a likely misprint (its gloss has सदसत्); otherwise agrees in words, वायुरेष joined.
 
 ## 2.6
 
@@ -75,8 +75,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 254 (le
 
 EN (ours): As spokes are fixed in the hub of a wheel, so everything is fixed in breath: the Rig verses, the Yajus formulas, the Saman chants, the sacrifice, the warrior order and the priestly order.
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 254-255 (leaf 273-274), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in यज्ञः; anusvara in क्षत्रं. Witnesses: Roer PDF 186: agrees in words, प्रतिष्ठितं, यजूँषि; Basu PDF 177: agrees.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 254-255, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 253-254), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 272-273), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. The print writes the Vedic nasal sign in यजूꣳषि, written ं here. Witnesses, page images checked again on 2026-12-22: Roer PDF 186: agrees in words, प्रतिष्ठितं spelling, writing the Vedic nasal sign in यजूꣳषि as the base does. Basu PDF 177: agrees, writing यजूꣳषि as the base does.
 
 ## 2.7
 
@@ -88,7 +88,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 254-255
 EN (ours): As Prajapati you move in the womb and you yourself are born again; to you, breath, these creatures bring their offerings, to you who stand firm with the other breaths.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 255 (leaf 274), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in तुभ्यं, बलिं; visarga in प्राणः, यः. Witnesses: Roer PDF 186-187: reads प्रजास्त्वमा for प्रजास्त्विमा; Basu PDF 177: agrees in words.
+Check: base: the 1910 Vani Vilas print, printed p. 255, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 254), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 273), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 in तुभ्यं, बलिं and यः are printed in the second scan; the visarga then named in प्राणः is not, and the print has प्राण. Witnesses, page images checked again on 2026-12-22: Roer PDF 186-187: reads प्राणः for प्राण; otherwise agrees in words, including प्रजास्त्विमा. Basu PDF 177: reads प्राणः for प्राण in the mantra, प्राण in its gloss; its note (PDF 178) gives Madhva's reading as तुभ्यं प्राण प्रजास् त्विमः यत् प्राणैः प्रतितिष्ठसि.
 
 ## 2.8
 
@@ -99,8 +99,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 255 (le
 
 EN (ours): You are the best bearer of offerings for the gods and the first offering for the fathers; you are the true work of the seers, of the Atharvangirasas.
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 256 (leaf 275), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in वह्नितमः; anusvara in पितॄणां, ऋषीणां, चरितं. Witnesses: Roer PDF 187: agrees in words, ऋषीणाञ्चरितं joined; Basu PDF 178: agrees, पितृणां spelling.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 256, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 255), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 274), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 187: agrees in words, ऋषीणाञ्चरितं joined. Basu PDF 178: agrees, पितृणां spelling.
 
 ## 2.9
 
@@ -111,20 +111,20 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 256 (le
 
 EN (ours): Breath, you are Indra in your brightness and Rudra the protector; you move in the sky, and you are the sun, lord of lights.
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 256-257 (leaf 275-276), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in त्वं (both), ज्योतिषां. Witnesses: Roer PDF 187-188: agrees in words, ज्योतिषाम्पतिः; Basu PDF 179: reads प्राणतेजसा joined.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 256-257, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 255-256), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 274-275), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 187-188: agrees in words, ज्योतिषाम्पतिः joined. Basu PDF 179: agrees in words, प्राणतेजसा joined.
 
 ## 2.10
 
-यदा त्वमभिवर्षस्य-  
-थेमाः प्राण ते प्रजाः ।  
+यदा त्वमभिवर्षसि  
+अथेमाः प्राण ते प्रजाः ।  
 आनन्दरूपास्तिष्ठन्ति  
 कामायान्नं भविष्यतीति ॥ १० ॥  
 
 EN (ours): When you rain down, breath, these creatures of yours stand full of joy, thinking there will be food as they wish.
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 257 (leaf 276), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: visarga in इमाः (half printed). Witnesses: Roer PDF 188: agrees in words; Basu PDF 179: agrees.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 257, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 256), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 275), is known to have lost dots. Corrected on 2026-12-22 to what the print shows: अभिवर्षसि / अथेमाः, set apart over the line end, for the witnesses' joined अभिवर्षस्य-/थेमाः. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 188: agrees in words, अभिवर्षस्यथेमाः joined by sandhi. Basu PDF 179: agrees in words, अभिवर्षस्यथेमाः joined by sandhi.
 
 ## 2.11
 
@@ -136,7 +136,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 257 (le
 EN (ours): Breath, you are the vratya, the one seer, the eater of all, the true lord; we give what you eat, and you, Matarishvan, are our father.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 258 (leaf 277), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in त्वं (both). Witnesses: Roer PDF 189: reads प्राणैकऋषिरत्ता; Basu PDF 179: reads प्राणैकऋषिरत्ता, मातरिश्वनः for मातरिश्व नः.
+Check: base: the 1910 Vani Vilas print, printed p. 258, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 257), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 276), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 189: reads प्राणैकऋषिरत्ता for प्राणैकर्षिरत्ता. Basu PDF 179: reads प्राणैकऋषिरत्ता, and मातरिश्वनः for मातरिश्व नः.
 
 ## 2.12
 
@@ -147,8 +147,8 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 258 (le
 
 EN (ours): Make kind that form of yours which stands in speech, in the ear and in the eye and runs through the mind; do not go out.
 
-Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 258 (leaf 277), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in संतता, शिवां, तां. Witnesses: Roer PDF 189-190: agrees in words, सन्तता spelling; Basu PDF 180: agrees.
+Status: print-checked  
+Check: base: the 1910 Vani Vilas print, printed p. 258, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 257), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 276), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 189-190: agrees in words, सन्तता spelling. Basu PDF 180: agrees.
 
 ## 2.13
 
@@ -160,4 +160,4 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 258 (le
 EN (ours): All this is in the power of breath, whatever stands in the third heaven; guard us as a mother guards her children, and give us prosperity and wisdom.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 259 (leaf 278), page image read twice independently on 2026-12-14, the two reads agreeing on every letter and differing only at marks the scan does not show. Marks the scan does not show, supplied from the witnesses: anusvara in इदं, प्रज्ञां. Witnesses: Roer PDF 190: agrees in words, प्रतिष्ठितं, प्रज्ञाञ्च; Basu PDF 180: omits न before इति.
+Check: base: the 1910 Vani Vilas print, printed p. 259, page image read twice independently on 2026-12-22 from the second scan, archive.org `dli.ernet.496569` (leaf 258), the two reads agreeing on every letter. The scan first used, archive.org `wg1059` (leaf 277), is known to have lost dots. The marks supplied from the witnesses on 2026-12-14 are all printed in the second scan. Witnesses, page images checked again on 2026-12-22: Roer PDF 190: agrees in words, प्रतिष्ठितं and प्रज्ञाञ्च spelling. Basu PDF 180: omits न before इति (its gloss has नः); otherwise agrees.
