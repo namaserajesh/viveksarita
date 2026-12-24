@@ -720,6 +720,192 @@
    "cover": null
   },
   {
+   "id": "Akshi",
+   "name": "Akshi Upanishad",
+   "short": "Akshi",
+   "nav": null,
+   "in_sentence": "the Akshi Upanishad",
+   "sa": "अक्ष्युपनिषत्",
+   "attested": "scriptures/upanishads/akshi-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/akshi-upanishad",
+   "url": "scriptures/akshi-upanishad",
+   "pigment": "akshi",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by khanda and passage: 2.4 is verse 4 of the second khanda of the 1921 Adyar print, and 1.1 is the prose of the first. The 1925 Nirnaya Sagar print counts 49 verses where this one has 48, so quote the Sanskrit with the number.",
+   "blurb": "The whole Akshi Upanishad: Samkriti praises the sun with a prayer for sight, then asks for the knowledge of Brahman and is taught seven stages of yoga and a meditation on Om.",
+   "aliases": [
+    "akshi upanishad",
+    "akshyupanishad",
+    "akshyupanishat",
+    "akshi",
+    "aksi upanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Adhyatma",
+   "name": "Adhyatma Upanishad",
+   "short": "Adhyatma",
+   "nav": null,
+   "in_sentence": "the Adhyatma Upanishad",
+   "sa": "अध्यात्मोपनिषत्",
+   "attested": "scriptures/upanishads/adhyatma-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/adhyatma-upanishad",
+   "url": "scriptures/adhyatma-upanishad",
+   "pigment": "adhyatma",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by part and passage: 2.12 is number 12 of the 71 that follow the opening prose in the 1921 Adyar print, and 1.1 is that prose. The 1925 Nirnaya Sagar print counts 69 verses, so quote the Sanskrit with the number.",
+   "blurb": "The whole Adhyatma Upanishad: the one unborn self within all beings, how to remove the sense of I and mine from what is not the self, and who is liberated while living.",
+   "aliases": [
+    "adhyatma upanishad",
+    "adhyatmopanishad",
+    "adhyatmopanishat",
+    "adhyatma"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Pranagnihotra",
+   "name": "Pranagnihotra Upanishad",
+   "short": "Pranagnihotra",
+   "nav": null,
+   "in_sentence": "the Pranagnihotra Upanishad",
+   "sa": "प्राणाग्निहोत्रोपनिषत्",
+   "attested": "scriptures/upanishads/pranagnihotra-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/pranagnihotra-upanishad",
+   "url": "scriptures/pranagnihotra-upanishad",
+   "pigment": "pranagnihotra",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 22 is the twenty-second of the 23 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the text into four parts and leaves most of it unnumbered, so quote the Sanskrit with the number.",
+   "blurb": "The whole Pranagnihotra Upanishad: a meal offered as a sacrifice to the five breaths, and the parts of the rite found within the body, with the self as the sacrificer.",
+   "aliases": [
+    "pranagnihotra upanishad",
+    "pranagnihotropanishad",
+    "pranagnihotropanishat",
+    "pranagnihotra",
+    "prana agnihotra upanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Mudgala",
+   "name": "Mudgala Upanishad",
+   "short": "Mudgala",
+   "nav": null,
+   "in_sentence": "the Mudgala Upanishad",
+   "sa": "मुद्गलोपनिषत्",
+   "attested": "scriptures/upanishads/mudgala-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/mudgala-upanishad",
+   "url": "scriptures/mudgala-upanishad",
+   "pigment": "mudgala",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by khanda and passage: 2.4 is passage 4 of the second khanda of the 1921 Adyar print. The 1925 Nirnaya Sagar print numbers only the nine opening verses and runs each later khanda on as one passage, so quote the Sanskrit with the number.",
+   "blurb": "The whole Mudgala Upanishad: what the verses of the Purusha Sukta teach, the one god who is born in many ways, and how the highest person becomes the living being.",
+   "aliases": [
+    "mudgala upanishad",
+    "mudgalopanishad",
+    "mudgalopanishat",
+    "mudgala"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Paingala",
+   "name": "Paingala Upanishad",
+   "short": "Paingala",
+   "nav": null,
+   "in_sentence": "the Paingala Upanishad",
+   "sa": "पैङ्गलोपनिषत्",
+   "attested": "scriptures/upanishads/paingala-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/paingala-upanishad",
+   "url": "scriptures/paingala-upanishad",
+   "pigment": "paingala",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by adhyaya and passage: 4.15 is passage 15 of the fourth adhyaya of the 1921 Adyar print. The 1925 Nirnaya Sagar print leaves the first two adhyayas unnumbered and counts the others differently, so quote the Sanskrit with the number.",
+   "blurb": "The whole Paingala Upanishad: Yajnavalkya teaches Paingala how the world and the living being arise, the bodies and states, the great sayings, and how the knower lives.",
+   "aliases": [
+    "paingala upanishad",
+    "paingalopanishad",
+    "paingalopanishat",
+    "paingala"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Shukarahasya",
+   "name": "Shukarahasya Upanishad",
+   "short": "Shukarahasya",
+   "nav": null,
+   "in_sentence": "the Shukarahasya Upanishad",
+   "sa": "शुकरहस्योपनिषत्",
+   "attested": "scriptures/upanishads/shukarahasya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/shukarahasya-upanishad",
+   "url": "scriptures/shukarahasya-upanishad",
+   "pigment": "shukarahasya",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 22 is the twenty-second of the 53 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print starts its count twice and leaves the middle part mostly unnumbered, so quote the Sanskrit with the number.",
+   "blurb": "The whole Shukarahasya Upanishad: Shiva teaches Shuka the four great sayings, the rite for repeating them and what they mean, and Shuka gives up all he has and goes.",
+   "aliases": [
+    "shukarahasya upanishad",
+    "shukarahasyopanishad",
+    "shukarahasyopanishat",
+    "shukarahasya",
+    "shuka rahasya upanishad",
+    "sukarahasya upanishad",
+    "rahasya upanishad",
+    "rahasyopanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",

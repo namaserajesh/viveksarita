@@ -149,6 +149,8 @@ Places the translator marked as uncertain, looked at again in the stage 5 review
   changed: none; the counts stay 13 and 2. Check lines corrected: none. Notes added or corrected: 5, 7, 10, 14, the
   opening line (15 passages, verse and prose), the sentence on how the two prints differ, and in the terms नारायण
   added and two words that do not stand in this text taken out. Caution leads added: 1 (and 4 to 5), 10, 11, 15. No Sanskrit was changed.
+- **2026-12-24, one closing, one English.** 15: इत्युपनिषत् is now "This is the Upanishad.", as in the other short
+  Upanishads; it was "So (ends) the Upanishad." No Sanskrit was changed.
 
 ## Not yet done
 
