@@ -503,6 +503,190 @@
    "cover": null
   },
   {
+   "id": "Kaivalya",
+   "name": "Kaivalya Upanishad",
+   "short": "Kaivalya",
+   "nav": null,
+   "in_sentence": "the Kaivalya Upanishad",
+   "sa": "कैवल्योपनिषत्",
+   "attested": "scriptures/upanishads/kaivalya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/kaivalya-upanishad",
+   "url": "scriptures/kaivalya-upanishad",
+   "pigment": "kaivalya",
+   "icon": null,
+   "unit": "verses",
+   "numbering": "Cited by passage number: 16 is the sixteenth of the 24 passages of the 1925 Nirnaya Sagar print. The Adyar print counts 26, so quote the Sanskrit with the number.",
+   "blurb": "The whole Kaivalya Upanishad: Ashvalayana asks for the knowledge of Brahman and is taught meditation on the Lord in the heart, and the self as the witness without a second.",
+   "aliases": [
+    "kaivalya upanishad",
+    "kaivalyopanishad",
+    "kaivalyopanishat",
+    "kaivalya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "nirnaya-sagar-108-upanishads-1925"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Amritabindu",
+   "name": "Amritabindu Upanishad",
+   "short": "Amritabindu",
+   "nav": null,
+   "in_sentence": "the Amritabindu Upanishad",
+   "sa": "अमृतबिन्दूपनिषत्",
+   "attested": "scriptures/upanishads/amritabindu-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/amritabindu-upanishad",
+   "url": "scriptures/amritabindu-upanishad",
+   "pigment": "amritabindu",
+   "icon": null,
+   "unit": "verses",
+   "numbering": "Cited by verse number: 12 is the twelfth of the 22 verses, as both prints number them. The 1925 base print heads the text Brahmabindu; quote the Sanskrit with the number.",
+   "blurb": "The whole Amritabindu Upanishad: the mind alone is the cause of bondage and liberation, and the one self is seen as many, like the moon in water.",
+   "aliases": [
+    "amritabindu upanishad",
+    "amritabindupanishad",
+    "amritabindu",
+    "amrita bindu upanishad",
+    "brahmabindu upanishad",
+    "brahmabindu"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "nirnaya-sagar-108-upanishads-1925"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Skanda",
+   "name": "Skanda Upanishad",
+   "short": "Skanda",
+   "nav": null,
+   "in_sentence": "the Skanda Upanishad",
+   "sa": "स्कन्दोपनिषत्",
+   "attested": "scriptures/upanishads/skanda-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/skanda-upanishad",
+   "url": "scriptures/skanda-upanishad",
+   "pigment": "skanda",
+   "icon": null,
+   "unit": "verses",
+   "numbering": "Cited by verse number: 6 is the sixth of the 15 verses, as both prints number them. Quote the Sanskrit with the number.",
+   "blurb": "The whole Skanda Upanishad: Shiva and Vishnu are each the heart of the other, the living being is Shiva, and the body is the house of a god.",
+   "aliases": [
+    "skanda upanishad",
+    "skandopanishad",
+    "skandopanishat",
+    "skanda"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "nirnaya-sagar-108-upanishads-1925"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Vajrasuchika",
+   "name": "Vajrasuchika Upanishad",
+   "short": "Vajrasuchika",
+   "nav": null,
+   "in_sentence": "the Vajrasuchika Upanishad",
+   "sa": "वज्रसूचिकोपनिषत्",
+   "attested": "scriptures/upanishads/vajrasuchika-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/vajrasuchika-upanishad",
+   "url": "scriptures/vajrasuchika-upanishad",
+   "pigment": "vajrasuchika",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 9 is the last of the 9 passages of the 1921 Adyar print; the 1925 Nirnaya Sagar print leaves the prose unnumbered, so quote the Sanskrit with the number.",
+   "blurb": "The whole Vajrasuchika Upanishad: who is called a Brahmin? It sets aside the living being, the body, birth, knowledge, action and the righteous person, and answers: the one who has directly realized the self.",
+   "aliases": [
+    "vajrasuchika upanishad",
+    "vajrasuchi upanishad",
+    "vajrasuchikopanishad",
+    "vajrasuchika",
+    "vajrasuchi"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Niralamba",
+   "name": "Niralamba Upanishad",
+   "short": "Niralamba",
+   "nav": null,
+   "in_sentence": "the Niralamba Upanishad",
+   "sa": "निरालम्बोपनिषत्",
+   "attested": "scriptures/upanishads/niralamba-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/niralamba-upanishad",
+   "url": "scriptures/niralamba-upanishad",
+   "pigment": "niralamba",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 16 is the sixteenth of the 40 passages of the 1921 Adyar print; the 1925 Nirnaya Sagar print leaves the prose unnumbered, so quote the Sanskrit with the number.",
+   "blurb": "The whole Niralamba Upanishad: forty short answers to what Brahman, the living being, bondage, liberation, heaven, hell and the true renouncer are.",
+   "aliases": [
+    "niralamba upanishad",
+    "niralambopanishad",
+    "niralambopanishat",
+    "niralamba"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Sarvasara",
+   "name": "Sarvasara Upanishad",
+   "short": "Sarvasara",
+   "nav": null,
+   "in_sentence": "the Sarvasara Upanishad",
+   "sa": "सर्वसारोपनिषत्",
+   "attested": "scriptures/upanishads/sarvasara-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/sarvasara-upanishad",
+   "url": "scriptures/sarvasara-upanishad",
+   "pigment": "sarvasara",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 8 is the eighth of the 21 passages of the 1921 Adyar print; the 1925 Nirnaya Sagar print leaves the prose unnumbered, so quote the Sanskrit with the number.",
+   "blurb": "The whole Sarvasara Upanishad: what bondage and liberation are, the three states and the fourth, the five sheaths, the witness and the inner ruler.",
+   "aliases": [
+    "sarvasara upanishad",
+    "sarvasaropanishad",
+    "sarvasaropanishat",
+    "sarvasara",
+    "sarvopanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",
