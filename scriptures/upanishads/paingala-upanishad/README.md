@@ -5,9 +5,9 @@ The *Paingala Upanishad*: 74 passages in four adhyayas, prose and verse mixed, a
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text पैङ्गलोपनिषत्, so the registry's Devanagari title is पैङ्गलोपनिषत्. The 1925 print
 adds ॥ ६२ ॥, its number in that book, and closes the text इति पैङ्गलोपनिषत्समाप्ता. The Adyar print has no closing
@@ -20,15 +20,15 @@ Guide with a `Guide: yes` line.
 ## Introduction (DRAFT, not yet approved)
 
 > Paingala serves Yajnavalkya for twelve years and then asks about aloneness (1.1). The first chapter begins with
-> being alone, which is Brahman (1.2), and describes the unfolding of the world from root nature through the elements,
-> until the Lord enters the bodies and becomes a living being (1.3 to 1.12). The second explains the three bodies and
-> five sheaths (2.2 to 2.4), then waking, dream, deep sleep, fainting and death (2.11 to 2.15), and ends with inquiry
-> as the way out of bondage (2.18). The third takes up the great sayings (3.2, 3.3), hearing, reflection, deep
-> meditation and samadhi (3.4), and liberation while living and without the body (3.5, 3.11). The fourth describes the
-> knower: the chariot (4.3, 4.4), life while begun karma lasts (4.6), death without rites (4.7 to 4.10), and the
-> oneness of the living self and the highest self (4.15). It sets meditation above long discipline and study (4.21 to
-> 4.23), says that mine binds and not mine frees (4.26), and closes with the fruits of study and two verses on
-> Vishnu's highest place (4.29 to 4.31).
+> being, one only, which is Brahman (1.2), and describes the unfolding of the world from root nature through the
+> elements, until the Lord enters the bodies and becomes a living being (1.3 to 1.12). The second explains the three
+> bodies and five sheaths (2.2 to 2.4), then waking, dream, deep sleep, fainting and death (2.11 to 2.15), and ends
+> with inquiry as the way out of bondage (2.18). The third takes up the great sayings (3.2, 3.3), hearing, reflection,
+> deep meditation and samadhi (3.4), and liberation while living and without the body (3.5, 3.11). The fourth
+> describes the knower: the chariot (4.3, 4.4), life while begun karma lasts (4.6), the knower's death and the rites
+> that are not needed (4.7 to 4.10), and the oneness of the living self and the highest self (4.15). It sets
+> meditation above long discipline and study (4.21 to 4.23), says that the thought "Mine" binds and the thought "Not
+> mine" frees (4.26), and closes with the fruits of study and two verses on Vishnu's highest place (4.29 to 4.31).
 
 ## Numbering
 
@@ -42,8 +42,9 @@ unnumbered, so its numbers cannot be used. The sense runs on from 3.9 through 3.
 ## Edition and conventions
 
 - **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
-  commentary, printed pp. 192 to 216. It is chosen as the base because it numbers every passage, while the 1925
-  Nirnaya Sagar print leaves some or all of this text without numbers or divides it differently (see Numbering).
+  commentary, printed pp. 192 to 216. It is chosen as the base because it numbers every passage except 4.18, while the
+  1925 Nirnaya Sagar print leaves the first two adhyayas unnumbered and numbers only part of the other two, divided
+  differently.
 - **The scan.** Read from archive.org `wg1243`, leaves n225 to n249 (leaf = printed page plus 33). Both readers opened
   the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
@@ -59,8 +60,9 @@ unnumbered, so its numbers cannot be used. The sense runs on from 3.9 through 3.
   lines of the four adhyayas (प्रथमोऽध्यायः, इति प्रथमोऽध्यायः and so on), the editor's topic headings above the
   passages, his footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing lines.
 - **Readings that look odd, kept as printed:** गोचारान् in 4.4, with a clear long vowel, where the 1925 print has
-  गोचरान्; परोक्ष्यशबलः in 3.3, where it has पारोक्ष्यशबलः; and स्वेस्वेतर in 1.7, where it has स्वस्वेतर. Both
-  readers saw the same letters in all three.
+  गोचरान्; परोक्ष्यशबलः in 3.3, where it has पारोक्ष्यशबलः; स्वेस्वेतर in 1.7, where it has स्वस्वेतर; and रजोद्रिक्ता
+  in 1.5 and तमोद्रिक्ता in 1.6, where regular sandhi would give रजउद्रिक्ता and तमउद्रिक्ता. Both readers saw the
+  same letters in all five.
 - **Uneven spelling in the print, kept:** 2.3 has भूतसत्वतुरीय with a single त् a few lines after भूतसत्त्वांश, and
   रजोंश without the avagraha that 1.8 has in रजोंऽशां.
 - **Letter forms:** the print's sorts for न्त्र, क्त्र and प्त्य do not look like the modern forms (they come close to
@@ -90,7 +92,8 @@ A difference of spelling, sandhi, avagraha, word division, danda or question mar
 status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
 rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
 readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
-again on the page image (2 place(s) in this text; see the Corrections log).
+again on the page image (two places in this text; see the Corrections log). The page or pages named for the witness
+are those of its own passage that holds the words, so two neighboring passages here can name the same page turn.
 
 **Passages where the witness differs in words, the base kept:** 1.2, 1.3, 1.7, 1.9, 1.10, 1.11, 1.12, 2.2, 2.3, 2.11,
 2.12, 2.17, 3.1, 3.3, 3.4, 3.5, 4.1, 4.3, 4.4, 4.21, 4.25. Each reading is on that passage's Check line.
@@ -105,17 +108,28 @@ Terms fixed for this text: साक्षिन् is "witness"; चैतन�
 अव्यक्त is "the unmanifest"; महत् is "the great"; अहंकार is "the sense of I"; आवरणशक्ति, विक्षेपशक्ति, स्थूलशक्ति is
 "covering power, projecting power, gross power"; अभिमानिन्, अभिमान is "identifies himself with; taking as oneself";
 अधिष्ठा is "preside over"; ब्रह्माण्ड is "Brahma-egg"; भुवन is "realm"; समष्टि, व्यष्टि is "collective (or: taken
-together), individual"; अन्तःकरण is "the inner instrument"; बुद्धि is "intellect"; चित्त, चेतस् is "thought"; वृत्ति
-is "function; movement (of thought) in 3.5"; अज्ञान is "not knowing"; विज्ञान is "understanding"; कर्मन् is "karma;
-action in कर्मेन्द्रिय, work in 1.11 and 4.1, rites in 4.24"; अवस्था is "state"; विश्व, तैजस, प्राज्ञ is "Vishva,
-Taijasa, Prajna"; सूत्रात्मन् is "the thread-self"; व्यावहारिक, प्रातिभासिक, पारमार्थिक is "of everyday dealings, of
-mere appearance, of highest reality"; परमात्मन्, प्रत्यगात्मन्, अन्तरात्मन् is "the highest self, the inward self, the
-inner self"; विचार is "inquiry"; अनुसंधान is "dwelling on"; अध्यारोप, अपवाद is "false attribution, its removal";
-महावाक्य is "great saying"; वाच्य, लक्ष्य is "what a word states, what it points to"; परोक्ष, अपरोक्ष is "indirect,
-direct"; कूटस्थ is "immovable"; अव्यय is "unfailing"; पद is "place in परमं पदम्; state in 3.11 and 4.12; word in 3.3
-and 4.25"; ज्ञानिन् is "the knower"; तत्त्व is "the real"; तीर्थ is "sacred ford"; पर, परम is "supreme, highest";
-उन्मनीभाव is "the state beyond mind"; घटीयन्त्र is "a wheel of water pots". Where they occur, the library's shared
-choices hold (आत्मन् "self", ब्रह्म "Brahman", प्राण "breath", पुरुष "person"). Words in parentheses are supplied.
+together), individual"; अन्तःकरण is "the inner instrument"; करण is "instrument"; इन्द्रिय is "organ; sense in 4.4 and
+4.5"; बुद्धि is "intellect"; चित्त, चेतस् is "thought"; वृत्ति is "function; movement (of thought) in 3.5"; अज्ञान is
+"not knowing"; विज्ञान is "understanding"; कर्मन् is "karma; action in कर्मेन्द्रिय, work in 1.11 and 4.1, rites in
+4.24"; अवस्था is "state"; विश्व, तैजस, प्राज्ञ is "Vishva, Taijasa, Prajna"; सूत्रात्मन् is "the thread-self";
+व्यावहारिक, प्रातिभासिक, पारमार्थिक is "of everyday dealings, of mere appearance, of highest reality"; परमात्मन्,
+प्रत्यगात्मन्, अन्तरात्मन् is "the highest self, the inward self, the inner self"; विचार is "inquiry"; अनुसंधान is
+"dwelling on"; अध्यारोप, अपवाद is "false attribution, its removal"; महावाक्य is "great saying"; वाच्य, लक्ष्य is "what
+a word states, what it points to"; परोक्ष, अपरोक्ष is "indirect, direct"; कूटस्थ is "immovable"; अव्यय is
+"undecaying"; पद is "place in परमं पदम्; state in 3.11 and 4.12; word in 3.3 and 4.25"; ज्ञानिन् is "the knower";
+तत्त्व is "the real; principle in महत्तत्त्व (1.5)"; तीर्थ is "sacred ford"; पर, परम is "supreme, highest"; उन्मनीभाव
+is "the state beyond mind"; घटीयन्त्र is "a wheel of water pots". The library's shared choices hold for आत्मन् "self",
+प्राण "breath", पुरुष "person". Words in parentheses are supplied.
+
+**Words shared with other stored texts.** The first sentence of the teaching in 1.2 is the opening of Chandogya 6.2.1,
+and the sentences on the elements in 1.6 are those of Taittiriya 2.1. 3.3 to 3.5 run closely with Adhyatma 2.30 to
+2.40, which says much the same in verse; "the womb of the world", "the word That", "the word You" and "amalaka" are
+the same in both, and some other terms differ. The first three quarters of 3.12 are those of Katha 1.3.15; 4.3 is
+Katha 1.3.3, and the first halves of 4.4 and 4.5 are the two halves of Katha 1.3.4, but for one word in each. The end
+of 4.20 is also the end of Mandukya Karika 3.35, and the second half of 4.26 is that of Karika 3.31 but for one word
+(उन्मनीभावे here, अमनीभावे there). The first half of 4.27 is the second half of Amritabindu 4 but for one ending. The
+first three sentences of 4.29 are also in Mudgala 4.10. 4.30 is the same verse as Skanda 14, and 4.31 is the verse in
+Skanda 15, which adds closing words of its own.
 
 Notes on single lines:
 
@@ -132,8 +146,8 @@ Notes on single lines:
 - **1.5:** महत् is "the great", the first product of root nature. रजस् is the quality of stir. विक्षेपशक्ति is
   "projecting power". अभिमानिन् is one who takes a thing to be himself: "identifies himself with".
 - **1.6:** तमस् is the quality of darkness. अहंकार is "the sense of I". प्रधानपुरुष is "the foremost person"; प्रधान
-  is also a name for primal matter, so "the person of primal matter" is possible. The sentence on the elements repeats
-  Taittiriya 2.1.
+  is also a name for primal matter, so "the person of primal matter" is possible. The sentences on the elements repeat
+  Taittiriya 2.1 and carry the English they have there.
 - **1.7:** जगद्योनि, "the womb of the world", is the Lord. "(divided one half of each)" is supplied: each element
   keeps one half and takes an eighth from each of the other four, which is the making fivefold (पञ्चीकरण). ब्रह्माण्ड
   is "Brahma-egg", a whole universe; भुवन is "realm". गोलक means a globe, and in Vedanta also the bodily seat of a
@@ -153,8 +167,10 @@ Notes on single lines:
   as oneself".
 - **2.3:** आसन, "the seat", is the anus, the place of the down-breath. The two lists of five for the inner instrument
   do not run in the same order in the print, and the line keeps the print's order. अनुसंधान is "dwelling on", as in
-  3.2 and 3.4. प्रचेतस् is Varuna, उपेन्द्र is Vishnu (who is named again later in the list), मृत्यु is Death,
-  चतुर्वक्त्र "the four-faced one" is Brahma, and शंभु is Shiva. The five secondary breaths are left as names.
+  3.2 and 3.4. प्रचेतस् is Varuna, उपेन्द्र is Vishnu (who is named again later in the list), मृत्यु is Death, क (Ka)
+  is Prajapati, चतुर्वक्त्र "the four-faced one" is Brahma, and शंभु is Shiva. The five secondary breaths are left as
+  names. मृत्युकाः is taken as मृत्यु and क, which gives fourteen lords for the ten organs and the four of the inner
+  instrument; -क could also be a suffix without meaning, leaving thirteen.
 - **2.4:** लिङ्गशरीर, "the linga body" (the body that is a sign or mark), is the subtle body. "These three" are the
   sheaths of breath, mind and understanding. अज्ञान is "not knowing", kept apart from अविद्या "ignorance". विज्ञान is
   "understanding".
@@ -204,7 +220,7 @@ Notes on single lines:
   mind", is from the same root as समाधि.
 - **3.9:** The sentence runs on into 3.10.
 - **3.10:** The first half completes 3.9 and the second runs on into 3.11. प्रकाशयन्तम् is causative, "giving light".
-  अव्यय is "unfailing".
+  अव्यय is "undecaying", as in 3.12.
 - **3.11:** The first words complete 3.10. कालसात्कृत, "given over to time", means dead. अदेहमुक्तत्व is taken as the
   same as विदेहमुक्ति, "liberation without the body". पद is "state" here and in 4.12, and "place" in परमं पदम्.
 - **3.12:** The first three quarters are those of Katha 1.3.15 and carry the English they have there; the last quarter
@@ -214,10 +230,12 @@ Notes on single lines:
 - **4.2:** कुल is "family"; "generations" is supplied. "Freedom from pride and the rest" (अमानित्वादि) points to the
   list in Bhagavad Gita 13.7 to 13.11.
 - **4.3:** The same verse as Katha 1.3.3, with the English it has there.
-- **4.4:** The first half is close to Katha 1.3.4. गोचारान् (so printed; the familiar form is गोचरान्) is "the fields
-  they range over". मनीषिणः is taken as the subject of आहुः; it could also be a genitive: "the hearts of a thoughtful
-  person are moving sky-chariots".
-- **4.5:** The first half is close to Katha 1.3.4. साक्षात् is carried by "himself": in person, directly.
+- **4.4:** The first half is the first half of Katha 1.3.4, with गोचारान् (so printed) for गोचरान्, and carries the
+  words it has there: "senses", "objects of sense", "the ground they range over". Elsewhere in this text इन्द्रिय is
+  "organ" (but "sense" in 4.5 too) and गोचर is "field". मनीषिणः is taken as the subject of आहुः; it could also be a
+  genitive: "the hearts of a thoughtful person are moving sky-chariots".
+- **4.5:** The first half is the second half of Katha 1.3.4, with महर्षयः for मनीषिणः. आत्मन् in this compound is the
+  body, and इन्द्रिय is "sense", as in the Katha verse. साक्षात् is carried by "himself": in person, directly.
 - **4.6:** प्रारब्धकर्म is "the karma that has begun to bear fruit". "(the knower)" is supplied from 4.1. The simile
   is of a slough that still keeps the snake's shape though the snake no longer takes it as itself.
 - **4.7:** तीर्थ is "sacred ford", a place of pilgrimage. श्वपच, "dog-cooker", is a name for a person treated as
@@ -231,8 +249,9 @@ Notes on single lines:
 - **4.10:** श्राद्ध, the offering for the dead, keeps its name.
 - **4.11:** यावच्चोपाधिपर्यन्तम् is "as long as the limiting adjunct lasts", that is, as long as one still takes
   oneself to be the body and mind.
-- **4.12:** सोऽहमस्मि is "I am that one". The subject of the last clause is not stated. विज्ञाने, ज्ञेये and परमात्मनि
-  are taken together; विज्ञाने could also stand alone: "when understanding (has come) through knowledge".
+- **4.12:** सोऽहमस्मि is "I am that one". The nominatives before it describe the "I" of the saying, which इति closes
+  after the second सोऽहमस्मि. The subject of the last clause is not stated. विज्ञाने, ज्ञेये and परमात्मनि are taken
+  together; विज्ञाने could also stand alone: "when understanding (has come) through knowledge".
 - **4.13:** अमृत is "the deathless", here a drink set against milk. तत्त्व is "the real". पिण्ड is "the body" here and
   "rice ball" in 4.9.
 - **4.14:** The last words परं सुखम् could also be the object of पश्येत्: "one should see the supreme happiness". अपि
@@ -246,34 +265,42 @@ Notes on single lines:
 - **4.19:** The comparison is brief in the Sanskrit: space is already in every place, so no place of death is nearer
   or farther. Two sources read गतम् for गतः, which joins "dissolved" to space.
 - **4.20:** घटाकाश, "the space in a jar", is one with all space once the jar is broken. निरालम्ब is "without support",
-  resting on nothing else; it could also describe the one who goes.
+  resting on nothing else; it could also describe the one who goes. ज्ञानालोकं समन्ततः is also the end of Mandukya
+  Karika 3.35.
 - **4.21:** नरः is "a person". The verb अर्हन्ति is plural and has no stated subject; "(such practices)" is supplied.
 - **4.22:** शास्त्र is "scripture", any body of teaching.
 - **4.23:** अक्षरतन्मात्रः is "the imperishable alone" (तन्मात्र in its plain sense, "only that", and not the subtle
   element of chapter 1). अक्षर can also be "syllable". उपास्यताम् is "let it be meditated on".
 - **4.24:** "(go on)" is supplied; the Sanskrit has only the list and the limit यावत्. जप is "murmured prayer".
-- **4.25:** The words stand crosswise, as in the Sanskrit: 4.26 says that "mine" binds and "not mine" frees. नियतम् is
+- **4.25:** The words stand crosswise, as in the Sanskrit: 4.26 says that "Mine" binds and "Not mine" frees. नियतम् is
   "steadily"; it can also be "certainly". The saying lacks अस्मि here, and "am" is needed in English.
-- **4.26:** उन्मनीभाव is "the state beyond mind". जन्तु is "creature". "At all" carries नैव.
+- **4.26:** उन्मनीभाव is "the state beyond mind". जन्तु is "creature". "At all" carries नैव. "(the thought)" is
+  supplied for इति, which marks the words as quoted. The second half is close to Mandukya Karika 3.31, which has
+  अमनीभावे, "no-mind".
 - **4.27:** पद is "place", as in 4.30 and 4.31; it can also be "state" or "step". याति with उन्मनीभावः as subject is
-  taken as "comes". परम is "highest" and पर "supreme".
+  taken as "comes". परम is "highest" and पर "supreme". The first half is the second half of Amritabindu 4, which has
+  उन्मनीभावम्: there the mind goes to that state.
 - **4.28:** "In every such place" carries the doubled तत्रतत्र. The two images are of useless labor: blows at empty
-  space, and pounding husks that hold no grain.
-- **4.29:** ब्रह्मपूत is "purified by Brahma", since it stands in a list of gods; "by Brahman" is also possible. प्रणव
-  is the syllable Om. "Ten before and ten after" are generations of the family. पङ्क्तिपावन is one whose presence
-  makes a row of diners pure. गुरुतल्प, "the teacher's bed", is adultery with the teacher's wife.
-- **4.30:** Rigveda 1.22.20. पद is "place", as in 4.27; it is also Vishnu's "step". सूरि is "wise one".
-- **4.31:** Rigveda 1.22.21. विप्र is "inspired one" here, in its older sense, and not "Brahmin". समिन्धते is "kindle,
-  set alight".
+  space, and pounding husks that hold no grain. समवस्थितम् is taken as "abiding alike"; it could also be only "firmly
+  abiding".
+- **4.29:** The first three sentences are also in Mudgala 4.10, with the same English. ब्रह्मपूत is "purified by
+  Brahma", since it stands in a list of gods; "by Brahman" is also possible. प्रणव is the syllable Om. "Ten before and
+  ten after" are generations of the family. पङ्क्तिपावन is one whose presence makes a row of diners pure. गुरुतल्प,
+  "the teacher's bed", is adultery with the teacher's wife.
+- **4.30:** Rigveda 1.22.20; the same verse as Skanda 14, with the English it has there. पद is "place", as in 4.27; it
+  is also Vishnu's "step". सूरयः is "the wise".
+- **4.31:** Rigveda 1.22.21; also in Skanda 15, with the English it has there. विप्र is "inspired" here, in its older
+  sense, and not "Brahmin". समिन्धते is "kindle".
 - **4.32:** ॐ सत्यम् has no verb; it could also be read "Om is the truth".
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 1.7: गोलकस्थूलशरीराणि may be globe-shaped gross bodies or gross bodies with the seats of the senses; the first, more
   literal, was chosen. सूक्ष्मतन्मात्राणि भूतानि was taken as elements that are still subtle elements, and स्वेस्वेतर
   as स्वस्वेतर.
 - 2.3: the functions of the inner instrument and their objects are both five but do not match in order; the print's
-  order was kept.
+  order was kept. मृत्युकाः was taken as Death and Ka, fourteen lords in all; with -क as an empty suffix there would
+  be thirteen.
 - 2.6: विराजः is irregular as a subject; it was taken as the nominative, parallel to सूत्रात्मा in 2.7. कर्मभूः may be
   the ground of karma or born of karma.
 - 2.8: अविच्छिन्नः (print, unbroken) against the variants अवच्छिन्नः (bounded) and विच्छिन्नः (cut off); the print was
@@ -283,7 +310,7 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   supplied.
 - 4.4: मनीषिणः may be the subject (the thoughtful call) or a genitive (the hearts of a thoughtful person); the subject
   was chosen.
-- 4.5: आत्मेन्द्रियमनोयुक्तम् has no noun of its own; it was taken as what is joined with self, organs and mind.
+- 4.5: आत्मेन्द्रियमनोयुक्तम् has no noun of its own; it was taken as what is yoked to body, senses and mind.
 - 4.8: पुंसः प्रव्रजनं प्रोक्तं नेतराय कदाचन: what going forth means here and who the other is are not said; the words
   were translated as they stand.
 - 4.12: the run of locatives and the unstated subject of भवति; विज्ञाने was taken with परमात्मनि, and (one) supplied.
@@ -304,32 +331,46 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   4.9 it reads पिण्डं (a ड with an ink-filled bowl, not ढ). Both agree with the base.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 1.4, 1.6, 1.8, 2.3, 2.7, 3.3, 3.8, 3.10, 4.4, 4.5, 4.6, 4.12, 4.25, 4.26, 4.28,
+  4.29, 4.30, 4.31, and the introduction. Notes changed: 1.6, 2.3, 3.10, 4.4, 4.5, 4.12, 4.20, 4.25, 4.26, 4.27, 4.28,
+  4.29, 4.30, 4.31. Caution leads added: 1.1, 2.11, 2.17, 4.6, 4.25, 4.26. Statuses changed: none; the counts stay 53
+  and 21. The terms list and the sentences on words shared with other stored texts were brought up to date. No
+  Sanskrit was changed.
 
 ## Not yet done
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
   for whoever writes that list:
+  - **1.1:** Never quote to someone mistreated or exploited by a teacher: "after twelve years of serving him" would be
+    used to demand service.
   - **1.12:** Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to
     a teaching on the self and would sound like a denial of their loss.
   - **2.2:** Never quote to someone ashamed of their body or ill in body: it calls the body "the home of many faults"
     as part of an analysis, not as a judgment on anyone.
   - **2.10:** Never quote to someone in distress over a birth, an illness or a death: "as if born and dead" belongs to
     a teaching on the self and would sound like a denial of their loss.
+  - **2.11:** Never quote to someone bereaved, ill or suffering: "it alone enjoys the fruit earned by karma" would
+    sound as if they, or the person they lost, were to blame.
   - **2.14:** Never quote to someone who faints or has seizures, or to those caring for them: "like death" would
     frighten and is not medical knowledge.
   - **2.15:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of the fear of
     death and of casting off the body.
   - **2.16:** Never quote to someone who is dying, bereaved or thinking of ending their life: it ties the dead
     person's onward path to their past karma and says there is no rest.
+  - **2.17:** Never quote to someone mistreated or exploited by a teacher: "by long service" would be used to demand
+    obedience.
   - **3.8:** Never quote to tell anyone that this practice is closed to them by birth: the line names the Brahmin, and
     it has been used to shut others out.
   - **3.11:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of leaving the
     body as entry into liberation, and only for one already liberated while living.
   - **4.2:** Never quote to a grieving family as a promise about their dead, or to press anyone toward religious life
     for their family's sake.
+  - **4.6:** Never quote to someone who has lost their home: "has no home" is said in praise of the liberated knower
+    and would hurt them.
   - **4.7:** Never quote to someone who is dying, bereaved or thinking of ending their life: it speaks of giving up
-    the body as the way to aloneness. Never quote to or about anyone by caste: श्वपच is an insulting caste name.
-  - **4.8:** Never quote to the bereaved or as advice on how to treat a body. Never quote to a woman to say that
+    the body as the way to aloneness. Never quote it to or about anyone by caste: श्वपच is an insulting caste name.
+  - **4.8:** Never quote to the bereaved or as advice on how to treat a body. Never quote it to a woman to say that
     renunciation is closed to her: the second half has been open to that use.
   - **4.9:** Never quote to a grieving family who are performing, or were unable to perform, the rites for their dead:
     it speaks only of a renouncer who has become Brahman.
@@ -342,13 +383,17 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **4.19:** Never quote to someone who is dying, bereaved or thinking of ending their life: "by whatever death" is
     said of the knower only and must never sound like leave to die.
   - **4.23:** Never quote to someone facing a serious illness or a recent death: "life is unsteady" is a spur to a
-    seeker and would hurt them.
+    seeker and would hurt them. Never quote it to belittle someone's study: "leaving the nets of the scriptures" is
+    said to a seeker who is to meditate on the truth.
   - **4.24:** Never quote to mock someone's rites or pilgrimage.
+  - **4.25:** Never quote to someone grieving a person, or who has lost a home or property: it makes "Mine" the word
+    of bondage and would sound as if their attachment were the fault.
+  - **4.26:** Never quote to someone grieving a person, or who has lost a home or property: "With (the thought) Mine a
+    creature is bound" would sound as if their attachment were the fault.
   - **4.28:** Never quote to someone who is hungry or poor, or to tell a person of another path that they cannot be
     liberated.
   - **4.29:** Never quote to someone guilty of or harmed by violence, theft, drink or sexual wrong: it would sound as
-    if reciting a text wipes the harm away. Never quote as a promise of reward to the anxious or grieving.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+    if reciting a text wipes the harm away. Never quote it to the anxious or grieving as a promise of reward.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

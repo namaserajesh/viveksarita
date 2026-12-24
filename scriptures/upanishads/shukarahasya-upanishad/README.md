@@ -5,9 +5,9 @@ The *Shukarahasya Upanishad*: 53 passages: 44 of verse and nine of prose, all st
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text शुकरहस्योपनिषत्, so the registry's Devanagari title is शुकरहस्योपनिषत्. The 1925
 print adds ॥ ३७ ॥, its number in that book, and closes the text इति याजुषी शुकरहस्योपनिषत्समाप्ता. The text calls
@@ -25,9 +25,10 @@ Guide with a `Guide: yes` line.
 > accepts it (4 to 8). Shuka receives the syllable Om and asks for the great sayings with their six limbs (9 to 19).
 > Shiva gives the rite for repeating them, with a seer, meter, deity, placings and meditation verses, and names the
 > four: Knowing is Brahman, I am Brahman, You are that, This self is Brahman (20 to 29). Verses then explain each
-> saying (30 to 38). Another group separates what the words state from what they indicate, and finds the living being
-> and the Lord one when their limiting adjuncts are set aside (39 to 42). Hearing, reflection and deep meditation lead
-> to full awakening (43 to 45). At the end Shuka gives up all he has and goes; Vyasa follows calling, the whole world
+> saying (30 to 38). Then one who has been taught says that the great sayings have awakened him from the dream of I
+> and mine (39). The next verses separate what the words state from what they indicate, and find the living being and
+> the Lord one when their limiting adjuncts are set aside (40 to 42). Hearing, reflection and deep meditation lead to
+> full awareness (43 to 45). At the end Shuka gives up all he has and goes; Vyasa follows calling, the whole world
 > answers, and father and son reach the highest bliss (46 to 53).
 
 ## Numbering
@@ -36,16 +37,17 @@ By passage number (`Shukarahasya 22`): the 53 numbers of the base print (Adyar, 
 24, only a double danda; the verse stands between ॥ २३ ॥ and ॥ २५ ॥ and is numbered by its place. The 1925 Nirnaya
 Sagar print counts 1 to 17 (1 to 19 here), leaves the part with the mantras and placings (20 to 30 here) almost
 without numbers, and starts again at 1 to 22 (31 to 52 here), with the last passage unnumbered, so its numbers cannot
-be used. Some sentences run across two passages: 4 into 5, 7 into 8, 12 into 13 and 50 into 51.
+be used. Some sentences run across two passages: 4 into 5, 7 into 8, 12 into 13, 46 into 47, 49 into 50 and 50 into
+51.
 
 ## Edition and conventions
 
 - **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
-  commentary, printed pp. 429, 430, 431, 432, 433, 434, 435, 436, 437, 439, 440, 441, 442 and 443. It is chosen as the
-  base because it numbers every passage, while the 1925 Nirnaya Sagar print leaves some or all of this text without
-  numbers or divides it differently (see Numbering).
-- **The scan.** Read from archive.org `wg1243`, leaves n460, n461, n462, n463, n464, n465, n466, n467, n468, n470,
-  n471, n472, n473 and n474 (leaf = printed page plus 31). Both readers opened the title page first.
+  commentary, printed pp. 429 to 437 and 439 to 443. It is chosen as the base because it numbers every passage but one
+  (24), while the 1925 Nirnaya Sagar print leaves the part with the mantras and placings almost without numbers and
+  starts its count again after it.
+- **The scan.** Read from archive.org `wg1243`, leaves n460 to n468 and n470 to n474 (leaf = printed page plus 31).
+  Both readers opened the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter and mark of all 53 passages.
@@ -74,7 +76,7 @@ be used. Some sentences run across two passages: 4 into 5, 7 into 8, 12 into 13 
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 429, 430, 431, 432, 433, 434, 435, 436, 437, 439, 440, 441, 442 and 443, read from the page images of archive.org `wg1243` (leaves n460, n461, n462, n463, n464, n465, n466, n467, n468, n470, n471, n472, n473 and n474) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 429 to 437 and 439 to 443, read from the page images of archive.org `wg1243` (leaves n460 to n468 and n470 to n474) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 219 to 222 (leaves n231 to n234; leaf = printed page plus 12), page images read twice independently on 2026-12-23 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
 
 No e-text was used for the text, and none was opened by the readers.
@@ -83,8 +85,8 @@ No e-text was used for the text, and none was opened by the readers.
 
 | Status | Count |
 |---|---|
-| print-checked | 36 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 17 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
+| print-checked | 37 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 16 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -92,10 +94,11 @@ A difference of spelling, sandhi, avagraha, word division, danda or question mar
 status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
 rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
 readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
-again on the page image (1 place(s) in this text; see the Corrections log).
+again on the page image (one place in this text; see the Corrections log). The page or pages named for the witness are
+those of its own passage that holds the words, so two neighboring passages here can name the same page turn.
 
 **Passages where the witness differs in words, the base kept:** 10, 12, 13, 18, 19, 21, 22, 23, 27, 28, 34, 37, 39,
-40, 45, 51, 53. Each reading is on that passage's Check line.
+40, 45, 51. Each reading is on that passage's Check line.
 
 ## Meanings
 
@@ -105,13 +108,20 @@ that comparison is listed under Not yet done.
 
 Terms fixed for this text: रहस्योपनिषद् is "the secret Upanishad"; महावाक्य is "great saying"; प्रणव is "the pranava";
 षडङ्ग is "six limbs"; सच्चिदानन्द is "being, consciousness and bliss"; साक्षात् is "directly"; महाप्राज्ञ is "great in
-knowing"; निधि is "treasury"; विज्ञान is "understanding"; बुद्धि, धी is "intellect"; चित्त is "thought"; अहंकार is
-"the sense of I"; वाच्य, लक्ष्य is "the stated, the indicated"; तत्पद, त्वंपद, असिपद is "the word That, the word You,
-the word Are"; सायुज्य is "union"; ऐक्य, एकता is "oneness, being one"; भूमन् is "the fullness"; सत्यं ज्ञानमनन्तं
-ब्रह्म is "Brahman is truth, knowledge, endless"; हंस, परमहंस is "the swan (Hamsa), the supreme swan (Paramahamsa)";
-नमः is "homage"; दिग्बन्ध is "the binding of the directions"; प्रकृति is "nature"; पाप is "evil"; स्थावरजङ्गम is "the
-unmoving and the moving"; देवर्षि is "divine seer"; तत्त्व is "truth". Where they occur, the library's shared choices
-hold (आत्मन् "self", ब्रह्म "Brahman", प्राण "breath", पुरुष "person"). Words in parentheses are supplied.
+knowing"; निधि is "treasury"; विज्ञान is "understanding"; बुद्धि, धी is "intellect"; चित्त is "thought"; बोध is
+"awareness"; अहंकार is "the sense of I"; वाच्य, लक्ष्य is "the stated, the indicated"; तत्पद, त्वंपद, असिपद is "the
+word That, the word You, the word Are"; सायुज्य is "union"; ऐक्य, एकता is "oneness, being one"; भूमन् is "the vast";
+सत्यं ज्ञानमनन्तं ब्रह्म is "Brahman is truth, knowledge, without end"; पर, परम is "highest, but supreme with self and
+swan"; हंस, परमहंस is "the swan (Hamsa), the supreme swan (Paramahamsa)"; नमः is "homage"; दिग्बन्ध is "the binding of
+the directions"; प्रकृति is "nature"; पाप is "evil"; स्थावरजङ्गम is "the unmoving and the moving"; देवर्षि is "divine
+seer"; तत्त्व is "truth". The library's shared choices hold for आत्मन् "self", पुरुष "person". Words in parentheses
+are supplied.
+
+**Words shared with other stored texts.** The four sayings in 22 are stored elsewhere in the library, with the same
+English: प्रज्ञानं ब्रह्म in Aitareya 3.1.3, तत्त्वमसि in Chandogya 6.8.7 and after, अयमात्मा ब्रह्म in Mandukya 2,
+and अहं ब्रह्मास्मि, as a quoted saying, in Paingala 3.2 and 3.4. सत्यं ज्ञानमनन्तं ब्रह्म in 20 is from Taittiriya
+2.1, with the same English. यो वै भूमा in 20 opens Chandogya 7.23.1, and भूमन् is "the vast" in both. एकमेवाद्वितीयम्
+in 20 and 35 is from Chandogya 6.2.1, "one only, without a second" in both.
 
 Notes on single lines:
 
@@ -125,7 +135,7 @@ Notes on single lines:
 - **5:** The sentence begins in 4.
 - **6:** विहाय, "having left", has no object in the Sanskrit; "(everything)" is supplied. निर्वेद is weariness with
   the world. स्वयम् is taken with the going ("of himself"); it could also be joined to प्रकाशम्, "the light that is
-  his own".
+  his own". साक्षात् is "itself" here, because it goes with the noun Brahman; elsewhere it is "directly".
 - **7:** The sentence runs on into 8. उपनायन is the rite in which a boy is brought to the teacher.
 - **8:** One manuscript (उ) leaves this verse out. The text does not say what the four kinds of liberation are.
 - **9:** Shambhu is Shiva. देवर्षि is taken as "divine seers", as in 2; it could also mean "gods and seers".
@@ -144,9 +154,9 @@ Notes on single lines:
 - **19:** शरद्, "autumn", stands for a year. न्यास, "placing", is the setting of the parts of a mantra on the body, as
   in 20.
 - **20:** हंस is also the sound of हं and सः, the seed and the power; सोऽहम् means "I am that". नमः is given as
-  "homage"; svaha, vashat, hum, vaushat and phat are ritual calls and are left as sounds, as are Bhur, Bhuvah and
-  Suvah, the names of the three worlds. भूमन् is "the fullness". The first six placings are on the hands, the second
-  six on the body, where "the armor" and "the weapon" are gestures of protection.
+  "homage"; svaha, vashat, hum, vaushat and phat are ritual calls and are left as sounds, as are bhuh, bhuvah and
+  suvah, the names of the three worlds. भूमन् is "the vast". The first six placings are on the hands, the second six
+  on the body, where "the armor" and "the weapon" are gestures of protection.
 - **21:** धी is "intellect", as बुद्धि is in 33. The three qualities (गुण) are sattva (clearness), rajas (drive) and
   tamas (dullness).
 - **22:** अभेदवाचकम्, "which states non-difference", describes तत्त्वमसि. सायुज्य is "union".
@@ -156,7 +166,8 @@ Notes on single lines:
   महस् is "splendor".
 - **25:** त्वंपद is the word त्वम्, "you", of तत्त्वमसि. The four names are the four forms of Vishnu; as only four
   fill five places, Vasudeva comes twice. The seed syllables are left as sounds.
-- **26:** जीवत्वम् is literally "the state of being a living being". चित्त is "thought" and अहंकार "the sense of I".
+- **26:** जीवत्वम् is "the state of being a living being", set beside the word You. चित्त is "thought" and अहंकार "the
+  sense of I".
 - **27:** असिपद is the word असि, "are", of तत्त्वमसि. Ardhanarishvara is the Lord who is half woman; Nrisimha is the
   man-lion. द्व्यणुक, "double atom", is the smallest joining of two atoms. अव्यक्तादिः has no noun: "that which begins
   with the unmanifest".
@@ -167,14 +178,16 @@ Notes on single lines:
 - **32:** The four-faced one is Brahma.
 - **33:** 33 and 34 explain अहं ब्रह्मास्मि, "I am Brahman". विद्याऽधिकारिणि is "fit for (entitled to) knowledge" and
   describes the body.
-- **34:** स्वतः पूर्णः is "full by itself", with nothing added. परामर्श is "touching on", a pointing back.
+- **34:** स्वतः पूर्णः is "full by itself", with nothing added. परामर्श is "touching on", a pointing back; its
+  ablative gives the reason, "because".
 - **35:** 35 and 36 explain तत्त्वमसि, "You are that".
 - **36:** वस्तु is "reality", the thing itself.
 - **37:** 37 and 38 explain अयमात्मा ब्रह्म, "This self is Brahman". अपरोक्ष is "immediate", known without anything
-  between. The ablative देहान्तात् is taken with प्रत्यक्, "inward of".
+  between. The ablative देहान्तात् is taken with प्रत्यक्, "inward of", so that the verse explains the word "self";
+  प्रत्यगात्मा could also be read as one compound, "the inner self".
 - **38:** तत्त्व is "truth", what the world really is.
 - **39:** The Sanskrit does not name the speaker here; the print's topic title gives the verse to Shuka. "(the self
-  in)" is supplied. The Sanskrit has "the course of the dream" (स्वप्नगति).
+  in)" is supplied.
 - **40:** वाच्य is what a word states outright, लक्ष्य what it indicates beyond that. For वाच्यस्य, "of what is
   stated", the print suggests in brackets वाक्यस्य, "of the saying", which gives easier sense. ईशताकृतमतिः is taken as
   "the one whose notion is shaped by lordship", that is, the Lord as ruler.
@@ -198,7 +211,7 @@ Notes on single lines:
 - **53:** कैवल्य, "aloneness", is final liberation, being Brahman alone (6). The last words are repeated to mark the
   end.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 6: विहाय has no object and स्वयम् can go with the light or with the going; chose "leave (everything)" and "go of
   himself".
@@ -209,7 +222,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - 27: अव्यक्तादिः has no noun; chose "that which begins with the unmanifest".
 - 28: the accusative वाक्यार्थम् is read in apposition to असिपदम्, and तल्लये as the dissolving of the mind; the
   syntax is loose and the variants differ.
-- 37: the ablative अहंकारादिदेहान्तात् is read with प्रत्यक् ("inward of").
+- 37: the ablative अहंकारादिदेहान्तात् is read with प्रत्यक् ("inward of"), and आत्मा alone is what is sung of;
+  प्रत्यगात्मा could also be one compound, "the inner self".
 - 39: अनात्मदृष्टेः is read as an ablative of cause; it could be a genitive, "of one whose sight is on what is not the
   self".
 - 40: वाच्यस्य stands as printed (bracket: वाक्यस्य); ईशताकृतमतिः is read as a compound describing the Lord.
@@ -226,29 +240,52 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - **2026-12-23, ingest.** Two readers transcribed the 53 passages from the page images of the 1921 Adyar print, each
   without seeing the other's work. The script comparison found no difference in any passage.
 - **2026-12-23, witness.** The 1925 Nirnaya Sagar print was read twice independently from its page images and compared
-  by script: 17 passages differ in words (listed under Verification) and the rest only in spelling, sandhi, word
+  by script: 16 passages differ in words (listed under Verification) and the rest only in spelling, sandhi, word
   division and dandas. The two transcriptions of the witness differed at one letter in 40 (एव or एष before च
   तयोरैक्य); the enlarged page image shows एष, which is the reading recorded.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 5, 18, 20, 21, 23, 25, 26, 27, 34, 37, 39, 42, 43, and the introduction. Notes
+  changed: 6, 20, 26, 34, 37, 39. Caution leads added: 15, 16, 22, 28, 32, 33, 34, 45. Status changed: 53 is now
+  print-checked, because its one recorded difference (अश्नुत इति for अश्नुते इति) is sandhi, so the counts are 37 and
+  16. The terms list and the sentences on words shared with other stored texts were brought up to date. No Sanskrit
+  was changed.
 
 ## Not yet done
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
   for whoever writes that list:
-  - **6:** Never to a parent whose child has died, left home or cut off contact, nor to anyone thinking of ending
-    their life: it speaks of a son leaving everything and going to the light.
-  - **18:** Never to someone on a pilgrimage, keeping a vow or finding comfort in prayer, as a way to belittle it.
-  - **19:** Never to someone as a reason to give up study or treatment: it promises a great reward for one repetition
-    with a rite.
-  - **44:** Never to a student or a skilled worker as a way to belittle what they have learned.
-  - **49:** Never to someone in low spirits who is giving away their belongings, nor to a family left by someone who
-    has renounced.
-  - **50:** Never to a parent whose child has left or died: it shows a son going away while his father looks on.
-  - **51:** Never to a parent parted from a child by death, distance or a quarrel.
-  - **52:** Never to a parent grieving for a child, as if the grief should now turn to joy.
-  - **53:** Never to someone burdened by guilt or facing death, as if study of a text would settle it.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+  - **6:** Never quote to a parent whose child has died, left home or cut off contact, nor to anyone thinking of
+    ending their life: it speaks of a son leaving everything and going to the light.
+  - **15:** Never quote to someone as a reason to give up study or treatment: it promises liberation, with no doubt,
+    by merely understanding this teaching.
+  - **16:** Never quote to someone harmed or controlled by a teacher: it makes the right teaching depend on the
+    teacher.
+  - **18:** Never quote to someone on a pilgrimage, keeping a vow or finding comfort in prayer, as a way to belittle
+    it.
+  - **19:** Never quote to someone as a reason to give up study or treatment: it promises a great reward for one
+    repetition with a rite.
+  - **22:** Never quote to someone in a state of mania or who has lost hold of who they are: it says flatly "I am
+    Brahman".
+  - **28:** Never quote to someone who fears losing their mind, or lives with dementia, dissociation or psychosis: it
+    speaks of meditating as the mind dissolves.
+  - **32:** Never quote to someone in a state of mania or who has lost hold of who they are: it says that knowing is
+    Brahman "in me too".
+  - **33:** Never quote to someone told that their birth, sex, disability or illness shuts them out: "this body fit
+    for knowledge" can be heard as saying that their body is not fit.
+  - **34:** Never quote to someone in a state of mania or who has lost hold of who they are: it says flatly "I am
+    Brahman".
+  - **44:** Never quote to a student or a skilled worker as a way to belittle what they have learned.
+  - **45:** Never quote to someone harmed or controlled by a teacher: it makes the right teaching depend on the
+    teacher.
+  - **49:** Never quote to someone in low spirits who is giving away their belongings, nor to a family left by someone
+    who has renounced.
+  - **50:** Never quote to a parent whose child has left or died: it shows a son going away while his father looks on.
+  - **51:** Never quote to a parent parted from a child by death, distance or a quarrel.
+  - **52:** Never quote to a parent grieving for a child, as if the grief should now turn to joy.
+  - **53:** Never quote to someone burdened by guilt or facing death, as if study of a text would settle it. Never
+    quote it to someone harmed or controlled by a teacher: it makes liberation depend on the teacher's grace.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

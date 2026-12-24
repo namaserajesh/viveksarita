@@ -19,7 +19,7 @@ The 72 passages of the Adhyatma Upanishad, from the 1921 Adyar print (see README
 शरीरं यो मृन्युमन्तरे संचरन् यं मृत्युर्न वेद । स एष  
 सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः ॥ १ ॥  
 
-EN (ours): The one unborn is always within the body, set in the cave. The earth is its body; it moves within the earth, and the earth does not know it. The waters are its body; it moves within the waters, and the waters do not know it. Fire is its body; it moves within fire, and fire does not know it. Air is its body; it moves within air, and air does not know it. Space is its body; it moves within space, and space does not know it. The mind is its body; it moves within the mind, and the mind does not know it. The intellect is its body; it moves within the intellect, and the intellect does not know it. The ego is its body; it moves within the ego, and the ego does not know it. The thinking mind is its body; it moves within the thinking mind, and the thinking mind does not know it. The unmanifest is its body; it moves within the unmanifest, and the unmanifest does not know it. The imperishable is its body; it moves within the imperishable, and the imperishable does not know it. Death is its body; it moves within death, and death does not know it. This is the inner self of all beings, free from evil, the heavenly god, the one, Narayana.
+EN (ours): The one unborn is always within the body, set in the cave. The earth is its body; it moves within the earth, and the earth does not know it. The waters are its body; it moves within the waters, and the waters do not know it. Fire is its body; it moves within fire, and fire does not know it. Air is its body; it moves within air, and air does not know it. Space is its body; it moves within space, and space does not know it. The mind is its body; it moves within the mind, and the mind does not know it. The intellect is its body; it moves within the intellect, and the intellect does not know it. The ego is its body; it moves within the ego, and the ego does not know it. The thinking mind is its body; it moves within the thinking mind, and the thinking mind does not know it. The unmanifest is its body; it moves within the unmanifest, and the unmanifest does not know it. The imperishable is its body; it moves within the imperishable, and the imperishable does not know it. Death is its body; it moves within death, and death does not know it. This is the inner self of all beings, free of evil, the heavenly god, the one, Narayana.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 12 and 13, page image read twice independently on 2026-12-23 (leaves n45 and n46; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: differs in words, reading मृत्युमन्तरे for मृन्युमन्तरे.
@@ -99,7 +99,7 @@ Check: base: the 1921 Adyar print, printed p. 14, page image read twice independ
 स्वप्रकाशमधिष्ठानं स्वयंभूय सदात्मना ।  
 ब्रह्माण्डमपि पिण्डाण्डं त्यज्यतां मलभाण्डवत् ॥ ८ ॥  
 
-EN (ours): Having yourself become the self-luminous ground, as the self that is being, let even the egg of Brahma (the universe) and the egg of the body be cast off like a pot of filth.
+EN (ours): Once you have yourself become the self-luminous ground, as the self that is being, let even the egg of Brahma (the universe) and the egg of the body be cast off like a pot of filth.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 15, page image read twice independently on 2026-12-23 (leaf n48; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 445 and 446, page image read twice independently on 2026-12-23: agrees in words.
@@ -119,7 +119,7 @@ Check: base: the 1921 Adyar print, printed p. 15, page image read twice independ
 यत्रैष जगदाभासो दर्पणान्तःपुरं यथा ।  
 तद्ब्रह्माहमिति ज्ञात्वा कृतकृत्यो भवानघ ॥ १० ॥  
 
-EN (ours): That in which there is this appearance of the world, like a city within a mirror: know, I am that Brahman, and be one who has done what was to be done, sinless one.
+EN (ours): Knowing: I am that Brahman in which there is this appearance of the world, like a city within a mirror, be one who has done what was to be done, sinless one.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 15, page image read twice independently on 2026-12-23 (leaf n48; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
@@ -129,7 +129,7 @@ Check: base: the 1921 Adyar print, printed p. 15, page image read twice independ
 अहंकारग्रहान्मुक्तः स्वरूपमुपपद्यते ।  
 चन्द्रवद्विमलः पूर्णः सदानन्दः स्वयंप्रभः ॥ ११ ॥  
 
-EN (ours): Freed from the grip of the ego, one comes to one's own nature: spotless like the moon, full, constant bliss, shining by itself.
+EN (ours): Freed from the grip of the ego, one comes to one's own nature, spotless like the moon, full, constant bliss, shining by one's own light.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 15, page image read twice independently on 2026-12-23 (leaf n48; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
@@ -209,7 +209,7 @@ Check: base: the 1921 Adyar print, printed p. 17, page image read twice independ
 ब्रह्मादिस्तम्बपर्यन्तं मृषामात्रा उपाधयः ।  
 ततः पूर्णं स्वमात्मानं पश्येदेकात्मना स्थितम् ॥ १९ ॥  
 
-EN (ours): From Brahma down to a clump of grass, the limiting adjuncts are merely false. So one should see one's own self as full, standing as the one self.
+EN (ours): From Brahma down to a tuft of grass, the limiting adjuncts are merely false. So one should see one's own self as full, standing as the one self.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 17, page image read twice independently on 2026-12-23 (leaf n50; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
@@ -319,7 +319,7 @@ Check: base: the 1921 Adyar print, printed p. 19, page image read twice independ
 मायोपाधिर्जगद्योनिः सर्वज्ञत्वादिलक्षणः ।  
 पारोक्ष्यशबलः सत्याद्यात्मकस्तत्पदाभिधः ॥ ३० ॥  
 
-EN (ours): The one whose limiting adjunct is maya, the source of the world, marked by all-knowing and the rest, tinged with being known only indirectly, whose nature is truth and the rest, is named by the word That.
+EN (ours): The one whose limiting adjunct is maya, the womb of the world, marked by all-knowing and the rest, tinged with being known only indirectly, whose nature is truth and the rest, is named by the word That.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 19, page image read twice independently on 2026-12-23 (leaf n52; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 446, page image read twice independently on 2026-12-23: agrees in words.
@@ -349,7 +349,7 @@ Check: base: the 1921 Adyar print, printed p. 19, page image read twice independ
 इत्थं वाक्यैस्तदर्थानुसंधानं श्रवणं भवेत् ।  
 युक्त्या संभावितत्वानुसंधानं मननं तु तत् ॥ ३३ ॥  
 
-EN (ours): To search out their meaning in this way through the sentences is hearing. But to search out by reasoning how it is possible is reflection.
+EN (ours): To search out their meaning in this way through the sentences is hearing. But to search out by reasoning that it is possible is reflection.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 19, page image read twice independently on 2026-12-23 (leaf n52; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 446 and 447, page image read twice independently on 2026-12-23: differs in words, reading वाक्यैस्तथार्थानुसंधानं for वाक्यैस्तदर्थानुसंधानं.
@@ -359,7 +359,7 @@ Check: base: the 1921 Adyar print, printed p. 19, page image read twice independ
 ताभ्यां निर्विचिकित्सेऽर्थे चेतसः स्थापितस्य तत् ।  
 एकतानत्वमेतद्धि निदिध्यासनमुच्यते ॥ ३४ ॥  
 
-EN (ours): When through these two the meaning is free of doubt, the one unbroken flow of the thinking mind fixed on it: this is called deep meditation.
+EN (ours): When through these two the meaning is free of doubt, the one continuous flow of the thinking mind fixed on it: this is called deep meditation.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 19, page image read twice independently on 2026-12-23 (leaf n52; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: differs in words, reading यत् एकतानत्वमेतद्धि for तत् एकतानत्वमेतद्धि.
@@ -419,7 +419,7 @@ Check: base: the 1921 Adyar print, printed p. 20, page image read twice independ
 वाक्यमप्रतिबद्धं सत् प्राक् परोक्षावभासते ।  
 करामलकवद्बोधमपरोक्षं प्रसूयते ॥ ४० ॥  
 
-EN (ours): the sentence, unobstructed, which before shone indirectly, gives birth to direct awakening, like an amla fruit on the palm of the hand.
+EN (ours): the sentence, unobstructed, which before shone indirectly, gives birth to direct awakening, like an amalaka fruit on the palm of the hand.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 20, page image read twice independently on 2026-12-23 (leaf n53; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: differs in words, reading सत्प्राक्परोक्षावभासिते for सत् प्राक् परोक्षावभासते; करामलकमद्बोधमपरोक्षं for करामलकवद्बोधमपरोक्षं.
@@ -459,7 +459,7 @@ Check: base: the 1921 Adyar print, printed p. 21, page image read twice independ
 निर्विकल्पा च चिन्मात्रा वृत्तिः प्रज्ञेति कथ्यते ।  
 सा सर्वदा भवेद्यस्य स जीवन्मुक्त इष्यते ॥ ४४ ॥  
 
-EN (ours): and that is free of imagining and consciousness alone, is called knowing. One who has it always: that person is held to be liberated while living.
+EN (ours): and that is consciousness alone and free of imagining, is called knowing. One who has it always: that person is held to be liberated while living.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 21, page image read twice independently on 2026-12-23 (leaf n54; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
@@ -559,7 +559,7 @@ Check: base: the 1921 Adyar print, printed p. 22, page image read twice independ
 व्याघ्रबुद्ध्या विनिर्मुक्तो बाणः पश्चात्तु गोमतौ ।  
 न तिष्ठति भिनत्त्येव लक्ष्यं वेगेन निर्भरम् ॥ ५४ ॥  
 
-EN (ours): An arrow released in the belief that it is a tiger does not stop afterward, when it is thought to be a cow; it pierces the target all the same, with speed and full force.
+EN (ours): An arrow released with the thought of a tiger does not stop afterward at the thought of a cow; it pierces the target all the same, with speed and full force.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 22, page image read twice independently on 2026-12-23 (leaf n55; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
@@ -598,7 +598,7 @@ Check: base: the 1921 Adyar print, printed p. 23, page image read twice independ
 अध्यस्तस्य कुतस्तत्त्वमसत्यस्य कुतो जनिः ।  
 अजातस्य कुतो नाशः प्रारब्धमसतः कुतः ॥ ५८ ॥  
 
-EN (ours): How could what is superimposed have truth? How could the untrue have birth? How could the unborn have an end? How could what is not have begun karma?
+EN (ours): How could what is superimposed have truth? How could the untrue have birth? How could the unborn have an end? How could there be begun karma for what does not exist?
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. The print sets a suggested correction in square brackets, which is not stored: it prints कुतस्त[स]त्त्वमसत्यस्य. Witness: the 1925 Nirnaya Sagar print, printed p. 447, page image read twice independently on 2026-12-23: agrees in words.
@@ -608,7 +608,7 @@ Check: base: the 1921 Adyar print, printed p. 23, page image read twice independ
 ज्ञानेनाज्ञानकार्यस्य समूलस्य लयो यदि ।  
 तिष्ठत्ययं कथं देह इति शङ्कावतो जडान् ॥ ५९ ॥  
 
-EN (ours): If the effect of ignorance is dissolved by knowledge, root and all, how does this body remain? The dull, who have this doubt,
+EN (ours): If the effect of ignorance is dissolved by knowledge, root and all, how does this body remain? As for the dull, who have this doubt,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 447 and 448, page image read twice independently on 2026-12-23: agrees in words.
@@ -618,10 +618,10 @@ Check: base: the 1921 Adyar print, printed p. 23, page image read twice independ
 समाधातुं बाह्यदृष्ट्या प्रारब्धं वदति श्रुतिः ।  
 न तु देहादिसत्यत्वबोधनाय विपश्चिताम् ॥ ६० ॥  
 
-EN (ours): revelation speaks of begun karma to satisfy, with an outward view; but (it does) not (do so) to teach the wise that the body and the rest are true.
+EN (ours): it is to satisfy (them), with an outward view, that revelation speaks of begun karma, but not to teach the wise that the body and the rest are true.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 447 and 448, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 23, page image read twice independently on 2026-12-23 (leaf n56; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 2.61
 
@@ -658,7 +658,7 @@ Check: base: the 1921 Adyar print, printed p. 24, page image read twice independ
 सत्समृद्धं स्वतःसिद्धं शुद्धं बुद्धमनीदृशम् ।  
 एकमेवाद्वयं ब्रह्म नेह नानाऽस्ति किंचन ॥ ६४ ॥  
 
-EN (ours): rich in being, established of itself, pure, awake, like nothing here: (this is) Brahman, one only, without a second. There is no diversity here at all.
+EN (ours): rich in being, established of itself, pure, awake, like nothing here: (this is) Brahman, one only, without a second. There is nothing here that is many.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 24, page image read twice independently on 2026-12-23 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: differs in words, reading बुद्धमनोदृशम् for बुद्धमनीदृशम्.
@@ -698,7 +698,7 @@ Check: base: the 1921 Adyar print, printed p. 24, page image read twice independ
 न किंचिदत्र पश्यामि न शृणोमि न वेद्म्यहम् ।  
 स्वात्मनैव सदानन्दरूपेणास्मि स्वलक्षणः ॥ ६८ ॥  
 
-EN (ours): Here I see nothing, I hear nothing, I know nothing. By my own self alone, in the form of constant bliss, I am my own mark.
+EN (ours): Here I see nothing, I hear nothing, I know nothing. By my own self alone, in the form of constant bliss, I have myself as my mark.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 24, page image read twice independently on 2026-12-23 (leaf n57; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: agrees in words.
@@ -730,7 +730,7 @@ Check: base: the 1921 Adyar print, printed p. 24, page image read twice independ
 रैक्वो रामाय ददौ । रामः सर्वेभ्यो भूतेभ्यो ददावित्येतन्निर्वाणा-  
 नुशासनं वेदानुशासनं वेदानुशासनमित्युपनिषत् ॥ ७१ ॥  
 
-EN (ours): (Sadashiva) gave this knowledge to Apantaratama. Apantaratama gave it to Brahma. Brahma gave it to Ghora Angiras. Ghora Angiras gave it to Raikva. Raikva gave it to Rama. Rama gave it to all beings. This is the instruction on nirvana, the instruction of the Veda, the instruction of the Veda. This is the Upanishad.
+EN (ours): (He) gave this knowledge to Apantaratama. Apantaratama gave it to Brahma. Brahma gave it to Ghora Angiras. Ghora Angiras gave it to Raikva. Raikva gave it to Rama. Rama gave it to all beings. This is the teaching of nirvana, the teaching of the Veda, the teaching of the Veda. This is the Upanishad.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 25, page image read twice independently on 2026-12-23 (leaf n58; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 448, page image read twice independently on 2026-12-23: agrees in words.

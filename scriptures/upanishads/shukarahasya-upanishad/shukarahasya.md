@@ -49,7 +49,7 @@ Check: base: the 1921 Adyar print, printed p. 430, page image read twice indepen
 ब्रह्मोपदेशकालोऽयमिदानीं समुपस्थितः ।  
 ब्रह्मोपदेशः कर्तव्यो भवताऽद्य जगद्गुरो ॥ ५ ॥  
 
-EN (ours): the time for the teaching of Brahman has now come. Today, teacher of the world, you must give the teaching of Brahman.
+EN (ours): this time for the teaching of Brahman has now come. Today, teacher of the world, you must give the teaching of Brahman.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 430, page image read twice independently on 2026-12-23 (leaf n461; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: agrees in words.
@@ -183,7 +183,7 @@ Check: base: the 1921 Adyar print, printed p. 432, page image read twice indepen
 रहस्योपनिषद्ब्रह्म ध्यातं येन विपश्चिता ।  
 तीर्थैर्व्रतैः श्रुतैर्जप्यैस्तस्य किं पुण्यहेतुभिः ॥ १८ ॥  
 
-EN (ours): For the wise person who has meditated on the Brahman of the secret Upanishad, what use are holy places, vows, sacred learning and recitations, the causes of merit?
+EN (ours): For the wise person who has meditated on the Brahman of the secret Upanishad, what use are holy places, vows, sacred learning and repetitions, the causes of merit?
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 432, page image read twice independently on 2026-12-23 (leaf n463; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 219, page image read twice independently on 2026-12-23: differs in words, reading तीर्थैर्मन्त्रैः for तीर्थैर्व्रतैः.
@@ -212,7 +212,7 @@ Check: base: the 1921 Adyar print, printed p. 432, page image read twice indepen
 हुम् । यो वै भूमाधिपतिः नेत्रत्रयाय वौषट् । एकमेवाद्वितीयं ब्रह्म  
 अस्त्राय फट् । भूर्भुवः सुवरोमिति दिग्बन्धः ॥ २० ॥  
 
-EN (ours): Om. Of this great mantra of the revered great sayings, the seer is the swan (Hamsa). The meter is the unmanifest Gayatri. The deity is the supreme swan (Paramahamsa). Ham is the seed. Sah is the power. So'ham is the pin. Its use is in my repeating of the great sayings, to please the supreme swan. Brahman is truth, knowledge, endless: to the thumbs, homage. Brahman is eternal bliss: to the forefingers, svaha. Brahman is made of eternal bliss: to the middle fingers, vashat. That which is indeed the fullness: to the ring fingers, hum. The one who is indeed the lord of the fullness: to the little fingers, vaushat. Brahman is one only, without a second: to the palms and backs of the hands, phat. Brahman is truth, knowledge, endless: to the heart, homage. Brahman is eternal bliss: to the head, svaha. Brahman is made of eternal bliss: to the crest of hair, vashat. That which is indeed the fullness: to the armor, hum. The one who is indeed the lord of the fullness: to the three eyes, vaushat. Brahman is one only, without a second: to the weapon, phat. Bhur, Bhuvah, Suvah, Om: this is the binding of the directions.
+EN (ours): Om. Of this great mantra of the revered great sayings, the seer is the swan (Hamsa). The meter is the unmanifest Gayatri. The deity is the supreme swan (Paramahamsa). Ham is the seed. Sah is the power. So'ham is the pin. Its use is in my repeating of the great sayings, to please the supreme swan. Brahman is truth, knowledge, without end: to the thumbs, homage. Brahman is eternal bliss: to the forefingers, svaha. Brahman is made of eternal bliss: to the middle fingers, vashat. That which is indeed the vast: to the ring fingers, hum. The one who is indeed the lord of the vast: to the little fingers, vaushat. Brahman is one only, without a second: to the palms and backs of the hands, phat. Brahman is truth, knowledge, without end: to the heart, homage. Brahman is eternal bliss: to the head, svaha. Brahman is made of eternal bliss: to the crest of hair, vashat. That which is indeed the vast: to the armor, hum. The one who is indeed the lord of the vast: to the three eyes, vaushat. Brahman is one only, without a second: to the weapon, phat. Bhuh, bhuvah, suvah, Om: this is the binding of the directions.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 433, page image read twice independently on 2026-12-23 (leaf n464; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 219 and 220, page image read twice independently on 2026-12-23: agrees in words.
@@ -225,7 +225,7 @@ Check: base: the 1921 Adyar print, printed p. 433, page image read twice indepen
 एकं नित्यं विमलमचलं सर्वधीसाक्षिभूतं  
 भावातीतं त्रिगुणरहितं सद्गुरुं तं नमामि ॥ २१ ॥  
 
-EN (ours): Meditation verse: Eternal bliss, giver of the highest happiness, alone, whose form is knowledge, beyond the universe, like the sky, the one indicated by You are that and the rest, one, eternal, stainless, unmoving, the witness of every intellect, beyond all states, without the three qualities: to that true teacher I bow.
+EN (ours): Meditation verse: Eternal bliss, giver of the highest happiness, alone, whose form is knowledge, beyond the universe, like the sky, the one indicated by You are that and the rest, one, eternal, stainless, unmoving, the witness of every intellect, beyond states, without the three qualities: to that true teacher I bow.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 434, page image read twice independently on 2026-12-23 (leaf n465; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: differs in words, reading नामामि for नमामि.
@@ -251,7 +251,7 @@ Check: base: the 1921 Adyar print, printed p. 434, page image read twice indepen
 वौषट् । तत्पुरुषेशानाघोरसद्योजातवामदेवेभ्यः करतलकरपृष्ठाभ्यां  
 फट् ॥ एवं हृदयादिन्यासः ॥ भूर्भुवःसुवरोमिति दिग्बन्धः ॥ २३ ॥  
 
-EN (ours): Of the great mantra of the word That, the seer is the swan (Hamsa). The meter is the unmanifest Gayatri. The deity is the supreme swan (Paramahamsa). Ham is the seed. Sah is the power. So'ham is the pin. Its use is in repetition, for my liberation by union. To Tatpurusha: to the thumbs, homage. To Ishana: to the forefingers, svaha. To Aghora: to the middle fingers, vashat. To Sadyojata: to the ring fingers, hum. To Vamadeva: to the little fingers, vaushat. To Tatpurusha, Ishana, Aghora, Sadyojata and Vamadeva: to the palms and backs of the hands, phat. The placing on the heart and the rest is done in the same way. Bhur, Bhuvah, Suvah, Om: this is the binding of the directions.
+EN (ours): Of the great mantra of the word That, the seer is the swan (Hamsa). The meter is the unmanifest Gayatri. The deity is the supreme swan (Paramahamsa). Ham is the seed. Sah is the power. So'ham is the pin. Its use is in repetition, for my liberation that is union. To Tatpurusha: to the thumbs, homage. To Ishana: to the forefingers, svaha. To Aghora: to the middle fingers, vashat. To Sadyojata: to the ring fingers, hum. To Vamadeva: to the little fingers, vaushat. To Tatpurusha, Ishana, Aghora, Sadyojata and Vamadeva: to the palms and backs of the hands, phat. The placing on the heart and the rest is done in the same way. Bhuh, bhuvah, suvah, Om: this is the binding of the directions.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 434 and 435, page image read twice independently on 2026-12-23 (leaves n465 and n466; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: differs in words, reading परमहंस ऋषिः for हंस ऋषिः; तत्पुरुषेशानाघोरसद्योजातवामदेवेभ्यो नमः for तत्पुरुषेशानाघोरसद्योजातवामदेवेभ्यः.
@@ -277,7 +277,7 @@ Check: base: the 1921 Adyar print, printed p. 435, page image read twice indepen
 संकर्षणप्रद्युम्नानिरुद्धेभ्यः करतलकरपृष्ठाभ्यां फट् ॥ एवं हृदयादि-  
 न्यासः ॥ भूर्भुवः सुवरोमिति दिग्बन्धः ॥ २५ ॥  
 
-EN (ours): Of the great mantra of the word You, the seer is Vishnu. The meter is Gayatri. The deity is the supreme self. Aim is the seed. Klim is the power. Sauh is the pin. Its use is in repetition, for my liberation. To Vasudeva: to the thumbs, homage. To Sankarshana: to the forefingers, svaha. To Pradyumna: to the middle fingers, vashat. To Aniruddha: to the ring fingers, hum. To Vasudeva: to the little fingers, vaushat. To Vasudeva, Sankarshana, Pradyumna and Aniruddha: to the palms and backs of the hands, phat. The placing on the heart and the rest is done in the same way. Bhur, Bhuvah, Suvah, Om: this is the binding of the directions.
+EN (ours): Of the great mantra of the word You, the seer is Vishnu. The meter is Gayatri. The deity is the supreme self. Aim is the seed. Klim is the power. Sauh is the pin. Its use is in repetition, for my liberation. To Vasudeva: to the thumbs, homage. To Sankarshana: to the forefingers, svaha. To Pradyumna: to the middle fingers, vashat. To Aniruddha: to the ring fingers, hum. To Vasudeva: to the little fingers, vaushat. To Vasudeva, Sankarshana, Pradyumna and Aniruddha: to the palms and backs of the hands, phat. The placing on the heart and the rest is done in the same way. Bhuh, bhuvah, suvah, Om: this is the binding of the directions.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 435, page image read twice independently on 2026-12-23 (leaf n466; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: agrees in words.
@@ -288,7 +288,7 @@ Check: base: the 1921 Adyar print, printed p. 435, page image read twice indepen
 जीवत्वं सर्वभूतानां सर्वत्राखण्डविग्रहम् ।  
 चित्ताहंकारयन्तारं जीवाख्यं त्वंपदं भजे ॥ २६ ॥  
 
-EN (ours): Meditation verse: I worship the word You, called the living being: that which makes all beings living beings, whose form is undivided everywhere, the controller of thought and of the sense of I.
+EN (ours): Meditation verse: I worship the word You, called the living being: the state of being a living being in all beings, whose form is undivided everywhere, the controller of thought and of the sense of I.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 436, page image read twice independently on 2026-12-23 (leaf n467; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: agrees in words.
@@ -304,7 +304,7 @@ Check: base: the 1921 Adyar print, printed p. 436, page image read twice indepen
 द्व्यणुकेभ्यः करतलकरपृष्ठाभ्यां फट् ॥ एवं हृदयादिन्यासः ॥  
 भूर्भुवः सुवरोमिति दिग्बन्धः ॥ २७ ॥  
 
-EN (ours): Of the great mantra of the word Are, the seer is the mind. The meter is Gayatri. The deity is Ardhanarishvara. That which begins with the unmanifest is the seed. Nrisimha is the power. The supreme self is the pin. Its use is in repetition, for the oneness of the living being and Brahman. To the double atom of earth: to the thumbs, homage. To the double atom of water: to the forefingers, svaha. To the double atom of fire: to the middle fingers, vashat. To the double atom of air: to the ring fingers, hum. To the double atom of space: to the little fingers, vaushat. To the double atoms of earth, water, fire, air and space: to the palms and backs of the hands, phat. The placing on the heart and the rest is done in the same way. Bhur, Bhuvah, Suvah, Om: this is the binding of the directions.
+EN (ours): Of the great mantra of the word Are, the seer is the mind. The meter is Gayatri. The deity is Ardhanarishvara. That which begins with the unmanifest is the seed. Nrisimha is the power. The supreme self is the pin. Its use is in repetition, for the oneness of the living being and Brahman. To the double atom of earth: to the thumbs, homage. To the double atom of water: to the forefingers, svaha. To the double atom of fire: to the middle fingers, vashat. To the double atom of air: to the ring fingers, hum. To the double atom of space: to the little fingers, vaushat. To the double atoms of earth, water, fire, air and space: to the palms and backs of the hands, phat. The placing on the heart and the rest is done in the same way. Bhuh, bhuvah, suvah, Om: this is the binding of the directions.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 436, page image read twice independently on 2026-12-23 (leaf n467; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 220, page image read twice independently on 2026-12-23: differs in words, reading करतलकरपृष्ठाभ्यां फट् for करतलकरपृष्ठाभ्यां फट् एवं हृदयादिन्यासः.
@@ -373,7 +373,7 @@ Check: base: the 1921 Adyar print, printed p. 437, page image read twice indepen
 स्वतः पूर्णः परात्माऽत्र ब्रह्मशब्देन वर्णितः ।  
 अस्मीत्यैक्यपरामर्शात् तेन ब्रह्म भवाम्यहम् ॥ ३४ ॥  
 
-EN (ours): The supreme self, full of its own nature, is here described by the word Brahman. The word Am touches on oneness; by that, I am Brahman.
+EN (ours): The supreme self, full by itself, is here described by the word Brahman. Because the word Am touches on oneness, by that I am Brahman.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading अस्मीत्यैक्यपरामर्शस्तेन for अस्मीत्यैक्यपरामर्शात् तेन.
@@ -403,7 +403,7 @@ Check: base: the 1921 Adyar print, printed p. 437, page image read twice indepen
 स्वप्रकाशापरोक्षत्वमयमित्युक्तितो मतम् ।  
 अहंकारादिदेहान्तात् प्रत्यगात्मेति गीयते ॥ ३७ ॥  
 
-EN (ours): By the word This, being self-luminous and immediate is meant. Inward of all that begins with the sense of I and ends with the body, it is sung of as the inner self.
+EN (ours): By the word This, being self-luminous and immediate is meant. What is inward of all that begins with the sense of I and ends with the body is sung of as the self.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 437, page image read twice independently on 2026-12-23 (leaf n468; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading अहंकारादिदेहान्तं for अहंकारादिदेहान्तात्.
@@ -423,7 +423,7 @@ Check: base: the 1921 Adyar print, printed p. 437, page image read twice indepen
 अनात्मदृष्टेरविवेकनिद्रामहंममस्वप्नगतिं गतोऽहम् ।  
 स्वरूपसूर्येऽभ्युदिते स्फुटोक्तैर्गुरोर्महावाक्यपदैः प्रबुद्धः ॥ ३९ ॥  
 
-EN (ours): From seeing (the self in) what is not the self, I had gone into the sleep of not discerning, into the dream of I and mine. When the sun of my own nature rose, I was awakened by the words of the great sayings, clearly spoken by the teacher.
+EN (ours): From seeing (the self in) what is not the self, I had gone into the sleep of not discerning, into the course of the dream of I and mine. When the sun of my own nature rose, I was awakened by the words of the great sayings, clearly spoken by the teacher.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 439, page image read twice independently on 2026-12-23 (leaf n470; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: differs in words, reading स्फुटोक्तेर्गुरोर्महावाक्यपदैः for स्फुटोक्तैर्गुरोर्महावाक्यपदैः.
@@ -457,7 +457,7 @@ Check: base: the 1921 Adyar print, printed p. 440, page image read twice indepen
 कार्योपाधिरयं जीवः कारणोपाधिरीश्वरः ।  
 कार्यकारणतां हित्वा पूर्णबोधोऽवशिष्यते ॥ ४२ ॥  
 
-EN (ours): This living being has the effect as its limiting adjunct; the Lord has the cause as his limiting adjunct. When being effect and being cause are set aside, full awakening remains.
+EN (ours): This living being has the effect as its limiting adjunct; the Lord has the cause as his limiting adjunct. When being effect and being cause are set aside, full awareness remains.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 440, page image read twice independently on 2026-12-23 (leaf n471; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
@@ -467,7 +467,7 @@ Check: base: the 1921 Adyar print, printed p. 440, page image read twice indepen
 श्रवणं तु गुरोः पूर्वं मननं तदनन्तरम् ।  
 निदिध्यासनमित्येतत् पूर्णबोधस्य कारणम् ॥ ४३ ॥  
 
-EN (ours): First hearing, from the teacher; after that, reflection; (then) deep meditation: this is the cause of full awakening.
+EN (ours): First hearing, from the teacher; after that, reflection; (then) deep meditation: this is the cause of full awareness.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 441, page image read twice independently on 2026-12-23 (leaf n472; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 221, page image read twice independently on 2026-12-23: agrees in words.
@@ -571,5 +571,5 @@ Check: base: the 1921 Adyar print, printed p. 442, page image read twice indepen
 
 EN (ours): Whoever studies the secret Upanishad by the grace of the teacher is freed from all evil and directly attains aloneness, directly attains aloneness. This is the Upanishad.
 
-Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 443, page image read twice independently on 2026-12-23 (leaf n474; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: differs in words, reading साक्षात्कैवल्यमश्नुत इत्युपनिषत् for साक्षात् कैवल्यमश्नुते इत्युपनिषत्.
+Status: print-checked  
+Check: base: the 1921 Adyar print, printed p. 443, page image read twice independently on 2026-12-23 (leaf n474; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.

@@ -5,9 +5,9 @@ The *Mudgala Upanishad*: 30 numbered passages in four khandas: nine verses with 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text मुद्गलोपनिषत्, so the registry's Devanagari title is मुद्गलोपनिषत्. The 1925 print
 adds ॥ ६० ॥, its number in that book, and closes the text इति मुद्गलोपनिषत्समाप्ता. The Adyar print has no closing
@@ -20,7 +20,7 @@ Guide with a `Guide: yes` line.
 ## Introduction (DRAFT, not yet approved)
 
 > The Mudgala Upanishad explains the Purusha Sukta, the Vedic hymn of the person. The first khanda goes through the
-> hymn by its opening words and says what each verse teaches: Vishnu's pervading of place and time, his gift of
+> hymn by the opening words of its verses and says what they teach: Vishnu's pervading of place and time, his gift of
 > liberation, his fourfold form, and creation as a sacrifice (1.1 to 1.9). In the second, Vasudeva teaches Indra the
 > supreme secret: the person, Narayana, takes on a form that frees by being seen, divides himself into four, and
 > through the fourth part teaches Brahma to create by an inner offering of the body (2.1 to 2.7). The third says that
@@ -40,8 +40,8 @@ one unbroken passage of prose, with ॥ २ ॥ and ॥ ३ ॥ after the second
 ## Edition and conventions
 
 - **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
-  commentary, printed pp. 378 to 387. It is chosen as the base because it numbers every passage, while the 1925
-  Nirnaya Sagar print leaves some or all of this text without numbers or divides it differently (see Numbering).
+  commentary, printed pp. 378 to 387. It is chosen as the base because it numbers the passages of all four khandas,
+  while the 1925 Nirnaya Sagar print runs each of the last three khandas on as one unbroken passage.
 - **The scan.** Read from archive.org `wg1243`, leaves n409 to n418 (leaf = printed page plus 31). Both readers opened
   the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
@@ -58,9 +58,6 @@ one unbroken passage of prose, with ॥ २ ॥ and ॥ ३ ॥ after the second
 - **Not stored:** the peace chant, given by its first words only (वाङ्मे मनसि—इति शान्तिः), the headings and closing
   lines of the four khandas (प्रथमः खण्डः, इति प्रथमः खण्डः and so on), the editor's topic headings above the
   passages, his footnotes of variant readings, and Upanishad Brahmayogin's commentary with its closing lines.
-- **One letter settled on the page:** in 2.5 one reader gave पश्वाद्याः and the other पश्चाद्याः, for a word whose
-  letters are a little broken in the scan. The enlarged page shows पश्वाद्याः, which is stored. Everywhere else in
-  this text the two reads agree on every letter.
 - **Square brackets:** in 1.1 the print sets सशब्दो[हस्रो]ऽनन्तवाचकः. The bracket is the print's own suggestion and is
   not stored; the stored text has सशब्दोऽनन्तवाचकः, and the 1925 print has सशब्दो too.
 - **Readings that look odd, kept as printed:** पुरुषंसूक्तार्थ at the start of 4.11, with a dot of full anusvara size,
@@ -92,7 +89,8 @@ A difference of spelling, sandhi, avagraha, word division, danda or question mar
 status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
 rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
 readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
-again on the page image (none in this text).
+again on the page image (none in this text). The page or pages named for the witness are those of its own passage that
+holds the words, so two neighboring passages here can name the same page turn.
 
 **Passages where the witness differs in words, the base kept:** 2.2, 2.4, 2.5, 3.2, 4.6, 4.10, 4.11. Each reading is
 on that passage's Check line.
@@ -109,8 +107,14 @@ Terms fixed for this text: पुरुषसूक्त is "the Purusha Sukta"
 "wave"; भाव is "state"; भ्रम is "error"; काम, क्रोध, लोभ, मोह, मद, मात्सर्य, ईर्ष्या is "desire, anger, greed,
 delusion, pride, envy, jealousy"; विज्ञानमय is "made of understanding"; जाति, वर्ण is "birth group, class";
 स्थावरजङ्गम is "the unmoving and the moving"; पाप, महापातक is "evil, great sin"; पितरः is "the fathers"; गुह्य, रहस्य
-is "secret". Where they occur, the library's shared choices hold (आत्मन् "self", ब्रह्म "Brahman", प्राण "breath",
-पुरुष "person"). Words in parentheses are supplied.
+is "secret". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
+parentheses are supplied.
+
+**Words shared with other stored texts.** The verse named in 1.1 by its first word, सहस्रशीर्षा, is stored at
+Shvetashvatara 3.14, and one beginning वेदाहम्, as in 1.8, at Shvetashvatara 3.8. परमे व्योम्नि in 2.4 has the English
+of परमे व्योमन् in Taittiriya 2.1, "in the highest space". अजायमानो बहुधा in 3.1 is also in Mandukya Karika 3.24,
+"though never being born" in both. The opening of 4.10, as far as "the sun", is also the opening of Paingala 4.29,
+with the same English, and some of its list is in Kaivalya 24.
 
 Notes on single lines:
 
@@ -130,23 +134,24 @@ Notes on single lines:
 - **2.1:** सूक्ष्मश्रवणाय is taken as purpose, "for the hearing of the subtle"; it could also describe Indra, "whose
   hearing is fine". पुरुषसूक्ताभ्याम् is dual, set beside the two sections.
 - **2.2:** संजिहीर्षया is literally "with the wish to gather in"; the sense seems to be to draw them out of their
-  affliction. विषय is "state" here, कल्याण "beautiful", वेष "guise". क्लेश is "affliction".
+  affliction. विषय is "realm" here, कल्याण "beautiful", वेष "guise". क्लेश is "affliction".
 - **2.3:** भव्यम्, set between past and future, is taken as "what is"; it can also mean "what is to be". आसीत् is
-  "was", or "became".
+  "was", or "became". तस्मात् in the last sentence is taken as "than he"; it could also be "therefore".
 - **2.4:** हासीते is an irregular form, taken as "stayed"; another copy reads भासते, "shines". विश्वानि is "all", and
   "(the worlds)" is supplied.
 - **2.5:** "(Brahma)" is supplied from ब्रह्मन्, "Brahma", by which he is addressed. The Sanskrit has a chain of
   "having meditated ... having offered", given here as commands. वज्र is "thunderbolt", the hardest of things.
-  सर्वप्राणिजीवान् is an accusative with no verb to govern it; "for" is our choice. जीव is "living being".
+  सर्वप्राणिजीवान् is an accusative with no verb to govern it; "(for)" is supplied. जीव is "living being".
 - **2.6:** जीवात्मनोः is dual, "of the living being and the self"; योग is "union".
 - **3.1:** अजायमानः is literally "not being born".
-- **3.2:** "Joins" (युनक्ति) explains the name Yajus. No one is named for the Yajus; "(Others meditate on him)" is
-  supplied, though the Adhvaryus, the priests of the Yajurveda, may be meant. ऊर्ज् is "nourishment". The fathers are
-  the dead forebears, and svadha is the call with which offerings are made to them. Gandharvas and Apsarases are
-  heavenly musicians and dancers.
+- **3.2:** "Joins" (युनक्ति) explains the name Yajus. The Yajus has no worshipper of its own; it is taken with the
+  Adhvaryus, the priests of the Yajurveda, who are named just before. ऊर्ज् is "nourishment". The fathers are the dead
+  forebears, and svadha is the call with which offerings are made to them. Gandharvas and Apsarases are heavenly
+  musicians and dancers.
 - **3.3:** भावयेत् is "should hold in mind", bring to life in thought. The first sentence has no subject for
   "becomes"; it is taken as the one who meditates.
-- **4.1:** The lists are spelled out in 4.2 to 4.7. ताप is "burning", a torment.
+- **4.1:** The lists named here are spelled out in 4.2, 4.3 and 4.5 to 4.7; 4.4 and 4.8 add two more. ताप is
+  "burning", a torment.
 - **4.2:** The three are आध्यात्मिक, आधिभौतिक and आधिदैविक. The Sanskrit sets the three groups of three beside them
   without saying how they are joined; "(each group)" is supplied.
 - **4.6:** For प्रियत्व, "being dear", another copy reads अस्तित्व, "existing", which changes the sense and suits the
@@ -157,13 +162,17 @@ Notes on single lines:
   else.
 - **4.10:** "Going to" is the Sanskrit's word for sexual union. वेदोजन्महानात् is an odd form, followed as printed:
   "from the loss of the Veda birth", the second birth given by study of the Veda. उग्र is "fierce"; it may also name a
-  class of people. For पुरुषो, "the person", in the last sentence another copy reads पूतो, "made pure". "They" stands
-  for one person. आदित्य is "the sun" here, beside fire and air.
+  class of people. For पुरुषो, "the person", in the last sentence another copy reads पूतो, "purified"; "the person"
+  there is the पुरुष of the hymn, while "that person" is the one who studies. आदित्य is "the sun", beside fire and
+  air.
 - **4.11:** The print has पुरुषंसूक्तार्थम् at the start, taken as पुरुषसूक्तार्थम्, as later in the passage.
-  असंवत्सरवेदिन् is literally "one who does not know the year"; it may mean one who has not been with the teacher for
-  a year. यातयाम is "stale", its strength spent. "The breaths" are प्राणान्.
+  राजगुह्यम् is taken like देवगुह्यम् beside it, "the secret of kings"; in Bhagavad Gita 9.2 it is "the king of
+  secrets". नानूचानाय is read as न अन्-ऊचानाय, "nor to one who has not recited"; अनूचान is also the common word for
+  one learned in the Veda, which would give the opposite, "nor to one learned in the Veda", against the drift of the
+  list. असंवत्सरवेदिन् is literally "one who does not know the year"; it may mean one who has not been with the
+  teacher for a year. यातयाम is "stale", its strength spent. "The breaths" are प्राणान्.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 1.1: सशब्दो stands as printed, "the word sa"; the bracket's सहस्रः gives the expected sense.
 - 2.1: सूक्ष्मश्रवणाय taken as purpose; पुरुषसूक्ताभ्यां खण्डद्वयाभ्याम् taken in apposition.
@@ -172,11 +181,13 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - 2.3: भव्यम् beside भविष्यत्: chose "what is".
 - 2.4: हासीते is irregular (ह with a form of आस्); chose "stayed".
 - 2.5: the subject of न जज्ञिवान् is unnamed (Brahma supplied); कलेवरो is masculine beside कलेवरं; स्वकार्यान्
-  सर्वप्राणिजीवान् cannot be construed as it stands, and "for ... its own products" is a makeshift.
-- 3.2: the sentence on the Yajus has no worshipper; it may belong to the Adhvaryus.
+  सर्वप्राणिजीवान् cannot be construed as it stands, and "(for)" is a makeshift.
+- 3.2: no worshipper is named for the Yajus; it is taken with the Adhvaryus, who are named just before.
 - 4.2: how the three groups of three belong to the three burnings is not stated.
 - 4.9: नान्यः can be taken two ways; the English keeps it open.
 - 4.10: वेदोजन्महानात् is an odd form; taken as loss of the birth given by the Veda. उग्र may name a class of people.
+- 4.11: नानूचानाय is read as न अन्-ऊचानाय, "nor to one who has not recited"; अनूचान is also the common word for one
+  learned in the Veda, which would give the opposite, against the drift of the list.
 - 4.11: असंवत्सरवेदिने kept literal; न बहुशो वदेत् ("not many times") stands beside असकृत् ("more than once"), and
   both are translated as they stand.
 
@@ -190,22 +201,34 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   division and dandas. The two transcriptions of the witness agree on every letter of this text.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 2.1, 2.2, 2.3, 2.4, 2.5, 3.1, 3.2, 4.10, 4.11, and the introduction. Notes changed:
+  2.2, 2.3, 2.5, 3.2, 4.1, 4.10, 4.11. Caution leads added: 2.5, 4.3, 4.7. Statuses changed: none; the counts stay 23
+  and 7. The terms list and the sentences on words shared with other stored texts were brought up to date. No Sanskrit
+  was changed.
 
 ## Not yet done
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
   for whoever writes that list:
-  - **2.7:** Never to someone who is gravely ill or mourning an early death: it ties a full life to knowing this
+  - **2.5:** Never quote to someone thinking of harming themselves or ending their life, or drawn to fasting or
+    burning as an offering: it says to meditate on the body as the offering and to make the offering in the fire.
+  - **2.7:** Never quote to someone who is gravely ill or mourning an early death: it ties a full life to knowing this
     teaching.
-  - **3.3:** Never to someone as a sign that this teaching is closed to them by birth: it names only the Brahmin.
-  - **4.8:** Never to someone hurt by caste or shamed for their family or looks, as if the wrong done to them were
-    only their own error.
-  - **4.10:** Never to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or adultery: it
-    says that the one who did it is made pure by study. Never to someone who is ill, childless or poor: it promises
-    health, sons and wealth. Never to an offender as an excuse.
-  - **4.11:** Never to someone to tell them that they are unfit to learn: it shuts out the uninitiated and those who
-    have not studied the Veda.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+  - **3.3:** Never quote to someone as a sign that this teaching is closed to them by birth: it names only the
+    Brahmin.
+  - **4.3:** Never quote to someone distressed about their body: it lists the body as skin, flesh, blood, bone, sinew
+    and marrow.
+  - **4.7:** Never quote to someone who is hungry, grieving, old or dying, as if these were only waves that do not
+    touch them.
+  - **4.8:** Never quote to someone hurt by caste or shamed for their family or looks, as if the wrong done to them
+    were only their own error.
+  - **4.10:** Never quote to a survivor of incest, rape or abuse, or to anyone harmed by another's drinking or
+    adultery: it says that the one who did it is purified by study. Never quote it to someone who is ill, childless or
+    poor: it promises health, sons and wealth. Never quote it to an offender as an excuse.
+  - **4.11:** Never quote to someone to tell them that they are unfit to learn: it shuts out the uninitiated and those
+    who have not studied the Veda. Never quote it to a child or student whom a teacher has told to keep something
+    secret: it calls the teaching exceedingly secret and has it taught in the ear.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

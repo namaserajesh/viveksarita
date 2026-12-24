@@ -121,7 +121,7 @@ Notes on single lines:
 - **8:** "It" is the highest self of passage 7. The question about Rudra in passage 2 has no answer in the print here,
   where one would expect it between Vishnu and Indra.
 - **9:** The same two sayings return among the great sayings in passage 39 and are translated the same way there. The
-  Katha has the second saying too (2.1.11, नेह नानास्ति किंचन), where our line is "there is nothing here that is many".
+  second saying is also in Katha 2.1.11 and Adhyatma 2.64, with the same English.
 - **10:** जाति is birth as the ground of class. व्यवहार is "everyday dealings", the ordinary business of the world.
 - **11:** अध्यात्मनिष्ठतया is "while one is settled in the inner self"; it goes with the doing (कृतं). "(with the
   thought)" is supplied for इति.
@@ -204,6 +204,8 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   from p. 217 to p. 218, and 14 to 40 stand on p. 218; all had p. 217), with the Sources row; 1, 39 and 40 for wording.
   Notes added or changed: 4, 9, 11, 12, 14, 15 and 17, with the term list and the Verification paragraph. Caution leads
   added: 5, 9, 18 and 27; reworded: 16.
+- **2026-12-24, one saying, one English.** 9 and 39: नेह नानाऽस्ति किंचन is now "there is nothing here that is many", the
+  line of Katha 2.1.11 and Adhyatma 2.64; it was "there is no diversity here at all". No Sanskrit was changed.
 
 ## Not yet done
 
@@ -214,8 +216,8 @@ Places the translator marked as uncertain, all read again at the stage 5 review:
   - **5:** Never quote about a person's body or weight: "I am gross", cut off from its passage, reads as an insult.
   - **8:** Never quote to a woman, or about a caste or class, as if the list ranked people: women stand in it between
     human beings and animals only because it follows the order of the questions.
-  - **9:** Never quote to someone who speaks of being treated differently for caste, sex or community: "there is no
-    diversity here at all" can sound like a denial of what happened to them.
+  - **9:** Never quote to someone who speaks of being treated differently for caste, sex or community: "there is
+    nothing here that is many" can sound like a denial of what happened to them.
   - **10:** Never quote to someone to wave away caste discrimination they have suffered: the passage denies that birth
     belongs to body or self, and it does not say that the harm is unreal.
   - **12:** Never quote to belittle a person's vow, rite or gift.

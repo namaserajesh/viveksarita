@@ -97,7 +97,7 @@ Check: base: the 1921 Adyar print, printed p. 184, page image read twice indepen
 सर्वं खल्विदं ब्रह्म  
 नेह नानाऽस्ति किंचन ॥ ९ ॥  
 
-EN (ours): All this is indeed Brahman; there is no diversity here at all.
+EN (ours): All this is indeed Brahman; there is nothing here that is many.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 184, page image read twice independently on 2026-12-23 (leaf n217; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
@@ -399,7 +399,7 @@ Check: base: the 1921 Adyar print, printed p. 189, page image read twice indepen
 मुक्तः स पूज्यः स योगी स परमहंसः सोऽवधूतः स ब्राह्मण  
 इति ॥ ३९ ॥  
 
-EN (ours): As for the renouncer: one who has given up all duties, has become free of the sense of mine and of ego, and has gone to Brahman as the chosen refuge; who, through knowledge that is experience of the meaning of such great sayings as You are that, All this is indeed Brahman, There is no diversity here at all, has become certain: I am Brahman itself; and who moves about as an ascetic, depending on no other, in absorption without distinctions: that person is the renouncer, that person is liberated, that person is to be honored, that person is the yogi, that person is the paramahamsa, that person is the avadhuta, that person is the Brahmin.
+EN (ours): As for the renouncer: one who has given up all duties, has become free of the sense of mine and of ego, and has gone to Brahman as the chosen refuge; who, through knowledge that is experience of the meaning of such great sayings as You are that, All this is indeed Brahman, There is nothing here that is many, has become certain: I am Brahman itself; and who moves about as an ascetic, depending on no other, in absorption without distinctions: that person is the renouncer, that person is liberated, that person is to be honored, that person is the yogi, that person is the paramahamsa, that person is the avadhuta, that person is the Brahmin.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 190, page image read twice independently on 2026-12-23 (leaf n223; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, adding अहं ब्रह्मास्मि before सर्वं, and reading किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहमस्मीति for किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहस्मीति.

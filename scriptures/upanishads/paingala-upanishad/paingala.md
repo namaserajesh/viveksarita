@@ -43,7 +43,7 @@ Check: base: the 1921 Adyar print, printed p. 193, page image read twice indepen
 यद्वत् प्रसारितः प्राणिकर्मक्षयात् पुनस्तिरोभावयति । तस्मिन्नेवाखिलं  
 विश्वं संकोचितपटवद्वर्तते ॥ ४ ॥  
 
-EN (ours): Undergoing change again, it was the covering power called the unmanifest, in which sattva prevailed. What was reflected in it was the consciousness that is the Lord. He, whose maya is under his own control, all-knowing, the first maker of creation, continuance and dissolution, becomes the sprout of the world. He makes the whole world, dissolved in himself, appear. By force of the karma of living creatures he (spreads it out), as a cloth is spread out; when the karma of living creatures is used up, he makes it disappear again. In him alone the entire universe rests, like a folded cloth.
+EN (ours): Undergoing change again, it was the covering power called the unmanifest, in which sattva prevailed. What was reflected in it was the consciousness that is the Lord. He, whose maya is under his own control, all-knowing, the first maker of creation, continuance and dissolution, comes to have the form of the sprout of the world. He makes the whole world, dissolved in himself, appear. By force of the karma of living creatures he (spreads it out), as a cloth is spread out; when the karma of living creatures is used up, he makes it disappear again. In him alone the entire universe rests, like a folded cloth.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 194, page image read twice independently on 2026-12-23 (leaf n227; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 362 and 363, page image read twice independently on 2026-12-23: agrees in words.
@@ -67,7 +67,7 @@ Check: base: the 1921 Adyar print, printed p. 194, page image read twice indepen
 आकाशः संभूतः । आकाशाद्वायुः । वायोरग्निः । अग्नेरापः ।  
 अद्भ्यः पृथिवी । तानि पञ्च तन्मात्राणि त्रिगुणानि भवन्ति ॥ ६ ॥  
 
-EN (ours): From the projecting power presided over by Hiranyagarbha came the gross power called the sense of I, in which tamas prevailed. What was reflected in it was the consciousness that is Viraj. He identifies himself with it, his body is distinct, he is the protector of all that is gross, he is Vishnu, the foremost person. From that self space came into being; from space, air; from air, fire; from fire, the waters; from the waters, earth. These, the five subtle elements, have the three qualities.
+EN (ours): From the projecting power presided over by Hiranyagarbha came the gross power called the sense of I, in which tamas prevailed. What was reflected in it was the consciousness that is Viraj. He identifies himself with it, his body is distinct, he is the protector of all that is gross, he is Vishnu, the foremost person. From that self space arose; from space, air; from air, fire; from fire, water; from water, earth. These, the five subtle elements, have the three qualities.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 195, page image read twice independently on 2026-12-23 (leaf n228; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 362 and 363, page image read twice independently on 2026-12-23: agrees in words.
@@ -83,14 +83,14 @@ Check: base: the 1921 Adyar print, printed p. 195, page image read twice indepen
 EN (ours): The womb of the world, wishing to create, presided over the quality of tamas and desired to make the elements, (which were) fine subtle elements, gross. The elements measured out at creation he divided one by one into two, and again (divided one half of each) into four; he joined the five in five ways, (each) with the second-half shares of those other than itself; and with the elements thus made fivefold he created endless tens of millions of Brahma-eggs, the fourteen realms fitting each egg, and the globe-shaped gross bodies fitting each realm.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 195, page image read twice independently on 2026-12-23 (leaf n228; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 362 and 363, page image read twice independently on 2026-12-23: differs in words, reading स्वस्वेतरद्वितीयांशैः for स्वेस्वेतरद्वितीयांशैः; lacks पञ्च between स्वेस्वेतरद्वितीयांशैः and पञ्चधा.
+Check: base: the 1921 Adyar print, printed p. 195, page image read twice independently on 2026-12-23 (leaf n228; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 362 and 363, page image read twice independently on 2026-12-23: differs in words: it reads स्वस्वेतरद्वितीयांशैः for स्वेस्वेतरद्वितीयांशैः; it lacks पञ्च between स्वेस्वेतरद्वितीयांशैः and पञ्चधा.
 
 ## 1.8
 
 स पञ्चभूतानां रजोंऽशांश्चतुर्धा कृत्वा भागत्रयात् पञ्चवृत्त्या-  
 त्मकं प्राणमसृजत् । स तेषां तुर्यभागेन कर्मेन्द्रियाण्यसृजत् ॥ ८ ॥  
 
-EN (ours): He divided the rajas part of the five elements into four, and from three shares he created breath, whose nature is its five functions. From the fourth share of them he created the organs of action.
+EN (ours): He divided the rajas parts of the five elements into four, and from three shares he created breath, whose nature is its five functions. From the fourth share of them he created the organs of action.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 195, page image read twice independently on 2026-12-23 (leaf n228; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 362 and 363, page image read twice independently on 2026-12-23: agrees in words.
@@ -183,7 +183,7 @@ Check: base: the 1921 Adyar print, printed pp. 197 and 198, page image read twic
 दिग्वातार्कप्रचेतोऽश्विवह्नीन्द्रोपेन्द्रमृत्युकाः ।  
 चन्द्रो विष्णुश्चतुर्वक्त्रः शंभुश्च करणाधिपाः ॥ ३ ॥  
 
-EN (ours): Then, from three shares, taken together, of the rajas part of the great elements not made fivefold, he created breath. Breath, down-breath, through-breath, up-breath and even breath are the functions of breath. Naga, Kurma, Krikara, Devadatta and Dhananjaya are the secondary breaths. The heart, the seat, the navel, the throat and all the limbs are the places. From the fourth share of the rajas quality of space and the rest he created the organ of action. Speech, hands, feet, anus and genitals are its functions. Speaking, taking, going, releasing and delight are their objects. In the same way, from three shares, taken together, of the sattva part of the elements he created the inner instrument. Inner instrument, mind, intellect, thought and the sense of I are its functions. Intention, decision, remembering, taking as oneself and dwelling on are their objects. The throat, the face, the navel, the heart and the middle of the brows are the places. From the fourth share of the sattva of the elements he created the organ of knowledge. Hearing, skin, sight, tongue and nose are its functions. Sound, touch, form, taste and smell are their objects. The directions, the wind, the sun, Prachetas, the Ashvins, fire, Indra, Upendra, Mrityu, the moon, Vishnu, the four-faced one and Shambhu are the lords of the instruments.
+EN (ours): Then, from three shares, taken together, of the rajas part of the great elements not made fivefold, he created breath. Breath, down-breath, through-breath, up-breath and even breath are the functions of breath. Naga, Kurma, Krikara, Devadatta and Dhananjaya are the secondary breaths. The heart, the seat, the navel, the throat and all the limbs are the places. From the fourth share of the rajas quality of space and the rest he created the organ of action. Speech, hands, feet, anus and genitals are its functions. Speaking, taking, going, releasing and delight are their objects. In the same way, from three shares, taken together, of the sattva part of the elements he created the inner instrument. Inner instrument, mind, intellect, thought and the sense of I are its functions. Intention, decision, remembering, taking as oneself and dwelling on are their objects. The throat, the face, the navel, the heart and the middle of the brows are the places. From the fourth share of the sattva of the elements he created the organ of knowledge. Hearing, skin, sight, tongue and nose are its functions. Sound, touch, form, taste and smell are their objects. The directions, the wind, the sun, Prachetas, the Ashvins, fire, Indra, Upendra, Mrityu, Ka, the moon, Vishnu, the four-faced one and Shambhu are the lords of the instruments.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 198 and 199, page image read twice independently on 2026-12-23 (leaves n231 and n232; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 364, page image read twice independently on 2026-12-23: differs in words, reading हृदासननाभिकण्ठसर्वाङ्गानि स्थानानि आकाशादिरजोगुणतुरीयभागेन for हृदासननाभिकण्ठसर्वाङ्गं स्थानम् आकाशादिरजोगुणतुर्यभागेन; कारणाधिपाः for करणाधिपाः.
@@ -230,7 +230,7 @@ Check: base: the 1921 Adyar print, printed pp. 199 and 200, page image read twic
 तैजसत्वमगमत् । तैजसः प्रातिभासिकः स्वप्नकल्पित इति तैजसस्य  
 नाम भवति ॥ ७ ॥  
 
-EN (ours): By the Lord's command the thread-self entered the individual subtle body, presided over the mind and came to be Taijasa. Taijasa, the one of mere appearance, the one made in dream: these are the names of Taijasa.
+EN (ours): By the Lord's command the thread-self entered the individual subtle body, presided over the mind and came to be Taijasa. Taijasa, the one of mere appearance, the one imagined in dream: these are the names of Taijasa.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 200, page image read twice independently on 2026-12-23 (leaf n233; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 364 and 365, page image read twice independently on 2026-12-23: agrees in words.
@@ -385,7 +385,7 @@ Check: base: the 1921 Adyar print, printed p. 204, page image read twice indepen
 करणसंभिन्नबोधोऽस्मत्प्रत्ययालम्बनस्त्वंपदवाच्यो भवति । परजीवो-  
 पाधिमायाऽविद्ये विहाय तत्त्वंपदलक्ष्यं प्रत्यगभिन्नं ब्रह्म ॥ ३ ॥  
 
-EN (ours): In this, the one mixed with indirectness, marked by all-knowingness and the rest, whose limiting adjunct is maya, marked by being, consciousness and bliss, the womb of the world, is what the word that states. The same one, as awareness blended with the inner instrument, the support of the idea of I, is what the word you states. When maya and ignorance, the limiting adjuncts of the supreme one and of the living being, are left aside, what the words that and you point to is Brahman, not different from the inward (self).
+EN (ours): In this, the one mixed with indirectness, marked by all-knowingness and the rest, whose limiting adjunct is maya, marked by being, consciousness and bliss, the womb of the world, is what the word That states. The same one, as awareness blended with the inner instrument, the support of the idea of I, is what the word You states. When maya and ignorance, the limiting adjuncts of the supreme one and of the living being, are left aside, what the words That and You point to is Brahman, not different from the inward (self).
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 204, page image read twice independently on 2026-12-23 (leaf n237; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 365 and 366, page image read twice independently on 2026-12-23: differs in words, reading पारोक्ष्यशबलः for परोक्ष्यशबलः; एवान्तःकरणसंभिन्नबोधोऽस्मत्प्रत्ययावलम्बनस्त्वंपदवाच्यो for एवान्तःकरणसंभिन्नबोधोऽस्मत्प्रत्ययालम्बनस्त्वंपदवाच्यो.
@@ -450,7 +450,7 @@ Check: base: the 1921 Adyar print, printed p. 207, page image read twice indepen
 भवति । ततो ब्राह्मणः समाहितो भूत्वा तत्त्वंपदैक्यमेव सदा  
 कुर्यात् । ततो मेघापायेंऽशुमानिवात्माऽऽविर्भवति ॥ ८ ॥  
 
-EN (ours): The egg, burned by the fire of knowledge, is dissolved with its causes in the highest self. Then the Brahmin, gathered in mind, should always make only the oneness of the words that and you. Then, as the sun does when the clouds pass, the self appears.
+EN (ours): The egg, burned by the fire of knowledge, is dissolved with its causes in the highest self. Then the Brahmin, gathered in mind, should always make only the oneness of the words That and You. Then, as the sun does when the clouds pass, the self appears.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 207, page image read twice independently on 2026-12-23 (leaf n240; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 366, page image read twice independently on 2026-12-23: agrees in words.
@@ -470,7 +470,7 @@ Check: base: the 1921 Adyar print, printed p. 208, page image read twice indepen
 प्रकाशयन्तमन्तःस्थं ध्यायेत् कूटस्थमव्ययम् ।  
 ध्यायन्नास्ते मुनिश्चैव चासुप्तेरामृतेस्तु यः ॥ १० ॥  
 
-EN (ours): giving light, standing within, one should meditate on it as immovable and unfailing. And the sage who stays meditating until sleep and until death,
+EN (ours): one should meditate on it as giving light, standing within, immovable and undecaying. And the sage who stays meditating until sleep and until death,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 208, page image read twice independently on 2026-12-23 (leaf n241; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 366, page image read twice independently on 2026-12-23: agrees in words.
@@ -532,7 +532,7 @@ Check: base: the 1921 Adyar print, printed p. 209, page image read twice indepen
 इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचारान् ।  
 जङ्गमानि विमानानि हृदयानि मनीषिणः ॥ ४ ॥  
 
-EN (ours): The thoughtful call the organs the horses, the objects the fields they range over, and the hearts moving sky-chariots.
+EN (ours): The thoughtful call the senses the horses, the objects of sense the ground they range over, and the hearts moving sky-chariots.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 210, page image read twice independently on 2026-12-23 (leaf n243; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 366, page image read twice independently on 2026-12-23: differs in words, reading गोचरान् for गोचारान्.
@@ -542,7 +542,7 @@ Check: base: the 1921 Adyar print, printed p. 210, page image read twice indepen
 आत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्महर्षयः ।  
 ततो नारायणः साक्षाद्धृदये सुप्रतिष्ठितः ॥ ५ ॥  
 
-EN (ours): The great seers say: What is joined with self, organs and mind is the enjoyer. Therefore Narayana himself is firmly set in the heart.
+EN (ours): The great seers say: What is yoked to body, senses and mind is the enjoyer. Therefore Narayana himself is firmly set in the heart.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 210, page image read twice independently on 2026-12-23 (leaf n243; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 366, page image read twice independently on 2026-12-23: agrees in words.
@@ -552,7 +552,7 @@ Check: base: the 1921 Adyar print, printed p. 210, page image read twice indepen
 प्रारब्धकर्मपर्यन्तमहिनिर्मोकवद्व्यवहरति ।  
 चन्द्रवच्चरते देही स मुक्तश्चानिकेतनः ॥ ६ ॥  
 
-EN (ours): As long as the karma that has begun to bear fruit lasts, (the knower) goes on with everyday dealings, as (a snake) with its cast-off skin. The embodied one moves like the moon; that one is liberated and has no home.
+EN (ours): As long as the karma that has begun to bear fruit lasts, (the knower) goes on with everyday dealings, like the cast-off skin of a snake. The embodied one moves like the moon; that one is liberated and has no home.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 210, page image read twice independently on 2026-12-23 (leaf n243; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 366, page image read twice independently on 2026-12-23: agrees in words.
@@ -613,7 +613,7 @@ Check: base: the 1921 Adyar print, printed p. 211, page image read twice indepen
 सोऽहमस्मीति प्राप्ते ज्ञानेन विज्ञाने ज्ञेये परमात्मनि हृदि संस्थिते  
 देहे लब्धशान्तिपदं गते तदा प्रभामनोबुद्धिशून्यं भवति ॥ १२ ॥  
 
-EN (ours): (One is) of pure mind, of the form of pure consciousness, patient: I am that one; patient: I am that one. When this is reached, when through knowledge the highest self, the understanding, that which is to be known, is settled in the heart, when the body has gone to the state of peace attained, then (one) becomes empty of radiance, mind and intellect.
+EN (ours): Of pure mind, of the form of pure consciousness, patient, I am that one; patient, I am that one: when this is reached, when through knowledge the highest self, the understanding, that which is to be known, is settled in the heart, when the body has gone to the state of peace attained, then (one) becomes empty of radiance, mind and intellect.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 211, page image read twice independently on 2026-12-23 (leaf n244; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: agrees in words.
@@ -746,7 +746,7 @@ Check: base: the 1921 Adyar print, printed p. 214, page image read twice indepen
 अहं ब्रह्मेति नियतं मोक्षहेतुर्महात्मनाम् ।  
 द्वे पदे बन्धमोक्षाय निर्ममेति ममेति च ॥ २५ ॥  
 
-EN (ours): I am Brahman: this, held steadily, is the cause of liberation for the great-souled. Two words are for bondage and liberation: not mine, and mine.
+EN (ours): I am Brahman: this, held steadily, is the cause of liberation for the great-souled. Two words are for bondage and liberation: Not mine, and Mine.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 214, page image read twice independently on 2026-12-23 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: differs in words, reading न ममेति for निर्ममेति.
@@ -756,7 +756,7 @@ Check: base: the 1921 Adyar print, printed p. 214, page image read twice indepen
 ममेति बध्यते जन्तुर्निर्ममेति विमुच्यते ।  
 मनसो ह्युन्मनीभावे द्वैतं नैवोपलभ्यते ॥ २६ ॥  
 
-EN (ours): With mine a creature is bound; with not mine it is liberated. For when the mind comes to the state beyond mind, duality is not found at all.
+EN (ours): With (the thought) Mine a creature is bound; with (the thought) Not mine it is liberated. For when the mind comes to the state beyond mind, duality is not perceived at all.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 214, page image read twice independently on 2026-12-23 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 367, page image read twice independently on 2026-12-23: agrees in words.
@@ -777,7 +777,7 @@ Check: base: the 1921 Adyar print, printed p. 214, page image read twice indepen
 हन्यान्मुष्टिभिराकाशं क्षुधाऽऽर्तः खण्डयेत्तुषम् ।  
 नाहं ब्रह्मेति जानाति तस्य मुक्तिर्न जायते ॥ २८ ॥  
 
-EN (ours): There, in every such place, is the supreme Brahman, abiding everywhere alike. One may strike space with one's fists, one may, tormented by hunger, pound chaff: for one who does not know I am Brahman, liberation does not come.
+EN (ours): There, in every such place, is the supreme Brahman, abiding everywhere alike. One may strike space with one's fists, one may, tormented by hunger, pound husks: for one who does not know I am Brahman, liberation does not come.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 214, page image read twice independently on 2026-12-23 (leaf n247; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 367 and 368, page image read twice independently on 2026-12-23: agrees in words.
@@ -794,7 +794,7 @@ Check: base: the 1921 Adyar print, printed p. 214, page image read twice indepen
 ब्रह्महत्यासुरापानस्वर्णस्तेयगुरुतल्पगमनतत्संयोगिपातकेभ्यः पूतो  
 भवति ॥ २९ ॥  
 
-EN (ours): Whoever studies this Upanishad daily becomes purified by fire. That person becomes purified by air. That person becomes purified by Aditya. That person becomes purified by Brahma. That person becomes purified by Vishnu. That person becomes purified by Rudra. That person becomes one who has bathed in all the sacred fords. That person becomes one who has studied all the Vedas. That person becomes one who has carried out the observances of all the Vedas. By that person the fruits of murmuring the histories, the Puranas and the Rudra (hymns) a hundred thousand times are (won). The syllable Om has been murmured ten thousand times. That person purifies ten before and ten after. That person becomes one who purifies the row (of those who eat together). That person becomes great. That person becomes purified of the sins of killing a Brahmin, drinking liquor, stealing gold, going to the teacher's bed, and joining with those who do these.
+EN (ours): Whoever studies this Upanishad daily becomes purified by fire. That person becomes purified by air. That person becomes purified by the sun. That person becomes purified by Brahma. That person becomes purified by Vishnu. That person becomes purified by Rudra. That person becomes one who has bathed in all the sacred fords. That person becomes one who has studied all the Vedas. That person becomes one who has carried out the observances of all the Vedas. By that person the fruits of murmuring the histories, the Puranas and the Rudra (hymns) a hundred thousand times are (won). The syllable Om has been murmured ten thousand times. That person purifies ten before and ten after. That person becomes one who purifies the row (of those who eat together). That person becomes great. That person becomes purified of the sins of killing a Brahmin, drinking liquor, stealing gold, going to the teacher's bed, and joining with those who do these.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 215, page image read twice independently on 2026-12-23 (leaf n248; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 367 and 368, page image read twice independently on 2026-12-23: agrees in words.
@@ -804,7 +804,7 @@ Check: base: the 1921 Adyar print, printed p. 215, page image read twice indepen
 तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।  
 दिवीव चक्षुराततम् ॥ ३० ॥  
 
-EN (ours): That highest place of Vishnu the wise ones always see, like an eye stretched out in the sky.
+EN (ours): The wise always see that highest place of Vishnu, like an eye stretched out in the sky.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 215, page image read twice independently on 2026-12-23 (leaf n248; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 367 and 368, page image read twice independently on 2026-12-23: agrees in words.
@@ -814,7 +814,7 @@ Check: base: the 1921 Adyar print, printed p. 215, page image read twice indepen
 तद्विप्रासो विपन्यवो जागृवांसः समिन्धते ।  
 विष्णोर्यत्परमं पदम् ॥ ३१ ॥  
 
-EN (ours): That highest place of Vishnu the inspired ones, singing praise, wakeful, set alight.
+EN (ours): The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 215, page image read twice independently on 2026-12-23 (leaf n248; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 368, page image read twice independently on 2026-12-23: agrees in words.

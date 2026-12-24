@@ -1,13 +1,13 @@
 # Akshi Upanishad: the whole text
 
-The *Akshi Upanishad*: 49 passages in two khandas: one of prose, then 48 verses, the first of them opening with a sentence of prose, all stored in one file, [`akshi.md`](akshi.md).
+The *Akshi Upanishad*: 49 passages in two khandas: one of prose, then 48 verses, the first of them opening with two sentences of prose, all stored in one file, [`akshi.md`](akshi.md).
 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अक्ष्युपनिषत्, so the registry's Devanagari title is अक्ष्युपनिषत्. The 1925 print
 adds ॥ ७५ ॥, its number in that book, and closes the text इत्यक्ष्युपनिषत्समाप्ता. The Adyar print ends it with
@@ -18,30 +18,31 @@ Guide with a `Guide: yes` line.
 
 ## Introduction (DRAFT, not yet approved)
 
-> The Akshi Upanishad has two parts. In the first, the sage Samkriti goes to the world of Aditya and praises the sun
-> with the Chakshushmati knowledge, a prayer for sight, and the sun promises its fruit (1.1). In the second he asks
-> for the knowledge of Brahman (2.1). The answer opens with the whole teaching in brief: see everything as one, and be
-> at peace (2.2 to 2.3). It then describes seven stages of yoga. The first is a life of gentle deeds, kind words and
-> study (2.4 to 2.9), the second is inquiry with learned teachers (2.10 to 2.14), and the third is non-attachment,
-> common and best (2.15 to 2.29). In the fourth the world is seen as like a dream (2.30 to 2.32), the fifth is
-> compared to deep sleep (2.32 to 2.36), the sixth is liberation while living (2.37 to 2.39), and the seventh is
-> liberation without the body (2.40 to 2.41). The close gives a meditation on the letters of Om, ending in the words I
-> am Brahman (2.42 to 2.48).
+> The Akshi Upanishad has two parts. In the first, the venerable Samkriti goes to the world of Aditya and praises the
+> sun with the Chakshushmati knowledge, a prayer for sight, and the sun promises its fruit (1.1). In the second he
+> asks for the knowledge of Brahman (2.1). The answer opens with the whole teaching in brief: see everything as one,
+> and be at peace (2.2 to 2.3). It then describes seven stages of yoga. The first is a life of gentle deeds, kind
+> words and study (2.4 to 2.9), the second is inquiry with learned teachers (2.10 to 2.14), and the third is
+> non-attachment, common and best (2.15 to 2.29). In the fourth the world is seen as like a dream (2.30 to 2.32), the
+> fifth is named the state of deep sleep (2.32 to 2.36), the sixth is liberation while living (2.37 to 2.39), and the
+> seventh is liberation without the body (2.40 to 2.41). The close gives a meditation on the sounds of Om, ending in
+> the words I am Brahman (2.42 to 2.48).
 
 ## Numbering
 
 By khanda and passage (`Akshi 2.4`). The Adyar print divides the text into two khandas. The first is one passage of
-prose with no number in the print; it is 1.1 here. The second opens with an unnumbered sentence, stored at the head of
-2.1, and its verses carry the print's numbers 1 to 48, which are 2.1 to 2.48 here. The 1925 Nirnaya Sagar print has no
-khanda labels. It sets ॥ १ ॥ after the prose, starts again at 1 and counts 49 verses, because it divides the lines
-differently in places (its 19, 32, 40 and 49 are half-verses, and its 16 and 34 have three lines), so its numbers
-cannot be used. Many sentences run across two passages, for example 2.9 into 2.10, 2.25 into 2.26 and 2.41 into 2.42.
+prose with no number in the print; it is 1.1 here. The second opens with two unnumbered sentences of prose, stored at
+the head of 2.1, and its verses carry the print's numbers 1 to 48, which are 2.1 to 2.48 here. The 1925 Nirnaya Sagar
+print has no khanda labels. It sets ॥ १ ॥ after the prose, starts again at 1 and counts 49 verses, because it divides
+the lines differently in places (some of its verses are half-verses and some have three lines), so its numbers cannot
+be used. Many sentences run across two passages, for example 2.9 into 2.10, 2.25 into 2.26 and 2.41 into 2.42.
 
 ## Edition and conventions
 
 - **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
-  commentary, printed pp. 1 to 10. It is chosen as the base because it numbers every passage, while the 1925 Nirnaya
-  Sagar print leaves some or all of this text without numbers or divides it differently (see Numbering).
+  commentary, printed pp. 1 to 10. It is chosen as the base because it numbers all 48 verses and marks the two
+  khandas, while the 1925 Nirnaya Sagar print has no khanda labels and divides some of the verses differently (see
+  Numbering).
 - **The scan.** Read from archive.org `wg1243`, leaves n34 to n43 (leaf = printed page plus 33). Both readers opened
   the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
@@ -89,7 +90,8 @@ A difference of spelling, sandhi, avagraha, word division, danda or question mar
 status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
 rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
 readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
-again on the page image (1 place(s) in this text; see the Corrections log).
+again on the page image (one place in this text; see the Corrections log). The page or pages named for the witness are
+those of its own passage that holds the words, so two neighboring passages here can name the same page turn.
 
 **Passages where the witness differs in words, the base kept:** 1.1, 2.1, 2.2, 2.12, 2.22, 2.24, 2.26, 2.28, 2.33,
 2.35, 2.38, 2.43. Each reading is on that passage's Check line.
@@ -102,28 +104,42 @@ that comparison is listed under Not yet done.
 
 Terms fixed for this text: चित्त is "thought"; चित्, चिदात्मन् is "consciousness, the self that is consciousness";
 मति, धी is "understanding"; तत्त्व is "truth"; संसार is "the round of births"; विचार is "inquiry"; शास्त्र is
-"scripture"; असंसर्ग is "non-contact"; असङ्ग, असङ्गम is "non-attachment"; सामान्य, श्रेष्ठ is "common, best"; भावना,
-भावन, विभावयेत् is "dwelling on, one should dwell on"; संकल्प is "intention"; अद्वैत, द्वैत is "non-duality, duality";
-सत्ता is "being"; भूमि, भूमिका is "stage"; तुर्य is "the fourth (turya)"; निर्वाण is "blown out"; दुःख, सुख is "pain,
-pleasure"; भगवत् is "blessed one; venerable (of Samkriti)"; नमः is "homage"; स्वाहा is "svaha"; विश्व, तैजस, प्राज्ञ
-is "Vishva, Taijasa, Prajna". Where they occur, the library's shared choices hold (आत्मन् "self", ब्रह्म "Brahman",
-प्राण "breath", पुरुष "person"). Words in parentheses are supplied.
+"scripture"; अभ्यास is "practice; repeated study in 2.18"; योग is "yoga; practice in 2.25"; कर्म is "work, works or
+deeds; karma in 2.22 and 2.25"; असंसर्ग is "non-contact"; असङ्ग, असङ्गम is "non-attachment"; सामान्य, श्रेष्ठ is
+"common, best"; भावना, भावन, विभावयेत् is "dwelling on, one should dwell on"; संकल्प is "intention"; अद्वैत, द्वैत is
+"non-duality, duality"; सत्ता is "being"; भूमि, भूमिका is "stage"; तुर्य is "the fourth (turya)"; निर्वाण is "blown
+out"; दुःख, सुख is "pain, pleasure"; भगवत् is "blessed one; venerable (of Samkriti)"; श्री is "revered"; नमः is
+"homage"; स्वाहा is "svaha"; विश्व, तैजस, प्राज्ञ is "Vishva, Taijasa, Prajna"; अकार, उकार, मकार is "the sound a, the
+sound u, the sound m". The library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman", प्राण "breath". Words in
+parentheses are supplied.
+
+**Words shared with other stored texts.** The three petitions in 1.1, असतो मा सद्गमय, तमसो मा ज्योतिर्गमय and
+मृत्योर्माऽमृतं गमय, are the words of Brihadaranyaka 1.3.28, and the English follows the line stored there. The second
+half of the verse in 1.1, from सहस्ररश्मिः to सूर्यः, is word for word the second half of Prashna 1.8, and the English
+is the same; the first halves differ. The words योगस्थः कुरु कर्माणि in 2.3 are also the opening of Bhagavad Gita
+2.48, with the same English. The second line of 2.41 and the first line of 2.42 are together word for word Adhyatma
+2.3, and the English is the same. The matching of the sounds a, u and m with Vishva, Taijasa and Prajna in 2.43 and
+2.44 is also taught in Mandukya 9 to 11, where the first is named Vaishvanara; अकार, उकार and मकार are "the sound a",
+"the sound u" and "the sound m" in both texts.
 
 Notes on single lines:
 
 - **1.1:** चाक्षुष्मतीविद्या is the knowledge (a prayer formula) that gives sight; its name is kept. तमस्, रजस् and
-  सत्त्व are the three qualities: darkness or inertia, restless activity, and clarity. The three petitions from असतो
-  मा are also found in the Brihadaranyaka (1.3.28), and the verse सहस्ररश्मिः closely follows Prashna 1.8. "(I
-  praise)" is supplied, because the words from विश्वरूपं to तपन्तम् are objects with no verb. "(each form)" fills out
-  प्रतिरूपः. For प्राणः a footnote variant reads पुरुषः, "the person of creatures". अहोवाहिनी वाहिनी वा is taken as
-  "the day-bearer, the bearer indeed". स्वाहा is the call made with an offering.
+  सत्त्व are the three qualities: darkness or inertia, restless activity, and clarity. तमस् is kept as a name among
+  the three qualities and is "darkness" in the petition. The three petitions from असतो मा are also found in the
+  Brihadaranyaka (1.3.28), and the English follows the line stored there. The second half of the verse, from
+  सहस्ररश्मिः, is word for word Prashna 1.8; its first half differs (घृणिनं for हरिणं, इरामयं ज्योतीरूपं for परायणं
+  ज्योतिरेकं). "(I praise)" is supplied, because the words from विश्वरूपं to तपन्तम् are objects with no verb. "(each
+  form)" fills out प्रतिरूपः. For प्राणः a footnote variant reads पुरुषः, "the person of creatures". अहोवाहिनी वाहिनी
+  वा is taken as "the day-bearer, the bearer indeed". स्वाहा is the call made with an offering.
 - **2.1:** The first two sentences are the unnumbered prose that opens the second khanda; the rest is verse 1. तत्त्व
   is "truth", the way things really are.
 - **2.2:** भूतार्थ is what is really the case, so भूतार्थचिद्रूपं is read as "its form the consciousness that is truly
   so".
 - **2.3:** अवेदन is "non-perceiving", the mind no longer taking up objects. चित्त is "thought" throughout, to keep it
   apart from मनस्, "mind". नीरसः, "without taste", is taken with the second choice; it could also cover both (free of
-  taste, act or do not act).
+  taste, act or do not act). The words योगस्थः कुरु कर्माणि are also the opening of Bhagavad Gita 2.48, and the
+  English is the same.
 - **2.4:** Verses 4 to 9 describe one person on the first stage. The Sanskrit verbs have no stated subject; "(that
   person)" is supplied, and "they" in the next lines is the same person.
 - **2.5:** विचिकित्सते is "doubts, hesitates", here "holds back from". मर्माणि are the vulnerable spots, the things it
@@ -166,7 +182,8 @@ Notes on single lines:
 - **2.27:** आमोद is "joy" and also "fragrance", so the first words could be "sweet with the fragrance of contentment".
   भूमि is both the ground and a stage, a play on words English cannot keep.
 - **2.28:** परिमृष्टा is "wiped clean", as a plot is cleared.
-- **2.29:** संकल्प is "intention", the mind's framing of what it wants. सर्वगता is "gone everywhere".
+- **2.29:** संकल्प is "intention", the mind's framing of what it wants. सर्वगता is "gone everywhere". अत्र is "in it".
+  कलन is "forming" here, of intentions; in 2.24, said of time, it is "counting off".
 - **2.30:** Here "ignorance" is अज्ञान; in verse 47 it is अविद्या. समम् is "evenly", or "as the same".
 - **2.32:** The second sentence begins the account of the fifth stage.
 - **2.33:** सत्ता is "being", bare existence. विकल्प is the mind's constructing of differences, here "imagining".
@@ -181,31 +198,32 @@ Notes on single lines:
 - **2.40:** विदेहमुक्तता is "the state of being liberated without the body".
 - **2.41:** The first sentence is about the seventh stage; the second runs on into verse 42. अनुवर्तन is "following",
   going along with.
-- **2.42:** The first half completes verse 41; the second runs on into verse 43. स्वाध्यास is "your own
-  superimposition", or "the superimposition on yourself": taking the self for what it is not. विश्व, तैजस and प्राज्ञ
+- **2.42:** The first half completes verse 41; the second runs on into verse 43. The words from लोकानुवर्तनं in 2.41
+  to कुरु here are word for word Adhyatma 2.3, and the English is the same. स्वाध्यास is taken as what is superimposed
+  on oneself, taking the self for what it is not; it could also be "your own superimposition". विश्व, तैजस and प्राज्ञ
   are the self in waking, dream and deep sleep.
 - **2.43:** The first half gives the reason for verse 42; the list runs on into verse 44. वाच्य is what is named and
   वाचक the name.
-- **2.44:** The first half completes verse 43; the second runs on into verse 45. The three letters a, u and m make up
-  Om. "it" stands for the whole correspondence.
+- **2.44:** The first half completes verse 43; the second runs on into verse 45. The three sounds a, u and m make up
+  Om. "(it)" is supplied and stands for the whole correspondence.
 - **2.45:** The first sentence completes verse 44. "(One should see)" is supplied from परिपश्येत् in verse 44, because
   चिदात्मानं is an object with no verb while the words that follow are in the subject case. A footnote variant reads
   चिदात्माहं, "I am the self that is consciousness", which joins smoothly to verse 46.
 - **2.46:** The first half completes verse 45; the second runs on into verse 47. The print has संदेह, whose usual
-  sense, "doubt", does not fit; we take its older sense, "body, mass" (as in Chandogya 5.15.2). The expected word
-  would be संदोह, "mass".
+  sense, "doubt", does not fit; we take its older sense, "body" (in Chandogya 5.15.2 and 5.18.2 the same word is
+  "trunk", the middle of the body). The expected word would be संदोह, "mass".
 - **2.47:** The first half completes verse 46; the second runs on into verse 48 and describes Brahman. अनघ, "sinless
   one", is Samkriti. आभास is "appearance", what only seems to be.
 - **2.48:** Completes verse 47. आनन्दम्, "bliss", stands twice in the Sanskrit. विभावयेत् is "one should dwell on".
-  The first person is the meditator's.
+  The first person is the meditator's. प्रज्ञानघन is "a mass of knowing" in Mandukya 5; "solid" follows घन in 2.35.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 1.1: अहोवाहिनी वाहिनी वा has no clear construction (feminine forms after datives of the sun). Taken as "the
   day-bearer, the bearer indeed"; अहो could also be an exclamation, and variants have the vocative वाहिनि.
 - 1.1: the accusatives विश्वरूपं to तपन्तम् have no verb; "(I praise)" is supplied.
 - 1.1: अक्षितेजसे is read as "to the light of the eye" (अक्षि, तेजस्), in keeping with the text's subject.
-- 2.3: नीरसः is taken only with "do not do them"; it may cover both choices.
+- 2.3: नीरसः is taken only with "do not do it"; it may cover both choices.
 - 2.10: शेषस्त्वार्य इति स्मृतः is terse; taken as "the rest are held to be noble", without a stage.
 - 2.13: बहिरप्यास्थितामीषत् is taken together, "taken on only slightly and outwardly"; ईषत् could go with "casts off".
 - 2.23: भोगाभोगाः is split as भोग and आभोग (fullness); भोग and अभोग is also possible.
@@ -213,7 +231,7 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - 2.27: प्रोदितमात्रः is masculine and does not agree with सा or अंकुरिका; taken with the stage all the same.
 - 2.45: चिदात्मानं is accusative beside nominatives; "(One should see)" is supplied from 2.44. The variant चिदात्माहं
   removes the difficulty.
-- 2.46: संदेहो usually means "doubt", which does not fit; taken in the older sense "body, mass".
+- 2.46: संदेहो usually means "doubt", which does not fit; taken in the older sense "body".
 
 ## Corrections log
 
@@ -227,34 +245,52 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   excluded.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 1.1, 2.3, 2.9, 2.16, 2.19, 2.29, 2.30, 2.42, 2.43, 2.44, and the introduction.
+  Notes changed: 1.1, 2.3, 2.29, 2.42, 2.44, 2.46, 2.48. Caution leads added: 2.6, 2.17, 2.31, 2.36, 2.39, 2.42.
+  Statuses changed: none; the counts stay 37 and 12. Check lines corrected: 2.26 (a dot that may be stray type is no
+  longer counted as a difference) and 2.46 (the witness page). The count of lines in the odd verses of the witness,
+  which did not add up, was taken out of Numbering. The terms list and the sentences on words shared with other stored
+  texts were brought up to date. No Sanskrit was changed.
 
 ## Not yet done
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
   for whoever writes that list:
-  - **1.1:** Never to anyone with an eye disease, with failing sight or blind, or to their family: it promises freedom
-    from eye disease and blindness for daily recitation, and it is no treatment. It also names only the Brahmin as the
-    reciter, so never to anyone made to feel shut out by birth.
-  - **2.3:** Never to anyone who is depressed or has lost interest in life and work: "having no taste, do not do them"
-    could be heard as advice to give up.
-  - **2.21:** Never to anyone who has been harmed, or who has harmed another: "not the one afflicted, not the one who
-    afflicts" could be heard as denying the hurt or excusing it.
-  - **2.22:** Never to anyone who is suffering, ill, bereaved or abused: it can be heard as saying their pain was
-    earned by past deeds or willed by God. Never to anyone looking to escape blame for a harm they did.
-  - **2.23:** Never to anyone who is grieving, separated, ill or in mental distress: it calls every meeting a road to
-    parting and calls cares a sickness.
-  - **2.24:** Never to anyone who is dying, gravely ill or newly bereaved: it speaks of time counting off all things.
-  - **2.25:** Never to anyone suffering, or to anyone excusing a harm they did: taken alone, it lays every event on
-    God or on past deeds.
-  - **2.40:** Never to anyone gravely ill, bereaved or thinking of ending their life: liberation "without the body"
-    could be heard as praise of dying.
-  - **2.41:** Never to anyone who neglects or harms their body, or who is withdrawing from people: it speaks of giving
-    up the world's ways and the body's.
-  - **2.46:** Never to anyone who is depressed, grieving or thinking of ending their life: "all this is pain, in its
-    beginning, middle and end" could confirm despair.
-  - **2.47:** Never to anyone in despair, or to anyone about to leave their family, work or treatment: "give up
+  - **1.1:** Never quote to anyone with an eye disease, with failing sight or blind, or to their family: it promises
+    freedom from eye disease and blindness for daily recitation, and it is no treatment. Never quote it to anyone made
+    to feel shut out by birth: it names only the Brahmin as the reciter.
+  - **2.3:** Never quote to anyone who is depressed or has lost interest in life and work: "having no taste, do not do
+    it" could be heard as advice to give up.
+  - **2.6:** Never quote to anyone anxious or tormented by guilt: constant fear could be heard as a virtue.
+  - **2.17:** Never quote to anyone lonely or withdrawing from people, nor to an old person as a picture of their
+    days: it speaks of wearing out a long life on a bed or seat of rock in the forest.
+  - **2.21:** Never quote to anyone who has been harmed, or who has harmed another: "not the one afflicted, not the
+    one who afflicts" could be heard as denying the hurt or excusing it.
+  - **2.22:** Never quote to anyone who is suffering, ill, bereaved or abused: it can be heard as saying their pain
+    was earned by past deeds or willed by God. Never quote it to anyone looking to escape blame for a harm they did.
+  - **2.23:** Never quote to anyone who is grieving, separated, ill or in mental distress: it calls every meeting a
+    road to parting and calls cares a sickness.
+  - **2.24:** Never quote to anyone who is dying, gravely ill or newly bereaved: it speaks of time counting off all
+    things.
+  - **2.25:** Never quote to anyone suffering, or to anyone excusing a harm they did: taken alone, it lays every event
+    on God or on past deeds.
+  - **2.31:** Never quote to anyone who feels the world is unreal, or whose real suffering would be waved away by it:
+    it says the world is seen as like a dream.
+  - **2.36:** Never quote to anyone exhausted, ill or depressed: looking drowsy and tired out is no sign of a high
+    state in them, and no reason to skip help.
+  - **2.39:** Never quote to anyone thinking of ending their life or feeling empty: "blown out" is an image of peace
+    while living, and could be heard as praise of being gone.
+  - **2.40:** Never quote to anyone gravely ill, bereaved or thinking of ending their life: liberation "without the
+    body" could be heard as praise of dying.
+  - **2.41:** Never quote to anyone who neglects or harms their body, who is neglecting food, sleep or medical care,
+    or who is withdrawing from people: it speaks of giving up the world's ways and the body's.
+  - **2.42:** Never quote to anyone leaving their studies, duties or treatment on the strength of a quotation: taken
+    alone it says to give up following the scriptures.
+  - **2.46:** Never quote to anyone who is depressed, grieving or thinking of ending their life: "all this is pain, in
+    its beginning, middle and end" could confirm despair.
+  - **2.47:** Never quote to anyone in despair, or to anyone about to leave their family, work or treatment: "give up
     everything" could be taken as advice.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

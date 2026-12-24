@@ -18,10 +18,10 @@ The 49 passages of the Akshi Upanishad, from the 1921 Adyar print (see README.md
 रोगो भवति । न तस्य कुलेऽन्धो भवति । अष्टौ ब्राह्मणान्  
 ग्राहयित्वाऽथ विद्यासिद्धिर्भवति । य एवं वेद स महान् भवति ॥ १ ॥  
 
-EN (ours): Now the venerable Samkriti went to the world of Aditya. He bowed to Aditya and praised him with the Chakshushmati knowledge: Om, homage to the blessed Surya, homage to the light of the eye. Om, homage to the one who moves in the sky. Om, homage to the one with the great army. Om, homage to tamas. Om, homage to rajas. Om, homage to sattva. From what is unreal, take me to the real. From darkness, take me to light. From death, take me to the deathless. The hot one, the blessed one, is of pure form; the swan (Hamsa), the blessed one, is of pure form, a form to match (each form). (I praise) the one of every form, glowing, Jatavedas, full of refreshment, whose form is light, who gives heat. With a thousand rays, moving in a hundred ways, the breath of creatures, this sun rises. Om, homage to the blessed Surya, to Aditya, to the light of the eye; the day-bearer, the bearer indeed, svaha. Praised in this way with the Chakshushmati knowledge, Surya Narayana was well pleased and said: The Brahmin who studies the Chakshushmati knowledge every day gets no disease of the eye. No one in that person's family is blind. After one has had eight Brahmins learn it, the knowledge is accomplished. Whoever knows this becomes great.
+EN (ours): Now the venerable Samkriti went to the world of Aditya. He bowed to Aditya and praised him with the Chakshushmati knowledge: Om, homage to the blessed one, the revered Surya, homage to the light of the eye. Om, homage to the one who moves in the sky. Om, homage to the one with the great army. Om, homage to tamas. Om, homage to rajas. Om, homage to sattva. Lead me from the unreal to the real. Lead me from darkness to light. Lead me from death to the deathless. The hot one, the blessed one, is of pure form; the swan (Hamsa), the blessed one, is of pure form, a form to match (each form). (I praise) the one of every form, glowing, knowing all, full of refreshment, whose form is light, who warms. Thousand-rayed, existing in a hundred ways, the breath of creatures, this sun rises. Om, homage to the blessed one, the revered Surya, to Aditya, to the light of the eye; the day-bearer, the bearer indeed, svaha. Praised in this way with the Chakshushmati knowledge, Surya Narayana was well pleased and said: The Brahmin who studies the Chakshushmati knowledge every day gets no disease of the eye. No one in that person's family is blind. After one has had eight Brahmins learn it, the knowledge is accomplished. Whoever knows this becomes great.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed pp. 1 and 2, page image read twice independently on 2026-12-23 (leaves n34 and n35; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 442 and 443, page image read twice independently on 2026-12-23: differs in words, reading lacks उष्णो भगवान् शुचिरूपः between गमय and हंसो; हिरण्मयं for इरामयं; पुरुषः for प्राणः; श्रीसूर्यायादित्यायाक्षितेजसेऽहोवाहिनि वाहिनि for श्रीसूर्यायादित्यायाक्षितेजसेऽहोवाहिनी वाहिनी वा; श्रीसूर्यनारायणः for सूर्यनारायणः.
+Check: base: the 1921 Adyar print, printed pp. 1 and 2, page image read twice independently on 2026-12-23 (leaves n34 and n35; see README.md), the two reads agreeing on every letter. The print sets no number here; the passage is numbered by its place. Witness: the 1925 Nirnaya Sagar print, printed pp. 442 and 443, page image read twice independently on 2026-12-23: differs in words: it lacks उष्णो भगवान् शुचिरूपः between गमय and हंसो; it reads हिरण्मयं for इरामयं; it reads पुरुषः for प्राणः; it reads श्रीसूर्यायादित्यायाक्षितेजसेऽहोवाहिनि वाहिनि for श्रीसूर्यायादित्यायाक्षितेजसेऽहोवाहिनी वाहिनी वा; it reads श्रीसूर्यनारायणः for सूर्यनारायणः.
 
 ## 2.1
 
@@ -33,7 +33,7 @@ Check: base: the 1921 Adyar print, printed pp. 1 and 2, page image read twice in
 EN (ours): Then Samkriti asked Aditya: Blessed one, tell me the knowledge of Brahman. Aditya said to him: Samkriti, listen. I will tell you the knowledge of the truth, which is very hard to gain. Merely by understanding it you will be liberated while living.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 3, page image read twice independently on 2026-12-23 (leaf n36; see README.md), the two reads agreeing on every letter. The unnumbered sentence that opens the khanda is stored at the head of this passage. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: differs in words, reading विज्ञातमात्रेण for विज्ञानमात्रेण.
+Check: base: the 1921 Adyar print, printed p. 3, page image read twice independently on 2026-12-23 (leaf n36; see README.md), the two reads agreeing on every letter. The two unnumbered sentences that open the khanda are stored at the head of this passage. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: differs in words, reading विज्ञातमात्रेण for विज्ञानमात्रेण.
 
 ## 2.2
 
@@ -50,7 +50,7 @@ Check: base: the 1921 Adyar print, printed p. 3, page image read twice independe
 अवेदनं विदुर्योगं चित्तक्षयमकृत्रिमम् ।  
 योगस्थः कुरु कर्माणि नीरसो वाऽथ मा कुरु ॥ ३ ॥  
 
-EN (ours): They know yoga as non-perceiving, the wearing away of thought, with nothing contrived. Standing in yoga, do (your) works; or else, having no taste (for them), do not do them.
+EN (ours): They know yoga as non-perceiving, the wearing away of thought, with nothing contrived. Steady in yoga, do your work; or else, having no taste (for it), do not do it.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 3, page image read twice independently on 2026-12-23 (leaf n36; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: agrees in words.
@@ -110,7 +110,7 @@ Check: base: the 1921 Adyar print, printed p. 4, page image read twice independe
 तदाऽसौ प्रथमामेकां प्राप्तो भवति भूमिकाम् ।  
 एवं विचारवान् यः स्यात् संसारोत्तारणं प्रति ॥ ९ ॥  
 
-EN (ours): Then that person has reached the first stage, a single one. Whoever would inquire in this way about crossing over out of the round of births,
+EN (ours): Then that person has reached the one first stage. Whoever would inquire in this way about crossing over out of the round of births,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 4, page image read twice independently on 2026-12-23 (leaf n37; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: agrees in words.
@@ -180,7 +180,7 @@ Check: base: the 1921 Adyar print, printed p. 5, page image read twice independe
 यथावच्छास्त्रवाक्यार्थे मतिमाधाय निश्चलाम् ।  
 तापसाश्रमविश्रान्तैरध्यात्मकथनक्रमैः ॥ १६ ॥  
 
-EN (ours): Having set an unmoving understanding on the meaning of the scripture's words, just as it is, by courses of talk about the self that have their rest in the hermitages of ascetics,
+EN (ours): Having set an unmoving understanding on the meaning of the scripture's sayings, just as it is, by courses of talk about the self that have their rest in the hermitages of ascetics,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 5, page image read twice independently on 2026-12-23 (leaf n38; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: agrees in words.
@@ -210,7 +210,7 @@ Check: base: the 1921 Adyar print, printed p. 6, page image read twice independe
 जन्तोर्यथावदेवेयं वस्तुदृष्टिः प्रसीदति ।  
 तृतीयां भूमिकां प्राप्य बुद्धोऽनुभवति स्वयम् ॥ १९ ॥  
 
-EN (ours): a creature's view of what is real becomes clear, exactly as it is. Having reached the third stage, the awakened one experiences (it) directly.
+EN (ours): this view that a creature has of what is real becomes clear, exactly as it is. Having reached the third stage, the awakened one experiences (it) directly.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 6, page image read twice independently on 2026-12-23 (leaf n39; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 443, page image read twice independently on 2026-12-23: agrees in words.
@@ -284,7 +284,7 @@ Check: base: the 1921 Adyar print, printed p. 7, page image read twice independe
 EN (ours): Having surely put far away the dwelling on words and meanings of this kind, the silence, the peaceful sitting (that remains): that is called the best non-attachment.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 7, page image read twice independently on 2026-12-23 (leaf n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: differs in words, reading शब्दार्थभावनम् for शब्दार्थभावनाम्; यन्मौंनमासनं for यन्मौनमासनं.
+Check: base: the 1921 Adyar print, printed p. 7, page image read twice independently on 2026-12-23 (leaf n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: differs in words, reading शब्दार्थभावनम् for शब्दार्थभावनाम्. It also seems to print यन्मौंनमासनं for यन्मौनमासनं, where the dot may be a stray bit of type (see README.md); that is not counted.
 
 ## 2.27
 
@@ -311,7 +311,7 @@ Check: base: the 1921 Adyar print, printed p. 7, page image read twice independe
 श्रेष्ठा सर्वगता ह्येषा तृतीया भूमिकाऽत्र हि ।  
 भवति प्रोज्झिताशेषसंकल्पकलनः पुमान् ॥ २९ ॥  
 
-EN (ours): Among these, this third stage is the best, for it reaches everywhere; for (in it) a person becomes one who has cast off every forming of intentions.
+EN (ours): This third stage is indeed the best, gone everywhere; for in it a person becomes one who has cast off every forming of intentions.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 7, page image read twice independently on 2026-12-23 (leaf n40; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
@@ -321,7 +321,7 @@ Check: base: the 1921 Adyar print, printed p. 7, page image read twice independe
 भूमिकात्रितयाभ्यासादज्ञाने क्षयमागते ।  
 समं सर्वत्र पश्यन्ति चतुर्थीं भूमिकां गताः ॥ ३० ॥  
 
-EN (ours): When ignorance has come to its end through practice of the three stages, those who have reached the fourth stage see evenly everywhere.
+EN (ours): When ignorance has been worn away through practice of the three stages, those who have reached the fourth stage see evenly everywhere.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 8, page image read twice independently on 2026-12-23 (leaf n41; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
@@ -441,7 +441,7 @@ Check: base: the 1921 Adyar print, printed p. 9, page image read twice independe
 शास्त्रानुवर्तनं त्यक्त्वा स्वाध्यासापनयं कुरु ।  
 ओंकारमात्रमखिलं विश्वप्राज्ञादिलक्षणम् ॥ ४२ ॥  
 
-EN (ours): having given up following scripture, remove your own superimposition. All of it is only the syllable Om, marked as Vishva, Prajna and the rest,
+EN (ours): having given up following the scriptures, remove the superimposition on yourself. All of it is only the syllable Om, marked as Vishva, Prajna and the rest,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 9 and 10, page image read twice independently on 2026-12-23 (leaves n42 and n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
@@ -451,7 +451,7 @@ Check: base: the 1921 Adyar print, printed pp. 9 and 10, page image read twice i
 वाच्यवाचकताऽभेदात् भेदेनानुपलब्धितः ।  
 अकारमात्रं विश्वः स्यादुकारस्तैजसः स्मृतः ॥ ४३ ॥  
 
-EN (ours): because what is named and its name are not different, and because they are not found apart. Vishva is the letter a alone; the letter u is held to be Taijasa;
+EN (ours): because what is named and its name are not different, and because they are not found apart. Vishva is the sound a alone; the sound u is held to be Taijasa;
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 10, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: differs in words, reading वाच्यवाचकताभेदाभेदेनानुपलब्धितः for वाच्यवाचकताऽभेदात् भेदेनानुपलब्धितः.
@@ -461,7 +461,7 @@ Check: base: the 1921 Adyar print, printed p. 10, page image read twice independ
 प्राज्ञो मकार इत्येवं परिपश्येत् क्रमेण तु ।  
 समाधिकालात् प्रागेव विचिन्त्यातिप्रयत्नतः ॥ ४४ ॥  
 
-EN (ours): Prajna is the letter m: in this way, step by step, one should see it. Having reflected with very great effort well before the time of samadhi,
+EN (ours): Prajna is the sound m: in this way, step by step, one should see (it). Having reflected with very great effort even before the time of samadhi,
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 10, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 444, page image read twice independently on 2026-12-23: agrees in words.
@@ -484,7 +484,7 @@ Check: base: the 1921 Adyar print, printed p. 10, page image read twice independ
 EN (ours): a body of supreme bliss, I am Vasudeva, Om. Since all this is pain, in its beginning, middle and end,
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 10, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 444 and 445, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 10, page image read twice independently on 2026-12-23 (leaf n43; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 445, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 2.47
 

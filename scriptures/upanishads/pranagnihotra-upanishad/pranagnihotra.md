@@ -8,7 +8,7 @@ The 23 passages of the Pranagnihotra Upanishad, from the 1921 Adyar print (see R
 व्याख्यास्यामो यस्मिन्नेव पुरुषशारीरे विनाऽप्यग्निहोत्रेण विनाऽपि  
 सांख्येन संसारनिवृत्तिर्भवतीति ॥ १ ॥  
 
-EN (ours): Now, then, we will explain the essence of all the Upanishads, beyond the knowledge that belongs to the round of births, the hymn of food, the sacrifice in the body: in this very body of a person, even without the Agnihotra, even without Samkhya, the round of births comes to an end.
+EN (ours): Now, then, we will explain the essence of all the Upanishads, beyond the knowledge that belongs to the round of births, the hymn of food, the sacrifice in the body: in this very one, which belongs to a person's body, even without the Agnihotra, even without Samkhya, the round of births comes to an end.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 217, page image read twice independently on 2026-12-23 (leaf n250; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading पुरुषः शरीरे for पुरुषशारीरे; सांख्ययोगेन for सांख्येन; संसारविमुक्तिर्भवतीति for संसारनिवृत्तिर्भवतीति.
@@ -28,7 +28,7 @@ Check: base: the 1921 Adyar print, printed p. 218, page image read twice indepen
 या ओषधयः सोमराज्ञीर्बह्वीः शतविचक्षणाः ।  
 बृहस्पतिप्रसूतास्ता नो मुञ्चन्त्वंहसः ॥ ३ ॥  
 
-EN (ours): The herbs whose king is Soma, many, with sight a hundredfold, sent forth by Brihaspati: may they free us from distress.
+EN (ours): The herbs whose king is Soma, many, seeing in a hundred ways, sent forth by Brihaspati: may they free us from distress.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: agrees in words.
@@ -68,7 +68,7 @@ Check: base: the 1921 Adyar print, printed p. 218, page image read twice indepen
 यदन्नमग्निर्बहुधा विरुद्धं रुद्रैः प्रजार्धं यदि वा पिशाचैः ।  
 सर्वं तदीशानो अभयं कृणोतु शिवमीशानाय स्वाहा ॥ ७ ॥  
 
-EN (ours): Whatever food fire (has taken), spoiled in many ways, the creatures' half, (taken) by the Rudras or else by pishachas: may Ishana make all of it free from fear and kindly. To Ishana, svaha.
+EN (ours): Whatever food fire (has taken), unfit in many ways, the creatures' half, (taken) by the Rudras or else by pishachas: may Ishana make all of it free from fear and kindly. To Ishana, svaha.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading विराद्धि for विरुद्धं; प्रजग्धं for प्रजार्धं.
@@ -79,7 +79,7 @@ Check: base: the 1921 Adyar print, printed p. 218, page image read twice indepen
 त्वं यज्ञस्त्वं ब्रह्मा त्वं रुद्रस्त्वं विष्णुस्त्वं वषट्कार आपो  
 ज्योती रसोऽमृतं ब्रह्म भूर्भुवः सुवरों नमः ॥ ८ ॥  
 
-EN (ours): You move within beings, in the cave, facing every way. You are the sacrifice, you are Brahma, you are Rudra, you are Vishnu, you are the vashat call, the waters, light, essence, the deathless, Brahman, bhur, bhuvah, suvar, Om: homage.
+EN (ours): You move within beings, in the cave, facing every way. You are the sacrifice, you are Brahma, you are Rudra, you are Vishnu, you are the vashat call, the waters, light, essence, the deathless, Brahman, bhuh, bhuvah, suvah, Om: homage.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 218, page image read twice independently on 2026-12-23 (leaf n251; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: agrees in words.
@@ -106,7 +106,7 @@ Check: base: the 1921 Adyar print, printed p. 219, page image read twice indepen
 EN (ours): Let it be deathless. You are the deathless spread beneath. The deathless is to be offered in the breath; you are those about to eat. Om, to the breath, svaha. Om, to the down-breath, svaha. Om, to the through-breath, svaha. Om, to the up-breath, svaha. Om, to the even breath, svaha. Om, to Brahman, svaha. Om, in Brahman (is) my self, for deathlessness.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading अमृतमस्य मृतोपस्तरणमस्यमृतं for अमृतमस्त्वमृतोपस्तरणमस्यमृतं; जुहोम्यमाशिष्यान्तोऽसि for होम्यमाशिष्यन्तोऽसि; स्वाहा इति for स्वाहा ब्रह्मणे स्वाहा ब्रह्मणि म आत्माऽमृतत्वायेति.
+Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading अमृतमस्य मृतोपस्तरणमस्यमृतं for अमृतमस्त्वमृतोपस्तरणमस्यमृतं; जुहोम्यमाशिष्यान्तोऽसि for होम्यमाशिष्यन्तोऽसि; स्वाहा इति for स्वाहा ॐ ब्रह्मणे स्वाहा ॐ ब्रह्मणि म आत्माऽमृतत्वायेति.
 
 ## 11
 
@@ -116,7 +116,7 @@ Check: base: the 1921 Adyar print, printed p. 219, page image read twice indepen
 EN (ours): With the little finger and the thumb one offers in the breath, with the ring finger in the down-breath, with the middle finger in the through-breath, with all (the fingers) in the up-breath, with the forefinger in the even breath.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading adds च between कनिष्ठिकाङ्गुल्याऽङ्गुष्ठेन and प्राणे; मध्यमया for मध्यमिकया.
+Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words: it adds च between कनिष्ठिकाङ्गुल्याऽङ्गुष्ठेन and प्राणे; it reads मध्यमया for मध्यमिकया.
 
 ## 12
 
@@ -124,7 +124,7 @@ Check: base: the 1921 Adyar print, printed p. 219, page image read twice indepen
 जुहोति द्वे आहवनीये एकां दक्षिणाग्नौ एकां गार्हपत्ये एकां  
 सर्वप्रायश्चित्तीये ॥ १२ ॥  
 
-EN (ours): Silently one offers one (offering), with a single verse; two in the Ahavaniya, one in the southern fire, one in the Garhapatya, one in the fire of all atonement.
+EN (ours): Silently one offers one (offering), with a single verse; two in the Ahavaniya, one in the southern fire, one in the Garhapatya, one in the (fire) of all atonement.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 512, page image read twice independently on 2026-12-23: differs in words, reading तूष्णीमेकामेकऋषौ for तूष्णीमेकामेकऋचा.
@@ -156,7 +156,7 @@ Check: base: the 1921 Adyar print, printed p. 219, page image read twice indepen
 विश्वोऽसि वैश्वानरो विश्वरूपं त्वया धार्यते जायमानम् ।  
 विश्वं त्वाहुतयः सर्वा यत्र ब्रह्माऽमृतोऽसि ॥ १५ ॥  
 
-EN (ours): You are Vishva, you are Vaishvanara. By you everything that has form is held as it is born. All the offerings (go to) you, the all, where you are Brahma, the deathless.
+EN (ours): You are Vishva, you are Vaishvanara. By you what has every form is held as it is born. All the offerings (go to) you, the all, where you are Brahma, the deathless.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 219, page image read twice independently on 2026-12-23 (leaf n252; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 513, page image read twice independently on 2026-12-23: agrees in words.
@@ -176,7 +176,7 @@ Check: base: the 1921 Adyar print, printed p. 220, page image read twice indepen
 अनावित्येष बाह्यात्मा ध्यायेताग्निहोत्रं जुहोति । सर्वेषामेव  
 सूनुर्भवतु । अस्य यज्ञपरिवृता आहुतीर्होमयति ॥ १७ ॥  
 
-EN (ours): (With the word) anau one should meditate: this is the outer self; (so) one offers the Agnihotra. Let it be the son of all indeed. One offers the oblations of this (rite), surrounded by sacrifice.
+EN (ours): (With the word) anau this outer self should meditate; it offers the Agnihotra. Let it be the son of all indeed. One makes the offerings of this (rite), surrounded by sacrifice.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 220, page image read twice independently on 2026-12-23 (leaf n253; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 513, page image read twice independently on 2026-12-23: differs in words, reading जुहोमीति for जुहोति; सूनुर्भवति for सूनुर्भवतु.
@@ -200,7 +200,7 @@ Check: base: the 1921 Adyar print, printed p. 221, page image read twice indepen
 तिष्ठति । तत्र कोष्ठाग्निरिति—कोष्ठाग्निर्नामाशितपीतलीढस्वादितं  
 सम्यग्व्यष्ट्यं विषयित्वा गार्हपत्यो भूत्वा नाभ्यां तिष्ठति ॥ १९ ॥  
 
-EN (ours): Of these, the one named the sun fire, shaped like the disk of the sun, surrounded by a thousand rays, becomes the Ekarshi and stands in the head. The one from which (this) is said, named the fire of sight, four-sided in shape, becomes the Ahavaniya and stands in the mouth. The one named the bodily fire, driving off old age, leaps on the offering; shaped like a half moon, it becomes the southern fire and stands in the heart. Then the belly fire: the one named the belly fire takes for its object what is eaten, drunk, licked and tasted, rightly and piece by piece, becomes the Garhapatya and stands in the navel.
+EN (ours): Of these, the one named the sun fire, shaped like the disk of the sun, surrounded by a thousand rays, becomes the Ekarshi and stands in the head. The one from which (this) is said, named the fire of sight, four-sided in shape, becomes the Ahavaniya and stands in the mouth. The one named the bodily fire, driving off old age, leaps on the oblation; shaped like a half moon, it becomes the southern fire and stands in the heart. Of these, the belly fire: the one named the belly fire takes for its object what is eaten, drunk, licked and tasted, rightly and piece by piece, becomes the Garhapatya and stands in the navel.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 221, page image read twice independently on 2026-12-23 (leaf n254; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 513, page image read twice independently on 2026-12-23: differs in words, reading सूर्योऽग्निर्नाम for सूर्याग्निर्नाम; कोष्ठाग्निर्नामाशितपीतलीढखादितानि सम्यग् व्यष्ट्यां for कोष्ठाग्निर्नामाशितपीतलीढस्वादितं सम्यग्व्यष्ट्यं; श्रपयित्वा for विषयित्वा.
@@ -227,10 +227,10 @@ Check: base: the 1921 Adyar print, printed p. 221, page image read twice indepen
 पत्नीसंयाजाः को यूपः का रशना का इष्टयः का दक्षिणा  
 किमवभृथमिति ॥ २१ ॥  
 
-EN (ours): Of this sacrifice in the body, which is not adorned with a post and a rope, who is the sacrificer? Who is the wife? Who are the priests? Who are the members of the assembly? What are the sacrificial vessels? What are the oblations? What is the altar? What is the inner altar? What is the wooden soma tub? What is the chariot? What is the animal? Who is the Adhvaryu? Who is the Hotri? Who is the Brahmanacchamsin? Who is the Pratiprasthatri? Who is the Prastotri? Who is the Maitravaruna? Who is the Udgatri? What is the stream? Who is the Potri? What are the darbha grasses? What is the spoon? What is the ghee pot? What are the two pourings? What are the two ghee portions? What are the fore-offerings? What are the after-offerings? What is the Ida? What is the Suktavaka? What is the Shamyorvaka? What are the wives' offerings? What is the post? What is the rope? What are the smaller sacrifices? What is the priests' gift? What is the closing bath?
+EN (ours): Of this sacrifice in the body, which is not adorned with a post and a rope, who is the sacrificer? Who is the wife? Who are the priests? Who are the members of the assembly? What are the sacrificial vessels? What are the oblations? What is the altar? What is the inner altar? What is the wooden soma tub? What is the chariot? What is the animal? Who is the Adhvaryu? Who is the Hotri? Who is the Brahmanacchamsin? Who is the Pratiprasthatri? Who is the Prastotri? Who is the Maitravaruna? Who is the Udgatri? What is the stream? Who is the Potri? What are the darbha grasses? What is the spoon? What is the ghee pot? What are the two pourings? What are the two ghee portions? What are the fore-offerings? What are the after-offerings? What is the Ida? What is the Suktavaka? What is the Shamyorvaka? What are the wives' offerings? What is the post? What is the rope? What are the smaller sacrifices? What is the gift to the priests? What is the closing bath?
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 223, page image read twice independently on 2026-12-23 (leaf n256; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 513, page image read twice independently on 2026-12-23: differs in words, reading कोत्तरवेदिः for काऽन्तर्वेदिः; धारापोता for धारा कः पोता; केऽत्र याजाः for के प्रयाजाः; adds का हिंसा between शंयोर्वाकः and के.
+Check: base: the 1921 Adyar print, printed p. 223, page image read twice independently on 2026-12-23 (leaf n256; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 513, page image read twice independently on 2026-12-23: differs in words: it reads कोत्तरवेदिः for काऽन्तर्वेदिः; it reads धारापोता for धारा कः पोता; it reads केऽत्र याजाः for के प्रयाजाः; it adds का हिंसा (or काऽहिंसा, the print setting no avagraha there) between शंयोर्वाकः and के.
 
 ## 22
 
@@ -247,17 +247,17 @@ Check: base: the 1921 Adyar print, printed p. 223, page image read twice indepen
 यज्ञपात्राणि कर्मेन्द्रियाणि हवींषि अहिंसा इष्टयः त्यागो दक्षिणा  
 अवभृथं मरणात् सर्वाण्यस्मिन् देवता शरीरेऽधिसमाहिताः ॥ २२ ॥  
 
-EN (ours): Of this sacrifice in the body, which is not adorned with a post and a rope, the self is the sacrificer. The intellect is the wife. The Vedas are the great priests. The sense of I is the Adhvaryu. Thought is the Hotri. The breath is the Brahmanacchamsin. The down-breath is the Pratiprasthatri. The through-breath is the Prastotri. The up-breath is the Udgatri. The even breath is the Maitravaruna. The body is the altar. The nose is the inner altar. The head is the wooden soma tub. The foot is the chariot. The right hand is the spoon. The left is the ghee pot. The two ears are the two pourings. The two eyes are the two ghee portions. The neck is the stream (and) the Potri. The subtle elements are the members of the assembly. The great elements are the fore-offerings. The qualities are the after-offerings. The tongue is the Ida. The teeth and lips are the Suktavaka. The palate is the Shamyorvaka. Memory, compassion, patience and non-harming are the wives' offerings. The syllable Om is the post. Hope is the rope. The mind is the chariot. Desire is the animal. The hairs are the darbha grasses. The senses are the sacrificial vessels. The organs of action are the oblations. Non-harming is the smaller sacrifices. Giving up is the priests' gift. The closing bath comes from death. All the deities are placed together in this body.
+EN (ours): Of this sacrifice in the body, which is not adorned with a post and a rope, the self is the sacrificer. The intellect is the wife. The Vedas are the great priests. The sense of I is the Adhvaryu. Thought is the Hotri. The breath is the Brahmanacchamsin. The down-breath is the Pratiprasthatri. The through-breath is the Prastotri. The up-breath is the Udgatri. The even breath is the Maitravaruna. The body is the altar. The nose is the inner altar. The head is the wooden soma tub. The foot is the chariot. The right hand is the spoon. The left is the ghee pot. The two ears are the two pourings. The two eyes are the two ghee portions. The neck is the stream (and) the Potri. The subtle elements are the members of the assembly. The great elements are the fore-offerings. The qualities are the after-offerings. The tongue is the Ida. The teeth and lips are the Suktavaka. The palate is the Shamyorvaka. Memory, compassion, patience and non-harming are the wives' offerings. The syllable Om is the post. Hope is the rope. The mind is the chariot. Desire is the animal. The hairs are the darbha grasses. The senses are the sacrificial vessels. The organs of action are the oblations. Non-harming is the smaller sacrifices. Giving up is the gift to the priests. The closing bath (comes) from death. All the deities are placed together in this body.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed pp. 223 and 224, page image read twice independently on 2026-12-23 (leaves n256 and n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 513 and 514, page image read twice independently on 2026-12-23: differs in words, reading महर्त्विजः for महऋत्विजः; नासिकोत्तरवेदिः for नासिकाऽन्तर्वेदिः; सव्यहस्त for सव्य; adds भूतानि before गुणा; बुद्धीन्द्रियाणि for इन्द्रियाणि; सर्वा ह्यस्मिन्देवताः for सर्वाण्यस्मिन् देवता.
+Check: base: the 1921 Adyar print, printed pp. 223 and 224, page image read twice independently on 2026-12-23 (leaves n256 and n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 513 and 514, page image read twice independently on 2026-12-23: differs in words: it reads नासिकोत्तरवेदिः for नासिकाऽन्तर्वेदिः; it reads सव्यहस्त for सव्य; it adds भूतानि before गुणा; it reads बुद्धीन्द्रियाणि for इन्द्रियाणि; it reads सर्वा ह्यस्मिन्देवताः for सर्वाण्यस्मिन् देवता.
 
 ## 23
 
 वाराणस्यां मृतो वाऽपि इदं वा ब्राह्मणः पठेत् ।  
 एकेन जन्मना जन्तुर्मोक्षं च प्राप्नुयादित्युपनिषत् ॥ २३ ॥  
 
-EN (ours): Whether one has died in Varanasi or a Brahmin reads this, in a single birth the creature will gain liberation. So (ends) the Upanishad.
+EN (ours): Whether one has died in Varanasi or a Brahmin reads this, in a single birth the creature will gain liberation. This is the Upanishad.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 224, page image read twice independently on 2026-12-23 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 513 and 514, page image read twice independently on 2026-12-23: differs in words, reading ब्रह्म यः for ब्राह्मणः; प्राप्नुयादिति मोक्षं च प्राप्नुयादित्युपनिषत् for प्राप्नुयादित्युपनिषत्.
+Check: base: the 1921 Adyar print, printed p. 224, page image read twice independently on 2026-12-23 (leaf n257; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 514, page image read twice independently on 2026-12-23: differs in words, reading ब्रह्म यः for ब्राह्मणः; प्राप्नुयादिति मोक्षं च प्राप्नुयादित्युपनिषत् for प्राप्नुयादित्युपनिषत्.

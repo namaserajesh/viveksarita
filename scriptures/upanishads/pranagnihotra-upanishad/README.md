@@ -5,9 +5,9 @@ The *Pranagnihotra Upanishad*: 23 numbered passages, prose and verse mixed, all 
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text प्राणाग्निहोत्रोपनिषत्, so the registry's Devanagari title is
 प्राणाग्निहोत्रोपनिषत्. The 1925 print adds ॥ ९७ ॥, its number in that book, and closes the text इत्यथर्ववेदे
@@ -23,11 +23,11 @@ Guide with a `Guide: yes` line.
 > the sacrifice in the body, by which the round of births ends even without the Agnihotra (1). Then comes the rite.
 > Food is set on the ground and verses to the herbs and to the lord of food are spoken over it (2 to 7), the one who
 > moves within all beings is praised (8), and the waters are asked to purify (9). Offerings are made to the five
-> breaths, with set fingers (10 to 12), and water closes the meal (13 to 16). From there the text turns inward. The
-> fires of the rite are found in the head, the mouth, the heart and the navel (17 to 20). A long list of questions
-> asks who and what the parts of this sacrifice are (21), and the answers name the self as the sacrificer, the
-> intellect as the wife, the syllable Om as the post, and giving up as the priests' gift (22). The end promises
-> liberation (23).
+> breaths, with set fingers (10 and 11), and into the fires (12), and water closes the meal (13 to 16). From there the
+> text turns inward. The fires of the rite are found in the head, the mouth, the heart and the navel (17 to 20). A
+> long list of questions asks who and what the parts of this sacrifice are (21), and the answers name the self as the
+> sacrificer, the intellect as the wife, the syllable Om as the post, and giving up as the gift to the priests (22).
+> The end promises liberation (23).
 
 ## Numbering
 
@@ -40,11 +40,10 @@ questions, and 22 answers them.
 ## Edition and conventions
 
 - **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
-  commentary, printed pp. 217, 218, 219, 220, 221, 223 and 224. It is chosen as the base because it numbers every
-  passage, while the 1925 Nirnaya Sagar print leaves some or all of this text without numbers or divides it
-  differently (see Numbering).
-- **The scan.** Read from archive.org `wg1243`, leaves n250, n251, n252, n253, n254, n256 and n257 (leaf = printed
-  page plus 33). Both readers opened the title page first.
+  commentary, printed pp. 217 to 221, 223 and 224. It is chosen as the base because it numbers every passage, while
+  the 1925 Nirnaya Sagar print leaves most of this text without numbers (see Numbering).
+- **The scan.** Read from archive.org `wg1243`, leaves n250 to n254, n256 and n257 (leaf = printed page plus 33). Both
+  readers opened the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter and mark of all 23 passages.
@@ -70,7 +69,7 @@ questions, and 22 answers them.
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 217, 218, 219, 220, 221, 223 and 224, read from the page images of archive.org `wg1243` (leaves n250, n251, n252, n253, n254, n256 and n257) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 217 to 221, 223 and 224, read from the page images of archive.org `wg1243` (leaves n250 to n254, n256 and n257) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
 | Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 512 to 514 (leaves n524 to n526; leaf = printed page plus 12), page images read twice independently on 2026-12-23 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
 
 No e-text was used for the text, and none was opened by the readers.
@@ -88,7 +87,8 @@ A difference of spelling, sandhi, avagraha, word division, danda or question mar
 status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
 rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
 readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
-again on the page image (none in this text).
+again on the page image (none in this text). The page or pages named for the witness are those of its own passage that
+holds the words, so two neighboring passages here can name the same page turn.
 
 **Passages where the witness differs in words, the base kept:** 1, 2, 5, 7, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21,
 22, 23. Each reading is on that passage's Check line.
@@ -102,12 +102,18 @@ that comparison is listed under Not yet done.
 Terms fixed for this text: शारीरयज्ञ is "the sacrifice in the body"; संसार is "the round of births"; अग्निहोत्र is
 "Agnihotra"; वायु (पञ्च) is "the five airs"; रक्षस् is "rakshasa"; ईशान is "Ishana"; आहवनीय, दक्षिणाग्नि, गार्हपत्य is
 "Ahavaniya, the southern fire, Garhapatya"; एकऋषि is "Ekarshi"; कोष्ठाग्नि is "the belly fire"; प्रायश्चित्ति,
-सर्वप्रायश्चित्तीय is "atonement, the fire of all atonement"; बुद्धि is "intellect"; चित्त is "thought"; अहंकार is
+सर्वप्रायश्चित्तीय is "atonement, the (fire) of all atonement"; बुद्धि is "intellect"; चित्त is "thought"; अहंकार is
 "the sense of I"; इन्द्रिय, कर्मेन्द्रिय is "senses, organs of action"; अहिंसा is "non-harming"; वेदि, अन्तर्वेदि is
-"altar, inner altar"; हविस् is "oblation; offering in 19"; प्रयाज, अनुयाज, पत्नीसंयाज is "fore-offerings,
-after-offerings, the wives' offerings"; इष्टि is "smaller sacrifice"; अवभृथ is "the closing bath"; स्वाहा, वषट् is
-"svaha, vashat". Where they occur, the library's shared choices hold (आत्मन् "self", ब्रह्म "Brahman", प्राण "breath",
-पुरुष "person"). Words in parentheses are supplied.
+"altar, inner altar"; हविस् is "oblation"; आहुति is "offering"; प्रयाज, अनुयाज, पत्नीसंयाज is "fore-offerings,
+after-offerings, the wives' offerings"; इष्टि is "smaller sacrifice"; दक्षिणा is "the gift to the priests"; अवभृथ is
+"the closing bath"; स्वाहा, वषट् is "svaha, vashat". The library's shared choices hold for आत्मन् "self", ब्रह्म
+"Brahman", प्राण "breath", पुरुष "person". Words in parentheses are supplied.
+
+**Words shared with other stored texts.** The words भूर्भुवः सुवरों in 8 are also in Shukarahasya 20, 23, 25 and 27,
+and are written "bhuh, bhuvah, suvah, Om" in both texts. अग्निहोत्रं जुहोति in 17 is also in Chandogya 5.24.1 and
+5.24.2, and is "offers the Agnihotra" in both texts. विश्वरूप in 15 is "what has every form"; the same word is "of
+every form" in Prashna 1.7 and 1.8 and in Akshi 1.1. The five breaths of 10 and 11 have the same English names as in
+Chandogya 5.19 to 5.23, where they come in another order.
 
 Notes on single lines:
 
@@ -126,26 +132,29 @@ Notes on single lines:
   four-footed animals.
 - **7:** ईशान, "the one who rules", is a name of Shiva. शिवम् is the common adjective here, "kindly, auspicious".
   पिशाच is a flesh-eating spirit. Both "(taken)" are supplied, because the first line has no verb. स्वाहा is the call
-  made with an offering.
+  made with an offering. विरुद्ध, "opposed", is here "unfit".
 - **8:** गुहा, "the cave", is the hidden place within. वषट् is the call at which an offering is poured. भूः, भुवः and
   सुवः are the sacred words for earth, the space between and heaven, kept as sounds. ब्रह्मा is the god Brahma and
   ब्रह्म is Brahman.
 - **9:** ब्रह्मणस्पति is the lord of the sacred word. ब्रह्म पूता is read as one compound, "purified by Brahman",
   because पूता is feminine and fits the earth. उच्छिष्ट is food left over from someone's eating, held to be impure.
 - **10:** उपस्तरण is what is spread beneath, said of the water sipped before the meal; its partner is अपिधान, "the
-  covering", in passage 13. A footnote variant has जुहोमि, "I offer", for होम्यम्, "to be offered". Several
-  manuscripts lack the two sentences with Brahman.
+  covering", in passage 13. The compound अमृतोपस्तरणम् could also be "what is spread beneath the deathless", that is,
+  beneath the food. A footnote variant has जुहोमि, "I offer", for होम्यम्, "to be offered". Several manuscripts lack
+  the two sentences with Brahman.
 - **11:** Only the first offering names the thumb (अङ्गुष्ठेन); it may be meant with each.
 - **12:** The Ahavaniya (offering fire), the southern fire and the Garhapatya (householder's fire) are the three fires
-  of the Vedic rite; passage 19 places them in the body. सर्वप्रायश्चित्तीय is "the one for all atonement". एकऋचा is
-  "with a single verse"; the Ekarshi fire (एकऋषि) of passage 19 may have been meant.
+  of the Vedic rite; passage 19 places them in the body. सर्वप्रायश्चित्तीय is "the one for all atonement". "(fire)"
+  is supplied. एकऋचा is "with a single verse", as the base prints it. The 1925 print reads एकऋषौ, "in the Ekarshi
+  (fire)", the fire named in passage 19, which fits the list of fires better; the base is kept.
 - **13:** अपिधान, "the covering", answers "spread beneath" in passage 10: water before the meal and water after it.
   "(water)" is supplied from आपः in passage 14. उपस्पृश्य is literally "having touched", the usual word for sipping
   water in a rite.
 - **14:** जपेत् is to repeat under the breath. The five airs (वायु) are the five breaths of passage 10. "(Let there
   be)" is supplied. For अन्वालभ्य, "touching", two manuscripts have उपलभ्य.
 - **15:** विश्व is "all" and वैश्वानर "belonging to all people", a name of fire. विश्वरूपं is "that which has every
-  form". "(go to)" is supplied; त्वाहुतयः is read as त्वा आहुतयः.
+  form". विश्व is kept as a name in the first sentence and is "the all" in the last. "(go to)" is supplied; त्वाहुतयः
+  is read as त्वा आहुतयः.
 - **16:** अङ्गुष्ठ is the thumb and also the big toe. महानवः is read as "great and new". अस्यान्ते is "at the end of
   this", perhaps of the meal.
 - **17:** अनौ is kept as a sound because its sense is uncertain. "(With the word)" follows from इति. "(rite)" is
@@ -163,37 +172,39 @@ Notes on single lines:
   closing recitations; पत्नीसंयाज, "the wives' offerings", are made near the end for the wives of the gods.
 - **22:** The words of the rite are explained at passage 21. The chariot is answered twice, by the foot (पाद) and by
   the mind (मनस्), and अहिंसा, "non-harming", stands twice, as in the print. त्याग is "giving up". अवभृथ is the bath
-  that ends a sacrifice; the text joins it to death with मरणात्, "from death". For आघारौ, "the two pourings", footnote
-  variants have आध्वरौ and अध्वरौ.
-- **23:** The two halves are set side by side with वा, "or": dying in Varanasi, or reading this text. "(ends)" is
-  supplied.
+  that ends a sacrifice; the text joins it to death with मरणात्, "from death"; "(comes)" is supplied. For आघारौ, "the
+  two pourings", footnote variants have आध्वरौ and अध्वरौ.
+- **23:** The two halves are set side by side with वा, "or": dying in Varanasi, or reading this text.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 5: मा cannot be construed with the indicative बध्नामि and is left out of the English. जीवला (nominative), नघारिषां
   (accusative) and ओषधीः (plural) do not agree, and the verbs that follow are singular; the line gives the sense of
   the words as they stand.
 - 7: the first line has no verb for अग्निः and रुद्रैः, and प्रजार्धं ("half of the creatures" or "the creatures'
-  half") is obscure; the variant प्रजाद्धं does not help. Translated word by word with "(taken)" supplied.
+  half") is obscure; the variant प्रजाद्धं does not help. The 1925 print reads प्रजग्धं, "eaten up", which gives the
+  line a verb; the base is kept. Translated word by word with "(taken)" supplied.
 - 9: पुनन्तु is plural with the singular ब्रह्मणस्पतिः; पूता is feminine, so ब्रह्म पूता is read as "purified by
   Brahman", said of the earth.
 - 10: होम्यमाशिष्यन्तोऽसि: आशिष्यन्तः is read as "those about to eat", but it is plural (or irregular) with the
   singular असि. Very uncertain.
 - 12: एकऋचा is translated "with a single verse", which sits badly with "silently". The list of fires in 19 (एकऋषि,
-  आहवनीय, दक्षिणाग्नि, गार्हपत्य) suggests the Ekarshi fire was meant (our inference).
+  आहवनीय, दक्षिणाग्नि, गार्हपत्य) fits the reading of the 1925 print, एकऋषौ, "in the Ekarshi (fire)"; the base is
+  kept.
 - 15: विश्वं त्वाहुतयः सर्वा has no verb; "(go to)" is supplied.
 - 16: महानवः may be महा and नव ("great and new") or conceal another reading; सोऽस्यान्ते अमृताय च has no verb and its
   sense is uncertain.
 - 17: अनावित्येष: अनौ is unclear. It could be a locative of अनु or of a word for the living one; it is kept as a
-  sound. सूनुर्भवतु ("let it be the son") and होमयति are translated as they stand.
+  sound. एष बाह्यात्मा is taken as the subject of ध्यायेत; it could also be what is meditated on. सूनुर्भवतु ("let it
+  be the son") and होमयति are translated as they stand.
 - 18: नारमर्धयाः cannot be construed and is not translated; the context expects a word asking for the fires' names.
 - 19: यस्मादुक्तः is loose ("from which it is said" or "because it is said"); जराप्रणुदा (instrumental or feminine) is
   taken as "driving off old age"; अवस्कन्दति is "leaps on"; व्यष्ट्यं is uncertain.
 - 20: a string of nouns with no verb; whether the three atonements are fires or channels is not said.
 - 21 and 22: यूपरशनाऽशोभितस्य as printed is "not adorned"; read as आशोभित it would be "adorned", and the text does go
   on to name a post and a rope.
-- 22: ग्रीवा धारा पोता gives one subject for two items of 21; "(and)" is supplied. सर्वाणि does not agree with देवताः;
-  taken as "all the deities".
+- 22: ग्रीवा धारा पोता gives one subject for two items of 21; "(and)" is supplied. In 21 the 1925 print has them as
+  one item, धारापोता. सर्वाणि does not agree with देवताः; taken as "all the deities".
 
 ## Corrections log
 
@@ -204,26 +215,43 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   division and dandas. The two transcriptions of the witness agree on every letter of this text.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 1, 3, 7, 8, 12, 15, 17, 19, 21, 22, 23, and the introduction. Notes changed: 7, 10,
+  12, 15, 22, 23. Caution leads added: 1, 7, 14. Statuses changed: none; the counts stay 7 and 16. Check lines
+  corrected: 10 (the two ॐ of the quoted words), 21 (the word division of an unclear reading), 22 (a difference of
+  sandhi taken out) and 23 (the witness page). The terms list and the sentences on words shared with other stored
+  texts were brought up to date. No Sanskrit was changed.
 
 ## Not yet done
 
 - **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
   for whoever writes that list:
-  - **3:** Never to anyone ill as if it were a cure: it is a prayer to healing herbs and no substitute for treatment.
-  - **4:** Never to anyone ill as if it were a cure: it is a prayer to healing herbs and no substitute for treatment.
-  - **5:** Never to anyone ill or to their family as if it were a cure: it is a charm that promises life from a herb
-    tied on, and it blames harmful spirits.
-  - **9:** Never to anyone shamed about food, eating, poverty, or caste and ideas of purity: it treats some food and
-    some givers as impure.
-  - **19:** Never to anyone ill or aging as a statement about health: the fire that drives off old age and the belly
-    fire are images of a rite, with no medical meaning.
-  - **20:** Never to anyone grieving over childlessness or a lost pregnancy: it speaks of a power whose work is
+  - **1:** Never quote to anyone whose own rites or worship would be belittled by it: it says the round of births ends
+    even without the Agnihotra. Never quote it to anyone thinking of ending their life: "the round of births comes to
+    an end" speaks of release and gives no praise to dying.
+  - **3:** Never quote to anyone ill as if it were a cure: it is a prayer to healing herbs and no substitute for
+    treatment.
+  - **4:** Never quote to anyone ill as if it were a cure: it is a prayer to healing herbs and no substitute for
+    treatment.
+  - **5:** Never quote to anyone ill or to their family as if it were a cure: it is a charm that promises life from a
+    herb tied on, and it blames harmful spirits.
+  - **7:** Never quote to anyone frightened of spirits, or anxious about whether food is safe: it speaks of food taken
+    by flesh-eating spirits.
+  - **9:** Never quote to anyone shamed about food, eating, poverty, or caste and ideas of purity: it treats some food
+    and some givers as impure. Never quote it to anyone with an eating disorder: its impure food, like the set fingers
+    and counted offerings of 10 to 13, can feed fear of food, so the same holds for those passages.
+  - **14:** Never quote to anyone in real danger or living with abuse: it could be heard as telling them not to fear.
+    Never quote it to anyone with panic or anxiety as if fear were a failing.
+  - **19:** Never quote to anyone ill or aging as a statement about health: the fire that drives off old age and the
+    belly fire are images of a rite, with no medical meaning.
+  - **20:** Never quote to anyone grieving over childlessness or a lost pregnancy: it speaks of a power whose work is
     begetting.
-  - **22:** Never to anyone dying, gravely ill, bereaved or thinking of ending their life: it makes death the closing
-    bath of the sacrifice. Never to a woman as a statement of her place: the wife here is a role in the rite.
-  - **23:** Never to anyone dying, bereaved or thinking of ending their life: it promises liberation to one who dies
-    in Varanasi. It names only the Brahmin as the reader, so never to anyone made to feel shut out by birth.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+  - **22:** Never quote to anyone dying, gravely ill, bereaved or thinking of ending their life: it makes death the
+    closing bath of the sacrifice. Never quote it to a woman as a statement of her place: the wife here is a role in
+    the rite.
+  - **23:** Never quote to anyone dying, bereaved or thinking of ending their life: it promises liberation to one who
+    dies in Varanasi. Never quote it to anyone made to feel shut out by birth: it names only the Brahmin as the
+    reader.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

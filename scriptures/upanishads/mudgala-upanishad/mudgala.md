@@ -12,7 +12,7 @@ The 30 passages of the Mudgala Upanishad, from the 1921 Adyar print (see README.
 EN (ours): We will explain the settled meaning of the Purusha Sukta. In the Purusha Samhita the meaning of the Purusha Sukta is told in brief. Here, in (the verse) With a thousand heads, the word sa means the endless; the phrase ten fingers' breadth likewise speaks of endless leagues.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 378, page image read twice independently on 2026-12-23 (leaf n409; see README.md), the two reads agreeing on every letter. The unnumbered sentence that opens the khanda is stored at the head of this passage. The print sets a suggested correction in square brackets, which is not stored: it prints सशब्दो[हस्रो]ऽनन्तवाचकः. Witness: the 1925 Nirnaya Sagar print, printed p. 351, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 378, page image read twice independently on 2026-12-23 (leaf n409; see README.md), the two reads agreeing on every letter. The two unnumbered sentences that open the khanda are stored at the head of this passage. The print sets a suggested correction in square brackets, which is not stored: it prints सशब्दो[हस्रो]ऽनन्तवाचकः. Witness: the 1925 Nirnaya Sagar print, printed p. 351, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 1.2
 
@@ -101,7 +101,7 @@ Check: base: the 1921 Adyar print, printed p. 379, page image read twice indepen
 प्रणतायेन्द्राय परमरहस्यभूतं पुरुषसूक्ताभ्यां खण्डद्वयाभ्या-  
 मुपादिशत् ॥ १ ॥  
 
-EN (ours): Now, in the same way, the majesty of the Purusha Sukta is set out at length in the Mudgala Upanishad. Vasudeva, having taught Indra the knowledge of the Blessed One, taught once more to Indra, who bowed low, so that he might hear what is subtle, that which is the supreme secret, by means of the two Purusha hymns, the two sections.
+EN (ours): Now, in the same way, the majesty of the Purusha Sukta is set out at length in the Mudgala Upanishad. Vasudeva, having taught Indra the knowledge of the Blessed One, taught once more to Indra, who bowed low, so that he might hear what is subtle, that which is the supreme secret, by means of the two Purusha Suktas, the two sections.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed pp. 380 and 381, page image read twice independently on 2026-12-23 (leaves n411 and n412; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: agrees in words.
@@ -113,7 +113,7 @@ Check: base: the 1921 Adyar print, printed pp. 380 and 381, page image read twic
 सहस्रकलावयवकल्याणं दृष्टमात्रेण मोक्षदं वेषमाददे । तेन वेषेण  
 भूम्यादिलोकं व्याप्यानन्तयोजनमत्यतिष्ठत् ॥ २ ॥  
 
-EN (ours): Two sections are spoken. That person who has been spoken of left the state that is beyond the reach of knowledge by name and form and is very hard for those in the round of birth to know, and, wishing to gather in the gods and others afflicted by the afflictions and the rest, took on a guise that is beautiful with limbs of a thousand parts and gives liberation by merely being seen. With that guise he pervaded the earth and the other worlds and stood beyond them by endless leagues.
+EN (ours): Two sections are spoken. That person who has been spoken of left the realm that is beyond the reach of knowledge by name and form and is very hard for those in the round of birth to know, and, wishing to gather in the gods and others afflicted by the afflictions and the rest, took on a guise that is beautiful with limbs of a thousand parts and gives liberation by merely being seen. With that guise he pervaded the earth and the other worlds and stood beyond them by endless leagues.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 381, page image read twice independently on 2026-12-23 (leaf n412; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: differs in words, reading संक्लिष्टदेवादिजिहीर्षया for संक्लिष्टदेवादिसंजिहीर्षया.
@@ -124,7 +124,7 @@ Check: base: the 1921 Adyar print, printed p. 381, page image read twice indepen
 नारायणो भूतं भव्यं भविष्यच्चासीत् । स एष सर्वेषां मोक्षदश्चासीत् ।  
 स च सर्वस्मान्महिम्नो ज्यायान् । तस्मान्न कोऽपि ज्यायान् ॥ ३ ॥  
 
-EN (ours): The person, Narayana, was what has been, what is and what will be. And he it is who was the giver of liberation to all. And he is greater than all greatness. So no one at all is greater than he.
+EN (ours): The person, Narayana, was what has been, what is and what will be. And he it is who was the giver of liberation to all. And he is greater than all greatness. No one at all is greater than he.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 381, page image read twice independently on 2026-12-23 (leaf n412; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: agrees in words.
@@ -134,7 +134,7 @@ Check: base: the 1921 Adyar print, printed p. 381, page image read twice indepen
 महापुरुष आत्मानं चतुर्धा कृत्वा त्रिपादेन परमे व्योम्नि  
 हासीते । इतरेण चतुर्थेनानिरुद्धनारायणेन विश्वान्यासन् ॥ ४ ॥  
 
-EN (ours): The great person made himself fourfold, and with three quarters stayed in the highest sky. By the other, the fourth, Aniruddha Narayana, all (the worlds) came to be.
+EN (ours): The great person made himself fourfold, and with three quarters stayed in the highest space. By the other, the fourth, Aniruddha Narayana, all (the worlds) came to be.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 382, page image read twice independently on 2026-12-23 (leaf n413; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: differs in words, reading चासीत् इतरेण for हासीते इतरेण.
@@ -149,7 +149,7 @@ Check: base: the 1921 Adyar print, printed p. 382, page image read twice indepen
 स्पर्शात् कलेवरो वज्रं हीष्यते । ततः स्वकार्यान् सर्वप्राणिजीवान्  
 पश्वाद्याः प्रादुर्भविष्यन्ति । ततः स्थावरजङ्गमात्मकं जगद्भविष्यति ॥ ५ ॥  
 
-EN (ours): And that quarter Narayana brought forth nature, to create the world. (Brahma), though his body was fully grown, did not know the work of creation. That Aniruddha Narayana taught him creation: Brahma, meditate on your senses as the officiating priests, meditate on the body, a sheath with firm knots, as the offering, meditate on me as the eater of the offering, meditate on the season of spring as the clarified butter, meditate on summer as the fuel, meditate on the season of autumn as the juice, and make the offering in the fire in this way; from the touch of the limbs the body is indeed held to be a thunderbolt. Then, for all breathing living beings, its own products, the beasts and the others will appear. Then the world made up of the unmoving and the moving will come to be.
+EN (ours): And that quarter Narayana brought forth nature, to create the world. (Brahma), though his body was fully grown, did not know the work of creation. That Aniruddha Narayana taught him creation: Brahma, meditate on your senses as the officiating priests, meditate on the body, a sheath with firm knots, as the offering, meditate on me as the eater of the offering, meditate on the season of spring as the clarified butter, meditate on summer as the fuel, meditate on the season of autumn as the juice, and make the offering in the fire in this way; from the touch of the limbs the body is indeed held to be a thunderbolt. Then, (for) all the breathing living beings that are its own products, the beasts and the others will appear. Then the world made up of the unmoving and the moving will come to be.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 382, page image read twice independently on 2026-12-23 (leaf n413; see README.md), the two reads differing in one letter (पश्वाद्याः and पश्चाद्याः), settled on the enlarged page image as पश्वाद्याः, the conjunct being the one in विश्वान्यासन् on the same page and not the one in प्रकारश्च. Witness: the 1925 Nirnaya Sagar print, printed pp. 351 and 352, page image read twice independently on 2026-12-23: differs in words, reading दृढं ग्रन्थिकलेवरं for दृढग्रन्थिं कलेवरं; स्वकार्यान्सर्वप्राणिजीवान्सृष्ट्वा for स्वकार्यान् सर्वप्राणिजीवान्.
@@ -178,7 +178,7 @@ Check: base: the 1921 Adyar print, printed p. 383, page image read twice indepen
 
 एको देवो बहुधा निविष्ट अजायमानो बहुधा विजायते ॥ १ ॥  
 
-EN (ours): The one god, having entered in many ways, unborn, is born in many ways.
+EN (ours): The one god, having entered in many ways, though never being born, is born in many ways.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 384, page image read twice independently on 2026-12-23 (leaf n415; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 352, page image read twice independently on 2026-12-23: agrees in words.
@@ -191,7 +191,7 @@ Check: base: the 1921 Adyar print, printed p. 384, page image read twice indepen
 मनुष्याः । मायेत्यसुराः । स्वधेति पितरः । देवजन इति देवजन-  
 विदः । रूप इति गन्धर्वाः । गन्ध इत्यप्सरसः ॥ २ ॥  
 
-EN (ours): The Adhvaryu priests meditate on him, this very one, as fire. (Others meditate on him) as the Yajus, for he joins all this together. The Saman singers (meditate on him) as the Saman, for in him all this is established. The serpents (meditate on him) as poison, those who know serpents as the serpent, the gods as nourishment, human beings as wealth, the demons as maya, the fathers as svadha, those who know the divine folk as the divine folk, the Gandharvas as form, the Apsarases as scent.
+EN (ours): The Adhvaryu priests meditate on him, this very one, as fire (and) as the Yajus, for he joins all this together. The Saman singers (meditate on him) as the Saman, for in him all this is established. The serpents (meditate on him) as poison, those who know serpents as the serpent, the gods as nourishment, human beings as wealth, the demons as maya, the fathers as svadha, those who know the divine folk as the divine folk, the Gandharvas as form, the Apsarases as scent.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 384, page image read twice independently on 2026-12-23 (leaf n415; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 352, page image read twice independently on 2026-12-23: differs in words, reading रूपमिति for रूप इति; गन्धर्व इत्यप्सरसः for गन्ध इत्यप्सरसः.
@@ -308,7 +308,7 @@ Check: base: the 1921 Adyar print, printed p. 385, page image read twice indepen
 कामक्रोधलोभमोहेर्ष्यादिभिरबाधितो भवति । सर्वेभ्यः पापेभ्यो मुक्तो  
 भवति । इहजन्मनि पुरुषो भवति ॥ १० ॥  
 
-EN (ours): Whoever always studies this Upanishad is made pure by fire. They are made pure by air. They are made pure by the sun. They become free of disease. And they become prosperous. They become rich in sons, grandsons and the rest. And they become learned. They are made pure of the great sins. They are made pure of drinking liquor. They are made pure of going to a woman who must not be approached. They are made pure of going to one's mother. They are made pure of going to one's daughter or daughter-in-law. They are made pure of stealing gold. They are made pure of losing the birth that the Veda gives. They are made pure of not serving the teacher. They are made pure of sacrificing for one for whom sacrifice must not be made. They are made pure of eating what must not be eaten. They are made pure of taking gifts from the fierce. They are made pure of going to another's wife. They are untroubled by desire, anger, greed, delusion, jealousy and the rest. They are freed from all evils. In this very birth they become the person.
+EN (ours): Whoever studies this Upanishad daily becomes purified by fire. That person becomes purified by air. That person becomes purified by the sun. That person becomes free of disease. And that person becomes prosperous. That person becomes rich in sons, grandsons and the rest. And that person becomes learned. That person becomes purified of great sin. That person becomes purified of drinking liquor. That person becomes purified of going to a woman who must not be approached. That person becomes purified of going to one's mother. That person becomes purified of going to one's daughter or daughter-in-law. That person becomes purified of stealing gold. That person becomes purified of losing the birth that the Veda gives. That person becomes purified of not serving the teacher. That person becomes purified of sacrificing for one for whom sacrifice must not be made. That person becomes purified of eating what must not be eaten. That person becomes purified of taking gifts from the fierce. That person becomes purified of going to another's wife. That person is untroubled by desire, anger, greed, delusion, jealousy and the rest. That person is freed from all evils. In this birth that person becomes the person.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 386, page image read twice independently on 2026-12-23 (leaf n417; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: differs in words, reading वेदिजन्महानात्पूतो for वेदोजन्महानात् पूतो.
@@ -324,7 +324,7 @@ Check: base: the 1921 Adyar print, printed p. 386, page image read twice indepen
 यातयामो भवति । असकृत्कर्णमुपदिशेत् । एतत्कुर्वाणोऽध्येता-  
 ऽध्यापकश्च इह जन्मनि पुरुषो भवतीत्युपनिषत् ॥ ११ ॥  
 
-EN (ours): Therefore this meaning of the Purusha Sukta, exceedingly secret, the secret of kings, the secret of the gods, more secret than the secret, should not be taught to one who is not initiated, nor to one not learned in the Veda, nor to one not given to sacrifice, nor to one not devoted to Vishnu, nor to one who does not practice yoga, nor to one who talks much, nor to one who speaks unkind words, nor to one who does not know the year, nor to one who is not content; it should not be taught to one who has not studied the Veda. The teacher too, knowing this so and being learned, in a clean place, under an auspicious star, having restrained the breaths and meditating on the person, should teach the meaning of the Purusha Sukta in the right ear of the student who has come near. It should not be spoken many times: it becomes stale. It should be taught in the ear more than once. Doing this, the one who studies and the one who teaches become the person in this birth. This is the Upanishad.
+EN (ours): Therefore this meaning of the Purusha Sukta, exceedingly secret, the secret of kings, the secret of the gods, more secret than the secret, should not be taught to one who is not initiated, nor to one who has not recited (the Veda), nor to one not given to sacrifice, nor to one not devoted to Vishnu, nor to one who does not practice yoga, nor to one who talks much, nor to one who speaks unkind words, nor to one who does not know the year, nor to one who is not content; it should not be taught to one who has not studied the Veda. The teacher too, knowing this so and being learned, in a clean place, under an auspicious star, having restrained the breaths and meditating on the person, should teach the meaning of the Purusha Sukta in the right ear of the student who has come near. It should not be spoken many times: it becomes stale. It should be taught in the ear more than once. Doing this, the one who studies and the one who teaches become the person in this birth. This is the Upanishad.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 386 and 387, page image read twice independently on 2026-12-23 (leaves n417 and n418; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 352 and 353, page image read twice independently on 2026-12-23: differs in words, reading तस्मादेतत्पुरुषसूक्तार्थमतिरहस्यं for तस्मादेतत्पुरुषंसूक्तार्थमतिरहस्यं.

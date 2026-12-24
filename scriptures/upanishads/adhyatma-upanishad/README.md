@@ -5,9 +5,9 @@ The *Adhyatma Upanishad*: 72 numbered passages: one of prose, then 70 verses and
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines) is
+not done. Stage 5 (a fresh-context review) done 2026-12-24. The introduction below is a draft. The text is registered
+in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text अध्यात्मोपनिषत्, so the registry's Devanagari title is अध्यात्मोपनिषत्. The 1925
 print adds ॥ ७६ ॥, its number in that book, and closes the text इति अध्यात्मोपनिषत्समाप्ता. The Adyar print has no
@@ -23,11 +23,12 @@ Guide with a `Guide: yes` line.
 > which it moves, and names it Narayana (1.1). Verses then teach how to remove the sense of I and mine from what is
 > not the self (2.1 to 2.11), how latent impressions wear away (2.12, 2.13), and why abiding in Brahman allows no
 > carelessness (2.14 to 2.18). The limiting adjuncts are false, and in the one reality there is no difference (2.19 to
-> 2.27). Dispassion, awakening, withdrawal and peace follow one another (2.28, 2.29). Hearing, reflection, deep
-> meditation and samadhi are defined (2.30 to 2.40), then the limits of the first three (2.41, 2.42) and the person
-> liberated while living (2.42 to 2.48). A discussion of karma first grants, then denies, that begun karma remains
-> (2.49 to 2.60). Brahman is described (2.61 to 2.64), one who has known the self speaks (2.65 to 2.70), and the line
-> of teachers closes the text (2.71).
+> 2.27). Dispassion, awakening, withdrawal and peace follow one another (2.28, 2.29). The words "That" and "You" are
+> explained (2.30 to 2.32), and hearing, reflection, deep meditation and samadhi are defined (2.33 to 2.40). Then come
+> the limits of dispassion, awakening and withdrawal (2.41, 2.42) and the person liberated while living (2.42 to
+> 2.48). A discussion of karma first grants, then denies, that begun karma remains (2.49 to 2.60). Brahman is
+> described (2.61 to 2.64), one who has known the self speaks (2.65 to 2.70), and the line of teachers closes the text
+> (2.71).
 
 ## Numbering
 
@@ -44,7 +45,8 @@ to 2.64.
 
 - **Base:** the text as printed in the 1921 Adyar print (below), the Upanishad's text set in larger type above the
   commentary, printed pp. 12 to 25. It is chosen as the base because it numbers every passage, while the 1925 Nirnaya
-  Sagar print leaves some or all of this text without numbers or divides it differently (see Numbering).
+  Sagar print gives the opening and the closing prose no number of their own and divides the verses differently from
+  2.60 on (see Numbering).
 - **The scan.** Read from archive.org `wg1243`, leaves n45 to n58 (leaf = printed page plus 33). Both readers opened
   the title page first.
 - **Two reads.** Every passage was read from the page images twice, independently (2026-12-23), by two readers working
@@ -96,7 +98,8 @@ A difference of spelling, sandhi, avagraha, word division, danda or question mar
 status; a different letter in a word does, a likely misprint in either print included (the stricter reading of the
 rule, as in the Prashna), and so does a compound in one print against separate inflected words in the other. Both
 readers of the witness transcribed it separately; where their two transcriptions differed, the place was looked at
-again on the page image (none in this text).
+again on the page image (none in this text). The page or pages named for the witness are those of its own passage that
+holds the words, so two neighboring passages here can name the same page turn.
 
 **Passages where the witness differs in words, the base kept:** 1.1, 2.6, 2.12, 2.16, 2.29, 2.33, 2.34, 2.37, 2.40,
 2.43, 2.46, 2.52, 2.57, 2.64, 2.65, 2.70. Each reading is on that passage's Check line.
@@ -116,18 +119,28 @@ mind"; अहंकार is "ego"; अहंभाव is "sense of I"; अव�
 awareness"; अज्ञान is "ignorance"; निष्ठा is "firm abiding"; श्रुति; शास्त्र is "revelation; scriptures"; वाक्य is
 "sentence"; परोक्ष, अपरोक्ष is "indirect, direct"; अन्तःकरण is "inner instrument"; संसार, संसृति is "round of births";
 यति is "ascetic"; स्थितप्रज्ञ is "one of steady knowing"; केवल is "alone"; कल्प is "world-age"; कल्पना is
-"supposition"; धर्म is "dharma; property"; अनघ is "sinless one"; असङ्ग is "unattached"; उदासीन is "indifferent". Where
-they occur, the library's shared choices hold (आत्मन् "self", ब्रह्म "Brahman", प्राण "breath", पुरुष "person"). Words
-in parentheses are supplied.
+"supposition"; धर्म is "dharma; property"; अनघ is "sinless one"; असङ्ग is "unattached"; उदासीन is "indifferent". The
+library's shared choices hold for आत्मन् "self", ब्रह्म "Brahman". Words in parentheses are supplied.
+
+**Words shared with other stored texts.** The whole of 2.3 is also Akshi 2.41 (second half) and 2.42 (first half), and
+the English is the same in both texts. The words तद्ब्रह्माहमिति ज्ञात्वा in 2.10 also stand in Amritabindu 8 and
+Kaivalya 17, and all three lines have "Knowing: I am that Brahman". The words नेह नानाऽस्ति किंचन in 2.64 are also in
+Katha 2.1.11, with the same English, "there is nothing here that is many"; Niralamba 9 and 39 have them too. The word
+सर्वभूतान्तरात्मा in 1.1 is "the inner self of all beings", as in Mundaka 2.1.4 and Shvetashvatara 6.11; Katha 2.2.9
+to 2.2.12 also has the word. The compound ब्रह्मादिस्तम्बपर्यन्तम् in 2.19 is also in Paingala 2.15, and both lines
+have "from Brahma down to a tuft of grass". Paingala 3.3 to 3.5 says in prose, in many of the same words, what 2.30 to
+2.40 say in verse; the English terms are fixed for each text separately. The close of 2.71 is also the close of Skanda
+15, which adds इति after निर्वाणानुशासनम् and after the first वेदानुशासनम्; both have "the teaching of nirvana" and
+"the teaching of the Veda".
 
 Notes on single lines:
 
-- **1.1:** The Sanskrit runs on relative pronouns ("whose body is the earth, who moves within the earth, whom the
-  earth does not know"); the line breaks them into short sentences and says "it", since the subject is named at the
-  end as the inner self (अन्तरात्मा). नित्यम् is taken as "always". गुहा, "cave", is a hidden place; the text does not
-  say which. मनस् is "mind" and चित्त "the thinking mind", so that the two stay apart; अहंकार is "ego". The print has
-  मृन्युमन्तरे in the last member; the line reads it as मृत्युमन्तरे, "within death", which the words on both sides of
-  it require.
+- **1.1:** The Sanskrit runs on relative pronouns ("whose body is the waters, who moves within the waters, whom the
+  waters do not know"); the line breaks them into short sentences and says "it", since the subject is named at the end
+  as the inner self (अन्तरात्मा). The first member, on the earth, has अस्य, "its", where the others have यस्य,
+  "whose". नित्यम् is taken as "always". गुहा, "cave", is a hidden place; the text does not say which. मनस् is "mind"
+  and चित्त "the thinking mind", so that the two stay apart; अहंकार is "ego". The print has मृन्युमन्तरे in the last
+  member; the line reads it as मृत्युमन्तरे, "within death", which the words on both sides of it require.
 - **2.1:** अक्ष is "sense" (an organ of sense). निष्ठा is "firm abiding" throughout.
 - **2.2:** वृत्ति is "movement" (of the mind or intellect) throughout. तद्वृत्त्या is taken as the movement of thought
   whose content is सोऽहम्, "I am that".
@@ -147,7 +160,7 @@ Notes on single lines:
   ours. सदानन्द is "constant bliss" throughout; it could also be read as "being and bliss". केवल is "alone", as कैवल्य
   is "aloneness".
 - **2.11:** ग्रह, "grip", is also the word for the seizing of the moon in an eclipse, which the comparison with the
-  moon plays on.
+  moon plays on. The words from "spotless" on are masculine and describe the person who is freed.
 - **2.12:** चिन्ता is "thinking"; it also means worry.
 - **2.13:** The Sanskrit names no person; the seeing (अवलोकनम्) is taken as the subject of "attains" (अश्नुते). सद्भाव
   is "true being" and भावना "dwelling on".
@@ -180,16 +193,16 @@ Notes on single lines:
   sources reads विवक्ष्यते, "is meant".
 - **2.33:** The "sentences" (वाक्यैः) are statements such as "You are that", whose two words 2.30 and 2.31 explain.
   तदर्थ is taken as their meaning; it could also be "the meaning of That".
-- **2.34:** चेतस् is "the thinking mind", like चित्त. एकतानत्व is "one unbroken flow", unbroken attention to a single
+- **2.34:** चेतस् is "the thinking mind", like चित्त. एकतानत्व is "one continuous flow", steady attention to a single
   thing.
 - **2.36:** तदानीम्, "at that time", is during samadhi (2.35). For "arisen" (समुत्थिताः) one of the print's sources
   reads समुज्झिताः, "abandoned".
 - **2.37:** "This" (अनेन) is the samadhi of 2.35. A crore (कोटि) is ten million. संसार is "the round of births".
 - **2.38:** यथा is taken as "since". अमृत, elsewhere "deathless", is "nectar" here, because it falls as rain.
 - **2.39:** The sentence is completed in 2.40. "This" (अमुना) is the samadhi of 2.38.
-- **2.40:** This completes 2.39. The "sentence" (वाक्यम्) is a statement such as "You are that" (2.33). An amla fruit
-  (आमलक) on the palm is the stock image for what is seen plainly. The variants for अवभासते (भासिते, भासितम्) make it
-  "shone" as a participle and leave the sense much the same.
+- **2.40:** This completes 2.39. The "sentence" (वाक्यम्) is a statement such as "You are that" (2.33). An amalaka
+  fruit (आमलक), also called amla, on the palm is the stock image for what is seen plainly. The variants for अवभासते
+  (भासिते, भासितम्) make it "shone" as a participle and leave the sense much the same.
 - **2.41:** अवधि, "limit", is the furthest point a thing reaches.
 - **2.42:** यति is "ascetic", literally one who strives. स्थितप्रज्ञ is "one of steady knowing". The description runs
   on into 2.43.
@@ -204,11 +217,13 @@ Notes on single lines:
 - **2.48:** संसृति is "the round of births", like संसार.
 - **2.49:** प्रारब्ध is "karma that has begun to bear fruit", and "begun karma" after this. "Happiness and the rest"
   (सुखादि) includes suffering.
-- **2.50:** प्रबोध is "waking", set against the dream. A crore is ten million.
+- **2.50:** संचित, literally "stored", is "stored karma". कर्म is "deeds" in the comparison with a dream and "karma"
+  elsewhere. प्रबोध is "waking", set against the dream. A crore is ten million.
 - **2.51:** श्लिष्यते is literally "is clung to". भाविकर्म is "karma to come".
 - **2.52:** "The sky" (नभस्) is the same open space that seems to be inside the pot (2.7). धर्म here is "property", a
   quality belonging to a thing.
 - **2.54:** The verse explains the arrow of 2.53: the archer takes a cow for a tiger and learns the truth too late.
+  बुद्धि is a passing "thought" here and "intellect" elsewhere.
 - **2.55:** अमर is "undying", kept apart from अमृत.
 - **2.56:** देहात्मना is "as the body", with the body taken for the self. The verse denies begun karma to one who
   knows the self, against the view of 2.53 and 2.54.
@@ -217,9 +232,10 @@ Notes on single lines:
 - **2.58:** The print sets कुतस्त[स]त्त्वम्: the text reads तत्त्वम्, "truth", and the bracket suggests सत्त्वम्,
   "existence" ("How could what is superimposed exist?"). For "the untrue" one of the print's sources has असत्वस्य,
   "what has no existence".
-- **2.59:** The sentence is completed in 2.60.
-- **2.60:** This completes 2.59: those whom revelation satisfies are the dull who doubt. समाधातुम् is "to satisfy", to
-  settle their doubt.
+- **2.59:** The sentence is completed in 2.60. "As for" stands for the accusative of जडान्, "the dull", the object of
+  "to satisfy" there.
+- **2.60:** This completes 2.59: "(them)" is supplied for the dull who doubt. समाधातुम् is "to satisfy", to settle
+  their doubt.
 - **2.61:** 2.61 to 2.64 are one sentence; its subject, Brahman, comes in 2.64. घन, "solid", means being that and
   nothing else through and through.
 - **2.62:** The sentence runs from 2.61 to 2.64.
@@ -234,10 +250,10 @@ Notes on single lines:
 - **2.69:** अलिङ्ग is "without mark"; लिङ्ग is also the subtle body (2.9). Hari is a name of Vishnu.
 - **2.70:** बोध is "awareness" here, as in 2.31, because it names what the self is. सदाशिव is a name of Shiva,
   literally "ever Shiva" or "ever auspicious".
-- **2.71:** The Sanskrit names no first giver; "(Sadashiva)" is supplied from the reading of two sources in the
-  print's footnote (सदाशिव एतां). निर्वाण keeps its name.
+- **2.71:** The Sanskrit names no first giver, and "(He)" is supplied. Two sources in the print's footnote name him,
+  reading सदाशिव एतां, "Sadashiva (gave) this". निर्वाण keeps its name.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places marked as uncertain:
 
 - 1.1: the print has मृन्युमन्तरे, which is no word here; translated as मृत्युमन्तरे, "within death", as the words on
   both sides require.
@@ -256,7 +272,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 - 2.57: एष does not agree with भ्रान्तिः; translated for the sense, with the variant एव in the note.
 - 2.58: कुतस्त[स]त्त्वम् is translated as तत्त्वम्, the text outside the bracket.
 - 2.65: no finite verb; "(says)" supplied to lead into the first-person verses.
-- 2.71: the first giver is unnamed in the text; "(Sadashiva)" supplied from the footnote variant.
+- 2.71: the first giver is unnamed in the text; "(He)" is supplied, and the footnote variant that names Sadashiva is
+  in the note only.
 
 ## Corrections log
 
@@ -267,6 +284,12 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   division and dandas. The two transcriptions of the witness agree on every letter of this text.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-24, fresh review.** A reviewer who had not seen the drafting read every passage and this file against the
+  Sanskrit. English lines changed: 1.1, 2.8, 2.10, 2.11, 2.19, 2.30, 2.33, 2.34, 2.40, 2.44, 2.54, 2.58, 2.59, 2.60,
+  2.64, 2.68, 2.71, and the introduction. Notes changed: 1.1, 2.11, 2.34, 2.40, 2.50, 2.54, 2.59, 2.60, 2.71. Caution
+  leads added: 2.7, 2.18, 2.20, 2.39, 2.45, 2.50, 2.51, 2.56, 2.57. Statuses changed: none; the counts stay 56 and 16.
+  Check line corrected: 2.60 (the witness page). The terms list and the sentences on words shared with other stored
+  texts were brought up to date. No Sanskrit was changed.
 
 ## Not yet done
 
@@ -274,32 +297,50 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   for whoever writes that list:
   - **1.1:** Never quote the member on death to someone who is dying or newly bereaved, as if it explained their loss:
     it speaks of the self within all things.
-  - **2.3:** Never quote this to someone who is ill, or who is neglecting food, sleep or medical care: "giving up
-    following the body" could be heard as advice to stop looking after it.
+  - **2.3:** Never quote this to someone who is ill, or who is neglecting food, sleep or medical care: "having given
+    up following the body" could be heard as advice to stop looking after it. Never quote it to someone as a reason to
+    drop family duties or withdraw from people.
   - **2.4:** Never quote "the mind perishes" to someone in mental distress or living with memory loss: it speaks of a
     yogi's absorption in the self.
   - **2.5:** Never quote this to someone who sleeps badly or is worn out, as if sleep were a fault.
   - **2.6:** Never quote this to or about anyone from a community that has been called untouchable: the comparison
     insults them. Never quote it to a parent, a pregnant woman, or anyone ashamed of their body or harming it.
+  - **2.7:** Never quote "be silent always" to someone who has been abused or wronged and needs to speak, or to
+    someone who is withdrawn: it speaks of a sage's absorption in the supreme self.
   - **2.8:** Never quote this to someone who is ill, ashamed of their body, or having thoughts of ending their life:
-    "let the body be cast off" could be heard as a call to die.
+    "the egg of the body be cast off" could be heard as a call to die.
   - **2.9:** Never quote "be alone always" to someone who is lonely, isolated or grieving: it speaks of the self freed
     from what is not the self.
   - **2.14:** Never quote "carelessness is death" to someone bereaved by an accident, or to someone who blames
     themselves for a death: it speaks only of lapses in abiding in Brahman.
   - **2.16:** Never quote this to someone who is lonely, bereaved or near death: "aloneness" here is the freedom of
     the self, and could be heard as abandonment.
+  - **2.18:** Never quote "with indifference" to someone who is neglecting themselves or numb from depression: it
+    speaks of no longer taking the ego and the rest as the self.
+  - **2.20:** Never quote this to someone in a manic or psychotic state, who could take "oneself is Brahma, oneself is
+    Vishnu" as a claim about their own person: it speaks of the one self.
   - **2.37:** Never quote this to someone who is ill, disabled or suffering, as if their trouble came from a store of
     old karma.
+  - **2.39:** Never quote this to excuse a teacher or anyone else who has harmed people, as if samadhi cancelled what
+    they did.
+  - **2.45:** Never quote this to someone who feels cut off from their own body or from the world, as if that distress
+    were liberation: it describes a person who knows the self.
   - **2.47:** Never quote this to someone who is being abused, bullied or attacked: it describes a liberated person
     and does not ask anyone to put up with cruelty.
   - **2.49:** Never quote this to someone who is ill, disabled, abused or bereaved, as if their suffering were the
     fruit of their own deeds.
+  - **2.50:** Never quote this to excuse a teacher or anyone else who has harmed people, as if knowledge cancelled
+    what they did.
+  - **2.51:** Never quote this to excuse a teacher or anyone else who harms people, as if their deeds could not touch
+    them: a person stays answerable for what they do.
   - **2.53:** Never quote this to someone who is ill or suffering, as if their pain were a debt that must run its
     course.
   - **2.54:** Never quote this to someone who has caused harm by accident or mistake, or to those they harmed.
   - **2.55:** Never quote "I am ageless, I am undying" to someone who is dying or bereaved, or in reply to a fear of
     illness: it speaks of the self, and the body does age and die.
+  - **2.56:** Never quote this to someone who is ill or in pain, as if their body did not matter: it denies only that
+    the body is the self.
+  - **2.57:** Never quote this to someone who is ill or in pain, as if their illness were a delusion.
   - **2.58:** Never quote this to someone bereaved, or to parents who have lost a child or a pregnancy: "how could the
     unborn have an end" would deny their loss.
   - **2.59:** Never quote "the dull" at a person who asks an honest question or has a learning disability.
@@ -308,10 +349,11 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **2.68:** Never quote this to someone losing their sight, hearing or memory: it speaks of a state in which there
     is no second thing to perceive.
   - **2.69:** Never quote "I am without limbs" to or about someone who has lost a limb or lives with a disability: it
-    speaks of the self, which has no parts.
+    speaks of the self, which has no parts. Never quote it to someone in a manic or psychotic state, who could take "I
+    am Hari" as a claim about their own person.
   - **2.70:** Never quote "I am not the doer" to someone who has been wronged, or let it excuse a person who has done
-    harm: it speaks of the self, and leaves a person answerable for what they do.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+    harm: it speaks of the self, and leaves a person answerable for what they do. Never quote it to someone in a manic
+    or psychotic state, who could take "I am Sadashiva" as a claim about their own person.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.
