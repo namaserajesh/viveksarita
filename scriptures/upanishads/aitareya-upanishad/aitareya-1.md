@@ -147,7 +147,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 260, page image read twice in
 यद्धैनद्वाचाग्रहैष्यदभिव्याहृत्य हैवान्नम-  
 त्रप्स्यत् ॥ ३ ॥  
 
-EN (ours): Once created, that (food) turned away and tried to escape. (The person) tried to seize it with speech and could not seize it with speech. Had (the person) seized it with speech, one would be satisfied with food merely by speaking (of it).
+EN (ours): Once created, that (food) turned away and tried to escape. (The person) tried to seize it with speech and could not seize it with speech. Had (the person) seized it with speech, (everyone) would be satisfied with food merely by speaking (of it).
 
 Status: witness-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. The print has पराङत्यजिघांसत् with a single ङ; kept as printed. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: reads तदेतत्सृष्टं for तदेनदभिसृष्टं; otherwise agrees in words, dividing तद्वाचा जिघृक्षत् and writing वाचाऽग्रहैष्यत् with an avagraha.
@@ -158,7 +158,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice in
 हीतुम् । स यद्धैनत्प्राणेनाग्रहैष्यदभि-  
 प्राण्य हैवान्नमत्रप्स्यत् ॥ ४ ॥  
 
-EN (ours): (The person) tried to seize it with breath and could not seize it with breath. Had (the person) seized it with breath, one would be satisfied with food merely by breathing (over it).
+EN (ours): (The person) tried to seize it with breath and could not seize it with breath. Had (the person) seized it with breath, (everyone) would be satisfied with food merely by breathing (over it).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees, with no danda after ग्रहीतुम्.
@@ -169,7 +169,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice in
 हीतुम् । स यद्धैनच्चक्षुषाग्रहैष्यद्दृष्ट्वा है-  
 वान्नमत्रप्स्यत् ॥ ५ ॥  
 
-EN (ours): (The person) tried to seize it with sight and could not seize it with sight. Had (the person) seized it with sight, one would be satisfied with food merely by seeing (it).
+EN (ours): (The person) tried to seize it with sight and could not seize it with sight. Had (the person) seized it with sight, (everyone) would be satisfied with food merely by seeing (it).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing चक्षुषाऽजिघृक्षत् and चक्षुषाऽग्रहैष्यत् with avagrahas.
@@ -180,7 +180,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice in
 ग्रहीतुम् । स यद्धैनच्छ्रोत्रेणाग्रहैष्यच्छ्रु-  
 त्वा हैवान्नमत्रप्स्यत् ॥ ६ ॥  
 
-EN (ours): (The person) tried to seize it with hearing and could not seize it with hearing. Had (the person) seized it with hearing, one would be satisfied with food merely by hearing (of it).
+EN (ours): (The person) tried to seize it with hearing and could not seize it with hearing. Had (the person) seized it with hearing, (everyone) would be satisfied with food merely by hearing (of it).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees, with a double danda after अजिघृक्षत्.
@@ -191,7 +191,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice in
 तुम् । स यद्धैनत्त्वचाग्रहैष्यत्स्पृष्ट्वा हैवा-  
 न्नमत्रप्स्यत् ॥ ७ ॥  
 
-EN (ours): (The person) tried to seize it with the skin and could not seize it with the skin. Had (the person) seized it with the skin, one would be satisfied with food merely by touching (it).
+EN (ours): (The person) tried to seize it with the skin and could not seize it with the skin. Had (the person) seized it with the skin, (everyone) would be satisfied with food merely by touching (it).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice independently on 2026-12-22 from the clear scan (leaf n286; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing त्वचाऽजिघृक्षत् and त्वचाऽग्रहैष्यत् with avagrahas.
@@ -202,7 +202,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 261, page image read twice in
 हीतुम् । स यद्धैनन्मनसाग्रहैष्यद्ध्या-  
 त्वा हैवान्नमत्रप्स्यत् ॥ ८ ॥  
 
-EN (ours): (The person) tried to seize it with the mind and could not seize it with the mind. Had (the person) seized it with the mind, one would be satisfied with food merely by thinking (of it).
+EN (ours): (The person) tried to seize it with the mind and could not seize it with the mind. Had (the person) seized it with the mind, (everyone) would be satisfied with food merely by thinking (of it).
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice independently on 2026-12-22 from the clear scan (leaf n287; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees in words, writing मनसाऽजिघृक्षत् and मनसाऽग्रहैष्यत् with avagrahas.
@@ -213,7 +213,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice in
 ग्रहीतुम् । स यद्धैनच्छिश्नेनाग्रहैष्यद्विसृ-  
 ज्य हैवान्नमत्रप्स्यत् ॥ ९ ॥  
 
-EN (ours): (The person) tried to seize it with the generative organ and could not seize it with the generative organ. Had (the person) seized it with the generative organ, one would be satisfied with food merely by emitting.
+EN (ours): (The person) tried to seize it with the generative organ and could not seize it with the generative organ. Had (the person) seized it with the generative organ, (everyone) would be satisfied with food merely by emitting.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 262, page image read twice independently on 2026-12-22 from the clear scan (leaf n287; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 29, page image read once on 2026-12-22: agrees.

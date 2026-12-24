@@ -19,7 +19,7 @@ Check: base: the 1921 Adyar print, printed p. 416, page image read twice indepen
 को वा ब्राह्मणो नाम किं जीवः किं देहः किं जातिः किं ज्ञानं  
 किं कर्म किं धार्मिक इति ॥ २ ॥  
 
-EN (ours): Brahmin, Kshatriya, Vaishya and Shudra are the four classes. That the Brahmin alone is chief among these classes is said by the smritis too, in keeping with the word of the Veda. On this a question must be raised: Who, then, is called a Brahmin? Is it the living being? Is it the body? Is it birth? Is it knowledge? Is it action? Is it the righteous person?
+EN (ours): Brahmin, Kshatriya, Vaishya and Shudra are the four classes. That the Brahmin alone is chief among these classes is said by the smritis too, in keeping with the word of the Veda. On this there is a question to raise: Who, then, is called a Brahmin? Is it the living being? Is it the body? Is it birth? Is it knowledge? Is it action? Is it the righteous person?
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 416, page image read twice independently on 2026-12-23 (leaf n447; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
@@ -58,7 +58,7 @@ Check: base: the 1921 Adyar print, printed p. 417, page image read twice indepen
 ज्ञानप्रतिपादिता ऋषयो बहवः सन्ति । तस्मान्न जातिर्ब्राह्मण  
 इति ॥ ५ ॥  
 
-EN (ours): Then if it is said that birth is the Brahmin, that is not so. For many births arise among creatures of other births. There are many great seers: Rishyashringa (was born) from a doe, Kaushika from kusha grass, Jambuka from a jackal, Valmiki from an anthill, Vyasa of a fisherman's daughter, Gautama from the back of a hare, Vasishtha of Urvashi, Agastya in a jar: so it has been heard. Among these there are many who, even without (Brahmin) birth, stand at the front as seers established by knowledge. Therefore birth is not the Brahmin.
+EN (ours): Then if it is said that birth is the Brahmin, that is not so. For here many births arise among creatures of other births. There are many great seers: Rishyashringa (was born) from a doe, Kaushika from kusha grass, Jambuka from a jackal, Valmiki from an anthill, Vyasa of a fisherman's daughter, Gautama from the back of a hare, Vasishtha of Urvashi, Agastya in a jar: so it has been heard. Among these there are many who, even without (Brahmin) birth, stand at the front as seers established by knowledge. Therefore birth is not the Brahmin.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed p. 418, page image read twice independently on 2026-12-23 (leaf n449; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: differs in words, reading जातिब्राह्मण for जातिर्ब्राह्मण; जात्यन्तरजन्तुष्वनेकजातिसंभवा for जात्यन्तरजन्तुष्वनेकजातिसंभवात्.
@@ -99,7 +99,7 @@ Check: base: the 1921 Adyar print, printed p. 419, page image read twice indepen
 तर्हि को वा ब्राह्मणो नाम । यः कश्चिदात्मानमद्वितीयं  
 जातिगुणक्रियाहीनं षडूर्मिषड्भावेत्यादिसर्वदोषरहितं सत्यज्ञानानन्दा-  
 नन्तस्वरूपं स्वयं निर्विकल्पमशेषकल्पाधारमशेषभूतान्तर्यामित्वेन  
-वर्तमानमन्तर्बहिश्चाकाशवदनुस्यूतमखण्डानन्दस्वभावमप्रमेयमनुभवै -  
+वर्तमानमन्तर्बहिश्चाकाशवदनुस्यूतमखण्डानन्दस्वभावमप्रमेयमनुभवै-  
 कवेद्यमपरोक्षतया भासमानं करतलामलकवत् साक्षादपरोक्षीकृत्य  
 कृतार्थतया कामरागादिदोषरहितः शमदमादिसंपन्नो भावमात्सर्य-  
 तृष्णाऽऽशामोहादिरहितो दम्भाहंकारादिभिरसंस्पृष्टचेता वर्तत एव-  
@@ -108,7 +108,7 @@ Check: base: the 1921 Adyar print, printed p. 419, page image read twice indepen
 मात्मानमद्वितीयं ब्रह्म भावयेदात्मानं सच्चिदानन्दं ब्रह्म भावयेदित्यु-  
 पनिषत् ॥ ९ ॥  
 
-EN (ours): Then who is called a Brahmin? Whoever has made the self directly evident, like an amalaka fruit in the palm of the hand: the self without a second, without birth, quality or deed, free of all faults such as the six waves and the six states, whose own nature is truth, knowledge, bliss and the endless, in itself without distinctions, the support of every imagining, present as the inner ruler of all beings without exception, running through (all) within and without like space, whose nature is unbroken bliss, beyond measure, to be known by experience alone, shining as directly present; and who, having thereby reached the goal, lives free of faults such as desire and passion, endowed with calm, self-control and the like, free of (worldly) feeling, envy, thirst, hope, delusion and the like, with a mind untouched by show, ego and the rest: the one who has the marks thus stated is alone a Brahmin. This is the intent of shruti, smriti, Purana and Itihasa. In any other way there is no being a Brahmin at all. One should contemplate the self as Brahman, being, consciousness and bliss, without a second; one should contemplate the self as Brahman, being, consciousness and bliss. This is the Upanishad.
+EN (ours): Then who is called a Brahmin? Whoever has made the self directly evident, like an amalaka fruit in the palm of the hand: the self without a second, without birth, quality or deed, free of all faults such as the six waves and the six states, whose own nature is truth, knowledge, bliss and the endless, in itself without distinctions, the support of every imagining, present as the inner ruler of all beings without exception, running through (all) within and without like space, whose nature is unbroken bliss, beyond measure, to be known by experience alone, shining as directly present; and who, having thereby reached the goal, lives free of faults such as desire and passion, endowed with calm, self-control and the like, free of (worldly) feeling, envy, thirst, hope, delusion and the like, with a mind untouched by show, ego and the rest: that one alone, who has the marks thus stated, is a Brahmin. This is the intent of shruti, smriti, Purana and Itihasa. For in any other way being a Brahmin is not established at all. One should contemplate the self as Brahman, being, consciousness and bliss, without a second; one should contemplate the self as Brahman, being, consciousness and bliss. This is the Upanishad.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed pp. 419 and 420, page image read twice independently on 2026-12-23 (leaves n450 and n451; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 222, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed pp. 419 and 420, page image read twice independently on 2026-12-23 (leaves n450 and n451; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 222 and 223, page image read twice independently on 2026-12-23: agrees in words.

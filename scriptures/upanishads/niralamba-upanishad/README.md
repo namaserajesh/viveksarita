@@ -5,9 +5,9 @@ The *Niralamba Upanishad*: 40 numbered passages, prose with two verses, all stor
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review) done
+2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes, MAP rows, caution lines) is not
+done. The introduction below is a draft. The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text निरालम्बोपनिषत् (the 1925 print adds ॥ ३६ ॥, its number in that book), so the
 registry's Devanagari title is निरालम्बोपनिषत्.
@@ -60,7 +60,7 @@ numbers, and has two opening verses that the base print does not have.
 | Part | Source | Rights and use |
 |---|---|---|
 | Base text | *The Samanya Vedanta Upanishads* with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (edition `adyar-samanya-vedanta-upanishads-1921`), this text on printed pp. 181 to 191, read from the page images of archive.org `wg1243` (leaves n214 to n224) | Public domain (published 1921); the Sanskrit is copied from the page images, never from OCR or an e-text |
-| Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed p. 217 (leaves n229 and n230; leaf = printed page plus 12), page images read twice independently on 2026-12-23 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
+| Witness | *Ishadyashtottarashatopanishadah* (the 108 Upanishads in one volume), ed. Vasudev Laxman Shastri Panshikar, third edition, Nirnaya Sagar Press, Bombay, 1925, archive.org `Ishadi108Upanishads1925INirnaySagarPress`, this text on printed pp. 217 and 218 (leaves n229 and n230; leaf = printed page plus 12), page images read twice independently on 2026-12-23 | Public domain by the library's pre-1930 rule; compared, its readings recorded and never adopted |
 
 No e-text was used for the text, and none was opened by the readers.
 
@@ -74,9 +74,10 @@ No e-text was used for the text, and none was opened by the readers.
 | doubtful | 0 |
 
 A difference of spelling, sandhi, avagraha, word division or danda in the witness does not lower a status; a likely
-misprint in either print is counted as a difference in words, the stricter reading of the rule, as in the Prashna. The
-two prints give this text in recensions that differ, so most differences are readings of another recension and not
-slips.
+misprint in either print is counted as a difference in words, the stricter reading of the rule, as in the Prashna. A
+compound in one print and separate inflected words in the other count as a difference in words. Some differences are
+readings of another recension (two opening verses, an added answer on suffering in 15, an added saying in 39); others
+are single letters or endings, and some of those are likely misprints.
 
 **Passages where the witness differs in words, the base kept:** 1, 3, 4, 6, 7, 13, 15, 26, 30, 33, 36, 39, 40. Each
 reading is on that passage's Check line.
@@ -88,16 +89,17 @@ No translation was opened while writing, and the lines have not yet been compare
 that comparison is listed under Not yet done.
 
 Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman";
-प्राण is "breath"; पुरुष is "person"; अमृत is "deathless". Terms fixed for this text: X इति च is "As for X:"; ईश्वर is
-"the Lord"; ऐश्वर्य is "lordly power"; प्रकृति is "primal nature"; स्वरूप is "nature, own nature"; परमात्मन् is
-"highest self"; अहंकार is "ego"; उपाधि is "limiting condition"; अध्यास is "superimposition"; संकल्प is "notion"; भावना
-is "idea"; संसार is "worldly existence"; ममता is "the sense of mine"; उपास्, उपासन (in this text) is "revere,
-reverence"; कर्म, अकर्म is "action, non-action"; सुख, दुःख is "happiness, suffering"; सत्, चित्, आनन्द is "being,
-consciousness, bliss"; चैतन्य is "consciousness"; अविद्या is "ignorance"; वासना is "trace"; बुद्धि is "intellect";
-इन्द्रिय is "sense"; अन्तःकरण is "inner instrument"; गुण is "quality"; सत्य, मिथ्या is "true, false"; नित्य, अनित्य is
-"lasting, passing"; धर्म is "duty"; आश्रम is "stage of life"; स्थावर is "the unmoving"; जगत् is "world"; पद, स्थान is
-"state, place"; संन्यासिन् is "renouncer"; निर्विकल्प, अद्वितीय, अनुस्यूत is "without distinctions, without a second,
-running through"; इत्युपनिषत् is "This is the Upanishad". Words in parentheses are supplied.
+प्राण is "breath". Terms fixed for this text: X इति च is "As for X:"; ईश्वर is "the Lord"; ऐश्वर्य is "lordly power";
+प्रकृति is "primal nature"; स्वरूप is "nature, own nature"; परमात्मन् is "highest self"; अहंकार is "ego"; उपाधि is
+"limiting condition"; अध्यास is "superimposition"; संकल्प is "notion"; भावना is "idea"; संसार is "worldly existence";
+ममता is "the sense of mine"; उपास्, उपासन (in this text) is "revere, reverence"; कर्म, अकर्म is "action, non-action";
+सुख, दुःख is "happiness, suffering"; सत्, चित्, आनन्द is "being, consciousness, bliss"; चैतन्य is "consciousness";
+अविद्या is "ignorance"; वासना is "trace"; बुद्धि is "intellect"; इन्द्रिय is "sense"; अन्तःकरण is "inner instrument";
+गुण is "quality"; सत्य, मिथ्या is "true, false"; नित्य, अनित्य is "lasting, passing"; धर्म is "duty"; आश्रम is "stage
+of life"; स्थावर is "the unmoving"; जगत् is "world"; पद, स्थान is "state, place"; संन्यासिन् is "renouncer"; तपस् is
+"discipline"; मुक्त is "liberated"; स्वतन्त्र is "depending on no other"; निर्विकल्प, अद्वितीय, अनुस्यूत is "without
+distinctions, without a second, running through"; इत्युपनिषत् is "This is the Upanishad". Words in parentheses are
+supplied.
 
 Notes on single lines:
 
@@ -110,27 +112,33 @@ Notes on single lines:
   egg of the world, given as "egg-sheath" to keep कोश "sheath"; "(of the world)" is supplied. शिवम् is an adjective
   here, "auspicious", and not the name Shiva. "(yet)" is supplied between वाच्यम् and अनिर्वाच्यम्.
 - **4:** The print sets no number after this passage; it is 4 by its place. बुद्धीन्द्रिय is read as "intellect and
-  senses"; it can also mean the organs of knowledge alone.
+  senses"; it can also mean the organs of knowledge alone. प्रकृत्यभिधेयम् does not agree with the feminine शक्तिम्;
+  the witness has the feminine (प्रकृत्यभिधेयाम्); the sense is the same.
 - **5:** स्थूल is "gross", that is, a solid body. अध्यास is "superimposition", laying the character of one thing on
   another. Ishana is a name of Shiva, kept as the text has it. सोऽहम् is read as "that I".
 - **6:** ब्रह्मणः सकाशात् is "from Brahman", literally "from the presence of Brahman". प्रकृति is "primal nature", to
   keep it apart from स्वरूप "own nature".
 - **8:** "It" is the highest self of passage 7. The question about Rudra in passage 2 has no answer in the print here,
   where one would expect it between Vishnu and Indra.
-- **9:** The same two sayings return among the great sayings in passage 39 and are translated the same way there.
+- **9:** The same two sayings return among the great sayings in passage 39 and are translated the same way there. The
+  Katha has the second saying too (2.1.11, नेह नानास्ति किंचन), where our line is "there is nothing here that is many".
 - **10:** जाति is birth as the ground of class. व्यवहार is "everyday dealings", the ordinary business of the world.
-- **11:** अध्यात्मनिष्ठतया is "settled in the inner self". "(with the thought)" is supplied for इति.
+- **11:** अध्यात्मनिष्ठतया is "while one is settled in the inner self"; it goes with the doing (कृतं). "(with the
+  thought)" is supplied for इति.
 - **12:** The print has फलाभिसंधानं, "aiming at results"; its footnote gives a variant फलानभिसंधानं, "not aiming at
   results", in other copies. The line follows the print. नित्य and नैमित्तिक are the rites done regularly and those
-  done on an occasion.
+  done on an occasion; "(rites)" is supplied.
 - **13:** पदार्थ इव is taken as the locative पदार्थे इव, "as in things". श्रवण, मनन and निदिध्यासन are hearing the
   teaching, reflecting on it and contemplating it deeply. "(gained)" is supplied for the instrumental case.
-- **14:** पुरुष is "man" here because it stands against स्त्री, "woman".
+- **14:** पुरुष is "man" here because it stands against स्त्री, "woman". कल्पित is "made up", as प्रकल्पित is in
+  passage 10.
 - **15:** The print has यः स्थितिः, a masculine pronoun with a feminine noun; the sense is plain. Passage 2 also asks
-  what suffering is, and this print gives no answer to it; its footnote reports an added line in other copies.
+  what suffering is, and this print gives no answer to it; its footnote reports an added line in other copies. The 1925
+  print has the answer after this passage: suffering is just the notion of objects, which has the form of what is not
+  the self (see the Check line).
 - **16:** सत् is read as good people; it can also mean "the real", that is, Brahman.
 - **17:** असत् is "unreal", said of संसार, "worldly existence". It can also be taken with जन as "bad people", to match
-  सत् in passage 16. "given to" gives the link between विषय and जन in the compound.
+  सत् in passage 16. "(given to)" is supplied for the link between विषय and जन in the compound.
 - **18:** संकल्प is "notion" through passages 18 to 28 and 35: a thought the mind forms and holds to, with will in it.
   वासना is "trace", what past experience leaves in the mind. अविद्या is "ignorance", as अज्ञान is.
 - **19:** ममता is "the sense of mine". सहोदर, born of the same womb, is "brothers and sisters". The parts of the
@@ -162,7 +170,7 @@ Notes on single lines:
   renouncer and are kept. निर्विकल्पसमाधि is "absorption without distinctions".
 - **40:** The repetitions are in the Sanskrit and mark the close.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places the translator marked as uncertain, all read again at the stage 5 review:
 
 - 5: सोऽहमेकोऽपि can be "that I, though one" or "I am that; though one". Chosen: "That I, though one". The first
   sentence has no verb; "(it is)" is supplied.
@@ -190,24 +198,35 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   division and dandas.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-23, stage 5 review.** A fresh-context review read every passage, and its fixes were applied the same day.
+  English lines changed: 11, 12, 13, 14, 17, 18, 34, 36 and 39. Statuses changed: none (27 print-checked, 13
+  witness-checked). Stored Sanskrit: unchanged. Check lines corrected: 13 to 40 for the page of the 1925 print (13 runs
+  from p. 217 to p. 218, and 14 to 40 stand on p. 218; all had p. 217), with the Sources row; 1, 39 and 40 for wording.
+  Notes added or changed: 4, 9, 11, 12, 14, 15 and 17, with the term list and the Verification paragraph. Caution leads
+  added: 5, 9, 18 and 27; reworded: 16.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the stage 5 review, for whoever writes that list:
   - **1:** Never quote to someone as a way of calling them ignorant, and never as a promise that misfortune or illness
     will end.
+  - **5:** Never quote about a person's body or weight: "I am gross", cut off from its passage, reads as an insult.
   - **8:** Never quote to a woman, or about a caste or class, as if the list ranked people: women stand in it between
     human beings and animals only because it follows the order of the questions.
+  - **9:** Never quote to someone who speaks of being treated differently for caste, sex or community: "there is no
+    diversity here at all" can sound like a denial of what happened to them.
   - **10:** Never quote to someone to wave away caste discrimination they have suffered: the passage denies that birth
     belongs to body or self, and it does not say that the harm is unreal.
   - **12:** Never quote to belittle a person's vow, rite or gift.
   - **14:** Never quote to tell someone that their being a woman, or their caste, or what they have suffered for
     either, is only a mistake of theirs.
-  - **16:** Never quote to someone who is dying or in mourning: it explains heaven as company in this life and could
+  - **16:** Never quote to someone who is dying or in mourning: it explains heaven as the company one keeps and could
     sound like a denial of their hope for the dead.
   - **17:** Never quote to or about a person's family, friends or community, as if they were hell, and never to
     someone in mourning.
+  - **18:** Never quote to someone in despair or at risk of harming themselves: it calls "I was born" a notion and a
+    bondage.
   - **19:** Never quote to someone grieving a parent, partner or child, or to someone caring for family: it calls
     attachment to them bondage.
   - **22:** Never quote to belittle a person's worship or devotion.
@@ -215,6 +234,8 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **24:** Never quote to anyone about their caste or class.
   - **25:** Never quote to someone living with fear or anxiety, as if it were a fault in their thinking.
   - **26:** Never quote to belittle a person's vow, rite or gift.
+  - **27:** Never quote to belittle someone's longing for liberation, least of all someone dying: it lists that longing
+    as a bondage.
   - **28:** Never quote to someone who is imprisoned, oppressed or ill, as if their hardship were only in the mind.
   - **29:** Never quote to someone in mourning: it calls the loosening of attachment liberation.
   - **30:** Never quote to press someone into obeying a teacher, or to someone whom a teacher has harmed.
@@ -229,7 +250,6 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
     is not a real Brahmin.
   - **40:** Never quote as a promise of reward for reading, and never to someone dying or in mourning as an assurance
     about rebirth.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

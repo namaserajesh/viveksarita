@@ -216,7 +216,7 @@ Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed p. 142 (le
 EN (ours): Whoever has built the fire three times, knows these three, and knowing them so builds the Nachiketa fire, throws off the snares of death ahead of time and, past all sorrow, rejoices in the world of heaven.
 
 Status: witness-checked  
-Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 142 to 143 (leaves n160 to n161), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एवं; visarga in मृत्युपाशान्पुरतः. Witnesses: Roer's 1850 print, PDF p. 90, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 82, page image read once: agrees in words, differing in spelling only.
+Check: base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 142 to 143 (leaves n160 to n161), page image read twice independently on 2026-12-03 with matching results. The print has मृत्पुपाशान्, a misprint (त्पु for त्यु), corrected to मृत्युपाशान् from both witnesses. Marks the scan does not show, supplied from the witnesses: anusvara in एवं; visarga in मृत्युपाशान्पुरतः. Witnesses: Roer's 1850 print, PDF p. 90, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 82, page image read once: agrees in words, differing in spelling only.
 
 **Do not use in groups:** the Nachiketa fire, a rite with its promised reward (crossing birth and death, throwing off death's snares, rejoicing in heaven): religion-specific ritual, and read as a guarantee it misleads. Readable, never guidance.
 

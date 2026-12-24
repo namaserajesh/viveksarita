@@ -5,9 +5,9 @@ The *Sarvasara Upanishad*: 21 numbered passages, 15 of prose and 6 verses, all s
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1921 Adyar print; that choice is ours,
 made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings) done
-2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution lines)
-and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
-`docs/texts.json` with `released: false`.
+2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review) done
+2026-12-23, its fixes applied the same day (see the Corrections log). Stage 4 (indexes, MAP rows, caution lines) is not
+done. The introduction below is a draft. The text is registered in `docs/texts.json` with `released: false`.
 
 **Name.** Both prints head the text सर्वसारोपनिषत् (the 1925 print adds ॥ ३५ ॥, its number in that book), so the
 registry's Devanagari title is सर्वसारोपनिषत्.
@@ -19,18 +19,19 @@ Guide with a `Guide: yes` line.
 
 > The Sarvasara asks what a set of teaching words mean (1) and explains them. Bondage is the claim that the body and
 > other things are the self, and liberation is the ceasing of that claim (2); ignorance brings the claim about and
-> knowledge ends it (3). The text describes waking, dream, deep sleep and the fourth (4), then the five sheaths (5).
-> It explains the conditioned living being (6), the five groups and the subtle body, called the knot of the heart (7),
-> the knower of the field (8), the witness (9), the unchanging one (10) and the inner ruler (11). The inward self is
-> the meaning of You (12) and the highest self the meaning of That (13); beyond both is the supreme Brahman, whose
-> nature is being only (14). Maya cannot be defined (15). The closing verses speak as I: not body, senses, mind or ego
-> (16), always the witness (17 to 19), Brahman itself (20), for whom birth and death, hunger and thirst, grief and
-> delusion, bondage and liberation have no place (21).
+> knowledge ends it (3). The text describes waking, dream, deep sleep and the fourth (4), then the five sheaths (5). It
+> explains the doer and the conditioned living being (6), the five groups and the subtle body, called the knot of the
+> heart (7), the knower of the field (8), the witness (9), the unchanging one (10) and the inner ruler (11). The inward
+> self is the meaning of You (12) and the highest self the meaning of That (13); beyond both is the supreme Brahman,
+> whose nature is being only (14). Maya cannot be defined (15). The closing verses speak as I: not body, senses, mind
+> or ego (16), always the witness (17 to 19), Brahman itself (20), for whom birth and death, hunger and thirst, grief
+> and delusion, bondage and liberation have no place (21).
 
 ## Numbering
 
 By passage number (`Sarvasara 8`): the 21 numbers of the base print (Adyar, 1921). The 1925 Nirnaya Sagar print runs
-the prose on without numbers and numbers only the closing verses, 1 to 5.
+the prose on without numbers and numbers only the first five of the six closing verses, 1 to 5 (16 to 20 here); the
+last verse (21 here) has no number there.
 
 ## Edition and conventions
 
@@ -70,9 +71,9 @@ No e-text was used for the text, and none was opened by the readers.
 | doubtful | 0 |
 
 A difference of spelling, sandhi, avagraha, word division or danda in the witness does not lower a status; a likely
-misprint in either print is counted as a difference in words, the stricter reading of the rule, as in the Prashna. The
-two prints give this text in recensions that differ, so most differences are readings of another recension and not
-slips.
+misprint in either print is counted as a difference in words, the stricter reading of the rule, as in the Prashna. A
+compound in one print and separate inflected words in the other count as a difference in words. Most differences are
+small: a compound set as separate words, a single form or letter; 7, 12 and 15 differ more.
 
 **Passages where the witness differs in words, the base kept:** 1, 4, 5, 6, 7, 11, 12, 14, 15, 16. Each reading is on
 that passage's Check line.
@@ -84,7 +85,7 @@ No translation was opened while writing, and the lines have not yet been compare
 that comparison is listed under Not yet done.
 
 Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman";
-प्राण is "breath"; पुरुष is "person"; अमृत is "deathless". Terms fixed for this text: अविद्या is "ignorance"; अभिमान,
+प्राण is "breath". Terms fixed for this text: अविद्या is "ignorance"; अभिमान,
 अभिमन्यते is "claim, claims"; जाग्रत्, स्वप्न, सुषुप्त, तुरीय is "waking, dream, deep sleep, the fourth"; विज्ञान is
 "understanding"; करण is "instrument"; वासना is "trace"; संकल्प is "notion"; स्थूल, सूक्ष्म is "gross, subtle"; उपाधि,
 औपाधिक, उपहित is "limiting condition, resting on limiting conditions, conditioned"; क्षेत्र, क्षेत्रज्ञ is "field, the
@@ -109,8 +110,8 @@ Notes on single lines:
 - **5:** धर्म is "function" here, what the self does through the mind. स्वकारणाज्ञाने is read as "in ignorance, its
   own cause", because the tree in the seed is a picture of an effect resting in its cause; it could also be "in
   ignorance of its own cause". संकल्प is "notion".
-- **6:** बुद्धि is "thought" here, a single act of the intellect; elsewhere it is "intellect". उपहित, "conditioned",
-  goes with उपाधि, "limiting condition". "(the self)" is supplied.
+- **6:** बुद्धि is "thought" here and in 15 (सत्त्वबुद्धिः), a single act of the intellect; in 10, 16 and 17 it is
+  "intellect". उपहित, "conditioned", goes with उपाधि, "limiting condition". "(the self)" is supplied.
 - **7:** सत्त्व is kept: it is the first of the three qualities, sattva, rajas and tamas. पुण्य is "merit" here, where
   it stands as a noun, and "good" beside "evil" in passage 6. लिङ्गशरीर, literally the "mark body", is "the subtle
   body".
@@ -129,20 +130,23 @@ Notes on single lines:
   सतीतरलक्षणशून्या is read as निरूप्यमाणा सती + इतरलक्षणशून्या. The three times are past, present and future. सत् and
   असत् are "existent" and "nonexistent" here, where they are said of a thing.
 - **16:** The ten senses are the five of knowing and the five of acting.
-- **17:** शुभ्र is "radiant", to keep it apart from शुद्ध, "pure", in passage 19.
+- **17:** शुभ्र is "radiant", to keep it apart from शुद्ध, "pure", in passage 19. The Mundaka has the same words,
+  अप्राणो ह्यमनाः शुभ्रो (2.1.2), where our line gives शुभ्र as "pure".
 - **18:** प्रकृति is "primal nature", as in the Niralamba.
 - **19:** स्थाणु, a post or pillar, is "still". सदानन्द is read as सदा + आनन्द, "ever blissful"; it could also be सत्
   + आनन्द, "being and bliss".
 - **20:** The Vedantas are the Upanishads. व्योमन् is "sky", to keep it apart from आकाश "space".
 - **21:** कुतः is literally "from where". चेतस् is "the thinking mind", to keep it apart from मनस् "mind".
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places the translator marked as uncertain, all read again at the stage 5 review:
 
 - 2: आत्मेश्वरजीवः is an unusual compound; read as the self, the Lord as living being.
 - 4: स्वयं भावरहितं: भाव may be "presence", "coming into being" or "state". Chosen: "itself without (such) presence",
   to match भावाभाव just before it.
 - 5: संसक्तं is neuter and does not agree with the self or the sheath; taken with the self. स्वकारणाज्ञाने may be "in
   ignorance, its own cause" (chosen) or "in ignorance of its own cause".
+- 6: the first sentence may define the doer asked about in passage 1 ("when it is the ground within of these thoughts,
+  it is the doer"); translated as the words stand.
 - 6: प्राप्तशरीरसंयोगमप्राप्तशरीरसंयोगमिव कुर्वाणः is obscure; translated word for word.
 - 7: पञ्चवर्गाणां धर्मीभूतात्मज्ञानादृते may join "become the bearer" to the self (chosen, as the compound stands) or
   to the limiting condition.
@@ -161,11 +165,17 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   division and dandas.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-23, stage 5 review.** A fresh-context review read every passage, and its fixes were applied the same day.
+  English lines changed: 4 and 13. Statuses changed: none (11 print-checked, 10 witness-checked). Stored Sanskrit:
+  unchanged. Check lines corrected: 9 to 16 for the page of the 1925 print (9 runs from p. 215 to p. 216, and 10 to 16
+  stand on p. 216; all had p. 215); 5 for its last reading and 12 for wording. Notes added or changed: 6, 17 and the
+  uncertain list on 6, with the Numbering section, the term list, the Verification paragraph and the introduction's
+  sentence on passages 6 to 11. Caution lead added: 20.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the stage 5 review, for whoever writes that list:
   - **2:** Never quote to someone who is ill, disabled or in pain, as if their trouble came from holding on to the
     body.
   - **6:** Never quote to someone who is ill, disabled or bereaved, as if their body or their suffering were the
@@ -177,9 +187,10 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **17:** Never quote to someone dying, struggling for breath or in mourning: "without breath" can be heard as
     speaking of death.
   - **18:** Never quote to excuse a harm someone has done, as if no one had done it.
+  - **20:** Never quote to someone who feels cut off from their own body or identity: "I am not form, I am not name, I
+    am not action" could deepen that distress; and never to excuse a harm someone has done.
   - **21:** Never quote to someone dying, bereaved, hungry, depressed or in pain, or to a woman who has lost a child:
     it says birth, death, hunger and grief are not one's own, and could sound as if their suffering were denied.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1921 Adyar print as the base for this text
   is ours.

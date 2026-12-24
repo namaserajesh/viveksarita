@@ -5,6 +5,11 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- Three Check lines on released texts now record what the prints have (approved by Rajesh Namase, 2026-12-23); no stored
+  Sanskrit, English or status changes. Kena 3.9 and 4.2 said the witness "agrees" where it has another form of the same
+  verb (आददीय for आददीयं, पस्पर्शुः for पस्पृशुः). Katha 1.1.18 did not say that the base print's मृत्पुपाशान् is a misprint
+  corrected to मृत्युपाशान् from both witnesses. Found on 2026-12-22 by reading the three released Upanishads again from a
+  clearer scan.
 - The Mundaka Upanishad's stage 5 review, fixes applied 2026-12-22 (still unreleased). Three words had lost a dot in the
   scan they were read from and are corrected from a second scan of the same 1910 print, with Roer's and Basu's prints
   agreeing: 1.2.5 तं, 1.2.10 हीनतरं, 2.1.2 परः. Five English lines revised (1.2.8 "struck again and again", 1.2.12 "a
@@ -69,9 +74,10 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   read from page images: the 1925 Nirnaya Sagar volume of the 108 Upanishads and the Adyar Library editions of 1920 to
   1925. The base of each is the print that numbers its passages (Nirnaya Sagar for the three verse texts, Adyar for the
   three prose texts); it was read twice independently and the two reads match on every letter. The other print is the
-  witness: 74 passages are print-checked and 57 witness-checked, each differing reading on its Check line. Every passage
+  witness: 75 passages are print-checked and 56 witness-checked, each differing reading on its Check line. Every passage
   has our own one-line English. New edition records `nirnaya-sagar-108-upanishads-1925` and
-  `adyar-samanya-vedanta-upanishads-1921`. Introductions are drafts; indexes, cautions and the fresh review are not done.
+  `adyar-samanya-vedanta-upanishads-1921`. Introductions are drafts; the fresh review was done on 2026-12-23 and its
+  fixes applied; indexes and cautions are not done.
 - The Aitareya Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 33 passages in three adhyayas
   (`scriptures/upanishads/aitareya-upanishad/`), from the 1910 Vani Vilas print of Shankara's text, read twice
   independently from the page images of a clear scan with matching results on every letter, and compared with the 1925
