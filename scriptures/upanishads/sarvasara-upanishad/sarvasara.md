@@ -44,7 +44,7 @@ Check: base: the 1921 Adyar print, printed p. 445, page image read twice indepen
 स्वयं भावरहितं नैरन्तर्यं चैतन्यं यदा तदा तत्तुरीयं  
 चैतन्यमित्युच्यते ॥ ४ ॥  
 
-EN (ours): When, with the fourteen instruments, the mind and the rest, at full strength and helped by the sun and the other (deities), one perceives the gross objects, sound and the rest, that is the self's waking. When, with the fourteen instruments joined to the traces of those (objects), one perceives sound and the rest made of traces, even though there is no sound and the rest, that is the self's dream. When, because the fourteen instruments have come to rest and there is no understanding of particulars, one does not perceive sound and the rest, that is the self's deep sleep. When there is unbroken consciousness, the witness of the presence and absence of the three states, itself without (such) presence, then that consciousness is called the fourth.
+EN (ours): When, with the fourteen instruments, the mind and the rest, at full strength and helped by the sun and the other (deities), one perceives the gross objects, sound and the rest, that is the self's waking. When, with the fourteen instruments joined to the traces of those (objects), one perceives sound and the rest made of traces, even in the absence of sound and the rest, that is the self's dream. When, because the fourteen instruments have come to rest and there is no understanding of particulars, one does not perceive sound and the rest, that is the self's deep sleep. When there is unbroken consciousness, the witness of the presence and absence of the three states, itself without (such) presence, then that is called the fourth consciousness.
 
 Status: witness-checked  
 Check: base: the 1921 Adyar print, printed pp. 445 and 446, page image read twice independently on 2026-12-23 (leaves n476 and n477; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading तुरीयं for तत्तुरीयं.
@@ -63,7 +63,7 @@ Check: base: the 1921 Adyar print, printed pp. 445 and 446, page image read twic
 EN (ours): The collection of the sheaths that are products of food is called the sheath made of food. When the fourteen kinds of wind, breath and the rest, are at work in the sheath made of food, that is called the sheath made of breath. When the self, joined to these two sheaths, performs through the fourteen instruments, the mind and the rest, functions such as forming notions about sound and other objects, that is called the sheath made of mind. When, joined to these three sheaths, it shines as the knower of the particulars that belong to them, that is called the sheath made of understanding. When, joined to these four sheaths, it abides in ignorance, its own cause, as the tree does in the tiny seed of the banyan, that is called the sheath made of bliss.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 446, page image read twice independently on 2026-12-23 (leaf n477; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading समूहोऽन्नमयः कोश for समूहोऽन्नमयकोश; प्राणमयः कोश for प्राणमयकोश; शब्दादिविषयसंकल्पादीन्धर्मान्यदा for शब्दादिविषयसंकल्पादिधर्मान् यदा; मनोमयः कोश for मनोमयकोश; विज्ञानमयः कोश for विज्ञानमयकोश; एतत्कोशचतुष्टयं संसक्तं for एतत्कोशचतुष्टयसंसक्तं; तदानन्दमयः कोश for तदा आनन्दमयकोश.
+Check: base: the 1921 Adyar print, printed p. 446, page image read twice independently on 2026-12-23 (leaf n477; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading समूहोऽन्नमयः कोश for समूहोऽन्नमयकोश; प्राणमयः कोश for प्राणमयकोश; शब्दादिविषयसंकल्पादीन्धर्मान्यदा for शब्दादिविषयसंकल्पादिधर्मान् यदा; मनोमयः कोश for मनोमयकोश; विज्ञानमयः कोश for विज्ञानमयकोश; एतत्कोशचतुष्टयं संसक्तं for एतत्कोशचतुष्टयसंसक्तं; आनन्दमयः कोश for आनन्दमयकोश.
 
 ## 6
 
@@ -107,7 +107,7 @@ Check: base: the 1921 Adyar print, printed p. 448, page image read twice indepen
 EN (ours): The one that knows the appearing and disappearing of knower, knowledge and what is to be known, itself without appearing and disappearing, its own light, is called the witness.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 449, page image read twice independently on 2026-12-23 (leaf n480; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 449, page image read twice independently on 2026-12-23 (leaf n480; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 215 and 216, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 10
 
@@ -117,7 +117,7 @@ Check: base: the 1921 Adyar print, printed p. 449, page image read twice indepen
 EN (ours): When it stands in the intellect of all creatures, perceived as what remains in the intellects of all creatures from Brahma down to the ant, then it is called the unchanging one.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 449, page image read twice independently on 2026-12-23 (leaf n480; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 449, page image read twice independently on 2026-12-23 (leaf n480; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 11
 
@@ -128,7 +128,7 @@ Check: base: the 1921 Adyar print, printed p. 449, page image read twice indepen
 EN (ours): When the self, having become the cause by which the differing conditioned forms of the unchanging one gain their own nature, shines as running through all fields, like the thread in a string of gems, then it is called the inner ruler.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 449, page image read twice independently on 2026-12-23 (leaf n480; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading काश्यते for काशते.
+Check: base: the 1921 Adyar print, printed p. 449, page image read twice independently on 2026-12-23 (leaf n480; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, reading काश्यते for काशते.
 
 ## 12
 
@@ -145,17 +145,17 @@ Check: base: the 1921 Adyar print, printed p. 449, page image read twice indepen
 EN (ours): Truth, knowledge, the endless, bliss, free of every limiting condition: when the self whose nature is understanding, consciousness alone, shines like a mass of gold without the limiting conditions of bracelet, crown and the rest, then it is called the inward self, the meaning of the word You. Brahman is truth, knowledge, the endless. Truth is the imperishable. As for the imperishable: what does not perish when place, time, thing and cause perish is the imperishable. As for knowledge: unbroken consciousness without arising and perishing is called knowledge. As for the endless: like clay in things made of clay, like gold in things made of gold, like thread in things made of thread, the full, pervading consciousness in the manifold worlds of creation, the unmanifest and the rest, is called the endless. As for bliss: that whose own nature is happiness and consciousness, an ocean of measureless bliss, whose own nature is the happiness that remains, is called bliss.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 450, page image read twice independently on 2026-12-23 (leaf n481; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading lacks प्रत्यगात्मेत्युच्यते.
+Check: base: the 1921 Adyar print, printed p. 450, page image read twice independently on 2026-12-23 (leaf n481; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, lacking प्रत्यगात्मेत्युच्यते.
 
 ## 13
 
 एतद्वस्तुचतुष्टयं यस्य लक्षणं देशकालवस्तुनिमित्तेष्वव्य-  
 भिचारी तत्पदार्थः परमात्मेत्युच्यते ॥ १३ ॥  
 
-EN (ours): That whose mark is this set of four, and which does not vary amid place, time, thing and cause, the meaning of the word That, is called the highest self.
+EN (ours): That whose mark is this set of four things, and which does not vary amid place, time, thing and cause, the meaning of the word That, is called the highest self.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 451, page image read twice independently on 2026-12-23 (leaf n482; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 451, page image read twice independently on 2026-12-23 (leaf n482; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 14
 
@@ -165,7 +165,7 @@ Check: base: the 1921 Adyar print, printed p. 451, page image read twice indepen
 EN (ours): What is distinct from the meaning of the word You, which rests on limiting conditions, and from the meaning of the word That, which differs through limiting conditions, subtle like space, alone, whose nature is being only, is called the supreme Brahman.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 451, page image read twice independently on 2026-12-23 (leaf n482; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading केवलसत्तामात्रस्वभावं for केवलं सत्तामात्रस्वभावं.
+Check: base: the 1921 Adyar print, printed p. 451, page image read twice independently on 2026-12-23 (leaf n482; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, reading केवलसत्तामात्रस्वभावं for केवलं सत्तामात्रस्वभावं.
 
 ## 15
 
@@ -178,7 +178,7 @@ Check: base: the 1921 Adyar print, printed p. 451, page image read twice indepen
 EN (ours): As for maya: without beginning, having an end, common to valid and invalid knowledge, not existent, not nonexistent, not both existent and nonexistent, itself something over and above, without change, empty of any other mark when it is examined: that is called maya. It is ignorance; though it is void and does not exist in any of the three times, to the untaught it is real, and worldly people have the thought that it exists. It cannot be defined as: It is this. It cannot be told.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23 (leaves n482 and n483; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading सत्त्वबुद्धिर्लौकिकानामिदमित्थमित्यनिर्वचनीया for सत्त्वबुद्धिर्लौकिकानामिदमित्यनिर्वचनीया.
+Check: base: the 1921 Adyar print, printed pp. 451 and 452, page image read twice independently on 2026-12-23 (leaves n482 and n483; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, reading सत्त्वबुद्धिर्लौकिकानामिदमित्थमित्यनिर्वचनीया for सत्त्वबुद्धिर्लौकिकानामिदमित्यनिर्वचनीया.
 
 ## 16
 
@@ -188,7 +188,7 @@ Check: base: the 1921 Adyar print, printed pp. 451 and 452, page image read twic
 EN (ours): Thus I am not the body, nor indeed the ten senses, nor the intellect, nor the mind, ever, and likewise not the ego.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 215, page image read twice independently on 2026-12-23: differs in words, reading नाहं for नैवं; देवो for देहो.
+Check: base: the 1921 Adyar print, printed p. 453, page image read twice independently on 2026-12-23 (leaf n484; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 216, page image read twice independently on 2026-12-23: differs in words, reading नाहं for नैवं; देवो for देहो.
 
 ## 17
 

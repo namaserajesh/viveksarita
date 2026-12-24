@@ -5,8 +5,9 @@ The *Kaivalya Upanishad*: 24 numbered passages, verse with a prose opening and c
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1925 Nirnaya Sagar print; that choice
 is ours, made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings)
-done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution
-lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
+done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of the
+text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the Corrections log).
+Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below is a draft. The text is registered in
 `docs/texts.json` with `released: false`.
 
 **Name.** The base print heads the text कैवल्योपनिषत् ॥ १३ ॥ (the thirteenth Upanishad in its book) and closes it
@@ -72,8 +73,8 @@ No e-text was used for the text, and none was opened by the readers.
 
 | Status | Count |
 |---|---|
-| print-checked | 9 (both reads match letter for letter, and the witness does not differ in words) |
-| witness-checked | 15 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
+| print-checked | 10 (both reads match letter for letter, and the witness does not differ in words) |
+| witness-checked | 14 (the two reads match, and the witness differs in words, with the base kept; the reading is on the Check line) |
 | single-source | 0 |
 | doubtful | 0 |
 
@@ -82,8 +83,8 @@ misprint in either print is counted as a difference in words, the stricter readi
 two prints give this text in recensions that differ, so most differences are readings of another recension and not
 slips.
 
-**Passages where the witness differs in words, the base kept:** 1, 2, 4, 5, 6, 7, 12, 13, 14, 15, 16, 18, 20, 23, 24.
-Each reading is on that passage's Check line.
+**Passages where the witness differs in words, the base kept:** 1, 2, 4, 5, 6, 7, 13, 14, 15, 16, 18, 20, 23, 24. Each
+reading is on that passage's Check line.
 
 ## Meanings
 
@@ -94,26 +95,28 @@ that comparison is listed under Not yet done.
 Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman";
 प्राण is "breath"; पुरुष is "person"; अमृत is "deathless". Terms fixed for this text: जीव is "living being"; चित् is
 "consciousness"; आनन्द is "bliss"; बोध is "awareness"; सुख, दुःख is "happiness, pain"; विज्ञान is "understanding";
-वेदान्त is "the Vedanta"; परम; पर is "highest; supreme"; मुक्ति, विमुक्ति, मुच् is "release"; माया is "maya"; कर्मन्
-is "action"; पाप; पुण्य is "evil; merit"; भोग्य, भोक्तृ, भोग is "the enjoyed, the enjoyer, the enjoyment"; साक्षिन् is
-"witness"; विश्व; सर्व; सकल is "the universe; all; everything"; लय, विली is "dissolution, dissolve"; रूप is "form";
-धामन् is "abode"; पद is "place"; प्रपञ्च is "display"; योग; भक्ति is "yoga; devotion"; यति; मुनि; विद्वान्; पण्डित is
-"ascetic; sage; one who knows; wise person"; संसार is "samsara". Words in parentheses are supplied.
+वेदान्त is "the Vedanta"; परम; पर is "highest; supreme"; मुक्ति, विमुक्ति, मुच् is "release"; कैवल्य is "aloneness";
+माया is "maya"; कर्मन् is "action"; पाप; पुण्य is "evil; merit"; भोग्य, भोक्तृ, भोग is "the enjoyed, the enjoyer, the
+enjoyment"; साक्षिन् is "witness"; विश्व is "the universe"; सर्व and सकल are "all" or "everything"; लय, विली is
+"dissolution, dissolve"; रूप is "form"; धामन् is "abode"; पद is "place"; प्रपञ्च is "display"; योग; भक्ति is "yoga;
+devotion"; यति; मुनि; विद्वान्; पण्डित is "ascetic; sage; one who knows; wise person"; संसार is "samsara". Words in
+parentheses are supplied.
 
 Notes on single lines:
 
 - **1:** परमेष्ठिन् (the one who stands in the highest place) is kept as a name; passage 2 calls the same teacher
-  पितामह, the Grandfather. यथा is taken as the way by which: "by which". In परात्परम् the word पर is "higher" and
-  "high"; elsewhere it is "supreme".
+  पितामह, the Grandfather. यथा is "so that"; the witness has यया, "by which". In परात्परम् the word पर is "higher" and
+  "high"; elsewhere it is "supreme" (16), "beyond" (3) and "final" (4).
 - **2:** योग is kept as "yoga". "(it)" is the knowledge of Brahman asked for in passage 1; the Sanskrit names no
-  object for अवैहि.
+  object for अवैहि. अवैहि has one more prefix than the witness's अवेहि; the sense is the same.
 - **3:** त्याग is "giving up", kept apart from संन्यास "renunciation" in passage 4. नाक is "heaven", the vault of the
   sky. The text does not say which cave गुहा is; passage 6 speaks of the lotus of the heart.
 - **4:** सत्त्व is "being", the inner nature. ब्रह्मलोकेषु is plural, so "the worlds of Brahman". परान्तकाल, "the time
   of the final end", is not explained in the text: it can be the end of a life or the end of an age.
 - **5:** Passages 5 to 7 are one Sanskrit sentence. Its subject, मुनिः "the sage", stands only in passage 7 and is
   supplied here; निरुध्य and प्रणम्य ("having held back", "having bowed") are given as plain verbs so that the line
-  can stand alone. अन्त्याश्रम is the last of the stages of life, that of the renouncer.
+  can stand alone. अन्त्याश्रम is the last of the stages of life, that of the renouncer; "(the renouncer's)" is
+  supplied, so that the line is not heard as speaking of old age.
 - **6:** "(the sage)" is supplied from passage 7, and विचिन्त्य ("having thought of") is given as a plain verb. शिवम्
   is "Shiva", though the neuter form can also be the plain word "kindly, auspicious". ब्रह्मयोनिम् can be the source
   of Brahma or the source that is Brahman.
@@ -125,38 +128,43 @@ Notes on single lines:
 - **11:** अरणि is one of the two sticks churned together to make fire; "(lower)" is supplied because the second is
   called उत्तरारणि, the upper one. प्रणव is "the syllable Om".
 - **12:** माया is kept as "maya". The print has स्त्रियन्नपानादि where स्त्र्यन्नपानादि would be the regular joining;
-  the sense is the same.
+  the sense is the same. स एव is the phrase of passages 8 and 9 ("he himself"); here it is the one deluded by maya, so
+  "that very one" and "it".
 - **13:** जीव is "living being". भोक्ता is "enjoyer" as in passage 18, though of pain it means the one who undergoes
   it.
-- **14:** स्वपति प्रबुद्धः sets "sleeps" and "awake" side by side with no joining word; "(or is)" is supplied. The
-  text does not say what the three cities (पुरत्रय) are; passages 12, 13 and 17 suggest waking, dream and deep sleep.
+- **14:** स्वपति प्रबुद्धः sets "sleeps" and "awake" side by side with no joining word; "(and then is)" is supplied, one state after the other. योग is
+  "tie" here, the joining to past actions. The text does not say what the three cities (पुरत्रय) are; passages 12, 13
+  and 17 suggest waking, dream and deep sleep.
 - **15:** ख is "space". ज्योतिः is "light", standing here in the place of fire among the five elements. विश्व is "the
   universe".
 - **16:** पर is "supreme" and परम "highest" in these lines.
 - **17:** प्रपञ्च is "display", the world spread out. प्रकाशते is properly "shines"; with प्रपञ्चम् as its object it
-  is taken as "lights up". बन्ध is in the plural here, so "bonds" for "bondage".
+  is taken as "lights up". बन्ध is in the plural here: "bonds".
 - **18:** The three abodes (धामन्) are not named here; passage 17 has just named waking, dream and deep sleep. सदाशिव
   is "always Shiva"; it is also a name of Shiva, Sadashiva.
 - **19:** अद्वय here and अद्वितीय in passage 23 are both "without a second".
 - **20:** शिवरूपम् can also be "of kindly form".
-- **21:** अचक्षुः is "without eyes", since the line is about parts of the body (hands, feet, ears); चक्षुस् is "sight"
-  elsewhere. "That same one" carries स.
+- **21:** अचक्षुः is "without eyes", since the line is about parts of the body (hands, feet, ears). "That same one"
+  carries स. विविक्त is "set apart" here and "lonely", of a place, in passage 5.
 - **22:** पुण्य is "merit" and पाप "evil". The last "(no)" is carried over from न जन्म. देहेन्द्रियबुद्धिः can also be
   "the notion of body and senses".
 - **23:** The sentence runs on into passage 24, so the line ends with a comma. विदित्वा ("having known") is given as a
   plain verb. अम्बर is "space", as the fifth of the elements.
 - **24:** The first sentence completes passage 23. The Shatarudriya is the Vedic hymn to Rudra. अविमुक्त, "never
   forsaken", is kept as a name; the text does not say here whether it is Shiva or his holy place. The print's
-  भवत्वित्याश्रमी is followed: "(thinking)" and "me" are supplied, since भवतु has no named subject. संसार, the round
-  of birth and death, is kept as "samsara". पद is "place".
+  भवत्वित्याश्रमी is followed: "(with the thought)" and "(this one)" are supplied, since भवतु, "let ... be", has no
+  named subject. "(faults in)" is supplied before "what should and should not be done", and "(it)" is the
+  Shatarudriya. संसार, the round of birth and death, is kept as "samsara". पद is "place". कैवल्य, "aloneness", is the
+  state of the self standing by itself, released; it does not mean loneliness. इति, which closes the text, is carried
+  by the full stop.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places the translator marked as uncertain, looked at again in the stage 5 review:
 
 - 4: परान्तकाले, "the time of the final end", may be the end of a life or of an age; left open. परामृताः is taken as
   "supremely deathless".
 - 6: ब्रह्मयोनिम् may be the source of Brahma or the source that is Brahman; "the source of Brahma" chosen. शिवम् may
   be the plain adjective; "Shiva" chosen, since 7 describes him.
-- 14: स्वपति प्रबुद्धः puts "sleeps" beside "awake" with no joining word; read as two states, "sleeps, (or is) awake".
+- 14: स्वपति प्रबुद्धः puts "sleeps" beside "awake" with no joining word; read as two states, "sleeps (and then is) awake".
   It could also be "wakened, sleeps". The last sentence (आधारम् ... यस्मिन्) has no main verb; "(It is)" is supplied,
   though the words could also be accusatives left without a verb.
 - 17: प्रकाशते is "shines", but प्रपञ्चम् stands as if it were its object; taken as "lights up". It could also be read
@@ -170,19 +178,30 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
 
 - **2026-12-23, ingest.** Two readers transcribed the 24 passages from the page images of the 1925 Nirnaya Sagar
   print, each without seeing the other's work. The script comparison found no difference in any passage.
-- **2026-12-23, witness.** The 1925 Adyar print was read once from its page images and compared by script: 15 passages
+- **2026-12-23, witness.** The 1925 Adyar print was read once from its page images and compared by script: 14 passages
   differ in words (listed under Verification) and the rest only in spelling, sandhi, word division and dandas.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-23, stage 5.** A fresh-context reviewer read the README, the statuses and every English line against the
+  stored Sanskrit. English lines changed: 1, 5, 7, 14, 15, 24. Status changed: 12, from witness-checked to
+  print-checked, since स्त्र्यन्न- for स्त्रियन्न- is the same two words joined differently; the counts went from 9
+  and 15 to 10 and 14. Check lines corrected: 8 (the passage stands on printed pp. 128 and 129), 12, 14 (a difference
+  of sandhi only taken out) and 23 (the place of मम now shown). Looked at again on the page images: the base for 8,
+  and the witness for 11, which prints पापं as the base does, and for 23. Notes added or corrected: 1, 2, 5, 12, 14,
+  17, 21, 24, and in the terms कैवल्य, सर्व and सकल. Caution leads added: 5, 16 to 22, 24. No Sanskrit was changed.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
+
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the stage 5 review, for whoever writes that list:
   - **3:** Never quote to someone who is childless, who has lost a child or who is in money trouble: it sets offspring
     and wealth aside as of no use. Never quote it as a reason to leave a family.
   - **4:** Never quote to someone who is dying, or to the bereaved, as a promise about what follows death: it speaks
     only of ascetics.
+  - **5:** Never quote to someone who is old, ill or dying, or to someone who is isolated: "the last stage of life"
+    and "a lonely place" describe a renouncer's seat for meditation.
   - **9:** Never quote to someone who is dying or bereaved as a promise of escaping death, and never to put down
     another person's path.
   - **12:** Never quote to a woman, or about women: it lists women beside food and drink as things to be enjoyed.
@@ -190,14 +209,16 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
     Never quote it to someone who longs to sleep and not wake.
   - **14:** Never quote to someone who is ill, disabled or bereaved: the actions of another birth can be heard as
     blame for their suffering.
+  - **16 to 22:** Never quote to someone in mania or psychosis, or who believes they are God: "I am the Lord", "I
+    alone am to be known" and "everything was born in me" are said of the one self, and can feed a delusion.
   - **21:** Never quote to someone who is blind, deaf or has lost a limb: it speaks of the self, and can sound like
     making light of their loss.
   - **22:** Never quote to someone facing death or grief to deny their loss, and never as an excuse for a wrong done:
     "no merit or evil" is said of the self.
   - **24:** Never quote to someone who struggles with drink, or to anyone guilty of or hurt by a killing or a theft:
     it can sound as if a recitation wipes the act away. Never quote it as a promised reward, and never in a talk of
-    caste, since it singles out the killing of a Brahmin.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+    caste, since it singles out the killing of a Brahmin. Never quote "the place of aloneness" to someone who is
+    lonely or cut off from others.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
   this text is ours.

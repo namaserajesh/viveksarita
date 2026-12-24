@@ -57,7 +57,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 जीवः शिवः शिवो जीवः स जीवः केवलः शिवः ।  
 तुषेण बद्धो व्रीहिः स्यात्तुषाभावेन तण्डुलः ॥ ६ ॥  
 
-EN (ours): The living being is Shiva, Shiva is the living being; that living being is Shiva alone. Bound by the husk, it would be paddy; without the husk, it is rice.
+EN (ours): The living being is Shiva, Shiva is the living being; that living being is Shiva alone. Bound by the husk, it is paddy; without the husk, it is rice.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 509, page image read once on 2026-12-23: agrees in words.
@@ -67,7 +67,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 एवं बद्धस्तथा जीवः कर्मनाशे सदाशिवः ।  
 पाशबद्धस्तथा जीवः पाशमुक्तः सदाशिवः ॥ ७ ॥  
 
-EN (ours): In the same way, bound, it is the living being; when action is destroyed, it is always Shiva. So too, bound by the noose, it is the living being; freed from the noose, it is always Shiva.
+EN (ours): In the same way, bound, it is the living being; when action is destroyed, it is the one who is always Shiva. So too, bound by the noose, it is the living being; freed from the noose, it is the one who is always Shiva.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 509, page image read once on 2026-12-23: agrees in words.
@@ -119,7 +119,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 वसेदेकान्तिको भूत्वा चैकान्ते द्वैतवर्जिते ।  
 इत्येवमाचरेद्धीमान्त्स एवं मुक्तिमाप्नुयात् ॥ १२ ॥  
 
-EN (ours): One should drink the deathless that is Brahman, and go for alms to keep the body. One should become solitary and live in solitude, free of duality. A thoughtful person should live in this way; that person would thus reach release.
+EN (ours): One should drink the deathless that is Brahman, and go for alms to keep the body. One should become solitary and live in a solitude free of duality. A thoughtful person should live in this way; that person would thus reach release.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 510, page image read once on 2026-12-23: agrees in words.
@@ -130,7 +130,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 विरिञ्चिनारायणशंकरात्मकं नृसिंह देवेश तव प्रसादतः ।  
 अचिन्त्यमव्यक्तमनन्तमव्ययं वेदात्मकं ब्रह्म निजं विजानते ॥ १३ ॥  
 
-EN (ours): To the glorious highest abode: well-being, long life, Om, homage. Nrisimha, lord of gods, by your grace (people) know Brahman as their own, whose self is Virinchi, Narayana and Shankara, beyond thought, unmanifest, endless, undecaying, whose self is the Veda.
+EN (ours): To the glorious highest abode: well-being, long life, Om, homage. Nrisimha, lord of gods, by your grace (people) know as their own the Brahman whose self is Virinchi, Narayana and Shankara, beyond thought, unmanifest, endless, undecaying, whose self is the Veda.
 
 Status: print-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 511, page image read once on 2026-12-23: agrees in words.

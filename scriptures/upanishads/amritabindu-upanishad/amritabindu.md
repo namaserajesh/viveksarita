@@ -90,7 +90,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice
 EN (ours): And having known (Brahman) without distinctions and endless, without reason or example, beyond measure and without beginning, the highest, Shiva, (one attains it).
 
 Status: witness-checked  
-Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 28, page image read once on 2026-12-23: differs in words, reading अप्रमेयमनादिं for अप्रमेयमनाद्यं; adds यत् before ज्ञात्वा; मुच्यते बुधः for च परमं शिवम्.
+Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaf n139; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 28, page image read once on 2026-12-23: differs in words, reading अप्रमेयमनादिं for अप्रमेयमनाद्यं, and यत् ज्ञात्वा मुच्यते बुधः for ज्ञात्वा च परमं शिवम्.
 
 ## 10
 
@@ -137,10 +137,10 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice
 घटवद्विविधाकारं भिद्यमानं पुनः पुनः ।  
 तद्भग्नं न च जानाति स जानाति च नित्यशः ॥ १४ ॥  
 
-EN (ours): What has various shapes, like jars, is broken again and again. That broken thing does not know, and that one knows always.
+EN (ours): What has various shapes, like jars, is broken again and again. That broken thing does not know, and that one (the knower) knows always.
 
 Status: witness-checked  
-Check: base: the 1925 Nirnaya Sagar print, printed p. 127, page image read twice independently on 2026-12-23 (leaves n139 and n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 31, page image read once on 2026-12-23: differs in words, reading तद्भेदे च न for तद्भग्नं न च.
+Check: base: the 1925 Nirnaya Sagar print, printed pp. 127 and 128, page image read twice independently on 2026-12-23 (leaves n139 and n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 31, page image read once on 2026-12-23: differs in words, reading तद्भेदे च न for तद्भग्नं न च.
 
 ## 15
 
@@ -157,7 +157,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 शब्दाक्षरं परं ब्रह्म यस्मिन्क्षीणे यदक्षरम् ।  
 तद्विद्वानक्षरं ध्यायेद्यदीच्छेच्छान्तिमात्मनः ॥ १६ ॥  
 
-EN (ours): The syllable that is word is the supreme Brahman. When it has faded, there is that which is imperishable: on that imperishable one who knows should meditate, if they wish for the peace of the self.
+EN (ours): The syllable that is word is the supreme Brahman. When it has faded, (there is) that which is imperishable: on that imperishable one who knows should meditate, if they wish for the peace of the self.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 32, page image read once on 2026-12-23: differs in words, reading तस्मिन्क्षीणे for यस्मिन्क्षीणे.
@@ -177,7 +177,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 ग्रन्थमभ्यस्य मेधावी ज्ञानविज्ञानतत्त्वतः ।  
 पलालमिव धान्यार्थी त्यजेद्ग्रन्थमशेषतः ॥ १८ ॥  
 
-EN (ours): A person of insight, having studied the book for the truth of knowledge and understanding, should give up the book entirely, as one who wants grain (gives up) the straw.
+EN (ours): A person of insight, having studied the book according to the truth of knowledge and understanding, should give up the book entirely, as one who wants grain (gives up) the straw.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 32, page image read once on 2026-12-23: differs in words, reading ज्ञानविज्ञानतत्परः for ज्ञानविज्ञानतत्त्वतः.
@@ -217,7 +217,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice
 सर्वभूताधिवासं च यद्भूतेषु वसत्यधि ।  
 सर्वानुग्राहकत्वेन तदस्म्यहं वासुदेवः तदस्म्यहं वासुदेव इति ॥ २२ ॥  
 
-EN (ours): That which is the dwelling of all beings, and which dwells in beings as the one who shows kindness to all: that I am, Vasudeva; that I am, Vasudeva.
+EN (ours): That which is the dwelling of all beings, and which dwells in beings as the one who shows kindness to all: I, Vasudeva, am that; I, Vasudeva, am that.
 
 Status: witness-checked  
-Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 34, page image read once on 2026-12-23: differs in words, reading lacks च; च वसत्यपि for वसत्यधि; इत्युपनिषत् for इति.
+Check: base: the 1925 Nirnaya Sagar print, printed p. 128, page image read twice independently on 2026-12-23 (leaf n140; see README.md), the two reads agreeing on every letter. Witness: the 1920 Adyar print, printed p. 34, page image read once on 2026-12-23: differs in words: no च after सर्वभूताधिवासं; reads च वसत्यपि for वसत्यधि; reads इत्युपनिषत् for इति.

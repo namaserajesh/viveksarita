@@ -5,8 +5,9 @@ The *Amritabindu Upanishad*: 22 verses, all stored in one file, [`amritabindu.md
 **Build status.** Stages 1 and 2 (ingest and check) done 2026-12-23, on the instruction to add every Upanishad to the
 reading section (Rajesh Namase, 2026-12-22, GitHub issue #114). The base is the 1925 Nirnaya Sagar print; that choice
 is ours, made for this text on 2026-12-23 (see Edition and conventions), and is not yet confirmed. Stage 3 (meanings)
-done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 4 (indexes, MAP rows, caution
-lines) and stage 5 (a fresh-context review) are not done. The introduction below is a draft. The text is registered in
+done 2026-12-23: every passage has our one-line English (see Meanings below). Stage 5 (a fresh-context review of the
+text, the statuses and every English line) done 2026-12-23, its fixes applied the same day (see the Corrections log).
+Stage 4 (indexes, MAP rows, caution lines) is not done. The introduction below is a draft. The text is registered in
 `docs/texts.json` with `released: false`.
 
 **Name.** The base print heads the text ब्रह्मबिन्दूपनिषत् ॥ १२ ॥ (the twelfth in its book) and closes it
@@ -23,10 +24,11 @@ Guide with a `Guide: yes` line.
 > liberation (2). It is to be made without objects and held back in the heart until it comes to its end (3 to 5). Then
 > Brahman is attained, free of all taking sides (6), through sound and then the soundless (7), by knowing: I am that
 > Brahman (8, 9). The highest truth has no ceasing and no arising (10). The self is one in waking, dream and deep
-> sleep (11), one and many like the moon in water (12). A jar dissolves and the space in it does not (13, 14). When
-> the darkness breaks, oneness is seen (15). From Brahman as word one reaches the supreme Brahman (16, 17), and then
-> the book is given up like straw (18). Knowledge is one, as milk is one color from cows of many colors (19). Like
-> ghee in milk, it must be churned out with the mind (20, 21). The close says: that I am, Vasudeva (22).
+> sleep (11), one and many like the moon in water (12). A jar dissolves and the space in it does not (13); the broken
+> thing does not know, and another always knows (14). When the darkness breaks, oneness is seen (15). From Brahman as
+> word one reaches the supreme Brahman (16, 17), and then the book is given up like straw (18). Knowledge is one, as
+> milk is one color from cows of many colors (19). Like ghee in milk, it must be churned out with the mind (20, 21).
+> The close says: I, Vasudeva, am that (22).
 
 ## Numbering
 
@@ -88,13 +90,13 @@ Each passage carries one line of our own plain English (`EN (ours)`), written fr
 No translation was opened while writing, and the lines have not yet been compared with a public-domain translation;
 that comparison is listed under Not yet done.
 
-Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman";
-प्राण is "breath"; पुरुष is "person"; अमृत is "deathless". Terms fixed for this text: मुक्ति is "release"; विषय is
-"object"; निरुध् is "hold back"; विज्ञान is "understanding"; जीव is "living being"; भूते भूते is "in being after
-being"; पर; परम is "supreme; highest"; पद is "place"; भाव; अभाव is "state, being; non-being"; निष्कल is "without
-parts"; निर्विकल्प is "without distinctions"; अक्षर is "syllable; imperishable"; शब्द; स्वर is "word; sound";
-शब्दब्रह्म is "Brahman as word"; माया is "maya"; ग्रन्थ is "book"; संपद्यते is "attain"; स्मृतम्; इष्यते is "is held;
-is accepted". Words in parentheses are supplied.
+Conventions, shared with the library's other Upanishads: आत्मन् is "self" and the self is "it"; ब्रह्म is "Brahman".
+Terms fixed for this text: मुक्ति is "release"; मोक्ष is "liberation"; विषय is "object"; निरुध् is "hold back";
+विज्ञान is "understanding"; जीव is "living being"; भूते भूते is "in being after being"; पर; परम is "supreme; highest";
+पद is "place"; भाव; अभाव is "state, being; non-being"; निष्कल is "without parts"; निर्विकल्प is "without
+distinctions"; अक्षर is "syllable; imperishable"; शब्द; स्वर is "word; sound"; शब्दब्रह्म is "Brahman as word"; माया
+is "maya"; ग्रन्थ is "book"; संपद्यते is "attain"; स्मृतम्; इष्यते is "is held; is accepted". Words in parentheses are
+supplied.
 
 Notes on single lines:
 
@@ -110,7 +112,8 @@ Notes on single lines:
 - **7:** स्वर is "sound" and शब्द (15 to 17) "word"; the text does not say which sound is meant. भाव is "state" and
   then "being", and भावयेत् "should bring to mind": the Sanskrit plays on one root, which English cannot do in one
   word.
-- **8:** निर्विकल्प is "without distinctions": with no this or that made up about it.
+- **8:** निर्विकल्प is "without distinctions": with no this or that made up about it. संपद्यते is "attains"; it can
+  also be "becomes". ध्रुवम् is "surely"; it could also describe Brahman, "unchanging".
 - **9:** The passage has no main verb; "(Brahman)" and "(one attains it)" are supplied from passage 8. हेतु and
   दृष्टान्त are the reason and the example used in an argument. शिवम् is "Shiva", though the neuter form can also be
   the plain word "kindly, auspicious".
@@ -120,11 +123,12 @@ Notes on single lines:
 - **13:** The print has घटोपमः, "like the jar", and the line follows it: the living being passes away and, as the
   comparison goes, the space does not. जीव is "living being".
 - **14:** The broken thing is neuter (तद्भग्नम्) and the knower masculine (सः); they are taken as two. The text names
-  neither; the self of passages 11 and 12 is the likely knower.
+  neither; the self of passages 11 and 12 is the likely knower. "(the knower)" is supplied.
 - **15:** "It" is the living being of passage 13; the Sanskrit has only a masculine ending. शब्दमाया is "the maya of
   words". पुष्कर, "the lotus", is not explained; the heart of passages 4 and 5 is likely.
 - **16:** अक्षर is both "syllable" and "imperishable", and the passage plays on the two: first the spoken syllable,
-  then what does not fade when the syllable does. "There is" carries यद् ("that which"), which has no verb of its own.
+  then what does not fade when the syllable does. "(there is)" is supplied, since यद् ("that which") has no verb of
+  its own. क्षीण is "faded"; in passage 5 the same root is "come to its end".
 - **17:** शब्दब्रह्म is "Brahman as word", the sacred word itself.
 - **18:** ज्ञानविज्ञानतत्त्वतः, "according to the truth of knowledge and understanding", is taken with the studying.
 - **19:** लिङ्गिन् is one who bears a mark; the text does not say which, and the outward signs of different orders or
@@ -135,7 +139,7 @@ Notes on single lines:
 - **22:** सर्वभूताधिवासम् can be the dwelling of all beings or what dwells in all beings; the second half gives the
   other side.
 
-Places the translator marked as uncertain, for the stage 5 reviewer:
+Places the translator marked as uncertain, looked at again in the stage 5 review:
 
 - 6: पक्षपातविनिर्मुक्तम् is taken with ब्रह्म, as Brahman free of taking sides; it could also describe the mind or
   the person who attains Brahman. The subject of the first half is not named.
@@ -161,11 +165,19 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   differ in words (listed under Verification) and the rest only in spelling, sandhi, word division and dandas.
 - **2026-12-23, meanings and registration.** English lines written; the text registered as unreleased in the `reading`
   layer.
+- **2026-12-23, stage 5.** A fresh-context reviewer read the README, the statuses and every English line against the
+  stored Sanskrit. English lines changed: 14, 16, 18, 22, and the introduction where it speaks of 13, 14 and 22.
+  Statuses changed: none; the counts stay 6 and 16. Check lines corrected: 9 (wording only), 14 (the passage stands on
+  printed pp. 127 and 128) and 22 (the place of the missing च now shown). Looked at again on the page images: the base
+  for 14 and the witness for 22. Notes added or corrected: 8, 14, 16, and in the terms मोक्ष added and three words
+  that do not stand in this text taken out. Caution leads added: 10, 18, 19, 22. No Sanskrit was changed.
 
 ## Not yet done
 
-- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator,
-  for whoever writes that list:
+Stage 5, the fresh-context review, was done on 2026-12-23 (see the Corrections log). Still open:
+
+- **Stage 4:** Index A, Index B, the do-not-use list, MAP rows and caution lines. Caution leads from the translator
+  and the stage 5 review, for whoever writes that list:
   - **2:** Never quote to someone with depression, anxiety or any illness of the mind, or to someone trapped or
     mistreated by others: it can be heard as saying that their own mind is to blame.
   - **4:** Never quote to someone in mental illness or in a crisis: going beyond the mind here is a yogi's stillness,
@@ -173,13 +185,19 @@ Places the translator marked as uncertain, for the stage 5 reviewer:
   - **5:** Never quote to someone who is suicidal or in mental distress: the mind coming to its end can be heard as a
     call to end oneself.
   - **10:** Never quote to someone in despair, or in the middle of a hard recovery: "no release" can be heard as no
-    way out.
+    way out. Never quote it to set aside parents, teachers, law or duty: "no one to be revered and no command" is said
+    of the highest truth.
   - **11:** Never quote to someone bereaved, dying or suicidal: "no birth again" is said of one who has gone beyond
     the three states, and is no promise about a death.
   - **13:** Never quote to someone newly bereaved or facing death: it compares a living being to a jar that is broken.
   - **14:** Never quote to someone bereaved or seriously ill: it speaks of what lives as a thing broken again and
     again.
-- **Stage 5:** a fresh-context review of the text, the statuses and every English line.
+  - **18:** Never quote to a student who wants to drop their studies, or to belittle books or scripture: the book is
+    given up only after it has been studied.
+  - **19:** Never quote about people of another faith or order: "those who bear the marks" are compared to cows of
+    many colors.
+  - **22:** Never quote to someone in mania or psychosis, or who believes they are God: "I, Vasudeva, am that" can
+    feed a delusion.
 - **Meanings against a public-domain translation**, as was done for the Prashna.
 - **Confirm the base print** (Rajesh Namase to decide): the choice of the 1925 Nirnaya Sagar print as the base for
   this text is ours.

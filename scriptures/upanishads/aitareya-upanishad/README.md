@@ -67,8 +67,9 @@ line says so.
   separately, neither opening the other's transcription, the repository or an e-text. Compared by script, the two
   reads match on every letter and mark of all 33 passages. Both readers, separately, took a small dot over the second
   इति of 1.3.11 as a paper speck; one noted a faint speck in 2.1.5. The Check lines name them.
-- **No mark is supplied and no letter corrected from the witness.** The stored text is the print's throughout,
-  including तद्यथा in 2.1.1, where the print's own commentary glosses यदा and the witness reads तद्यदा (see Meanings).
+- **No Sanskrit wording is corrected from the witness.** The stored wording is the print's throughout, including
+  तद्यथा in 2.1.1, where the print's own commentary glosses यदा and the witness reads तद्यदा (see Meanings). One mark
+  is supplied: the number at 1.3.10, set by its place (see Numbering).
 - **Vedic nasal sign:** the print does not use ꣳ in this text, so the library's rule of writing it ं has nothing to
   act on here.
 - **Spelling, sandhi and word division follow the print**, including its candrabindu in इमाँल्लोकान् (1.1.2), its
@@ -138,7 +139,7 @@ Notes on single lines:
 - **1.2.5:** "(a dwelling)" is supplied from 1.2.1, as Shankara supplies it; अस्याम् is the deity, so hunger and thirst
   share with the deity to whom the offering is made.
 - **1.3.3 to 1.3.10:** the Sanskrit has no noun for the one who tries to seize the food; "(the person)" is supplied
-  from 1.1.3. In 1.3.3 to 1.3.9 "one would be satisfied" follows Shankara, who takes the second verb of everyone;
+  from 1.1.3. In 1.3.3 to 1.3.9 "(everyone) would be satisfied" supplies Shankara's general subject (सर्वोऽपि लोकः);
   the Sanskrit names no new subject. In 1.3.4 प्राण is "breath", as elsewhere; Shankara counts it there among the
   organs (करण) without naming it further. In 1.3.10
   आवयत् is "took it in", and वायु is "air", the down-breath being the air that takes food in.
@@ -165,7 +166,11 @@ Notes on single lines:
   between neighbors (thought, reflection; resolve, purpose) is ours.
 - **3.1.3:** एतानि closes the list of the five elements and इमानि च opens the next group, as Shankara divides it;
   क्षुद्रमिश्राणीव is "mixed with the small, as it were"; the egg-born and the rest are the kinds of seed; प्रज्ञानेत्रम् is
-  "led by knowing".
+  "led by knowing". The print sets a danda after क्षुद्रमिश्राणीव, and the commentary glosses the small mixed creatures
+  and the seeds one after the other, so the English keeps them as two groups. उद्भिज्ज is what is born by sprouting,
+  breaking up out of the ground.
+- **2.1.3:** सा भावयित्री भावयितव्या भवति is "She nourishes, and is herself to be nourished"; an earlier wording of this
+  sentence stood word for word in Roer's 1853 translation and was replaced (see the Corrections log).
 
 ## Corrections log
 
@@ -185,6 +190,16 @@ Notes on single lines:
   (heart and mind), 3.1.3 (the groups divided as the text divides them). The note that Shankara takes प्राण in
   1.3.4 as smell was wrong and is removed; the introduction now carries the eighth opening (1.1.4) and the end of
   the food story (1.3.10); more caution leads are listed under Not yet done.
+- **2026-12-23, outside review.** A second reviewer, outside the team that wrote the lines, read all 33 passages and the README against the same contract, opening Max
+  Müller's 1879 and Roer's 1853 translations for a wording comparison only. Applied: in 1.3.3 to 1.3.9 the general
+  subject taken from the commentary now stands in parentheses, "(everyone)"; 2.1.3's first sentence reworded, because
+  it matched Roer word for word; 3.1.3 "by sprouting" for "from a sprout"; the conventions now say that one number
+  is supplied (1.3.10); three caution leads added. Not applied, with the reason: 3.1.2 stays, since the Sanskrit's
+  own यद् ... एतत् says that the heart is also the mind and nothing there is supplied; 3.1.3 keeps its two groups,
+  as the print's danda and the commentary divide them; 1.1.4 and 1.3.13 stay `witness-checked`, because the witness
+  prints a different vowel in a word (अक्षिभ्यां, ओषधि; इति for इती३), and the library counts a different letter that
+  is not sandhi or a spelling convention as a difference in words, a likely misprint included (the stricter reading,
+  confirmed by Rajesh Namase on 2026-12-23 for the Prashna).
 
 ## Not yet done
 
@@ -197,7 +212,11 @@ Notes on single lines:
   in an argument about one; 1.2.2 and 1.2.3 (the human form as well made) never to someone living with illness,
   disability or distress about the body; 1.3.3 to 1.3.10 (food that flees, being satisfied by seeing or thinking of
   food) never to someone with an eating disorder; 1.1.4, 1.2.4, 1.3.9 and 1.3.11 name the generative organ; 2.1.6
-  and 3.1.4 promise a heavenly world and deathlessness and are never a word for someone bereaved, ill or in crisis.
+  and 3.1.4 promise a heavenly world and deathlessness and are never a word for someone bereaved, ill or in crisis;
+  1.3.12 (the self entering by splitting the crown of the head, a doorway called delight) is never an instruction to
+  injure the head or body, or a promise that injury brings delight; 1.1.4 and 1.2.4 (death and the down-breath) are
+  never an explanation of someone's breathing trouble or approaching death; 1.2.1 and 1.2.5 (hunger and thirst given a
+  share with the gods) are never a reason to withhold food or water, or to treat hunger and thirst as deserved.
 - **Meanings against a public-domain translation** (Max Müller 1879, Roer 1853), as was done for the Prashna.
 - **A second witness** of Shankara's text, to sort the eight recorded readings.
 - **Base decision:** confirmation from Rajesh Namase that the 1910 Vani Vilas print is the base here too.

@@ -35,7 +35,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice in
 वयत्येषां लोकानां संतत्या एवं संतता  
 हीमे लोकास्तदस्य द्वितीयं जन्म ॥ ३ ॥  
 
-EN (ours): She who nourishes is to be nourished. The woman carries him as the unborn child. He (the father) nourishes the child from the very first, from the birth onward. In nourishing the child from the birth onward, he nourishes his own self, so that these worlds continue; for this is how these worlds continue. That is its second birth.
+EN (ours): She nourishes, and is herself to be nourished. The woman carries him as the unborn child. He (the father) nourishes the child from the very first, from the birth onward. In nourishing the child from the birth onward, he nourishes his own self, so that these worlds continue; for this is how these worlds continue. That is its second birth.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 280, page image read twice independently on 2026-12-22 from the clear scan (leaf n305; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, spelling सन्तत्या and सन्तता with the class nasal and joining अधिभावयति.

@@ -41,7 +41,7 @@ Check: base: the 1910 Vani Vilas print, printed p. 289, page image read twice in
 प्रज्ञाने प्रतिष्ठितं प्रज्ञानेत्रो लोकः प्रज्ञा  
 प्रतिष्ठा प्रज्ञानं ब्रह्म ॥ ३ ॥  
 
-EN (ours): This is Brahma, this is Indra, this is Prajapati, this is all these gods, and these five great elements: earth, air, space, water and the lights; and these mixed with the small, as it were; and seeds of one kind and another: those born from an egg, from a womb, from sweat and from a sprout; horses, cows, people, elephants; whatever breathes here, whether it walks or flies, and whatever stands still. All this is led by knowing and rests on knowing. The world is led by knowing; knowing is its support. Knowing is Brahman.
+EN (ours): This is Brahma, this is Indra, this is Prajapati, this is all these gods, and these five great elements: earth, air, space, water and the lights; and these mixed with the small, as it were; and seeds of one kind and another: those born from an egg, from a womb, from sweat and by sprouting; horses, cows, people, elephants; whatever breathes here, whether it walks or flies, and whatever stands still. All this is led by knowing and rests on knowing. The world is led by knowing; knowing is its support. Knowing is Brahman.
 
 Status: print-checked  
 Check: base: the 1910 Vani Vilas print, printed p. 291, page image read twice independently on 2026-12-22 from the clear scan (leaf n316; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 30, page image read once on 2026-12-22: agrees in words, writing स्थावरं and running on into सर्वं.

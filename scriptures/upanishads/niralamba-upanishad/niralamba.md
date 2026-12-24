@@ -10,7 +10,7 @@ The 40 passages of the Niralamba Upanishad, from the 1921 Adyar print (see READM
 EN (ours): To quiet every misfortune of these ignorant creatures, I state all that is to be known, whatever it may be, raising it as a question.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 181, page image read twice independently on 2026-12-23 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading adds नमः शिवाय गुरवे सच्चिदानन्दमूर्तये निष्प्रपञ्चाय शान्ताय निरालम्बाय तेजसे निरालम्बं समाश्रित्य सालम्बं विजहाति यः स संन्यासी च योगी च कैवल्यं पदमश्नुते before एषामज्ञानजन्तूनां.
+Check: base: the 1921 Adyar print, printed p. 181, page image read twice independently on 2026-12-23 (leaf n214; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, adding नमः शिवाय गुरवे सच्चिदानन्दमूर्तये निष्प्रपञ्चाय शान्ताय निरालम्बाय तेजसे निरालम्बं समाश्रित्य सालम्बं विजहाति यः स संन्यासी च योगी च कैवल्यं पदमश्नुते before एषामज्ञानजन्तूनां.
 
 ## 2
 
@@ -118,7 +118,7 @@ Check: base: the 1921 Adyar print, printed p. 184, page image read twice indepen
 कर्मेति च क्रियमाणेन्द्रियैः कर्माण्यहं करोमीत्यध्यात्म-  
 निष्ठतया कृतं कर्मैव कर्म ॥ ११ ॥  
 
-EN (ours): As for action: action is just that action which is done by the senses at work, settled in the inner self, (with the thought): I do actions.
+EN (ours): As for action: action is just that action which is done by the senses at work while one is settled in the inner self, (with the thought): I do actions.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
@@ -129,7 +129,7 @@ Check: base: the 1921 Adyar print, printed p. 185, page image read twice indepen
 हंकारतया बन्धरूपं जन्मादिकारणं नित्यनैमित्तिकयागव्रततपोदानादिषु  
 फलाभिसंधानं यत् तदकर्म ॥ १२ ॥  
 
-EN (ours): As for non-action: aiming at results in the regular and occasional rites, in sacrifice, vow, discipline, giving and the like, which through the ego of being the doer, the enjoyer and so on has the form of bondage and is the cause of birth and the rest, that is non-action.
+EN (ours): As for non-action: aiming at results in the regular and occasional (rites), in sacrifice, vow, discipline, giving and the like, which through the ego of being the doer, the enjoyer and so on has the form of bondage and is the cause of birth and the rest, that is non-action.
 
 Status: print-checked  
 Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
@@ -141,10 +141,10 @@ Check: base: the 1921 Adyar print, printed p. 185, page image read twice indepen
 विकारं विकारेषु चैतन्यं विना किंचिन्नास्तीति साक्षात्कारानुभवं  
 ज्ञानम् ॥ १३ ॥  
 
-EN (ours): As for knowledge: knowledge is the experience of direct realization, (gained) by restraint of body and senses, reverence for a true teacher, hearing, reflection and deep contemplation, that whatever has the nature of seer and seen, nothing exists apart from consciousness, which stands within all, is the same in all, and is unchanging in changing things, as in things such as pots and cloths.
+EN (ours): As for knowledge: knowledge is the experience of direct realization, (gained) by restraint of body and senses, reverence for a true teacher, hearing, reflection and deep contemplation, that, of whatever has the nature of seer and seen, nothing exists apart from consciousness, which stands within all, is the same in all, and is unchanging in changing things, as in things such as pots and cloths.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading घटपटादिपदार्थमिवाविकारं for घटपटादिपदार्थ इवाविकारं; साक्षात्कारानुभवो for साक्षात्कारानुभवं.
+Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed pp. 217 and 218, page image read twice independently on 2026-12-23: differs in words, reading घटपटादिपदार्थमिवाविकारं for घटपटादिपदार्थ इवाविकारं; साक्षात्कारानुभवो for साक्षात्कारानुभवं.
 
 ## 14
 
@@ -152,10 +152,10 @@ Check: base: the 1921 Adyar print, printed p. 185, page image read twice indepen
 सर्वानुस्यूते सर्वमये ब्रह्मणि देवतिर्यङ्नरस्थावरस्त्रीपुरुषवर्णाश्रमब-  
 न्धमोक्षोपाधिनानात्मभेदकल्पितं ज्ञानमज्ञानम् ॥ १४ ॥  
 
-EN (ours): As for ignorance: like the mistake of a snake in a rope, ignorance is the knowledge constructed, in Brahman, which is without a second, runs through all and is made of all, out of the differences of many selves, through the limiting conditions of god, animal, human being, unmoving thing, woman, man, class, stage of life, bondage and liberation.
+EN (ours): As for ignorance: like the mistake of a snake in a rope, ignorance is the knowledge made up, in Brahman, which is without a second, runs through all and is made of all, out of the differences of many selves, through the limiting conditions of god, animal, human being, unmoving thing, woman, man, class, stage of life, bondage and liberation.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 185, page image read twice independently on 2026-12-23 (leaf n218; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 15
 
@@ -165,7 +165,7 @@ Check: base: the 1921 Adyar print, printed p. 185, page image read twice indepen
 EN (ours): As for happiness: having known one's own nature as being, consciousness and bliss, the abiding that has the form of bliss, that itself is happiness.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading ज्ञात्वानन्दरूपा या for ज्ञात्वाऽऽनन्दरूपो यः; सुखम् दुःखमिति अनात्मरूपः विषयसंकल्प एव दुःखम् for सुखम्.
+Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading ज्ञात्वानन्दरूपा या for ज्ञात्वाऽऽनन्दरूपो यः; सुखम् दुःखमिति अनात्मरूपः विषयसंकल्प एव दुःखम् for सुखम्.
 
 ## 16
 
@@ -174,27 +174,27 @@ Check: base: the 1921 Adyar print, printed p. 186, page image read twice indepen
 EN (ours): As for heaven: heaven is keeping company with the good.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 17
 
 नरक इति च  
 असत्संसारविषयजनसंसर्ग एव नरकः ॥ १७ ॥  
 
-EN (ours): As for hell: hell is just keeping company with people given to the objects of unreal worldly existence.
+EN (ours): As for hell: hell is just keeping company with people (given to) the objects of unreal worldly existence.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 186, page image read twice independently on 2026-12-23 (leaf n219; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 18
 
 बन्ध इति च अनाद्यविद्यावासनया जातोऽहमित्यादिसंकल्पो  
 बन्धः ॥ १८ ॥  
 
-EN (ours): As for bondage: bondage is the notion, (coming) from the traces of ignorance without beginning: I was born, and the like.
+EN (ours): As for bondage: bondage is the notion, (coming) from the trace of beginningless ignorance: I was born, and the like.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 19
 
@@ -204,7 +204,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion that is the covering of worldly existence, the sense of mine toward father, mother, brothers and sisters, wife, children, house, garden and field.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 20
 
@@ -214,7 +214,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion of ego, of being the doer and the rest.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 21
 
@@ -223,7 +223,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion formed by hope for the eight lordly powers, beginning with becoming minute.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 22
 
@@ -232,7 +232,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion of the desire to revere gods, human beings and the rest.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 23
 
@@ -242,7 +242,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion of the yoga of eight limbs, beginning with the restraints.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 24
 
@@ -251,7 +251,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion of the duties and actions of class and stage of life.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 25
 
@@ -260,7 +260,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion that command, fear and doubt are qualities of the self.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 26
 
@@ -270,7 +270,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion of knowing the rules and the performance of sacrifice, vow, discipline and giving.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading यागव्रततपोदानविधिविधानज्ञानसंभवो for यागव्रततपोदानविधिविधानज्ञानसंकल्पो.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading यागव्रततपोदानविधिविधानज्ञानसंभवो for यागव्रततपोदानविधिविधानज्ञानसंकल्पो.
 
 ## 27
 
@@ -280,7 +280,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage is the notion of looking for liberation alone.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 28
 
@@ -289,7 +289,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): Bondage has its origin in notion alone.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 29
 
@@ -300,7 +300,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): As for liberation: liberation is the wasting away, through inquiry into lasting and passing things, of the bondage of the sense of mine toward the objects of happiness and suffering in passing worldly existence and toward every field.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 187, page image read twice independently on 2026-12-23 (leaf n220; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 30
 
@@ -309,7 +309,7 @@ Check: base: the 1921 Adyar print, printed p. 187, page image read twice indepen
 EN (ours): As for the one to be revered: the teacher who brings one to Brahman, the consciousness present in every body, is to be revered.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading सर्वशरीरस्थचैतन्यब्रह्मप्रापको for सर्वशरीस्थचैतन्यब्रह्मप्रापको.
+Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading सर्वशरीरस्थचैतन्यब्रह्मप्रापको for सर्वशरीस्थचैतन्यब्रह्मप्रापको.
 
 ## 31
 
@@ -319,7 +319,7 @@ Check: base: the 1921 Adyar print, printed p. 188, page image read twice indepen
 EN (ours): As for the pupil: the pupil is Brahman itself, left remaining as the knowledge that is plunged into once knowledge has destroyed the manifold world.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 32
 
@@ -328,7 +328,7 @@ Check: base: the 1921 Adyar print, printed p. 188, page image read twice indepen
 EN (ours): As for the wise one: the wise one is the one who knows the form of their own awareness, which stands within all.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 33
 
@@ -337,7 +337,7 @@ Check: base: the 1921 Adyar print, printed p. 188, page image read twice indepen
 EN (ours): As for the deluded one: the deluded one is the one mounted on the idea of ego, of being the doer and the rest.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading कर्तृत्वाद्यहंकारभावारूढो for कर्तृत्वाद्यहंकारभावनारूढो.
+Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading कर्तृत्वाद्यहंकारभावारूढो for कर्तृत्वाद्यहंकारभावनारूढो.
 
 ## 34
 
@@ -345,10 +345,10 @@ Check: base: the 1921 Adyar print, printed p. 188, page image read twice indepen
 निरशनजपाग्निहोत्रादिष्वन्तरात्मानं संतापयति चात्युग्ररागद्वेष-  
 विहिंसादम्भाद्यपेक्षितं तप आसुरम् ॥ ३४ ॥  
 
-EN (ours): As for the demonic: the discipline that, out of desire for the lordly power of Brahma, Vishnu, Ishana, Indra and the others, scorches the inner self in fasting, muttered prayer, fire offering and the like, and that depends on fierce passion, hatred, cruelty, show and the rest, is demonic.
+EN (ours): As for the demonic: the discipline that, out of desire for the lordly power of Brahma, Vishnu, Ishana, Indra and the others, scorches the inner self in fasting, muttered prayer, fire offering and the like, and that depends on very fierce passion, hatred, cruelty, show and the rest, is demonic.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 188, page image read twice independently on 2026-12-23 (leaf n221; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 35
 
@@ -358,17 +358,17 @@ Check: base: the 1921 Adyar print, printed p. 188, page image read twice indepen
 EN (ours): As for discipline: discipline is the scorching, in the fire of the direct knowledge that Brahman is true and the world is false, of the seed of notions formed by hope for the lordly power of Brahma and the others.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 36
 
 परमपदमिति च प्राणेन्द्रियाद्यन्तःकरणगुणादेः परतरं  
 सच्चिदानन्दमयनित्यमुक्तब्रह्मस्थानं परमपदम् ॥ ३६ ॥  
 
-EN (ours): As for the highest state: the highest state is the place of the ever free Brahman, made of being, consciousness and bliss, beyond breath, the senses and the rest, the inner instrument, the qualities and so on.
+EN (ours): As for the highest state: the highest state is the place of the ever liberated Brahman, made of being, consciousness and bliss, beyond breath, the senses and the rest, the inner instrument, the qualities and so on.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading परमं पदमिति for परमपदमिति; सच्चिदानन्दमयं नित्यमुक्तब्रह्मस्थानं for सच्चिदानन्दमयनित्यमुक्तब्रह्मस्थानं; परमं पदम् for परमपदम्.
+Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, reading परमं पदमिति for परमपदमिति; सच्चिदानन्दमयं नित्यमुक्तब्रह्मस्थानं for सच्चिदानन्दमयनित्यमुक्तब्रह्मस्थानं; परमं पदम् for परमपदम्.
 
 ## 37
 
@@ -378,7 +378,7 @@ Check: base: the 1921 Adyar print, printed p. 189, page image read twice indepen
 EN (ours): As for what is to be accepted: what is to be accepted is one's own nature as consciousness alone, without limits of place, time and thing.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 38
 
@@ -388,7 +388,7 @@ Check: base: the 1921 Adyar print, printed p. 189, page image read twice indepen
 EN (ours): As for what is not to be accepted: what is not to be accepted is the thought that the world is true, (the world) which is other than one's own nature, made of maya and within the range of intellect and senses.
 
 Status: print-checked  
-Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: agrees in words.
+Check: base: the 1921 Adyar print, printed p. 189, page image read twice independently on 2026-12-23 (leaf n222; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: agrees in words.
 
 ## 39
 
@@ -399,10 +399,10 @@ Check: base: the 1921 Adyar print, printed p. 189, page image read twice indepen
 मुक्तः स पूज्यः स योगी स परमहंसः सोऽवधूतः स ब्राह्मण  
 इति ॥ ३९ ॥  
 
-EN (ours): As for the renouncer: one who has given up all duties, has become without mine and without ego, and has gone to Brahman as the chosen refuge; who, through knowledge that is experience of the meaning of such great sayings as You are that, All this is indeed Brahman, There is no diversity here at all, has become certain: I am Brahman itself; and who moves about as an ascetic, free, in absorption without distinctions: that person is the renouncer, that person is liberated, that person is to be honored, that person is the yogi, that person is the paramahamsa, that person is the avadhuta, that person is the Brahmin.
+EN (ours): As for the renouncer: one who has given up all duties, has become free of the sense of mine and of ego, and has gone to Brahman as the chosen refuge; who, through knowledge that is experience of the meaning of such great sayings as You are that, All this is indeed Brahman, There is no diversity here at all, has become certain: I am Brahman itself; and who moves about as an ascetic, depending on no other, in absorption without distinctions: that person is the renouncer, that person is liberated, that person is to be honored, that person is the yogi, that person is the paramahamsa, that person is the avadhuta, that person is the Brahmin.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 190, page image read twice independently on 2026-12-23 (leaf n223; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading adds अहं ब्रह्मास्मि before सर्वं; किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहमस्मीति for किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहस्मीति.
+Check: base: the 1921 Adyar print, printed p. 190, page image read twice independently on 2026-12-23 (leaf n223; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, adding अहं ब्रह्मास्मि before सर्वं, and reading किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहमस्मीति for किंचनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मैवाहस्मीति.
 
 ## 40
 
@@ -413,4 +413,4 @@ Check: base: the 1921 Adyar print, printed p. 190, page image read twice indepen
 EN (ours): Whoever studies the Niralamba Upanishad through the teacher's grace becomes purified by fire, becomes purified by air. That person does not return again, that person does not return again; they are not born again, they are not born again. This is the Upanishad.
 
 Status: witness-checked  
-Check: base: the 1921 Adyar print, printed p. 191, page image read twice independently on 2026-12-23 (leaf n224; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 217, page image read twice independently on 2026-12-23: differs in words, reading adds इदं before निरालम्बोपनिषदं.
+Check: base: the 1921 Adyar print, printed p. 191, page image read twice independently on 2026-12-23 (leaf n224; see README.md), the two reads agreeing on every letter. Witness: the 1925 Nirnaya Sagar print, printed p. 218, page image read twice independently on 2026-12-23: differs in words, adding इदं before निरालम्बोपनिषदं.
