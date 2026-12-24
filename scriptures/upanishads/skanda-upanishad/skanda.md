@@ -150,7 +150,7 @@ Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice
 तद्विप्रासो विपन्यवो जागृवांसः समिन्धते ।  
 विष्णोर्यत्परमं पदमित्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनमित्युपनिषत् ॥ १५ ॥  
 
-EN (ours): The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda. So (ends) the Upanishad.
+EN (ours): The inspired, singing praise, wide awake, kindle it: that which is the highest place of Vishnu. This is the teaching of nirvana, this is the teaching of the Veda, this is the teaching of the Veda. This is the Upanishad.
 
 Status: witness-checked  
 Check: base: the 1925 Nirnaya Sagar print, printed p. 307, page image read twice independently on 2026-12-23 (leaf n319; see README.md), the two reads agreeing on every letter. Witness: the 1921 Adyar print, printed p. 511, page image read once on 2026-12-23: differs in words, reading वेदानुशासनमित्युपनिषत् for वेदानुशासनमिति वेदानुशासनमित्युपनिषत्.
