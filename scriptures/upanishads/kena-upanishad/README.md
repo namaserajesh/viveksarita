@@ -97,8 +97,10 @@ No e-text was copied or compared for this text.
 | doubtful | 0 |
 
 34 blocks for 35 verse numbers (the block 1.3-4 holds two). Recorded readings of Shankara's text in the witness,
-with the base kept: 2.1 दभ्रमेवापि for दहरमेवापि and no च before देवेष्वथ; 3.2 व्यजानत for व्यजानन्त; 4.4
-इतीन्न्यमीमिषदा३ for इतीति न्यमीमिषदा ३. Under the status rules (`../../README.md`) a recorded variant of another
+with the base kept: 2.1 दभ्रमेवापि for दहरमेवापि and no च before देवेष्वथ; 3.2 व्यजानत for व्यजानन्त; 3.9 आददीय for
+आददीयं; 4.2 पस्पर्शुः for पस्पृशुः; 4.4 इतीन्न्यमीमिषदा३ for इतीति न्यमीमिषदा ३ (3.9 and 4.2 were added on 2026-12-23,
+after a fresh reading of the witness from a clearer scan on 2026-12-22 showed that their Check lines said "agrees" where
+the witness has another form; the stored text was right and is unchanged). Under the status rules (`../../README.md`) a recorded variant of another
 tradition with the base reading kept does not lower a status. Every other difference from the witness is spelling
 (ꣳ, anusvara for a class nasal), word division, avagraha, or a mark the scan does not show.
 

@@ -13219,7 +13219,7 @@
     "print_url": "https://archive.org/details/wg1059/page/n160/mode/1up"
    },
    "210": {
-    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 142 to 143 (leaves n160 to n161), page image read twice independently on 2026-12-03 with matching results. Marks the scan does not show, supplied from the witnesses: anusvara in एवं; visarga in मृत्युपाशान्पुरतः. Witnesses: Roer's 1850 print, PDF p. 90, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 82, page image read once: agrees in words, differing in spelling only.",
+    "check": "base: the 1910 Vani Vilas print, archive.org `wg1059`, printed pp. 142 to 143 (leaves n160 to n161), page image read twice independently on 2026-12-03 with matching results. The print has मृत्पुपाशान्, a misprint (त्पु for त्यु), corrected to मृत्युपाशान् from both witnesses. Marks the scan does not show, supplied from the witnesses: anusvara in एवं; visarga in मृत्युपाशान्पुरतः. Witnesses: Roer's 1850 print, PDF p. 90, page image read once: agrees in words, differing in spelling only; Basu's 1911 print (Madhva's text), PDF p. 82, page image read once: agrees in words, differing in spelling only.",
     "print_url": "https://archive.org/details/wg1059/page/n160/mode/1up"
    },
    "223": {
@@ -13802,7 +13802,7 @@
     "check": "base: the 1911 Panini Office print, printed p. 34 (PDF p. 50), its mantra 21 (khanda 3, mantra 8), page image read twice independently on 2026-11-22 with matching results, dividing अब्रवी-/न्मातरिश्वा. Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees."
    },
    "69": {
-    "check": "base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 22 (khanda 3, mantra 9), page image read twice independently on 2026-11-22 with matching results; the print writes अपीदꣳ (written ं). Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees, writing तस्मिꣳस्त्वयि."
+    "check": "base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 22 (khanda 3, mantra 9), page image read twice independently on 2026-11-22 with matching results; the print writes अपीदꣳ (written ं). Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees apart from one recorded reading of Shankara's text, आददीय for आददीयं (the same verb with a different ending, \"I could take\"); the base reading is kept. It writes तस्मिꣳस्त्वयि."
    },
    "77": {
     "check": "base: the 1911 Panini Office print, printed p. 35 (PDF p. 51), its mantra 23 (khanda 3, mantra 10), page image read twice independently on 2026-11-22 with matching results, in three lines that divide यदेतद्य-/क्षमिति. Witness: the 1910 Vani Vilas print, printed p. 65 (PDF p. 85), page image read once: agrees."
@@ -13824,7 +13824,7 @@
   "title": "Kena Upanishad, khanda 4",
   "verses": {
    "13": {
-    "check": "base: the 1911 Panini Office print, printed p. 38 (PDF p. 54), its mantra 27 (khanda 4, mantra 2), page image read twice independently on 2026-11-22 with matching results; the print sets its numbers without spaces (॥२७॥२॥). Witness: the 1910 Vani Vilas print, printed p. 68 (PDF p. 88), page image read once: agrees, writing ह्येनन्नेदिष्ठं where the base has ह्येनं नेदिष्ठं (the same words)."
+    "check": "base: the 1911 Panini Office print, printed p. 38 (PDF p. 54), its mantra 27 (khanda 4, mantra 2), page image read twice independently on 2026-11-22 with matching results; the print sets its numbers without spaces (॥२७॥२॥). Witness: the 1910 Vani Vilas print, printed p. 68 (PDF p. 88), page image read once: agrees apart from one recorded reading of Shankara's text, पस्पर्शुः for पस्पृशुः (another form of the same verb, \"they touched\"); the base reading is kept. It writes ह्येनन्नेदिष्ठं where the base has ह्येनं नेदिष्ठं (the same words)."
    },
    "21": {
     "check": "base: the 1911 Panini Office print, printed p. 39 (PDF p. 55), its mantra 28 (khanda 4, mantra 3), page image read twice independently on 2026-11-22: the reads agree except at one vowel sign, where reader A saw ह्येनन्नैदिष्ठं (two strokes over न्न) and reader B ह्येनन्नेदिष्ठं. A third look at 600 dpi shows two slanted strokes over न्न, the print's ै, so the print has a slip at that letter (नैदिष्ठ is no form): its own gloss on the same page reads नेदिष्ठं, \"Nedistham, nearest\", as do 4.2 and the witness, so नेदिष्ठं is stored. The two reads of the base page did not match and the base differs at that letter, so the line is witness-checked. Witness: the 1910 Vani Vilas print, printed p. 69 (PDF p. 89), page image read once: agrees, with नेदिष्ठं."
