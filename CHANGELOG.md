@@ -69,6 +69,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   which divides and numbers these texts differently. 213 passages are print-checked and 88 witness-checked, each
   differing reading on its Check line. Every passage has our own one-line English. A fresh review of every line was
   done and applied on 2026-12-24. Introductions are drafts; indexes and cautions are not done.
+- Eight more short Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Atma (35 passages),
+  Atmabodha (39), Ekakshara (13), Garbha (22), Mantrika (20), Shariraka (20), Surya (8) and Savitri (15), 172 passages
+  in all, in the `reading` layer. Two prints of each were read from page images, each twice and independently: the
+  1921 Adyar Library volume of the Samanya Vedanta Upanishads, the base of all eight, whose two reads match on every
+  letter, and the 1925 Nirnaya Sagar volume of the 108 Upanishads, the witness. 94 passages are print-checked and 78
+  witness-checked, each differing reading on its Check line; the Garbha stands in a different recension in the
+  witness, so all its 22 passages are witness-checked. Every passage has our own one-line English. A fresh review of
+  every line was done and applied on 2026-12-24. Introductions are drafts; indexes and cautions are not done.
 - The Chandogya Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 629 passages in eight adhyayas and
   154 khandas, in the `reading` layer. The base is the Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya*
   vols. 6 and 7), each adhyaya read twice independently from the page images; the two reads match on every letter in all

@@ -108,7 +108,7 @@ Notes on single lines:
 - **2:** "(the teacher)" is supplied; the Sanskrit has only the verb आह, and passage 1 speaks as "I". शमन, "the one
   who quiets", is a name of Yama, supplied in parentheses. पिशाच is kept as "pishacha", a kind of flesh-eating spirit.
   उपास्य is "to be revered" in this text and not "to be meditated on", because passage 30 says it of the teacher.
-- **3:** महत् is "the great principle", the first thing to unfold in the Samkhya account of the world. अण्डकोश is the
+- **3:** महत् is "the great principle", the first thing to unfold in the Sankhya account of the world. अण्डकोश is the
   egg of the world, given as "egg-sheath" to keep कोश "sheath"; "(of the world)" is supplied. शिवम् is an adjective
   here, "auspicious", and not the name Shiva. "(yet)" is supplied between वाच्यम् and अनिर्वाच्यम्.
 - **4:** The print sets no number after this passage; it is 4 by its place. बुद्धीन्द्रिय is read as "intellect and
