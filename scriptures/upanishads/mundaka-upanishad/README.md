@@ -19,8 +19,10 @@ base of the Katha, Mundaka, Prashna and Mandukya, with Roer's and Basu's prints 
 (indexes) done 2026-12-15: Index A (9 verses), Index B (14 rows, 14 verses) and the do-not-use list below, with
 MAP rows under existing situations only. No verse file was edited at stage 4, so no caution line or guide line
 was added to a verse block. Stage 5 (a fresh-context review) done 2026-12-22, its fixes applied the same day (see the
-corrections log). The introduction below was approved by Rajesh Namase on 2026-12-22. The text is registered
-in `docs/texts.json` with `released: false`: not released, not promoted, and no cover yet.
+corrections log). On 2026-12-24 every Check line and status was rewritten from two new reads of a clearer scan of the
+base print and a second read of each witness (see Verification). The introduction below was approved by Rajesh Namase on
+2026-12-22. The text is registered in `docs/texts.json` with `released: false`: not released, not promoted, and no
+cover yet.
 
 **Name.** The print titles only the commentary (मुण्डकोपनिषद्भाष्यम्) and never the Upanishad on its own, so the
 registry carries no Devanagari title for it (`sa: null`) until a print that names it is read.
@@ -59,8 +61,8 @@ released.*
 > Read the first Mundaka first; it holds the question and the turn from rites and rewards to knowledge. The
 > book rests on the Upanishads' own belief about the self, rebirth and what follows death; its verses on
 > rites, heavens and the rewards they promise are translated as the text states them. Do not press it on
-> someone newly bereaved. One verse, 2.2.3, is marked doubtful because the prints disagree on one of its
-> words, and its page says so.
+> someone newly bereaved. In one verse, 2.2.3, the prints disagree on one word; every reading gives the same
+> sense, and its page lists them.
 
 ## Numbering
 
@@ -79,34 +81,28 @@ The print sets no verse number at twelve verses (1.1.3, 1.1.6, 1.2.6, 1.2.12, 1.
 
 - **Base:** the mantras of the Mundaka in the 1910 Vani Vilas print of Shankara's commentary (below), printed in large
   type among the commentary, printed pp. 9 to 80. Only the mantra text is taken; the commentary is not stored.
-- **Two reads.** Every verse was read from the page images twice, independently (2026-12-14): reader A and reader B,
-  separate agents in fresh context, each given only the page images, the page map and the conventions, and neither seeing
-  the other's transcription. Compared by script (ignoring spaces): the two reads match on 42 verses; on 20 more they agree
-  on every letter and differ only at a damaged visarga or anusvara; they differ at a letter on 2 (see the corrections
-  log), each settled by a third, enlarged look at the page and by the witnesses.
-- **Marks the scan does not show.** The base print often prints no anusvara where the grammar and every witness have one
-  (देवाना for देवानां, सबभूव for संबभूव), and often only one dot of a visarga or none. Both readers transcribed only what
-  the page shows and listed each expected mark. A visarga of which one dot is printed is written ः. The missing marks
-  are supplied in the stored text where the witnesses have them (an anusvara where a witness writes a class nasal or ꣳ):
-  186 marks in 183 words of 59 verses, each word named on its verse's Check line. A word that lost two marks is named
-  once and counted as two marks: 2.1.7 संप्रसूताः, 2.2.1 संनिहितं and 3.2.6 संन्यासयोगाद्यतयः. Each mark rests on
-  Roer's print and Basu's, which agree, except three that rest on one of them because the other has a different word
-  there (1.2.13 तां, 2.2.1 परं, 3.2.6 परामृताः), as their Check lines say. A verse with a supplied mark is at most
-  `witness-checked`, since the stored text then differs from what the page shows.
-- **A second scan of the same print** (archive.org
-  `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`; its leaf is
-  the printed page plus 25 on the pages used here) shows many dots the first scan lost. Pages 23, 26 and 34 were read in it
-  once, 2026-12-22, for 1.2.5, 1.2.10 and 2.1.2 (see the corrections log): it prints every mark supplied in those three
-  verses. One read raises no status. The other verses have not been read against it (see Not yet done).
+- **Two scans of one print.** The text was first read on 2026-12-14 from archive.org `wg1060` (leaf = printed page plus
+  19). That scan has lost many small marks, above all anusvara and visarga dots, and gaps in the scan had been recorded
+  here as if they were the print. All 64 verses were read again on 2026-12-22 from a second, clearer scan of the same
+  1910 print, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-`,
+  leaves n34 to n105 (leaf = printed page plus 25), which shows the dots.
+- **Two reads.** Every verse was read from the page images of the second scan twice, independently (2026-12-22), by two
+  readers in fresh context, neither opening the stored text, an e-text or the other's
+  transcription. Compared by script, the two reads match on every letter and mark of all 64 verses, and they match the
+  stored text everywhere but at the nasal sign of 2.1.6 and the one letter of 2.2.7 (both below).
+- **No mark is supplied from the witnesses.** The Check lines of 59 verses once named 186 anusvara and visarga marks as
+  supplied. The second scan shows every one of them printed.
+- **One letter is corrected from the witnesses:** 2.2.7 व्योम्न्यात्मा, where the print has व्योमन्यात्मा. The other places
+  once logged as misprints of the base (2.1.6 क्रतवो, 2.2.3 संदधीत, 3.2.11 ऋषिरङ्गिराः) are printed as stored.
 - **Vedic nasal sign:** the print writes ꣳ in यजूꣳषि (2.1.6); it is written ं, the library's rule outside the Isha
   Upanishad (`../../vedic/README.md`, Numbering and editions).
 - **Spelling, word division and avagraha follow the print** (तदेतदृचाभ्युक्तम्, परमऋषिभ्यः), and so do its pausa forms
   where words stand apart (स्वाद्वत्ति / अनश्नन् in 3.1.1). The witnesses differ in spelling throughout: Roer doubles
   consonants after a reph (कर्म्म, सूर्य्य), writes class nasals for anusvara and व for ब; Basu writes ꣳ before
-  sibilants. Such differences are not listed one by one; a Check line names only readings that differ in words.
+  sibilants. Such differences are not all listed; a Check line names every reading that differs in words.
 - **Line breaks** follow the print: most verses in four lines, the prose ones and the longer ones in two, three or more.
-  A hyphen at a line end is the print's; the print also breaks a word across a line without one (1.2.1 यान्यपश्यं /
-  स्तानि, 1.2.9).
+  A hyphen at a line end is the print's. The print has one after यान्यपश्यं (1.2.1) and रागा (1.2.9) too, which the first
+  reads did not record and the stored lines do not carry yet.
 - **Marks:** each verse ends ॥ N ॥ in Devanagari digits, as the library writes them, also where the print's number is
   missing; the print's dandas inside a verse are kept. 3.2.10 keeps its opening तदेतदृचाभ्युक्तम्, which the print sets
   in the mantra type, and 3.2.11 its repeated closing नमः परमऋषिभ्यः, which marks the end of the text.
@@ -116,36 +112,52 @@ The print sets no verse number at twelve verses (1.1.3, 1.1.6, 1.2.6, 1.2.12, 1.
 
 | Part | Source | Rights and use |
 |---|---|---|
-| Base text | *Works of Sri Sankaracharya* vol. 5 (Mundaka, Mandukya and Aitareya with Shankara's commentary), Vani Vilas Press, Srirangam, 1910, archive.org `wg1060` (edition `vani-vilas-sankara-works-5-1910`), the Mundaka mantras on printed pp. 9 to 80 (leaves 28 to 99), read from the page images (JP2, about 1,600 px wide) | Public domain (published 1910); the Sanskrit is copied from the page images, never from OCR or an e-text |
-| Witness | *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, the Mundaka mantras on PDF pp. 267 to 330, page images read once | Public domain; compared, nothing copied beyond what the base holds |
-| Witness | *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, with Madhva's commentary, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the Mundaka on PDF pp. 220 to 293, page images read once | Public domain; Madhva's recension, whose variants are recorded and never adopted |
+| Base text | *Works of Sri Sankaracharya* vol. 5 (Mundaka, Mandukya and Aitareya with Shankara's commentary), Vani Vilas Press, Srirangam, 1910 (edition `vani-vilas-sankara-works-5-1910`), the Mundaka mantras on printed pp. 9 to 80, read from the page images of the second scan, archive.org `WUlT_upanishad-bhashya-munda-mandukya-aitareya-of-shankaracharya-part-2-the-works-of-` (leaves n34 to n105), twice, on 2026-12-22; the scan first used, read twice on 2026-12-14, is archive.org `wg1060` (leaves n28 to n99) | Public domain (published 1910); the Sanskrit is copied from the page images, never from OCR or an e-text |
+| Witness | *The Isa, Kena, Katha, Prasna, Munda, Mandukya Upanishads* with Shankara's commentary, ed. E. Roer, Bibliotheca Indica vol. 8, Calcutta, 1850, archive.org `in.ernet.dli.2015.345131`, the Mundaka mantras on PDF pp. 267 to 330 (leaf = PDF page minus 1), page images read twice independently, on 2026-12-14 and 2026-12-24 | Public domain; compared, nothing copied beyond what the base holds |
+| Witness | *Isa, Kena, Katha, Prasna, Mundaka and Mandukya Upanisads*, ed. B. D. Basu, with Madhva's commentary, Panini Office, Allahabad, 1911, archive.org `isakenakathapran00basu`, the Mundaka on PDF pp. 220 to 293 (leaf = PDF page minus 1), page images read twice independently, on 2026-12-14 and 2026-12-24 | Public domain; Madhva's recension, whose variants are recorded and never adopted |
 | Meanings | MM and Roer, read whole from their text layers (see Meanings) | Public domain; checked against; a few short phrases coincide with MM's (see Meanings) |
 | Witness (ten verses) | *Mundakopanishad* with Shankara's commentary, Anandagiri's gloss and Shankarananda's Dipika, Anandashrama Sanskrit Series 9, Poona, 1935 reprint, archive.org item `Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series`, file ASS_009 (the GQ scan), 1.1.2, 1.2.2, 1.2.4, 1.2.10, 2.1.6, 2.2.2, 2.2.3, 2.2.7, 3.1.10 and 3.2.11 on PDF pp. 8 to 50, page images read once | Compared only, nothing copied: the 1935 reprint is not treated as public domain |
 
-No e-text was used: GRETIL has no Mundaka file at the address its Katha file uses (checked 2026-12-14), so the places
-where a mark is missing were found from the two reads' own lists and the witnesses alone. Sanskrit Wikisource's Mundaka
-page copies a restricted e-text (`../../vedic/README.md`, Sources and rights) and was not used.
+No e-text was used: GRETIL has no Mundaka file at the address its Katha file uses (checked 2026-12-14), and every
+reading stored rests on the prints. Sanskrit Wikisource's Mundaka page copies a restricted e-text
+(`../../vedic/README.md`, Sources and rights) and was not used.
 
 ## Verification
 
 | Status | Count |
 |---|---|
-| print-checked | 2 (both reads match letter for letter, no mark supplied, no correction: 1.1.4, 2.1.9) |
-| witness-checked | 61 (a supplied mark, a damaged mark the reads took differently, or a letter settled from the witnesses) |
+| print-checked | 36 (both reads of the second scan match letter for letter, and neither witness differs in words) |
+| witness-checked | 28 (the two reads match, and a witness differs in words or its gloss records another reading, with the base kept, 27 verses; or a letter is corrected from the witnesses, 2.2.7) |
 | single-source | 0 |
-| doubtful | 1 (2.2.3: संदधीत in the base, read with its commentary, against सन्धीयत in Roer and Basu and संधयीत in the Anandashrama print; see its Check line) |
+| doubtful | 0 |
 
-By khanda: 1.1, 1 print-checked and 8 witness-checked; 1.2, 13 witness-checked; 2.1, 1 and 9; 2.2, 10 witness-checked
-and 1 doubtful; 3.1, 10 witness-checked; 3.2, 11 witness-checked.
+By khanda, print-checked and witness-checked: 1.1, 8 and 1; 1.2, 7 and 6; 2.1, 5 and 5; 2.2, 5 and 6; 3.1, 8 and 2;
+3.2, 3 and 8.
+
+A verse is `print-checked` when the two blind reads of the base match and no difference in words is recorded from a
+witness (Rajesh Namase, 2026-12-23). A difference of spelling, sandhi, avagraha, word division or danda in a witness does
+not lower a status. A letter changed, added or lost does, a likely misprint included, and so does a visarga lost where no
+sandhi drops it. Four verses are `witness-checked` for a reading that only Basu's gloss reports, while its mantra agrees
+with the base (1.2.11, 2.2.6, 3.1.3 and 3.2.5), the stricter reading of the rule, as in the Prashna. The glosses were not
+read whole, so the list of such reports may miss one.
 
 **Recorded readings of the witnesses, the base kept.** Where Roer and Basu both differ from the base in words, the
-Anandashrama print was read and agrees with the base each time: 1.1.2 सत्यवहाय (both witnesses सत्यवाहाय, which
-Anandashrama records from one manuscript); 1.2.2, the verse ending प्रतिपादयेत् (both add श्रद्धया हुतम्, which
-Anandashrama records from one manuscript); 1.2.4 विश्वरुची (both विश्वरूपी); 1.2.10 हीनतरं वा (both हीनतरं च); 2.1.6
-संवत्सरश्च (both संवत्सरं च); 2.2.2 यदणुभ्योऽणु च (both without च); 3.1.10 जयते (both जायते). Roer alone (Shankara's
-text): 1.1.4 वेदितव्य (a slip); 1.2.1 स्वकृतस्य (unclear on the scan); 2.2.5 अस्मिन्; 3.2.3 वृणुते in the last line;
-3.2.10 जुह्वते. Basu alone (Madhva's text): 1.2.13 without तां; 2.1.5 समिधो ऽयश्च; 2.1.10 विकरतीह; 3.1.1 सखायः; 3.2.3
-तनुं; 3.2.6 परामृतात्; 3.2.8 विमुक्ताः; 3.2.9 तरति once; 3.2.10 तदेष श्लोकः printed as an alternative to the opening.
+Anandashrama print was read, and it agrees with the base each time but one: 1.1.2 सत्यवहाय (both witnesses सत्यवाहाय,
+which Anandashrama records from one manuscript); 1.2.2, the verse ending प्रतिपादयेत् (both add श्रद्धया हुतम्, which
+Anandashrama records from one manuscript); 1.2.4 विश्वरुची (Roer विश्वरुपी, Basu विश्वरूपी); 1.2.10 हीनतरं वा (both च for वा);
+2.1.6 संवत्सरश्च (both संवत्सरं च); 2.2.2 यदणुभ्योऽणु च (both without च); 3.1.10 जयते (both जायते). The exception is 2.2.3
+संदधीत: Roer has सन्धीयत, Basu and Anandashrama संधयीत, and Basu's gloss and Anandashrama's footnote both record संदधीत.
+
+- **Roer alone** (Shankara's text): 1.2.1 स्वकृतस्य; 1.2.4 जिह्वा without visarga; 2.1.4 मूर्द्ध्वा; 2.2.1 परविज्ञानात् for परं
+  विज्ञानात्; 2.2.3 सौम्य; 2.2.5 अस्मिन्; 3.2.3 वृणुते in the last line.
+- **Basu alone** (Madhva's text): 1.2.13 तं for तां; 2.1.5 समिधो ऽयश्च; 2.1.8 गुहाशयां; 2.1.10 विकरतीह; 3.2.2 कामान्य without
+  visarga; 3.2.3 तस्येष and तनुं; 3.2.6 परामृतात्; 3.2.8 विमुक्ताः, and नामरूपेऽविहाय for नामरूपे विहाय; 3.2.9 तरति once;
+  3.2.10 तदेष श्लोकः printed as an alternative to the opening; 3.2.11 अङ्गिरा without visarga.
+- **In Basu's gloss only:** 1.2.11 "abhi-upavasanti" and 3.2.5 "api-yanti", both named as Madhva's; 2.2.6 पराय and 3.1.3
+  "rugma", each named as another reading.
+
+Some of these are likely misprints, since the print's own gloss or commentary has the base's word: 1.2.13, 2.1.4, 2.1.10,
+3.2.2, 3.2.11 and विमुक्ताः in 3.2.8.
 
 ## Meanings
 
@@ -193,13 +205,13 @@ words defend, and the stored text is Shankara's):
 - **1.2.1:** त्रेतायाम्, "in the threefold Veda", the sense MM prefers in his note and close to one of Shankara's two
   readings, the rites of the three priests of the three Vedas (Roer's note); MM's and Roer's main text have the Treta
   age. सत्यकामाः, "you who seek their true fruit", as Shankara reads it; MM has "lovers of truth".
-- **1.2.4:** विश्वरुची, "shining every way", the stored reading; Roer's and Basu's prints read विश्वरूपी, "of every form",
-  which MM and Roer translate.
+- **1.2.4:** विश्वरुची, "shining every way", the stored reading; Basu's print reads विश्वरूपी, "of every form" (Roer's has it
+  as विश्वरुपी), which MM and Roer translate.
 - **1.2.7:** "the eighteen forms": Shankara counts the sixteen priests, the sacrificer and the sacrificer's wife; MM
   doubts it. The line keeps the number without the gloss.
 - **2.1.5:** सोमात्पर्जन्यः, "from the moon, the rain cloud", as Shankara reads the five fires; MM has "rain".
 - **2.1.8:** the seven प्राणाः are the senses (the seven openings of the head), as Shankara, MM and Roer all take them.
-- **2.2.3:** the stored संदधीत (doubtful) and the witnesses' सन्धीयत and संधयीत all mean "set (the arrow) on (the bow)",
+- **2.2.3:** the stored संदधीत and the witnesses' सन्धीयत and संधयीत all mean "set (the arrow) on (the bow)",
   so the line holds for every reading.
 - **3.1.3:** ब्रह्मयोनिम्, "the source of Brahma", the second of the two senses Shankara gives (the source of the lower
   Brahman); the first is Brahman, itself the source (base print p. 62). MM has "who has his source in Brahman".
@@ -292,7 +304,7 @@ keeps every verse out of guidance until a verse is given a `Guide: yes` line, an
 | 3.2.4 | Not won by one without strength, nor through carelessness, nor by austerity without the mark of renunciation: said to someone ill, disabled, old or in crisis, "without strength" and "carelessness" shame them. "The mark of renunciation" is Shankara's reading (see Meanings). Private counsel at most, in no index. Never guidance |
 | 3.2.10, 3.2.11 | Teach this knowledge only to those who keep the rites, know the Veda, are grounded in Brahman, offer to the fire with faith and have kept the vow of the head (3.2.10); one who has not kept the vow does not study it, homage to the highest seers (3.2.11). Eligibility tied to ritual, learning and a vow; never use either verse to refuse a reader or a questioner. Religion-specific. Never guidance |
 | 1.1.2, 1.1.8, 1.1.9, 1.2.1, 1.2.4, 1.2.7, 2.1.5, 2.1.8, 3.1.3, 3.1.4, 3.1.9, 3.2.1, 3.2.4, 3.2.10 | Our line follows Shankara's reading, or a disputed word, where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.7 and 3.1.4 are in Index B with the point noted there. No caution line needed for this alone |
-| 2.2.3 | `doubtful` (the base's संदधीत against सन्धीयत in Roer and Basu and संधयीत in the Anandashrama print; see the corrections log), so it is in no index; group use needs `witness-checked` or better. Its bow, arrow and target are also never a word aimed at a person. No caution line needed |
+| 2.2.3 | The prints disagree on one word (the base's संदधीत against सन्धीयत in Roer and संधयीत in Basu and the Anandashrama print), with the same sense. In no index: it was `doubtful` when the indexes were made. Its bow, arrow and target are also never a word aimed at a person. No caution line needed |
 
 The rest of the text (1.1.1, 1.1.2, 1.1.4, 1.1.6, 1.1.7, 1.1.8, 1.1.9, 2.1.2, 3.2.3, second half) is the
 lineage of the teaching and the description of the imperishable; it carries no caution beyond the rows above,
@@ -306,6 +318,27 @@ their copies there, so their blocks here are not proposed.
 
 ## Corrections log
 
+- **Second scan, two new reads, and a second read of each witness (2026-12-24).** The first scan (`wg1060`) had lost dots
+  that this README had blamed on the print. Two more readers in fresh context read all 64 verses on
+  2026-12-22 from the second scan, each without seeing the stored text or the other's work, and on 2026-12-24 two others
+  read all 64 again in Roer's and Basu's prints, one each, without the first reads. No Sanskrit or English line changed:
+  - **The base:** the two reads match each other on every letter and mark, and the stored text everywhere but at the ꣳ of
+    2.1.6 (written ं) and व्योमन्यात्मा in 2.2.7 (corrected since 2026-12-14). All 186 marks once supplied from the witnesses
+    are printed. So are क्रतवो (2.1.6), संदधीत (2.2.3) and ऋषिरङ्गिराः (3.2.11): the misprints ऋतवो and ऋषिराङ्गिराः and the
+    missing anusvara of सदधीत, logged below, came from the first scan. This entry supersedes those statements.
+  - **The witnesses:** where the two reads of a witness differed, the page image was looked at a third time, enlarged.
+    Basu has तं in 1.2.13 (first read: तां left out), संधयीत in 2.2.3 (first read: सन्धीयत) and सखाया, its last stroke
+    damaged, in 3.1.1 (first read: सखायः). Roer has विश्वरुपी in 1.2.4 (first read: विश्वरूपी), and its द्वा in 3.1.1 carries
+    an ink blot (second read: द्वां). Seven readings the first reads had passed over are now recorded: in Roer, जिह्वा (1.2.4)
+    and सौम्य (2.2.3); in Basu, गुहाशयां (2.1.8), कामान्य (3.2.2), तस्येष (3.2.3), नामरूपेऽविहाय (3.2.8) and अङ्गिरा (3.2.11).
+    Roer's मूर्द्ध्वा (2.1.4), first taken as spelling, has a letter too many. Roer's वेदितव्य इति (1.1.4) and जुह्वते एकर्षिं
+    (3.2.10), once listed as readings, are differences of sandhi.
+  - **Statuses reset from the new evidence:** 36 `print-checked`, 27 `witness-checked` and 1 `doubtful`, where this README
+    had 2, 61 and 1. Thirty-four verses rise from `witness-checked` to `print-checked`: 1.1.1, 1.1.3, 1.1.5 to 1.1.9;
+    1.2.3, 1.2.5 to 1.2.9, 1.2.12; 2.1.1 to 2.1.3, 2.1.7; 2.2.4, 2.2.8 to 2.2.11; 3.1.1, 3.1.2, 3.1.4 to 3.1.9; 3.2.1,
+    3.2.4, 3.2.7. None goes down. Every Check line is rewritten.
+  - **2.2.3 settled the same day:** the introduction's sentence on it was changed (Rajesh Namase, 2026-12-24), so the verse
+    is `witness-checked`, and the counts are 36 `print-checked` and 28 `witness-checked`, none doubtful.
 - **Ingest, two reads (2026-12-14):** reader A and reader B, fresh-context agents, read every mantra from the page images
   of the base, one Mundaka each, each without seeing the other's work, after a page map (verse to leaf) was drawn from the
   scan's OCR, used only to find the pages. Compared by script, ignoring spaces: 42 verses match letter for letter, 20
@@ -344,13 +377,13 @@ their copies there, so their blocks here are not proposed.
 
 ## Not yet done
 
-- **Reread all 64 verses against the second scan of the base print,** since the first scan lost dots (found in the
-  stage 5 review of the Mandukya).
 - **Caution lines** in the verse blocks for the do-not-use list above, written by a separate worker as for the Katha
   Upanishad. Guide lines, if any, are Rajesh Namase's
   choice and were not proposed at stage 4.
-- **2.2.3:** whether Shankara's text read संदधीत (the base's commentary) or संधयीत or सन्धीयत is open; another print of
-  Shankara's commentary would settle it.
-- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release is
+- **2.2.3, the reading:** which of संदधीत, संधयीत and सन्धीयत stood in Shankara's own text is open; another print of his
+  commentary would help. The base's word is kept, and the sense is the same in all three.
+- **Three small points of layout** where the stored lines differ from the clear scan: the print's hyphens after यान्यपश्यं
+  (1.2.1) and रागा (1.2.9), and अन्तःशरीरे set as one word (3.1.5). No Sanskrit line was changed on 2026-12-24.
+- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22; its sentence on 2.2.3, 2026-12-24); release is
   then a change of `released` to true in `docs/texts.json`, and only on his word.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
