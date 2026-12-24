@@ -720,6 +720,42 @@
    "cover": null
   },
   {
+   "id": "Brihadaranyaka",
+   "name": "Brihadaranyaka Upanishad",
+   "short": "Brihadaranyaka",
+   "nav": null,
+   "in_sentence": "the Brihadaranyaka Upanishad",
+   "sa": "बृहदारण्यकोपनिषत्",
+   "attested": "scriptures/upanishads/brihadaranyaka-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/brihadaranyaka-upanishad",
+   "url": "scriptures/brihadaranyaka-upanishad",
+   "pigment": "brihadaranyaka",
+   "icon": null,
+   "unit": "adhyayas",
+   "numbering": "Cited as adhyaya, brahmana and passage: 4.4.5 is passage 5 of the fourth brahmana of the fourth adhyaya (435 passages in 47 brahmanas: 80, 66, 92, 92, 30 and 75 by adhyaya), in the Kanva text that Shankara explains. The Madhyandina text is numbered differently, so quote the Sanskrit with the number.",
+   "blurb": "The whole Brihadaranyaka Upanishad: Yajnavalkya in debate, his teaching to Maitreyi and Janaka, \"not this, not this\", the inner controller, the five fires and the lines of teachers.",
+   "aliases": [
+    "brihadaranyaka upanishad",
+    "brihadaranyakopanishad",
+    "brihadaranyakopanishat",
+    "brihadaranyaka",
+    "brhadaranyaka upanishad",
+    "brhadaranyaka",
+    "brihad aranyaka"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "vani-vilas-sankara-works-8-1910",
+    "vani-vilas-sankara-works-9-1910",
+    "vani-vilas-sankara-works-10-1910",
+    "nirnaya-sagar-108-upanishads-1925"
+   ],
+   "cover": null
+  },
+  {
    "id": "Atma",
    "name": "Atma Upanishad",
    "short": "Atma",

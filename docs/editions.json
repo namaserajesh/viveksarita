@@ -748,7 +748,7 @@
     "The Samanya Vedanta Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (archive.org wg1243), Skanda printed pp. 508 to 511, read once",
     "The Samanya Vedanta Upanishads with the commentary of Upanishad Brahmayogin, ed. A. Mahadeva Sastri, Adyar Library, Madras, 1921 (archive.org wg1243), Kaushitaki printed pp. 111 to 166, read twice"
    ],
-   "changes": "Since 2026-12-23 the base of the whole Kaivalya, Amritabindu and Skanda Upanishads (scriptures/upanishads/kaivalya-upanishad/, amritabindu-upanishad/ and skanda-upanishad/), their passages read twice from the page images (printed pp. 127 to 129 and 307); see each text's corrections log. The same print is read as a witness for the Taittiriya, Shvetashvatara, Aitareya, Vajrasuchika, Niralamba and Sarvasara. Since 2026-12-24 also the base of the whole Kaushitaki Upanishad (scriptures/upanishads/kaushitaki-upanishad/), read twice from the page images (printed pp. 165 to 175); see its corrections log.",
+   "changes": "Since 2026-12-23 the base of the whole Kaivalya, Amritabindu and Skanda Upanishads (scriptures/upanishads/kaivalya-upanishad/, amritabindu-upanishad/ and skanda-upanishad/), their passages read twice from the page images (printed pp. 127 to 129 and 307); see each text's corrections log. The same print is read as a witness for the Taittiriya, Shvetashvatara, Aitareya, Vajrasuchika, Niralamba and Sarvasara. Since 2026-12-24 also the base of the whole Kaushitaki Upanishad (scriptures/upanishads/kaushitaki-upanishad/), read twice from the page images (printed pp. 165 to 175); see its corrections log. Since 2026-12-24 also the witness of the whole Brihadaranyaka Upanishad (printed pp. 75 to 121, read twice) and the base of its 3.1.3 and the end of 3.1.2, where two pages of the 1910 print are missing in every scan found.",
    "log": "scriptures/upanishads/kaivalya-upanishad/README.md",
    "note": "Printed in 1925 (Shaka 1847 on its title page); public domain as a work published before 1930."
   },
@@ -808,6 +808,60 @@
    ],
    "changes": "Since 2026-12-23 the base of adhyayas 4 to 8 of the Chandogya Upanishad (scriptures/upanishads/chandogya-upanishad/), the passages on printed pp. 203 to 551 read twice from the page images; see that text's corrections log.",
    "log": "scriptures/upanishads/chandogya-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-8-1910",
+   "title": "Works of Sri Sankaracharya, vol. 8 (Brihadaranyaka 1 and 2 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496574), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496574",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-24",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 8 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Brihadaranyaka printed pp. 75 to 121, read twice"
+   ],
+   "changes": "Since 2026-12-24 the base of adhyayas 1 and 2 of the Brihadaranyaka Upanishad (scriptures/upanishads/brihadaranyaka-upanishad/), the passages on printed pp. 8 to 349 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/brihadaranyaka-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-9-1910",
+   "title": "Works of Sri Sankaracharya, vol. 9 (Brihadaranyaka 3 and 4 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496575), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496575",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-24",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 9 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Brihadaranyaka printed pp. 75 to 121, read twice"
+   ],
+   "changes": "Since 2026-12-24 the base of adhyayas 3 and 4 of the Brihadaranyaka Upanishad (scriptures/upanishads/brihadaranyaka-upanishad/), the passages on printed pp. 354 to 681 read twice from the page images. Printed pp. 356 and 357 are missing in every scan found, so 3.1.3 and the end of 3.1.2 are stored from the 1925 Nirnaya Sagar print; see that text's corrections log.",
+   "log": "scriptures/upanishads/brihadaranyaka-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-10-1910",
+   "title": "Works of Sri Sankaracharya, vol. 10 (Brihadaranyaka 5 and 6 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496568), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496568",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-24",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 10 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Brihadaranyaka printed pp. 75 to 121, read twice"
+   ],
+   "changes": "Since 2026-12-24 the base of adhyayas 5 and 6 of the Brihadaranyaka Upanishad (scriptures/upanishads/brihadaranyaka-upanishad/), the passages on printed pp. 685 to 816 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/brihadaranyaka-upanishad/README.md",
    "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
   }
  ]
