@@ -10,8 +10,8 @@ Every edge says how we know it:
 
 | Basis | Meaning | Edges |
 |---|---|---|
-| `text` | the files' own structure | 6,167 |
-| `derived` | a fixed rule anyone can rerun | 640 |
+| `text` | the files' own structure | 6,339 |
+| `derived` | a fixed rule anyone can rerun | 648 |
 | `editorial` | our curated choices in MAP.md and the indexes | 1,148 |
 | `reviewed` | concept tags accepted after propose, attack and adjudicate review | 2,454 |
 
@@ -23,13 +23,13 @@ Every edge says how we know it:
 | feeling | 33 |
 | saying | 268 |
 | situation | 253 |
-| text | 42 |
+| text | 50 |
 | theme | 41 |
-| verse | 6,167 |
+| verse | 6,339 |
 
-**Repeated lines (derived):** 246 verse pairs share an identical half-line and 394 share a
-near-identical one (4-gram overlap of at least 0.6). Negative controls: 0 of
-200,000 fixed pseudo-random line pairs and 45 of 386 near pairs re-scored against the
+**Repeated lines (derived):** 251 verse pairs share an identical half-line and 397 share a
+near-identical one (4-gram overlap of at least 0.6). Negative controls: 2 of
+200,000 fixed pseudo-random line pairs and 45 of 389 near pairs re-scored against the
 next verse reached the threshold.
 
 Green nodes are lines fit for a group that shares the tradition (Index A, not flagged, witness-checked or better);
@@ -756,10 +756,12 @@ flowchart TD
 
 ## The same line in two texts
 
-74 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
+78 pairs cross from one text to another (derived; the full list, within-text repeats included, is in `graph.json`).
 
 | Verse | Also in | Match |
 |---|---|---|
+| [Aitareya 2.1.6](../scriptures/upanishads/aitareya-upanishad/aitareya-2.md#L68) | [Atmabodha 1.7](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L66) | near, 0.633 |
+| [Aitareya 3.1.3](../scriptures/upanishads/aitareya-upanishad/aitareya-3.md#L31) | [Atmabodha 1.6](../scriptures/upanishads/atmabodha-upanishad/atmabodha.md#L56) | near, 0.778 |
 | [Akshi 1.1](../scriptures/upanishads/akshi-upanishad/akshi.md#L5) | [Brihadaranyaka Upanishad 1.3.28](../scriptures/vedic/upanishads.md#L171) | near, 0.72 |
 | [Akshi 2.23](../scriptures/upanishads/akshi-upanishad/akshi.md#L248) | [Yoga Vasistha 6.1.126.28](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L337) | near, 0.862 |
 | [Akshi 2.24](../scriptures/upanishads/akshi-upanishad/akshi.md#L258) | [Yoga Vasistha 6.1.126.28](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L337) | near, 0.639 |
@@ -779,6 +781,7 @@ flowchart TD
 | [Mundaka 3.2.8](../scriptures/upanishads/mundaka-upanishad/mundaka-3-khanda-2.md#L82) | [Prashna 6.5](../scriptures/upanishads/prashna-upanishad/prashna-6.md#L57) | near, 0.667 |
 | [Paingala 1.6](../scriptures/upanishads/paingala-upanishad/paingala.md#L62) | [Taittiriya 2.1](../scriptures/upanishads/taittiriya-upanishad/taittiriya-2.md#L5) | near, 0.622 |
 | [Prashna 1.4](../scriptures/upanishads/prashna-upanishad/prashna-1.md#L43) | [Taittiriya 3.1](../scriptures/upanishads/taittiriya-upanishad/taittiriya-3.md#L5) | near, 0.6 |
+| [Shariraka 8](../scriptures/upanishads/shariraka-upanishad/shariraka.md#L82) | [Yoga Sutras 2.30](../scriptures/darshana/yoga-sutras/chapter-02.md#L250) | near, 0.683 |
 | [Taittiriya 1.11](../scriptures/upanishads/taittiriya-upanishad/taittiriya-1.md#L185) | [Taittiriya Upanishad 1.11.2](../scriptures/vedic/upanishads.md#L134) | near, 0.645 |
 | [Taittiriya 3.10](../scriptures/upanishads/taittiriya-upanishad/taittiriya-3.md#L142) | [Taittiriya Upanishad 3.10.1](../scriptures/vedic/upanishads.md#L153) | near, 0.781 |
 | [Uddhava 11.7.24](../scriptures/gita/uddhava-gita/chapter-07.md#L231) | [Vidura 5.33.84](../scriptures/niti/vidura-niti/chapter-33.md#L1073) | near, 0.622 |
@@ -787,6 +790,7 @@ flowchart TD
 | [Adhyatma 2.3](../scriptures/upanishads/adhyatma-upanishad/adhyatma.md#L47) | [Akshi 2.42](../scriptures/upanishads/akshi-upanishad/akshi.md#L439) | identical |
 | [Akshi 2.7](../scriptures/upanishads/akshi-upanishad/akshi.md#L88) | [Yoga Vasistha 6.1.126.11](../scriptures/vedanta/yoga-vasistha/nirvana-6-1.md#L328) | identical |
 | [Amritabindu 2](../scriptures/upanishads/amritabindu-upanishad/amritabindu.md#L15) | [Chanakya 13.12](../scriptures/niti/chanakya-niti/chapter-13.md#L104) | identical |
+| [Atma 2.31](../scriptures/upanishads/atma-upanishad/atma.md#L356) | [Mandukya Karika 2.32](../scriptures/upanishads/mandukya-karika/mandukya-karika-2.md#L315) | identical |
 | [Chanakya 1.6](../scriptures/niti/chanakya-niti/chapter-01.md#L54) | [Vidura 5.37.17](../scriptures/niti/vidura-niti/chapter-37.md#L176) | identical |
 | [Chanakya 10.2](../scriptures/niti/chanakya-niti/chapter-10.md#L14) | [Uddhava 11.18.16](../scriptures/gita/uddhava-gita/chapter-18.md#L162) | identical |
 | [Chanakya 10.7](../scriptures/niti/chanakya-niti/chapter-10.md#L61) | [Niti Shataka 13](../scriptures/niti/niti-shataka/section-01.md#L145) | identical |

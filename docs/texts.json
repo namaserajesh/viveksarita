@@ -720,6 +720,254 @@
    "cover": null
   },
   {
+   "id": "Atma",
+   "name": "Atma Upanishad",
+   "short": "Atma",
+   "nav": null,
+   "in_sentence": "the Atma Upanishad",
+   "sa": "आत्मोपनिषत्",
+   "attested": "scriptures/upanishads/atma-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/atma-upanishad",
+   "url": "scriptures/atma-upanishad",
+   "pigment": "atma",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by part and passage number: 1.1 to 1.4 are the prose and 2.1 to 2.31 the verses of the 1921 Adyar print. The 1925 Nirnaya Sagar print counts the prose and the first verse together as 1, so quote the Sanskrit with the number.",
+   "blurb": "The whole Atma Upanishad: the person is threefold, as body, inner self and highest self; Brahman alone appears as everything, and in the ultimate truth no one is bound and no one released.",
+   "aliases": [
+    "atma upanishad",
+    "atmopanishad",
+    "atmopanishat",
+    "atma"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Atmabodha",
+   "name": "Atmabodha Upanishad",
+   "short": "Atmabodha",
+   "nav": null,
+   "in_sentence": "the Atmabodha Upanishad",
+   "sa": "आत्मबोधोपनिषत्",
+   "attested": "scriptures/upanishads/atmabodha-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/atmabodha-upanishad",
+   "url": "scriptures/atmabodha-upanishad",
+   "pigment": "atmabodha",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by khanda and passage number: 2.12 is the twelfth passage of the second khanda in the 1921 Adyar print. The 1925 Nirnaya Sagar print marks no khandas and divides the verses differently after 11, so quote the Sanskrit with the number.",
+   "blurb": "The whole Atmabodha Upanishad: Om and the mantra of homage to Narayana, then verses in the first person on the self as nondual, the witness and bliss, untouched by what belongs to the body.",
+   "aliases": [
+    "atmabodha upanishad",
+    "atmabodhopanishad",
+    "atmabodhopanishat",
+    "atmabodha",
+    "atma bodha upanishad",
+    "atmaprabodha upanishad",
+    "atmaprabodhopanishad",
+    "atmaprabodhopanishat",
+    "atmaprabodha"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Ekakshara",
+   "name": "Ekakshara Upanishad",
+   "short": "Ekakshara",
+   "nav": null,
+   "in_sentence": "the Ekakshara Upanishad",
+   "sa": "एकाक्षरोपनिषत्",
+   "attested": "scriptures/upanishads/ekakshara-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/ekakshara-upanishad",
+   "url": "scriptures/ekakshara-upanishad",
+   "pigment": "ekakshara",
+   "icon": null,
+   "unit": "verses",
+   "numbering": "Cited by verse number: 11 is the eleventh of the 13 verses of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the text differently from the end of 12 on, so quote the Sanskrit with the number.",
+   "blurb": "The whole Ekakshara Upanishad: a hymn to one god as the one syllable, the origin and guardian of the world, who is woman and man, time, the sacrifice and every god.",
+   "aliases": [
+    "ekakshara upanishad",
+    "ekaksharopanishad",
+    "ekaksharopanishat",
+    "ekakshara",
+    "ekaksara upanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Garbha",
+   "name": "Garbha Upanishad",
+   "short": "Garbha",
+   "nav": null,
+   "in_sentence": "the Garbha Upanishad",
+   "sa": "गर्भोपनिषत्",
+   "attested": "scriptures/upanishads/garbha-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/garbha-upanishad",
+   "url": "scriptures/garbha-upanishad",
+   "pigment": "garbha",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 8 is the eighth of the 22 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the text into five long sections, only four of them numbered, so quote the Sanskrit with the number.",
+   "blurb": "The whole Garbha Upanishad: what the body is made of, how it grows in the womb month by month, what the unborn remembers and resolves, how birth makes it forget, and the body as a sacrifice.",
+   "aliases": [
+    "garbha upanishad",
+    "garbhopanishad",
+    "garbhopanishat",
+    "garbha"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Mantrika",
+   "name": "Mantrika Upanishad",
+   "short": "Mantrika",
+   "nav": null,
+   "in_sentence": "the Mantrika Upanishad",
+   "sa": "मन्त्रिकोपनिषत्",
+   "attested": "scriptures/upanishads/mantrika-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/mantrika-upanishad",
+   "url": "scriptures/mantrika-upanishad",
+   "pigment": "mantrika",
+   "icon": null,
+   "unit": "verses",
+   "numbering": "Cited by verse number: 14 is the fourteenth of the 20 verses of the 1921 Adyar print. The 1925 Nirnaya Sagar print has the same division but leaves the last verse without a number and differs in wording, so quote the Sanskrit with the number.",
+   "blurb": "The whole Mantrika Upanishad: one highest being, pictured as a swan, and the unborn mother of changes; all things are strung on Brahman, dissolve into it and appear again like bubbles.",
+   "aliases": [
+    "mantrika upanishad",
+    "mantrikopanishad",
+    "mantrikopanishat",
+    "mantrika"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Shariraka",
+   "name": "Shariraka Upanishad",
+   "short": "Shariraka",
+   "nav": null,
+   "in_sentence": "the Shariraka Upanishad",
+   "sa": "शारीरकोपनिषत्",
+   "attested": "scriptures/upanishads/shariraka-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/shariraka-upanishad",
+   "url": "scriptures/shariraka-upanishad",
+   "pigment": "shariraka",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 14 is the fourteenth of the 20 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print divides the same text into nine, so quote the Sanskrit with the number.",
+   "blurb": "The whole Shariraka Upanishad: the body as a coming together of five elements, with the organs, the inner instrument, the three qualities, the four states and the count of the principles.",
+   "aliases": [
+    "shariraka upanishad",
+    "sharirakopanishad",
+    "sharirakopanishat",
+    "shariraka",
+    "sariraka upanishad",
+    "sharira upanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Surya",
+   "name": "Surya Upanishad",
+   "short": "Surya",
+   "nav": null,
+   "in_sentence": "the Surya Upanishad",
+   "sa": "सूर्योपनिषत्",
+   "attested": "scriptures/upanishads/surya-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/surya-upanishad",
+   "url": "scriptures/surya-upanishad",
+   "pigment": "surya",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 4 is the fourth of the 8 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print runs the whole text on without numbers, so quote the Sanskrit with the number.",
+   "blurb": "The whole Surya Upanishad: the sun as the self of all that moves and stands still, from whom beings are born, with praise, prayers, the mantra of eight syllables and its rewards.",
+   "aliases": [
+    "surya upanishad",
+    "suryopanishad",
+    "suryopanishat",
+    "surya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Savitri",
+   "name": "Savitri Upanishad",
+   "short": "Savitri",
+   "nav": null,
+   "in_sentence": "the Savitri Upanishad",
+   "sa": "सावित्र्युपनिषत्",
+   "attested": "scriptures/upanishads/savitri-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/savitri-upanishad",
+   "url": "scriptures/savitri-upanishad",
+   "pigment": "savitri",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by passage number: 9 is the ninth of the 15 passages of the 1921 Adyar print. The 1925 Nirnaya Sagar print numbers only the first nine and runs the rest on, so quote the Sanskrit with the number.",
+   "blurb": "The whole Savitri Upanishad: who is Savitar and who is Savitri? Nine pairs, from fire and earth to man and woman, then the three feet of the Savitri verse and the mantra of Bala and Atibala.",
+   "aliases": [
+    "savitri upanishad",
+    "savitryupanishad",
+    "savitryupanishat",
+    "savitri"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
    "id": "Akshi",
    "name": "Akshi Upanishad",
    "short": "Akshi",
