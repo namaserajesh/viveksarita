@@ -5,6 +5,12 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 ## [Unreleased]
 
 ### Fixed
+- The Mundaka Upanishad's verification, renewed 2026-12-24 (still unreleased); no Sanskrit or English line changes. All 64
+  verses were read again, twice independently, from a clearer second scan of the same 1910 print, and the two reads match
+  on every letter. The 186 marks once named as supplied from the witnesses are all printed, and the three misprints once
+  reported in 2.1.6, 2.2.3 and 3.2.11 came from the first scan. Roer's and Basu's prints were read a second time, and
+  every Check line is rewritten. 36 verses are now print-checked, 27 witness-checked and one doubtful (it was 2, 61 and
+  1); 2.2.3 stays doubtful only until the introduction's sentence on it is changed.
 - Three Check lines on released texts now record what the prints have (approved by Rajesh Namase, 2026-12-23); no stored
   Sanskrit, English or status changes. Kena 3.9 and 4.2 said the witness "agrees" where it has another form of the same
   verb (आददीय for आददीयं, पस्पर्शुः for पस्पृशुः). Katha 1.1.18 did not say that the base print's मृत्पुपाशान् is a misprint
