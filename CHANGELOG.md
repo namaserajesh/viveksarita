@@ -61,6 +61,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Kaushitaki, Annapurna and Maha Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased:
+  Kaushitaki (51 passages), Annapurna (338) and Maha (549), 938 passages in all, in the `reading` layer, one file per
+  adhyaya. Two prints of each were read from page images, each twice and independently: the 1921 Adyar Library volume
+  of the Samanya Vedanta Upanishads and the 1925 Nirnaya Sagar volume of the 108 Upanishads. The 1921 print is the
+  base of the Annapurna and the Maha; the 1925 print is the base of the Kaushitaki, because the 1921 text there drops
+  whole clauses; 25 slips of type in it are corrected from the 1921 print, each named. With these three every
+  Upanishad of the 1921 volume is stored. 693 passages are print-checked and 245 witness-checked, each differing
+  reading on its Check line. Every passage has our own one-line English. Introductions are drafts. A fresh review of
+  every passage is applied; indexes and caution lines are not done.
 - Three longer Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Muktika (137 passages),
   Maitrayani (41) and Subala (67), 245 passages in all, in the `reading` layer. Two prints of each were read from page
   images, each twice and independently: the 1921 Adyar Library volume of the Samanya Vedanta Upanishads, the base of

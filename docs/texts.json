@@ -1248,6 +1248,101 @@
    "cover": null
   },
   {
+   "id": "Annapurna",
+   "name": "Annapurna Upanishad",
+   "short": "Annapurna",
+   "nav": null,
+   "in_sentence": "the Annapurna Upanishad",
+   "sa": "अन्नपूर्णोपनिषत्",
+   "attested": "scriptures/upanishads/annapurna-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/annapurna-upanishad",
+   "url": "scriptures/annapurna-upanishad",
+   "pigment": "annapurna",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by adhyaya and passage: 2.26 is verse 26 of the second adhyaya of the 1921 Adyar print. The 1925 Nirnaya Sagar print lacks verse 2.25 and numbers some verses differently, so quote the Sanskrit with the number.",
+   "blurb": "The whole Annapurna Upanishad: Ribhu teaches Nidagha the giving up of attachment and latent impressions, the perishing of thought, the seven stages, and the fourth.",
+   "aliases": [
+    "annapurna upanishad",
+    "annapurnopanishad",
+    "annapurnopanishat",
+    "annapurna"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Maha",
+   "name": "Maha Upanishad",
+   "short": "Maha",
+   "nav": null,
+   "in_sentence": "the Maha Upanishad",
+   "sa": "महोपनिषत्",
+   "attested": "scriptures/upanishads/maha-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/maha-upanishad",
+   "url": "scriptures/maha-upanishad",
+   "pigment": "maha",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by adhyaya and passage: 4.69 is verse 69 of the fourth adhyaya of the 1921 Adyar print. The 1925 Nirnaya Sagar print does not number the first adhyaya and counts some verses of the others differently, so quote the Sanskrit with the number.",
+   "blurb": "The whole Maha Upanishad: Narayana alone at first, Shuka before King Janaka, Nidagha's dispassion, and Ribhu's teaching that thought alone is the round of birth and death.",
+   "aliases": [
+    "maha upanishad",
+    "mahopanishad",
+    "mahopanishat",
+    "maha",
+    "maha upanishat"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Kaushitaki",
+   "name": "Kaushitaki Upanishad",
+   "short": "Kaushitaki",
+   "nav": null,
+   "in_sentence": "the Kaushitaki Upanishad",
+   "sa": "कौषीतकिब्राह्मणोपनिषत्",
+   "attested": "scriptures/upanishads/kaushitaki-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/kaushitaki-upanishad",
+   "url": "scriptures/kaushitaki-upanishad",
+   "pigment": "kaushitaki",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by adhyaya and passage: 3.8 is passage 8 of the third adhyaya of the 1925 Nirnaya Sagar print. The 1921 Adyar print divides the first three adhyayas differently, so quote the Sanskrit with the number.",
+   "blurb": "The whole Kaushitaki Upanishad: the road to the world of Brahman, breath as Brahman, Indra's teaching that breath is the self of knowing, and Ajatashatru's on the sleeper and the self.",
+   "aliases": [
+    "kaushitaki upanishad",
+    "kaushitakyupanishad",
+    "kaushitakyupanishat",
+    "kaushitakopanishad",
+    "kaushitaki",
+    "kaushitaki brahmana upanishad",
+    "kaushitakibrahmanopanishad",
+    "kaushitakibrahmanopanishat"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "nirnaya-sagar-108-upanishads-1925"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",

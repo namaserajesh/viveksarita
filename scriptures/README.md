@@ -60,6 +60,9 @@ never to use in a group.
 | Upanishads | [Muktika Upanishad](upanishads/muktika-upanishad/README.md) | 137 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.part.passage (`Muktika 2.2.10`) |
 | Upanishads | [Maitrayani Upanishad](upanishads/maitrayani-upanishad/README.md) | 41 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | prapathaka.passage, with the verses inside 4.3 and 4.4 one level deeper (`Maitrayani 2.6`, `Maitrayani 4.3.4`) |
 | Upanishads | [Subala Upanishad](upanishads/subala-upanishad/README.md) | 67 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | khanda.passage (`Subala 5.2`) |
+| Upanishads | [Kaushitaki Upanishad](upanishads/kaushitaki-upanishad/README.md) | 51 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.passage (`Kaushitaki 3.2`) |
+| Upanishads | [Annapurna Upanishad](upanishads/annapurna-upanishad/README.md) | 338 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.verse, with one prose passage a level deeper (`Annapurna 2.10`, `Annapurna 1.15.1`) |
+| Upanishads | [Maha Upanishad](upanishads/maha-upanishad/README.md) | 549 (the whole text; unreleased: Sanskrit and our English, no indexes yet) | adhyaya.verse, with one prose passage a level deeper (`Maha 4.12`, `Maha 4.25.1`) |
 
 Always quote the Sanskrit line with its reference: editions number differently. Check the whole library
 with `python3 tools/check_index.py` (index lines match their verses, status words are valid) and
@@ -134,6 +137,7 @@ The whole Chandogya Upanishad (2026-12-23, unreleased) is in the `reading` layer
 The whole Atma, Atmabodha, Ekakshara, Garbha, Mantrika, Shariraka, Surya and Savitri Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Akshi, Adhyatma, Pranagnihotra, Mudgala, Paingala and Shukarahasya Upanishads (2026-12-23, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 The whole Muktika, Maitrayani and Subala Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
+The whole Kaushitaki, Annapurna and Maha Upanishads (2026-12-24, unreleased) are in the `reading` layer, with no `Guide: yes` lines yet.
 Every other text keeps the default rule.
 
 ## Edition lines
@@ -192,6 +196,9 @@ Counts on 2026-11-15, after one pass over every Check line, updated 2026-11-16 f
 | Muktika Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 40 (a recorded witness variant with the base kept) | 0 | 0 | 97 (both reads match) |
 | Maitrayani Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 26 (a recorded witness variant with the base kept) | 0 | 0 | 15 (both reads match) |
 | Subala Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 34 (a recorded witness variant with the base kept) | 0 | 0 | 33 (both reads match) |
+| Kaushitaki Upanishad (whole text, 2026-12-24; the 1925 Nirnaya Sagar print read twice, the 1921 Adyar print twice, unreleased) | 44 (a recorded witness variant with the base kept) | 0 | 0 | 7 (both reads match) |
+| Annapurna Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 64 (a recorded witness variant with the base kept) | 0 | 0 | 274 (both reads match) |
+| Maha Upanishad (whole text, 2026-12-24; the 1921 Adyar print read twice, the 1925 Nirnaya Sagar print twice, unreleased) | 137 (a recorded witness variant with the base kept) | 0 | 0 | 412 (both reads match) |
 | Niti Shataka (2026-11-22; Telang's 1874 print read twice, the 1922 Nirnaya Sagar print compared) | 3 (4, 71, 100: a misprint corrected, confirmed by the 1922 print) | 0 | 0 | 107 (both reads of the whole verse agree with the 1874 print) |
 | Arthashastra selection | 1 | 0 | 1 (9.4.25: one conjunct read two ways, the word not Sanskrit in either) | 0 |
 | Sarvadarshanasangraha, chapter 1 (2026-11-22) | 11 (a worn letter or a type slip settled by a third look and the 1889 print; 1.6, 1.p9 and 1.p10 settled 2026-11-29 by the Anandashrama print and its manuscript notes) | 0 | 0 | 22 (both reads of the 1858 page match and the 1889 print agrees; 1.p7 added 2026-11-29) |
