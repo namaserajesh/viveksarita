@@ -61,6 +61,14 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- The Chandogya Upanishad, the whole text (GitHub issue #114), stages 1 to 3, unreleased: 629 passages in eight adhyayas and
+  154 khandas, in the `reading` layer. The base is the Vani Vilas print of Shankara's text (*Works of Sri Sankaracharya*
+  vols. 6 and 7), each adhyaya read twice independently from the page images; the two reads match on every letter in all
+  but five passages, each settled on the page. The 1925 Nirnaya Sagar print was read once as the witness: 475 passages are
+  print-checked and 154 witness-checked, each differing reading on its Check line. The print's Vedic nasal sign is written
+  ं and named on the Check lines. Every passage has our own one-line English. New edition records
+  `vani-vilas-sankara-works-6-1910` and `vani-vilas-sankara-works-7-1910`. The introduction is a draft; indexes, cautions
+  and the fresh review are not done. The Vedic selection keeps its twelve Chandogya excerpts.
 - Six short Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Kaivalya (24 passages), Amritabindu (22), Skanda (15),
   Vajrasuchika (9), Niralamba (40) and Sarvasara (21), 131 passages in all, in the `reading` layer. Two prints of each were
   read from page images: the 1925 Nirnaya Sagar volume of the 108 Upanishads and the Adyar Library editions of 1920 to

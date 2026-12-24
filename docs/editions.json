@@ -768,6 +768,42 @@
    "changes": "Since 2026-12-23 the base of the whole Vajrasuchika, Niralamba and Sarvasara Upanishads (scriptures/upanishads/vajrasuchika-upanishad/, niralamba-upanishad/ and sarvasara-upanishad/), the Upanishad text only, read twice from the page images (printed pp. 181 to 191, 416 to 420 and 444 to 453); the commentary is not stored. See each text's corrections log. The same print is read as a witness for the Skanda.",
    "log": "scriptures/upanishads/niralamba-upanishad/README.md",
    "note": "Printed in 1921; public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-6-1910",
+   "title": "Works of Sri Sankaracharya, vol. 6 (Taittiriya and Chandogya 1 to 3 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496572), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496572",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-23",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 6 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Chandogya printed pp. 31 to 74, read once"
+   ],
+   "changes": "Since 2026-12-23 the base of adhyayas 1 to 3 of the Chandogya Upanishad (scriptures/upanishads/chandogya-upanishad/), the passages on printed pp. 10 to 199 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/chandogya-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
+  },
+  {
+   "id": "vani-vilas-sankara-works-7-1910",
+   "title": "Works of Sri Sankaracharya, vol. 7 (Chandogya 4 to 8 with Shankara's commentary), Vani Vilas Press, Srirangam, 1910",
+   "host": "a scan on the Internet Archive (item dli.ernet.496573), read from the page images",
+   "url": "https://archive.org/details/dli.ernet.496573",
+   "permalink": null,
+   "revisions": [],
+   "retrieved": "2026-12-23",
+   "license": "Public domain",
+   "license_url": null,
+   "attribution": "Works of Sri Sankaracharya, vol. 7 (Vani Vilas Press, Srirangam, 1910); public domain, credited by choice.",
+   "witnesses": [
+    "Ishadyashtottarashatopanishadah, ed. Panshikar, Nirnaya Sagar Press, 1925 (archive.org Ishadi108Upanishads1925INirnaySagarPress), Chandogya printed pp. 31 to 74, read once"
+   ],
+   "changes": "Since 2026-12-23 the base of adhyayas 4 to 8 of the Chandogya Upanishad (scriptures/upanishads/chandogya-upanishad/), the passages on printed pp. 203 to 551 read twice from the page images; see that text's corrections log.",
+   "log": "scriptures/upanishads/chandogya-upanishad/README.md",
+   "note": "The scan's title leaves show no year; the set was printed in 1910, the year on the title pages of its other volumes. Public domain as a work published before 1930."
   }
  ]
 }
