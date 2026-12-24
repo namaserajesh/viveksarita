@@ -67,6 +67,15 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
   ETag and a browser can revalidate it cheaply (Rajesh Namase, 2026-12-12: "Do the needful").
 
 ### Added
+- Three longer Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Muktika (137 passages),
+  Maitrayani (41) and Subala (67), 245 passages in all, in the `reading` layer. Two prints of each were read from page
+  images, each twice and independently: the 1921 Adyar Library volume of the Samanya Vedanta Upanishads, the base of
+  all three (four pages that its scan lacks were read in a second scan), whose two reads differ in four letters, each
+  settled on the page, and the 1925 Nirnaya Sagar volume of the 108 Upanishads, the witness, which has a fifth
+  prapathaka of the Maitrayani that the base does not have. 145 passages are print-checked and 100 witness-checked,
+  each differing reading on its Check line. Every passage has our own one-line English. The Muktika holds the list of
+  the 108 Upanishads. Introductions are drafts. A fresh review of every passage is applied; indexes and caution lines
+  are not done.
 - Six further short Upanishads, each the whole text (GitHub issue #114), stages 1 to 3, unreleased: Akshi (49
   passages), Adhyatma (72), Pranagnihotra (23), Mudgala (30), Paingala (74) and Shukarahasya (53), 301 passages in
   all, in the `reading` layer. Two prints of each were read from page images, each twice and independently: the 1921

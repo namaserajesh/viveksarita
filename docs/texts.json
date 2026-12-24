@@ -1154,6 +1154,100 @@
    "cover": null
   },
   {
+   "id": "Muktika",
+   "name": "Muktika Upanishad",
+   "short": "Muktika",
+   "nav": null,
+   "in_sentence": "the Muktika Upanishad",
+   "sa": "मुक्तिकोपनिषत्",
+   "attested": "scriptures/upanishads/muktika-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/muktika-upanishad",
+   "url": "scriptures/muktika-upanishad",
+   "pigment": "muktika",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by adhyaya, section and passage: 1.1.30 is verse 30 of the first khanda of the first adhyaya of the 1921 Adyar print, and 2.2.5 is verse 5 of the second adhyaya. The 1925 Nirnaya Sagar print numbers some passages differently and has no khandas, so quote the Sanskrit with the number.",
+   "blurb": "The whole Muktika Upanishad: Rama tells Hanuman the kinds of liberation, names one hundred and eight Upanishads, and teaches the wearing away of latent impressions by human effort.",
+   "aliases": [
+    "muktika upanishad",
+    "muktikopanishad",
+    "muktikopanishat",
+    "muktika"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Maitrayani",
+   "name": "Maitrayani Upanishad",
+   "short": "Maitrayani",
+   "nav": null,
+   "in_sentence": "the Maitrayani Upanishad",
+   "sa": "मैत्रायण्युपनिषत्",
+   "attested": "scriptures/upanishads/maitrayani-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/maitrayani-upanishad",
+   "url": "scriptures/maitrayani-upanishad",
+   "pigment": "maitrayani",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by prapathaka and passage: 2.4 is passage 4 of the second prapathaka of the 1921 Adyar print, and 4.3.6 is verse 6 inside passage 3 of the fourth. The 1925 Nirnaya Sagar print has a fifth prapathaka and numbers the fourth differently, so quote the Sanskrit with the number.",
+   "blurb": "The whole Maitrayani Upanishad: a king asks what one gains by enjoying desires, and is taught of the self that moves the body, the elemental self that wanders, and the stilling of thought.",
+   "aliases": [
+    "maitrayani upanishad",
+    "maitrayanyupanishad",
+    "maitrayanyupanishat",
+    "maitrayani",
+    "maitrayaniya upanishad",
+    "maitrayaniyopanishad",
+    "maitrayaniya"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
+   "id": "Subala",
+   "name": "Subala Upanishad",
+   "short": "Subala",
+   "nav": null,
+   "in_sentence": "the Subala Upanishad",
+   "sa": "सुबालोपनिषत्",
+   "attested": "scriptures/upanishads/subala-upanishad/README.md",
+   "lang": "sa",
+   "shelf": "scriptures",
+   "folder": "scriptures/upanishads/subala-upanishad",
+   "url": "scriptures/subala-upanishad",
+   "pigment": "subala",
+   "icon": null,
+   "unit": "passages",
+   "numbering": "Cited by khanda and passage: 9.15 is passage 15 of the ninth khanda of the 1921 Adyar print. The 1925 Nirnaya Sagar print has the same sixteen khandas but no numbers inside them, so quote the Sanskrit with the number.",
+   "blurb": "The whole Subala Upanishad: what was there at first, the one self that moves in every sense, Narayana as the inner self of all beings, and the seedless that the knower becomes.",
+   "aliases": [
+    "subala upanishad",
+    "subalopanishad",
+    "subalopanishat",
+    "subala",
+    "saubala upanishad"
+   ],
+   "layer": "reading",
+   "released": false,
+   "editions": [
+    "adyar-samanya-vedanta-upanishads-1921"
+   ],
+   "cover": null
+  },
+  {
    "id": "Chanakya",
    "name": "Chanakya Niti",
    "short": "Chanakya",
