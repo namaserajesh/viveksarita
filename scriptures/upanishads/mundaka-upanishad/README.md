@@ -61,8 +61,8 @@ released.*
 > Read the first Mundaka first; it holds the question and the turn from rites and rewards to knowledge. The
 > book rests on the Upanishads' own belief about the self, rebirth and what follows death; its verses on
 > rites, heavens and the rewards they promise are translated as the text states them. Do not press it on
-> someone newly bereaved. One verse, 2.2.3, is marked doubtful because the prints disagree on one of its
-> words, and its page says so.
+> someone newly bereaved. In one verse, 2.2.3, the prints disagree on one word; every reading gives the same
+> sense, and its page lists them.
 
 ## Numbering
 
@@ -127,12 +127,12 @@ reading stored rests on the prints. Sanskrit Wikisource's Mundaka page copies a 
 | Status | Count |
 |---|---|
 | print-checked | 36 (both reads of the second scan match letter for letter, and neither witness differs in words) |
-| witness-checked | 27 (the two reads match, and a witness differs in words or its gloss records another reading, with the base kept, 26 verses; or a letter is corrected from the witnesses, 2.2.7) |
+| witness-checked | 28 (the two reads match, and a witness differs in words or its gloss records another reading, with the base kept, 27 verses; or a letter is corrected from the witnesses, 2.2.7) |
 | single-source | 0 |
-| doubtful | 1 (2.2.3, only until the introduction's sentence on it is changed: the base plainly has संदधीत, against सन्धीयत in Roer and संधयीत in Basu and the Anandashrama print; see Not yet done) |
+| doubtful | 0 |
 
-By khanda, print-checked and witness-checked: 1.1, 8 and 1; 1.2, 7 and 6; 2.1, 5 and 5; 2.2, 5 and 5, with 2.2.3
-doubtful; 3.1, 8 and 2; 3.2, 3 and 8.
+By khanda, print-checked and witness-checked: 1.1, 8 and 1; 1.2, 7 and 6; 2.1, 5 and 5; 2.2, 5 and 6; 3.1, 8 and 2;
+3.2, 3 and 8.
 
 A verse is `print-checked` when the two blind reads of the base match and no difference in words is recorded from a
 witness (Rajesh Namase, 2026-12-23). A difference of spelling, sandhi, avagraha, word division or danda in a witness does
@@ -304,7 +304,7 @@ keeps every verse out of guidance until a verse is given a `Guide: yes` line, an
 | 3.2.4 | Not won by one without strength, nor through carelessness, nor by austerity without the mark of renunciation: said to someone ill, disabled, old or in crisis, "without strength" and "carelessness" shame them. "The mark of renunciation" is Shankara's reading (see Meanings). Private counsel at most, in no index. Never guidance |
 | 3.2.10, 3.2.11 | Teach this knowledge only to those who keep the rites, know the Veda, are grounded in Brahman, offer to the fire with faith and have kept the vow of the head (3.2.10); one who has not kept the vow does not study it, homage to the highest seers (3.2.11). Eligibility tied to ritual, learning and a vow; never use either verse to refuse a reader or a questioner. Religion-specific. Never guidance |
 | 1.1.2, 1.1.8, 1.1.9, 1.2.1, 1.2.4, 1.2.7, 2.1.5, 2.1.8, 3.1.3, 3.1.4, 3.1.9, 3.2.1, 3.2.4, 3.2.10 | Our line follows Shankara's reading, or a disputed word, where the translators differ (see Meanings): kept out of Index A, and quoted, if at all, with that said. 1.2.7 and 3.1.4 are in Index B with the point noted there. No caution line needed for this alone |
-| 2.2.3 | `doubtful` until the introduction's sentence on it is changed (the base's संदधीत against सन्धीयत in Roer and संधयीत in Basu and the Anandashrama print; see Not yet done), so it is in no index; group use needs `witness-checked` or better. Its bow, arrow and target are also never a word aimed at a person. No caution line needed |
+| 2.2.3 | The prints disagree on one word (the base's संदधीत against सन्धीयत in Roer and संधयीत in Basu and the Anandashrama print), with the same sense. In no index: it was `doubtful` when the indexes were made. Its bow, arrow and target are also never a word aimed at a person. No caution line needed |
 
 The rest of the text (1.1.1, 1.1.2, 1.1.4, 1.1.6, 1.1.7, 1.1.8, 1.1.9, 2.1.2, 3.2.3, second half) is the
 lineage of the teaching and the description of the imperishable; it carries no caution beyond the rows above,
@@ -337,6 +337,8 @@ their copies there, so their blocks here are not proposed.
     had 2, 61 and 1. Thirty-four verses rise from `witness-checked` to `print-checked`: 1.1.1, 1.1.3, 1.1.5 to 1.1.9;
     1.2.3, 1.2.5 to 1.2.9, 1.2.12; 2.1.1 to 2.1.3, 2.1.7; 2.2.4, 2.2.8 to 2.2.11; 3.1.1, 3.1.2, 3.1.4 to 3.1.9; 3.2.1,
     3.2.4, 3.2.7. None goes down. Every Check line is rewritten.
+  - **2.2.3 settled the same day:** the introduction's sentence on it was changed (Rajesh Namase, 2026-12-24), so the verse
+    is `witness-checked`, and the counts are 36 `print-checked` and 28 `witness-checked`, none doubtful.
 - **Ingest, two reads (2026-12-14):** reader A and reader B, fresh-context agents, read every mantra from the page images
   of the base, one Mundaka each, each without seeing the other's work, after a page map (verse to leaf) was drawn from the
   scan's OCR, used only to find the pages. Compared by script, ignoring spaces: 42 verses match letter for letter, 20
@@ -378,13 +380,10 @@ their copies there, so their blocks here are not proposed.
 - **Caution lines** in the verse blocks for the do-not-use list above, written by a separate worker as for the Katha
   Upanishad. Guide lines, if any, are Rajesh Namase's
   choice and were not proposed at stage 4.
-- **2.2.3, the status:** with the clear scan the verse meets the test for `witness-checked`. The approved introduction says
-  it is marked doubtful, so the status stays `doubtful` until Rajesh Namase approves a new sentence there; the counts
-  then become 36 and 28, with none doubtful.
 - **2.2.3, the reading:** which of संदधीत, संधयीत and सन्धीयत stood in Shankara's own text is open; another print of his
   commentary would help. The base's word is kept, and the sense is the same in all three.
 - **Three small points of layout** where the stored lines differ from the clear scan: the print's hyphens after यान्यपश्यं
   (1.2.1) and रागा (1.2.9), and अन्तःशरीरे set as one word (3.1.5). No Sanskrit line was changed on 2026-12-24.
-- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22); release is
+- **Release:** the introduction above is approved (Rajesh Namase, 2026-12-22; its sentence on 2.2.3, 2026-12-24); release is
   then a change of `released` to true in `docs/texts.json`, and only on his word.
 - **Cover:** none painted; the shelf shows the cover drawn from the text's own numbers (`cover: null`).
