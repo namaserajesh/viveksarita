@@ -24,7 +24,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 416, page image read twice
 भूतविद्यां क्षत्त्रविद्यां नक्षत्रविद्यां सर्प-  
 देवजनविद्यामेतद्भगवोऽध्येमि ॥ २ ॥  
 
-EN (ours): Sir, I have learned the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. This, sir, is what I have learned.
+EN (ours): Sir, I know the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman (here, the sciences that serve the Veda), the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. This, sir, is what I know.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -54,7 +54,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 417 and 418, page image r
 भूतविद्या क्षत्त्रविद्या नक्षत्रविद्या सर्प-  
 देवजनविद्या नामैवैतन्नामोपास्स्वेति ॥ ४ ॥  
 
-EN (ours): Name indeed is the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. This is only name. Meditate on name.
+EN (ours): Name indeed is the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman (here, the sciences that serve the Veda), the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people. This is only name. Meditate on name.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -92,7 +92,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 420, page image read twice
 साधु न हृदयज्ञो नाहृदयज्ञो वागेवैत-  
 त्सर्वं विज्ञापयति वाचमुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Speech indeed is greater than name. It is speech that makes known the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not. If there were no speech, neither dharma nor adharma would be made known, neither truth nor untruth, neither good nor bad, neither what pleases the heart nor what does not. Speech alone makes all this known. Meditate on speech.
+EN (ours): Speech indeed is greater than name. It is speech that makes known the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman (here, the sciences that serve the Veda), the knowledge of spirits, the knowledge of the Kshatriyas, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not. If there were no speech, neither dharma nor adharma would be made known, neither truth nor untruth, neither good nor bad, neither what pleases the heart nor what does not. Speech alone makes all this known. Meditate on speech.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -252,7 +252,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 430, page image read twice
 उपवादिनस्तेऽथ ये प्रभवो ध्यानापादां-  
 शा इवैव ते भवन्ति ध्यानमुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Contemplation indeed is greater than awareness. The earth contemplates, as it were; the space between contemplates, as it were; the sky contemplates, as it were; water contemplates, as it were; the mountains contemplate, as it were, (and so do) gods and human beings. So those who reach greatness among human beings here have, as it were, a share in what contemplation brings. But the small are quarrelsome, tale-bearers and backbiters; and the masterful have, as it were, a share in what contemplation brings. Meditate on contemplation.
+EN (ours): Contemplation indeed is greater than awareness. The earth contemplates, as it were; the space between contemplates, as it were; the sky contemplates, as it were; water contemplates, as it were; the mountains contemplate, as it were, (and so do) gods and human beings. So those who reach greatness among human beings here have, as it were, a share in what contemplation brings. But the small are quarrelsome, tale-bearers and backbiters; and those who have power (over others) have, as it were, a share in what contemplation brings. Meditate on contemplation.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -289,7 +289,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 431, page image read twice
 चेमं च लोकममुं च विज्ञानेनैव विजाना-  
 ति विज्ञानमुपास्स्वेति ॥ १ ॥  
 
-EN (ours): Understanding indeed is greater than contemplation. It is by understanding that a person understands the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman, the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not; food and taste; this world and that one: by understanding alone a person understands them. Meditate on understanding.
+EN (ours): Understanding indeed is greater than contemplation. It is by understanding that a person understands the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth, history and ancient lore as the fifth, the Veda of the Vedas, (the rites) for the ancestors, reckoning, (the signs) from the gods, (the finding of) treasure, debate, the one path (of conduct), the knowledge of the gods, the knowledge of Brahman (here, the sciences that serve the Veda), the knowledge of spirits, the knowledge of the Kshatriyas, the knowledge of the stars, and the knowledge of serpents and of the divine people; sky and earth, air and space, water and heat, gods and human beings, animals and birds, grasses and trees, and beasts of prey, down to worms, winged insects and ants; dharma and adharma, truth and untruth, good and bad, what pleases the heart and what does not; food and taste; this world and that one: by understanding alone a person understands them. Meditate on understanding.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -674,7 +674,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 457, page image read twice
 रोति सुखं त्वेव विजिज्ञासितव्यमिति  
 सुखं भगवो विजिज्ञास इति ॥ १ ॥  
 
-EN (ours): When a person gains happiness, then that person acts. One does not act on gaining unhappiness; only on gaining happiness does one act. But it is happiness that one should seek to understand. (Narada said:) Sir, I seek to understand happiness.
+EN (ours): When a person gains happiness, then that person acts. Without gaining happiness, one does not act; only on gaining happiness does one act. But it is happiness that one should seek to understand. (Narada said:) Sir, I seek to understand happiness.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -714,7 +714,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 459, page image read twice
 हमेवं ब्रवीमि ब्रवीमीति होवाचान्यो  
 ह्यन्यस्मिन्प्रतिष्ठित इति ॥ २ ॥  
 
-EN (ours): Here people call cows and horses greatness, elephants and gold, slaves and wives, fields and houses. I do not speak of it in that way. I speak (in this way), he said; for (in that way) one thing is founded on another.
+EN (ours): Here people call cows and horses greatness, elephants and gold, slaves and wives, fields and houses. I do not speak of it in that way. I speak (in another way), he said; for (in that way) one thing is founded on another.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  

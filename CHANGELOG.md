@@ -62,6 +62,9 @@ All notable changes to this library. Format: [Keep a Changelog](https://keepacha
 - Chandogya Upanishad, adhyayas 5 to 8 (unreleased): the English compared with Max Muller's 1879 translation, as adhyayas
   1 to 4 were. 23 lines reworded where they stood close to it, and four passages changed in sense to follow the commentary
   in the base print (5.24.4, 6.7.3, 6.7.5, 6.13.2). One question, shared with Brihadaranyaka 6.1.8 to 6.1.12, changed there too.
+- Chandogya Upanishad, adhyayas 5 to 8 (unreleased; GitHub issue #229, batch 2): an outside reader's 51 points were
+  checked one by one against the Sanskrit and the commentary in the base print. 12 held in whole or in part: 14 English
+  lines and their notes changed, two of them in sense (5.11.7, 7.22.1). No Sanskrit letter and no status changed.
 - Chandogya Upanishad, adhyayas 1 to 4 (unreleased; GitHub issue #229, batch 1): an outside reader's 90 points were
   checked one by one against the Sanskrit and the commentary in the base print. 38 held in whole or in part: 56 English
   lines, their notes and two sentences of the draft introduction changed. No Sanskrit letter and no status changed. The

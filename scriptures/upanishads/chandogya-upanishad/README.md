@@ -1135,18 +1135,19 @@ in 1.3.12, 2.1.4 and 3.19.4); अधिपति, आधिपत्य "lord, l
 - **5.2.1:** आ श्वभ्य आ शकुनिभ्यः: everything eaten by living beings, dogs and birds included; "food" and "that of"
   are supplied from the commentary (सर्वप्राणिनां यदन्नम्). The name अन "ana", "breathing", is the root inside प्राण
   and the other breaths, so it is kept beside its meaning.
-- **5.2.2:** The breath is what is wrapped (परिदधति); the sipping of water before and after a meal is its clothing, as
-  the commentary says. "The meal" is also from the commentary.
+- **5.2.2:** परिदधति, "wrap", has no object in the Sanskrit; "the breath" and "the meal" are from the commentary. The
+  sipping of water before and after a meal is the clothing of the breath.
 - **5.2.4:** मन्थ is a stirred drink of ground herbs, here "mash". संपात, what still drips from the ladle, is "the
   remains". स्वाहा, the word said at an offering, is kept as a sound, svaha, in small letters.
 - **5.2.5:** The four names are those of speech, sight, hearing and mind in 5.1.2 to 5.1.5.
 - **5.2.6:** "A little from the fire" is supplied from the commentary on प्रतिसृप्य. The commentary takes अम as a name
   of breath, and अमा as "with" (सह): the line plays on the two. अधिपति is "lord" and आधिपत्य "lordship", as in 3.6.4.
-- **5.2.7:** The four quarters are one sentence cut in pieces: we choose that food of the god Savitar. तुरं भगस्य
-  धीमहि follows the commentary, which reads तुरं as "swiftly" and supplies स्वरूपम् "the form". अप्रसाहः "not
-  overcome" means, in the commentary, not overcome by a bad dream. "In a dream" is from the next passage and the
-  commentary. "Quarter by quarter" is पच्छः, of the four parts of a verse; "foot by foot" would be misread here.
-  पश्चादग्नेः is "to the west of the fire", as in 4.6.1.
+- **5.2.7:** The first three quarters are one sentence cut in pieces: we choose that food of the god Savitar, the
+  best, the most sustaining of all. "Choose" is repeated in the second from the first. तुरं भगस्य धीमहि follows the
+  commentary, which reads तुरं as "swiftly" and supplies स्वरूपम् "the form". अप्रसाहः "not overcome" means, in the
+  commentary, not overcome by a bad dream. "In a dream" is from the next passage and the commentary. "Quarter by
+  quarter" is पच्छः, of the four parts of a verse; "foot by foot" would be misread here. पश्चादग्नेः is "to the west
+  of the fire", as in 4.6.1.
 - **5.2.8:** The repetition marks the end of the rite, as the commentary says. समृद्धि is "success" here, of a rite;
   in adhyaya 1, of a desire, it is "fulfillment", which is संपद् in this adhyaya.
 - **5.3.1:** Aruneya means grandson of Aruna; his father is Uddalaka Aruni, called Gautama below.
@@ -1179,24 +1180,31 @@ in 1.3.12, 2.1.4 and 3.19.4); अधिपति, आधिपत्य "lord, l
   (3.14.4, 8.13.1).
 - **5.10.3:** इष्टापूर्त is the pair "sacrifices" and "good works" for the public, such as wells and gardens. "The
   sun" is supplied. उपासते is "devote themselves to", as in 5.10.1.
+- **5.10.4:** The commentary takes this of the people who have reached the moon, and says that the gods do not eat them in
+  mouthfuls (न हि ते कबलोत्क्षेपेण देवैर्भक्ष्यन्ते): "food" means what serves the gods, and these people live there happily with
+  them.
 - **5.10.5:** यावत्संपातम्, "until the running out", follows the commentary: until the works that earned it are used
   up. The sentence runs on into 5.10.6. The Sanskrit changes from "they" to one. The way back has another verb,
   निवर्तन्ते, "return", and so "to" in place of "into".
 - **5.10.6:** अभ्र is "cloud" and मेघ "rain cloud". तद्भूय एव भवति is given by its plain words; the commentary
-  explains it as taking the form of the one who pours out the seed.
+  explains it as taking the form of the one who pours out the seed. "The one who returns" is supplied: it is the one on
+  the way back from the moon, as the commentary says.
 - **5.10.7:** अभ्याशो ह यत् is "soon indeed", with the commentary (क्षिप्रमेव), as in 2.1.4 and 3.19.4. योनि is
   "womb", that is, birth.
 - **5.10.8:** "Those who go" is supplied from the commentary. This answers the question of 5.3.3 about that world.
 - **5.10.9:** Lying in the teacher's bed means adultery with the teacher's wife.
-- **5.10.10:** "Them" are the five of 5.10.9. पुण्यलोकः is "having a world of merit", as in 2.23.1. एवम् is "in this
-  way" with the five fires, since it says how they are known.
+- **5.10.10:** "Those (who fall)", तैः, are the sinners of 5.10.9, as the commentary says (महापातकिभिः). पुण्यलोकः is
+  "having a world of merit", as in 2.23.1. एवम् is "in this way" with the five fires, since it says how they are
+  known.
 - **5.11.1:** महाशाल, "having a great house", is "great householder".
 - **5.11.2:** वैश्वानर, "belonging to all people", is kept as Vaishvanara. अध्येति is "knows", "holds in mind". "On a
   teacher" is supplied from the commentary (आत्मन उपदेष्टारम्).
 - **5.11.3:** संपादयांचकार is the verb of 5.11.2, "settled"; "on a course" is supplied for the sense. The plain future
   is "I shall not tell them quite everything"; "cannot" follows the commentary (वक्तुं नोत्सहे).
 - **5.11.5:** स्वैरी and स्वैरिणी, man and woman who go as they please, are "loose man" and "loose woman".
-- **5.11.7:** Fuel in the hand is the sign of one who asks to be a student. उपनीय is the formal taking of a student.
+- **5.11.7:** The king speaks in the morning (5.11.5), and the future प्रतिवक्तास्मि is one used of a later day, so
+  प्रातः is "tomorrow morning"; the commentary has them come back on the next day (अपरेद्युः). Fuel in the hand is the
+  sign of one who asks to be a student. उपनीय is the formal taking of a student.
 - **5.12.1:** Aupamanyava is Prachinashala of 5.11.1. सुतेजस् is "of fine brilliance": तेजस् is a quality here, as the
   commentary explains it (शोभनं तेजो यस्य). सुत, प्रसुत and आसुत are the pressings of soma at different rites; "soma"
   is from the commentary.
@@ -1328,7 +1336,8 @@ adhyayas 2, 3 and 4).
 - **6.7.2:** न मा प्रतिभान्ति is "they do not appear to me"; the commentary says he does not see them in his mind.
 - **6.7.3:** "Fire" is supplied from the commentary (अग्नेः). ततोऽपि is "even than that"; "size" and "a little" are
   supplied from the commentary, which explains "that" as the size of the ember and has "not even a little more"
-  (ईषदपि). अनुभवसि is "grasp".
+  (ईषदपि). अनुभवसि is "grasp". मे is "from me", as in 6.8.1; the commentary has "having heard my words" (श्रुत्वा च मे
+  मम वाचम्).
 - **6.7.4:** प्रतिपेदे is "he had it, he knew it".
 - **6.7.5:** The same words as 6.7.3, turned to the opposite case. "Fire" and "size" are supplied from the commentary,
   as there.
@@ -1357,8 +1366,8 @@ adhyayas 2, 3 and 4).
   sentence goes on in 6.9.2. रस is "juice" here, its first sense; in most of the text it is "essence".
 - **6.9.2:** "Juices" is supplied from the commentary (रसाः). The commentary says this merging is in deep sleep, in
   death and at the dissolution of the world.
-- **6.9.3:** तदाभवन्ति is read तत् आभवन्ति, "that they become"; the commentary says they become it again when they
-  come back from being.
+- **6.9.3:** तदाभवन्ति is read तत् आभवन्ति, "that they become"; "again" is from the commentary (पुनराभवन्ति): they
+  become it when they come back from being. The same words stand in 6.10.2.
 - **6.9.4:** The refrain, as in 6.8.7.
 - **6.10.1:** "From the sea": the commentary explains that clouds draw the water up from the sea and it falls again as
   rain. The sentence goes on in 6.10.2.
@@ -1457,9 +1466,10 @@ food; as in 3.14.2); तदेष श्लोकः "On this there is this vers
   printed under the passage. It takes वेदानां वेदम् as grammar, पित्र्यम् as the rites for the ancestors, राशिम् as
   arithmetic, दैवम् as the knowledge of portents, निधिम् as the science of treasures, वाकोवाक्यम् as logic, एकायनम् as
   the science of conduct, देवविद्याम् as the explanation of Vedic words, ब्रह्मविद्याम् as the sciences that serve the
-  Veda (so not the knowledge of Brahman that Narada lacks), क्षत्त्रविद्याम् as archery, and देवजनविद्याम् as
-  perfumery, dance, song, music and crafts. अध्येमि is a present tense, "I learn, I have by heart". आथर्वणम्, "that of
-  the Atharvans", is the Atharvaveda, here and in the other three lists.
+  Veda, since ब्रह्मन् is here the three Vedas (so not the knowledge of Brahman that Narada lacks), क्षत्त्रविद्याम्
+  as archery, and देवजनविद्याम् as perfumery, dance, song, music and crafts. अध्येमि is a present tense, "I know, I
+  have by heart" (the commentary: स्मरामि), as in 5.11.2; it answers "what you (already) know" in 7.1.1. आथर्वणम्,
+  "that of the Atharvans", is the Atharvaveda, here and in the other three lists.
 - **7.1.4:** The list is that of 7.1.2, here in the nominative, where पित्र्यो राशिः and दैवो निधिः can also be read
   as one item each (the reckoning for the ancestors, the treasure of the gods). The commentary's division into four is
   kept in all four lists.
@@ -1490,7 +1500,8 @@ food; as in 3.14.2); तदेष श्लोकः "On this there is this vers
 - **7.6.1:** ध्यान is "contemplation" because उपास् is already "meditate on". The print has one verb for पर्वता
   देवमनुष्याः (the mountains, gods and human beings). देवमनुष्याः is "gods and human beings"; the commentary also
   allows "godlike human beings". ध्यानापादांशाः is "having a share in what contemplation brings", after the commentary
-  (आपाद is the gaining of its fruit).
+  (आपाद is the gaining of its fruit). प्रभवः are "those who have power (over others)", as it explains the word
+  (अन्यान्प्रति प्रभवन्ति): teachers, kings, lords and the like.
 - **7.7.1:** रस, elsewhere "essence", is "taste" here, as in 3.14.2, because it stands beside food (अन्नं च रसं च).
 - **7.7.2:** विज्ञान is "understanding" and ज्ञान "knowledge"; the commentary takes the first as knowledge of what the
   sacred books mean and the second as skill in other matters. Both words describe the same worlds.
@@ -1537,15 +1548,16 @@ food; as in 3.14.2); तदेष श्लोकः "On this there is this vers
 - **7.21.1:** कृति is "action", the noun of करोति, "acts"; the commentary explains it as restraint of the senses and
   gathering the mind to one point.
 - **7.22.1:** सुखं लभते is literally "gains happiness"; the commentary explains that a person acts when they think
-  there is a happiness for them to gain.
+  there is a happiness for them to gain. नासुखं लब्ध्वा, literally "not on gaining what is not happiness", is given as
+  "without gaining happiness", to match नाकृत्वा, "without acting", in 7.21.1.
 - **7.23.1:** भूमन् is "the vast", a noun of the same family as भूयः, "greater", the word that marks each step from
   7.1.5 on. Its opposite अल्पम् is "the small".
 - **7.24.1:** The commentary explains the last words: if you ask for some foundation, it is its own greatness; if you
   ask for the highest truth, it is founded on nothing at all.
 - **7.24.2:** The Sanskrit is very short: नाहमेवं ब्रवीमि ब्रवीमीति होवाच, "I do not speak so; I speak, he said". The
   commentary joins "for one thing is founded on another" to the way of speaking he rejects, and takes "I speak" as
-  leading into 7.25.1; the words in parentheses follow it. आयतनानि, "dwellings" elsewhere, is "houses" here, in a list
-  of possessions.
+  leading into 7.25.1 (किंत्वेवं ब्रवीमि, "but in this way I speak"); the words in parentheses follow it. आयतनानि,
+  "dwellings" elsewhere, is "houses" here, in a list of possessions.
 - **7.25.1:** अहंकारादेश is "the teaching of it as I", the vast taught through the word "I". पश्चात् and पुरस्तात् are
   "to the west" and "to the east" because south and north follow; they also mean "behind" and "in front".
 - **7.25.2:** मिथुन is a couple, so आत्ममिथुनः is "paired with the self": the happiness of a pair, with no second
@@ -1624,8 +1636,8 @@ house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; 
   दहर is "small". विजिज्ञासितव्यम् is "should seek to understand", as in 7.16.1.
 - **8.1.2:** The Sanskrit has only "if they should say to him" and "he should say"; the students and the teacher are
   supplied from Shankara's commentary on this passage. The answer is 8.1.3.
-- **8.1.3:** अस्य, "of this one", is taken as the person who has the body: what is theirs here and what is not.
-  "(around us)" is supplied to tell the two spaces apart.
+- **8.1.3:** अस्य, "of this one", is taken as the person who has the body: what is theirs here and what is not (for
+  Shankara, what is lost or is still to come). "(around us)" is supplied to tell the two spaces apart.
 - **8.1.4:** एतत् is the city of Brahman, the body.
 - **8.1.5:** "(body)" is supplied, as Shankara supplies it; "(space)", for एतत्, is his too (अन्तराकाश). The passage
   gives only the first half of a comparison (यथा ह्येवेह, "just as here"); its second half is not stated, and 8.1.6
@@ -1646,8 +1658,10 @@ house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; 
 - **8.3.5:** The syllables are those of सत्यम्, "truth" (8.3.4); the print joins them as सतीयम्. "Its" is supplied by
   the sense. यम् is explained by यच्छति, "holds".
 - **8.4.1:** सेतु is a raised bank of earth that both holds water back and can be walked across; "causeway" keeps both
-  senses. असंभेदाय may also mean "so that they do not run together".
-- **8.4.2:** उपतापिन् is one in pain or illness. अभिनिष्पद्यते, "comes forth", is the verb of 8.3.4.
+  senses. असंभेदाय follows Shankara's अविदारणाय, "so that they are not torn apart"; it may also mean "so that they do
+  not run together".
+- **8.4.2:** उपतापिन् is one in pain or illness. नक्तम्, usually "by night", is "night" here, as Shankara takes it
+  (रात्रिरपि). अभिनिष्पद्यते, "comes forth", is the verb of 8.3.4.
 - **8.5.1:** Khanda 5 explains the names of rites by plays on sound that English can seldom carry. Here यज्ञ,
   "sacrifice", is heard in यो ज्ञाता, "one who is a knower"; and इष्ट, "offering", in इष्ट्वा, "having made offering".
   Shankara gives इष्ट्वा as "having worshiped" (पूजयित्वा) and, as a second choice, "having sought" (एषणा).
@@ -1699,7 +1713,8 @@ house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; 
   "rightly" (सम्यक्). विनाशमेवापीतः is "gone into sheer destruction"; he softens एव to "as if destroyed", but the line
   keeps Indra's own words.
 - **8.11.2:** See the note on 8.11.1.
-- **8.11.3:** Three times thirty-two years and five more make one hundred and one.
+- **8.11.3:** अन्यत्र, usually "elsewhere", is with एतस्मात् "other than this", as Shankara takes it (अन्यं कंचन).
+  Three times thirty-two years and five more make one hundred and one.
 - **8.12.1:** आत्त is "held", also in 8.12.6. प्रिय and अप्रिय are "the pleasant" and "the unpleasant".
 - **8.12.2:** The comparison (यथा) is completed in 8.12.3.
 - **8.12.3:** The wording of 8.3.4 returns. जक्षत् is "laughing" or "eating"; Shankara gives both. उपजन is hard: "born
@@ -1715,12 +1730,12 @@ house" (8.15.1; as in adhyayas 2 and 4); उपतापिन् "ill" (8.4.2; 
   in an eclipse. कृतात्मन् is "a self made complete", set against अकृत, "unmade". अभिसंभवामि is "I reach", as in
   3.14.4. प्रपद्ये is "I enter" here and in 8.14.1, where one goes from one thing into another; in the prayer of 3.15
   it is "I take refuge in".
-- **8.14.1:** यदन्तरा is "that within which"; it could also be "that which is between" the two. विशाम् is "of the
-  people", the people beside Brahmins and kings. अनुप्रापत्सि is "I have reached"; Shankara takes it as a wish to
-  reach. The last sentence is a prayer in veiled words: Shankara takes it of the female organ, which he says destroys
-  the strength and knowledge of those who resort to it, and glosses the first अदत्क as "toothless", the second as
-  "devouring", श्येत as red like a ripe jujube, and लिन्दु as slimy or slippery (पिच्छल); the line has "slippery".
-  "(place)" is supplied.
+- **8.14.1:** निर्वहिता, "one who carries through", is "what brings about", after Shankara (निर्वोढा, व्याकर्ता).
+  यदन्तरा is "that within which"; it could also be "that which is between" the two. विशाम् is "of the people", the
+  people beside Brahmins and kings. अनुप्रापत्सि is "I have reached"; Shankara takes it as a wish to reach. The last
+  sentence is a prayer in veiled words: Shankara takes it of the female organ, which he says destroys the strength and
+  knowledge of those who resort to it, and glosses the first अदत्क as "toothless", the second as "devouring", श्येत as
+  red like a ripe jujube, and लिन्दु as slimy or slippery (पिच्छल); the line has "slippery". "(place)" is supplied.
 - **8.15.1:** One long Sanskrit sentence, divided here. ब्रह्मा is Brahma. The first sentence is that of 3.11.4. कुल
   with the teacher is "house", as in 2.23.1 and 4.5.1. "(others)" is, for Shankara, sons and students. अन्यत्र
   तीर्थेभ्यः is "except where sacred rule allows", his gloss of तीर्थ (शास्त्रानुज्ञाविषय); others, he adds, take it
@@ -1787,6 +1802,11 @@ Places marked as uncertain, looked at again in the stage 5 review:
   Four passages changed in sense, all to follow the commentary in the base print: 5.24.4 (the leavings are offered in the
   Vaishvanara in the Chandala's body), 6.7.3 and 6.7.5 (how much an ember can burn) and 6.13.2 (sipping at the top, then
   at the bottom). No Sanskrit letter and no status changed.
+- **2026-12-27, outside reading of adhyayas 5 to 8.** The same outside reader wrote out a meaning of all 270 passages
+  and reported 51 points. A fresh reader checked each against the Sanskrit and the commentary in the base print: 6 were
+  accepted, 6 in part, 2 were already met and 37 rejected. English lines of 14 passages changed. The sense changed in
+  two: the king answers on the next day (5.11.7), and one does not act without gaining happiness (7.22.1). Two caution
+  leads were added (7.20.1, 7.21.1). No Sanskrit letter and no status changed.
 - **2026-12-27, outside reading of adhyayas 1 to 4.** An outside reader wrote out a meaning of all 359 passages from
   the Sanskrit before opening our lines, and reported 90 points. Two fresh readers checked each point against the
   Sanskrit and the commentary in the base print: 3 were accepted, 35 in part and 52 rejected. English lines of 56
@@ -2290,6 +2310,9 @@ Places marked as uncertain, looked at again in the stage 5 review:
   - **7.18.1:** Never quote about someone with an intellectual disability, dementia or a brain injury: it says that
     without thinking one does not understand.
   - **7.19.1:** Never quote at someone who doubts or has no religious faith, as if they could not think.
+  - **7.20.1:** Never quote at someone who wavers in their faith or has lost it, as if they had not stood firm enough.
+  - **7.21.1:** Never quote to someone who is ill, disabled or worn down, as if they could not stand firm because they do
+    not act.
   - **7.22.1:** Never quote to someone who is depressed or worn down, as if they did nothing because they lacked
     happiness.
   - **7.23.1:** Never quote to belittle someone's modest life or small joys, or to someone whose life illness or

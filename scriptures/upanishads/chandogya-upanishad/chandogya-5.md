@@ -209,7 +209,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 268, page image read twice
 पुरस्ताच्चोपरिष्टाच्चाद्भिः परिदधति लम्भु-  
 को ह वासो भवत्यनग्नो ह भवति ॥ २ ॥  
 
-EN (ours): It said: What will be my clothing? They said: Water. That is indeed why people about to eat wrap it with water before and after (the meal). (One who knows this) comes to have clothing and does not go naked.
+EN (ours): It said: What will be my clothing? They said: Water. That is indeed why people about to eat wrap (the breath) with water before and after (the meal). (One who knows this) comes to have clothing and does not go naked.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -282,7 +282,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 272 and 273, page image r
 वाचंयमोऽप्रसाहः स यदि स्त्रियं पश्ये-  
 त्समृद्धं कर्मेति विद्यात् ॥ ७ ॥  
 
-EN (ours): Then one sips with this Rig verse, quarter by quarter. That of Savitar we choose: one sips. We, the food of the god: one sips. The best, the most sustaining of all: one sips. Swiftly may we meditate on (the form) of Bhaga: one drinks it all, washing out the goblet or the cup. One lies down to the west of the fire, on a hide or on the bare earth, holding back speech, not overcome. If one sees a woman (in a dream), one should know: The rite has succeeded.
+EN (ours): Then one sips with this Rig verse, quarter by quarter. That of Savitar we choose: one sips. We (choose) the food of the god: one sips. The best, the most sustaining of all: one sips. Swiftly may we meditate on (the form) of Bhaga: one drinks it all, washing out the goblet or the cup. One lies down to the west of the fire, on a hide or on the bare earth, holding back speech, not overcome. If one sees a woman (in a dream), one should know: The rite has succeeded.
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -613,7 +613,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 299, page image read twice
 दुर्निष्प्रपतरं यो यो ह्यन्नमत्ति यो रेतः  
 सिञ्चति तद्भूय एव भवति ॥ ६ ॥  
 
-EN (ours): having become a cloud, one becomes a rain cloud; having become a rain cloud, one rains down. They are born here as rice and barley, plants and trees, sesame and beans. From there it is indeed very hard to get out. For whoever eats food, whoever pours out seed, one becomes that one over again.
+EN (ours): having become a cloud, one becomes a rain cloud; having become a rain cloud, one rains down. They are born here as rice and barley, plants and trees, sesame and beans. From there it is indeed very hard to get out. For whoever eats food, whoever pours out seed, (the one who returns) becomes that one over again.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -667,7 +667,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 309, page image read twice
 पूतः पुण्यलोको भवति य एवं वेद य  
 एवं वेद ॥ १० ॥  
 
-EN (ours): But whoever knows these five fires in this way is not stained by evil, even while keeping company with them. Pure, clean, having a world of merit, is the one who knows this, who knows this.
+EN (ours): But whoever knows these five fires in this way is not stained by evil, even while keeping company with those (who fall). Pure, clean, having a world of merit, is the one who knows this, who knows this.
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -759,7 +759,7 @@ Check: base: the Vani Vilas print, vol. 7, printed pp. 314 and 315, page image r
 ह समित्पाणयः पूर्वाह्णे प्रतिचक्रमिरे ता-  
 न्हानुपनीयैवैतदुवाच ॥ ७ ॥  
 
-EN (ours): He said to them: In the morning I will answer you. In the forenoon they came back to him with fuel in hand. Without even taking them as students, he said this to them:
+EN (ours): He said to them: Tomorrow morning I will answer you. In the forenoon they came back to him with fuel in hand. Without even taking them as students, he said this to them:
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  

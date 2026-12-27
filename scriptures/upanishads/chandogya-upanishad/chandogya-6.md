@@ -608,7 +608,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 386, page image read twice
 शो वा मशको वा यद्यद्भवन्ति तदा-  
 भवन्ति ॥ ३ ॥  
 
-EN (ours): Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become.
+EN (ours): Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become (again).
 
 Status: print-checked  
 Edition: vani-vilas-sankara-works-7-1910  
@@ -648,7 +648,7 @@ Check: base: the Vani Vilas print, vol. 7, printed p. 389, page image read twice
 वा वराहो वा कीटो वा पतङ्गो वा दंशो  
 वा मशको वा यद्यद्भवन्ति तदाभवन्ति ॥ २ ॥  
 
-EN (ours): in the same way, my dear, all these creatures, having come from being, do not know: We come from being. Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become.
+EN (ours): in the same way, my dear, all these creatures, having come from being, do not know: We come from being. Whatever they are here, tiger or lion or wolf or boar or worm or moth or gnat or mosquito, that they become (again).
 
 Status: witness-checked  
 Edition: vani-vilas-sankara-works-7-1910  
